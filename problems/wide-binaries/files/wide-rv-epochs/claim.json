@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "statement": "三组闭区间分别约束两个参考速度以及第二星减第一星的差。行 1641997 按标称半振幅校正后，三倍时差值单独可行，联合无解，五倍时联合有解。固定倍率 1.02214，误差倍数从 4.7952 到 4.7953 时亦由无解变为有解。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-rv-epochs/joint.csv",
+    "version": "wide-rv-epochs，joint.csv 的 SHA-256 为 454599b30807b80e34fd53eb99f6f6759ff6bbe254f98e511a86a95ca13205ab",
+    "locator": "本记录「半振幅如果估错了，矛盾会消失吗」及 joint.csv 的第 2 至 6 行，从 al 至 ch 六列。其余为合成对照。"
+  },
+  "assumptions": [
+    "以共同下界和上界编码约束，下界大于上界代表空集。允许端点相接。",
+    "速度单位相同，差值的方向是第二星减第一星。输入按表中八位小数的精确值计算，未舍入原值另由 scaling.py 核对。"
+  ],
+  "falsifier": "若任一真例中不能取到两个速度同时满足三组约束，或在任一假例中能给出这样一组速度，即可推翻。",
+  "limitations": [
+    "只重跑六个端点的可行性。没有读取原始历元、计算轨道或搜索最优比例。",
+    "满足这三组必要约束仍不能推出存在真实的束缚轨道。合成对照不描述实际过境。"
+  ],
+  "method": {
+    "name": "两个速度及其差的联合可行性",
+    "description": "在非空的 A、B 上，所有可取的第二星减第一星速度差是 [bl-ah,bh-al]。检查它与差值约束 C 是否有公共点。",
+    "variables": {
+      "al": {
+        "unit": "km/s",
+        "description": "第一星共同下界",
+        "type": "rational"
+      },
+      "ah": {
+        "unit": "km/s",
+        "description": "第一星共同上界",
+        "type": "rational"
+      },
+      "bl": {
+        "unit": "km/s",
+        "description": "第二星共同下界",
+        "type": "rational"
+      },
+      "bh": {
+        "unit": "km/s",
+        "description": "第二星共同上界",
+        "type": "rational"
+      },
+      "cl": {
+        "unit": "km/s",
+        "description": "速度差共同下界",
+        "type": "rational"
+      },
+      "ch": {
+        "unit": "km/s",
+        "description": "速度差共同上界",
+        "type": "rational"
+      }
+    },
+    "domain": "True",
+    "expression": "al <= ah and bl <= bh and max(bl - ah, cl) <= min(bh - al, ch)",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "gaia-1",
+      "kind": "example",
+      "inputs": {
+        "al": "14.78068932",
+        "ah": "-12.04092292",
+        "bl": "-17.39222930",
+        "bh": "-13.17820150",
+        "cl": "-2.22358600",
+        "ch": "0.67583068"
+      },
+      "expected": false
+    },
+    {
+      "name": "gaia-2",
+      "kind": "example",
+      "inputs": {
+        "al": "-7.16424168",
+        "ah": "-5.91258892",
+        "bl": "-27.80958670",
+        "bh": "0.62209900",
+        "cl": "-2.22358600",
+        "ch": "2.22358600"
+      },
+      "expected": true
+    },
+    {
+      "name": "gaia-3",
+      "kind": "example",
+      "inputs": {
+        "al": "-11.87887651",
+        "ah": "-12.48256298",
+        "bl": "-27.80958670",
+        "bh": "0.62209900",
+        "cl": "-2.22358600",
+        "ch": "2.22358600"
+      },
+      "expected": false
+    },
+    {
+      "name": "gaia-4",
+      "kind": "example",
+      "inputs": {
+        "al": "-5.43899082",
+        "ah": "-5.44030764",
+        "bl": "-26.74284930",
+        "bh": "-0.12833649",
+        "cl": "-2.22358600",
+        "ch": "2.22358600"
+      },
+      "expected": false
+    },
+    {
+      "name": "gaia-5",
+      "kind": "example",
+      "inputs": {
+        "al": "-5.44008807",
+        "ah": "-5.44000122",
+        "bl": "-26.74337017",
+        "bh": "-0.12797007",
+        "cl": "-2.22358600",
+        "ch": "2.22358600"
+      },
+      "expected": true
+    },
+    {
+      "name": "positive-shift",
+      "kind": "positive",
+      "inputs": {
+        "al": 2,
+        "ah": 3,
+        "bl": 5,
+        "bh": 8,
+        "cl": 3,
+        "ch": 5
+      },
+      "expected": true
+    },
+    {
+      "name": "negative-shift",
+      "kind": "positive",
+      "inputs": {
+        "al": -3,
+        "ah": -1,
+        "bl": -9,
+        "bh": -6,
+        "cl": -7,
+        "ch": -5
+      },
+      "expected": true
+    },
+    {
+      "name": "too-high",
+      "kind": "negative",
+      "inputs": {
+        "al": 2,
+        "ah": 3,
+        "bl": 5,
+        "bh": 8,
+        "cl": 7,
+        "ch": 9
+      },
+      "expected": false
+    },
+    {
+      "name": "too-low",
+      "kind": "negative",
+      "inputs": {
+        "al": 2,
+        "ah": 3,
+        "bl": 5,
+        "bh": 8,
+        "cl": 0,
+        "ch": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "empty-a",
+      "kind": "negative",
+      "inputs": {
+        "al": 3,
+        "ah": 0,
+        "bl": 0,
+        "bh": 12,
+        "cl": -20,
+        "ch": 20
+      },
+      "expected": false
+    },
+    {
+      "name": "empty-b",
+      "kind": "negative",
+      "inputs": {
+        "al": 0,
+        "ah": 12,
+        "bl": 3,
+        "bh": 0,
+        "cl": -20,
+        "ch": 20
+      },
+      "expected": false
+    },
+    {
+      "name": "empty-c",
+      "kind": "negative",
+      "inputs": {
+        "al": 0,
+        "ah": 5,
+        "bl": 0,
+        "bh": 5,
+        "cl": 2,
+        "ch": -2
+      },
+      "expected": false
+    },
+    {
+      "name": "mismatched-points",
+      "kind": "negative",
+      "inputs": {
+        "al": 2,
+        "ah": 2,
+        "bl": 6,
+        "bh": 6,
+        "cl": -4,
+        "ch": -4
+      },
+      "expected": false
+    },
+    {
+      "name": "one-point",
+      "kind": "boundary",
+      "inputs": {
+        "al": 2,
+        "ah": 2,
+        "bl": 6,
+        "bh": 6,
+        "cl": 4,
+        "ch": 4
+      },
+      "expected": true
+    },
+    {
+      "name": "contact-left",
+      "kind": "boundary",
+      "inputs": {
+        "al": 2,
+        "ah": 3,
+        "bl": 5,
+        "bh": 8,
+        "cl": 1,
+        "ch": 2
+      },
+      "expected": true
+    },
+    {
+      "name": "contact-right",
+      "kind": "boundary",
+      "inputs": {
+        "al": 2,
+        "ah": 3,
+        "bl": 5,
+        "bh": 8,
+        "cl": 6,
+        "ch": 7
+      },
+      "expected": true
+    },
+    {
+      "name": "all-zero",
+      "kind": "boundary",
+      "inputs": {
+        "al": 0,
+        "ah": 0,
+        "bl": 0,
+        "bh": 0,
+        "cl": 0,
+        "ch": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "negative-right",
+      "kind": "boundary",
+      "inputs": {
+        "al": -9,
+        "ah": -2,
+        "bl": -5,
+        "bh": -4,
+        "cl": 5,
+        "ch": 7
+      },
+      "expected": true
+    },
+    {
+      "name": "inside",
+      "kind": "positive",
+      "inputs": {
+        "al": 0,
+        "ah": 9,
+        "bl": 2,
+        "bh": 3,
+        "cl": -2,
+        "ch": 1
+      },
+      "expected": true
+    }
+  ],
+  "mutations": [
+    {
+      "name": "omit-absolute-a",
+      "expression": "bl <= bh and max(bl - ah, cl) <= min(bh - al, ch)"
+    },
+    {
+      "name": "omit-absolute-b",
+      "expression": "al <= ah and max(bl - ah, cl) <= min(bh - al, ch)"
+    },
+    {
+      "name": "reverse-difference",
+      "expression": "al <= ah and bl <= bh and max(al - bh, cl) <= min(ah - bl, ch)"
+    },
+    {
+      "name": "ignore-difference",
+      "expression": "al <= ah and bl <= bh and cl <= ch"
+    },
+    {
+      "name": "open-at-contact",
+      "expression": "al <= ah and bl <= bh and max(bl - ah, cl) < min(bh - al, ch)"
+    },
+    {
+      "name": "difference-of-like-ends",
+      "expression": "al <= ah and bl <= bh and max(bl - al, cl) <= min(bh - ah, ch)"
+    },
+    {
+      "name": "difference-only",
+      "expression": "cl <= ch"
+    }
+  ]
+}
