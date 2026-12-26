@@ -1,0 +1,3 @@
+row1,valid,count_minus_orbit,count_minus_good,corr,med_abs,max_abs,within3,within5,worst_half3,worst_pair_d,worst_pair_half3,miss3_paired,prediction_minus_gamma,measured_minus_gamma,drop3_rest,drop5_rest,kmin_rest
+1580247,17,-1,0,0.9662559,6.0991505,26.5040437,15,15,15.796165,,,0,31.5839228,31.6968797,2,1,5.4879947
+1641997,38,0,2,0.9590928,4.3624045,65.6309941,37,37,33.4633665,-62.4583608,63.1341915,1,-20.3641541,-16.7529637,1,0,4.9108296
