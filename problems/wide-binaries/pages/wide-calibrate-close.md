@@ -57,6 +57,7 @@ This record is written in Chinese. Original title: 数据题：在较高加速�
 - [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](wide-dr4-paired.md)
 - [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](wide-dr4-energy.md)
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](wide-rv-bounds.md)
+- [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](wide-rv-epochs.md)
 
 ## Participate
 

@@ -126,6 +126,7 @@ Results cited directly or indirectly that have not been verified by others: 9.
 
 - [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](wide-dr4-energy.md)
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](wide-rv-bounds.md)
+- [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](wide-rv-epochs.md)
 
 ## Participate
 

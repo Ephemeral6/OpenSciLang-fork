@@ -15822,7 +15822,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/wide-binaries/entries/wide-binaries.md"
  },
  {
@@ -16255,7 +16255,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18615,7 +18615,7 @@
    "recount.json",
    "verify.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
@@ -18639,7 +18639,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -19464,7 +19464,7 @@
    "recount.out",
    "recount.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  },
  {
@@ -20066,7 +20066,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/wide-binaries/entries/wide-calibrate-close.md"
  },
  {
@@ -21375,7 +21375,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -21397,7 +21397,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -21421,7 +21421,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -21591,7 +21591,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -21914,7 +21914,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -22450,7 +22450,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -24229,5 +24229,64 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-m-triplet.md"
+ },
+ {
+  "id": "wide-rv-epochs",
+  "problem": "wide-binaries",
+  "title": "从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-232508",
+  "up": "wide-rv-bounds",
+  "uses": [
+   "wide-rv-bounds",
+   "wide-dr4-paired",
+   "wide-orbit-feasibility",
+   "wide-high-acc",
+   "wide-calibrate-close",
+   "wide-binaries"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 13,
+  "files": [
+   "README.md",
+   "amplitude.png",
+   "amplitudes.csv",
+   "anchor.csv",
+   "audit.py",
+   "calcium.csv",
+   "check.py",
+   "claim.json",
+   "contrasts.csv",
+   "cores.csv",
+   "data.py",
+   "fetch.py",
+   "inputs.csv",
+   "joint.csv",
+   "lp_check.py",
+   "motion.py",
+   "orbits.csv",
+   "pairs.csv",
+   "peaks.csv",
+   "period_tests.csv",
+   "photometry.py",
+   "plot.py",
+   "profiles.csv",
+   "run.py",
+   "runs.csv",
+   "scales.csv",
+   "scaling.py",
+   "scans.csv",
+   "spectra.py",
+   "stars.csv",
+   "tests.md",
+   "tracking.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-rv-epochs.md"
  }
 ]

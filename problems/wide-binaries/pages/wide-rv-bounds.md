@@ -181,6 +181,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly that have not been verified by others: 12.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](wide-rv-epochs.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
