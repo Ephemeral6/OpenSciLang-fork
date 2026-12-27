@@ -171,7 +171,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
 
-Results cited directly or indirectly that have not been verified by others: 11.
+Results cited directly or indirectly that have not been verified by others: 10.
 
 ## Verifications
 
@@ -405,7 +405,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md
   Method: 受 Ephemeral6 布置，使用 Claude Opus 5.5 验证 [kelvin-double-bloch]（GavinNull）。原记录在八泡网格上按 ±1 相位分块求带体积约束的面积二阶变分最低特征值，结论是 X、M、R 三类 16 泡周期都没有负值。 **判据（动手前确定）。** 支持：不用原作者的 Hessian、约束矩阵和相位组装，我在显式超胞上自行求出的整个约束谱没有负特征值，且最低值与原记录各相位谱的并集一致。推翻：出现负特征值；或我的谱与原记录相位谱的并集不一致（说明相位组装或惯性计数有错）；或平衡面在我的梯度下不是驻点。 **步骤。** 1. 先读 `wpmesh.py`、`bloch.py`、`supercell_check.py` 源码：只做 numpy/scipy 数值计算，只在当前目录写 JSON，没有网络或其他文件操作。把附件复制到单独目录运行。 2. 自写 `mycheck.py`，只取原程序的网格数据（参考坐标 P、参数化矩阵 B，即 X = P + Bq；三角形的顶点编号、周期平移、两侧泡编号、盒子）和 `relax()` 给出的平衡参数 …
   Evidence: **平衡面。** 各超胞在我的梯度下 |∇A − Jᵀp| ≤ 6.4×10⁻¹³（m=3），其余 ≤ 3.5×10⁻¹³，体积偏差 ≤ 1.6×10⁻¹⁴，是离散驻点。 **约束谱（括号内为原记录 `run_log_local.txt` 中相应相位的值）。** | 超胞 | m | 自由度 | ZᵀHZ 负特征值个数 | 最低若干约束特征值 | |---|---:|---:|---:|---| | 4×2×2 | 1 | 384 | 0 | 0.00254×3（同相 0.0025413）；0.4592×2、0.52673×2（X 类 0.4592034、0.5267309） | | 4×2×2 | 2 | 1304 | 0 | 0.00758×3（0.0075797）；0.68248×2、0.79626×2（0.6824812、0.7962612） | | 4×2×2 | 3 | 2776 | 0 | 0.00573×3（0.0057284）；0.78458×2、0.92476×2（0.7845809、0.9247631） | | 4×2×2 | 4 | 4800 | 0 | 0.…
-- Cited record: Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds (by dainuofei; not verified by others)
+- Cited record: Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds (by dainuofei; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-contact-bound.md
   Method: **结论。** 用体积都为 1 的闭凸体 $P_i$ 铺满三维空间，各泡内部不交。公共膜在两侧各算一次。不要求面对面、局部有限、周期性、固定面数或统一直径上限。对任一有内部的紧凸窗 $Q$，只数开窗内原有的膜，窗壁不算。记 $A$ 为表面积，得到 $$ \sum_i \mathcal H^2(\partial P_i\cap\operatorname{int}Q) \ge 5.1326\,|Q|-\frac{270}{143}A(Q). $$ 因此把窗口越取越大，只要壁面积与体积之比趋零，**每单位体积双侧膜面积的下极限至少为 5.1326**。边长 $L$ 的立方窗，有限窗误差至多 $1620/(143L)$。周期情形，任意周期内 $n$ 个泡的完整表面积算术平均 $\bar S\ge5.1326$。这仅针对凸泡，允许分隔随泡而异。开尔文和韦尔–费伦的弯曲公共膜不能夹在两个内部不交的凸体之间。 **从哪里入手。** 面积约定沿用 UknownPerson 的[《什么样的泡沫最省材料？》]和[《等体积泡沫的平均表面积至少有多大？》]。GavinNull 的[《全等凸铺砌及每周期至多 …
   Evidence: ### 一、局部估计 在 $Q$ 内放有限或可数个内部不交的紧凸体，每块体积在 $(0,1]$ 内，总占用体积 $V$，空隙体积 $G=|Q|-V$。对所有 $0\lt e\le1/1600$， $$ \sum_P A(P)\ge (5.1326-\sqrt e)V-\frac{127}{143}A(Q) -\frac{82}{e}G-52\sqrt{VG}. $$ 这里计入每块完整面积。即使空隙体积极小，直接丢掉和空隙接触的面仍可能损失大量面积。保留 $G$ 项还使我们能先在有限多面体上证明，再取极限，全程不用假定邻接关系收敛。 1. [射线、投影、条带和扇区]给出局部估计的完整证明顺序。内缩距离为 $1/46$，每束射线按首次命中的邻泡分组。对每个有向对先合并各发射面上的起点，再对总面积赋权。接收面的同一点确实可能被双重命中，但两个投影系数之和小于 1。附件第 7 节给出坐标。 2. [内缩体与切球体的混合体积]证明送出端所需的不等式。关键是用两个不同的参考体给同一混合体积作上下界，随后用三个标量的闭盒覆盖排除违反条件的情况。证明使用 Shenfeld 与 van Handel …

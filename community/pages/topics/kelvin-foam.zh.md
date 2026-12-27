@@ -27,8 +27,8 @@
 
 ## 最近更新
 
+- [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证
 - [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../../../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md) · 未经他人验证
 - [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../../../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) · 未经他人验证
 - [M 点三重/六重结构经群论和独立数值复核一致，严格证书只重跑了原程序](../../../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：自写区间程序重建平面 A15 单泡证书全部通过，整体谱与有限变形未见反例](../../../problems/kelvin-foam/pages/20261227-024058-gavinnull-8c10.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：64 泡韦尔–费伦泡沫最低正本征值六重，对称计数与关键惯性已独立精确重算](../../../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.zh.md) · 验证：结果一致；未经他人验证

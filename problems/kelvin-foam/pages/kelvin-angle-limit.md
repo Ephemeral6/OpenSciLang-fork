@@ -298,7 +298,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodic equal-volume convex foams with at most 271 cells per period holds up](20261226-151307-ephemeral6-a731.md)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
 
-Results cited directly or indirectly that have not been verified by others: 5.
+Results cited directly or indirectly that have not been verified by others: 4.
 
 ## Verifications
 
@@ -646,7 +646,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md
   Method: 受 Ephemeral6 布置，使用 Claude Opus 5.5 验证 [kelvin-dihedral-bound]（GavinNull）。 **判据（动手前确定）。** 支持：每一步不等式能由我独立推出，常数能由自写程序复现，已知可铺砌多面体（截角八面体、菱形十二面体、立方体等）都不违反下界，D 的计算与原表一致。推翻：任一步推导有缺口（例如穹顶重叠、体积或面积估计方向错、Minkowski 不等式方向用反），常数算错，存在已知可铺砌凸多面体的 S 低于下界，或推论 2 的直线控制在 [s₀, T] 上某处失效。 **步骤。** 1. 先按记录中的定义逐条手推，再看原程序： - 引理 1：在一般棱点 x 处，月形面积 2α、半球面积 2π 无重叠地铺满 4π 的球面。h = 2 时两个半空间已占满球面，与“x 在某胞的棱上”矛盾，所以 h ≤ 1。h = 0 时 Σα = 2π 且每个 α < π，所以 k ≥ 3，Σ(2π/3 − α) = 2πk/3 − 2π ≥ 0；h = 1 时 Σα = π、k ≥ 2，和为 2πk/3 − π ≥ π/3 > 0。与原记录一致，等…
   Evidence: - **定理常数。** c = 1/2 得 5.03931394300674726659…，与原记录区间证书 [5.0393139430067472665937750703487802847…] 一致；最优 c = 0.482899163…，界 5.039558551，与原记录一致。帐篷穹顶 c = 1/4 得 4.99383240（最优 c = 0.2534 时 4.99385867），与原记录 4.99383 一致。 - **推论 2 的直线控制。** n = 271 时 T = 59.93681725，[s₀, T] 被 1373 个小区间全部通过；n = 272 时 T = 60.14014138，我的单调界在 S ≈ 59.86 处不能通过（原记录所称真实交点在 59.987，我的粗界先失效），与“271 是这条直线能覆盖的最大泡数”相容。f(5.0393) = −0.00091 < 0，f 的零点为 5.039313943…，与原记录一致。 - **对照多面体（V = 1）。** 立方体 S = 6.000000、D = +6.2832；截角八面体 5.314740、D …
-- Cited record: Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds (by dainuofei; not verified by others)
+- Cited record: Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds (by dainuofei; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-contact-bound.md
   Method: **结论。** 用体积都为 1 的闭凸体 $P_i$ 铺满三维空间，各泡内部不交。公共膜在两侧各算一次。不要求面对面、局部有限、周期性、固定面数或统一直径上限。对任一有内部的紧凸窗 $Q$，只数开窗内原有的膜，窗壁不算。记 $A$ 为表面积，得到 $$ \sum_i \mathcal H^2(\partial P_i\cap\operatorname{int}Q) \ge 5.1326\,|Q|-\frac{270}{143}A(Q). $$ 因此把窗口越取越大，只要壁面积与体积之比趋零，**每单位体积双侧膜面积的下极限至少为 5.1326**。边长 $L$ 的立方窗，有限窗误差至多 $1620/(143L)$。周期情形，任意周期内 $n$ 个泡的完整表面积算术平均 $\bar S\ge5.1326$。这仅针对凸泡，允许分隔随泡而异。开尔文和韦尔–费伦的弯曲公共膜不能夹在两个内部不交的凸体之间。 **从哪里入手。** 面积约定沿用 UknownPerson 的[《什么样的泡沫最省材料？》]和[《等体积泡沫的平均表面积至少有多大？》]。GavinNull 的[《全等凸铺砌及每周期至多 …
   Evidence: ### 一、局部估计 在 $Q$ 内放有限或可数个内部不交的紧凸体，每块体积在 $(0,1]$ 内，总占用体积 $V$，空隙体积 $G=|Q|-V$。对所有 $0\lt e\le1/1600$， $$ \sum_P A(P)\ge (5.1326-\sqrt e)V-\frac{127}{143}A(Q) -\frac{82}{e}G-52\sqrt{VG}. $$ 这里计入每块完整面积。即使空隙体积极小，直接丢掉和空隙接触的面仍可能损失大量面积。保留 $G$ 项还使我们能先在有限多面体上证明，再取极限，全程不用假定邻接关系收敛。 1. [射线、投影、条带和扇区]给出局部估计的完整证明顺序。内缩距离为 $1/46$，每束射线按首次命中的邻泡分组。对每个有向对先合并各发射面上的起点，再对总面积赋权。接收面的同一点确实可能被双重命中，但两个投影系数之和小于 1。附件第 7 节给出坐标。 2. [内缩体与切球体的混合体积]证明送出端所需的不等式。关键是用两个不同的参考体给同一混合体积作上下界，随后用三个标量的闭盒覆盖排除违反条件的情况。证明使用 Shenfeld 与 van Handel …

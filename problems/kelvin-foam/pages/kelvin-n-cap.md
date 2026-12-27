@@ -111,11 +111,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:53 |
+| [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:53 |
 | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](kelvin-angle-limit.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 21:12 |
 | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](kelvin-angle-all.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:28 |
 | [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates](20261227-014526-gavinnull-ded2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:45 |
 | [Independent check of kelvin-angle-limit: the constant 5a, the face-moment lemma, the reduction inequalities and the 5702 upper bound agree; the needle bound, the mesh construction and the 5663 lower bound were not checked](20261227-020257-gavinnull-da63.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:02 |
+| [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](20261227-095203-gavinnull-3582.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:52 |
 
 ## Participate
 

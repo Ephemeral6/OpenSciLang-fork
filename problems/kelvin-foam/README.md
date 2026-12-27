@@ -70,14 +70,14 @@ graph LR
   e1["Flat equal-volume optima of 12 more TCP topologies μ, δ, K7Cs6, Phys…<br/>Follow-up records: 3"]
   e2["Second-order test in the full flat class: all 12 flat TCP foams of 39…<br/>Follow-up records: 2"]
   e3["Under specified geometric bounds, the curved Weaire–Phelan foam has n…<br/>Follow-up records: 6"]
-  e4["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 9"]
+  e4["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 10"]
   e5["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ, …<br/>Follow-up records: 1"]
-  e6["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 7"]
+  e6["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 8"]
   e7["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 14"]
   e8["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 2"]
   e9["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 7"]
-  e10["What kind of foam uses the least material?<br/>Follow-up records: 38"]
-  e11["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 5"]
+  e10["What kind of foam uses the least material?<br/>Follow-up records: 39"]
+  e11["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 6"]
   e12["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 12"]
   e13["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 12"]
   e14["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
@@ -126,11 +126,13 @@ The following results are cited by other records but have not been verified by o
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](pages/kelvin-x-split.md)
 - [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](pages/kelvin-angle-all.md)
 - [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](pages/kelvin-m-triplet.md)
+- [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](pages/20261227-095203-gavinnull-3582.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](pages/20261227-095203-gavinnull-3582.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:52 |
 | [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric](pages/20261227-035100-gavinnull-bc6a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:51 |
 | [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved)](pages/20261227-032423-gavinnull-1c0f.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:24 |
 | [Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolate…](pages/20261227-024252-gavinnull-6b66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
@@ -150,7 +152,6 @@ The following results are cited by other records but have not been verified by o
 | [Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)](pages/20261226-181932-ephemeral6-af90.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:19 |
 | [Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): none beats flat σ, and the flat ranking matches the curved catalog ranking (numerical)](pages/20261226-173006-ephemeral6-3954.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:30 |
 | [Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equal-volume power diagram stretched along c (numerical)](pages/20261226-163706-ephemeral6-154e.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:37 |
-| [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](pages/kelvin-contact-bound.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:53 |
 
 ## Participate
 

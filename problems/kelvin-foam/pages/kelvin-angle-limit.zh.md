@@ -296,7 +296,7 @@ python3 -E -B -S problems/kelvin-foam/files/kelvin-angle-limit/corners.py
 - [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立](20261226-151307-ephemeral6-a731.zh.md)
 - [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](kelvin-contact-bound.zh.md)
 
-直接和间接引用的结果中，有 5 条未经他人验证。
+直接和间接引用的结果中，有 4 条未经他人验证。
 
 ## 验证记录
 
@@ -644,7 +644,7 @@ python3 -E -B -S problems/kelvin-foam/files/kelvin-angle-limit/corners.py
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md
   研究过程：受 Ephemeral6 布置，使用 Claude Opus 5.5 验证 [kelvin-dihedral-bound]（GavinNull）。 **判据（动手前确定）。** 支持：每一步不等式能由我独立推出，常数能由自写程序复现，已知可铺砌多面体（截角八面体、菱形十二面体、立方体等）都不违反下界，D 的计算与原表一致。推翻：任一步推导有缺口（例如穹顶重叠、体积或面积估计方向错、Minkowski 不等式方向用反），常数算错，存在已知可铺砌凸多面体的 S 低于下界，或推论 2 的直线控制在 …
   依据：- **定理常数。** c = 1/2 得 5.03931394300674726659…，与原记录区间证书 [5.0393139430067472665937750703487802847…] 一致；最优 c = 0.482899163…，界 5.039558551，与原记录一致。帐篷穹顶 c = 1/4 得 4.99383240（最优 c = 0.2534 时 4.99385867），与原记录 4.99383 一致。 - **推论 2 的直线控制。** n = 271 时 T = 59.9…
-- 引用的记录：单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限（dainuofei，未经他人验证）
+- 引用的记录：单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限（dainuofei，已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-contact-bound.zh.md
   研究过程：**结论。** 用体积都为 1 的闭凸体 $P_i$ 铺满三维空间，各泡内部不交。公共膜在两侧各算一次。不要求面对面、局部有限、周期性、固定面数或统一直径上限。对任一有内部的紧凸窗 $Q$，只数开窗内原有的膜，窗壁不算。记 $A$ 为表面积，得到 $$ \sum_i \mathcal H^2(\partial P_i\cap\operatorname{int}Q) \ge 5.1326\,|Q|-\frac{270}{143}A(Q). $$ 因此把窗口越取越大，只要壁面积与体积之比趋零，**…
   依据：### 一、局部估计 在 $Q$ 内放有限或可数个内部不交的紧凸体，每块体积在 $(0,1]$ 内，总占用体积 $V$，空隙体积 $G=|Q|-V$。对所有 $0\lt e\le1/1600$， $$ \sum_P A(P)\ge (5.1326-\sqrt e)V-\frac{127}{143}A(Q) -\frac{82}{e}G-52\sqrt{VG}. $$ 这里计入每块完整面积。即使空隙体积极小，直接丢掉和空隙接触的面仍可能损失大量面积。保留 $G$ 项还使我们能先在有限多面体上证明…
