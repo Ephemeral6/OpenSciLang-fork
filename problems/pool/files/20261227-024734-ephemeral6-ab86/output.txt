@@ -1,0 +1,31 @@
+ok   B1 hours 2013-05 = 744
+ok   B1 hours 2013-06 = 720
+ok   B1 0.1 mm/h * 744 h = 74.4 mm
+ok   B1 0.1 mm/h * 720 h = 72 mm
+ok   B2 G_ok=4, S_ok=10
+ok   B2 S=12: R=2, raw=6 (claimed 2,6)
+ok   B2 S=10: R=0, raw=4 (claimed 0,4)
+ok   B2 S=8: R=-2, raw=2 (claimed -2,2)
+ok   B2 S=6: R=-4, raw=0 (claimed -4,0)
+ok   B2 S=5: R=-5, raw=-1 (claimed -5,-1)
+ok   B2 station keeps gauge value 3
+ok   B3 code S=12: 6001 (claimed 6001)
+ok   B3 code S=10: 4001 (claimed 4001)
+ok   B3 code S=8: 2001 (claimed 2001)
+ok   B3 code S=6: 1 (claimed 1)
+ok   B3 code S=5: 0 (claimed 0)
+ok   B3 max intermediate 3000000 <= 3B
+ok   B3 raw=0 -> code 1
+ok   B4 mean 4 -> 9/2 (claimed 4 -> 9/2)
+main checks: 19 / 19
+
+negative controls
+ sign flipped R = S_ok - S: 4 FAIL(s) -> detected; station check still ok
+ June given 744 h: 2 FAIL(s) -> detected; station check still ok
+ clip mean not applied: 1 FAIL(s) -> detected; station check still ok
+
+C. u64 emulation outside the caller-side preconditions
+ s=0 soft_ok=1000001 gauge_ok=0: u64 underflow in cm_residual
+ s=0 soft_ok=4294967295 gauge_ok=0: u64 underflow in cm_residual
+ s=4294967295 soft_ok=0 gauge_ok=0: r=4295967295 (in [0,2B]: False), out=4294967296
+ s=1000000 soft_ok=0 gauge_ok=4294967295: r=2000000 (in [0,2B]: True), out=4295967296
