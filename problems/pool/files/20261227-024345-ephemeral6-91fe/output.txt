@@ -1,0 +1,72 @@
+controls: all 5 behaved as expected
+
+[criterion 2] 280 -> 400 m/min, Ra
+ f=0.18: dR in [-0.01670,-0.01650] mm, dRa in [+0.070,+0.090] um, pred - meas + -> REVERSED; predicted Ra = 1.4995 -> 1.4819 um
+ f=0.22: dR in [-0.01450,-0.01430] mm, dRa in [-0.120,-0.100] um, pred - meas - -> same; predicted Ra = 2.0726 -> 2.0532 um
+ original claim holds: True
+
+[criterion 3] all feed groups and speed pairs
+ Ra f=0.18 200->280: pred - meas - -> same
+ Ra f=0.18 200->400: pred - meas - -> same
+ Ra f=0.18 280->400: pred - meas + -> REVERSED
+ Ra f=0.22 200->280: pred - meas - -> same
+ Ra f=0.22 200->400: pred - meas - -> same
+ Ra f=0.22 280->400: pred - meas - -> same
+ Ra f=0.30 200->280: pred - meas - -> same
+ Ra f=0.30 200->400: pred - meas - -> same
+ Ra f=0.30 280->400: pred - meas - -> same
+ Rz f=0.18 200->280: pred - meas - -> same
+ Rz f=0.18 200->400: pred - meas - -> same
+ Rz f=0.18 280->400: pred - meas + -> REVERSED
+ Rz f=0.22 200->280: pred - meas - -> same
+ Rz f=0.22 200->400: pred - meas + -> REVERSED
+ Rz f=0.22 280->400: pred - meas + -> REVERSED
+ Rz f=0.30 200->280: pred - meas - -> same
+ Rz f=0.30 200->400: pred - meas - -> same
+ Rz f=0.30 280->400: pred - meas - -> same
+ tally: {('Ra', 'REVERSED'): 1, ('Ra', 'same'): 8, ('Rz', 'REVERSED'): 3, ('Rz', 'same'): 6}
+
+[criterion 4] Table 4 cells vs Table3/Table2 ratio
+ Ra f=0.18 v=200: printed 1.1761, ratio 1.17094 [1.16740,1.17449] OUTSIDE; implied R = 1.4199 mm (Table 2: 1.4262)
+ Ra f=0.18 v=280: printed 0.97163, ratio 0.96943 [0.96586,0.97300] ok; implied R = 1.4100 mm (Table 2: 1.4132)
+ Ra f=0.18 v=400: printed 1.0357, ratio 1.03824 [1.03462,1.04185] ok; implied R = 1.4000 mm (Table 2: 1.3966)
+   Ra f=0.18: mean of cells 1.06114, printed 1.0611 ok
+ Ra f=0.22 v=200: printed 1.4645, ratio 1.46018 [1.45692,1.46345] OUTSIDE; implied R = 1.5500 mm (Table 2: 1.5546)
+ Ra f=0.22 v=280: printed 1.3203, ratio 1.31288 [1.30959,1.31617] OUTSIDE; implied R = 1.5300 mm (Table 2: 1.5386)
+ Ra f=0.22 v=400: printed 1.2566, ratio 1.25312 [1.24979,1.25644] OUTSIDE; implied R = 1.5200 mm (Table 2: 1.5242)
+   Ra f=0.22: mean of cells 1.34713, printed 1.3471 ok
+ Ra f=0.30 v=200: printed 2.1525, ratio 2.15218 [2.14929,2.15506] ok; implied R = 1.7700 mm (Table 2: 1.7703)
+ Ra f=0.30 v=280: printed 2.017, ratio 2.01270 [2.00981,2.01559] OUTSIDE; implied R = 1.7600 mm (Table 2: 1.7638)
+ Ra f=0.30 v=400: printed 2.0058, ratio 1.99977 [1.99683,2.00271] OUTSIDE; implied R = 1.7300 mm (Table 2: 1.7352)
+   Ra f=0.30: mean of cells 2.05843, printed 2.0584 ok
+ Rz f=0.18 v=200: printed 5.0634, ratio 5.04137 [5.03769,5.04505] OUTSIDE; implied R = 1.4200 mm (Table 2: 1.4262)
+ Rz f=0.18 v=280: printed 4.47520, ratio 4.46504 [4.46135,4.46874] OUTSIDE; implied R = 1.4100 mm (Table 2: 1.4132)
+ Rz f=0.18 v=400: printed 4.8500, ratio 4.86181 [4.85805,4.86556] OUTSIDE; implied R = 1.4000 mm (Table 2: 1.3966)
+   Rz f=0.18: mean of cells 4.79620, printed 4.7962 ok
+ Rz f=0.22 v=200: printed 5.7097, ratio 5.69278 [5.68938,5.69618] OUTSIDE; implied R = 1.5500 mm (Table 2: 1.5546)
+ Rz f=0.22 v=280: printed 5.6667, ratio 5.63499 [5.63156,5.63843] OUTSIDE; implied R = 1.5300 mm (Table 2: 1.5386)
+ Rz f=0.22 v=400: printed 5.8487, ratio 5.83257 [5.82910,5.83604] OUTSIDE; implied R = 1.5200 mm (Table 2: 1.5242)
+   Rz f=0.22: mean of cells 5.74170, printed 5.7417 ok
+ Rz f=0.30 v=200: printed 9.0734, ratio 9.07191 [9.06883,9.07499] ok; implied R = 1.7700 mm (Table 2: 1.7703)
+ Rz f=0.30 v=280: printed 8.7159, ratio 8.69713 [8.69405,8.70021] OUTSIDE; implied R = 1.7600 mm (Table 2: 1.7638)
+ Rz f=0.30 v=400: printed 8.8497, ratio 8.82319 [8.82005,8.82633] OUTSIDE; implied R = 1.7300 mm (Table 2: 1.7352)
+   Rz f=0.30: mean of cells 8.87967, printed 8.8797 ok
+ cells outside tolerance: 14 of 18
+
+[post-hoc] amplitude interval implied jointly by Ra and Rz cells
+ f=0.18 v=200: R in [1.41899,1.42100]; Table 2 1.4262 outside; 2-dp candidates [1.42]; round=1.43 trunc=1.42
+ f=0.18 v=280: R in [1.40887,1.41111]; Table 2 1.4132 outside; 2-dp candidates [1.41]; round=1.41 trunc=1.41
+ f=0.18 v=400: R in [1.39895,1.40105]; Table 2 1.3966 outside; 2-dp candidates [1.4]; round=1.4 trunc=1.39
+ f=0.22 v=200: R in [1.54910,1.55088]; Table 2 1.5546 outside; 2-dp candidates [1.55]; round=1.55 trunc=1.55
+ f=0.22 v=280: R in [1.52910,1.53089]; Table 2 1.5386 outside; 2-dp candidates [1.53]; round=1.54 trunc=1.53
+ f=0.22 v=400: R in [1.51913,1.52086]; Table 2 1.5242 outside; 2-dp candidates [1.52]; round=1.52 trunc=1.52
+ f=0.30 v=200: R in [1.76945,1.77057]; Table 2 1.7703 inside; 2-dp candidates [1.77]; round=1.77 trunc=1.77
+ f=0.30 v=280: R in [1.75942,1.76059]; Table 2 1.7638 outside; 2-dp candidates [1.76]; round=1.76 trunc=1.76
+ f=0.30 v=400: R in [1.72943,1.73058]; Table 2 1.7352 outside; 2-dp candidates [1.73]; round=1.74 trunc=1.73
+ with 2-dp amplitudes f=0.18 280->400: as rounded: (0, 1, 'undecided') | amplitude exact, Ra rounded: (-1, 1)
+ with 2-dp amplitudes f=0.22 280->400: as rounded: (0, -1, 'undecided') | amplitude exact, Ra rounded: (-1, -1)
+
+[criterion 1] HTML cross-check (tables 2, 3, 4 = 2nd-4th <table>)
+ Table 2 R values identical: True ['1.4262', '1.4132', '1.3966', '1.5546', '1.5386', '1.5242', '1.7703', '1.7638', '1.7352']
+ Table 3 values identical: True
+ Table 4 values identical: True
