@@ -1,0 +1,41 @@
+1) series (48) vs closed form (Dawson/erf), kappa=mu=1
+x=    1 t= 0.1 xi=t^2/|x|=  0.010  series=   0.00159154677833762  closed=   0.00159154677833762  diff=4.48e-44
+x=    1 t= 0.5 xi=t^2/|x|=  0.250  series=    0.0397472994515018  closed=    0.0397472994515018  diff=1.43e-42
+x=    1 t=   1 xi=t^2/|x|=  1.000  series=     0.156512868443327  closed=     0.156512868443327  diff=8.61e-42
+x=  0.5 t=   1 xi=t^2/|x|=  2.000  series=      0.59484743336376  closed=      0.59484743336376  diff=2.3e-41
+x=    1 t=   2 xi=t^2/|x|=  4.000  series=     0.477336426159653  closed=     0.477336426159653  diff=1.15e-41
+x=  0.3 t= 1.5 xi=t^2/|x|=  7.500  series=      1.00379193470641  closed=      1.00379193470641  diff=6.89e-41
+x=    2 t=   3 xi=t^2/|x|=  4.500  series=     0.246615084451834  closed=     0.246615084451834  diff=5.74e-42
+x=   -1 t=   1 xi=t^2/|x|=  1.000  series=     0.156512868443327  closed=     0.156512868443327  diff=8.61e-42
+2) closed form vs Gaussian-regularized direct Fourier quadrature (sigma -> 0)
+x=1 t=0.5: closed=0.0397472994515  quad(sig=.04,.02,.01)=['0.03993915693', '0.03979497478', '0.03975920005']  Richardson=0.03974727514  rel.diff=6.12e-7
+x=1 t=1: closed=0.156512868443  quad(sig=.04,.02,.01)=['0.1572401884', '0.1566936714', '0.156558005']  Richardson=0.1565127829  rel.diff=5.47e-7
+x=1 t=2: closed=0.47733642616  quad(sig=.04,.02,.01)=['0.4780093379', '0.4775068873', '0.4773791769']  Richardson=0.4773366068  rel.diff=3.78e-7
+3) negative control: series with Gamma(4n+3) replaced by Gamma(4n+2)
+x=1,t=1 bad series: 0.302499395773  closed: 0.156512868443
+4) eq (49): leading term mu*kappa/(2 pi) (t/x)^2 vs full, small xi
+xi=0.001: full=0.000159154940439 lead=0.000159154943092 rel.err=1.667e-8
+xi=0.01: full=0.00159154677834 lead=0.00159154943092 rel.err=1.667e-6
+xi=0.1: full=0.0159128418321 lead=0.0159154943092 rel.err=0.0001667
+xi=0.5: full=0.0792462275454 lead=0.0795774715459 rel.err=0.00418
+5) zeros of u_C in xi = kappa t^2/|x| (x=1, mu=kappa=1): first sign changes of closed form
+zeros (xi): ['9.1897583', '22.070476', '34.514903'] count up to xi=40: 3
+two-term truncation 1 + c1*xi^2 with c1 = -0.0166666666667  root xi = 7.745966692
+6) mass check: integral of u over x at t=1 (should be mu=1)
+   2*int_0^inf u dx = 1.000004001
+7) record's stated closed form F(z)=(sqrt(pi z)/2) Re[e^{i(pi/4-z/4)} erf(e^{-i pi/4} sqrt(z)/2)], u=mu F/(pi|x|), vs mine
+z=0.01: F_mine=0.00499999166666997 F_record_formula=0.00499999166666997 diff=8.97e-44
+z=1.0: F_mine=0.491699677693821 F_record_formula=0.491699677693821 diff=5.74e-42
+z=8.0: F_mine=0.703000081515836 F_record_formula=0.703000081515836 diff=1.03e-40
+z=12.0: F_mine=-1.97531385483451 F_record_formula=-1.97531385483451 diff=4.59e-41
+z=15.0: F_mine=-3.49145488859689 F_record_formula=-3.49145488859689 diff=1.84e-40
+z=40.0: F_mine=-5.53000031065616 F_record_formula=-5.53000031065616 diff=3.67e-40
+8) eq (24) evaluated term by term with alpha=2, beta=1 (rgamma for poles) vs closed form
+x=1 t=1: eq24=0.156512868443327 closed=0.156512868443327
+x=0.5 t=1: eq24=0.59484743336376 closed=0.59484743336376
+x=1 t=2: eq24=0.477336426159653 closed=0.477336426159653
+9) large-z: F(z) - (sqrt(pi z)/2) cos(pi/4 - z/4)
+z=20: F=-1.982103625 asym=-1.892419039 diff=-0.0896846
+z=50: F=4.088376805 asym=4.12749725 diff=-0.0391204
+z=100: F=5.362168021 asym=5.382050888 diff=-0.0198829
+z=400: F=4.456214041 asym=4.461212169 diff=-0.00499813
