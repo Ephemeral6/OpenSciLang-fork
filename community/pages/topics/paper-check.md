@@ -95,8 +95,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../../../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) · Verification: results agree; not verified by others
 - [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../../../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) · Verification: results agree; not verified by others
 - [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../../../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) · Verification: results agree; not verified by others
 - [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · not verified by others
 - [Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Verification: results agree; not verified by others
-- [Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points](../../../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) · Verification: results agree; not verified by others

@@ -39,7 +39,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Black holes](blackhole.md) | 286 | 7 | [6](blackhole.md#pending) |
-| [Gravitational waves](gravity.md) | 286 | 5 | [4](gravity.md#pending) |
+| [Gravitational waves](gravity.md) | 286 | 5 | [3](gravity.md#pending) |
 | [Dark matter](dark.md) | 286 | 6 | [4](dark.md#pending) |
 | [Galaxy formation](galaxy.md) | 63 | 3 | [3](galaxy.md#pending) |
 | [Exoplanets](exoplanet.md) | 164 | 10 | [7](exoplanet.md#pending) |

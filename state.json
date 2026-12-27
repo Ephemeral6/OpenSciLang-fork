@@ -23907,7 +23907,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -32302,6 +32302,31 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-donor-count.md"
+ },
+ {
+  "id": "20261227-124236-gavinnull-367e",
+  "problem": "paper-check",
+  "title": "复核相符：标量时期论文基准点②五个数可复算，T_RD 比式 (9) 低 3.6%、合数值解",
+  "titles": {
+   "en": "Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T_RD is 3.6% below Eq. (9) and matches the numerical solution"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-124236",
+  "up": "paper-check",
+  "uses": [],
+  "about": "scalar-era-gw-benchmark",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "se_verify.out.txt",
+   "se_verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-124236-gavinnull-367e.md"
  },
  {
   "id": "color-donor-mix",

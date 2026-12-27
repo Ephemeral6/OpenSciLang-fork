@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**700 related records** including 69 in this topic and 631 from the verification pool.
+**701 related records** including 70 in this topic and 631 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 69"]
+  e4["Paper checks<br/>Follow-up records: 70"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -168,7 +168,7 @@ graph LR
 | [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](pages/chaos-antisync-fractional-time.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:49 |
 | [Pt/CoFe2O4 SMR paper - G_r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](pages/smr-cofe2o4-eq2-factor.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:00 |
 | [MGE lens-light paper Eq. (18) - mean convergence inside R_E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](pages/lens-epl-einstein-convention.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:14 |
-| [Scalar-era GW paper - benchmark numbers reproduce; quoted T_RD is 3.6% below closed-form Eq. (9)](pages/scalar-era-gw-benchmark.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:37 |
+| [Scalar-era GW paper - benchmark numbers reproduce; quoted T_RD is 3.6% below closed-form Eq. (9)](pages/scalar-era-gw-benchmark.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:37 |
 | [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](pages/20261226-175029-ephemeral6-226d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:50 |
 | [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](pages/jmse-sst-2100-horizon.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:59 |
 | [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](pages/20261226-181322-ephemeral6-9821.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:13 |
@@ -208,11 +208,13 @@ graph LR
 | [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no te…](pages/antarctic-ice-2023-sigma.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](pages/20261227-121021-gavinnull-4683.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 | [Check agrees: mean κ of Eq. (18) inside R_E is 2/(1+q); mock critical-curve radii differ from R_E by 0.7%–1.6%](pages/20261227-123112-gavinnull-35f5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:31 |
+| [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T_RD is 3.6% below Eq. (9) and matches the numerical solution](pages/20261227-124236-gavinnull-367e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:42 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T_RD is 3.6% below Eq. (9) and matches the numerical solution](pages/20261227-124236-gavinnull-367e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:42 |
 | [Check agrees: mean κ of Eq. (18) inside R_E is 2/(1+q); mock critical-curve radii differ from R_E by 0.7%–1.6%](pages/20261227-123112-gavinnull-35f5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:31 |
 | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](pages/20261227-121021-gavinnull-4683.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 | [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no te…](pages/antarctic-ice-2023-sigma.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
@@ -232,7 +234,6 @@ graph LR
 | [MgB2 strain paper: with lambda = 0.649, the 9.45 K value at mu* = 0.16 implies 36.0 K at mu* = 0.01, not the stated 38.7 K; the Kohn-anomaly 36.4 K checks out](pages/20261227-023048-ephemeral6-b1e5.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:30 |
 | [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](pages/tesla-valve-joukowsky-mesh.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:26 |
 | [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](pages/sads-qnm-table2-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
-| [Actuator jerk-oscillator paper: Table 1 Hopf predictions and simulations reproduce; T_pred uses 2*pi/Omega rather than Eq. (3.34) as printed](pages/20261227-022206-ephemeral6-66ed.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
 
 ## Participate
 
