@@ -1,0 +1,130 @@
+
+======== CE1: max sample SD of three values in [0,1] with mean in [0.675,0.685]
+grid max sample SD = 0.5629; printed 0.60 needs >= 0.595 -> possible: False
+extreme point (1,1,0.04) sample SD = 0.5543
+Table A4 ENF values [0.62, 0.69, 0.74] mean 0.6833 sample SD 0.0603 pop SD 0.0492
+neg. control (SD 0.06 possible?): True
+
+======== CE2: PP18 CRO 0.66 (0.28), N=2
+Table A3 CRO rows: [('HuLei2021', 'CRO', 0.46), ('Liu2022a', 'CRO', None)]
+numeric CRO values: [0.46]
+second value x making (0.46, x) print as 0.66 (0.28): [0.8500, 0.8630]
+with population SD instead: [] ...
+sample SD of (0.46,0.86) = 0.2828
+subset search in Table A3 only: no solution
+neg. control, inject 0.86: [(['HuLei2021', 'injected'], (0.46, 0.86))]
+
+======== CE2b: LI19 DBF 0.58 (0.31), N=2
+Table A2 DBF rows: [('Li2019', 'DBF', 0.8), ('Scott2021', 'DBF', 0.36), ('RestrepoCoupe2023', 'DBF', 0.86)]
+N=2 solutions: [(['Li2019', 'Scott2021'], (0.8, 0.36))]
+N=3 with all three rows reproduces 0.58 (0.31)? False
+all three DBF values: mean 0.6733 SD 0.273
+
+======== CE3: subset search for every non-empty cell of LI19, PP18, TEA18, SB17
+LI19  GRA   N= 2 0.67 (0.16) ddof=1 cands=2 sols=1 -> no global study needed
+         ['Li2019', 'Scott2021'] [0.56, 0.78]
+LI19  GRA   N= 2 0.67 (0.16) ddof=0 cands=2 sols=0 -> no solution
+LI19  EBF   N= 1 0.54 (-) ddof=1 cands=1 sols=1 -> no global study needed
+         ['Li2019'] [0.54]
+LI19  CRO   N= 3 0.55 (0.10) ddof=1 cands=3 sols=1 -> no global study needed
+         ['Li2019', 'HuLei2021', 'HuLei2021'] [0.62, 0.59, 0.44]
+LI19  CRO   N= 3 0.55 (0.10) ddof=0 cands=3 sols=0 -> no solution
+LI19  ENF   N= 1 0.75 (-) ddof=1 cands=1 sols=1 -> no global study needed
+         ['Li2019'] [0.75]
+LI19  WET   N= 1 0.56 (-) ddof=1 cands=1 sols=1 -> no global study needed
+         ['Ohkubo2023'] [0.56]
+LI19  DBF   N= 2 0.58 (0.31) ddof=1 cands=3 sols=1 -> no global study needed
+         ['Li2019', 'Scott2021'] [0.8, 0.36]
+LI19  DBF   N= 2 0.58 (0.31) ddof=0 cands=3 sols=0 -> no solution
+LI19  WSA   N= 1 0.61 (-) ddof=1 cands=1 sols=1 -> no global study needed
+         ['Li2019'] [0.61]
+LI19  Misc. N= 2 0.70 (0.05) ddof=1 cands=3 sols=1 -> ALL solutions use a global study
+         ['Nie2021', 'Maes2020'] [0.73, 0.66]
+LI19  Misc. N= 2 0.70 (0.05) ddof=0 cands=3 sols=0 -> no solution
+PP18  CRO   N= 2 0.66 (0.28) ddof=1 cands=2 sols=0 -> no solution
+PP18  CRO   N= 2 0.66 (0.28) ddof=0 cands=2 sols=0 -> no solution
+PP18  ENF   N= 1 0.55 (-) ddof=1 cands=1 sols=1 -> no global study needed
+         ['Lowry2021'] [0.55]
+PP18  WET   N= 2 0.29 (0.08) ddof=1 cands=2 sols=1 -> no global study needed
+         ['Lowry2021', 'Lowry2021'] [0.34, 0.23]
+PP18  WET   N= 2 0.29 (0.08) ddof=0 cands=2 sols=0 -> no solution
+PP18  WSA   N= 1 0.60 (-) ddof=1 cands=1 sols=1 -> no global study needed
+         ['Reich2024'] [0.6]
+PP18  Misc. N= 1 0.45 (-) ddof=1 cands=1 sols=1 -> ALL solutions use a global study
+         ['Nelson2020'] [0.45]
+TEA18 GRA   N= 4 0.64 (0.12) ddof=1 cands=4 sols=1 -> ALL solutions use a global study
+         ['DAcunha2024', 'Nelson2020', 'Scott2021', 'Xue2023'] [0.67, 0.67, 0.46, 0.75]
+TEA18 GRA   N= 4 0.64 (0.12) ddof=0 cands=4 sols=0 -> no solution
+TEA18 EBF   N= 1 0.78 (-) ddof=1 cands=1 sols=1 -> ALL solutions use a global study
+         ['Xue2023'] [0.78]
+TEA18 CRO   N=11 0.70 (0.14) ddof=1 cands=11 sols=1 -> ALL solutions use a global study
+         ['DAcunha2024', 'HuLei2021', 'HuLei2021', 'PaulLimoges2022', 'PaulLimoges2022', 'Liu2022a', 'Raghav2022', 'Wang2022', 'Xue2023', 'Zhang2025a', 'BastosCampos2025'] [0.61, 0.77, 0.71, 0.73, 0.75, 0.85, 0.76, 0.78, 0.33, 0.66, 0.78]
+TEA18 CRO   N=11 0.70 (0.14) ddof=0 cands=11 sols=1 -> ALL solutions use a global study
+         ['DAcunha2024', 'HuLei2021', 'HuLei2021', 'PaulLimoges2022', 'PaulLimoges2022', 'Liu2022a', 'Raghav2022', 'Wang2022', 'Xue2023', 'Zhang2025a', 'BastosCampos2025'] [0.61, 0.77, 0.71, 0.73, 0.75, 0.875, 0.76, 0.78, 0.33, 0.66, 0.78]
+TEA18 ENF   N= 3 0.68 (0.60) ddof=1 cands=3 sols=0 -> no solution
+TEA18 ENF   N= 3 0.68 (0.60) ddof=0 cands=3 sols=0 -> no solution
+TEA18 MF    N= 1 0.51 (-) ddof=1 cands=1 sols=1 -> ALL solutions use a global study
+         ['Xue2023'] [0.51]
+TEA18 DBF   N= 6 0.71 (0.06) ddof=1 cands=7 sols=1 -> ALL solutions use a global study
+         ['Nelson2018', 'DAcunha2024', 'Nelson2020', 'Scott2021', 'Wang2022', 'Xue2023'] [0.77, 0.6, 0.7, 0.74, 0.72, 0.7]
+TEA18 DBF   N= 6 0.71 (0.06) ddof=0 cands=7 sols=0 -> no solution
+TEA18 SAV   N= 3 0.69 (0.08) ddof=1 cands=3 sols=1 -> ALL solutions use a global study
+         ['Rasanen2022', 'Xue2023', 'ElMadany2021'] [0.61, 0.76, 0.69]
+TEA18 SAV   N= 3 0.69 (0.08) ddof=0 cands=3 sols=0 -> no solution
+TEA18 OSH   N= 2 0.47 (0.18) ddof=1 cands=2 sols=1 -> ALL solutions use a global study
+         ['Xue2023', 'Liu2025'] [0.34, 0.59]
+TEA18 OSH   N= 2 0.47 (0.18) ddof=0 cands=2 sols=0 -> no solution
+TEA18 WSA   N= 2 0.69 (0.03) ddof=1 cands=3 sols=1 -> ALL solutions use a global study
+         ['DAcunha2024', 'Xue2023'] [0.71, 0.67]
+TEA18 WSA   N= 2 0.69 (0.03) ddof=0 cands=3 sols=1 -> ALL solutions use a global study
+         ['Xue2023', 'Kibler2023'] [0.67, 0.72]
+TEA18 Misc. N= 3 0.67 (0.09) ddof=1 cands=5 sols=2 -> ALL solutions use a global study
+         ['DAcunha2024', 'Nelson2020', 'Xue2023'] [0.63, 0.77, 0.61]
+         ['Nelson2020', 'Xue2023', 'Wang2026'] [0.77, 0.61, 0.63]
+TEA18 Misc. N= 3 0.67 (0.09) ddof=0 cands=5 sols=0 -> no solution
+SB17  GRA   N= 2 0.59 (0.11) ddof=1 cands=2 sols=1 -> no global study needed
+         ['MacBean2020', 'Ma2020'] [0.51, 0.66]
+SB17  GRA   N= 2 0.59 (0.11) ddof=0 cands=2 sols=0 -> no solution
+SB17  CRO   N= 2 0.67 (0.04) ddof=1 cands=2 sols=1 -> no global study needed
+         ['HuLei2021', 'HuLei2021'] [0.7, 0.64]
+SB17  CRO   N= 2 0.67 (0.04) ddof=0 cands=2 sols=0 -> no solution
+SB17  DBF   N= 1 0.40 (-) ddof=1 cands=1 sols=1 -> no global study needed
+         ['Scott2021'] [0.4]
+SB17  SAV   N= 2 0.68 (0.09) ddof=1 cands=2 sols=0 -> no solution
+SB17  SAV   N= 2 0.68 (0.09) ddof=0 cands=2 sols=0 -> no solution
+SB17  OSH   N= 2 0.47 (0.04) ddof=1 cands=2 sols=1 -> no global study needed
+         ['MacBean2020', 'Sun2019'] [0.44, 0.49]
+SB17  OSH   N= 2 0.47 (0.04) ddof=0 cands=2 sols=0 -> no solution
+neg. control PP18 WET mean 0.31 (0.08): no solution (expected)
+neg. control LI19 GRA mean 0.69 (0.16): no solution (expected)
+
+======== CE4: Eq. (8) text in the XML
+Eq. (8) as text: 8T=1.6⋅gc⋅VPD,
+
+======== CE5: unique studies in Tables A1-A7
+unique reference strings: 123
+appearing in >1 table: 22
+    D'Acunhaetal.(2024) ['1', '4']
+    Eichelmannetal.(2022) ['6', '7']
+    Haoetal.(2024) ['1', '4']
+    HuandLei(2021) ['1', '2', '3', '4', '5', '6']
+    Lietal.(2024e) ['1', '4', '7']
+    Liuetal.(2022a) ['1', '3', '4']
+    Liuetal.(2025) ['4', '7']
+    MacBeanetal.(2020) ['1', '6']
+    Maetal.(2020) ['1', '6']
+    Nelsonetal.(2020) ['1', '3', '4']
+    Paciollaetal.(2025) ['5', '7']
+    Paul-Limogesetal.(2022) ['1', '4']
+    Raghavetal.(2022) ['1', '4', '5']
+    Reichetal.(2024) ['3', '7']
+    Räsänenetal.(2022) ['1', '4', '7']
+    Scottetal.(2021) ['1', '2', '4', '6']
+    Wangetal.(2024b) ['5', '7']
+    Wangetal.(2026) ['1', '2', '4']
+    Xueetal.(2023) ['1', '4']
+    Yuetal.(2022) ['1', '4']
+    Zhangetal.(2025a) ['1', '4']
+    Zhengetal.(2024) ['1', '4']
+study-table pairs per table: {'1': 58, '2': 8, '3': 6, '4': 22, '5': 40, '6': 7, '7': 16} total 157
+PRISMA / text claim: 129 -> differs by 6

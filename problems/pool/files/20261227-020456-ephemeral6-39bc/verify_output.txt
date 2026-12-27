@@ -1,0 +1,52 @@
+scenarios parsed: ['PSL', 'RSLR', '0.33 m SLR', 'SSP245', 'SSP585']
+  PSL         S1..S5 [765.3, 1056.5, 1877.1, 1275.1, -944.2] D 4029.8 B 3805.8
+  RSLR        S1..S5 [786.7, 1071.1, 1876.6, 1247.0, -998.7] D 3982.6 B 3757.0
+  0.33 m SLR  S1..S5 [787.2, 1048.6, 1879.7, 1262.5, -1012.3] D 3965.6 B 3737.4
+  SSP245      S1..S5 [800.0, 1038.0, 1873.8, 1245.5, -1064.6] D 3892.8 B 3662.4
+  SSP585      S1..S5 [811.4, 1027.3, 1864.8, 1225.0, -1110.0] D 3818.5 B 3586.4
+
+[1] I, O, N and changes relative to PSL
+  PSL I=4974.0 O=944.2 N=4029.8  (positive control: N == D True)
+  RSLR        I=4981.4 O=998.7 N=3982.7  dI=+7.4 dO=+54.5 dN=-47.1
+  0.33 m SLR  I=4978.0 O=1012.3 N=3965.7  dI=+4.0 dO=+68.1 dN=-64.1
+  SSP245      I=4957.3 O=1064.6 N=3892.7  dI=-16.7 dO=+120.4 dN=-137.1
+  SSP585      I=4928.5 O=1110.0 N=3818.5  dI=-45.5 dO=+165.8 dN=-211.3
+
+[2] RSLR minus uniform 0.33 m
+  S1..S5 diff: ['-0.5', '+22.5', '-3.1', '-15.5', '+13.6']  sum S1..S4: +3.4  dN: +17.0
+  dD: +17.0  dB: +19.6  residual (dD-dB): -2.6
+  RSLR with S2 of uniform -> dN: -5.5
+  neg. control (S4 equalised) dS4: +0.0  dN: +32.5
+  neg. control (S5 sign flipped): rejected -> sign convention violated
+
+[3] closure S1+..+S5 - D per scenario: ['+0.0', '+0.1', '+0.1', '-0.1', '+0.0']
+  rounding envelope: dN over 10 rounded terms <= 0.50 MW; dD over 2 terms <= 0.10 MW
+
+[4] D - B: [224.0, 225.5999999999999, 228.19999999999982, 230.4000000000001, 232.0999999999999]
+  rounded: ['224.0', '225.6', '228.2', '230.4', '232.1']
+  RSLR        D down 1.17%  B down 1.28%
+  0.33 m SLR  D down 1.59%  B down 1.80%
+  SSP245      D down 3.40%  B down 3.77%
+  SSP585      D down 5.24%  B down 5.76%
+
+[5] Sect. 3.3.2: '6-18% more ... through S5' and '12.6-50.1 MW declines through S4'
+  RSLR        S5 export +5.77%   S4 change -28.1 MW
+  0.33 m SLR  S5 export +7.21%   S4 change -12.6 MW
+  SSP245      S5 export +12.75%   S4 change -29.6 MW
+  SSP585      S5 export +17.56%   S4 change -50.1 MW
+
+[6] kinetic + potential - total (tenths of MW); |.|<=1 allowed for rounding
+  PSL         [0, 0, -1, 1, 0]
+  RSLR        [0, 0, 0, 0, 0]
+  0.33 m SLR  [0, 0, 0, 0, 0]
+  SSP245      [0, 0, 0, 1, 0]
+  SSP585      [0, -1, 0, 1, -1]
+  cells outside rounding: none
+  neg. control (+1.0 MW on SSP245 S3 kinetic) detected: True
+
+[7] synthetic examples
+  cd=(0.002, 0.004) |u|=(1, 2): mean rho*cd*|u|^3 = 17.4250 W/m2
+  cd=(0.002, 0.004) |u|=(2, 1): mean rho*cd*|u|^3 = 10.2500 W/m2
+  79 yr x 3.3 mm/yr = 0.2607 m;  100 yr x 3.3 = 0.33 m;  100 yr x (3.3-4.0) = -0.07 m
+  SSP: 0.56+0.012 = 0.572 -> 0.57;  0.77+0.012 = 0.782 -> 0.78
+  1.6-4.7 mm/yr x 100 yr = 0.16-0.47 m; mean 3.3 mm/yr -> 0.33 m
