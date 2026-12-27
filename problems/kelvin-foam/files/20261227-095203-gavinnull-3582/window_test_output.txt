@@ -1,0 +1,11 @@
+0
+cube min (LHS-s|Q|)/A = -0.469 needs >= -1.8881 OK [0.329 0.247 0.262] [0.003 0.17  1.858]
+   bulk density estimate L=8: 5.9936
+to min (LHS-s|Q|)/A = -0.3073 needs >= -1.8881 OK [0.155 0.181 0.259] [0.015 0.058 0.919]
+   bulk density estimate L=8: 5.3154
+hex1.0 min (LHS-s|Q|)/A = -0.3998 needs >= -1.8881 OK [0.521 0.316 0.232] [0.423 0.306 2.875]
+   bulk density estimate L=8: 5.7192
+hex0.3 min (LHS-s|Q|)/A = -0.2131 needs >= -1.8881 OK [0.094 0.42  0.096] [0.004 0.03  0.711]
+   bulk density estimate L=8: 8.7309
+hex3.0 min (LHS-s|Q|)/A = -0.2648 needs >= -1.8881 OK [0.155 0.181 0.259] [0.054 0.058 0.919]
+   bulk density estimate L=8: 7.1262
