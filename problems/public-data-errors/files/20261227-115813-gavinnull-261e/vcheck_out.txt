@@ -1,0 +1,107 @@
+=== 2000246  svn-date 2023-03-13 08:35:08 +0100 (Mon 13 de Mar de 2023) rev 281832
+  cell a=5.0148 b=5.0148 c=14.324 al=90.0 be=90.0 ga=120.0  sys=trigonal sg=None
+  V_rep=360.22 V_calc=311.962 ratio=1.15469  V_orig=311.97  Vorig/Vcalc=1.00002
+  _cod_original_cell_volume 311.97(7)
+  best angle-reset candidate: angles->90,90,90 V=360.223 reldiff=8.58e-06
+  changelog#1 2017-11-17: Correcting the _cell_angle_gamma data item value by changing it from 90 to 120 after consulting the original publication. Updating space group information.
+  changelog#2 2023-02-22: Corrected space group operator -3 -x+y,-x,-z +3 -x+y,-x,z
+  changelog#3 2023-02-23: Converting _cod_depositor_comments to the _cod_changelog_entry_... loop.
+=== 2000652  svn-date 2022-09-14 18:38:48 +0200 (Wed 14 de Sep de 2022) rev 277834
+  cell a=8.3806 b=8.3806 c=8.3806 al=65.527 be=65.527 ga=65.527  sys=trigonal sg=None
+  V_rep=535.72 V_calc=466.206 ratio=1.14911  V_orig=466.2  Vorig/Vcalc=0.99999
+  _cod_original_cell_volume 466.2
+  best angle-reset candidate: angles->65.527,90,90 V=535.724 reldiff=8.28e-06
+  _cod_depositor_comments: Adding symmetry operators and changing space groups symbols. Also, changing _cell_angle_beta and _cell_angle_gamma data item values from the default '90' to '65.527(3)' after consulting the original publication. [COD editor] 2017-02-07
+=== 2000783  svn-date 2017-11-18 02:07:15 +0100 (Sat 18 de Nov de 2017) rev 203310
+  cell a=21.817 b=21.817 c=30.658 al=90.0 be=90.0 ga=90.0  sys=tetragonal sg=None
+  V_rep=17759.0 V_calc=14592.640 ratio=1.21698  V_orig=14592.0  Vorig/Vcalc=0.99996
+  _cod_original_cell_volume 14592(5)
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '120' to '90' and correcting the _cell_length_b data item value by changing it from '30.658(5)' to '21.817(3)' after consulting the original publication. [COD editor] 2017-11-18
+=== 2100727  svn-date 2017-11-18 02:26:23 +0100 (Sat 18 de Nov de 2017) rev 203311
+  cell a=5.5929 b=5.5929 c=22.526 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=704.63 V_calc=610.223 ratio=1.15471  V_orig=610.22  Vorig/Vcalc=0.99999
+  _cod_original_cell_volume 610.22
+  best angle-reset candidate: angles->90,90,90 V=704.625 reldiff=6.77e-06
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' after consulting the original publication. [COD editor] 2017-11-18
+=== 2100730  svn-date 2017-11-18 02:26:23 +0100 (Sat 18 de Nov de 2017) rev 203311
+  cell a=5.5869 b=5.5869 c=22.37 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=698.24 V_calc=604.698 ratio=1.15469  V_orig=604.71  Vorig/Vcalc=1.00002
+  _cod_original_cell_volume 604.71
+  best angle-reset candidate: angles->90,90,90 V=698.245 reldiff=7.04e-06
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' after consulting the original publication. [COD editor] 2017-11-18
+=== 2100731  svn-date 2017-11-18 02:37:19 +0100 (Sat 18 de Nov de 2017) rev 203313
+  cell a=5.5914 b=5.5914 c=22.43 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=701.25 V_calc=607.297 ratio=1.15471  V_orig=607.29  Vorig/Vcalc=0.99999
+  _cod_original_cell_volume 607.29
+  best angle-reset candidate: angles->90,90,90 V=701.246 reldiff=5.70e-06
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' after consulting the original publication. [COD editor] 2017-11-18
+=== 2100732  svn-date 2017-11-18 02:37:19 +0100 (Sat 18 de Nov de 2017) rev 203313
+  cell a=5.6032 b=5.6032 c=22.504 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=706.53 V_calc=611.875 ratio=1.15470  V_orig=611.88  Vorig/Vcalc=1.00001
+  _cod_original_cell_volume 611.88
+  best angle-reset candidate: angles->90,90,90 V=706.532 reldiff=3.13e-06
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' after consulting the original publication. [COD editor] 2017-11-18
+=== 2100733  svn-date 2017-11-18 02:37:19 +0100 (Sat 18 de Nov de 2017) rev 203313
+  cell a=5.5959 b=5.5959 c=22.458 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=703.25 V_calc=609.034 ratio=1.15470  V_orig=609.53  Vorig/Vcalc=1.00081
+  _cod_original_cell_volume 609.53
+  best angle-reset candidate: angles->90,90,90 V=703.252 reldiff=2.82e-06
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' after consulting the original publication. [COD editor] 2017-11-18
+=== 2100734  svn-date 2017-11-18 02:37:19 +0100 (Sat 18 de Nov de 2017) rev 203313
+  cell a=5.5896 b=5.5896 c=22.434 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=700.9 V_calc=607.014 ratio=1.15467  V_orig=607.04  Vorig/Vcalc=1.00004
+  _cod_original_cell_volume 607.04
+  best angle-reset candidate: angles->90,90,90 V=700.920 reldiff=2.79e-05
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' after consulting the original publication. [COD editor] 2017-11-18
+=== 2100735  svn-date 2017-11-18 02:37:19 +0100 (Sat 18 de Nov de 2017) rev 203313
+  cell a=5.59 b=5.59 c=22.396 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=699.8 V_calc=606.073 ratio=1.15465  V_orig=606.05  Vorig/Vcalc=0.99996
+  _cod_original_cell_volume 606.05
+  best angle-reset candidate: angles->90,90,90 V=699.832 reldiff=4.64e-05
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' after consulting the original publication. [COD editor] 2017-11-18
+=== 2100947  svn-date 2017-11-18 03:33:59 +0100 (Sat 18 de Nov de 2017) rev 203317
+  cell a=7.3006 b=7.3006 c=27.478 al=90.0 be=90.0 ga=120.0  sys=trigonal sg=None
+  V_rep=1464.5 V_calc=1268.332 ratio=1.15467  V_orig=1268.3  Vorig/Vcalc=0.99997
+  _cod_original_cell_volume 1268.3
+  best angle-reset candidate: angles->90,90,90 V=1464.543 reldiff=2.96e-05
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' and updating the space group information after consulting the original publication. [COD editor] 2017-11-18
+=== 2100948  svn-date 2017-11-18 03:33:59 +0100 (Sat 18 de Nov de 2017) rev 203317
+  cell a=7.2894 b=7.2894 c=27.43 al=90.0 be=90.0 ga=120.0  sys=trigonal sg=None
+  V_rep=1457.5 V_calc=1262.234 ratio=1.15470  V_orig=1262.2  Vorig/Vcalc=0.99997
+  _cod_original_cell_volume 1262.2
+  best angle-reset candidate: angles->90,90,90 V=1457.503 reldiff=1.86e-06
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' and updating the space group information after consulting the original publication. [COD editor] 2017-11-18
+=== 2100949  svn-date 2017-11-18 03:33:59 +0100 (Sat 18 de Nov de 2017) rev 203317
+  cell a=7.2723 b=7.2723 c=27.344 al=90.0 be=90.0 ga=120.0  sys=trigonal sg=None
+  V_rep=1446.1 V_calc=1252.380 ratio=1.15468  V_orig=1252.4  Vorig/Vcalc=1.00002
+  _cod_original_cell_volume 1252.4
+  best angle-reset candidate: angles->90,90,90 V=1446.124 reldiff=1.68e-05
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120' and updating the space group information after consulting the original publication. [COD editor] 2017-11-18
+=== 2101014  svn-date 2017-11-17 16:19:25 +0100 (Fri 17 de Nov de 2017) rev 203284
+  cell a=13.826 b=13.826 c=11.186 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=2138.3 V_calc=1851.819 ratio=1.15470  V_orig=1841.0  Vorig/Vcalc=0.99416
+  _cod_original_cell_volume 1841.0(10)
+  best angle-reset candidate: angles->90,90,90 V=2138.296 reldiff=1.65e-06
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from 90 to 120 after consulting the original publication. [COD editor] 2017-11-17
+=== 6000108  svn-date 2017-11-19 21:00:39 +0100 (Sun 19 de Nov de 2017) rev 203335
+  cell a=8.7071 b=8.7071 c=22.47 al=90.0 be=90.0 ga=120.0  sys=trigonal sg=None
+  V_rep=1703.49 V_calc=1475.301 ratio=1.15467  V_orig=None  Vorig/Vcalc=-
+  best angle-reset candidate: angles->90,90,90 V=1703.531 reldiff=2.43e-05
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90.000' to '120' and adding atom coordinates after consulting the original publication. Updating space group information and adding the symmetry operation list. Adding the _cell_formula_units_Z data item. Adding the _atom_site_U_iso_or_equiv data item. [COD editor] 2017-11-19
+=== 6000206  svn-date 2017-11-19 23:51:03 +0100 (Sun 19 de Nov de 2017) rev 203338
+  cell a=8.3115 b=8.3115 c=3.3858 al=90.0 be=90.0 ga=120.0  sys=hexagonal sg=None
+  V_rep=233.88 V_calc=202.559 ratio=1.15463  V_orig=None  Vorig/Vcalc=-
+  best angle-reset candidate: angles->90,90,90 V=233.895 reldiff=6.22e-05
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90.000' to '120' and adding atom coordinates after consulting the original publication. Updating space group information and adding the symmetry operation list. Adding the _cell_formula_units_Z data item. [COD editor] 2017-11-20
+=== 7126703  svn-date 2025-04-03 07:32:21 +0200 (Thu 03 de Apr de 2025) rev 298703
+  cell a=11.2073 b=19.594 c=11.9682 al=90.0 be=98.963 ga=90.0  sys=monoclinic sg=None
+  V_rep=1271.1 V_calc=2596.075 ratio=0.48962  V_orig=2596.1  Vorig/Vcalc=1.00001
+  _cell_measurement_temperature 293(2)
+  _cod_original_cell_volume 2596.1(3)
+  best angle-reset candidate: angles->90,90,90 V=2628.167 reldiff=1.07e+00
+  _cod_depositor_comments: Adding full bibliography for 7126703.cif. 2025-03-18 The value of the b parameter of the unit cell has been changed from 9.5940 to 19.5940 A. With the original value of b, the structure displayed is chemically impossible. The value 19.5940 has been taken from the supplementary material of the paper. Apparently, the "1" must have dissappeared in some buggy edition of the file. [COD editor] 2025-03-30 Z value fixed to be consistent with given formula [COD editor]
+=== 9007847  svn-date 2018-01-28 03:10:50 +0100 (Sun 28 de Jan de 2018) rev 205823
+  cell a=6.9481 b=6.9481 c=4.1565 al=90.0 be=90.0 ga=120.0  sys=None sg=None
+  V_rep=200.66 V_calc=173.776 ratio=1.15470  V_orig=None  Vorig/Vcalc=-
+  best angle-reset candidate: angles->90,90,90 V=200.660 reldiff=2.08e-06
+  _cod_depositor_comments: Correcting the _cell_angle_gamma data item value by changing it from '90' to '120'. [COD editor] 2018-01-28

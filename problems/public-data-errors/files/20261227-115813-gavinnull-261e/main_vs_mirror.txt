@@ -1,0 +1,20 @@
+['# Date and time performed: 2026-12-27T14:36:11+02:00']
+2000246 main_svnrev 281832 mirror_cif_rev 281832 main_vol 360.22 cell+vol identical to mirror CIF: True
+2000652 main_svnrev 277834 mirror_cif_rev 277834 main_vol 535.72 cell+vol identical to mirror CIF: True
+2000783 main_svnrev 203310 mirror_cif_rev 203310 main_vol 17759 cell+vol identical to mirror CIF: True
+2100727 main_svnrev 203311 mirror_cif_rev 203311 main_vol 704.63 cell+vol identical to mirror CIF: True
+2100730 main_svnrev 203311 mirror_cif_rev 203311 main_vol 698.24 cell+vol identical to mirror CIF: True
+2100731 main_svnrev 203313 mirror_cif_rev 203313 main_vol 701.25 cell+vol identical to mirror CIF: True
+2100732 main_svnrev 203313 mirror_cif_rev 203313 main_vol 706.53 cell+vol identical to mirror CIF: True
+2100733 main_svnrev 203313 mirror_cif_rev 203313 main_vol 703.25 cell+vol identical to mirror CIF: True
+2100734 main_svnrev 203313 mirror_cif_rev 203313 main_vol 700.9 cell+vol identical to mirror CIF: True
+2100735 main_svnrev 203313 mirror_cif_rev 203313 main_vol 699.8 cell+vol identical to mirror CIF: True
+2100947 main_svnrev 203317 mirror_cif_rev 203317 main_vol 1464.5 cell+vol identical to mirror CIF: True
+2100948 main_svnrev 203317 mirror_cif_rev 203317 main_vol 1457.5 cell+vol identical to mirror CIF: True
+2100949 main_svnrev 203317 mirror_cif_rev 203317 main_vol 1446.1 cell+vol identical to mirror CIF: True
+2101014 main_svnrev 203284 mirror_cif_rev 203284 main_vol 2138.3 cell+vol identical to mirror CIF: True
+6000108 main_svnrev 203335 mirror_cif_rev 203335 main_vol 1703.49 cell+vol identical to mirror CIF: True
+6000206 main_svnrev 203338 mirror_cif_rev 203338 main_vol 233.88 cell+vol identical to mirror CIF: True
+7126703 main_svnrev 298703 mirror_cif_rev 298703 main_vol 1271.1 cell+vol identical to mirror CIF: True
+9007847 main_svnrev 205823 mirror_cif_rev 205823 main_vol 200.66 cell+vol identical to mirror CIF: True
+18

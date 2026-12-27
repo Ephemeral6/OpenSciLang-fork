@@ -1,0 +1,32 @@
+file,ratio,listed,cell_edit_comment,orig_vol,orig_over_calc,sg,comment_snippet
+5910153,0.866028,False,True,None,,P 42/m n m,Correcting the _cell_length_c
+2310990,1.073058,False,False,97.29321,1.07306,P -3 m 1,
+1100032,1.022719,False,False,None,,R -3 m :H,
+9007847,1.154703,True,True,None,,P -6 2 m,Correcting the _cell_angle_gamma
+1101047,1.022973,False,False,None,,R -3 m :H,
+6000206,1.154629,True,True,None,,P -6,Correcting the _cell_angle_gamma
+2000246,1.154691,True,True,311.97,1.00002,R -3 :H,Correcting the _cell_angle_gamma
+9007797,0.866026,False,True,None,,I 4/m m m,Correcting the _cell_angle_gamma
+4317621,0.115853,False,False,3708.1,0.99999,P c a 21,
+2000652,1.149106,True,True,466.2,0.99999,R 3 c :R,changing space groups symbols. Also; changing _cell_angle_beta
+1000147,1.432116,False,False,None,,P 1 21/m 1,
+2100730,1.154692,True,True,604.71,1.00002,P 63/m m c,Correcting the _cell_angle_gamma
+2100735,1.154647,True,True,606.05,0.99996,P 63/m m c,Correcting the _cell_angle_gamma
+2100727,1.154708,True,True,610.22,0.99999,P 63/m m c,Correcting the _cell_angle_gamma
+2100731,1.154707,True,True,607.29,0.99999,P 63/m m c,Correcting the _cell_angle_gamma
+2100732,1.154697,True,True,611.88,1.00001,P 63/m m c,Correcting the _cell_angle_gamma
+2100733,1.154697,True,True,609.53,1.00081,P 63/m m c,Correcting the _cell_angle_gamma
+2100734,1.154668,True,True,607.04,1.00004,P 63/m m c,Correcting the _cell_angle_gamma
+7051048,1.068985,False,False,None,,P -1,
+7104873,0.099483,False,False,None,,C 1 2/c 1,
+7126703,0.489624,True,True,2596.1,1.00001,P 1 21/n 1,parameter of the unit cell has been changed
+7150321,1.012799,False,False,1290.2,1.00001,P -1,
+4021251,1.030135,False,False,None,,P 1 21/c 1,
+2100949,1.154681,True,True,1252.4,1.00002,R 3 2 :H,Correcting the _cell_angle_gamma
+4022366,0.987898,False,False,None,,P 1 21/c 1,
+2100947,1.154666,True,True,1268.3,0.99998,R 3 2 :H,Correcting the _cell_angle_gamma
+2100948,1.154698,True,True,1262.2,0.99997,R 3 2 :H,Correcting the _cell_angle_gamma
+6000108,1.154672,True,True,None,,R -3 :H,Correcting the _cell_angle_gamma
+6000773,2.772266,False,True,None,,,Correcting the _cell_length_c
+2101014,1.154702,True,True,1841.0,0.99416,P 6/m m m,Correcting the _cell_angle_gamma
+2000783,1.216983,True,True,14592.0,0.99996,I -4 2 d,Correcting the _cell_angle_gamma
