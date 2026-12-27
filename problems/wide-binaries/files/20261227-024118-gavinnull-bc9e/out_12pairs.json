@@ -1,0 +1,510 @@
+{
+ "rows": {
+  "245536": {
+   "side": [
+    2
+   ],
+   "slack3": 23.229136,
+   "slack5": -2.967375,
+   "c3": 56.099524,
+   "c4": -8.622287,
+   "star1": {
+    "records": 28,
+    "valid": 28,
+    "bit9": 0,
+    "kmin": 1.0106725,
+    "drop5": 0,
+    "kept": 28,
+    "kept_kmin": 1.0106725
+   },
+   "star2": {
+    "records": 27,
+    "valid": 7,
+    "bit9": 10,
+    "kmin": 17.8359285,
+    "drop5": 3,
+    "kept": 4,
+    "kept_kmin": 4.4601172
+   },
+   "pair": {
+    "common": 23,
+    "matched": 6,
+    "kmin_with_D": 19.0248427,
+    "kept": 3,
+    "kept_kmin_with_D": 4.09484,
+    "D": 3.556542,
+    "J": 0.197909
+   }
+  },
+  "414025": {
+   "side": [
+    2
+   ],
+   "slack3": 7.945412,
+   "slack5": -26.162492,
+   "c3": 67.526116,
+   "c4": 6.350555,
+   "star1": {
+    "records": 25,
+    "valid": 25,
+    "bit9": 0,
+    "kmin": 3.1644028,
+    "drop5": 0,
+    "kept": 25,
+    "kept_kmin": 3.1644028
+   },
+   "star2": {
+    "records": 26,
+    "valid": 0,
+    "bit9": 21,
+    "kmin": null,
+    "drop5": null,
+    "kept": 0,
+    "kept_kmin": null
+   },
+   "pair": {
+    "common": 24,
+    "matched": 0,
+    "kmin_with_D": null,
+    "kept": 0,
+    "kept_kmin_with_D": null,
+    "D": 2.18994,
+    "J": 0.068294
+   }
+  },
+  "447338": {
+   "side": [
+    2
+   ],
+   "slack3": 38.724492,
+   "slack5": -5.749218,
+   "c3": -105.006887,
+   "c4": 2.498871,
+   "star1": {
+    "records": 35,
+    "valid": 0,
+    "bit9": 27,
+    "kmin": null,
+    "drop5": null,
+    "kept": 0,
+    "kept_kmin": null
+   },
+   "star2": {
+    "records": 36,
+    "valid": 0,
+    "bit9": 28,
+    "kmin": null,
+    "drop5": null,
+    "kept": 0,
+    "kept_kmin": null
+   },
+   "pair": {
+    "common": 34,
+    "matched": 0,
+    "kmin_with_D": null,
+    "kept": 0,
+    "kept_kmin_with_D": null,
+    "D": 1.703993,
+    "J": 0.070701
+   }
+  },
+  "584699": {
+   "side": [
+    2
+   ],
+   "slack3": 15.567051,
+   "slack5": -22.648103,
+   "c3": -74.37544,
+   "c4": 0.612363,
+   "star1": {
+    "records": 37,
+    "valid": 14,
+    "bit9": 21,
+    "kmin": 2.1589951,
+    "drop5": 0,
+    "kept": 14,
+    "kept_kmin": 2.1589951
+   },
+   "star2": {
+    "records": 38,
+    "valid": 0,
+    "bit9": 33,
+    "kmin": null,
+    "drop5": null,
+    "kept": 0,
+    "kept_kmin": null
+   },
+   "pair": {
+    "common": 37,
+    "matched": 0,
+    "kmin_with_D": null,
+    "kept": 0,
+    "kept_kmin_with_D": null,
+    "D": 2.983981,
+    "J": 0.098021
+   }
+  },
+  "731066": {
+   "side": [
+    2
+   ],
+   "slack3": 10.414855,
+   "slack5": -10.121344,
+   "c3": -42.95097,
+   "c4": 0.40241,
+   "star1": {
+    "records": 27,
+    "valid": 27,
+    "bit9": 0,
+    "kmin": 1.1958825,
+    "drop5": 0,
+    "kept": 27,
+    "kept_kmin": 1.1958825
+   },
+   "star2": {
+    "records": 36,
+    "valid": 17,
+    "bit9": 11,
+    "kmin": 31.5607171,
+    "drop5": 8,
+    "kept": 10,
+    "kept_kmin": 17.1706755
+   },
+   "pair": {
+    "common": 27,
+    "matched": 14,
+    "kmin_with_D": 32.5374716,
+    "kept": 8,
+    "kept_kmin_with_D": 32.5374716,
+    "D": 2.71507,
+    "J": 0.134226
+   }
+  },
+  "758072": {
+   "side": [
+    2
+   ],
+   "slack3": 125.385869,
+   "slack5": 98.442406,
+   "c3": -168.624954,
+   "c4": -0.707899,
+   "star1": {
+    "records": 31,
+    "valid": 31,
+    "bit9": 0,
+    "kmin": 3.3661074,
+    "drop5": 0,
+    "kept": 30,
+    "kept_kmin": 3.3661074
+   },
+   "star2": {
+    "records": 27,
+    "valid": 0,
+    "bit9": 22,
+    "kmin": null,
+    "drop5": null,
+    "kept": 0,
+    "kept_kmin": null
+   },
+   "pair": {
+    "common": 24,
+    "matched": 0,
+    "kmin_with_D": null,
+    "kept": 0,
+    "kept_kmin_with_D": null,
+    "D": 1.601148,
+    "J": 0.115991
+   }
+  },
+  "830447": {
+   "side": [
+    1
+   ],
+   "slack3": 6.128938,
+   "slack5": -23.156756,
+   "c3": -45.0976783,
+   "c4": 7.062565,
+   "star1": {
+    "records": 35,
+    "valid": 19,
+    "bit9": 14,
+    "kmin": 29.821952,
+    "drop5": 10,
+    "kept": 19,
+    "kept_kmin": 29.821952
+   },
+   "star2": {
+    "records": 35,
+    "valid": 18,
+    "bit9": 15,
+    "kmin": 2.479986,
+    "drop5": 0,
+    "kept": 18,
+    "kept_kmin": 2.479986
+   },
+   "pair": {
+    "common": 31,
+    "matched": 7,
+    "kmin_with_D": 6.2627993,
+    "kept": 7,
+    "kept_kmin_with_D": 6.2627993,
+    "D": 1.689067,
+    "J": 0.102765
+   }
+  },
+  "1002304": {
+   "side": [
+    2
+   ],
+   "slack3": 10.026327,
+   "slack5": -43.11875,
+   "c3": 98.316869,
+   "c4": 6.4649662,
+   "star1": {
+    "records": 12,
+    "valid": 4,
+    "bit9": 7,
+    "kmin": 3.0110247,
+    "drop5": 0,
+    "kept": 4,
+    "kept_kmin": 3.0110247
+   },
+   "star2": {
+    "records": 11,
+    "valid": 0,
+    "bit9": 10,
+    "kmin": null,
+    "drop5": null,
+    "kept": 0,
+    "kept_kmin": null
+   },
+   "pair": {
+    "common": 9,
+    "matched": 0,
+    "kmin_with_D": null,
+    "kept": 0,
+    "kept_kmin_with_D": null,
+    "D": 3.335042,
+    "J": 0.10796
+   }
+  },
+  "1077337": {
+   "side": [
+    2
+   ],
+   "slack3": 53.779723,
+   "slack5": 20.808523,
+   "c3": -107.076287,
+   "c4": -1.71776,
+   "star1": {
+    "records": 35,
+    "valid": 35,
+    "bit9": 0,
+    "kmin": 1.9759755,
+    "drop5": 0,
+    "kept": 35,
+    "kept_kmin": 1.9759755
+   },
+   "star2": {
+    "records": 42,
+    "valid": 13,
+    "bit9": 12,
+    "kmin": 17.8898921,
+    "drop5": 4,
+    "kept": 11,
+    "kept_kmin": 17.8898921
+   },
+   "pair": {
+    "common": 30,
+    "matched": 10,
+    "kmin_with_D": 23.164936,
+    "kept": 8,
+    "kept_kmin_with_D": 23.164936,
+    "D": 2.061525,
+    "J": 0.122004
+   }
+  },
+  "1469460": {
+   "side": [
+    2
+   ],
+   "slack3": 26.667655,
+   "slack5": 4.447176,
+   "c3": -36.608491,
+   "c4": 25.486572,
+   "star1": {
+    "records": 34,
+    "valid": 34,
+    "bit9": 0,
+    "kmin": 2.228812,
+    "drop5": 0,
+    "kept": 34,
+    "kept_kmin": 2.228812
+   },
+   "star2": {
+    "records": 37,
+    "valid": 0,
+    "bit9": 31,
+    "kmin": null,
+    "drop5": null,
+    "kept": 0,
+    "kept_kmin": null
+   },
+   "pair": {
+    "common": 31,
+    "matched": 0,
+    "kmin_with_D": null,
+    "kept": 0,
+    "kept_kmin_with_D": null,
+    "D": 2.588599,
+    "J": 0.096689
+   }
+  },
+  "1550902": {
+   "side": [
+    2
+   ],
+   "slack3": 18.199835,
+   "slack5": -19.224518,
+   "c3": 76.393661,
+   "c4": -0.023761,
+   "star1": {
+    "records": 23,
+    "valid": 5,
+    "bit9": 18,
+    "kmin": 3.9092018,
+    "drop5": 0,
+    "kept": 5,
+    "kept_kmin": 3.9092018
+   },
+   "star2": {
+    "records": 20,
+    "valid": 15,
+    "bit9": 3,
+    "kmin": 17.7514462,
+    "drop5": 5,
+    "kept": 12,
+    "kept_kmin": 11.3352416
+   },
+   "pair": {
+    "common": 19,
+    "matched": 2,
+    "kmin_with_D": 6.4974311,
+    "kept": 1,
+    "kept_kmin_with_D": 6.4974311,
+    "D": 1.929723,
+    "J": 0.081057
+   }
+  },
+  "1640132": {
+   "side": [
+    2
+   ],
+   "slack3": 92.84521,
+   "slack5": 68.519239,
+   "c3": -136.75911,
+   "c4": -5.31275,
+   "star1": {
+    "records": 28,
+    "valid": 28,
+    "bit9": 0,
+    "kmin": 3.6134069,
+    "drop5": 0,
+    "kept": 28,
+    "kept_kmin": 3.6134069
+   },
+   "star2": {
+    "records": 35,
+    "valid": 24,
+    "bit9": 6,
+    "kmin": 34.7740477,
+    "drop5": 12,
+    "kept": 19,
+    "kept_kmin": 34.7740477
+   },
+   "pair": {
+    "common": 24,
+    "matched": 16,
+    "kmin_with_D": 20.9116021,
+    "kept": 13,
+    "kept_kmin_with_D": 20.9116021,
+    "D": 1.604075,
+    "J": 0.112192
+   }
+  }
+ },
+ "totals_valid_all_nonzero_incompat5": {
+  "flag": [
+   95,
+   370,
+   6,
+   6
+  ],
+  "other": [
+   249,
+   350,
+   11,
+   0
+  ],
+  "pair": [
+   55,
+   313,
+   6,
+   6
+  ]
+ },
+ "after_outlier_removal_incompat5": {
+  "flag": [
+   [
+    245536,
+    false
+   ],
+   [
+    731066,
+    true
+   ],
+   [
+    830447,
+    true
+   ],
+   [
+    1077337,
+    true
+   ],
+   [
+    1550902,
+    true
+   ],
+   [
+    1640132,
+    true
+   ]
+  ],
+  "pair": [
+   [
+    245536,
+    false
+   ],
+   [
+    731066,
+    true
+   ],
+   [
+    830447,
+    true
+   ],
+   [
+    1077337,
+    true
+   ],
+   [
+    1550902,
+    true
+   ],
+   [
+    1640132,
+    true
+   ]
+  ]
+ }
+}
