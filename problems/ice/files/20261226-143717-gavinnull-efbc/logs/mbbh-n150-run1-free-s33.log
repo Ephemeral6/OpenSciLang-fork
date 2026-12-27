@@ -1,0 +1,13 @@
+start outt/f150-t1.xyz E=-7419.1549 maxg=0.0484 core=0 valid=True mode=free seed=33 kT=2.5 calls=1
+1 loop L=28 E=-7413.7402 maxg=0.0383 core=1 valid=True acc=False cur=-7419.1549 best=-7419.1549 calls=377 t=194
+2 turn L=0 E=-7419.1554 maxg=0.0447 core=0 valid=True acc=True cur=-7419.1554 best=-7419.1549 calls=188 t=288
+3 loop L=7 E=-7416.2913 maxg=0.0425 core=0 valid=True acc=False cur=-7419.1554 best=-7419.1549 calls=246 t=407
+4 loop L=7 E=-7421.9100 maxg=0.0343 core=0 valid=True acc=True cur=-7421.9100 best=-7421.9100 calls=197 t=495
+5 turn L=0 E=-7421.9098 maxg=0.0481 core=0 valid=True acc=True cur=-7421.9098 best=-7421.9100 calls=314 t=624
+6 loop L=5 E=-7406.8453 maxg=0.0464 core=0 valid=True acc=False cur=-7421.9098 best=-7421.9100 calls=238 t=731
+7 loop L=4 E=-7420.8495 maxg=0.04 core=0 valid=True acc=True cur=-7420.8495 best=-7421.9100 calls=207 t=856
+8 loop L=8 E=-7408.0378 maxg=0.0472 core=0 valid=True acc=False cur=-7420.8495 best=-7421.9100 calls=241 t=988
+9 loop L=5 E=-7420.0363 maxg=0.0478 core=0 valid=True acc=True cur=-7420.0363 best=-7421.9100 calls=262 t=1153
+10 turn L=0 E=-7420.0368 maxg=0.0477 core=0 valid=True acc=True cur=-7420.0368 best=-7421.9100 calls=256 t=1309
+11 turn L=0 E=-7420.0362 maxg=0.0465 core=0 valid=True acc=True cur=-7420.0362 best=-7421.9100 calls=250 t=1493
+12 turn L=0 E=-7420.0364 maxg=0.045 core=0 valid=True acc=True cur=-7420.0364 best=-7421.9100 calls=187 t=1621

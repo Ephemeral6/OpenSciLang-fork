@@ -1,0 +1,12 @@
+start outt/f150-t1.xyz E=-7419.1549 maxg=0.0484 core=0 valid=True mode=free seed=34 kT=2.5 calls=1
+1 loop L=4 E=-7415.3602 maxg=0.0404 core=0 valid=True acc=False cur=-7419.1549 best=-7419.1549 calls=225 t=143
+2 loop L=5 E=-7413.5639 maxg=0.0478 core=0 valid=True acc=False cur=-7419.1549 best=-7419.1549 calls=231 t=272
+3 loop L=12 E=-7412.0498 maxg=0.0464 core=0 valid=True acc=False cur=-7419.1549 best=-7419.1549 calls=268 t=423
+4 loop L=4 E=-7411.1666 maxg=0.0496 core=0 valid=True acc=False cur=-7419.1549 best=-7419.1549 calls=193 t=546
+5 turn L=0 E=-7399.5136 maxg=0.0449 core=0 valid=True acc=False cur=-7419.1549 best=-7419.1549 calls=279 t=711
+6 loop L=7 E=-7417.3957 maxg=0.0436 core=0 valid=True acc=False cur=-7419.1549 best=-7419.1549 calls=215 t=838
+7 loop L=19 E=-7409.6130 maxg=0.0483 core=0 valid=True acc=False cur=-7419.1549 best=-7419.1549 calls=229 t=1002
+8 loop L=4 E=-7421.0291 maxg=0.0441 core=0 valid=True acc=True cur=-7421.0291 best=-7421.0291 calls=235 t=1147
+9 loop L=5 E=-7426.6350 maxg=0.0412 core=0 valid=True acc=True cur=-7426.6350 best=-7426.6350 calls=186 t=1263
+10 loop L=5 E=-7421.3687 maxg=0.046 core=0 valid=True acc=False cur=-7426.6350 best=-7426.6350 calls=217 t=1417
+11 loop L=7 E=-7424.8878 maxg=0.0442 core=0 valid=True acc=True cur=-7424.8878 best=-7426.6350 calls=251 t=1591

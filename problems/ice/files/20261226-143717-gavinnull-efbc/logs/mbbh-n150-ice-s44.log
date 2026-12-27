@@ -1,0 +1,28 @@
+start out1/gr-tip4p-2005-n150-ice.xyz E=-7419.2878 maxg=0.0424 core=13 valid=True mode=ice seed=44 kT=2.5 calls=1
+1 loop L=5 E=-7410.2376 maxg=0.0453 core=13 valid=True acc=False cur=-7419.2878 best=-7419.2878 calls=213 t=66
+2 loop L=6 E=-7421.0254 maxg=0.0496 core=13 valid=True acc=True cur=-7421.0254 best=-7421.0254 calls=223 t=138
+3 turn L=0 E=-7421.0269 maxg=0.0482 core=13 valid=True acc=True cur=-7421.0269 best=-7421.0269 calls=221 t=215
+4 turn L=0 E=-7421.0269 maxg=0.0424 core=13 valid=True acc=True cur=-7421.0269 best=-7421.0269 calls=203 t=317
+5 loop L=5 E=-7420.4358 maxg=0.0493 core=13 valid=True acc=True cur=-7420.4358 best=-7421.0269 calls=193 t=413
+6 loop L=11 E=-7412.3300 maxg=0.0402 core=14 valid=True acc=False cur=-7420.4358 best=-7421.0269 calls=369 t=610
+7 loop L=5 E=-7417.8543 maxg=0.0392 core=13 valid=True acc=True cur=-7417.8543 best=-7421.0269 calls=229 t=716
+8 loop L=5 E=-7418.4019 maxg=0.0488 core=13 valid=True acc=True cur=-7418.4019 best=-7421.0269 calls=205 t=801
+9 loop L=5 E=-7420.5848 maxg=0.0481 core=13 valid=True acc=True cur=-7420.5848 best=-7421.0269 calls=237 t=890
+10 loop L=5 E=-7411.4505 maxg=0.0425 core=13 valid=True acc=False cur=-7420.5848 best=-7421.0269 calls=216 t=962
+11 loop L=6 E=-7414.0741 maxg=0.0403 core=13 valid=True acc=True cur=-7414.0741 best=-7421.0269 calls=222 t=1038
+12 turn L=0 E=-7414.0747 maxg=0.0413 core=13 valid=True acc=True cur=-7414.0747 best=-7421.0269 calls=299 t=1131
+13 turn L=0 E=-7414.0742 maxg=0.0457 core=13 valid=True acc=True cur=-7414.0742 best=-7421.0269 calls=317 t=1228
+14 loop L=5 E=-7411.3424 maxg=0.036 core=13 valid=True acc=True cur=-7411.3424 best=-7421.0269 calls=378 t=1340
+15 loop L=4 E=-7417.6604 maxg=0.0496 core=13 valid=True acc=True cur=-7417.6604 best=-7421.0269 calls=296 t=1460
+16 loop L=9 E=-7411.0247 maxg=0.0443 core=13 valid=True acc=False cur=-7417.6604 best=-7421.0269 calls=248 t=1557
+17 turn L=0 E=-7417.6599 maxg=0.0416 core=13 valid=True acc=True cur=-7417.6599 best=-7421.0269 calls=164 t=1605
+18 loop L=24 E=-7407.5457 maxg=0.0455 core=13 valid=True acc=False cur=-7417.6599 best=-7421.0269 calls=380 t=1733
+19 loop L=13 E=-7415.2826 maxg=0.0388 core=12 valid=True acc=True cur=-7415.2826 best=-7421.0269 calls=257 t=1809
+20 loop L=8 E=-7398.4679 maxg=0.0453 core=11 valid=True acc=False cur=-7415.2826 best=-7421.0269 calls=247 t=1890
+21 turn L=0 E=-7415.2835 maxg=0.0456 core=12 valid=True acc=True cur=-7415.2835 best=-7421.0269 calls=268 t=1977
+22 loop L=5 E=-7406.1701 maxg=0.0481 core=10 valid=True acc=False cur=-7415.2835 best=-7421.0269 calls=263 t=2060
+23 loop L=6 E=-7420.7848 maxg=0.0374 core=12 valid=True acc=True cur=-7420.7848 best=-7421.0269 calls=227 t=2136
+24 loop L=6 E=-7408.3471 maxg=0.046 core=12 valid=True acc=False cur=-7420.7848 best=-7421.0269 calls=234 t=2204
+25 loop L=6 E=-7416.2733 maxg=0.0482 core=12 valid=True acc=False cur=-7420.7848 best=-7421.0269 calls=198 t=2264
+26 loop L=25 E=-7402.5992 maxg=0.0388 core=13 valid=True acc=False cur=-7420.7848 best=-7421.0269 calls=489 t=2430
+done steps=26 best=-7421.0269 t=2430

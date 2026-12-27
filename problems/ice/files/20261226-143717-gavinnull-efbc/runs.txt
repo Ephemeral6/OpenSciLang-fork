@@ -1,0 +1,39 @@
+Commands and settings of record 20261226-143717-gavinnull-efbc. All runs on a remote Linux server
+(Intel Xeon Gold 6530), OMP_NUM_THREADS=1 (MB-pol processes single-threaded; rivals uses 6 threads, one per chain), Python 3.12.3, numpy 2.5.5, scipy 1.18.1,
+g++ 13.3.0. MB-pol: MBX commit 0e01b75b47611d7d51f27a34b112bdc5e2090a50, built with autoreconf -fi;
+./configure --enable-shared; make (FFTW 3.3.10 built from source). mbpol.py and water.py are the topic's tools,
+unchanged. rivals.cpp is the attachment of record 20261226-124301-gavinnull-c2b0, unchanged,
+compiled with g++ -O3 -march=native -ffast-math -std=c++17 -pthread.
+
+Control
+  mbpol.py check ice-baseline/mb-pol-n150.xyz mb-pol-n150-ice.xyz mb-pol-n175.xyz mb-pol-n175-ice.xyz
+  -> -7413.8835, -7417.4355, -8715.2828, -8760.9778, equal to the energies written in the files.
+
+Step A: MB-pol relaxation of all 45 TIP4P-family structures with 150 or 175 molecules attached to ice-baseline,
+ice-baseline-tip4p-check and 20261226-124301-gavinnull-c2b0 (plus the four ice-baseline MB-pol files):
+  mbpol.py relax FILE -d out     (14 processes in parallel; every result had largest force < 0.05, one pass)
+  Output: logs/mbpol-relax.txt (first 49 lines). Inputs were renamed with a prefix: bl- = ice-baseline,
+  ck- = ice-baseline-tip4p-check, gr- = 20261226-124301-gavinnull-c2b0.
+
+Step B: TIP4P basin hopping from the TIP4P structures whose MB-pol relaxation is lowest in each class, 6 chains of
+600 s per start, then MB-pol relaxation of the best structure of each chain:
+  rivals --start ice-baseline/tip4p-n175.xyz --n 175 --seconds 600 --seed 201 --kT 2.5 --threads 6 --core no  --out f175
+  rivals --start c2b0/tip4p-n175-ice-from-n200-seed76.xyz --n 175 --seconds 600 --seed 202 --kT 2.5 --threads 6 --core yes --out i175
+  rivals --start c2b0/tip4p-n150.xyz     --n 150 --seconds 600 --seed 203 --kT 2.5 --threads 6 --core no  --out f150
+  rivals --start c2b0/tip4p-n150-ice.xyz --n 150 --seconds 600 --seed 204 --kT 2.5 --threads 6 --core yes --out i150
+  mbpol.py relax tbh/*-t*.xyz -d outt
+  Logs: logs/tip4p-bh-*.log; MB-pol results: logs/mbpol-relax.txt (last 24 lines). Chains f150 t0,t2-t5 and all
+  six i150 chains ended at their start structure; they are not attached again.
+
+Step C: basin hopping directly in MB-pol with mbbh.py (kT 2.5 kJ/mol):
+  175: mbbh.py ice-baseline/mb-pol-n175.xyz free-s11|s12 3600 11|12 2.5 free
+       mbbh.py <MB-pol relaxation of c2b0/tip4p-n175-ice-from-n200-seed76.xyz> ice-s13|s14 3600 13|14 2.5 ice
+  150: mbbh.py mb-pol-from-bh-f150-t1.xyz free-s31..s34 2400 31..34 2.5 free
+       mbbh.py <MB-pol relaxation of c2b0/tip4p-2005-n150-ice.xyz, E -7419.2878> ice-s41..s44 2400 41..44 2.5 ice
+  The first 150 run (run1) was stopped by the operator after 1480-1620 s of each chain; it was rerun in full with
+  the same starts and seeds (timeout 3000 s). Both are reported; files of run1 carry "run1" in the name.
+  Logs: logs/mbbh-*.log, one line per trial (move, ring length, energy, core, acceptance, gradient calls, time).
+
+Recomputation of every attached structure:
+  mbpol.py check mb-pol-*.xyz  -> check-mbpol.txt
+  water.py check tip4p-*.xyz   -> check-tip4p.txt
