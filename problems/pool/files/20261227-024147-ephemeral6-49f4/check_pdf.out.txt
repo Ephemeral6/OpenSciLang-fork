@@ -1,0 +1,70 @@
+pages: 17
+[1] quoted lines
+  PDF p3: (llower + (1 −llower) · β) · vs < ¯v ≤vs,
+  PDF p3: pending on the factor β, which lies between 0.1 and 1, the
+  PDF p3: rection and the velocity magnitude. Therefore, we calculate
+  PDF p3: if ¯v > vs
+  PDF p3: if ¯v < vs(llower + (1 −llower)β)
+  PDF p3: lower bound as llower = 0.7 in order to give more ﬂexibility
+  PDF p5: mated accuracy of about 10 yrm−1. Using OGGM, velocity
+  PDF p5: and modulate up to 0.9 for areas where the ratio is less than
+  PDF p6: of 36 %.
+  PDF p7: MAPD are about 66 m and 0.58 %, respectively, i.e. signiﬁ-
+  PDF p12: entries drawn from a Gaussian distribution with a variance
+  PDF p12: of 10.0. The loss weights λi are set to keep all the loss com-
+  PDF p13: The relative differences are below 5 % on average. It is
+[2] Table 2 (PDF p7)
+  header words: [('[m]', 146.9, 534.4), ('MAPD', 170.0, 534.4), ('[m]', 231.3, 534.4), ('MAPD', 254.5, 534.4)]
+    RGI60-07.00240 {'RMSD_in': 30.0, 'MAPD_in': 0.36, 'RMSD_logo': 77.0, 'MAPD_logo': 0.3}
+    RGI60-07.00344 {'RMSD_in': 31.0, 'MAPD_in': 0.38, 'RMSD_logo': 55.0, 'MAPD_logo': 0.4}
+    RGI60-07.00496 {'RMSD_in': 33.0, 'MAPD_in': 0.35, 'RMSD_logo': 38.0, 'MAPD_logo': 0.49}
+    RGI60-07.00497 {'RMSD_in': 30.0, 'MAPD_in': 0.36, 'RMSD_logo': 46.0, 'MAPD_logo': 0.94}
+    RGI60-07.01100 {'RMSD_in': 31.0, 'MAPD_in': 0.34, 'RMSD_logo': 40.0, 'MAPD_logo': 0.65}
+    RGI60-07.01481 {'RMSD_in': 30.0, 'MAPD_in': 0.36, 'RMSD_logo': 83.0, 'MAPD_logo': 0.77}
+    RGI60-07.01482 {'RMSD_in': 29.0, 'MAPD_in': 0.34, 'RMSD_logo': 124.0, 'MAPD_logo': 0.54}
+    Mean {'RMSD_in': 30.0, 'MAPD_in': 0.36, 'RMSD_logo': 66.0, 'MAPD_logo': 0.58}
+  printed-mean check (MAPD tol 0.005; RMSD tol 1 m because entries are rounded integers)
+       MAPD_in: n=7 sum=+2.490 mean=+0.35571 printed=0.36 OK
+     MAPD_logo: n=7 sum=+4.090 mean=+0.58429 printed=0.58 OK
+       RMSD_in: n=7 sum=+214.000 mean=+30.57143 printed=30.0 OK
+     RMSD_logo: n=7 sum=+463.000 mean=+66.14286 printed=66.0 OK
+  negative control (inject +0.10 in first LOGO MAPD):
+     MAPD_logo: n=7 sum=+4.190 mean=+0.59857 printed=0.58 MISMATCH
+  negative control detected: True
+  LOGO mean MAPD as fraction = 0.5843 -> 58.4 %; text says '0.58 %' = 0.0058
+[3] Tables E1/E2 (PDF p14)
+  header x-centres: [245.6, 303.6, 375.1, 470.7]
+    RGI60-07.00240 {'MassCons': -0.091, 'Velocity': -0.195, 'Smooth': -0.013, 'NegThick': -0.013}
+    RGI60-07.00344 {'MassCons': -0.018, 'Velocity': -0.036, 'Smooth': 0.0, 'NegThick': 0.018}
+    RGI60-07.00496 {'MassCons': -0.132, 'Velocity': -0.184, 'Smooth': 0.105, 'NegThick': -0.053}
+    RGI60-07.00497 {'MassCons': 0.0, 'Velocity': -0.087, 'Smooth': 0.0, 'NegThick': -0.022}
+    RGI60-07.01100 {'MassCons': 0.025, 'Velocity': -0.125, 'Smooth': -0.15, 'NegThick': 0.0}
+    RGI60-07.01481 {'MassCons': 0.0, 'Velocity': 0.072, 'Smooth': -0.157, 'NegThick': -0.024}
+    RGI60-07.01482 {'MassCons': 0.008, 'Velocity': 0.032, 'Smooth': -0.048, 'NegThick': -0.048}
+    Mean {'MassCons': -0.03, 'Velocity': -0.075, 'Smooth': -0.038, 'NegThick': -0.02}
+      MassCons: n=7 sum=-0.208 mean=-0.02971 printed=-0.03 OK
+      Velocity: n=7 sum=-0.523 mean=-0.07471 printed=-0.075 OK
+        Smooth: n=7 sum=-0.263 mean=-0.03757 printed=-0.038 OK
+      NegThick: n=7 sum=-0.142 mean=-0.02029 printed=-0.02 OK
+  E2 all printed means reproduced: True
+  negative control (inject +0.10 into first Velocity entry):
+      Velocity: n=7 sum=-0.423 mean=-0.06043 printed=-0.075 MISMATCH
+  negative control detected: True
+    RGI60-07.00240 {'MassCons': -0.033, 'Velocity': 0.0, 'Smooth': -0.033, 'NegThick': -0.033}
+    RGI60-07.00344 {'MassCons': 0.032, 'Velocity': 0.032, 'Smooth': 0.065, 'NegThick': 0.0}
+    RGI60-07.00496 {'MassCons': 0.0, 'Velocity': 0.03, 'Smooth': 0.061, 'NegThick': 0.0}
+    RGI60-07.00497 {'MassCons': 0.033, 'Velocity': 0.0, 'Smooth': 0.033, 'NegThick': 0.0}
+    RGI60-07.01100 {'MassCons': 0.032, 'Velocity': 0.032, 'Smooth': 0.032, 'NegThick': 0.0}
+    RGI60-07.01481 {'MassCons': 0.0, 'Velocity': 0.033, 'Smooth': 0.033, 'NegThick': -0.033}
+    RGI60-07.01482 {'MassCons': 0.034, 'Velocity': 0.034, 'Smooth': 0.034, 'NegThick': 0.0}
+    Mean {'MassCons': 0.014, 'Velocity': 0.023, 'Smooth': 0.032, 'NegThick': -0.01}
+      MassCons: n=7 sum=+0.098 mean=+0.01400 printed=0.014 OK
+      Velocity: n=7 sum=+0.161 mean=+0.02300 printed=0.023 OK
+        Smooth: n=7 sum=+0.225 mean=+0.03214 printed=0.032 OK
+      NegThick: n=7 sum=-0.066 mean=-0.00943 printed=-0.01 OK
+  E1 printed means reproduced (tol 0.001): True
+  reading A, per-column |mean| (E1 then E2): [0.014, 0.023, 0.032, 0.01, 0.03, 0.075, 0.038, 0.02]
+  reading A: columns with |mean| >= 0.05: ['Velocity']
+  reading B, mean |RMSDrel| over all E2 cells: 0.0591 (n=28)
+  reading B, mean |RMSDrel| over all E1+E2 cells: 0.0418
+  reading C, mean of the four E2 column means: -0.0408
