@@ -27,7 +27,7 @@ MANIFEST = Path(__file__).with_name("history_links.json")
 
 
 def original(x):
-    if not x.hidden and x.problem in ("pool", "paper-check") and x.claim:
+    if not x.gone and x.problem in ("pool", "paper-check") and x.claim:
         return SOURCE.fullmatch(x.get("source"))
 
 

@@ -1,4 +1,4 @@
-# 新建和更新 PR 由 arrive.yml 触发检查，每 15 分钟补查一次。仅 /retry 评论请求重查。
+# 新建和更新 PR 由 arrive.yml 触发检查，另有定时补查，间隔由 GitHub 决定，通常为数小时。仅 /retry 评论请求重查。
 # 首次投稿者的工作流需要维护者批准，此时只有 requested 事件。
 # 此工作流有写权限，只能运行 main 上的程序，不得检出或运行 PR 中的代码。
 name: Submission check
@@ -57,7 +57,7 @@ jobs:
       # 发布因暂停或条数上限而排队的网页表单。内容只作为文字读取。
       - name: Publish queued web forms
         id: forms
-        if: ${{ !cancelled() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
+        if: ${{ !cancelled() && (steps.scan.outputs.forms == 'true' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}

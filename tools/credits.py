@@ -12,7 +12,7 @@ CREDITS = json.loads(Path(__file__).with_name("legacy_credits.json").read_text(e
 def provenance(x):
     """Match the source as well as the ID. Never expose hidden records."""
     item = CREDITS["records"].get(x.id)
-    if not item or x.hidden or account(x.get("by"), x.get("by_id") or None) != account(item["author"]):
+    if not item or x.gone or account(x.get("by"), x.get("by_id") or None) != account(item["author"]):
         return {}
     digest = hashlib.sha256(x.get("source").encode()).hexdigest()[:16]
     return item if digest == item["source"] else {}

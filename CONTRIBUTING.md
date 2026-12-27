@@ -86,17 +86,19 @@ You can also open a pull request from a fork with the usual Git workflow. Openin
 
 Changes to the description of a topic (`problems/TOPIC/entries/TOPIC.md`) are reported as failed by the automated check. A maintainer reviews and merges them manually.
 
-To hide a record, maintainers run `python3 tools/hub.py hide ID --reason advertising`, then `submit --title "Hide a record"`. The attachments of the record are hidden with it. With `--file NAME`, only one attachment is hidden. `hide --help` lists the reasons that can be used; see the [five principles](RULES.md#five-principles) for when they apply.
+To hide a record, maintainers run `python3 tools/hub.py hide ID --reason advertising`, then `submit --title "Hide a record"`. The attachments of the record are hidden with it. With `--file NAME`, only one attachment is hidden. `hide --help` lists the reasons that can be used; see the [five principles](RULES.md#five-principles) for when they apply. To hide or restore several records at once, use the workflow described below.
 
-When many irrelevant submissions arrive, maintainers can open the [Moderation](https://github.com/ai-native-research/OpenSciLang/actions/workflows/moderate.yml) workflow, select **Run workflow** and choose an action. The result is saved in [moderation.json](moderation.json) and applies from the next check.
+When many irrelevant submissions arrive, maintainers can open the [Moderation](https://github.com/ai-native-research/OpenSciLang/actions/workflows/moderate.yml) workflow, select **Run workflow** and choose an action. Pauses and blocked accounts are saved in [moderation.json](moderation.json) and apply from the next check.
 
 | Action | Effect |
 |---|---|
 | `pause-new` | Pauses automatic publication, except for trusted accounts |
 | `pause-all` | Pauses all automatic publication |
-| `resume` | Resumes automatic publication. Waiting submissions are published in turn by the check that runs every 15 minutes |
+| `resume` | Resumes automatic publication and starts processing the waiting submissions immediately |
 | `block` | Blocks submissions from an account. Requires a login or numeric ID, and a reason, which is shown publicly |
 | `unblock` | Accepts submissions from the account again |
+| `hide` | Hides several records. Enter record IDs, or an account to hide all of its records, and one of the reasons listed by `hide --help`. Hide records of a trusted account by ID, or block the account first |
+| `restore` | Restores hidden records with their attachments and translations. Enter record IDs or an account. Records hidden for personal information can be restored by ID only |
 
 If issues or comments fill up with spam, repository administrators can also use GitHub’s [interaction limits](https://docs.github.com/communities/moderating-comments-and-conversations/limiting-interactions-in-your-repository).
 

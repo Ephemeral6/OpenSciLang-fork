@@ -861,8 +861,8 @@ class Publish(unittest.TestCase):
             scan.main()
         return {n: x["state"] for n, x in self.issues.items()}
 
-    def moderate(self, action, account="", reason=""):
-        with unittest.mock.patch.dict(os.environ, ACTION=action, ACCOUNT=account, REASON=reason), \
+    def moderate(self, action, account="", reason="", records=""):
+        with unittest.mock.patch.dict(os.environ, ACTION=action, ACCOUNT=account, REASON=reason, RECORDS=records), \
                 unittest.mock.patch.object(moderate, "api", lambda path: dict(id=20, login="bob")):
             moderate.main()
         git("pull", "-q", "--ff-only", "origin", "main")
@@ -997,6 +997,46 @@ class Publish(unittest.TestCase):
         self.later = 24 * 3600 + 60
         webform.resume()
         self.assertEqual(self.issues[14]["state"], "closed")
+
+    def test_hide_and_restore(self):
+        """维护者按账号隐藏全部记录及其附件和译文，再原样恢复。"""
+        names = f"problems/{TOP}/translations/titles.en.json"
+        self.addCleanup(shutil.rmtree, ROOT / f"problems/{TOP}/translations", ignore_errors=True)
+        a, b = self.pull(2), self.pull(3, uses=self.first)
+        c = self.pull(4, "cat", 40)
+        self.scan()
+        put(names, json.dumps({a: "A", c: "C"}))
+        put(f"problems/{TOP}/translations/{a}.en.md", "# A\n")
+        put(f"problems/{TOP}/files/{b}/a.csv", "1,2\n")
+        git("add", "-A"); git("commit", "-q", "-m", "译文和附件"); git("push", "-q", "origin", "HEAD:main")
+        before = git("rev-parse", "HEAD^{tree}")
+        status = lambda *ids: [lib.world().status(x) for x in ids]
+        self.moderate("hide", "bob", "advertising")
+        self.assertEqual(status(a, b, c, self.first), ["已隐藏", "已隐藏", "未经他人验证", "未经他人验证"])
+        self.assertEqual([(ROOT / f"problems/{TOP}/{p}").exists() for p in (f"translations/{a}.en.md", f"files/{b}/a.csv")], [False, False])
+        self.assertEqual(list(json.loads((ROOT / names).read_text(encoding="utf-8"))), [c])
+        self.assertIn(a, git("log", "-1", "--format=%B"))
+        self.moderate("restore", "bob")
+        self.assertEqual(status(a, b), ["未经他人验证"] * 2)
+        self.assertEqual(git("diff", "--name-only", before.strip(), "HEAD").split(), [names])  # 仅条目的顺序不同
+        self.assertEqual(json.loads((ROOT / names).read_text(encoding="utf-8")), {a: "A", c: "C"})
+        # 因隐私隐藏的内容只能按编号恢复
+        self.moderate("hide", reason="隐私", records=f"{a}, {b}")
+        self.moderate("restore", "bob")
+        self.assertEqual(status(a, b), ["已隐藏"] * 2)
+        self.moderate("restore", records=a)
+        self.assertEqual(status(a, b), ["未经他人验证", "已隐藏"])
+
+    def test_hide_needs_a_clear_choice(self):
+        self.pull(2, "root", 1)
+        self.scan()
+        head = git("rev-parse", "origin/main")
+        with unittest.mock.patch.object(moderate, "find", lambda account, known: ("1", "root")):
+            for given in (dict(account="root", reason="广告"), dict(records=self.first), dict(records=self.first, reason="观点不同"), dict(reason="广告"),
+                          dict(records="none", reason="广告"), dict(records=TOP, reason="广告"), dict(account="root", records=self.first, reason="广告")):
+                with self.assertRaises(SystemExit):
+                    self.moderate("hide", **given)
+        self.assertEqual(git("rev-parse", "origin/main"), head)
 
 
 class Web(unittest.TestCase):
