@@ -84,17 +84,19 @@ python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 
 也可以使用常规的 Git 流程从分叉提交 PR。创建 PR 或推送更新会自动触发检查。普通评论不会触发重查。若半小时后仍无结果或自动重试已停止，可以在尚未关闭的 PR 中单独发送 `/retry` 请求重查。重查不会跳过维护者审核。
 
-维护者隐藏记录时，运行 `python3 tools/hub.py hide 编号 --reason 广告`，再运行 `submit --title "隐藏记录"`。记录的附件会一并隐藏；加上 `--file 文件名` 时，只隐藏一个附件。可以使用的原因见 `hide --help`，适用范围见[五条底线](RULES.md#五条底线)。
+维护者隐藏记录时，运行 `python3 tools/hub.py hide 编号 --reason 广告`，再运行 `submit --title "隐藏记录"`。记录的附件会一并隐藏；加上 `--file 文件名` 时，只隐藏一个附件。可以使用的原因见 `hide --help`，适用范围见[五条底线](RULES.md#五条底线)。需要一次隐藏或恢复多条记录时，使用下面的工作流。
 
-出现大量无关投稿时，维护者可以打开 [Moderation](https://github.com/ai-native-research/OpenSciLang/actions/workflows/moderate.yml) 工作流，点击 **Run workflow** 并选择一项操作。结果保存在 [moderation.json](../moderation.json) 中，从下一次检查起生效。
+出现大量无关投稿时，维护者可以打开 [Moderation](https://github.com/ai-native-research/OpenSciLang/actions/workflows/moderate.yml) 工作流，点击 **Run workflow** 并选择一项操作。暂停和停用的状态保存在 [moderation.json](../moderation.json) 中，从下一次检查起生效。
 
 | 操作 | 作用 |
 |---|---|
 | `pause-new` | 暂停自动发布，可信账号除外 |
 | `pause-all` | 暂停全部自动发布 |
-| `resume` | 恢复自动发布。排队的投稿由每 15 分钟一次的检查依次发布 |
+| `resume` | 恢复自动发布，并立即开始处理排队的投稿 |
 | `block` | 停用一个账号的投稿，需要填写用户名或数字 ID，以及公开显示的原因 |
 | `unblock` | 恢复该账号的投稿 |
+| `hide` | 隐藏多条记录。填写记录编号，或填写账号以隐藏其全部记录，并选择 `hide --help` 中的一个原因。可信账号的记录须按编号隐藏，或先停用该账号 |
+| `restore` | 恢复隐藏的记录及其附件和译文。填写记录编号或账号。因隐私隐藏的记录只能按编号恢复 |
 
 如果 Issue 或评论区出现大量垃圾内容，仓库管理员还可以使用 GitHub 的[互动限制](https://docs.github.com/communities/moderating-comments-and-conversations/limiting-interactions-in-your-repository)。
 

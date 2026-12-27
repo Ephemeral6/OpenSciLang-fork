@@ -110,10 +110,10 @@ def checks_by_target(w, records):
     """One current version per original claim. Replies never become new targets."""
     targets = {}
     for x in records:
-        if not x.claim or x.hidden or x.get("about"):
+        if not x.claim or x.gone or x.get("about"):
             continue
         current = w.entries[w.latest(x.id)]
-        if current.hidden or not current.claim:
+        if current.gone or not current.claim:
             continue
         others = [r for r in w.valid_replies(current.id)
                   if w.counts(r) and r.author != current.author and w.latest(r.id) == r.id]
@@ -148,7 +148,7 @@ def pending(w, a):
 def related(w):
     records = defaultdict(list)
     for x in w.entries.values():
-        if x.hidden or not x.claim or w.latest(x.id) != x.id:
+        if x.gone or not x.claim or w.latest(x.id) != x.id:
             continue
         for key in sorted(set(record_keys(x))):
             records[key].append(x)

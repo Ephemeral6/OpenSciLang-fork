@@ -226,16 +226,17 @@ class Scan(unittest.TestCase):
         def api(path, method="GET", **body):
             asked.append(body["variables"]["after"])
             part = nodes[3:] if asked[-1] else nodes[:3]
-            return {"data": {"repository": {"pullRequests": {"pageInfo": {"hasNextPage": not asked[-1], "endCursor": "x"}, "nodes": part}}}}
+            return {"data": {"repository": {"issues": {"totalCount": 2}, "pullRequests": {"pageInfo": {"hasNextPage": not asked[-1], "endCursor": "x"}, "nodes": part}}}}
 
         self.addCleanup(scan.RESULTS.clear)
         for answer, full in ((api, [2, 3, 4, 5]), (mock.Mock(side_effect=RuntimeError("HTTP 502")), [1, 2, 3, 4, 5, 6])):
             scan.RESULTS.clear()
-            with mock.patch.multiple(scan, REPO="o/r", api=answer, history=mock.DEFAULT) as m, mock.patch.object(scan, "print", create=True):
+            with mock.patch.multiple(scan, REPO="o/r", api=answer, history=mock.DEFAULT, output=mock.DEFAULT) as m, mock.patch.object(scan, "print", create=True):
                 m["history"].return_value = []
                 scan.RESULTS.update(scan.latest())
                 got = {n: scan.prior_checks(dict(pr(n, str(n) * 40), html_url=f"{url}{n}")) for n in latest}
                 self.assertEqual([int(c.args[0][0]) for c in m["history"].call_args_list], full)
+                self.assertEqual([c.args for c in m["output"].call_args_list], [("forms",)] if answer is api else [])  # 有排队的网页表单时继续处理
             if answer is api:
                 self.assertEqual((asked, got[1][0]["state"], got[6][0]["state"], scan.retry_count(got[6], True)), ([None, "x"], "pending", "failure", 0))
 

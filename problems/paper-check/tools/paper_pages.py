@@ -39,7 +39,7 @@ def records_page(w, cat, suffix, header, label):
         x = w.entries[xid]
         keys = list(record_keys(x))
         target = w.entries.get(x.get("about"))
-        if not keys and target and not target.hidden:
+        if not keys and target and not target.gone:
             keys = list(record_keys(target))
         key = next((k for k in keys if k.startswith("10.")), keys[0] if keys else "")
         task = cat.by_key.get(key)

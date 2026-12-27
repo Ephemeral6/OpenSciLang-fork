@@ -1,20 +1,24 @@
-# 维护者暂停或恢复自动发布、停用或恢复账号的投稿。只有拥有写入权限的人可以运行。
+# 维护者暂停或恢复自动发布、停用或恢复账号的投稿、隐藏或恢复记录。只有拥有写入权限的人可以运行。
 name: Moderation
 
 on:
   workflow_dispatch:
     inputs:
       action:
-        description: "暂停新账号 / 全部暂停 / 恢复发布 / 停用账号 / 恢复账号"
+        description: "暂停新账号 / 全部暂停 / 恢复发布 / 停用账号 / 恢复账号 / 隐藏记录 / 恢复记录"
         required: true
         type: choice
-        options: [pause-new, pause-all, resume, block, unblock]
+        options: [pause-new, pause-all, resume, block, unblock, hide, restore]
       account:
-        description: "GitHub 用户名或数字 ID（block、unblock） / GitHub login or numeric ID"
+        description: "GitHub 用户名或数字 ID（block、unblock；hide、restore 时为该账号的全部记录） / GitHub login or numeric ID"
+        required: false
+        type: string
+      records:
+        description: "记录编号，用空格分隔（hide、restore） / Record IDs separated by spaces"
         required: false
         type: string
       reason:
-        description: "停用原因，公开显示 / Reason for blocking, shown publicly"
+        description: "停用原因，公开显示；隐藏时为 privacy、illegal、advertising、fabricated 或 ai-instructions / Reason, shown publicly"
         required: false
         type: string
 
@@ -28,24 +32,35 @@ jobs:
   change:
     if: ${{ !github.event.repository.fork }}
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     permissions:
       contents: write
+      actions: write
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
           ref: main
-      - name: Update moderation.json
+          fetch-depth: 0  # 恢复记录需要完整历史
+      - name: Apply the change
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           ACTION: ${{ inputs.action }}
           ACCOUNT: ${{ inputs.account }}
+          RECORDS: ${{ inputs.records }}
           REASON: ${{ inputs.reason }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 .github/scripts/moderate.py
+
+      # 立即处理排队的投稿
+      - name: Check waiting submissions
+        if: ${{ inputs.action == 'resume' || inputs.action == 'pause-new' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run handin.yml --ref main
 
   # 停用账号会影响其验证是否计入状态
   refresh:

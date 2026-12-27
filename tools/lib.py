@@ -293,6 +293,11 @@ class Entry:
         return self.get("hidden")
 
     @property
+    def gone(self):
+        """页面不再显示标题和正文。"""
+        return bool(self.hidden)
+
+    @property
     def ongoing(self):
         """可以持续推进的问题，不会自动标为已解决。已发布的问题在 community.json 中列出。"""
         return not self.claim and (self.get("ongoing") == "yes" or self.id in CONFIG.get("ongoing", []))
@@ -457,6 +462,21 @@ class World:
         name, n, limit = LEVELS[self.level(who)], len(self.standing[1].get(who, ())), self.quota(who)
         return tr(f"账号等级：{name[0]}。经可信账号确认的记录：{n} 条。" + (f"24 小时内最多自动发布 {limit} 条。" if limit else "自动发布的条数不限。"),
                   f"Account level: {name[1]}. Records confirmed by trusted accounts: {n}. " + (f"Up to {limit} records are published automatically in 24 hours." if limit else "No limit on automatic publication."))
+
+    # ---- 课题 ----
+    def reviewed(self, topic):
+        """课题是否经维护者审核：在 community.json 的 order 或 last 中列出，或为题库。"""
+        return topic in [*CONFIG.get("order", []), *CONFIG.get("last", [])] or topic in self.entries and bool(self.entries[topic].get("pool"))
+
+    @cached_property
+    def guests(self):
+        """{课题: 开设者以外的参与者}。"""
+        out = {}
+        for e in self.entries.values():
+            top = self.entries.get(e.problem)
+            if top and e.author != top.author and not e.gone:
+                out.setdefault(e.problem, set()).add(e.author)
+        return out
 
     # ---- 验证 ----
     def may_replace(self, xid, author):

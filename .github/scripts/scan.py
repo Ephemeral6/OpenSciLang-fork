@@ -17,6 +17,7 @@ DENIED = ("pending", MERGE_DENIED)
 STALE = ("skip", "")
 LATEST = """query($owner: String!, $name: String!, $after: String) {
   repository(owner: $owner, name: $name) {
+    issues(labels: ["queued"], states: OPEN) { totalCount }
     pullRequests(states: OPEN, baseRefName: "main", first: 100, after: $after) {
       pageInfo { hasNextPage endCursor }
       nodes { number url commits(last: 1) { nodes { commit { oid status { contexts {
@@ -29,17 +30,25 @@ LATEST = """query($owner: String!, $name: String!, $after: String) {
 RESULTS = {}  # 本轮开始时的检查结果，见 latest
 
 
+def output(name):
+    """告诉 handin.yml 需要运行后续步骤。"""
+    with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+        f.write(f"{name}=true\n")
+
+
 def history(sha):
     return checks(pages(f"repos/{REPO}/commits/{sha}/statuses"))
 
 
 def latest():
-    """一次取得所有开放 PR 的最新检查结果：{(编号, 提交): 状态}，格式与 REST 接口相同。GitHub 限制每小时的请求次数，不能逐个 PR 查询。"""
-    found, more = {}, {"hasNextPage": True, "endCursor": None}
+    """一次取得所有开放 PR 的最新检查结果：{(编号, 提交): 状态}，格式与 REST 接口相同。GitHub 限制每小时的请求次数，不能逐个 PR 查询。
+    同时查看有没有排队等待发布的网页表单。"""
+    found, more, forms = {}, {"hasNextPage": True, "endCursor": None}, 0
     try:
         owner, name = REPO.split("/")
         while more["hasNextPage"]:
-            got = api("graphql", "POST", query=LATEST, variables={"owner": owner, "name": name, "after": more["endCursor"]})["data"]["repository"]["pullRequests"]
+            got = api("graphql", "POST", query=LATEST, variables={"owner": owner, "name": name, "after": more["endCursor"]})["data"]["repository"]
+            forms, got = got["issues"]["totalCount"], got["pullRequests"]
             more = got["pageInfo"]
             for p in got["nodes"]:
                 for commit in (x["commit"] for x in p["commits"]["nodes"]):
@@ -48,6 +57,8 @@ def latest():
                     found.update({(p["number"], commit["oid"]): s for s in checks(said) if s["context"] == NAME and s["target_url"] == p["url"]})
     except (RuntimeError, LookupError, TypeError, ValueError) as e:
         print(f"::warning::无法一次取得所有检查结果，改为逐个查询：{type(e).__name__}")
+    if forms:
+        output("forms")
     return found
 
 
@@ -247,8 +258,7 @@ def scan(pr):
         got = interrupted(pr, count + 1, requested=requested)
     if got[0] == "success":
         # 后续 PR 或写状态失败也不应丢失页面更新。
-        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
-            f.write("merged=true\n")
+        output("merged")
     if got != STALE:
         record(sha, *got, number=n)
     return True

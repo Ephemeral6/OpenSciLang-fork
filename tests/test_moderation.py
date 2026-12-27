@@ -58,7 +58,8 @@ class Moderate(unittest.TestCase):
         self.assertEqual(re.findall(r"^  (\w+):$", text.split("permissions:")[0], re.M), ["workflow_dispatch"])
         self.assertNotIn("${{", text.split("run: |")[1].split("\n\n")[0])
         options = re.search(r"options: \[(.+)\]", text)[1].split(", ")
-        self.assertEqual(options, [*moderate.PAUSES, "block", "unblock"])
+        self.assertEqual(options, [*moderate.PAUSES, "block", "unblock", *moderate.RECORDS])
+        self.assertTrue(all(reason in text for reason in lib.REASONS))
 
 
 class Order(unittest.TestCase):

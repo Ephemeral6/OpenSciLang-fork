@@ -51,9 +51,9 @@ class ArchiveTests(unittest.TestCase):
     def test_wrong_source_or_hidden(self):
         key, data = next((k, v) for k, v in credits.CREDITS["records"].items() if v.get("edits"))
         fields = {"moved_by": "UknownPerson", "source": "https://example.org", "by": data["author"]}
-        item = SimpleNamespace(id=key, hidden=False, get=fields.get)
+        item = SimpleNamespace(id=key, gone=False, get=fields.get)
         self.assertEqual(credits.record_credit(item), [])
-        item.hidden = True
+        item.gone = True
         self.assertEqual(credits.record_credit(item), [])
 
     def test_published_credits(self):

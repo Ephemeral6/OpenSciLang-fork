@@ -8,6 +8,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     global hub, lib
@@ -18,6 +20,7 @@ def setUpModule():
 
 class DiscoveryCLI(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         self.addCleanup(lib.use, lib.tr("zh", "en"))
         self.w = lib.World({
             "problems/sky/entries/sky.md": "---\nby: ann\n---\n# Sky",

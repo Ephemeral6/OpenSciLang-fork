@@ -38,16 +38,16 @@
   python3 tools/hub.py hide 编号 --reason 广告    隐藏一条记录及其附件，供维护者使用
       --file 文件名       只隐藏一个附件
 """
-import argparse, hashlib, json, os, re, secrets, shutil, subprocess, sys, time
+import argparse, hashlib, json, os, re, secrets, subprocess, sys, time
 from datetime import datetime, timezone
 import submission
 import check as checker
-import methods, replay, science
+import hiding, methods, replay, science
 from discovery import cli as discovery
 from community import cli as community
 from discovery.catalog import Catalog
 from page_parts import language_targets, page, same_language
-from lib import account, github_id, archived, language, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, turn, use, word, world
+from lib import account, github_id, archived, language, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, problems, saved, size_text, tr, turn, use, word, world
 
 UP = CONFIG["repo"]
 ENGLISH = """Command-line tool for taking part in the research. Each command ends by stating the next step.
@@ -903,33 +903,22 @@ def cmd_replay(a):
 
 
 def cmd_hide(a):
-    x = need(world(), a.id)
+    w = world()
+    x = need(w, a.id)
     now = f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}"
     reason = REASONS.get(a.reason, a.reason)
     if x.hidden:
         sys.exit(tr(f"记录 {x.id} 已经隐藏", f"Record {x.id} is already hidden"))
-    top = ROOT / "problems" / x.problem
-    folder = top / "files" / x.id
     if a.file:
         if a.file not in [name for name, _ in attached(x)] or a.file.endswith(".hidden"):
             sys.exit(tr(f"记录 {x.id} 没有附件 {a.file}", f"Record {x.id} has no attachment {a.file}"))
-        f = folder / a.file
+        f = ROOT / "problems" / x.problem / "files" / x.id / a.file
         f.with_name(f.name + ".hidden").write_bytes(f"{reason}\n{now}\n".encode("utf-8"))
         f.unlink()
-    elif x.id == x.problem:
-        sys.exit(tr("不能隐藏课题本身", "A topic itself cannot be hidden"))
+    elif x.id == x.problem and w.reviewed(x.id):
+        sys.exit(tr("不能隐藏经维护者审核的课题", "A topic reviewed by maintainers cannot be hidden"))
     else:
-        f = ROOT / x.path
-        f.write_bytes(hide(f.read_text(encoding="utf-8"), reason, now).encode("utf-8"))
-        shutil.rmtree(folder, ignore_errors=True)
-        for lang in LANGS:  # 译文一并删除
-            (top / "translations" / f"{x.id}.{lang}.md").unlink(missing_ok=True)
-            for key in ("titles", "fields"):
-                data = top / "translations" / f"{key}.{lang}.json"
-                if data.exists():
-                    old = json.loads(data.read_text(encoding="utf-8"))
-                    if old.pop(x.id, None) is not None:
-                        data.write_text(json.dumps(old, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        hiding.conceal(x, reason, now)
     print(tr(f"已隐藏：{a.file or x.name()}\n原内容仍保留在 Git 历史中。\n\n下一步：python3 tools/hub.py submit --title \"隐藏记录\"，由维护者审核后合并",
              f"Hidden: {a.file or x.name()}\nThe original content remains in the Git history.\n\nNext step: python3 tools/hub.py submit --title \"Hide a record\"; a maintainer reviews and merges it"))
 
