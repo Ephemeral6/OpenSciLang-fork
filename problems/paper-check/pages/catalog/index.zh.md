@@ -20,7 +20,7 @@
 | [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [4](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [5](maxwell.zh.md#pending) |
 | [扩散方程](diffusion.zh.md) | 192 | 8 | [5](diffusion.zh.md#pending) |
-| [声波](acoustic.zh.md) | 160 | 11 | [8](acoustic.zh.md#pending) |
+| [声波](acoustic.zh.md) | 160 | 11 | [7](acoustic.zh.md#pending) |
 
 ## 流体力学
 
@@ -64,7 +64,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [断裂力学](fracture.zh.md) | 66 | 11 | [11](fracture.zh.md#pending) |
-| [弹性模量](elastic.zh.md) | 180 | 13 | [9](elastic.zh.md#pending) |
+| [弹性模量](elastic.zh.md) | 180 | 13 | [8](elastic.zh.md#pending) |
 | [热导率](conductivity.zh.md) | 286 | 7 | [4](conductivity.zh.md#pending) |
 | [石墨烯](graphene.zh.md) | 148 | 4 | [2](graphene.zh.md#pending) |
 
@@ -74,7 +74,7 @@
 |---|---:|---:|---:|
 | [钙钛矿光伏](perovskite.zh.md) | 286 | 4 | [2](perovskite.zh.md#pending) |
 | [热电输运](thermoelectric.zh.md) | 286 | 8 | [8](thermoelectric.zh.md#pending) |
-| [风力机](turbine.zh.md) | 285 | 19 | [17](turbine.zh.md#pending) |
+| [风力机](turbine.zh.md) | 285 | 19 | [16](turbine.zh.md#pending) |
 | [光伏系统](photovoltaic.zh.md) | 285 | 6 | [4](photovoltaic.zh.md#pending) |
 | [锂离子电池](battery.zh.md) | 268 | 4 | [3](battery.zh.md#pending) |
 | [储热](storage.zh.md) | 285 | 5 | [4](storage.zh.md#pending) |

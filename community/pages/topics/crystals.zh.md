@@ -68,8 +68,8 @@
 
 ## 最近更新
 
+- [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../../../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) · 未经他人验证
+- [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../../../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) · 未经他人验证
 - [每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.zh.md) · 未经他人验证
 - [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../../../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) · 未经他人验证
 - [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../../../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md) · 验证：结果一致；未经他人验证
-- [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 未经他人验证
-- [复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../../../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md) · 验证：结果一致；未经他人验证

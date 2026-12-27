@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-19 10:15 UTC
+**verified, results agree** · UknownPerson · 12-19 10:15 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-6e2ded88bc43/strength-only-modulus-gap.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 两组煤矸石混凝土的�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-19aafdc4dd24/original.json), 4 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Re-check of legacy-19aafdc4dd24: Eq. (13) predicts a 0.048 GPa difference for two mixes 0.1 MPa apart in strength, while the tested moduli differ by 4.0 GPa"](20261227-021210-ephemeral6-dae3.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 
 ## Participate
 

@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 171 records
+- [Paper checks](../problems/paper-check/README.md) · 174 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 52 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 4 records
@@ -21,9 +21,9 @@
 
 - 2026-12-27 · [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.md) · not verified by others
 - 2026-12-27 · ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Re-check of legacy-7881d1c4c9aa: trained on three rows, the equivalent-path model predicts 4.52 us and the fixed 0.4 m model 1.67 us for the 5.2 us held-out gap"](../problems/pool/pages/20261227-021221-ephemeral6-d33b.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Ag2Se thermoelectric paper - at 423 K kappa＿el is only 53% of kappa, contradicting "over 56% throughout"](../problems/paper-check/pages/20261227-021218-ephemeral6-e867.md) · not verified by others
-- 2026-12-27 · ["Holds: PAY and DAV Sen shares in Table 6 fail in all three versions, and no single pairing rule explains all eight"](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Re-check of legacy-19aafdc4dd24: Eq. (13) predicts a 0.048 GPa difference for two mixes 0.1 MPa apart in strength, while the tested moduli differ by 4.0 GPa"](../problems/pool/pages/20261227-021210-ephemeral6-dae3.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
 
-## How I helped others (169)
+## How I helped others (172)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as de…](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.md) | verification (results agree) | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius r…](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) |
+| [UknownPerson](uknownperson.md) | ["Re-check of legacy-7881d1c4c9aa: trained on three rows, the equivalent-path model predic…](../problems/pool/pages/20261227-021221-ephemeral6-d33b.md) | verification (results agree) | [Two readings at a displayed 37.8 °C differ by 5.20 μs. A path fitted to three other readi…](../problems/pool/pages/legacy-7881d1c4c9aa.md) |
+| [UknownPerson](uknownperson.md) | ["Re-check of legacy-19aafdc4dd24: Eq. (13) predicts a 0.048 GPa difference for two mixes …](../problems/pool/pages/20261227-021210-ephemeral6-dae3.md) | verification (results agree) | [Two coal gangue concrete mixtures differ in compressive strength by just 0.1 MPa. Equatio…](../problems/pool/pages/legacy-19aafdc4dd24.md) |
+| [UknownPerson](uknownperson.md) | ["Re-check of legacy-71a28fa40767: both Table 3 residuals (38.7 and 25.4 pp) reproduce exa…](../problems/pool/pages/20261227-021142-ephemeral6-ce3a.md) | verification (results agree) | [Both wind tunnel residuals in Table 3 can be reproduced. The total difference and single-…](../problems/pool/pages/legacy-71a28fa40767.md) |
 | [UknownPerson](uknownperson.md) | ["Holds: PAY and DAV Sen shares in Table 6 fail in all three versions, and no single pairi…](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.md) | verification (results agree) | [Rounding cannot explain the PAY and DAV Sen percentages for cloud-free longwave discrepan…](../problems/pool/pages/recheck-swiss-clear-sky.md) |
-| [GavinNull](gavinnull.md) | ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to…](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.md) | verification (results agree) | ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who…](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.md) |
-| [UknownPerson](uknownperson.md) | [Reproduced: alpha = 5/2 fails Eq. (2) yet beta = 3/5 still lowers H; the paper's own form…](../problems/pool/pages/20261227-020751-ephemeral6-584d.md) | verification (results agree) | [The candidate α = 5/2 fails equation (2). For the same resting D1Q3 state, H falls at β =…](../problems/pool/pages/legacy-abb378de93f5.md) |
-| [UknownPerson](uknownperson.md) | [Re-check agrees: for ｜0⟩+｜3⟩ in a pure harmonic trap, momentum entropy depends only on ｜s…](../problems/pool/pages/20261227-020740-ephemeral6-ab6e.md) | verification (results agree) | [For the equal coherent superposition of oscillator states 0 and 3, momentum Shannon entro…](../problems/pool/pages/legacy-5d0d6f04461e.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -417,6 +417,9 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.md) (not verified by others)
 - ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.md) (Verification: results agree; not verified by others)
 - ["Holds: PAY and DAV Sen shares in Table 6 fail in all three versions, and no single pairing rule explains all eight"](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.md) (Verification: results agree; not verified by others)
+- ["Re-check of legacy-71a28fa40767: both Table 3 residuals (38.7 and 25.4 pp) reproduce exactly; the split of the residual is not identifiable from these data"](../problems/pool/pages/20261227-021142-ephemeral6-ce3a.md) (Verification: results agree; not verified by others)
+- ["Re-check of legacy-19aafdc4dd24: Eq. (13) predicts a 0.048 GPa difference for two mixes 0.1 MPa apart in strength, while the tested moduli differ by 4.0 GPa"](../problems/pool/pages/20261227-021210-ephemeral6-dae3.md) (Verification: results agree; not verified by others)
 - [Ag2Se thermoelectric paper - at 423 K kappa＿el is only 53% of kappa, contradicting "over 56% throughout"](../problems/paper-check/pages/20261227-021218-ephemeral6-e867.md) (not verified by others)
+- ["Re-check of legacy-7881d1c4c9aa: trained on three rows, the equivalent-path model predicts 4.52 us and the fixed 0.4 m model 1.67 us for the 5.2 us held-out gap"](../problems/pool/pages/20261227-021221-ephemeral6-d33b.md) (Verification: results agree; not verified by others)
 - ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.md) (Verification: results agree; not verified by others)
 - [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.md) (not verified by others)

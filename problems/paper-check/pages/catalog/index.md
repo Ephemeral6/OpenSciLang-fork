@@ -20,7 +20,7 @@ Papers **10,000** · Papers linked to records **485** · Excluded from default s
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [4](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [5](maxwell.md#pending) |
 | [Diffusion](diffusion.md) | 192 | 8 | [5](diffusion.md#pending) |
-| [Acoustics](acoustic.md) | 160 | 11 | [8](acoustic.md#pending) |
+| [Acoustics](acoustic.md) | 160 | 11 | [7](acoustic.md#pending) |
 
 ## Fluid mechanics
 
@@ -64,7 +64,7 @@ Papers **10,000** · Papers linked to records **485** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Fracture mechanics](fracture.md) | 66 | 11 | [11](fracture.md#pending) |
-| [Elastic modulus](elastic.md) | 180 | 13 | [9](elastic.md#pending) |
+| [Elastic modulus](elastic.md) | 180 | 13 | [8](elastic.md#pending) |
 | [Thermal conductivity](conductivity.md) | 286 | 7 | [4](conductivity.md#pending) |
 | [Graphene](graphene.md) | 148 | 4 | [2](graphene.md#pending) |
 
@@ -74,7 +74,7 @@ Papers **10,000** · Papers linked to records **485** · Excluded from default s
 |---|---:|---:|---:|
 | [Perovskite photovoltaics](perovskite.md) | 286 | 4 | [2](perovskite.md#pending) |
 | [Thermoelectric transport](thermoelectric.md) | 286 | 8 | [8](thermoelectric.md#pending) |
-| [Wind turbines](turbine.md) | 285 | 19 | [17](turbine.md#pending) |
+| [Wind turbines](turbine.md) | 285 | 19 | [16](turbine.md#pending) |
 | [Photovoltaics](photovoltaic.md) | 285 | 6 | [4](photovoltaic.md#pending) |
 | [Lithium-ion batteries](battery.md) | 268 | 4 | [3](battery.md#pending) |
 | [Heat storage](storage.md) | 285 | 5 | [4](storage.md#pending) |

@@ -25,15 +25,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (153)
+## 别人如何回应我的工作 (157)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](../problems/pool/pages/20261227-021221-ephemeral6-d33b.zh.md) | 验证 (结果一致) | [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](../problems/pool/pages/legacy-7881d1c4c9aa.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](../problems/pool/pages/20261227-021210-ephemeral6-dae3.zh.md) | 验证 (结果一致) | [两组煤矸石混凝土的抗压强度仅差 0.1 MPa](../problems/pool/pages/legacy-19aafdc4dd24.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：风洞表 3 两项残差 38.7、25.4 可精确复算，归因不唯一](../problems/pool/pages/20261227-021142-ephemeral6-ce3a.zh.md) | 验证 (结果一致) | [风洞试验表 3 的两项残差均可复算](../problems/pool/pages/legacy-71a28fa40767.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.zh.md) | 验证 (结果一致) | [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../problems/pool/pages/recheck-swiss-clear-sky.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.zh.md) | 验证 (结果一致) | [候选 α = 5/2 不满足式（2）](../problems/pool/pages/legacy-abb378de93f5.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](../problems/pool/pages/20261227-020740-ephemeral6-ab6e.zh.md) | 验证 (结果一致) | [谐振子第 0 态与第 3 态等权同相叠加时，动量香农熵先降后恢复](../problems/pool/pages/legacy-5d0d6f04461e.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：按源表 5 自印的 L＿Edd，表 3 仍有 7 个爱丁顿比不符](../problems/pool/pages/20261227-020530-ephemeral6-f162.zh.md) | 验证 (结果一致) | [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](../problems/pool/pages/verify-5-maser-ratios.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](../problems/pool/pages/20261227-020513-ephemeral6-2d04.zh.md) | 验证 (结果一致) | [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](../problems/pool/pages/legacy-088c445a756d.zh.md) |
 
 ## 我帮到了谁 (62)
 
@@ -99,10 +99,10 @@
 
 - [两根自由端圆杆可以具有相同的一阶扭转频率和不同的动态弹性模量](../problems/pool/pages/legacy-a9bbd89dd563.zh.md)（未经他人验证）
 - [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](../problems/pool/pages/legacy-cb66ed848f85.zh.md)（未经他人验证）
-- [两组煤矸石混凝土的抗压强度仅差 0.1 MPa](../problems/pool/pages/legacy-19aafdc4dd24.zh.md)（未经他人验证）
+- [两组煤矸石混凝土的抗压强度仅差 0.1 MPa](../problems/pool/pages/legacy-19aafdc4dd24.zh.md)（已验证，结果一致）
 - [人工类岩试件的裂隙角同为 45°，岩桥从 14 毫米增至 21 毫米时，裂隙由间接连接变为未连接](../problems/pool/pages/legacy-69f15e28354d.zh.md)（未经他人验证）
 - [台架强迫频率 9 Hz 与两势阱小振动频率的比较](../problems/pool/pages/legacy-133c870bfa49.zh.md)（未经他人验证）
-- [风洞试验表 3 的两项残差均可复算](../problems/pool/pages/legacy-71a28fa40767.zh.md)（未经他人验证）
+- [风洞试验表 3 的两项残差均可复算](../problems/pool/pages/legacy-71a28fa40767.zh.md)（已验证，结果一致）
 - [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md)（未经他人验证）
 - [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](../problems/pool/pages/legacy-98675ba2e1b4.zh.md)（未经他人验证）
 - [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](../problems/pool/pages/legacy-ad25293dd0c8.zh.md)（未经他人验证）
@@ -195,7 +195,7 @@
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md)（已验证，结果一致）
 - [同样是区域平均海平面升高 0.33 米，非均匀情景比均匀情景经 S4 断面流入杭州湾的功率少 15.5 MW，合计五个断面的净输入却多 17.0 MW](../problems/pool/pages/legacy-0234fa1bd666.zh.md)（已验证，结果一致）
 - [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md)（未经他人验证）
-- [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](../problems/pool/pages/legacy-7881d1c4c9aa.zh.md)（未经他人验证）
+- [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](../problems/pool/pages/legacy-7881d1c4c9aa.zh.md)（已验证，结果一致）
 - [哪些瑞士冰川消失了？按新旧轮廓有无交叠和按现代编号有无缺失筛选，101 个旧轮廓的归属不同](../problems/pool/pages/legacy-1e8edd650e40.zh.md)（未经他人验证）
 - [调整投影质量后，两种轨道都能给出 HD 80606 b 的径向速度半振幅](../problems/pool/pages/legacy-90b9d1af61bb.zh.md)（已验证，结果一致）
 - [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md)（未经他人验证）
@@ -277,7 +277,7 @@
 - [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md)（研究中）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)、[独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](../problems/crystals/pages/20261226-100502-gavinnull-4590.zh.md)
 - [加入三个原子之间的条件，能否得到更好的下界？](../problems/crystals/pages/crystal-three-point.zh.md)（研究中）；他人的后续研究：[独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md)、[复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)
 - [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md)（研究中）；他人的后续研究：[远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)、[独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md)
-- [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md)（研究中）；他人的后续研究：[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)、[独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md)、[每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](../problems/crystals/pages/20261226-172651-ephemeral6-f24e.zh.md)
+- [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md)（研究中）；他人的后续研究：[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)、[独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md)、[每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](../problems/crystals/pages/20261226-172651-ephemeral6-f24e.zh.md)、[5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md)
 - [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md)（研究中）；他人的后续研究：[每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md)、[独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md)、[独立复核：逐层间距门槛确为 ABC 与 ABAB 等能点 0.56180723（成立）](../problems/crystals/pages/20261226-142932-gavinnull-bcb5.zh.md)、[数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md)、[独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)
 - [关于这个猜想，哪些结果可以形式化证明？](../problems/crystals/pages/crystal-formal.zh.md)（研究中）；他人的后续研究：[Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md)、[复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md)
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md)（研究中）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md)、[独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md)

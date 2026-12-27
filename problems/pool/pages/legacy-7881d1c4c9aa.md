@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · UknownPerson · 12-20 03:10 UTC
+**verified, results agree** · UknownPerson · 12-20 03:10 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/acoustic-b76017dd97bc/calibration-delay.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 显示温度同为 37.8 °C �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-7881d1c4c9aa/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Re-check of legacy-7881d1c4c9aa: trained on three rows, the equivalent-path model predicts 4.52 us and the fixed 0.4 m model 1.67 us for the 5.2 us held-out gap"](20261227-021221-ephemeral6-d33b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 
 ## Participate
 

@@ -18,7 +18,6 @@
 | 2026 | [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099)  | `elastic-0bddb4c8eeb6` | [1](../../../pool/pages/legacy-d300c91e308a.zh.md) |
 | 2025 | [An Investigation of the Indentation Elastic Modulus for Metal Films on Flexible Substrates Considering the Substrate Effect](https://doi.org/10.3390/ma18010154)  | `elastic-c3fd7a562e0c` | [1](../../../pool/pages/legacy-15dfbcacd6dc.zh.md) |
 | 2025 | [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143)  | `elastic-ec4533608123` | [1](../../../pool/pages/legacy-be06ff7cb6a8.zh.md) |
-| 2025 | [Mechanical Properties and Elastic Modulus Prediction of Mixed Coal Gangue Concrete](https://doi.org/10.3390/ma18061240)  | `elastic-6e2ded88bc43` | [1](../../../pool/pages/legacy-19aafdc4dd24.zh.md) |
 | 2024 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995)  | `elastic-be57d8288664` | [1](../../../pool/pages/legacy-6c6bf4b81143.zh.md) |
 | 2022 | [High-Sensitivity Pressure Sensors Based on a Low Elastic Modulus Adhesive](https://doi.org/10.3390/s22093425)  | `elastic-aa2d51292269` | [1](../../../pool/pages/legacy-c9e2570824e7.zh.md) |
 | 2022 | [Influence of the Number of Parallel-Joints on Size Effect of Elastic Modulus and Characteristic Elastic Modulus](https://doi.org/10.3389/feart.2022.862850)  | `elastic-d6159b110969` | [1](../../../pool/pages/legacy-d295b7432616.zh.md) |
@@ -59,6 +58,7 @@
 | 2025 | [Linear Dependence of Sublimation Enthalpy on Young’s Elastic Modulus: Implications for Thermodynamics of Solids](https://doi.org/10.3390/ma18153535)  | `elastic-37898d6d70f5` | — |
 | 2025 | [Machine Learning Approaches for Predicting the Elastic Modulus of Basalt Fibers Combined with SHapley Additive exPlanations Analysis](https://doi.org/10.3390/min15040387)  | `elastic-094db280e903` | — |
 | 2025 | [Machine Learning-Based Model for Prediction of Elastic Modulus of Calcium Hydroxide in Oil Well Cement Under High-Temperature High-Pressure Conditions](https://doi.org/10.3390/pr13020344)  | `elastic-3dff0bc72280` | — |
+| 2025 | [Mechanical Properties and Elastic Modulus Prediction of Mixed Coal Gangue Concrete](https://doi.org/10.3390/ma18061240)  | `elastic-6e2ded88bc43` | [1](../../../pool/pages/legacy-19aafdc4dd24.zh.md) |
 | 2025 | [More Trustworthy Prediction of Elastic Modulus of Recycled Aggregate Concrete Using MCBE and TabPFN](https://doi.org/10.3390/ma18225221)  | `elastic-296ffeae38f1` | — |
 | 2025 | [On the High Elastic Modulus Mechanism of Iron Matrix Composites](https://doi.org/10.3390/met15020129)  | `elastic-96c4041b5297` | — |
 | 2025 | [Optimization of the Elastic Modulus of the Filler in High-Rib Thin-Web Grid-Stiffened Panels with Bending Forming Process](https://doi.org/10.3390/ma18163782)  | `elastic-527faab6d92f` | — |

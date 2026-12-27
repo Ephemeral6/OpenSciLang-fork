@@ -28,7 +28,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Wind turbine load validation in wakes using wind field reconstruction techniques and nacelle lidar wind retrievals](https://doi.org/10.5194/wes-6-841-2021)  | `turbine-ae551b7f523b` | [1](../../../pool/pages/legacy-ba1e05fc9bf2.md) |
 | 2021 | [Wind Turbine Tower Deformation Measurement Using Terrestrial Laser Scanning on a 3.4 MW Wind Turbine](https://doi.org/10.3390/en14113255)  | `turbine-c35a17ea6621` | [1](../../../pool/pages/legacy-36f4513e650a.md) |
 | 2019 | [Manufacturing of Advanced Composite Wind Turbine Blades for Counter Rotating Vertical Wind Turbine](https://doi.org/10.37358/mp.20.2.5350)  | `turbine-fbc828604bd3` | [1](../../../pool/pages/legacy-96c790ebebd3.md) |
-| 2019 | [Wake Effect of a Horizontal Axis Wind Turbine on the Performance of a Downstream Turbine](https://doi.org/10.3390/en12122395)  | `turbine-395ba838a551` | [1](../../../pool/pages/legacy-71a28fa40767.md) |
 | 2018 | [Interannual variability of wind climates and wind turbine annual energy production](https://doi.org/10.5194/wes-3-651-2018)  | `turbine-fd757ad43aa5` | [1](../../../pool/pages/legacy-37798b870a64.md) |
 | 2018 | [Wind tunnel experiments on wind turbine wakes in yaw: redefining the wake width](https://doi.org/10.5194/wes-3-257-2018)  | `turbine-093d577e09a2` | [1](../../../pool/pages/legacy-d277551a780f.md) |
 | 2017 | [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908)  | `turbine-6d98952724df` | [1](../../../pool/pages/legacy-aa414a0469e8.md) |
@@ -268,6 +267,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Small Wind Turbine Blade Design and Optimization](https://doi.org/10.3390/sym12010018)  | `turbine-fc6168cfdce9` | — |
 | 2019 | [Strategies for Enhancing the Low Wind Speed Performance of H-Darrieus Wind Turbine—Part 1](https://doi.org/10.3390/cleantechnol1010013)  | `turbine-c5044ac53eb7` | — |
 | 2019 | [Variable Size Twin-Rotor Wind Turbine](https://doi.org/10.3390/en12132543)  | `turbine-1673efc9abc5` | — |
+| 2019 | [Wake Effect of a Horizontal Axis Wind Turbine on the Performance of a Downstream Turbine](https://doi.org/10.3390/en12122395)  | `turbine-395ba838a551` | [1](../../../pool/pages/legacy-71a28fa40767.md) |
 | 2019 | [Wind turbine load dynamics in the context of turbulence intermittency](https://doi.org/10.5194/wes-4-581-2019)  | `turbine-093ecc2d0ea3` | — |
 | 2019 | [Wind Turbine Noise Prediction Using Random Forest Regression](https://doi.org/10.3390/machines7040069)  | `turbine-2bc90b96a551` | — |
 | 2019 | [Wind Turbine Power Curve Upgrades: Part II](https://doi.org/10.3390/en12081503)  | `turbine-e625d7599e09` | — |
