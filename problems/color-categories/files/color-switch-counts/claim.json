@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "statement": "按本文定义，把同一批人的词频总变差与随机重配的期望换词率取平均。WCS 第 86 号语言 C24、C25 得到 198/625，第 21 号语言 E4、E5 得到 132/625，第 110 号语言 I26、I27 得到 44/125。",
+  "source": {
+    "url": "https://linguistics.berkeley.edu/wcs/data.html",
+    "version": "Cook, Kay & Regier, WCS-Data-20110316.zip",
+    "locator": "term.txt 中语言 86 的色片 31 与 175、语言 21 的 121 与 125、语言 110 的 14 与 166。坐标和代码按 chip.txt、dict.txt 核对。估计式由本记录定义。"
+  },
+  "assumptions": [
+    "同一语言的两张色片各有同一批 m 人的单一有效代码，使用共同词表。",
+    "d 和 v 必须来自同一对边际计数。定义域只检查必要条件，不能保证每组三元组都能由真实直方图生成。",
+    "按任意等概率置换重配，允许原配。输入为整数，输出为精确分数。"
+  ],
+  "falsifier": "若上述任一色片对按原档案重新计数所得预测值不同，或有边际计数使公式不等于总变差与所有置换下平均换词率的中点，则对应断言不成立。",
+  "limitations": [
+    "重跑只检验给出的算术用例，不读取答卷。",
+    "预测值不是实际换词率，也不保证乘回人数后是可行整数。留出语言的预测误差需另运行 estimate.py。"
+  ],
+  "method": {
+    "name": "从配对样本的两组词频估计换词率",
+    "description": "H 取总变差和随机重配期望换词率的算术平均。仅需共同答题者汇总频数。",
+    "variables": {
+      "m": {
+        "type": "integer",
+        "unit": "人",
+        "description": "同时有效回答两张色片的人数"
+      },
+      "d": {
+        "type": "integer",
+        "unit": "人",
+        "description": "词频计数之差的绝对值之和的一半，即最少换词人数"
+      },
+      "v": {
+        "type": "integer",
+        "unit": "人对",
+        "description": "两组按词对齐的计数向量内积，即 m² 个有序组合中的同词数"
+      }
+    },
+    "domain": "m > 0 and 0 <= d <= m and m - d <= v <= m * (m - d)",
+    "expression": "(d / m + 1 - v / m**2) / 2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "Shipibo C24/C25",
+      "kind": "example",
+      "inputs": {
+        "m": 25,
+        "d": 2,
+        "v": 279
+      },
+      "expected": "198/625"
+    },
+    {
+      "name": "Cavineña E4/E5",
+      "kind": "example",
+      "inputs": {
+        "m": 25,
+        "d": 0,
+        "v": 361
+      },
+      "expected": "132/625"
+    },
+    {
+      "name": "Zapoteco I26/I27",
+      "kind": "example",
+      "inputs": {
+        "m": 25,
+        "d": 0,
+        "v": 185
+      },
+      "expected": "44/125"
+    },
+    {
+      "name": "两边各蓝绿一人",
+      "kind": "positive",
+      "inputs": {
+        "m": 2,
+        "d": 0,
+        "v": 2
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "同一词覆盖全部人",
+      "kind": "negative",
+      "inputs": {
+        "m": 2,
+        "d": 0,
+        "v": 4
+      },
+      "expected": 0
+    },
+    {
+      "name": "左边全蓝，右边一蓝两绿",
+      "kind": "positive",
+      "inputs": {
+        "m": 3,
+        "d": 2,
+        "v": 3
+      },
+      "expected": "2/3"
+    },
+    {
+      "name": "词表完全分离",
+      "kind": "boundary",
+      "inputs": {
+        "m": 3,
+        "d": 3,
+        "v": 0
+      },
+      "expected": 1
+    },
+    {
+      "name": "只有一人且同词",
+      "kind": "boundary",
+      "inputs": {
+        "m": 1,
+        "d": 0,
+        "v": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "无人同时回答",
+      "kind": "invalid",
+      "inputs": {
+        "m": 0,
+        "d": 0,
+        "v": 0
+      }
+    },
+    {
+      "name": "下界超过人数",
+      "kind": "invalid",
+      "inputs": {
+        "m": 3,
+        "d": 4,
+        "v": 0
+      }
+    },
+    {
+      "name": "全异却还有同词组合",
+      "kind": "invalid",
+      "inputs": {
+        "m": 2,
+        "d": 2,
+        "v": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "直接把下界当预测",
+      "expression": "d / m"
+    },
+    {
+      "name": "只用随机重配",
+      "expression": "1 - v / m**2"
+    },
+    {
+      "name": "把有序对错当作人数",
+      "expression": "(d / m + 1 - v / m) / 2"
+    },
+    {
+      "name": "漏除二",
+      "expression": "d / m + 1 - v / m**2"
+    },
+    {
+      "name": "把同词当作异词",
+      "expression": "(d / m + v / m**2) / 2"
+    }
+  ]
+}
