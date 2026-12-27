@@ -1,6 +1,7 @@
-"""Journal packaging tests. Never write into the source tree or publish anything."""
+"""Journal interaction and packaging tests. Never publish anything."""
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -11,6 +12,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class Journal(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("node"), "Node.js required for the canvas interaction test")
+    def test_model_drag(self):
+        subprocess.run(["node", "tests/journal_drag.js"], cwd=ROOT, check=True)
+
     def test_build_both_editions(self):
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder)
