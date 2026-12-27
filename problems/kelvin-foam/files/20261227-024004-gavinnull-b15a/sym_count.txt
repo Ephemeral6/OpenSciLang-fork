@@ -1,0 +1,31 @@
+﻿Voronoi vertices per cell: 46 (expect 46), all 4-valent
+triple edges per cell: 92 (expect 92)
+face incidences per cell: 108 (expect 108 = 2*54)
+representative faces: {'F1': (('0', '0', '0'), ('1/2', '0', '-1')), 'F3': (('1/2', '0', '1'), ('-1/2', '0', '1')), 'F2': (('1/2', '0', '1'), ('1', '1/2', '0'))}
+F1 stabiliser order 2 seam directions [('1', '0', '1/2')]
+F3 stabiliser order 8 seam directions [('0', '0', '1'), ('0', '1', '0')]
+F2 stabiliser order 2 seam directions [('-1', '1', '0')]
+edge orbits: 4
+edges reversed by some element: 20 of 92
+16-box: pieces 240 (expect 240)  seams 144 (expect 144)  triple-edge points 224
++++: d=13 r=38 CR=15840 flux=3 two-moment traces=76
+++-: d=15 r=39 CR=18180 flux=1 two-moment traces=78
++-+: d=15 r=37 CR=18140 flux=0 two-moment traces=74
++--: d=17 r=34 CR=20400 flux=0 two-moment traces=68
+-++: d=13 r=38 CR=15840 flux=3 two-moment traces=76
+-+-: d=15 r=37 CR=18140 flux=0 two-moment traces=74
+--+: d=15 r=39 CR=18180 flux=1 two-moment traces=78
+---: d=17 r=34 CR=20400 flux=0 two-moment traces=68
+sum over 8 blocks: CR 145120 (record and 66f3: 145120)
+pairing +++ -> -++ (equal counts)
+pairing ++- -> --+ (equal counts)
+pairing +-+ -> -+- (equal counts)
+pairing +-- -> --- (equal counts)
+pairing -++ -> +++ (equal counts)
+pairing -+- -> +-+ (equal counts)
+pairing --+ -> ++- (equal counts)
+pairing --- -> +-- (equal counts)
+g0 in Pm-3n, g0^2 = T(2,2,2) acts as T(2,0,0) = -1 on X
+matches record table (d, r, CR, flux, traces): True
+subgroups: 16 by q: {0: 6, 1: 6, 2: 3, 3: 1} (record: 6,6,3,1 for q=0..3)
+PASS
