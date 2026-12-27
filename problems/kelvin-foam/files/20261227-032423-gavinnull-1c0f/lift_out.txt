@@ -1,0 +1,101 @@
+$ python lift_edges.py ../kelvin-flat-tcp/kelvin_flat.json
+[kelvin] n=2 films=14 edges=24 film-planarity=4.44e-16 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 1.09e-16; min ratio component/max = 0.8660 (>0: all edge ratios positive)
+  lambda system (48, 14): smallest singular values 2.75e-16, 1.01e+00 (rank deficit 1 expected)
+  lambda range [0.866025, 1.000000] (all >0 expected)
+  gradient system: max residual 9.22e-15; B asymmetry 1.33e-15; eig(Q)/max = [1. 1. 1.]
+  Q/Q33 = diag [1.0000000000, 1.0000000000, 1.0000000000], max offdiag 6.81e-16
+  weights: max residual 4.08e-15; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 1.50e-15, min gap to other sites = 5.000e-01 (relative)
+  incidence Jacobian (86, 101): nullity 21 (4n+13 = 21); kept/first-dropped singular value 6.0e-02/1.8e-16
+$ python lift_edges.py ../kelvin-flat-tcp/a15_flat.json
+[a15] n=8 films=54 edges=92 film-planarity=1.03e-15 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 4.99e-16; min ratio component/max = 0.8165 (>0: all edge ratios positive)
+  lambda system (184, 54): smallest singular values 5.42e-16, 7.87e-01 (rank deficit 1 expected)
+  lambda range [0.816497, 1.000000] (all >0 expected)
+  gradient system: max residual 1.21e-14; B asymmetry 2.68e-15; eig(Q)/max = [1. 1. 1.]
+  Q/Q33 = diag [1.0000000000, 1.0000000000, 1.0000000000], max offdiag 7.80e-16
+  weights: max residual 1.57e-14; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 3.40e-15, min gap to other sites = 1.200e-01 (relative)
+  incidence Jacobian (330, 363): nullity 45 (4n+13 = 45); kept/first-dropped singular value 9.5e-03/1.7e-16
+$ python lift_edges.py ../kelvin-flat-tcp/c15_flat.json
+[c15] n=24 films=160 edges=272 film-planarity=3.55e-15 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 2.19e-15; min ratio component/max = 0.8528 (>0: all edge ratios positive)
+  lambda system (544, 160): smallest singular values 9.93e-16, 6.49e-01 (rank deficit 1 expected)
+  lambda range [0.816497, 1.000000] (all >0 expected)
+  gradient system: max residual 4.85e-14; B asymmetry 5.38e-15; eig(Q)/max = [1. 1. 1.]
+  Q/Q33 = diag [1.0000000000, 1.0000000000, 1.0000000000], max offdiag 9.13e-16
+  weights: max residual 1.17e-13; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 9.53e-15, min gap to other sites = 6.838e-02 (relative)
+  incidence Jacobian (976, 1057): nullity 109 (4n+13 = 109); kept/first-dropped singular value 2.0e-03/1.8e-16
+$ python lift_edges.py ../kelvin-flat-tcp/z_flat.json
+[z] n=7 films=47 edges=80 film-planarity=6.62e-16 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 6.54e-16; min ratio component/max = 0.8066 (>0: all edge ratios positive)
+  lambda system (160, 47): smallest singular values 6.01e-16, 8.18e-01 (rank deficit 1 expected)
+  lambda range [0.792471, 1.000000] (all >0 expected)
+  gradient system: max residual 2.01e-14; B asymmetry 6.15e-15; eig(Q)/max = [0.98431337 0.98431337 1.        ]
+  Q/Q33 = diag [0.9843133654, 0.9843133654, 1.0000000000], max offdiag 2.44e-15
+  weights: max residual 1.53e-14; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 3.37e-15, min gap to other sites = 1.453e-01 (relative)
+  incidence Jacobian (287, 317): nullity 41 (4n+13 = 41); kept/first-dropped singular value 1.1e-02/1.7e-16
+$ python lift_edges.py ../kelvin-flat-tcp/sigma_flat.json
+[sigma] n=30 films=202 edges=344 film-planarity=3.09e-15 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 3.04e-15; min ratio component/max = 0.8045 (>0: all edge ratios positive)
+  lambda system (688, 202): smallest singular values 1.22e-15, 4.40e-01 (rank deficit 1 expected)
+  lambda range [0.796445, 1.000000] (all >0 expected)
+  gradient system: max residual 1.90e-14; B asymmetry 2.53e-15; eig(Q)/max = [0.99347157 0.99347157 1.        ]
+  Q/Q33 = diag [0.9934715744, 0.9934715744, 1.0000000000], max offdiag 3.04e-15
+  weights: max residual 3.76e-14; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 2.32e-15, min gap to other sites = 2.769e-02 (relative)
+  incidence Jacobian (1234, 1333): nullity 133 (4n+13 = 133); kept/first-dropped singular value 1.2e-03/2.1e-16
+$ python lift_edges.py ../kelvin-curved-tcp/c14_flat.json
+[c14] n=12 films=80 edges=136 film-planarity=1.78e-15 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 1.22e-15; min ratio component/max = 0.8492 (>0: all edge ratios positive)
+  lambda system (272, 80): smallest singular values 6.72e-16, 5.25e-01 (rank deficit 1 expected)
+  lambda range [0.812481, 1.000000] (all >0 expected)
+  gradient system: max residual 1.05e-14; B asymmetry 2.90e-15; eig(Q)/max = [0.99923783 0.99923783 1.        ]
+  Q/Q33 = diag [0.9992378328, 0.9992378328, 1.0000000000], max offdiag 2.38e-15
+  weights: max residual 1.87e-14; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 1.16e-15, min gap to other sites = 5.110e-02 (relative)
+  incidence Jacobian (488, 533): nullity 61 (4n+13 = 61); kept/first-dropped singular value 2.7e-03/1.3e-16
+$ python lift_edges.py ../kelvin-curved-tcp/c36_flat.json
+[c36] n=24 films=160 edges=272 film-planarity=3.00e-15 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 2.50e-15; min ratio component/max = 0.8490 (>0: all edge ratios positive)
+  lambda system (544, 160): smallest singular values 1.18e-15, 3.06e-01 (rank deficit 1 expected)
+  lambda range [0.812521, 1.000000] (all >0 expected)
+  gradient system: max residual 2.56e-14; B asymmetry 5.83e-15; eig(Q)/max = [0.99959542 0.99959542 1.        ]
+  Q/Q33 = diag [0.9995954189, 0.9995954189, 1.0000000000], max offdiag 3.74e-15
+  weights: max residual 3.97e-14; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 6.81e-16, min gap to other sites = 1.278e-02 (relative)
+  incidence Jacobian (976, 1057): nullity 109 (4n+13 = 109); kept/first-dropped singular value 5.2e-04/2.0e-16
+$ python lift_edges.py ../kelvin-curved-tcp/n56_flat.json
+[n56] n=76 films=512 edges=872 film-planarity=2.15e-14 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 2.07e-14; min ratio component/max = 0.7444 (>0: all edge ratios positive)
+  lambda system (1744, 512): smallest singular values 7.26e-15, 1.05e-01 (rank deficit 1 expected)
+  lambda range [0.744379, 1.000000] (all >0 expected)
+  gradient system: max residual 4.58e-13; B asymmetry 7.77e-15; eig(Q)/max = [1. 1. 1.]
+  Q/Q33 = diag [1.0000000000, 1.0000000000, 1.0000000000], max offdiag 6.94e-15
+  weights: max residual 7.99e-13; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 1.48e-15, min gap to other sites = 1.216e-03 (relative)
+  incidence Jacobian (3128, 3365): nullity 317 (4n+13 = 317); kept/first-dropped singular value 1.9e-05/3.0e-16
+$ python lift_edges.py ../kelvin-flat-tcp/a15_flat.json shear
+[a15 sheared by x->xM (positive control)] n=8 films=54 edges=92 film-planarity=9.99e-16 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 6.98e-16; min ratio component/max = 0.7732 (>0: all edge ratios positive)
+  lambda system (184, 54): smallest singular values 6.04e-16, 7.88e-01 (rank deficit 1 expected)
+  lambda range [0.773245, 1.000000] (all >0 expected)
+  gradient system: max residual 7.44e-15; B asymmetry 2.25e-15; eig(Q)/max = [0.74102608 0.86082872 1.        ]
+  Q/Q33 = diag [0.9779951100, 0.9779951100, 1.0000000000], max offdiag 1.47e-01
+  weights: max residual 5.12e-15; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 1.39e-15, min gap to other sites = 1.033e-01 (relative)
+  incidence Jacobian (330, 363): nullity 45 (4n+13 = 45); kept/first-dropped singular value 9.0e-03/1.6e-16
+  expected Q = M^-1 M^-T (normalised): max |difference| = 3.44e-15
+$ python lift_edges.py ../kelvin-flat-tcp/z_flat.json perturb
+[z (vertex 0 moved by ~1e-5: negative control)] n=7 films=47 edges=80 film-planarity=3.37e-06 edge multiplicities=[3]
+  edge 3-normal systems: max s3/s1 = 1.58e-06; min ratio component/max = 0.8066 (>0: all edge ratios positive)
+  lambda system (160, 47): smallest singular values 6.81e-07, 8.18e-01 (rank deficit 1 expected)
+  lambda range [0.792471, 1.000000] (all >0 expected)
+  gradient system: max residual 1.83e-06; B asymmetry 9.29e-08; eig(Q)/max = [0.98431342 0.98431388 1.        ]
+  Q/Q33 = diag [0.9843134346, 0.9843138649, 1.0000000000], max offdiag 1.31e-07
+  weights: max residual 9.23e-07; vertices checked with !=4 incident cells: 0
+  Q-power diagram check: max(incident - min) = 1.61e-06, min gap to other sites = 1.453e-01 (relative)
+  incidence Jacobian (287, 317): nullity 32 (4n+13 = 41); kept/first-dropped singular value 1.5e-09/1.0e-16
