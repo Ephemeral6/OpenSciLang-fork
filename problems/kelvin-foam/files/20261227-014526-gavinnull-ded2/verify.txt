@@ -1,0 +1,84 @@
+A. ten-direction zonotope
+  ok: 10 vectors of length sqrt3
+  ok: volume = 140 + 80*sqrt(5)
+  ok: area = (72*sqrt(8*sqrt(5) + 18) + 60*sqrt(42*sqrt(5) + 94) + 96*sqrt(21*sqrt(5) + 47) + 72*sqrt(40*sqrt(5) + 90))/((1 + sqrt(5))*sqrt(4*sqrt(5) + 9))
+  ok: hull volume/area agree
+  ok: 90 faces
+  ok: 180 edges
+  ok: all edges length sqrt3 (unscaled)
+  ok: exterior angle classes {'a': 120, 'b': 60} (exact cos^2 in Q(sqrt5))
+  ok: cos(2a+b) = 1/2 exactly (minimal polynomial)
+  ok: 2cos b not an algebraic integer => b/pi irrational, so (pi,b) is a Q-basis of the angles
+B. prism, list decomposition, averages (intervals)
+  ok: interval check 2a+b-pi/3 ~ 0
+  S = [4.921322696311768, 4.921322696311768]  l = [0.2535220462034458, 0.2535220462034458]  p = [4.997052717261481, 4.997052717261481]
+  mean(18107) in [5.039301848710084, 5.039301848710084]
+  mean(18108) in [5.039298598876298, 5.039298598876298]
+  ok: N=18107 above Z, N=18108 below Z
+  ok: mean decreasing past 18108 => all N>=18108 work
+  ok: list AAC sums to 2pi exactly
+  ok: list ABD sums to 2pi exactly
+  ok: list BEE sums to 2pi exactly
+  ok: list RRRR sums to 2pi exactly
+  ok: triangle angles C+D+E = pi
+  ok: lengths used exactly: A 120Nl, B 60Nl, C=D=E=H
+  number of exact 2pi-lists over {A,B,C,D,E,R}: 9
+  rows (nA,nB,nC,nD,nE,nR): [(0, 0, 0, 0, 0, 4), (0, 0, 1, 1, 1, 2), (0, 0, 2, 2, 2, 0), (0, 0, 3, 6, 0, 0), (0, 1, 0, 0, 2, 0), (0, 1, 1, 4, 0, 0), (1, 0, 2, 3, 0, 0), (1, 1, 0, 1, 0, 0), (2, 0, 1, 0, 0, 0)]
+  ok: every 2pi-list has nA <= 2nC+nD  =>  120 <= 3h, h >= 40
+  ok: nonnegative decomposition for all h>=40, yR>=0 (symbolic in h, yR); control h=39.9 gives a negative coefficient
+C. w0 balanced: numeric controls for the hand proof in the record
+  min sum w0 over random lists: 2.257769977753732e-06
+  ok: equality list u=(1/4,1/4,15/8)
+  ok: control: 17/8 -> 2.12 fails
+  ok: control: q/2 -> 0.49q fails near (pi, pi/2, pi/2)
+D. sum l tan(beta/2) <= S^2/(3V) on random polytopes (proof: inner parallel bodies, see record)
+  ok: max ratio 1.0000 (cube gives exactly 1)
+E. threshold polynomials: exact real-root counting (sympy)
+   [48359/10000,4907/1000] 110r: roots in interval 0,0  positive=True
+   [48359/10000,4907/1000] quad: roots in interval 0,0  positive=True
+   [4907/1000,491/100] 110r: roots in interval 0,0  positive=True
+   [4907/1000,491/100] quad: roots in interval 0,0  positive=True
+   [491/100,50393/10000] 110r: roots in interval 0,0  positive=True
+   [491/100,50393/10000] quad: roots in interval 0,0  positive=True
+  ok: m=5950: both polynomials positive on all three closed segments
+  ok: control: m=5951 fails
+  ok: control: B 1.007069 -> 1.006 on first segment fails
+  ok: (Z+.05)^2/(6*.05) = 86.34 < 110
+F. example.md: weight w, (E4), (E6)-(E8) arithmetic
+   x in [0.88507432291196, 0.88507432291196]
+   y in [1.2298513541761, 1.2298513541761]
+   eps in [0.007170469604884, 0.007170469604884]
+   k in [0.72084956853047, 0.72084956853047]
+   c in [0.63508436073841, 0.63508436073841]
+   w(pi/2) in [0.70095373477611, 0.70095373477611]
+  ok: (E4) identities
+  ok: eps>0, k/2>2eps
+  ok: one A: q=2 bound exceeds x
+  ok: bound increasing in q
+  ok: two negatives, q>=2 others: > 2y
+  ok: overrides >= line; w(F) <= k cot(F/2) - 2eps
+  ok: at most two C/D angles per polygon
+  ok: L_i <= .24 U_i^2
+  ok: each P contributes -180 l
+  ok: (E8) constant < 5.32
+  ok: prism area >= 3(2pi)^(1/3) > Z+.49
+  ok: e1 > 1548
+  ok: H1 > 78000 etc.
+   N=13000: 180lN - K(rN+Z)^2 - .04 in [166546.56516573, 166546.56516573]
+   N=18107: 180lN - K(rN+Z)^2 - .04 in [25.787612760545, 25.787612760545]
+   N=18108: 180lN - K(rN+Z)^2 - .04 in [-19.631224772753, -19.631224772753]
+  ok: concave margin positive at 13000 and 18107, negative at 18108
+G. probe v* >= B p + Q p^2 (kelvin-angle-limit) on near-spherical hulls
+   zonotope P: S=4.92132  v*/(Bp+Qp^2)=2.084
+   Fibonacci 30: S=4.98940  v*/(Bp+Qp^2)=2.695
+   Fibonacci 60: S=4.89950  v*/(Bp+Qp^2)=2.317
+   Fibonacci 100: S=4.87574  v*/(Bp+Qp^2)=2.504
+   Fibonacci 200: S=4.85673  v*/(Bp+Qp^2)=2.691
+   Fibonacci 400: S=4.84500  v*/(Bp+Qp^2)=2.305
+   Fibonacci 800: S=4.84053  v*/(Bp+Qp^2)=2.346
+   Fibonacci 1600: S=4.83847  v*/(Bp+Qp^2)=2.612
+   random sphere 50: S=5.03540  v*/(Bp+Qp^2)=6.182
+   random sphere 200: S=4.88507  v*/(Bp+Qp^2)=6.395
+   random sphere 1000: S=4.84588  v*/(Bp+Qp^2)=6.675
+  ok: no counterexample among probes (ratio > 1); the estimate itself is not re-proved here
+ALL CHECKS PASSED
