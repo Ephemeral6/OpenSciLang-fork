@@ -17,7 +17,7 @@ python3 docs/site/tools/journal.py --output .cache/journal
 python3 -m http.server 8765 --bind 127.0.0.1 --directory .cache/journal/site
 ```
 
-浏览器打开 `http://127.0.0.1:8765/`，或双击离线版 `.cache/journal/OpenSciLang-Journal.html`。两版都从当前检出的记录和翻译构建，排除已隐藏和已归档的记录。网页版按需加载正文。附件和投稿表单仍在 GitHub 上，收藏与关注保存在本机浏览器中。
+浏览器打开 `http://127.0.0.1:8765/`，或双击离线版 `.cache/journal/OpenSciLang-Journal.html`。两版都从当前检出的记录和翻译构建，排除已隐藏和已归档的记录。网页版按需加载正文。附件和投稿表单仍在 GitHub 上，收藏与关注保存在本机浏览器中。`$…$` 和 `$$…$$` 中的 TeX 公式由 [journal.js](journal/journal.js) 转成 MathML 显示，不需要其他程序库。公式中有不支持的命令时，按原文显示。
 
 ## 维护
 

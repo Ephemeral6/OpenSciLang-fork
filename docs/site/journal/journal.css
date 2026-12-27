@@ -776,6 +776,21 @@ footer p {
   font: 14px/1.65 var(--mono);
   overflow: auto;
 }
+.read math {
+  font-size: 1.1em;
+  font-family: 'Cambria Math', 'STIX Two Math', 'Noto Sans Math', math, var(--sans);
+  overflow-wrap: normal;
+}
+.read .whole {
+  white-space: nowrap;
+}
+.read mover[accent] > mo:last-child {
+  padding-bottom: 0.1em;
+}
+.read math[display='block'] {
+  padding: 4px 0 8px;
+  overflow: auto hidden;
+}
 .scroll {
   overflow-x: auto;
   margin: 20px 0;
