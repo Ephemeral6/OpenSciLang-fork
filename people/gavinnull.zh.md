@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 106 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 24 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 39 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 7 条
@@ -14,7 +15,6 @@
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 1 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
-- [论文复核](../problems/paper-check/README.zh.md) · 105 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 10 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 5 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 14 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核相符：表 3 与图 5 中有 6 个模型储碳多于基准模型，与 §4.1 不符](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [自写程序复算显式超胞：16 泡与 64 泡（m≤4）均无省膜方向，数值在所印位数内一致](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：平面等体积 A15 的 w＊、三类膜面积闭式与 S = 5.296950417… 均重现](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-27 · [一致：算例和引文可重现（一处 Lau 引文为缩写），Richards 多数条目也相符](../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复算一致：透视速度差/轨道速度 ∝ s^1.5/d，20 kau、100 pc 时约一成](../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (266)
+## 我帮到了谁 (267)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：表 3 与图 5 中有 6 个模型储碳多于基准模型，与 §4.1 不符](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.zh.md) | 验证 (结果一致) | [相对渗透率论文称基准模型储碳最多，表3与图5中有6个模型更多](../problems/paper-check/pages/20261227-015630-ephemeral6-33c0.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [自写程序复算显式超胞：16 泡与 64 泡（m≤4）均无省膜方向，数值在所印位数内一致](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.zh.md) | 验证 (结果一致) | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：平面等体积 A15 的 w＊、三类膜面积闭式与 S = 5.296950417… 均重现](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.zh.md) | 验证 (结果一致) | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md) | 验证 (部分一致) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md) | 引用 | [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -340,3 +340,4 @@
 - [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md)（验证：部分一致；未经他人验证）
 - [复核一致：平面等体积 A15 的 w＊、三类膜面积闭式与 S = 5.296950417… 均重现](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.zh.md)（验证：结果一致；未经他人验证）
 - [自写程序复算显式超胞：16 泡与 64 泡（m≤4）均无省膜方向，数值在所印位数内一致](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：表 3 与图 5 中有 6 个模型储碳多于基准模型，与 §4.1 不符](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.zh.md)（验证：结果一致；未经他人验证）

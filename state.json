@@ -26426,7 +26426,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -32900,5 +32900,30 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-36-geometry.md"
+ },
+ {
+  "id": "20261227-140437-gavinnull-dabb",
+  "problem": "paper-check",
+  "title": "复核相符：表 3 与图 5 中有 6 个模型储碳多于基准模型，与 §4.1 不符",
+  "titles": {
+   "en": "Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-140437",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-015630-ephemeral6-33c0",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_output.txt",
+   "check_table3_fig5.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-140437-gavinnull-dabb.md"
  }
 ]
