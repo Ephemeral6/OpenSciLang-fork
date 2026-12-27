@@ -1,0 +1,159 @@
+language,name,area,scheme,donor_one,donor_two,maximum_mae
+1,Abidji,AF,within,Mikasuki,Papago,0.178551905734
+1,Abidji,AF,mixed,Papago,Chayahuita,0.190174474309
+14,Bete,AF,within,Saramaccan,Shipibo,0.211021771373
+14,Bete,AF,mixed,Walpiri,Shipibo,0.204085980813
+28,Chumburu,AF,within,Saramaccan,Shipibo,0.168369062582
+28,Chumburu,AF,mixed,Papago,Chayahuita,0.182393106936
+33,Didinga,AF,within,Kwerba,Maring,0.268316345945
+33,Didinga,AF,mixed,Maring,Ucayali Campa,0.271775209661
+35,Dyimini,AF,within,Ucayali Campa,Shipibo,0.190811978892
+35,Dyimini,AF,mixed,Sepik Iwam,Shipibo,0.190847190991
+36,Ejagam,AF,within,Ucayali Campa,Shipibo,0.256600256664
+36,Ejagam,AF,mixed,Maring,Shipibo,0.262905950590
+43,Gunu,AF,within,Saramaccan,Shipibo,0.192771673180
+43,Gunu,AF,mixed,Halbi,Shipibo,0.188500291239
+56,Konkomba,AF,within,Saramaccan,Shipibo,0.205581810483
+56,Konkomba,AF,mixed,Halbi,Shipibo,0.198377351271
+73,Mundu,AF,within,Saramaccan,Shipibo,0.172543149117
+73,Mundu,AF,mixed,Walpiri,Shipibo,0.170246137147
+75,Murle,AF,within,Ucayali Campa,Shipibo,0.195801662533
+75,Murle,AF,mixed,Maring,Shipibo,0.200642275414
+77,Nafaanra,AF,within,Ucayali Campa,Shipibo,0.245391931928
+77,Nafaanra,AF,mixed,Maring,Shipibo,0.248477171584
+100,Vagla,AF,within,Saramaccan,Shipibo,0.198767649311
+100,Vagla,AF,mixed,Maring,Shipibo,0.195421176440
+104,Wobe,AF,within,Ucayali Campa,Shipibo,0.270175047335
+104,Wobe,AF,mixed,Maring,Shipibo,0.275108480501
+105,Yacouba,AF,within,Saramaccan,Shipibo,0.238712849650
+105,Yacouba,AF,mixed,Podopa,Shipibo,0.237910687760
+6,Ampeeli,AP,within,Mikasuki,Papago,0.210991431150
+6,Ampeeli,AP,mixed,Papago,Chayahuita,0.209173824499
+11,Bahinemo,AP,within,Mikasuki,Papago,0.176729444450
+11,Bahinemo,AP,mixed,Didinga,Shipibo,0.177575940855
+12,Bauzi,AP,within,Saramaccan,Shipibo,0.215782628200
+12,Bauzi,AP,mixed,Didinga,Shipibo,0.239599792876
+13,Berik,AP,within,Mikasuki,Papago,0.204176342228
+13,Berik,AP,mixed,Papago,Chayahuita,0.202480168664
+15,Bhili,AP,within,Ucayali Campa,Shipibo,0.195192113442
+15,Bhili,AP,mixed,Didinga,Shipibo,0.199903911630
+24,Chavacano,AP,within,Ucayali Campa,Shipibo,0.219502528534
+24,Chavacano,AP,mixed,Didinga,Shipibo,0.222608856055
+44,Halbi,AP,within,Mikasuki,Papago,0.228573254573
+44,Halbi,AP,mixed,Papago,Chayahuita,0.232409003750
+47,Iduna,AP,within,Ucayali Campa,Shipibo,0.175557821808
+47,Iduna,AP,mixed,Didinga,Shipibo,0.188460587998
+49,Sepik Iwam,AP,within,Ejagam,Wobe,0.223533754955
+49,Sepik Iwam,AP,mixed,Wobe,Chayahuita,0.216711415550
+51,Kalam,AP,within,Mikasuki,Papago,0.221396510240
+51,Kalam,AP,mixed,Papago,Chayahuita,0.219011963119
+52,Kamano-Kafe,AP,within,Ejagam,Wobe,0.189239103104
+52,Kamano-Kafe,AP,mixed,Wobe,Chayahuita,0.179861758533
+55,Kokoni,AP,within,Ejagam,Wobe,0.198409456900
+55,Kokoni,AP,mixed,Papago,Chayahuita,0.194548948104
+58,Kuku-Yalanji,AP,within,Ejagam,Wobe,0.179895074857
+58,Kuku-Yalanji,AP,mixed,Didinga,Shipibo,0.184375041736
+60,Kwerba,AP,within,Saramaccan,Shipibo,0.207515815196
+60,Kwerba,AP,mixed,Didinga,Shipibo,0.230680818288
+63,Maring,AP,within,Ejagam,Wobe,0.241136574404
+63,Maring,AP,mixed,Wobe,Chayahuita,0.244296010068
+65,Mawchi,AP,within,Ejagam,Wobe,0.174368827851
+65,Mawchi,AP,mixed,Didinga,Shipibo,0.182827581466
+69,Menye,AP,within,Ejagam,Wobe,0.184385308066
+69,Menye,AP,mixed,Didinga,Shipibo,0.188422438306
+83,Podopa,AP,within,Mikasuki,Papago,0.216108131693
+83,Podopa,AP,mixed,Papago,Chayahuita,0.217015397442
+89,Sursurunga,AP,within,Ucayali Campa,Shipibo,0.197221022442
+89,Sursurunga,AP,mixed,Didinga,Shipibo,0.201707799015
+90,Tabla,AP,within,Ucayali Campa,Shipibo,0.176142223217
+90,Tabla,AP,mixed,Didinga,Shipibo,0.196265851455
+94,Tboli,AP,within,Ucayali Campa,Shipibo,0.177479236536
+94,Tboli,AP,mixed,Didinga,Shipibo,0.192694615499
+97,Tifal,AP,within,Ejagam,Wobe,0.214389636582
+97,Tifal,AP,mixed,Papago,Chayahuita,0.222335559161
+101,Vasavi,AP,within,Mikasuki,Papago,0.184709986640
+101,Vasavi,AP,mixed,Papago,Chayahuita,0.184704127144
+103,Walpiri,AP,within,Ejagam,Wobe,0.214215172654
+103,Walpiri,AP,mixed,Wobe,Chayahuita,0.203777549194
+106,Yakan,AP,within,Ucayali Campa,Shipibo,0.185719343114
+106,Yakan,AP,mixed,Didinga,Shipibo,0.198393378299
+4,Aguacateco,NC,within,Ejagam,Wobe,0.185698913992
+4,Aguacateco,NC,mixed,Didinga,Shipibo,0.186832216785
+7,Amuzgo,NC,within,Ucayali Campa,Shipibo,0.195563331549
+7,Amuzgo,NC,mixed,Didinga,Shipibo,0.209164712265
+17,Cakchiquel,NC,within,Ejagam,Wobe,0.204332496229
+17,Cakchiquel,NC,mixed,Didinga,Shipibo,0.207060100124
+41,Guarijio,NC,within,Ucayali Campa,Shipibo,0.213189558621
+41,Guarijio,NC,mixed,Maring,Shipibo,0.214027872537
+42,Ngäbere,NC,within,Ejagam,Wobe,0.197475234802
+42,Ngäbere,NC,mixed,Wobe,Chayahuita,0.187123957609
+46,Huave,NC,within,Ucayali Campa,Shipibo,0.208701441384
+46,Huave,NC,mixed,Didinga,Shipibo,0.216450259955
+67,Mazahua,NC,within,Ejagam,Wobe,0.209135593493
+67,Mazahua,NC,mixed,Didinga,Shipibo,0.203381252635
+68,Mazateco,NC,within,Ucayali Campa,Shipibo,0.185194529041
+68,Mazateco,NC,mixed,Didinga,Shipibo,0.197659432634
+71,Mikasuki,NC,within,Ucayali Campa,Shipibo,0.233737654957
+71,Mikasuki,NC,mixed,Didinga,Shipibo,0.240093008890
+72,Mixteco,NC,within,Ucayali Campa,Shipibo,0.181559426956
+72,Mixteco,NC,mixed,Didinga,Shipibo,0.190101227463
+80,Papago,NC,within,Ucayali Campa,Shipibo,0.256323560427
+80,Papago,NC,mixed,Maring,Shipibo,0.260053833970
+82,Paya,NC,within,Ucayali Campa,Shipibo,0.193909746228
+82,Paya,NC,mixed,Didinga,Shipibo,0.204249125033
+85,Seri,NC,within,Ucayali Campa,Shipibo,0.233882888238
+85,Seri,NC,mixed,Maring,Shipibo,0.236764284114
+95,Teribe,NC,within,Ucayali Campa,Shipibo,0.164175937352
+95,Teribe,NC,mixed,Didinga,Shipibo,0.188849867039
+98,Tlapaneco,NC,within,Ejagam,Wobe,0.167984604405
+98,Tlapaneco,NC,mixed,Didinga,Shipibo,0.187562397457
+109,Yupik,NC,within,Ucayali Campa,Shipibo,0.212300891646
+109,Yupik,NC,mixed,Didinga,Shipibo,0.219736023094
+9,Apinaye,SA,within,Mikasuki,Papago,0.170066603352
+9,Apinaye,SA,mixed,Didinga,Papago,0.163090210087
+10,Arabela,SA,within,Mikasuki,Papago,0.176429467515
+10,Arabela,SA,mixed,Didinga,Papago,0.170724895372
+18,Ucayali Campa,SA,within,Ejagam,Wobe,0.234337750746
+18,Ucayali Campa,SA,mixed,Wobe,Papago,0.226122498741
+19,Camsa,SA,within,Halbi,Maring,0.197086060184
+19,Camsa,SA,mixed,Didinga,Maring,0.196438627921
+21,Cavineña,SA,within,Halbi,Maring,0.194808980814
+21,Cavineña,SA,mixed,Didinga,Maring,0.189632114416
+22,Cayapa,SA,within,Mikasuki,Papago,0.163606484817
+22,Cayapa,SA,mixed,Didinga,Papago,0.167319955612
+23,Chácobo,SA,within,Didinga,Murle,0.171483540296
+23,Chácobo,SA,mixed,Didinga,Papago,0.178492660808
+25,Chayahuita,SA,within,Halbi,Maring,0.256088570521
+25,Chayahuita,SA,mixed,Didinga,Maring,0.248886753653
+29,Cofán,SA,within,Maring,Tifal,0.182561981977
+29,Cofán,SA,mixed,Didinga,Maring,0.190277338373
+30,Colorado,SA,within,Halbi,Maring,0.175277009189
+30,Colorado,SA,mixed,Didinga,Maring,0.184030034852
+32,Culina,SA,within,Didinga,Murle,0.188073698201
+32,Culina,SA,mixed,Didinga,Cakchiquel,0.192720354062
+34,Djuka,SA,within,Ejagam,Wobe,0.204435599625
+34,Djuka,SA,mixed,Wobe,Papago,0.188033122970
+37,Ese Ejja,SA,within,Halbi,Maring,0.160339353241
+37,Ese Ejja,SA,mixed,Didinga,Maring,0.157819370791
+39,Guahibo,SA,within,Ejagam,Wobe,0.205245869499
+39,Guahibo,SA,mixed,Wobe,Papago,0.199547393405
+40,Guambiano,SA,within,Halbi,Maring,0.180586636691
+40,Guambiano,SA,mixed,Didinga,Maring,0.183386737930
+66,Mayoruna,SA,within,Halbi,Maring,0.205901005954
+66,Mayoruna,SA,mixed,Didinga,Maring,0.200416348758
+74,Múra Pirahã,SA,within,Cakchiquel,Mazahua,0.196098048365
+74,Múra Pirahã,SA,mixed,Didinga,Mazahua,0.207774381524
+79,Ocaina,SA,within,Halbi,Maring,0.194911602565
+79,Ocaina,SA,mixed,Didinga,Maring,0.193443269092
+84,Saramaccan,SA,within,Ejagam,Wobe,0.218896179206
+84,Saramaccan,SA,mixed,Wobe,Seri,0.193629772692
+86,Shipibo,SA,within,Ejagam,Wobe,0.311364420658
+86,Shipibo,SA,mixed,Ejagam,Papago,0.293341397832
+87,Sirionó,SA,within,Mikasuki,Papago,0.185158063823
+87,Sirionó,SA,mixed,Didinga,Papago,0.188608523533
+96,Ticuna,SA,within,Halbi,Maring,0.182203729740
+96,Ticuna,SA,mixed,Didinga,Maring,0.178840906165
+99,Tucano,SA,within,Halbi,Maring,0.195982640570
+99,Tucano,SA,mixed,Didinga,Maring,0.193584940526
+102,Waorani,SA,within,Didinga,Murle,0.188949699992
+102,Waorani,SA,mixed,Didinga,Papago,0.193591384651

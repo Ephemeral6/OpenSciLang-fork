@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "statement": "在每个来源语言入选概率不变时，从同一地区选两种改为从两个地区各选一种，均方误差的期望减少量等于地区均值的方差乘 G/(G−1) 后减去有限样本修正项，再除以 2。",
+  "source": {
+    "url": "https://linguistics.berkeley.edu/wcs/data/20041016/WCS-Data-20110316.zip",
+    "version": "20110316",
+    "locator": "本文 decomposition.csv 的 between 与 correction 列，及 mix.py 的人工对照。"
+  },
+  "assumptions": [
+    "固定目标，G 个来源地区等概率，每个地区至少两种语言。同地区抽取不放回。",
+    "b 是地区均值按总体定义的方差，c 是各地区内部总体方差除以各自语言数减一后的平均。输入和目标均在 0 与 1 之间。"
+  ],
+  "falsifier": "符合抽样规则的全枚举均方误差差值与该公式不符。",
+  "limitations": [
+    "此式只适用于均方误差。实测输入从汇总表取十二位小数，代入结果只对应这些舍入后的输入。"
+  ],
+  "method": {
+    "name": "两种来源语言的配对方式对均方误差的影响",
+    "description": "计算同地区减跨地区的期望均方误差，正值表示跨地区误差更低。",
+    "variables": {
+      "g": {
+        "description": "来源地区数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "b": {
+        "description": "地区均值方差",
+        "type": "rational",
+        "unit": "1"
+      },
+      "c": {
+        "description": "有限样本修正",
+        "type": "rational",
+        "unit": "1"
+      }
+    },
+    "domain": "g >= 2 and 0 <= b <= 0.25 and 0 <= c <= 0.25",
+    "expression": "(b*g/(g-1) - c)/2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "within homogeneous",
+      "kind": "positive",
+      "inputs": {
+        "g": 3,
+        "b": "2/9",
+        "c": 0
+      },
+      "expected": "1/6"
+    },
+    {
+      "name": "within dispersed",
+      "kind": "negative",
+      "inputs": {
+        "g": 3,
+        "b": 0,
+        "c": "1/4"
+      },
+      "expected": "-1/8"
+    },
+    {
+      "name": "flat",
+      "kind": "boundary",
+      "inputs": {
+        "g": 3,
+        "b": 0,
+        "c": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "break even",
+      "kind": "boundary",
+      "inputs": {
+        "g": 3,
+        "b": "1/6",
+        "c": "1/4"
+      },
+      "expected": 0
+    },
+    {
+      "name": "two groups",
+      "kind": "example",
+      "inputs": {
+        "g": 2,
+        "b": "1/4",
+        "c": 0
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "AF rounded",
+      "kind": "example",
+      "inputs": {
+        "g": 3,
+        "b": "0.002084598103",
+        "c": "0.000781780053"
+      },
+      "expected": "0.00117255855075"
+    },
+    {
+      "name": "one region",
+      "kind": "invalid",
+      "inputs": {
+        "g": 1,
+        "b": 0,
+        "c": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "遗漏修正",
+      "expression": "b*g/(g-1)/2"
+    },
+    {
+      "name": "用相反方向",
+      "expression": "(c - b*g/(g-1))/2"
+    }
+  ]
+}
