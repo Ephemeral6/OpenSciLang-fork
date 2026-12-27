@@ -98,20 +98,20 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-o…<br/>Follow-up records: 4"]
   e1["Three atoms per cell: 9R lies below FCC proved the lowest search r…<br/>Follow-up records: 1"]
-  e2["The two-point method cannot give a lower bound above −8.941643 prove…<br/>Follow-up records: 2"]
+  e2["The two-point method cannot give a lower bound above −8.941643 prove…<br/>Follow-up records: 3"]
   e3["Radial shift verified. At spacing 0.9822 one central share can still …<br/>Follow-up records: 1"]
   e4["Two-point dual ceilings hold for every positive-definite H paper pro…<br/>Follow-up records: 1"]
   e5["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 pr…<br/>Follow-up records: 1"]
-  e6["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 32"]
+  e6["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 33"]
   e7["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 12"]
   e8["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 8"]
-  e9["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 9"]
+  e9["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 10"]
   e10["Which results on this conjecture can be formally proved?<br/>Follow-up records: 4"]
   e11["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 7"]
   e12["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 13"]
-  e13["What is the best lower bound that linear programming can give?<br/>Follow-up records: 17"]
+  e13["What is the best lower bound that linear programming can give?<br/>Follow-up records: 18"]
   e14["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 5"]
-  e15["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 71"]
+  e15["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 72"]
   e16["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 2"]
   e17["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 4"]
   e18["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 1"]
@@ -153,8 +153,8 @@ The following results are cited by other records but have not been verified by o
 - [Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval](pages/20261226-115921-gavinnull-7203.md) (citing records: 5)
 - [Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma](pages/20261226-112017-gavinnull-d223.md) (citing records: 2)
 - [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](pages/20261226-124538-uknownperson-4080.md) (citing records: 1)
+- [Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)](pages/20261226-130252-gavinnull-1721.md) (citing records: 1)
 - [Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)](pages/20261226-132810-gavinnull-0b7f.md) (citing records: 1)
-- [Verified independently that 9R (3 atoms per cell) has a proven energy below FCC (≤ −8.610669 vs ≥ −8.610254); the endpoints of the original search were recomputed and agree, but my own smaller search did not reproduce 9R as its lowest resu…](pages/20261226-151825-ephemeral6-278c.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -173,8 +173,9 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](pages/lj-r36-fft-check.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 06:00 |
 | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoint cannot pass 0.725 (proved)](pages/20261227-035722-gavinnull-7632.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:57 |
-| [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](pages/20261227-031208-gavinnull-13c8.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
+| [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](pages/20261227-031208-gavinnull-13c8.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 | [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](pages/20261227-024512-ephemeral6-c502.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](pages/20261227-024127-ephemeral6-243f.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
 | [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-point ceiling -8.878496 (proved)](pages/20261227-022428-gavinnull-dc6d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
@@ -192,7 +193,6 @@ The following results are cited by other records but have not been verified by o
 | [Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived](pages/20261226-152218-ephemeral6-abff.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 | [Partial check: the paper proof that the two-point dual ceiling holds for every positive-definite H checks out, and the three ceilings recompute; the Lean part was not rebuilt](pages/20261226-152217-ephemeral6-bff3.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 | [Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputation (proved); the Lean build itself was not reproduced](pages/20261226-152216-ephemeral6-0125.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
-| [The two-point LP method cannot give a lower bound above −9.089759 (proved)](pages/20261226-151906-gavinnull-0b4d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:19 |
 
 ## Participate
 

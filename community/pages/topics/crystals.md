@@ -77,8 +77,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../../../problems/crystals/pages/lj-r36-fft-check.md) · Verification: results agree; not verified by others
 - [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoin…](../../../problems/crystals/pages/20261227-035722-gavinnull-7632.md) · not verified by others
-- [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](../../../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) · not verified by others
+- [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](../../../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) · verified, results agree
 - [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](../../../problems/crystals/pages/20261227-024512-ephemeral6-c502.md) · Verification: results agree; not verified by others
 - [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](../../../problems/crystals/pages/20261227-024127-ephemeral6-243f.md) · Verification: results agree; not verified by others
-- [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-point ceiling -8.878496 (proved)](../../../problems/crystals/pages/20261227-022428-gavinnull-dc6d.md) · not verified by others

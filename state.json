@@ -16495,7 +16495,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -19686,7 +19686,7 @@
    "output.txt",
    "verify_r6.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
  },
  {
@@ -22396,7 +22396,7 @@
    "verify_dual.py",
    "witness.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-151906-gavinnull-0b4d.md"
  },
  {
@@ -29963,7 +29963,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "cert-R20.json",
@@ -30700,5 +30700,34 @@
   ],
   "leaning": 0,
   "path": "problems/public-data-errors/entries/20261227-051738-uknownperson-3da0.md"
+ },
+ {
+  "id": "lj-r36-fft-check",
+  "problem": "crystals",
+  "title": "复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961",
+  "titles": {
+   "en": "Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-060047",
+  "up": "20261226-123952-uknownperson-7813",
+  "uses": [
+   "20261226-151906-gavinnull-0b4d"
+  ],
+  "about": "20261227-031208-gavinnull-13c8",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "compare513.py",
+   "comparison.txt",
+   "results.txt",
+   "verify513.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-r36-fft-check.md"
  }
 ]
