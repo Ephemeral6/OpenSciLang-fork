@@ -1,0 +1,75 @@
+period (1, 1, 1): N=8, S0 = 5.296950417263707, max d at reference 1.7e-07
+   soft k/pi=[0 0 0] #0 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   soft k/pi=[0 0 0] #1 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   soft k/pi=[0 0 0] #2 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   43 directions done, 18s
+period (2, 1, 1): N=16, S0 = 5.296950417263704, max d at reference 0.0e+00
+   soft k/pi=[0 0 0] #0 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   soft k/pi=[0 0 0] #1 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   soft k/pi=[0 0 0] #2 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   soft k/pi=[1 0 0] #0 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[1 0 0] #0 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[1 0 0] #1 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[1 0 0] #1 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[1 0 0] #2 lam=0.1451: ratio at max d=0.005 -> 0.07253 (second-order prediction lam/2 = 0.07255)
+   soft k/pi=[1 0 0] #2 lam=0.1451: ratio at max d=0.005 -> 0.07253 (second-order prediction lam/2 = 0.07255)
+   34 directions done, 31s
+period (2, 2, 2): N=64, S0 = 5.296950417263707, max d at reference 1.7e-07
+   soft k/pi=[0 0 0] #0 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   soft k/pi=[0 0 0] #1 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   soft k/pi=[0 0 0] #2 lam=0.1389: ratio at max d=0.005 -> 0.06945 (second-order prediction lam/2 = 0.06945)
+   soft k/pi=[1 0 0] #0 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[1 0 0] #0 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[1 0 0] #1 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[1 0 0] #1 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[1 0 0] #2 lam=0.1451: ratio at max d=0.005 -> 0.07253 (second-order prediction lam/2 = 0.07255)
+   soft k/pi=[1 0 0] #2 lam=0.1451: ratio at max d=0.005 -> 0.07253 (second-order prediction lam/2 = 0.07255)
+   soft k/pi=[0 1 0] #0 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[0 1 0] #0 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[0 1 0] #1 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[0 1 0] #1 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[0 1 0] #2 lam=0.1451: ratio at max d=0.005 -> 0.07253 (second-order prediction lam/2 = 0.07255)
+   soft k/pi=[0 1 0] #2 lam=0.1451: ratio at max d=0.005 -> 0.07253 (second-order prediction lam/2 = 0.07255)
+   soft k/pi=[0 0 1] #0 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[0 0 1] #0 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[0 0 1] #1 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[0 0 1] #1 lam=0.1423: ratio at max d=0.005 -> 0.07116 (second-order prediction lam/2 = 0.07115)
+   soft k/pi=[0 0 1] #2 lam=0.1451: ratio at max d=0.005 -> 0.07253 (second-order prediction lam/2 = 0.07255)
+   soft k/pi=[0 0 1] #2 lam=0.1451: ratio at max d=0.005 -> 0.07253 (second-order prediction lam/2 = 0.07255)
+   soft k/pi=[1 1 0] #0 lam=0.1454: ratio at max d=0.005 -> 0.07270 (second-order prediction lam/2 = 0.07270)
+   soft k/pi=[1 1 0] #1 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[1 1 0] #1 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[1 1 0] #2 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[1 1 0] #2 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[1 0 1] #0 lam=0.1454: ratio at max d=0.005 -> 0.07270 (second-order prediction lam/2 = 0.07270)
+   soft k/pi=[1 0 1] #1 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[1 0 1] #1 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[1 0 1] #2 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[1 0 1] #2 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[0 1 1] #0 lam=0.1454: ratio at max d=0.005 -> 0.07270 (second-order prediction lam/2 = 0.07270)
+   soft k/pi=[0 1 1] #0 lam=0.1454: ratio at max d=0.005 -> 0.07270 (second-order prediction lam/2 = 0.07270)
+   soft k/pi=[0 1 1] #1 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[0 1 1] #1 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[0 1 1] #2 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[0 1 1] #2 lam=0.1484: ratio at max d=0.005 -> 0.07420 (second-order prediction lam/2 = 0.07420)
+   soft k/pi=[1 1 1] #0 lam=0.1428: ratio at max d=0.005 -> 0.07138 (second-order prediction lam/2 = 0.07140)
+   soft k/pi=[1 1 1] #0 lam=0.1428: ratio at max d=0.005 -> 0.07138 (second-order prediction lam/2 = 0.07140)
+   soft k/pi=[1 1 1] #1 lam=0.1428: ratio at max d=0.005 -> 0.07138 (second-order prediction lam/2 = 0.07140)
+   soft k/pi=[1 1 1] #1 lam=0.1428: ratio at max d=0.005 -> 0.07138 (second-order prediction lam/2 = 0.07140)
+   soft k/pi=[1 1 1] #2 lam=0.1428: ratio at max d=0.005 -> 0.07138 (second-order prediction lam/2 = 0.07140)
+   soft k/pi=[1 1 1] #2 lam=0.1428: ratio at max d=0.005 -> 0.07138 (second-order prediction lam/2 = 0.07140)
+   55 directions done, 95s
+
+minimum of (F-F0)/sum d_P^2 over all probed directions:
+  period (1, 1, 1), max d_P = 0.005: 0.06945  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= nan
+  period (1, 1, 1), max d_P = 0.025: 0.06943  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= 0.012
+  period (1, 1, 1), max d_P = 0.05: 0.06942  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= 0.003
+  period (2, 1, 1), max d_P = 0.005: 0.06945  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= nan
+  period (2, 1, 1), max d_P = 0.025: 0.06943  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= 0.012
+  period (2, 1, 1), max d_P = 0.05: 0.06942  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= 0.003
+  period (2, 2, 2), max d_P = 0.005: 0.06945  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= nan
+  period (2, 2, 2), max d_P = 0.025: 0.06943  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= 0.012
+  period (2, 2, 2), max d_P = 0.05: 0.06942  (soft k/pi=[0 0 0] #1 lam=0.1389)  record requires >= 0.003
+
+negative control (volumes free, weights moved against grad F): F-F0 = -2.019e-02, volumes [7.8769 7.8769 8.041  8.041  8.041  8.041  8.041  8.041 ]; with equal volumes this decrease is excluded
+total 95s
