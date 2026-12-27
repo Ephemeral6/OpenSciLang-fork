@@ -1,0 +1,21 @@
+s0 = 4.835975862049408
+zero of g (optimal c) = 5.039558550952937 c* = 0.4828991853507613
+parent theorem optimum = 5.039558550952936 c = 0.4828991423443643
+g(s0) = -163254.09368199098  g(s0+0.1) = -7.4144507729213345
+row z=5.0393 q=47.6 T=137.5: S^2/3 meets line at 137.5691; N=652; min margin 0.0001619 at S=5.03070
+row z=5.03 q=66.7 T=194.5: S^2/3 meets line at 194.9368; N=977; min margin 0.002501 at S=4.98767
+row z=5.0 q=115.7 T=341.5: S^2/3 meets line at 342.0258; N=2052; min margin 0.001273 at S=4.93857
+row z=4.95 q=264.7 T=788.5: S^2/3 meets line at 789.1188; N=6872; min margin 0.0005271 at S=4.89414
+row z=4.9 q=784 T=2346.5: S^2/3 meets line at 2347.0897; N=36574; min margin 0.03762 at S=4.86398
+long box: 4 sqrt(L)+2/L=137.5 -> L = 1181.6115335537438
+Thm C: 1.11/(s0+0.1)^2 = 0.045559287579936436
+  n=3: eps=0.045500, bound=4.881476
+  n=10: eps=0.045500, bound=4.881476
+  n=100: eps=0.045500, bound=4.881476
+  n=10000: eps=0.032833, bound=4.868809
+  n=1000000: eps=0.003327, bound=4.839303
+cube: M_MC, se, mean m, se, min m = (np.float64(9.436907884212358), np.float64(0.005840529665453757), np.float64(3.9998299005927533), np.float64(0.001369735657803107), np.int64(3))  exact M = 3pi = 9.42477796076938  pi*Lambda/M = 4
+tetra: M_MC, se, mean m, se, min m = (np.float64(16.2326699621887), np.float64(0.014984500607757809), np.float64(3.2885746083038905), np.float64(0.000829571854272276), np.int64(3))  exact M = 16.21226061254496  pi*Lambda/M = 3.288535543072004
+neg z=5.0393 q=47.6 T=139: line <= g on S in [137.5700, 138.9990]
+neg z=5.0393 q=50 T=137.5: line <= g on S in [5.0112, 5.0368]
+neg z=5.0396 q=47.6 T=137.5: line <= g on S in [5.0216, 5.0403]
