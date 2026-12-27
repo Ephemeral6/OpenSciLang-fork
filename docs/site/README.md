@@ -1,8 +1,32 @@
-# Website prototype
+# OpenSciLang Journal
 
 [中文](README.zh.md)
 
-A static prototype of a website for OpenSciLang. The layout follows the large carousel and horizontal shelves of Claude Explore. The pages are in Chinese. It is a proposal for discussion, not a finished site.
+The [Journal front end](journal/index.html) combines this site's illustrations with the interactive experiments, side-by-side reading and local subscriptions proposed by Silhouette-my in [Fusion #221](https://github.com/ai-native-research/OpenSciLang/pull/221). The [original preview](../preview/OpenSciLang-Fusion.html) remains available for comparison.
+
+## Build and preview
+
+Run these commands at the repository root with Git and Python 3.9 or newer. Use a fresh output directory for each build.
+
+```sh
+python3 docs/site/tools/journal.py --output .cache/journal
+python3 -m http.server 8765 --bind 127.0.0.1 --directory .cache/journal/site
+```
+
+Open `http://127.0.0.1:8765/` or double-click `.cache/journal/OpenSciLang-Journal.html` for the offline edition. Both use the checked-out records and translations, excluding hidden and archived records. The web edition loads record bodies on demand. GitHub hosts the attachments and submission forms. Bookmarks and follows stay in the browser.
+
+## Administrator handoff
+
+1. Review the pull request and the **OpenSciLang-Journal** artifact from the [workflow](../../.github/workflows/journal.yml). Extract the ZIP and open the HTML. The pull request can build a preview only.
+2. After approval and merge, a repository administrator or someone with Pages management permission selects **Settings → Pages → Build and deployment → Source → GitHub Actions** in the main repository.
+3. In **Actions → OpenSciLang Journal → Run workflow**, select **main** and run it. Approve the `github-pages` environment if required. Use the deployment URL in the run to check the site.
+4. Re-run on main to publish later snapshots. Merging or submitting a record does not publish a website. For another publishing source, coordinate with the administrator first.
+
+See [GitHub's publishing source guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+## Earlier site prototype
+
+The following sections describe the original, separate prototype.
 
 ## Opening it
 

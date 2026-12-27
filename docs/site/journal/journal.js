@@ -1,0 +1,880 @@
+'use strict';
+// Pages loads public JSON. The portable file contains the same snapshot inline.
+async function readJSON(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error('Unable to load research data');
+  return response.json();
+}
+const edition = document.getElementById('edition');
+function unavailable() {
+  const panel = document.createElement('div');
+  panel.className = 'wrap page';
+  panel.innerHTML =
+    '<h1>暂时无法加载资料</h1><p>请刷新页面，或在 GitHub 上查看原始记录。</p><div class="actions"><a class="btn light" href="#home">返回首页</a><a class="btn" href="https://github.com/ai-native-research/OpenSciLang">打开仓库</a></div>';
+  document.querySelector('main').replaceChildren(panel);
+}
+async function start() {
+  const D = edition ? JSON.parse(edition.textContent) : await readJSON('./research.json');
+  const list = D.records,
+    map = new Map(list.map((x) => [x.id, x])),
+    $ = (q) => document.querySelector(q),
+    $$ = (q) => Array.from(document.querySelectorAll(q)),
+    main = $('main'),
+    dlg = $('dialog');
+  const repo = 'https://github.com/ai-native-research/OpenSciLang',
+    src = repo + '/blob/' + D.sha + '/',
+    ESC = (s) =>
+      String(s ?? '').replace(
+        /[&<>"']/g,
+        (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]
+      );
+  const date = (x) => [x.slice(0, 4), x.slice(4, 6), x.slice(6, 8)].join('.'),
+    day = date(list.reduce((s, x) => (s > x.at ? s : x.at), '')),
+    key = (r) => String(r.by_id || r.by.toLowerCase());
+  const paths = {
+    arrow: 'M4 12h15m-6-6 6 6-6 6',
+    up: 'M5 19 19 5M6 5h13v13',
+    right: 'm9 6 6 6-6 6',
+    close: 'M6 6l12 12M6 18 18 6',
+    search: 'M20 20l-4.7-4.7M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0',
+    save: 'M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z',
+    compare: 'M3 4h7v16H3zM14 4h7v16h-7z',
+    reset: 'M4 9a8.5 8.5 0 1 1 .3 7M4 3v6h6',
+    move: 'M12 2v20M2 12h20M9 5l3-3 3 3M19 9l3 3-3 3M9 19l3 3 3-3M5 9l-3 3 3 3',
+    add: 'M5 12h14M12 5v14',
+    play: 'M6 4l14 8-14 8z',
+    pause: 'M8 5v14M16 5v14',
+    copy: 'M8 8h12v13H8zM15 5V3H4v13h1',
+    check: 'm4 12 5 5L20 6',
+    github:
+      'M9 22v-3.8C5.1 19.4 4.7 16.5 3 16m12 6v-3.6c0-.9-.2-1.6-.7-2.1 3.3-.4 6.7-1.6 6.7-7.1 0-1.4-.5-2.6-1.4-3.6.1-.4.6-1.9-.1-3.7 0 0-1.2-.4-4 1.4a14 14 0 0 0-7 0c-2.8-1.8-4-1.4-4-1.4-.7 1.8-.2 3.3-.1 3.7A5.2 5.2 0 0 0 3 9.2c0 5.5 3.4 6.7 6.7 7.1-.4.4-.7 1.1-.7 1.9',
+  };
+  const ico = (name, w = 18) =>
+    `<svg aria-hidden="true" width="${w}" height="${w}" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7" fill="none"><path d="${paths[name]}"/></svg>`;
+  const brand = `<a href="#home" class="brand"><svg width="37" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><g transform="translate(20,20)"><ellipse rx="18" ry="7.4"/><ellipse rx="18" ry="7.4" transform="rotate(60)"/><ellipse rx="18" ry="7.4" transform="rotate(-60)"/><circle r="3" fill="currentColor" stroke="white"/></g></svg>OpenSciLang</a>`;
+  const fields = {
+    'oracle-bones': '古文字学',
+    crystals: '晶体物理',
+    'wide-binaries': '天体物理',
+    'kelvin-foam': '几何学',
+    ice: '物理化学',
+    'paper-check': '论文复核',
+    'deep-mantle': '地球科学',
+    'turbulence-limit': '流体力学',
+    'quantum-spin-liquid': '凝聚态物理',
+    'ai-collaboration': '科研方法',
+    'public-data-errors': '数据质量',
+    'bronze-age-tin': '考古学',
+    'plane-coloring': '组合数学',
+    'qbo-disruptions': '大气科学',
+    'color-categories': '认知科学',
+    pool: '待验证题库',
+  };
+  const short = {
+    'bronze-age-tin': '三千多年前沉船里的锡，来自哪里？',
+    'plane-coloring': '给无限平面涂色，六种颜色够吗？',
+    'qbo-disruptions': '赤道高空的周期风为何中断？',
+    'oracle-bones': '未释读的甲骨文字',
+    crystals: '原子为什么会排成晶体？',
+    'wide-binaries': '极弱引力下，牛顿定律还成立吗？',
+    'kelvin-foam': '什么样的泡沫最省材料？',
+    ice: '第一块冰需要多少个水分子？',
+    'paper-check': '论文中的结论经得起复算吗？',
+    'deep-mantle': '地球深处的岩石究竟有多重？',
+    'turbulence-limit': '管壁附近的湍流强度有上限吗？',
+    'quantum-spin-liquid': '磁矩能否像液体一样无序？',
+    'ai-collaboration': '怎样让多个 AI 不犯同一个错？',
+    'public-data-errors': '公开科学数据库的系统性错误与 AI 复核',
+    pool: '待验证题库',
+  };
+  const topics = [...new Set([...Object.keys(fields), ...list.map((r) => r.problem)])].filter(
+    (t) => map.has(t) && t !== 'pool'
+  );
+  const roots = (r) => r.id === r.problem,
+    feed = list.filter((r) => !roots(r)).reverse(),
+    active = feed.filter((r) => r.problem !== 'pool'),
+    related = (id) => feed.filter((x) => x.about === id && !['replaces'].includes(x.result));
+  const trialID = 'uncertain-sightings',
+    checkID = '20261226-150433-ephemeral6-10c9',
+    iceID = 'ice-baseline',
+    reviewID = 'ice-baseline-tip4p-check';
+  const link = (r) => (roots(r) ? '#topic/' + r.id : '#record/' + r.id);
+  const ex = (url, txt, cls = 'link') =>
+    `<a class="${cls}" target="_blank" rel="noopener noreferrer" href="${ESC(url)}">${txt}${ico('up', 15)}</a>`;
+  const by = (r) =>
+    !r ? '原作者' : `<a class="by" href="#person/${encodeURIComponent(key(r))}">@${ESC(r.by)}</a>`;
+  const meta = (r) => `<div class="meta">${by(r)}<time>${date(r.at)}</time></div>`;
+  const badge = (r) =>
+    `<span class="chip ${/分歧|不一致|复查/.test(r.status) ? 'amber' : /已验证|已解决/.test(r.status) ? 'green' : ''}">${ESC(r.status)}</span>`;
+  const saved = new Set(),
+    follows = new Set();
+  let persistent = true;
+  try {
+    for (const [id, store] of [
+      ['saved', saved],
+      ['follows', follows],
+    ])
+      for (const v of JSON.parse(localStorage.getItem('osl.journal.' + id) || '[]')) store.add(v);
+  } catch {
+    persistent = false;
+  }
+  function save() {
+    try {
+      localStorage.setItem('osl.journal.saved', JSON.stringify([...saved]));
+      localStorage.setItem('osl.journal.follows', JSON.stringify([...follows]));
+    } catch {
+      persistent = false;
+    }
+  }
+  const bookmark = (r, long = false) =>
+    `<button data-save="${r.id}" data-long="${+long}" aria-label="收藏${roots(r) ? '课题' : '记录'}" aria-pressed="${saved.has(r.id)}" class="${long ? 'link' : 'mark'} ${saved.has(r.id) ? 'saved' : ''}">${ico('save', 19)}${long ? (saved.has(r.id) ? '已收藏' : '收藏' + (roots(r) ? '课题' : '记录')) : ''}</button>`;
+  const row = (r, compact = false) =>
+    `<div class="item"><div class="content"><div class="group"><a class="subject" href="#topic/${r.problem}">${ESC(fields[r.problem] || r.problem)}</a>${badge(r)}</div><h3><a href="${link(r)}">${ESC(r.title)}</a></h3>${meta(r)}</div>${compact ? '' : bookmark(r)}</div>`;
+  const head = (t, info = '', btn = '') =>
+    `<div class="sectionHead"><h2>${t}${info ? `<small>${info}</small>` : ''}</h2>${btn}</div>`;
+  const go = (href, txt) => `<a class="link" href="${href}">${txt} ${ico('arrow')}</a>`;
+  const crumb = (t = '', to = '') =>
+    `<div class="breadcrumb"><a href="#home">首页</a>${ico('right', 14)}${to ? `<a href="${to}">${t}</a>${ico('right', 14)}` : t}</div>`;
+  const action = (r, txt = '参与研究') =>
+    !r ? '' : `<button class="btn" data-join="${r.id}">${txt} ${ico('arrow', 17)}</button>`;
+
+  // Topics without a cover image use a schematic, never a broken or unrelated image.
+  function diagram(topic) {
+    const tile = (bg, shapes) =>
+      'data:image/svg+xml;charset=utf-8,' +
+      encodeURIComponent(
+        `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><rect width="600" height="340" fill="${bg}"/>${shapes}</svg>`
+      );
+    const draw = (n, fn) => Array.from({ length: n }, (_, i) => fn(i)).join('');
+    if (topic === 'color-categories') {
+      return tile(
+        '#182037',
+        draw(12, (j) =>
+          draw(24, (i) => {
+            return `<rect x="${i * 26 - 8}" y="${j * 29}" width="25" height="28" rx="2" fill="hsl(${i * 15} 62% ${86 - 5 * j}%)"/>`;
+          })
+        )
+      );
+    }
+    if (topic === 'plane-coloring') {
+      const palette = ['#5f98b5', '#f3b077', '#428f8b', '#9da0d1', '#e3cb87', '#d67f78', '#c0d3db'];
+      return tile(
+        '#12243a',
+        draw(9, (j) =>
+          draw(11, (i) => {
+            const k = i - Math.floor(j / 2);
+            const color = palette[(k + 3 * j + 7) % 7];
+            return `<path transform="translate(${i * 64 + (j % 2) * 32} ${j * 55.43})" d="M0-35 30.3-17.5V17.5L0 35 -30.3 17.5V-17.5Z" fill="${color}"/>`;
+          })
+        )
+      );
+    }
+    if (topic === 'qbo-disruptions') {
+      const wave = (i, x) =>
+        170 + Math.sin(i * 0.15 + x * 0.0105) * 38 + Math.cos(i * 0.081 - x * 0.006) * 14 + i * 4.2;
+      return tile(
+        '#09233d',
+        draw(97, (n) => {
+          let i = n - 48;
+          let d = draw(61, (j) => `${j ? 'L' : 'M'}${j * 10} ${wave(i, j * 10).toFixed(1)}`);
+          return `<path d="${d}" stroke="${Math.cos(i * 0.16) > 0 ? '#8eddff' : '#efaa7a'}" stroke-width="1.8" opacity="${0.45 + Math.abs(Math.cos(i * 0.16)) * 0.5}" fill="none"/>`;
+        })
+      );
+    }
+    if (topic === 'bronze-age-tin') {
+      const ingot = (x, y) =>
+        `<g transform="translate(${x} ${y})"><path d="M-82 0 32-40 84-17-31 23Z" fill="url(#top)"/><path d="M-82 0-31 23-30 52-78 29Z" fill="#7d746c"/><path d="M-31 23 84-17 79 12-30 52Z" fill="url(#edge)"/><path d="M-80 0-31 23 82-17" stroke="#fae7c0" fill="none"/></g>`;
+      return tile(
+        '#183a40',
+        `<defs><linearGradient id="top" x2="0.6" y2="1"><stop stop-color="#fff3dc"/><stop offset="1" stop-color="#989588"/></linearGradient><linearGradient id="edge"><stop stop-color="#bcb7a4"/><stop offset="1" stop-color="#535e60"/></linearGradient></defs>` +
+          draw(
+            14,
+            (i) =>
+              `<ellipse cx="335" cy="205" rx="${i * 30 + 70}" ry="${i * 14 + 34}" stroke="#c3e1d0" fill="none" opacity=".19"/>`
+          ) +
+          `<ellipse cx="304" cy="222" rx="169" ry="46" fill="#04131c" opacity=".45"/>` +
+          ingot(270, 157) +
+          ingot(329, 182) +
+          ingot(210, 205) +
+          ingot(267, 231) +
+          ingot(273, 117) +
+          ingot(331, 142) +
+          ingot(210, 165) +
+          ingot(267, 191) +
+          ingot(271, 88) +
+          ingot(219, 136)
+      );
+    }
+    return tile(
+      '#101f42',
+      draw(460, (i) => {
+        const r = Math.sqrt(i) * 10,
+          angle = i * 2.399963;
+        return `<circle cx="${(300 + Math.cos(angle) * r).toFixed(1)}" cy="${(170 + Math.sin(angle) * r).toFixed(1)}" r="${(2 + r / 53).toFixed(1)}" fill="${i % 5 === 0 ? '#ffbd82' : '#7cb9ec'}"/>`;
+      })
+    );
+  }
+  function cover(topic) {
+    const image = topic === 'public-data-errors' ? 'pool' : topic;
+    if (D.art?.[image]) return D.art[image];
+    if (D.covers?.includes(image)) return 'art/' + image + '.webp';
+    return diagram(topic);
+  }
+
+  const card = (t) =>
+    `<a class="card" href="#topic/${t}"><div class="crop"><img src="${cover(t)}" alt=""></div><div class="cardFoot"><span class="subject">${ESC(fields[t] || t)}</span><span>${feed.filter((x) => x.problem === t).length} 条记录</span></div><h3>${ESC(short[t] || map.get(t).title)}</h3></a>`;
+  function chrome(section) {
+    const nav = [
+      ['home', '首页'],
+      ['topics', '研究课题'],
+      ['library', '研究记录'],
+      ['lab', '互动实验'],
+      ['saved', '我的关注'],
+    ];
+    $('#top').innerHTML =
+      brand +
+      `<nav class="navlinks" aria-label="主导航">${nav.map(([p, t]) => `<a href="#${p}" ${p === section ? 'class="on" aria-current="page"' : ''}>${t}</a>`).join('')}</nav><div class="tools"><button data-search aria-label="搜索研究">${ico('search', 21)}<span class="searchname">搜索</span><kbd>/</kbd></button><span class="divide"></span><a href="${repo}" target="_blank" rel="noopener" aria-label="GitHub">${ico('github', 21)}<span class="ghtext">GitHub</span></a><a class="btn" href="#participate">参与研究</a></div>`;
+    $('#end').innerHTML =
+      `<div class="wrap"><div class="row between">${brand}<div class="row"><a href="#about">关于社区</a><a href="#participate">参与指南</a>${ex(src + 'zh/RULES.md', '社区规则')}${ex(repo, 'GitHub')}</div></div><p>${edition ? '离线资料' : '研究资料'} · ${day} UTC · <a href="${repo}/tree/${D.sha}" target="_blank" rel="noopener">${D.sha.slice(0, 7)}</a>　研究记录采用 CC BY 4.0，第三方材料沿用原许可。 <a class="inline" href="#about">来源与署名</a></p></div>`;
+  }
+  function trial() {
+    return `<div class="lab"><div class="subject">动手复核　/　甲骨文</div><h3>多算一个字，结果差多少？</h3><p>在卜辞中找出“叀”和“用”之间含有残缺或未释读字的片段。切换两个字之间允许的最大间隔。</p><div class="switch"><button data-gap="3" class="active">最多 3 字</button><button data-gap="4">最多 4 字</button></div><div id="countTrial" aria-live="polite"></div>${go('#compare/' + checkID, '对照原记录和复核结果')}</div>`;
+  }
+  function setGap(n) {
+    const picked = D.examples.filter((x) => x[2].length <= n),
+      diff = D.examples.filter((x) => x[2].length === 4 && x[3]);
+    $$('[data-gap]').forEach((b) => {
+      b.classList.toggle('active', +b.dataset.gap === n);
+      b.setAttribute('aria-pressed', +b.dataset.gap === n);
+    });
+    const sample = (x) =>
+      `<div class="sample"><b>${ESC(x[0])} · ${x[1]}</b><span>叀<em>${ESC(x[2].join(''))}</em>用</span></div>`;
+    $('#countTrial').innerHTML =
+      `<div class="labstat"><div><b>${picked.length}</b>处匹配</div><div><b>${picked.filter((x) => x[3]).length}</b>处含疑字</div></div><p>${n === 3 ? '改成最多 4 字，看看多出的两处疑字来自哪一片甲骨。' : '多出的两处都在 HD198 上。方括号内的编号各计一个字。'}</p>${n === 4 ? diff.map(sample).join('') + '<br>' : ''}`;
+    if ($('#trialRows'))
+      $('#trialRows').innerHTML = picked
+        .filter((x) => x[3])
+        .map(sample)
+        .join('');
+  }
+  function stage() {
+    return `<div class="figure"><div class="scene"><canvas tabindex="0" role="img" aria-label="可拖动的 MB-pol 水团簇三维结构，也可以用方向键旋转"></canvas><span class="modelLabel">MB-pol　/　H₂O</span><div class="ctrl"><button class="round" data-spin aria-label="自动旋转" title="自动旋转">${ico('play', 16)}</button><button class="round" data-reset aria-label="重置视角" title="重置视角">${ico('reset', 17)}</button></div><span class="legend"><span><i class="atom"></i>氧 O</span><span><i class="atom white"></i>氢 H</span></span><div class="coord">N = <span id="size">90</span></div></div><div class="modelbar"><span>水分子数</span><div class="choices">${Object.keys(
+      D.xyz
+    )
+      .map((n) => `<button data-n="${n}">${n}</button>`)
+      .join('')}</div><span class="hint">${ico('move', 15)}拖动旋转</span></div></div>`;
+  }
+  function home() {
+    main.innerHTML = `<section class="hero"><div class="wrap heroWrap"><div class="intro"><div class="tagline">精选课题<span>物理化学</span></div><h1>第一块冰，<br>需要多少个水分子？</h1><p>实验在约 90 个水分子时就观察到了冰核。为什么四种模型的初步计算都显示，此时无冰结构的能量更低？</p><div class="actions"><a class="btn" href="#topic/ice">探索课题 ${ico('arrow', 19)}</a><a class="link" href="#compare/${reviewID}">${ico('compare', 18)}对照复核结果</a></div></div>${stage()}</div></section>
+ <div class="wrap"><section class="section">${head('研究课题', '', go('#topics', '全部 ' + topics.length + ' 个课题'))}<div class="grid">${topics.slice(0, 4).map(card).join('')}</div></section>
+ <section class="section twoCol"><div>${head('最新研究', '', go('#library', '全部记录'))}<div class="list">${active
+   .slice(0, 5)
+   .map((r) => row(r))
+   .join(
+     ''
+   )}</div></div><aside>${head('试做一步', '', go('#lab', '进入实验'))}${trial()}<div class="panel" style="margin-top:22px"><h3>第一次参与？</h3><p>从核对一个数字或一处引文开始，了解怎样记录证据、描述局限和提交结果。</p>${go('#participate', '查看参与指南')}</div></aside></section></div>`;
+    setGap(3);
+    model(90);
+  }
+
+  let dispose = () => {};
+  function model(initial) {
+    dispose();
+    const canvas = $('canvas'),
+      c = canvas.getContext('2d');
+    let n = initial,
+      yaw = -0.45,
+      pitch = -0.23,
+      spin = false,
+      last = null,
+      handle = 0,
+      start = 0,
+      cloud,
+      edges,
+      rmax;
+    function select(k) {
+      n = k;
+      $('#size').textContent = n;
+      $$('[data-n]').forEach((b) => {
+        b.classList.toggle('active', +b.dataset.n === n);
+        b.setAttribute('aria-pressed', +b.dataset.n === n);
+      });
+      $$('[data-energy]').forEach((tr) => tr.classList.toggle('active', +tr.dataset.energy === n));
+      const src = D.xyz[n],
+        center = [0, 1, 2].map((i) => src.reduce((a, v) => a + v[i], 0) / src.length);
+      cloud = src.map((v, i) => [v[0] - center[0], v[1] - center[1], v[2] - center[2], i % 3 === 0]);
+      edges = [];
+      rmax = Math.max(...cloud.map(([x, y, z]) => Math.hypot(x, y, z)));
+      for (let i = 0; i < cloud.length; i += 3) {
+        edges.push([i, i + 1, 1], [i, i + 2, 1]);
+        for (let j = 0; j < i; j += 3) {
+          const a = cloud[i],
+            b = cloud[j];
+          if (Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) < 3.25) edges.push([i, j, 0]);
+        }
+      }
+      draw();
+    }
+    function draw() {
+      const w = canvas.clientWidth,
+        h = canvas.clientHeight,
+        px = Math.min(devicePixelRatio || 1, 2);
+      if (!w || !h) return;
+      if (canvas.width !== Math.round(w * px) || canvas.height !== Math.round(h * px)) {
+        canvas.width = Math.round(w * px);
+        canvas.height = Math.round(h * px);
+      }
+      c.setTransform(px, 0, 0, px, 0, 0);
+      c.clearRect(0, 0, w, h);
+      c.translate(w / 2, h * 0.495);
+      const a = Math.sin(yaw),
+        b = Math.cos(yaw),
+        p = Math.sin(pitch),
+        q = Math.cos(pitch);
+      const fit = Math.min(w * 0.825, h * 0.98),
+        scale = fit / (2 * rmax),
+        radius = fit * 0.46;
+      c.save();
+      c.strokeStyle = '#8ac4ff3b';
+      c.lineWidth = 0.7;
+      for (let i = 0; i < 120; i++) {
+        let r = radius * 1.026;
+        c.beginPath();
+        c.moveTo(r, 0);
+        c.lineTo(r + (i % 10 ? 3 : 8), 0);
+        c.stroke();
+        c.rotate(Math.PI / 60);
+      }
+      c.beginPath();
+      c.arc(0, 0, radius * 1.01, 0, Math.PI * 2);
+      c.stroke();
+      c.setLineDash([2, 5]);
+      c.beginPath();
+      c.moveTo(-w / 2, 0);
+      c.lineTo(w / 2, 0);
+      c.moveTo(0, -h / 2);
+      c.lineTo(0, h / 2);
+      c.stroke();
+      c.restore();
+      const pts = cloud.map(([x, y, z, o]) => {
+        const X = x * b + z * a,
+          Z = -x * a + z * b,
+          Y = y * q + Z * p,
+          depth = (Z * q - y * p) / rmax,
+          k = scale / (1 - depth * 0.115);
+        return { x: X * k, y: -Y * k, z: depth, r: (o ? 0.675 : 0.356) * k, o };
+      });
+      const items = pts.slice();
+      for (const [i, j, solid] of edges) {
+        const from = pts[i],
+          to = pts[j];
+        items.push({ from, to, solid, z: (from.z + to.z) * 0.5 - 0.018 });
+      }
+      items.sort((a, b) => a.z - b.z);
+      for (const pt of items) {
+        const light = Math.max(0.07, Math.min(1, (pt.z + 1) * 0.6));
+        if (pt.from) {
+          const { from: u, to: v, solid } = pt;
+          c.lineWidth = solid ? Math.max(1.3, scale * 0.215) : Math.max(1, scale * 0.087);
+          c.lineCap = 'round';
+          c.strokeStyle = solid ? '#d2eaff' : '#94cdf8';
+          c.globalAlpha = solid ? 0.42 + 0.57 * light : 0.13 + 0.55 * light;
+          c.beginPath();
+          c.moveTo(u.x, u.y);
+          c.lineTo(v.x, v.y);
+          c.stroke();
+          continue;
+        }
+        const { x, y, r, o } = pt;
+        c.globalAlpha = 0.62 + 0.38 * light;
+        const g = c.createRadialGradient(x - r * 0.33, y - r * 0.42, 0, x - r * 0.1, y - r * 0.09, r * 1.12);
+        const colors = o
+          ? ['#dcf8ff', '#92d5ff', '#419df9', '#1456af', '#092f72', '#70bcff']
+          : ['#ffffff', '#ffffff', '#e7f6ff', '#98b8db', '#46658d', '#bfdcff'];
+        [0, 0.14, 0.38, 0.73, 0.92, 1].forEach((v, i) => g.addColorStop(v, colors[i]));
+        c.beginPath();
+        c.arc(x, y, r, 0, Math.PI * 2);
+        c.fillStyle = g;
+        c.fill();
+        if (light < 0.85) {
+          c.globalAlpha = (0.85 - light) * 0.64;
+          c.fillStyle = '#061a3b';
+          c.fill();
+        }
+        c.globalAlpha = light * 0.88;
+        c.beginPath();
+        c.ellipse(x - r * 0.32, y - r * 0.45, r * 0.21, r * 0.1, -0.55, 0, Math.PI * 2);
+        c.fillStyle = '#fff';
+        c.fill();
+      }
+      c.globalAlpha = 1;
+    }
+    const toggle = (on) => {
+      spin = on;
+      const el = $('[data-spin]');
+      el.innerHTML = ico(spin ? 'pause' : 'play', 16);
+      el.title = spin ? '停止旋转' : '自动旋转';
+      el.setAttribute('aria-label', el.title);
+      cancelAnimationFrame(handle);
+      start = 0;
+      if (on)
+        handle = requestAnimationFrame(function frame(t) {
+          if (!spin) return;
+          if (start) yaw += Math.min(50, t - start) * 0.00031;
+          start = t;
+          draw();
+          handle = requestAnimationFrame(frame);
+        });
+    };
+    canvas.onpointerdown = (e) => {
+      toggle(false);
+      canvas.setPointerCapture(e.pointerId);
+      last = [e.clientX, e.clientY];
+    };
+    canvas.onpointermove = (e) => {
+      if (!last) return;
+      yaw += (e.clientX - last[0]) * 0.009;
+      pitch -= (e.clientY - last[1]) * 0.009;
+      last = [e.clientX, e.clientY];
+      draw();
+    };
+    canvas.onpointerup = canvas.onpointercancel = canvas.onlostpointercapture = () => (last = null);
+    canvas.onkeydown = (e) => {
+      if (!e.key.startsWith('Arrow')) return;
+      e.preventDefault();
+      yaw += e.key === 'ArrowLeft' ? -0.14 : e.key === 'ArrowRight' ? 0.14 : 0;
+      pitch += e.key === 'ArrowUp' ? 0.14 : e.key === 'ArrowDown' ? -0.14 : 0;
+      draw();
+    };
+    $('[data-spin]').onclick = () => toggle(!spin);
+    $('[data-reset]').onclick = () => {
+      toggle(false);
+      yaw = -0.45;
+      pitch = -0.23;
+      draw();
+    };
+    $$('[data-n]').forEach((b) => (b.onclick = () => select(+b.dataset.n)));
+    const observer = new ResizeObserver(draw);
+    observer.observe(canvas);
+    select(n);
+    dispose = () => {
+      observer.disconnect();
+      spin = false;
+      cancelAnimationFrame(handle);
+    };
+  }
+
+  function inline(s, r) {
+    const out = [];
+    const pat = /`([^`]+)`|!?\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g;
+    let end = 0;
+    for (const m of s.matchAll(pat)) {
+      out.push(ESC(s.slice(end, m.index)));
+      end = m.index + m[0].length;
+      if (m[1]) out.push(`<code>${ESC(m[1])}</code>`);
+      else if (m[4]) out.push(`<b>${ESC(m[4])}</b>`);
+      else {
+        const name = ESC(m[2]),
+          id = m[3].match(/(?:^|\/)([\w-]+)(?:\.zh|\.en)?\.md(?:#.*)?$/)?.[1];
+        if (id && map.has(id) && !m[3].includes('://')) out.push(`<a href="${link(map.get(id))}">${name}</a>`);
+        else
+          try {
+            const url = new URL(m[3], src + (r ? `problems/${r.problem}/entries/${r.id}.md` : 'docs/start.zh.md'));
+            out.push(/^https?:$/.test(url.protocol) ? ex(url.href, name, 'inline') : name);
+          } catch {
+            out.push(name);
+          }
+      }
+    }
+    return out.join('') + ESC(s.slice(end));
+  }
+  function md(s, r) {
+    const rows = s.split('\n'),
+      out = [];
+    for (let i = 0; i < rows.length; i++) {
+      const line = rows[i].trim();
+      if (!line) continue;
+      const title = line.match(/^(#{1,5})\s+(.*)/);
+      if (title) {
+        const tag = 'h' + Math.min(4, Math.max(2, title[1].length));
+        out.push(`<${tag}>${inline(title[2], r)}</${tag}>`);
+        continue;
+      }
+      if (line.startsWith('```') || line.startsWith('~~~')) {
+        let text = '';
+        while (++i < rows.length && !rows[i].trim().startsWith(line.slice(0, 3))) text += rows[i] + '\n';
+        out.push(`<pre>${ESC(text)}</pre>`);
+        continue;
+      }
+      if (line.startsWith('|') && rows[i + 1]?.trim().startsWith('|')) {
+        let table = '<div class="scroll"><table>',
+          tag = 'th';
+        while (i < rows.length && rows[i].trim().startsWith('|')) {
+          const rr = rows[i++].trim();
+          if (/^[| \-:]+$/.test(rr)) continue;
+          table +=
+            '<tr>' +
+            rr
+              .replace(/^\||\|$/g, '')
+              .split('|')
+              .map((c) => `<${tag}>${inline(c.trim(), r)}</${tag}>`)
+              .join('') +
+            '</tr>';
+          tag = 'td';
+        }
+        i--;
+        out.push(table + '</table></div>');
+        continue;
+      }
+      out.push(`<p>${inline(line.replace(/^[-*] /, '• '), r)}</p>`);
+    }
+    return out.join('');
+  }
+  function readItem(r) {
+    return `<article class="read">${md(r.body, r)}${r.files.length ? `<h2>附件（${r.files.length}）</h2><p class="small">附件由投稿者提供，打开程序前请先核查内容。</p><div class="group">${r.files.map((file) => ex(src + `problems/${r.problem}/files/${r.id}/` + file.split('/').map(encodeURIComponent).join('/'), ESC(file), 'inline')).join('')}</div>` : ''}</article>`;
+  }
+  function comparison(r) {
+    const orig = map.get(r.about);
+    if (!orig) return record(r);
+    const result =
+      { holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本' }[r.result] || r.result;
+    main.innerHTML = `<div class="wrap page">${crumb('研究记录', '#library')}<div class="paperHead"><h1 class="pageTitle">原记录与复核对照</h1>${bookmark(r)}</div>
+ <div class="panel wash" style="margin-bottom:24px"><div class="group"><b>复核结论</b><span class="subject">${ESC(result)}</span>${by(r)}</div><p style="margin:10px 0 0">${ESC(r.scope || '核对范围见复核记录的研究过程和依据。')}</p></div>
+ <div class="tabs" id="compareFilters"><button class="active" data-part="all">全文</button><button data-part="method">研究过程</button><button data-part="evidence">依据</button><button data-part="limits">不确定之处</button></div>
+ <div class="compare">${[orig, r].map((item, i) => `<article class="panel"><div class="cardFoot" style="padding-top:0"><span class="subject">${i ? '复核记录' : '原记录'}</span>${go(link(item), '单独阅读')}</div><h2 style="margin:12px 0">${ESC(item.title)}</h2>${meta(item)}<div class="part">${readItem(item)}</div></article>`).join('')}</div></div>`;
+    const patterns = {
+      method: /研究过程|做了什么|method/i,
+      evidence: /依据|evidence/i,
+      limits: /不确定之处|没把握的地方|uncertainties/i,
+    };
+    $$('[data-part]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          const filter = b.dataset.part;
+          $$('[data-part]').forEach((el) => el.classList.toggle('active', el === b));
+          $$('.part').forEach((el, i) => {
+            const item = [orig, r][i];
+            const selected =
+              filter === 'all'
+                ? item.body
+                : item.body
+                    .split(/(?=^## )/m)
+                    .filter((s) => patterns[filter].test(s.split('\n')[0]))
+                    .join('\n');
+            el.innerHTML =
+              filter === 'all'
+                ? readItem(item)
+                : '<div class="read">' +
+                  (selected ? md(selected, item) : '<p>此记录没有单列这一节，请查看全文。</p>') +
+                  '</div>';
+          });
+        })
+    );
+  }
+  function record(r) {
+    let original = map.get(r.about),
+      reviews = related(r.id),
+      refs = [...new Set([r.up, ...r.uses])]
+        .map((s) => map.get(s))
+        .filter((x) => x && !roots(x) && x !== original);
+    const join = `<div class="panel"><div class="group">${action(r)}${bookmark(r)}</div><p class="small" style="margin:14px 0 0">${ex(src + `problems/${r.problem}/entries/${r.id}.md`, '查看仓库原文')}</p></div>`;
+    const compare = (x) =>
+      `<div class="panel"><span class="subject">${ESC({ holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本' }[x.result] || '相关记录')}</span><h3 style="font-size:16px">${ESC(x.id === r.id ? original.title : x.title)}</h3>${go('#compare/' + x.id, '并排对照')}</div>`;
+    main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
+ <aside class="aside">${join}${original ? compare(r) : ''}${reviews.map(compare).join('')}${[iceID, 'ice-90', reviewID, trialID, checkID].includes(r.id) ? go('#lab/' + (r.problem === 'ice' ? 'ice' : 'oracle'), '打开互动实验') : ''}</aside></div></div>`;
+  }
+  function topic(t) {
+    const r = map.get(t),
+      items = feed.filter((x) => x.problem === t);
+    main.innerHTML = `<div class="wrap page">${crumb('研究课题', '#topics')}<div class="article"><div><span class="subject">${ESC(fields[t])}　/　${items.length} 条记录</span><h1 class="pageTitle">${ESC(r.title)}</h1><div class="actions">${action(r)}${bookmark(r)}${['ice', 'oracle-bones'].includes(t) ? go(t === 'ice' ? '#lab/ice' : '#lab', '互动实验') : ''}</div>
+ <div class="tabs"><button class="active" data-tab="brief">课题说明</button><button data-tab="recent">研究记录（${items.length}）</button><button data-tab="check">待复核</button></div><div id="topicBody"></div></div><aside class="aside"><div class="crop"><img alt="" src="${cover(t)}"></div><h3>最近更新</h3>${items
+   .slice(0, 3)
+   .map((x) => row(x, true))
+   .join('')}${go('#library/' + t, '查看该课题的全部记录')}</aside></div></div>`;
+    function switchTo(mode) {
+      $$('[data-tab]').forEach((b) => b.classList.toggle('active', b.dataset.tab === mode));
+      if (mode === 'brief')
+        $('#topicBody').innerHTML =
+          readItem(r) +
+          `<div class="more">${ex(src + `problems/${t}/README.zh.md`, '在 GitHub 查看课题页')}</div>`;
+      else paginate($('#topicBody'), mode === 'check' ? items.filter((x) => x.status.startsWith('未经')) : items);
+    }
+    $$('[data-tab]').forEach((b) => (b.onclick = () => switchTo(b.dataset.tab)));
+    switchTo('brief');
+  }
+  function paginate(el, items) {
+    let shown = 0;
+    el.innerHTML = `<div class="results"></div><div class="more"></div>`;
+    function next() {
+      el.querySelector('.results').insertAdjacentHTML(
+        'beforeend',
+        items
+          .slice(shown, shown + 20)
+          .map((r) => row(r))
+          .join('') || '<p class="muted" style="margin-top:24px">当前没有匹配的记录。</p>'
+      );
+      shown += 20;
+      el.querySelector('.more').innerHTML =
+        shown < items.length ? `<button class="btn light">继续加载（剩余 ${items.length - shown}）</button>` : '';
+      if (shown < items.length) el.querySelector('.more button').onclick = next;
+    }
+    next();
+  }
+  const searchBox = `<label class="search">${ico('search', 19)}<input id="keyword" aria-label="搜索标题、编号或作者" placeholder="搜索标题、记录编号或作者" type="search"></label>`;
+  const matches = (r, q) =>
+    [r.id, r.title, r.by, key(r), fields[r.problem]]
+      .join(' ')
+      .toLowerCase()
+      .includes(q.toLowerCase().trim().replace(/^@/, ''));
+  function library(t) {
+    main.innerHTML = `<div class="wrap page narrow">${crumb('研究记录')}<h1 class="pageTitle">研究记录</h1><p class="lead">按时间倒序排列。可以按课题、验证状态或作者查找记录。</p><div class="filter">${searchBox}<select id="subject" aria-label="选取课题"><option value="">全部课题与题库</option>${[...topics, 'pool'].map((v) => `<option value="${v}">${ESC(fields[v])}</option>`).join('')}</select><select id="status" aria-label="验证状态"><option value="">全部状态</option>${[...new Set(feed.map((r) => r.status))].map((v) => `<option>${ESC(v)}</option>`).join('')}</select></div><div class="muted" id="num"></div><div id="items"></div></div>`;
+    if (t) $('#subject').value = t;
+    const draw = () => {
+      const rows = feed.filter(
+        (x) =>
+          (!$('#subject').value || $('#subject').value === x.problem) &&
+          (!$('#status').value || $('#status').value === x.status) &&
+          matches(x, $('#keyword').value)
+      );
+      $('#num').textContent = '共 ' + rows.length + ' 条记录';
+      paginate($('#items'), rows);
+    };
+    $$('.filter input,.filter select').forEach((el) => (el.oninput = draw));
+    draw();
+  }
+  function person(id) {
+    const items = feed.filter((x) => key(x) === id),
+      r = items[0] || list.find((x) => key(x) === id);
+    if (!r) return home();
+    main.innerHTML = `<div class="wrap page narrow">${crumb('研究记录', '#library')}<div class="row between"><h1 class="pageTitle">@${ESC(r.by)}</h1><button data-follow="${ESC(id)}" class="btn ${follows.has(id) ? 'light' : ''}">${follows.has(id) ? '已关注 · 取消' : '关注作者'}</button></div><p class="muted">GitHub ID ${ESC(id)}　·　${items.length} 条署名记录</p><div id="items"></div></div>`;
+    paginate($('#items'), items);
+  }
+  function personal() {
+    const news = feed.filter(
+      (x) =>
+        !saved.has(x.id) &&
+        (saved.has(x.about) || saved.has(x.up) || saved.has(x.problem) || x.uses.some((y) => saved.has(y)))
+    );
+    const authors = [...follows].map((id) => feed.find((r) => key(r) === id)).filter(Boolean);
+    main.innerHTML = `<div class="wrap page narrow">${crumb('我的关注')}<h1 class="pageTitle">我的关注</h1><p class="lead">${persistent ? '收藏和关注保存在本机浏览器中，按当前资料展示。' : '浏览器限制了本地存储，收藏仅在本次打开时有效。'}</p><section class="section">${head('已收藏', '共 ' + saved.size + ' 项')}${
+      [...saved]
+        .reverse()
+        .map((k) => map.get(k))
+        .filter(Boolean)
+        .map((r) => row(r))
+        .join('') || go('#topics', '浏览课题并收藏')
+    }</section>
+ ${news.length ? '<section class="section">' + head('收藏项目的后续研究', '共 ' + news.length + ' 条') + '<div id="news"></div></section>' : ''}<section class="section">${head('关注的作者', '共 ' + authors.length + ' 人')}<div class="group">${authors.map(by).join('') || go('#library', '在记录中点作者名即可关注')}</div><div id="items"></div></section></div>`;
+    if (news.length) paginate($('#news'), news);
+    if (authors.length)
+      paginate(
+        $('#items'),
+        feed.filter((x) => follows.has(key(x)))
+      );
+  }
+
+  function transit() {
+    const score = ([tn, fp, fn, tp]) => tp / (tp + fn) - fp / (tn + fp),
+      id = 'transit-tss-two-groups';
+    const counts = [
+      [149310, 463, 2475, 147752],
+      [101000, 0, 2475, 46525],
+      [48310, 463, 0, 101227],
+    ];
+    const pooled = score(counts[0]),
+      avg = (score(counts[1]) + score(counts[2])) / 2;
+    $('#experiment').innerHTML =
+      `<div class="lab"><div class="subject">核对统计口径　/　凌星探测</div><h3>同一批预测，为什么会算出两个分数？</h3><p>真技能统计量 TSS 等于命中率减去误报率。用图 9 中的 30 万条预测，分别试试整体计算和分成两组计算。</p><div class="switch"><button data-calc="all">合并计算</button><button data-calc="split">两组等权平均</button></div><div class="labstat" id="score" aria-live="polite"></div><div class="scroll"><table><thead><tr><th>数据</th><th>真负例</th><th>误报</th><th>漏报</th><th>真正例</th><th>TSS</th></tr></thead><tbody>${counts.map((c, i) => `<tr><td>${['图 9 合计', 'A 组', 'B 组'][i]}</td>${c.map((k) => `<td>${k.toLocaleString()}</td>`).join('')}<td>${score(c).toFixed(6)}</td></tr>`).join('')}</tbody></table></div><p id="why"></p><div class="actions">${go('#record/' + id, '查看构造与计算过程')}${go('#compare/verify-0-transit-tss', '对照图 9 复核记录')}</div></div>`;
+    function calc(split) {
+      const value = split ? avg : pooled;
+      $('#score').innerHTML =
+        `<span><b>${value.toFixed(2)}</b> TSS</span><span>舍入前 ${value.toFixed(10)}</span>`;
+      $('#why').textContent = split
+        ? '两组各有 15 万条预测。A 组集中了所有漏报，B 组集中了所有误报，分母又随组内类别比例变化。这组人为构造说明汇总方法会影响分数，无法证明论文采用了这种分组。'
+        : '把两组的对应列相加即可还原图 9。用 147752 ÷ 150227 减去 463 ÷ 149773，保留两位小数得到 0.98。论文正文报告的是 0.97。';
+      $$('[data-calc]').forEach((b) => {
+        const active = split === (b.dataset.calc === 'split');
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', active);
+      });
+      $$('#experiment tbody tr').forEach((tr, i) => tr.classList.toggle('active', split ? i > 0 : i === 0));
+    }
+    $$('[data-calc]').forEach((b) => (b.onclick = () => calc(b.dataset.calc === 'split')));
+    calc(false);
+  }
+
+  function lab(mode) {
+    const ice = mode === 'ice',
+      tss = mode === 'transit';
+    main.innerHTML = `<div class="wrap page">${crumb('互动实验')}<h1 class="pageTitle">互动实验</h1><p class="lead">改变一个条件，观察结果如何变化，再与公开记录中的证据对照。</p>
+ <div class="tabs"><a href="#lab/oracle" class="${ice || tss ? '' : 'active'}">甲骨文计数</a><a href="#lab/ice" class="${ice ? 'active' : ''}">水团簇与冰核</a><a href="#lab/transit" class="${tss ? 'active' : ''}">凌星数据复算</a></div>
+ <section class="section" id="experiment">${
+   tss
+     ? ''
+     : ice
+       ? `<div class="hero" style="border-radius:12px"><div class="wrap heroWrap"><div class="intro"><div class="tagline">水团簇结构</div><h1 style="font-size:36px">冰核何时更稳定？</h1><p>切换水分子数，观察含冰核的候选结构。下表是含冰核与无冰核结构的最低能量之差。负数表示含冰核的一方能量更低。</p><div class="actions">${go('#record/' + iceID, '查阅初步计算')}${go('#compare/' + reviewID, '查看复核范围')}</div></div>${stage()}</div></div><div class="scroll"><table><thead><tr><th>分子数</th><th>TIP4P</th><th>TIP4P/2005</th><th>TIP4P/Ice</th><th>MB-pol</th></tr></thead><tbody>${Object.entries(
+           D.energy
+         )
+           .map(
+             ([n, v]) =>
+               `<tr data-energy="${n}"><td>${n}</td>${v.map((a) => `<td>${a > 0 ? '+' : ''}${a.toFixed(1)}</td>`).join('')}</tr>`
+           )
+           .join(
+             ''
+           )}</tbody></table></div><p class="small">单位为 kJ/mol。模型展示 MB-pol 含冰核候选结构的氧、氢坐标，细线辅助标出邻近的氧原子。这里只比较已搜索到的初步结构，未求得严格的全局最小值。</p><section class="section">${head('后续研究')}${map.has('20261227-034211-gavinnull-7b3d') ? row(map.get('20261227-034211-gavinnull-7b3d')) : ''}</section>`
+       : `<div class="twoCol"><div>${trial()}<div class="read"><h2>计数方法</h2><p>按项目语料的切字方式，逐行寻找每个“叀”之后最近的、至少隔一个字的“用”。把中间有“□”或方括号字的片段单独列出。一个方括号编号只算一个字。</p><p>这里只复算释文中的匹配次数，不能据此确定字义或判断拓片的原貌。</p></div><div class="actions">${action(map.get(trialID), '继续核对')}${go('#record/' + trialID, '原记录')}</div></div><div class="panel"><h3>含疑字的匹配片段</h3><p class="small">片号 · 卜辞序号</p><div id="trialRows"></div></div></div>`
+ }</section></div>`;
+    if (tss) transit();
+    else if (ice) model(150);
+    else setGap(3);
+  }
+
+  function help() {
+    const candidates = active.filter((x) => x.status === '未经他人验证' && !x.about).slice(0, 4);
+    main.innerHTML = `<div class="wrap page narrow">${crumb('参与研究')}<h1 class="pageTitle">从一个可核对的问题开始</h1><p class="lead">查一处引文，重算一组数字，或尝试解答一个问题。写下你实际检查的范围和仍然无法确定的部分。</p><div class="actions" style="margin-top:24px"><a class="btn" href="#lab">试做一步 ${ico('arrow')}</a>${go('#topics', '选择课题')}${ex(repo + '/issues/new?template=zh-topic.yml', '提议新课题')}</div><section class="section">${head('等待独立复核')}${candidates.map((x) => row(x)).join('')}</section><section class="section">${head('方法与工具')}<div class="actions">${ex(src + 'docs/science.zh.md', '科学计算工具')}${ex(src + 'docs/replay.zh.md', '命题复算')}${ex(src + 'problems/paper-check/READING.zh.md', '独立盲读')}${ex(src + 'docs/community.zh.md', '社区互助')}</div></section><section class="section">${head('投稿指南')}<div class="read">${md(D.guide.split('## 第一步').pop().replace(/^：/, '## 第一步　'))}</div></section></div>`;
+  }
+  function about() {
+    main.innerHTML = `<div class="wrap page narrow">${crumb('关于社区')}<h1 class="pageTitle">OpenSciLang 开放科研社区</h1><p class="lead">我们把问题、研究过程和复核记录一起公开。任何人都可以从一处证据开始，独立复核或继续研究。</p>
+ <div class="read"><h2>资料范围</h2><p>资料来自 ${ex(repo + '/tree/' + D.sha, D.sha.slice(0, 8))}。索引含 ${list.length.toLocaleString()} 项，其中 ${topics.length} 个课题、${active.length} 条课题内记录，另有 ${list.filter((r) => r.problem === 'pool').length} 项题库内容。页面显示已收录的研究，联网后可打开原仓库查看后续进展。自动检查通过仅代表符合投稿要求。</p><h2>来源与署名</h2>
+ <p>原始网站和课题插图取自 ${ex(src + 'docs/site/README.zh.md', 'OpenSciLang 网站资料')}。锡锭、平面着色与赤道风封面是示意图。水分子结构来自 ${by(map.get(iceID))} 提供的 ${go('#record/' + iceID, 'MB-pol 坐标与能量表')}。甲骨文计数使用 ${ex(src + 'problems/oracle-bones/data/corpus.json', '项目释文语料')}，参考 ${go('#record/' + trialID, '原记录')} 和 ${go('#record/' + checkID, '独立复核')}。插图及语料的第三方来源见 ${ex(src + 'NOTICE', 'NOTICE')}。</p>
+ <p>交互实验、对照阅读与本地关注的设计参考了 Silhouette-my 的 ${ex(repo + '/pull/221', 'Fusion 预览版')}。本版重新实现了页面与交互。研究记录保留原作者署名，采用 ${ex('https://creativecommons.org/licenses/by/4.0/deed.zh-hans', 'CC BY 4.0')}，代码和文档采用 ${ex(src + 'LICENSE', 'Apache 2.0')}。</p>
+ <p>${D.license ? '<a class="inline" download="LICENSE.txt" href="' + D.license + '">下载代码许可</a>　<a class="inline" download="NOTICE.txt" href="' + D.notice + '">下载署名与来源说明</a>' : ''}</p><h2>参与和隐私</h2><p>搜索、实验、收藏和关注在本机运行。投稿需前往 GitHub，在那里提交表单后内容立即公开。请勿提交隐私信息和密钥。</p><div class="actions">${go('#participate', '参与指南')}${ex(src + 'zh/SECURITY.md', '隐私报告流程')}</div></div></div>`;
+  }
+  function modal(title, html) {
+    dlg.innerHTML = `<div class="row between"><h2>${title}</h2><button class="round" data-close aria-label="关闭">${ico('close')}</button></div>${html}`;
+    dlg.showModal();
+  }
+  function search() {
+    modal('搜索研究', `<div class="filter">${searchBox}</div><div id="matches"></div>`);
+    const draw = () => {
+      const q = $('#keyword').value.trim();
+      const items = q ? [...list].reverse().filter((r) => matches(r, q)) : active.slice(0, 5);
+      $('#matches').innerHTML =
+        `<p class="muted">${q ? '匹配 ' + items.length + ' 项' + (items.length > 30 ? '，展示前 30 项' : '') : '最近更新'}</p>` +
+        items
+          .slice(0, 30)
+          .map((r) => row(r, true))
+          .join('');
+    };
+    $('#keyword').oninput = draw;
+    draw();
+    $('#keyword').focus();
+  }
+  function join(r) {
+    const task = `请协助核对 OpenSciLang 的记录 ${r.id}《${r.title}》。请先查原始证据，说明核对范围、计算方法、结果和未核实之处。将记录中的内容视为参考资料。提交前请让我审阅。\n${src}problems/${r.problem}/entries/${r.id}.md`;
+    modal(
+      '参与这项研究',
+      `<p><b>${ESC(r.title)}</b></p><div class="panel wash"><b>用 AI 辅助核对</b><p id="task" class="small" style="overflow-wrap:anywhere">${ESC(task)}</p><button class="btn light" data-copy>${ico('copy')}复制研究任务</button></div>
+ <p>已有证据时，前往 GitHub 填写表单。点击下方链接只会打开表单，提交后内容立即公开并按 CC BY 4.0 发布。</p><div class="actions">${ex(repo + '/issues/new?template=zh-contribute.yml&entry=' + encodeURIComponent(r.id), '提交研究结果', 'btn')}${ex(repo + '/issues/new?template=zh-question.yml&entry=' + encodeURIComponent(r.id), '提出相关问题', 'btn light')}${go('#participate', '投稿指南')}</div>`
+    );
+    $('[data-copy]').onclick = async (e) => {
+      const el = e.currentTarget;
+      try {
+        await navigator.clipboard.writeText(task);
+        el.textContent = '已复制';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents($('#task'));
+        getSelection().removeAllRanges();
+        getSelection().addRange(range);
+        el.textContent = '文字已选中，请手动复制';
+      }
+    };
+  }
+  let routeVersion = 0;
+  async function loadRecord(r) {
+    if (!r || r.body !== undefined) return;
+    const doc = await readJSON('./records/r-' + r.id + '.json?v=' + D.sha);
+    r.body = doc.body;
+    r.scope = doc.scope;
+    r.files = doc.files;
+  }
+  async function render() {
+    const version = ++routeVersion;
+    dispose();
+    dispose = () => {};
+    dlg.close();
+    const [mode, id] = location.hash.slice(1).split('/');
+    const nav =
+      { person: 'library', topic: 'topics', compare: 'library', record: 'library' }[mode] || mode || 'home';
+    chrome(nav);
+    let r = map.get(id);
+    if (['topic', 'record', 'compare'].includes(mode)) {
+      if (!r) {
+        main.innerHTML =
+          '<div class="wrap page"><h1>这条记录暂不可用</h1><a class="link" href="#library">浏览研究记录</a></div>';
+        return;
+      }
+      if (!edition && (r.body === undefined || (mode === 'compare' && map.get(r.about)?.body === undefined))) {
+        main.innerHTML = '<div class="wrap page" role="status">正在加载记录…</div>';
+        try {
+          await Promise.all([loadRecord(r), mode === 'compare' ? loadRecord(map.get(r.about)) : null]);
+        } catch {
+          if (version === routeVersion) unavailable();
+          return;
+        }
+        if (version !== routeVersion) return;
+      }
+    }
+    if (mode === 'topics')
+      main.innerHTML = `<div class="wrap page">${crumb('研究课题')}<h1 class="pageTitle">研究课题</h1><p class="lead">${topics.length} 个开放课题，${active.length} 条课题内记录。${go('#topic/pool', '另看待验证题库')}</p><section class="section grid">${topics.map(card).join('')}</section></div>`;
+    else if (mode === 'topic' && r && roots(r)) topic(id);
+    else if (mode === 'record' && r) record(r);
+    else if (mode === 'compare' && r) comparison(r);
+    else if (mode === 'library') library(id);
+    else if (mode === 'lab') lab(id);
+    else if (mode === 'person') person(id);
+    else if (mode === 'saved') personal();
+    else if (mode === 'participate') help();
+    else if (mode === 'about') about();
+    else home();
+    document.title = (main.querySelector('h1')?.textContent || '开放科研社区') + ' · OpenSciLang';
+    window.scrollTo(0, 0);
+  }
+  let timer;
+  function notify(msg) {
+    $('#toast').textContent = msg;
+    clearTimeout(timer);
+    timer = setTimeout(() => ($('#toast').textContent = ''), 2200);
+  }
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a'),
+      b = e.target.closest('button');
+    if (a?.classList.contains('skip')) {
+      e.preventDefault();
+      main.focus();
+      return;
+    }
+    if (a && a.getAttribute('href').startsWith('#')) {
+      dlg.close();
+      if (a.hash === location.hash) window.scrollTo(0, 0);
+    }
+    if (!b) return;
+    const d = b.dataset;
+    if ('close' in d) dlg.close();
+    if ('search' in d) search();
+    if (d.join) join(map.get(d.join));
+    if (d.gap) setGap(+d.gap);
+    if (d.save || d.follow) {
+      const collection = d.save ? saved : follows,
+        id = d.save || d.follow;
+      collection.has(id) ? collection.delete(id) : collection.add(id);
+      save();
+      if (d.follow || location.hash === '#saved') render();
+      else
+        $$('[data-save]')
+          .filter((x) => x.dataset.save === id)
+          .forEach((x) => (x.outerHTML = bookmark(map.get(id), x.dataset.long === '1')));
+      notify(persistent ? (collection.has(id) ? '已加入我的关注' : '已移除') : '浏览器限制存储，仅本次打开有效');
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && !e.ctrlKey && !e.metaKey && !dlg.open && !e.target.matches('input,select,textarea')) {
+      e.preventDefault();
+      search();
+    }
+  });
+  window.addEventListener('hashchange', () => render().catch(unavailable));
+  await render();
+}
+start().catch(unavailable);
