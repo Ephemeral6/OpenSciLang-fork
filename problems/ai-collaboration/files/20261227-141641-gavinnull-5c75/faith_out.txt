@@ -1,0 +1,46 @@
+20261226-060834-gavinnull-0d06     I04 M14 ratio=0.9902 len 3872/3870 long-diffs=1
+   their-only: 标题：表4偏差稀释与附录A多数问题成立，所谓1000倍摩尔质量错误只是单位换算
+20261226-061210-gavinnull-8b6e     I14 M01 ratio=0.9915 len 4460/4458 long-diffs=1
+   their-only: 标题：IORS海平面论文复核：收支与图表矛盾成立，Taylor结论依赖配对样本
+20261226-061604-gavinnull-06b6     I23 M24 ratio=0.9859 len 2555/2553 long-diffs=1
+   their-only: 标题：表2印刷列序与表4不相容，互换两列最吻合，但冬季谷物峰值数应为7/8
+20261226-063733-gavinnull-7084     I17 M16 ratio=0.9842 len 2475/2473 long-diffs=1
+   their-only: 标题：四片中三片的位置读法属实，H7007可能是交战地点；9条中战争卜辞4到8条
+20261226-072813-gavinnull-9f3b     I24 M03 ratio=0.9935 len 6640/6638 long-diffs=1
+   their-only: 标题：HCC的MDT单位与参数缩放错误可复现但影响有限，FortDenison归因未证实
+20261226-072815-gavinnull-43d4     I10 M05 ratio=0.9904 len 5132/5112 long-diffs=1
+   their-only: 标题：按原文t检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著
+20261226-091848-gavinnull-18ab     I02 M17 ratio=0.9856 len 3456/3435 long-diffs=1
+   their-only: 标题：BHE6数值复算一致，但BHE5、7也有偏差，不能据此区分额定功率与实测均值
+20261226-092155-gavinnull-f04d     I09 M07 ratio=0.9929 len 5185/5183 long-diffs=1
+   their-only: 标题：图8的西北地中海通量距平约96Wm⁻²，正文写125；多数表文矛盾成立
+20261226-092426-gavinnull-538d     I19 M15 ratio=0.9936 len 5695/5694 long-diffs=1
+   their-only: 标题：Tam等（2026）复核大多成立，但3.1.3节的诊断与图中读数相反
+20261226-092808-gavinnull-67d5     I18 M18 ratio=0.9929 len 5911/5909 long-diffs=1
+   their-only: 标题：r2021存档的多数结论可复现，Unteraar“109行全部约9.5倍”不成立
+20261226-093644-gavinnull-fc72     I07 M06 ratio=0.9941 len 6621/6619 long-diffs=1
+   their-only: 标题：KGNLNN复核大多可复现，测试数据改变合并土壤水分归一化的站点为4/20
+20261226-151758-ephemeral6-767b    I15 M04 ratio=0.9808 len 2774/2752 long-diffs=1
+   their-only: 标题：部分一致：算例和Koelemeijer、Lau引文无误，Richards部分未核对
+20261226-151900-ephemeral6-cb6f    I06 M23 ratio=0.9749 len 2756/2693 long-diffs=2
+   their-only: 标题：部分一致：独立求解器重算3个模态，底部100km密度权重同样远低于1/4
+   their-only: deepmantlestoneleykernelweights
+20261226-152216-ephemeral6-0125    I03 M13 ratio=0.9779 len 2086/2023 long-diffs=1
+   their-only: 标题：下界−9.131675567经独立精确复算成立（已证明），Lean编译未复现
+20261226-152217-ephemeral6-bff3    I16 M19 ratio=0.9877 len 3834/3806 long-diffs=1
+   their-only: 标题：两点法上限对所有正定H成立的证明复核无误，Lean部分未复现
+20261226-152218-ephemeral6-abff    I22 M20 ratio=0.9782 len 2087/2092 long-diffs=1
+   their-only: 标题：数值复核：谐波常数约5.468，小超胞未见违反12.5%局部界者，严格证明未复核
+20261226-173413-ephemeral6-83f5    I12 M22 ratio=0.9908 len 3516/3515 long-diffs=1
+   their-only: 标题：SH截止频率复算一致，但图6的波速1.94km/s与表1不符
+20261226-181357-ephemeral6-48cb    I08 M12 ratio=0.9858 len 3423/3404 long-diffs=1
+   their-only: 标题：部分一致：图8确用干态1.60，高于图4全部砂样；但图4该段最高为0.53
+deep-mantle-table-audit            I05 M25 ratio=0.9925 len 6187/6178 long-diffs=1
+   their-only: 标题：两层算例可复现，底层成分增密达0.8%的有12组，两区净密度异常可异号
+kmec-bottom-balance                I13 M21 ratio=0.9959 len 9405/9386 long-diffs=1
+   their-only: 标题：Kmec等图4的末行收支能解释储水差额，排水机制仍待确认
+pig-pressure-power                 I21 M08 ratio=0.9812 len 2218/2201 long-diffs=1
+   their-only: 标题：松岛冰川零有效压力模型的排名确实反转，图S23对应24.02%
+verify-7-pv-yield                  I11 M09 ratio=0.9615 len 1594/1574 long-diffs=1
+   their-only: redid核对表4全部18行的变量方向及原记录摘要与附件的分歧，另复算两组配置在两个给定点的缩放误差
+min ratio 0.9615
