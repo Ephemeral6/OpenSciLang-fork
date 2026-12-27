@@ -1,0 +1,51 @@
+## Paper read
+I read Johansson, Tasnádi, Ektarawong, Rosen and Alling, "The effect of strain and pressure on the electron-phonon coupling and superconductivity in MgB2: Benchmark of theoretical methodologies and outlook for nanostructure design", J. Appl. Phys. 131, 063902 (2022), DOI 10.1063/5.0078765. This is the published version: open access, an Editor's Pick, published 2022-02-08. I read the AIP full-text HTML at https://aipp.silverchair-cdn.com/article-minimal/2836382, which is where https://pubs.aip.org/jap/article/131/6/063902/2836382 redirects. I parsed the MathML myself to get Eqs. (3), (4) and (7). The HTML has no page numbers, so I cite equations, sections and figures. I did not look at any community records or reviews before this first answer. I wrote nothing into the repo, claimed nothing and posted nothing. A local copy of the HTML is at [已删除本机路径].
+
+## Claim 1 (main): Kohn-anomaly estimate T_δ = 36.4 K from ⟨δ⟩ = 14.12 meV (Sec. III.B, Eqs. 3–4, Fig. 3)
+- **Inputs from the text:**
+  - Eq. (3) is δ = (nN/Z)·(k_B T_δ/2). The MathML numerator is the group `<mrow>n N</mrow>` and the denominator is Z.
+  - n = 3 degrees of freedom per atom, N = 3 atoms per cell, Z = 1. That reduces Eq. (3) to Eq. (4), T_δ = 2δ/(9k_B).
+  - ⟨δ⟩ = 14.12 meV, averaged over all directions and both phonon methods: finite displacements (FD) and DFPT.
+- **Recomputed with k_B = 8.617333×10⁻⁵ eV/K:** T_δ = 2(0.01412)/(9k_B) = **36.41 K**, which matches 36.4 K.
+- **Internal cross-check against the text:**
+  - "FD overestimates by just 2.54 K and DFPT underestimates by 7.70 K" relative to 39 K gives 41.54 K and 31.30 K. The Conclusion states the same two values.
+  - Their mean is 36.42 K, consistent with 36.4 K.
+  - Inverting Eq. (4) gives δ_FD = 16.11 meV and δ_DFPT = 12.14 meV, whose mean is 14.12 meV. All of this is self-consistent.
+- **Under tension:** at −20 GPa the paper gives T_δ = 77.39 K (FD) and 79.48 K (DFPT). These imply δ = 30.0 and 30.8 meV. I could not compare these to anything, because the per-direction δ values exist only in Figs. 2(c) and 3.
+- **Possible misreading I checked:** taking Eq. (3) as n/(NZ) would give T_δ = 2δ/k_B ≈ 328 K, which contradicts Eq. (4). The printed equation is unambiguous, so this is not an issue.
+- **Verdict:** the arithmetic is correct. This only verifies the arithmetic. It does not validate the physics: the equipartition link between anomaly depth and Tc is an empirical correlation the authors take from Refs. 9–10.
+
+## Claim 2 (side check): gap estimate Δ ≈ 0.39δ ≈ 5.51 meV
+- The paper uses 2Δ = 3.50 k_B Tc (BCS, Ref. 53) with Tc → T_δ, which gives Δ = (3.5/9)δ = 0.3889δ.
+- With δ = 14.12 meV, that is **Δ = 5.49 meV**. The stated 5.51 meV comes from first rounding the factor to 0.39 (0.39 × 14.12 = 5.507).
+- The difference is 0.02 meV, far below the ±0.5 meV uncertainty of the σ-band gap they compare against (6.5 ± 0.5 meV, Souma et al., Ref. 54). This is a rounding artifact, not an error.
+
+## Claim 3 (worth reporting): the two isotropic McMillan–Allen–Dynes Tc values (Sec. III.C, Eq. 7, Fig. 6) cannot both be reproduced
+- **Eq. (7) as printed:** Tc = (ω_log/1.2)·exp[−1.04(1+λ)/(λ(1−0.62μ*)−μ*)]. Its denominator is algebraically identical to the standard λ − μ*(1+0.62λ), so the formula is fine.
+- **Inputs from the text:** QE λ = 0.649 at ambient pressure; Tc = 9.45 K at μ* = 0.16; Tc = 38.7 K at μ* = 0.01, described as "QE as a trial case". The paper does not report ω_log.
+- **The test:** for a fixed λ, the ratio Tc(μ*=0.01)/Tc(μ*=0.16) does not depend on ω_log. At λ = 0.649 it is 3.81.
+  - Taking ω_log ≈ 644 K (55.5 meV) from the 9.45 K value, μ*=0.01 gives **36.0 K, not 38.7 K**.
+  - Even μ* = 0 gives only 38.2 K.
+  - Rounding λ by ±0.0005 changes the result by only about 0.1 K.
+  - The Fig. 8 equilibrium value λ = 0.643 gives 36.8 K.
+- **What would fit:** a single (λ, ω_log) reproduces both numbers only if λ ≈ 0.630 and ω_log ≈ 728 K.
+- **Possible explanations (I did not establish any of them):**
+  - The μ* = 0.01 curve may come from a different run than the 9.45 K value. The text says NCPP results are shown and USPP agrees "within 0.5 K on average".
+  - It may have used a different grid or λ.
+  - The 38.7 K may have been read from Fig. 6 differently.
+  - There may be a transcription slip.
+- **What it does not affect:** the qualitative conclusions, i.e. the large underestimate at μ* = 0.16 and the trends with pressure and strain.
+- **What would settle it:** the ω_log values per pressure, or the authors' raw QE output.
+
+## Not done or unresolved
+- **Original source of Eq. (3) not traced.** It comes from Alarco, Talbot and Mackinnon, PCCP 17, 25090 (2015), doi 10.1039/C5CP04402B, and Mackinnon et al., Comput. Mater. Sci. 130, 191 (2017). RSC returned HTTP 403 for both the HTML and the PDF, and Europe PMC only links to the same RSC PDF. So I have not verified that the 2015 paper states (nN/Z)·k_BT/2 the same way.
+- **Not checked:**
+  - per-direction δ values (figure-only);
+  - the experimental slope dTc/dP ≈ −0.98 K/GPa (Refs. 11–15);
+  - the anisotropic-gap 37 K value;
+  - the strain results (+5.5 K, +14.0 K, +18.2 K, +38.4 K), which are QE calculations at μ* = 0.16 shown only in Fig. 8;
+  - EPW ω_log. The value implied by 8.54 K at λ = 0.621 is about 698 K.
+
+Sources: https://doi.org/10.1063/5.0078765 ; https://aipp.silverchair-cdn.com/article-minimal/2836382 ; https://pubs.rsc.org/en/content/articlelanding/2015/cp/c5cp04402b (inaccessible, 403)
+
+[Archival note by the reviewer: one local file path in the "Paper read" section was replaced with "[已删除本机路径]"; no other text was changed. The answer was returned in English.]

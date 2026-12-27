@@ -1,0 +1,66 @@
+== 1. equilibria (mpmath, 30 digits) ==
+  x = -1.24493397171884  paper -1.2449339717  diff -1.88e-11
+  x = 2.15952892015039  paper 2.1595289202  diff -4.96e-11
+  x = 3.55744614837292  paper 3.5574461484  diff -2.71e-11
+  d_n = k + c sin x = +8.431625
+  d_n = k + c sin x = -4.021516
+  d_n = k + c sin x = +4.627796
+== 2. Hopf points: numeric eigenvalue crossing vs (2.26) vs paper ==
+  E1: numeric 1.531147406006  (2.26) 1.531147406006  paper 1.5311474060  diff(numeric-paper) 5.73e-12
+  E3: numeric 0.788103245532  (2.26) 0.788103245532  paper 0.7881032455  diff(numeric-paper) 3.17e-11
+== 3. positive control for the Kuznetsov l1 code ==
+  control: l1 = -0.600000000000, expected 2s/omega = -0.600000000000
+== 4. first Lyapunov coefficient: Kuznetsov (unit |q|) vs (3.32) vs paper ==
+  E1: Kuznetsov unit-q l1 = -0.0069561280; (3.32) = -0.0069561280; paper -0.00695613; rel diff(K vs paper) 2.94e-07
+        Kuznetsov with q=(1,iw,-w^2): -0.1073169888; 4 Re c1/w from (3.27) = -0.1073169888
+        mu2 via (3.29) -0.1626788294; via -Re c1/alpha -0.1626788294; T2 0.02537345
+        [inj e] drop 2iw term: l1 = -0.0071324410, rel diff -2.53e-02
+  E3: Kuznetsov unit-q l1 = -0.0481978152; (3.32) = -0.0481978152; paper -0.04819782; rel diff(K vs paper) 9.86e-08
+        Kuznetsov with q=(1,iw,-w^2): -0.4957811226; 4 Re c1/w from (3.27) = -0.4957811226
+        mu2 via (3.29) -0.5272148210; via -Re c1/alpha -0.5272148210; T2 0.12067772
+        [inj e] drop 2iw term: l1 = -0.0536573307, rel diff -1.13e-01
+== 5. Table 1 predicted columns ==
+  eq  mu         A_pred(me) table     dA       T(3.34 printed) T(2pi/Omega) table     dTa      dTb
+  E1  1.5291474  0.2217584  0.221758  +4.2e-07  3.4436452       3.4436455    3.443646  -8.1e-07  -4.8e-07
+  E1  1.5261474  0.3506305  0.350630  +5.4e-07  3.4452560       3.4452581    3.445258  -2.0e-06  +1.3e-07
+  E1  1.5211474  0.4958663  0.495866  +3.1e-07  3.4479408       3.4479492    3.447949  -8.2e-06  +1.5e-07
+  E3  0.7851032  0.1508690  0.150868  +1.0e-06  3.9082937       3.9082956    3.908296  -2.3e-06  -4.1e-07
+  E3  0.7800000  0.2479509  0.247951  -1.0e-07  3.9128559       3.9128694    3.912869  -1.3e-05  +3.7e-07
+  -- same, but mu = mu_n - delta exactly (delta = 0.002, 0.005, 0.010, 0.003; last row mu=0.78 literal) --
+  E1  1.5291474060  0.2217581  0.221758  +9.1e-08  3.4436452       3.4436455    3.443646  -8.1e-07  -4.8e-07
+  E1  1.5261474060  0.3506303  0.350630  +3.3e-07  3.4452560       3.4452581    3.445258  -2.0e-06  +1.2e-07
+  E1  1.5211474060  0.4958662  0.495866  +1.7e-07  3.4479408       3.4479492    3.447949  -8.2e-06  +1.5e-07
+  E3  0.7851032455  0.1508679  0.150868  -1.1e-07  3.9082937       3.9082955    3.908296  -2.3e-06  -4.5e-07
+  E3  0.7800000000  0.2479509  0.247951  -1.0e-07  3.9128559       3.9128694    3.912869  -1.3e-05  +3.7e-07
+== 6. error injection on predictions (max |diff| vs table, tolerance 5e-7) ==
+  den    : max|dA| 1.432e-01  max|dT| 5.364e-03  detected=True
+  B2sign : max|dA| 1.035e-06  max|dT| 4.751e-07  detected=False
+  B3sign : max|dA| inf  max|dT| 5.015e-04  detected=True
+  Tsign  : max|dA| 1.035e-06  max|dT| 1.449e-02  detected=True
+  x2     : max|dA| inf  max|dT| inf  detected=True
+== 7. direct numerical integration (own code, settings of p.12) ==
+  eq  mu         IC        A_num(me) table     dA       T_num(me) table     dT       half-window drift
+  E1  1.5291474  near-eq   0.221757  0.221757  +3.8e-07  3.443646  3.443645  +9.1e-07  +3.8e-08
+  E1  1.5291474  on-pred   0.221757  0.221757  +4.7e-07  3.443646  3.443645  +9.1e-07  +1.1e-10
+  E1  1.5261474  near-eq   0.350614  0.350625  -1.1e-05  3.445260  3.445261  -1.3e-06  +1.9e-05
+  E1  1.5261474  on-pred   0.350626  0.350625  +1.5e-06  3.445261  3.445261  -4.7e-07  +2.2e-08
+  E1  1.5211474  near-eq   0.495854  0.495854  -3.4e-07  3.447959  3.447959  -1.7e-07  +2.9e-11
+  E1  1.5211474  on-pred   0.495854  0.495854  -3.4e-07  3.447959  3.447959  -1.7e-07  +1.5e-13
+  E3  0.7851032  near-eq   0.150672  0.150719  -4.7e-05  3.908292  3.908297  -5.0e-06  +5.4e-05
+  E3  0.7851032  on-pred   0.150726  0.150719  +7.3e-06  3.908297  3.908297  +3.2e-07  +3.7e-07
+  E3  0.7800000  near-eq   0.247319  0.247319  +2.6e-07  3.912882  3.912883  -6.5e-07  +1.8e-12
+  E3  0.7800000  on-pred   0.247319  0.247319  +2.6e-07  3.912882  3.912883  -6.5e-07  +3.9e-14
+  E3 mu=0.7851032 near-eq IC, transient 4600: A 0.1506720 (table 0.150719) T 3.9082920 drift +5.4e-05
+  E3 mu=0.7851032 near-eq IC, transient 24600: A 0.1507267 (table 0.150719) T 3.9082974 drift +4.4e-15
+  E3 mu=0.7851032 near-eq IC, transient 64600: A 0.1507267 (table 0.150719) T 3.9082974 drift +1.7e-14
+  method change Radau, E1 mu=1.5211474: A 0.495854 (table 0.495854) T 3.447959 (table 3.447959)
+  [inj g] c=-6.99, E1 mu=1.5211474: A 0.450211 dA -4.6e-02  T 3.447922 dT -3.7e-05
+== 8. formula-free estimate of mu2 from amplitude scaling ==
+  E1 mun-mu=0.004: (A/2)^2/(mu-mun) = -6.146970  drift -2.5e-11
+  E1 mun-mu=0.002: (A/2)^2/(mu-mun) = -6.147028  drift -1.5e-11
+  E1 mun-mu=0.001: (A/2)^2/(mu-mun) = -6.147055  drift -1.3e-15
+  E1: (3.29) gives 1/mu2 = -6.147081; smallest-delta value rel diff 4.22e-06; linear extrapolation -6.147083 (rel -1.87e-07); quadratic fit at 0 -6.147081 (rel 1.17e-08)
+  E3 mun-mu=0.004: (A/2)^2/(mu-mun) = -1.891992  drift +1.1e-14
+  E3 mun-mu=0.002: (A/2)^2/(mu-mun) = -1.894375  drift +1.4e-14
+  E3 mun-mu=0.001: (A/2)^2/(mu-mun) = -1.895567  drift -1.2e-14
+  E3: (3.29) gives 1/mu2 = -1.896760; smallest-delta value rel diff 6.29e-04; linear extrapolation -1.896760 (rel 2.53e-07); quadratic fit at 0 -1.896760 (rel 6.38e-09)
