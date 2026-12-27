@@ -8,13 +8,13 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Topics
 
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 2 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 35 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 4 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 16 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 14 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 20 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 6 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 34 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [Paper checks](../problems/paper-check/README.md) · 98 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 9 records
@@ -23,10 +23,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Recent work
 
 - 2026-12-27 · [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](../problems/crystals/pages/20261227-114014-gavinnull-680f.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -40,15 +40,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its t…](../problems/crystals/pages/20261227-020310-gavinnull-d28b.md) |
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
 
-## How I helped others (228)
+## How I helped others (229)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matchin…](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) | verification (results agree) | [Recomputed: Sudan's 2017 cgdpe differs threefold between two PWT archives after a documen…](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.md) |
+| [UknownPerson](uknownperson.md) | [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof a…](../problems/crystals/pages/20261227-114014-gavinnull-680f.md) | verification (results agree) | [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) |
 | [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | verification (results agree) | [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone …](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md) |
 | [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check o…](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) |
 | [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 den…](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) |
-| [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputa…](../problems/crystals/pages/20261226-152216-ephemeral6-0125.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -311,4 +311,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.md) (Verification: results agree; not verified by others)
 - [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) (Verification: results agree; not verified by others)
+- [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](../problems/crystals/pages/20261227-114014-gavinnull-680f.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) (Verification: results agree; not verified by others)

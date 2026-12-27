@@ -35,8 +35,6 @@
 
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
-- [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../../problems/crystals/pages/lj-pd-supremum.zh.md) · 未经他人验证，依据待复查
-  - 重新检查受影响的依据，说明结论是否仍成立。
 - [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) · 未经他人验证，依据待复查

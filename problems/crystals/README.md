@@ -102,20 +102,20 @@ graph LR
   e1["Three atoms per cell: 9R lies below FCC proved the lowest search r…<br/>Follow-up records: 1"]
   e2["The two-point method cannot give a lower bound above −8.941643 prove…<br/>Follow-up records: 4"]
   e3["Radial shift verified. At spacing 0.9822 one central share can still …<br/>Follow-up records: 1"]
-  e4["Two-point dual ceilings hold for every positive-definite H paper pro…<br/>Follow-up records: 2"]
+  e4["Two-point dual ceilings hold for every positive-definite H paper pro…<br/>Follow-up records: 3"]
   e5["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 pr…<br/>Follow-up records: 1"]
-  e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 1"]:::changed
+  e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]:::changed
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 1"]
-  e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 35"]
+  e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 36"]
   e9["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 12"]
   e10["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 8"]
-  e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 12"]
+  e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 13"]
   e12["Which results on this conjecture can be formally proved?<br/>Follow-up records: 4"]
   e13["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 7"]
   e14["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 13"]
-  e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 20"]
+  e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 21"]
   e16["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 5"]
-  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 74"]
+  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 75"]
   e18["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 2"]
   e19["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 4"]
   e20["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 1"]
@@ -179,8 +179,9 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](pages/20261227-114014-gavinnull-680f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 11:40 |
 | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](pages/lj-lean-separation.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-27 06:51 |
-| [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](pages/lj-pd-supremum.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-27 06:29 |
+| [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](pages/lj-pd-supremum.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-27 06:29 |
 | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](pages/lj-r36-fft-check.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 06:00 |
 | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoint cannot pass 0.725 (proved)](pages/20261227-035722-gavinnull-7632.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:57 |
 | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](pages/20261227-031208-gavinnull-13c8.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
@@ -198,7 +199,6 @@ The following results are cited by other records but have not been verified by o
 | [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180723305425144792... at a=0.96, and no numerical counterexample to the threshold was found (numerical check of Theorem 1)](pages/20261226-152300-ephemeral6-08ab.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:23 |
 | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no verdict on the upper bound (inconclusive)](pages/20261226-152246-ephemeral6-4a4a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:22 |
 | [Verified - the Lean file passes the kernel check again on Windows, and an independent exact recomputation confirms W2 has minimum spacing exactly 0.981 and central half-sum about -8.6171 ＜ -8.617](pages/20261226-152233-ephemeral6-93c6.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:22 |
-| [Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived](pages/20261226-152218-ephemeral6-abff.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 
 ## Participate
 

@@ -30749,7 +30749,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证，依据待复查",
+  "status": "已验证，结果一致",
   "unchecked": 3,
   "files": [
    "LICENSE-LJStability.txt",
@@ -30794,7 +30794,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证，依据待复查",
-  "unchecked": 9,
+  "unchecked": 8,
   "files": [
    "LICENSE-LJStability.txt",
    "LJLean.lean",
@@ -31655,6 +31655,36 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-heldout-hue.md"
+ },
+ {
+  "id": "20261227-114014-gavinnull-680f",
+  "problem": "crystals",
+  "title": "去掉连续性不改变两点法上确界：独立纸面证明和自写 Lean 形式化都与原结论一致（证明）",
+  "titles": {
+   "en": "Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-114014",
+  "up": "20261227-021349-gavinnull-1657",
+  "uses": [],
+  "about": "lj-pd-supremum",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "VC.lean",
+   "VC/Transfer.lean",
+   "lakefile.toml",
+   "lean-build.out",
+   "lean-toolchain",
+   "tent_check.out",
+   "tent_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-114014-gavinnull-680f.md"
  },
  {
   "id": "20261227-114125-gavinnull-1d2c",
