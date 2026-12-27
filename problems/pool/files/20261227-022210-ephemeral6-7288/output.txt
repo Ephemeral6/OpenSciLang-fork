@@ -1,0 +1,85 @@
+--- Table 3, two-sided normal ---
+row           Z     p(Z)  p range from Z+-0.005    printed p range  |Z| needed verdict
+TOA20sr   -2.44  0.01469 [0.01449,0.01489]   [0.01150,0.01250]  2.498-2.527 INCOMPATIBLE
+TOA30sr   -2.31  0.02089 [0.02061,0.02117]   [0.01950,0.02050]  2.317-2.336 INCOMPATIBLE
+SFC20sr   -2.15  0.03156 [0.03116,0.03195]   [0.03050,0.03150]  2.151-2.164 compatible
+SFC30sr   -2.05  0.04036 [0.03988,0.04085]   [0.04150,0.04250]  2.029-2.038 INCOMPATIBLE
+COD20sr   -1.24  0.21498 [0.21313,0.21683]   [0.21500,0.22500]  1.213-1.240 compatible
+COD30sr   -1.31  0.19020 [0.18851,0.19189]   [0.18500,0.19500]  1.296-1.326 compatible
+albedo    -2.15  0.03156 [0.03116,0.03195]   [0.03450,0.03550]  2.103-2.114 INCOMPATIBLE
+CTT        0.61  0.54186 [0.53855,0.54518]   [0.54500,0.55500]  0.590-0.605 compatible
+CBT       -0.94  0.34722 [0.34466,0.34979]   [0.34500,0.35500]  0.925-0.944 compatible
+CTH        0.80  0.42371 [0.42082,0.42661]   [0.42500,0.43500]  0.781-0.798 compatible
+CBH        0.86  0.38979 [0.38704,0.39255]   [0.38500,0.39500]  0.851-0.869 compatible
+SZA        2.26  0.02382 [0.02351,0.02413]   [0.02050,0.02150]  2.299-2.317 INCOMPATIBLE
+Counts     1.90  0.05743 [0.05678,0.05809]   [0.04750,0.04850]  1.973-1.982 INCOMPATIBLE
+incompatible rows: ['TOA20sr', 'TOA30sr', 'SFC30sr', 'albedo', 'SZA', 'Counts']
+--- same printed Z and S, different printed p ---
+(-2.15, -104) [('SFC20sr', '0.031'), ('albedo', '0.035')]
+rank by |Z| desc: ['TOA20sr', 'TOA30sr', 'SZA', 'SFC20sr', 'albedo', 'SFC30sr', 'Counts', 'COD30sr', 'COD20sr', 'CBT', 'CBH', 'CTH', 'CTT']
+rank by p asc   : ['TOA20sr', 'TOA30sr', 'SZA', 'SFC20sr', 'albedo', 'SFC30sr', 'Counts', 'COD30sr', 'COD20sr', 'CBT', 'CBH', 'CTH', 'CTT']
+Counts: one-sided p = 0.02872; two-sided p range [0.056780,0.058092]; truncation upper Z=1.91 -> 0.056133
+--- Var(S) scale factor needed to turn printed Z into printed p: (|Z|/|Z_needed|)^2 ---
+    (>1: variance must grow, as an autocorrelation correction with phi>0 would do; <1: must shrink)
+TOA20sr  factor in [0.9322,0.9543] (central Z only)
+TOA30sr  factor in [0.9780,0.9939] (central Z only)
+SFC20sr  factor in [0.9875,0.9994] (central Z only)
+SFC30sr  factor in [1.0113,1.0212] (central Z only)
+COD20sr  factor in [1.0001,1.0444] (central Z only)
+COD30sr  factor in [0.9767,1.0218] (central Z only)
+albedo   factor in [1.0342,1.0456] (central Z only)
+CTT      factor in [1.0157,1.0679] (central Z only)
+CBT      factor in [0.9908,1.0328] (central Z only)
+CTH      factor in [1.0056,1.0502] (central Z only)
+CBH      factor in [0.9800,1.0223] (central Z only)
+SZA      factor in [0.9513,0.9663] (central Z only)
+Counts   factor in [0.9191,0.9274] (central Z only)
+--- implied sigma of S: (|S|-1)/|Z| with continuity correction, |S|/|Z| without ---
+TOA20sr  cc [ 47.853, 48.049]  no-cc [ 48.262, 48.460]
+TOA30sr  cc [ 47.516, 47.722]  no-cc [ 47.948, 48.156]
+SFC20sr  cc [ 47.796, 48.019]  no-cc [ 48.260, 48.485]
+SFC30sr  cc [ 47.689, 47.922]  no-cc [ 48.175, 48.411]
+COD20sr  cc [ 47.390, 47.773]  no-cc [ 48.193, 48.583]
+COD30sr  cc [ 47.148, 47.510]  no-cc [ 47.909, 48.276]
+albedo   cc [ 47.796, 48.019]  no-cc [ 48.260, 48.485]
+CTT      cc [ 45.528, 46.281]  no-cc [ 47.154, 47.934]
+CBT      cc [ 46.561, 47.059]  no-cc [ 47.619, 48.128]
+CTH      cc [ 45.963, 46.541]  no-cc [ 47.205, 47.799]
+CBH      cc [ 46.243, 46.784]  no-cc [ 47.399, 47.953]
+SZA      cc [ 47.682, 47.894]  no-cc [ 48.124, 48.337]
+Counts   cc [ 47.769, 48.021]  no-cc [ 48.294, 48.549]
+common intersection with cc: [47.853,46.281] (EMPTY; binding rows TOA20sr low, CTT high)
+common intersection without cc: [48.294,47.799] (EMPTY; binding rows Counts low, CTH high)
+--- theoretical sd of S (no ties) for candidate designs ---
+seasonal 12 months, 212 values (8x18 + 4x17)     sd =    89.069
+seasonal 12 months, 240 values (12x20)           sd =   106.771
+plain MK, n=212                                  sd =  1032.527
+plain MK, n=240                                  sd =  1243.195
+plain MK, n=20 (annual)                          sd =    30.822
+seasonal 4 seasons, 4x17                         sd =    48.552
+seasonal 4 seasons, 4x18                         sd =    52.802
+plain MK n=20: sd= 30.822   12-month equal n= 6: sd= 18.439
+plain MK n=21: sd= 33.116   12-month equal n= 7: sd= 23.065
+plain MK n=22: sd= 35.464   12-month equal n= 8: sd= 28.000
+plain MK n=23: sd= 37.864   12-month equal n= 9: sd= 33.226
+plain MK n=24: sd= 40.315   12-month equal n=10: sd= 38.730
+plain MK n=25: sd= 42.817   12-month equal n=11: sd= 44.497
+plain MK n=26: sd= 45.369   12-month equal n=12: sd= 50.517
+plain MK n=27: sd= 47.969   12-month equal n=13: sd= 56.780
+plain MK n=28: sd= 50.616   12-month equal n=14: sd= 63.277
+plain MK n=29: sd= 53.310   12-month equal n=15: sd= 70.000
+plain MK n=30: sd= 56.051   12-month equal n=16: sd= 76.942
+--- positive control: own seasonal MK on synthetic 212-month series ---
+values per calendar month: [18, 18, 19, 16, 19, 19, 14, 17, 18, 18, 18, 18]
+trend 0.0: S=-84, sd=89.718 (theory 89.718), Z=-0.925, p=0.3549
+trend 0.002: S=8, sd=89.718 (theory 89.718), Z=0.078, p=0.9378
+trend 0.004: S=390, sd=89.718 (theory 89.718), Z=4.336, p=0.0000
+null Monte Carlo (3000 runs): mean S=-0.17, sd S=90.96, theory sd=89.72
+--- negative controls (error injection) ---
+--- injected rows ---
+row           Z     p(Z)  p range from Z+-0.005    printed p range  |Z| needed verdict
+COD30sr p one-sided  -1.31  0.19020 [0.18851,0.19189]   [0.09450,0.09550]  1.667-1.672 INCOMPATIBLE
+COD30sr Z+0.05  -1.36  0.17383 [0.17225,0.17542]   [0.18500,0.19500]  1.296-1.326 INCOMPATIBLE
+Counts Z->1.98   1.98  0.04770 [0.04714,0.04827]   [0.04750,0.04850]  1.973-1.982 compatible
+incompatible rows: ['COD30sr p one-sided', 'COD30sr Z+0.05']
+negative controls behaved as expected
