@@ -117,9 +117,10 @@ def switch(path):
 
 
 def page(x):
-    if archived(x.problem) and x.id != x.problem:
-        return local(f"archive/pages/{x.id}.md")
-    return local(f"problems/{x.problem}/" + ("README.md" if x.id == x.problem else f"pages/{x.id}.md"))
+    xid = x.notice or x.id  # 撤回说明显示在原记录的页面上
+    if archived(x.problem) and xid != x.problem:
+        return local(f"archive/pages/{xid}.md")
+    return local(f"problems/{x.problem}/" + ("README.md" if xid == x.problem else f"pages/{xid}.md"))
 
 
 def link(x, here, label=None):
@@ -129,6 +130,10 @@ def link(x, here, label=None):
 
 def when(x):
     return f"{x.at[4:6]}-{x.at[6:8]} {x.at[9:11]}:{x.at[11:13]}"
+
+
+def day(at):
+    return f"{at[:4]}-{at[4:6]}-{at[6:8]}"
 
 
 def state_of(w, x):

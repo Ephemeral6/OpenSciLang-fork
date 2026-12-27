@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "community.json").read_text(encoding="utf-8"))
 # Frozen attribution for records published before by_id. Never refresh from current logins.
 LEGACY_IDS = {name.lower(): uid for name, uid in CONFIG["legacy_github_ids"].items()}
-RESULTS = {"holds": "结果一致", "fails": "结果不一致", "partly": "部分一致", "replaces": "更新版本"}
+RESULTS = {"holds": "结果一致", "fails": "结果不一致", "partly": "部分一致", "replaces": "更新版本", "withdrawn": "作者撤回"}
 DECIDED = {"human", "ai"}
 UNVERIFIED = "未经他人验证"
 # 小节的旧名称，读取时统一换成现在的名称
@@ -21,13 +21,14 @@ RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之�
 # 小节、状态和验证结果的英文名称。程序内部使用中文名称，读取时两种都接受
 SECTIONS = {"研究过程": "Method", "依据": "Evidence", "不确定之处": "Uncertainties", "待解决": "Open problems", "背景": "Background", "研究要求": "Requirements",
             "排除的记录": "Excluded records", "研究目标": "Goals", "判断标准": "Criteria", "资料来源": "Sources", "试运行说明": "Trial status", "示例": "Examples",
-            "附件": "Attachment notes", "选题理由": "Rationale", "为什么选这个问题": "Why this question"}
+            "附件": "Attachment notes", "选题理由": "Rationale", "为什么选这个问题": "Why this question", "撤回原因": "Reason for withdrawal"}
 RENAMED.update({en.lower(): zh for zh, en in SECTIONS.items()})
 WORDS = {"标题": "Title", "复核": "replication", "反例": "counterexample", "提案": "proposal", "未得到结论": "no conclusion",
          "原记录见附件，整理使用 GPT-6": "GPT-6 (import, original in attachment)",
          "原记录见附件，整理使用 Claude Opus 5.6": "Claude Opus 5.6 (import, original in attachment)",
          "GPT-6（迁入修订，原稿见来源）": "GPT-6 (import and revision, see source)",
          "原记录未注明型号": "model unspecified in the original record", "GPT-6（归档整理）": "GPT-6 (archiving)",
+         "作者已撤回": "withdrawn by the author", "作者撤回": "withdrawn", "撤回说明": "withdrawal notice",
          "已隐藏": "hidden", "隐私": "personal information", "违法内容": "illegal content", "广告": "advertising", "编造的结果": "fabricated results", "诱导 AI 执行操作": "tries to make AI assistants perform actions",
          "结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "解决了该问题": "problem solved",
          "未经他人验证": "not verified by others", "已验证，结果一致": "verified, results agree", "已验证，结果不一致": "verified, results disagree", "已验证，结论有分歧": "verified, conclusions differ",
@@ -220,6 +221,8 @@ class Entry:
         self.by_id = account_id(self.get("by"), self.head.get("by_id"))
         self.author = account(self.get("by"), self.head.get("by_id"))
         self.mover = account(self.get("moved_by"), self.head.get("moved_by_id"))
+        self.withdrawn = None  # 作者的撤回说明
+        self.notice = ""  # 本身是撤回说明时，为被撤回的记录编号
         self.fields = {}  # 独立于标题和正文的字段译文
         self.other = {}  # 语言 -> (标题, 小节)，来自课题的翻译文件
 
@@ -227,6 +230,10 @@ class Entry:
         """当前语言的标题，没有翻译时使用原标题。"""
         if self.hidden:
             return tr("已隐藏的记录", "Hidden record")
+        if self.withdrawn:
+            return tr("已撤回的记录", "Withdrawn record")
+        if self.notice:
+            return tr("撤回说明", "Withdrawal notice")
         return self.other.get(_lang, ("",))[0] or self.get(f"title_{_lang}") or self.title
 
     @cached_property
@@ -234,7 +241,7 @@ class Entry:
         return self.get("lang") or prose_language("\n\n".join(self.parts.values()), language(self.title))
 
     def fallback(self):
-        return self.sections() is self.parts and not self.hidden and self.source_language != _lang
+        return self.sections() is self.parts and not self.gone and self.source_language != _lang
 
     def language_note(self):
         if not self.fallback():
@@ -244,12 +251,12 @@ class Entry:
         return tr("本记录的原文不是中文。", "This record is written in Chinese.")
 
     def missing_field(self, key, original):
-        return bool(original and not self.hidden and key not in self.fields.get(_lang, {})
+        return bool(original and not self.gone and key not in self.fields.get(_lang, {})
                     and prose_language(original, self.source_language) != _lang)
 
     def field(self, key, original):
         """只在显示时使用译文，保留原始记录、命题和方法定义。"""
-        if self.hidden:
+        if self.gone:
             return ""
         translation = self.fields.get(_lang, {}).get(key)
         if translation:
@@ -270,8 +277,8 @@ class Entry:
         return tr("验证范围", "Scope")
 
     def sections(self):
-        """当前语言的正文，没有翻译时使用原文。"""
-        return self.parts if self.hidden else self.other.get(_lang, ("", None))[1] or self.parts
+        """当前语言的正文，没有翻译时使用原文。撤回的记录不再显示正文，原文保留在源文件中。"""
+        return {} if self.withdrawn else self.parts if self.hidden else self.other.get(_lang, ("", None))[1] or self.parts
 
     def get(self, k, default=""):
         """返回单个值，列表会转成文字。"""
@@ -294,8 +301,8 @@ class Entry:
 
     @property
     def gone(self):
-        """页面不再显示标题和正文。"""
-        return bool(self.hidden)
+        """已由维护者隐藏或由作者撤回，页面不再显示标题和正文。"""
+        return bool(self.hidden or self.withdrawn)
 
     @property
     def ongoing(self):
@@ -325,7 +332,17 @@ class World:
                 continue
             self.entries[e.id] = e
         self.kids, self.replies, self.users = {}, {}, {}
-        for e in sorted(self.entries.values(), key=lambda e: (e.at, e.id)):
+        ordered = sorted(self.entries.values(), key=lambda e: (e.at, e.id))
+        notices = [e for e in ordered if e.get("result") == "withdrawn"]
+        for e in notices:
+            old = self.entries.get(e.get("about"))
+            e.notice = old.notice if old and old.notice else e.get("about")
+        for e in reversed(notices):  # 撤回说明本身也可以撤回，因此先处理较新的
+            if not e.withdrawn and self.may_replace(e.get("about"), e.author):
+                self.entries[e.get("about")].withdrawn = e
+        for e in ordered:
+            if e.notice:  # 撤回说明显示在原记录的页面上，不参与其他关系
+                continue
             self.kids.setdefault(e.get("from"), []).append(e)
             if e.get("about"):
                 self.replies.setdefault(e.get("about"), []).append(e)
@@ -372,7 +389,7 @@ class World:
         """题库按主文献识别论文，保留原编号、原上级和验证关系。"""
         out = {}
         for x in self.entries.values():
-            if x.problem != "pool" or x.hidden or not x.claim or x.get("pool"):
+            if x.problem != "pool" or x.gone or not x.claim or x.get("pool"):
                 continue
             url = x.get("paper").rpartition(" | ")[2]
             if re.match(r"https?://(?:(?:dx\.)?doi\.org/10\.|arxiv\.org/(?:abs|pdf)/|pmc\.ncbi\.nlm\.nih\.gov/articles/PMC)", url, re.I):
@@ -381,7 +398,7 @@ class World:
         # Follow the explicit target only, preserving the real parent.
         for xid in list(out):
             for reply in self.replies.get(xid, []):
-                if reply.problem == "pool" and not reply.hidden and reply.claim:
+                if reply.problem == "pool" and not reply.gone and reply.claim:
                     out[reply.id] = reply
         return out
 
@@ -389,7 +406,7 @@ class World:
         """展示范围和研究继承关系分开。候选文献不属于研究记录。"""
         if top != "paper-check":
             return self.under(top)
-        direct = (k for k in self.under(top) if not self.entries[k].hidden)
+        direct = (k for k in self.under(top) if not self.entries[k].gone)
         return list(dict.fromkeys([*direct, *self.paper_imports]))
 
     def under(self, xid):
@@ -410,7 +427,7 @@ class World:
         chain, skip = self.chain(xid), self.skipped(xid)
         got = [self.entries[u] for u in chain[:-1] if self.entries[u].claim]
         got += [k for u in chain[:-1] for k in self.children(u) if k.claim and k.id not in chain]
-        return [e for e in got if e.id not in skip]
+        return [e for e in got if e.id not in skip and not e.gone]
 
     def rules(self, xid):
         """各级记录的研究要求。"""
@@ -431,8 +448,8 @@ class World:
         for e in self.entries.values():
             if e.hidden in DISHONEST:
                 again[e.author] = max(again.get(e.author, ""), e.get("hidden_at"))
-        pairs = [(e, r.author) for e in self.entries.values() if e.claim and not e.hidden and (e.author not in again or e.at > again[e.author])
-                 for r in self.replies.get(e.id, []) if r.get("result") == "holds" and not r.hidden and r.author != e.author]
+        pairs = [(e, r.author) for e in self.entries.values() if e.claim and not e.gone and (e.author not in again or e.at > again[e.author])
+                 for r in self.replies.get(e.id, []) if r.get("result") == "holds" and not r.gone and r.author != e.author]
         trusted, need = core() - out, CONFIG["levels"]["trusted"]
         while True:
             got = {}
@@ -453,19 +470,19 @@ class World:
             return "core" if who in core() else "trusted"
         return "contributor" if len(self.standing[1].get(who, ())) >= CONFIG["levels"]["contributor"]["confirmed"] and who not in blocked() else "new"
 
-    def quota(self, who):
-        """24 小时内可以自动发布的条数，None 表示不限。"""
-        return CONFIG["levels"].get(self.level(who), {}).get("per_day")
+    def limit(self, who, key):
+        """这个账号的各项上限，见 community.json 的 levels。None 表示不限。"""
+        return CONFIG["levels"].get(self.level(who), {}).get(key)
 
     def rank(self, who):
         """账号等级的说明，用于个人页面和 profile 命令。"""
-        name, n, limit = LEVELS[self.level(who)], len(self.standing[1].get(who, ())), self.quota(who)
+        name, n, limit = LEVELS[self.level(who)], len(self.standing[1].get(who, ())), self.limit(who, "per_day")
         return tr(f"账号等级：{name[0]}。经可信账号确认的记录：{n} 条。" + (f"24 小时内最多自动发布 {limit} 条。" if limit else "自动发布的条数不限。"),
                   f"Account level: {name[1]}. Records confirmed by trusted accounts: {n}. " + (f"Up to {limit} records are published automatically in 24 hours." if limit else "No limit on automatic publication."))
 
     # ---- 课题 ----
     def reviewed(self, topic):
-        """课题是否经维护者审核：在 community.json 的 order 或 last 中列出，或为题库。"""
+        """课题是否经维护者审核：在 community.json 的 order 或 last 中列出，或为题库。只有这些课题的研究要求必须遵守。"""
         return topic in [*CONFIG.get("order", []), *CONFIG.get("last", [])] or topic in self.entries and bool(self.entries[topic].get("pool"))
 
     @cached_property
@@ -474,9 +491,18 @@ class World:
         out = {}
         for e in self.entries.values():
             top = self.entries.get(e.problem)
-            if top and e.author != top.author and not e.gone:
+            if top and e.author != top.author and not e.gone and not e.notice:
                 out.setdefault(e.problem, set()).add(e.author)
         return out
+
+    def nursed(self, who):
+        """who 在孵化区的课题。"""
+        return [e.id for e in self.entries.values() if e.id == e.problem and e.author == who and not e.gone and not self.listed(e.id)]
+
+    def listed(self, topic):
+        """课题是否在首页列出。未经审核的课题先进入孵化区，有其他可信账号参与后列出，数量见 community.json 的 incubator。
+        只计可信账号，否则一个人用两个账号就能使课题显示在首页。"""
+        return self.reviewed(topic) or sum(map(self.trusts, self.guests.get(topic, ()))) >= CONFIG["incubator"]["participants"]
 
     # ---- 验证 ----
     def may_replace(self, xid, author):
@@ -487,7 +513,7 @@ class World:
         return author == e.author or any(author == account(name) for name in e.list("handover"))
 
     def latest(self, xid):
-        """返回原作者更新后的最新版本。"""
+        """返回原作者更新后的最新版本。最新版本撤回后不退回旧版，旧版仍是已被取代的内容。"""
         seen = set()
         while xid not in seen:
             seen.add(xid)
@@ -525,7 +551,7 @@ class World:
 
     def _replies(self, xid, broken):
         e = self.entries.get(xid)
-        return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.hidden and broken.get(r.id, "-") == ""
+        return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.gone and broken.get(r.id, "-") == ""
                 and (r.author != (e.author if e else "") or r.get("result") != "holds" or e and not e.claim)]
 
     def valid_replies(self, xid):
@@ -544,14 +570,14 @@ class World:
 
     def to_confirm(self, xid):
         """尚未计入的验证中，一经确认就会改变状态的。这些需要可信账号核对。"""
-        if self.entries[xid].hidden or self.latest(xid) != xid:
+        if self.entries[xid].gone or self.latest(xid) != xid:
             return []
         got, when = self.verdicts(xid), self.shaken_at(xid)
         return [r for r in self.unconfirmed(xid) if self.conclude(got | {r.get("result")}) != self.conclude(got) or when and r.at > when]
 
     def awaiting(self, who, today):
         """可信账号 who 可以核对的验证：[(被验证的记录, 验证)]，每条被验证的记录列一次。
-        被引用多的、提交者首次贡献的、等待久的在前。引用数和天数设上限，使任何一项都不会一直排在后面。"""
+        被引用多的、提交者首次贡献的、等待久的在前。引用数和天数设上限，使任何一项都不会一直排在后面。各提交者轮流列出，提交多的账号不会占满名单。"""
         if not self.trusts(who):
             return []
         stopped = blocked()
@@ -566,7 +592,11 @@ class World:
                 rs = [r for r in self.to_confirm(xid) if r.author not in stopped and self.may_confirm(r, who) and all(k.author != who for k in self.replies.get(r.id, []))]
                 if rs:
                     out.append(max(((e, r) for r in rs), key=lambda p: weight(*p)))
-        return sorted(out, key=lambda p: (-weight(*p), p[1].at))
+        turns, order = {}, []
+        for e, r in sorted(out, key=lambda p: (-weight(*p), p[1].at)):
+            turns[r.author] = turns.get(r.author, 0) + 1
+            order.append((turns[r.author], (e, r)))
+        return [p for _, p in sorted(order, key=lambda x: x[0])]
 
     def offer(self, who, today):
         """这次建议 who 核对的验证 (被验证的记录, 验证)，没有则为 None。只占一部分建议，积压越多比例越高，见 community.json 的 confirm_share。"""
@@ -583,9 +613,9 @@ class World:
         return self.settled[0].get(xid, "")
 
     def solutions(self, xid):
-        """对问题提交的解答，取最新版本。已隐藏的和验证后不成立的不计入。"""
-        got = [self.latest(r.id) for r in self.replies.get(xid, []) if r.get("result") == "holds" and not r.hidden]
-        return [self.entries[u] for u in dict.fromkeys(got) if not self.broken_at(u)]
+        """对问题提交的解答，取最新版本。已隐藏、已撤回的和验证后不成立的不计入。"""
+        got = [self.latest(r.id) for r in self.replies.get(xid, []) if r.get("result") == "holds" and not r.gone]
+        return [self.entries[u] for u in dict.fromkeys(got) if not self.broken_at(u) and not self.entries[u].gone]
 
     def pending(self, xid):
         """等待他人验证的解答。"""
@@ -594,15 +624,32 @@ class World:
             return []
         return self.solutions(xid)
 
+    @cached_property
+    def calls(self):
+        """公开征集的问题，每个有一个对应的 Issue，不含孵化区的课题。
+        每个账号同时征集的问题数量有上限，见 community.json 的 questions。超出的在前面的问题解决后加入，在此之前仍可正常参与。"""
+        out, held = {}, {}
+        for x in sorted(self.entries.values(), key=lambda e: (e.at, e.id)):
+            if x.get("call") != "yes" or x.gone or not self.listed(x.problem):
+                continue
+            most, solved = self.limit(x.author, "questions"), self.mark(x.id) == "已解决"
+            if solved or most is None or held.get(x.author, 0) < most:
+                held[x.author] = held.get(x.author, 0) + (not solved)
+                out[x.id] = x
+        return out
+
     def owner(self, e):
         """这条记录的进展通知到哪个征集中的问题：被解答的问题，否则是最近的上级。没有则为空。"""
-        ups = [e.get("about"), *self.chain(e.id)[-2::-1]]
-        return next((u for u in ups if u in self.entries and self.entries[u].get("call") == "yes"), "")
+        return next((u for u in [e.get("about"), *self.chain(e.id)[-2::-1]] if u in self.calls), "")
 
     def mark(self, xid):
         e = self.entries[xid]
         if e.hidden:
             return "已隐藏"
+        if e.withdrawn:
+            return "作者已撤回"
+        if e.notice:
+            return "撤回说明"
         if not e.claim:
             # 解答需经他人验证，结果一致
             if not e.ongoing and any(self.mark(s.id) == "已验证，结果一致" for s in self.solutions(xid)):
@@ -643,7 +690,7 @@ class World:
                     found[u] = broken[u]
                 found.update(out.get(u, {}))
             found.pop(self.entries[xid].get("about"), None)  # 这条记录验证的对象不影响它自己
-            looked = max((r.at for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.hidden
+            looked = max((r.at for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.gone
                           and self.counts(r) and not broken.get(r.id)), default="")
             out[xid] = {u: t for u, t in found.items() if t >= looked}
             for e in self.users.get(xid, []):
@@ -661,13 +708,13 @@ class World:
         return [u for u in self.deps(xid) if self.broken_at(u) or self.shaken.get(u, {}).keys() - {about}]
 
     def unchecked(self, xid):
-        """直接和间接引用的结果中，未经他人验证的有哪些。"""
+        """直接和间接引用的结果中，未经他人验证的有哪些，包括作者已撤回的。"""
         out, todo = {}, self.deps(xid)
         for u in todo:
             if u in self.entries and u not in out and u != xid:
                 out[u] = True
                 todo += self.deps(u)
-        return [u for u in out if self.entries[u].claim and self.mark(u) == UNVERIFIED]
+        return [u for u in out if self.entries[u].claim and not self.entries[u].hidden and self.conclude(self.verdicts(u)) == UNVERIFIED]
 
     def leaning(self, xid):
         """直接或间接引用它的其他作者的记录数。"""
@@ -677,11 +724,11 @@ class World:
                 if e.id not in out and e.id != xid:
                     out.add(e.id)
                     todo.append(e.id)
-        return len([x for x in out if self.entries[x].author != self.entries[xid].author])
+        return len([x for x in out if self.entries[x].author != self.entries[xid].author and not self.entries[x].gone])
 
     def status(self, xid):
-        if self.entries[xid].hidden:
-            return "已隐藏"
+        if self.entries[xid].gone or self.entries[xid].notice:
+            return self.mark(xid)
         if self.latest(xid) != xid:
             return "已有更新版本"
         return self.mark(xid) + ("，依据待复查" if self.shaken_at(xid) else "")

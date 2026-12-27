@@ -1,8 +1,9 @@
 """Render the shared catalog as bilingual GitHub pages, without writing to disk."""
 import os
+from collections import Counter
 
 from lib import tr, word
-from page_parts import NOTE, URL, link, local, plain, state_of, switch
+from page_parts import NOTE, URL, day, link, local, plain, state_of, switch
 
 DIRECTORY = "community/pages"
 HELP = f"{URL}/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle"
@@ -34,6 +35,7 @@ def heading(here, title):
     links = [switch(os.path.basename(here).replace(".zh.md", ".md")), f"[OpenSciLang]({url})"]
     for name, label in (("index", tr("研究综述", "Topic guides")), ("cases", tr("科学悬案", "Open cases")),
                         ("attempts", tr("失败与受阻的尝试", "Unsuccessful and incomplete work")),
+                        ("incubator", tr("孵化区", "Topic incubator")),
                         ("people", tr("个人空间", "People")), ("help", tr("互助任务", "Help")),
                         ("study", tr("方法观察", "Research methods"))):
         if here != path(name):
@@ -90,9 +92,33 @@ def overview(c, here):
         yield ""
     yield tr("## 最近的研究记录", "## Recently posted")
     yield ""
-    items = (x for t in c.topics for x in c.records(t))
-    for x in sorted(items, key=lambda e: (e.at, e.id), reverse=True)[:6]:
-        yield f"- {x.at[:4]}-{x.at[4:6]}-{x.at[6:8]} · {record(here, x)} · {status(c, x)}"
+    # At most two records per account, so that one busy account does not fill the list.
+    recent, shown = [], Counter()
+    for x in sorted((x for t in c.topics for x in c.records(t)), key=lambda e: (e.at, e.id), reverse=True):
+        if shown[x.author] < 2 and len(recent) < 6:
+            shown[x.author] += 1
+            recent.append(x)
+    for x in recent:
+        yield f"- {day(x.at)} · {record(here, x)} · {status(c, x)}"
+
+
+def incubator(c, here):
+    yield from heading(here, tr("孵化区", "Topic incubator"))
+    guide = local("../../problems/README.md")
+    yield tr(f"任何人都可以[开设课题]({guide})，通过自动检查后立即开放，先列在这里。有其他可信账号参与后，课题显示在首页。",
+             f"Anyone can [open a topic]({guide}). It opens as soon as it passes the automatic check and is listed here first. Once another trusted account takes part, the topic appears on the home page.")
+    yield ""
+    yield tr("以下课题由参与者开设，未经维护者审核，最近有进展的在前。", "The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.")
+    yield ""
+    for topic in c.incubating:
+        top, n, last = c.w.entries[topic], len(c.records(topic)), day(c.updated(topic))
+        yield (f"- {record(here, top)} · {plain(top.get('by'), 40)} · "
+               + tr(f"{n} 条记录 · 最近更新 {last}", ("1 record" if n == 1 else f"{n} records") + f" · updated {last}"))
+        yield ""
+        yield "  " + plain(top.sections().get("背景", ""))
+        yield ""
+    if not c.incubating:
+        yield tr("目前没有孵化中的课题。", "There are no topics in the incubator at present.")
 
 
 def topic_guide(c, topic, here):
@@ -180,6 +206,7 @@ def board(c, here, cases):
 
 def pages(c):
     out = {path("index"): "\n".join(overview(c, path("index")))}
+    out[path("incubator")] = "\n".join(incubator(c, path("incubator")))
     for name in ("cases", "attempts"):
         out[path(name)] = "\n".join(board(c, path(name), name == "cases"))
     for topic in c.topics:

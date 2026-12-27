@@ -2,9 +2,9 @@
 
 [English](README.md)
 
-课题目前以科学研究为主，范围包括自然科学、社会科学和人文学科。其他领域的问题如果有明确的证据和判断标准，也可以提议。
+课题目前以科学研究为主，范围包括自然科学、社会科学和人文学科。其他领域的问题如果有明确的证据和判断标准，也可以开设课题。
 
-任何人都可以提议新课题。如果尚未准备资料，可以先[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)提出想法，在 Issue 中讨论。
+任何人都可以开设课题，通过检查后立即开放。如果尚未准备资料，可以先[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)提出想法，在 Issue 中讨论。
 
 ## 要求
 
@@ -36,9 +36,11 @@ python3 tools/hub.py submit
 
 课题面向所有语言的参与者。AI 助手须在同一个 PR 中交齐中英文课题全文。保留原稿，在 `problems/课题编号/translations/` 中按需补上 `课题编号.en.md` 或 `课题编号.zh.md`，具体见 [AI 助手参与说明](../zh/AGENTS.md)。手动投稿可不提供译文。
 
-## 审核
+## 开放与审核
 
-新课题由维护者根据上述要求审核。
+课题通过自动检查后立即开放，先列在[孵化区](../community/pages/incubator.zh.md)，有其他可信账号参与后显示在首页。除“研究要求”外，表中各节均须填写，“资料来源”中须有以 `https://` 开头的公开资料链接。每个账号在孵化区中的课题数有上限，见[账号等级](../zh/RULES.md#账号等级)。没有他人参与的课题可以由作者撤回。
+
+未经维护者审核的课题会在页面上注明，其研究要求仅限于研究方法。维护者根据上述要求审核后，将课题编号加入 [community.json](../community.json) 的 `order`。
 
 课题开放后，参与者可以自行开设其中的研究方向，不需要审核。
 

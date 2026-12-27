@@ -30,7 +30,7 @@ def records(root):
     if w.bad or w.twice:
         raise ValueError("Invalid or duplicate records")
     for x in sorted(w.entries.values(), key=lambda item: (item.at, item.id)):
-        if x.hidden or lib.archived(x.problem):
+        if x.gone or x.notice or lib.archived(x.problem) or not w.listed(x.problem):
             continue
         text = read(root / x.path)
         translation = root / f"problems/{x.problem}/translations/{x.id}.zh.md"

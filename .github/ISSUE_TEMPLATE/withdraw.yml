@@ -1,0 +1,22 @@
+name: Withdraw a record
+description: Withdraw a record you published, or restore one you withdrew.
+title: "Withdraw: "
+body:
+  - type: markdown
+    attributes:
+      value: The page of a withdrawn record shows only its ID and the reason. Verifications, citations and follow-up research by others are kept. The original content remains in the public files and their history. If it contains personal information, contact the maintainers as described in the [security policy](https://github.com/ai-native-research/OpenSciLang/blob/main/SECURITY.md).
+  - type: input
+    id: entry
+    attributes:
+      label: Record ID
+      description: The record to withdraw. It is filled in when you open this form from the page of the record. To restore a withdrawn record, enter the ID of the withdrawal notice.
+      placeholder: For example, 20261224-154808-uknownperson-31b0
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for withdrawal
+      description: Shown publicly on the page of the record.
+    validations:
+      required: true

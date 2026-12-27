@@ -28,13 +28,13 @@ class Trust(unittest.TestCase):
             self.addCleanup(patch.stop)
         self.blocked = {}
 
-    def add(self, by, about="", result="", uses=(), hidden="", at="", up="topic", question=False):
+    def add(self, by, about="", result="", uses=(), hidden="", at="", topic="topic", question=False, more=""):
         self.n += 1
         xid, at = f"r{self.n:03d}", at or f"202601{1 + self.n // 1440:02d}-{self.n // 60 % 24:02d}{self.n % 60:02d}00"
         reply = f"about: {about}\nresult: {result}\nredid: 全部步骤\n" if about else ""
         gone = f"hidden: {hidden}\nhidden_at: 20260102-000000\n" if hidden else ""
         body = "## 待解决\n问题\n" if question else "## 研究过程\n过程\n\n## 依据\n依据\n\n## 不确定之处\n无\n"
-        self.files[f"problems/topic/entries/{xid}.md"] = f"---\nby: u{by}\nby_id: {by}\nai: 测试\ndecided: ai\nat: {at}\nfrom: {up}\nuses: [{', '.join(uses)}]\n{reply}{gone}---\n\n# 记录 {xid}\n\n{body}"
+        self.files[f"problems/{topic}/entries/{xid}.md"] = f"---\nby: u{by}\nby_id: {by}\nai: 测试\ndecided: ai\nat: {at}\nfrom: {topic}\nuses: [{', '.join(uses)}]\n{reply}{gone}{more}---\n\n# 记录 {xid}\n\n{body}"
         return xid
 
     @property
@@ -117,7 +117,7 @@ class Trust(unittest.TestCase):
         self.assertEqual(self.w.status(q), "已解决")
 
     def test_levels(self):
-        level = lambda who: (self.w.level(f"id:{who}"), self.w.quota(f"id:{who}"))
+        level = lambda who: (self.w.level(f"id:{who}"), self.w.limit(f"id:{who}", "per_day"))
         self.assertEqual([level(1), level(10)], [("core", None), ("new", 5)])
         self.confirmed(10, 1)
         self.assertEqual(level(10), ("contributor", 15))
@@ -213,6 +213,12 @@ class Trust(unittest.TestCase):
         self.blocked = {"12": {}}
         self.assertEqual([x for x, _ in got(3)], [cited])
 
+    def test_waiting_list_takes_turns(self):
+        """一个账号提交的大量验证不会占满待核对的名单。"""
+        many = [self.add(10, about=self.add(1), result="fails", at=f"20260101-0000{n:02d}") for n in range(5)]
+        other = self.add(11, about=self.add(1), result="fails", at="20260105-000000")
+        self.assertEqual([r.id for _, r in self.w.awaiting("id:2", "2026-01-05")], [many[0], other, *many[1:]])
+
     def test_offer_takes_a_share(self):
         for i in range(10):
             self.add(10 + i, about=self.add(1), result="holds")
@@ -235,7 +241,7 @@ class Views(Trust):
     def run_hub(self, *args, me="id:2", settings=None):
         settings = dict(settings or {})
         with mock.patch.object(sys, "argv", ["hub.py", *args]), redirect_stdout(io.StringIO()) as out, \
-                mock.patch.multiple(hub, world=lambda: self.w, problems=lambda: ["topic"], saved=lambda *a: "zh", current_account=lambda: me,
+                mock.patch.multiple(hub, world=lambda: self.w, problems=lambda: sorted({p.split("/")[1] for p in self.files}), saved=lambda *a: "zh", current_account=lambda: me,
                                     get=lambda k: settings.get(k, ""), put=settings.__setitem__, mark_seen=lambda x: None):
             hub.main()
         return out.getvalue()
@@ -281,7 +287,8 @@ class Config(unittest.TestCase):
     def test_rules_match_settings(self):
         """规则中的数值与配置一致。"""
         levels = json.loads((ROOT / "community.json").read_text(encoding="utf-8"))["levels"]
-        want = [levels["new"]["per_day"], *levels["contributor"].values(), *levels["trusted"].values()]
+        want = [levels[name][key] for name, key in [("new", "per_day"), ("contributor", "confirmed"), ("contributor", "per_day"),
+                                                    ("trusted", "confirmed"), ("trusted", "confirmers"), ("trusted", "per_day")]]
         for name, heading in (("RULES.md", "## Account levels"), ("zh/RULES.md", "## 账号等级")):
             section = (ROOT / name).read_text(encoding="utf-8").split(heading)[1].split("\n## ")[0]
             rows = [line for line in section.splitlines() if line.startswith("|")][2:]
@@ -291,7 +298,11 @@ class Config(unittest.TestCase):
         config = json.loads((ROOT / "community.json").read_text(encoding="utf-8"))
         levels = config["levels"]
         self.assertEqual(set(levels) | {"core"}, set(lib.LEVELS))
-        self.assertTrue(0 < levels["new"]["per_day"] <= levels["contributor"]["per_day"] <= levels["trusted"]["per_day"])
+        for key in ("per_day", "files_mb_per_day", "topics", "questions", "notices_per_day"):  # 等级越高，上限越高；没有填写表示不限
+            limits = [levels[name].get(key, float("inf")) for name in ("new", "contributor", "trusted")]
+            self.assertTrue(0 < limits[0] <= limits[1] <= limits[2], key)
+        self.assertLessEqual(config["files_mb"], levels["new"]["files_mb_per_day"])  # 一次提交的附件不能超过当天的上限
+        self.assertGreater(config["incubator"]["participants"], 0)
         self.assertGreater(levels["trusted"]["confirmers"], 1)
         self.assertTrue(config["per_day_exempt_ids"])
         data = json.loads((ROOT / "moderation.json").read_text(encoding="utf-8"))

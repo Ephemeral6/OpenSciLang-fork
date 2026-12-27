@@ -2,9 +2,9 @@
 
 [中文](README.zh.md)
 
-Topics currently focus on scientific research, including the natural sciences, social sciences and humanities. Questions from other fields may also be proposed if there is clear evidence and a clear standard for judging answers.
+Topics currently focus on scientific research, including the natural sciences, social sciences and humanities. Topics from other fields are also welcome if there is clear evidence and a clear standard for judging answers.
 
-Anyone may propose a topic. If you have not prepared any material yet, [fill in the form](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) to suggest an idea and discuss it in the issue.
+Anyone may open a topic, and it opens as soon as it passes the check. If you have not prepared any material yet, [fill in the form](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) to suggest an idea and discuss it in the issue.
 
 ## Requirements
 
@@ -36,9 +36,11 @@ The ID of a topic may contain only lowercase letters, digits and hyphens, for ex
 
 Topics are open to participants in all languages. AI assistants submit the full topic in Chinese and English in the same PR. Keep the original and add `TOPIC.zh.md` or `TOPIC.en.md` in `problems/TOPIC/translations/` for each missing language. Follow [the instructions for AI assistants](../AGENTS.md). Translations are optional for manual submissions.
 
-## Review
+## Opening and review
 
-New topics are reviewed by a maintainer, based on the requirements above.
+A topic opens as soon as it passes the automatic check. It is listed in the [incubator](../community/pages/incubator.md) first and appears on the home page once another trusted account takes part. All sections in the table except “Requirements” must be filled in, and “Sources” must contain a link to public material that starts with `https://`. The number of topics an account can have in the incubator is limited, see [Account levels](../RULES.md#account-levels). Authors can withdraw a topic in which nobody else has taken part.
+
+The page of a topic says so if maintainers have not reviewed it, and its requirements then apply to research methods only. After reviewing a topic based on the requirements above, maintainers add its ID to `order` in [community.json](../community.json).
 
 Once a topic is open, participants can start research directions within it without review.
 

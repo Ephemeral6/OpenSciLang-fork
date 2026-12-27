@@ -25,7 +25,7 @@
 
 记录被引用或验证时，GitHub 会通知你。[贡献者目录](../community/pages/people.zh.md)列出每位作者的记录和收到的反馈。也可以[在本地关注课题、记录或贡献者](../docs/community.zh.md)。
 
-要更正自己的记录，可使用命令行工具发布更新版本。如果记录中包含个人信息，请[私下报告](SECURITY.md#个人信息)。引用单条记录时，请注明作者的 GitHub 用户名、标题和链接。
+要更正自己的记录，可使用命令行工具发布更新版本。要撤回自己的记录，请在记录页面上选择“撤回这条记录”，或运行 `python3 tools/hub.py withdraw 编号 --reason 原因`。如果记录中包含个人信息，请[私下报告](SECURITY.md#个人信息)。引用单条记录时，请注明作者的 GitHub 用户名、标题和链接。
 
 ### 自动合并遇到 403
 
@@ -68,9 +68,9 @@ JSON 根对象以当前有效的真实记录编号为键。每条导读中，除
 
 [科学悬案](../community/pages/cases.zh.md)页面每周重点展示最多三个悬案，有候选题目的课题依次轮换，同一课题内优先展示编辑推荐的题目。每周一（UTC）及主分支有相关改动时自动构建页面，请勿手动修改 `community/pages/`。
 
-## 提议新课题
+## 开设新课题
 
-可以[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)提出想法，也可以按照[新课题说明](../problems/README.zh.md)准备完整的课题。
+任何人都可以按照[新课题说明](../problems/README.zh.md)开设课题，通过检查后立即开放。也可以先[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)提出想法，在 Issue 中讨论。
 
 ## 修改工具、规则或文档
 
@@ -102,7 +102,7 @@ python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 
 课题说明（`problems/课题编号/entries/课题编号.md`）的修改会被自动检查标记为未通过，由维护者审核后手动合并。
 
-以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md` 和 `README.zh.md`，以及首页中 `GENERATED` 标记之间的内容。首页列出全部课题，简介取自课题背景的开头几句。
+以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md` 和 `README.zh.md`，以及首页中 `GENERATED` 标记之间的内容。首页列出经维护者审核的课题和有其他可信账号参与的课题，其余课题列在[孵化区](../community/pages/incubator.zh.md)，简介取自课题背景的开头几句。
 
 ## 语言
 

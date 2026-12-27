@@ -74,7 +74,7 @@ class DiscoveryPages(unittest.TestCase):
         self.files.clear()
         c = self.catalog()
         docs = pages(c)
-        self.assertEqual(set(docs), {BASE + name + ".md" for name in ("index", "cases", "attempts")})
+        self.assertEqual(set(docs), {BASE + name + ".md" for name in ("index", "cases", "attempts", "incubator")})
         self.assertEqual(list(highlights(c, BASE + "cases.md")), [])
         self.assertNotIn("](topics/", docs[BASE + "index.md"])
         for name in ("cases", "attempts"):

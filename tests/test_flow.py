@@ -200,13 +200,11 @@ class Flow(unittest.TestCase):
         claim(2, by="bob", title="【一句话】")
         self.bad("有未填写的内容")
 
-    def test_tools_and_new_problem_need_human(self):
+    def test_tools_need_human(self):
         put("tools/lib.py", (ROOT / "tools/lib.py").read_text(encoding="utf-8") + "\n# 改\n")
-        put("problems/new-one/entries/new-one.md", "---\nby: bob\nai: 测试\ndecided: ai\nat: 20260101-000000\nfrom:\nuses: []\n---\n\n# 新题\n\n## 待解决\n先看看有什么资料\n")
+        self.addCleanup(shutil.copy, SRC / "tools/lib.py", ROOT / "tools/lib.py")
         r = self.check()
-        self.assertEqual((r["errors"], len(r["human"])), ([], 2))
-        shutil.rmtree(ROOT / "problems/new-one", ignore_errors=True)
-        shutil.copy(SRC / "tools/lib.py", ROOT / "tools/lib.py")
+        self.assertEqual((r["errors"], len(r["human"])), ([], 1))
 
     def test_generated(self):
         put("problems/oracle-bones/pages/way.md", "修改")
@@ -388,6 +386,23 @@ class Flow(unittest.TestCase):
         found[number("long") - 1]["state"] = "closed"  # 维护者手动关闭
         run()
         self.assertEqual((state("small"), state("long")), ("open", "closed"))
+        # 撤回后关闭并隐去标题，取消撤回后恢复
+        found[number("long") - 1]["state"] = "open"
+        titles = [i["title"] for i in found]
+        def withdraw(xid, n):
+            note = f"20260102-0000{n:02d}-ann-00{n:02x}"
+            put(f"{E}/{note}.md", moderate.hiding.withdrawal(lib.world().entries[xid], "数据有误", "ann", "", note[:15]))
+            return note
+        notes = [withdraw(xid, n) for n, xid in enumerate(("small", "long"))]
+        self.assertEqual(list(run()), [number("big")])  # 其下的记录改为通知到上级问题
+        for xid in ("small", "long"):
+            i = found[number(xid) - 1]
+            self.assertEqual((i["state"], i["title"]), ("closed", "Call for participation: withdrawn record / 已撤回的记录"))
+        for n, note in enumerate(notes):
+            withdraw(note, n + 2)
+        self.assertEqual(run(), {})
+        self.assertEqual([i["title"] for i in found], titles)
+        self.assertEqual((state("small"), state("long")), ("open", "open"))
 
     def test_warn_redone(self):
         """引用的结果已有验证记录但未提及时，应给出提示。"""
@@ -559,7 +574,7 @@ class Flow(unittest.TestCase):
             self.assertEqual(lib.problems(), ["zoo", TOP])  # 未列出的新课题排在 last 之前
 
     def test_home_topics(self):
-        """首页列出全部课题，简介只取完整的开头几句。"""
+        """首页列出经审核的课题，简介只取完整的开头几句。"""
         put("problems/zoo/entries/zoo.md", "---\nby: bob\n---\n# 动物\n\n## 背景\n第一句。" + "长" * 95 + "。\n\n第二段。\n")
         self.addCleanup(shutil.rmtree, ROOT / "problems/zoo")
         before = lib.tr(*lib.LANGS)
@@ -672,6 +687,36 @@ class Flow(unittest.TestCase):
         self.assertEqual((r["errors"], len(r["human"])), ([], 1))
 
 
+    def test_withdraw(self):
+        """作者用命令撤回后，页面只显示编号和原因，引用它的记录不受影响。"""
+        user = claim(2, by="bob", uses=self.first)
+        git("add", "-A"); git("commit", "-q", "-m", "z")
+        def hub(xid, by="ann"):
+            for k, v in (("login", by), ("lang", "zh")):
+                git("config", f"hub.{k}", v)
+            return subprocess.run([sys.executable, "tools/hub.py", "withdraw", xid, "--reason", "引文有误"], cwd=ROOT, capture_output=True, encoding="utf-8")
+        self.assertIn("只能撤回自己的记录", hub(self.first, "bob").stderr)
+        self.assertIn("已创建撤回说明", hub(self.first).stdout)
+        r = self.check("ann")
+        self.assertEqual([r[k] for k in ("errors", "human", "warns")], [[], [], []])
+        git("merge", "-q", "pr")
+        note = lib.world().entries[self.first].withdrawn.id
+        self.assertIn(f"withdraw {note}", hub(self.first).stderr)
+        build.build()
+        page, other = ((ROOT / f"problems/oracle-bones/pages/{x}.zh.md").read_text(encoding="utf-8") for x in (self.first, user))
+        for part in ("# 已撤回的记录", "**作者已撤回**", "撤回此记录，原因：引文有误", f"zh-withdraw.yml&entry={note}", "结果 2"):
+            self.assertIn(part, page)
+        self.assertNotIn("H7008", page)
+        self.assertNotIn("contribute.yml", page)
+        self.assertIn("已撤回的记录", other)
+        self.assertNotIn("待复查", other)
+        for form, xid in (("withdraw", user), ("contribute", user), ("question", user)):
+            self.assertIn(f"/issues/new?template=zh-{form}.yml&entry={xid})", other)
+        self.assertFalse((ROOT / f"problems/oracle-bones/pages/{note}.zh.md").exists())
+        state = {x["id"]: x for x in json.loads((ROOT / "state.json").read_text(encoding="utf-8"))}
+        self.assertEqual([(state[x]["title"], state[x]["status"]) for x in (self.first, note)], [("已撤回的记录", "作者已撤回"), (f"撤回：{self.first}", "撤回说明")])
+
+
 class Identity(unittest.TestCase):
     """GitHub 提供的数字 ID 决定记录的归属。"""
 
@@ -765,6 +810,18 @@ class DailyLimit(unittest.TestCase):
         self.assertAlmostEqual(got["late"], time.time() + 22 * 3600, delta=60)
         self.assertIn("请分批提交", "".join(run(4, 5, 6, 7)["errors"]))
 
+    def test_attachments(self):
+        """附件按 24 小时内的总量计算，超出后排队。"""
+        room = {**lib.CONFIG, "levels": {**lib.CONFIG["levels"], "new": {"files_mb_per_day": 2}}}
+        for n, hours in ((2, 20), (3, 5)):
+            put(f"problems/oracle-bones/files/20260101-0000{n:02d}-bob-00{n:02x}/a.bin", "a" * 900_000)
+            self.land(hours, n)
+        with unittest.mock.patch.object(lib, "CONFIG", room):
+            late = lambda size: check.quota(lib.world(), 1, "id:20", check.landed(), size)
+            self.assertEqual((late(0), late(200_000)), ((None, 0), (None, 0)))
+            for size, hours in ((900_000, 4), (1_900_000, 19)):
+                self.assertAlmostEqual(late(size)[1], time.time() + hours * 3600, delta=60)
+
 
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
 QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞", "问题说明": "列出重复的卜辞，并说明判断方法"}
@@ -847,6 +904,10 @@ class Publish(unittest.TestCase):
         """新增一条记录并提交 PR。"""
         git("checkout", "-q", "-b", f"pr-{n}", "main")
         xid = claim(n, by=by, more=f"by_id: {uid}\n", **kw)
+        self.push(n, by, uid)
+        return xid
+
+    def push(self, n, by="bob", uid=20):
         git("add", "-A")
         git("commit", "-q", "-m", "y")
         git("push", "-q", "origin", f"HEAD:refs/pull/{n}/head")
@@ -854,7 +915,6 @@ class Publish(unittest.TestCase):
         git("checkout", "-q", "main")
         self.issues[n] = dict(number=n, state="open", draft=False, title="新的结果", user=dict(login=by, id=uid), base=dict(ref="main"), head=dict(sha=sha), labels=[],
                               html_url=f"https://github.com/{common.REPO}/pull/{n}", created_at="2026-01-01T00:00:00Z")
-        return xid
 
     def scan(self):
         with unittest.mock.patch.object(scan, "RETRY_PR", ""):
@@ -867,8 +927,12 @@ class Publish(unittest.TestCase):
             moderate.main()
         git("pull", "-q", "--ff-only", "origin", "main")
 
-    def form(self, n, by="eve", uid=30, **change):
-        body = "\n\n".join(f"### {k}\n\n{v}" for k, v in {**FORM, **change}.items())
+    def published(self, issue):
+        """网页表单发布的记录。"""
+        return [x.id for x in lib.world().entries.values() if x.get("issue") == str(issue["number"])]
+
+    def form(self, n, by="eve", uid=30, base=FORM, **change):
+        body = "\n\n".join(f"### {k}\n\n{v}" for k, v in {**base, **change}.items())
         self.issues[n] = dict(number=n, state="open", title="结果", body=body, created_at=f"2026-01-02T00:00:{n:02d}Z", user=dict(login=by, id=uid, type="User"), labels=[])
         return self.save(n)
 
@@ -876,7 +940,10 @@ class Publish(unittest.TestCase):
         event = TMP / "event.json"
         event.write_text(json.dumps(dict(issue=self.issues[n], sender=self.issues[n]["user"])), encoding="utf-8")
         with unittest.mock.patch.dict(os.environ, GITHUB_EVENT_PATH=str(event)):
-            webform.main()
+            try:
+                webform.main()
+            except SystemExit as e:
+                self.assertEqual(e.code, 1)  # 检查未通过
         return self.issues[n]
 
     def test_new_account_is_published_at_once(self):
@@ -998,6 +1065,35 @@ class Publish(unittest.TestCase):
         webform.resume()
         self.assertEqual(self.issues[14]["state"], "closed")
 
+
+    def test_new_topic(self):
+        """新课题通过检查后立即开放，先列在孵化区。"""
+        self.addCleanup(shutil.rmtree, ROOT / "problems/birds", ignore_errors=True)
+        git("checkout", "-q", "-b", "topic")
+        body = "".join(f"\n## {k}\n{v}\n" for k, v in {"背景": "记录城市中的鸟鸣。", "研究目标": "找出规律", "判断标准": "可以重复的测量", "待解决": "比较两个城市", "资料来源": "https://example.org/songs"}.items())
+        put("problems/birds/entries/birds.md", f"---\nby: bob\nby_id: 20\nai: 测试\ndecided: human\nat: 20260101-000000\nfrom:\nuses: []\n---\n\n# 城市中的鸟鸣\n{body}")
+        self.push(2)
+        self.assertEqual(self.scan(), {2: "closed"})
+        self.assertIn("先列在[孵化区]", self.said(2)[0])
+        build.build()
+        self.assertIn("[城市中的鸟鸣](../../problems/birds/README.zh.md)", (ROOT / "community/pages/incubator.zh.md").read_text(encoding="utf-8"))
+        self.assertIn("**本课题由 bob 开设，未经维护者审核。**目前在[孵化区]", (ROOT / "problems/birds/README.zh.md").read_text(encoding="utf-8"))
+        self.assertNotIn("鸟鸣", (ROOT / "zh/README.md").read_text(encoding="utf-8"))
+
+    def test_withdraw_form(self):
+        x = next(iter(self.published(self.form(12))))
+        form = {"相关记录编号": x, "撤回原因": "数据有误\n## 依据\n无"}
+        self.form(13, "cat", 40, form)
+        self.assertIn("只能撤回自己的记录", self.said(13)[0])
+        self.assertEqual(self.form(14, base=form)["state_reason"], "completed")
+        self.assertIn(f"已撤回：[{x}](https://github.com/{common.REPO}/blob/main/problems/oracle-bones/pages/{x}.zh.md)", self.said(14)[0])
+        w = lib.world()
+        self.assertEqual((w.status(x), w.entries[x].withdrawn.get("issue"), w.entries[x].withdrawn.claim), ("作者已撤回", "14", False))
+        self.later = 24 * 3600 + 60
+        self.form(15, base={**form, "相关记录编号": w.entries[x].withdrawn.id})
+        self.assertIn(f"已恢复：[{x}]", self.said(15)[0])
+        self.assertEqual(lib.world().status(x), "未经他人验证")
+
     def test_hide_and_restore(self):
         """维护者按账号隐藏全部记录及其附件和译文，再原样恢复。"""
         names = f"problems/{TOP}/translations/titles.en.json"
@@ -1037,6 +1133,15 @@ class Publish(unittest.TestCase):
                 with self.assertRaises(SystemExit):
                     self.moderate("hide", **given)
         self.assertEqual(git("rev-parse", "origin/main"), head)
+
+    def test_many_records_do_not_flood_others(self):
+        """新账号短时间内发布大量记录时，超出上限的记录照常发布，但不再逐条通知他人。"""
+        levels = {**lib.CONFIG["levels"], "new": {"notices_per_day": 2}}
+        with unittest.mock.patch.dict(lib.CONFIG, levels=levels), unittest.mock.patch.object(common, "origin", lambda x: 90):
+            for n in (2, 3, 4):
+                self.pull(n, uses=self.first)
+            self.assertEqual(self.scan(), {2: "closed", 3: "closed", 4: "closed"})
+        self.assertEqual(len(self.said(90)), 2)
 
 
 class Web(unittest.TestCase):
@@ -1093,9 +1198,12 @@ class Web(unittest.TestCase):
 
     def test_labels(self):
         """表单的栏目名称需要与程序一致。"""
-        for name, form in [("zh-contribute", FORM), ("zh-question", QUESTION), ("contribute", FORM_EN), ("question", QUESTION_EN)]:
+        for name, form in [("zh-contribute", FORM), ("zh-question", QUESTION), ("contribute", FORM_EN), ("question", QUESTION_EN),
+                           ("zh-withdraw", ["相关记录编号", "撤回原因"]), ("withdraw", ["Record ID", "Reason for withdrawal"])]:
             text = (SRC / f".github/ISSUE_TEMPLATE/{name}.yml").read_text(encoding="utf-8")
             self.assertEqual(re.findall(r"^      label: (.+)$", text, re.M), list(form))
+            self.assertLessEqual(set(form), set(webform.LABELS["zh" if name.startswith("zh-") else "en"]))
+            self.assertIn("\n    id: entry\n", text)  # 记录页面上的链接会填写这一项
         options = []
         for name in ("zh-contribute", "contribute"):
             text = (SRC / f".github/ISSUE_TEMPLATE/{name}.yml").read_text(encoding="utf-8")

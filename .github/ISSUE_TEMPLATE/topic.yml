@@ -1,10 +1,10 @@
 name: Propose a topic
-description: Propose a new research topic. Anyone may propose one, and it is then discussed in the issue.
+description: Suggest an idea for a new topic, which is then discussed in the issue.
 title: "New topic: "
 body:
   - type: markdown
     attributes:
-      value: What you enter becomes public as soon as you submit the form, so do not include private information.
+      value: What you enter becomes public as soon as you submit the form, so do not include private information. If your material is ready, you can open the topic yourself as described in [Creating a topic](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/README.md).
   - type: textarea
     id: question
     attributes:

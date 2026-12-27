@@ -30,7 +30,7 @@ def _work(a, here, items):
     out = [tr("## 参与的课题", "## Topics"), ""]
     for topic, count in topics.items():
         top = a.w.entries.get(topic)
-        name = _record(top, here) if top and not top.hidden else tr("课题不可见", "Topic unavailable")
+        name = _record(top, here) if top and not top.gone else tr("课题不可见", "Topic unavailable")
         out.append(f"- {name} · " + tr(f"{count} 条", "1 record" if count == 1 else f"{count} records"))
     out += ["", tr("## 最近工作", "## Recent work"), ""]
     for x in items[:5]:
@@ -67,13 +67,13 @@ def _history(a, login, here, items):
     if title not in out and any(not archived(x.problem) for x in items):
         out += [title, ""]
     for x in items:
-        if archived(x.problem):
+        if archived(x.problem) or x.notice:
             continue
         if x.hidden:
             out.append("- " + tr("已隐藏的记录", "Hidden record"))
             continue
         used = {u.id: u for u in w.users.get(x.id, []) + w.children(x.id)
-                if not u.hidden and u.author != login}
+                if not u.gone and u.author != login}
         state = status(a.catalog, x)
         line = f"- {_record(x, here)}" + tr(f"（{state}）", f" ({state})")
         if used:
@@ -107,7 +107,7 @@ def pages(a: Activity):
         if items[0].by_id:
             name += f" (ID {items[0].by_id})"
         here = local(f"people/{slug}.md")
-        if any(not x.hidden for x in items):
+        if any(not (x.gone or x.notice) for x in items):
             index.append(f"- [{name}](../../{here})")
         nav = [switch(f"{slug}.md"), jump(here, "people", title), jump(here, "index", tr("研究综述", "Topic guides"))]
         out = [NOTE + f"# {name}", "", " · ".join(nav), ""]
