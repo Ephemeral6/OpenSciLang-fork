@@ -17,7 +17,7 @@ python3 docs/site/tools/journal.py --output .cache/journal
 python3 -m http.server 8765 --bind 127.0.0.1 --directory .cache/journal/site
 ```
 
-Open `http://127.0.0.1:8765/` or double-click `.cache/journal/OpenSciLang-Journal.html` for the offline edition. Both use the checked-out records and translations, excluding hidden and archived records. The web edition loads record bodies on demand. GitHub hosts the attachments and submission forms. Bookmarks and follows stay in the browser.
+Open `http://127.0.0.1:8765/` or double-click `.cache/journal/OpenSciLang-Journal.html` for the offline edition. Both use the checked-out records and translations, excluding hidden and archived records. The web edition loads record bodies on demand. GitHub hosts the attachments and submission forms. Bookmarks and follows stay in the browser. [journal.js](journal/journal.js) converts TeX formulas in `$…$` and `$$…$$` to MathML without other libraries. A formula with an unsupported command is shown as written.
 
 ## Maintenance
 

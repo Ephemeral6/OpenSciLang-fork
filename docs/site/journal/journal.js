@@ -6,12 +6,455 @@ async function readJSON(url) {
   return response.json();
 }
 const edition = document.getElementById('edition');
+const ESC = (s) =>
+  String(s ?? '').replace(
+    /[&<>"']/g,
+    (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]
+  );
 function unavailable() {
   const panel = document.createElement('div');
   panel.className = 'wrap page';
   panel.innerHTML =
     '<h1>暂时无法加载资料</h1><p>请刷新页面，或在 GitHub 上查看原始记录。</p><div class="actions"><a class="btn light" href="#home">返回首页</a><a class="btn" href="https://github.com/ai-native-research/OpenSciLang">打开仓库</a></div>';
   document.querySelector('main').replaceChildren(panel);
+}
+// Records write formulas in TeX between dollar signs, as GitHub displays them. The code below turns
+// them into MathML, which browsers lay out without extra fonts or programs. A formula that uses a
+// command not listed here stays as written.
+
+// Classes of the parts of a formula and the spaces between them in 1/18 em (The TeXbook, chapter 18).
+const [ORD, OP, BIN, REL, OPEN, CLOSE, PUNCT, INNER] = [0, 1, 2, 3, 4, 5, 6, 7];
+const GAPS = ['03450003', '33050003', '44004004', '55005005', '00000000', '03450003', '33033333', '33453033'];
+
+// Commands and characters: i = italic letter, n = upright letter, o = operator sign.
+const TEX = {};
+for (const [type, kind, names] of [
+  ['i', ORD, 'alpha α beta β gamma γ delta δ epsilon ϵ varepsilon ε zeta ζ eta η theta θ vartheta ϑ iota ι'],
+  ['i', ORD, 'kappa κ varkappa ϰ lambda λ mu μ nu ν xi ξ pi π varpi ϖ rho ρ varrho ϱ sigma σ varsigma ς tau τ'],
+  ['i', ORD, 'upsilon υ phi ϕ varphi φ chi χ psi ψ omega ω partial ∂ varGamma Γ varDelta Δ varTheta Θ'],
+  ['i', ORD, 'varLambda Λ varXi Ξ varPi Π varSigma Σ varUpsilon Υ varPhi Φ varPsi Ψ varOmega Ω'],
+  ['n', ORD, 'Gamma Γ Delta Δ Theta Θ Lambda Λ Xi Ξ Pi Π Sigma Σ Upsilon Υ Phi Φ Psi Ψ Omega Ω nabla ∇ infty ∞'],
+  ['n', ORD, 'hbar ℏ ell ℓ Re ℜ Im ℑ aleph ℵ emptyset ∅ varnothing ∅ forall ∀ exists ∃ nexists ∄ neg ¬ top ⊤'],
+  ['n', ORD, 'bot ⊥ angle ∠ triangle △ square □ prime ′ \\% % \\# # \\_ _ \\$ $ \\& &'],
+  ['o', ORD, '| | vert | \\| ‖ Vert ‖ / / backslash \\ . .'],
+  ['o', OP, 'sum ∑ prod ∏ coprod ∐ bigcup ⋃ bigcap ⋂ bigoplus ⨁ bigotimes ⨂ bigvee ⋁ bigwedge ⋀ bigsqcup ⨆'],
+  ['o', OP, 'int ∫ iint ∬ iiint ∭ oint ∮'],
+  ['o', BIN, '+ + - − * ∗ ast ∗ star ⋆ times × div ÷ pm ± mp ∓ cdot ⋅ circ ∘ bullet • cap ∩ cup ∪ uplus ⊎'],
+  ['o', BIN, 'sqcap ⊓ sqcup ⊔ vee ∨ lor ∨ wedge ∧ land ∧ setminus ∖ oplus ⊕ ominus ⊖ otimes ⊗ oslash ⊘ odot ⊙'],
+  ['o', BIN, 'dagger † ddagger ‡ ltimes ⋉ rtimes ⋊ diamond ⋄'],
+  ['o', REL, '= = < < lt < > > gt > : : le ≤ leq ≤ leqslant ⩽ ge ≥ geq ≥ geqslant ⩾ ne ≠ neq ≠ equiv ≡ sim ∼'],
+  ['o', REL, 'simeq ≃ approx ≈ cong ≅ asymp ≍ doteq ≐ triangleq ≜ propto ∝ in ∈ notin ∉ ni ∋ subset ⊂ supset ⊃'],
+  ['o', REL, 'subseteq ⊆ supseteq ⊇ subsetneq ⊊ supsetneq ⊋ prec ≺ succ ≻ preceq ⪯ succeq ⪰ ll ≪ gg ≫ lesssim ≲'],
+  ['o', REL, 'gtrsim ≳ mid | nmid ∤ parallel ∥ perp ⊥ vdash ⊢ models ⊨ to → rightarrow → gets ← leftarrow ←'],
+  ['o', REL, 'leftrightarrow ↔ uparrow ↑ downarrow ↓ nearrow ↗ searrow ↘ Rightarrow ⇒ Leftarrow ⇐ mapsto ↦'],
+  ['o', REL, 'Leftrightarrow ⇔ longrightarrow ⟶ longleftarrow ⟵ longleftrightarrow ⟷ longmapsto ⟼ implies ⟹'],
+  ['o', REL, 'Longrightarrow ⟹ Longleftarrow ⟸ Longleftrightarrow ⟺ iff ⟺ hookrightarrow ↪ therefore ∴ because ∵'],
+  ['o', OPEN, '( ( [ [ \\{ { lbrace { lbrack [ langle ⟨ lfloor ⌊ lceil ⌈ lvert | lVert ‖'],
+  ['o', CLOSE, ') ) ] ] \\} } rbrace } rbrack ] rangle ⟩ rfloor ⌋ rceil ⌉ rvert | rVert ‖ ! ! ? ?'],
+  ['o', PUNCT, ', , ; ; colon :'],
+  ['o', INNER, 'ldots … dots … cdots ⋯ vdots ⋮ ddots ⋱'],
+]) {
+  const words = names.split(' ');
+  for (let i = 0; i < words.length; i += 2) {
+    const sign = words[i + 1],
+      item = { type, kind, sign, limits: kind === OP && !'∫∬∭∮'.includes(sign) };
+    TEX[/^[a-z]/i.test(words[i]) ? '\\' + words[i] : words[i]] = item;
+    TEX[sign] ??= item;
+  }
+}
+const FUNCTIONS = 'arccos arcsin arctan arg cos cosh cot coth csc deg dim exp hom ker lg ln log sec sin sinh tan tanh';
+for (const name of FUNCTIONS.split(' ')) TEX['\\' + name] = { type: 'n', kind: OP, sign: name };
+for (const name of 'det gcd inf lim liminf limsup max min Pr sup'.split(' '))
+  TEX['\\' + name] = { type: 'n', kind: OP, sign: name.replace(/^lim(?=.)/, 'lim\u2009'), limits: true };
+
+const TEX_SPACES = {
+  '\\,': 3, '\\:': 4, '\\>': 4, '\\;': 5, '\\!': -3, '\\ ': 4.5, '\\\n': 4.5, '~': 4.5, '\\quad': 18, '\\qquad': 36,
+};
+const TEX_ACCENTS = {
+  '\\hat': 'ˆ', '\\check': 'ˇ', '\\tilde': '˜', '\\bar': 'ˉ', '\\vec': '\u20d7', '\\dot': '˙', '\\ddot': '¨',
+  '\\widehat': 'ˆ', '\\widetilde': '˜', '\\overbrace': '⏞', '\\underbrace': '⏟',
+};
+const TEX_FONTS = {
+  '\\rm': 'upright', '\\bf': 'bold', '\\it': 'italic', '\\cal': 'script', '\\sf': 'sans', '\\tt': 'mono',
+  '\\mathrm': 'upright', '\\mathbf': 'bold', '\\mathit': 'italic', '\\mathcal': 'script', '\\mathscr': 'script',
+  '\\mathsf': 'sans', '\\mathtt': 'mono', '\\mathbb': 'double', '\\mathfrak': 'fraktur',
+  '\\boldsymbol': 'slanted', '\\bm': 'slanted',
+};
+// Unicode has separate characters for these alphabets. First code points for A, a, 0, Α and α.
+const ALPHABETS = {
+  bold: [0x1d400, 0x1d41a, 0x1d7ce, 0x1d6a8, 0x1d6c2],
+  slanted: [0x1d468, 0x1d482, 0x1d7ce, 0x1d71c, 0x1d736],
+  italic: [0x1d434, 0x1d44e],
+  script: [0x1d49c, 0x1d4b6],
+  fraktur: [0x1d504, 0x1d51e],
+  double: [0x1d538, 0x1d552, 0x1d7d8],
+  sans: [0x1d5a0, 0x1d5ba, 0x1d7e2],
+  mono: [0x1d670, 0x1d68a, 0x1d7f6],
+};
+// Letters that Unicode had encoded earlier, elsewhere.
+const EARLIER = {
+  0x1d455: 'ℎ', 0x1d49d: 'ℬ', 0x1d4a0: 'ℰ', 0x1d4a1: 'ℱ', 0x1d4a3: 'ℋ', 0x1d4a4: 'ℐ', 0x1d4a7: 'ℒ', 0x1d4a8: 'ℳ',
+  0x1d4ad: 'ℛ', 0x1d4ba: 'ℯ', 0x1d4bc: 'ℊ', 0x1d4c4: 'ℴ', 0x1d506: 'ℭ', 0x1d50b: 'ℌ', 0x1d50c: 'ℑ', 0x1d515: 'ℜ',
+  0x1d51d: 'ℨ', 0x1d53a: 'ℂ', 0x1d53f: 'ℍ', 0x1d545: 'ℕ', 0x1d547: 'ℙ', 0x1d548: 'ℚ', 0x1d549: 'ℝ', 0x1d551: 'ℤ',
+};
+function letters(text, font) {
+  const starts = ALPHABETS[font] || [];
+  return Array.from(text, (c) => {
+    const extra = '∂ϵϑϰϕϱϖ'.indexOf(c);
+    const group = [/[A-Z]/, /[a-z]/, /\d/, /[Α-Ω∇]/, /[α-ω∂ϵϑϰϕϱϖ]/].findIndex((r) => r.test(c));
+    if (!starts[group]) return c;
+    const place = c === '∇' || extra >= 0 ? 25 + Math.max(extra, 0) : c.charCodeAt(0) - 'Aa0Αα'.charCodeAt(group);
+    return EARLIER[starts[group] + place] || String.fromCodePoint(starts[group] + place);
+  }).join('');
+}
+
+function formula(tex, block) {
+  tex = tex.replace(/\^(\\prime(?![a-z])|\{(\\prime)+\})/gi, (s) => "'".repeat(s.split('\\prime').length - 1));
+  const token = /\s*(\\(?:[a-z]+|[^])|[^])?/iuy;
+  let at = 0, // position in the source
+    font = '',
+    end = ''; // the token that ended the last list
+  const fail = () => {
+    throw new SyntaxError('Formula not supported');
+  };
+  const next = () => {
+    token.lastIndex = at;
+    const t = token.exec(tex)[1] || '';
+    at = token.lastIndex;
+    return t;
+  };
+  const look = () => {
+    const start = at,
+      t = next();
+    at = start;
+    return t;
+  };
+  const read = (pattern) => {
+    pattern.lastIndex = at;
+    const found = pattern.exec(tex);
+    if (found) at = pattern.lastIndex;
+    return found;
+  };
+  const el = (name, inner, attributes = '') => `<${name}${attributes}>${inner}</${name}>`;
+  const letter = (s, upright) => el('mi', ESC(s), upright ? ' mathvariant="normal"' : '');
+  const sign = (c, stretch = 'stretchy="false"') => el('mo', ESC(c), ` lspace="0" rspace="0" ${stretch}`);
+  const space = (n) =>
+    n < 0 ? `<mspace style="margin-left:${n / 18}em"/>` : `<mspace width="${+(n / 18).toFixed(4)}em"/>`;
+  const grow = 'stretchy="true" symmetric="true"';
+
+  // Styles are 2 for display, 1 for text and 0 for scripts, where only operators keep their spaces.
+  function flow(items, style, before, cut = '') {
+    const parts = items.filter((x) => x.kind !== undefined);
+    parts.forEach((x, i) => {
+      // A plus or minus without a term on both sides is a sign of the number.
+      const left = i ? parts[i - 1].as : before,
+        right = parts[i + 1]?.kind;
+      const single =
+        [undefined, OP, BIN, REL, OPEN, PUNCT].includes(left) || [undefined, REL, CLOSE, PUNCT].includes(right);
+      x.as = x.kind === BIN && single ? ORD : x.kind;
+    });
+    let out = '',
+      left = before;
+    for (const x of items) {
+      if (x.kind === undefined) {
+        out += x.html;
+        continue;
+      }
+      const apart = left === undefined ? 0 : +GAPS[left][x.as];
+      if (apart && (style || (x.as === OP ? left < BIN || left === CLOSE || left === INNER : left === OP && x.as === ORD)))
+        out += space(apart);
+      if ([BIN, REL, PUNCT].includes(left)) out += cut;
+      const digits = cut && /^<mn>(.{21,})<\/mn>$/.exec(x.html)?.[1]; // too long for one line on a phone
+      out += digits ? digits.match(/.{1,10}/g).map((n) => el('mn', n)).join(cut) : x.html;
+      left = x.as;
+    }
+    return out;
+  }
+  const row = (items, style, before) => {
+    const out = flow(items, style, before);
+    return items.length === 1 && before === undefined ? out : el('mrow', out);
+  };
+
+  // Everything up to one of the given tokens.
+  function list(style, ...ends) {
+    const outside = font,
+      items = [];
+    for (;;) {
+      const t = next();
+      if (ends.includes(t)) {
+        end = t;
+        break;
+      }
+      if (/^\\(display|text)style$/.test(t)) {
+        const display = t[1] === 'd',
+          own = display ? 2 : 1;
+        items.push({ kind: ORD, html: styled(row(list(own, ...ends), own), display) });
+        break;
+      }
+      if (t === '\\over' || t === '\\choose') {
+        const parts = row(items, style) + row(list(style, ...ends), style);
+        items.splice(0, items.length, t === '\\over' ? fraction(parts) : binomial(parts));
+        break;
+      }
+      if (/^\\(rm|bf|it|cal|sf|tt)$/.test(t)) font = TEX_FONTS[t];
+      else items.push(scripts(atom(t, style, true), style));
+    }
+    font = outside;
+    return items;
+  }
+  const argument = (style) => {
+    const x = atom(next(), style);
+    return x.html;
+  };
+  const fraction = (parts) => ({ kind: INNER, html: el('mfrac', parts) });
+  const binomial = (parts) => ({
+    kind: ORD,
+    html: el('mrow', sign('(', grow) + el('mfrac', parts, ' linethickness="0"') + sign(')', grow)),
+  });
+  const styled = (html, display, attributes = '') =>
+    el('mstyle', html, ` displaystyle="${display}" scriptlevel="0"${attributes}`);
+
+  function scripts(x, style) {
+    let below = '',
+      above = '',
+      primes = '',
+      limits = x.limits && style === 2;
+    for (;;) {
+      const t = look();
+      if (t === '_' && !below) below = (next(), argument(0));
+      else if (t === '^' && !above) above = (next(), argument(0));
+      else if (t === "'") primes += (next(), '′');
+      else if (t === '\\limits' || t === '\\nolimits') limits = next() === '\\limits';
+      else break;
+    }
+    // Fonts already draw this sign raised, so it follows the letter in full size.
+    if (primes) x = { ...x, html: el('mrow', x.html + sign(primes)) };
+    if (!below && !above) return x;
+    const name = limits ? ['munder', 'mover', 'munderover'] : ['msub', 'msup', 'msubsup'];
+    return { ...x, html: el(name[below && above ? 2 : +!below], x.html + below + above) };
+  }
+
+  function delimiter(stretch) {
+    const t = next();
+    if (t === '.') return '';
+    const found = { '<': '⟨', '>': '⟩' }[t] || (TEX[t]?.type === 'o' && TEX[t].sign);
+    return found ? sign(found, stretch) : fail();
+  }
+
+  // Ordinary words, which may contain formulas of their own.
+  function words() {
+    if (next() !== '{') fail();
+    let out = '';
+    for (;;) {
+      const plain = read(/(?:[^\\{}$]|\\[ %#_&$])*/y)[0].replace(/\\(.)/g, '$1');
+      if (plain) out += el('mtext', ESC(plain.replace(/\s+/g, '\u00a0')));
+      const t = next();
+      if (t === '}') return el('mrow', out);
+      if (t !== '$') fail();
+      out += row(list(1, '$'), 1);
+    }
+  }
+
+  function table(style, name) {
+    const inline = name === 'substack',
+      lined = /^(aligned|align|split|gathered)\*?$/.test(name),
+      inside = lined ? 2 : inline ? 0 : 1;
+    if (!inline && !lined && !/^([pbBvV]?matrix|cases)$/.test(name)) fail();
+    const lines = [[]];
+    do {
+      const line = lines[lines.length - 1],
+        right = lined && line.length % 2;
+      line.push(row(list(inside, '&', '\\\\', inline ? '}' : '\\end'), inside, right ? ORD : undefined));
+      if (end === '\\\\') {
+        read(/\s*\[[^\]]*\]/y);
+        lines.push([]);
+      }
+    } while (end === '&' || end === '\\\\');
+    if (!inline && read(/\s*\{([a-z]+\*?)\}/iy)?.[1] !== name) fail();
+    const last = lines[lines.length - 1];
+    if (last.length === 1 && last[0] === '<mrow></mrow>') lines.pop();
+    const css = (i) =>
+      name === 'cases'
+        ? 'text-align:-webkit-left;padding:.2em 1em .2em 0'
+        : name === 'gathered' || inline
+          ? 'padding:.1em 0'
+          : lined
+            ? `text-align:-webkit-${i % 2 ? 'left' : 'right'};padding:.3em 0 .3em ${i && !(i % 2) ? '2em' : 0}`
+            : '';
+    const cells = (line) => line.map((x, i) => el('mtd', x, css(i) && ` style="${css(i)}"`)).join('');
+    const body = el('mtable', lines.map((x) => el('mtr', cells(x))).join(''), ` displaystyle="${lined}"`);
+    const [open, close] = { p: '()', b: '[]', B: '{}', v: '||', V: '‖‖', c: '{' }[name[0]] || '';
+    if (lined || inline || !open) return { kind: ORD, html: body };
+    return { kind: INNER, html: el('mrow', sign(open, grow) + body + (close ? sign(close, grow) : '')) };
+  }
+
+  // One part of a formula without its scripts. A list reads whole numbers and words, an argument one sign.
+  function atom(t, style, whole) {
+    const found = TEX[t];
+    if (!t || t === '}' || t === '&') fail();
+    if (t === '{') return { kind: ORD, html: row(list(style, '}'), style) };
+    if ('^_\''.includes(t)) {
+      at--;
+      return { kind: ORD, html: '<mrow></mrow>' };
+    }
+    if (/^[\d.]$/.test(t)) {
+      if (whole) at--;
+      const number = whole && read(/\d+(?:\.\d+)?|\.\d+/y);
+      if (whole && !number) at++;
+      if (number || t !== '.') return { kind: ORD, html: el('mn', letters(number ? number[0] : t, font)) };
+    }
+    if (/^[a-z]$/i.test(t)) {
+      const more = whole && font ? read(/[a-z]*/iy)[0] : '';
+      return { kind: ORD, html: letter(letters(t + more, font), font === 'upright') };
+    }
+    if (found) {
+      const { type, kind, sign: s, limits } = found;
+      if (type === 'o') return { kind, limits, html: sign(s, kind === OP ? 'movablelimits="false"' : undefined) };
+      return { kind, limits, html: letter(letters(s, type === 'n' && font === 'slanted' ? 'bold' : font), type === 'n') };
+    }
+    if (t in TEX_SPACES) return { html: space(TEX_SPACES[t]) };
+    if (t in TEX_FONTS) {
+      const outside = font;
+      font = TEX_FONTS[t];
+      const html = argument(style);
+      font = outside;
+      return { kind: ORD, html };
+    }
+    if (t in TEX_ACCENTS) {
+      const base = argument(style),
+        brace = t.endsWith('brace'),
+        wide = brace || (t.startsWith('\\wide') && base.replace(/<[^>]+>/g, '').length > 1),
+        mark = wide && t === '\\widehat' ? '\u0302' : TEX_ACCENTS[t]; // only this hat grows
+      const html = el(
+        t === '\\underbrace' ? 'munder' : 'mover',
+        base + el('mo', mark, ` stretchy="${wide}"`),
+        brace ? '' : ' accent="true"'
+      );
+      return { kind: ORD, limits: brace, html };
+    }
+    if (t === '\\overline' || t === '\\underline') {
+      const line = t === '\\overline' ? 'top' : 'bottom';
+      return { kind: ORD, html: el('mrow', argument(style), ` style="border-${line}:1px solid;padding-${line}:.1em"`) };
+    }
+    if (/^\\[dt]?frac$|^\\binom$/.test(t)) {
+      const own = t[1] === 'd' ? 2 : t[1] === 't' ? 1 : style,
+        inside = Math.max(own - 1, 0),
+        parts = argument(inside) + argument(inside);
+      if (t === '\\binom') return binomial(parts);
+      const x = fraction(parts);
+      return own === style ? x : { ...x, html: styled(x.html, own === 2) };
+    }
+    const big = /^\\([bB])ig(g?)([lrm]?)$/.exec(t);
+    if (big) {
+      const size = (big[1] === 'b' ? 1.2 : 1.8) + (big[2] ? 1.2 : 0),
+        kind = { l: OPEN, r: CLOSE, m: REL }[big[3]] ?? TEX[look()]?.kind;
+      // The row keeps the size when the sign has an exponent.
+      return { kind, html: el('mrow', delimiter(`${grow} minsize="${size}em" maxsize="${size}em"`)) };
+    }
+    if (t === '\\left') {
+      const open = delimiter(grow),
+        inside = flow(list(style, '\\right'), style);
+      return { kind: INNER, html: el('mrow', open + inside + delimiter(grow)) };
+    }
+    if (t === '\\middle') return { kind: ORD, html: delimiter(grow) };
+    if (t === '\\sqrt') {
+      const root = look() === '[' && (next(), row(list(0, ']'), 0)),
+        inside = argument(style);
+      return { kind: ORD, html: root ? el('mroot', inside + root) : el('msqrt', inside) };
+    }
+    if (/^\\(text|textrm|mbox)$/.test(t)) return { kind: ORD, html: words() };
+    if (t === '\\operatorname') {
+      const limits = !!read(/\*/y),
+        outside = font;
+      font = 'upright';
+      const html = argument(style);
+      font = outside;
+      return { kind: OP, limits, html };
+    }
+    if (t === '\\begin') return table(style, read(/\s*\{([a-z]+\*?)\}/iy)?.[1] ?? fail());
+    if (t === '\\substack' && next() === '{') return table(style, 'substack');
+    if (t === '\\not') {
+      const x = atom(next(), style);
+      return { ...x, html: x.html.replace(/([^>])(?=<\/m.>$)/u, (c) => (c + '\u0338').normalize('NFC')) };
+    }
+    if (/^\\(overset|underset|stackrel)$/.test(t)) {
+      const mark = argument(0),
+        x = atom(next(), style);
+      return { ...x, html: el(t === '\\underset' ? 'munder' : 'mover', x.html + mark) };
+    }
+    if (t === '\\bmod') {
+      const gap = space(style ? 1 : 5);
+      return { kind: BIN, html: el('mrow', gap + letter('mod', true) + gap) };
+    }
+    if (t === '\\pmod') {
+      const inside = sign('(') + letter('mod', true) + space(6) + argument(style) + sign(')');
+      return { html: el('mrow', space(block ? 18 : 8) + inside) };
+    }
+    if (t === '\\boxed') {
+      return { kind: ORD, html: styled(argument(2), true, ' style="border:1px solid;padding:.4em .5em"') };
+    }
+    if (t === '\\tag') return { html: el('mrow', space(36) + el('mtext', '(') + words() + el('mtext', ')')) };
+    const other = /[^\x00-\x7f]|["@]/.test(t) && t + (whole ? read(/[\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*/y)[0] : '');
+    return other ? { kind: ORD, html: el('mtext', ESC(other)) } : fail();
+  }
+
+  const style = block ? 2 : 1,
+    items = list(style, ''),
+    out = flow(items, style);
+  if (block) return el('math', out, ' display="block"');
+  // Browsers never break a line inside MathML, so a long formula is several short ones in a row.
+  const long = out.replace(/<[^>]+>/g, '').length > 24;
+  return el('math', long ? flow(items, style, undefined, '</math><wbr><math>') : out);
+}
+
+// Where the formula starting at i ends, or -1 if the dollar sign is ordinary text, as in US$35.
+function formulaEnd(s, i, mark) {
+  const inline = mark === '$',
+    start = i;
+  for (let depth = 0; i < s.length; i++) {
+    if (s[i] === '\\') i++;
+    else if (s[i] === '{') depth++;
+    else if (s[i] === '}') depth--;
+    else if (inline && s[i] === '\n') return -1;
+    else if (depth > 0) continue;
+    else if (s.startsWith(mark, i)) break;
+    else if (inline && /[`\u3000-\u303f\u3400-\u9fff\uff00-\uffef]/.test(s[i])) return -1;
+  }
+  const tex = s.slice(start, i),
+    before = s[start - 2] || '',
+    after = s[i + 1] || '';
+  if (i >= s.length || !tex.trim()) return -1;
+  if (!inline) return /\n\s*\n/.test(tex) ? -1 : i;
+  const plain =
+    /^\s|\s$/.test(tex) ||
+    /\d/.test(after) || // $5 to $10
+    /^\d[^\\^_={}<>]*\s[a-z]{2,}/i.test(tex) || // $5 or 10$
+    (/[a-z\d]/i.test(before) && !/^[\\^_]/.test(tex)) || // US$35, but not km s$^{-1}$
+    (/[a-z]/i.test(after) && /(^|[^\\a-z])[a-z]{2}/i.test(tex)); // $HOME/bin:$PATH
+  return plain ? -1 : i;
+}
+
+// Takes formulas out before Markdown is read, because signs such as | and * mean something else there.
+function takeFormulas(s) {
+  const formulas = [],
+    marks = /^[ \t]*(```|~~~)[^]*?(?:^[ \t]*\1|(?![^]))|`[^`\n]+`|\]\([^)\s]+\)|\\\$|\$\$?/gm;
+  let text = '',
+    from = 0;
+  // Older browsers without MathML would show 10^4 as 104, so they keep the source.
+  while (typeof MathMLElement === 'function') {
+    const found = marks.exec(s);
+    if (!found) break;
+    const [mark] = found,
+      end = /^\$/.test(mark) ? formulaEnd(s, marks.lastIndex, mark) : -1;
+    if (end < 0) continue;
+    try {
+      const html = formula(s.slice(marks.lastIndex, end), mark === '$$');
+      text += s.slice(from, found.index) + `\x02${formulas.push(html) - 1}\x03`;
+      from = end + mark.length;
+    } catch {}
+    marks.lastIndex = end + mark.length;
+  }
+  return [text + s.slice(from), formulas];
 }
 async function start() {
   const D = edition ? JSON.parse(edition.textContent) : await readJSON('./research.json');
@@ -22,12 +465,7 @@ async function start() {
     main = $('main'),
     dlg = $('dialog');
   const repo = 'https://github.com/ai-native-research/OpenSciLang',
-    src = repo + '/blob/' + D.sha + '/',
-    ESC = (s) =>
-      String(s ?? '').replace(
-        /[&<>"']/g,
-        (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]
-      );
+    src = repo + '/blob/' + D.sha + '/';
   const date = (x) => [x.slice(0, 4), x.slice(4, 6), x.slice(6, 8)].join('.'),
     day = date(list.reduce((s, x) => (s > x.at ? s : x.at), '')),
     key = (r) => String(r.by_id || r.by.toLowerCase());
@@ -509,7 +947,8 @@ async function start() {
     return out.join('') + ESC(s.slice(end));
   }
   function md(s, r) {
-    const rows = s.split('\n'),
+    const [text, formulas] = takeFormulas(s);
+    const rows = text.split('\n'),
       out = [];
     for (let i = 0; i < rows.length; i++) {
       const line = rows[i].trim();
@@ -548,7 +987,12 @@ async function start() {
       }
       out.push(`<p>${inline(line.replace(/^[-*] /, '• '), r)}</p>`);
     }
-    return out.join('');
+    // Browsers may start a new line right after a formula, so the marks around it are kept with it.
+    const place = /([（“‘「『《([]*)\x02(\d+)\x03([，。、；：？！）”’」』》,.;:?!)\]]*)/g;
+    return out.join('').replace(place, (_, open, i, close) => {
+      const whole = '<span class="whole">';
+      return whole + (open + (formulas[i] ?? '') + close).replaceAll('<wbr>', '</span><wbr>' + whole) + '</span>';
+    });
   }
   function readItem(r) {
     return `<article class="read">${md(r.body, r)}${r.files.length ? `<h2>附件（${r.files.length}）</h2><p class="small">附件由投稿者提供，打开程序前请先核查内容。</p><div class="group">${r.files.map((file) => ex(src + `problems/${r.problem}/files/${r.id}/` + file.split('/').map(encodeURIComponent).join('/'), ESC(file), 'inline')).join('')}</div>` : ''}</article>`;

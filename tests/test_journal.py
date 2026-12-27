@@ -16,6 +16,10 @@ class Journal(unittest.TestCase):
     def test_search(self):
         subprocess.run(["node", "tests/journal_search.js"], cwd=ROOT, check=True)
 
+    @unittest.skipUnless(shutil.which("node"), "Node.js required for the formula test")
+    def test_formulas(self):
+        subprocess.run(["node", "tests/journal_formulas.js"], cwd=ROOT, check=True)
+
     @unittest.skipUnless(shutil.which("node"), "Node.js required for the canvas interaction test")
     def test_model_drag(self):
         subprocess.run(["node", "tests/journal_drag.js"], cwd=ROOT, check=True)
