@@ -1,0 +1,20 @@
+specth_map_Retau500.dat.gz: y+ 8.779 between 8.779 and 10.382 (w=0.000)
+  snapshot/time-avg E(n), n=1..8: [0.87 1.12 1.04 1.38 1.68 0.86 1.04 0.78]
+  sum n=1..8 ratio 1.11;  sum n=9..64 ratio 0.996
+  m=0 share of snapshot E(n), n=1..8: [0.15 0.17 0.03 0.18 0.31 0.04 0.08 0.04]
+specth_map_Retau1140.dat.gz: y+ 8.875 between 7.424 and 8.875 (w=1.000)
+  snapshot/time-avg E(n), n=1..8: [1.02 1.92 0.5  1.15 1.33 0.71 0.7  1.54]
+  sum n=1..8 ratio 1.09;  sum n=9..64 ratio 0.989
+  m=0 share of snapshot E(n), n=1..8: [0.23 0.41 0.01 0.29 0.27 0.19 0.01 0.03]
+specth_map_Retau2000.dat.gz: y+ 8.873 between 8.873 and 10.493 (w=0.000)
+  snapshot/time-avg E(n), n=1..8: [0.67 0.84 2.07 1.27 0.65 0.87 2.1  1.13]
+  sum n=1..8 ratio 1.22;  sum n=9..64 ratio 0.986
+  m=0 share of snapshot E(n), n=1..8: [0.39 0.27 0.78 0.04 0.28 0.04 0.06 0.02]
+specth_map_Retau3000.dat.gz: y+ 9.059 between 7.579 and 9.061 (w=0.999)
+  snapshot/time-avg E(n), n=1..8: [0.61 0.63 0.54 1.42 0.61 0.63 1.13 1.13]
+  sum n=1..8 ratio 0.82;  sum n=9..64 ratio 0.988
+  m=0 share of snapshot E(n), n=1..8: [0.05 0.18 0.01 0.17 0.05 0.16 0.27 0.28]
+specth_map_Retau6000.dat.gz: y+ 8.990 between 7.522 and 8.992 (w=0.999)
+  snapshot/time-avg E(n), n=1..8: [1.1  0.89 0.76 0.75 1.23 0.56 0.7  1.27]
+  sum n=1..8 ratio 0.88;  sum n=9..64 ratio 1.024
+  m=0 share of snapshot E(n), n=1..8: [0.4  0.63 0.22 0.07 0.33 0.01 0.19 0.28]

@@ -1,0 +1,15 @@
+B | z m=1..8: mean ratio 0.69 (p 0.39), ratio-of-means 0.65 (p 0.3) | z m=1..16: mean ratio 0.62 (p 0.092), ratio-of-means 0.61 (p 0.082) | az per-mode M/G n=1..4 [0.79 1.23 0.18 1.96]
+   surrogates az: measured 1.01, surrogates >= measured: 21/40, surrogate max 3.01
+   surrogates z: measured 0.44, surrogates >= measured: 38/40, surrogate max 2.55
+C | z m=1..8: mean ratio 1.12 (p 0.66), ratio-of-means 0.90 (p 0.87) | z m=1..16: mean ratio 0.98 (p 0.99), ratio-of-means 0.88 (p 0.67) | az per-mode M/G n=1..4 [1.75 6.58 0.62 3.97]
+   surrogates az: measured 3.12, surrogates >= measured: 0/40, surrogate max 2.31
+   surrogates z: measured 0.72, surrogates >= measured: 31/40, surrogate max 2.85
+D | z m=1..8: mean ratio 0.99 (p 0.92), ratio-of-means 0.82 (p 0.68) | z m=1..16: mean ratio 0.94 (p 0.89), ratio-of-means 0.87 (p 0.65) | az per-mode M/G n=1..4 [ 0.87  1.18 17.82  1.35]
+   surrogates az: measured 4.21, surrogates >= measured: 0/20, surrogate max 1.95
+   surrogates z: measured 0.71, surrogates >= measured: 14/20, surrogate max 2.90
+E | z m=1..8: mean ratio 0.93 (p 0.94), ratio-of-means 0.71 (p 0.43) | z m=1..16: mean ratio 1.17 (p 0.46), ratio-of-means 0.90 (p 0.74) | az per-mode M/G n=1..4 [0.81 2.62 0.36 4.69]
+   surrogates az: measured 1.91, surrogates >= measured: 0/10, surrogate max 1.35
+   surrogates z: measured 0.55, surrogates >= measured: 9/10, surrogate max 1.90
+F | z m=1..8: mean ratio 2.12 (p 0.011), ratio-of-means 1.77 (p 0.058) | z m=1..16: mean ratio 1.71 (p 0.014), ratio-of-means 1.69 (p 0.018) | az per-mode M/G n=1..4 [3.87 3.81 0.71 0.93]
+   surrogates az: measured 2.21, surrogates >= measured: 0/3, surrogate max 1.04
+   surrogates z: measured 1.43, surrogates >= measured: 0/3, surrogate max 1.09

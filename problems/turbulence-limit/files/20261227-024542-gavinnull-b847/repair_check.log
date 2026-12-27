@@ -1,0 +1,25 @@
+B beta 1.3751 (smallest retained top P^2 0.000108)
+   az: per-mode diag/G (window only) [0.     0.0013 0.     0.0058]
+   az: E[sur sumM/sumG] in [0.992,0.998] | sumM/sumG 1.010 = coh 0.651 + resid 0.380 + cross -0.020 | mean(M/G) 1.039 -> mean(|r|^2/G) 0.385
+   z: per-mode diag/G (window only) [0. 0. 0. 0.]
+   z: E[sur sumM/sumG] in [0.993,1.000] | sumM/sumG 0.443 = coh 0.083 + resid 0.242 + cross +0.119 | mean(M/G) 0.438 -> mean(|r|^2/G) 0.222
+C beta 1.4118 (smallest retained top P^2 3.24e-05)
+   az: per-mode diag/G (window only) [0.     0.0051 0.     0.1172]
+   az: E[sur sumM/sumG] in [0.964,0.967] | sumM/sumG 3.125 = coh 2.711 + resid 0.513 + cross -0.100 | mean(M/G) 3.228 -> mean(|r|^2/G) 0.490
+   z: per-mode diag/G (window only) [0. 0. 0. 0.]
+   z: E[sur sumM/sumG] in [0.996,1.000] | sumM/sumG 0.720 = coh 0.102 + resid 0.595 + cross +0.023 | mean(M/G) 0.911 -> mean(|r|^2/G) 0.758
+D beta 1.4245 (smallest retained top P^2 3.24e-05)
+   az: per-mode diag/G (window only) [0.     0.0066 0.     0.0113]
+   az: E[sur sumM/sumG] in [0.992,0.995] | sumM/sumG 4.213 = coh 5.003 + resid 0.394 + cross -1.183 | mean(M/G) 5.304 -> mean(|r|^2/G) 0.400
+   z: per-mode diag/G (window only) [0. 0. 0. 0.]
+   z: E[sur sumM/sumG] in [0.995,1.000] | sumM/sumG 0.709 = coh 0.147 + resid 0.305 + cross +0.258 | mean(M/G) 0.834 -> mean(|r|^2/G) 0.396
+E beta 1.2513 (smallest retained top P^2 2.52e-05)
+   az: per-mode diag/G (window only) [0.     0.0002 0.     0.0043]
+   az: E[sur sumM/sumG] in [0.994,0.999] | sumM/sumG 1.906 = coh 1.048 + resid 0.569 + cross +0.289 | mean(M/G) 2.119 -> mean(|r|^2/G) 0.589
+   z: per-mode diag/G (window only) [0. 0. 0. 0.]
+   z: E[sur sumM/sumG] in [0.993,1.000] | sumM/sumG 0.550 = coh 0.056 + resid 0.479 + cross +0.014 | mean(M/G) 0.671 -> mean(|r|^2/G) 0.570
+F beta 1.1733 (smallest retained top P^2 2.44e-05)
+   az: per-mode diag/G (window only) [0.     0.0319 0.     0.1111]
+   az: E[sur sumM/sumG] in [0.960,0.966] | sumM/sumG 2.215 = coh 2.691 + resid 1.224 + cross -1.700 | mean(M/G) 2.330 -> mean(|r|^2/G) 1.212
+   z: per-mode diag/G (window only) [0.     0.0002 0.     0.0001]
+   z: E[sur sumM/sumG] in [0.991,1.000] | sumM/sumG 1.431 = coh 0.178 + resid 0.801 + cross +0.452 | mean(M/G) 1.458 -> mean(|r|^2/G) 0.867

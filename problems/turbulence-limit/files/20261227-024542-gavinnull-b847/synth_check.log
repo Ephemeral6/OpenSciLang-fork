@@ -1,0 +1,11 @@
+gauss: nreal 1000
+  E[M]/E[G] z(m1-4) 0.940  az(n1-4) 0.936
+  E[G0]/Var(Qbar) 0.967   anisotropy measured 2.18 gaussian 2.19
+  observed rel. spread of G0 0.738; formula sqrt(5/3*P4)/G0 0.470; sqrt(5/6*P4)/G0 0.332; Neff_full 8.8
+  beta 0.001 +- 0.233
+  exact rel. SE of G0 from true spectrum sqrt(10*sum E^4)/sum E^2 = 0.719; true Neff_full (sumE^2)^2/sumE^4 = 19.4
+am: nreal 1000
+  E[M]/E[G] z(m1-4) 2.409  az(n1-4) 2.824
+  E[G0]/Var(Qbar) 0.620   anisotropy measured 2.52 gaussian 2.15
+  observed rel. spread of G0 0.670; formula sqrt(5/3*P4)/G0 0.463; sqrt(5/6*P4)/G0 0.327; Neff_full 9.1
+  beta 0.990 +- 0.302
