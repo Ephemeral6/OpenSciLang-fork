@@ -140,6 +140,12 @@ graph LR
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
+## 优先验证
+
+以下结果已被其他记录引用，但未经他人验证。
+
+- [由图 9 算得的 TSS 为 0.98，正文为 0.97](pages/verify-0-transit-tss.zh.md)：被 1 条记录引用
+
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |

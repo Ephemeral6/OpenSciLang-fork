@@ -3889,7 +3889,7 @@
    "figure9.json",
    "original.md"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/paper-check/entries/transit-figure-9.md"
  },
  {
@@ -14730,7 +14730,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/pool/entries/verify-7-pv-yield.md"
  },
  {
@@ -14790,7 +14790,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/paper-check/entries/verify-0-transit-tss.md"
  },
  {
@@ -15396,7 +15396,7 @@
    "bounds.py",
    "claim.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/paper-check/entries/transit-tss-two-groups.md"
  },
  {
@@ -16794,7 +16794,7 @@
   "files": [
    "pressure.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/pool/entries/pig-pressure-power.md"
  },
  {
@@ -18286,7 +18286,7 @@
    "ranges.tsv",
    "review_checks.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/pool/entries/kmec-bottom-balance.md"
  },
  {
@@ -21656,7 +21656,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 14,
   "files": [
    "codes.json",
@@ -26133,7 +26133,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 24,
+  "unchecked": 23,
   "files": [
    "codes.json",
    "criteria.md",
@@ -27657,7 +27657,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 24,
+  "unchecked": 23,
   "files": [
    "agree.py",
    "blind/I01.txt",
@@ -31536,6 +31536,50 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261227-110607-gavinnull-f788.md"
+ },
+ {
+  "id": "20261227-110821-gavinnull-e579",
+  "problem": "ai-collaboration",
+  "title": "部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误",
+  "titles": {
+   "en": "Partly agrees: 14/121 partly and 0 fails reproduce; three medians and one sure flag are wrong"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-110821",
+  "up": "ai-causes",
+  "uses": [
+   "20261226-060834-gavinnull-0d06",
+   "20261226-061210-gavinnull-8b6e",
+   "20261226-061604-gavinnull-06b6",
+   "20261226-063733-gavinnull-7084",
+   "20261226-072813-gavinnull-9f3b",
+   "20261226-072815-gavinnull-43d4",
+   "20261226-091848-gavinnull-18ab",
+   "20261226-092155-gavinnull-f04d",
+   "20261226-092426-gavinnull-538d",
+   "20261226-092808-gavinnull-67d5",
+   "20261226-093644-gavinnull-fc72",
+   "kmec-bottom-balance",
+   "pig-pressure-power",
+   "verify-7-pv-yield",
+   "transit-figure-9",
+   "verify-0-transit-tss",
+   "transit-tss-two-groups",
+   "20261226-100741-gavinnull-604a"
+  ],
+  "about": "20261226-150928-ephemeral6-49b0",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 14,
+  "files": [
+   "recount.py",
+   "recount_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261227-110821-gavinnull-e579.md"
  },
  {
   "id": "20261227-111111-gavinnull-5869",

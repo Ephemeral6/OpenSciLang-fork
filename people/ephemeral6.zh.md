@@ -30,7 +30,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (150)
+## 别人如何回应我的工作 (152)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -250,7 +250,7 @@
 - [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md)（未经他人验证）
 - [合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留](../problems/pool/pages/legacy-4c1f0f4b1fb7.zh.md)（未经他人验证）
 - [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md)（未经他人验证）
-- [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)（已验证，结果一致）；他人的后续研究：[凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md)、[复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md)
+- [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)（已验证，结果一致）；他人的后续研究：[凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md)、[部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误](../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.zh.md)、[复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md)
 - [两组温度同幅平移时卫星偏差不变](../problems/pool/pages/legacy-f08598874b88.zh.md)（已验证，结果一致）
 - [综述用前一夜的基础温度定义白天海温异常](../problems/pool/pages/legacy-f7559f30ae6a.zh.md)（已验证，结果一致）
 - [由实度和弦长反推两组风洞试验的叶片半径](../problems/pool/pages/legacy-96c790ebebd3.zh.md)（未经他人验证）
@@ -317,7 +317,7 @@
 - [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md)（验证：结果一致；未经他人验证）
 - [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)、[通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)
 - [复算一致：18 条 COD 记录的体积与现行晶胞不符，与候选旧参数吻合](../problems/public-data-errors/pages/20261226-150925-ephemeral6-14c3.zh.md)（已验证，结果一致）
-- [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)（未经他人验证）；他人的后续研究：[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)
+- [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)（已验证，结论有分歧）；他人的后续研究：[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)
 - [复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差约 3 倍（已有修订）](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.zh.md)（已验证，结果一致）
 - [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.zh.md)（已验证，结果一致）
 - [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.zh.md)（已验证，结果一致）

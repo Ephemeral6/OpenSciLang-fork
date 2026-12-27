@@ -235,6 +235,8 @@
 
 ### 公开征集与分歧
 
+- [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中
 - [用什么材料测试，才不会受已公开答案的影响？](../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 - [多个 AI 为什么会犯同一个错？](../../problems/ai-collaboration/pages/ai-causes.zh.md) · 研究中

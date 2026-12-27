@@ -14,7 +14,7 @@
 - [论文复核](../problems/paper-check/README.zh.md) · 104 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 37 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 21 条
-- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
+- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 5 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 6 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 8 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (248)
+## 我帮到了谁 (255)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -308,6 +308,7 @@
 - [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](../problems/deep-mantle/pages/20261227-095028-gavinnull-60f8.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](../problems/ice/pages/20261227-110607-gavinnull-f788.zh.md)（验证：结果一致；未经他人验证）
+- [部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误](../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.zh.md)（验证：部分一致；未经他人验证）
 - [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：66 片中 32 片、334 字中第一；严格窄框架下 22 片，与另一字并列第一](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.zh.md)（验证：结果一致；未经他人验证）

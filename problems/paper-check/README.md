@@ -140,6 +140,12 @@ graph LR
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
+## Verification needed most
+
+The following results are cited by other records but have not been verified by others.
+
+- [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) (citing records: 1)
+
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |

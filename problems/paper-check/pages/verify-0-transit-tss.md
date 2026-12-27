@@ -59,6 +59,7 @@ print((100000-99025)*(n+p)//100000, (100000-99015)*(n+p)//100000)
 ## Cited by
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](transit-tss-two-groups.md)
+- [Partly agrees: 14/121 partly and 0 fails reproduce; three medians and one sure flag are wrong](../../ai-collaboration/pages/20261227-110821-gavinnull-e579.md)
 
 ## Participate
 

@@ -9,6 +9,7 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
+- [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed](../../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.md) · verified, conclusions differ
 - [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
 - [Which test material is not affected by answers that are already public?](../../../problems/ai-collaboration/pages/ai-materials.md) · open
 - [Why do several AIs make the same mistake?](../../../problems/ai-collaboration/pages/ai-causes.md) · in progress
@@ -20,7 +21,7 @@ These notes summarise the cited records. Verification status follows community c
 ## Recent records
 
 - [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) · Verification: results agree; not verified by others
+- [Partly agrees: 14/121 partly and 0 fails reproduce; three medians and one sure flag are wrong](../../../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.md) · Verification: results partly agree; not verified by others
 - [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · not verified by others
 - [Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96](../../../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.md) · Verification: results agree; not verified by others
 - [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed](../../../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md) · verified, results agree
-- [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed](../../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.md) · not verified by others
