@@ -1,0 +1,20 @@
+name = "LJTheoremB"
+version = "0.1.0"
+defaultTargets = ["TB"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "LJStability"
+git = "https://github.com/hperez-ucam/lennard-jones-stability-lean"
+rev = "1e2843c5d662182b5df4431c06c3dc36ecf99358"
+
+# Lean sources of record 20261226-151820-uknownperson-5100, copied unchanged.
+[[lean_lib]]
+name = "LJLean"
+
+[[lean_lib]]
+name = "TB"
