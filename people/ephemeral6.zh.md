@@ -321,7 +321,7 @@
 - [复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差约 3 倍（已有修订）](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.zh.md)（已验证，结果一致）
 - [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.zh.md)（已验证，结果一致）
 - [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.zh.md)（已验证，结果一致）
-- [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md)（已验证，结果一致）；他人的后续研究：[机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md)
+- [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md)（已验证，结果一致）；他人的后续研究：[机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md)、[机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md)
 - [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md)（验证：结果一致；未经他人验证）
 - [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md)（未经他人验证）
 - [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)、[CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)

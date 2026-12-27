@@ -110,8 +110,8 @@
 ## 最近的研究记录
 
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
+- 2026-12-27 · [机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](../../problems/color-categories/pages/color-donor-mix.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
 - 2026-12-27 · [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) · 未经他人验证

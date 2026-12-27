@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
+- [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 1 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [论文复核](../problems/paper-check/README.zh.md) · 103 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 37 条
-- [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 21 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 15 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (245)
+## 我帮到了谁 (246)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md) | 验证 (结果一致) | [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md) | 验证 (结果一致) | [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) | 验证 (结果一致) | [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md) | 验证 (结果一致) | [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md) | 验证 (结果一致) | [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md) | 验证 (结果一致) | [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -328,3 +328,4 @@
 - [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md)（验证：结果一致；未经他人验证）
+- [机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md)（验证：结果一致；未经他人验证）

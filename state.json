@@ -30692,7 +30692,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "output.txt",
@@ -32473,6 +32473,31 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/20261227-131018-gavinnull-74b3.md"
+ },
+ {
+  "id": "20261227-131150-gavinnull-1a2f",
+  "problem": "public-data-errors",
+  "title": "机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现",
+  "titles": {
+   "en": "Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-131150",
+  "up": "20261226-150935-ephemeral6-3808",
+  "uses": [],
+  "about": "20261227-051738-uknownperson-3da0",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "wals_orphans.py"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261227-131150-gavinnull-1a2f.md"
  },
  {
   "id": "wide-all-e-tail",

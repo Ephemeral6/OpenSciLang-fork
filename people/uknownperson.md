@@ -3,7 +3,7 @@
 
 [中文](uknownperson.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 83. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 84. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -32,15 +32,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 83. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (202)
+## How others responded to my work (203)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared aft…](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) | verification (results agree) | [Mechanism established: eight WALS 95A–97A combinations were left behind after their compo…](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) |
 | [GavinNull](gavinnull.md) | [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held…](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) | verification (results agree) | [Two color chips had identical name frequencies, yet 11 of 25 respondents used different n…](../problems/color-categories/pages/color-switch-counts.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | follow-up, citation | [How much reliable evidence can usage alone give about undeciphered characters?](../problems/oracle-bones/pages/usage-clues.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, acc…](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) |
-| [GavinNull](gavinnull.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 
 ## How I helped others (74)
 
@@ -349,7 +349,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Do people name colors more precisely when those colors often occur on objects?](../problems/color-categories/pages/color-need.md) (in progress)
 - [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) (in progress); follow-up research by others: [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md)
 - [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../problems/color-categories/pages/color-switch-counts.md) (verified, results agree)
-- [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) (not verified by others)
+- [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) (verified, results agree)
 - [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) (Verification: results agree; not verified by others)
 - [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) (verified, results agree)
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) (not verified by others; evidence needs review)
