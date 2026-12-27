@@ -1,0 +1,81 @@
+s=4.835975862049 d=0.201533262693 K=9.461640092814 B0=15.591108
+== circumscribed, Lloyd-relaxed (Fibonacci start) ==
+fib m=100 raw                      F=   100 x=5.153e-02 kappa-K=+0.6896 (kappa-K)/sqrt(x)=  3.038 -D-(K/sqrt(x)-B0)=+2.8909 M2ratio=1.1123 Emargin=35.493
+fib m=100 lloyd                    F=   100 x=5.126e-02 kappa-K=+0.4089 (kappa-K)/sqrt(x)=  1.806 -D-(K/sqrt(x)-B0)=+1.6697 M2ratio=1.0519 Emargin=34.380
+fib m=300 raw                      F=   300 x=1.686e-02 kappa-K=+0.4734 (kappa-K)/sqrt(x)=  3.646 -D-(K/sqrt(x)-B0)=+3.5987 M2ratio=1.0894 Emargin=67.332
+fib m=300 lloyd                    F=   300 x=1.668e-02 kappa-K=+0.2043 (kappa-K)/sqrt(x)=  1.582 -D-(K/sqrt(x)-B0)=+1.5382 M2ratio=1.0307 Emargin=65.654
+fib m=1000 raw                     F=  1000 x=5.022e-03 kappa-K=+0.3854 (kappa-K)/sqrt(x)=  5.438 -D-(K/sqrt(x)-B0)=+5.4242 M2ratio=1.0790 Emargin=129.780
+fib m=1000 lloyd                   F=  1000 x=4.982e-03 kappa-K=+0.1684 (kappa-K)/sqrt(x)=  2.386 -D-(K/sqrt(x)-B0)=+2.3728 M2ratio=1.0311 Emargin=127.270
+fib m=3000 raw                     F=  3000 x=1.674e-03 kappa-K=+0.4226 (kappa-K)/sqrt(x)= 10.328 -D-(K/sqrt(x)-B0)=+10.3230 M2ratio=1.0898 Emargin=232.403
+fib m=3000 lloyd                   F=  3000 x=1.669e-03 kappa-K=+0.2489 (kappa-K)/sqrt(x)=  6.094 -D-(K/sqrt(x)-B0)=+6.0891 M2ratio=1.0510 Emargin=228.529
+fib m=10000 raw                    F= 10000 x=5.036e-04 kappa-K=+0.5613 (kappa-K)/sqrt(x)= 25.011 -D-(K/sqrt(x)-B0)=+25.0095 M2ratio=1.1217 Emargin=437.460
+fib m=10000 lloyd                  F= 10000 x=5.066e-04 kappa-K=+0.3057 (kappa-K)/sqrt(x)= 13.580 -D-(K/sqrt(x)-B0)=+13.5782 M2ratio=1.0638 Emargin=424.773
+fib m=30000 raw                    F= 30000 x=1.677e-04 kappa-K=+0.5051 (kappa-K)/sqrt(x)= 39.009 -D-(K/sqrt(x)-B0)=+39.0083 M2ratio=1.1094 Emargin=760.532
+fib m=30000 lloyd                  F= 30000 x=1.681e-04 kappa-K=+0.3881 (kappa-K)/sqrt(x)= 29.930 -D-(K/sqrt(x)-B0)=+29.9299 M2ratio=1.0827 Emargin=750.507
+== random tangent planes / jittered supports / inscribed hulls ==
+random tangent m=300               F=   300 x=3.423e-02 kappa-K=+5.2113 (kappa-K)/sqrt(x)= 28.166 -D-(K/sqrt(x)-B0)=+28.0577 M2ratio=1.7525 Emargin=70.088
+lloyd m=300 support jitter 0.001   F=   300 x=1.689e-02 kappa-K=+0.2667 (kappa-K)/sqrt(x)=  2.052 -D-(K/sqrt(x)-B0)=+2.0076 M2ratio=1.0420 Emargin=65.682
+lloyd m=300 support jitter 0.01    F=   278 x=3.523e-02 kappa-K=+3.6344 (kappa-K)/sqrt(x)= 19.364 -D-(K/sqrt(x)-B0)=+19.2650 M2ratio=1.6952 Emargin=60.570
+inscribed hull of lloyd m=300      F=   596 x=1.053e-02 kappa-K=+3.7741 (kappa-K)/sqrt(x)= 36.784 -D-(K/sqrt(x)-B0)=+36.7405 M2ratio=1.8720 Emargin=119.813
+inscribed hull random m=300        F=   596 x=3.214e-02 kappa-K=+14.9273 (kappa-K)/sqrt(x)= 83.261 -D-(K/sqrt(x)-B0)=+83.1578 M2ratio=4.3601 Emargin=126.823
+random tangent m=3000              F=  3000 x=3.242e-03 kappa-K=+4.9129 (kappa-K)/sqrt(x)= 86.278 -D-(K/sqrt(x)-B0)=+86.2679 M2ratio=1.7339 Emargin=243.272
+lloyd m=3000 support jitter 0.001  F=  2790 x=3.297e-03 kappa-K=+3.2401 (kappa-K)/sqrt(x)= 56.431 -D-(K/sqrt(x)-B0)=+56.4216 M2ratio=1.6380 Emargin=212.055
+lloyd m=3000 support jitter 0.01   F=   654 x=2.096e-02 kappa-K=+5.3372 (kappa-K)/sqrt(x)= 36.867 -D-(K/sqrt(x)-B0)=+36.8089 M2ratio=2.0887 Emargin=93.038
+inscribed hull of lloyd m=3000     F=  5996 x=1.111e-03 kappa-K=+4.2576 (kappa-K)/sqrt(x)=127.745 -D-(K/sqrt(x)-B0)=+127.7401 M2ratio=1.9303 Emargin=402.465
+inscribed hull random m=3000       F=  5996 x=3.325e-03 kappa-K=+15.2337 (kappa-K)/sqrt(x)=264.205 -D-(K/sqrt(x)-B0)=+264.1945 M2ratio=4.4723 Emargin=419.136
+== elongated random hulls (needle end) ==
+  cone   j=3 H=   20.0: S=    12.460 D/S^2=-0.051196 (d=0.201533) dS^2+8.3/S-D=39.9006
+  cone   j=3 H=  200.0: S=    26.315 D/S^2=-0.050231 (d=0.201533) dS^2+8.3/S-D=174.6582
+  cone   j=3 H= 2000.0: S=    56.823 D/S^2=-0.025973 (d=0.201533) dS^2+8.3/S-D=734.7184
+  cone   j=4 H=   20.0: S=    10.277 D/S^2=-0.244435 (d=0.201533) dS^2+8.3/S-D=47.9065
+  cone   j=4 H=  200.0: S=    21.560 D/S^2=-0.224765 (d=0.201533) dS^2+8.3/S-D=198.5473
+  cone   j=4 H= 2000.0: S=    46.346 D/S^2=-0.427143 (d=0.201533) dS^2+8.3/S-D=1350.5310
+  cone   j=6 H=   20.0: S=     9.241 D/S^2=-0.772714 (d=0.201533) dS^2+8.3/S-D=84.0909
+  cone   j=6 H=  200.0: S=    19.173 D/S^2=-0.732450 (d=0.201533) dS^2+8.3/S-D=343.7773
+  cone   j=6 H= 2000.0: S=    41.292 D/S^2=-0.809941 (d=0.201533) dS^2+8.3/S-D=1724.7865
+  bicone j=3 H=   20.0: S=    12.292 D/S^2=-0.117447 (d=0.201533) dS^2+8.3/S-D=48.8714
+  bicone j=3 H=  200.0: S=    26.380 D/S^2=-0.059256 (d=0.201533) dS^2+8.3/S-D=181.8010
+  bicone j=3 H= 2000.0: S=    56.972 D/S^2=-0.077265 (d=0.201533) dS^2+8.3/S-D=905.0861
+  bicone j=4 H=   20.0: S=    10.027 D/S^2=-0.366679 (d=0.201533) dS^2+8.3/S-D=57.9532
+  bicone j=4 H=  200.0: S=    21.534 D/S^2=-0.278388 (d=0.201533) dS^2+8.3/S-D=222.9415
+  bicone j=4 H= 2000.0: S=    46.472 D/S^2=-0.316411 (d=0.201533) dS^2+8.3/S-D=1118.7454
+  bicone j=6 H=   20.0: S=     8.909 D/S^2=-0.808954 (d=0.201533) dS^2+8.3/S-D=81.1410
+  bicone j=6 H=  200.0: S=    19.187 D/S^2=-0.735440 (d=0.201533) dS^2+8.3/S-D=345.3553
+  bicone j=6 H= 2000.0: S=    41.282 D/S^2=-0.670851 (d=0.201533) dS^2+8.3/S-D=1486.9555
+  prism  j=3 H=   20.0: S=    12.003 D/S^2=-0.137043 (d=0.201533) dS^2+8.3/S-D=49.4746
+  prism  j=3 H=  200.0: S=    25.217 D/S^2=-0.057667 (d=0.201533) dS^2+8.3/S-D=165.1571
+  prism  j=3 H= 2000.0: S=    54.339 D/S^2=-0.032488 (d=0.201533) dS^2+8.3/S-D=691.1537
+  prism  j=4 H=   20.0: S=     9.881 D/S^2=-0.208315 (d=0.201533) dS^2+8.3/S-D=40.8546
+  prism  j=4 H=  200.0: S=    20.638 D/S^2=-0.237497 (d=0.201533) dS^2+8.3/S-D=187.3999
+  prism  j=4 H= 2000.0: S=    44.219 D/S^2=-0.185657 (d=0.201533) dS^2+8.3/S-D=757.2674
+  prism  j=6 H=   20.0: S=     8.870 D/S^2=-0.720141 (d=0.201533) dS^2+8.3/S-D=73.4556
+  prism  j=6 H=  200.0: S=    18.412 D/S^2=-0.571964 (d=0.201533) dS^2+8.3/S-D=262.6760
+  prism  j=6 H= 2000.0: S=    39.482 D/S^2=-0.627890 (d=0.201533) dS^2+8.3/S-D=1293.1380
+== hill climbing on small polytopes (adversarial) ==
+  max D-dS^2-8.3/S, nv=4 rep=0: min margin=1.0491  (S=7.206, D=10.567, D/S^2=0.2035)
+  max D-dS^2-8.3/S, nv=4 rep=1: min margin=1.0491  (S=7.206, D=10.567, D/S^2=0.2035)
+  max D-dS^2-8.3/S, nv=4 rep=2: min margin=1.3785  (S=11.843, D=27.591, D/S^2=0.1967)
+  max D-dS^2-8.3/S, nv=5 rep=0: min margin=3.4971  (S=6.266, D=5.740, D/S^2=0.1462)
+  max D-dS^2-8.3/S, nv=5 rep=1: min margin=1.0491  (S=7.206, D=10.567, D/S^2=0.2035)
+  max D-dS^2-8.3/S, nv=5 rep=2: min margin=3.4968  (S=6.264, D=5.736, D/S^2=0.1462)
+  max D-dS^2-8.3/S, nv=6 rep=0: min margin=3.4969  (S=6.265, D=5.738, D/S^2=0.1462)
+  max D-dS^2-8.3/S, nv=6 rep=1: min margin=3.4968  (S=6.264, D=5.736, D/S^2=0.1462)
+  max D-dS^2-8.3/S, nv=6 rep=2: min margin=3.4986  (S=6.279, D=5.769, D/S^2=0.1463)
+  max D-dS^2-8.3/S, nv=8 rep=0: min margin=3.4969  (S=6.264, D=5.737, D/S^2=0.1462)
+  max D-dS^2-8.3/S, nv=8 rep=1: min margin=4.8872  (S=7.222, D=6.772, D/S^2=0.1299)
+  max D-dS^2-8.3/S, nv=8 rep=2: min margin=3.4970  (S=6.264, D=5.736, D/S^2=0.1462)
+  max D-dS^2-8.3/S, nv=12 rep=0: min margin=4.8681  (S=7.493, D=7.554, D/S^2=0.1346)
+  max D-dS^2-8.3/S, nv=12 rep=1: min margin=4.9004  (S=7.096, D=6.417, D/S^2=0.1274)
+  max D-dS^2-8.3/S, nv=12 rep=2: min margin=4.8819  (S=7.277, D=6.930, D/S^2=0.1309)
+  min M2 ratio, nv=6 rep=0: 1.73495  (F=8, S=5.719)
+  min M2 ratio, nv=6 rep=1: 1.71430  (F=6, S=6.808)
+  min M2 ratio, nv=8 rep=0: 1.74759  (F=10, S=6.073)
+  min M2 ratio, nv=8 rep=1: 1.73495  (F=8, S=5.719)
+  min M2 ratio, nv=12 rep=0: 1.76591  (F=8, S=6.922)
+  min M2 ratio, nv=12 rep=1: 1.76699  (F=16, S=5.463)
+  min M2 ratio, nv=20 rep=0: 1.94679  (F=26, S=5.526)
+  min M2 ratio, nv=20 rep=1: 1.75616  (F=12, S=5.749)
+  min M2 ratio, nv=40 rep=0: 1.79830  (F=30, S=5.243)
+  min M2 ratio, nv=40 rep=1: 1.81780  (F=22, S=5.407)
+WORST: {'kappa_minus_K': np.float64(0.168401), 'm2': np.float64(1.030706), 'Ebound': np.float64(1.049055)} time 113s
+expected if claims hold: kappa_minus_K > ~0 for small x, m2 >= 1, Ebound >= 0
