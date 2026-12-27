@@ -68,6 +68,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - Minimum number of name changes on a four-chip cycle · [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md)
 - Does the lower certificate establish optimality of the synthetic chart? · [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md)
+- Mean total variation after equalizing to 5 responses per bin · [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](pages/color-heldout-hue.md)
 - Can the two rules certify removal of half and impossibility of half respectively? · [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](pages/color-one-step.md)
 - Does the reassignment remove at least 80% of the excess? · [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md)
 - Estimating name changes from paired frequency counts · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
@@ -78,8 +79,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 0"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 8"]
+  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 1"]
+  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 9"]
   e2["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 3"]
   e3["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 2"]
   e4["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 0"]
@@ -100,7 +101,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Can other languages predict where a language switches color terms?](pages/color-boundaries.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
+| [Can other languages predict where a language switches color terms?](pages/color-boundaries.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Do people name colors more precisely when those colors often occur on objects?](pages/color-need.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Do group color boundaries match individual ones?](pages/color-speakers.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 
@@ -111,11 +112,13 @@ graph LR
 - [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md)
 - [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md)
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](pages/color-one-step.md)
+- [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](pages/color-heldout-hue.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](pages/color-heldout-hue.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 11:35 |
 | [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](pages/color-one-step.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 11:05 |
 | [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:42 |
 | [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:06 |
@@ -123,7 +126,7 @@ graph LR
 | [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
 | [Do group color boundaries match individual ones?](pages/color-speakers.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Do people name colors more precisely when those colors often occur on objects?](pages/color-need.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
-| [Can other languages predict where a language switches color terms?](pages/color-boundaries.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
+| [Can other languages predict where a language switches color terms?](pages/color-boundaries.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 
 ## Participate
 

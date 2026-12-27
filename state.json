@@ -30590,7 +30590,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -31538,5 +31538,45 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/20261227-112009-gavinnull-8572.md"
+ },
+ {
+  "id": "color-heldout-hue",
+  "problem": "color-categories",
+  "title": "中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环",
+  "titles": {
+   "en": "The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-113550",
+  "up": "color-boundaries",
+  "uses": [
+   "color-boundaries",
+   "color-categories"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit.py",
+   "blocks.csv",
+   "claim.json",
+   "coverage.csv",
+   "distances.py",
+   "edges.csv",
+   "forecasts.csv",
+   "plot.py",
+   "predict.py",
+   "sampling.csv",
+   "sampling.py",
+   "shifts.csv",
+   "summary.csv",
+   "transfer.png"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-heldout-hue.md"
  }
 ]

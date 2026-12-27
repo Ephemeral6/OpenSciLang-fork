@@ -170,7 +170,7 @@
 
 - [群体的颜色分界也是每个人的分界吗？](../../problems/color-categories/pages/color-speakers.zh.md) · 研究中
 - [经常出现在物体上的颜色，人们会分得更细吗？](../../problems/color-categories/pages/color-need.zh.md) · 待研究
-- [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../../problems/color-categories/pages/color-boundaries.zh.md) · 待研究
+- [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../../problems/color-categories/pages/color-boundaries.zh.md) · 研究中
 
 ## [什么样的泡沫最省材料？](topics/kelvin-foam.zh.md)
 

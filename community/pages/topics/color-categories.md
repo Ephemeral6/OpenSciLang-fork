@@ -11,12 +11,12 @@ These notes summarise the cited records. Verification status follows community c
 
 - [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
 - [Do people name colors more precisely when those colors often occur on objects?](../../../problems/color-categories/pages/color-need.md) · open
-- [Can other languages predict where a language switches color terms?](../../../problems/color-categories/pages/color-boundaries.md) · open
+- [Can other languages predict where a language switches color terms?](../../../problems/color-categories/pages/color-boundaries.md) · in progress
 
 ## Recent records
 
+- [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](../../../problems/color-categories/pages/color-heldout-hue.md) · not verified by others
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](../../../problems/color-categories/pages/color-one-step.md) · not verified by others
 - [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](../../../problems/color-categories/pages/color-personal-totals.md) · not verified by others
 - [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](../../../problems/color-categories/pages/color-grid-coupling.md) · not verified by others
 - [The four separate minima for name changes around a square of color chips can be incompatible](../../../problems/color-categories/pages/color-four-chip-cycle.md) · not verified by others
-- [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../../problems/color-categories/pages/color-switch-counts.md) · not verified by others
