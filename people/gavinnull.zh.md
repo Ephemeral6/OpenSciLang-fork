@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 93 条
+- [论文复核](../problems/paper-check/README.zh.md) · 94 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 12 条
@@ -21,9 +21,9 @@
 
 - 2026-12-27 · [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-27 · [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-27 · [特斯拉阀CFD论文复核：两项结论成立，表1直管计数可分解为41行结构网格、单元约4 mm](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](../problems/pool/pages/20261227-022948-ephemeral6-f59a.zh.md) | 验证 (结果一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 
-## 我帮到了谁 (161)
+## 我帮到了谁 (162)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) | 验证 (结果一致) | [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](../problems/paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) | 验证 (部分一致) | [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.zh.md) | 验证 (结果一致) | [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) | 验证 (结果一致) | [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) | 验证 (部分一致) | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) | 引用 | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -264,5 +264,6 @@
 - [特斯拉阀CFD论文复核：两项结论成立，表1直管计数可分解为41行结构网格、单元约4 mm](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md)（验证：部分一致；未经他人验证）
 - [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.zh.md)（验证：结果一致；未经他人验证）
 - [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md)（验证：部分一致；未经他人验证）
 - [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md)（验证：结果一致；未经他人验证）

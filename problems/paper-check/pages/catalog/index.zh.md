@@ -40,7 +40,7 @@
 |---|---:|---:|---:|
 | [黑洞](blackhole.zh.md) | 286 | 7 | [6](blackhole.zh.md#pending) |
 | [引力波](gravity.zh.md) | 286 | 5 | [4](gravity.zh.md#pending) |
-| [暗物质](dark.zh.md) | 286 | 6 | [5](dark.zh.md#pending) |
+| [暗物质](dark.zh.md) | 286 | 6 | [4](dark.zh.md#pending) |
 | [星系形成](galaxy.zh.md) | 63 | 3 | [3](galaxy.zh.md#pending) |
 | [系外行星](exoplanet.zh.md) | 164 | 10 | [7](exoplanet.zh.md#pending) |
 | [脉冲星](pulsar.zh.md) | 227 | 6 | [3](pulsar.zh.md#pending) |
