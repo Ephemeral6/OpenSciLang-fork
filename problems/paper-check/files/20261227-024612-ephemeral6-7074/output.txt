@@ -1,0 +1,40 @@
+== Printed values ==
+  CC   relative (old denom)     2018-12:  11.59 [ 10.07,  13.14]
+  CC   relative (old denom)     2019-04:   8.33 [  7.10,   9.58]
+  CC   relative (old denom)     2019-07:   4.94 [  3.68,   6.21]
+  -> CC claim 4-9% under 'relative (old denom)': NOT compatible
+  CC   relative (new denom)     2018-12:  10.39 [  9.15,  11.61]
+  CC   relative (new denom)     2019-04:   7.69 [  6.63,   8.74]
+  CC   relative (new denom)     2019-07:   4.71 [  3.55,   5.85]
+  -> CC claim 4-9% under 'relative (new denom)': COMPATIBLE
+  CC   absolute x100 (points)   2018-12:   8.00 [  7.00,   9.00]
+  CC   absolute x100 (points)   2019-04:   7.00 [  6.00,   8.00]
+  CC   absolute x100 (points)   2019-07:   4.00 [  3.00,   5.00]
+  -> CC claim 4-9% under 'absolute x100 (points)': COMPATIBLE
+  CC   1-CC relative drop       2018-12:  25.81 [ 22.95,  28.57]
+  CC   1-CC relative drop       2019-04:  43.75 [ 38.71,  48.48]
+  CC   1-CC relative drop       2019-07:  21.05 [ 16.22,  25.64]
+  -> CC claim 4-9% under '1-CC relative drop': NOT compatible
+  RRSE relative (old denom)     2018-12:  19.59 [ 18.65,  20.51]
+  RRSE relative (old denom)     2019-04:  40.85 [ 39.72,  41.96]
+  RRSE relative (old denom)     2019-07:  14.52 [ 13.01,  16.00]
+  -> RRSE claim 15-40% under 'relative (old denom)': COMPATIBLE
+  RRSE relative (new denom)     2018-12:  24.36 [ 22.93,  25.81]
+  RRSE relative (new denom)     2019-04:  69.05 [ 65.88,  72.29]
+  RRSE relative (new denom)     2019-07:  16.98 [ 14.95,  19.05]
+  -> RRSE claim 15-40% under 'relative (new denom)': NOT compatible
+  RRSE absolute x100 (points)   2018-12:  19.00 [ 18.00,  20.00]
+  RRSE absolute x100 (points)   2019-04:  29.00 [ 28.00,  30.00]
+  RRSE absolute x100 (points)   2019-07:   9.00 [  8.00,  10.00]
+  -> RRSE claim 15-40% under 'absolute x100 (points)': NOT compatible
+
+== Controls (criteria.md item 4-5) ==
+  PASS: positive: RRSE 15-40% relative compatible (got True)
+  PASS: inject Dec CC_adj=0.74 -> CC relative compatible (got True)
+  PASS: inject Apr RRSE_adj=0.30 -> RRSE relative NOT compatible (got False)
+  PASS: claim CC 4-12% -> CC relative compatible (got True)
+
+== Summary ==
+controls all pass: True
+CC 4-9% relative: False; RRSE 15-40% relative: True
+CC 4-9% as points: True

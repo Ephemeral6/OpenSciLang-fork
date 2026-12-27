@@ -1,0 +1,21 @@
+== Claim A: Eq. (22), Sect. II ==
+r_m=10: root 0.32422973641  closed 0.32422973641  |diff|=1e-50  printed 0.324: rounds to printed value
+   large-mass approx r_m^(-1/2) = 0.316228
+r_m=90: root 0.105702464364  closed 0.105702464364  |diff|=0  printed 0.105: matches by truncation only (rounding gives 0.106)
+   large-mass approx r_m^(-1/2) = 0.105409
+
+== Claim B: Eq. (29), Sect. III.B, m = 1e5 ==
+a=0.0: root 0.0473135221162  closed 0.0473135221162  |diff|=1e-51  printed ~0.047: rounds to printed value
+a=0.05: root 0.0473135883869  closed 0.0473135883869  |diff|=0  printed ~0.047: rounds to printed value
+z_h(a=0.05) - z_h(a=0) = 6.627e-08
+
+== Eq. (7) arithmetic ==
+16 pi/(5*2 pi^2) = 0.509295817894 ; 8/(5 pi) = 0.509295817894
+
+== Controls ==
+PASS: positive: r_m=10 rounds to 0.324
+PASS: positive: Eq.(29) a=0, r_m^2=2m equals Eq.(22) (|d|=0)
+PASS: negative: r_m instead of r_m^2 -> mismatch (z=0.608405)
+PASS: negative: m=105 -> mismatch (z=0.267261)
+PASS: negative: 8m->4m in Eq.(29) detected (|d|=0.00752)
+controls all pass: True
