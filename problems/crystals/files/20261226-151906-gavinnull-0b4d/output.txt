@@ -1,0 +1,60 @@
+##### R = 14: search (run14.sh, dual_dense.py output)
+  LP Optimal E -9.09059510498  1183s
+it 0 E -9.09059510498 rows 43150 shells 1 ramps 588 D 20.1769711 K 457 viol -1.17e-04 at 20.917 Ecert -9.089530059 dmin -1.44e-05 newr 1 t 1226s
+best Ecert -9.089530059276443 it 0
+
+##### R = 14: checks and controls
+== main: verify_dual.py cert-R14.json
+shells 1  ramps 588  h 1/50  R 14  D 20.176971086  lam 499941419/500000000 = 0.999882838000
+G(0) = -0.999999999429  F(0) = 1.171626e-04
+|G''| <= M = 1861.622200 (projection bound)
+[0, 2^-20] by Taylor at 0;  tail: F >= 0.000309 for all k >= 450
+F > 0 on [k0, 450] with 45183 cells, max depth 13; smallest cell lower bound 1.988e-09 near k = 20.916998
+A6 = 18.273034839622913  A12 = 18.364879469290557  c^6 = A12/A6 = 1.005026238415
+VALID: L <= -9.089530032673 (radii unchanged)
+VALID: L <= -9.089759667932 (radii scaled by c)
+time 93.8s
+== control: lam = 0.99990
+NOT VALID: F > 0 not proved on cell (20.916615986992838, 20.91661598700739, '[-4.21510463139245253602e-13 +/- 8.02e-34]')
+(would-be bound -9.089915684667)
+== control: weights x 1.001
+NOT VALID: F > 0 not proved on cell (0.32119362584489863, 0.32119362585945055, '[-2.217529831748350549942e-10 +/- 6.35e-32]')
+(would-be bound -9.098846989103)
+== control: weights x 0.999
+|G''| <= M = 2034.607886 (projection bound)
+NOT VALID: F(0) <= 0
+== control: pairing with exp(-|x|^2)
+pairing with exp(-|x|^2): space 0.000253571579565654  frequency 0.000253571579565654
+
+##### R = 12: checks and controls
+== main: verify_dual.py cert-R12.json
+shells 2  ramps 492  h 1/50  R 12  D 20.147361017  lam 199990249/200000000 = 0.999951245000
+G(0) = -0.999999999466  F(0) = 4.875553e-05
+|G''| <= M = 915.063528 (projection bound)
+[0, 2^-20] by Taylor at 0;  tail: F >= 0.000922 for all k >= 386
+F > 0 on [k0, 386] with 34759 cells, max depth 12; smallest cell lower bound 5.147e-10 near k = 28.246997
+A6 = 18.239079996054524  A12 = 18.324735966168955  c^6 = A12/A6 = 1.004696287868
+VALID: L <= -9.076269477875 (radii unchanged)
+VALID: L <= -9.076469660501 (radii scaled by c)
+time 69.2s
+== control: lam = 0.99996
+NOT VALID: F > 0 not proved on cell (21.224873105995357, 21.22487310600991, '[-5.0766387532949387077e-14 +/- 4.88e-34]')
+(would-be bound -9.076549128867)
+== control: weights x 1.001
+NOT VALID: F > 0 not proved on cell (0.3788146201404743, 0.3788146201550262, '[-1.050862617419132823094e-10 +/- 4.12e-32]')
+(would-be bound -9.085542262067)
+== control: weights x 0.999
+|G''| <= M = 972.991262 (projection bound)
+NOT VALID: F(0) <= 0
+== control: pairing with exp(-|x|^2)
+pairing with exp(-|x|^2): space 0.00184714777695308  frequency 0.00184714777695308
+== positive control: dual-R6.json of 20261226-123952-uknownperson-7813, lam = 0.998646
+VALID: L <= -8.941572725226 (radii unchanged)
+VALID: L <= -8.941643688036 (radii scaled by c)
+time 2.1s
+== witness.py (negative witness for lam = 0.9999, support of cert-R14)
+lam=0.9999 k = 20.917  F = [-1.716081381452071521800700513e-5 +/- 4.10e-33]
+lam=0.9999 k = 20.9166  F = [1.46543748733498745397314053e-6 +/- 2.50e-33]
+shell radii [0.9740000000001601] weights [13.310548755457603]
+ramp support 1.57 .. 13.97  gaps [(1.61, 1.89), (1.93, 2.33), (2.37, 2.39), (2.59, 2.71), (13.91, 13.93)]
+zero coef at b=14? [(13.99, Fraction(0, 1))]
