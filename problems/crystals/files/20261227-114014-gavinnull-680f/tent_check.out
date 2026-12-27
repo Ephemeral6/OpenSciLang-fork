@@ -1,0 +1,9 @@
+identity with tent weights: max |LHS-RHS| over 20 trials = 7.105e-15
+negative control (Gaussian weights): max |LHS-RHS| = 1.440e+01
+rescaling identity: max |u^12*Env - V| / max(1, |V|) over 1000 samples = 7.899e-15
+rescaling identity: max |u^12*Env - V| / |V| over 1000 samples = 9.570e-14
+negative control s=u (theta=0.1, r=1.2): u^12*Env = -0.863225, V = -0.557639
+theta=1/(2(1+1)): u^12 = 459.393658
+theta=1/(2(10+1)): u^12 = 2.979219
+theta=1/(2(100+1)): u^12 = 1.126159
+theta=1/(2(1000+1)): u^12 = 1.012060
