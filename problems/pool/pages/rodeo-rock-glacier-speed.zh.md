@@ -244,6 +244,6 @@ A 就近舍入至两位可重现表 7 四例，C 仅一例。旧稿 C4 的四例
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=rodeo-rock-glacier-speed)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=rodeo-rock-glacier-speed)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=rodeo-rock-glacier-speed)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/rodeo-rock-glacier-speed.md)

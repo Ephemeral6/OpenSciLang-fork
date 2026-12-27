@@ -100,6 +100,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=kelvin-double).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=kelvin-double) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=kelvin-double) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md)

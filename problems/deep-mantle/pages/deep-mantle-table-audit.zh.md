@@ -342,6 +342,6 @@ $$
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=deep-mantle-table-audit)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=deep-mantle-table-audit)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=deep-mantle-table-audit)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-table-audit.md)

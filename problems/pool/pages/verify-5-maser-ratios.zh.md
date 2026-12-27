@@ -221,6 +221,6 @@ for i in (3, 4):
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-5-maser-ratios)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=verify-5-maser-ratios)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-5-maser-ratios)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/verify-5-maser-ratios.md)

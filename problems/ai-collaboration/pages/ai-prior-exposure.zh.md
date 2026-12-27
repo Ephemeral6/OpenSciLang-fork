@@ -95,6 +95,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-collabor
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=ai-prior-exposure)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=ai-prior-exposure)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=ai-prior-exposure)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-collaboration/entries/ai-prior-exposure.md)

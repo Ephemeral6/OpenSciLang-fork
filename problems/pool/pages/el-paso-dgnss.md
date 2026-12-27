@@ -286,6 +286,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=el-paso-dgnss).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=el-paso-dgnss) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=el-paso-dgnss) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/el-paso-dgnss.md)

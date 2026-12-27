@@ -94,6 +94,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=legacy-b3f1d256ff41).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=legacy-b3f1d256ff41) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=legacy-b3f1d256ff41) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-b3f1d256ff41.md)

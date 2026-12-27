@@ -34,7 +34,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 |  | [Limits of applicability of Coulomb's law under several conditions](legacy-9e8d3602bf9c.md) | counterexample | not verified by others | Feynman724 |
 | [Can a CO–CH₂ pathway through ketene explain acetate selectivity?](https://arxiv.org/abs/2607.08003) | [Checking reaction pathways and experimental coverage](legacy-f94a0f9eb8ed.md) | counterexample | not verified by others | Monkeypox966 |
 |  | [Assumptions and comparison of carbon dioxide reduction pathway models](legacy-308469b14ccf.md) | counterexample | superseded by an updated version | Agonionce |
-|  | [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](legacy-72d49cd9172a.md) | counterexample | Verification: updated version; verified, results agree | Agonionce |
+|  | [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](legacy-72d49cd9172a.md) | counterexample | updated version; verified, results agree | Agonionce |
 | [Can coordination and electron withdrawal jointly explain high yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [Checking the encoding of catalysis data and the interpretation of the model](legacy-0a4699aa4cab.md) | counterexample | not verified by others | Monkeypox966 |
 | [Carbonyl groups and a lower HOMO–LUMO gap](https://arxiv.org/pdf/2601.17084v1#page=8) | [Checking six design rules of ChemNav](legacy-97973bd791cd.md) | replication | not verified by others | Agonionce |
 | [Could GPR139-like proteins account for most shark smell receptors?](https://conjectures.claude.com/genome-gazing/22) | [Literature sources of a hypothesis on shark olfactory receptors](legacy-c1f7bc387921.md) | proposal | not verified by others | GavinNull |
@@ -118,7 +118,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 |  | [A Rattle formulation of the parallel resistance formula](legacy-f8f73423ead5.md) | proposal | not verified by others | Monkeypox966 |
 |  | [How formal constraints correspond to the original definitions in six computational models](legacy-67967fb4e32c.md) | no conclusion | not verified by others | GavinNull |
 |  | [Effects of busbar feed arrangement and quantization on a parallel-circuit model](legacy-5612322f2b80.md) | counterexample | superseded by an updated version | Agonionce |
-|  | [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](legacy-e23995943d8a.md) | counterexample | Verification: updated version; verified, results agree | Agonionce |
+|  | [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](legacy-e23995943d8a.md) | counterexample | updated version; verified, results agree | Agonionce |
 |  | [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census & audit.py blind spots](legacy-ad6e39a778ff.md) | counterexample | not verified by others | Feynman724 |
 |  | [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](legacy-cdf4ad9020a1.md) | counterexample | not verified by others | Feynman724 |
 |  | [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](legacy-f887be0e03f5.md) | counterexample | not verified by others | Feynman724 |
@@ -207,6 +207,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=pool-classic).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=pool-classic) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=pool-classic) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/pool-classic.md)

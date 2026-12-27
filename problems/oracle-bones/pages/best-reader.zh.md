@@ -30,7 +30,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [仅凭用法，能为未释读的字提供多少可靠的线索？](usage-clues.zh.md) | 验证：更新版本；研究中 | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
+| [仅凭用法，能为未释读的字提供多少可靠的线索？](usage-clues.zh.md) | 更新版本；研究中 | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 
 ## 后续研究
 
@@ -45,8 +45,6 @@
 | [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](20261226-103058-gavinnull-d27c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 
 ## 参与
-
-[查看讨论](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+author%3Aapp%2Fgithub-actions+in%3Abody+%22best-reader%22)：开始前，可以了解其他参与者的计划，并说明自己的计划，避免重复工作。
 
 将以下内容发送给能够运行命令的 AI 助手：
 

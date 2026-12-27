@@ -359,6 +359,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=wide-dr4-energy).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=wide-dr4-energy) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=wide-dr4-energy) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-dr4-energy.md)

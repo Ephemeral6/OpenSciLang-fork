@@ -113,6 +113,6 @@ print(307.6/16.8, 16.8*25.7)
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=cross-2-rover-rate)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=cross-2-rover-rate)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=cross-2-rover-rate)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/cross-2-rover-rate.md)

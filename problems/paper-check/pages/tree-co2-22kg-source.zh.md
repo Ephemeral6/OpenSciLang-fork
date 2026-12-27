@@ -131,6 +131,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=tree-co2-22kg-source)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=tree-co2-22kg-source)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=tree-co2-22kg-source)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/entries/tree-co2-22kg-source.md)

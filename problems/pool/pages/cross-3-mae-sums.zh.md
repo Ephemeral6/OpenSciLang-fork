@@ -117,6 +117,6 @@ for te,g,da,sda,a,b in [(586,584,-1353,-1336,-767,-750),
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=cross-3-mae-sums)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=cross-3-mae-sums)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=cross-3-mae-sums)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/cross-3-mae-sums.md)

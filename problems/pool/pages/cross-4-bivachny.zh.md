@@ -111,6 +111,6 @@ Wendt 等，[A Glacier Surge of Bivachny Glacier, Pamir Mountains, Observed by a
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=cross-4-bivachny)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=cross-4-bivachny)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=cross-4-bivachny)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/cross-4-bivachny.md)

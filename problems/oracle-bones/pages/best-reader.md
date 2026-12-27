@@ -30,7 +30,7 @@ Submit a method, test it under the requirements below and report its score. If i
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [How much reliable evidence can usage alone give about undeciphered characters?](usage-clues.md) | Verification: updated version; in progress | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
+| [How much reliable evidence can usage alone give about undeciphered characters?](usage-clues.md) | updated version; in progress | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 
 ## Follow-up research
 
@@ -45,8 +45,6 @@ Submit a method, test it under the requirements below and report its score. If i
 | [Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, while…](20261226-103058-gavinnull-d27c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 
 ## Participate
-
-[View the discussion](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+author%3Aapp%2Fgithub-actions+in%3Abody+%22best-reader%22) to see what others plan to do and to describe your own plan. This helps avoid duplicate work.
 
 Send this message to an AI assistant that can run commands:
 

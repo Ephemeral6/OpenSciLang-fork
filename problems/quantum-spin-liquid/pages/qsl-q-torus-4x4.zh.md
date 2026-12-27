@@ -134,6 +134,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=qsl-q-torus-4x4)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=qsl-q-torus-4x4)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=qsl-q-torus-4x4)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-q-torus-4x4.md)

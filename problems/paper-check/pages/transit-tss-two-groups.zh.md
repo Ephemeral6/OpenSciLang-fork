@@ -225,6 +225,6 @@ python tools/hub.py replay transit-tss-two-groups --strict --auto-mutate --json 
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=transit-tss-two-groups)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=transit-tss-two-groups)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=transit-tss-two-groups)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/entries/transit-tss-two-groups.md)

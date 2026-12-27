@@ -214,6 +214,6 @@ HD198「壬辰卜[yhwcw]𱀵宜叀[7b9lf]□用」
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=zhou-bu-rong)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=zhou-bu-rong)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=zhou-bu-rong)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/zhou-bu-rong.md)

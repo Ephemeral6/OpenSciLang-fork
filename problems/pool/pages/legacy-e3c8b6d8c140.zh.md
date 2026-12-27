@@ -90,6 +90,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=legacy-e3c8b6d8c140)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=legacy-e3c8b6d8c140)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=legacy-e3c8b6d8c140)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-e3c8b6d8c140.md)

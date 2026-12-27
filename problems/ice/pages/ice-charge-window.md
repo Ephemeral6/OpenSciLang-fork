@@ -340,6 +340,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=ice-charge-window).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=ice-charge-window) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=ice-charge-window) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-charge-window.md)

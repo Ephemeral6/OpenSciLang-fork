@@ -122,6 +122,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=crystal-cells).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=crystal-cells) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=crystal-cells) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/crystal-cells.md)

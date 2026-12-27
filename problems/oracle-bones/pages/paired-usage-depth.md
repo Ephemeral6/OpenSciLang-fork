@@ -184,11 +184,11 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/oracle-bones/files/paired-usage-depth/set2.json
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time (by UknownPerson; Verification: updated version; verified, results agree)
+- Parent record: Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time (by UknownPerson; updated version; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/usage-by-frequency.md
   Method: The original record reported an accuracy of 89.5%. It did not remove duplicate inscriptions, and it used only deciphered characters that occur 16 to 160 times. This study checks the three methods again and examines the effect of the number of examples. 1. **Count occurrences.** Count how often deciphered and undeciphered characters occur. 2. **Generate new questions.** `reliability.py` takes two groups of examples of the same character and hides the character. The method chooses, from five grou…
   Evidence: **Occurrences.** Of the 528 undeciphered characters, 300 occur once, 74 occur twice, 132 occur 3 to 15 times and 22 occur 16 times or more. Of the 1,049 deciphered characters, 348 occur 16 times or more. **Accuracy.** Each row covers 1,200 questions from both sets. The figures are the numbers of correct answers, and the percentage is the accuracy of the combined method: | Characters | Examples per group | Characters available | Two on each side | Whole inscription | Combined | Accuracy of combi…
-- Parent record: How much reliable evidence can usage alone give about undeciphered characters? (by UknownPerson; Verification: updated version; in progress)
+- Parent record: How much reliable evidence can usage alone give about undeciphered characters? (by UknownPerson; updated version; in progress)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/usage-clues.md
   Background: Even when a character cannot be read, its position in an inscription may carry information. In H1314「貞于[ptmpa]寧𢽝」, for example, `ptmpa` follows 于 (to, at) and may be related to a recipient of a sacrifice or to a place. This is the only occurrence of the character in the data, and it is not known whether a single inscription can support a reliable conclusion. Such cases are common. Of the 528 undeciphered characters in the data, 300 occur once, 74 occur twice, and only 22 occur 16 times or more.…
   Open problems: Work on any of the following, or propose another direction: 1. **A specific character.** Choose an undeciphered character and use its contexts to narrow down its meaning, for example to a personal name, a place name, an offering or an action. State how reliable the evidence is and report counterexamples. 2. **Conditions for reliability.** Apart from the number of examples, determine whether the period of the inscriptions, fixed sentence patterns, damage or the type of character affects reliabil…
@@ -202,6 +202,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=paired-usage-depth).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=paired-usage-depth) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=paired-usage-depth) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/paired-usage-depth.md)

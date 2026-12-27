@@ -295,6 +295,6 @@ $|\theta|\ge\pi/2$ 时的最小值都出现在 Γ–X 线中点 $\theta=(\pi/2,0
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=kelvin-bloch-k)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=kelvin-bloch-k)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=kelvin-bloch-k)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-k.md)

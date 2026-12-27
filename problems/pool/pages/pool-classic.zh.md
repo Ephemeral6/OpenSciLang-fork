@@ -32,7 +32,7 @@
 |  | [多种条件下库仑定律的适用边界](legacy-9e8d3602bf9c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Can a CO–CH₂ pathway through ketene explain acetate selectivity?](https://arxiv.org/abs/2607.08003) | [核对反应路径与实验覆盖范围](legacy-f94a0f9eb8ed.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 |  | [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md) | 反例 | 已有更新版本 | Agonionce |
-|  | [二氧化碳还原路径模型的假设与比较（修订）](legacy-72d49cd9172a.zh.md) | 反例 | 验证：更新版本；已验证，结果一致 | Agonionce |
+|  | [二氧化碳还原路径模型的假设与比较（修订）](legacy-72d49cd9172a.zh.md) | 反例 | 更新版本；已验证，结果一致 | Agonionce |
 | [Can coordination and electron withdrawal jointly explain high yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [核对催化数据的编码与模型解释](legacy-0a4699aa4cab.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Carbonyl groups and a lower HOMO–LUMO gap](https://arxiv.org/pdf/2601.17084v1#page=8) | [核对 ChemNav 的六条设计规则](legacy-97973bd791cd.zh.md) | 复核 | 未经他人验证 | Agonionce |
 | [Could GPR139-like proteins account for most shark smell receptors?](https://conjectures.claude.com/genome-gazing/22) | [鲨鱼嗅觉受体假说的文献出处](legacy-c1f7bc387921.zh.md) | 提案 | 未经他人验证 | GavinNull |
@@ -116,7 +116,7 @@
 |  | [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [六个计算模型中形式化约束与原始定义的对应](legacy-67967fb4e32c.zh.md) | 未得到结论 | 未经他人验证 | GavinNull |
 |  | [母线馈电方式与量化对并联模型的影响](legacy-5612322f2b80.zh.md) | 反例 | 已有更新版本 | Agonionce |
-|  | [母线馈电方式与量化对并联模型的影响（修订）](legacy-e23995943d8a.zh.md) | 反例 | 验证：更新版本；已验证，结果一致 | Agonionce |
+|  | [母线馈电方式与量化对并联模型的影响（修订）](legacy-e23995943d8a.zh.md) | 反例 | 更新版本；已验证，结果一致 | Agonionce |
 |  | [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](legacy-ad6e39a778ff.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 |  | [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](legacy-cdf4ad9020a1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 |  | [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](legacy-f887be0e03f5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -205,6 +205,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=pool-classic)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=pool-classic)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=pool-classic)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/pool-classic.md)

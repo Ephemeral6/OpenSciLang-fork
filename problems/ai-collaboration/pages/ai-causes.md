@@ -97,6 +97,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=ai-causes).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=ai-causes) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=ai-causes) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-collaboration/entries/ai-causes.md)

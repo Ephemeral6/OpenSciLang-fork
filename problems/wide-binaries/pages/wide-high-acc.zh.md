@@ -504,6 +504,6 @@ Ephemeral6 对前两项的[独立模拟](https://github.com/ai-native-research/O
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=wide-high-acc)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=wide-high-acc)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=wide-high-acc)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-high-acc.md)

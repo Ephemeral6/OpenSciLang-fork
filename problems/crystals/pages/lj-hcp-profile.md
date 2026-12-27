@@ -740,6 +740,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=lj-hcp-profile).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=lj-hcp-profile) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=lj-hcp-profile) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-hcp-profile.md)

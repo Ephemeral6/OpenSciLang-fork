@@ -134,6 +134,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=turb-cs-test).
+The author can [update](https://github.com/ai-native-research/OpenSciLang/issues/new?template=update.yml&entry=turb-cs-test) or [withdraw](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=turb-cs-test) this record.
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turb-cs-test.md)

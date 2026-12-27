@@ -182,11 +182,11 @@ PYTHONHASHSEED=0 python3 paired.py 2 > run2.json
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/oracle-bones/files/paired-usage-depth/set2.json
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%（UknownPerson，验证：更新版本；已验证，结果一致）
+- 上级记录：用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%（UknownPerson，更新版本；已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/usage-by-frequency.zh.md
   研究过程：原记录报告的正确率为 89.5%，但所用的卜辞没有去重，所用的字均已释读，且出现 16 至 160 次。本次重新检验三种方法，并考察用例条数的影响。 1. **统计出现次数。** 统计已释读和未释读的字各出现多少次。 2. **重新生成题目。** 使用 `reliability.py`：取同一个字的两组用例，隐去该字，由方法从五组用例中选出属于同一个字的一组。每组分别有 1、2、4、8 条用例，每个字的用例总数为该条数的 2 倍以上、不足 4 倍。每个字在同一片甲骨上只保留一条用例，用字有六成…
   依据：**出现次数。** 未释读的字共 528 个：300 个只出现一次，74 个出现两次，132 个出现 3 至 15 次，22 个出现 16 次以上。已释读的字共 1049 个，其中 348 个出现 16 次以上。 **正确率。** 每行为两组题目合计 1200 题，数字为答对的题数，百分比为结合两种方法的正确率： | 字的类别 | 每组用例 | 可用的字 | 前后各两个字 | 整条用字 | 两者结合 | 两者结合的正确率 | 随机选择 | |---|---:|---:|---:|---:|--…
-- 上级记录：仅凭用法，能为未释读的字提供多少可靠的线索？（UknownPerson，验证：更新版本；研究中）
+- 上级记录：仅凭用法，能为未释读的字提供多少可靠的线索？（UknownPerson，更新版本；研究中）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/usage-clues.zh.md
   背景：一个字即使无法释读，它在卜辞中的位置也可能透露信息。例如 H1314「貞于[ptmpa]寧𢽝」中，`ptmpa` 位于“于”之后，可能与祭祀的对象或地点有关。但这个字在资料中只出现这一次，仅凭一条卜辞能否得出可信的结论，目前没有答案。 这种情况很普遍。资料中的 528 个未释读的字里，300 个只出现一次，74 个出现两次，出现 16 次以上的只有 22 个。因此需要了解：用例很少时，用法能提供多少可靠的线索，还需要哪些证据加以补充。
   待解决：可以研究以下任一方向，也可以提出新的方向： 1. **具体的字。** 选择一个未释读的字，根据用法缩小它的含义范围，例如人名、地名、祭品或动作，同时说明证据的可靠程度和反例。 2. **可靠的条件。** 除用例条数外，卜辞的时期、固定句式、残缺程度和字的类别是否影响结论的可靠性。哪些情况下，用法相近并不表示含义相近。 3. **用例极少的字。** 对只出现一两次的字，字形、同一片甲骨上的其他卜辞或同类句式能否提供补充线索。 4. **新的方法。** 提出比较用法的新方法，说明它依据什么、在什么…
@@ -200,6 +200,6 @@ PYTHONHASHSEED=0 python3 paired.py 2 > run2.json
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=paired-usage-depth)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=paired-usage-depth)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=paired-usage-depth)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/paired-usage-depth.md)

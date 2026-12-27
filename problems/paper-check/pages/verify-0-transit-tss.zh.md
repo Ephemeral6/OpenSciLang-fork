@@ -155,6 +155,6 @@ print((100000-99025)*(n+p)//100000, (100000-99015)*(n+p)//100000)
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-0-transit-tss)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=verify-0-transit-tss)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-0-transit-tss)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/entries/verify-0-transit-tss.md)

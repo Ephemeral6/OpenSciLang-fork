@@ -105,6 +105,6 @@ print(1172.5*(1-.355**2),1173.5*(1-.345**2),1173*(1-.36**2))
 
 </details>
 
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-8-p3ht-modulus)。
+作者可以[更新](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-update.yml&entry=verify-8-p3ht-modulus)或[撤回](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-8-p3ht-modulus)这条记录。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/verify-8-p3ht-modulus.md)
