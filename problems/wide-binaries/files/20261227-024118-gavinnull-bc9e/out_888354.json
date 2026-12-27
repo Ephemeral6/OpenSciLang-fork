@@ -1,0 +1,81 @@
+{
+ "D": 1.93161,
+ "J": 0.0764,
+ "J2": 0.039316,
+ "records": [
+  66,
+  69
+ ],
+ "valid": [
+  66,
+  8
+ ],
+ "common": 65,
+ "matched": 7,
+ "median_diff": 5.9085107,
+ "gate3_above_below": [
+  1,
+  1
+ ],
+ "gate5_above_below": [
+  0,
+  0
+ ],
+ "paired_kmin_with_D": 3.5134195826687473,
+ "star2_kmin_matched7": 5.008449286835743,
+ "star2_kmin_all8": 5.008449286835743,
+ "star2_b_needed_k5": 0.5683955,
+ "star2_point_at_kmin": true,
+ "neg_k_minus_1em6_empty": true,
+ "k5_b05684_nonempty": true,
+ "neg_k5_b05683_empty": true,
+ "photometry_n": [
+  133,
+  133
+ ],
+ "photometry": {
+  "all": {
+   "n": 133,
+   "period": 0.41069442898697106,
+   "R2": 0.6007242691937799,
+   "freq": 2.4349003283697432
+  },
+  "early": {
+   "n": 74,
+   "period": 0.4107185459329463,
+   "R2": 0.797258543455243,
+   "freq": 2.4347573536727007,
+   "Q_on_other": -0.07150478568800755
+  },
+  "late": {
+   "n": 59,
+   "period": 0.410671269730514,
+   "R2": 0.6832929978690118,
+   "freq": 2.4350376413139605,
+   "Q_on_other": 0.14662314651806474
+  },
+  "late_refit_early_freq_R2": 0.5114933273922613,
+  "star1_R2_at_star2_period": 0.00803954994315581,
+  "star1_n": 129,
+  "G_half_amplitude": 0.029487257632151806,
+  "bp_n_R2_at_G_period": [
+   107,
+   0.551004805075548
+  ],
+  "rp_n_R2_at_G_period": [
+   102,
+   0.5631720490615179
+  ],
+  "catalogue_period": 0.41063827524768265,
+  "period_diff_s": 4.851683074518753,
+  "RV_R2_at_G_period": 0.062460193180015944,
+  "RV_R2_at_catalogue_period": 0.4760018347855266,
+  "neg_shuffled_best_R2": [
+   0.16,
+   0.173,
+   0.155,
+   0.159,
+   0.163
+  ]
+ }
+}
