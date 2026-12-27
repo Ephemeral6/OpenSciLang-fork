@@ -1,0 +1,11 @@
+finite l,m 1 0 H,J 40 0 ABD 40
+finite l,m 1 3 H,J 120 2 ABD 0
+finite l,m 40 9 H,J 1840 6 ABD 1480
+finite l,m 1 4 H,J 440/3 8/3 ABD -40/3
+p 2 delta=1/4 prisms 59 same-angle pairs 16 H coefficients [72, 72, 76, 44] remaining entries 0
+p 3 delta=1/8 prisms 60 same-angle pairs 32 H coefficients [144, 144, 152, 88] remaining entries 0
+p 4 delta=1/16 prisms 61 same-angle pairs 64 H coefficients [288, 288, 304, 176] remaining entries 0
+p 5 delta=1/32 prisms 62 same-angle pairs 128 H coefficients [576, 576, 608, 352] remaining entries 0
+p 6 delta=1/64 prisms 63 same-angle pairs 256 H coefficients [1152, 1152, 1216, 704] remaining entries 0
+p 7 delta=1/128 prisms 64 same-angle pairs 512 H coefficients [2304, 2304, 2432, 1408] remaining entries 0
+PASS, including irrational input, true collisions, and negative control

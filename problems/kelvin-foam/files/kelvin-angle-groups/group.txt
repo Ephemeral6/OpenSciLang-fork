@@ -1,0 +1,6 @@
+p, positions, prisms, turns, distinct angles, H: 2 42 43 84 68 256
+p, positions, prisms, turns, distinct angles, H: 3 138 72 209 146 27728/35
+p, positions, prisms, turns, distinct angles, H: 4 522 134 655 264 99856/35
+p, positions, prisms, turns, distinct angles, H: 5 2058 262 2319 534 385664/35
+p, positions, prisms, turns, distinct angles, H: 6 8202 519 8720 1048 217856/5
+PASS: repeated angles, equal pair, uneven blocks, missing turn, doubled height, strict gap
