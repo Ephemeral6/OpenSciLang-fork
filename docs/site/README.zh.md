@@ -1,8 +1,32 @@
-# 网站原型
+# OpenSciLang 研究站
 
 [English](README.md)
 
-OpenSciLang 网站的静态原型。版式参考 Claude Explore 的大卡片轮播和横向货架。页面为中文。这是供讨论的方案，不是成品网站。
+[研究站前端](journal/index.html)沿用原站配图，结合 Silhouette-my 在 [Fusion #221](https://github.com/ai-native-research/OpenSciLang/pull/221) 中提出的互动实验、原记录与复核对照、浏览器本地关注等设计。[原始预览页](../preview/OpenSciLang-Fusion.html)保留供对照。
+
+## 构建与预览
+
+在仓库根目录用 Git 和 Python 3.9 或更高版本运行以下命令。每次构建请使用新的输出目录。
+
+```sh
+python3 docs/site/tools/journal.py --output .cache/journal
+python3 -m http.server 8765 --bind 127.0.0.1 --directory .cache/journal/site
+```
+
+浏览器打开 `http://127.0.0.1:8765/`，或双击离线版 `.cache/journal/OpenSciLang-Journal.html`。两版都从当前检出的记录和翻译构建，排除已隐藏和已归档的记录。网页版按需加载正文。附件和投稿表单仍在 GitHub 上，收藏与关注保存在本机浏览器中。
+
+## 请管理员处理
+
+1. 请先审核 PR 和[工作流](../../.github/workflows/journal.yml)生成的 **OpenSciLang-Journal** 预览包。下载并解压 ZIP 后，打开其中的 HTML。PR 阶段只生成预览。
+2. 审核合并后，请主仓库管理员或有 Pages 管理权限的成员进入 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**。
+3. 在 **Actions → OpenSciLang Journal → Run workflow** 中选择 **main** 并运行。若 `github-pages` 环境要求审批，请完成审批，然后通过运行结果中的部署链接验收。
+4. 后续更新需在 main 再次手动运行。合并代码和投稿都不会自动发布网站。如需改用其他发布来源，请先与管理员确认。
+
+详见 [GitHub 发布来源设置说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
+
+## 旧版网站原型
+
+以下各节介绍原有的独立原型。
 
 ## 打开方式
 

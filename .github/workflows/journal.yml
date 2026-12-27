@@ -1,0 +1,58 @@
+name: OpenSciLang Journal
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/journal.yml"
+      - "docs/site/journal/**"
+      - "docs/site/tools/journal.py"
+      - "docs/site/art/photo/**"
+      - "docs/start.zh.md"
+      - "tests/test_journal.py"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  build:
+    if: github.repository == 'ai-native-research/OpenSciLang'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - run: node --check docs/site/journal/journal.js
+      - run: python3 docs/site/tools/journal.py
+      - name: Save standalone HTML for review
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: OpenSciLang-Journal
+          path: .cache/journal/OpenSciLang-Journal.html
+          if-no-files-found: error
+          retention-days: 14
+      - name: Package the static directory for Pages
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: .cache/journal/site
+
+  deploy:
+    needs: build
+    if: github.repository == 'ai-native-research/OpenSciLang' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: journal-pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
