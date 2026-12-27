@@ -1,0 +1,4 @@
+LP -> P1: exact decimal inputs, cumulative rounding, all 384 blocks and metadata match
+Data.lean sha256_LF 877eacac5a1cc8a4133e98cb937244e09d3fb1eb7e18c691fe0a0648ba9677ea
+Data.lean: D, sShell, sP, S, 366 pairs' weights and coordinates, all 384 heights match.
+No test of packed coefficients, rotations, compiled proof or Lean dependencies.
