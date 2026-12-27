@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Agonionce · 12-23 08:36 UTC
+**verified, results agree** · Agonionce · 12-23 08:36 UTC
 
 Original author: Agonionce. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/spring-compose/self-weight-preload-and-quantization.json).
 
@@ -56,6 +56,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [The proportional relation in Hooke's original text of 1678](legacy-4d95a82bd302.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a3ac7fb28f0f/original.json)
   - [Compliances add for two linear springs in static series connection](legacy-661a1daccca2.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm after taring"](20261227-020028-ephemeral6-d705.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:00 |
 
 ## Participate
 

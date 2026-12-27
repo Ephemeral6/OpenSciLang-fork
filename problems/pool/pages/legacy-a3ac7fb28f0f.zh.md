@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Agonionce · 12-23 08:36 UTC
+**已验证，结果一致** · Agonionce · 12-23 08:36 UTC
 
 原作者 Agonionce，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/spring-compose/self-weight-preload-and-quantization.json)。
 
@@ -54,6 +54,12 @@
   - [胡克 1678 年原文的比例关系](legacy-4d95a82bd302.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a3ac7fb28f0f/original.json)
   - [两根线性弹簧静态串联时柔度相加](legacy-661a1daccca2.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](20261227-020028-ephemeral6-d705.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:00 |
 
 ## 参与
 

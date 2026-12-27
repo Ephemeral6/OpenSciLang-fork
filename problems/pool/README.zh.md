@@ -60,12 +60,14 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 37 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 21 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 129 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 127 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](pages/20261227-020158-ephemeral6-615a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
+| [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](pages/20261227-020028-ephemeral6-d705.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:00 |
 | [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n_l⁵](pages/20261227-015842-ephemeral6-b079.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
 | [复核一致：按式 (15) 常规方法期末 SOE 两温度均为负，表列值仅合 h·d/C](pages/20261227-015530-ephemeral6-e6f1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 | [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](pages/20261227-015443-ephemeral6-060b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
@@ -84,8 +86,6 @@
 | [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](pages/20261226-161015-ephemeral6-78b2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:10 |
 | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](pages/20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:29 |
 | [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](pages/bowdoin-timing.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
-| [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](pages/el-paso-dgnss.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
-| [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](pages/rodeo-rock-glacier-speed.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
 
 ## 参与
 

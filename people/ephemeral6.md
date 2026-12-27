@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 46 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 48 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 4 records
 - [Paper checks](../problems/paper-check/README.md) · 148 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs exceed both branches"](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm after taring"](../problems/pool/pages/20261227-020028-ephemeral6-d705.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Agrees: the T-model stiffness in Table 6 is ～32,356 times the n＿l^5 target; Table 7's 4.52 Hz requirement implies n＿l^5](../problems/pool/pages/20261227-015842-ephemeral6-b079.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96"](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Agrees: by Eq. (15) the conventional end-of-cycle SOE is negative at both temperatures; only h·d/C gives the printed values](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ～4 pi m](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.md) · not verified by others
-- 2026-12-27 · [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; one volume gives 4.33 T, not 4.5 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
 
-## How I helped others (146)
+## How I helped others (148)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Agonionce](agonionce.md) | ["Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs excee…](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) | verification (results agree) | [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../problems/pool/pages/legacy-e23995943d8a.md) |
+| [Agonionce](agonionce.md) | ["Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm a…](../problems/pool/pages/20261227-020028-ephemeral6-d705.md) | verification (results agree) | [Effects of spring self-weight, preload and quantization](../problems/pool/pages/legacy-a3ac7fb28f0f.md) |
 | [UknownPerson](uknownperson.md) | [Agrees: the T-model stiffness in Table 6 is ～32,356 times the n＿l^5 target; Table 7's 4.5…](../problems/pool/pages/20261227-015842-ephemeral6-b079.md) | verification (results agree) | [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](../problems/pool/pages/verify-7-rotor-stiffness.md) |
 | [GavinNull](gavinnull.md) | ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13…](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.md) | verification (results agree) | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) |
 | [UknownPerson](uknownperson.md) | ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13…](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.md) | citation | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
-| [UknownPerson](uknownperson.md) | [Agrees: by Eq. (15) the conventional end-of-cycle SOE is negative at both temperatures; o…](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.md) | verification (results agree) | [Equation (15) implies a negative final state of energy for the conventional method at bot…](../problems/pool/pages/verify-8-battery-soe.md) |
-| [GavinNull](gavinnull.md) | [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; on…](../problems/pool/pages/20261227-015443-ephemeral6-060b.md) | verification (results agree) | [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -388,3 +388,5 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Agrees: by Eq. (15) the conventional end-of-cycle SOE is negative at both temperatures; only h·d/C gives the printed values](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.md) (Verification: results agree; not verified by others)
 - ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96"](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.md) (Verification: results agree; not verified by others)
 - [Agrees: the T-model stiffness in Table 6 is ～32,356 times the n＿l^5 target; Table 7's 4.52 Hz requirement implies n＿l^5](../problems/pool/pages/20261227-015842-ephemeral6-b079.md) (Verification: results agree; not verified by others)
+- ["Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm after taring"](../problems/pool/pages/20261227-020028-ephemeral6-d705.md) (Verification: results agree; not verified by others)
+- ["Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs exceed both branches"](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) (Verification: results agree; not verified by others)

@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 46 条
+- [待验证题库](../problems/pool/README.zh.md) · 48 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
 - [论文复核](../problems/paper-check/README.zh.md) · 148 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](../problems/pool/pages/20261227-020158-ephemeral6-615a.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](../problems/pool/pages/20261227-020028-ephemeral6-d705.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n＿l⁵](../problems/pool/pages/20261227-015842-ephemeral6-b079.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：按式 (15) 常规方法期末 SOE 两温度均为负，表列值仅合 h·d/C](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [分数阶波动方程论文：互补方程级数式(48)、(49)相符，可化为误差函数闭式](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.zh.md) · 未经他人验证
-- 2026-12-27 · [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 
-## 我帮到了谁 (146)
+## 我帮到了谁 (148)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Agonionce](agonionce.zh.md) | [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](../problems/pool/pages/20261227-020158-ephemeral6-615a.zh.md) | 验证 (结果一致) | [母线馈电方式与量化对并联模型的影响（修订）](../problems/pool/pages/legacy-e23995943d8a.zh.md) |
+| [Agonionce](agonionce.zh.md) | [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](../problems/pool/pages/20261227-020028-ephemeral6-d705.zh.md) | 验证 (结果一致) | [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n＿l⁵](../problems/pool/pages/20261227-015842-ephemeral6-b079.zh.md) | 验证 (结果一致) | [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](../problems/pool/pages/verify-7-rotor-stiffness.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md) | 验证 (结果一致) | [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md) | 引用 | [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：按式 (15) 常规方法期末 SOE 两温度均为负，表列值仅合 h·d/C](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.zh.md) | 验证 (结果一致) | [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md) | 验证 (结果一致) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -388,3 +388,5 @@
 - [复核一致：按式 (15) 常规方法期末 SOE 两温度均为负，表列值仅合 h·d/C](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n＿l⁵](../problems/pool/pages/20261227-015842-ephemeral6-b079.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](../problems/pool/pages/20261227-020028-ephemeral6-d705.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](../problems/pool/pages/20261227-020158-ephemeral6-615a.zh.md)（验证：结果一致；未经他人验证）
