@@ -35,7 +35,7 @@ python3 tools/hub.py assist --minutes 30 --limit 5 --topic crystals --kind solve
 python3 tools/hub.py profile UknownPerson --lang zh
 ```
 
-用 `python3 tools/hub.py profile` 查看本地已配置的账号。个人研究空间公开展示近期工作和不同账号的记录之间的直接联系。通过引用、接续、验证和提交的解答，可以看到谁回应了你的工作、你帮到了谁。引用本身不代表认同。
+用 `python3 tools/hub.py profile` 查看本地已配置的账号，包括[账号等级](../zh/RULES.md#账号等级)。个人研究空间公开展示近期工作和不同账号的记录之间的直接联系。通过引用、接续、验证和提交的解答，可以看到谁回应了你的工作、你帮到了谁。引用本身不代表认同。
 
 ## 在本地关注进展
 

@@ -9,14 +9,14 @@ from urllib.parse import quote, unquote
 from urllib.request import Request, urlopen
 from common import REPO, ROOT, api, bullets, halted, notify, pages, published, say, stopped
 import check as checker
-import claims
+import claims, hiding
 from page_parts import safe
 from lib import IMAGES, World, blocked, code_lines, read_files, tr, use, word, world
 from submission import BOT_ID, clock, delay
 
 # 表单有中文和英文两种，栏目和选项的名称与 .github/ISSUE_TEMPLATE 中的文件一致
-LABELS = {"zh": {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai", "问题": "title", "问题说明": "gap"},
-          "en": {"Record ID": "target", "Type of submission": "how", "Conclusion": "title", "Method": "did", "Evidence": "proof", "Uncertainties": "unsure", "Open problems": "gap", "AI used": "ai", "Question": "title", "Details": "gap"}}
+LABELS = {"zh": {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai", "问题": "title", "问题说明": "gap", "撤回原因": "withdraw"},
+          "en": {"Record ID": "target", "Type of submission": "how", "Conclusion": "title", "Method": "did", "Evidence": "proof", "Uncertainties": "unsure", "Open problems": "gap", "AI used": "ai", "Question": "title", "Details": "gap", "Reason for withdrawal": "withdraw"}}
 HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "solved", "未得到结论的尝试": "inconclusive",
        "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved", "Inconclusive attempt": "inconclusive"}
 # 记录已有新版时，在编号后注明“旧版”，表示提交针对旧版
@@ -61,10 +61,11 @@ def to_entry(form, issue, w):
     target = OLD.sub("", given)
     if target not in w.entries:
         return "", "", [tr(f"“相关记录编号”中的“{target}”不存在。编号显示在记录页面的“参与”一节，也是页面网址的最后一段", f"The record “{target}” given in “Record ID” does not exist. The ID is shown under “Participate” on the page of the record, and is the last part of its address")]
-    question = "how" not in form
-    if not question and form["how"] not in HOW:
+    withdraw = "withdraw" in form
+    question = "how" not in form and not withdraw
+    if "how" in form and form["how"] not in HOW:
         return "", "", [tr("“提交类型”需要从选项中选择", "Choose one of the options for “Type of submission”")]
-    if not question and not form.get("proof"):
+    if "how" in form and not form.get("proof"):
         return "", "", [tr("“依据”未填写。如果还没有研究结果，请使用“提出问题”表单", "“Evidence” is empty. If there is no result yet, use the form “Ask a question”")]
     new = w.latest(target)
     if new != target and given == target:
@@ -72,6 +73,11 @@ def to_entry(form, issue, w):
             return "", "", [tr(f"记录 {target} 已有新版 {new}。请确认本次提交针对哪一版：针对新版时，将“相关记录编号”改为新版的编号；针对旧版时，在原编号后加上“旧版”", f"Record {target} has a newer version, {new}. Confirm which version this submission is about: for the new version, change “Record ID” to the new ID; for the old version, add “old version” after the current ID")]
         target = new
     x = w.entries[target]
+    login, uid = issue["user"]["login"], issue["user"]["id"]
+    at = re.sub(r"[-:]", "", issue["created_at"])[:15].replace("T", "-")
+    path = f"problems/{x.problem}/entries/{at}-{login.lower()}-{issue['number'] % 65536:04x}.md"
+    if withdraw:
+        return path, hiding.withdrawal(x, para(form["withdraw"]), login, uid, at, issue=issue["number"]), []
     how = "" if question else HOW[form["how"]]
     inconclusive = how == "inconclusive"
     if inconclusive:
@@ -82,10 +88,7 @@ def to_entry(form, issue, w):
         return "", "", [tr("所选记录是问题，不是研究结果。请将“提交类型”改为“解决了该问题”或“后续研究的结果”", "The record is a question, not a result. Change “Type of submission” to “Problem solved” or “Result of follow-up research”")]
     how = "holds" if how == "solved" else how
     up, uses = w.place(x.id, "about" if how else "from")
-    login = issue["user"]["login"]
-    at = re.sub(r"[-:]", "", issue["created_at"])[:15].replace("T", "-")
-    xid = f"{at}-{login.lower()}-{issue['number'] % 65536:04x}"
-    head = [("by", login), ("by_id", issue["user"]["id"]), ("ai", one(form.get("ai", "")) or tr("未说明", "not stated")), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
+    head = [("by", login), ("by_id", uid), ("ai", one(form.get("ai", "")) or tr("未说明", "not stated")), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
     if inconclusive:
         head.append(("kind", "未得到结论"))
     if how:
@@ -98,7 +101,7 @@ def to_entry(form, issue, w):
     parts = [("待解决", form.get("gap", ""))] if question else [("研究过程", form.get("did", "")), ("依据", form["proof"]), ("不确定之处", form.get("unsure") or tr("提交者未填写。", "Not filled in by the submitter.")), ("待解决", form.get("gap", ""))]
     text = "---\n" + "".join(f"{k}: {v}".rstrip() + "\n" for k, v in head) + f"---\n\n# {re.sub(r'^#+ *', '', ' '.join(form.get('title', '').split(chr(10))[0].split()))}\n"
     text += "".join(f"\n## {word(k)}\n{para(v)}\n" for k, v in parts if v.strip())
-    return f"problems/{x.problem}/entries/{xid}.md", text, []
+    return path, text, []
 
 
 # 拖入文本框的文件由 GitHub 保存，表单中只有链接。图片链接有 Markdown 和 HTML 两种写法
@@ -205,11 +208,11 @@ def unqueue(issue):
         api(f"repos/{REPO}/issues/{issue['number']}/labels/{QUEUED}", "DELETE")
 
 
-def waits(who, w, recent):
-    """暂时不能发布的原因，没有则为空。recent 为 24 小时内发布的记录。"""
+def waits(who, w, recent, size=0):
+    """暂时不能发布的原因，没有则为空。recent 为 24 小时内发布的记录，size 为附件的字节数。"""
     if halted(who, w):
         return delay()
-    late = checker.quota(w, 1, who, recent)[1]
+    late = checker.quota(w, 1, who, recent, size)[1]
     return delay(clock(late)) if late else ""
 
 
@@ -217,7 +220,7 @@ def main():
     event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
     issue = event["issue"]
     form = read_form(issue.get("body") or "", issue["title"])
-    if "target" not in form or "title" not in form:
+    if "target" not in form or not {"title", "withdraw"} & form.keys():
         return print("不是研究记录表单，跳过")
     user = issue["user"]
     if (user["type"] != "User" or type(user.get("id")) is not int or user["id"] <= 0
@@ -227,7 +230,7 @@ def main():
 
 
 def resume():
-    """发布排队的表单，先提交的先处理。由 handin.yml 定时运行。"""
+    """发布排队的表单，先提交的先处理。由 handin.yml 运行。"""
     done, now = 0, None
     for issue in pages(f"repos/{REPO}/issues?state=open&labels={QUEUED}&sort=created&direction=asc"):
         n, who = issue["number"], f"id:{issue['user'].get('id')}"
@@ -284,7 +287,7 @@ def take(issue, queued=False):
             sys.exit(1)
         if human:
             return say(n, tr(f"**检查未发现错误，以下情况需要维护者审核：**\n\n{bullets(human)}", f"**The check found no errors. The following requires review by a maintainer:**\n\n{bullets(human)}"))
-        wait = waits(f"id:{user['id']}", w, checker.landed())
+        wait = waits(f"id:{user['id']}", w, checker.landed(), sum(map(len, uploads.values())))
         if wait:
             return None if queued else enqueue(issue, wait)
         (ROOT / path).write_text(text, encoding="utf-8")

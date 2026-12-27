@@ -44,24 +44,28 @@ class Catalog:
         self.w = w
         self.today = today or datetime.now(timezone.utc).date().isoformat()
         roots = [e.id for e in w.entries.values() if e.id == e.problem and not e.get("pool")
-                 and not archived(e.problem) and not e.hidden]
-        self.topics = sorted(roots, key=topic_order)
+                 and not archived(e.problem) and not e.gone]
+        self.topics = sorted(filter(w.listed, roots), key=topic_order)
         self._records = {}
-        for topic in self.topics:
+        for topic in roots:
             items = [w.entries[i] for i in w.topic_records(topic) if i != topic and self.current(i)]
             self._records[topic] = sorted(items, key=lambda x: (x.at, x.id), reverse=True)
 
+        # Topics opened by participants appear in the incubator first, the most recently active on top.
+        self.incubating = sorted(set(roots) - set(self.topics), key=lambda t: (self.updated(t), t), reverse=True)
+        self.open = {*roots}
+
         # Exclude an entire note if a cited source is no longer available in its original version.
-        self._topics = {x.id: t for t in self.topics for x in self.records(t)}
-        items = [w.entries[i] for i in self._topics]
-        ids = set(self._topics)
+        self._topics = {x.id: t for t in roots for x in self.records(t)}
+        items = [w.entries[x.id] for t in self.topics for x in self.records(t)]
+        ids = {x.id for x in items}
         data = load_notes() if notes is None else notes
         self.notes = {i: n for i, n in data.items() if i in ids and ids.issuperset(n.get("sources", []))}
         self.cases = [x for x in items if self.is_case(x)]
         self.cases.sort(key=lambda x: "case" not in self.notes.get(x.id, {}))
         # Keep non-paper attempts in their original pool, not in the paper-check topic.
         pool = w.entries.get("pool")
-        if pool and not pool.hidden and pool.get("pool"):
+        if pool and not pool.gone and pool.get("pool"):
             items += [x for x in w.entries.values() if x.problem == "pool" and x.id not in ids
                       and x.get("kind") == "未得到结论" and self.current(x.id)]
         self.attempts = [x for x in items if x.claim and
@@ -71,13 +75,17 @@ class Catalog:
     def current(self, xid):
         w = self.w
         x = w.entries[xid]
-        return not (x.hidden or x.get("pool") or archived(x.problem)) and w.latest(xid) == xid
+        return not (x.gone or x.notice or x.get("pool") or archived(x.problem)) and w.latest(xid) == xid
 
     def topic(self, x):
         return self._topics.get(x.id, x.problem)
 
     def records(self, topic):
         return self._records[topic]
+
+    def updated(self, topic):
+        """Creation time of the latest record in a topic."""
+        return max([self.w.entries[topic].at, *(x.at for x in self.records(topic))])
 
     def directions(self, topic, login):
         """Classify possible next steps by the evidence missing from this topic."""

@@ -3,7 +3,7 @@ import importlib.util, re, subprocess, time, unicodedata
 import claims, methods
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
-from lib import account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, TRANSLATION_PATH, STAMPED, Entry, World, hidden_file, hide, language, parse, parse_translation, prose_language, read_files, tr, word
+from lib import account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, TRANSLATION_PATH, STAMPED, Entry, World, attached, hidden_file, hide, language, parse, parse_translation, prose_language, read_files, tr, word
 
 MAX_FILES, MAX_BYTES = 40, 100_000
 DAY = 24 * 3600
@@ -14,6 +14,8 @@ FIELDS = {"by", "by_id", "moved_by_id", "ai", "decided", "at", "from", "uses", "
 MAX_COMMITS = 100  # 一条 PR 中的提交数量，每个提交都要检查
 CONTROL = re.compile(r"[\x00-\x08\x0e-\x1f\x7f\u202a-\u202e\u2066-\u2069]")  # 影响页面显示的控制字符
 RESERVED = re.compile(r"(con|prn|aux|nul|conin\$|conout\$|com\d|lpt\d) *(\..*)?|git~1", re.I)  # Windows 无法保存的名称
+CUSTOM_ID = re.compile(r"[a-z0-9][a-z0-9-]{2,40}")  # 课题编号和自定义的记录编号
+TOPIC_PARTS = ["背景", "研究目标", "判断标准", "待解决", "资料来源"]  # 新课题必须填写的小节
 LINK = re.compile(r"https://[^\s<>()\[\]|\"'`]+")  # 会直接写入页面的链接
 SECRETS = [
     (r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|xox[abpr]-\S{10,}|-----BEGIN [A-Z ]*PRIVATE KEY", ("疑似密钥", "what appears to be a secret key")),
@@ -60,20 +62,43 @@ def landed(ref="HEAD", now=None):
     return out
 
 
-def quota(w, count, who, recent):
-    """who 再提交 count 条记录时，返回 (24 小时内的条数上限, 可以发布的时间)。上限为 None 表示不限，时间为 0 表示现在就可以。
-    recent 为 landed 的结果。代为搬入的记录由维护者审核，不计入。"""
-    limit, mine = w.quota(who), []
-    if limit is None:
-        return None, 0
-    for path, when in recent.items():
-        x = w.entries.get(ENTRY_PATH.fullmatch(path)[2])
-        if x and x.author == who and not x.get("moved_by"):
-            mine.append(when)
-    over = len(mine) + count - limit
-    if over <= 0:
-        return limit, 0
-    return limit, (sorted(mine)[min(over, len(mine)) - 1] if mine else int(time.time())) + DAY
+def latest_by(w, who, recent):
+    """who 最近 24 小时发布的记录，从早到晚：[(时间, 记录)]。recent 为 landed 的结果。代为搬入的记录由维护者审核，不计入。"""
+    got = [(when, w.entries.get(ENTRY_PATH.fullmatch(path)[2])) for path, when in recent.items()]
+    return sorted(((when, x) for when, x in got if x and x.author == who and not x.get("moved_by")), key=lambda p: p[0])
+
+
+def quiet(w, recent):
+    """新账号短时间内发布大量记录时，暂不发送通知的记录编号。每个账号 24 小时内最多触发 notices_per_day 次通知，见 community.json 的 levels。
+    每条记录的次数为它验证和引用的他人记录数，至少计一次。"""
+    out = set()
+    for who in {w.entries[xid].author for path in recent if (xid := ENTRY_PATH.fullmatch(path)[2]) in w.entries}:
+        left = w.limit(who, "notices_per_day")
+        for _, x in latest_by(w, who, recent) if left is not None else []:
+            left -= max(1, sum(u in w.entries and w.entries[u].author != who for u in {x.get("about"), *x.list("uses")}))
+            if left < 0:
+                out.add(x.id)
+    return out
+
+
+def quota(w, count, who, recent, size=0):
+    """who 再提交 count 条记录和 size 字节的附件时，返回 (24 小时内的条数上限, 可以发布的时间)。上限为 None 表示不限，时间为 0 表示现在就可以。"""
+    def wait(used, more, most):
+        """used 为已发布的 [(时间, 数量)]。返回再增加 more 而不超过 most 的最早时间。"""
+        over, when = sum(n for _, n in used) + more - most, int(time.time())
+        if over <= 0:
+            return 0
+        for when, n in used:
+            over -= n
+            if over <= 0:
+                break
+        return when + DAY
+    limit, room, mine, late = w.limit(who, "per_day"), w.limit(who, "files_mb_per_day"), latest_by(w, who, recent), 0
+    if limit is not None:
+        late = wait([(when, 1) for when, _ in mine], count, limit)
+    if size and room is not None:
+        late = max(late, wait([(when, sum(n for _, n in attached(x))) for when, x in mine], size, room * 1_000_000))
+    return limit, late
 
 
 def loops(w, xid, links):
@@ -303,7 +328,7 @@ def check_translations(new, translations, attachments, errors, warns):
         for lang in ("en", "zh"):
             path = f"problems/{x.problem}/translations/{x.id}.{lang}.md"
             if path not in translations:
-                if lang != x.source_language and x.get("ai").strip().lower() not in ("", "none", "未使用"):
+                if lang != x.source_language and x.get("result") != "withdrawn" and x.get("ai").strip().lower() not in ("", "none", "未使用"):
                     warns.append(at(source, tr(f"AI 助手请随稿补齐标题和全文译文 {path}。手动投稿可只交原文。",
                                                f"AI assistants should include a translated title and full text in {path}. Manual submissions may use the original alone.")))
                 continue
@@ -413,7 +438,7 @@ def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=
     human += h
     count, late = len(new) - sum(map(len, moved.values())), 0
     if author and count > 0:
-        limit, late = quota(World({p: t for p, t in old.items() if p not in new}), count, account(author, author_id), landed(base))
+        limit, late = quota(World({p: t for p, t in old.items() if p not in new}), count, account(author, author_id), landed(base), sum(sizes.values()))
         if limit is not None and count > limit:
             errors.append(tr(f"该账号 24 小时内最多自动发布 {limit} 条记录，本次包含 {count} 条，请分批提交", f"This account can publish at most {limit} records in 24 hours; this submission has {count}. Split it into several submissions"))
     if not mine:
@@ -518,18 +543,26 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         m = re.search(r"【[^】]{0,80}】", text)
         if m:
             say(tr(f"“{name}”中有未填写的内容：{m[0]}", f"“{word(name)}” contains a placeholder that was not filled in: {m[0]}"))
-    old = w.entries.get(x.get("about"))
+    old, top = w.entries.get(x.get("about")), w.entries.get(x.problem)
     asks = x.get("result") == "replaces" and old and not old.claim  # 问题的更新版本仍然可以是问题
-    for s in ["研究过程", "依据", "不确定之处"] if x.claim or x.get("about") and not asks or "依据" in x.parts else ["待解决"]:
+    if x.notice:
+        need, why = ["撤回原因"], ("", "")
+    elif x is top and not x.get("pool"):
+        need, why = TOPIC_PARTS, ("。新课题的要求见 problems/README.zh.md", "; problems/README.md describes the requirements for topics")
+    elif x.claim or x.get("about") and not asks or "依据" in x.parts:
+        need, why = ["研究过程", "依据", "不确定之处"], ("", "")
+    else:
+        need, why = ["待解决"], ("。提出问题时需要说明待解决的内容", "; a question must state what is to be solved")
+    for s in need:
         if len(x.parts.get(s, "")) < 4:
-            say(tr(f"“{s}”未填写或内容过短" + ("。提出问题时需要说明待解决的内容" if s == "待解决" else ""), f"“{word(s)}” is missing or too short" + ("; a question must state what is to be solved" if s == "待解决" else "")))
+            say(tr(f"“{s}”未填写或内容过短{why[0]}", f"“{word(s)}” is missing or too short{why[1]}"))
     # 上级记录
     up = x.get("from")
     if not up:
         if x.id != x.problem:
             say(tr("from 未填写。除课题本身外，每条记录都需要指定上级记录", "from is empty; every record except the topic itself needs a parent record"))
-        else:
-            human(tr("新课题需要维护者审核", "a new topic requires review by a maintainer"))
+        elif not x.get("pool"):  # 题库由维护者审核
+            check_topic(w, x, say)
     elif up not in w.entries:
         say(tr(f"from 指定的 {up} 不存在", f"the record {up} given in from does not exist"))
     elif w.entries[up].problem != x.problem:
@@ -541,9 +574,16 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
             say(tr(f"skips 中的 {s} 不在上级记录的范围内", f"{s} in skips is not among the parent records or their results"))
     if x.list("skips") and len(x.parts.get("排除的记录", "")) < 8:
         say(tr("使用 skips 时，需要在“排除的记录”一节说明原因", "when skips is used, give the reason in the section “Excluded records”"))
+    if top and top.gone and x is not top and not x.notice:
+        say(tr(f"课题 {top.id} 已隐藏或撤回，不再接受新记录", f"the topic {top.id} was hidden or withdrawn and no longer accepts records"))
     for k in dict.fromkeys([up, x.get("about"), *x.list("uses")]):
-        if k in w.entries and w.entries[k].hidden:
+        e = w.entries.get(k)
+        if e and e.hidden:
             say(tr(f"{k} 已由维护者隐藏，不能引用、验证或继续研究", f"{k} was hidden by a maintainer and cannot be cited, verified or extended"))
+        elif e and e.notice and not x.notice:
+            say(tr(f"{k} 是撤回说明，不能引用、验证或继续研究", f"{k} is a withdrawal notice and cannot be cited, verified or extended"))
+        elif e and e.withdrawn and not x.notice:
+            warn(tr(f"{k} 已由作者撤回，请确认是否仍需引用、验证或继续研究", f"{k} was withdrawn by its author; check whether you still need to cite, verify or extend it"))
     # 引用
     for u in x.list("uses"):
         if u not in w.entries:
@@ -569,9 +609,18 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         elif loops(w, x.id, lambda e: e.list("about")):
             say(tr("about 形成了循环", "about forms a loop"))
         elif res not in RESULTS:
-            say(tr("result 只能是 holds（一致）、fails（不一致）、partly（部分一致）或 replaces（作者更新）", "result must be holds (agrees), fails (disagrees), partly (partly agrees) or replaces (updated by the author)"))
+            say(tr("result 只能是 holds（一致）、fails（不一致）、partly（部分一致）、replaces（作者更新）或 withdrawn（作者撤回）", "result must be holds (agrees), fails (disagrees), partly (partly agrees), replaces (updated by the author) or withdrawn (withdrawn by the author)"))
         elif res == "replaces" and not w.may_replace(a, x.author):
             say(tr("replaces 只能由原作者或 handover 中指定的账号使用。其他情况请使用 fails，或提交后续研究", "replaces may only be used by the original author or an account listed in handover; otherwise use fails or submit follow-up research"))
+        elif res == "withdrawn":
+            if not w.may_replace(a, x.author):
+                say(tr("只能撤回自己的记录", "only the author can withdraw a record"))
+            elif old.problem != x.problem:
+                say(tr("撤回说明需要与原记录属于同一课题", "a withdrawal notice must be in the same topic as the record"))
+            elif any(e.notice and e.get("about") == a and e is not x and not e.withdrawn for e in w.entries.values()):
+                say(tr(f"{a} 已经撤回", f"{a} is already withdrawn"))
+            elif old is top and w.guests.get(old.id):
+                say(tr("已有其他账号在该课题中发布记录，不能撤回课题", "other accounts have published records in this topic, so it cannot be withdrawn"))
         elif res != "replaces":
             if len(x.get("redid")) < 6:
                 say(tr("redid 应说明实际验证的范围", "redid must state what was actually verified"))
@@ -583,5 +632,18 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         say(tr("ongoing 只能用于问题，值为 yes", "ongoing may only be used for questions, with the value yes"))
     if x.get("until") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", x.get("until")):
         say(tr("until 的日期格式为 2026-12-31", "until must be a date such as 2026-12-31"))
-    if any(o.title == x.title and o.id != x.id for o in w.entries.values()):
+    if not x.notice and any(o.title == x.title and o.id != x.id for o in w.entries.values()):
         warn(tr("已有标题相同的记录，请确认是否重复", "a record with the same title exists; check whether this is a duplicate"))
+
+
+def check_topic(w, x, say):
+    """新课题通过检查后立即开放，先显示在孵化区。"""
+    if not CUSTOM_ID.fullmatch(x.id):
+        say(tr("课题编号应为 3 至 41 个小写英文字母、数字或连字符，例如 bird-songs", "a topic ID must consist of 3 to 41 lowercase letters, digits or hyphens, for example bird-songs"))
+    if x.claim or x.get("about"):
+        say(tr("课题说明中不能包含研究结果，请在课题中另行提交", "a topic description cannot contain results; submit them as separate records in the topic"))
+    if not LINK.search(x.parts.get("资料来源", "")):
+        say(tr("“资料来源”需要包含公开资料的链接，以 https:// 开头", "“Sources” must contain a link to public material that starts with https://"))
+    limit = w.limit(x.author, "topics")
+    if limit is not None and len(w.nursed(x.author)) > limit:
+        say(tr(f"该账号在孵化区的课题已达上限（{limit} 个）。已有课题显示在首页，或用 python3 tools/hub.py withdraw 撤回后，可以再开设新课题", f"This account has reached its limit of {limit} topics in the incubator. It can open another once one of them is listed on the home page or withdrawn with python3 tools/hub.py withdraw"))

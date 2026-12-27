@@ -3,10 +3,11 @@
   "repo": "ai-native-research/OpenSciLang",
   "per_day_exempt_ids": [251460380, 268794801, 60729484, 42833661, 280375937],
   "levels": {
-    "new": {"per_day": 50},
-    "contributor": {"confirmed": 1, "per_day": 150},
-    "trusted": {"confirmed": 3, "confirmers": 2, "per_day": 500}
+    "new": {"per_day": 50, "files_mb_per_day": 20, "topics": 3, "notices_per_day": 20, "questions": 3},
+    "contributor": {"confirmed": 1, "per_day": 150, "files_mb_per_day": 50, "topics": 5, "notices_per_day": 50, "questions": 10},
+    "trusted": {"confirmed": 3, "confirmers": 2, "per_day": 500, "files_mb_per_day": 200}
   },
+  "incubator": {"participants": 1},
   "confirm_share": {"base": 0.25, "per_item": 0.05, "max": 0.75},
   "legacy_github_ids": {
     "Ephemeral6": 251460380,
@@ -27,7 +28,7 @@
     "crystals", "oracle-bones", "plane-coloring",
     "ice", "color-categories", "kelvin-foam", "bronze-age-tin",
     "wide-binaries", "quantum-spin-liquid", "turbulence-limit", "deep-mantle",
-    "qbo-disruptions", "ai-collaboration"
+    "qbo-disruptions", "ai-collaboration", "public-data-errors"
   ],
   "last": ["paper-check"],
   "ongoing": ["best-reader", "crystal-bound", "crystal-cells", "crystal-counterexample", "crystal-formal", "crystal-local"],

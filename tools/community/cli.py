@@ -52,7 +52,7 @@ def query(args, a, login):
     if args.cmd == "profile":
         return profile(a, (args.login or login).lstrip("@"))
     if args.cmd in ("assist", "study"):
-        if args.topic and args.topic not in {*a.catalog.topics, "pool"}:
+        if args.topic and args.topic not in {*a.catalog.open, "pool"}:
             raise ValueError(tr("没有这个课题", "Unknown topic"))
         if args.cmd == "study":
             return study.snapshot(a, args.topic)

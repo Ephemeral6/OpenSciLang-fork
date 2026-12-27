@@ -1,11 +1,14 @@
 """为公开征集的问题创建 Issue，关联到上级问题，并在任意一层有新记录时更新。解答经他人验证或记录删除后关闭 Issue，长期问题不自动关闭。可以重复运行。"""
 import hashlib, re
 from urllib.parse import quote
+import check as checker
 from common import REPO, api, pages, safe, say, url
 from lib import use, world
 from submission import BOT, BOT_ID
 
 LABEL = "help wanted"
+# 记录隐藏或撤回后使用的标题
+GONE = {"hidden": "Call for participation: hidden record / 已隐藏的记录", "withdrawn": "Call for participation: withdrawn record / 已撤回的记录"}
 # 是否为长期问题 -> 关闭条件的说明
 ENDS = {False: ("This issue closes automatically once a solution has been submitted and another account has verified it.",
                 "提交的解答经另一个账号验证一致后，此 Issue 自动关闭。"),
@@ -27,16 +30,18 @@ def main():
         if m:
             known[m[1]] = i
     for xid, i in known.items():
-        title = "Call for participation: hidden record / 已隐藏的记录"
-        if xid in w.entries and w.entries[xid].hidden and i["title"] != title:
+        x = w.entries.get(xid)
+        title = x and x.gone and GONE["hidden" if x.hidden else "withdrawn"]
+        if title and i["title"] != title:
             api(f"repos/{REPO}/issues/{i['number']}", "PATCH", state="closed", title=title)
         elif xid not in w.entries and i["state"] == "open":  # 记录已被删除
             say(i["number"], "The record has been removed from the repository, so this issue is closed.\n\n对应的记录已从仓库中删除，关闭此 Issue。")
             api(f"repos/{REPO}/issues/{i['number']}", "PATCH", state="closed")
-    calls = sorted((x for x in w.entries.values() if x.get("call") == "yes"), key=lambda x: (len(w.chain(x.id)), x.at))
-    news = {}  # 每条记录只通知一个 Issue：被解答的问题，或最近的上级问题
+    # 提问的账号后来受到数量限制时，已有的 Issue 保留
+    calls = sorted((x for x in w.entries.values() if x.id in w.calls or x.get("call") == "yes" and x.id in known and not x.gone), key=lambda x: (len(w.chain(x.id)), x.at))
+    news, held = {}, checker.quiet(w, checker.landed())  # 每条记录只通知一个 Issue：被解答的问题，或最近的上级问题
     for e in sorted(w.entries.values(), key=lambda e: (e.at, e.id)):
-        if e.get("call") != "yes" and not e.hidden:
+        if e.get("call") != "yes" and not (e.gone or e.notice or e.id in held):
             news.setdefault(w.owner(e), []).append(e)
     for x in calls:
         names, links = {}, {}
@@ -67,8 +72,8 @@ def main():
                     print("未能关联上级 Issue：", e)
         i = known[x.id]
         n = i["number"]
-        # 长期问题保持现状，维护者可以手动关闭
-        state = i["state"] if x.ongoing else "closed" if w.mark(x.id) == "已解决" else "open"
+        # 长期问题保持现状，维护者可以手动关闭。取消撤回或隐藏后重新打开
+        state = i["state"] if x.ongoing and i["title"] not in GONE.values() else "closed" if w.mark(x.id) == "已解决" else "open"
         if seen(got).strip() not in (i["body"] or ""):
             told = {m for c in pages(f"repos/{REPO}/issues/{n}/comments") if c["user"].get("id") == BOT_ID for m in re.findall(r"<!-- 记录 (\S+) -->", c["body"])}
             new = [e for e in got if e.id not in told]

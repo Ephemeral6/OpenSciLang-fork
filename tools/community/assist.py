@@ -13,7 +13,8 @@ LEAD = 8
 
 def _tasks(a, login, topic):
     w, c = a.w, a.catalog
-    live = [x for x in a.items if c.active(x)]
+    # Topics in the incubator are suggested only when requested.
+    live = [x for x in a.items if c.active(x) and (topic or w.listed(c.topic(x)))]
     pending = {x.id: w.pending(x.id) for x in live if not x.claim}
     answers = {s.id for group in pending.values() for s in group}
     # A revision points to the preceding version, not to the original target of the check.

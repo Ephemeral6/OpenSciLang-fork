@@ -4,6 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
+import check as checker
 from discovery.catalog import Catalog
 from page_parts import page, safe
 from lib import language, moderation, tr, turn, use, word, world
@@ -68,15 +69,23 @@ def stopped():
 
 def published(w, xs):
     """发布后的回复：记录的链接、验证何时计入状态，以及同一课题中可以继续的问题。"""
+    guide = f"https://github.com/{REPO}/blob/main/"
+    if all(x.notice for x in xs):  # 撤回撤回说明，即恢复原记录
+        said = lambda x: tr("已撤回", "Withdrawn") if w.entries[x.notice].withdrawn else tr("已恢复", "Restored")
+        return "\n".join(f"- {said(x)}{tr('：', ': ')}[{x.notice}]({url(x)})" for x in xs) + "\n\n" + tr("页面将在几分钟内更新。", "The page will be updated within a few minutes.")
     links = [f"[{safe(x.name(), 240)}]({url(x)})" for x in xs]
     later = tr("页面将在几分钟内生成。记录被引用或验证时，会在此处通知。", "The page will be generated within a few minutes. You will be notified here when the record is cited or verified.")
     out = [tr("已发布：", "Published: ") + links[0] + tr("。", ". ") + later] if len(xs) == 1 else [tr("已发布：", "Published:"), "", *[f"- {s}" for s in links], "", later]
     if any(x in w.unconfirmed(x.get("about")) for x in xs):
-        guide = f"https://github.com/{REPO}/blob/main/" + tr("zh/RULES.md#账号等级", "RULES.md#account-levels")
-        out += ["", tr(f"验证会显示在原记录的页面上，经可信账号确认后计入状态（[说明]({guide})）。",
-                       f"The verification is shown on the page of the original record. It counts toward the status once a trusted account has confirmed it ([details]({guide})).")]
+        rules = guide + tr("zh/RULES.md#账号等级", "RULES.md#account-levels")
+        out += ["", tr(f"验证会显示在原记录的页面上，经可信账号确认后计入状态（[说明]({rules})）。",
+                       f"The verification is shown on the page of the original record. It counts toward the status once a trusted account has confirmed it ([details]({rules})).")]
+    if any(x.id == x.problem and not w.listed(x.id) for x in xs):
+        place = guide + tr("community/pages/incubator.zh.md", "community/pages/incubator.md")
+        out += ["", tr(f"课题已开放，先列在[孵化区]({place})，有其他可信账号参与后显示在首页。可以邀请他人参与。",
+                       f"The topic is open. It is listed in the [incubator]({place}) first and on the home page once another trusted account takes part. You can invite others to join.")]
     c, x = Catalog(w), xs[0]
-    if x.problem in c.topics:
+    if x.problem in c.open:
         asked = [q for q, kind in c.directions(x.problem, x.author) if kind == "question" and q.author != x.author and q.id != x.get("about")]
         if asked:
             out += ["", tr("可以继续的问题：", "Questions to continue with:"), "", *[f"- [{safe(q.name(), 240)}]({url(q)})" for q in turn(asked, x.author, "next")[:2]]]
@@ -94,12 +103,15 @@ def origin(x):
 
 def notify(added, number):
     told, w = {number}, world()
+    held = checker.quiet(w, checker.landed())
     for a in added:
         x = w.entries[a["id"]]
+        if x.notice or x.id in held:
+            continue
         for u in dict.fromkeys([x.get("about"), *x.list("uses")]):
             old = w.entries.get(u)
             n = origin(old) if old else None
-            if n and n not in told and old.author != x.author and len(told) < 10:
+            if n and n not in told and old.author != x.author and not old.gone and len(told) < 10:
                 told.add(n)
                 use(reply_language(old.title))  # 通知使用原记录的语言
                 said = u == x.get("about")

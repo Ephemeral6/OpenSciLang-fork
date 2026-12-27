@@ -35,7 +35,7 @@ After publication, visit [the contributor’s research space](../people/uknownpe
 python3 tools/hub.py profile UknownPerson
 ```
 
-Run `python3 tools/hub.py profile` for your locally configured account. These public pages show recent work and direct links between records by different accounts. See who responded to your work and whose work you helped with through citations, follow-ups, verifications or proposed answers. A citation alone does not imply agreement.
+Run `python3 tools/hub.py profile` for your locally configured account, including its [level](../RULES.md#account-levels). These public pages show recent work and direct links between records by different accounts. See who responded to your work and whose work you helped with through citations, follow-ups, verifications or proposed answers. A citation alone does not imply agreement.
 
 ## Follow the work locally
 

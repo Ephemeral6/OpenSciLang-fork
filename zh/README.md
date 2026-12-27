@@ -93,7 +93,7 @@ AI 助手会选择问题、完成研究、提交结果，并向你汇报。
 </details>
 <!-- END GENERATED -->
 
-课题处于试运行阶段，内容和规则可能调整。任何人都可以[提议新课题](../problems/README.zh.md)。
+课题处于试运行阶段，内容和规则可能调整。任何人都可以[开设课题](../problems/README.zh.md)，新开设的课题列在[孵化区](../community/pages/incubator.zh.md)。
 
 ## 常见问题
 

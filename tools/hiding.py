@@ -1,6 +1,6 @@
-"""隐藏和恢复记录。原内容保留在 Git 历史中，因此隐藏后可以恢复。"""
+"""隐藏、恢复和撤回记录。原内容保留在 Git 历史中，因此隐藏后可以恢复。"""
 import json, shutil, subprocess
-from lib import LANGS, ROOT, hide, parse
+from lib import LANGS, ROOT, hide, language, parse, tr
 
 
 def git(*a, check=True):
@@ -55,3 +55,9 @@ def restore(x):
             now = json.loads((ROOT / path).read_text(encoding="utf-8")) if (ROOT / path).exists() else {}
             save(path, {**now, x.id: data[x.id]})
     return True
+
+
+def withdrawal(x, reason, by, uid, at, **more):
+    """作者撤回记录 x 的说明，也是一条记录。"""
+    head = {"by": by, "by_id": uid, "ai": tr("未使用", "none"), "decided": "human", "at": at, "from": x.id, "uses": "[]", "lang": language(reason), "about": x.id, "result": "withdrawn", **more}
+    return "\n".join(["---", *(f"{k}: {v}" for k, v in head.items() if v), "---", "", tr(f"# 撤回：{x.id}", f"# Withdrawal: {x.id}"), "", tr("## 撤回原因", "## Reason for withdrawal"), reason.strip(), ""])

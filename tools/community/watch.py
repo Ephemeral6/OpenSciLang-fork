@@ -114,10 +114,10 @@ class Watch:
         target = self._saved(target)
         if target.startswith("@"):
             return {x.id for x in self.a.authored(target[1:])}
-        if target in self.a.catalog.topics:
+        if target in self.a.catalog.open:
             return {target, *(x.id for x in self.a.catalog.records(target))}
         x = self.w.entries.get(target)
-        if x and not x.hidden and not x.get("pool") and not lib.archived(x.problem):
+        if x and not x.gone and not x.get("pool") and not lib.archived(x.problem):
             latest = self.w.latest(target)
             if latest in self.current:
                 return {target, latest}
@@ -160,7 +160,7 @@ class Watch:
         # Only IDs, relation codes and language-independent World statuses go to disk.
         w = self.w
         account = target.startswith("@")
-        topic = target in self.a.catalog.topics
+        topic = target in self.a.catalog.open
         snapshot = {}
         if not account:
             snapshot[target] = ["status", w.status(target)]
@@ -192,7 +192,7 @@ class Watch:
         for target, seen in before.items():
             subjects = self._subjects(target)
             entry = self.w.entries.get(target)
-            if not subjects and not (entry and entry.hidden):
+            if not subjects and not (entry and entry.gone):
                 after[target] = seen
                 continue
             now = self._snapshot(target, subjects)

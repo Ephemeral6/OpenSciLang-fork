@@ -93,7 +93,7 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 </details>
 <!-- END GENERATED -->
 
-Topics are in a trial phase, and their content and rules may change. Anyone can [propose a topic](problems/README.md).
+Topics are in a trial phase, and their content and rules may change. Anyone can [open a topic](problems/README.md). New topics are listed in the [incubator](community/pages/incubator.md).
 
 ## FAQ
 
