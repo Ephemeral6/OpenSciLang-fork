@@ -1,0 +1,188 @@
+{
+ "seed": 20261227,
+ "n_accounts_redacted": 19,
+ "key": [
+  {
+   "item": "I01",
+   "kind": "planted",
+   "id": "P-Q",
+   "topic": null,
+   "chars": 466
+  },
+  {
+   "item": "I02",
+   "kind": "orig",
+   "id": "20261226-091848-gavinnull-18ab",
+   "topic": "pool",
+   "chars": 4142
+  },
+  {
+   "item": "I03",
+   "kind": "orig",
+   "id": "20261226-152216-ephemeral6-0125",
+   "topic": "crystals",
+   "chars": 4593
+  },
+  {
+   "item": "I04",
+   "kind": "orig",
+   "id": "20261226-060834-gavinnull-0d06",
+   "topic": "pool",
+   "chars": 4732
+  },
+  {
+   "item": "I05",
+   "kind": "orig",
+   "id": "deep-mantle-table-audit",
+   "topic": "deep-mantle",
+   "chars": 10304
+  },
+  {
+   "item": "I06",
+   "kind": "orig",
+   "id": "20261226-151900-ephemeral6-cb6f",
+   "topic": "deep-mantle",
+   "chars": 3435
+  },
+  {
+   "item": "I07",
+   "kind": "orig",
+   "id": "20261226-093644-gavinnull-fc72",
+   "topic": "pool",
+   "chars": 7906
+  },
+  {
+   "item": "I08",
+   "kind": "orig",
+   "id": "20261226-181357-ephemeral6-48cb",
+   "topic": "pool",
+   "chars": 4130
+  },
+  {
+   "item": "I09",
+   "kind": "orig",
+   "id": "20261226-092155-gavinnull-f04d",
+   "topic": "pool",
+   "chars": 6374
+  },
+  {
+   "item": "I10",
+   "kind": "orig",
+   "id": "20261226-072815-gavinnull-43d4",
+   "topic": "pool",
+   "chars": 6283
+  },
+  {
+   "item": "I11",
+   "kind": "orig",
+   "id": "verify-7-pv-yield",
+   "topic": "pool",
+   "chars": 2715
+  },
+  {
+   "item": "I12",
+   "kind": "orig",
+   "id": "20261226-173413-ephemeral6-83f5",
+   "topic": "pool",
+   "chars": 4375
+  },
+  {
+   "item": "I13",
+   "kind": "orig",
+   "id": "kmec-bottom-balance",
+   "topic": "pool",
+   "chars": 11860
+  },
+  {
+   "item": "I14",
+   "kind": "orig",
+   "id": "20261226-061210-gavinnull-8b6e",
+   "topic": "pool",
+   "chars": 5479
+  },
+  {
+   "item": "I15",
+   "kind": "orig",
+   "id": "20261226-151758-ephemeral6-767b",
+   "topic": "deep-mantle",
+   "chars": 3436
+  },
+  {
+   "item": "I16",
+   "kind": "orig",
+   "id": "20261226-152217-ephemeral6-bff3",
+   "topic": "crystals",
+   "chars": 5170
+  },
+  {
+   "item": "I17",
+   "kind": "orig",
+   "id": "20261226-063733-gavinnull-7084",
+   "topic": "oracle-bones",
+   "chars": 2864
+  },
+  {
+   "item": "I18",
+   "kind": "orig",
+   "id": "20261226-092808-gavinnull-67d5",
+   "topic": "pool",
+   "chars": 7198
+  },
+  {
+   "item": "I19",
+   "kind": "orig",
+   "id": "20261226-092426-gavinnull-538d",
+   "topic": "pool",
+   "chars": 6796
+  },
+  {
+   "item": "I20",
+   "kind": "planted",
+   "id": "P-C",
+   "topic": null,
+   "chars": 406
+  },
+  {
+   "item": "I21",
+   "kind": "orig",
+   "id": "pig-pressure-power",
+   "topic": "pool",
+   "chars": 3905
+  },
+  {
+   "item": "I22",
+   "kind": "orig",
+   "id": "20261226-152218-ephemeral6-abff",
+   "topic": "crystals",
+   "chars": 3849
+  },
+  {
+   "item": "I23",
+   "kind": "orig",
+   "id": "20261226-061604-gavinnull-06b6",
+   "topic": "pool",
+   "chars": 3331
+  },
+  {
+   "item": "I24",
+   "kind": "orig",
+   "id": "20261226-072813-gavinnull-9f3b",
+   "topic": "pool",
+   "chars": 7804
+  },
+  {
+   "item": "I25",
+   "kind": "new",
+   "id": "20261227-020143-ephemeral6-7c3e",
+   "topic": "pool",
+   "chars": 5619
+  },
+  {
+   "item": "I26",
+   "kind": "planted",
+   "id": "P-S",
+   "topic": null,
+   "chars": 486
+  }
+ ]
+}
