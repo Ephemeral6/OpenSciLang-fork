@@ -1,0 +1,114 @@
+# Output of the checks for record 20261227-031208-gavinnull-13c8 (remote Linux server, Intel Xeon Gold 6530; Python 3.12, python-flint 0.9.0)
+# Run in this directory.
+
+$ python verify.py cert-R20.json --procs 16
+shells 2 ramps 878 h 1/50 R 20 D 20.174815266 lam 199993436731/200000000000 = 0.999967183655
+G(0) = -0.999999998851  F(0) = 3.281749e-05
+|G''| <= M = 3675.657589;  [0, 1/16384] by Taylor at 0;  tail bound: lam*|G| < 0.999 for k >= K = 642
+F > 0 proved on [1/16384, 642] with 75148 cells (max depth 11); smallest cell lower bound 2.887e-09 near k = 41.183341  (25s)
+A6 = 18.252885801286926  A12 = 18.285440612370440  c^6 = A12/A6 = 1.001783543240
+VALID: L <= -9.109866532767 (radii unchanged)
+VALID: L <= -9.109895511586 (radii scaled by c)
+
+
+$ python make_cert.py lp24.json cert-R24.json; python verify.py cert-R24.json --procs 16
+shells 2 ramps 1077  K(scan) 807  min G = -1.0000045002562 at k = 21.397360  lam = 0.999995469764
+shells 2 ramps 1077 h 1/50 R 24 D 20.177802221 lam 249998867441/250000000000 = 0.999995469764
+G(0) = -0.999999998776  F(0) = 4.531460e-06
+|G''| <= M = 6044.915445;  [0, 1/65536] by Taylor at 0;  tail bound: lam*|G| < 0.999 for k >= K = 769
+F > 0 proved on [1/65536, 769] with 176517 cells (max depth 11); smallest cell lower bound 1.392e-10 near k = 3.327414  (103s)
+A6 = 18.253283682463000  A12 = 18.274590232386519  c^6 = A12/A6 = 1.001167272163
+VALID: L <= -9.115947268690 (radii unchanged)
+VALID: L <= -9.115959689406 (radii scaled by c)
+
+$ python make_cert.py lp28.json cert-R28.json; python verify.py cert-R28.json --procs 16
+shells 161 ramps 1356  K(scan) 935  min G = -0.9999983098277 at k = 4.508570  lam = 1.000000000000
+shells 161 ramps 1356 h 1/50 R 28 D 20.166736799 lam 1 = 1.000000000000
+G(0) = 1.216549530331  F(0) = 2.216550e+00
+|G''| <= M = 6690.356614;  [0, 1/1024] by Taylor at 0;  tail bound: lam*|G| < 0.999 for k >= K = 896
+F > 0 proved on [1/1024, 896] with 191972 cells (max depth 8); smallest cell lower bound 3.209e-11 near k = 4.670100  (242s)
+A6 = 18.232949360821372  A12 = 18.226255932134922  c^6 = A12/A6 = 0.999632893804
+VALID: L <= -9.119821394753 (radii unchanged)
+VALID: L <= -9.119822623804 (radii scaled by c)
+
+$ python make_cert.py lp36.json cert-R36.json; python verify.py cert-R36.json --procs 16
+shells 2 ramps 1664  K(scan) 1193  min G = -1.0000037311272 at k = 20.079023  lam = 0.999996238886
+shells 2 ramps 1664 h 1/50 R 36 D 20.176549406 lam 499998119443/500000000000 = 0.999996238886
+G(0) = -0.393073200299  F(0) = 6.069283e-01
+|G''| <= M = 16926.054890;  [0, 1/1024] by Taylor at 0;  tail bound: lam*|G| < 0.999 for k >= K = 1151
+F > 0 proved on [1/1024, 1151] with 501337 cells (max depth 11); smallest cell lower bound 1.820e-11 near k = 11.467794  (579s)
+A6 = 18.243634245645488  A12 = 18.238909230708806  c^6 = A12/A6 = 0.999741004732
+VALID: L <= -9.124145313211 (radii unchanged)
+VALID: L <= -9.124145925245 (radii scaled by c)
+
+# positive control: certificate cert-R14.json of record 20261226-151906-gavinnull-0b4d
+$ python verify.py ref-0b4d-R14.json --procs 16
+shells 1 ramps 578 h 1/50 R 14 D 20.176971086 lam 499941419/500000000 = 0.999882838000
+G(0) = -0.999999999429  F(0) = 1.171626e-04
+|G''| <= M = 1861.622200;  [0, 1/4096] by Taylor at 0;  tail bound: lam*|G| < 0.999 for k >= K = 451
+F > 0 proved on [1/4096, 451] with 45313 cells (max depth 13); smallest cell lower bound 1.978e-09 near k = 20.916998  (7s)
+A6 = 18.273034839622913  A12 = 18.364879469290557  c^6 = A12/A6 = 1.005026238415
+VALID: L <= -9.089530032673 (radii unchanged)
+VALID: L <= -9.089759667932 (radii scaled by c)
+
+# negative controls (must fail)
+$ python verify.py cert-R20.json --procs 16 --lam 199993636724/200000000000   (lam*(1+1e-6))
+shells 2 ramps 878 h 1/50 R 20 D 20.174815266 lam 49998409181/50000000000 = 0.999968183620
+G(0) = -0.999999998851  F(0) = 3.181753e-05
+|G''| <= M = 3675.657589;  [0, 1/16384] by Taylor at 0;  tail bound: lam*|G| < 0.999 for k >= K = 642
+NOT VALID: cannot prove F > 0 near k = 41.183229708
+$ python verify.py cert-R20.json --procs 16 --wscale 1001/1000
+shells 2 ramps 878 h 1/50 R 20 D 20.174815266 lam 199993436731/200000000000 = 0.999967183655
+G(0) = 52.798507377161  F(0) = 5.379677e+01
+|G''| <= M = 6043.752183;  [0, 1/1024] by Taylor at 0;  tail bound: lam*|G| < 0.999 for k >= K = 642
+NOT VALID: cannot prove F > 0 near k = 2.500972760
+$ python verify.py cert-R20.json --procs 16 --wscale 999/1000
+shells 2 ramps 878 h 1/50 R 20 D 20.174815266 lam 199993436731/200000000000 = 0.999967183655
+G(0) = -54.798507374862  F(0) = -5.379671e+01
+NOT VALID: F(0) <= 0
+
+$ python control.py cert-R20.json 41.183342
+Gaussian pairing: space 0.000242145243  frequency 0.000242145243  diff 7.1e-16
+negative control: lam*(1+1e-6), F(41.183342) = [-9.699992655e-7 +/- 3.56e-17]  ->  F < 0
+$ python control.py cert-R36.json 20.079023
+Gaussian pairing: space 0.000117473933  frequency 0.000117473932  diff 4.4e-14
+negative control: lam*(1+1e-6), F(20.079023) = [-9.699990616e-7 +/- 3.39e-17]  ->  F < 0
+
+$ python fit.py
+p = 1.5: L_inf = -9.13439, a = 2.180, rms residual 1.3e-04
+p = 2.0: L_inf = -9.13040, a = 8.238, rms residual 1.0e-04
+p = 2.5: L_inf = -9.12800, a = 32.872, rms residual 3.3e-04
+free p: L_inf = -9.13187 +- 0.00030, a = 4.562, p = 1.781 +- 0.039
+
+# summary lines of the LP runs (lp_ipm.py; R = 20, 24, 28 used an earlier stopping rule, see the record)
+## R = 14
+[    0.0s] R 14.0 h 0.02 ramps 656 shells 161 rows 116000
+[  185.1s]   ipm stop at 91, best max(gap, rp, rd) = 7.0e-06
+[  216.5s] round 0: ipm its 91 E -9.0910303710 min G -1.000009906335 viol 9.91e-06 E/(1+viol) -9.0909403131 D 20.11645476 ramps>0 575 shells>0 2 near-tight k in [0.66, 28.64] (58)
+[  328.6s]   ipm stop at 101, best max(gap, rp, rd) = 3.6e-06
+## R = 20
+[    0.0s] R 20.0 h 0.02 ramps 956 shells 161 rows 165000
+[  148.9s]   ipm stop at 76, best max(gap, rp, rd) = 3.5e-05
+[  191.0s] round 0: ipm its 76 E -9.1101718316 min G -1.000222252880 viol 2.22e-04 E/(1+viol) -9.1081475195 D 20.17676754 ramps>0 882 shells>0 2 near-tight k in [0.51, 42.04] (76)
+[  350.0s]   ipm stop at 79, best max(gap, rp, rd) = 5.5e-05
+[  397.2s] round 1: ipm its 79 E -9.1101654951 min G -1.000032787420 viol 3.28e-05 E/(1+viol) -9.1098668061 D 20.17481527 ramps>0 879 shells>0 2 near-tight k in [0.51, 41.75] (73)
+[  397.2s] best -9.109866806071665 round 1
+## R = 24
+[    0.0s] R 24.0 h 0.02 ramps 1156 shells 161 rows 192500
+[  335.7s]   ipm stop at 72, best max(gap, rp, rd) = 3.9e-05
+[  413.4s] round 0: ipm its 72 E -9.1159882302 min G -1.000004530064 viol 4.53e-06 E/(1+viol) -9.1159469344 D 20.17748551 ramps>0 1064 shells>0 2 near-tight k in [0.44, 24.01] (83)
+[  760.4s]   ipm stop at 71, best max(gap, rp, rd) = 4.8e-05
+[  830.1s] round 1: ipm its 71 E -9.1159885663 min G -1.000004500256 viol 4.50e-06 E/(1+viol) -9.1159475422 D 20.17780222 ramps>0 1079 shells>0 2 near-tight k in [0.44, 24.01] (84)
+[  830.1s] best -9.115947542172863 round 1
+## R = 28
+[    0.0s] R 28.0 h 0.02 ramps 1356 shells 161 rows 208750
+[  685.3s]   ipm stop at 149, best max(gap, rp, rd) = 3.8e-05
+[  767.5s] round 0: ipm its 149 E -9.1198213948 min G -0.999998309819 viol 0.00e+00 E/(1+viol) -9.1198213948 D 20.16673680 ramps>0 1356 shells>0 161 near-tight k in [0.00, 0.00] (0)
+[  767.5s] best -9.119821394751638 round 0
+## R = 36
+[    0.0s] R 36.0 h 0.02 ramps 1756 shells 101 rows 187250
+[  291.0s]   ipm stop at 70, best max(gap, rp, rd) = 3.7e-05
+[  382.2s] round 0: ipm its 70 E -9.1241731155 min G -1.000005839647 viol 5.84e-06 E/(1+viol) -9.1241198339 D 20.17623503 ramps>0 1663 shells>0 1 near-tight k in [0.26, 23.86] (126)
+[  686.3s]   ipm stop at 78, best max(gap, rp, rd) = 3.1e-05
+[  808.3s] round 1: ipm its 78 E -9.1241796303 min G -1.000003731127 viol 3.73e-06 E/(1+viol) -9.1241455869 D 20.17654941 ramps>0 1665 shells>0 2 near-tight k in [0.24, 24.02] (128)
+[  808.3s] best -9.12414558694198 round 1
