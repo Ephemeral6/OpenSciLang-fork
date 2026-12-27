@@ -1,0 +1,56 @@
+n=5 even starts 0..4999: true minimum distance <= 0.55 in 1 starts; smallest 0.484152 (index 636)
+n=5 odd starts 0..4999: true minimum distance <= 0.55 in 19 starts; smallest 0.059597 (index 3343)
+  index 335: 0.5268771280
+  index 735: 0.5445196627
+  index 1053: 0.5306966692
+  index 1269: 0.4959104268
+  index 1621: 0.3306911058
+n=5 even starts 5000..9999: true minimum distance <= 0.55 in 0 starts; smallest -
+n=5 odd starts 5000..9999: true minimum distance <= 0.55 in 17 starts; smallest 0.055090 (index 9791)
+  index 5051: 0.5045836753
+  index 5315: 0.5148651514
+  index 5339: 0.4151079790
+  index 5683: 0.3110844872
+  index 5897: 0.1643566865
+n=5 even starts 10000..14999: true minimum distance <= 0.55 in 1 starts; smallest 0.229114 (index 10976)
+n=5 odd starts 10000..14999: true minimum distance <= 0.55 in 26 starts; smallest 0.066251 (index 12695)
+  index 10005: 0.4257977040
+  index 10205: 0.1825093912
+  index 10221: 0.3831872686
+  index 10423: 0.2242104318
+  index 10741: 0.4615949792
+n=5 even starts 15000..19999: true minimum distance <= 0.55 in 1 starts; smallest 0.360892 (index 18890)
+n=5 odd starts 15000..19999: true minimum distance <= 0.55 in 23 starts; smallest 0.184983 (index 19235)
+  index 15121: 0.4989182607
+  index 15333: 0.4509387257
+  index 15395: 0.2156757424
+  index 15439: 0.4583796513
+  index 15491: 0.3384263935
+n=6 even starts 0..4999: true minimum distance <= 0.55 in 0 starts; smallest -
+n=6 odd starts 0..4999: true minimum distance <= 0.55 in 22 starts; smallest 0.063900 (index 2035)
+  index 327: 0.4767787490
+  index 329: 0.1706926215
+  index 429: 0.4535433428
+  index 457: 0.5283407502
+  index 635: 0.4825427076
+n=6 even starts 5000..9999: true minimum distance <= 0.55 in 0 starts; smallest -
+n=6 odd starts 5000..9999: true minimum distance <= 0.55 in 16 starts; smallest 0.169588 (index 6055)
+  index 5961: 0.4040877865
+  index 6049: 0.2241288449
+  index 6055: 0.1695875720
+  index 6369: 0.2755075622
+  index 6435: 0.3758727078
+n=6 even starts 10000..14999: true minimum distance <= 0.55 in 1 starts; smallest 0.265515 (index 10012)
+n=6 odd starts 10000..14999: true minimum distance <= 0.55 in 36 starts; smallest 0.097067 (index 12777)
+  index 10035: 0.4192766797
+  index 10233: 0.2824252212
+  index 10811: 0.3494323926
+  index 11121: 0.4008990752
+  index 11199: 0.3084874523
+n=6 even starts 15000..19999: true minimum distance <= 0.55 in 0 starts; smallest -
+n=6 odd starts 15000..19999: true minimum distance <= 0.55 in 15 starts; smallest 0.271067 (index 17839)
+  index 15811: 0.3203841189
+  index 16175: 0.3271159004
+  index 16225: 0.3580800323
+  index 16363: 0.3079279108
+  index 16375: 0.5113917777

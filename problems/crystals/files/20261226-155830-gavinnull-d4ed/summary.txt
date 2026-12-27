@@ -1,0 +1,61 @@
+n=3 seeds 0..1999: records 2000, missing 0, duplicated 0
+returned endpoints 1801; failed runs 199 (Degenerate: 199)
+lowest energy -8.610779879236; HCP -8.611070459371; lowest - HCP = 2.906e-04
+largest gradient norm among endpoints with E < -8.6: 6.1e-06
+energy         shells            count   even    odd     dmin  lowest index
+-8.610779879   chh                  98     15     83  0.97118  827
+-8.610200157   ccc                1691    880    811  0.97123  837
+lowest endpoint that is not 12-coordinated close packing: -6.140271388 (x8x8x8, index 522)
+endpoints with E > -8: 12; distinct (energy, shells) groups: 4
+
+n=4 seeds 0..3999: records 4000, missing 0, duplicated 0
+returned endpoints 3776; failed runs 224 (Degenerate: 224)
+lowest energy -8.611070459371; HCP -8.611070459371; lowest - HCP = -2.132e-14
+largest gradient norm among endpoints with E < -8.6: 4.3e-06
+energy         shells            count   even    odd     dmin  lowest index
+-8.611070459   hhhh               1061    509    552  0.97118  456
+-8.610634924   cchh                 43      0     43  0.97118  407
+-8.610634617   cchh                 16      0     16  0.97121  3847
+-8.610200157   cccc               2656   1409   1247  0.97123  699
+endpoints with E > -8: 0; distinct (energy, shells) groups: 4
+
+n=5 seeds 0..19999: records 20000, missing 0, duplicated 0
+returned endpoints 19280; failed runs 720 (Degenerate: 717, LinAlgError: 3)
+lowest energy -8.610896103726; HCP -8.611070459371; lowest - HCP = 1.744e-04
+largest gradient norm among endpoints with E < -8.6: 4.5e-06
+energy         shells            count   even    odd     dmin  lowest index
+-8.610896104   chhhh                64      0     64  0.97118  7613
+-8.610547959   ccchh                65      0     65  0.97118  5181
+-8.610547712   ccchh                45      0     45  0.97121  11809
+-8.610200157   ccccc             17290   8851   8439  0.97123  13841
+-8.120070577   hhx10x11x11         269     72    197  0.94959  13831
+-8.048533158   a1a1x10x11x11       419    167    252  0.93180  5675
+-7.163544592   x10x10x11x11x8       48      6     42  0.95843  2943
+-7.157767679   x10x10x11x11x8       33      2     31  0.96121  3865
+-7.056404247   x10x10x10x10x8      474    266    208  0.96145  1957
+-7.005924256   x10x10x10x9x9       298    199     99  0.95541  5243
+-6.994103620   x10x10x10x9x9       201    140     61  0.95531  7048
+-6.990259129   x10x10x10x9x9        31     22      9  0.96560  4286
+lowest endpoint that is not 12-coordinated close packing: -8.120070577 (hhx10x11x11, index 13831)
+endpoints with E > -8: 1128; distinct (energy, shells) groups: 16
+
+n=6 seeds 0..19999: records 20000, missing 0, duplicated 0
+returned endpoints 19555; failed runs 445 (Degenerate: 443, LinAlgError: 2)
+lowest energy -8.611070459371; HCP -8.611070459371; lowest - HCP = -2.842e-14
+largest gradient norm among endpoints with E < -8.6: 4.7e-06
+energy         shells            count   even    odd     dmin  lowest index
+-8.611070459   hhhhhh             4247   2108   2139  0.97118  16327
+-8.610780087   cchhhh               13      1     12  0.97118  1521
+-8.610779881   cchhhh               16      0     16  0.97118  14163
+-8.610779879   cchhhh             1751    354   1397  0.97118  2469
+-8.610489986   cccchh               13      0     13  0.97118  1569
+-8.610489780   cccchh               12      0     12  0.97121  5525
+-8.610489779   cccchh                3      0      3  0.97121  12169
+-8.610200157   cccccc            12770   7178   5592  0.97123  6437
+-8.292873581   hhx11x11x11x11      292     80    212  0.94091  19307
+-8.207333230   hhx11x11x11x11      200     61    139  0.95227  18824
+-8.164176029   a1a1x11x11x11x11     83     11     72  0.93733  6247
+-8.100819590   a1a1cx10x11x11       24      2     22  0.92733  4789
+-7.254752479   x10x10x10x10x10x10     96     69     27  0.95465  4329
+lowest endpoint that is not 12-coordinated close packing: -8.292873581 (hhx11x11x11x11, index 19307)
+endpoints with E > -8: 131; distinct (energy, shells) groups: 21
