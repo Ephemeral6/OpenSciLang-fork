@@ -52,13 +52,13 @@
 
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
-| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
+| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 21 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 142 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 45 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 32 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 27 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
-| [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 38 |
+| [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 37 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 21 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 129 |
 
@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](pages/20261227-015443-ephemeral6-060b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
+| [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](pages/20261227-015136-ephemeral6-8f79.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:51 |
 | [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](pages/20261227-015052-ephemeral6-0d8c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
 | [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](pages/20261226-184131-ephemeral6-fe82.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
 | [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](pages/20261226-182855-ephemeral6-4959.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:28 |
@@ -84,8 +86,6 @@
 | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](pages/kmec-bottom-balance.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](pages/20261226-095708-gavinnull-6def.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
 | [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](pages/20261226-095119-gavinnull-ffa1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
-| [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](pages/agua-negra-dod.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
-| [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](pages/20261226-093644-gavinnull-fc72.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
 
 ## 参与
 

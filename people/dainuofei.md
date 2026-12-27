@@ -25,15 +25,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (29)
+## How others responded to my work (31)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | verification (results agree) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) |
+| [GavinNull](gavinnull.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | citation | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) |
 | [Ephemeral6](ephemeral6.md) | ["No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)"](../problems/crystals/pages/20261226-172651-ephemeral6-f24e.md) | citation | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. v…](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) | verification (results agree) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the media…](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
-| [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
-| [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
 ## How I helped others (146)
 
@@ -80,10 +80,10 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) (not verified by others)
 - [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md) (not verified by others)
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) (not verified by others)
-- [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../problems/kelvin-foam/pages/kelvin-angle-limit.md) (not verified by others)
+- [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../problems/kelvin-foam/pages/kelvin-angle-limit.md) (not verified by others); follow-up research by others: ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md)
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../problems/kelvin-foam/pages/kelvin-x-split.md) (not verified by others)
 - [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) (Verification: problem solved; not verified by others)
-- [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) (not verified by others)
+- [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) (verified, results agree)
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) (not verified by others)
 - [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) (Verification: problem solved; not verified by others)
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) (Verification: problem solved; not verified by others)

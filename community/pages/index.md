@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; one volume gives 4.33 T, not 4.5 T](../../problems/pool/pages/20261227-015443-ephemeral6-060b.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Agrees: Table 1 t column follows from nominal composition; K⁺ must be 1.44–1.66 Å, so 1.38 Å is excluded](../../problems/pool/pages/20261227-015136-ephemeral6-8f79.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](../../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../../problems/wide-binaries/pages/wide-rv-epochs.md) · not verified by others
 - 2026-12-26 · [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../../problems/kelvin-foam/pages/kelvin-m-triplet.md) · not verified by others
-- 2026-12-26 · [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · Verification: problem solved; not verified by others
-- 2026-12-26 · [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · Verification: problem solved; not verified by others
-- 2026-12-26 · [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others

@@ -36,7 +36,7 @@
 | [Effectiveness of Thermal Properties in Thermal Energy Storage Modeling](https://doi.org/10.3389/fmech.2021.690793) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](legacy-7b04ae243188.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551) | [表 4 各光伏配置与基准日发电量的回归方向](legacy-1bf947d3cd92.zh.md) | 提案 | 已验证，结论有分歧 | GavinNull |
 | [Electrical Modelling and Mismatch Effects of Thermoelectric Modules on Performance of a Thermoelectric Generator for En…](https://doi.org/10.3390/en14113189) | [串并联热电模块何时能达到逐片独立匹配的总功率](legacy-1196386c231a.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791) | [用名义组分复算钙钛矿表 1 的容忍因子](legacy-88d9f52b14fc.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791) | [用名义组分复算钙钛矿表 1 的容忍因子](legacy-88d9f52b14fc.zh.md) | 复核 | 已验证，结果一致 | GavinNull |
 | [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer …](https://doi.org/10.3390/mi13020233) | [复核 300 K 下的热电优值最优角度与组分](legacy-49fde05b6cc1.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Global Supply of Secondary Lithium from Lithium-Ion Battery Recycling](https://doi.org/10.3390/recycling10040122) | [产量下降时，单年回收模型的份额可达 101/11](legacy-a29dadb46b71.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Interannual variability of wind climates and wind turbine annual energy production](https://doi.org/10.5194/wes-3-651-2018) | [风气候与风机年发电量的年际变率（Pryor 等，2018）复核：总发电量的 0.60 倍错误、式 (1)、四分位距减半与存档差异](legacy-37798b870a64.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -72,6 +72,7 @@
 | [糖混合物表2的28个数可复算，指数分母与刊印公式不同](cross-7-sugar-activity.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [按通常四舍五入，两组电流密度都算不出 30.98% 的效率](cross-6-pce-rounding.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:55 |
 | [功率归一化平均绝对误差同为 5%，日电量误差可为 0 和 −20%](cross-6-daily-energy.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:55 |
+| [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](20261227-015136-ephemeral6-8f79.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:51 |
 
 ## 参与
 

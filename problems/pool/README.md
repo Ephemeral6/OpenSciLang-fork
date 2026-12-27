@@ -53,9 +53,9 @@ Attachments are provided by participants and are not checked for security. Read 
 | Field | Papers | Records | Not verified by others |
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 45 |
-| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
+| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 21 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 142 |
-| [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
+| [Energy science](pages/pool-energy.md) | 44 | 44 | 37 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 27 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 32 |
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; one volume gives 4.33 T, not 4.5 T](pages/20261227-015443-ephemeral6-060b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
+| [Agrees: Table 1 t column follows from nominal composition; K⁺ must be 1.44–1.66 Å, so 1.38 Å is excluded](pages/20261227-015136-ephemeral6-8f79.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:51 |
 | ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](pages/20261227-015052-ephemeral6-0d8c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
 | ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15"](pages/20261226-184131-ephemeral6-fe82.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
 | [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](pages/20261226-182855-ephemeral6-4959.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:28 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](pages/20261226-095708-gavinnull-6def.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
 | [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](pages/20261226-095119-gavinnull-ffa1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
-| [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](pages/agua-negra-dod.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
-| ["Recheck of the KG-NLNN audit (Wang et al., HESS 2026): equation bound, Table 2, Table C1, 100x van Genuchten units, Fig. 9 RMSE ＜ MAE at 1.00 m and Zenodo code reproduced; test extrema exceed the training range at 7/20 stations, but chang…](pages/20261226-093644-gavinnull-fc72.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
 
 ## Participate
 

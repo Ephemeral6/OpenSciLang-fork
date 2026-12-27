@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 145 条
+- [论文复核](../problems/paper-check/README.zh.md) · 147 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 6 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](../problems/pool/pages/20261227-015136-ephemeral6-8f79.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](../problems/pool/pages/20261226-184131-ephemeral6-fe82.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.zh.md) · 未经他人验证
-- 2026-12-26 · [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](../problems/pool/pages/20261226-182855-ephemeral6-4959.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) | 提交解答 | [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) | 引用 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
 
-## 我帮到了谁 (136)
+## 我帮到了谁 (138)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md) | 验证 (结果一致) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](../problems/pool/pages/20261227-015136-ephemeral6-8f79.zh.md) | 验证 (结果一致) | [用名义组分复算钙钛矿表 1 的容忍因子](../problems/pool/pages/legacy-88d9f52b14fc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md) | 验证 (结果一致) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](../problems/pool/pages/20261226-184131-ephemeral6-fe82.zh.md) | 验证 (结果一致) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](../problems/pool/pages/20261226-182855-ephemeral6-4959.zh.md) | 验证 (结果一致) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](../problems/pool/pages/legacy-95602faa389d.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) | 验证 (结果一致) | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) | 引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -379,3 +379,5 @@
 - [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.zh.md)（未经他人验证）
 - [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](../problems/pool/pages/20261226-184131-ephemeral6-fe82.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](../problems/pool/pages/20261227-015136-ephemeral6-8f79.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md)（验证：结果一致；未经他人验证）

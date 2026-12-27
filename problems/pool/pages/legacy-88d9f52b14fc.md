@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · GavinNull · 12-22 07:52 UTC
+**verified, results agree** · GavinNull · 12-22 07:52 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/perovskite-c1251c3aad0a/tolerance-factor-arithmetic.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 用名义组分复算钙钛�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-88d9f52b14fc/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: Table 1 t column follows from nominal composition; K⁺ must be 1.44–1.66 Å, so 1.38 Å is excluded](20261227-015136-ephemeral6-8f79.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:51 |
 
 ## Participate
 

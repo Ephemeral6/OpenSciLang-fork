@@ -19,8 +19,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../../../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) · Verification: results agree; not verified by others
 - [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../../../problems/kelvin-foam/pages/kelvin-m-triplet.md) · not verified by others
-- [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-all.md) · not verified by others
+- [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-all.md) · verified, results agree
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../../../problems/kelvin-foam/pages/kelvin-x-split.md) · not verified by others
 - [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../../../problems/kelvin-foam/pages/kelvin-angle-limit.md) · not verified by others
-- [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../../../problems/kelvin-foam/pages/kelvin-a15-local.md) · not verified by others

@@ -16,7 +16,6 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2024 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) 社论 | `perovskite-72f5f8862cf9` | [1](../../../pool/pages/legacy-23af8240fa45.zh.md) |
-| 2022 | [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791)  | `perovskite-c1251c3aad0a` | [1](../../../pool/pages/legacy-88d9f52b14fc.zh.md) |
 | 2021 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) 社论 | `perovskite-b2b0ce69328d` | [1](../../../pool/pages/legacy-61ac00803816.zh.md) |
 
 ## 其他候选论文
@@ -194,6 +193,7 @@
 | 2022 | [Dual Function Modification of Cs2CO3 for Efficient Perovskite Solar Cells](https://doi.org/10.3390/nano12183144)  | `perovskite-03958bd625b2` | — |
 | 2022 | [Efficient Planar Perovskite Solar Cells with ZnO Electron Transport Layer](https://doi.org/10.3390/coatings12121981)  | `perovskite-6ef088124223` | — |
 | 2022 | [Enhanced Performance of Camphorsulfonic Acid-Doped Perovskite Solar Cells](https://doi.org/10.3390/molecules27227850)  | `perovskite-670e2f6114a8` | — |
+| 2022 | [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791)  | `perovskite-c1251c3aad0a` | [1](../../../pool/pages/legacy-88d9f52b14fc.zh.md) |
 | 2022 | [Fabrication of Flexible Quasi-Interdigitated Back-Contact Perovskite Solar Cells](https://doi.org/10.3390/en15093056)  | `perovskite-47e08b7e48ec` | — |
 | 2022 | [Functional Thin Films for Perovskite Solar Cells](https://doi.org/10.3390/coatings12070952)  | `perovskite-4b3728c582cf` | — |
 | 2022 | [Geometric Optimization of Perovskite Solar Cells with Metal Oxide Charge Transport Layers](https://doi.org/10.3390/nano12152692)  | `perovskite-3fcd65a171d8` | — |

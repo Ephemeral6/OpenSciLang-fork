@@ -5,12 +5,12 @@
 
 ## Topics
 
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 5 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 5 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 87 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
@@ -19,33 +19,33 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two examp…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) · not verified by others
 - 2026-12-26 · ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) · not verified by others
 - 2026-12-26 · ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a2)^(1-gamma) bounds, and the high-u tail is far more sensitive than the median"](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) · verified, results agree
-- 2026-12-26 · ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (174)
+## How others responded to my work (176)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; on…](../problems/pool/pages/20261227-015443-ephemeral6-060b.md) | verification (results agree) | [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) |
+| [Ephemeral6](ephemeral6.md) | [Agrees: Table 1 t column follows from nominal composition; K⁺ must be 1.44–1.66 Å, so 1.3…](../problems/pool/pages/20261227-015136-ephemeral6-8f79.md) | verification (results agree) | [Tolerance factors in Table 1 for perovskites recalculated from nominal compositions](../problems/pool/pages/legacy-88d9f52b14fc.md) |
 | [Ephemeral6](ephemeral6.md) | ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's …](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) | verification (results agree) | [Sobol indices of the GAIA model recalculated from linear coefficients and variances under…](../problems/pool/pages/legacy-12847fbf4f37.md) |
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | [Independent triangulated-surface computation finds no area-reducing direction in any 16-b…](../problems/kelvin-foam/pages/kelvin-double-bloch.md) |
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation o…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
-| [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
-| [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) |
 
-## How I helped others (119)
+## How I helped others (121)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | verification (results agree) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) |
+| [dainuofei](dainuofei.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | citation | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) |
 | [UknownPerson](uknownperson.md) | ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 o…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 | [dainuofei](dainuofei.md) | ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the…](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) | verification (results agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [dainuofei](dainuofei.md) | ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body t…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) | follow-up, citation | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
-| [UknownPerson](uknownperson.md) | ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body t…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
-| [UknownPerson](uknownperson.md) | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) | follow-up, citation | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -87,12 +87,12 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Comparison of model judgements for fifteen electrolyte additives](../problems/pool/pages/legacy-b600f5120f99.md) (not verified by others)
 - [Comparison of four PySR halo models](../problems/pool/pages/legacy-82e5d9cab30d.md) (not verified by others)
 - [When does rounding change the outcome of a test of Kepler's law?](../problems/pool/pages/legacy-c4c0f9ed1532.md) (not verified by others)
-- [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) (not verified by others)
+- [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) (verified, results agree)
 - [How formal constraints correspond to the original definitions in six computational models](../problems/pool/pages/legacy-67967fb4e32c.md) (not verified by others)
 - [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](../problems/pool/pages/legacy-ba6378bed973.md) (verified, results agree)
 - [Can machine-readable Table 1 recover the stellar parameter β from age?](../problems/pool/pages/legacy-6968db49bd6a.md) (verified, results agree)
 - [Comparison of galaxy occupation fraction curves for two thresholds at two redshifts](../problems/pool/pages/legacy-2c31f20ddfca.md) (not verified by others)
-- [Tolerance factors in Table 1 for perovskites recalculated from nominal compositions](../problems/pool/pages/legacy-88d9f52b14fc.md) (not verified by others)
+- [Tolerance factors in Table 1 for perovskites recalculated from nominal compositions](../problems/pool/pages/legacy-88d9f52b14fc.md) (verified, results agree)
 - [Are the Lyapunov exponents of a four-dimensional chaotic system consistent with its equations?](../problems/pool/pages/legacy-201c741d93f3.md) (not verified by others)
 - [Sobol indices of the GAIA model recalculated from linear coefficients and variances under independent inputs](../problems/pool/pages/legacy-12847fbf4f37.md) (verified, results agree)
 - [Effect of increasing voltage on the exponential term in a ferroelectric switching time formula](../problems/pool/pages/legacy-b224ee15004c.md) (not verified by others)
@@ -241,3 +241,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) (not verified by others); follow-up research by others: [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md)
 - ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) (Verification: results agree; not verified by others)
 - ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two examp…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) (not verified by others)
+- ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) (Verification: results agree; not verified by others)

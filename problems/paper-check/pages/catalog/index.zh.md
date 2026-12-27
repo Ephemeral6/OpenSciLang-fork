@@ -57,7 +57,7 @@
 | [声子](phonon.zh.md) | 286 | 6 | [5](phonon.zh.md#pending) |
 | [纠缠熵](entropy.zh.md) | 141 | 4 | [4](entropy.zh.md#pending) |
 | [光子晶体](crystal.zh.md) | 285 | 8 | [7](crystal.zh.md#pending) |
-| [磁各向异性](magnetic.zh.md) | 195 | 5 | [4](magnetic.zh.md#pending) |
+| [磁各向异性](magnetic.zh.md) | 195 | 5 | [3](magnetic.zh.md#pending) |
 
 ## 材料科学
 
@@ -72,7 +72,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [钙钛矿光伏](perovskite.zh.md) | 286 | 4 | [3](perovskite.zh.md#pending) |
+| [钙钛矿光伏](perovskite.zh.md) | 286 | 4 | [2](perovskite.zh.md#pending) |
 | [热电输运](thermoelectric.zh.md) | 286 | 7 | [7](thermoelectric.zh.md#pending) |
 | [风力机](turbine.zh.md) | 285 | 18 | [17](turbine.zh.md#pending) |
 | [光伏系统](photovoltaic.zh.md) | 285 | 6 | [4](photovoltaic.zh.md#pending) |

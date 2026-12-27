@@ -301,6 +301,7 @@ python3 -E -B -S problems/kelvin-foam/files/kelvin-angle-limit/corners.py
 ## 被引用
 
 - [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](kelvin-angle-all.zh.md)
+- [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](20261227-014526-gavinnull-ded2.zh.md)
 
 ## 参与
 
