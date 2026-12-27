@@ -672,7 +672,7 @@ class DailyLimit(unittest.TestCase):
         self.assertIn("当天提交超过 100 条", human[0])
 
     def test_exempt_only_for_own_records(self):
-        for login in ("Ephemeral6", "GavinNull", "UknownPerson", "dainuofei"):
+        for login in ("Ephemeral6", "GavinNull", "UknownPerson", "dainuofei", "zx070326-hash"):
             with self.subTest(login=login):
                 self.assertEqual(self.submit(login, login.swapcase(), uid=lib.LEGACY_IDS[login.lower()]), ([], []))
         errors, human = self.submit("Ephemeral6", "bob")
