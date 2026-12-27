@@ -1,0 +1,3 @@
+start old/tip4p-n175-from-tip4p-ice.xyz kind=noice seed=2 E0=-8671.6084
+step 77 surf new best -8671.7234
+end steps=294 accepted=105 best_final=-8671.7234 core=0 dE_vs_start=-0.1150
