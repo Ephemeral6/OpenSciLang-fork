@@ -15906,7 +15906,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -15948,7 +15948,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/kelvin-double.md"
  },
  {
@@ -17822,7 +17822,7 @@
    "run.txt",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-odd-gap.md"
  },
  {
@@ -20793,7 +20793,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -23375,7 +23375,7 @@
    "verify_band.py",
    "waves.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-band.md"
  },
  {
@@ -23917,7 +23917,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 3,
   "files": [
    "README.md",
@@ -24220,7 +24220,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "README.md",
    "SHA256SUMS",
@@ -27334,6 +27334,36 @@
   "path": "problems/quantum-spin-liquid/entries/20261227-024004-ephemeral6-499e.md"
  },
  {
+  "id": "20261227-024004-gavinnull-b15a",
+  "problem": "kelvin-foam",
+  "title": "复核一致：64 泡韦尔–费伦泡沫最低正本征值六重，对称计数与关键惯性已独立精确重算",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-024004",
+  "up": "kelvin-bloch-band",
+  "uses": [
+   "kelvin-bloch-band"
+  ],
+  "about": "kelvin-x-split",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "arith.py",
+   "arith.txt",
+   "ctrl_field.py",
+   "ctrl_field.txt",
+   "sym_count.py",
+   "sym_count.txt",
+   "xcheck.py",
+   "xcheck.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261227-024004-gavinnull-b15a.md"
+ },
+ {
   "id": "20261227-024018-ephemeral6-fc8e",
   "problem": "oracle-bones",
   "title": "更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉",
@@ -27587,7 +27617,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -27650,5 +27680,29 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-024844-gavinnull-f66f.md"
+ },
+ {
+  "id": "20261227-030041-gavinnull-8eb1",
+  "problem": "paper-check",
+  "title": "复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261227-030041",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-024612-ephemeral6-7074",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fig9_gridline_read.py",
+   "fig9_output.txt",
+   "verify_cc_rrse.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-030041-gavinnull-8eb1.md"
  }
 ]
