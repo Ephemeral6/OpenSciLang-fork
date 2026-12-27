@@ -119,6 +119,12 @@ Average the total variation distance between name frequencies for the same respo
 - [Why do people group colors in similar ways across languages?](../README.md)
 - [Do group color boundaries match individual ones?](color-speakers.md)
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The four separate minima for name changes around a square of color chips can be incompatible](color-four-chip-cycle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

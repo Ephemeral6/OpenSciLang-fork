@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 81. No lim
 
 ## Topics
 
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 2 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 9 records
@@ -21,11 +21,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 81. No lim
 
 ## Recent work
 
+- 2026-12-27 · [The four separate minima for name changes around a square of color chips can be incompatible](../problems/color-categories/pages/color-four-chip-cycle.md) · not verified by others
 - 2026-12-27 · [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) · not verified by others; evidence needs review
 - 2026-12-27 · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) · not verified by others; evidence needs review
 - 2026-12-27 · [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · not verified by others
-- 2026-12-27 · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../problems/color-categories/pages/color-switch-counts.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -350,3 +350,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) (Verification: results agree; not verified by others)
 - [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) (not verified by others; evidence needs review)
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) (not verified by others; evidence needs review)
+- [The four separate minima for name changes around a square of color chips can be incompatible](../problems/color-categories/pages/color-four-chip-cycle.md) (not verified by others)

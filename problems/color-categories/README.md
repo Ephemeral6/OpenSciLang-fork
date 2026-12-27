@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Reusable methods
 
+- Minimum number of name changes on a four-chip cycle · [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md)
 - Estimating name changes from paired frequency counts · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
 
 ## Progress
@@ -75,12 +76,14 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 0"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 4"]
+  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 5"]
   e2["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 0"]
-  e3["Do group color boundaries match individual ones?<br/>Follow-up records: 1"]
+  e3["Do group color boundaries match individual ones?<br/>Follow-up records: 2"]
+  e4["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 1"]
   e1 --> e0
   e1 --> e2
   e1 --> e3
+  e3 --> e4
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -95,11 +98,13 @@ graph LR
 ## Cited by
 
 - [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
+- [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |
 | [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
 | [Do group color boundaries match individual ones?](pages/color-speakers.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Do people name colors more precisely when those colors often occur on objects?](pages/color-need.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |

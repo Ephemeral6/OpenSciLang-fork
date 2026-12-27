@@ -15,6 +15,7 @@
 
 ## 最近更新
 
+- [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../../../problems/color-categories/pages/color-four-chip-cycle.zh.md) · 未经他人验证
 - [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../../../problems/color-categories/pages/color-switch-counts.zh.md) · 未经他人验证
 - [群体的颜色分界也是每个人的分界吗？](../../../problems/color-categories/pages/color-speakers.zh.md) · 研究中
 - [经常出现在物体上的颜色，人们会分得更细吗？](../../../problems/color-categories/pages/color-need.zh.md) · 待研究

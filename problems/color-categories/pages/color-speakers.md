@@ -29,6 +29,10 @@ Check the method on both examples above. Document pair selection, matched sample
 |---|---|---|---|---|
 | [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](color-switch-counts.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
 
+## Cited by
+
+- [The four separate minima for name changes around a square of color chips can be incompatible](color-four-chip-cycle.md)
+
 ## Participate
 
 [View the discussion](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+author%3Aapp%2Fgithub-actions+in%3Abody+%22color-speakers%22) to see what others plan to do and to describe your own plan. This helps avoid duplicate work.

@@ -66,6 +66,7 @@ AI 可以整理计数、复算分界、比较模型、寻找反例。群体的�
 
 ## 可复用的计算方法
 
+- 四张色片环上的最少换词次数 · [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](pages/color-four-chip-cycle.zh.md)
 - 从配对样本的两组词频估计换词率 · [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md)
 
 ## 研究进展
@@ -75,12 +76,14 @@ AI 可以整理计数、复算分界、比较模型、寻找反例。群体的�
 ```mermaid
 graph LR
   e0["只看其他语言，能猜出一种语言在哪里换颜色词吗？<br/>后续记录：0"]
-  e1["人类为什么会把颜色分成相似的几类？<br/>后续记录：4"]
+  e1["人类为什么会把颜色分成相似的几类？<br/>后续记录：5"]
   e2["经常出现在物体上的颜色，人们会分得更细吗？<br/>后续记录：0"]
-  e3["群体的颜色分界也是每个人的分界吗？<br/>后续记录：1"]
+  e3["群体的颜色分界也是每个人的分界吗？<br/>后续记录：2"]
+  e4["两张色片的用词比例完全相同，25 人中仍有 11 人换了词<br/>后续记录：1"]
   e1 --> e0
   e1 --> e2
   e1 --> e3
+  e3 --> e4
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -95,11 +98,13 @@ graph LR
 ## 被引用
 
 - [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md)
+- [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](pages/color-four-chip-cycle.zh.md)
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](pages/color-four-chip-cycle.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |
 | [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
 | [群体的颜色分界也是每个人的分界吗？](pages/color-speakers.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [经常出现在物体上的颜色，人们会分得更细吗？](pages/color-need.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |

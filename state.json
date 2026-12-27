@@ -30960,5 +30960,39 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-lean-separation.md"
+ },
+ {
+  "id": "color-four-chip-cycle",
+  "problem": "color-categories",
+  "title": "四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到",
+  "titles": {
+   "en": "The four separate minima for name changes around a square of color chips can be incompatible"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-090604",
+  "up": "color-switch-counts",
+  "uses": [
+   "color-switch-counts",
+   "color-speakers",
+   "color-categories"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "audit.py",
+   "claim.json",
+   "four.py",
+   "languages.csv",
+   "rectangles.csv",
+   "squares.py",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-four-chip-cycle.md"
  }
 ]
