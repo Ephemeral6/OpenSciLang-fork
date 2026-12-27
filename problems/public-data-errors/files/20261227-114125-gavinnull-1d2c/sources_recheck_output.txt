@@ -1,0 +1,40 @@
+== CRAN package DESCRIPTION dates and NEWS ==
+pwt10_10.0-0.tar.gz ['Version: 10.0-0', 'Packaged: 2021-01-18 03:14:53 UTC; zeileis', 'Date/Publication: 2021-01-21 08:30:02 UTC']
+pwt10_10.01-0.tar.gz ['Version: 10.01-0', 'Packaged: 2023-02-27 11:18:43 UTC; zeileis', 'Date/Publication: 2023-02-27 19:42:29 UTC']
+# pwt10 10.01-0
+
+* Update for PWT 10.01 (originally published in January 2023), added as
+  `pwt10.01`. This is a minor update from PWT 10.0, covering the same
+  countries and time period (1950-2019). The changes relate to the calculation
+  of investment deflators and primarily affect some variables for capital
+  and TFP, capturing growth over time.
+
+
+# pwt10 10.0-0
+
+* New package `pwt10` for PWT 10.x. So far only PWT
+== PWT 10.0 changelog: entries mentioning Sudan or China ==
+* On June 18, 2021 we updated PWT 10.0 and recalculated the capital stocks (i.e. [rnna] and [cn]) and capital services (i.e. [rkna] and [ck]) for China and Sudan. An outdated nominal value for Gross Domestic Product (GDP) was used in the calculation, resulting in erroneous estimates; most notably in the implied ratio of capital to output. The revision to capital input for China and Sudan also affects the Total Factor Productivity (TFP) estimates for these countries. The revision implies the TFP levels at current PPPs [ctfp] for China has returned to roughly the values reported in PWT 9.1. TFP at constant national prices [rtfpna] is markedly higher than previously estimated; this reflects the n
+* On February 18, 2021 we updated PWT 10.0 and replaced the exchange rate [xr] for Sudan for the years 1970 to 2019 with estimates from the World Bank’s World Development Indicators. The ‘official exchange rate’ reported in the UN National Accounts for the years after 2008 deviate from the ‘equivalent exchange rate’, which was primarily used for trading purposes. Note that this predominantly affects the Sudanese level of real GDP at current PPPs, and variables depending on these estimates (i.e. [ctfp]).
+* On January 26, 2021 we updated PWT 10.0 due to an error in the current value of GDP [v_gdp] for our alternative time-series of China. Note that the variables relying on current GDP (e.g. [cgdpo], [rgdpo], etc.) as well as the reported price levels, were also affected by this revision for CHN.
+== WDI, Sudan ==
+PA.NUS.FCRF Official exchange rate (LCU per US$, period average) lastupdated 2026-12-16 [(2008, 2.09016282876984), (2009, 2.30153333333333), (2010, 2.30600092016667), (2011, 2.66661962177469), (2012, 3.57295833333333), (2013, 4.75676054708821), (2014, 5.73686666666667), (2015, 6.02573259791667), (2016, 6.21171364583333), (2017, 6.68336), (2018, 24.3289109018116), (2019, 45.7670454545455)]
+PA.NUS.ATLS DEC alternative conversion factor (LCU per US$) lastupdated 2026-12-16 [(2008, 2.090163), (2009, 2.6), (2010, 2.9), (2011, 3.8), (2012, 6), (2013, 7.3), (2014, 8.9), (2015, 9.9), (2016, 15), (2017, 21), (2018, 40.7), (2019, 60.5)]
+== PA.NUS.FCRF vs xr in pwt10.0 (10.0-0 tarball), Sudan 2008-2019 ==
+2008 WDI 2.09016282876984 PWT10.0 2.0901628287698415 rel.diff 6.374e-16
+2009 WDI 2.30153333333333 PWT10.0 2.30153333333333 IDENTICAL
+2010 WDI 2.30600092016667 PWT10.0 2.30600092016667 IDENTICAL
+2011 WDI 2.66661962177469 PWT10.0 2.66661962177469 IDENTICAL
+2012 WDI 3.57295833333333 PWT10.0 3.57295833333333 IDENTICAL
+2013 WDI 4.75676054708821 PWT10.0 4.75676054708821 IDENTICAL
+2014 WDI 5.73686666666667 PWT10.0 5.73686666666667 IDENTICAL
+2015 WDI 6.02573259791667 PWT10.0 6.02573259791667 IDENTICAL
+2016 WDI 6.21171364583333 PWT10.0 6.751416666666665 rel.diff 0.08688
+2017 WDI 6.68336 PWT10.0 6.68336 IDENTICAL
+2018 WDI 24.3289109018116 PWT10.0 24.3289109018116 IDENTICAL
+2019 WDI 45.7670454545455 PWT10.0 46.06041666666667 rel.diff 0.00641
+== ICP 2017 (WB API source 78), Sudan 2017, series SP.EXCHG.RATE.ICP ==
+lastupdated 2020-10-21
+classifications returned: 16 null values: 15
+EXR | Market exchange rate (US$ = 1) | 20.13
+EXR / WDI official 2017 (6.68336) = 3.01196
