@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "statement": "同时保持每人和每片的各词次数时，79 种语言合计已有构造消去逐边下限以上差额的至少 80%。",
+  "source": {
+    "url": "https://linguistics.berkeley.edu/wcs/data.html",
+    "version": "WCS-Data-20110316",
+    "locator": "term.txt 及本记录 summary.csv 的 base、observed、upper。构造为本文结果。"
+  },
+  "assumptions": [
+    "主样本有 79 种语言。先在每种语言内构造，再加总代价。",
+    "b 为逐边下限，o 为观测次数，u 为已检验可行的保总数构造。o 严格大于 b。"
+  ],
+  "falsifier": "若构造改变任一行或列的某词总数，或消去次数的五倍小于原差额的四倍，则该证据不成立。",
+  "limitations": [
+    "复算只覆盖已验证计数的比例判定，不验证重排过程或全局最优。"
+  ],
+  "method": {
+    "name": "给定重排是否消去至少 80% 的差额",
+    "description": "用整数交叉相乘，避免舍入。比较消去次数的五倍与上方差额的四倍。",
+    "variables": {
+      "b": {
+        "type": "integer",
+        "unit": "次",
+        "description": "逐边下限"
+      },
+      "o": {
+        "type": "integer",
+        "unit": "次",
+        "description": "观测次数"
+      },
+      "u": {
+        "type": "integer",
+        "unit": "次",
+        "description": "重排次数"
+      }
+    },
+    "domain": "0 <= b <= u <= o and o > b",
+    "expression": "(o-u)*5 >= (o-b)*4",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "main",
+      "kind": "positive",
+      "inputs": {
+        "b": 230074,
+        "o": 340538,
+        "u": 252055
+      },
+      "expected": true
+    },
+    {
+      "name": "fixed seed series 6",
+      "kind": "negative",
+      "inputs": {
+        "b": 230074,
+        "o": 340538,
+        "u": 253410
+      },
+      "expected": false
+    },
+    {
+      "name": "Didinga",
+      "kind": "example",
+      "inputs": {
+        "b": 4882,
+        "o": 5461,
+        "u": 4884
+      },
+      "expected": true
+    },
+    {
+      "name": "Walpiri",
+      "kind": "negative",
+      "inputs": {
+        "b": 3744,
+        "o": 4969,
+        "u": 4226
+      },
+      "expected": false
+    },
+    {
+      "name": "exactly four fifths",
+      "kind": "boundary",
+      "inputs": {
+        "b": 5,
+        "o": 10,
+        "u": 6
+      },
+      "expected": true
+    },
+    {
+      "name": "just below",
+      "kind": "negative",
+      "inputs": {
+        "b": 5,
+        "o": 10,
+        "u": 7
+      },
+      "expected": false
+    },
+    {
+      "name": "all excess gone",
+      "kind": "positive",
+      "inputs": {
+        "b": 6,
+        "o": 7,
+        "u": 6
+      },
+      "expected": true
+    },
+    {
+      "name": "none removed",
+      "kind": "negative",
+      "inputs": {
+        "b": 1,
+        "o": 9,
+        "u": 9
+      },
+      "expected": false
+    },
+    {
+      "name": "zero excess",
+      "kind": "invalid",
+      "inputs": {
+        "b": 1,
+        "o": 1,
+        "u": 1
+      }
+    },
+    {
+      "name": "impossible construction",
+      "kind": "invalid",
+      "inputs": {
+        "b": 4,
+        "o": 10,
+        "u": 3
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "误用严格大于",
+      "expression": "(o-u)*5 > (o-b)*4"
+    },
+    {
+      "name": "用原次数作分母",
+      "expression": "(o-u)*5 >= o*4"
+    },
+    {
+      "name": "把残留当成消去",
+      "expression": "(u-b)*5 >= (o-b)*4"
+    }
+  ]
+}
