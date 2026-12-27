@@ -19,7 +19,6 @@
 | 2026 | [Lattice Boltzmann Methods for compressible magnetohydrodynamics](https://doi.org/10.1093/mnras/stag1979)  | `boltzmann-0c6f46f20ccd` | [1](../../../pool/pages/legacy-d063c0b564b2.zh.md) |
 | 2026 | [The lattice Boltzmann method for wind farm simulations: a review](https://doi.org/10.5194/wes-11-983-2026)  | `boltzmann-eb0ed7e4a9a0` | [1](../../../pool/pages/legacy-31ab5e3a2a4b.zh.md) |
 | 2025 | [Study on Spontaneous Capillary Imbibition in Irregular Geometries Using the Lattice Boltzmann Approach](https://doi.org/10.3390/pr13113527)  | `boltzmann-1bb028487556` | [1](../../../pool/pages/legacy-0d72691a09af.zh.md) |
-| 2022 | [Low Dissipative Entropic Lattice Boltzmann Method](https://doi.org/10.3390/math10213928)  | `boltzmann-fdf9113cc740` | [1](../../../pool/pages/legacy-abb378de93f5.zh.md) |
 | 2021 | [A Novel Approach of Unit Conversion in the Lattice Boltzmann Method](https://doi.org/10.3390/app11146386)  | `boltzmann-911ac9857ce3` | [1](../../../pool/pages/legacy-8f6e425f3615.zh.md) |
 | 2020 | [Actuator line simulations of wind turbine wakes using the lattice Boltzmann method](https://doi.org/10.5194/wes-5-623-2020)  | `boltzmann-e65a1ddd74a7` | [1](../../../pool/pages/legacy-7301fde84a99.zh.md) |
 | 2020 | [Evaluation of the lattice Boltzmann method for wind modelling in complex terrain](https://doi.org/10.5194/wes-5-1507-2020)  | `boltzmann-d7e7b887a3e4` | [1](../../../pool/pages/legacy-c2d096867e2a.zh.md) |
@@ -195,6 +194,7 @@
 | 2022 | [Lattice Boltzmann Simulation of Coupling Heat Transfer between Solid and Gas Phases of Nanoporous Materials](https://doi.org/10.3390/nano12193424)  | `boltzmann-ea3782dad400` | — |
 | 2022 | [Lattice Boltzmann Simulation of Non-Steady-State Particulate Matter Filtration Process in Woven Fiber](https://doi.org/10.3390/app12189219)  | `boltzmann-04714fdb8b40` | — |
 | 2022 | [Lattice Boltzmann Simulation of Optimal Biphilic Surface Configuration to Enhance Boiling Heat Transfer](https://doi.org/10.3390/en15218204)  | `boltzmann-6f0aeb96e457` | — |
+| 2022 | [Low Dissipative Entropic Lattice Boltzmann Method](https://doi.org/10.3390/math10213928)  | `boltzmann-fdf9113cc740` | [1](../../../pool/pages/legacy-abb378de93f5.zh.md) |
 | 2022 | [Mesoscopic lattice Boltzmann model for radiative heat transfer in graded-index media](https://doi.org/10.1103/physrevresearch.4.013125)  | `boltzmann-47f96ecfb7b0` | — |
 | 2022 | [Movable and Focus-Tunable Lens Based on Electrically Controllable Liquid: A Lattice Boltzmann Study](https://doi.org/10.3390/e24121714)  | `boltzmann-62e7b9ed6572` | — |
 | 2022 | [On the Simulations of Thermal Liquid Foams Using Lattice Boltzmann Method](https://doi.org/10.3390/en16010195)  | `boltzmann-2c83546aa17a` | — |

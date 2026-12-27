@@ -5,8 +5,8 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 159 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 48 records
+- [Paper checks](../problems/paper-check/README.md) · 162 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 50 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 4 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · [Reproduced: alpha = 5/2 fails Eq. (2) yet beta = 3/5 still lowers H; the paper's own formula gives alpha = 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Re-check agrees: one S3 step changes the insulated two-node energy by exactly +1376/1615 J; the closed form holds, and the drift vanishes like h^2 at fixed final time"](../problems/pool/pages/20261227-020513-ephemeral6-2d04.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow but 17.0 MW more net input](../problems/pool/pages/20261227-020456-ephemeral6-39bc.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, β＜1 contradicts Eq. (8), and the 3.5% bound holds](../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](../problems/paper-check/pages/20261227-020255-ephemeral6-f095.md) · not verified by others
-- 2026-12-27 · ["Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs exceed both branches"](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f＿BW threshold on the printed ratio column reproduces the ASC/broadband split"](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Kepler 1619 numbers, ring model and 5-body runs reproduce; the 2x of Item XII is relative to the true mean motion](../problems/pool/pages/20261227-020417-ephemeral6-18bb.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
 
-## How I helped others (158)
+## How I helped others (162)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Reproduced: alpha = 5/2 fails Eq. (2) yet beta = 3/5 still lowers H; the paper's own form…](../problems/pool/pages/20261227-020751-ephemeral6-584d.md) | verification (results agree) | [The candidate α = 5/2 fails equation (2). For the same resting D1Q3 state, H falls at β =…](../problems/pool/pages/legacy-abb378de93f5.md) |
+| [UknownPerson](uknownperson.md) | ["Re-check agrees: one S3 step changes the insulated two-node energy by exactly +1376/1615…](../problems/pool/pages/20261227-020513-ephemeral6-2d04.md) | verification (results agree) | [An exact two-node counterexample shows that locally convex S3 updates can change heat-cap…](../problems/pool/pages/legacy-088c445a756d.md) |
 | [UknownPerson](uknownperson.md) | [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow b…](../problems/pool/pages/20261227-020456-ephemeral6-39bc.md) | verification (results agree) | [At the same regional mean sea level rise of 0.33 m, the model with uneven rise sends 15.5…](../problems/pool/pages/legacy-0234fa1bd666.md) |
 | [Monkeypox966](monkeypox966.md) | [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, …](../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) | verification (results agree) | [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a s…](../problems/pool/pages/legacy-d76ec0ac0cc9.md) |
-| [Agonionce](agonionce.md) | ["Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs excee…](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) | verification (results agree) | [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../problems/pool/pages/legacy-e23995943d8a.md) |
-| [GavinNull](gavinnull.md) | ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent aft…](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.md) | verification (results agree) | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consiste…](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) |
-| [GavinNull](gavinnull.md) | ["Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one…](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) | verification (results agree) | ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 o…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
+| [Monkeypox966](monkeypox966.md) | [Kepler 1619 numbers, ring model and 5-body runs reproduce; the 2x of Item XII is relative…](../problems/pool/pages/20261227-020417-ephemeral6-18bb.md) | verification (results agree) | [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -384,6 +384,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed"](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md) (not verified by others)
 - ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) (Verification: problem solved; not verified by others; evidence needs review)
 - [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; one volume gives 4.33 T, not 4.5 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.md) (Verification: results agree; not verified by others)
+- ["Independent exact re-check of the archived heat-rounding note: all claims about integer FTCS with r = 1/4 hold"](../problems/pool/pages/20261227-015458-ephemeral6-74fb.md) (not verified by others)
 - [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ～4 pi m](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.md) (not verified by others)
 - [Agrees: by the a+2D rule the EBC sphere radius is 6.7439 cm, not the printed 6.9138; the other Table 5 entries, Table 7 and the 6.082547 cm transport radius reproduce](../problems/pool/pages/20261227-015503-ephemeral6-0888.md) (Verification: results agree; not verified by others)
 - ["Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from four gridded datasets; 0.31 only with round-then-subtract; with Berkeley's own grid, month-length weighting turns 2023−2016 into 0.17"](../problems/paper-check/pages/20261227-015515-ephemeral6-0e81.md) (Verification: results agree; not verified by others)
@@ -401,6 +402,10 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-example 461.17 → 585.80, splits and no-HD subset); with my own label permutation C still falls below U. New: ranking against every same-frequency cha…](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) (Verification: results agree; not verified by others)
 - ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f＿BW threshold on the printed ratio column reproduces the ASC/broadband split"](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.md) (Verification: results agree; not verified by others)
 - ["Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs exceed both branches"](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) (Verification: results agree; not verified by others)
+- ["Re-check agrees: the 1.24 and 1.16 modulus ratios follow from geometry alone (exact 170368/137133 and 635521/548532); also, Eq. (4) of the paper lacks a factor 1/(a+b)"](../problems/pool/pages/20261227-020202-ephemeral6-6fea.md) (Verification: results agree; not verified by others)
 - [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](../problems/paper-check/pages/20261227-020255-ephemeral6-f095.md) (not verified by others)
+- [Kepler 1619 numbers, ring model and 5-body runs reproduce; the 2x of Item XII is relative to the true mean motion](../problems/pool/pages/20261227-020417-ephemeral6-18bb.md) (Verification: results agree; not verified by others)
 - [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, β＜1 contradicts Eq. (8), and the 3.5% bound holds](../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) (Verification: results agree; not verified by others)
 - [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow but 17.0 MW more net input](../problems/pool/pages/20261227-020456-ephemeral6-39bc.md) (Verification: results agree; not verified by others)
+- ["Re-check agrees: one S3 step changes the insulated two-node energy by exactly +1376/1615 J; the closed form holds, and the drift vanishes like h^2 at fixed final time"](../problems/pool/pages/20261227-020513-ephemeral6-2d04.md) (Verification: results agree; not verified by others)
+- [Reproduced: alpha = 5/2 fails Eq. (2) yet beta = 3/5 still lowers H; the paper's own formula gives alpha = 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.md) (Verification: results agree; not verified by others)

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:08 UTC
+**verified, results agree** · Monkeypox966 · 12-19 18:08 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kepler-model/scan-p190-and-barycentric-residuals.json).
 
@@ -55,6 +55,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit](legacy-7ad0c37f4ba7.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b1836bb0a992/original.json)
   - [Conditions on the central body and companion mass in Kepler's third law](legacy-311a2b51e9e1.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Kepler 1619 numbers, ring model and 5-body runs reproduce; the 2x of Item XII is relative to the true mean motion](20261227-020417-ephemeral6-18bb.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:04 |
 
 ## Participate
 

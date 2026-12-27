@@ -16,7 +16,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Wave equation](wave.md) | 180 | 6 | [3](wave.md#pending) |
-| [Heat equation](heat.md) | 53 | 6 | [6](heat.md#pending) |
+| [Heat equation](heat.md) | 53 | 6 | [5](heat.md#pending) |
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [4](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [5](maxwell.md#pending) |
 | [Diffusion](diffusion.md) | 192 | 8 | [5](diffusion.md#pending) |
@@ -27,7 +27,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Navier–Stokes equations](ns.md) | 57 | 5 | [4](ns.md#pending) |
-| [Lattice Boltzmann](boltzmann.md) | 286 | 9 | [9](boltzmann.md#pending) |
+| [Lattice Boltzmann](boltzmann.md) | 286 | 9 | [8](boltzmann.md#pending) |
 | [Turbulence](turbulence.md) | 201 | 11 | [10](turbulence.md#pending) |
 | [Natural convection](convection.md) | 226 | 6 | [5](convection.md#pending) |
 | [Porous media](porous.md) | 286 | 13 | [12](porous.md#pending) |
@@ -64,7 +64,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Fracture mechanics](fracture.md) | 66 | 11 | [11](fracture.md#pending) |
-| [Elastic modulus](elastic.md) | 180 | 13 | [10](elastic.md#pending) |
+| [Elastic modulus](elastic.md) | 180 | 13 | [9](elastic.md#pending) |
 | [Thermal conductivity](conductivity.md) | 286 | 7 | [4](conductivity.md#pending) |
 | [Graphene](graphene.md) | 148 | 4 | [2](graphene.md#pending) |
 

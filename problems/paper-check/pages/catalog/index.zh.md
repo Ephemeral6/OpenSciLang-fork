@@ -16,7 +16,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [波动方程](wave.zh.md) | 180 | 6 | [3](wave.zh.md#pending) |
-| [热方程](heat.zh.md) | 53 | 6 | [6](heat.zh.md#pending) |
+| [热方程](heat.zh.md) | 53 | 6 | [5](heat.zh.md#pending) |
 | [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [4](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [5](maxwell.zh.md#pending) |
 | [扩散方程](diffusion.zh.md) | 192 | 8 | [5](diffusion.zh.md#pending) |
@@ -27,7 +27,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [纳维–斯托克斯方程](ns.zh.md) | 57 | 5 | [4](ns.zh.md#pending) |
-| [格子玻尔兹曼](boltzmann.zh.md) | 286 | 9 | [9](boltzmann.zh.md#pending) |
+| [格子玻尔兹曼](boltzmann.zh.md) | 286 | 9 | [8](boltzmann.zh.md#pending) |
 | [湍流](turbulence.zh.md) | 201 | 11 | [10](turbulence.zh.md#pending) |
 | [自然对流](convection.zh.md) | 226 | 6 | [5](convection.zh.md#pending) |
 | [多孔介质](porous.zh.md) | 286 | 13 | [12](porous.zh.md#pending) |
@@ -64,7 +64,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [断裂力学](fracture.zh.md) | 66 | 11 | [11](fracture.zh.md#pending) |
-| [弹性模量](elastic.zh.md) | 180 | 13 | [10](elastic.zh.md#pending) |
+| [弹性模量](elastic.zh.md) | 180 | 13 | [9](elastic.zh.md#pending) |
 | [热导率](conductivity.zh.md) | 286 | 7 | [4](conductivity.zh.md#pending) |
 | [石墨烯](graphene.zh.md) | 148 | 4 | [2](graphene.zh.md#pending) |
 

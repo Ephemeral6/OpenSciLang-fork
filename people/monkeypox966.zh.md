@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (11)
+## 别人如何回应我的工作 (12)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md) | 验证 (结果一致) | [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md) | 验证 (结果一致) | [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) | 验证 (结果一致) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) | 验证 (结果一致) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) | 验证 (结果一致) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](../problems/pool/pages/20261226-095119-gavinnull-ffa1.zh.md) | 验证 (结果一致) | [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -81,7 +81,7 @@
 - [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md)（未经他人验证）
 - [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](../problems/pool/pages/legacy-c6be26e1807d.zh.md)（已验证，结果一致）
 - [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md)（未经他人验证）
-- [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md)（未经他人验证）
+- [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md)（已验证，结果一致）
 - [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md)（未经他人验证）
 - [表 3 计数行的 Z = 1.90 即使计入舍入，双侧标准正态 p 值也大于 0.0567](../problems/pool/pages/legacy-fe9211986637.zh.md)（已验证，结果一致）
 - [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md)（未经他人验证）

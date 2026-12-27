@@ -94,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: alpha = 5/2 fails Eq. (2) yet beta = 3/5 still lowers H; the paper's own formula gives alpha = 1.9202](../../../problems/pool/pages/20261227-020751-ephemeral6-584d.md) · Verification: results agree; not verified by others
+- ["Re-check agrees: one S3 step changes the insulated two-node energy by exactly +1376/1615 J; the closed form holds, and the drift vanishes like h^2 at fixed final time"](../../../problems/pool/pages/20261227-020513-ephemeral6-2d04.md) · Verification: results agree; not verified by others
 - [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow but 17.0 MW more net input](../../../problems/pool/pages/20261227-020456-ephemeral6-39bc.md) · Verification: results agree; not verified by others
 - [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, β＜1 contradicts Eq. (8), and the 3.5% bound holds](../../../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) · Verification: results agree; not verified by others
 - [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](../../../problems/paper-check/pages/20261227-020255-ephemeral6-f095.md) · not verified by others
-- ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f＿BW threshold on the printed ratio column reproduce…](../../../problems/paper-check/pages/20261227-020155-ephemeral6-d937.md) · Verification: results agree; not verified by others
-- [Partly agrees: Table 2's SD 0.60 is impossible and PP18 cropland has an extra value, but Fig. 3 shows it as 0.85](../../../problems/pool/pages/20261227-020143-ephemeral6-7c3e.md) · Verification: results partly agree; not verified by others

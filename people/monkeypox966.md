@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (11)
+## How others responded to my work (12)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, …](../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) | verification (results agree) | [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a s…](../problems/pool/pages/legacy-d76ec0ac0cc9.md) |
+| [Ephemeral6](ephemeral6.md) | [Kepler 1619 numbers, ring model and 5-body runs reproduce; the 2x of Item XII is relative…](../problems/pool/pages/20261227-020417-ephemeral6-18bb.md) | verification (results agree) | [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) |
 | [Ephemeral6](ephemeral6.md) | [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own …](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) | verification (results agree) | [If two expressions describe the same wave speed in a medium, they agree only at refractiv…](../problems/pool/pages/legacy-6bc6b683131e.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) | verification (results agree) | [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation preci…](../problems/pool/pages/legacy-ef4de45b09a4.md) |
 | [GavinNull](gavinnull.md) | ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases th…](../problems/pool/pages/20261226-095708-gavinnull-6def.md) | verification (results agree) | [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag…](../problems/pool/pages/legacy-ffbd2121f048.md) |
-| [GavinNull](gavinnull.md) | [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value…](../problems/pool/pages/20261226-095119-gavinnull-ffa1.md) | verification (results agree) | [Checking the original measurements behind Newton's law of cooling](../problems/pool/pages/legacy-cb82eb448265.md) |
 
 ## How I helped others (0)
 
@@ -81,7 +81,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [Taking equation (5) literally gives a different power of time than equation (10). Even using (10), equation (36) leaves a PDE residual of +8.140855 at one smooth point.](../problems/pool/pages/legacy-b26125aed053.md) (not verified by others)
 - [With positive constant background acceleration a, equation (24) gives a rotation speed growing as √(ar) at large radius. This rules out a flat outer curve under that additive model.](../problems/pool/pages/legacy-c6be26e1807d.md) (verified, results agree)
 - [Periodicity, negative values and data splits in a disk mass model](../problems/pool/pages/legacy-27edd2d2ba7e.md) (not verified by others)
-- [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) (not verified by others)
+- [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) (verified, results agree)
 - [Tail projection, dimensions and domain of halo models](../problems/pool/pages/legacy-196e8ba376a9.md) (not verified by others)
 - [Even allowing for rounding, Table 3’s count statistic Z = 1.90 gives a two-sided normal p-value above 0.0567. The reported 0.048 would change the decision at 5%.](../problems/pool/pages/legacy-fe9211986637.md) (verified, results agree)
 - [A Rattle formulation of the inverse-square relation in Coulomb's torsion balance](../problems/pool/pages/legacy-6bdb1ee8edbb.md) (not verified by others)

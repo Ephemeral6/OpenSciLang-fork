@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 159 条
-- [待验证题库](../problems/pool/README.zh.md) · 48 条
+- [论文复核](../problems/paper-check/README.zh.md) · 162 条
+- [待验证题库](../problems/pool/README.zh.md) · 50 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](../problems/pool/pages/20261227-020513-ephemeral6-2d04.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](../problems/pool/pages/20261227-020456-ephemeral6-39bc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](../problems/paper-check/pages/20261227-020255-ephemeral6-f095.zh.md) · 未经他人验证
-- 2026-12-27 · [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](../problems/pool/pages/20261227-020158-ephemeral6-615a.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 
-## 我帮到了谁 (158)
+## 我帮到了谁 (162)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.zh.md) | 验证 (结果一致) | [候选 α = 5/2 不满足式（2）](../problems/pool/pages/legacy-abb378de93f5.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](../problems/pool/pages/20261227-020513-ephemeral6-2d04.zh.md) | 验证 (结果一致) | [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](../problems/pool/pages/legacy-088c445a756d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](../problems/pool/pages/20261227-020456-ephemeral6-39bc.zh.md) | 验证 (结果一致) | [同样是区域平均海平面升高 0.33 米，非均匀情景比均匀情景经 S4 断面流入杭州湾的功率少 15.5 MW，合计五个断面的净输入却多 17.0 MW](../problems/pool/pages/legacy-0234fa1bd666.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md) | 验证 (结果一致) | [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md) |
-| [Agonionce](agonionce.zh.md) | [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](../problems/pool/pages/20261227-020158-ephemeral6-615a.zh.md) | 验证 (结果一致) | [母线馈电方式与量化对并联模型的影响（修订）](../problems/pool/pages/legacy-e23995943d8a.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) | 验证 (结果一致) | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md) | 验证 (结果一致) | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
+| [Monkeypox966](monkeypox966.zh.md) | [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md) | 验证 (结果一致) | [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -384,6 +384,7 @@
 - [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md)（未经他人验证）
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md)（验证：解决了该问题；未经他人验证，依据待复查）
 - [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md)（验证：结果一致；未经他人验证）
+- [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](../problems/pool/pages/20261227-015458-ephemeral6-74fb.zh.md)（未经他人验证）
 - [分数阶波动方程论文：互补方程级数式(48)、(49)相符，可化为误差函数闭式](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.zh.md)（未经他人验证）
 - [复核一致：按 a+2D 规则球的外推半径应为 6.7439 cm，表 5 印 6.9138](../problems/pool/pages/20261227-015503-ephemeral6-0888.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算一致：IGCC 2024 的 1.24、1.52 °C 可复现，0.31 靠先舍入](../problems/paper-check/pages/20261227-015515-ephemeral6-0e81.zh.md)（验证：结果一致；未经他人验证）
@@ -401,6 +402,10 @@
 - [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](../problems/pool/pages/20261227-020158-ephemeral6-615a.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](../problems/pool/pages/20261227-020202-ephemeral6-6fea.zh.md)（验证：结果一致；未经他人验证）
 - [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](../problems/paper-check/pages/20261227-020255-ephemeral6-f095.zh.md)（未经他人验证）
+- [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](../problems/pool/pages/20261227-020456-ephemeral6-39bc.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](../problems/pool/pages/20261227-020513-ephemeral6-2d04.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.zh.md)（验证：结果一致；未经他人验证）
