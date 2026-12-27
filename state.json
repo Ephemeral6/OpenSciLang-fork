@@ -23359,7 +23359,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "compare.py",
@@ -31830,5 +31830,32 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-foreground-transfer.md"
+ },
+ {
+  "id": "20261227-120713-gavinnull-cb92",
+  "problem": "oracle-bones",
+  "title": "复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段",
+  "titles": {
+   "en": "Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; \"all in the 8000 range\" refers to the cluster range"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-120713",
+  "up": "20261226-103154-gavinnull-4b8e",
+  "uses": [],
+  "about": "20261226-162803-ephemeral6-c665",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "variants.py",
+   "variants2.py",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261227-120713-gavinnull-cb92.md"
  }
 ]

@@ -64,8 +64,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster…](../../../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](../../../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.md) · Verification: results agree; not verified by others
 - [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the sam…](../../../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) · not verified by others
 - [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece …](../../../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) · Verification: results agree; not verified by others
 - [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) · not verified by others
-- [Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-character splitting, 128/39/24) and its three control ratios reproduce exactly](../../../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.md) · Verification: results agree; not verified by others
