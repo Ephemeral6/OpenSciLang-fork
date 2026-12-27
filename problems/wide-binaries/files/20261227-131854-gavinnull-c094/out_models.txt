@@ -1,0 +1,16 @@
+NGP RA,Dec: 192.85947999831396 27.128250001605146
+k values (s=10 kau, d=100 pc, M=1): A med/p90 | PT med/p90 | RD med/p90
+  a_iso40       5.637 6.479 | 3.262 5.861 | 4.416 8.483
+  b_thin        5.876 10.577 | 3.379 8.105 | 4.590 12.001
+  b_mix         6.191 11.871 | 3.575 8.933 | 4.854 13.442
+  elbadry_sig25 4.789 8.713 | 2.733 6.663 | 3.831 9.709
+  b_mix at s=20 kau d=100 pc M=1 raw ratio medians: 0.1751 0.1009 0.1375
+subtraction test (b_mix, 30 kau, 50 pc): residual median / p90 km/s
+  exact Vr(mid)              0.00000 0.00000
+  RV of star 1               0.00009 0.00023
+  RV star 1 + 1 km/s noise   0.00197 0.00482
+  none (Vr=0)                0.06441 0.16012
+  population mean V          0.04949 0.13278
+El-Badry-style per-component |dV| median, sigma_1D=25 km/s (km/s):
+  d= 34.4 pc: s=0.1,1,10 pc -> 0.038 0.375 3.774
+  d=100.0 pc: s=0.1,1,10 pc -> 0.013 0.129 1.290

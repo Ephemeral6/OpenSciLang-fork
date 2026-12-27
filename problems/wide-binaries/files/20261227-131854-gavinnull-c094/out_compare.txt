@@ -1,0 +1,7 @@
+common cells: 168
+  D1/A med   cells with ratio>=0.01: 131  mean rel diff -0.0000  max |rel diff| 0.0081  (all cells max 0.0454)
+  D1/A p90   cells with ratio>=0.01: 132  mean rel diff +0.0001  max |rel diff| 0.0038  (all cells max 0.0462)
+  D2/PT med  cells with ratio>=0.01: 118  mean rel diff +0.0007  max |rel diff| 0.0175  (all cells max 0.1073)
+  D2/PT p90  cells with ratio>=0.01: 131  mean rel diff +0.0004  max |rel diff| 0.0065  (all cells max 0.0559)
+  D3/RD med  cells with ratio>=0.01: 126  mean rel diff +0.0009  max |rel diff| 0.0182  (all cells max 0.0941)
+  D3/RD p90  cells with ratio>=0.01: 137  mean rel diff +0.0003  max |rel diff| 0.0340  (all cells max 0.0612)
