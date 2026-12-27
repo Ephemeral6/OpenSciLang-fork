@@ -128,6 +128,7 @@ $$
 - [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](color-grid-coupling.zh.md)
 - [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](color-personal-totals.zh.md)
 - [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](color-one-step.zh.md)
+- [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](color-foreground-transfer.zh.md)
 
 ## 参与
 

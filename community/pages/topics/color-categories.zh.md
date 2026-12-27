@@ -10,13 +10,13 @@
 ## 正在征集和待核查的问题
 
 - [群体的颜色分界也是每个人的分界吗？](../../../problems/color-categories/pages/color-speakers.zh.md) · 研究中
-- [经常出现在物体上的颜色，人们会分得更细吗？](../../../problems/color-categories/pages/color-need.zh.md) · 待研究
+- [经常出现在物体上的颜色，人们会分得更细吗？](../../../problems/color-categories/pages/color-need.zh.md) · 研究中
 - [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../../../problems/color-categories/pages/color-boundaries.zh.md) · 研究中
 
 ## 最近更新
 
+- [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../../../problems/color-categories/pages/color-foreground-transfer.zh.md) · 未经他人验证
 - [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../../../problems/color-categories/pages/color-heldout-hue.zh.md) · 未经他人验证
 - [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](../../../problems/color-categories/pages/color-one-step.zh.md) · 未经他人验证
 - [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](../../../problems/color-categories/pages/color-personal-totals.zh.md) · 未经他人验证
 - [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](../../../problems/color-categories/pages/color-grid-coupling.zh.md) · 未经他人验证
-- [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../../../problems/color-categories/pages/color-four-chip-cycle.zh.md) · 未经他人验证

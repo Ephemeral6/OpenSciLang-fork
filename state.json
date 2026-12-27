@@ -30612,7 +30612,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -31737,5 +31737,53 @@
   ],
   "leaning": 0,
   "path": "problems/public-data-errors/entries/20261227-114321-gavinnull-c10a.md"
+ },
+ {
+  "id": "color-foreground-transfer",
+  "problem": "color-categories",
+  "title": "用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定",
+  "titles": {
+   "en": "Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-115316",
+  "up": "color-need",
+  "uses": [
+   "color-need",
+   "color-grid-coupling",
+   "color-switch-counts",
+   "color-categories"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "board.py",
+   "claim.json",
+   "compare.py",
+   "coverage.csv",
+   "crosswalk.csv",
+   "draws.csv",
+   "edges_exact.csv",
+   "edges_expanded.csv",
+   "edges_listed.csv",
+   "errors.csv",
+   "fit.py",
+   "foreground.png",
+   "languages.csv",
+   "offsets.csv",
+   "permutations.csv",
+   "plot.py",
+   "rebuild.py",
+   "sectors.csv",
+   "sectors.py",
+   "slopes.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-foreground-transfer.md"
  }
 ]

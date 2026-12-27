@@ -149,6 +149,7 @@ Results cited directly or indirectly that have not been verified by others: 2.
 ## Cited by
 
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](color-one-step.md)
+- [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](color-foreground-transfer.md)
 
 ## Participate
 

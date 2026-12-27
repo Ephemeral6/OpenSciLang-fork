@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 9 条
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 10 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 23 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../problems/color-categories/pages/color-foreground-transfer.zh.md) · 未经他人验证
 - 2026-12-27 · [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../problems/color-categories/pages/color-heldout-hue.zh.md) · 未经他人验证
 - 2026-12-27 · [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](../problems/color-categories/pages/color-one-step.zh.md) · 未经他人验证
 - 2026-12-27 · [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](../problems/color-categories/pages/color-personal-totals.zh.md) · 未经他人验证
 - 2026-12-27 · [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](../problems/color-categories/pages/color-grid-coupling.zh.md) · 未经他人验证
-- 2026-12-27 · [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](../problems/bronze-age-tin/pages/tin-weight-triangle.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -345,7 +345,7 @@
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md)（待研究）
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md)（研究中）
 - [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../problems/color-categories/pages/color-boundaries.zh.md)（研究中）
-- [经常出现在物体上的颜色，人们会分得更细吗？](../problems/color-categories/pages/color-need.zh.md)（待研究）
+- [经常出现在物体上的颜色，人们会分得更细吗？](../problems/color-categories/pages/color-need.zh.md)（研究中）
 - [群体的颜色分界也是每个人的分界吗？](../problems/color-categories/pages/color-speakers.zh.md)（研究中）
 - [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md)（未经他人验证）
 - [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md)（未经他人验证）
@@ -360,3 +360,4 @@
 - [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](../problems/color-categories/pages/color-personal-totals.zh.md)（未经他人验证）
 - [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](../problems/color-categories/pages/color-one-step.zh.md)（未经他人验证）
 - [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../problems/color-categories/pages/color-heldout-hue.zh.md)（未经他人验证）
+- [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../problems/color-categories/pages/color-foreground-transfer.zh.md)（未经他人验证）

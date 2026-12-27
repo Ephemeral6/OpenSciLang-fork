@@ -167,7 +167,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ### Open calls and disagreements
 
 - [Do group color boundaries match individual ones?](../../problems/color-categories/pages/color-speakers.md) · in progress
-- [Do people name colors more precisely when those colors often occur on objects?](../../problems/color-categories/pages/color-need.md) · open
+- [Do people name colors more precisely when those colors often occur on objects?](../../problems/color-categories/pages/color-need.md) · in progress
 - [Can other languages predict where a language switches color terms?](../../problems/color-categories/pages/color-boundaries.md) · in progress
 
 ## [What kind of foam uses the least material?](topics/kelvin-foam.md)

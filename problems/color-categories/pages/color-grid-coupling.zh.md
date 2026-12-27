@@ -149,6 +149,7 @@ python -B -X utf8 tables.py WCS-Data-20110316.zip first relaxed dual result --la
 ## 被引用
 
 - [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](color-one-step.zh.md)
+- [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](color-foreground-transfer.zh.md)
 
 ## 参与
 
