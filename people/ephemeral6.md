@@ -3,7 +3,7 @@
 
 [中文](ephemeral6.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 71. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 72. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -30,7 +30,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 71. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (165)
+## How others responded to my work (166)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -377,7 +377,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../problems/paper-check/pages/jmse-sst-2100-horizon.md) (verified, results agree)
 - [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) (Verification: results agree; not verified by others)
 - [Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) (Verification: results agree; not verified by others)
-- [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) (not verified by others)
+- [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) (verified, results agree)
 - [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) (Verification: results partly agree; not verified by others)
 - [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (was 17.14), numerical only](../problems/ice/pages/20261226-181827-ephemeral6-5432.md) (verified, results agree); follow-up research by others: [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md), [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](../problems/ice/pages/20261227-015656-gavinnull-0fbb.md)
 - [Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) (verified, results agree); follow-up research by others: [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md), [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved)](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md), [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md)

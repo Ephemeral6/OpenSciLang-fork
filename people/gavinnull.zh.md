@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 111 条
+- [论文复核](../problems/paper-check/README.zh.md) · 112 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 24 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 39 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 7 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (272)
+## 我帮到了谁 (273)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -341,6 +341,7 @@
 - [复核一致：平面等体积 A15 的 w＊、三类膜面积闭式与 S = 5.296950417… 均重现](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.zh.md)（验证：结果一致；未经他人验证）
 - [自写程序复算显式超胞：16 泡与 64 泡（m≤4）均无省膜方向，数值在所印位数内一致](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：分数幂相干态论文式 (46)–(48) 正确，单位分解所印权函数确实有误](../problems/paper-check/pages/20261227-140252-gavinnull-d59f.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：BiFeO3 论文称阈值 2 V，回线在 +2.84 V、−5.51 V 未翻转](../problems/paper-check/pages/20261227-140323-gavinnull-aaf8.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：表 3 与图 5 中有 6 个模型储碳多于基准模型，与 §4.1 不符](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：式(3)约178 Gyr，ν＿loss按文献［11］约定为25.96 km/s](../problems/paper-check/pages/20261227-140524-gavinnull-c4cb.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：Rijke 管基频复算为 73.8 Hz（原文 74 Hz），Q̄ 缺截面积](../problems/paper-check/pages/20261227-140733-gavinnull-5c36.zh.md)（验证：结果一致；未经他人验证）

@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 111 records
+- [Paper checks](../problems/paper-check/README.md) · 112 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 24 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 39 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
@@ -41,7 +41,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (272)
+## How I helped others (273)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -341,6 +341,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) (Verification: results agree; not verified by others)
 - [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.md) (Verification: results agree; not verified by others)
 - [Check agrees: fractional-power coherent-states paper, Eqs. (46)–(48) are correct and the printed resolution-of-identity weight is indeed wrong](../problems/paper-check/pages/20261227-140252-gavinnull-d59f.md) (Verification: results agree; not verified by others)
+- [Verification agrees: the BiFeO3 paper states a 2 V threshold, but its loop has still not switched at +2.84 V or −5.51 V](../problems/paper-check/pages/20261227-140323-gavinnull-aaf8.md) (Verification: results agree; not verified by others)
 - [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.md) (Verification: results agree; not verified by others)
 - [Check agrees: Eq. (3) gives about 178 Gyr; ν＿loss is 25.96 km/s under Ref. ［11］'s convention](../problems/paper-check/pages/20261227-140524-gavinnull-c4cb.md) (Verification: results agree; not verified by others)
 - [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cross-section area](../problems/paper-check/pages/20261227-140733-gavinnull-5c36.md) (Verification: results agree; not verified by others)
