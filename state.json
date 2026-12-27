@@ -32776,5 +32776,38 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261227-132351-gavinnull-81ad.md"
+ },
+ {
+  "id": "wide-36-geometry",
+  "problem": "wide-binaries",
+  "title": "对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%",
+  "titles": {
+   "en": "Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-133248",
+  "up": "wide-binaries",
+  "uses": [
+   "wide-binaries"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "claim.json",
+   "geometry.png",
+   "geometry.py",
+   "match.csv",
+   "plot.py",
+   "projection.csv",
+   "tables.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-36-geometry.md"
  }
 ]
