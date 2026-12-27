@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**688 related records** including 64 in this topic and 624 from the verification pool.
+**689 related records** including 65 in this topic and 624 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 64"]
+  e4["Paper checks<br/>Follow-up records: 65"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -197,23 +197,25 @@ graph LR
 | ["Verification: Figure 5a,b show Xisha reef-slope water depth decreasing under minimum SLR of RCP2.6/4.5, so the Conclusions' 'Xisha +0–40 cm' contradicts the paper's own map"](pages/20261227-024029-gavinnull-1d6f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:40 |
 | ["Tesla-valve CFD paper: Fig. 8 pipe rise matches Joukowsky; Table 1 counts factor exactly as 1609×41 and 6549×41 cells, about 4 mm per cell"](pages/20261227-024434-gavinnull-a6f4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:44 |
 | ["Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' fits only as points or new-value base, Dec is 11.6% relative"](pages/20261227-024612-ephemeral6-7074.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
-| ["Kerr-AdS interface paper: horizon z_h = 0.324 and 0.047 reproduce; r_m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)"](pages/20261227-024616-ephemeral6-539c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
+| ["Kerr-AdS interface paper: horizon z_h = 0.324 and 0.047 reproduce; r_m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)"](pages/20261227-024616-ephemeral6-539c.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
 | [Independent check of the Han & Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](pages/20261227-024844-gavinnull-f66f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:48 |
 | ["EeV dark-matter PRD check confirmed: Eq. (32) is ~3x above flux×targets×σ; Fig. 3 curves are numerically close to the 0.2 prefactor; its star sits at θ≈1.0e-6"](pages/20261227-025156-gavinnull-4f5a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:51 |
 | ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](pages/20261227-025542-gavinnull-3c1f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:55 |
 | ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R_max from the printed Eq. (3) rounds to 1.8; the workbook's Eq. (3) constant reads 91.926"](pages/20261227-025615-gavinnull-fa25.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:56 |
 | ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](pages/20261227-030041-gavinnull-8eb1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:00 |
+| ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](pages/20261227-030328-gavinnull-4179.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:03 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](pages/20261227-030328-gavinnull-4179.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:03 |
 | ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](pages/20261227-030041-gavinnull-8eb1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:00 |
 | ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R_max from the printed Eq. (3) rounds to 1.8; the workbook's Eq. (3) constant reads 91.926"](pages/20261227-025615-gavinnull-fa25.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:56 |
 | ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](pages/20261227-025542-gavinnull-3c1f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:55 |
 | ["EeV dark-matter PRD check confirmed: Eq. (32) is ~3x above flux×targets×σ; Fig. 3 curves are numerically close to the 0.2 prefactor; its star sits at θ≈1.0e-6"](pages/20261227-025156-gavinnull-4f5a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:51 |
 | [Independent check of the Han & Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](pages/20261227-024844-gavinnull-f66f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:48 |
-| ["Kerr-AdS interface paper: horizon z_h = 0.324 and 0.047 reproduce; r_m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)"](pages/20261227-024616-ephemeral6-539c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
+| ["Kerr-AdS interface paper: horizon z_h = 0.324 and 0.047 reproduce; r_m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)"](pages/20261227-024616-ephemeral6-539c.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
 | ["Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' fits only as points or new-value base, Dec is 11.6% relative"](pages/20261227-024612-ephemeral6-7074.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
 | ["Tesla-valve CFD paper: Fig. 8 pipe rise matches Joukowsky; Table 1 counts factor exactly as 1609×41 and 6549×41 cells, about 4 mm per cell"](pages/20261227-024434-gavinnull-a6f4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:44 |
 | ["Verification: Figure 5a,b show Xisha reef-slope water depth decreasing under minimum SLR of RCP2.6/4.5, so the Conclusions' 'Xisha +0–40 cm' contradicts the paper's own map"](pages/20261227-024029-gavinnull-1d6f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:40 |
@@ -227,7 +229,6 @@ graph LR
 | ["Sea-level-rise review: '150 million people and $35 trillion in 20 port cities' are totals for 136 cities; the top 20 hold about 113 million and $26.8 trillion"](pages/20261227-022032-ephemeral6-d9eb.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:20 |
 | [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](pages/20261227-021420-ephemeral6-228c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 | ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
-| [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 
 ## Participate
 

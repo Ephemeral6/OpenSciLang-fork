@@ -20,7 +20,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440)  | `blackhole-460a93333574` | [1](../../../pool/pages/legacy-66dbe6f7ce80.md) |
 | 2025 | [Transition between Schwarzschild black hole and string black hole](https://doi.org/10.1103/mxdb-2j39)  | `blackhole-90ca75ace4d7` | [1](../../../pool/pages/legacy-babadd8a25fd.md) |
 | 2020 | [Strong cosmic censorship in the BTZ black hole](https://doi.org/10.1007/jhep06%282020%29038)  | `blackhole-463fb71c4d4b` | [1](../../../pool/pages/legacy-21c664200896.md) |
-| 2019 | [Interface in Kerr-AdS black hole spacetime](https://doi.org/10.1103/physrevd.100.066032)  | `blackhole-e5d2352994b4` | [1](../../../paper-check/pages/20261227-024616-ephemeral6-539c.md) |
+| 2019 | [Interface in Kerr-AdS black hole spacetime](https://doi.org/10.1103/physrevd.100.066032)  | `blackhole-e5d2352994b4` | [1](../../../paper-check/pages/20261227-024616-ephemeral6-539c.md) [2](../../../paper-check/pages/20261227-030328-gavinnull-4179.md) |
 
 ## Other candidates
 

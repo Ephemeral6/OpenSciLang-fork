@@ -95,8 +95,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Verification: results agree; not verified by others
 - ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../../../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) · Verification: results agree; not verified by others
 - ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8…](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Verification: results partly agree; not verified by others
 - ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](../../../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.md) · Verification: results agree; not verified by others
 - ["EeV dark-matter PRD check confirmed: Eq. (32) is ～3x above flux×targets×σ; Fig. 3 curves are numerically close to the 0.2 prefactor; its star sits at θ≈1.0e-6"](../../../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.md) · Verification: results agree; not verified by others
-- [Independent check of the Han ＆ Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale a…](../../../problems/paper-check/pages/20261227-024844-gavinnull-f66f.md) · Verification: results agree; not verified by others

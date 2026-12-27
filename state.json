@@ -27643,7 +27643,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -27777,5 +27777,27 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-030041-gavinnull-8eb1.md"
+ },
+ {
+  "id": "20261227-030328-gavinnull-4179",
+  "problem": "paper-check",
+  "title": "Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261227-030328",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-024616-ephemeral6-539c",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "zh_check.py",
+   "zh_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-030328-gavinnull-4179.md"
  }
 ]

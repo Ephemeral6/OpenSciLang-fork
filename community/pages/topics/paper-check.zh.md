@@ -95,8 +95,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../../../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) · 验证：结果一致；未经他人验证
 - [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 验证：部分一致；未经他人验证
 - [复核一致：同一 λ 下 μ＊=0.01 只得 36.0 K；图 6 画约 38 K](../../../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](../../../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.zh.md) · 验证：结果一致；未经他人验证
-- [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../../../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) · 验证：结果一致；未经他人验证
