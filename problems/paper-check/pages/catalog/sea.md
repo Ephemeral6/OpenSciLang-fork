@@ -24,7 +24,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [DSCIM-Coastal v1.1: an open-source modeling platform for global impacts of sea level rise](https://doi.org/10.5194/gmd-16-4331-2023)  | `sea-93842a747f46` | [1](../../../pool/pages/legacy-fbc70d004797.md) |
 | 2023 | [The acceleration of sea-level rise along the coast of the Netherlands started in the 1960s](https://doi.org/10.5194/os-19-991-2023)  | `sea-3fcb4fc4c165` | [1](../../../pool/pages/legacy-dc649a39965f.md) |
 | 2022 | [A newly reconciled dataset for identifying sea level rise and variability in Dublin Bay](https://doi.org/10.5194/os-18-511-2022)  | `sea-516dfcf328d6` | [1](../../../pool/pages/legacy-daa7d863c683.md) |
-| 2022 | [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964)  | `sea-84352bc0c559` | [1](../../../pool/pages/legacy-0234fa1bd666.md) |
 | 2021 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124)  | `sea-05ddfa9d8611` | [1](../../../pool/pages/legacy-fd2316203e34.md) |
 | 2019 | [Simulating barrier island response to sea level rise with the barrier island and inlet environment (BRIE) model v1.0](https://doi.org/10.5194/gmd-12-4013-2019)  | `sea-b0ec741b8608` | [1](../../../pool/pages/legacy-d12837429092.md) |
 | 2019 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019)  | `sea-206035b0cc57` | [1](../../../pool/pages/legacy-024bb96b94fa.md) |
@@ -181,6 +180,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Controls of Submarine Canyons Connected to Shore during the LGM Sea-Level Rise: Examples from Taiwan](https://doi.org/10.3390/jmse10040494)  | `sea-7be3b906d8db` | — |
 | 2022 | [Determining Extreme Still Water Levels for Design and Planning Purposes Incorporating Sea Level Rise: Sydney, Australia](https://doi.org/10.3390/atmos13010095)  | `sea-994ef839ae27` | — |
 | 2022 | [Effects of Sea Level Rise on Land Use and Ecosystem Services in the Liaohe Delta](https://doi.org/10.3390/w14060841)  | `sea-cdcd73682949` | — |
+| 2022 | [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964)  | `sea-84352bc0c559` | [1](../../../pool/pages/legacy-0234fa1bd666.md) |
 | 2022 | [Epoch-Based Height Reference System for Sea Level Rise Impact Assessment on the Coast of Peninsular Malaysia](https://doi.org/10.3390/rs14236179)  | `sea-9291f2858d0f` | — |
 | 2022 | [Importance of non-stationary analysis for assessing extreme sea levels under sea level rise](https://doi.org/10.5194/nhess-22-3663-2022)  | `sea-30dfd698a047` | — |
 | 2022 | [Mitigating effects of sea-level rise on maritime features through the international law-making process in the Law of the Sea](https://doi.org/10.3389/fmars.2022.1072390)  | `sea-07db43a79434` | — |

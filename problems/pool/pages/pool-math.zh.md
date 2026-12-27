@@ -18,7 +18,7 @@
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](legacy-1d46be014109.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
-| [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power seri…](https://doi.org/10.3389/fphy.2023.1229142) | [球形扩散模型的外推边界与表 5 的数值核对](legacy-f3f16658bb67.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power seri…](https://doi.org/10.3389/fphy.2023.1229142) | [球形扩散模型的外推边界与表 5 的数值核对](legacy-f3f16658bb67.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Acoustic Waves in Piezoelectric Layered Structure for Selective Detection of Liquid Viscosity](https://doi.org/10.3390/s23177329) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](legacy-6a6e2e92988d.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensiona…](https://doi.org/10.3390/math14173124) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](legacy-ffbd2121f048.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](legacy-d6cc05efe486.zh.md) | 反例 | 未经他人验证 | GavinNull |
@@ -74,6 +74,7 @@
 | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:29 |
 | [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](20261226-173413-ephemeral6-83f5.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:34 |
 | [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](20261226-180043-ephemeral6-688a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:00 |
+| [复核一致：按 a+2D 规则球的外推半径应为 6.7439 cm，表 5 印 6.9138](20261227-015503-ephemeral6-0888.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 
 ## 参与
 

@@ -19,7 +19,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 | [Heat equation](heat.md) | 53 | 6 | [6](heat.md#pending) |
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [4](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [5](maxwell.md#pending) |
-| [Diffusion](diffusion.md) | 192 | 8 | [6](diffusion.md#pending) |
+| [Diffusion](diffusion.md) | 192 | 8 | [5](diffusion.md#pending) |
 | [Acoustics](acoustic.md) | 160 | 11 | [8](acoustic.md#pending) |
 
 ## Fluid mechanics
@@ -43,7 +43,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 | [Dark matter](dark.md) | 286 | 5 | [4](dark.md#pending) |
 | [Galaxy formation](galaxy.md) | 63 | 3 | [3](galaxy.md#pending) |
 | [Exoplanets](exoplanet.md) | 164 | 10 | [8](exoplanet.md#pending) |
-| [Pulsars](pulsar.md) | 227 | 6 | [4](pulsar.md#pending) |
+| [Pulsars](pulsar.md) | 227 | 6 | [3](pulsar.md#pending) |
 | [Gravitational lensing](lensing.md) | 79 | 6 | [5](lensing.md#pending) |
 | [Solar wind](solar.md) | 286 | 17 | [15](solar.md#pending) |
 | [Stellar evolution](stellar.md) | 35 | 3 | [2](stellar.md#pending) |
@@ -74,7 +74,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 |---|---:|---:|---:|
 | [Perovskite photovoltaics](perovskite.md) | 286 | 4 | [2](perovskite.md#pending) |
 | [Thermoelectric transport](thermoelectric.md) | 286 | 7 | [7](thermoelectric.md#pending) |
-| [Wind turbines](turbine.md) | 285 | 18 | [17](turbine.md#pending) |
+| [Wind turbines](turbine.md) | 285 | 18 | [16](turbine.md#pending) |
 | [Photovoltaics](photovoltaic.md) | 285 | 6 | [4](photovoltaic.md#pending) |
 | [Lithium-ion batteries](battery.md) | 268 | 4 | [3](battery.md#pending) |
 | [Heat storage](storage.md) | 285 | 5 | [4](storage.md#pending) |
@@ -83,11 +83,11 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Sea level](sea.md) | 286 | 17 | [14](sea.md#pending) |
+| [Sea level](sea.md) | 286 | 17 | [13](sea.md#pending) |
 | [Glaciers](glacier.md) | 286 | 37 | [29](glacier.md#pending) |
 | [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
 | [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |
-| [Evapotranspiration](evap.md) | 286 | 24 | [19](evap.md#pending) |
+| [Evapotranspiration](evap.md) | 286 | 24 | [18](evap.md#pending) |
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [20](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
 | [Sea surface temperature](ocean.md) | 285 | 16 | [12](ocean.md#pending) |

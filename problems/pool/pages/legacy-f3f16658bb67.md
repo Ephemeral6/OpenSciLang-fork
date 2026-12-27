@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · GavinNull · 12-24 01:26 UTC
+**verified, results agree** · GavinNull · 12-24 01:26 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/diffusion-9c1c38bf4841/sphere-extrapolated-radius.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 球形扩散模型的外推�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f3f16658bb67/original.json), 6 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: by the a+2D rule the EBC sphere radius is 6.7439 cm, not the printed 6.9138; the other Table 5 entries, Table 7 and the 6.082547 cm transport radius reproduce](20261227-015503-ephemeral6-0888.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 
 ## Participate
 

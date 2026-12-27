@@ -16,7 +16,6 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2023 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034)  | `diffusion-613d92747a35` | [1](../../../pool/pages/legacy-1d46be014109.zh.md) |
-| 2023 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power series](https://doi.org/10.3389/fphy.2023.1229142)  | `diffusion-9c1c38bf4841` | [1](../../../pool/pages/legacy-f3f16658bb67.zh.md) |
 | 2023 | [The Secular Dressed Diffusion Equation](https://doi.org/10.3390/universe9020068)  | `diffusion-e5246c84eded` | [1](../../../pool/pages/legacy-b807995432ec.zh.md) |
 | 2021 | [Sixth-Order Combined Compact Finite Difference Scheme for the Numerical Solution of One-Dimensional Advection-Diffusion Equation with Variable Parameters](https://doi.org/10.3390/math9091027)  | `diffusion-68954c70efe8` | [1](../../../pool/pages/legacy-046f9274568e.zh.md) |
 | 2019 | [Homotopy Perturbation ρ-Laplace Transform Method and Its Application to the Fractional Diffusion Equation and the Fractional Diffusion-Reaction Equation](https://doi.org/10.3390/fractalfract3020014)  | `diffusion-757d6be3f8de` | [1](../../../pool/pages/legacy-b85e435c9f43.zh.md) |
@@ -107,6 +106,7 @@
 | 2023 | [A General Single-Node Second-Order Dirichlet Boundary Condition for the Convection–Diffusion Equation Based on the Lattice Boltzmann Method](https://doi.org/10.3390/sym15020265)  | `diffusion-722f4f8c7111` | — |
 | 2023 | [A Preconditioner for Galerkin–Legendre Spectral All-at-Once System from Time-Space Fractional Diffusion Equation](https://doi.org/10.3390/sym15122144)  | `diffusion-8ce4c49d0fd8` | — |
 | 2023 | [A Second-Order Accurate Numerical Approximation for a Two-Sided Space-Fractional Diffusion Equation](https://doi.org/10.3390/math11081838)  | `diffusion-0e107dd8531b` | — |
+| 2023 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power series](https://doi.org/10.3389/fphy.2023.1229142)  | `diffusion-9c1c38bf4841` | [1](../../../pool/pages/legacy-f3f16658bb67.zh.md) |
 | 2023 | [An Algorithm for Construction of the Asymptotic Approximation of a Stable Stationary Solution to a Diffusion Equation System with a Discontinuous Source Function](https://doi.org/10.3390/a16080359)  | `diffusion-79d0712e8053` | — |
 | 2023 | [An Implicit Numerical Method for the Riemann–Liouville Distributed-Order Space Fractional Diffusion Equation](https://doi.org/10.3390/fractalfract7050382)  | `diffusion-2d1326fc0118` | — |
 | 2023 | [An Improved Acoustic Diffusion Equation Model for Long-Channel Underground Spaces](https://doi.org/10.3390/s23187738)  | `diffusion-663e8b1a255e` | — |

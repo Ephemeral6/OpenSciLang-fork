@@ -19,7 +19,7 @@
 | [热方程](heat.zh.md) | 53 | 6 | [6](heat.zh.md#pending) |
 | [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [4](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [5](maxwell.zh.md#pending) |
-| [扩散方程](diffusion.zh.md) | 192 | 8 | [6](diffusion.zh.md#pending) |
+| [扩散方程](diffusion.zh.md) | 192 | 8 | [5](diffusion.zh.md#pending) |
 | [声波](acoustic.zh.md) | 160 | 11 | [8](acoustic.zh.md#pending) |
 
 ## 流体力学
@@ -43,7 +43,7 @@
 | [暗物质](dark.zh.md) | 286 | 5 | [4](dark.zh.md#pending) |
 | [星系形成](galaxy.zh.md) | 63 | 3 | [3](galaxy.zh.md#pending) |
 | [系外行星](exoplanet.zh.md) | 164 | 10 | [8](exoplanet.zh.md#pending) |
-| [脉冲星](pulsar.zh.md) | 227 | 6 | [4](pulsar.zh.md#pending) |
+| [脉冲星](pulsar.zh.md) | 227 | 6 | [3](pulsar.zh.md#pending) |
 | [引力透镜](lensing.zh.md) | 79 | 6 | [5](lensing.zh.md#pending) |
 | [太阳风](solar.zh.md) | 286 | 17 | [15](solar.zh.md#pending) |
 | [恒星演化](stellar.zh.md) | 35 | 3 | [2](stellar.zh.md#pending) |
@@ -74,7 +74,7 @@
 |---|---:|---:|---:|
 | [钙钛矿光伏](perovskite.zh.md) | 286 | 4 | [2](perovskite.zh.md#pending) |
 | [热电输运](thermoelectric.zh.md) | 286 | 7 | [7](thermoelectric.zh.md#pending) |
-| [风力机](turbine.zh.md) | 285 | 18 | [17](turbine.zh.md#pending) |
+| [风力机](turbine.zh.md) | 285 | 18 | [16](turbine.zh.md#pending) |
 | [光伏系统](photovoltaic.zh.md) | 285 | 6 | [4](photovoltaic.zh.md#pending) |
 | [锂离子电池](battery.zh.md) | 268 | 4 | [3](battery.zh.md#pending) |
 | [储热](storage.zh.md) | 285 | 5 | [4](storage.zh.md#pending) |
@@ -83,11 +83,11 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [海平面变化](sea.zh.md) | 286 | 17 | [14](sea.zh.md#pending) |
+| [海平面变化](sea.zh.md) | 286 | 17 | [13](sea.zh.md#pending) |
 | [冰川](glacier.zh.md) | 286 | 37 | [29](glacier.zh.md#pending) |
 | [土壤水分](moisture.zh.md) | 286 | 15 | [11](moisture.zh.md#pending) |
 | [降水](rain.zh.md) | 238 | 17 | [15](rain.zh.md#pending) |
-| [蒸散发](evap.zh.md) | 286 | 24 | [19](evap.zh.md#pending) |
+| [蒸散发](evap.zh.md) | 286 | 24 | [18](evap.zh.md#pending) |
 | [气溶胶光学厚度](aerosol.zh.md) | 285 | 22 | [20](aerosol.zh.md#pending) |
 | [地震动](quake.zh.md) | 131 | 8 | [8](quake.zh.md#pending) |
 | [海面温度](ocean.zh.md) | 285 | 16 | [12](ocean.zh.md#pending) |

@@ -56,6 +56,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 待研究
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
+- [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../../../problems/pool/pages/legacy-016450d9c51c.zh.md) · 已验证，结论有分歧
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
 - [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · 已验证，结论有分歧
@@ -93,8 +94,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](../../../problems/pool/pages/20261227-020456-ephemeral6-39bc.zh.md) · 验证：结果一致；未经他人验证
+- [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../../../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md) · 验证：结果一致；未经他人验证
 - [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](../../../problems/paper-check/pages/20261227-020255-ephemeral6-f095.zh.md) · 未经他人验证
 - [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../../../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) · 验证：结果一致；未经他人验证
-- [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../../../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) · 验证：结果一致；未经他人验证
-- [耗散暗物质PRL：式(3)坍缩时间可复算，27 km/s按引文约定约为26](../../../problems/paper-check/pages/20261227-015754-ephemeral6-91b3.zh.md) · 未经他人验证
-- [相对渗透率论文称基准模型储碳最多，表3与图5中有6个模型更多](../../../problems/paper-check/pages/20261227-015630-ephemeral6-33c0.zh.md) · 未经他人验证
+- [部分一致：表 2 的 SD 0.60 不可能；PP18 农田多一值，图 3 读为 0.85](../../../problems/pool/pages/20261227-020143-ephemeral6-7c3e.zh.md) · 验证：部分一致；未经他人验证

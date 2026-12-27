@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (181)
+## 别人如何回应我的工作 (183)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) | 验证 (结果一致) | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：J1947 的 X 射线光度比 5.4 kpc 换算低 2.68 倍，γ 行无误](../problems/pool/pages/20261227-015943-ephemeral6-64ee.zh.md) | 验证 (结果一致) | [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) | 验证 (结果一致) | [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md) | 验证 (结果一致) | [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重算一致：IGCC 2024 的 1.24、1.52 °C 可复现，0.31 靠先舍入](../problems/paper-check/pages/20261227-015515-ephemeral6-0e81.zh.md) | 验证 (结果一致) | [四个格点数据集重算：IGCC 2024 的 1.24 °C 和 1.52 °C 可复现](../problems/paper-check/pages/20261226-140047-gavinnull-5ff9.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md) | 验证 (结果一致) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md) |
 
 ## 我帮到了谁 (124)
 
@@ -115,11 +115,11 @@
 - [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md)（未经他人验证）
 - [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md)（未经他人验证）
 - [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md)（未经他人验证）
-- [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md)（未经他人验证）
+- [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md)（已验证，结果一致）
 - [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md)（已验证，结果一致）
 - [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md)（已验证，结论有分歧）
 - [复核 300 K 下的热电优值最优角度与组分](../problems/pool/pages/legacy-49fde05b6cc1.zh.md)（未经他人验证）
-- [球形扩散模型的外推边界与表 5 的数值核对](../problems/pool/pages/legacy-f3f16658bb67.zh.md)（未经他人验证）
+- [球形扩散模型的外推边界与表 5 的数值核对](../problems/pool/pages/legacy-f3f16658bb67.zh.md)（已验证，结果一致）
 - [刚度、阻尼和质量能否还原单自由度系统参数](../problems/pool/pages/legacy-472b0f77a43a.zh.md)（未经他人验证）
 - [由五处晶格常数复核晶体中的空间变化](../problems/pool/pages/legacy-bdbcf12dc24e.zh.md)（未经他人验证）
 - [从额定点与空载点重建风机模型图 9 的黑线](../problems/pool/pages/legacy-aa414a0469e8.zh.md)（未经他人验证）

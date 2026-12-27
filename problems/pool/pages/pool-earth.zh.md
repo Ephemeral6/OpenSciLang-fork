@@ -61,7 +61,7 @@
 | [ENSO Influence on Rainy Season Precipitation over the Yangtze River Basin](https://doi.org/10.3390/w9070469) | [14 个暖事件年中两片海区的温度距平差随季节改变](legacy-de0b707e0ac0.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [EURO-SUPREME: sub-daily precipitation extremes in the EURO-CORDEX ensemble](https://doi.org/10.5194/essd-17-6747-2025) | [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](legacy-1d31852d6324.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Effect of Biomimetic Surface Geometry, Soil Texture, and Soil Moisture Content on the Drag Force of Soil-Touching Parts](https://doi.org/10.3390/app11198927) | [圆盘名义覆盖率由 45% 增至 60% 时，低穹顶高径比组的平均阻力增加 2/5 牛顿](legacy-145fd3efeb5e.zh.md) | 反例 | 未经他人验证 | UknownPerson |
-| [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964) | [同样是区域平均海平面升高 0.33 米，非均匀情景比均匀情景经 S4 断面流入杭州湾的功率少 15.5 MW，合计五个断面的净输入却多 17.0 MW](legacy-0234fa1bd666.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964) | [同样是区域平均海平面升高 0.33 米，非均匀情景比均匀情景经 S4 断面流入杭州湾的功率少 15.5 MW，合计五个断面的净输入却多 17.0 MW](legacy-0234fa1bd666.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Effects of Strong Ground Motion with Identical Response Spectra and Different Duration on Pile Support Mechanism and Se…](https://doi.org/10.3390/app112311152) | [时间窗和指标定义固定时，整条加速度记录等比例缩放无法解释两种地震时长的变化](legacy-1678f8c240b7.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Estimating ground motion intensities using simulation-based estimates of local crustal seismic response](https://doi.org/10.5194/nhess-24-3519-2024) | [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](legacy-286fa6e394dd.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Estimation of aerosol and cloud radiative heating rate in the tropical stratosphere using a radiative kernel method](https://doi.org/10.5194/gmd-18-2569-2025) | [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](legacy-d439d36c7cf4.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -147,7 +147,7 @@
 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022) | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](legacy-71e3eaaafc0d.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023) | [海气通量表与气候平均值的核对](legacy-6fca9b24ab07.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Retrieval of aerosol composition from spectral aerosol optical depth and optical properties using a machine learning ap…](https://doi.org/10.5194/amt-19-421-2026) | [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](legacy-f02fc958872a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Reviews and syntheses: Eddy covariance-based evapotranspiration partitioning](https://doi.org/10.5194/bg-23-5313-2026) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](legacy-016450d9c51c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Reviews and syntheses: Eddy covariance-based evapotranspiration partitioning](https://doi.org/10.5194/bg-23-5313-2026) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](legacy-016450d9c51c.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [SMPD: a soil moisture-based precipitation downscaling method for high-resolution daily satellite precipitation estimati…](https://doi.org/10.5194/hess-27-169-2023) | [核对 SMPD 的降雨方程与临界成功指数](legacy-84e917684c7a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Satellite-based estimation of high-altitude ice cloud radiative forcing derived through a Rapid Contrail-RF Estimation …](https://doi.org/10.5194/amt-19-437-2026) | [航迹云辐射强迫查找表与卫星短波通量统计核查](legacy-08fb11ace353.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Satellite-based near-real-time global daily terrestrial evapotranspiration estimates](https://doi.org/10.5194/essd-16-3993-2024) | [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](legacy-fa3ccb95e01c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -232,6 +232,8 @@
 | [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](bowdoin-timing.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
 | [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](20261226-184131-ephemeral6-fe82.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
 | [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](20261227-015052-ephemeral6-0d8c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
+| [部分一致：表 2 的 SD 0.60 不可能；PP18 农田多一值，图 3 读为 0.85](20261227-020143-ephemeral6-7c3e.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
+| [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](20261227-020456-ephemeral6-39bc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:04 |
 
 ## 参与
 

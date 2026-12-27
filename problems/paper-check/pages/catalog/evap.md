@@ -18,7 +18,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [A novel classifier-guided ensemble framework for global terrestrial evapotranspiration estimates](https://doi.org/10.5194/hess-30-3283-2026)  | `evap-2ebc2594e9ca` | [1](../../../pool/pages/legacy-f151787dece9.md) |
 | 2026 | [Agreement, opposition, and dataset influence in global evapotranspiration trends](https://doi.org/10.5194/essd-18-8989-2026)  | `evap-ef15bb74c35e` | [1](../../../pool/pages/legacy-763f2650e6f1.md) |
 | 2026 | [Assessing deficiencies in remotely sensed actual evapotranspiration (AET): introducing AET signatures](https://doi.org/10.5194/hess-30-4057-2026)  | `evap-e2f05f7d39a9` | [1](../../../pool/pages/legacy-d1bd74829857.md) |
-| 2026 | [Reviews and syntheses: Eddy covariance-based evapotranspiration partitioning](https://doi.org/10.5194/bg-23-5313-2026)  | `evap-99805f07deee` | [1](../../../pool/pages/legacy-016450d9c51c.md) |
 | 2026 | [Towards a global actual evapotranspiration product for the Copernicus Land Monitoring Service](https://doi.org/10.5194/hess-30-5593-2026)  | `evap-0c4da0fcd8f7` | [1](../../../pool/pages/legacy-8ba7c56ca43d.md) |
 | 2026 | [Tracking crop evapotranspiration and water stress across seasons using multi-sensor UAV observations](https://doi.org/10.5194/bg-23-7253-2026)  | `evap-7d3a683e050e` | [1](../../../pool/pages/legacy-8d39a9a736ca.md) |
 | 2026 | [Triple collocation validates CONUS-wide evapotranspiration inferred from atmospheric conditions](https://doi.org/10.5194/hess-30-2417-2026)  | `evap-111c2c95f571` | [1](../../../pool/pages/legacy-c250a0755591.md) |
@@ -58,6 +57,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Machine Learning-Based Estimation of Daily Reference Evapotranspiration in Vojvodina, Serbia](https://doi.org/10.3390/earth7030088)  | `evap-8d49cf9e07b1` | — |
 | 2026 | [Modeling Sugar Cane Evapotranspiration Using UAV Thermal and Multispectral Images in Northeast Brazil](https://doi.org/10.3390/agriengineering8040149)  | `evap-85fa2836475d` | — |
 | 2026 | [Observed sensitivity of evapotranspiration to tropical tree cover change](https://doi.org/10.1088/1748-9326/ae3faf)  | `evap-dd6857512418` | — |
+| 2026 | [Reviews and syntheses: Eddy covariance-based evapotranspiration partitioning](https://doi.org/10.5194/bg-23-5313-2026)  | `evap-99805f07deee` | [1](../../../pool/pages/legacy-016450d9c51c.md) |
 | 2026 | [Systematic overestimation of evapotranspiration over irrigated areas by an offline land surface model](https://doi.org/10.5194/hess-30-5117-2026)  | `evap-a9333387ee2c` | — |
 | 2026 | [The influence of vapor pressure deficit changes on global terrestrial evapotranspiration](https://doi.org/10.5194/hess-30-6249-2026)  | `evap-6f8ad33af2fc` | — |
 | 2026 | [The role of evapotranspiration in green roofs: a review of modelling approaches](https://doi.org/10.3389/fenvs.2026.1914024)  | `evap-fa857a406c40` | — |

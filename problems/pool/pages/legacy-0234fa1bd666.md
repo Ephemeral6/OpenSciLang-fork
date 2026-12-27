@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · UknownPerson · 12-20 03:00 UTC
+**verified, results agree** · UknownPerson · 12-20 03:00 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sea-84352bc0c559/boundary-fluxes.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 同样是区域平均海平�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-0234fa1bd666/original.json), 9 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow but 17.0 MW more net input](20261227-020456-ephemeral6-39bc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:04 |
 
 ## Participate
 

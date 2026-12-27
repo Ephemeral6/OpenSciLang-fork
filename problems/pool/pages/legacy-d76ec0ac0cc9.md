@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:33 UTC
+**verified, results agree** · Monkeypox966 · 12-19 18:33 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbine-b36098664f95/betz-momentum-wake-and-shape-factor-audit.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 代入式（14）后，平均
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d76ec0ac0cc9/original.json), 47 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, β＜1 contradicts Eq. (8), and the 3.5% bound holds](20261227-020422-ephemeral6-8be5.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:04 |
 
 ## Participate
 

@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 385 · **Contributing accounts** 4 · **Imports excluded** 599
+**Records in sample** 390 · **Contributing accounts** 4 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 156 / 385 · **Chosen by AI** 229 / 385
+**Chosen by the user** 156 / 390 · **Chosen by AI** 234 / 390
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,23 +19,23 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 62 / 385 | 4 |
-| Direct citation | 113 / 385 | 4 |
-| Valid cross-account check | 192 / 385 | 91 |
-| Checks disagreeing with the original result | 22 / 192 | 15 |
+| Direct follow-up | 62 / 390 | 4 |
+| Direct citation | 113 / 390 | 4 |
+| Valid cross-account check | 197 / 390 | 96 |
+| Checks disagreeing with the original result | 23 / 197 | 16 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 192 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 197 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity](../../problems/pool/pages/legacy-1a3be4525251.md)
-- Check · results partly agree · [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not…](../../problems/pool/pages/20261226-181357-ephemeral6-48cb.md)
+- Original · [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../problems/pool/pages/legacy-016450d9c51c.md)
+- Check · results partly agree · [Partly agrees: Table 2's SD 0.60 is impossible and PP18 cropland has an extra value, but Fig. 3 shows it as 0…](../../problems/pool/pages/20261227-020143-ephemeral6-7c3e.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

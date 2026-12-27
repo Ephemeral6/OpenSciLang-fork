@@ -26,7 +26,6 @@
 | 2021 | [Numerical Modelling of a Floating Wind Turbine Semi-Submersible Platform](https://doi.org/10.3390/app112311270)  | `turbine-8cb04dae93de` | [1](../../../pool/pages/legacy-36c413df6958.zh.md) |
 | 2021 | [Wind turbine load validation in wakes using wind field reconstruction techniques and nacelle lidar wind retrievals](https://doi.org/10.5194/wes-6-841-2021)  | `turbine-ae551b7f523b` | [1](../../../pool/pages/legacy-ba1e05fc9bf2.zh.md) |
 | 2021 | [Wind Turbine Tower Deformation Measurement Using Terrestrial Laser Scanning on a 3.4 MW Wind Turbine](https://doi.org/10.3390/en14113255)  | `turbine-c35a17ea6621` | [1](../../../pool/pages/legacy-36f4513e650a.zh.md) |
-| 2020 | [Wind Turbine Performance in Very Large Wind Farms: Betz Analysis Revisited](https://doi.org/10.3390/en13051078)  | `turbine-b36098664f95` | [1](../../../pool/pages/legacy-d76ec0ac0cc9.zh.md) |
 | 2019 | [Manufacturing of Advanced Composite Wind Turbine Blades for Counter Rotating Vertical Wind Turbine](https://doi.org/10.37358/mp.20.2.5350)  | `turbine-fbc828604bd3` | [1](../../../pool/pages/legacy-96c790ebebd3.zh.md) |
 | 2019 | [Wake Effect of a Horizontal Axis Wind Turbine on the Performance of a Downstream Turbine](https://doi.org/10.3390/en12122395)  | `turbine-395ba838a551` | [1](../../../pool/pages/legacy-71a28fa40767.zh.md) |
 | 2018 | [Interannual variability of wind climates and wind turbine annual energy production](https://doi.org/10.5194/wes-3-651-2018)  | `turbine-fd757ad43aa5` | [1](../../../pool/pages/legacy-37798b870a64.zh.md) |
@@ -249,6 +248,7 @@
 | 2020 | [Three-Dimensional Wind Field Construction and Wind Turbine Siting in an Urban Environment](https://doi.org/10.3390/fluids5030137)  | `turbine-647d7c0af25b` | — |
 | 2020 | [Video-Tachometer Methodology for Wind Turbine Rotor Speed Measurement](https://doi.org/10.3390/s20247314)  | `turbine-2040d29d1ee4` | — |
 | 2020 | [Wind Turbine Anomaly Detection Based on SCADA Data Mining](https://doi.org/10.3390/electronics9050751)  | `turbine-0f093a283a80` | — |
+| 2020 | [Wind Turbine Performance in Very Large Wind Farms: Betz Analysis Revisited](https://doi.org/10.3390/en13051078)  | `turbine-b36098664f95` | [1](../../../pool/pages/legacy-d76ec0ac0cc9.zh.md) |
 | 2020 | [“Fast Track” Analysis of Small Wind Turbine Blade Performance](https://doi.org/10.3390/en13215767)  | `turbine-f90ca9de726c` | — |
 | 2019 | [A Review on the Meandering of Wind Turbine Wakes](https://doi.org/10.3390/en12244725)  | `turbine-e053da6989ab` | — |
 | 2019 | [Acoustic Emissions from Wind Turbine Blades](https://doi.org/10.5028/jatm.v11.1071)  | `turbine-d1ed34528814` | — |

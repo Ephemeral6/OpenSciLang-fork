@@ -56,6 +56,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the …](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
 - ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
+- [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
 - [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../../problems/pool/pages/legacy-be0220429f34.md) · verified, conclusions differ
 - [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../../problems/pool/pages/legacy-71e3eaaafc0d.md) · verified, conclusions differ
@@ -93,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow but 17.0 MW more net input](../../../problems/pool/pages/20261227-020456-ephemeral6-39bc.md) · Verification: results agree; not verified by others
+- [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, β＜1 contradicts Eq. (8), and the 3.5% bound holds](../../../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) · Verification: results agree; not verified by others
 - [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](../../../problems/paper-check/pages/20261227-020255-ephemeral6-f095.md) · not verified by others
 - ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f＿BW threshold on the printed ratio column reproduce…](../../../problems/paper-check/pages/20261227-020155-ephemeral6-d937.md) · Verification: results agree; not verified by others
-- ["Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, not 1228.79 N; width and thickness averages are also inconsistent"](../../../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.md) · Verification: results agree; not verified by others
-- [Dissipative dark matter PRL - Eq. (3) collapse times reproduce; the 27 km/s threshold is 26 km/s under the cited paper's convention](../../../problems/paper-check/pages/20261227-015754-ephemeral6-91b3.md) · not verified by others
-- [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, but in Table 3 and Figure 5 six cases store more](../../../problems/paper-check/pages/20261227-015630-ephemeral6-33c0.md) · not verified by others
+- [Partly agrees: Table 2's SD 0.60 is impossible and PP18 cropland has an extra value, but Fig. 3 shows it as 0.85](../../../problems/pool/pages/20261227-020143-ephemeral6-7c3e.md) · Verification: results partly agree; not verified by others

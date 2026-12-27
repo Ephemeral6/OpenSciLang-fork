@@ -18,7 +18,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Observations of Crab Pulsar Giant Pulses with the Murriyang Ultra-Wideband Low-Frequency (UWL) Receiver](https://doi.org/10.3390/universe12070209)  | `pulsar-310fb1461e77` | [1](../../../paper-check/pages/20261226-084343-gavinnull-74bb.md) [2](../../../paper-check/pages/20261227-020155-ephemeral6-d937.md) [3](../../../paper-check/pages/crab-pulses-swapped-columns.md) |
 | 2026 | [Revisiting wideband pulsar timing measurements](https://doi.org/10.1093/mnras/stag444)  | `pulsar-225330b9e0b0` | [1](../../../pool/pages/legacy-a65ae5aa799c.md) |
 | 2025 | [Polarized Multiwavelength Emission from Pulsar Wind—Accretion Disk Interaction in a Transitional Millisecond Pulsar](https://doi.org/10.3847/2041-8213/add7d2)  | `pulsar-a3972f4a25b1` | [1](../../../pool/pages/legacy-f0af94331486.md) |
-| 2025 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897)  | `pulsar-79e9e045961b` | [1](../../../pool/pages/legacy-c2b674968557.md) |
 
 ## Other candidates
 
@@ -162,6 +161,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Plasma-astrophysical Mechanism as a Probe to Unravel the Nature of Polarized Pulsar Radio Emission](https://doi.org/10.3847/1538-4357/ae0990)  | `pulsar-95cde1c9ac40` | — |
 | 2025 | [Prediction of Radio-quiet Gamma-Ray Pulsar Distances Using the Fundamental Plane Relation](https://doi.org/10.3847/1538-4357/adc914)  | `pulsar-d6b165d9eba6` | — |
 | 2025 | [Probing the Accreting Millisecond X-Ray Pulsar SAX J1808.4–3658 Using the Evolution of Its Spectral and Aperiodic Timing Properties](https://doi.org/10.3847/1538-4357/ae0677)  | `pulsar-887b5904ba1b` | — |
+| 2025 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897)  | `pulsar-79e9e045961b` | [1](../../../pool/pages/legacy-c2b674968557.md) |
 | 2025 | [Pulsar Coherent Radio Emission from Solitons: Average Emission Properties](https://doi.org/10.3847/1538-4357/adce7a)  | `pulsar-e74cf8234c2b` | — |
 | 2025 | [Pulsar timing array sensitivity to anisotropies in the gravitational wave background](https://doi.org/10.1103/physrevd.111.083039)  | `pulsar-f93167f6fbfc` | — |
 | 2025 | [Pulsar timing arrays-challenges, and current status](https://doi.org/10.1088/1361-6382/ae19c2)  | `pulsar-34dc1d6573a0` | — |
