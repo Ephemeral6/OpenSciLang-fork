@@ -1,0 +1,25 @@
+stationarity in vertex coordinates: 132 equations, 62 unknowns, rank 62, max |residual| 8.6e-73
+  A03 = 0.013261710416063697329
+  A12 = -0.0043787220156246043446
+  A14 = 0.034909572946206460998
+  B01 = -0.027152994126006276578
+  B03 = -0.037349910808296535275
+  B04 = -0.14000858421411843633
+  pD = -0.94418297108841941451
+  pT = -0.86237243569579452455
+rho=0 h=2 ring=False g=0.020 cell D: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.046771 +/- 3.50e-7]; float min eig 0.006617
+rho=0 h=2 ring=False g=0.020 cell T: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.037619 +/- 2.49e-7]; float min eig 0.002467
+rho=0.025 h=2 ring=False g=0.012 cell D: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.021698 +/- 3.47e-7]; float min eig 0.002440
+rho=0.025 h=2 ring=False g=0.012 cell T: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.015677 +/- 1.84e-7]; float min eig 0.000457
+rho=0.05 h=2 ring=False g=0.002 cell D: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.0020057 +/- 2.27e-8]; float min eig 0.000283
+rho=0.05 h=2 ring=False g=0.002 cell T: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.0033180 +/- 4.79e-8]; float min eig 0.000350
+rho=0.05 h=1 ring=False g=0.0025 cell D: M,mu bounds ok; interval LDL POSITIVE; min pivot [7.4558e-5 +/- 3.05e-10]; float min eig 0.000008
+rho=0.05 h=1 ring=False g=0.0025 cell T: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.0018897 +/- 6.71e-9]; float min eig 0.000150
+rho=0.05 h=1 ring=True g=0.003 cell D: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.00016071 +/- 7.21e-10]; float min eig 0.000021
+rho=0.05 h=1 ring=True g=0.003 cell T: M,mu bounds ok; interval LDL POSITIVE; min pivot [0.0013068 +/- 4.90e-8]; float min eig 0.000055
+control g=0.0032 cell D: LDL FAILED; float min eig -0.000179
+control g=0.0032 cell T: LDL FAILED; float min eig -0.000145
+control rho=0.06 cell D: LDL FAILED; float min eig -0.008129
+control rho=0.06 cell T: LDL FAILED; float min eig -0.006848
+control B0314 902->800 cell T: LDL FAILED; float min eig -0.001285
+total 7s

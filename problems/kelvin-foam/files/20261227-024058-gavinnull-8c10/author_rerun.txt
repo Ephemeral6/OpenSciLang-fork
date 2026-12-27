@@ -1,0 +1,140 @@
+$ python3 -EBS a15.py
+D vertices/edges/faces 20 30 12 V 8
+T vertices/edges/faces 24 36 14 V 8
+S 5.296950417263704482241053484290277567687 power gap 1.920631600841014
+a15: 0.16s
+
+$ python3 -EBS certificate.py
+D vertices/edges/faces 20 30 12 V 8
+T vertices/edges/faces 24 36 14 V 8
+S 5.296950417263704482241053484290277567687 power gap 1.920631600841014
+Stationarity: rank 13, 132 x 3 exact identities
+  pD -0.944182971089
+  pT -0.862372435696
+  A03 0.013261710416
+  A12 -0.004378722016
+  A14 0.034909572946
+  B01 -0.027152994127
+  B03 -0.037349910809
+  B04 -0.140008584215
+  D0.4 0.009725969915
+  T0.0 0.112268959657
+  T1.6 0.420228166779
+  T1.0 0.270665863516
+  T3.12 -0.035331567079
+D tangent +0.020: 60 pivots, all >= 4677065 * 1e-8
+D r=0.025 +0.012: 60 pivots, all >= 2169765 * 1e-8
+D r=0.050 +0.002: 60 pivots, all >= 200567 * 1e-8
+D r=0.050 volume +0.0025: 60 pivots, all >= 7455 * 1e-8
+D r=0.050 volume+cycle +0.003: 60 pivots, all >= 16070 * 1e-8
+T tangent +0.020: 72 pivots, all >= 3761924 * 1e-8
+T r=0.025 +0.012: 72 pivots, all >= 1567681 * 1e-8
+T r=0.050 +0.002: 72 pivots, all >= 331804 * 1e-8
+T r=0.050 volume +0.0025: 72 pivots, all >= 188969 * 1e-8
+T r=0.050 volume+cycle +0.003: 72 pivots, all >= 130684 * 1e-8
+certificate: 5.72s
+
+$ python3 -EBS linear.py
+D rescaled half-area derivative -0.019719648110
+T rescaled half-area derivative -0.137412766079
+78 stationarity rows, rank 8 pivots ['pD', 'pT', 'A01', 'A02', 'A03', 'A04', 'B01', 'B03']
+D norm2 172.6541633604 weight 0.072250133836 A12 A14 B13 0.289236426 -1.374921034 0.000000000 constant 0.103218832
+T norm2 69.5604902231 weight 0.722903526278 A12 A14 B13 -0.200790844 0.301152887 0.017013370 constant -0.024514024
+D norm2 270.5636904132 weight 0.101459213001 A12 A14 B13 1.525423728 -1.258474577 0.000000000 constant 0.099747748
+T norm2 69.7366142105 weight 0.103387126883 A12 A14 B13 -0.295135902 0.090123254 -0.118960902 constant -0.009881927
+All 22 unknown columns vanish exactly.
+-0.001165035203926420 < weighted Taylor coefficient < -0.001165035203926419
+linear: 1.53s
+
+$ python3 -EBS defects.py
+A-face constant 0.004559095394941 S0 5.296950417263704
+Absolute corrected transfer caps A, B, H 79229/5000000 111769/6250000 0
+Directed joins cancelling, exceptional-edge A, exceptional-edge B 272 320 64
+Boundary charge <= 7/80 of exceptional surface area. Loss per cell < 2.
+defects: 0.24s
+
+$ python3 -EBS sharpen.py
+Face matrices 48 min pivot >= 4425 * 1e-8
+D ball tests 132 min spare > 97968 * 1e-6
+T ball tests 182 min spare > 8179 * 1e-6
+Checked exceptional incidences for failed joins {'A': 320, 'B': 64}
+A admissible boundary words 15
+B admissible boundary words 15
+A rate 41/2500 net / area > 10837 * 1e-6
+B rate 93/10000 net / area > 324 * 1e-6
+H rate 349/5000 net / area > 1048 * 1e-6
+Combined baseline 2456521/500000 per exception before contact charges
+sharpen: 1.18s
+
+$ python3 -EBS mixed.py
+Decimal G: discriminant of G^T G in (1.12, 1.13) * 1e-50
+s = K(1, 0, 0, 1000) plane and total ranks 320 328
+s = K(0, 0, 0, 1) plane and total ranks 318 326
+mixed Gram: 31 pivots, all >= 920214775 * 1e-8
+Negative counts (constrained, bare): 0 5
+constrained eigenvalue 1 in (895457628911, 895457628912) / 10^13
+constrained eigenvalue 2 in (922427076680, 922427076681) / 10^13
+constrained eigenvalue 3 in (1168253677449, 1168253677450) / 10^13
+constrained eigenvalue 4 in (1206017720643, 1206017720644) / 10^13
+constrained eigenvalue 5 in (1251711878283, 1251711878284) / 10^13
+constrained eigenvalue 31 in (4772141093739, 4772141093740) / 10^13
+bare eigenvalue 1 in (-3740992933092, -3740992933091) / 10^13
+mixed: 9.82s
+
+$ python3 -EBS waves.py
+Volume moments: 8 I per cell, directed sum 128 I
+D face slopes: 60 pivots, all >= 1249519689 * 1e-8
+D dual star K(28, 0, 0, 1) all 9x9 pivots >= 25292301 * 1e-8
+D 60 tetrahedra, volume > 0.072 each
+D 1.8 I - stiffness: 20 pivots, all >= 53956798 * 1e-8
+D mass - 0.04 I: 20 pivots, all >= 2922156 * 1e-8
+T face slopes: 72 pivots, all >= 292924902 * 1e-8
+T dual star K(100, 0, 0, 3) all 9x9 pivots >= 5268342 * 1e-8
+T 72 tetrahedra, volume > 0.072 each
+T 1.8 I - stiffness: 24 pivots, all >= 12362383 * 1e-8
+T mass - 0.04 I: 24 pivots, all >= 1055335 * 1e-8
+waves: 2.41s
+
+$ python3 -EBS dispersion.py
+D vertices s=0: 60 pivots, all >= 158296 * 1e-8
+D vertices s=30: 60 pivots, all >= 904268 * 1e-8
+D slopes: 60 pivots, all >= 316369 * 1e-8
+T vertices s=0: 72 pivots, all >= 160913 * 1e-8
+T vertices s=30: 72 pivots, all >= 593577 * 1e-8
+T slopes: 72 pivots, all >= 1098334 * 1e-8
+Vertex weights: ['1.3079810685', '1.3253149395', '1.4561281065']
+Sites s= 0 44 matrices, pivots >= 13084 * 1e-8
+Sites s= 30 44 matrices, pivots >= 23534 * 1e-8
+dispersion: 5.56s
+
+$ python3 -EBS supercell.py
+unique oriented D face (before shear) ((0, 0, 0), (1, 0, 2))
+16 cells, volume residual at center < 1e-40, root radius 1e-30
+0.0482 < max d < 0.0491
+max d 0.0484092049680869
+3 sum of optimal squared distances / 32000 0.0000020287895291912
+S before shear 5.2970200728315568617325643
+S after shear 5.2970267302430361787294837 gain 0.0000763129793316964884302
+sum of upper squared distances / 16000 0.00000144540049725757
+3 sum of upper squared distances / 32000 0.00000216810074588636
+supercell: 0.95s
+
+$ python3 -EBS audit.py --full
+Scalar bounds: geometry, remainders, cones, Fourier and finite strain
+unequal volumes K(0, 0, 0, 1) K(125, 0, 0, 16) K(129, 0, 0, 16)
+unequal volumes K(1, 0, 0, 20) K(1030301, 0, 0, 128000) K(3065699, 0, 0, 384000)
+Wrong B pairing, first derivative -0.160927704003
+T, two planes at 0.01, offset 0.0000286018030571719826 raw norm < 0.015634
+half area, linear, products 0.00001782812121547934 -0.00001841556430853703 0.00001469755007149514
+T, finite drop/keep -0.00000058744309305768 0.00001411010697843746
+D 3 off-constraint checks, enclosures of differences < 1e-45
+D 1830 coordinate tests, all differences enclosed within 1e-45
+T 3 off-constraint checks, enclosures of differences < 1e-45
+T 2628 coordinate tests, all differences enclosed within 1e-45
+affine shear F'' 23.671934340582
+T, drop/keep products -0.005874223041 0.141094173225
+Rank mod 1000000007 (1, 1, 1) plane/free/fixed 102 110 109 free after rigid quotient 31
+Rank mod 1000000007 (2, 1, 1) plane/free/fixed 208 224 223 free after rigid quotient 55
+Rank mod 1000000007 (3, 1, 1) plane/free/fixed 314 338 337 free after rigid quotient 79
+Rank mod 1000000007 (2, 2, 2) plane/free/fixed 844 908 907 free after rigid quotient 199
+audit-full: 374.33s

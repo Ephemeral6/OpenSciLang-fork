@@ -1,0 +1,36 @@
+cell Hessians done in 8s
+F0 = sum A_P/2 = 84.75120667621928  S0 = 5.296950417263705  volumes: [8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0]
+closed form S0 = 5.296950417263704
+pressures: [-0.94418297 -0.94418297 -0.86237244 -0.86237244 -0.86237244 -0.86237244
+ -0.86237244 -0.86237244]  stationarity residual (47 params): 7.16093850883226e-15
+distinct vertices per period: 46
+rank of d(vertex positions of all cells)/d(47 power-diagram params) = 45
+k=0 first-order coplanarity, vertices+lattice: 147 variables, rank 102, kernel 45 (power-diagram image rank 45)
+k=[0.7 0.2 0.1]: coplanar kernel 32 (of 138), power-diagram image rank 32
+k=[3.14159265 3.14159265 3.14159265]: coplanar kernel 32 (of 138), power-diagram image rank 32
+k=[0.01 0.   0.  ]: coplanar kernel 32 (of 138), power-diagram image rank 32
+k=[ 1.3 -2.   0.4]: coplanar kernel 32 (of 138), power-diagram image rank 32
+k=0 free lattice+metric: tangent dim mod (rigid+gauge) = 31, removed 8 (|H| there 4.5e-15); min F''/sum d_P^2 = 0.138901; min F''/sum|u_v|^2 = 0.195571
+k=0 ordinary power diagram + free lattice: tangent dim = 26; min F''/sum d_P^2 = 0.146717
+Bloch blocks: 413 wavevectors, tangent dims [24]; minima below use 408 (dropped 5 with cond > 1e6)
+  min F''/sum_P d_P^2           = 0.142320 at k=[0.     0.     3.1416] (record: >= 0.04)
+  min (F''/sum|u_v|^2)/bound_u  = 6.9991 at k=[3.1416 3.1416 3.1416] (record: >= 1)
+  min (F''/sum|a_p|^2)/bound_a  = 6.7640 at k=[0.01 0.   0.  ] (record: >= 1)
+  max cond(volume/weight block) = 2.54e+07
+  small-k samples (|k|, F''/sum d_P^2, F''/|u|^2 / |k|^2, F''/|a|^2 / |k|^2, cond):   record constants 1/331=0.003021, 1/105=0.009524
+    |k|=0.001 dir=[1. 0. 0.]  0.1467172  0.0334223  0.0491310  2.5e+07
+    |k|=0.001 dir=[0.707 0.707 0.   ]  0.1467172  0.0272029  0.0810053  2.5e+07
+    |k|=0.001 dir=[0.577 0.577 0.577]  0.1488570  0.0292760  0.0944158  2.5e+07
+    |k|=0.001 dir=[0.301 0.501 0.812]  0.1488570  0.0283064  0.0795890  2.5e+07
+    |k|=0.001 dir=[-0.843  0.241  0.482]  0.1487034  0.0283911  0.0750997  2.5e+07
+    |k|=0.01 dir=[1. 0. 0.]  0.1467171  0.0334223  0.0644192  2.5e+05
+    |k|=0.01 dir=[0.707 0.707 0.   ]  0.1467172  0.0272029  0.0967250  2.5e+05
+    |k|=0.01 dir=[0.577 0.577 0.577]  0.1488570  0.0292760  0.1074937  2.5e+05
+    |k|=0.01 dir=[0.301 0.501 0.812]  0.1488569  0.0283712  0.0931068  2.5e+05
+    |k|=0.01 dir=[-0.843  0.241  0.482]  0.1487025  0.0284816  0.0891176  2.5e+05
+    |k|=0.05 dir=[1. 0. 0.]  0.1467136  0.0334203  0.0644190  1.0e+04
+    |k|=0.05 dir=[0.707 0.707 0.   ]  0.1467178  0.0272019  0.0967235  1.0e+04
+    |k|=0.05 dir=[0.577 0.577 0.577]  0.1488554  0.0292749  0.1074917  1.0e+04
+    |k|=0.05 dir=[0.301 0.501 0.812]  0.1488540  0.0283702  0.0931053  1.0e+04
+    |k|=0.05 dir=[-0.843  0.241  0.482]  0.1487010  0.0284805  0.0891163  1.0e+04
+total 12s

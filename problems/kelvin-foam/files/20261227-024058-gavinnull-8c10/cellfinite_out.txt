@@ -1,0 +1,7 @@
+cell 0 (D) rho=0.05: second-order ratios (E''/(d^2)'') [0.02668 0.02668 0.03275]; min found of ((A-A0)/2+J)/d^2 on d=0.05000: 0.026656  (record requires >= 0.003)
+cell 0 (D) rho=0.025: second-order ratios (E''/(d^2)'') [0.02668 0.02668 0.03275]; min found of ((A-A0)/2+J)/d^2 on d=0.02500: 0.026672  (record requires >= 0.012)
+  control J=0, cell 0: min found of (A-A0)/(2 d^2) on d=0.05000: -2.191664  (expected < 0)
+cell 2 (T) rho=0.05: second-order ratios (E''/(d^2)'') [0.02263 0.02538 0.02538]; min found of ((A-A0)/2+J)/d^2 on d=0.05000: 0.022626  (record requires >= 0.003)
+cell 2 (T) rho=0.025: second-order ratios (E''/(d^2)'') [0.02263 0.02538 0.02538]; min found of ((A-A0)/2+J)/d^2 on d=0.02500: 0.022627  (record requires >= 0.012)
+  control J=0, cell 2: min found of (A-A0)/(2 d^2) on d=0.05000: -3.777216  (expected < 0)
+total 1302s

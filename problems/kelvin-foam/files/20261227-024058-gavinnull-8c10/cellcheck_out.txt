@@ -1,0 +1,129 @@
+== control: none
+cell 0 (D): 36 plane parameters, derivatives in 2s
+cell 2 (T): 42 plane parameters, derivatives in 4s
+stationarity system: rows 78 rank 8 singular values min/max 1.648e+00 2.412e+01
+  A03 = 0.01326171041606369732920595  (+- 1.4e-71)
+  A12 = -0.004378722015624604344586852  (+- 8.6e-72)
+  A14 = 0.03490957294620646099786858  (+- 1.2e-71)
+  B01 = -0.02715299412600627657769365  (+- 3.8e-72)
+  B03 = -0.03734991080829653527536446  (+- 2.5e-72)
+  B04 = -0.1400085842141184363292110  (+- 3.0e-72)
+  pD = -0.9441829710884194145127393  (+- 1.0e-72)
+  pT = -0.8623724356957945245493210  (+- 3.5e-73)
+  max |residual| over all 78 equations: [+/- 9.03e-71]
+  stationary (residual ball contains 0 / < 1e-60): True
+cell 0 (D): tangent dim mod rigid 29; min of d^T H d / |(I-P)u|^2 = 0.053354 (record needs >= 0.04); Hessian on tangent: min eig 0.213172
+   rigid directions in kernel: max |H r| = 2.22e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.224285 +/- 2.91e-7]
+cell 2 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = 0.045254 (record needs >= 0.04); Hessian on tangent: min eig 0.206419
+   rigid directions in kernel: max |H r| = 4.44e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.150651 +/- 4.03e-7]
+total 5s
+== control: allcells
+cell 0 (D): 36 plane parameters, derivatives in 3s
+cell 1 (D): 36 plane parameters, derivatives in 5s
+cell 2 (T): 42 plane parameters, derivatives in 8s
+cell 3 (T): 42 plane parameters, derivatives in 10s
+cell 4 (T): 42 plane parameters, derivatives in 13s
+cell 5 (T): 42 plane parameters, derivatives in 15s
+cell 6 (T): 42 plane parameters, derivatives in 17s
+cell 7 (T): 42 plane parameters, derivatives in 19s
+stationarity system: rows 324 rank 8 singular values min/max 3.640e+00 4.707e+01
+  A03 = 0.01326171041606369732920595  (+- 1.4e-71)
+  A12 = -0.004378722015624604344586852  (+- 8.6e-72)
+  A14 = 0.03490957294620646099786858  (+- 1.2e-71)
+  B01 = -0.02715299412600627657769365  (+- 3.8e-72)
+  B03 = -0.03734991080829653527536446  (+- 2.5e-72)
+  B04 = -0.1400085842141184363292110  (+- 3.0e-72)
+  pD = -0.9441829710884194145127393  (+- 1.0e-72)
+  pT = -0.8623724356957945245493210  (+- 3.5e-73)
+  max |residual| over all 324 equations: [+/- 9.03e-71]
+  stationary (residual ball contains 0 / < 1e-60): True
+cell 0 (D): tangent dim mod rigid 29; min of d^T H d / |(I-P)u|^2 = 0.053354 (record needs >= 0.04); Hessian on tangent: min eig 0.213172
+   rigid directions in kernel: max |H r| = 2.22e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.224285 +/- 2.91e-7]
+cell 1 (D): tangent dim mod rigid 29; min of d^T H d / |(I-P)u|^2 = 0.053354 (record needs >= 0.04); Hessian on tangent: min eig 0.213172
+   rigid directions in kernel: max |H r| = 2.22e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.224285 +/- 2.91e-7]
+cell 2 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = 0.045254 (record needs >= 0.04); Hessian on tangent: min eig 0.206419
+   rigid directions in kernel: max |H r| = 4.44e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.150651 +/- 4.03e-7]
+cell 3 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = 0.045254 (record needs >= 0.04); Hessian on tangent: min eig 0.206419
+   rigid directions in kernel: max |H r| = 3.33e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.206096 +/- 4.79e-7]
+cell 4 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = 0.045254 (record needs >= 0.04); Hessian on tangent: min eig 0.206419
+   rigid directions in kernel: max |H r| = 3.33e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.163264 +/- 8.90e-8]
+cell 5 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = 0.045254 (record needs >= 0.04); Hessian on tangent: min eig 0.206419
+   rigid directions in kernel: max |H r| = 4.44e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.131163 +/- 2.37e-7]
+cell 6 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = 0.045254 (record needs >= 0.04); Hessian on tangent: min eig 0.206419
+   rigid directions in kernel: max |H r| = 3.47e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.143577 +/- 1.52e-7]
+cell 7 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = 0.045254 (record needs >= 0.04); Hessian on tangent: min eig 0.206419
+   rigid directions in kernel: max |H r| = 4.44e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.143577 +/- 1.52e-7]
+total 19s
+== control: noproduct
+cell 0 (D): 36 plane parameters, derivatives in 1s
+cell 2 (T): 42 plane parameters, derivatives in 3s
+stationarity system: rows 78 rank 8 singular values min/max 1.648e+00 2.412e+01
+  A03 = 0.01326171041606369732920595  (+- 1.4e-71)
+  A12 = -0.004378722015624604344586852  (+- 8.6e-72)
+  A14 = 0.03490957294620646099786858  (+- 1.2e-71)
+  B01 = -0.02715299412600627657769365  (+- 3.8e-72)
+  B03 = -0.03734991080829653527536446  (+- 2.5e-72)
+  B04 = -0.1400085842141184363292110  (+- 3.0e-72)
+  pD = -0.9441829710884194145127393  (+- 1.0e-72)
+  pT = -0.8623724356957945245493210  (+- 3.5e-73)
+  max |residual| over all 78 equations: [+/- 9.03e-71]
+  stationary (residual ball contains 0 / < 1e-60): True
+cell 0 (D): tangent dim mod rigid 29; min of d^T H d / |(I-P)u|^2 = 0.098271 (record needs >= 0.04); Hessian on tangent: min eig 0.471465
+   rigid directions in kernel: max |H r| = 2.22e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.652413 +/- 7.45e-8]
+cell 2 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = -0.056937 (record needs >= 0.04); Hessian on tangent: min eig -0.373605
+   rigid directions in kernel: max |H r| = 2.22e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: FAILED at pivot 11; min pivot [-19.6714 +/- 3.95e-5]
+total 3s
+== control: flip0314
+cell 0 (D): 36 plane parameters, derivatives in 2s
+cell 2 (T): 42 plane parameters, derivatives in 4s
+stationarity system: rows 78 rank 8 singular values min/max 1.648e+00 2.412e+01
+  A03 = 0.01326171041606369732920595  (+- 1.4e-71)
+  A12 = -0.004378722015624604344586852  (+- 8.6e-72)
+  A14 = 0.03490957294620646099786858  (+- 1.2e-71)
+  B01 = -0.02715299412600627657769365  (+- 3.8e-72)
+  B03 = -0.03734991080829653527536446  (+- 2.5e-72)
+  B04 = -0.1400085842141184363292110  (+- 3.0e-72)
+  pD = -0.9441829710884194145127393  (+- 1.0e-72)
+  pT = -0.8623724356957945245493210  (+- 3.5e-73)
+  max |residual| over all 78 equations: [+/- 9.03e-71]
+  stationary (residual ball contains 0 / < 1e-60): True
+cell 0 (D): tangent dim mod rigid 29; min of d^T H d / |(I-P)u|^2 = 0.053354 (record needs >= 0.04); Hessian on tangent: min eig 0.213172
+   rigid directions in kernel: max |H r| = 2.22e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.224285 +/- 2.91e-7]
+cell 2 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = -0.117286 (record needs >= 0.04); Hessian on tangent: min eig -1.547872
+   rigid directions in kernel: max |H r| = 3.33e-16
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: FAILED at pivot 7; min pivot [-0.509545 +/- 4.95e-7]
+total 4s
+== control: zeroJ
+cell 0 (D): 36 plane parameters, derivatives in 2s
+cell 2 (T): 42 plane parameters, derivatives in 4s
+stationarity system: rows 78 rank 8 singular values min/max 1.648e+00 2.412e+01
+  A03 = 0  (+- 0.0e+00)
+  A12 = 0  (+- 0.0e+00)
+  A14 = 0  (+- 0.0e+00)
+  B01 = 0  (+- 0.0e+00)
+  B03 = 0  (+- 0.0e+00)
+  B04 = 0  (+- 0.0e+00)
+  pD = -0.9441829710884194145127393  (+- 1.0e-72)
+  pT = -0.8623724356957945245493210  (+- 3.5e-73)
+  max |residual| over all 78 equations: [-0.22915 +/- 2.05e-6]
+  stationary (residual ball contains 0 / < 1e-60): False
+cell 0 (D): tangent dim mod rigid 29; min of d^T H d / |(I-P)u|^2 = 0.055942 (record needs >= 0.04); Hessian on tangent: min eig 0.308035
+   rigid directions in kernel: max |H r| = 2.22e-01
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: POSITIVE DEFINITE; min pivot [0.298553 +/- 1.13e-7]
+cell 2 (T): tangent dim mod rigid 35; min of d^T H d / |(I-P)u|^2 = -0.010531 (record needs >= 0.04); Hessian on tangent: min eig -0.054164
+   rigid directions in kernel: max |H r| = 4.58e-01
+   interval LDL of H - [0.0400 +/- 3e-9]*M^T(I-P)M + MPM + 20 gV gV^T: FAILED at pivot 23; min pivot [-0.0472291 +/- 2.90e-9]
+total 4s
