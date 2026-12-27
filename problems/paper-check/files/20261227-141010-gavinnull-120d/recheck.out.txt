@@ -1,0 +1,50 @@
+pages: 12
+
+== 1. Sec 3.2 gray values: round(2.18*x) ==
+2.18*x    : ['19.0750', '16.6116', '0.6758', '0.3706', '15.8268']
+round     : [19, 17, 1, 0, 16]
+floor     : [19, 16, 0, 0, 15]
+2.18*116.57 = 254.1226 ; 255/116.57 = 2.1875
+printed   : 'is [19 17 10 16].'
+glyph x0/x1: [('[', 177.06, 180.44), ('1', 180.44, 185.53), ('9', 185.53, 190.61), (' ', 190.61, 193.15), ('1', 193.15, 198.23), ('7', 198.23, 203.31), (' ', 203.31, 205.84), ('1', 205.84, 210.92), ('0', 210.92, 216.0), (' ', 216.0, 218.53), ('1', 218.53, 223.61), ('6', 223.61, 228.69), (']', 228.69, 232.08)]
+
+== 2. Table 3 arithmetic ==
+MAE: no-ripple minus ripple = 0.02546 ; relative = 21.05%
+MSE: no-ripple minus ripple = 0.02479 ; relative = 56.91%
+negative control: 0.12097-0.09551 == 0.02564 ? False
+
+== 3. Sec 4.1 / Table 1 counts ==
+days 1096 hours 26304 | 7:3 of 20000 -> 14000 6000
+
+== 4. Figure 8 digitization (page 10 rasters) vs Table 3 ==
+-- MAE bars 10 10 | zero-value row 677.1
+with   : [0.0884, 0.0791, 0.092, 0.104, 0.1062, 0.1051, 0.0775, 0.0925, 0.0971, 0.1116]
+without: [0.0999, 0.0862, 0.1283, 0.1512, 0.1368, 0.1433, 0.0928, 0.0925, 0.1165, 0.154]
+rate from bars minus label (pp): [-0.55, -0.09, -0.06, 0.09, -0.09, -0.71, -0.05, -0.21, -0.1, -1.59]
+with                     mean 0.09534  var_pop 0.000121  var_samp 0.000134
+without                  mean 0.12015  var_pop 0.000608  var_samp 0.000676
+without=with/(1-label)   mean 0.12075  var_pop 0.000634  var_samp 0.000704
+Table 3: with mean 0.09551 var 0.00012 | without mean 0.12097 var 0.00064
+-- MSE bars 10 10 | zero-value row 708.7
+with   : [0.0171, 0.0137, 0.0158, 0.0224, 0.0207, 0.0208, 0.0128, 0.0196, 0.0206, 0.0235]
+without: [0.0344, 0.0254, 0.0439, 0.0675, 0.0511, 0.0549, 0.0291, 0.0205, 0.0426, 0.0652]
+rate from bars minus label (pp): [0.0, -0.06, 0.15, 0.19, 0.11, 0.16, -0.05, -0.0, -0.08, 0.1]
+with                     mean 0.01869  var_pop 0.000012  var_samp 0.000013
+without                  mean 0.04346  var_pop 0.000238  var_samp 0.000265
+without=with/(1-label)   mean 0.04336  var_pop 0.000235  var_samp 0.000261
+Table 3: with mean 0.01877 var 1e-05 | without mean 0.04356 var 0.00024
+
+== 5. Figure 1b block grays (page 5, second raster) ==
+hour 12: top-row gray 255, left-column gray 255
+hour 36: top-row gray 229, left-column gray 229
+hour 60: top-row gray 13, left-column gray 13
+hour 84: top-row gray 0, left-column gray 0
+hour 98: top-row gray 215, left-column gray 215
+gray/255 : [1.0, 0.898, 0.051, 0.0, 0.843]
+g/19     : [1.0, 0.895, 0.053, 0.0, 0.842]
+
+== 6. Eq. (2)-(5) as printed: WD = arctan(u/v), WE min-max normalized ==
+arctan: reverse all winds, max|dG| = 0.0
+arctan: reverse one wind,  max|dG| = 0.0
+atan2 (control): reverse one wind, max|dG| = 0.0652
+d=1.0 vs d=1.225: max|dG| = 5.55e-17
