@@ -1,0 +1,61 @@
+记录总数 1002 跨账号核查 178 {'holds': 156, 'partly': 22}
+study verify 178 本程序多出 [] study 多出 []
+study disagree 22 与本程序的 partly 相同: True
+
+== 部分一致的编码 ==
+合计 {'C': 5, 'S': 17}
+正对照：49b0 的 14 条旧样本新编码 {'S': 14} ；49b0 每条明确子论断数≥1: True
+旧版本 883b5ec1 核查 121 部分一致 14 ；之后新增核查 57 部分一致 8 {'C': 5, 'S': 3}
+按被核查记录的课题（编码计数 / 该课题跨账号核查数）：
+   ai-collaboration {} / 3
+   crystals {'C': 3} / 25
+   deep-mantle {'C': 2, 'S': 1} / 5
+   ice {} / 6
+   kelvin-foam {} / 6
+   oracle-bones {'S': 1} / 18
+   paper-check {} / 10
+   pool {'S': 15} / 87
+   quantum-spin-liquid {} / 5
+   turbulence-limit {} / 6
+   wide-binaries {} / 7
+按 49b0 的文献规则（课题或 paper 字段）： {'文献': {'S': 16, 'holds': 99}, '非文献': {'C': 5, 'S': 1, 'holds': 57}}
+按核查账号（编码计数 / 该账号跨账号核查数）： {'Ephemeral6': ({'C': 5, 'S': 2}, 49), 'GavinNull': ({'S': 11}, 75), 'UknownPerson': ({'S': 3}, 49), 'dainuofei': ({'S': 1}, 5)}
+比例：partly/核查 22/178 = 0.124（Wilson 95% 0.083–0.180） ；S 或 Q/核查 17/178 = 0.096（Wilson 95% 0.060–0.148） ；C/partly 5/22 = 0.227（Wilson 95% 0.101–0.434） ；新增样本 C/partly 5/8 = 0.625（Wilson 95% 0.306–0.863）
+分歧比例：按 partly 计 22/178 = 0.1236；只计 S/Q 17/178 = 0.0955；study 分母 178：22/178 对 17/178
+
+== 反事实：C 类改记 holds 后的状态 ==
+当前“结论有分歧”的记录数 22 ；“依据待复查”的记录数 6
+状态改变 4
+   20261226-142502-gavinnull-19fa 已验证，结论有分歧 已验证，结果一致
+   20261226-143022-gavinnull-94e5 已验证，结论有分歧 已验证，结果一致
+   deep-mantle-stoneley-kernel-weights 已验证，结论有分歧 已验证，结果一致
+   lj-hcp-waves 已验证，结论有分歧 已验证，结果一致
+依据待复查改变 1
+   20261226-151302-gavinnull-b63b 待复查 -> 无 ；原因： lj-hcp-waves
+当前依据待复查记录的直接原因（被引用记录）计数：
+   1 ('lj-hcp-waves',)
+   1 ('deep-mantle-paper-table', 'deep-mantle-stoneley-kernel-weights', 'deep-mantle-tide-weights', 'stoneley-depth', 'tidal-depth')
+   1 ('deep-mantle-paper-table',)
+   1 ('deep-mantle-stoneley-kernel-weights', 'stoneley-depth', 'tidal-depth')
+   1 ('deep-mantle-lau-fulltext', 'deep-mantle-paper-table', 'deep-mantle-tide-weights')
+   1 ('20261224-155349-uknownperson-f207',)
+
+== holds 的自述未核内容（关键词规则） ==
+规则命中 127/156 = 0.814（Wilson 95% 0.746–0.867）
+人工核对样本 20 条，规则与人工一致 17 ；人工判为有未核内容 20/20 = 1.000（Wilson 95% 0.839–1.000）
+   不一致： 20261226-083952-gavinnull-b107 人工 True 规则 False
+   不一致： 20261226-132810-gavinnull-0b7f 人工 True 规则 False
+   不一致： 20261226-150504-ephemeral6-b806 人工 True 规则 False
+partly 中规则命中 20 / 22 ；其中 C 4 / 5
+
+== 同一记录的多份跨账号核查 ==
+  deep-mantle-paper-table 原作者 GavinNull ： 20261226-151758-ephemeral6-767b（Ephemeral6，partly/C）；deep-mantle-table-audit（dainuofei，partly/S）
+  legacy-0e6fbf93707a 原作者 Feynman724 ： 20261226-061604-gavinnull-06b6（GavinNull，partly/S）；cross-2-ndvi-dates（UknownPerson，holds）
+  legacy-16e5fa11fd36 原作者 Feynman724 ： 20261226-062456-gavinnull-6d2a（GavinNull，holds）；verify-4-tapado（UknownPerson，holds）
+  lj-hcp-waves 原作者 dainuofei ： 20261226-151726-gavinnull-4efb（GavinNull，holds）；20261226-152218-ephemeral6-abff（Ephemeral6，partly/C）
+  lj-stacking-threshold 原作者 UknownPerson ： 20261226-142932-gavinnull-bcb5（GavinNull，holds）；20261226-150104-ephemeral6-38fb（Ephemeral6，holds）；20261226-152300-ephemeral6-08ab（Ephemeral6，holds）
+  rong-pairs 原作者 dainuofei ： 20261226-144514-gavinnull-50e1（GavinNull，holds）；20261226-150653-ephemeral6-02c3（Ephemeral6，holds）
+对照1 改一条 C 为 S： {'C': 5, 'S': 17} -> {'C': 4, 'S': 18} 通过
+对照2 改一条 holds 为 partly：出现未编码 1 通过
+对照3 核查者改为原作者：样本 178 -> 177 通过
+对照4 关键词规则：无未核 False ；redid 有未核 True ；不确定之处有未核 True 通过
