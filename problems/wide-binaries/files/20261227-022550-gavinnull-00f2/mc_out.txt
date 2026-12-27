@@ -1,0 +1,2 @@
+N 1000000 max |dv|/Dmax 0.9998098627598874 violations 0
+control without T: violations 10170
