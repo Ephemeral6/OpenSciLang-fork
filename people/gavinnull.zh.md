@@ -8,8 +8,8 @@
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 16 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
+- [论文复核](../problems/paper-check/README.zh.md) · 98 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 14 条
-- [论文复核](../problems/paper-check/README.zh.md) · 97 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 32 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
@@ -22,8 +22,8 @@
 - 2026-12-27 · [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
 - 2026-12-27 · [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) · 未经他人验证
 - 2026-12-27 · [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
+- 2026-12-27 · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 未经他人验证
 - 2026-12-27 · [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -281,6 +281,7 @@
 - [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md)（验证：结果一致；未经他人验证）
 - [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md)（验证：结果一致；未经他人验证）
+- [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md)（未经他人验证）
 - [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md)（未经他人验证，依据待复查）
 - [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md)（未经他人验证）
 - [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md)（未经他人验证，依据待复查）

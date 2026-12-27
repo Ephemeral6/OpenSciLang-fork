@@ -8,8 +8,8 @@
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 16 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
+- [Paper checks](../problems/paper-check/README.md) · 98 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
-- [Paper checks](../problems/paper-check/README.md) · 97 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 32 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
@@ -22,8 +22,8 @@
 - 2026-12-27 · ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
 - 2026-12-27 · ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) · not verified by others
 - 2026-12-27 · ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal"](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
+- 2026-12-27 · ["2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no t…](../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · not verified by others
 - 2026-12-27 · [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -281,6 +281,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) (Verification: results agree; not verified by others)
 - ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) (Verification: results agree; not verified by others)
 - [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) (Verification: results agree; not verified by others)
+- ["2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no t…](../problems/paper-check/pages/antarctic-ice-2023-sigma.md) (not verified by others)
 - ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal"](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) (not verified by others; evidence needs review)
 - ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) (not verified by others)
 - ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) (not verified by others; evidence needs review)

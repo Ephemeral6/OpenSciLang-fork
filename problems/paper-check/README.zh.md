@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **697 条相关记录**，其中本课题 66 条，另有 631 条来自待验证题库。
+共 **698 条相关记录**，其中本课题 67 条，另有 631 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：0"]
-  e4["论文复核<br/>后续记录：66"]
+  e4["论文复核<br/>后续记录：67"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：0"]
@@ -205,11 +205,13 @@ graph LR
 | [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](pages/20261227-025615-gavinnull-fa25.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:56 |
 | [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](pages/20261227-030041-gavinnull-8eb1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:00 |
 | [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](pages/20261227-030328-gavinnull-4179.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:03 |
+| [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](pages/antarctic-ice-2023-sigma.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](pages/antarctic-ice-2023-sigma.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 | [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](pages/20261227-030328-gavinnull-4179.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:03 |
 | [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](pages/20261227-030041-gavinnull-8eb1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:00 |
 | [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](pages/20261227-025615-gavinnull-fa25.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:56 |
@@ -229,7 +231,6 @@ graph LR
 | [jerk 振子论文表 1 可复算，T_pred 按 2π/Ω 而非式 (3.34) 计算](pages/20261227-022206-ephemeral6-66ed.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
 | [海平面综述称“20 个港口城市 1.5 亿人、35 万亿美元”，出处是 136 城合计](pages/20261227-022032-ephemeral6-d9eb.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:20 |
 | [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](pages/20261227-021420-ephemeral6-228c.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
-| [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](pages/20261227-021243-ephemeral6-7d16.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 
 ## 参与
 

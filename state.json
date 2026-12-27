@@ -29675,6 +29675,32 @@
   "path": "problems/oracle-bones/entries/20261227-030603-gavinnull-9478.md"
  },
  {
+  "id": "antarctic-ice-2023-sigma",
+  "problem": "paper-check",
+  "title": "南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-031250",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "monthly.py",
+   "output.txt",
+   "recompute.py",
+   "variants.py",
+   "versions.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/antarctic-ice-2023-sigma.md"
+ },
+ {
   "id": "20261227-032006-gavinnull-c055",
   "problem": "deep-mantle",
   "title": "零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%",
