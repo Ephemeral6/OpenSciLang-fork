@@ -28,6 +28,7 @@
 | 2022 | [Technical Note: Space–time statistical quality control of extreme precipitation observations](https://doi.org/10.5194/hess-26-6137-2022)  | `rain-a9b71abf4b4f` | [1](../../../pool/pages/legacy-4bd4c4e135e1.zh.md) |
 | 2021 | [RainForest: a random forest algorithm for quantitative precipitation estimation over Switzerland](https://doi.org/10.5194/amt-14-3169-2021)  | `rain-9b28c44fdb17` | [1](../../../pool/pages/legacy-030a9a70dc6c.zh.md) |
 | 2020 | [High-resolution global atmospheric moisture connections from evaporation to precipitation](https://doi.org/10.5194/essd-12-3177-2020)  | `rain-c85cd9144c5c` | [1](../../../pool/pages/legacy-19e06a14e214.zh.md) |
+| 2020 | [Quality-Based Combination of Multi-Source Precipitation Data](https://doi.org/10.3390/rs12111709)  | `rain-8411702a82e6` | [1](../../../paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) |
 | 2017 | [ENSO Influence on Rainy Season Precipitation over the Yangtze River Basin](https://doi.org/10.3390/w9070469)  | `rain-3199a85b0a98` | [1](../../../pool/pages/legacy-de0b707e0ac0.zh.md) |
 | 2017 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitation at Fine Spatial Resolutions](https://doi.org/10.3390/rs9030255)  | `rain-8ac0af9224e7` | [1](../../../pool/pages/legacy-826faadb87e1.zh.md) |
 
@@ -206,7 +207,6 @@
 | 2020 | [Monsoon Precipitation, Economy and Wars in Ancient China](https://doi.org/10.3389/feart.2020.00317)  | `rain-d6257650e749` | — |
 | 2020 | [Overview of Observed Clausius-Clapeyron Scaling of Extreme Precipitation in Midlatitudes](https://doi.org/10.3390/atmos11080786)  | `rain-b6be897aef5a` | — |
 | 2020 | [Precipitation Diurnal Cycle Assessment of Satellite-Based Estimates over Brazil](https://doi.org/10.3390/rs12142339)  | `rain-02c5ac3e6c66` | — |
-| 2020 | [Quality-Based Combination of Multi-Source Precipitation Data](https://doi.org/10.3390/rs12111709)  | `rain-8411702a82e6` | — |
 | 2020 | [Trend in Extreme Precipitation Indices Based on Long Term In Situ Precipitation Records over Pakistan](https://doi.org/10.3390/w12030797)  | `rain-09ac2010f6de` | — |
 | 2020 | [Trend in Short-Duration Extreme Precipitation in Hong Kong](https://doi.org/10.3389/fenvs.2020.581536)  | `rain-5979918064a1` | — |
 | 2020 | [Tritium as a hydrological tracer in Mediterranean precipitation events](https://doi.org/10.5194/acp-20-3555-2020)  | `rain-41720c0bfe57` | — |

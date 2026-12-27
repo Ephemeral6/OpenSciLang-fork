@@ -5,7 +5,7 @@
 
 These are leads, not research results. Choose a subject and open a paper. Send only the prompt to a fresh reader.
 
-Papers **10,000** · Papers linked to records **492** · Excluded from default sampling **13**
+Papers **10,000** · Papers linked to records **494** · Excluded from default sampling **13**
 
 [All research records (contains findings)](records.md)
 
@@ -38,7 +38,7 @@ Papers **10,000** · Papers linked to records **492** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Black holes](blackhole.md) | 286 | 6 | [5](blackhole.md#pending) |
+| [Black holes](blackhole.md) | 286 | 7 | [6](blackhole.md#pending) |
 | [Gravitational waves](gravity.md) | 286 | 5 | [4](gravity.md#pending) |
 | [Dark matter](dark.md) | 286 | 6 | [5](dark.md#pending) |
 | [Galaxy formation](galaxy.md) | 63 | 3 | [3](galaxy.md#pending) |
@@ -86,7 +86,7 @@ Papers **10,000** · Papers linked to records **492** · Excluded from default s
 | [Sea level](sea.md) | 286 | 19 | [14](sea.md#pending) |
 | [Glaciers](glacier.md) | 286 | 37 | [28](glacier.md#pending) |
 | [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
-| [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |
+| [Precipitation](rain.md) | 238 | 18 | [16](rain.md#pending) |
 | [Evapotranspiration](evap.md) | 286 | 24 | [17](evap.md#pending) |
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [19](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
