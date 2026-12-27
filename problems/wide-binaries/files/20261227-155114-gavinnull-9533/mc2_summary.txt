@@ -1,0 +1,19 @@
+batches 16 meta [      16 16000000  2000000 20261228] max(u^2-(2-g)) -3.280257176996315e-09
+controls: face-on min/max u, 4x mass u, uniform-E u>1, time-weighted u>1: [1.         1.         0.5        0.147798   0.06629625]
+gam=-0.50 u>1   T0=0.086119+-0.000023  argmax x=0.0514 max rise=2.9898e-03  rise at quad peak x=0.0490: 2.9615e-03+-4.08e-05  return x=0.0892  T(0.5)=0.05593+-0.00002
+gam=-0.50 u>1.2 T0=0.013882+-0.000007  argmax x=0.0064 max rise=1.7956e-04  rise at quad peak x=0.0064: 1.7956e-04+-6.44e-05  return x=0.0117  last nonzero u>1.2 bin starts at g=0.5597 (first empty bin from 0.5598)
+gam=-1.00 u>1   T0=0.066454+-0.000018  argmax x=0.0306 max rise=1.6690e-04  rise at quad peak x=0.0290: 1.6394e-04+-5.59e-06  return x=0.0462  T(0.5)=0.04553+-0.00002
+gam=-1.00 u>1.2 T0=0.008113+-0.000004  argmax x=0.0032 max rise=3.8894e-06  rise at quad peak x=0.0022: 2.3622e-06+-1.19e-06  return x=0.0042  last nonzero u>1.2 bin starts at g=0.5597 (first empty bin from 0.5598)
+gam=-1.50 u>1   T0=0.049647+-0.000014  argmax x=0.0156 max rise=4.3560e-06  rise at quad peak x=0.0164: 4.2280e-06+-4.86e-07  return x=0.0237  T(0.5)=0.03625+-0.00001
+gam=-1.50 u>1.2 T0=0.004578+-0.000003  argmax x=0.0023 max rise=7.4092e-08  rise at quad peak x=0.0007: -1.1769e-08+-1.58e-08  return x=0.0025  last nonzero u>1.2 bin starts at g=0.5597 (first empty bin from 0.5598)
+gam=-2.00 u>1   T0=0.036453+-0.000011  argmax x=0.0083 max rise=6.1382e-08  rise at quad peak x=0.0090: 5.4615e-08+-1.96e-08  return x=0.0120  T(0.5)=0.02828+-0.00001
+gam=-2.00 u>1.2 T0=0.002534+-0.000002  argmax x=0.0016 max rise=2.1458e-09  rise at quad peak x=0.0002: -1.6711e-10+-1.75e-10  return x=0.0020  last nonzero u>1.2 bin starts at g=0.5597 (first empty bin from 0.5598)
+P(u>1|g) in g0+-0.002 (counts):
+  g=0.05 p=0.08553+-0.00093 (n=90043)
+  g=0.20 p=0.15987+-0.00066 (n=307284)
+  g=0.50 p=0.17813+-0.00049 (n=598301)
+  g=0.80 p=0.10498+-0.00036 (n=740486)
+  g=0.95 p=0.03146+-0.00020 (n=758367)
+step h: s=1 0.000137  s=2 0.066454  ratio 484.4
+median gamma=-0.5: x=0 0.56179+-0.00002 ; max 0.57107 at x=0.245 ; rise 1.653% ; at x=0.245 0.57107+-0.00002
+  medians at x=0,0.05,...,0.55: 0.56179 0.56462 0.56752 0.56960 0.57078 0.57107 0.57053 0.56926 0.56724 0.56453 0.56119 0.55722
