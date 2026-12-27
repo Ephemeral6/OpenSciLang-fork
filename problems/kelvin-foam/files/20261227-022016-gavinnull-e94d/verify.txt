@@ -1,0 +1,34 @@
+Edge test: three conormal stresses equal iff S|plane is scalar; trace-free S scalar on all four tetrahedral edge-normal planes => S = 0 (so relaxation is strict for every S != 0)
+  controls: without tr S = 0 the solution S = lambda*I survives; with only two planes a nonzero trace-free S survives (dim 3 kernel)
+G3 quotient dim 5  generalized eigenvalues L/R: {4/3: 2, 2: 3}
+G3: 2R-L is PSD on the quotient; (2-1/1000)R-L is not (negative control OK)
+G3 without longitudinal equations: dim ker R = 7 (>3), contains vectors with L>0, so no finite constant (negative control OK)
+Tetrahedral Gram/4 eigenvalues: {1/3: 3, 0: 1}  -> ||chi G/4|| <= 1/3
+Affine simple shear: eta_o^a = m/2 + 1/2  eta_d^a = 5/4 - 3*m/4
+Voigt (3 eta_o^a + 2 eta_d^a)/5 = 4/5
+D(S) = 2Z(eta_o^a|S_o|^2 + eta_d^a|S_d|^2) for every trace-free S (symbolic)
+Rotation average of D(S) = (8/5) Z |S|^2, i.e. eta^a = 4/5 for |S|^2 = 1/2, any geometry
+(R2) checked for general trace-free A (skew part cancels); |A|^2 in place of tr(A^2) differs (negative control)
+Pure lattice first variation of area per cell = 2Z tr A, so sum_b p_b = 2Z = 2F/3 balances it
+  straight rotation,  sum p = 2Z : second derivative = 0
+  straight rotation,  sum p = F (wrong) : second derivative = -2*Z*w0**2 - 2*Z*w1**2 - 2*Z*w2**2
+  straight rotation,  no volume work : second derivative = 4*Z*w0**2 + 4*Z*w1**2 + 4*Z*w2**2
+Diagonal upper bound with B's own k=2, x=1: 0.645266 (B states < .646); same k with optimal x: 0.645265
+off    eta in [0.331853, 0.586838]  affine in [0.798730, 0.863945]  reduction % in [26.5287, 61.5886]
+diag   eta in [0.355532, 0.645203]  affine in [0.704082, 0.801905]  reduction % in [8.3627, 55.6640]
+Voigt  eta in [0.368919, 0.605966]  affine in [0.800000, 0.800000]  reduction % in [24.2543, 53.8851]
+Record table encloses all rebuilt endpoints and is tight to the last printed digit
+Negative controls: these bounds cannot certify eta_V<.6059, reduction>24.26% or eta_d<.6450; tau<1.2 loses .3689
+Minimum guaranteed reduction over all nonzero trace-free S: 8.3627 %
+Jeong 2612.00384v1 Table 2 (eps=2e-3): mu_KR = 0.868364800 inside rigorous brackets: True
+Jeong Table 2 (eps=5e-3): mu_KR = 0.868372800 inside rigorous brackets: True
+kelvin-bloch-k (n=24): mu_KR = 0.868289956 inside rigorous brackets: True
+Affine (no relaxation) Voigt mu in the same units: 1.410223 - 1.410225
+x -> x + eps e2 cos(pi x1/m): det = 1, period 2m in x1; gradient O(eps/m) while displacement O(eps)
+  m=2: shortest nonzero reduced phase 1, rho=1
+  m=3: shortest nonzero reduced phase 2/3, rho=2/3
+  m=4: shortest nonzero reduced phase 1/2, rho=1/2
+  m=5: shortest nonzero reduced phase 2/5, rho=2/5
+  m=6: shortest nonzero reduced phase 1/3, rho=1/3
+  m=7: shortest nonzero reduced phase 2/7, rho=2/7
+ALL CHECKS PASSED
