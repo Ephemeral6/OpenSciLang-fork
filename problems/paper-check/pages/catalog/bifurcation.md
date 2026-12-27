@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [Actuator-induced jerk dynamics in a mass–spring–damper system: Multiple equilibria, Hopf bifurcation, and chaos](https://doi.org/10.3934/math.20261551)  | `bifurcation-26803035d433` | [1](../../../paper-check/pages/20261227-022206-ephemeral6-66ed.md) |
+| 2026 | [Actuator-induced jerk dynamics in a mass–spring–damper system: Multiple equilibria, Hopf bifurcation, and chaos](https://doi.org/10.3934/math.20261551)  | `bifurcation-26803035d433` | [1](../../../paper-check/pages/20261227-022206-ephemeral6-66ed.md) [2](../../../paper-check/pages/20261227-142019-gavinnull-935a.md) |
 | 2026 | [Subharmonic bifurcation in an asymmetric multi-stable impact oscillator](https://doi.org/10.1088/1742-6596/3370/1/012009)  | `bifurcation-01baa3d6b138` | [1](../../../pool/pages/legacy-4423be796255.md) [2](../../../pool/pages/legacy-73c0abc84b98.md) |
 | 2025 | [A saddle-node bifurcation may be causing the AMOC collapse in the Community Earth System Model](https://doi.org/10.5194/esd-16-2063-2025)  | `bifurcation-72236a73cc74` | [1](../../../pool/pages/legacy-8c016782657e.md) |
 | 2025 | [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231)  | `bifurcation-faa6b734d74a` | [1](../../../pool/pages/legacy-6bd8b8ec7dec.md) |

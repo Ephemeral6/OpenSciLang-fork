@@ -97,7 +97,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](../../../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md) · 验证：结果一致；未经他人验证
+- [复核相符：jerk 振子表 1 可复算，T＿pred 合 2π/Ω 而非式 (3.34)](../../../problems/paper-check/pages/20261227-142019-gavinnull-935a.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](../../../problems/paper-check/pages/20261227-141010-gavinnull-120d.zh.md) · 验证：结果一致；未经他人验证
 - [验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致](../../../problems/paper-check/pages/20261227-140919-gavinnull-c61a.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：169 cm⁻¹、2.3 μB 可得 χx，χy 比表 S5 高 4–11%](../../../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：Rijke 管基频复算为 73.8 Hz（原文 74 Hz），Q̄ 缺截面积](../../../problems/paper-check/pages/20261227-140733-gavinnull-5c36.zh.md) · 验证：结果一致；未经他人验证
