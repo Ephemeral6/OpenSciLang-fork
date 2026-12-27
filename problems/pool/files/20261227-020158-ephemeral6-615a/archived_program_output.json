@@ -1,0 +1,2191 @@
+{
+  "benchmark": {
+    "I1_A": "5",
+    "I2_A": "3",
+    "I_total_A": "8",
+    "R_p_lt_min_branch": true,
+    "R_p_ohm": {
+      "approx": 1.875,
+      "den": 8,
+      "exact": "15/8",
+      "num": 15
+    },
+    "R_s_ohm": {
+      "approx": 8.0,
+      "den": 1,
+      "exact": "8",
+      "num": 8
+    },
+    "R_s_over_R_p": {
+      "approx": 4.266667,
+      "den": 15,
+      "exact": "64/15",
+      "num": 64
+    },
+    "citation": "Inputs from OpenSciLang Issue #20. Rule from OpenStax, University Physics Volume 2 (2016), §10.2, Figs. 10.11 and 10.14, Eq. 10.3.",
+    "equal_quantity": "potential drop V1 = V2 = 15 V",
+    "inputs": {
+      "R1_ohm": 3,
+      "R2_ohm": 5,
+      "V_V": 15
+    },
+    "series_same_I_voltage_V": {
+      "approx": 64.0,
+      "den": 1,
+      "exact": "64",
+      "num": 64
+    },
+    "series_same_V_current_A": {
+      "approx": 1.875,
+      "den": 8,
+      "exact": "15/8",
+      "num": 15
+    }
+  },
+  "busbar_two_rail": {
+    "closed_form_grid_checked": 576,
+    "distinct_from_single_lead": "Looking only into (A1,B1), the circuit reduces to R1 in parallel with R2 + 2r (matching rational-closure.json §VI after relabeling the branches and setting lead resistance to 2r; the two complete source-to-return paths still share the drive voltage). The four-node comparison adds opposite-end and diagonal feeds together with their reciprocal four-terminal sense pairs, which neither rational-closure.json §VI nor kernel/parallel_io's lead_r models.",
+    "issue20_r1_3_5_1": {
+      "diagonal_feed_A1_B2": {
+        "I1_A": {
+          "approx": 3.75,
+          "den": 4,
+          "exact": "15/4",
+          "num": 15
+        },
+        "I1_over_I2": {
+          "approx": 1.5,
+          "den": 2,
+          "exact": "3/2",
+          "num": 3
+        },
+        "I2_A": {
+          "approx": 2.5,
+          "den": 2,
+          "exact": "5/2",
+          "num": 5
+        },
+        "I_src_A": {
+          "approx": 6.25,
+          "den": 4,
+          "exact": "25/4",
+          "num": 25
+        },
+        "R_diag_minus_mean_ladder_ohm": {
+          "approx": 0.1,
+          "den": 10,
+          "exact": "1/10",
+          "num": 1
+        },
+        "R_diag_ohm": {
+          "approx": 2.4,
+          "den": 5,
+          "exact": "12/5",
+          "num": 12
+        },
+        "R_diag_rel_error_pct": 28.0,
+        "R_diag_swapped_ohm": {
+          "approx": 2.4,
+          "den": 5,
+          "exact": "12/5",
+          "num": 12
+        },
+        "R_sense_A2B1_ohm": {
+          "approx": 1.4,
+          "den": 5,
+          "exact": "7/5",
+          "num": 7
+        },
+        "V_A2_minus_V_B1_V": {
+          "approx": 8.75,
+          "den": 4,
+          "exact": "35/4",
+          "num": 35
+        },
+        "V_R1_V": {
+          "approx": 11.25,
+          "den": 4,
+          "exact": "45/4",
+          "num": 45
+        },
+        "V_R2_V": {
+          "approx": 12.5,
+          "den": 2,
+          "exact": "25/2",
+          "num": 25
+        },
+        "V_src_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "commutative": true,
+        "kcl_nodes_checked": 4,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 93.75,
+          "den": 4,
+          "exact": "375/4",
+          "num": 375
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 6.25,
+            "den": 4,
+            "exact": "25/4",
+            "num": 25
+          },
+          "V_sense_V": {
+            "approx": 8.75,
+            "den": 4,
+            "exact": "35/4",
+            "num": 35
+          },
+          "V_src_V": {
+            "approx": 15.0,
+            "den": 1,
+            "exact": "15",
+            "num": 15
+          },
+          "drive": [
+            "A2",
+            "B1"
+          ],
+          "driving_point_ohm": {
+            "approx": 2.4,
+            "den": 5,
+            "exact": "12/5",
+            "num": 12
+          },
+          "kcl_nodes_checked": 4,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 1.4,
+            "den": 5,
+            "exact": "7/5",
+            "num": 7
+          },
+          "power_W": {
+            "approx": 93.75,
+            "den": 4,
+            "exact": "375/4",
+            "num": 375
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B2"
+          ]
+        }
+      },
+      "ideal_parallel_ohm": {
+        "approx": 1.875,
+        "den": 8,
+        "exact": "15/8",
+        "num": 15
+      },
+      "inputs": {
+        "R1_ohm": "3",
+        "R2_ohm": "5",
+        "V_src_V": "15",
+        "r_rail_ohm": "1"
+      },
+      "ladder_feed_A1_B1": {
+        "I1_A": {
+          "approx": 5.0,
+          "den": 1,
+          "exact": "5",
+          "num": 5
+        },
+        "I1_over_I2": {
+          "approx": 2.333333,
+          "den": 3,
+          "exact": "7/3",
+          "num": 7
+        },
+        "I2_A": {
+          "approx": 2.142857,
+          "den": 7,
+          "exact": "15/7",
+          "num": 15
+        },
+        "I_src_A": {
+          "approx": 7.142857,
+          "den": 7,
+          "exact": "50/7",
+          "num": 50
+        },
+        "R_lad_commutativity_diff_ohm": {
+          "approx": -0.4,
+          "den": 5,
+          "exact": "-2/5",
+          "num": -2
+        },
+        "R_lad_ohm": {
+          "approx": 2.1,
+          "den": 10,
+          "exact": "21/10",
+          "num": 21
+        },
+        "R_lad_rel_error_pct": 12.0,
+        "R_lad_swapped_ohm": {
+          "approx": 2.5,
+          "den": 2,
+          "exact": "5/2",
+          "num": 5
+        },
+        "R_trans_A2B2_ohm": {
+          "approx": 1.5,
+          "den": 2,
+          "exact": "3/2",
+          "num": 3
+        },
+        "R_trans_rel_error_pct": -20.0,
+        "V_R1_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "V_R2_V": {
+          "approx": 10.714286,
+          "den": 7,
+          "exact": "75/7",
+          "num": 75
+        },
+        "V_src_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "kcl_nodes_checked": 4,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 107.142857,
+          "den": 7,
+          "exact": "750/7",
+          "num": 750
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 7.142857,
+            "den": 7,
+            "exact": "50/7",
+            "num": 50
+          },
+          "V_sense_V": {
+            "approx": 10.714286,
+            "den": 7,
+            "exact": "75/7",
+            "num": 75
+          },
+          "V_src_V": {
+            "approx": 17.857143,
+            "den": 7,
+            "exact": "125/7",
+            "num": 125
+          },
+          "drive": [
+            "A2",
+            "B2"
+          ],
+          "driving_point_ohm": {
+            "approx": 2.5,
+            "den": 2,
+            "exact": "5/2",
+            "num": 5
+          },
+          "kcl_nodes_checked": 4,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 1.5,
+            "den": 2,
+            "exact": "3/2",
+            "num": 3
+          },
+          "power_W": {
+            "approx": 127.55102,
+            "den": 49,
+            "exact": "6250/49",
+            "num": 6250
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B1"
+          ]
+        },
+        "strict_bracket_holds": true
+      }
+    },
+    "limit_control_r0_3_5_0_15V": {
+      "diagonal_feed_A1_B2": {
+        "I1_A": {
+          "approx": 5.0,
+          "den": 1,
+          "exact": "5",
+          "num": 5
+        },
+        "I1_over_I2": {
+          "approx": 1.666667,
+          "den": 3,
+          "exact": "5/3",
+          "num": 5
+        },
+        "I2_A": {
+          "approx": 3.0,
+          "den": 1,
+          "exact": "3",
+          "num": 3
+        },
+        "I_src_A": {
+          "approx": 8.0,
+          "den": 1,
+          "exact": "8",
+          "num": 8
+        },
+        "R_diag_minus_mean_ladder_ohm": {
+          "approx": 0.0,
+          "den": 1,
+          "exact": "0",
+          "num": 0
+        },
+        "R_diag_ohm": {
+          "approx": 1.875,
+          "den": 8,
+          "exact": "15/8",
+          "num": 15
+        },
+        "R_diag_rel_error_pct": 0.0,
+        "R_diag_swapped_ohm": {
+          "approx": 1.875,
+          "den": 8,
+          "exact": "15/8",
+          "num": 15
+        },
+        "R_sense_A2B1_ohm": {
+          "approx": 1.875,
+          "den": 8,
+          "exact": "15/8",
+          "num": 15
+        },
+        "V_A2_minus_V_B1_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "V_R1_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "V_R2_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "V_src_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "commutative": true,
+        "kcl_nodes_checked": 2,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 120.0,
+          "den": 1,
+          "exact": "120",
+          "num": 120
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 8.0,
+            "den": 1,
+            "exact": "8",
+            "num": 8
+          },
+          "V_sense_V": {
+            "approx": 15.0,
+            "den": 1,
+            "exact": "15",
+            "num": 15
+          },
+          "V_src_V": {
+            "approx": 15.0,
+            "den": 1,
+            "exact": "15",
+            "num": 15
+          },
+          "drive": [
+            "A2",
+            "B1"
+          ],
+          "driving_point_ohm": {
+            "approx": 1.875,
+            "den": 8,
+            "exact": "15/8",
+            "num": 15
+          },
+          "kcl_nodes_checked": 2,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 1.875,
+            "den": 8,
+            "exact": "15/8",
+            "num": 15
+          },
+          "power_W": {
+            "approx": 120.0,
+            "den": 1,
+            "exact": "120",
+            "num": 120
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B2"
+          ]
+        }
+      },
+      "ideal_parallel_ohm": {
+        "approx": 1.875,
+        "den": 8,
+        "exact": "15/8",
+        "num": 15
+      },
+      "inputs": {
+        "R1_ohm": "3",
+        "R2_ohm": "5",
+        "V_src_V": "15",
+        "r_rail_ohm": "0"
+      },
+      "ladder_feed_A1_B1": {
+        "I1_A": {
+          "approx": 5.0,
+          "den": 1,
+          "exact": "5",
+          "num": 5
+        },
+        "I1_over_I2": {
+          "approx": 1.666667,
+          "den": 3,
+          "exact": "5/3",
+          "num": 5
+        },
+        "I2_A": {
+          "approx": 3.0,
+          "den": 1,
+          "exact": "3",
+          "num": 3
+        },
+        "I_src_A": {
+          "approx": 8.0,
+          "den": 1,
+          "exact": "8",
+          "num": 8
+        },
+        "R_lad_commutativity_diff_ohm": {
+          "approx": 0.0,
+          "den": 1,
+          "exact": "0",
+          "num": 0
+        },
+        "R_lad_ohm": {
+          "approx": 1.875,
+          "den": 8,
+          "exact": "15/8",
+          "num": 15
+        },
+        "R_lad_rel_error_pct": 0.0,
+        "R_lad_swapped_ohm": {
+          "approx": 1.875,
+          "den": 8,
+          "exact": "15/8",
+          "num": 15
+        },
+        "R_trans_A2B2_ohm": {
+          "approx": 1.875,
+          "den": 8,
+          "exact": "15/8",
+          "num": 15
+        },
+        "R_trans_rel_error_pct": 0.0,
+        "V_R1_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "V_R2_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "V_src_V": {
+          "approx": 15.0,
+          "den": 1,
+          "exact": "15",
+          "num": 15
+        },
+        "kcl_nodes_checked": 2,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 120.0,
+          "den": 1,
+          "exact": "120",
+          "num": 120
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 8.0,
+            "den": 1,
+            "exact": "8",
+            "num": 8
+          },
+          "V_sense_V": {
+            "approx": 15.0,
+            "den": 1,
+            "exact": "15",
+            "num": 15
+          },
+          "V_src_V": {
+            "approx": 15.0,
+            "den": 1,
+            "exact": "15",
+            "num": 15
+          },
+          "drive": [
+            "A2",
+            "B2"
+          ],
+          "driving_point_ohm": {
+            "approx": 1.875,
+            "den": 8,
+            "exact": "15/8",
+            "num": 15
+          },
+          "kcl_nodes_checked": 2,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 1.875,
+            "den": 8,
+            "exact": "15/8",
+            "num": 15
+          },
+          "power_W": {
+            "approx": 120.0,
+            "den": 1,
+            "exact": "120",
+            "num": 120
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B1"
+          ]
+        },
+        "strict_bracket_holds": false
+      }
+    },
+    "matched_control_4_4_1_12V": {
+      "diagonal_feed_A1_B2": {
+        "I1_A": {
+          "approx": 2.4,
+          "den": 5,
+          "exact": "12/5",
+          "num": 12
+        },
+        "I1_over_I2": {
+          "approx": 1.0,
+          "den": 1,
+          "exact": "1",
+          "num": 1
+        },
+        "I2_A": {
+          "approx": 2.4,
+          "den": 5,
+          "exact": "12/5",
+          "num": 12
+        },
+        "I_src_A": {
+          "approx": 4.8,
+          "den": 5,
+          "exact": "24/5",
+          "num": 24
+        },
+        "R_diag_minus_mean_ladder_ohm": {
+          "approx": 0.1,
+          "den": 10,
+          "exact": "1/10",
+          "num": 1
+        },
+        "R_diag_ohm": {
+          "approx": 2.5,
+          "den": 2,
+          "exact": "5/2",
+          "num": 5
+        },
+        "R_diag_rel_error_pct": 25.0,
+        "R_diag_swapped_ohm": {
+          "approx": 2.5,
+          "den": 2,
+          "exact": "5/2",
+          "num": 5
+        },
+        "R_sense_A2B1_ohm": {
+          "approx": 1.5,
+          "den": 2,
+          "exact": "3/2",
+          "num": 3
+        },
+        "V_A2_minus_V_B1_V": {
+          "approx": 7.2,
+          "den": 5,
+          "exact": "36/5",
+          "num": 36
+        },
+        "V_R1_V": {
+          "approx": 9.6,
+          "den": 5,
+          "exact": "48/5",
+          "num": 48
+        },
+        "V_R2_V": {
+          "approx": 9.6,
+          "den": 5,
+          "exact": "48/5",
+          "num": 48
+        },
+        "V_src_V": {
+          "approx": 12.0,
+          "den": 1,
+          "exact": "12",
+          "num": 12
+        },
+        "commutative": true,
+        "kcl_nodes_checked": 4,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 57.6,
+          "den": 5,
+          "exact": "288/5",
+          "num": 288
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 4.8,
+            "den": 5,
+            "exact": "24/5",
+            "num": 24
+          },
+          "V_sense_V": {
+            "approx": 7.2,
+            "den": 5,
+            "exact": "36/5",
+            "num": 36
+          },
+          "V_src_V": {
+            "approx": 12.0,
+            "den": 1,
+            "exact": "12",
+            "num": 12
+          },
+          "drive": [
+            "A2",
+            "B1"
+          ],
+          "driving_point_ohm": {
+            "approx": 2.5,
+            "den": 2,
+            "exact": "5/2",
+            "num": 5
+          },
+          "kcl_nodes_checked": 4,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 1.5,
+            "den": 2,
+            "exact": "3/2",
+            "num": 3
+          },
+          "power_W": {
+            "approx": 57.6,
+            "den": 5,
+            "exact": "288/5",
+            "num": 288
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B2"
+          ]
+        }
+      },
+      "ideal_parallel_ohm": {
+        "approx": 2.0,
+        "den": 1,
+        "exact": "2",
+        "num": 2
+      },
+      "inputs": {
+        "R1_ohm": "4",
+        "R2_ohm": "4",
+        "V_src_V": "12",
+        "r_rail_ohm": "1"
+      },
+      "ladder_feed_A1_B1": {
+        "I1_A": {
+          "approx": 3.0,
+          "den": 1,
+          "exact": "3",
+          "num": 3
+        },
+        "I1_over_I2": {
+          "approx": 1.5,
+          "den": 2,
+          "exact": "3/2",
+          "num": 3
+        },
+        "I2_A": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "I_src_A": {
+          "approx": 5.0,
+          "den": 1,
+          "exact": "5",
+          "num": 5
+        },
+        "R_lad_commutativity_diff_ohm": {
+          "approx": 0.0,
+          "den": 1,
+          "exact": "0",
+          "num": 0
+        },
+        "R_lad_ohm": {
+          "approx": 2.4,
+          "den": 5,
+          "exact": "12/5",
+          "num": 12
+        },
+        "R_lad_rel_error_pct": 20.0,
+        "R_lad_swapped_ohm": {
+          "approx": 2.4,
+          "den": 5,
+          "exact": "12/5",
+          "num": 12
+        },
+        "R_trans_A2B2_ohm": {
+          "approx": 1.6,
+          "den": 5,
+          "exact": "8/5",
+          "num": 8
+        },
+        "R_trans_rel_error_pct": -20.0,
+        "V_R1_V": {
+          "approx": 12.0,
+          "den": 1,
+          "exact": "12",
+          "num": 12
+        },
+        "V_R2_V": {
+          "approx": 8.0,
+          "den": 1,
+          "exact": "8",
+          "num": 8
+        },
+        "V_src_V": {
+          "approx": 12.0,
+          "den": 1,
+          "exact": "12",
+          "num": 12
+        },
+        "kcl_nodes_checked": 4,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 60.0,
+          "den": 1,
+          "exact": "60",
+          "num": 60
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 5.0,
+            "den": 1,
+            "exact": "5",
+            "num": 5
+          },
+          "V_sense_V": {
+            "approx": 8.0,
+            "den": 1,
+            "exact": "8",
+            "num": 8
+          },
+          "V_src_V": {
+            "approx": 12.0,
+            "den": 1,
+            "exact": "12",
+            "num": 12
+          },
+          "drive": [
+            "A2",
+            "B2"
+          ],
+          "driving_point_ohm": {
+            "approx": 2.4,
+            "den": 5,
+            "exact": "12/5",
+            "num": 12
+          },
+          "kcl_nodes_checked": 4,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 1.6,
+            "den": 5,
+            "exact": "8/5",
+            "num": 8
+          },
+          "power_W": {
+            "approx": 60.0,
+            "den": 1,
+            "exact": "60",
+            "num": 60
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B1"
+          ]
+        },
+        "strict_bracket_holds": true
+      }
+    },
+    "measurement": "R_trans_A2B2_ohm = (V_A2 - V_B2)/I_src with drive (A1,B1). R_sense_A2B1_ohm = (V_A2 - V_B1)/I_src with drive (A1,B2). Both are loaded four-terminal transresistances. R1 and R2 remain connected. The ideal high-impedance voltmeter draws zero current. Each reciprocal drive uses the same I_src, with the drive and sense pairs exchanged.",
+    "nodal_solver_grid_checked": 576,
+    "nodal_solves_in_grid": 2304,
+    "reciprocity_pairs_in_grid": 1152,
+    "sense_negative_1_1_2_6V": {
+      "diagonal_feed_A1_B2": {
+        "I1_A": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "I1_over_I2": {
+          "approx": 1.0,
+          "den": 1,
+          "exact": "1",
+          "num": 1
+        },
+        "I2_A": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "I_src_A": {
+          "approx": 4.0,
+          "den": 1,
+          "exact": "4",
+          "num": 4
+        },
+        "R_diag_minus_mean_ladder_ohm": {
+          "approx": 0.666667,
+          "den": 3,
+          "exact": "2/3",
+          "num": 2
+        },
+        "R_diag_ohm": {
+          "approx": 1.5,
+          "den": 2,
+          "exact": "3/2",
+          "num": 3
+        },
+        "R_diag_rel_error_pct": 200.0,
+        "R_diag_swapped_ohm": {
+          "approx": 1.5,
+          "den": 2,
+          "exact": "3/2",
+          "num": 3
+        },
+        "R_sense_A2B1_ohm": {
+          "approx": -0.5,
+          "den": 2,
+          "exact": "-1/2",
+          "num": -1
+        },
+        "V_A2_minus_V_B1_V": {
+          "approx": -2.0,
+          "den": 1,
+          "exact": "-2",
+          "num": -2
+        },
+        "V_R1_V": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "V_R2_V": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "V_src_V": {
+          "approx": 6.0,
+          "den": 1,
+          "exact": "6",
+          "num": 6
+        },
+        "commutative": true,
+        "kcl_nodes_checked": 4,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 24.0,
+          "den": 1,
+          "exact": "24",
+          "num": 24
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 4.0,
+            "den": 1,
+            "exact": "4",
+            "num": 4
+          },
+          "V_sense_V": {
+            "approx": -2.0,
+            "den": 1,
+            "exact": "-2",
+            "num": -2
+          },
+          "V_src_V": {
+            "approx": 6.0,
+            "den": 1,
+            "exact": "6",
+            "num": 6
+          },
+          "drive": [
+            "A2",
+            "B1"
+          ],
+          "driving_point_ohm": {
+            "approx": 1.5,
+            "den": 2,
+            "exact": "3/2",
+            "num": 3
+          },
+          "kcl_nodes_checked": 4,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": -0.5,
+            "den": 2,
+            "exact": "-1/2",
+            "num": -1
+          },
+          "power_W": {
+            "approx": 24.0,
+            "den": 1,
+            "exact": "24",
+            "num": 24
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B2"
+          ]
+        }
+      },
+      "ideal_parallel_ohm": {
+        "approx": 0.5,
+        "den": 2,
+        "exact": "1/2",
+        "num": 1
+      },
+      "inputs": {
+        "R1_ohm": "1",
+        "R2_ohm": "1",
+        "V_src_V": "6",
+        "r_rail_ohm": "2"
+      },
+      "ladder_feed_A1_B1": {
+        "I1_A": {
+          "approx": 6.0,
+          "den": 1,
+          "exact": "6",
+          "num": 6
+        },
+        "I1_over_I2": {
+          "approx": 5.0,
+          "den": 1,
+          "exact": "5",
+          "num": 5
+        },
+        "I2_A": {
+          "approx": 1.2,
+          "den": 5,
+          "exact": "6/5",
+          "num": 6
+        },
+        "I_src_A": {
+          "approx": 7.2,
+          "den": 5,
+          "exact": "36/5",
+          "num": 36
+        },
+        "R_lad_commutativity_diff_ohm": {
+          "approx": 0.0,
+          "den": 1,
+          "exact": "0",
+          "num": 0
+        },
+        "R_lad_ohm": {
+          "approx": 0.833333,
+          "den": 6,
+          "exact": "5/6",
+          "num": 5
+        },
+        "R_lad_rel_error_pct": 66.666667,
+        "R_lad_swapped_ohm": {
+          "approx": 0.833333,
+          "den": 6,
+          "exact": "5/6",
+          "num": 5
+        },
+        "R_trans_A2B2_ohm": {
+          "approx": 0.166667,
+          "den": 6,
+          "exact": "1/6",
+          "num": 1
+        },
+        "R_trans_rel_error_pct": -66.666667,
+        "V_R1_V": {
+          "approx": 6.0,
+          "den": 1,
+          "exact": "6",
+          "num": 6
+        },
+        "V_R2_V": {
+          "approx": 1.2,
+          "den": 5,
+          "exact": "6/5",
+          "num": 6
+        },
+        "V_src_V": {
+          "approx": 6.0,
+          "den": 1,
+          "exact": "6",
+          "num": 6
+        },
+        "kcl_nodes_checked": 4,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 43.2,
+          "den": 5,
+          "exact": "216/5",
+          "num": 216
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 7.2,
+            "den": 5,
+            "exact": "36/5",
+            "num": 36
+          },
+          "V_sense_V": {
+            "approx": 1.2,
+            "den": 5,
+            "exact": "6/5",
+            "num": 6
+          },
+          "V_src_V": {
+            "approx": 6.0,
+            "den": 1,
+            "exact": "6",
+            "num": 6
+          },
+          "drive": [
+            "A2",
+            "B2"
+          ],
+          "driving_point_ohm": {
+            "approx": 0.833333,
+            "den": 6,
+            "exact": "5/6",
+            "num": 5
+          },
+          "kcl_nodes_checked": 4,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 0.166667,
+            "den": 6,
+            "exact": "1/6",
+            "num": 1
+          },
+          "power_W": {
+            "approx": 43.2,
+            "den": 5,
+            "exact": "216/5",
+            "num": 216
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B1"
+          ]
+        },
+        "strict_bracket_holds": true
+      }
+    },
+    "sense_zero_1_1_1_4V": {
+      "diagonal_feed_A1_B2": {
+        "I1_A": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "I1_over_I2": {
+          "approx": 1.0,
+          "den": 1,
+          "exact": "1",
+          "num": 1
+        },
+        "I2_A": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "I_src_A": {
+          "approx": 4.0,
+          "den": 1,
+          "exact": "4",
+          "num": 4
+        },
+        "R_diag_minus_mean_ladder_ohm": {
+          "approx": 0.25,
+          "den": 4,
+          "exact": "1/4",
+          "num": 1
+        },
+        "R_diag_ohm": {
+          "approx": 1.0,
+          "den": 1,
+          "exact": "1",
+          "num": 1
+        },
+        "R_diag_rel_error_pct": 100.0,
+        "R_diag_swapped_ohm": {
+          "approx": 1.0,
+          "den": 1,
+          "exact": "1",
+          "num": 1
+        },
+        "R_sense_A2B1_ohm": {
+          "approx": 0.0,
+          "den": 1,
+          "exact": "0",
+          "num": 0
+        },
+        "V_A2_minus_V_B1_V": {
+          "approx": 0.0,
+          "den": 1,
+          "exact": "0",
+          "num": 0
+        },
+        "V_R1_V": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "V_R2_V": {
+          "approx": 2.0,
+          "den": 1,
+          "exact": "2",
+          "num": 2
+        },
+        "V_src_V": {
+          "approx": 4.0,
+          "den": 1,
+          "exact": "4",
+          "num": 4
+        },
+        "commutative": true,
+        "kcl_nodes_checked": 4,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 16.0,
+          "den": 1,
+          "exact": "16",
+          "num": 16
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 4.0,
+            "den": 1,
+            "exact": "4",
+            "num": 4
+          },
+          "V_sense_V": {
+            "approx": 0.0,
+            "den": 1,
+            "exact": "0",
+            "num": 0
+          },
+          "V_src_V": {
+            "approx": 4.0,
+            "den": 1,
+            "exact": "4",
+            "num": 4
+          },
+          "drive": [
+            "A2",
+            "B1"
+          ],
+          "driving_point_ohm": {
+            "approx": 1.0,
+            "den": 1,
+            "exact": "1",
+            "num": 1
+          },
+          "kcl_nodes_checked": 4,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 0.0,
+            "den": 1,
+            "exact": "0",
+            "num": 0
+          },
+          "power_W": {
+            "approx": 16.0,
+            "den": 1,
+            "exact": "16",
+            "num": 16
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B2"
+          ]
+        }
+      },
+      "ideal_parallel_ohm": {
+        "approx": 0.5,
+        "den": 2,
+        "exact": "1/2",
+        "num": 1
+      },
+      "inputs": {
+        "R1_ohm": "1",
+        "R2_ohm": "1",
+        "V_src_V": "4",
+        "r_rail_ohm": "1"
+      },
+      "ladder_feed_A1_B1": {
+        "I1_A": {
+          "approx": 4.0,
+          "den": 1,
+          "exact": "4",
+          "num": 4
+        },
+        "I1_over_I2": {
+          "approx": 3.0,
+          "den": 1,
+          "exact": "3",
+          "num": 3
+        },
+        "I2_A": {
+          "approx": 1.333333,
+          "den": 3,
+          "exact": "4/3",
+          "num": 4
+        },
+        "I_src_A": {
+          "approx": 5.333333,
+          "den": 3,
+          "exact": "16/3",
+          "num": 16
+        },
+        "R_lad_commutativity_diff_ohm": {
+          "approx": 0.0,
+          "den": 1,
+          "exact": "0",
+          "num": 0
+        },
+        "R_lad_ohm": {
+          "approx": 0.75,
+          "den": 4,
+          "exact": "3/4",
+          "num": 3
+        },
+        "R_lad_rel_error_pct": 50.0,
+        "R_lad_swapped_ohm": {
+          "approx": 0.75,
+          "den": 4,
+          "exact": "3/4",
+          "num": 3
+        },
+        "R_trans_A2B2_ohm": {
+          "approx": 0.25,
+          "den": 4,
+          "exact": "1/4",
+          "num": 1
+        },
+        "R_trans_rel_error_pct": -50.0,
+        "V_R1_V": {
+          "approx": 4.0,
+          "den": 1,
+          "exact": "4",
+          "num": 4
+        },
+        "V_R2_V": {
+          "approx": 1.333333,
+          "den": 3,
+          "exact": "4/3",
+          "num": 4
+        },
+        "V_src_V": {
+          "approx": 4.0,
+          "den": 1,
+          "exact": "4",
+          "num": 4
+        },
+        "kcl_nodes_checked": 4,
+        "kcl_residual_A": "0",
+        "power_W": {
+          "approx": 21.333333,
+          "den": 3,
+          "exact": "64/3",
+          "num": 64
+        },
+        "power_residual_W": "0",
+        "reciprocal": {
+          "I_src_A": {
+            "approx": 5.333333,
+            "den": 3,
+            "exact": "16/3",
+            "num": 16
+          },
+          "V_sense_V": {
+            "approx": 1.333333,
+            "den": 3,
+            "exact": "4/3",
+            "num": 4
+          },
+          "V_src_V": {
+            "approx": 4.0,
+            "den": 1,
+            "exact": "4",
+            "num": 4
+          },
+          "drive": [
+            "A2",
+            "B2"
+          ],
+          "driving_point_ohm": {
+            "approx": 0.75,
+            "den": 4,
+            "exact": "3/4",
+            "num": 3
+          },
+          "kcl_nodes_checked": 4,
+          "kcl_residual_A": "0",
+          "loaded_transresistance_ohm": {
+            "approx": 0.25,
+            "den": 4,
+            "exact": "1/4",
+            "num": 1
+          },
+          "power_W": {
+            "approx": 21.333333,
+            "den": 3,
+            "exact": "64/3",
+            "num": 64
+          },
+          "power_residual_W": "0",
+          "sense": [
+            "A1",
+            "B1"
+          ]
+        },
+        "strict_bracket_holds": true
+      }
+    }
+  },
+  "conductance_quantization": {
+    "failure_mode_1_ghost_open": {
+      "Q16_exact_gt_floor_eq_10_65537": {
+        "R1_ohm": 10,
+        "R2_ohm": 65537,
+        "R_q_exact_ohm": {
+          "approx": 10.000916,
+          "den": 6553,
+          "exact": "65536/6553",
+          "num": 65536
+        },
+        "R_q_floor_ohm": 10,
+        "S": 65536,
+        "division_by_zero": false,
+        "exact_ge_R1": true,
+        "exact_gt_R1": true,
+        "floor_ge_R1": true,
+        "floor_gt_R1": false,
+        "g1": 6553,
+        "g2": 0,
+        "g_total": 6553,
+        "rem": 6,
+        "true_R_p_ohm": {
+          "approx": 9.998474,
+          "den": 65547,
+          "exact": "655370/65547",
+          "num": 655370
+        },
+        "widened_product_over_sum": {
+          "den": 65547,
+          "exact": "655370/65547",
+          "num": 655370
+        }
+      },
+      "Q16_ghost_1000_65537": {
+        "R1_ohm": 1000,
+        "R2_ohm": 65537,
+        "R_q_exact_ohm": {
+          "approx": 1008.246154,
+          "den": 65,
+          "exact": "65536/65",
+          "num": 65536
+        },
+        "R_q_floor_ohm": 1008,
+        "S": 65536,
+        "division_by_zero": false,
+        "exact_ge_R1": true,
+        "exact_gt_R1": true,
+        "floor_ge_R1": true,
+        "floor_gt_R1": true,
+        "g1": 65,
+        "g2": 0,
+        "g_total": 65,
+        "rem": 536,
+        "true_R_p_ohm": {
+          "approx": 984.970768,
+          "den": 66537,
+          "exact": "65537000/66537",
+          "num": 65537000
+        },
+        "widened_product_over_sum": {
+          "den": 66537,
+          "exact": "65537000/66537",
+          "num": 65537000
+        }
+      },
+      "Q16_valid_1000_65536": {
+        "R1_ohm": 1000,
+        "R2_ohm": 65536,
+        "R_q_exact_ohm": {
+          "approx": 992.969697,
+          "den": 33,
+          "exact": "32768/33",
+          "num": 32768
+        },
+        "R_q_floor_ohm": 992,
+        "S": 65536,
+        "division_by_zero": false,
+        "exact_ge_R1": false,
+        "exact_gt_R1": false,
+        "floor_ge_R1": false,
+        "floor_gt_R1": false,
+        "g1": 65,
+        "g2": 1,
+        "g_total": 66,
+        "rem": 536,
+        "true_R_p_ohm": {
+          "approx": 984.970542,
+          "den": 8317,
+          "exact": "8192000/8317",
+          "num": 8192000
+        },
+        "widened_product_over_sum": {
+          "den": 66536,
+          "exact": "8192000/8317",
+          "num": 65536000
+        }
+      },
+      "S1000_ghost_300_1001": {
+        "R1_ohm": 300,
+        "R2_ohm": 1001,
+        "R_q_exact_ohm": {
+          "approx": 333.333333,
+          "den": 3,
+          "exact": "1000/3",
+          "num": 1000
+        },
+        "R_q_floor_ohm": 333,
+        "S": 1000,
+        "division_by_zero": false,
+        "exact_ge_R1": true,
+        "exact_gt_R1": true,
+        "floor_ge_R1": true,
+        "floor_gt_R1": true,
+        "g1": 3,
+        "g2": 0,
+        "g_total": 3,
+        "rem": 100,
+        "true_R_p_ohm": {
+          "approx": 230.822444,
+          "den": 1301,
+          "exact": "300300/1301",
+          "num": 300300
+        },
+        "widened_product_over_sum": {
+          "den": 1301,
+          "exact": "300300/1301",
+          "num": 300300
+        }
+      },
+      "S1000_rem_eq_g1_39_1001": {
+        "R1_ohm": 39,
+        "R2_ohm": 1001,
+        "R_q_exact_ohm": {
+          "approx": 40.0,
+          "den": 1,
+          "exact": "40",
+          "num": 40
+        },
+        "R_q_floor_ohm": 40,
+        "S": 1000,
+        "division_by_zero": false,
+        "exact_ge_R1": true,
+        "exact_gt_R1": true,
+        "floor_ge_R1": true,
+        "floor_gt_R1": true,
+        "g1": 25,
+        "g2": 0,
+        "g_total": 25,
+        "rem": 25,
+        "true_R_p_ohm": {
+          "approx": 37.5375,
+          "den": 80,
+          "exact": "3003/80",
+          "num": 3003
+        },
+        "widened_product_over_sum": {
+          "den": 1040,
+          "exact": "3003/80",
+          "num": 39039
+        }
+      },
+      "S1000_rem_lt_g1_38_1001": {
+        "R1_ohm": 38,
+        "R2_ohm": 1001,
+        "R_q_exact_ohm": {
+          "approx": 38.461538,
+          "den": 13,
+          "exact": "500/13",
+          "num": 500
+        },
+        "R_q_floor_ohm": 38,
+        "S": 1000,
+        "division_by_zero": false,
+        "exact_ge_R1": true,
+        "exact_gt_R1": true,
+        "floor_ge_R1": true,
+        "floor_gt_R1": false,
+        "g1": 26,
+        "g2": 0,
+        "g_total": 26,
+        "rem": 12,
+        "true_R_p_ohm": {
+          "approx": 36.610202,
+          "den": 1039,
+          "exact": "38038/1039",
+          "num": 38038
+        },
+        "widened_product_over_sum": {
+          "den": 1039,
+          "exact": "38038/1039",
+          "num": 38038
+        }
+      },
+      "S1000_silent_vanish_250_1001": {
+        "R1_ohm": 250,
+        "R2_ohm": 1001,
+        "R_q_exact_ohm": {
+          "approx": 250.0,
+          "den": 1,
+          "exact": "250",
+          "num": 250
+        },
+        "R_q_floor_ohm": 250,
+        "S": 1000,
+        "division_by_zero": false,
+        "exact_ge_R1": true,
+        "exact_gt_R1": false,
+        "floor_ge_R1": true,
+        "floor_gt_R1": false,
+        "g1": 4,
+        "g2": 0,
+        "g_total": 4,
+        "rem": 0,
+        "true_R_p_ohm": {
+          "approx": 200.039968,
+          "den": 1251,
+          "exact": "250250/1251",
+          "num": 250250
+        },
+        "widened_product_over_sum": {
+          "den": 1251,
+          "exact": "250250/1251",
+          "num": 250250
+        }
+      },
+      "S1000_valid_300_1000": {
+        "R1_ohm": 300,
+        "R2_ohm": 1000,
+        "R_q_exact_ohm": {
+          "approx": 250.0,
+          "den": 1,
+          "exact": "250",
+          "num": 250
+        },
+        "R_q_floor_ohm": 250,
+        "S": 1000,
+        "division_by_zero": false,
+        "exact_ge_R1": false,
+        "exact_gt_R1": false,
+        "floor_ge_R1": false,
+        "floor_gt_R1": false,
+        "g1": 3,
+        "g2": 1,
+        "g_total": 4,
+        "rem": 100,
+        "true_R_p_ohm": {
+          "approx": 230.769231,
+          "den": 13,
+          "exact": "3000/13",
+          "num": 3000
+        },
+        "widened_product_over_sum": {
+          "den": 1300,
+          "exact": "3000/13",
+          "num": 300000
+        }
+      }
+    },
+    "failure_mode_2_fake_short": {
+      "R1_ohm": 1,
+      "R2_ohm": 1000,
+      "R_q_exact_ohm": {
+        "approx": 0.999001,
+        "den": 1001,
+        "exact": "1000/1001",
+        "num": 1000
+      },
+      "R_q_floor_ohm": 0,
+      "S": 1000,
+      "division_by_zero": false,
+      "exact_ge_R1": false,
+      "exact_gt_R1": false,
+      "floor_ge_R1": false,
+      "floor_gt_R1": false,
+      "g1": 1000,
+      "g2": 1,
+      "g_total": 1001,
+      "rem": 0,
+      "true_R_p_ohm": {
+        "approx": 0.999001,
+        "den": 1001,
+        "exact": "1000/1001",
+        "num": 1000
+      },
+      "widened_product_over_sum": {
+        "den": 1001,
+        "exact": "1000/1001",
+        "num": 1000
+      }
+    },
+    "failure_mode_3_total_conductance_zero": {
+      "R1_ohm": 1001,
+      "R2_ohm": 1001,
+      "S": 1000,
+      "division_by_zero": true,
+      "g1": 0,
+      "g2": 0,
+      "g_total": 0,
+      "rem": 1000,
+      "true_R_p_ohm": {
+        "approx": 500.5,
+        "den": 2,
+        "exact": "1001/2",
+        "num": 1001
+      },
+      "widened_product_over_sum": {
+        "den": 2002,
+        "exact": "1001/2",
+        "num": 1002001
+      }
+    },
+    "harmonic_inversion_dual_120_360": {
+      "R1_ohm": 120,
+      "R2_ohm": 360,
+      "R_q_exact_ohm": {
+        "approx": 100.0,
+        "den": 1,
+        "exact": "100",
+        "num": 100
+      },
+      "R_q_floor_ohm": 100,
+      "S": 1000,
+      "division_by_zero": false,
+      "exact_ge_R1": false,
+      "exact_gt_R1": false,
+      "floor_ge_R1": false,
+      "floor_gt_R1": false,
+      "g1": 8,
+      "g2": 2,
+      "g_total": 10,
+      "rem": 40,
+      "true_R_p_ohm": {
+        "approx": 90.0,
+        "den": 1,
+        "exact": "90",
+        "num": 90
+      },
+      "widened_product_over_sum": {
+        "den": 480,
+        "exact": "90",
+        "num": 43200
+      }
+    },
+    "theorem_proof": "S - R1*(g1+g2) = rem - R1*g2, with 0 <= rem < R1. If g2 >= 1 this is negative. Otherwise R_q_exact = R1 + rem/g1 and R_q_floor = R1 + rem // g1. Here g1 >= 1.",
+    "theorem_statement": "Let S >= 1, 1 <= R1 <= S and R2 >= 1 be integers. Set gi = S // Ri, rem = S % R1, R_q_exact = S/(g1+g2) and R_q_floor = S // (g1+g2). R_q_exact >= R1 <=> R_q_floor >= R1 <=> g2 == 0 <=> R2 > S. R_q_exact > R1 <=> R2 > S and rem > 0. R_q_floor > R1 <=> R2 > S and rem >= g1.",
+    "verification_stats": {
+      "S_1000_exhaustive_R1_1_200_R2_R1_1050": {
+        "exact_ge_R1_pairs": 10000,
+        "exact_gt_R1_pairs": 9350,
+        "floor_ge_R1_pairs": 10000,
+        "floor_gt_R1_pairs": 7100,
+        "g2_zero_pairs": 10000,
+        "pairs_checked": 190100,
+        "strict_exact_rows": 187,
+        "strict_floor_rows": 142,
+        "theorem_exceptions": 0
+      },
+      "S_1000_full_R1_1_1000_boundary_band": {
+        "divisors_of_1000_count": 16,
+        "exact_ge_R1_pairs": 2000,
+        "exact_gt_R1_pairs": 1968,
+        "floor_ge_R1_pairs": 2000,
+        "floor_gt_R1_pairs": 1876,
+        "g2_zero_pairs": 2000,
+        "pairs_checked": 5994,
+        "theorem_exceptions": 0
+      },
+      "S_65536_boundary": {
+        "exact_ge_R1_pairs": 5,
+        "exact_gt_R1_pairs": 3,
+        "floor_ge_R1_pairs": 5,
+        "floor_gt_R1_pairs": 1,
+        "g2_zero_pairs": 5,
+        "pairs_checked": 14,
+        "theorem_exceptions": 0
+      },
+      "S_65536_boundary_spot_checks": 14
+    }
+  },
+  "kind": "counterexample",
+  "rattle_build_executed": false,
+  "scope": "Python 3.11+ standard library. All checks use integers and Fraction. Decimals are for display.",
+  "source": "resistors",
+  "task": "parallel-model",
+  "u16_product_wraparound": {
+    "denominator_wrap_note": {
+      "R1_ohm": 1,
+      "R2_ohm": 65535,
+      "exact_wrapped_violates_lower_bound": false,
+      "lower_bound_min_half_ohm": {
+        "approx": 0.5,
+        "den": 2,
+        "exact": "1/2",
+        "num": 1
+      },
+      "product_fits_u16": true,
+      "pure_u16_division_by_zero": true,
+      "sum": 65536,
+      "true_R_p_ohm": {
+        "approx": 0.999985,
+        "den": 65536,
+        "exact": "65535/65536",
+        "num": 65535
+      },
+      "true_product": 65535,
+      "violates_lower_bound": true,
+      "wrap_count_floor": 0,
+      "wrapped_R_exact_ohm": {
+        "approx": 0.999985,
+        "den": 65536,
+        "exact": "65535/65536",
+        "num": 65535
+      },
+      "wrapped_R_floor_ohm": 0,
+      "wrapped_product_mod_65536": 65535,
+      "wrapped_sum_mod_65536": 0
+    },
+    "grid_stats": {
+      "grid_range": "[1..512]^2",
+      "max_wrap_count_in_grid": 4,
+      "nonzero_wrapped_floor_ordered": 104584,
+      "ordered_pairs_total": 262144,
+      "unordered_pairs_total": 131328,
+      "violates_min_half_exact_ordered": 106125,
+      "violates_min_half_floor_ordered": 106125,
+      "wrapping_ordered_pairs": 106125,
+      "wrapping_unordered_pairs": 53191,
+      "zero_wrapped_exact_ordered": 8,
+      "zero_wrapped_floor_ordered": 1541
+    },
+    "min_equal_max_sum_witness": {
+      "R1_ohm": 256,
+      "R2_ohm": 256,
+      "exact_wrapped_violates_lower_bound": true,
+      "lower_bound_min_half_ohm": {
+        "approx": 128.0,
+        "den": 1,
+        "exact": "128",
+        "num": 128
+      },
+      "product_fits_u16": false,
+      "pure_u16_division_by_zero": false,
+      "pure_u16_exact_ohm": {
+        "approx": 0.0,
+        "den": 1,
+        "exact": "0",
+        "num": 0
+      },
+      "pure_u16_floor_ohm": 0,
+      "sum": 512,
+      "true_R_p_ohm": {
+        "approx": 128.0,
+        "den": 1,
+        "exact": "128",
+        "num": 128
+      },
+      "true_product": 65536,
+      "violates_lower_bound": true,
+      "wrap_count_floor": 1,
+      "wrapped_R_exact_ohm": {
+        "approx": 0.0,
+        "den": 1,
+        "exact": "0",
+        "num": 0
+      },
+      "wrapped_R_floor_ohm": 0,
+      "wrapped_product_mod_65536": 0,
+      "wrapped_sum_mod_65536": 512
+    },
+    "min_r1_3_witness": {
+      "R1_ohm": 3,
+      "R2_ohm": 21846,
+      "exact_wrapped_violates_lower_bound": true,
+      "lower_bound_min_half_ohm": {
+        "approx": 1.5,
+        "den": 2,
+        "exact": "3/2",
+        "num": 3
+      },
+      "product_fits_u16": false,
+      "pure_u16_division_by_zero": false,
+      "pure_u16_exact_ohm": {
+        "approx": 9.2e-05,
+        "den": 21849,
+        "exact": "2/21849",
+        "num": 2
+      },
+      "pure_u16_floor_ohm": 0,
+      "sum": 21849,
+      "true_R_p_ohm": {
+        "approx": 2.999588,
+        "den": 7283,
+        "exact": "21846/7283",
+        "num": 21846
+      },
+      "true_product": 65538,
+      "violates_lower_bound": true,
+      "wrap_count_floor": 1,
+      "wrapped_R_exact_ohm": {
+        "approx": 9.2e-05,
+        "den": 21849,
+        "exact": "2/21849",
+        "num": 2
+      },
+      "wrapped_R_floor_ohm": 0,
+      "wrapped_product_mod_65536": 2,
+      "wrapped_sum_mod_65536": 21849
+    },
+    "min_r1_witness": {
+      "R1_ohm": 2,
+      "R2_ohm": 32768,
+      "exact_wrapped_violates_lower_bound": true,
+      "lower_bound_min_half_ohm": {
+        "approx": 1.0,
+        "den": 1,
+        "exact": "1",
+        "num": 1
+      },
+      "product_fits_u16": false,
+      "pure_u16_division_by_zero": false,
+      "pure_u16_exact_ohm": {
+        "approx": 0.0,
+        "den": 1,
+        "exact": "0",
+        "num": 0
+      },
+      "pure_u16_floor_ohm": 0,
+      "sum": 32770,
+      "true_R_p_ohm": {
+        "approx": 1.999878,
+        "den": 16385,
+        "exact": "32768/16385",
+        "num": 32768
+      },
+      "true_product": 65536,
+      "violates_lower_bound": true,
+      "wrap_count_floor": 1,
+      "wrapped_R_exact_ohm": {
+        "approx": 0.0,
+        "den": 1,
+        "exact": "0",
+        "num": 0
+      },
+      "wrapped_R_floor_ohm": 0,
+      "wrapped_product_mod_65536": 0,
+      "wrapped_sum_mod_65536": 32770
+    },
+    "nonzero_insidious_witness": {
+      "R1_ohm": 300,
+      "R2_ohm": 300,
+      "exact_wrapped_violates_lower_bound": true,
+      "lower_bound_min_half_ohm": {
+        "approx": 150.0,
+        "den": 1,
+        "exact": "150",
+        "num": 150
+      },
+      "product_fits_u16": false,
+      "pure_u16_division_by_zero": false,
+      "pure_u16_exact_ohm": {
+        "approx": 40.773333,
+        "den": 75,
+        "exact": "3058/75",
+        "num": 3058
+      },
+      "pure_u16_floor_ohm": 40,
+      "sum": 600,
+      "true_R_p_ohm": {
+        "approx": 150.0,
+        "den": 1,
+        "exact": "150",
+        "num": 150
+      },
+      "true_product": 90000,
+      "violates_lower_bound": true,
+      "wrap_count_floor": 1,
+      "wrapped_R_exact_ohm": {
+        "approx": 40.773333,
+        "den": 75,
+        "exact": "3058/75",
+        "num": 3058
+      },
+      "wrapped_R_floor_ohm": 40,
+      "wrapped_product_mod_65536": 24464,
+      "wrapped_sum_mod_65536": 600
+    },
+    "pure_u16": {
+      "above_both": {
+        "R1_ohm": 363,
+        "R2_ohm": 65174,
+        "exact_wrapped_violates_lower_bound": true,
+        "lower_bound_min_half_ohm": {
+          "approx": 181.5,
+          "den": 2,
+          "exact": "363/2",
+          "num": 363
+        },
+        "product_fits_u16": false,
+        "pure_u16_division_by_zero": false,
+        "pure_u16_exact_ohm": {
+          "approx": 65202.0,
+          "den": 1,
+          "exact": "65202",
+          "num": 65202
+        },
+        "pure_u16_floor_ohm": 65202,
+        "sum": 65537,
+        "true_R_p_ohm": {
+          "approx": 360.989395,
+          "den": 65537,
+          "exact": "23658162/65537",
+          "num": 23658162
+        },
+        "true_product": 23658162,
+        "violates_lower_bound": true,
+        "wrap_count_floor": 360,
+        "wrapped_R_exact_ohm": {
+          "approx": 0.994888,
+          "den": 65537,
+          "exact": "65202/65537",
+          "num": 65202
+        },
+        "wrapped_R_floor_ohm": 0,
+        "wrapped_product_mod_65536": 65202,
+        "wrapped_sum_mod_65536": 1
+      },
+      "above_min_below_max": {
+        "R1_ohm": 2,
+        "R2_ohm": 65535,
+        "exact_wrapped_violates_lower_bound": true,
+        "lower_bound_min_half_ohm": {
+          "approx": 1.0,
+          "den": 1,
+          "exact": "1",
+          "num": 1
+        },
+        "product_fits_u16": false,
+        "pure_u16_division_by_zero": false,
+        "pure_u16_exact_ohm": {
+          "approx": 65534.0,
+          "den": 1,
+          "exact": "65534",
+          "num": 65534
+        },
+        "pure_u16_floor_ohm": 65534,
+        "sum": 65537,
+        "true_R_p_ohm": {
+          "approx": 1.999939,
+          "den": 65537,
+          "exact": "131070/65537",
+          "num": 131070
+        },
+        "true_product": 131070,
+        "violates_lower_bound": true,
+        "wrap_count_floor": 1,
+        "wrapped_R_exact_ohm": {
+          "approx": 0.999954,
+          "den": 65537,
+          "exact": "65534/65537",
+          "num": 65534
+        },
+        "wrapped_R_floor_ohm": 0,
+        "wrapped_product_mod_65536": 65534,
+        "wrapped_sum_mod_65536": 1
+      },
+      "below_both": {
+        "R1_ohm": 65535,
+        "R2_ohm": 65535,
+        "exact_wrapped_violates_lower_bound": true,
+        "lower_bound_min_half_ohm": {
+          "approx": 32767.5,
+          "den": 2,
+          "exact": "65535/2",
+          "num": 65535
+        },
+        "product_fits_u16": false,
+        "pure_u16_division_by_zero": false,
+        "pure_u16_exact_ohm": {
+          "approx": 1.5e-05,
+          "den": 65534,
+          "exact": "1/65534",
+          "num": 1
+        },
+        "pure_u16_floor_ohm": 0,
+        "sum": 131070,
+        "true_R_p_ohm": {
+          "approx": 32767.5,
+          "den": 2,
+          "exact": "65535/2",
+          "num": 65535
+        },
+        "true_product": 4294836225,
+        "violates_lower_bound": true,
+        "wrap_count_floor": 65534,
+        "wrapped_R_exact_ohm": {
+          "approx": 8e-06,
+          "den": 131070,
+          "exact": "1/131070",
+          "num": 1
+        },
+        "wrapped_R_floor_ohm": 0,
+        "wrapped_product_mod_65536": 1,
+        "wrapped_sum_mod_65536": 65534
+      },
+      "partition": {
+        "above_max_unordered": 8001,
+        "exact_above_min_unordered": 172638,
+        "floor_above_min_unordered": 172438,
+        "nonzero_over_zero_unordered": 32640,
+        "pairs_below_min_by_bound": 1073373472,
+        "pairs_checked_individually": 335584,
+        "positive_denominator_unordered": 1073709056,
+        "zero_denominator_distinct_unordered": 32767,
+        "zero_denominator_equal_unordered": 1,
+        "zero_over_zero_unordered": 128
+      },
+      "zero_over_zero": {
+        "R1_ohm": 32768,
+        "R2_ohm": 32768,
+        "exact_wrapped_violates_lower_bound": true,
+        "lower_bound_min_half_ohm": {
+          "approx": 16384.0,
+          "den": 1,
+          "exact": "16384",
+          "num": 16384
+        },
+        "product_fits_u16": false,
+        "pure_u16_division_by_zero": true,
+        "sum": 65536,
+        "true_R_p_ohm": {
+          "approx": 16384.0,
+          "den": 1,
+          "exact": "16384",
+          "num": 16384
+        },
+        "true_product": 1073741824,
+        "violates_lower_bound": true,
+        "wrap_count_floor": 16384,
+        "wrapped_R_exact_ohm": {
+          "approx": 0.0,
+          "den": 1,
+          "exact": "0",
+          "num": 0
+        },
+        "wrapped_R_floor_ohm": 0,
+        "wrapped_product_mod_65536": 0,
+        "wrapped_sum_mod_65536": 0
+      }
+    },
+    "scope_vs_kernel_parallel": "kernel/parallel uses u8 inputs. kernel/parallel_io widens both operations to u64.",
+    "universal_theorem": "For 1 <= a <= b < 65536 and ab = k*65536 + n with k >= 1, n < 65536 <= k*65536. Thus 2n < ab and n/(a+b) < R_p/2 < a/2. With both operations reduced modulo 65536, let d = (a+b) mod 65536. For d > 0 the rational result is n/d and the integer result is n // d. For d = 0 division is undefined (32,768 unordered pairs, including 128 with n = 0)."
+  }
+}

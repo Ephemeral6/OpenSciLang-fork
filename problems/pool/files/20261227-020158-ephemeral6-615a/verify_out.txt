@@ -1,0 +1,189 @@
+OK   benchmark R_p | 15/8 | 15/8
+OK   benchmark I1 | 5 | 5
+OK   benchmark I2 | 3 | 3
+OK   benchmark R_s/R_p | 64/15 | 64/15
+OK   benchmark series same I voltage | 64 | 64
+OK   issue20_r1_3_5_1 ladder I_src | 50/7 | 50/7
+OK   issue20_r1_3_5_1 R_lad | 21/10 | 21/10
+OK   issue20_r1_3_5_1 R_trans A2B2 | 3/2 | 3/2
+OK   issue20_r1_3_5_1 ladder I1 | 5 | 5
+OK   issue20_r1_3_5_1 ladder I2 | 15/7 | 15/7
+OK   issue20_r1_3_5_1 ladder power | 750/7 | 750/7
+OK   issue20_r1_3_5_1 ladder Joule balance | 750/7 | 750/7
+OK   issue20_r1_3_5_1 R_lad swapped | 5/2 | 5/2
+OK   issue20_r1_3_5_1 ladder reciprocity | 3/2 | 3/2
+OK   issue20_r1_3_5_1 ladder reciprocal V_src | 125/7 | 125/7
+OK   issue20_r1_3_5_1 diag I_src | 25/4 | 25/4
+OK   issue20_r1_3_5_1 R_diag | 12/5 | 12/5
+OK   issue20_r1_3_5_1 R_sense A2B1 | 7/5 | 7/5
+OK   issue20_r1_3_5_1 diag I1 | 15/4 | 15/4
+OK   issue20_r1_3_5_1 diag I2 | 5/2 | 5/2
+OK   issue20_r1_3_5_1 R_diag swapped | 12/5 | 12/5
+OK   issue20_r1_3_5_1 diag reciprocity | 7/5 | 7/5
+OK   issue20_r1_3_5_1 diag minus mean ladder | 1/10 | 1/10
+OK   matched_control_4_4_1_12V ladder I_src | 5 | 5
+OK   matched_control_4_4_1_12V R_lad | 12/5 | 12/5
+OK   matched_control_4_4_1_12V R_trans A2B2 | 8/5 | 8/5
+OK   matched_control_4_4_1_12V ladder I1 | 3 | 3
+OK   matched_control_4_4_1_12V ladder I2 | 2 | 2
+OK   matched_control_4_4_1_12V ladder power | 60 | 60
+OK   matched_control_4_4_1_12V ladder Joule balance | 60 | 60
+OK   matched_control_4_4_1_12V R_lad swapped | 12/5 | 12/5
+OK   matched_control_4_4_1_12V ladder reciprocity | 8/5 | 8/5
+OK   matched_control_4_4_1_12V ladder reciprocal V_src | 12 | 12
+OK   matched_control_4_4_1_12V diag I_src | 24/5 | 24/5
+OK   matched_control_4_4_1_12V R_diag | 5/2 | 5/2
+OK   matched_control_4_4_1_12V R_sense A2B1 | 3/2 | 3/2
+OK   matched_control_4_4_1_12V diag I1 | 12/5 | 12/5
+OK   matched_control_4_4_1_12V diag I2 | 12/5 | 12/5
+OK   matched_control_4_4_1_12V R_diag swapped | 5/2 | 5/2
+OK   matched_control_4_4_1_12V diag reciprocity | 3/2 | 3/2
+OK   matched_control_4_4_1_12V diag minus mean ladder | 1/10 | 1/10
+OK   sense_zero_1_1_1_4V ladder I_src | 16/3 | 16/3
+OK   sense_zero_1_1_1_4V R_lad | 3/4 | 3/4
+OK   sense_zero_1_1_1_4V R_trans A2B2 | 1/4 | 1/4
+OK   sense_zero_1_1_1_4V ladder I1 | 4 | 4
+OK   sense_zero_1_1_1_4V ladder I2 | 4/3 | 4/3
+OK   sense_zero_1_1_1_4V ladder power | 64/3 | 64/3
+OK   sense_zero_1_1_1_4V ladder Joule balance | 64/3 | 64/3
+OK   sense_zero_1_1_1_4V R_lad swapped | 3/4 | 3/4
+OK   sense_zero_1_1_1_4V ladder reciprocity | 1/4 | 1/4
+OK   sense_zero_1_1_1_4V ladder reciprocal V_src | 4 | 4
+OK   sense_zero_1_1_1_4V diag I_src | 4 | 4
+OK   sense_zero_1_1_1_4V R_diag | 1 | 1
+OK   sense_zero_1_1_1_4V R_sense A2B1 | 0 | 0
+OK   sense_zero_1_1_1_4V diag I1 | 2 | 2
+OK   sense_zero_1_1_1_4V diag I2 | 2 | 2
+OK   sense_zero_1_1_1_4V R_diag swapped | 1 | 1
+OK   sense_zero_1_1_1_4V diag reciprocity | 0 | 0
+OK   sense_zero_1_1_1_4V diag minus mean ladder | 1/4 | 1/4
+OK   sense_negative_1_1_2_6V ladder I_src | 36/5 | 36/5
+OK   sense_negative_1_1_2_6V R_lad | 5/6 | 5/6
+OK   sense_negative_1_1_2_6V R_trans A2B2 | 1/6 | 1/6
+OK   sense_negative_1_1_2_6V ladder I1 | 6 | 6
+OK   sense_negative_1_1_2_6V ladder I2 | 6/5 | 6/5
+OK   sense_negative_1_1_2_6V ladder power | 216/5 | 216/5
+OK   sense_negative_1_1_2_6V ladder Joule balance | 216/5 | 216/5
+OK   sense_negative_1_1_2_6V R_lad swapped | 5/6 | 5/6
+OK   sense_negative_1_1_2_6V ladder reciprocity | 1/6 | 1/6
+OK   sense_negative_1_1_2_6V ladder reciprocal V_src | 6 | 6
+OK   sense_negative_1_1_2_6V diag I_src | 4 | 4
+OK   sense_negative_1_1_2_6V R_diag | 3/2 | 3/2
+OK   sense_negative_1_1_2_6V R_sense A2B1 | -1/2 | -1/2
+OK   sense_negative_1_1_2_6V diag I1 | 2 | 2
+OK   sense_negative_1_1_2_6V diag I2 | 2 | 2
+OK   sense_negative_1_1_2_6V R_diag swapped | 3/2 | 3/2
+OK   sense_negative_1_1_2_6V diag reciprocity | -1/2 | -1/2
+OK   sense_negative_1_1_2_6V diag minus mean ladder | 2/3 | 2/3
+OK   limit_control_r0_3_5_0_15V ladder I_src | 8 | 8
+OK   limit_control_r0_3_5_0_15V R_lad | 15/8 | 15/8
+OK   limit_control_r0_3_5_0_15V R_trans A2B2 | 15/8 | 15/8
+OK   limit_control_r0_3_5_0_15V ladder I1 | 5 | 5
+OK   limit_control_r0_3_5_0_15V ladder I2 | 3 | 3
+OK   limit_control_r0_3_5_0_15V ladder power | 120 | 120
+OK   limit_control_r0_3_5_0_15V ladder Joule balance | 120 | 120
+OK   limit_control_r0_3_5_0_15V R_lad swapped | 15/8 | 15/8
+OK   limit_control_r0_3_5_0_15V ladder reciprocity | 15/8 | 15/8
+OK   limit_control_r0_3_5_0_15V ladder reciprocal V_src | 15 | 15
+OK   limit_control_r0_3_5_0_15V diag I_src | 8 | 8
+OK   limit_control_r0_3_5_0_15V R_diag | 15/8 | 15/8
+OK   limit_control_r0_3_5_0_15V R_sense A2B1 | 15/8 | 15/8
+OK   limit_control_r0_3_5_0_15V diag I1 | 5 | 5
+OK   limit_control_r0_3_5_0_15V diag I2 | 3 | 3
+OK   limit_control_r0_3_5_0_15V R_diag swapped | 15/8 | 15/8
+OK   limit_control_r0_3_5_0_15V diag reciprocity | 15/8 | 15/8
+OK   limit_control_r0_3_5_0_15V diag minus mean ladder | 0 | 0
+OK   NEG N1 ladder with single rail | 2 | != 21/10
+OK   NEG N2 sense sign flipped | -7/5 | != 7/5
+OK   sympy R_lad closed form | True | True
+OK   sympy R_trans closed form | True | True
+OK   576-triple grid closed forms and bracket | 0 | 0
+OK   grid size | 576 | 576
+OK   grid wrapping ordered | 106125 | 106125
+OK   grid wrapping unordered | 53191 | 53191
+OK   grid exact zeros | 8 | 8
+OK   grid floor zeros | 1541 | 1541
+OK   grid exact violations (n/(a+b) < min/2) | 106125 | 106125
+OK   grid floor violations | 106125 | 106125
+OK   grid max wraps | 4 | 4
+OK   u16 zero denominators distinct | 32767 | 32767
+OK   u16 zero denominators equal | 1 | 1
+OK   u16 zero over zero | 128 | 128
+OK   u16 positive denominators | 1073709056 | 1073709056
+OK   u16 exact above min | 172638 | 172638
+OK   u16 floor above min | 172438 | 172438
+OK   u16 above max | 8001 | 8001
+OK   u16 above-max pairs all have a+b = 65537 | 0 | 0
+OK   u16 witness above_min_below_max floor | 65534 | 65534
+OK   u16 witness above_both floor | 65202 | 65202
+OK   NEG N3 wrong modulus, witness (363,65174) | 13 | != 65202
+OK   S=1000 grid pairs_checked | 190100 | 190100
+OK   S=1000 grid g2_zero_pairs | 10000 | 10000
+OK   S=1000 grid exact_ge_R1_pairs | 10000 | 10000
+OK   S=1000 grid exact_gt_R1_pairs | 9350 | 9350
+OK   S=1000 grid floor_ge_R1_pairs | 10000 | 10000
+OK   S=1000 grid floor_gt_R1_pairs | 7100 | 7100
+OK   S=1000 band pairs_checked | 5994 | 5994
+OK   S=1000 band g2_zero_pairs | 2000 | 2000
+OK   S=1000 band exact_ge_R1_pairs | 2000 | 2000
+OK   S=1000 band exact_gt_R1_pairs | 1968 | 1968
+OK   S=1000 band floor_ge_R1_pairs | 2000 | 2000
+OK   S=1000 band floor_gt_R1_pairs | 1876 | 1876
+OK   theorem exceptions on archive domains | 0 | 0
+OK   theorem exceptions S=1..120, R2<=2S+3 | 0 | 0
+OK   NEG N4 wrong floor criterion exceptions | 90 | != 0
+OK   NEG N5 rounded ticks break the >= criterion | 10000 | != 0
+OK   text series 15 V current | 15/8 | 15/8
+OK   text a/2 <= R_p < a, equality iff R1=R2 on [1..60]^2 | 1 | 1
+OK   text R2 share of source current | 3/10 | 3/10
+OK   text open-port Z21 limit (R2=1e12) within 1e-10 of 3 | 1 | 1
+OK   text matched control currents ('A1', 'B1') | [Fraction(3, 1), Fraction(2, 1)] | [Fraction(3, 1), Fraction(2, 1)]
+OK   text matched control currents ('A1', 'B2') | [Fraction(12, 5), Fraction(12, 5)] | [Fraction(12, 5), Fraction(12, 5)]
+OK   text sense zero at r=1 | 0 | 0
+OK   text sense -2 V at r=2 | -2 | -2
+OK   text transfer -1/2 at r=2 | -1/2 | -1/2
+OK   text input 3/2 at r=2 | 3/2 | 3/2
+OK   text dissipation 24 W | 24 | 24
+OK   text (256,256) wide | 0 | 0
+OK   text (300,300) wide | 3058/75 | 3058/75
+OK   text (300,300) residue | 24464 | 24464
+OK   text (300,300) floor | 40 | 40
+OK   text (1,65535) wide | 65535/65536 | 65535/65536
+OK   text (1,65535) pure d=0 and n | [0, 65535] | [0, 65535]
+OK   text (32768,32768) n and d | [0, 0] | [0, 0]
+OK   text (2,65535) wide | 65534/65537 | 65534/65537
+OK   text (2,65535) pure | 65534 | 65534
+OK   text (363,65174) wide | 65202/65537 | 65202/65537
+OK   text (363,65174) pure | 65202 | 65202
+OK   text (363,65174) true | 23658162/65537 | 23658162/65537
+OK   text (65535,65535) wide | 1/131070 | 1/131070
+OK   text (65535,65535) pure | 1/65534 | 1/65534
+OK   text (3,21846) wide | 2/21849 | 2/21849
+OK   text first wrap a=2 | 32768 | 32768
+OK   text first wrap a=3 | 21846 | 21846
+OK   text smallest a with wrap (a<=b<M) | 2 | 2
+OK   text first above-both in increasing a | 363 | 363
+OK   text 0/0 pairs are 256 | a | 1 | 1
+OK   text 0/0 distinct pairs | 127 | 127
+OK   text pairs settled by bound | 1073373472 | 1073373472
+OK   text pairs compared directly | 335584 | 335584
+OK   text R1=250 row | [4, 0, Fraction(250, 1), 250] | [4, 0, Fraction(250, 1), 250]
+OK   text R1=38 row | [26, 12, Fraction(500, 13), 38] | [26, 12, Fraction(500, 13), 38]
+OK   text R1=39 row | [25, 25, Fraction(40, 1), 40] | [25, 25, Fraction(40, 1), 40]
+OK   text R1=300,R2=1000 | 250 | 250
+OK   text R1=300,R2=1001 | [Fraction(1000, 3), 333] | [Fraction(1000, 3), 333]
+OK   text true 300||1001 | 300300/1301 | 300300/1301
+OK   text divisors of 1000 in 1..200 | 13 | 13
+OK   text drops of 1000//x for x=1..200 | 58 | 58
+OK   text hidden increases 9350-7100 | 2250 | 2250
+OK   text (120,360) S=1000 | [Fraction(100, 1), 100] | [Fraction(100, 1), 100]
+OK   text (1000,65536) S=65536 | 32768/33 | 32768/33
+OK   text (1000,65537) S=65536 | [Fraction(65536, 65), 1008] | [Fraction(65536, 65), 1008]
+OK   text (10,65537) S=65536 | [Fraction(65536, 6553), 10] | [Fraction(65536, 6553), 10]
+OK   text (1,1000) S=1000 | [Fraction(1000, 1001), 0] | [Fraction(1000, 1001), 0]
+OK   text (1001,1001) zero ticks | [0, 0] | [0, 0]
+OK   text 14 boundary pairs | 14 | 14
+OK   text R2 outside u16 | 10 | 10
+OK   text pairs with product > u32 | [(65536, 65536), (65536, 65537)] | [(65536, 65536), (65536, 65537)]
+OK   text named examples fit u32 | 1 | 1
+checks 188 all_ok True

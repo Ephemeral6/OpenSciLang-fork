@@ -1,0 +1,425 @@
+{
+  "task": "spring-compose",
+  "issue": 19,
+  "source": "hooke",
+  "rattle_build_executed": false,
+  "benchmark": {
+    "inputs": {
+      "k1_n_per_m": 120,
+      "k2_n_per_m": 360,
+      "force_n": 9
+    },
+    "series": {
+      "c1_m_per_n": "1/120",
+      "c2_m_per_n": "1/360",
+      "c1_mm_per_n": "25/3",
+      "c2_mm_per_n": "25/9",
+      "c_s_m_per_n": "1/90",
+      "c_s_mm_per_n": "100/9",
+      "k_s_n_per_m": "90",
+      "x1_m": "3/40",
+      "x2_m": "1/40",
+      "x_s_m": "1/10",
+      "e1_j": "27/80",
+      "e2_j": "9/80",
+      "e_total_j": "9/20"
+    },
+    "wrong_stiffness_sum": {
+      "k_add_n_per_m": "480",
+      "x_add_m": "3/160",
+      "ratio_x_s_over_x_add": "16/3"
+    },
+    "parallel_equal_extension": {
+      "k_p_n_per_m": "480",
+      "x_p_m": "3/160",
+      "f1_n": "9/4",
+      "f2_n": "27/4",
+      "e_total_j": "27/320"
+    }
+  },
+  "self_weight": {
+    "baseline_caveat": "Measure each order from its own hanging equilibrium at F = 0 to obtain the same incremental compliance of 1/90 m/N.",
+    "idealization_limits": "Weight and compliance are uniform per unit free length. The springs remain vertical and linear throughout.",
+    "riemann_cross_check_n1_to_16": [
+      {
+        "n": 1,
+        "spring1_left_m": "1/8",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "7/40",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 2,
+        "spring1_left_m": "11/80",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "13/80",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 3,
+        "spring1_left_m": "17/120",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "19/120",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 4,
+        "spring1_left_m": "23/160",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "5/32",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 5,
+        "spring1_left_m": "29/200",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "31/200",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 6,
+        "spring1_left_m": "7/48",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "37/240",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 7,
+        "spring1_left_m": "41/280",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "43/280",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 8,
+        "spring1_left_m": "47/320",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "49/320",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 9,
+        "spring1_left_m": "53/360",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "11/72",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 10,
+        "spring1_left_m": "59/400",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "61/400",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 11,
+        "spring1_left_m": "13/88",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "67/440",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 12,
+        "spring1_left_m": "71/480",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "73/480",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 13,
+        "spring1_left_m": "77/520",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "79/520",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 14,
+        "spring1_left_m": "83/560",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "17/112",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 15,
+        "spring1_left_m": "89/600",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "91/600",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      },
+      {
+        "n": 16,
+        "spring1_left_m": "19/128",
+        "spring1_midpoint_m": "3/20",
+        "spring1_right_m": "97/640",
+        "spring1_closed_m": "3/20",
+        "spring2_midpoint_m": "1/30"
+      }
+    ],
+    "equal_weight_counterexample": {
+      "w1_n": 6,
+      "w2_n": 6,
+      "force_n": 9,
+      "order_1_over_2_dl_m": {
+        "exact": "11/60",
+        "approx": 0.183333
+      },
+      "order_1_over_2_unloaded_m": "1/12",
+      "order_1_over_2_tare_stretch_m": "1/10",
+      "order_1_over_2_load_over_total_extension_n_per_m": {
+        "exact": "540/11",
+        "approx": 49.090909
+      },
+      "order_2_over_1_dl_m": {
+        "exact": "3/20",
+        "approx": 0.15
+      },
+      "order_2_over_1_unloaded_m": "1/20",
+      "order_2_over_1_tare_stretch_m": "1/10",
+      "order_2_over_1_load_over_total_extension_n_per_m": {
+        "exact": "60",
+        "approx": 60.0
+      },
+      "equilibrium_secant_0_to_9n_n_per_m": "90",
+      "order_diff_12_minus_21_m": {
+        "exact": "1/30",
+        "approx": 0.033333
+      },
+      "order_1_over_2_energy": {
+        "elastic_j": "47/30",
+        "spring_gravity_j": "-89/60",
+        "load_potential_j": "-33/20",
+        "total_gravity_j": "-47/15",
+        "total_potential_j": "-47/30",
+        "unloaded_elastic_j": "11/30",
+        "elastic_change_j": "6/5",
+        "spring_gravity_change_j": "-3/4",
+        "work_0_to_9n_j": "9/20"
+      },
+      "order_2_over_1_energy": {
+        "elastic_j": "16/15",
+        "spring_gravity_j": "-47/60",
+        "load_potential_j": "-27/20",
+        "total_gravity_j": "-32/15",
+        "total_potential_j": "-16/15",
+        "unloaded_elastic_j": "1/6",
+        "elastic_change_j": "9/10",
+        "spring_gravity_change_j": "-9/20",
+        "work_0_to_9n_j": "9/20"
+      },
+      "elastic_diff_12_minus_21_j": "1/2",
+      "elastic_energy_omitted_by_lumping_j": "1/60",
+      "tangent_compliance_m_per_n": "1/90",
+      "tangent_stiffness_n_per_m": "90"
+    },
+    "commutativity_restored_control": {
+      "w1_n": 9,
+      "w2_n": 3,
+      "k1_w1_eq_k2_w2": 1080,
+      "force_n": 9,
+      "order_1_over_2_dl_m": {
+        "exact": "1/6",
+        "approx": 0.166667
+      },
+      "order_2_over_1_dl_m": {
+        "exact": "1/6",
+        "approx": 0.166667
+      },
+      "order_diff_m": "0",
+      "unloaded_m": "1/15",
+      "load_over_total_extension_at_9n_n_per_m": "54",
+      "equilibrium_secant_0_to_9n_n_per_m": "90"
+    },
+    "parallel_heavy_springs": {
+      "w1_n": 6,
+      "w2_n": 6,
+      "tangent_stiffness_n_per_m": "480",
+      "unloaded_x_m": "1/80",
+      "unloaded_t1_n": "-3/2",
+      "unloaded_t2_n": "3/2",
+      "spring1_zero_tension_load_n": "6",
+      "at_9n_x_m": "1/32",
+      "at_9n_t1_n": "3/4",
+      "at_9n_t2_n": "33/4",
+      "slack_note": "At F=0 the bottom quarter of spring 1 is compressed, with -3/2 N at the bottom and +9/2 N at the top. For F<6 N the straight solution is inadmissible for a tension-only spring."
+    }
+  },
+  "piecewise_nonlinearity": {
+    "series_preload": {
+      "k1_n_per_m": 120,
+      "f0_1_n": 3,
+      "k2_n_per_m": 360,
+      "f0_2_n": 6,
+      "regimes": {
+        "0_to_3_n": {
+          "compliance_m_per_n": "0",
+          "x_at_3n_m": "0",
+          "ideal_x_at_3n_m": "1/30"
+        },
+        "3_to_6_n": {
+          "tangent_stiffness_n_per_m": "120",
+          "x_at_5n_m": {
+            "exact": "1/60",
+            "approx": 0.016667
+          },
+          "energy_at_5n_j": "1/15",
+          "complementary_energy_at_5n_j": "1/60",
+          "ideal_x_at_5n_m": "1/18"
+        },
+        "above_6_n": {
+          "tangent_stiffness_n_per_m": "90",
+          "affine_formula": "(F - 15/4) / 90",
+          "x_at_9n_m": {
+            "exact": "7/120",
+            "approx": 0.058333
+          },
+          "x1_at_9n_m": "1/20",
+          "x2_at_9n_m": "1/120",
+          "secant_at_9n_n_per_m": {
+            "exact": "1080/7",
+            "approx": 154.285714
+          },
+          "e1_at_9n_j": "3/10",
+          "e2_at_9n_j": "1/16",
+          "e_total_at_9n_j": "29/80",
+          "work_integral_0_to_9n_j": "29/80",
+          "complementary_energy_at_9n_j": "13/80",
+          "ideal_x_at_9n_m": "1/10",
+          "ideal_energy_at_9n_j": "9/20"
+        }
+      }
+    },
+    "series_bottoming": {
+      "k1_n_per_m": 120,
+      "x_max1_m": "1/40",
+      "f_bottom1_n": "3",
+      "k2_n_per_m": 360,
+      "x_max2_m": "1/20",
+      "f_bottom2_n": "18",
+      "x_at_3n_m": "1/30",
+      "tangent_stiffness_between_3_and_18n_n_per_m": "360",
+      "travel_limit_m": "3/40",
+      "locked_energy_j": "39/80",
+      "complementary_energy_at_18n_j": "69/80",
+      "complementary_energy_at_21n_j": "87/80",
+      "x1_at_9n_m": "1/40",
+      "x2_at_9n_m": "1/40",
+      "x_at_9n_m": {
+        "exact": "1/20",
+        "approx": 0.05
+      },
+      "secant_at_9n_n_per_m": "180",
+      "incremental_x_3_to_9n_m": "1/60",
+      "e1_at_9n_j": "3/80",
+      "e2_at_9n_j": "9/80",
+      "e_total_at_9n_j": "3/20",
+      "work_integral_0_to_9n_j": "3/20",
+      "complementary_energy_at_9n_j": "3/10",
+      "ideal_x_at_9n_m": "1/10",
+      "series_equilibrium_note": "The first spring carries 3 N and its stop carries 6 N. The second spring carries their sum, 9 N."
+    },
+    "parallel_unequal_free_lengths": {
+      "k1_n_per_m": 120,
+      "k2_n_per_m": 360,
+      "gap_m": "1/100",
+      "engagement_force_n": "6/5",
+      "tangent_stiffness_before_gap_n_per_m": "120",
+      "tangent_stiffness_after_gap_n_per_m": "480",
+      "affine_force_after_gap": "480*x - 18/5",
+      "x_at_9n_m": {
+        "exact": "21/800",
+        "approx": 0.02625
+      },
+      "f1_at_9n_n": "63/20",
+      "f2_at_9n_n": "117/20",
+      "secant_at_9n_n_per_m": {
+        "exact": "2400/7",
+        "approx": 342.857143
+      },
+      "ideal_parallel_x_at_9n_m": {
+        "exact": "3/160",
+        "approx": 0.01875
+      },
+      "ratio_x_over_ideal_parallel": "7/5",
+      "e1_at_9n_j": "1323/32000",
+      "e2_at_9n_j": "1521/32000",
+      "e_total_at_9n_j": "711/8000",
+      "work_integral_0_to_9n_j": "711/8000",
+      "complementary_energy_at_9n_j": "1179/8000",
+      "ideal_parallel_energy_at_9n_j": "27/320"
+    }
+  },
+  "quantization": {
+    "issue_19_floor_compliance": {
+      "k1_n_per_m": 120,
+      "k2_n_per_m": 360,
+      "c1_floor_mm_per_n": 8,
+      "c2_floor_mm_per_n": 2,
+      "c_sum_floor_mm_per_n": 10,
+      "exact_c_s_mm_per_n": "100/9",
+      "exact_k_s_n_per_m": "90",
+      "predicted_x_at_9n_mm": 90,
+      "floor_sum_once_x_at_9n_mm": 99,
+      "exact_x_at_9n_mm": 100,
+      "relative_error": "-1/10"
+    },
+    "floor_series_associativity_sweep": {
+      "domain": "[1..30]^3",
+      "total_triples": 27000,
+      "non_associative_triples": 6890,
+      "positive_outputs_non_associative_triples": 5074,
+      "zero_intermediate_triples": 2611,
+      "zero_intermediate_non_associative_triples": 0,
+      "first_lex_witness": {
+        "triple": [
+          2,
+          3,
+          6
+        ],
+        "fl_ab": 1,
+        "fl_bc": 2,
+        "lhs_fl_ab_c": 0,
+        "rhs_fl_a_bc": 1,
+        "exact_series_n_per_m": "1"
+      },
+      "first_positive_outputs_witness": {
+        "triple": [
+          3,
+          8,
+          24
+        ],
+        "fl_ab": 2,
+        "fl_bc": 6,
+        "lhs_fl_ab_c": 1,
+        "rhs_fl_a_bc": 2,
+        "exact_series_n_per_m": "2"
+      }
+    },
+    "exact_integer_control": {
+      "triple": [
+        100,
+        150,
+        300
+      ],
+      "fl_ab": 60,
+      "fl_bc": 100,
+      "lhs_fl_ab_c": 50,
+      "rhs_fl_a_bc": 50,
+      "exact_series_n_per_m": "50"
+    }
+  }
+}
