@@ -117,7 +117,7 @@ def prose_language(text, fallback=""):
     """判断正文的显示语言。跳过代码、引文、表格、公式和网址，避免用标题代替正文。"""
     prose = "\n".join(line for line, code in code_lines(text)[0]
                       if not code and not line.lstrip().startswith((">", "|")))
-    prose = re.sub(r"\$\$.*?\$\$|\$[^$\n]+\$|`[^`\n]*`|https?://\S+|(?<=\])\([^)\n]*\)", "", prose, flags=re.S)
+    prose = re.sub(r"\$\$.*?\$\$|\$[^$\n]+\$|`[^`\n]*`|https?://\S+|(?<=\])\([^)\n]{0,500}\)", "", prose, flags=re.S)
     return language(prose) if re.search(r"[A-Za-z\u3400-\u9fff]", prose) else fallback
 
 
@@ -140,8 +140,8 @@ def parse(text):
         if quoted:
             head[k] = quoted[2]
             continue
-        comment = r"\s+#(?![0-9]).*$" if is_title else r"\s+#.*$"
-        v = re.sub(comment, "", v).strip()
+        comment = re.search(r"\s#(?![0-9])" if is_title else r"\s#", v)
+        v = (v[:comment.start()] if comment else v).strip()
         if v.startswith("["):
             if not v.endswith("]"):
                 raise ValueError(tr(f"{k.strip()} 的方括号没有闭合", f"the brackets of {k.strip()} are not closed"))

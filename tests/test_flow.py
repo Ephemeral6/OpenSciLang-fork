@@ -333,7 +333,7 @@ class Flow(unittest.TestCase):
 
     def test_issues(self):
         """各层的新结果通知到最近的征集问题，每条只通知一次；解答经他人验证后关闭，被推翻后重新打开。"""
-        found, said = [], {}
+        found, said, read = [], {}, []
 
         def api(path, method="GET", **body):
             path = path.split("/", 3)[3]
@@ -344,7 +344,10 @@ class Flow(unittest.TestCase):
                 found[int(path.split("/")[1]) - 1].update({k: v for k, v in body.items() if k in ("title", "body", "state")})
 
         def pages(path):
-            return [dict(body=t, user={"id": issues.BOT_ID}) for t in said.get(int(path.split("/")[4]), [])] if "/comments" in path else found
+            if "/comments" not in path:
+                return found
+            read.append(path)
+            return [dict(body=t, user={"id": issues.BOT_ID}) for t in said.get(int(path.split("/")[4]), [])]
 
         def run():
             before = {n: len(v) for n, v in said.items()}
@@ -360,7 +363,8 @@ class Flow(unittest.TestCase):
         number = lambda xid: next(i["number"] for i in found if f"<!-- 条目 {xid} -->" in i["body"])
         got = run()
         self.assertEqual(got, {number("big"): [a, b, c], number("small"): [d, e]})
-        self.assertEqual(run(), {})
+        self.assertEqual(len(read), 2)  # 只读取有新记录的 Issue
+        self.assertEqual((run(), len(read)), ({}, 2))
         state = lambda xid: found[number(xid) - 1]["state"]
         done, far = claim(7, up="small", about="small", result="holds"), claim(8, up="long", about="long", result="holds")
         self.assertEqual(run(), {number("small"): [done], number("long"): [far]})

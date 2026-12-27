@@ -215,6 +215,30 @@ class Scan(unittest.TestCase):
             scan.record(A, *scan.HUMAN, number=2)
             self.assertEqual(api.call_args.kwargs["target_url"], new["html_url"])
 
+    def test_one_query_for_all_pulls(self):
+        """已有结论的 PR 不逐个查询。中断过的、没有结果的，以及结果属于另一条 PR 的，仍读取完整记录。"""
+        url = f"https://github.com/{scan.REPO}/pull/"
+        found = lambda state, n, by=submission.BOT_ID: {"context": scan.NAME, "state": state, "description": scan.HUMAN[1], "targetUrl": f"{url}{n}", "createdAt": "2026-01-01T00:00:00Z", "creator": {"databaseId": by}}
+        latest = {1: found("PENDING", 1), 2: found("ERROR", 2), 3: None, 4: found("SUCCESS", 9), 5: found("SUCCESS", 5, by=1), 6: found("FAILURE", 6)}
+        nodes = [{"number": n, "url": f"{url}{n}", "commits": {"nodes": [{"commit": {"oid": str(n) * 40, "status": {"contexts": [s]} if s else None}}]}} for n, s in latest.items()]
+        asked = []
+
+        def api(path, method="GET", **body):
+            asked.append(body["variables"]["after"])
+            part = nodes[3:] if asked[-1] else nodes[:3]
+            return {"data": {"repository": {"pullRequests": {"pageInfo": {"hasNextPage": not asked[-1], "endCursor": "x"}, "nodes": part}}}}
+
+        self.addCleanup(scan.RESULTS.clear)
+        for answer, full in ((api, [2, 3, 4, 5]), (mock.Mock(side_effect=RuntimeError("HTTP 502")), [1, 2, 3, 4, 5, 6])):
+            scan.RESULTS.clear()
+            with mock.patch.multiple(scan, REPO="o/r", api=answer, history=mock.DEFAULT) as m, mock.patch.object(scan, "print", create=True):
+                m["history"].return_value = []
+                scan.RESULTS.update(scan.latest())
+                got = {n: scan.prior_checks(dict(pr(n, str(n) * 40), html_url=f"{url}{n}")) for n in latest}
+                self.assertEqual([int(c.args[0][0]) for c in m["history"].call_args_list], full)
+            if answer is api:
+                self.assertEqual((asked, got[1][0]["state"], got[6][0]["state"], scan.retry_count(got[6], True)), ([None, "x"], "pending", "failure", 0))
+
     def test_stale_main_never_reaches_checker(self):
         with mock.patch.object(scan, "git", return_value=mock.Mock(returncode=1)) as git, \
                 mock.patch.object(scan.subprocess, "run") as run:

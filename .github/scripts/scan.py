@@ -12,10 +12,46 @@ FAILED = ("failure", "Failed, see comments / 检查未通过，详见评论")
 HUMAN = ("pending", "Needs maintainer review / 需要维护者审核")
 DENIED = ("pending", MERGE_DENIED)
 STALE = ("skip", "")
+LATEST = """query($owner: String!, $name: String!, $after: String) {
+  repository(owner: $owner, name: $name) {
+    pullRequests(states: OPEN, baseRefName: "main", first: 100, after: $after) {
+      pageInfo { hasNextPage endCursor }
+      nodes { number url commits(last: 1) { nodes { commit { oid status { contexts {
+        context state description targetUrl createdAt creator { ... on Bot { databaseId } } } } } } } }
+    }
+  }
+}"""
+
+
+RESULTS = {}  # 本轮开始时的检查结果，见 latest
 
 
 def history(sha):
     return checks(pages(f"repos/{REPO}/commits/{sha}/statuses"))
+
+
+def latest():
+    """一次取得所有开放 PR 的最新检查结果：{(编号, 提交): 状态}，格式与 REST 接口相同。GitHub 限制每小时的请求次数，不能逐个 PR 查询。"""
+    found, more = {}, {"hasNextPage": True, "endCursor": None}
+    try:
+        owner, name = REPO.split("/")
+        while more["hasNextPage"]:
+            got = api("graphql", "POST", query=LATEST, variables={"owner": owner, "name": name, "after": more["endCursor"]})["data"]["repository"]["pullRequests"]
+            more = got["pageInfo"]
+            for p in got["nodes"]:
+                for commit in (x["commit"] for x in p["commits"]["nodes"]):
+                    said = [{"context": s["context"], "state": s["state"].lower(), "description": s["description"], "target_url": s["targetUrl"], "created_at": s["createdAt"], "creator": {"id": (s["creator"] or {}).get("databaseId")}}
+                            for s in (commit["status"] or {}).get("contexts", [])]
+                    found.update({(p["number"], commit["oid"]): s for s in checks(said) if s["context"] == NAME and s["target_url"] == p["url"]})
+    except (RuntimeError, LookupError, TypeError, ValueError) as e:
+        print(f"::warning::无法一次取得所有检查结果，改为逐个查询：{type(e).__name__}")
+    return found
+
+
+def prior_checks(pr):
+    """已有结论的提交只需要最新结果。其余的查询完整记录，用来计算连续中断的次数。"""
+    s = RESULTS.get((pr["number"], pr["head"]["sha"]))
+    return [s] if s and s["state"] in ("success", "failure", "pending") else for_pr(history(pr["head"]["sha"]), pr)
 
 
 def record(sha, state, description, *, number):
@@ -152,7 +188,7 @@ def scan(pr):
     n, sha = pr["number"], pr["head"]["sha"]
     if pr["draft"] or not re.fullmatch(r"[0-9a-f]{40}", sha):
         return False
-    prior = for_pr(history(sha), pr)
+    prior = prior_checks(pr)
     # 排队期间已完成的检查，不应被更早发出的 /retry 再次触发。
     requested = str(n) == RETRY_PR
     if COMMENT_AT and prior and COMMENT_AT <= prior[0].get("created_at", ""):
@@ -197,6 +233,7 @@ def main():
     if closed:
         sync_closed(pull(closed[1]))
         return
+    RESULTS.update(latest())
     prs = pages(f"repos/{REPO}/pulls?state=open&base=main&sort=created&direction=asc")
     prs.sort(key=lambda p: str(p["number"]) != RETRY_PR)
     done, broken = 0, []
