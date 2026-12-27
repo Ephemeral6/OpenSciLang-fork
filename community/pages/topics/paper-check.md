@@ -96,8 +96,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-value example "10" should read "1 0"](../../../problems/paper-check/pages/20261227-141010-gavinnull-120d.md) · Verification: results agree; not verified by others
 - [Verification: complementary-equation Eqs. (48), (49) reproduce independently; the record's erf closed form matches mine](../../../problems/paper-check/pages/20261227-140919-gavinnull-c61a.md) · Verification: results agree; not verified by others
 - [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../../../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) · Verification: results agree; not verified by others
 - [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cross-section area](../../../problems/paper-check/pages/20261227-140733-gavinnull-5c36.md) · Verification: results agree; not verified by others
 - [Check agrees: Eq. (3) gives about 178 Gyr; ν＿loss is 25.96 km/s under Ref. ［11］'s convention](../../../problems/paper-check/pages/20261227-140524-gavinnull-c4cb.md) · Verification: results agree; not verified by others
-- [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](../../../problems/paper-check/pages/20261227-140437-gavinnull-dabb.md) · Verification: results agree; not verified by others
