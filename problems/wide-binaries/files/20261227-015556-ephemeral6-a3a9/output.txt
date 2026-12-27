@@ -1,0 +1,117 @@
+# parallax-consistency cut vs depth term; NSYS per distance = 10000000
+# seeds: sweep 20261230+d, controls 20261231..20261234, noise 7000+...
+
+## 1. controls (d = 50 pc, 4e6 systems each)
+kepler max residual 8.88e-16 kept systems 127539
+C1 huge sigma (1e3 mas), n=3: keep fraction 0.99746 ; kZ_med all/kept 2.0575/2.0574 ; P(u>1) cd all/kept 0.1317/0.1318
+C3 P(u>sqrt2) none (no cut): 0.0 ; max u_none 1.33945
+C4 sig=0.02 n=2: kept 102562 expected(first-order) 102569.7 +- 115.7  z=-0.07
+C4 sig=0.02 n=3: kept 118599 expected(first-order) 118519.0 +- 67.5  z=+1.19
+C4 sig=0.05 n=2: kept 117470 expected(first-order) 117525.4 +- 91.4  z=-0.61
+C4 sig=0.05 n=3: kept 126096 expected(first-order) 126130.2 +- 34.3  z=-1.00
+first-order dplx relative error median / 99%: 2.07e-03 / 1.18e-01
+C2 flat z: max |dplx| (mas) 7.11e-15
+C2 flat z sig=0.02 n=2: keep 0.95505  erf(n/sqrt2) = 0.95450  (N=128171)
+C2 flat z sig=0.02 n=3: keep 0.99737  erf(n/sqrt2) = 0.99730  (N=128171)
+C2 flat z sig=0.02 n=6: keep 1.00000  erf(n/sqrt2) = 1.00000  (N=128171)
+C2 flat z: kZ_med 1.697e-13 (depth term should vanish)
+C5 INJECTED arcsec bug sig=0.02 n=3: kept 126685 expected 118095.2 +- 67.2  z=+127.9
+C5 INJECTED arcsec bug sig=0.05 n=3: kept 126722 expected 125660.2 +- 34.3  z=+31.0
+C6 sig=0.01 n=3: kZ_med all 2.0575  real cut 1.5046 (keep 0.7806)  shuffled cut 2.0537 (keep 0.7805)
+C6 sig=0.02 n=3: kZ_med all 2.0575  real cut 1.8665 (keep 0.9292)  shuffled cut 2.0552 (keep 0.9286)
+
+## 2. sweep (sigma_v=25 km/s gaussian, beta=1.6 sma, thermal e, s_obs 18-22 kau, M=1)
+
+### d = 25 pc, N = 318807, kepler res 8.9e-16
+no cut: kZ med/p90 2.047/8.245  |z|/s med/p90 0.479/1.508  P(u>1) none/cd/vr 0.0459/0.2972/0.1958  P(u>sqrt2) cd 0.10744
+sig=0.01  n=2 eta=10.970: keep 0.2098  kZ med 0.408 (-80.1%)  p90 1.301 (-84.2%)  |z|/s med 0.098  P1 none 0.0787 (+71.4%)  excess cd 0.1305 (-48.1%)  excess vr 0.0059 (-96.0%)
+sig=0.01  n=3 eta=10.970: keep 0.3071  kZ med 0.555 (-72.9%)  p90 1.689 (-79.5%)  |z|/s med 0.135  P1 none 0.0770 (+67.7%)  excess cd 0.1339 (-46.7%)  excess vr 0.0102 (-93.2%)
+sig=0.01  n=6 eta=10.970: keep 0.5512  kZ med 0.989 (-51.7%)  p90 2.929 (-64.5%)  |z|/s med 0.242  P1 none 0.0697 (+51.7%)  excess cd 0.1490 (-40.7%)  excess vr 0.0289 (-80.7%)
+sig=0.02  n=2 eta= 5.485: keep 0.3850  kZ med 0.755 (-63.1%)  p90 2.431 (-70.5%)  |z|/s med 0.182  P1 none 0.0731 (+59.2%)  excess cd 0.1427 (-43.2%)  excess vr 0.0202 (-86.6%)
+sig=0.02  n=3 eta= 5.485: keep 0.5379  kZ med 0.991 (-51.6%)  p90 3.093 (-62.5%)  |z|/s med 0.240  P1 none 0.0687 (+49.6%)  excess cd 0.1519 (-39.6%)  excess vr 0.0320 (-78.7%)
+sig=0.02  n=6 eta= 5.485: keep 0.8094  kZ med 1.539 (-24.8%)  p90 4.940 (-40.1%)  |z|/s med 0.371  P1 none 0.0561 (+22.3%)  excess cd 0.1850 (-26.4%)  excess vr 0.0716 (-52.2%)
+sig=0.05  n=2 eta= 2.194: keep 0.6847  kZ med 1.381 (-32.5%)  p90 4.651 (-43.6%)  |z|/s med 0.329  P1 none 0.0589 (+28.2%)  excess cd 0.1799 (-28.4%)  excess vr 0.0657 (-56.2%)
+sig=0.05  n=3 eta= 2.194: keep 0.8427  kZ med 1.642 (-19.8%)  p90 5.607 (-32.0%)  |z|/s med 0.391  P1 none 0.0533 (+16.0%)  excess cd 0.1993 (-20.7%)  excess vr 0.0885 (-40.9%)
+sig=0.05  n=6 eta= 2.194: keep 0.9728  kZ med 1.964 (-4.1%)  p90 7.404 (-10.2%)  |z|/s med 0.462  P1 none 0.0472 (+2.8%)  excess cd 0.2355 (-6.3%)  excess vr 0.1317 (-12.2%)
+sig=0.1   n=2 eta= 1.097: keep 0.8455  kZ med 1.763 (-13.9%)  p90 6.376 (-22.7%)  |z|/s med 0.417  P1 none 0.0507 (+10.3%)  excess cd 0.2149 (-14.5%)  excess vr 0.1073 (-28.4%)
+sig=0.1   n=3 eta= 1.097: keep 0.9538  kZ med 1.923 (-6.1%)  p90 7.210 (-12.6%)  |z|/s med 0.453  P1 none 0.0478 (+4.2%)  excess cd 0.2322 (-7.6%)  excess vr 0.1275 (-15.0%)
+sig=0.1   n=6 eta= 1.097: keep 0.9972  kZ med 2.039 (-0.4%)  p90 8.133 (-1.4%)  |z|/s med 0.477  P1 none 0.0460 (+0.3%)  excess cd 0.2494 (-0.8%)  excess vr 0.1478 (-1.5%)
+own-distance+exact Vr sig=0.01: P(u>1) 0.0480 (excess +0.0021; common-distance+Vr excess +0.1499), u med 0.529
+own-distance sig=0.01: P(u>1) 0.1703 (excess +0.1244), u med 0.630; with n=3 cut P(u>1) 0.2058 (excess vs cut-none +0.1290)
+own-distance+exact Vr sig=0.02: P(u>1) 0.0555 (excess +0.0096; common-distance+Vr excess +0.1499), u med 0.534
+own-distance sig=0.02: P(u>1) 0.1756 (excess +0.1297), u med 0.635; with n=3 cut P(u>1) 0.2029 (excess vs cut-none +0.1343)
+own-distance+exact Vr sig=0.05: P(u>1) 0.0979 (excess +0.0520; common-distance+Vr excess +0.1499), u med 0.568
+own-distance sig=0.05: P(u>1) 0.2116 (excess +0.1657), u med 0.667; with n=3 cut P(u>1) 0.2199 (excess vs cut-none +0.1666)
+own-distance+exact Vr sig=0.1: P(u>1) 0.2067 (excess +0.1608; common-distance+Vr excess +0.1499), u med 0.650
+own-distance sig=0.1: P(u>1) 0.3016 (excess +0.2557), u med 0.748; with n=3 cut P(u>1) 0.2990 (excess vs cut-none +0.2511)
+
+### d = 50 pc, N = 318228, kepler res 8.9e-16
+no cut: kZ med/p90 2.050/8.219  |z|/s med/p90 0.480/1.509  P(u>1) none/cd/vr 0.0458/0.1306/0.0968  P(u>sqrt2) cd 0.01626
+sig=0.01  n=2 eta= 2.743: keep 0.6137  kZ med 1.224 (-40.3%)  p90 4.084 (-50.3%)  |z|/s med 0.294  P1 none 0.0618 (+34.9%)  excess cd 0.0510 (-39.9%)  excess vr 0.0148 (-71.0%)
+sig=0.01  n=3 eta= 2.743: keep 0.7822  kZ med 1.498 (-26.9%)  p90 4.995 (-39.2%)  |z|/s med 0.360  P1 none 0.0563 (+23.0%)  excess cd 0.0559 (-34.0%)  excess vr 0.0205 (-59.7%)
+sig=0.01  n=6 eta= 2.743: keep 0.9528  kZ med 1.908 (-6.9%)  p90 6.928 (-15.7%)  |z|/s med 0.451  P1 none 0.0481 (+4.9%)  excess cd 0.0694 (-18.1%)  excess vr 0.0349 (-31.6%)
+sig=0.02  n=2 eta= 1.371: keep 0.8046  kZ med 1.651 (-19.4%)  p90 5.827 (-29.1%)  |z|/s med 0.393  P1 none 0.0526 (+14.9%)  excess cd 0.0617 (-27.3%)  excess vr 0.0270 (-47.1%)
+sig=0.02  n=3 eta= 1.371: keep 0.9301  kZ med 1.861 (-9.2%)  p90 6.781 (-17.5%)  |z|/s med 0.440  P1 none 0.0489 (+6.7%)  excess cd 0.0689 (-18.8%)  excess vr 0.0344 (-32.6%)
+sig=0.02  n=6 eta= 1.371: keep 0.9937  kZ med 2.030 (-0.9%)  p90 7.989 (-2.8%)  |z|/s med 0.476  P1 none 0.0461 (+0.6%)  excess cd 0.0810 (-4.5%)  excess vr 0.0471 (-7.8%)
+sig=0.05  n=2 eta= 0.549: keep 0.9219  kZ med 1.959 (-4.4%)  p90 7.537 (-8.3%)  |z|/s med 0.460  P1 none 0.0471 (+2.8%)  excess cd 0.0772 (-9.0%)  excess vr 0.0430 (-15.8%)
+sig=0.05  n=3 eta= 0.549: keep 0.9891  kZ med 2.027 (-1.1%)  p90 8.000 (-2.7%)  |z|/s med 0.475  P1 none 0.0461 (+0.8%)  excess cd 0.0819 (-3.4%)  excess vr 0.0480 (-6.0%)
+sig=0.05  n=6 eta= 0.549: keep 1.0000  kZ med 2.050 (-0.0%)  p90 8.218 (-0.0%)  |z|/s med 0.480  P1 none 0.0458 (+0.0%)  excess cd 0.0847 (-0.0%)  excess vr 0.0510 (-0.0%)
+sig=0.1   n=2 eta= 0.274: keep 0.9465  kZ med 2.030 (-1.0%)  p90 8.030 (-2.3%)  |z|/s med 0.475  P1 none 0.0462 (+1.0%)  excess cd 0.0824 (-2.8%)  excess vr 0.0488 (-4.5%)
+sig=0.1   n=3 eta= 0.274: keep 0.9959  kZ med 2.046 (-0.2%)  p90 8.188 (-0.4%)  |z|/s med 0.479  P1 none 0.0459 (+0.1%)  excess cd 0.0842 (-0.6%)  excess vr 0.0505 (-1.0%)
+sig=0.1   n=6 eta= 0.274: keep 1.0000  kZ med 2.050 (+0.0%)  p90 8.219 (+0.0%)  |z|/s med 0.480  P1 none 0.0458 (+0.0%)  excess cd 0.0848 (+0.0%)  excess vr 0.0510 (+0.0%)
+own-distance+exact Vr sig=0.01: P(u>1) 0.0548 (excess +0.0090; common-distance+Vr excess +0.0510), u med 0.535
+own-distance sig=0.01: P(u>1) 0.0880 (excess +0.0423), u med 0.563; with n=3 cut P(u>1) 0.1016 (excess vs cut-none +0.0453)
+own-distance+exact Vr sig=0.02: P(u>1) 0.0807 (excess +0.0349; common-distance+Vr excess +0.0510), u med 0.554
+own-distance sig=0.02: P(u>1) 0.1122 (excess +0.0664), u med 0.583; with n=3 cut P(u>1) 0.1149 (excess vs cut-none +0.0662)
+own-distance+exact Vr sig=0.05: P(u>1) 0.2073 (excess +0.1615; common-distance+Vr excess +0.0510), u med 0.649
+own-distance sig=0.05: P(u>1) 0.2329 (excess +0.1871), u med 0.676; with n=3 cut P(u>1) 0.2299 (excess vs cut-none +0.1838)
+own-distance+exact Vr sig=0.1: P(u>1) 0.3981 (excess +0.3523; common-distance+Vr excess +0.0510), u med 0.839
+own-distance sig=0.1: P(u>1) 0.4158 (excess +0.3700), u med 0.867; with n=3 cut P(u>1) 0.4137 (excess vs cut-none +0.3679)
+
+### d = 100 pc, N = 318523, kepler res 8.9e-16
+no cut: kZ med/p90 2.061/8.259  |z|/s med/p90 0.481/1.511  P(u>1) none/cd/vr 0.0452/0.0654/0.0564  P(u>sqrt2) cd 0.00108
+sig=0.01  n=2 eta= 0.686: keep 0.9046  kZ med 1.925 (-6.6%)  p90 7.273 (-11.9%)  |z|/s med 0.452  P1 none 0.0474 (+4.9%)  excess cd 0.0175 (-13.4%)  excess vr 0.0084 (-25.5%)
+sig=0.01  n=3 eta= 0.686: keep 0.9823  kZ med 2.016 (-2.2%)  p90 7.872 (-4.7%)  |z|/s med 0.472  P1 none 0.0459 (+1.4%)  excess cd 0.0185 (-8.6%)  excess vr 0.0095 (-15.8%)
+sig=0.01  n=6 eta= 0.686: keep 0.9998  kZ med 2.061 (-0.0%)  p90 8.252 (-0.1%)  |z|/s med 0.481  P1 none 0.0452 (+0.0%)  excess cd 0.0201 (-0.5%)  excess vr 0.0111 (-0.9%)
+sig=0.02  n=2 eta= 0.343: keep 0.9415  kZ med 2.022 (-1.9%)  p90 7.984 (-3.3%)  |z|/s med 0.473  P1 none 0.0458 (+1.3%)  excess cd 0.0193 (-4.5%)  excess vr 0.0103 (-8.7%)
+sig=0.02  n=3 eta= 0.343: keep 0.9949  kZ med 2.054 (-0.4%)  p90 8.194 (-0.8%)  |z|/s med 0.480  P1 none 0.0453 (+0.2%)  excess cd 0.0199 (-1.8%)  excess vr 0.0108 (-3.5%)
+sig=0.02  n=6 eta= 0.343: keep 1.0000  kZ med 2.061 (+0.0%)  p90 8.259 (+0.0%)  |z|/s med 0.481  P1 none 0.0452 (+0.0%)  excess cd 0.0202 (+0.0%)  excess vr 0.0112 (+0.0%)
+sig=0.05  n=2 eta= 0.137: keep 0.9525  kZ med 2.056 (-0.3%)  p90 8.211 (-0.6%)  |z|/s med 0.480  P1 none 0.0453 (+0.2%)  excess cd 0.0201 (-0.8%)  excess vr 0.0110 (-1.8%)
+sig=0.05  n=3 eta= 0.137: keep 0.9970  kZ med 2.061 (-0.0%)  p90 8.251 (-0.1%)  |z|/s med 0.481  P1 none 0.0452 (+0.0%)  excess cd 0.0202 (-0.2%)  excess vr 0.0112 (-0.4%)
+sig=0.05  n=6 eta= 0.137: keep 1.0000  kZ med 2.061 (+0.0%)  p90 8.259 (+0.0%)  |z|/s med 0.481  P1 none 0.0452 (+0.0%)  excess cd 0.0202 (+0.0%)  excess vr 0.0112 (+0.0%)
+sig=0.1   n=2 eta= 0.069: keep 0.9540  kZ med 2.058 (-0.2%)  p90 8.245 (-0.2%)  |z|/s med 0.481  P1 none 0.0454 (+0.5%)  excess cd 0.0201 (-0.5%)  excess vr 0.0112 (-0.5%)
+sig=0.1   n=3 eta= 0.069: keep 0.9973  kZ med 2.061 (-0.0%)  p90 8.257 (-0.0%)  |z|/s med 0.481  P1 none 0.0452 (-0.0%)  excess cd 0.0202 (-0.1%)  excess vr 0.0112 (-0.0%)
+sig=0.1   n=6 eta= 0.069: keep 1.0000  kZ med 2.061 (+0.0%)  p90 8.259 (+0.0%)  |z|/s med 0.481  P1 none 0.0452 (+0.0%)  excess cd 0.0202 (+0.0%)  excess vr 0.0112 (+0.0%)
+own-distance+exact Vr sig=0.01: P(u>1) 0.0804 (excess +0.0351; common-distance+Vr excess +0.0112), u med 0.554
+own-distance sig=0.01: P(u>1) 0.0886 (excess +0.0434), u med 0.562; with n=3 cut P(u>1) 0.0882 (excess vs cut-none +0.0423)
+own-distance+exact Vr sig=0.02: P(u>1) 0.1613 (excess +0.1160; common-distance+Vr excess +0.0112), u med 0.615
+own-distance sig=0.02: P(u>1) 0.1687 (excess +0.1234), u med 0.622; with n=3 cut P(u>1) 0.1666 (excess vs cut-none +0.1213)
+own-distance+exact Vr sig=0.05: P(u>1) 0.3977 (excess +0.3525; common-distance+Vr excess +0.0112), u med 0.839
+own-distance sig=0.05: P(u>1) 0.4024 (excess +0.3572), u med 0.846; with n=3 cut P(u>1) 0.4008 (excess vs cut-none +0.3556)
+own-distance+exact Vr sig=0.1: P(u>1) 0.6080 (excess +0.5628; common-distance+Vr excess +0.0112), u med 1.291
+own-distance sig=0.1: P(u>1) 0.6109 (excess +0.5657), u med 1.294; with n=3 cut P(u>1) 0.6099 (excess vs cut-none +0.5647)
+
+### d = 200 pc, N = 318508, kepler res 8.9e-16
+no cut: kZ med/p90 2.049/8.227  |z|/s med/p90 0.478/1.509  P(u>1) none/cd/vr 0.0459/0.0501/0.0479  P(u>sqrt2) cd 0.00002
+sig=0.01  n=2 eta= 0.171: keep 0.9511  kZ med 2.037 (-0.5%)  p90 8.162 (-0.8%)  |z|/s med 0.477  P1 none 0.0461 (+0.4%)  excess cd 0.0041 (-2.0%)  excess vr 0.0019 (-1.9%)
+sig=0.01  n=3 eta= 0.171: keep 0.9969  kZ med 2.047 (-0.1%)  p90 8.217 (-0.1%)  |z|/s med 0.478  P1 none 0.0459 (+0.1%)  excess cd 0.0042 (-0.1%)  excess vr 0.0020 (-0.0%)
+sig=0.01  n=6 eta= 0.171: keep 1.0000  kZ med 2.049 (+0.0%)  p90 8.227 (+0.0%)  |z|/s med 0.478  P1 none 0.0459 (+0.0%)  excess cd 0.0042 (+0.0%)  excess vr 0.0020 (+0.0%)
+sig=0.02  n=2 eta= 0.086: keep 0.9537  kZ med 2.046 (-0.1%)  p90 8.208 (-0.2%)  |z|/s med 0.478  P1 none 0.0459 (+0.0%)  excess cd 0.0041 (-3.0%)  excess vr 0.0019 (-2.7%)
+sig=0.02  n=3 eta= 0.086: keep 0.9972  kZ med 2.048 (-0.0%)  p90 8.225 (-0.0%)  |z|/s med 0.478  P1 none 0.0459 (+0.0%)  excess cd 0.0042 (+0.1%)  excess vr 0.0020 (+0.4%)
+sig=0.02  n=6 eta= 0.086: keep 1.0000  kZ med 2.049 (+0.0%)  p90 8.227 (+0.0%)  |z|/s med 0.478  P1 none 0.0459 (+0.0%)  excess cd 0.0042 (+0.0%)  excess vr 0.0020 (+0.0%)
+sig=0.05  n=2 eta= 0.034: keep 0.9547  kZ med 2.047 (-0.1%)  p90 8.215 (-0.2%)  |z|/s med 0.478  P1 none 0.0460 (+0.1%)  excess cd 0.0042 (+0.5%)  excess vr 0.0019 (-1.8%)
+sig=0.05  n=3 eta= 0.034: keep 0.9972  kZ med 2.048 (-0.0%)  p90 8.226 (-0.0%)  |z|/s med 0.478  P1 none 0.0459 (+0.0%)  excess cd 0.0042 (-0.3%)  excess vr 0.0019 (-0.8%)
+sig=0.05  n=6 eta= 0.034: keep 1.0000  kZ med 2.049 (+0.0%)  p90 8.227 (+0.0%)  |z|/s med 0.478  P1 none 0.0459 (+0.0%)  excess cd 0.0042 (+0.0%)  excess vr 0.0020 (+0.0%)
+sig=0.1   n=2 eta= 0.017: keep 0.9544  kZ med 2.047 (-0.1%)  p90 8.218 (-0.1%)  |z|/s med 0.478  P1 none 0.0459 (-0.0%)  excess cd 0.0042 (+0.3%)  excess vr 0.0019 (-2.0%)
+sig=0.1   n=3 eta= 0.017: keep 0.9974  kZ med 2.049 (+0.0%)  p90 8.228 (+0.0%)  |z|/s med 0.478  P1 none 0.0459 (+0.0%)  excess cd 0.0042 (+0.0%)  excess vr 0.0020 (+0.1%)
+sig=0.1   n=6 eta= 0.017: keep 1.0000  kZ med 2.049 (+0.0%)  p90 8.227 (+0.0%)  |z|/s med 0.478  P1 none 0.0459 (+0.0%)  excess cd 0.0042 (+0.0%)  excess vr 0.0020 (+0.0%)
+own-distance+exact Vr sig=0.01: P(u>1) 0.1632 (excess +0.1173; common-distance+Vr excess +0.0020), u med 0.615
+own-distance sig=0.01: P(u>1) 0.1648 (excess +0.1189), u med 0.617; with n=3 cut P(u>1) 0.1632 (excess vs cut-none +0.1173)
+own-distance+exact Vr sig=0.02: P(u>1) 0.3308 (excess +0.2849; common-distance+Vr excess +0.0020), u med 0.761
+own-distance sig=0.02: P(u>1) 0.3322 (excess +0.2863), u med 0.763; with n=3 cut P(u>1) 0.3305 (excess vs cut-none +0.2846)
+own-distance+exact Vr sig=0.05: P(u>1) 0.6095 (excess +0.5636; common-distance+Vr excess +0.0020), u med 1.298
+own-distance sig=0.05: P(u>1) 0.6102 (excess +0.5643), u med 1.299; with n=3 cut P(u>1) 0.6092 (excess vs cut-none +0.5633)
+own-distance+exact Vr sig=0.1: P(u>1) 0.7729 (excess +0.7270; common-distance+Vr excess +0.0020), u med 2.394
+own-distance sig=0.1: P(u>1) 0.7732 (excess +0.7273), u med 2.395; with n=3 cut P(u>1) 0.7726 (excess vs cut-none +0.7267)
+
+done

@@ -1,0 +1,25 @@
+{
+ "mode": "circular",
+ "seed": 1227003,
+ "n_all": 20000000,
+ "n_trunc": 20000000,
+ "thresholds": [
+  1.0,
+  1.2
+ ],
+ "count_all": [
+  0,
+  0
+ ],
+ "count_trunc": [
+  0,
+  0
+ ],
+ "kepler_maxres": 0.0,
+ "umax": 0.9999999802807085,
+ "above_sqrt2": 0,
+ "median_bin": [
+  0.675,
+  0.676
+ ]
+}

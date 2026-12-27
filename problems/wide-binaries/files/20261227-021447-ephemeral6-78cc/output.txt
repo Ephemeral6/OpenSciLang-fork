@@ -1,0 +1,48 @@
+## A. closed form vs quadrature vs own Kepler MC (full thermal, no truncation)
+u=0.5: closed 0.5643845152937145  quad rel.diff 0.0  MC 0.56439659 +- 2.2e-05  (MC-closed)/se = +0.54
+u=0.523392876621: closed 0.5336300309215214  quad rel.diff 2.15e-41  MC 0.53362743 +- 2.2e-05  (MC-closed)/se = -0.12
+u=0.541540960188: closed 0.509863467463619  quad rel.diff 2.25e-41  MC 0.50986413 +- 2.2e-05  (MC-closed)/se = +0.03
+u=0.557634217793: closed 0.4889060584171537  quad rel.diff 1.17e-41  MC 0.48890399 +- 2.2e-05  (MC-closed)/se = -0.09
+u=1: closed 0.0664411487370449  quad rel.diff 2.38e-40  MC 0.06645328 +- 1.1e-05  (MC-closed)/se = +1.09
+u=1.2: closed 0.008110970251153604  quad rel.diff 1.46e-39  MC 0.00810632 +- 4.0e-06  (MC-closed)/se = -1.16
+u=1.4: closed 7.351179192634619e-7  quad rel.diff 3.19e-35  MC 0.00000070 +- 3.7e-08  (MC-closed)/se = -0.88
+MC kepler max residual 8.881784197001252e-16  tail 8.881784197001252e-16  P(u>sqrt2) count 0  umax 1.412105  N 500000000  Ntail 100000000
+
+## B. truncated model e<=0.999: P = (Pinf - w D)/(1-w), D from own tail MC
+u=0.5: D=0.369726+-4.8e-05  P=0.5647744175 +- 9.7e-08   direct truncated MC 0.56478573 +- 2.2e-05  diff/se +0.51
+u=0.523392876621: D=0.349952+-4.8e-05  P=0.5339979379 +- 9.6e-08   direct truncated MC 0.53399440 +- 2.2e-05  diff/se -0.16
+u=0.541540960188: D=0.335053+-4.7e-05  P=0.5102136137 +- 9.5e-08   direct truncated MC 0.51021365 +- 2.2e-05  diff/se +0.00
+u=0.557634217793: D=0.322143+-4.7e-05  P=0.4892400857 +- 9.4e-08   direct truncated MC 0.48923713 +- 2.2e-05  diff/se -0.13
+u=1: D=0.072067+-2.6e-05  P=0.0664298807 +- 5.2e-08   direct truncated MC 0.06644168 +- 1.1e-05  diff/se +1.06
+u=1.2: D=0.018986+-1.4e-05  P=0.0080891874 +- 2.7e-08   direct truncated MC 0.00808438 +- 4.0e-06  diff/se -1.20
+u=1.4: D=0.000052+-7.2e-07  P=0.0000006330 +- 1.4e-09   direct truncated MC 0.00000061 +- 3.5e-08  diff/se -0.68
+P(1.2) = 0.008089187 +- 2.7e-08;  reported interval [0.00808900, 0.00808959]: inside
+thermal median (truncated MC histogram bin) [0.549, 0.55]  (reported 0.549402)
+
+## C. per-bin inputs from pairs.csv and F_i = P(U <= m_i)
+250-500: n=1297 k=27 median=0.523392876621  F=0.46600206 +- 9.6e-08  reported [0.4659777, 0.4660032] -> inside
+500-1000: n=2308 k=84 median=0.557634217793  F=0.51075991 +- 9.4e-08  reported [0.5107377, 0.510761] -> inside
+1000-1500: n=1157 k=36 median=0.541540960188  F=0.48978639 +- 9.5e-08  reported [0.4897637, 0.4897875] -> inside
+
+## D. prediction bands
+1/40 250-500: median F=0.466002 band [0.472814,0.527186] -> low  (reported low); k band at p-3se/p/p+3se [(5, 17), (5, 17), (5, 17)] reported (5, 17); k=27; A=0.01376245 (brentq 0.01376245) C=0.03014435
+1/40 500-1000: median F=0.510760 band [0.479396,0.520604] -> inside  (reported inside); k band at p-3se/p/p+3se [(11, 28), (11, 28), (11, 28)] reported (11, 28); k=84; A=0.02913201 (brentq 0.02913201) C=0.04486328
+1/40 1000-1500: median F=0.489786 band [0.471220,0.528780] -> inside  (reported inside); k band at p-3se/p/p+3se [(4, 16), (4, 16), (4, 16)] reported (4, 16); k=36; A=0.02188571 (brentq 0.02188571) C=0.04281769
+  P(K>=k) under p<= 0.008089269: 1.3292e-5  reported upper bound 1.331e-05
+  P(K>=k) under p<= 0.008089269: 7.0906e-29  reported upper bound 7.11e-29
+  P(K>=k) under p<= 0.008089269: 2.1041e-11  reported upper bound 2.107e-11
+1/240 250-500: median F=0.466002 band [0.463428,0.536572] -> inside; k band at p-3se/p/p+3se [(3, 20), (3, 20), (3, 20)] reported (3, 20); k=27; A=0.01182202 (brentq 0.01182202) C=0.03365641
+1/240 500-1000: median F=0.510760 band [0.472349,0.527651] -> inside; k band at p-3se/p/p+3se [(8, 31), (8, 31), (8, 31)] reported (8, 31); k=84; A=0.02690280 (brentq 0.02690280) C=0.04794011
+1/240 1000-1500: median F=0.489786 band [0.461285,0.538715] -> inside; k band at p-3se/p/p+3se [(2, 18), (2, 18), (2, 18)] reported (2, 18); k=36; A=0.01925279 (brentq 0.01925279) C=0.04716967
+
+## E. common mixture (1-eta) P0 + eta Q, Q arbitrary: LP feasibility, bisection on eta
+1/40: LP inf eta = 5.29653%  closed formula 5.29653%  reported (5.296, 5.301)%  -> inside;  Q masses at inf [0.5946 0.     0.     0.     0.4054]
+   formula eta range for F1, p at +-3 se: 5.29646% .. 5.29659%
+   negative control: drop the 250-500 median constraint -> inf eta 2.12144%
+1/240: LP inf eta = 3.08786%  closed formula 3.08786%  reported (3.0875, 3.0924)%  -> inside;  Q masses at inf [0.3826 0.     0.     0.     0.6174]
+   formula eta range for F1, p at +-3 se: 3.08779% .. 3.08793%
+   negative control: drop the 250-500 median constraint -> inf eta 1.89670%
+
+## F. controls
+circular: N=20000000 P(u>1.2)=0.00000  median bin [0.675, 0.676]  umax 1.00000
+trueanom: N=20000000 P(u>1.2)=0.07776  median bin [0.784, 0.785]  umax 1.41414
