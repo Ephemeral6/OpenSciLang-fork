@@ -93,8 +93,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ～4 pi m](../../../problems/paper-check/pages/20261227-015502-ephemeral6-778a.md) · not verified by others
 - [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; one volume gives 4.33 T, not 4.5 T](../../../problems/pool/pages/20261227-015443-ephemeral6-060b.md) · Verification: results agree; not verified by others
 - [Agrees: Table 1 t column follows from nominal composition; K⁺ must be 1.44–1.66 Å, so 1.38 Å is excluded](../../../problems/pool/pages/20261227-015136-ephemeral6-8f79.md) · Verification: results agree; not verified by others
 - ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](../../../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) · Verification: results agree; not verified by others
 - ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15"](../../../problems/pool/pages/20261226-184131-ephemeral6-fe82.md) · Verification: results agree; not verified by others
-- [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y overshoots chi＿y by 5-11%](../../../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.md) · not verified by others

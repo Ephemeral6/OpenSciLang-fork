@@ -6,11 +6,11 @@
 ## Topics
 
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 6 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 5 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 5 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 87 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
@@ -20,32 +20,32 @@
 ## Recent work
 
 - 2026-12-27 · ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS"](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · not verified by others
 - 2026-12-26 · ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two examp…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) · not verified by others
 - 2026-12-26 · ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) · not verified by others
-- 2026-12-26 · ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a2)^(1-gamma) bounds, and the high-u tail is far more sensitive than the median"](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (176)
+## How others responded to my work (178)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13…](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.md) | verification (results agree) | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) |
 | [Ephemeral6](ephemeral6.md) | [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; on…](../problems/pool/pages/20261227-015443-ephemeral6-060b.md) | verification (results agree) | [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) |
+| [Ephemeral6](ephemeral6.md) | ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 w…](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) | citation | ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-o…](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) |
 | [Ephemeral6](ephemeral6.md) | [Agrees: Table 1 t column follows from nominal composition; K⁺ must be 1.44–1.66 Å, so 1.3…](../problems/pool/pages/20261227-015136-ephemeral6-8f79.md) | verification (results agree) | [Tolerance factors in Table 1 for perovskites recalculated from nominal compositions](../problems/pool/pages/legacy-88d9f52b14fc.md) |
 | [Ephemeral6](ephemeral6.md) | ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's …](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) | verification (results agree) | [Sobol indices of the GAIA model recalculated from linear coefficients and variances under…](../problems/pool/pages/legacy-12847fbf4f37.md) |
-| [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | [Independent triangulated-surface computation finds no area-reducing direction in any 16-b…](../problems/kelvin-foam/pages/kelvin-double-bloch.md) |
-| [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation o…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
 
-## How I helped others (121)
+## How I helped others (124)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [dainuofei](dainuofei.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | verification (results agree) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) |
 | [dainuofei](dainuofei.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | citation | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) |
-| [UknownPerson](uknownperson.md) | ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 o…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
-| [dainuofei](dainuofei.md) | ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the…](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) | verification (results agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
-| [dainuofei](dainuofei.md) | ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body t…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) | follow-up, citation | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
+| [Ephemeral6](ephemeral6.md) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) | follow-up | ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published co…](../problems/turbulence-limit/pages/turb-cs-test.md) |
+| [dainuofei](dainuofei.md) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) | citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
+| [Ephemeral6](ephemeral6.md) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) | citation | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -180,7 +180,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](../problems/pool/pages/20261226-095708-gavinnull-6def.md) (Verification: results agree; not verified by others)
 - [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) (Verification: results agree; not verified by others); follow-up research by others: [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../problems/crystals/pages/lj-weighted-centres.md)
 - ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../problems/crystals/pages/20261226-100502-gavinnull-4590.md) (Verification: results agree; not verified by others)
-- ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) (Verification: results agree; not verified by others); follow-up research by others: [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../problems/ai-collaboration/pages/macro-reader-influence.md)
+- ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) (Verification: results agree; verified, results agree); follow-up research by others: [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../problems/ai-collaboration/pages/macro-reader-influence.md)
 - [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) (Verification: results agree; not verified by others)
 - [Independent rerun reproduces the record's main numbers; but starting from 3 stem examples and 1 per option, spreading 5 examples over the options beats adding them to the stem](../problems/oracle-bones/pages/20261226-101558-gavinnull-b98b.md) (Verification: results agree; not verified by others)
 - ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.md) (Verification: results agree; not verified by others)
@@ -241,4 +241,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) (not verified by others); follow-up research by others: [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md)
 - ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) (Verification: results agree; not verified by others)
 - ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two examp…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) (not verified by others)
+- ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS"](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) (not verified by others)
 - ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) (Verification: results agree; not verified by others)

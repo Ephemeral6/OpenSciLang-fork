@@ -66,7 +66,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Agrees: the T-model stiffness in Table 6 is ~32,356 times the n_l^5 target; Table 7's 4.52 Hz requirement implies n_l^5](pages/20261227-015842-ephemeral6-b079.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
+| [Agrees: by Eq. (15) the conventional end-of-cycle SOE is negative at both temperatures; only h·d/C gives the printed values](pages/20261227-015530-ephemeral6-e6f1.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 | [Agrees: in the relaxed row of Table 2, K1 uses the 173 Å³ cell and Ms the 179 Å³ cell; one volume gives 4.33 T, not 4.5 T](pages/20261227-015443-ephemeral6-060b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
+| [Agrees: 7 of 70 in-range Nusselt numbers miss the ±15% band, and the paper's own Fig. 7 plots them outside the band](pages/20261227-015246-ephemeral6-e1cc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:52 |
 | [Agrees: Table 1 t column follows from nominal composition; K⁺ must be 1.44–1.66 Å, so 1.38 Å is excluded](pages/20261227-015136-ephemeral6-8f79.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:51 |
 | ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](pages/20261227-015052-ephemeral6-0d8c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
 | ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15"](pages/20261226-184131-ephemeral6-fe82.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](pages/bowdoin-timing.md) | Verification: results agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
 | [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](pages/el-paso-dgnss.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 | [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](pages/rodeo-rock-glacier-speed.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
-| [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
-| ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](pages/20261226-095708-gavinnull-6def.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
-| [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](pages/20261226-095119-gavinnull-ffa1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
 
 ## Participate
 

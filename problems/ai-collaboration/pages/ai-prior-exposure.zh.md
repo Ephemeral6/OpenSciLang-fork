@@ -26,7 +26,8 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](macro-review-16.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
-| [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](20261226-100732-gavinnull-430c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
+| [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](20261226-100732-gavinnull-430c.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
+| [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](20261227-015738-ephemeral6-db6b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
 
 ## 参与
 

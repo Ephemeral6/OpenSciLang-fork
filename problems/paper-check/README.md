@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**622 related records** including 34 in this topic and 588 from the verification pool.
+**623 related records** including 35 in this topic and 588 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 34"]
+  e4["Paper checks<br/>Follow-up records: 35"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -179,11 +179,13 @@ The following results are cited by other records but have not been verified by o
 | [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](pages/20261226-181322-ephemeral6-9821.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
 | [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](pages/20261226-182520-ephemeral6-fa0d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:25 |
 | [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi_x, but 1.7 muB along y overshoots chi_y by 5-11%](pages/20261226-184028-ephemeral6-7db6.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:40 |
+| [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ~4 pi m](pages/20261227-015502-ephemeral6-778a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ~4 pi m](pages/20261227-015502-ephemeral6-778a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 | [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi_x, but 1.7 muB along y overshoots chi_y by 5-11%](pages/20261226-184028-ephemeral6-7db6.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:40 |
 | [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](pages/20261226-182520-ephemeral6-fa0d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:25 |
 | [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](pages/20261226-181322-ephemeral6-9821.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
@@ -203,7 +205,6 @@ The following results are cited by other records but have not been verified by o
 | ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
 | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 | ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
-| [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](pages/20261226-100741-gavinnull-604a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:07 |
 
 ## Participate
 

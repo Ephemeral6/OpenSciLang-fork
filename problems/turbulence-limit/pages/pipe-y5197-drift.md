@@ -159,6 +159,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](turb-exp-peaks.md)
 - [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](pipe-experiment-peaks.md)
+- ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS"](20261227-013328-gavinnull-98f4.md)
 
 ## Participate
 

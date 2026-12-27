@@ -66,7 +66,10 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n_l⁵](pages/20261227-015842-ephemeral6-b079.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
+| [复核一致：按式 (15) 常规方法期末 SOE 两温度均为负，表列值仅合 h·d/C](pages/20261227-015530-ephemeral6-e6f1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 | [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](pages/20261227-015443-ephemeral6-060b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
+| [复核一致：适用域内 70 个努塞尔数有 7 个超出 ±15%，原文图 7 也画在虚线外](pages/20261227-015246-ephemeral6-e1cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:52 |
 | [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](pages/20261227-015136-ephemeral6-8f79.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:51 |
 | [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](pages/20261227-015052-ephemeral6-0d8c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
 | [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](pages/20261226-184131-ephemeral6-fe82.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
@@ -83,9 +86,6 @@
 | [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](pages/bowdoin-timing.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
 | [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](pages/el-paso-dgnss.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 | [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](pages/rodeo-rock-glacier-speed.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
-| [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](pages/kmec-bottom-balance.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
-| [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](pages/20261226-095708-gavinnull-6def.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
-| [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](pages/20261226-095119-gavinnull-ffa1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
 
 ## 参与
 

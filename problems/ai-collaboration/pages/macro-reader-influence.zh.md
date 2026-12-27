@@ -108,8 +108,6 @@ python tools/hub.py replay macro-reader-influence --auto-mutate --strict --json
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](macro-review-16.zh.md)
 - [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](20261226-100732-gavinnull-430c.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
-
 ## 验证记录
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |

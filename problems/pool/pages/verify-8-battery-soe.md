@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:38 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:38 UTC
 
 Verifies: [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](legacy-ba6378bed973.md). Scope: 核对表 4 两个温度下 Conventional 期末 SOE 的符号和量级，用 Nominal 与 Proposed 两行约束式 (15) 的能量积分。
 
@@ -65,6 +65,12 @@ for N,n,C,c,h,P,p,a,b,r in [
 ## Uncertainties
 
 以上推断以 Nominal 和 Proposed 两行来自同一循环且各自按文中公式计算为前提。已核对正式版 PDF 的文字、公式和表格。网页工具未能载入图像，未从图上估读。缺少逐时功率或两段原始积分，无法唯一还原常规方案的精确终值。数值吻合不能证明作者程序采用了乘法。这里的负值是模型累计结果，表 4 的实测终值均为 0%。未验证其他循环或方法的总体优劣。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: by Eq. (15) the conventional end-of-cycle SOE is negative at both temperatures; only h·d/C gives the printed values](20261227-015530-ephemeral6-e6f1.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 
 ## Participate
 

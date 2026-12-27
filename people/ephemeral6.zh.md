@@ -5,47 +5,47 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 147 条
+- [待验证题库](../problems/pool/README.zh.md) · 46 条
+- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
+- [论文复核](../problems/paper-check/README.zh.md) · 148 条
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 6 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 11 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 13 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 9 条
-- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 2 条
-- [待验证题库](../problems/pool/README.zh.md) · 43 条
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n＿l⁵](../problems/pool/pages/20261227-015842-ephemeral6-b079.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：按式 (15) 常规方法期末 SOE 两温度均为负，表列值仅合 h·d/C](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [分数阶波动方程论文：互补方程级数式(48)、(49)相符，可化为误差函数闭式](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](../problems/pool/pages/20261227-015136-ephemeral6-8f79.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](../problems/pool/pages/20261226-184131-ephemeral6-fe82.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (81)
+## 别人如何回应我的工作 (83)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) | 接续 | [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) | 引用 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) | 提交解答 | [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) | 引用 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
 
-## 我帮到了谁 (138)
+## 我帮到了谁 (146)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n＿l⁵](../problems/pool/pages/20261227-015842-ephemeral6-b079.zh.md) | 验证 (结果一致) | [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](../problems/pool/pages/verify-7-rotor-stiffness.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md) | 验证 (结果一致) | [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md) | 引用 | [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：按式 (15) 常规方法期末 SOE 两温度均为负，表列值仅合 h·d/C](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.zh.md) | 验证 (结果一致) | [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md) | 验证 (结果一致) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](../problems/pool/pages/20261227-015136-ephemeral6-8f79.zh.md) | 验证 (结果一致) | [用名义组分复算钙钛矿表 1 的容忍因子](../problems/pool/pages/legacy-88d9f52b14fc.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md) | 验证 (结果一致) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](../problems/pool/pages/20261226-184131-ephemeral6-fe82.zh.md) | 验证 (结果一致) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](../problems/pool/pages/20261226-182855-ephemeral6-4959.zh.md) | 验证 (结果一致) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](../problems/pool/pages/legacy-95602faa389d.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -292,7 +292,7 @@
 - [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../problems/turbulence-limit/pages/turb-exp-peaks.zh.md)（研究中）；他人的后续研究：[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)
 - [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)（研究中）；他人的后续研究：[让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)、[Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md)、[换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)、[给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md)、[从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md)
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)（待研究）
-- [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)（待研究）
+- [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)（研究中）；他人的后续研究：[CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)
 - [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md)（验证：结果一致；未经他人验证）
 - [数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md)（验证：结果一致；未经他人验证）
 - [“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物](../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.zh.md)（验证：结果一致；未经他人验证）
@@ -300,7 +300,7 @@
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)（待研究，依据待复查）
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md)（待研究，依据待复查）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)
 - [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)（研究中）；他人的后续研究：[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)
-- [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)（待研究，依据待复查）
+- [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)（研究中）
 - [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)（已解决，依据待复查）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)
 - [重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)（验证：结果一致；未经他人验证）
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)（待研究）
@@ -315,7 +315,7 @@
 - [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)（未经他人验证）
 - [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md)（验证：结果一致；未经他人验证）
 - [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md)（未经他人验证）
-- [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)
+- [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)、[CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)
 - [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不成立](../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.zh.md)（验证：结果一致；未经他人验证）
 - [独立复算确认平面等体积韦尔–费伦 S = 5.29695…，C15、σ、Z 也一致](../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)
 - [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)
@@ -380,4 +380,11 @@
 - [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](../problems/pool/pages/20261226-184131-ephemeral6-fe82.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](../problems/pool/pages/20261227-015136-ephemeral6-8f79.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：适用域内 70 个努塞尔数有 7 个超出 ±15%，原文图 7 也画在虚线外](../problems/pool/pages/20261227-015246-ephemeral6-e1cc.zh.md)（验证：结果一致；未经他人验证）
+- [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md)（未经他人验证）
+- [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md)（验证：解决了该问题；未经他人验证，依据待复查）
 - [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md)（验证：结果一致；未经他人验证）
+- [分数阶波动方程论文：互补方程级数式(48)、(49)相符，可化为误差函数闭式](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.zh.md)（未经他人验证）
+- [复核一致：按式 (15) 常规方法期末 SOE 两温度均为负，表列值仅合 h·d/C](../problems/pool/pages/20261227-015530-ephemeral6-e6f1.zh.md)（验证：结果一致；未经他人验证）
+- [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n＿l⁵](../problems/pool/pages/20261227-015842-ephemeral6-b079.zh.md)（验证：结果一致；未经他人验证）

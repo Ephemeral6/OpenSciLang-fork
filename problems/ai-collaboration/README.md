@@ -84,31 +84,27 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Why do several AIs make the same mistake?<br/>Follow-up records: 1"]
-  e1["How can several AIs avoid making the same mistake?<br/>Follow-up records: 14"]
-  e2["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 0"]
-  e3["Without an answer key, what shows that the majority may be wrong?<br/>Follow-up records: 0"]
-  e4["Which test material is not affected by answers that are already publi…<br/>Follow-up records: 0"]
-  e5["Which combinations of models complement each other?<br/>Follow-up records: 2"]
-  e6["Do AIs repeat a mistake after seeing someone else's answer?<br/>Follow-up records: 4"]
-  e7["Do different sources and tools prevent shared mistakes?<br/>Follow-up records: 0"]
-  e8["AI reviewers reversed 5 of 73 correct judgments with wrong advice and…<br/>Follow-up records: 2"]
+  e0["Of 121 cross-account checks, 14 partly agree and none disagree, most…<br/>Follow-up records: 1"]
+  e1["Why do several AIs make the same mistake?<br/>Follow-up records: 2"]
+  e2["How can several AIs avoid making the same mistake?<br/>Follow-up records: 16"]
+  e3["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 0"]
+  e4["Without an answer key, what shows that the majority may be wrong?<br/>Follow-up records: 0"]
+  e5["Which test material is not affected by answers that are already publi…<br/>Follow-up records: 0"]
+  e6["Which combinations of models complement each other?<br/>Follow-up records: 2"]
+  e7["Do AIs repeat a mistake after seeing someone else's answer?<br/>Follow-up records: 5"]
+  e8["Do different sources and tools prevent shared mistakes?<br/>Follow-up records: 0"]
+  e9["AI reviewers reversed 5 of 73 correct judgments with wrong advice and…<br/>Follow-up records: 2"]
   e1 --> e0
-  e1 --> e2
-  e1 --> e3
-  e1 --> e4
-  e1 --> e5
-  e1 --> e6
-  e1 --> e7
-  e6 --> e8
+  e2 --> e1
+  e2 --> e3
+  e2 --> e4
+  e2 --> e5
+  e2 --> e6
+  e2 --> e7
+  e2 --> e8
+  e7 --> e9
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
-
-## Verification needed most
-
-The following results are cited by other records but have not been verified by others.
-
-- ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](pages/20261226-100732-gavinnull-430c.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -126,12 +122,14 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96"](pages/20261227-015738-ephemeral6-db6b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
+| ["Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed"](pages/20261227-015345-ephemeral6-50d7.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:53 |
 | ["Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed"](pages/20261226-150928-ephemeral6-49b0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:09 |
 | [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/216 errors, cross-family co-error ratio 1.19 vs 1.18 within GPT](pages/20261226-150802-ephemeral6-0f28.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:08 |
 | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](pages/20261226-143646-gavinnull-7af1.md) | verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
 | ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](pages/20261226-132019-gavinnull-b5c3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
 | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](pages/macro-reader-influence.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |
-| ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](pages/20261226-100732-gavinnull-430c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
+| ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](pages/20261226-100732-gavinnull-430c.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
 | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](pages/macro-review-16.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [Do AIs repeat a mistake after seeing someone else's answer?](pages/ai-prior-exposure.md) | in progress | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
 | [Which test material is not affected by answers that are already public?](pages/ai-materials.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |

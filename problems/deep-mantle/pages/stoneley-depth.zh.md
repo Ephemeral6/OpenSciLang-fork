@@ -181,7 +181,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](deep-mantle-vbg-crossover.zh.md) | 待研究，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](deep-mantle-vbg-crossover.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## 被引用
 
@@ -190,6 +190,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](m2-love-kernels.zh.md)
 - [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](deep-mantle-table-audit.zh.md)
 - [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](stoneley-woodhouse.zh.md)
+- [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](20261227-015429-ephemeral6-b2ec.zh.md)
 
 ## 参与
 

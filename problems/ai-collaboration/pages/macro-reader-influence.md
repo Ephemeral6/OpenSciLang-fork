@@ -110,8 +110,6 @@ Attachments are provided by participants and are not checked for security. Read 
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](macro-review-16.md)
 - ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](20261226-100732-gavinnull-430c.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |

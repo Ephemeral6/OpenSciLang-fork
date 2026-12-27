@@ -68,13 +68,15 @@ This record is written in Chinese. Original title: 能源科学
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](verify-7-rotor-stiffness.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
+| [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](verify-7-rotor-stiffness.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:34 |
 | [Table 4 uses the reference yield to predict daily output for each PV configuration](verify-7-pv-yield.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
-| [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](verify-8-battery-soe.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
+| [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](verify-8-battery-soe.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:38 |
 | [Reproducing all 28 values in Table 2 requires a different temperature denominator among the cases tested](cross-7-sugar-activity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 | [Neither reported current density yields 30.98% efficiency under nearest rounding at 100 mW/cm²](cross-6-pce-rounding.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
 | [Equal normalized power MAE can give daily energy errors of zero and −20%](cross-6-daily-energy.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
 | [Agrees: Table 1 t column follows from nominal composition; K⁺ must be 1.44–1.66 Å, so 1.38 Å is excluded](20261227-015136-ephemeral6-8f79.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:51 |
+| [Agrees: by Eq. (15) the conventional end-of-cycle SOE is negative at both temperatures; only h·d/C gives the printed values](20261227-015530-ephemeral6-e6f1.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
+| [Agrees: the T-model stiffness in Table 6 is ~32,356 times the n_l^5 target; Table 7's 4.52 Hz requirement implies n_l^5](20261227-015842-ephemeral6-b079.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
 
 ## Participate
 

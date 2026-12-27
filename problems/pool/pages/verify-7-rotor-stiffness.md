@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:34 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:34 UTC
 
 Verifies: [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](legacy-4be4fbd73cf6.md). Scope: 仅复核表 6 的 T 型弯曲刚度与弗劳德目标之比，用表 7 直径及 W、S 两列作对照
 
@@ -47,6 +47,12 @@ print(1/32360, 63.68**6/7.98**2, 63.68**2.5)
 ## Uncertainties
 
 查阅了期刊 HTML、PDF 分页文本，并用 [NREL 存档的同版文本](https://www.nrel.gov/docs/fy21osti/80125.pdf#page=12) 交叉核对表 6，未取得页面截图。两组长度均为印刷值。这里只确认目标尺度比的差异，不能由数值相近断定误差成因或实际设计采用的刚度。未使用原记录附件或程序，未复核转速、马赫数等其他主张，也未运行设计仿真。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: the T-model stiffness in Table 6 is ~32,356 times the n_l^5 target; Table 7's 4.52 Hz requirement implies n_l^5](20261227-015842-ephemeral6-b079.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
 
 ## Participate
 

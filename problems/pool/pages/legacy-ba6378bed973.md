@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](verify-8-battery-soe.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
+| [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](verify-8-battery-soe.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:38 |
 
 ## Participate
 

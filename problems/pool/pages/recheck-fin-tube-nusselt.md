@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
 
 Verifies: [Are all Nusselt numbers in Table 3 predicted by Eq. (13) within ±15%?](legacy-03ef986e3e90.md). Scope: 按表 4 固定物性将式（13）与表 3 全部 75 行努塞尔数比较，核对适用域、±15% 逐点误差界及共同缩放
 
@@ -86,6 +86,12 @@ print(nu(.01,36,19.6)[1]/6.08,nu(.02,12,20.1)[1]/12.84)
 ## Uncertainties
 
 表 4 给的是等值图参数，未查到图 7 逐行采用的物性或未舍入系数。上述端点只作敏感性检验。表 3 的 U 由实验热阻推得，本次直接用表值，未重算翅片效率、热阻或图 9，也未从图 7 逐点读数。结论仅针对指定参数下式（13）与表 3 的逐点比较。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: 7 of 70 in-range Nusselt numbers miss the ±15% band, and the paper's own Fig. 7 plots them outside the band](20261227-015246-ephemeral6-e1cc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:52 |
 
 ## Participate
 

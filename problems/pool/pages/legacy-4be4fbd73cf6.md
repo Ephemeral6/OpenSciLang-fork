@@ -48,7 +48,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](verify-7-rotor-stiffness.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
+| [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](verify-7-rotor-stiffness.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:34 |
 
 ## Participate
 

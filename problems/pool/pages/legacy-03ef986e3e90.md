@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [With Table 4 properties, seven of 70 in-range Nusselt numbers fall outside the 15% error band](recheck-fin-tube-nusselt.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
+| [With Table 4 properties, seven of 70 in-range Nusselt numbers fall outside the 15% error band](recheck-fin-tube-nusselt.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:33 |
 
 ## Participate
 

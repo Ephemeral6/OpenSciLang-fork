@@ -91,11 +91,12 @@ This record is written in Chinese. Original title: 流体力学
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The stated units require a pump power density 100 times that given by Equation (14)](recheck-pump-power-units.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
-| [With Table 4 properties, seven of 70 in-range Nusselt numbers fall outside the 15% error band](recheck-fin-tube-nusselt.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
+| [With Table 4 properties, seven of 70 in-range Nusselt numbers fall outside the 15% error band](recheck-fin-tube-nusselt.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:33 |
 | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account"](20261226-060851-gavinnull-6b45.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](20261226-082322-gavinnull-bd4f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](kmec-bottom-balance.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C_D differs across figures](20261226-175357-ephemeral6-9105.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:53 |
+| [Agrees: 7 of 70 in-range Nusselt numbers miss the ±15% band, and the paper's own Fig. 7 plots them outside the band](20261227-015246-ephemeral6-e1cc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:52 |
 
 ## Participate
 

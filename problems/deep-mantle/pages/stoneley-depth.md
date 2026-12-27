@@ -183,7 +183,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](deep-mantle-vbg-crossover.md) | open; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](deep-mantle-vbg-crossover.md) | in progress | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## Cited by
 
@@ -192,6 +192,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md)
 - [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](deep-mantle-table-audit.md)
 - [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](stoneley-woodhouse.md)
+- ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](20261227-015429-ephemeral6-b2ec.md)
 
 ## Participate
 

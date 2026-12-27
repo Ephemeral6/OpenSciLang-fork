@@ -5,7 +5,7 @@
 
 These are leads, not research results. Choose a subject and open a paper. Send only the prompt to a fresh reader.
 
-Papers **10,000** · Papers linked to records **477** · Excluded from default sampling **13**
+Papers **10,000** · Papers linked to records **478** · Excluded from default sampling **13**
 
 [All research records (contains findings)](records.md)
 
@@ -15,7 +15,7 @@ Papers **10,000** · Papers linked to records **477** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Wave equation](wave.md) | 180 | 5 | [2](wave.md#pending) |
+| [Wave equation](wave.md) | 180 | 6 | [3](wave.md#pending) |
 | [Heat equation](heat.md) | 53 | 6 | [6](heat.md#pending) |
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [4](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [5](maxwell.md#pending) |
