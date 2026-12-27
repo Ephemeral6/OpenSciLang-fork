@@ -1,0 +1,16 @@
+Z = 5.1326 float leaves 157827 undecided 0
+Counter({'mixedvolume': 128761, 'capvolume': 27684, 'empty': 1094, 'r<sqrtGamma': 268, 'H<=1': 12, 'm>=1': 8})
+volume covered / root volume 1.0000000000000002
+interval re-check: passed 157827 failed 0
+Counter({'mixedvolume': 128761, 'capvolume': 27684, 'empty': 1094, 'r<sqrtGamma': 268, 'H<=1': 12, 'm>=1': 8})
+
+--- negative control Z=5.14, depth cap 24 ---
+Z = 5.14 float leaves 395358 undecided 3222888
+Counter({'capvolume': 202138, 'mixedvolume': 96951, 'empty': 88820, 'r<sqrtGamma': 7429, 'H<=1': 11, 'm>=1': 9})
+volume covered / root volume 1.0000000000000002
+first undecided boxes: [(4.848138427734375, 4.84828125, 0.999453125, 1.0, 0.99890625, 1.0), (4.848138427734375, 4.84828125, 0.99890625, 0.999453125, 0.99890625, 1.0), (4.848138427734375, 4.84828125, 0.99890625, 0.999453125, 0.9978125, 0.99890625)]
+undecided u-range 4.835855712890625 5.188055419921874 r-range 0.918515625 1.0 d-range 0.9179687499999999 1.0
+
+--- point control u=5.11 r=0.98 d=0.985 ---
+5.1326 mixedvolume mixedvolume
+5.14 None None
