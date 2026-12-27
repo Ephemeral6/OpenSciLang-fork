@@ -47,12 +47,12 @@
 ```mermaid
 graph LR
   e0["独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为…<br/>后续记录：1"]
-  e1["地球深处那两片大陆大小的岩石，比周围轻还是重？<br/>后续记录：18"]
-  e2["编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–1…<br/>后续记录：1"]
+  e1["地球深处那两片大陆大小的岩石，比周围轻还是重？<br/>后续记录：19"]
+  e2["编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–1…<br/>后续记录：2"]
   e3["入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？<br/>后续记录：0"]:::changed
-  e4["三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号<br/>后续记录：15"]
+  e4["三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号<br/>后续记录：16"]
   e5["入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还…<br/>后续记录：0"]:::changed
-  e6["斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5…<br/>后续记录：5"]
+  e6["斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5…<br/>后续记录：6"]
   e7["编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？<br/>后续记录：2"]:::changed
   e8["编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？<br/>后续记录：1"]
   e9["在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善<br/>后续记录：2"]:::changed
@@ -95,9 +95,10 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](pages/20261227-022448-ephemeral6-7346.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:24 |
 | [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](pages/20261227-015429-ephemeral6-b2ec.zh.md) | 验证：解决了该问题；未经他人验证，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
 | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](pages/20261227-013009-gavinnull-9748.zh.md) | 未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
-| [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](pages/stoneley-woodhouse.zh.md) | 验证：解决了该问题；未经他人验证，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
+| [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](pages/stoneley-woodhouse.zh.md) | 验证：解决了该问题；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
 | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](pages/deep-mantle-table-audit.zh.md) | 验证：部分一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](pages/m2-love-kernels.zh.md) | 验证：结果一致；未经他人验证，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
 | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](pages/20261226-165712-ephemeral6-2a0b.zh.md) | 验证：解决了该问题；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:57 |
@@ -105,7 +106,7 @@ graph LR
 | [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](pages/20261226-151900-ephemeral6-cb6f.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](pages/deep-mantle-tide-weights.zh.md) | 已解决，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](pages/deep-mantle-kernel-crosscheck.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](pages/deep-mantle-kernel-crosscheck.zh.md) | 已解决 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](pages/deep-mantle-vbg-crossover.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](pages/deep-mantle-lau-fulltext.zh.md) | 待研究，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](pages/deep-mantle-s3-count.zh.md) | 待研究，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |

@@ -11,7 +11,7 @@
 
 - 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
 - 管壁附近的湍流强度有没有上限？ · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md)
-- 地球深处那两片大陆大小的岩石，比周围轻还是重？ · [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)
+- 地球深处那两片大陆大小的岩石，比周围轻还是重？ · [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
@@ -170,7 +170,6 @@
 
 ### 公开征集与分歧
 
-- [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
 - [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../problems/wide-binaries/pages/wide-perspective.zh.md) · 研究中
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 待研究
@@ -205,14 +204,11 @@
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
-- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
-  - 重新检查受影响的依据，说明结论是否仍成立。
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中
-- [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 研究中
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧

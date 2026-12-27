@@ -9,7 +9,6 @@
 
 ## 正在征集和待核查的问题
 
-- [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
 - [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../../problems/wide-binaries/pages/wide-perspective.zh.md) · 研究中
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 待研究
@@ -17,7 +16,7 @@
 ## 最近更新
 
 - [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
+- [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892%，三箱判定与混合比例下界相同](../../../problems/wide-binaries/pages/20261227-021447-ephemeral6-78cc.zh.md) · 验证：结果一致；未经他人验证
+- [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) · 未经他人验证
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../../../problems/wide-binaries/pages/wide-rv-epochs.zh.md) · 未经他人验证
 - [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../../../problems/wide-binaries/pages/wide-rv-bounds.zh.md) · 未经他人验证
-- [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../../../problems/wide-binaries/pages/wide-dr4-energy.zh.md) · 未经他人验证
-- [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../../../problems/wide-binaries/pages/wide-dr4-paired.zh.md) · 已验证，结果一致

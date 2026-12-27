@@ -5,7 +5,7 @@
 
 Part of: [Does Newton's law of gravity still hold where gravity is extremely weak?](../README.md) → ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](wide-calibrate-close.md)
 
-**Verification: problem solved; not verified by others** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 18:16 UTC
+**Verification: problem solved; verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 18:16 UTC
 
 Verifies: ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](wide-calibrate-close.md). Scope: 从两份 eDR3 原表独立筛选、估质量、传播误差，复算三箱实测速度、投影预测与条件注入，回答五项问题。未重建 Gaia 源表选样。
 
@@ -213,6 +213,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](20261226-153043-ephemeral6-e412.md)
 
 Results cited directly or indirectly that have not been verified by others: 8.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](20261227-021447-ephemeral6-78cc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 
 ## Follow-up research
 

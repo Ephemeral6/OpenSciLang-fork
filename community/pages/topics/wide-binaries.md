@@ -9,7 +9,6 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
-- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
 - ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../../problems/wide-binaries/pages/wide-perspective.md) · in progress
 - ["Entry task: do the three papers cited in the topic background really say what the background says?"](../../../problems/wide-binaries/pages/wide-cite-check.md) · open
 - ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../../../problems/wide-binaries/pages/wide-a0-scale.md) · open
@@ -17,7 +16,7 @@ These notes summarise the cited records. Verification status follows community c
 ## Recent records
 
 - ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) · Verification: results agree; not verified by others
+- [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](../../../problems/wide-binaries/pages/20261227-021447-ephemeral6-78cc.md) · Verification: results agree; not verified by others
+- [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · not verified by others
 - [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../../../problems/wide-binaries/pages/wide-rv-epochs.md) · not verified by others
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../../../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
-- [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../../../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
-- [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../../../problems/wide-binaries/pages/wide-dr4-paired.md) · verified, results agree

@@ -11,11 +11,9 @@
 
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
-- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中
-- [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 研究中
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
@@ -24,8 +22,8 @@
 
 ## 最近更新
 
+- [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](../../../problems/deep-mantle/pages/20261227-022448-ephemeral6-7346.zh.md) · 验证：结果一致；未经他人验证
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
-- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
+- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；已验证，结果一致
 - [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../../../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) · 验证：部分一致；未经他人验证
-- [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查

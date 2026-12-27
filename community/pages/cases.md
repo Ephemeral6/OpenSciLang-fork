@@ -11,7 +11,7 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
 - Is there a limit to the intensity of turbulence near a pipe wall? · ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md)
-- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md)
+- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -170,7 +170,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
-- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
 - ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../problems/wide-binaries/pages/wide-perspective.md) · in progress
 - ["Entry task: do the three papers cited in the topic background really say what the background says?"](../../problems/wide-binaries/pages/wide-cite-check.md) · open
 - ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../../problems/wide-binaries/pages/wide-a0-scale.md) · open
@@ -205,14 +204,11 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - ["In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a th…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: problem solved; not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress
-- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · in progress
 - ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?"](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
 - ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
