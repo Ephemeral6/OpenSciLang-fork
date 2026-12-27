@@ -1,0 +1,2 @@
+'LJ.two_point_method_limit12' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0 WALL 33s
