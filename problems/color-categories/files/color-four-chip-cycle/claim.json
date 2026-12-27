@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "statement": "同一批 m 人对四张成环色片各答一次。只给四份词频而无其他限制时，可能的最少换词总次数为 max(s,2*n,3*m-z)，其中 s、n、z 按正文定义。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/3ffeeaec276b6a4182ecacf9b5c16560e8b08b43/problems/color-categories/files/color-switch-counts/proof.md",
+    "version": "color-switch-counts, 3ffeeaec",
+    "locator": "开头说明逐对最优未必能同时实现。四环公式为本记录的推导，用例为合成计数。"
+  },
+  "assumptions": [
+    "四列为同一张代码表的非负整数直方图，总数都为 m。每条边每人代码不同计 1 次，包含第四列回第一列。",
+    "输入汇总量必须由同一组直方图生成。计算域只检查部分必要条件。"
+  ],
+  "falsifier": "找到总代价更低的配对，或证明没有配对能达到此值，均可否定断言。",
+  "limitations": [
+    "重跑只核对汇总量到最小值的算术。四个直方图到这些量的计算、闭环构造与调查数据另由附件程序检查。"
+  ],
+  "method": {
+    "name": "四张色片环上的最少换词次数",
+    "description": "取逐边下界、非常量行下界及四个方向下界的最大值。每条边权重相同。",
+    "variables": {
+      "m": {
+        "type": "integer",
+        "unit": "人",
+        "description": "四张都有效的共同答题人数"
+      },
+      "n": {
+        "type": "integer",
+        "unit": "人",
+        "description": "m 减去各代码四列最小频数之和"
+      },
+      "s": {
+        "type": "integer",
+        "unit": "次",
+        "description": "四条边各自最少换词次数之和"
+      },
+      "z": {
+        "type": "integer",
+        "unit": "次",
+        "description": "四个循环起点中，逐词求 min(a,b,d)+min(b+d,c+min(a,b,c,d)) 之和的最小值"
+      }
+    },
+    "domain": "m > 0 and 0 <= n <= m and 0 <= s <= 4*n and 3*(m-n) <= z <= 3*m",
+    "expression": "max(s, n * 2, m * 3 - z)",
+    "output": {
+      "type": "integer",
+      "unit": "次"
+    }
+  },
+  "cases": [
+    {
+      "name": "AB AC AD BD",
+      "kind": "positive",
+      "inputs": {
+        "m": 2,
+        "n": 2,
+        "s": 4,
+        "z": 1
+      },
+      "expected": 5
+    },
+    {
+      "name": "AAB AAC BBC BCC",
+      "kind": "example",
+      "inputs": {
+        "m": 3,
+        "n": 3,
+        "s": 6,
+        "z": 2
+      },
+      "expected": 7
+    },
+    {
+      "name": "ABC ABD ACD BCD",
+      "kind": "example",
+      "inputs": {
+        "m": 3,
+        "n": 3,
+        "s": 4,
+        "z": 4
+      },
+      "expected": 6
+    },
+    {
+      "name": "ABCD ABCE ABDE ACDE",
+      "kind": "example",
+      "inputs": {
+        "m": 4,
+        "n": 3,
+        "s": 4,
+        "z": 7
+      },
+      "expected": 6
+    },
+    {
+      "name": "AB BC CA CA",
+      "kind": "example",
+      "inputs": {
+        "m": 2,
+        "n": 2,
+        "s": 3,
+        "z": 2
+      },
+      "expected": 4
+    },
+    {
+      "name": "AA AB BB AB",
+      "kind": "negative",
+      "inputs": {
+        "m": 2,
+        "n": 2,
+        "s": 4,
+        "z": 2
+      },
+      "expected": 4
+    },
+    {
+      "name": "A B C D",
+      "kind": "boundary",
+      "inputs": {
+        "m": 1,
+        "n": 1,
+        "s": 4,
+        "z": 0
+      },
+      "expected": 4
+    },
+    {
+      "name": "ABC ABC ABC ABC",
+      "kind": "boundary",
+      "inputs": {
+        "m": 3,
+        "n": 0,
+        "s": 0,
+        "z": 9
+      },
+      "expected": 0
+    },
+    {
+      "name": "zero respondents",
+      "kind": "invalid",
+      "inputs": {
+        "m": 0,
+        "n": 0,
+        "s": 0,
+        "z": 0
+      }
+    },
+    {
+      "name": "too many residual rows",
+      "kind": "invalid",
+      "inputs": {
+        "m": 3,
+        "n": 4,
+        "s": 6,
+        "z": 3
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略四个方向",
+      "expression": "max(s, n * 2)"
+    },
+    {
+      "name": "只检查相邻边",
+      "expression": "s"
+    },
+    {
+      "name": "忽略常量行",
+      "expression": "max(s, m * 2, m * 3 - z)"
+    },
+    {
+      "name": "省去非常量行下界",
+      "expression": "max(s, m * 3 - z)"
+    }
+  ]
+}
