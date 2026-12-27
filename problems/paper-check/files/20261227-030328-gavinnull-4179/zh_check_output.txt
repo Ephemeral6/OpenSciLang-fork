@@ -1,0 +1,35 @@
+== Schwarzschild-AdS, eq. (6)/(22) ==
+r_m=10  z_h=0.324229736410009  |A-C|=6.68e-52 |B-C|=0.0  f(r_h)=-2.14e-50  r_m^-1/2=0.316228
+r_m=30  z_h=0.18410192339316  |A-C|=3.34e-52 |B-C|=0.0  f(r_h)=-4.28e-50  r_m^-1/2=0.182574
+r_m=50  z_h=0.142130221891761  |A-C|=0.0 |B-C|=0.0  f(r_h)=8.55e-50  r_m^-1/2=0.141421
+r_m=70  z_h=0.119950487822599  |A-C|=1.67e-52 |B-C|=0.0  f(r_h)=-1.71e-49  r_m^-1/2=0.119523
+r_m=90  z_h=0.105702464363958  |A-C|=0.0 |B-C|=1.67e-52  f(r_h)=-1.71e-49  r_m^-1/2=0.105409
+
+== Kerr-AdS, eq. (28)/(29), m = 1e5 ==
+a=0     z_h=0.0473135221162179  |A-C|=0.0 |B-C|=8.35e-53
+a=0.01  z_h=0.0473135247670434  |A-C|=8.35e-53 |B-C|=0.0
+a=0.02  z_h=0.0473135327195208  |A-C|=8.35e-53 |B-C|=0.0
+a=0.03  z_h=0.0473135459736529  |A-C|=8.35e-53 |B-C|=0.0
+a=0.04  z_h=0.0473135645294441  |A-C|=0.0 |B-C|=0.0
+a=0.05  z_h=0.0473135883869007  |A-C|=8.35e-53 |B-C|=0.0
+z_h(a=0.05)-z_h(a=0) = 6.627e-8
+consistency: Kerr a=0, m=1e5 vs Schw r_m^2=2e5: diff = 0.0
+
+== printed values vs rounding rules ==
+PRD/v2 p.5  r_m=10     exact=0.32422974 printed=0.324  round=0.324 OK | trunc=0.324 OK
+PRD/v2 p.5  r_m=90     exact=0.10570246 printed=0.105  round=0.106 NO | trunc=0.105 OK
+arXiv v1 p.5 r_m=10    exact=0.32422974 printed=0.32   round=0.32 OK | trunc=0.32 OK
+arXiv v1 p.5 r_m=90    exact=0.10570246 printed=0.10   round=0.11 NO | trunc=0.1 OK
+PRD p.9 a=0    m=1e5   exact=0.047313522 printed=0.047  round=0.047 OK | trunc=0.047 OK
+PRD p.9 a=0.05 m=1e5   exact=0.047313588 printed=0.047  round=0.047 OK | trunc=0.047 OK
+
+== alternative readings (controls) ==
+large-mass approx r_m^-1/2, r_m=10: 0.31622777 -> 3dp round 0.316 / trunc 0.316
+large-mass approx r_m^-1/2, r_m=90: 0.10540926 -> 3dp round 0.105 / trunc 0.105
+misread f = 1+r^2-r_m/r^2 (r_m=90): z_h=0.333333
+misread m=105 (a=0): z_h=0.267261
+corrupted eq.(29) 8m->4m (a=0.05): closed=0.0397951 root=0.0473136 diff=-0.00752
+
+== eq. (7) prefactor vs Witten (1998) eq. (2.7), n=4 ==
+paper  16*pi/(5*Vol S3) = 0.5092958179 = 8/(5 pi) = 0.5092958179
+Witten 16*pi/(3*Vol S3) = 0.8488263632 = 8/(3 pi) = 0.8488263632 ; ratio paper/Witten = 0.6
