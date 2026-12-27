@@ -1,0 +1,13 @@
+image 2067 x 951
+a CalUS: ycal=[(80.5, 10), (186.5, 8), (291.5, 6), (396.5, 4)]  52.7 px/mbar, 194.3 px/decade
+   ERA5 measured +0.234 (inliers 1758, x-span 814px)  Table3 +0.240  diff -0.006
+   NCEP measured +0.368 (inliers 1873, x-span 815px)  Table3 +0.370  diff -0.002
+b CanUS: ycal=[(182.0, 10), (321.0, 8)]  69.5 px/mbar, 194.3 px/decade
+   ERA5 measured +0.041 (inliers 1754, x-span 814px)  Table3 +0.040  diff +0.001
+   NCEP measured +0.172 (inliers 1808, x-span 814px)  Table3 +0.170  diff +0.002
+c HuUS: ycal=[(630.5, 12), (751.5, 10), (871.5, 8)]  60.3 px/mbar, 194.3 px/decade
+   ERA5 measured +0.327 (inliers 1612, x-span 814px)  Table3 +0.330  diff -0.003
+   NCEP measured +0.543 (inliers 1681, x-span 810px)  Table3 +0.540  diff +0.003
+d BeUS: ycal=[(654.5, 10), (802.5, 8)]  74.0 px/mbar, 193.1 px/decade
+   ERA5 measured +0.148 (inliers 1935, x-span 814px)  Table3 +0.015  diff +0.133
+   NCEP measured -0.023 (inliers 1507, x-span 578px)  Table3 -0.020  diff -0.003

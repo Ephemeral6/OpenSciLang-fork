@@ -1,0 +1,7 @@
+distinct printed triples: 144; failing: 0
+positive control passes: True
+distinct printed triples: 3; failing: 3
+  FAIL block 1b (txt line 0): M_par=5195 M_perp=2000 M=5552 | M_par fits none; M_perp j [2]; sqrt sum 5566.7 MISMATCH
+  FAIL block 2b (txt line 0): M_par=9640 M_perp=1553 M=9990 | M_par fits [('-', 2)]; M_perp j none; sqrt sum 9764.3 MISMATCH
+  FAIL block light (txt line 0): M_par=387 M_perp=1046 M=1135 | M_par fits [('qq', 2)]; M_perp j [2]; sqrt sum 1115.3 MISMATCH
+negative controls all flagged: True

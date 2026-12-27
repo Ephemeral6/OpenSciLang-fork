@@ -1,0 +1,35 @@
+== Part 1: kappa = 1 (degC/decade) reproduces printed angles? ==
+CalUS  text slopes UP=-0.06 OC1=+0.14: alpha= 11.40  half-ULP [ 10.84, 11.97]  vs Sect.4.4 11: compatible
+CanUS  text slopes UP=-0.15 OC1=+0.20: alpha= 19.84  half-ULP [ 19.28, 20.40]  vs Sect.4.4 20: compatible
+HuUS   text slopes UP=-0.30 OC1=-0.06: alpha= 13.27  half-ULP [ 12.72, 13.81]  vs Sect.4.4 14: compatible
+BeUS   text slopes UP=-0.23 OC1=+0.14: alpha= 20.92  half-ULP [ 20.37, 21.47]  vs Sect.4.4 21: compatible
+
+== Part 2: Fig. 4 labels, literal vs OC1<->DW1 swapped ==
+CalUS  literal OC1          UP=-0.08 OC=+0.22: alpha= 16.98 [ 16.42, 17.54]  Fig5 12: INCOMPATIBLE; Sect4.4 11: INCOMPATIBLE
+CalUS  swapped (DW1 label)  UP=-0.08 OC=+0.14: alpha= 12.54 [ 11.98, 13.11]  Fig5 12: compatible; Sect4.4 11: INCOMPATIBLE
+CanUS  literal OC1          UP=-0.15 OC=+0.29: alpha= 24.70 [ 24.16, 25.25]  Fig5 20: INCOMPATIBLE; Sect4.4 20: INCOMPATIBLE
+CanUS  swapped (DW1 label)  UP=-0.15 OC=+0.20: alpha= 19.84 [ 19.28, 20.40]  Fig5 20: compatible; Sect4.4 20: compatible
+HuUS   literal OC1          UP=-0.30 OC=-0.04: alpha= 14.41 [ 13.86, 14.96]  Fig5 14: compatible; Sect4.4 14: compatible
+HuUS   swapped (DW1 label)  UP=-0.30 OC=-0.06: alpha= 13.27 [ 12.72, 13.81]  Fig5 14: compatible; Sect4.4 14: compatible
+BeUS   literal OC1          UP=-0.20 OC=+0.57: alpha= 40.99 [ 40.50, 41.48]  Fig5 20: INCOMPATIBLE; Sect4.4 21: INCOMPATIBLE
+BeUS   swapped (DW1 label)  UP=-0.20 OC=+0.14: alpha= 19.28 [ 18.72, 19.84]  Fig5 20: compatible; Sect4.4 21: INCOMPATIBLE
+
+Sect. 5 (p. 1305) CalUS 10 deg vs text slopes: INCOMPATIBLE ; vs Fig.4 slopes: INCOMPATIBLE
+HuUS with OC1=+0.06 as printed on p.1298: 20.13 INCOMPATIBLE
+
+== Part 3: unit dependence (s -> kappa*s) using Sect. 4.3 text slopes ==
+degC/yr       k=   0.1: CalUS=   1.15  CanUS=   2.01  HuUS=   1.37  BeUS=   2.12   rank: BeUS > CanUS > HuUS > CalUS
+degC/decade   k=   1.0: CalUS=  11.40  CanUS=  19.84  HuUS=  13.27  BeUS=  20.92   rank: BeUS > CanUS > HuUS > CalUS
+degF/decade   k=   1.8: CalUS=  20.31  CanUS=  34.91  HuUS=  22.20  BeUS=  36.63   rank: BeUS > CanUS > HuUS > CalUS
+degC/40yr     k=   4.0: CalUS=  42.74  CanUS=  69.62  HuUS=  36.70  BeUS=  71.86   rank: BeUS > CanUS > CalUS > HuUS
+degC/century  k=  10.0: CalUS=  85.43  CanUS= 119.74  HuUS=  40.60  BeUS= 120.96   rank: BeUS > CanUS > CalUS > HuUS
+mK/yr         k= 100.0: CalUS= 166.45  CanUS= 173.32  HuUS=   7.55  BeUS= 173.42   rank: BeUS > CanUS > CalUS > HuUS
+CalUS with Fig.4 UP (-0.08) and OC 0.14, degF/decade: 22.34  HuUS: 22.2
+HuUS same-sign maximum: kappa* = 7.454, alpha = 41.81
+CanUS k=10 dot = -2.0  arctan(y/x) = -60.26  atan2 = 119.74
+CanUS with +0.50 shift: 15.7  (unshifted 19.84 )
+
+== Controls ==
+positive control, dimensionless form invariant under kappa: True
+identity alpha = atan(k s_oc) - atan(k s_up): True
+negative control, CalUS UP=-0.16 vs 11 deg: INCOMPATIBLE

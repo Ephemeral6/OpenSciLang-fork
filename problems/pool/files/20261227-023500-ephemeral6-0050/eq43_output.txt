@@ -1,0 +1,11 @@
+distinct printed triples: 121; failing: 2
+  FAIL block 1b (txt line 930): M_par=5597 M_perp=2000 M=5908 | M_par fits none; M_perp j [2]; sqrt sum 5943.6 MISMATCH
+  FAIL block 2b (txt line 970): M_par=9640 M_perp=1513 M=9990 | M_par fits [('-', 2)]; M_perp j [1]; sqrt sum 9758.0 MISMATCH
+-- diagnostics for the two failing rows --
+  closest 1b M_par to 5597: [(7.322012852619082, ('s', 3), 5589.7), (32.68027511332093, ('qq', 2), 5629.7), (37.32375043294451, ('qs', 0), 5559.7), (57.32491927550018, ('q', 4), 5539.7)]
+  bqs (m=5.500): n=0 5559.7  n=1 5679.7
+  5560 with 2000: 5908.8 (printed M 5908)
+  5597 with 2000: 5943.6
+  Y(2S): sqrt(9640^2+1513^2) = 9758.0 ; needed M_perp for M=9990: 2621.2
+  kappa*sqrt(2j) for 2b, j=1..4: [1513.2, 2140.0, 2621.0, 3026.4]
+  Eq. (44) kappa^2/(2 m_Q): cc 0.1224  bb 0.1226  vs sigma 0.12
