@@ -131,6 +131,12 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---|---|---|---|
 | ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](20261226-130854-gavinnull-e3c1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:08 |
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Exact diagonalization of the 4×8 cylinder: Q_4 = 0.272494(3), T_4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0.025"](20261227-024313-gavinnull-5179.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:43 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
