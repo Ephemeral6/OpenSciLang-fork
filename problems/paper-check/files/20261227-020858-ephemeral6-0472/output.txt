@@ -1,0 +1,49 @@
+PASS A Eq.(7) vs numerical HO overlap (S=0.05..2, ne<=3, ng<=6) | max |diff| = 6.66e-16
+PASS B toy: 7 final states, classes 1/2/3 = 3/3/1 | [(0, 0, 2), (0, 3, 0), (1, 1, 1), (2, 2, 0), (3, 0, 1), (4, 1, 0), (6, 0, 0)] classes {1: 3, 3: 1, 2: 3}
+INFO B toy: is (4,1,0) a solution? True; 3*w2 = 6*w1 and 2*w3 = 6*w1, but text writes '2hbar w1' (=2, not 6)
+PASS C sum of weights = 1 (S=0.12, 14 meV, 300 K) | 1.000000000000
+PASS C Eq.(11)-(12) weights equal thermal Huang-Rhys Bessel form | S=0.12,0.7; 14 meV at 40,140,300 K; 4.5 meV at 8,20,30 K; p=-1,0,1
+INFO C one-phonon anti-Stokes/Stokes weight ratio W(-1)/W(+1) vs exp(-hw/kT):
+INFO   hw= 14.0 meV T=  2 K  ratio=0.0000  exp=0.0000  W(-1)/W(0)=0.0000
+INFO   hw= 14.0 meV T= 40 K  ratio=0.0172  exp=0.0172  W(-1)/W(0)=0.0021
+INFO   hw= 14.0 meV T= 70 K  ratio=0.0982  exp=0.0982  W(-1)/W(0)=0.0131
+INFO   hw= 14.0 meV T=100 K  ratio=0.1970  exp=0.1970  W(-1)/W(0)=0.0294
+INFO   hw= 14.0 meV T=140 K  ratio=0.3133  exp=0.3133  W(-1)/W(0)=0.0545
+INFO   hw= 14.0 meV T=150 K  ratio=0.3385  exp=0.3385  W(-1)/W(0)=0.0611
+INFO   hw= 14.0 meV T=200 K  ratio=0.4438  exp=0.4438  W(-1)/W(0)=0.0948
+INFO   hw= 14.0 meV T=300 K  ratio=0.5818  exp=0.5818  W(-1)/W(0)=0.1631
+INFO   hw= 60.0 meV T=140 K  ratio=0.0069  exp=0.0069  W(-1)/W(0)=0.0008
+INFO   hw= 60.0 meV T=300 K  ratio=0.0982  exp=0.0982  W(-1)/W(0)=0.0131
+INFO   hw=  4.5 meV T=  8 K  ratio=0.0015  exp=0.0015  W(-1)/W(0)=0.0002
+INFO   hw=  4.5 meV T= 20 K  ratio=0.0735  exp=0.0735  W(-1)/W(0)=0.0095
+INFO   hw=  4.5 meV T= 30 K  ratio=0.1754  exp=0.1754  W(-1)/W(0)=0.0255
+INFO   hw=  9.2 meV T=  8 K  ratio=0.0000  exp=0.0000  W(-1)/W(0)=0.0000
+INFO   hw=  9.2 meV T= 20 K  ratio=0.0048  exp=0.0048  W(-1)/W(0)=0.0006
+INFO   hw=  9.2 meV T= 30 K  ratio=0.0285  exp=0.0285  W(-1)/W(0)=0.0035
+PASS C 300 K: anti-Stokes/Stokes = exp(-14 meV/kT) = 0.58 | 0.5818
+PASS C CdSe 4.5 meV mode at 8 K: anti-Stokes < 1% of Stokes | 0.00146; at 20 K 0.073, 30 K 0.175
+INFO C distinct anti-Stokes maximum (single mode 14 meV, Lorentz HWHM g):
+INFO   g=1.0 meV S=0.06: maximum present at T = [70, 100, 140, 200, 300]
+INFO   g=1.0 meV S=0.12: maximum present at T = [40, 70, 100, 140, 200, 300]
+INFO   g=1.0 meV S=0.25: maximum present at T = [40, 70, 100, 140, 200, 300]
+INFO   g=2.0 meV S=0.06: maximum present at T = [100, 140, 200, 300]
+INFO   g=2.0 meV S=0.12: maximum present at T = [70, 100, 140, 200, 300]
+INFO   g=2.0 meV S=0.25: maximum present at T = [70, 100, 140, 200, 300]
+INFO   g=2.5 meV S=0.06: maximum present at T = [140, 200, 300]
+INFO   g=2.5 meV S=0.12: maximum present at T = [100, 140, 200, 300]
+INFO   g=2.5 meV S=0.25: maximum present at T = [70, 100, 140, 200, 300]
+INFO   g=2.75 meV S=0.06: maximum present at T = [200, 300]
+INFO   g=2.75 meV S=0.12: maximum present at T = [140, 200, 300]
+INFO   g=2.75 meV S=0.25: maximum present at T = [100, 140, 200, 300]
+INFO   g=3.0 meV S=0.06: maximum present at T = [200, 300]
+INFO   g=3.0 meV S=0.12: maximum present at T = [140, 200, 300]
+INFO   g=3.0 meV S=0.25: maximum present at T = [100, 140, 200, 300]
+INFO   g=5.0 meV S=0.06: maximum present at T = []
+INFO   g=5.0 meV S=0.12: maximum present at T = []
+INFO   g=5.0 meV S=0.25: maximum present at T = [200, 300]
+INFO D Si CA: w*R (meV*A) = [165.1, 144.0, 173.7, 208.6]; spread max/min = 1.449
+INFO D CdSe CA: w*R (meV*A) = [145.9, 123.8, 106.7]; spread max/min = 1.367
+FAIL D Si CA frequencies follow Lamb 1/R within 10% | w*R spread 1.45; R 11.9->14.9 A predicts 11.66 meV, paper 14.0
+INFO D Lamb l=0, Si VRH vl=8950 m/s vt=5345 m/s xi=2.507: predicted [17.2, 15.4, 12.4, 9.9] meV vs paper [19.2, 15.0, 14.6, 14.0]
+INFO E Si Raman 520.7 cm-1 = 64.56 meV (paper: bulk LO 63 meV); CdSe LO 213 cm-1 = 26.41 meV (paper 26.4 meV)
+FAILING CHECKS: ['D Si CA frequencies follow Lamb 1/R within 10%']
