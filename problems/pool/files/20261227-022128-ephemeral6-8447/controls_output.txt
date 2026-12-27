@@ -1,0 +1,13 @@
+== positive controls ==
+pearson identical = 1 PASS
+willmott identical = 1 PASS
+no ties: printed var == Kendall var PASS
+constant series: Kendall var = 0 PASS
+M-K S of increasing 1..5 = 10 PASS
+two-sided p(z=1.96) ~ 0.05 PASS
+== negative controls (error injection) ==
+inject p=0.07 flagged 'no' -> 1 mismatch at p<0.10 PASS
+Arica Willmott in [0,1] PASS
+Arica printed Eq.9 outside [0,1] (detector fires) PASS
+row count +1 breaks 2^20 test PASS
+ALL CONTROLS PASS

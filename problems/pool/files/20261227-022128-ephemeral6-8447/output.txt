@@ -1,0 +1,35 @@
+== formulas ==
+eq3_witness (-7.0710678118654755, 1.0)
+eq3_global -0.0032299274222353
+eq3_identity_gap 0.0
+eq9_witness (-24.0, 0.180327868852459, Fraction(11, 61))
+eq13_const_N264 (Fraction(1018336, 1), Fraction(1018336, 1), Fraction(0, 1))
+eq13_witness {'S': 27, 'ties': [7], 'var_kendall': Fraction(505, 3), 'var_printed': Fraction(554, 3), 'p_kendall': 0.04507472223814242, 'p_printed': 0.055711900350085386}
+== collocated CSV ==
+data rows 1048575 lines incl header 1048576 2^20 = 1048576
+missing vs 1,657,564: 608989 (36.74%)
+stations in CSV 112 last station in file Murcia rows 10940
+file order alphabetical (case-sensitive sort): True
+trend-table stations absent from CSV 68 first/last ['NASA_LaRC', 'NEON_CVALLA'] ['Yonsei_University', 'Zinder_Airport']
+all absent sort after Murcia: True
+CSV stations not in 178-trend table ['Mauna_Loa', 'Mexico_City'] [21793, 9148]
+Mauna_Loa rows 21793 Mexico_City rows 9148
+valid rows (minus volcanic) 1017634
+pooled all {'n': 1048575, 'R': 0.7677039831045457, 'RMSE': 0.16058489014527907, 'RMB': 1.037212591087119}
+pooled minus volcanic {'n': 1017634, 'R': 0.8435718932446138, 'RMSE': 0.12984827612426747, 'RMB': 0.9761711995073701}
+Arica N 8631 IOA eq9 -0.2345 IOA Willmott 0.4816 RMB 0.438
+Mauna_Loa N 21793 IOA eq9 -1.349 IOA Willmott 0.0466 RMB 20.745
+Mexico_City N 9148 IOA eq9 -0.0651 IOA Willmott 0.3345 RMB 2.797
+== trends CSV ==
+0.05 {'flag_mismatch': 17, 'stations': 16, 'both_sig': 85, 'same_sign': 84}
+0.1 {'flag_mismatch': 0, 'stations': 0, 'both_sig': 92, 'same_sign': 89}
+both_flagged_yes 92
+n_stations 178
+== ONI ==
+('OND', 2019) 0.72
+('NDJ', 2019) 0.75
+('DJF', 2020) 0.71
+('JFM', 2020) 0.66
+('OND', 2020) -1.11
+('NDJ', 2020) -1.06
+NDJ->DJF change = (Feb - Nov)/3; -1.2 -> +0.5 needs Feb - Nov = 5.1 degC
