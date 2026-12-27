@@ -19,10 +19,10 @@
   "files_mb": 10,
   "archives": ["engineering"],
   "order": [
-    "crystals", "oracle-bones", "ice",
-    "kelvin-foam",
+    "crystals", "oracle-bones", "plane-coloring",
+    "ice", "kelvin-foam", "bronze-age-tin",
     "wide-binaries", "quantum-spin-liquid", "turbulence-limit", "deep-mantle",
-    "ai-collaboration"
+    "qbo-disruptions", "ai-collaboration"
   ],
   "last": ["paper-check"],
   "ongoing": ["best-reader", "crystal-bound", "crystal-cells", "crystal-counterexample", "crystal-formal", "crystal-local"],
