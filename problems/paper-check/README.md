@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**623 related records** including 35 in this topic and 588 from the verification pool.
+**629 related records** including 41 in this topic and 588 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 35"]
+  e4["Paper checks<br/>Follow-up records: 41"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -140,12 +140,6 @@ graph LR
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
-## Verification needed most
-
-The following results are cited by other records but have not been verified by others.
-
-- ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) (citing records: 1)
-
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
@@ -158,13 +152,13 @@ The following results are cited by other records but have not been verified by o
 | ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | verified, results agree | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
-| ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
+| ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](pages/20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
-| ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
+| ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 | ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 | ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
-| ["Recomputed from four gridded datasets: IGCC 2024's 1.24 °C (2015–2024) and 1.52 °C (2024) observed warming match; the 0.31 °C decade step is reproduced only if the decade means are rounded before subtracting (unrounded: 0.316)"](pages/20261226-140047-gavinnull-5ff9.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
+| ["Recomputed from four gridded datasets: IGCC 2024's 1.24 °C (2015–2024) and 1.52 °C (2024) observed warming match; the 0.31 °C decade step is reproduced only if the decade means are rounded before subtracting (unrounded: 0.316)"](pages/20261226-140047-gavinnull-5ff9.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
 | ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](pages/tree-co2-22kg-source.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](pages/topic-background-numbers.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
@@ -180,11 +174,23 @@ The following results are cited by other records but have not been verified by o
 | [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](pages/20261226-182520-ephemeral6-fa0d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:25 |
 | [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi_x, but 1.7 muB along y overshoots chi_y by 5-11%](pages/20261226-184028-ephemeral6-7db6.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:40 |
 | [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ~4 pi m](pages/20261227-015502-ephemeral6-778a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
+| ["Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from four gridded datasets; 0.31 only with round-then-subtract; with Berkeley's own grid, month-length weighting turns 2023−2016 into 0.17"](pages/20261227-015515-ephemeral6-0e81.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
+| [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, but in Table 3 and Figure 5 six cases store more](pages/20261227-015630-ephemeral6-33c0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:56 |
+| [Dissipative dark matter PRL - Eq. (3) collapse times reproduce; the 27 km/s threshold is 26 km/s under the cited paper's convention](pages/20261227-015754-ephemeral6-91b3.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
+| ["Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, not 1228.79 N; width and thickness averages are also inconsistent"](pages/20261227-015830-ephemeral6-3a3e.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
+| ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f_BW threshold on the printed ratio column reproduces the ASC/broadband split"](pages/20261227-020155-ephemeral6-d937.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
+| [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
+| ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f_BW threshold on the printed ratio column reproduces the ASC/broadband split"](pages/20261227-020155-ephemeral6-d937.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
+| ["Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, not 1228.79 N; width and thickness averages are also inconsistent"](pages/20261227-015830-ephemeral6-3a3e.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
+| [Dissipative dark matter PRL - Eq. (3) collapse times reproduce; the 27 km/s threshold is 26 km/s under the cited paper's convention](pages/20261227-015754-ephemeral6-91b3.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
+| [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, but in Table 3 and Figure 5 six cases store more](pages/20261227-015630-ephemeral6-33c0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:56 |
+| ["Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from four gridded datasets; 0.31 only with round-then-subtract; with Berkeley's own grid, month-length weighting turns 2023−2016 into 0.17"](pages/20261227-015515-ephemeral6-0e81.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 | [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ~4 pi m](pages/20261227-015502-ephemeral6-778a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 | [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi_x, but 1.7 muB along y overshoots chi_y by 5-11%](pages/20261226-184028-ephemeral6-7db6.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:40 |
 | [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](pages/20261226-182520-ephemeral6-fa0d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:25 |
@@ -199,12 +205,6 @@ The following results are cited by other records but have not been verified by o
 | ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values"](pages/elastic-table-means-sample.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
 | ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](pages/topic-background-numbers.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the decade"](pages/gcb-growth-window-other-editions.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](pages/tree-co2-22kg-source.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
-| ["Recomputed from four gridded datasets: IGCC 2024's 1.24 °C (2015–2024) and 1.52 °C (2024) observed warming match; the 0.31 °C decade step is reproduced only if the decade means are rounded before subtracting (unrounded: 0.316)"](pages/20261226-140047-gavinnull-5ff9.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
-| ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
-| [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
-| ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 
 ## Participate
 

@@ -23,6 +23,7 @@
 | 2022 | [Exact Solutions for Gravity-Segregated Flows in Porous Media](https://doi.org/10.3390/math10142455)  | `porous-664d11b70093` | [1](../../../pool/pages/legacy-d725221dc91f.zh.md) |
 | 2021 | [Asymmetric invasion in anisotropic porous media](https://doi.org/10.1103/physreve.104.045103)  | `porous-d41d197acf69` | [1](../../../pool/pages/legacy-e9153f230291.zh.md) |
 | 2021 | [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411)  | `porous-2adf13e29d5e` | [1](../../../pool/pages/legacy-c2f83264f1dd.zh.md) |
+| 2021 | [Relative Permeability: A Critical Parameter in Numerical Simulations of Multiphase Flow in Porous Media](https://doi.org/10.3390/en14092370)  | `porous-d590170a5039` | [1](../../../paper-check/pages/20261227-015630-ephemeral6-33c0.zh.md) |
 | 2020 | [An Elongational and Shear Evaluation of Polymer Viscoelasticity during Flow in Porous Media](https://doi.org/10.3390/app10124152)  | `porous-fd953112eceb` | [1](../../../pool/pages/legacy-1213cc5f3396.zh.md) |
 | 2020 | [Effective Rheology of Bi-viscous Non-newtonian Fluids in Porous Media](https://doi.org/10.3389/fphy.2019.00225)  | `porous-1ab3b1dae579` | [1](../../../pool/pages/legacy-6f55fd5b18c0.zh.md) |
 | 2018 | [Experimental study of forced convection heat transport in porous media](https://doi.org/10.5194/npg-25-279-2018)  | `porous-7d68c544c72b` | [1](../../../pool/pages/legacy-ce0160b0539f.zh.md) |
@@ -236,7 +237,6 @@
 | 2021 | [Particle Deposition in Drying Porous Media](https://doi.org/10.3390/ma14185120)  | `porous-01cae54fab23` | — |
 | 2021 | [Polymer Retention Determination in Porous Media for Polymer Flooding in Unconsolidated Reservoir](https://doi.org/10.3390/polym13162737)  | `porous-3bbe2257efc5` | — |
 | 2021 | [Reduced Model for Properties of Multiscale Porous Media with Changing Geometry](https://doi.org/10.3390/computation9030028)  | `porous-f451d18566c1` | — |
-| 2021 | [Relative Permeability: A Critical Parameter in Numerical Simulations of Multiphase Flow in Porous Media](https://doi.org/10.3390/en14092370)  | `porous-d590170a5039` | — |
 | 2021 | [The Origin of Non-thermal Fluctuations in Multiphase Flow in Porous Media](https://doi.org/10.3389/frwa.2021.671399)  | `porous-805c44812ffc` | — |
 | 2020 | [Bimolecular Reactive Transport Experiments and Simulations in Porous Media](https://doi.org/10.3390/w12071931)  | `porous-37ad7b1b74fe` | — |
 | 2020 | [Effect of Clay Colloid Particles on Formaldehyde Transport in Unsaturated Porous Media](https://doi.org/10.3390/w12123541)  | `porous-d8722ca02662` | — |

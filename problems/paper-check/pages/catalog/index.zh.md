@@ -5,7 +5,7 @@
 
 以下是研究线索，不计入正式研究成果。选择方向，再按题名打开原文。盲读时只给新会话发送题面。
 
-候选论文 **10,000** · 已有记录关联的论文 **478** · 默认抽样排除 **13**
+候选论文 **10,000** · 已有记录关联的论文 **481** · 默认抽样排除 **13**
 
 [全部研究记录（含结论）](records.zh.md)
 
@@ -30,7 +30,7 @@
 | [格子玻尔兹曼](boltzmann.zh.md) | 286 | 9 | [9](boltzmann.zh.md#pending) |
 | [湍流](turbulence.zh.md) | 201 | 11 | [10](turbulence.zh.md#pending) |
 | [自然对流](convection.zh.md) | 226 | 6 | [5](convection.zh.md#pending) |
-| [多孔介质](porous.zh.md) | 286 | 12 | [11](porous.zh.md#pending) |
+| [多孔介质](porous.zh.md) | 286 | 13 | [12](porous.zh.md#pending) |
 | [流体动力学](fluid.zh.md) | 132 | 7 | [5](fluid.zh.md#pending) |
 | [浅水方程](shallow.zh.md) | 88 | 16 | [16](shallow.zh.md#pending) |
 
@@ -40,7 +40,7 @@
 |---|---:|---:|---:|
 | [黑洞](blackhole.zh.md) | 286 | 5 | [4](blackhole.zh.md#pending) |
 | [引力波](gravity.zh.md) | 286 | 5 | [4](gravity.zh.md#pending) |
-| [暗物质](dark.zh.md) | 286 | 4 | [3](dark.zh.md#pending) |
+| [暗物质](dark.zh.md) | 286 | 5 | [4](dark.zh.md#pending) |
 | [星系形成](galaxy.zh.md) | 63 | 3 | [3](galaxy.zh.md#pending) |
 | [系外行星](exoplanet.zh.md) | 164 | 10 | [8](exoplanet.zh.md#pending) |
 | [脉冲星](pulsar.zh.md) | 227 | 6 | [4](pulsar.zh.md#pending) |
@@ -99,4 +99,4 @@
 |---|---:|---:|---:|
 | [振子](oscillator.zh.md) | 191 | 10 | [9](oscillator.zh.md#pending) |
 | [混沌动力学](chaos.zh.md) | 85 | 4 | [4](chaos.zh.md#pending) |
-| [分岔](bifurcation.zh.md) | 270 | 7 | [7](bifurcation.zh.md#pending) |
+| [分岔](bifurcation.zh.md) | 270 | 8 | [8](bifurcation.zh.md#pending) |

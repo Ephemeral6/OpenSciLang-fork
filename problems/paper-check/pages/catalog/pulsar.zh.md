@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Observations of Crab Pulsar Giant Pulses with the Murriyang Ultra-Wideband Low-Frequency (UWL) Receiver](https://doi.org/10.3390/universe12070209)  | `pulsar-310fb1461e77` | [1](../../../paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) [2](../../../paper-check/pages/crab-pulses-swapped-columns.zh.md) |
+| 2026 | [Observations of Crab Pulsar Giant Pulses with the Murriyang Ultra-Wideband Low-Frequency (UWL) Receiver](https://doi.org/10.3390/universe12070209)  | `pulsar-310fb1461e77` | [1](../../../paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) [2](../../../paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) [3](../../../paper-check/pages/crab-pulses-swapped-columns.zh.md) |
 | 2026 | [Revisiting wideband pulsar timing measurements](https://doi.org/10.1093/mnras/stag444)  | `pulsar-225330b9e0b0` | [1](../../../pool/pages/legacy-a65ae5aa799c.zh.md) |
 | 2025 | [Polarized Multiwavelength Emission from Pulsar Wind—Accretion Disk Interaction in a Transitional Millisecond Pulsar](https://doi.org/10.3847/2041-8213/add7d2)  | `pulsar-a3972f4a25b1` | [1](../../../pool/pages/legacy-f0af94331486.zh.md) |
 | 2025 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897)  | `pulsar-79e9e045961b` | [1](../../../pool/pages/legacy-c2b674968557.zh.md) |

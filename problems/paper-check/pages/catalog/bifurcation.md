@@ -22,6 +22,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [Spatial Effects of Phase Dynamics on Oscillators Close to Bifurcation](https://doi.org/10.3390/math11112573)  | `bifurcation-d338bd9fc0a0` | [1](../../../pool/pages/legacy-2c4eb5dd58f5.md) [2](../../../pool/pages/legacy-a7e934c2609f.md) |
 | 2023 | [Stability and Neimark–Sacker Bifurcation of a Delay Difference Equation](https://doi.org/10.3390/math11081942)  | `bifurcation-df4fee123171` | [1](../../../pool/pages/legacy-725a2eb20753.md) |
 | 2023 | [Tracing the Snowball bifurcation of aquaplanets through time reveals a fundamental shift in critical-state dynamics](https://doi.org/10.5194/esd-14-533-2023)  | `bifurcation-8545843a6f09` | [1](../../../pool/pages/legacy-44942919bf15.md) |
+| 2022 | [Hopf Bifurcation Analysis of the Combustion Instability in a Liquid Rocket Engine](https://doi.org/10.3390/aerospace9100593)  | `bifurcation-c51389c4c977` | [1](../../../paper-check/pages/20261227-020255-ephemeral6-f095.md) |
 
 ## Other candidates
 
@@ -235,7 +236,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Hemodynamic Effects of Stent-Induced Straightening of Parent Artery vs. Stent Struts for Intracranial Bifurcation Aneurysms](https://doi.org/10.3389/fneur.2021.802413)  | `bifurcation-23b7072c1025` | — |
 | 2022 | [Hopf Bifurcation Analysis in a Modified R&D Model with Delay](https://doi.org/10.3390/axioms11040148)  | `bifurcation-1e987f617cba` | — |
 | 2022 | [Hopf Bifurcation Analysis of a Diffusive Nutrient–Phytoplankton Model with Time Delay](https://doi.org/10.3390/axioms11020056)  | `bifurcation-d1cf5de81ef5` | — |
-| 2022 | [Hopf Bifurcation Analysis of the Combustion Instability in a Liquid Rocket Engine](https://doi.org/10.3390/aerospace9100593)  | `bifurcation-c51389c4c977` | — |
 | 2022 | [Hopf Bifurcation and Control of a Fractional-Order Delay Stage Structure Prey-Predator Model with Two Fear Effects and Prey Refuge](https://doi.org/10.3390/sym14071408)  | `bifurcation-03b31d05dfbc` | — |
 | 2022 | [Hopf Bifurcation in a Delayed Equation with Diffusion Driven by Carrying Capacity](https://doi.org/10.3390/math10142382)  | `bifurcation-9bd9ead057c7` | — |
 | 2022 | [Influence of Coil Current and Oil Film Thickness on Hopf Bifurcation of MLDSB](https://doi.org/10.3390/en15030848)  | `bifurcation-963d803e330b` | — |

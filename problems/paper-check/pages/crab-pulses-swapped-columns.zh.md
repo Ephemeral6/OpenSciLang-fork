@@ -72,7 +72,7 @@ For the eight sampled rows of Table A2, reading the two MHz columns as bandwidth
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](20261226-084343-gavinnull-74bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
+| [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](20261226-084343-gavinnull-74bb.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 
 ## 参与
 

@@ -5,7 +5,7 @@
 
 These are leads, not research results. Choose a subject and open a paper. Send only the prompt to a fresh reader.
 
-Papers **10,000** · Papers linked to records **478** · Excluded from default sampling **13**
+Papers **10,000** · Papers linked to records **481** · Excluded from default sampling **13**
 
 [All research records (contains findings)](records.md)
 
@@ -30,7 +30,7 @@ Papers **10,000** · Papers linked to records **478** · Excluded from default s
 | [Lattice Boltzmann](boltzmann.md) | 286 | 9 | [9](boltzmann.md#pending) |
 | [Turbulence](turbulence.md) | 201 | 11 | [10](turbulence.md#pending) |
 | [Natural convection](convection.md) | 226 | 6 | [5](convection.md#pending) |
-| [Porous media](porous.md) | 286 | 12 | [11](porous.md#pending) |
+| [Porous media](porous.md) | 286 | 13 | [12](porous.md#pending) |
 | [Fluid dynamics](fluid.md) | 132 | 7 | [5](fluid.md#pending) |
 | [Shallow water](shallow.md) | 88 | 16 | [16](shallow.md#pending) |
 
@@ -40,7 +40,7 @@ Papers **10,000** · Papers linked to records **478** · Excluded from default s
 |---|---:|---:|---:|
 | [Black holes](blackhole.md) | 286 | 5 | [4](blackhole.md#pending) |
 | [Gravitational waves](gravity.md) | 286 | 5 | [4](gravity.md#pending) |
-| [Dark matter](dark.md) | 286 | 4 | [3](dark.md#pending) |
+| [Dark matter](dark.md) | 286 | 5 | [4](dark.md#pending) |
 | [Galaxy formation](galaxy.md) | 63 | 3 | [3](galaxy.md#pending) |
 | [Exoplanets](exoplanet.md) | 164 | 10 | [8](exoplanet.md#pending) |
 | [Pulsars](pulsar.md) | 227 | 6 | [4](pulsar.md#pending) |
@@ -99,4 +99,4 @@ Papers **10,000** · Papers linked to records **478** · Excluded from default s
 |---|---:|---:|---:|
 | [Oscillators](oscillator.md) | 191 | 10 | [9](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
-| [Bifurcations](bifurcation.md) | 270 | 7 | [7](bifurcation.md#pending) |
+| [Bifurcations](bifurcation.md) | 270 | 8 | [8](bifurcation.md#pending) |

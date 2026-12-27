@@ -65,7 +65,7 @@ Proposed proof goal · Determine whether abs(s - n * m) ＜= n is necessary and 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
+| ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](20261226-093755-gavinnull-6ec0.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 
 ## Cited by
 

@@ -93,8 +93,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
-- [分数阶波动方程论文：互补方程级数式(48)、(49)相符，可化为误差函数闭式](../../../problems/paper-check/pages/20261227-015502-ephemeral6-778a.zh.md) · 未经他人验证
-- [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../../../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](../../../problems/pool/pages/20261227-015136-ephemeral6-8f79.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../../../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](../../../problems/pool/pages/20261226-184131-ephemeral6-fe82.zh.md) · 验证：结果一致；未经他人验证
+- [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](../../../problems/paper-check/pages/20261227-020255-ephemeral6-f095.zh.md) · 未经他人验证
+- [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../../../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) · 验证：结果一致；未经他人验证
+- [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../../../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) · 验证：结果一致；未经他人验证
+- [耗散暗物质PRL：式(3)坍缩时间可复算，27 km/s按引文约定约为26](../../../problems/paper-check/pages/20261227-015754-ephemeral6-91b3.zh.md) · 未经他人验证
+- [相对渗透率论文称基准模型储碳最多，表3与图5中有6个模型更多](../../../problems/paper-check/pages/20261227-015630-ephemeral6-33c0.zh.md) · 未经他人验证

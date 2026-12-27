@@ -74,7 +74,7 @@ Proposed proof goal · Determine which column orders admit a simultaneous ratio 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](20261226-084343-gavinnull-74bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
+| ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](20261226-084343-gavinnull-74bb.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 
 ## Participate
 
