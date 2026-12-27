@@ -1,0 +1,7 @@
+{
+  "lj-three-harmonic": {
+    "method_name": "球壳质量的三次检验",
+    "method_description": "当且仅当该行的有序质量超过 3311/249 时返回真。",
+    "statement": "lj-fixed-80 中最短的有限空间行的有序球壳质量超过 3311/249。该阈值来自配套记录中的三次角度检验。"
+  }
+}

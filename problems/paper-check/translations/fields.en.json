@@ -1,0 +1,5 @@
+{
+  "transit-tss-two-groups": {
+    "statement": "Keep the four totals in Figure 9 and split the 300,000 light curves into two equal groups. For the arithmetic mean of their TSS values to round to 0.97, the group with fewer transits can have at most 58,795 transit light curves. Pooling the counts gives 0.98."
+  }
+}

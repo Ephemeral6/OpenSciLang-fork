@@ -94,7 +94,11 @@ python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 
 文档、表单和工具的提示都有英文和中文两个版本，修改时需要同时更新；只熟悉其中一种语言时，请在 PR 中说明。根目录文档的中文版放在 `zh/` 下，文件名与英文版相同。其他目录中的英文文档命名为 `名称.md`，中文文档命名为 `名称.zh.md`。工具的提示在程序中写作 `tr(中文, 英文)`。测试会检查两个版本的结构和命令是否一致。
 
-记录保留作者使用的语言。标题的翻译可以在提交时填写在 `title_en` 或 `title_zh` 字段中；已发布记录的翻译放在 `problems/课题编号/translations/` 目录中：`titles.en.json` 为标题，`记录编号.en.md` 为全文。
+记录保留作者使用的语言。标题和正文语言不同时，可用 `lang: en` 或 `lang: zh` 指明正文语言。未填写时，工具会根据正文推断。提交时可用 `title_en` 或 `title_zh` 填写标题译文。含井号的译名请用引号括起来，如 `title_en: "Check of PR #286"`。
+
+已发布记录的译文放在 `problems/课题编号/translations/` 目录中。`titles.en.json` 存放标题，`记录编号.en.md` 存放全文。`fields.en.json` 以记录编号为键，值为需要翻译的显示字段，支持 `redid`、`method_name`、`method_description`、`statement` 和 `formal_goal`。中文版将文件名中的 `.en` 换为 `.zh`。公式和原始命题保留在源文件中。方法查询的 JSON 输出把译文放在 `display` 中，保留原始 `method`。
+
+运行 `python3 tools/hub.py translations --lang en` 列出可能缺失的英文译文。`--lang zh` 检查中文，`--topic ID` 限定课题，`--json` 输出结构化结果。语言判断可能有误，翻译前请核对原文。缺少译文不影响提交研究记录。
 
 规则的修改要求见 [RULES.md](RULES.md)。
 

@@ -172,9 +172,9 @@ def board(c, here, cases):
             for x in rest:
                 yield f"- {record(here, x)} · {status(c, x)}"
                 if not cases and not x.get("moved_by"):
-                    yield "  - " + plain(c.text(x, "limit"))
+                    yield "  - " + plain(c.text(x, "limit").removeprefix("- "))
                 if (cases and (x.id in c.notes or x.claim)) or (not cases and x.gap):
-                    yield "  - " + plain(c.text(x, "next"))
+                    yield "  - " + plain(c.text(x, "next").removeprefix("- "))
             yield ""
 
 

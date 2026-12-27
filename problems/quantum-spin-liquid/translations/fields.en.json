@@ -1,0 +1,7 @@
+{
+  "j1j2-edge-crossing": {
+    "method_name": "Testing an interior crossing with worst-case corner bounds",
+    "method_description": "F decreases with g and b and increases with a. Use minimum a and maximum b at the left endpoint and the reverse at the right. The two closed energy-gap intervals must lie strictly on opposite sides of zero.",
+    "statement": "On a 4×4 lattice assume the gap F between the lowest excited singlet and triplet decreases continuously and strictly in g, increases in a and decreases in b. The two corner values and their common absolute error bound guarantee a unique interior crossing for every fixed pair of boundary coupling ratios if and only if the lower bound on the left minimum is positive and the upper bound on the right maximum is negative."
+  }
+}

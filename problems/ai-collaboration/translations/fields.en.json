@@ -1,0 +1,7 @@
+{
+  "macro-reader-influence": {
+    "method_name": "New pairs of readers making the same error after review",
+    "method_description": "Count unordered pairs wrong after review and subtract pairs in which both readers were already wrong and stayed wrong. Enumerate pairs directly to get the expected value.",
+    "statement": "If a readers remain wrong and b change from right to wrong on the same question, ab+b(b−1)/2 new pairs share the error. On the historical hard set, pooling opinions gives 29 new pairs, 20 involving reader 13. Restricting to pairs where both saw the incorrect opinion W gives four new pairs, all involving reader 13."
+  }
+}

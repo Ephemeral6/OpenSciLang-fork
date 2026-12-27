@@ -17,12 +17,17 @@ RESULTS = {"holds": "结果一致", "fails": "结果不一致", "partly": "部�
 DECIDED = {"human", "ai"}
 UNVERIFIED = "未经他人验证"
 # 小节的旧名称，读取时统一换成现在的名称
-RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之处", "缺口": "待解决", "约定": "研究要求", "不沿用什么": "排除的记录"}
+RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之处", "缺口": "待解决", "约定": "研究要求", "不沿用什么": "排除的记录", "附件说明": "附件"}
 # 小节、状态和验证结果的英文名称。程序内部使用中文名称，读取时两种都接受
 SECTIONS = {"研究过程": "Method", "依据": "Evidence", "不确定之处": "Uncertainties", "待解决": "Open problems", "背景": "Background", "研究要求": "Requirements",
-            "排除的记录": "Excluded records", "研究目标": "Goals", "判断标准": "Criteria", "资料来源": "Sources", "试运行说明": "Trial status", "示例": "Examples"}
+            "排除的记录": "Excluded records", "研究目标": "Goals", "判断标准": "Criteria", "资料来源": "Sources", "试运行说明": "Trial status", "示例": "Examples",
+            "附件": "Attachment notes", "选题理由": "Rationale", "为什么选这个问题": "Why this question"}
 RENAMED.update({en.lower(): zh for zh, en in SECTIONS.items()})
 WORDS = {"标题": "Title", "复核": "replication", "反例": "counterexample", "提案": "proposal", "未得到结论": "no conclusion",
+         "原记录见附件，整理使用 GPT-6": "GPT-6 (import, original in attachment)",
+         "原记录见附件，整理使用 Claude Opus 5.6": "Claude Opus 5.6 (import, original in attachment)",
+         "GPT-6（迁入修订，原稿见来源）": "GPT-6 (import and revision, see source)",
+         "原记录未注明型号": "model unspecified in the original record", "GPT-6（归档整理）": "GPT-6 (archiving)",
          "已隐藏": "hidden", "隐私": "personal information", "违法内容": "illegal content", "广告": "advertising", "编造的结果": "fabricated results", "诱导 AI 执行操作": "tries to make AI assistants perform actions",
          "结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "解决了该问题": "problem solved",
          "未经他人验证": "not verified by others", "已验证，结果一致": "verified, results agree", "已验证，结果不一致": "verified, results disagree", "已验证，结论有分歧": "verified, conclusions differ",
@@ -50,7 +55,7 @@ def tr(zh, en):
 def word(zh):
     """小节、状态和验证结果的显示名称。"""
     if _lang == "zh" or not zh:
-        return zh
+        return "附件说明" if zh == "附件" else zh
     tail = "，依据待复查"
     if zh.endswith(tail) and zh != tail:
         return word(zh[:-len(tail)]) + WORDS[tail]
@@ -107,6 +112,14 @@ def code_lines(text):
     return [(x, closed) for _, lines, closed in blocks for x in lines], re.sub(r"[^\s>]", " ", first[1]) + first[2] if first else ""
 
 
+def prose_language(text, fallback=""):
+    """判断正文的显示语言。跳过代码、引文、表格、公式和网址，避免用标题代替正文。"""
+    prose = "\n".join(line for line, code in code_lines(text)[0]
+                      if not code and not line.lstrip().startswith((">", "|")))
+    prose = re.sub(r"\$\$.*?\$\$|\$[^$\n]+\$|`[^`\n]*`|https?://\S+|(?<=\])\([^)\n]*\)", "", prose, flags=re.S)
+    return language(prose) if re.search(r"[A-Za-z\u3400-\u9fff]", prose) else fallback
+
+
 def parse(text):
     """两行 --- 之间是“字段: 值”，方括号表示列表；其后是正文。"""
     m = re.match(r"---\r?\n(.*?)\r?\n---\r?\n(.*)", text, re.S)
@@ -114,18 +127,25 @@ def parse(text):
         raise ValueError(tr("文件开头缺少由两行 --- 包围的字段", "the file must start with fields enclosed by two lines of ---"))
     head = OrderedDict()
     for line in m[1].splitlines():
-        line = re.sub(r"(^|\s)#.*$", "", line).rstrip()
-        if not line.strip():
+        if not line.strip() or line.lstrip().startswith("#"):
             continue
         if ":" not in line:
             raise ValueError(tr(f"无法识别这一行：{line}", f"cannot read this line: {line}"))
         k, v = line.split(":", 1)
-        v = v.strip()
+        # Only translated titles accept quoted scalars. Preserve issue numbers inside them.
+        k = k.strip()
+        is_title = k in ("title_en", "title_zh")
+        quoted = re.fullmatch(r"""(["'])(.*?)\1(?:\s+#(?![0-9]).*)?""", v.strip()) if is_title else None
+        if quoted:
+            head[k] = quoted[2]
+            continue
+        comment = r"\s+#(?![0-9]).*$" if is_title else r"\s+#.*$"
+        v = re.sub(comment, "", v).strip()
         if v.startswith("["):
             if not v.endswith("]"):
                 raise ValueError(tr(f"{k.strip()} 的方括号没有闭合", f"the brackets of {k.strip()} are not closed"))
             v = [x.strip().strip("\"'") for x in v[1:-1].split(",") if x.strip()]
-        head[k.strip()] = v
+        head[k] = v
     noted, end, rest = m[2].rpartition("-->")  # 只在最后一个注释结束之前查找，避免反复搜索没有结束的注释
     body = (re.sub(r"<!--.*?-->", "", noted + end, flags=re.S) + rest).replace("\r\n", "\n").strip()
     title, name, parts = "", None, OrderedDict()
@@ -180,6 +200,7 @@ class Entry:
         self.by_id = account_id(self.get("by"), self.head.get("by_id"))
         self.author = account(self.get("by"), self.head.get("by_id"))
         self.mover = account(self.get("moved_by"), self.head.get("moved_by_id"))
+        self.fields = {}  # 独立于标题和正文的字段译文
         self.other = {}  # 语言 -> (标题, 小节)，来自课题的翻译文件
 
     def name(self):
@@ -187,6 +208,46 @@ class Entry:
         if self.hidden:
             return tr("已隐藏的记录", "Hidden record")
         return self.other.get(_lang, ("",))[0] or self.get(f"title_{_lang}") or self.title
+
+    @cached_property
+    def source_language(self):
+        return self.get("lang") or prose_language("\n\n".join(self.parts.values()), language(self.title))
+
+    def fallback(self):
+        return self.sections() is self.parts and not self.hidden and self.source_language != _lang
+
+    def language_note(self):
+        if not self.fallback():
+            return ""
+        if self.get("moved_by"):
+            return tr("迁入说明为非中文原文。", "The import notes are in Chinese.")
+        return tr("本记录的原文不是中文。", "This record is written in Chinese.")
+
+    def missing_field(self, key, original):
+        return bool(original and not self.hidden and key not in self.fields.get(_lang, {})
+                    and prose_language(original, self.source_language) != _lang)
+
+    def field(self, key, original):
+        """只在显示时使用译文，保留原始记录、命题和方法定义。"""
+        if self.hidden:
+            return ""
+        translation = self.fields.get(_lang, {}).get(key)
+        if translation:
+            return translation
+        if key != "redid" and self.missing_field(key, original):
+            return tr("（非中文原文）", "(Chinese original) ") + original
+        return original
+
+    def scope(self):
+        return self.field("redid", self.get("redid"))
+
+    def scope_fallback(self):
+        return self.missing_field("redid", self.get("redid"))
+
+    def scope_label(self):
+        if self.scope_fallback():
+            return tr("验证范围（非中文原文）", "Scope (Chinese original)")
+        return tr("验证范围", "Scope")
 
     def sections(self):
         """当前语言的正文，没有翻译时使用原文。"""
@@ -498,15 +559,32 @@ def read_files(root=ROOT):
     return out
 
 
+DISPLAY_FIELDS = {"redid", "method_name", "method_description", "statement", "formal_goal"}
+
+
 def translate(w, root=ROOT):
-    """读取课题附带的翻译：translations/编号.en.md 为全文，translations/titles.en.json 为标题。"""
+    """加载当前课题的全文、标题和显示字段译文，忽略已隐藏的记录。"""
     for p in sorted((root / "problems").glob("*/translations/*")):
         m = re.fullmatch(rf"([a-z0-9-]+)\.({'|'.join(LANGS)})\.(md|json)", p.name)
-        if m and m[3] == "json":
-            for xid, title in json.loads(p.read_text(encoding="utf-8")).items():
-                if xid in w.entries:
-                    w.entries[xid].other.setdefault(m[2], (title, None))
-        elif m and m[1] in w.entries:
+        if not m:
+            continue
+        topic = p.parent.parent.name
+        if m[3] == "json" and m[1] in ("titles", "fields"):
+            data = json.loads(p.read_text(encoding="utf-8"))
+            if not isinstance(data, dict):
+                raise ValueError(tr(f"{p.name} 应按记录编号列出译文", f"Expected a record ID mapping in {p.name}"))
+            for xid, value in data.items():
+                x = w.entries.get(xid)
+                if not x or x.hidden or x.problem != topic:
+                    continue
+                if m[1] == "titles" and isinstance(value, str):
+                    x.other.setdefault(m[2], (value, None))
+                elif (m[1] == "fields" and isinstance(value, dict) and value and value.keys() <= DISPLAY_FIELDS
+                      and all(isinstance(s, str) and s.strip() for s in value.values())):
+                    x.fields[m[2]] = value
+                else:
+                    raise ValueError(tr(f"{p.name} 中 {xid} 的字段译文无效", f"Invalid field translations for {xid} in {p.name}"))
+        elif m[3] == "md" and m[1] in w.entries and w.entries[m[1]].problem == topic and not w.entries[m[1]].hidden:
             _, title, parts = parse("---\nlang: " + m[2] + "\n---\n" + p.read_text(encoding="utf-8"))
             w.entries[m[1]].other[m[2]] = (title, parts)
     return w

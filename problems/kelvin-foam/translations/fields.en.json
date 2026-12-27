@@ -1,0 +1,7 @@
+{
+  "kelvin-moving-lattice": {
+    "method_name": "Testing a mode bound on a four-arm Plateau cone",
+    "method_description": "For a mode with nonzero differences, divide the sum of squares of all six pairwise displacement differences by the corresponding sum of squared normal components. Compare the ratio with the given factor. For pure translation both sums vanish and the ratio is undefined.",
+    "statement": "On the Plateau cone at a tetrahedral vertex, sample the four arms at equal arc length with longitudinal projections fixed to their common mean. The sum of the six squared pairwise displacement differences is at most twice the sum of their squared projections onto the corresponding common face normals. A nonzero purely skew-symmetric mode attains 2."
+  }
+}

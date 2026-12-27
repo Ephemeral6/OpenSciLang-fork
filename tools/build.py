@@ -10,8 +10,8 @@ from urllib.parse import quote
 from credits import record_credit
 from community.activity import Activity
 from community import profiles, study, tasks
-from lib import archived, ROOT, CONFIG, IMAGES, LANGS, UNVERIFIED, attached, hidden_file, language, size_text, tr, use, word, world
-from page_parts import NOTE, URL, clean, full_links, link, local, page, safe, same_language, state_of, switch, table, when
+from lib import archived, ROOT, CONFIG, IMAGES, LANGS, UNVERIFIED, attached, hidden_file, size_text, tr, use, word, world
+from page_parts import NOTE, URL, clean, full_links, language_targets, link, local, page, safe, same_language, state_of, switch, table, when
 from discovery.catalog import Catalog
 from discovery.cli import preview
 from discovery import pages as discovery
@@ -85,11 +85,15 @@ def related(w, x):
     return out
 
 
-def prompt(w, x):
+def prompt(w, x, pages=frozenset()):
     """供网页版 AI 使用的提示，包含所需的全部材料。"""
     top = w.entries[x.problem]
-    keep = [f"## {word(k)}\n{full_links(v, x.path)}" for k, v in x.sections().items()]
-    background, rules = (full_links(top.sections().get(k, ""), top.path) for k in ("背景", "研究要求"))
+    def absolute(v, record):
+        here = record.path if record.id == record.problem else page(record)
+        return full_links(same_language(v, here, pages), here)
+
+    keep = [f"## {word(k)}\n{absolute(v, x)}" for k, v in x.sections().items()]
+    background, rules = (absolute(top.sections().get(k, ""), top) for k in ("背景", "研究要求"))
     others = related(w, x)
     raw = raw_material(x, w)
     hint = CONFIG["hints"].get(x.problem, {}).get(tr("zh", "en"), "").replace("【", tr("（", "(")).replace("】", tr("）", ")"))
@@ -114,10 +118,9 @@ def prompt(w, x):
 
 def original(x):
     """正文没有译成当前语言时，说明原文的语言。"""
-    lang = language(x.title)
-    if lang == tr("zh", "en") or x.sections() is not x.parts:
+    note = x.language_note()
+    if not note:
         return []
-    note = tr("本记录的原文不是中文。", "This record is written in Chinese.")
     return [note + (tr("原标题：", " Original title: ") + safe(x.title) if x.name() != x.title else ""), ""]
 
 
@@ -129,7 +132,9 @@ def claim_links(w, x, here, index):
         if defs:
             out += [tr("## 可复用的计算方法", "## Reusable methods"), ""]
             for item in defs:
-                out.append(f"- {safe(item['method']['name'])} · " + link(w.entries[item["id"]], here))
+                source = w.entries[item["id"]]
+                name = source.field("method_name", item["method"]["name"])
+                out.append(f"- {safe(name)} · " + link(source, here))
             out.append("")
     item = index.get(x.id)
     if not item:
@@ -137,7 +142,7 @@ def claim_links(w, x, here, index):
     path = os.path.relpath(item["path"], os.path.dirname(here)).replace(os.sep, "/")
     label = tr("配套示例", "Worked example") if item["example"] else tr("命题附件", "Claim file")
     guide = local("docs/replay.md")
-    out += [tr("## 科学命题", "## Scientific claim"), "", safe(item["statement"], 500), "",
+    out += [tr("## 科学命题", "## Scientific claim"), "", safe(x.field("statement", item["statement"]), 900), "",
             f"[{label}]({path}) · " + tr(f"[复算指南]({URL}/blob/main/{guide})",
                                       f"[Replay guide]({URL}/blob/main/{guide})"), ""]
     if item["cases"]:
@@ -145,7 +150,7 @@ def claim_links(w, x, here, index):
                    f"{item['cases']} cases and {item['mutations']} mutations. Replay checks only these cases and does not change verification status."),
                 "", f"`python3 tools/hub.py replay {x.id}`", ""]
     if item["formal_goal"]:
-        out += [tr("待证明的命题", "Proposed proof goal") + " · " + safe(item["formal_goal"], 500), ""]
+        out += [tr("待证明的命题", "Proposed proof goal") + " · " + safe(x.field("formal_goal", item["formal_goal"]), 900), ""]
     ref = (item["method"] or {}).get("ref")
     if ref:
         out += [tr("计算方法来自", "Method from") + " " + link(w.entries[ref], here), ""]
@@ -251,15 +256,22 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
     up = w.chain(x.id)[:-1]
     if up:
         out += [tr("所属：", "Part of: ") + " → ".join(link(w.entries[u], here) for u in up), ""]
-    by, ai = safe(x.get("by"), 40), safe(x.get("ai"), 40)
+    by, ai = safe(x.get("by"), 40), safe(word(x.get("ai")), 60)
     if not top:
         out += [f"**{state_of(w, x)}** · " + (by if x.hidden or x.get("moved_by") else tr(f"{by}，使用 {ai}", f"{by}, using {ai}")) + f" · {when(x)} UTC" + (tr(" · 通过网页提交", " · submitted through the web") if x.get("issue") else ""), ""]
     if x.get("moved_by") and not x.hidden:
         out += [tr(f"原作者 {by}，由 {safe(x.get('moved_by'), 40)} 代为搬入。[原记录]({x.get('source')})。", f"Original author: {by}. Moved here by {safe(x.get('moved_by'), 40)}. [Original record]({x.get('source')})."), ""]
     out += record_credit(x)
     if x.get("about") in w.entries:
-        old, scope = link(w.entries[x.get("about")], here), safe(x.get("redid"), 300)
-        out += [tr(f"验证对象：{old}。验证范围：{scope}", f"Verifies: {old}. Scope: {scope}"), ""]
+        old = link(w.entries[x.get("about")], here)
+        target = tr(f"验证对象：{old}。", f"Verifies: {old}.")
+        scope = safe(x.scope(), 2000)
+        if x.scope_fallback():
+            out += [target, "", f"<details><summary>{x.scope_label()}</summary>", "", scope, "", "</details>", ""]
+        elif scope:
+            out += [target + tr("", " ") + x.scope_label() + tr("：", ": ") + scope, ""]
+        else:
+            out += [target, ""]
     if w.latest(x.id) != x.id:
         out += ["> " + tr("作者已发布更新版本：", "The author has published an updated version: ") + link(w.entries[w.latest(x.id)], here), ""]
     if w.shaken_at(x.id):
@@ -327,7 +339,7 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
         out += [tr(f"也可以通过网页参与：打开上表中的任意一条记录，按页面底部的说明操作；或者就本课题[提出问题]({question})。", f"To take part through the web, open any record in the table above and follow the instructions at the bottom of its page, or [ask a question]({question}) about this topic."), ""]
     else:
         out += [tr(f"也可以通过网页参与：[提交研究结果]({form})，或[提出相关问题]({question})。使用网页版 AI 时，可以将下面的提示发送给它。", f"To take part through the web, [submit a result]({form}) or [ask a related question]({question}). If you use an AI chat app, send it the prompt below."), "",
-                f"<details><summary>{tr('网页版 AI 提示', 'Prompt for AI chat apps')}</summary>", "", "~~~text", prompt(w, x), "~~~", "", "</details>", ""]
+                f"<details><summary>{tr('网页版 AI 提示', 'Prompt for AI chat apps')}</summary>", "", "~~~text", prompt(w, x, pages), "~~~", "", "</details>", ""]
     out += [f"[{tr('查看源文件', 'View source file')}]({URL}/blob/main/{x.path})", ""]
     return here, "\n".join(out)
 
@@ -390,7 +402,7 @@ def build():
     out, before = {}, tr(*LANGS)
     for lang in LANGS:
         use(lang)
-        pages = {page(x) for x in w.entries.values()}
+        pages = language_targets(w)
         out.update(entry_page(w, x, index, unavailable, pages) for x in w.entries.values())
         for x in w.entries.values():
             if archived(x.problem) and x.id != x.problem:

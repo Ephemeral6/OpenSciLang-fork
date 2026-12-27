@@ -63,5 +63,19 @@
       "选取证明中依赖晶胞内只有两个原子的一步，独立推导，再用一个三原子晶胞检验这一步是否仍成立。",
       "Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms."
     ]
+  },
+  "20261226-152246-ephemeral6-4a4a": {
+    "finding": [
+      "九方向上界的例子和手算引理通过了复核，关键的十方向排除步骤仍需独立检验。",
+      "The examples and hand calculations for the nine-direction bound checked out. The step excluding ten directions still needs an independent check."
+    ],
+    "limit": [
+      "复核者没有独立验证图枚举的完整性、点积误差界和细分程序。",
+      "The check did not independently establish completeness of the graph enumeration, error bounds for dot products or correctness of subdivision."
+    ],
+    "next": [
+      "先独立枚举近邻图，核对计数 366，再用另一种几何细分方法逐图排除。",
+      "Enumerate the near-neighbour graphs independently, check the count of 366 and try a different geometric subdivision for each graph."
+    ]
   }
 }
