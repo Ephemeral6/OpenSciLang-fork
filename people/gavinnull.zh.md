@@ -5,11 +5,11 @@
 
 ## 参与的课题
 
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 14 条
 - [论文复核](../problems/paper-check/README.zh.md) · 96 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 12 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 29 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 8 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-27 · [复核一致：同一 λ 下 μ＊=0.01 只得 36.0 K；图 6 画约 38 K](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](../problems/pool/pages/20261227-022948-ephemeral6-f59a.zh.md) | 验证 (结果一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 
-## 我帮到了谁 (164)
+## 我帮到了谁 (165)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) | 验证 (结果一致) | [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) | 验证 (结果一致) | [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](../problems/paper-check/pages/20261227-024616-ephemeral6-539c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) | 验证 (结果一致) | [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](../problems/paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) | 验证 (部分一致) | [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：同一 λ 下 μ＊=0.01 只得 36.0 K；图 6 画约 38 K](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md) | 验证 (结果一致) | [MgB2 论文：同一 λ 下 μ＊=0.01 的 Tc 约 36 K，正文为 38.7 K](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.zh.md) | 验证 (结果一致) | [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -269,3 +269,4 @@
 - [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md)（验证：部分一致；未经他人验证）
 - [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md)（验证：结果一致；未经他人验证）
 - [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md)（验证：结果一致；未经他人验证）
+- [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md)（验证：结果一致；未经他人验证）
