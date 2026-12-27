@@ -11,12 +11,23 @@ from common import REPO, ROOT, api, bullets, halted, notify, pages, published, s
 import check as checker
 import claims, hiding
 from page_parts import safe
-from lib import IMAGES, World, blocked, code_lines, read_files, tr, use, word, world
+from lib import IMAGES, SECTIONS, World, blocked, code_lines, read_files, tr, use, word, world
 from submission import BOT_ID, clock, delay
 
-# 表单有中文和英文两种，栏目和选项的名称与 .github/ISSUE_TEMPLATE 中的文件一致
-LABELS = {"zh": {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai", "问题": "title", "问题说明": "gap", "撤回原因": "withdraw"},
-          "en": {"Record ID": "target", "Type of submission": "how", "Conclusion": "title", "Method": "did", "Evidence": "proof", "Uncertainties": "unsure", "Open problems": "gap", "AI used": "ai", "Question": "title", "Details": "gap", "Reason for withdrawal": "withdraw"}}
+# 每种表单的栏目，中文和英文各一种，名称与 .github/ISSUE_TEMPLATE 中的文件一致。前两栏用于识别表单
+TOPIC = [*checker.TOPIC_PARTS, "研究要求"]
+PARTS = {"研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap"}
+RECORD = {"zh": PARTS, "en": {SECTIONS[k]: v for k, v in PARTS.items()}}
+FORMS = {"zh": {"contribute": {"相关记录编号": "target", "提交类型": "how", "结论": "title", **RECORD["zh"], "使用的 AI": "ai"},
+                "question": {"相关记录编号": "target", "问题": "title", "问题说明": "gap"},
+                "update": {"相关记录编号": "target", "更新说明": "update", "标题": "title", **RECORD["zh"], "使用的 AI": "ai"},
+                "withdraw": {"相关记录编号": "target", "撤回原因": "withdraw"},
+                "topic": {"课题编号": "topic", "课题名称": "title", **{k: k for k in TOPIC}, "使用的 AI": "ai"}},
+         "en": {"contribute": {"Record ID": "target", "Type of submission": "how", "Conclusion": "title", **RECORD["en"], "AI used": "ai"},
+                "question": {"Record ID": "target", "Question": "title", "Details": "gap"},
+                "update": {"Record ID": "target", "What changed": "update", "Title": "title", **RECORD["en"], "AI used": "ai"},
+                "withdraw": {"Record ID": "target", "Reason for withdrawal": "withdraw"},
+                "topic": {"Topic ID": "topic", "Topic name": "title", **{SECTIONS[k]: k for k in TOPIC}, "AI used": "ai"}}}
 HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "solved", "未得到结论的尝试": "inconclusive",
        "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved", "Inconclusive attempt": "inconclusive"}
 # 记录已有新版时，在编号后注明“旧版”，表示提交针对旧版
@@ -25,13 +36,21 @@ QUEUED, MAX = "queued", 20  # 等待自动发布的表单使用的标签，以�
 PUSHES = 6  # 多份表单同时发布时，推送会互相冲突，需要重试
 
 
+def which(lines):
+    """按前两栏识别表单：(语言, 栏目)。首行不是表单的第一栏时返回空。"""
+    heads = [line[4:].strip() for line in lines if line.startswith("### ")]
+    found = [(heads.index(second, 1), lang, fields) for lang, forms in FORMS.items() for fields in forms.values()
+             for first, second in [list(fields)[:2]] if lines[0] == f"### {first}" and second in heads[1:]]
+    return min(found, key=lambda f: f[0])[1:] if found else ("", {})
+
+
 def read_form(body, title=""):
-    """正式投稿首行是记录编号栏目。求助中即使贴了完整表单也跳过。"""
+    """正式投稿首行是编号栏目。求助中即使贴了完整表单也跳过。"""
     lines = body.replace("\r\n", "\n").split("\n")
-    lang = {"### Record ID": "en", "### 相关记录编号": "zh"}.get(lines[0])
+    lang, fields = which(lines)
     if not lang or title.lstrip().lower().startswith("[help]"):
         return {}
-    fields = LABELS[use(lang)]
+    use(lang)
     got, now = {}, None
     for line in lines:
         name = line[4:].strip() if line.startswith("### ") else None
@@ -55,21 +74,42 @@ def para(text):
     return "\n".join(lines + ([end] if end else [])).strip()
 
 
+def write(head, title, parts):
+    """一条记录的内容。head 为 [(字段, 值)]，parts 为 [(小节, 内容)]，空的小节不写入。"""
+    text = "---\n" + "".join(f"{k}: {v}".rstrip() + "\n" for k, v in head) + f"---\n\n# {re.sub(r'^#+ *', '', ' '.join(title.split(chr(10))[0].split()))}\n"
+    return text + "".join(f"\n## {word(k)}\n{v}\n" for k, v in parts if v.strip())
+
+
+def to_topic(form, issue, w):
+    """新课题。没有填写编号时，使用 Issue 的编号。返回值与 to_entry 相同。"""
+    name = re.sub(r"[\s_]+", "-", one(form["topic"]).replace("`", "").strip().lower()) or f"topic-{issue['number']}"
+    if not checker.CUSTOM_ID.fullmatch(name):
+        return "", "", [checker.topic_id()]
+    if name in w.entries or (ROOT / "problems" / name).exists():
+        return "", "", [tr(f"课题编号 {name} 已存在，请更换", f"The topic ID {name} already exists. Choose another one")]
+    login, uid = issue["user"]["login"], issue["user"]["id"]
+    at = re.sub(r"[-:]", "", issue["created_at"])[:15].replace("T", "-")
+    head = [("by", login), ("by_id", uid), ("ai", one(form.get("ai", "")) or tr("未说明", "not stated")), ("decided", "human"), ("at", at), ("from", ""), ("uses", "[]"), ("issue", issue["number"])]
+    return f"problems/{name}/entries/{name}.md", write(head, form.get("title", ""), [(k, para(form.get(k, ""))) for k in TOPIC]), []
+
+
 def to_entry(form, issue, w):
     """返回 (路径, 内容, 错误)。"""
+    if "topic" in form:
+        return to_topic(form, issue, w)
     given = one(form.get("target", "")).replace("`", "")
     target = OLD.sub("", given)
     if target not in w.entries:
         return "", "", [tr(f"“相关记录编号”中的“{target}”不存在。编号显示在记录页面的“参与”一节，也是页面网址的最后一段", f"The record “{target}” given in “Record ID” does not exist. The ID is shown under “Participate” on the page of the record, and is the last part of its address")]
-    withdraw = "withdraw" in form
-    question = "how" not in form and not withdraw
+    withdraw, update = "withdraw" in form, "update" in form
+    question = not (withdraw or update or "how" in form)
     if "how" in form and form["how"] not in HOW:
         return "", "", [tr("“提交类型”需要从选项中选择", "Choose one of the options for “Type of submission”")]
     if "how" in form and not form.get("proof"):
         return "", "", [tr("“依据”未填写。如果还没有研究结果，请使用“提出问题”表单", "“Evidence” is empty. If there is no result yet, use the form “Ask a question”")]
     new = w.latest(target)
-    if new != target and given == target:
-        if not question:
+    if new != target and (update or given == target):
+        if not question and not update:
             return "", "", [tr(f"记录 {target} 已有新版 {new}。请确认本次提交针对哪一版：针对新版时，将“相关记录编号”改为新版的编号；针对旧版时，在原编号后加上“旧版”", f"Record {target} has a newer version, {new}. Confirm which version this submission is about: for the new version, change “Record ID” to the new ID; for the old version, add “old version” after the current ID")]
         target = new
     x = w.entries[target]
@@ -78,6 +118,8 @@ def to_entry(form, issue, w):
     path = f"problems/{x.problem}/entries/{at}-{login.lower()}-{issue['number'] % 65536:04x}.md"
     if withdraw:
         return path, hiding.withdrawal(x, para(form["withdraw"]), login, uid, at, issue=issue["number"]), []
+    if update:
+        return to_update(form, issue, w, x, path, at)
     how = "" if question else HOW[form["how"]]
     inconclusive = how == "inconclusive"
     if inconclusive:
@@ -99,9 +141,27 @@ def to_entry(form, issue, w):
         head.append(("sign", one(x.get("sign"), 20)))
     head.append(("issue", issue["number"]))
     parts = [("待解决", form.get("gap", ""))] if question else [("研究过程", form.get("did", "")), ("依据", form["proof"]), ("不确定之处", form.get("unsure") or tr("提交者未填写。", "Not filled in by the submitter.")), ("待解决", form.get("gap", ""))]
-    text = "---\n" + "".join(f"{k}: {v}".rstrip() + "\n" for k, v in head) + f"---\n\n# {re.sub(r'^#+ *', '', ' '.join(form.get('title', '').split(chr(10))[0].split()))}\n"
-    text += "".join(f"\n## {word(k)}\n{para(v)}\n" for k, v in parts if v.strip())
-    return path, text, []
+    return path, write(head, form.get("title", ""), [(k, para(v)) for k, v in parts]), []
+
+
+def to_update(form, issue, w, x, path, at):
+    """作者对记录 x 的更新，没有填写的部分沿用原文。返回值与 to_entry 相同。"""
+    login, uid = issue["user"]["login"], issue["user"]["id"]
+    if x.id == x.problem:
+        return "", "", [tr("课题说明不能通过此表单更新。请提交 PR，由维护者审核", "A topic description cannot be updated with this form. Submit a PR, which a maintainer reviews")]
+    if not w.may_replace(x.id, f"id:{uid}"):
+        return "", "", [tr("只能更新自己发布的记录。结果与他人的记录不一致时，请使用“提交研究结果”表单", "You can only update your own records. If your results differ from another person’s record, use the form “Submit a result”")]
+    given = {k: para(form.get(v, "")) for k, v in PARTS.items()}
+    if not form.get("title") and not any(given.values()):
+        return "", "", [tr("没有填写需要修改的内容。请至少填写“标题”或一个小节", "Nothing to change was filled in. Fill in “Title” or at least one section")]
+    kept = [(k, x.get(k)) for k in ("kind", "call", "ongoing", "until", "sign", "paper", *(() if form.get("title") else ("title_zh", "title_en"))) if x.get(k)]
+    if x.list("skips"):
+        kept.append(("skips", f"[{', '.join(x.list('skips'))}]"))
+    uses = [u for u in x.list("uses") if u in w.entries and not w.entries[u].hidden]
+    head = [("by", login), ("by_id", uid), ("ai", one(form.get("ai", "")) or x.get("ai")), ("decided", "human"), ("at", at), ("from", x.get("from")), ("uses", f"[{', '.join(uses)}]"),
+            *kept, ("about", x.id), ("result", "replaces"), ("redid", one(form["update"], 500)), ("issue", issue["number"])]
+    parts = {**x.parts, **{k: v for k, v in given.items() if v}}
+    return path, write(head, form.get("title") or x.title, parts.items()), []
 
 
 # 拖入文本框的文件由 GitHub 保存，表单中只有链接。图片链接有 Markdown 和 HTML 两种写法
@@ -220,7 +280,7 @@ def main():
     event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
     issue = event["issue"]
     form = read_form(issue.get("body") or "", issue["title"])
-    if "target" not in form or not {"title", "withdraw"} & form.keys():
+    if not form:
         return print("不是研究记录表单，跳过")
     user = issue["user"]
     if (user["type"] != "User" or type(user.get("id")) is not int or user["id"] <= 0
@@ -243,7 +303,7 @@ def resume():
             break
         done += 1
         try:
-            use("zh" if (issue.get("body") or "").startswith("### 相关记录编号") else "en")
+            use("zh" if re.match(r"### [\u3400-\u9fff]", issue.get("body") or "") else "en")
             marks = [m for c in pages(f"repos/{REPO}/issues/{n}/comments") if c["user"].get("id") == BOT_ID
                      for m in re.findall(r"<!-- 排队 (\w+) -->", c.get("body") or "")]
             if marks[-1:] == [digest(issue)]:
@@ -280,6 +340,8 @@ def take(issue, queued=False):
             errors, human, added = check_form(files, path, text, uploads, user)
         if errors or human:
             unqueue(issue)
+        if errors and "topic" in form:  # 只有初步想法时，先在 Issue 中讨论
+            return say(n, tr(f"**课题尚未开放。** 可以先在这里讨论。编辑此 Issue 并补充或修改以下内容，保存后课题会自动开放：\n\n{bullets(errors)}", f"**The topic is not open yet.** You can discuss it here first. Edit this issue to add or change the following, and the topic opens automatically when you save:\n\n{bullets(errors)}"))
         if errors:
             say(n, tr(f"**检查未通过。请编辑此 Issue 并修改以下内容，保存后会自动重新检查：**\n\n{bullets(errors)}", f"**The check failed. Edit this issue to fix the following. It is checked again when you save:**\n\n{bullets(errors)}"))
             if queued:
@@ -290,6 +352,7 @@ def take(issue, queued=False):
         wait = waits(f"id:{user['id']}", w, checker.landed(), sum(map(len, uploads.values())))
         if wait:
             return None if queued else enqueue(issue, wait)
+        (ROOT / path).parent.mkdir(parents=True, exist_ok=True)  # 新课题还没有目录
         (ROOT / path).write_text(text, encoding="utf-8")
         for p, data in uploads.items():
             (ROOT / p).parent.mkdir(parents=True, exist_ok=True)

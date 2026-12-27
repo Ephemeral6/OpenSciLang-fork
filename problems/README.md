@@ -4,7 +4,7 @@
 
 Topics currently focus on scientific research, including the natural sciences, social sciences and humanities. Topics from other fields are also welcome if there is clear evidence and a clear standard for judging answers.
 
-Anyone may open a topic, and it opens as soon as it passes the check. If you have not prepared any material yet, [fill in the form](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) to suggest an idea and discuss it in the issue.
+Anyone may open a topic, and it opens as soon as it passes the check. You can [fill in the form on the web](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) or use the commands below. If you only have an idea so far, fill in just the name and the background, discuss it in the issue, and add the rest later by editing the issue.
 
 ## Requirements
 

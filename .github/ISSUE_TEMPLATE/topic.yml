@@ -1,24 +1,57 @@
-name: Propose a topic
-description: Suggest an idea for a new topic, which is then discussed in the issue.
+name: Open a topic
+description: Open a new topic, or suggest an idea for others to discuss first.
 title: "New topic: "
 body:
   - type: markdown
     attributes:
-      value: What you enter becomes public as soon as you submit the form, so do not include private information. If your material is ready, you can open the topic yourself as described in [Creating a topic](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/README.md).
-  - type: textarea
-    id: question
+      value: Once every field up to “Sources” is filled in, the topic opens immediately. It is listed in the [incubator](https://github.com/ai-native-research/OpenSciLang/blob/main/community/pages/incubator.md) first. If you only have an idea so far, fill in the name and the background, discuss it in the issue, and add the rest later by editing the issue. What you enter becomes public as soon as you submit the form, so do not include private information. Submissions are published under the CC BY 4.0 license. Any language is accepted.
+  - type: input
+    id: topic
     attributes:
-      label: Research question
-      description: Describe the question and the existing research.
+      label: Topic ID
+      description: Optional. Used in the address of the topic. 3 to 41 lowercase letters, digits or hyphens. If empty, an ID is generated. It cannot be changed after publication.
+      placeholder: For example, bird-songs
+  - type: input
+    id: title
+    attributes:
+      label: Topic name
+      placeholder: For example, How does birdsong change in cities?
     validations:
       required: true
   - type: textarea
-    id: material
+    id: background
     attributes:
-      label: Public sources
-      description: Optional. Links to available material, and its licenses.
+      label: Background
+      description: The research question, why it matters and existing research, with sources. The home page shows the opening sentences of the first paragraph.
+    validations:
+      required: true
   - type: textarea
-    id: judge
+    id: goals
+    attributes:
+      label: Goals
+      description: Results that would advance the topic, including ruling out a possibility.
+  - type: textarea
+    id: criteria
     attributes:
       label: Criteria
-      description: Optional. Evidence that would support or refute a conclusion, and what must be judged by specialists.
+      description: Evidence that would support or refute a conclusion, and what must be judged by specialists.
+  - type: textarea
+    id: gap
+    attributes:
+      label: Open problems
+      description: Specific work that can start now.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to public material, and its licenses. Include at least one link that starts with https://.
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requirements
+      description: Optional. Research methods and formats that participants need to follow.
+  - type: input
+    id: ai
+    attributes:
+      label: AI used
+      description: Optional. Name and version of the model, or “none” if no AI was used.

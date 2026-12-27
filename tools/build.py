@@ -278,7 +278,7 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
     out += record_credit(x)
     if x.get("about") in w.entries:
         old = link(w.entries[x.get("about")], here)
-        target = tr(f"验证对象：{old}。", f"Verifies: {old}.")
+        target = tr(f"更新自：{old}。", f"Updates: {old}.") if x.get("result") == "replaces" else tr(f"验证对象：{old}。", f"Verifies: {old}.")
         scope = safe(x.scope(), 2000)
         if x.scope_fallback():
             out += [target, "", f"<details><summary>{x.scope_label()}</summary>", "", scope, "", "</details>", ""]
@@ -364,7 +364,10 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
     else:
         out += [tr(f"也可以通过网页参与：[提交研究结果]({form})，或[提出相关问题]({question})。使用网页版 AI 时，可以将下面的提示发送给它。", f"To take part through the web, [submit a result]({form}) or [ask a related question]({question}). If you use an AI chat app, send it the prompt below."), "",
                 f"<details><summary>{tr('网页版 AI 提示', 'Prompt for AI chat apps')}</summary>", "", "~~~text", prompt(w, x, pages), "~~~", "", "</details>", ""]
-    if not top or not (w.reviewed(x.id) or w.guests.get(x.id)):
+    if not top and w.latest(x.id) == x.id:
+        update = f"{URL}/issues/new?template={tr('zh-', '')}update.yml&entry={quote(x.id)}"
+        out += [tr(f"作者可以[更新]({update})或[撤回]({withdraw}{quote(x.id)})这条记录。", f"The author can [update]({update}) or [withdraw]({withdraw}{quote(x.id)}) this record."), ""]
+    elif not top or not (w.reviewed(x.id) or w.guests.get(x.id)):
         out += [tr(f"作者可以[撤回这条记录]({withdraw}{quote(x.id)})。", f"The author can [withdraw this record]({withdraw}{quote(x.id)})."), ""]
     return here, "\n".join(out + source)
 

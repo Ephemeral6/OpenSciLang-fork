@@ -70,7 +70,7 @@ JSON 根对象以当前有效的真实记录编号为键。每条导读中，除
 
 ## 开设新课题
 
-任何人都可以按照[新课题说明](../problems/README.zh.md)开设课题，通过检查后立即开放。也可以先[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)提出想法，在 Issue 中讨论。
+任何人都可以按照[新课题说明](../problems/README.zh.md)开设课题，通过检查后立即开放。不使用命令行时，可以[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)。只有初步想法时，也可以用同一表单先在 Issue 中讨论。
 
 ## 修改工具、规则或文档
 

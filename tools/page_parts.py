@@ -140,6 +140,8 @@ def state_of(w, x):
     s = w.status(x.id)
     if not x.get("about"):
         return word(s)
+    if x.get("result") == "replaces":
+        return word(w.result(x)) + tr("；", "; ") + word(s)
     kind = tr("新账号验证", "Verification by a new account") if x in w.unconfirmed(x.get("about")) else tr("验证", "Verification")
     return tr(f"{kind}：{w.result(x)}；{s}", f"{kind}: {word(w.result(x))}; {word(s)}")
 

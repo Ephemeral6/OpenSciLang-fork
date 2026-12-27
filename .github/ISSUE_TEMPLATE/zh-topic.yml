@@ -1,24 +1,57 @@
-name: 中文｜提议新课题
-description: 提出新课题的想法，提交后在 Issue 中讨论。
+name: 中文｜开设课题
+description: 开设新课题，或先提出想法供大家讨论。
 title: "新课题："
 body:
   - type: markdown
     attributes:
-      value: 点击提交后，填写的内容立即公开，请勿包含隐私信息。资料已经准备好时，可以按照[新课题说明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/README.zh.md)直接开设课题。
-  - type: textarea
-    id: question
+      value: 填写到“资料来源”为止的各项后，课题立即开放，先列在[孵化区](https://github.com/ai-native-research/OpenSciLang/blob/main/community/pages/incubator.zh.md)。只有初步想法时，可以只填写课题名称和背景，先在 Issue 中讨论，之后编辑此 Issue 补充其余内容。点击提交后，填写的内容立即公开，请勿包含隐私信息。内容采用 CC BY 4.0 许可发布。
+  - type: input
+    id: topic
     attributes:
-      label: 研究问题
-      description: 说明要研究的问题，以及已知的研究进展。
+      label: 课题编号
+      description: 选填。用作网址，3 至 41 个小写英文字母、数字或连字符。留空时自动生成，发布后不能修改。
+      placeholder: 例如 bird-songs
+  - type: input
+    id: title
+    attributes:
+      label: 课题名称
+      placeholder: 例如 城市中的鸟鸣如何变化
     validations:
       required: true
   - type: textarea
-    id: material
+    id: background
     attributes:
-      label: 公开资料
-      description: 选填。可用资料的链接和许可。
+      label: 背景
+      description: 研究问题、意义和已有研究，注明出处。首页会显示第一段的开头几句。
+    validations:
+      required: true
   - type: textarea
-    id: judge
+    id: goals
+    attributes:
+      label: 研究目标
+      description: 哪些结果可以推进这个课题，包括排除某种可能。
+  - type: textarea
+    id: criteria
     attributes:
       label: 判断标准
-      description: 选填。哪些证据支持或否定一个结论，哪些内容需要专家判断。
+      description: 哪些证据支持或否定一个结论，哪些内容需要由专业人员判断。
+  - type: textarea
+    id: gap
+    attributes:
+      label: 待解决
+      description: 可以立即开始的具体工作。
+  - type: textarea
+    id: sources
+    attributes:
+      label: 资料来源
+      description: 公开资料的链接和许可，至少包含一个以 https:// 开头的链接。
+  - type: textarea
+    id: requirements
+    attributes:
+      label: 研究要求
+      description: 选填。参与者需要遵守的研究方法和格式。
+  - type: input
+    id: ai
+    attributes:
+      label: 使用的 AI
+      description: 选填。模型名称和版本；未使用 AI 时填写“未使用”。
