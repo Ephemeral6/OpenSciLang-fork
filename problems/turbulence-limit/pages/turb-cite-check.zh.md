@@ -78,7 +78,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turb-cite-check.zh.md
 
 ## 背景
-本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turbulence-limit.md) 及其已有记录拆出，题目本身没有做任何研究。适合零基础新人，只需要浏览器和一个网页版 AI，不需要写程序。
+本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turbulence-limit.md) 及其已有记录拆出，题目本身没有做任何研究。适合零基础新人，只需要浏览器和一个网页版 AI，不需要写程序。
 
 课题“背景”一节用三处链接概括了已有文献：
 
@@ -86,7 +86,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 2. [Pirozzoli 2024](https://doi.org/10.1017/jfm.2024.467)：“把范围扩至约 12000，利用速度谱支持有限极限”。
 3. [Chen 和 Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/)：“从耗散有界出发提出另一种标度”。
 
-后续记录（如 [36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md)、[8a08](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-132117-uknownperson-8a08.md)）都建立在这段背景之上，但目前没有记录逐条核对这三句概括是否忠实于原文。8a08 在“不确定之处”里写明，它只核实了 2024 论文的书目、表 1 图注和数据可用性声明，未核对表内各行。
+后续记录（如 [36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)、[8a08](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md)）都建立在这段背景之上，但目前没有记录逐条核对这三句概括是否忠实于原文。8a08 在“不确定之处”里写明，它只核实了 2024 论文的书目、表 1 图注和数据可用性声明，未核对表内各行。
 
 ## 待解决
 对上面三条引用逐条做以下核对，结果整理成一张表：

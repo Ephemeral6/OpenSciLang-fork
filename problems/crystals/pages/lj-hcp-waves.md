@@ -123,8 +123,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
-- ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](20261226-132810-gavinnull-0b7f.md)
-- ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](20261226-115921-gavinnull-7203.md)
+- [Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)](20261226-132810-gavinnull-0b7f.md)
+- [Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval](20261226-115921-gavinnull-7203.md)
 
 Results cited directly or indirectly that have not been verified by others: 2.
 
@@ -132,12 +132,12 @@ Results cited directly or indirectly that have not been verified by others: 2.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](20261226-151726-gavinnull-4efb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
-| ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived"](20261226-152218-ephemeral6-abff.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47](20261226-151726-gavinnull-4efb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
+| [Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived](20261226-152218-ephemeral6-abff.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 
 ## Cited by
 
-- ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](20261226-151302-gavinnull-b63b.md)
+- [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](20261226-151302-gavinnull-b63b.md)
 
 ## Participate
 
@@ -196,7 +196,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pa
 ## Method
 把一个六方密堆积（HCP）晶胞复制很多次后，会出现小晶胞容不下的长波形变。它们能让每个原子只挪动一点就降低总能量吗？在下面的近邻向量范围内，可以证明做不到。范围不随周期增大而缩小，超胞可以斜取，形状和体积可以改变，每个原子都可以独立移动、离开原所在层。
 
-这里把 [dainuofei 的《四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-four.md) 中 HCP 的局部比较推广到**任意有限指数的子晶格**。取三维 $V(r)=r^{-12}-2r^{-6}$，长度和能量分别以势阱位置和深度为 1，每个无序对计一次，保留无限尾项。
+这里把 [dainuofei 的《四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-four.md) 中 HCP 的局部比较推广到**任意有限指数的子晶格**。取三维 $V(r)=r^{-12}-2r^{-6}$，长度和能量分别以势阱位置和深度为 1，每个无序对计一次，保留无限尾项。
 
 ### 结论
 
@@ -215,9 +215,9 @@ $$
 
 ### 前提和已有工作
 
-参考态是同时优化面内边长和轴比的两参数标准 HCP。[UknownPerson 的《标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-hcp-profile.md)给出本文采用的轴比试值。[GavinNull 的《独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/20261226-115921-gavinnull-7203.md)也限于两参数族。本次仅需面内边长 $a=0.971273859360120079\pm10^{-18}$、层距 $h=0.792930158304216437\pm10^{-18}$、$-2e_*<17.224$ 及驻点性质。[reference.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/files/lj-hcp-waves/reference.py) 从全势重算所需包围，附录 A 先证明盒内存在驻点，再用本次的新稳定界和 33 段外侧区间排除其他轴比。没有复核前文的 40 位精度。
+参考态是同时优化面内边长和轴比的两参数标准 HCP。[UknownPerson 的《标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-hcp-profile.md)给出本文采用的轴比试值。[GavinNull 的《独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-115921-gavinnull-7203.md)也限于两参数族。本次仅需面内边长 $a=0.971273859360120079\pm10^{-18}$、层距 $h=0.792930158304216437\pm10^{-18}$、$-2e_*<17.224$ 及驻点性质。[reference.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/files/lj-hcp-waves/reference.py) 从全势重算所需包围，附录 A 先证明盒内存在驻点，再用本次的新稳定界和 33 段外侧区间排除其他轴比。没有复核前文的 40 位精度。
 
-[lj-four 第 1、4 节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/files/lj-four/proof.md) 对七种指数为 2 的 HCP 子晶格给出 12% 和 5.5% 两个范围，并报告其 12.5% 有限下界矩阵已有负方向。[GavinNull 的《独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/20261226-132810-gavinnull-0b7f.md)确认了原范围内的局部界并提出扩大邻域。下文改变单键支撑，越过了原估计在 HCP 上的这一障碍。未重做多起点搜索，也未将任意周期的结论推广到另三种结构。原记录的代价用应变和去平移后的原子位移平方和度量。这里改为近邻位移差平方和 $G$，两者的常数不可直接比较。取固定振幅、波长随超胞增长的横波，前一种位移均方不变，二阶能量和 $G$ 都趋于零。
+[lj-four 第 1、4 节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/files/lj-four/proof.md) 对七种指数为 2 的 HCP 子晶格给出 12% 和 5.5% 两个范围，并报告其 12.5% 有限下界矩阵已有负方向。[GavinNull 的《独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-132810-gavinnull-0b7f.md)确认了原范围内的局部界并提出扩大邻域。下文改变单键支撑，越过了原估计在 HCP 上的这一障碍。未重做多起点搜索，也未将任意周期的结论推广到另三种结构。原记录的代价用应变和去平移后的原子位移平方和度量。这里改为近邻位移差平方和 $G$，两者的常数不可直接比较。取固定振幅、波长随超胞增长的横波，前一种位移均方不变，二阶能量和 $G$ 都趋于零。
 
 2026 年 12 月 26 日查阅上游和 Physics Commons，另检索了 HCP 局部极小、声子稳定性、多晶格和三维结晶的论文及预印本。以下按实际查阅的范围区分。
 
@@ -307,11 +307,11 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-hcp-profile.md
   Method: 我们用两种求和方法复核 [Xinyi Bai 的双原子晶胞工作] 中标准三角层 ABAB 分支的驻点和参数范围，进一步夹住最低能量，并给出偏离最优参数的能量代价。只允许共同面内边长 $a>0$ 和轴向周期 $c>0$ 变化，保持三角面、等层距和两层间的指定横移。结论限于这个族。 按 Yue Ma 的 [Physics Commons #5741（PC-90740，Statement 与数值表）]，在三维以二体势阱位置为长度单位、势阱深度为能量单位。取 $V(r)=r^{-12}-2r^{-6}$，每个无序对计一次，不截断。若用 $4\varepsilon[(\sigma/\rho)^{12}-(\sigma/\rho)^6]$，则 $r=\rho/(2^{1/6}\sigma)$，能量除以 $\varepsilon$。层距为 $c/2=a\Delta$。以下用 **$x=\Delta^2=(c/(2a))^2$** 表示形状。 **结论。** 在 $a,x>0$ 上，标准 HCP 每原子能量 $\mathcal E(a,\sqrt{x})$ 在唯一的正参数对 $(a_*,x_*)$ …
   Evidence: ### 独立包围与可复算输出 两套检查器均用整数和有理数。下列导数区间是端点包围，符号判定用精确分数。两套程序的变量均已换算为 $x=(c/(2a))^2$。 |证书|$10^{32}G(L)$|$10^{32}G(U)$| |---|---:|---:| |三维高斯|[−8.73142877092481, −8.73142876971448]|[2.49138090951324, 2.49138091072357]| |竖直柱|[−8.731428873766, −8.731428667160]|[2.491380806672, 2.491381013278]| 在整个 $[L,U]$ 上直接区间求和，柱法给 $[-8.6110704593713856049165582682,-8.6110704593713856049165582681]$，高斯法以 $A,B$ 的单调性包围，落在其中。用第 2 节切线，两路均得到开头的严格界。下表前三行是同一标准最优构型的参数包围。前两行用 $2\sqrt{x_*}$ 与 $(B/A)^{1/6}$，所有下端向负无穷取整、上端向正无穷取整。最后…
-- Cited record: "Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)" (by GavinNull; Verification: results agree; not verified by others)
+- Cited record: Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical) (by GavinNull; Verification: results agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-132810-gavinnull-0b7f.md
   Method: **对象与需要验证的内容。** lj-four（dainuofei）主张，取 $V(r)=r^{-12}-2r^{-6}$、每对计一次时： - (a) 四个四原子参考结构 HCP、hhcc、DHCP、FCC 的驻点能量分别为 −8.611070459371386、−8.610634923684347、−8.610634616520774、−8.610200156703781（各 ±10⁻¹⁵），且 $E_{\rm DHCP}-E_{\rm hhcc}\in(3.07163572697,3.07163572698)\cdot10^{-7}$； - (b) 若每条近邻边满足 $|SX+u_j-u_i|\le0.11|X|$，则 $E-E_{\rm ref}\ge c(\|S\|_F^2+\frac14\sum|u_i|^2)$，$c=2.15,1.00,0.99,0.48$；HCP 在 12% 时取 $c=0.15$； - (c) 若在某个尺度下边偏差不超过 5%（HCP 为 5.5%），则任何尺度都不低于参考能量； - (d) 12,000 个搜索终点都落在这四类中，计数见原记录的表。…
   Evidence: 附件 `problems/crystals/files/20261226-132810-gavinnull-0b7f/` 中有上述自写程序、`refs.json`（第 1 步的浮点驻点）以及汇总主要命令和输出的 `output.txt`（`ref_opt.py` 的结果只以 `refs.json` 给出；g++ 重跑分 16 段运行，输出拼接成一个 CSV）。复算时先进入该目录（程序从当前目录导入 `ljv_ewald.py`、`qcheck.py`、`endpoints.py` 并读取 `refs.json`），依次运行 `python ref_opt.py`、`python arb_refs.py`、`python qcheck.py 0.11 0.20 0.25 fcc:0.73 hcp:2.40 dhcp:1.24 hhcc:1.25`、`python scale_free_check.py`、`python probe.py`、`python endpoints.py ../lj-four/runs.csv`。完整命令见 output.txt。 **(a) 参考能量（自写 …
-- Cited record: "Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval" (by GavinNull; Verification: results agree; not verified by others)
+- Cited record: Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval (by GavinNull; Verification: results agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-115921-gavinnull-7203.md
   Method: **对象。** 待验证记录 lj-hcp-profile（UknownPerson）主张：在三角层、等层距、ABAB 横移的标准 HCP 族中，只让面内边长 $a$ 和 $x=(c/(2a))^2$ 变化，每原子能量（$V(r)=r^{-12}-2r^{-6}$，每对计一次）在唯一的 $(a_*,x_*)$ 处取最小值， $-8.6110704593713856049165582681121545903300<e_*<-8.6110704593713856049165582681121545903299$， 且 $\mathcal E-e_*\ge\frac B2(a^{-6}-A/B)^2+\min\{0.050,15(x-x_*)^2\}$（原记录“结论”段及第 2 节）。我先自己推导证明需要哪些条件，并写好检查程序、完成计算，之后才读作者的 output.txt 和 verify.py 作比较。 **需要验证的条件（自行推导）。** 面内边取 1，层 $k$ 的横移为 $(k\bmod2)(e_1+e_2)/3$，平方距离为 $s=p/3+qx$，其中 $p=3\rho^2$ …
   Evidence: 附件为上述四个程序（本人编写），以及对应的完整输出 glob_output.txt、ewald_iv_output.txt（含 $\alpha=1/10$ 对照）、planes_output.txt 和 r40_output.txt。命令均从仓库根目录运行，Python 3.11，mpmath 1.3.0。第 1、3 项各需要几秒到一分钟。 ```text python -B problems/crystals/files/20261226-115921-gavinnull-7203/glob_check.py 600 8.561 30 260 python -B problems/crystals/files/20261226-115921-gavinnull-7203/glob_check.py 600 8.53 32 260 # 反对照 python -B problems/crystals/files/20261226-115921-gavinnull-7203/ewald_iv.py 1150 python -B problems/crystals/files/202612…

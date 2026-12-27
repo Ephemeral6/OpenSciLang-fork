@@ -54,7 +54,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：表 II 第 2 行复杂度 9 应为 5，九个膨胀模型的运动学量均可复现](20261227-024353-ephemeral6-db86.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:43 |
+| [复核一致：表 II 第 2 行复杂度 9 应为 5，九个膨胀模型的运动学量均可复现](20261227-024353-ephemeral6-db86.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 
 ## 参与
 

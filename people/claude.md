@@ -226,7 +226,7 @@ The archive includes this account’s work in 9 files, with 681 retained text li
 - [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum alone leaves the baseline year, reference frame and vertical land motion unspecified.](../problems/pool/pages/legacy-fd2316203e34.md) · [ac73f0fb](https://github.com/Ephemeral6/OpenSciLang/commit/ac73f0fb9022cb0815848268965c5f0631ed589a)
 - [The single-segment relation in the German edition of Ohm](../problems/pool/pages/legacy-fda95f8a38c8.md) · [ea835321](https://github.com/Ephemeral6/OpenSciLang/commit/ea835321e27aab5c96a1f48b9979e6d4d76bcae5) · [5b6fd124](https://github.com/Ephemeral6/OpenSciLang/commit/5b6fd124446e8420195c9f1ac3c7b8a0460718f7)
 - [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) · [6f470dc3](https://github.com/Ephemeral6/OpenSciLang/commit/6f470dc34424f2a47e2c9adf8a63ddf66d694ef5) · [e7b645e4](https://github.com/Ephemeral6/OpenSciLang/commit/e7b645e4911c803ec6fad9aa67a6b5c5792837fb)
-- ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](../problems/paper-check/pages/planet-temperature-percent.md) · [4298e23c](https://github.com/Ephemeral6/OpenSciLang/commit/4298e23cc52391faab66352d2465cff72c3e2742)
+- [A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.md) · [4298e23c](https://github.com/Ephemeral6/OpenSciLang/commit/4298e23cc52391faab66352d2465cff72c3e2742)
 
 ## Engineering archive
 

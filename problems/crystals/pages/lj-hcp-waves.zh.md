@@ -194,7 +194,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pa
 ## 研究过程
 把一个六方密堆积（HCP）晶胞复制很多次后，会出现小晶胞容不下的长波形变。它们能让每个原子只挪动一点就降低总能量吗？在下面的近邻向量范围内，可以证明做不到。范围不随周期增大而缩小，超胞可以斜取，形状和体积可以改变，每个原子都可以独立移动、离开原所在层。
 
-这里把 [dainuofei 的《四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-four.md) 中 HCP 的局部比较推广到**任意有限指数的子晶格**。取三维 $V(r)=r^{-12}-2r^{-6}$，长度和能量分别以势阱位置和深度为 1，每个无序对计一次，保留无限尾项。
+这里把 [dainuofei 的《四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-four.zh.md) 中 HCP 的局部比较推广到**任意有限指数的子晶格**。取三维 $V(r)=r^{-12}-2r^{-6}$，长度和能量分别以势阱位置和深度为 1，每个无序对计一次，保留无限尾项。
 
 ### 结论
 
@@ -213,9 +213,9 @@ $$
 
 ### 前提和已有工作
 
-参考态是同时优化面内边长和轴比的两参数标准 HCP。[UknownPerson 的《标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-hcp-profile.md)给出本文采用的轴比试值。[GavinNull 的《独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/20261226-115921-gavinnull-7203.md)也限于两参数族。本次仅需面内边长 $a=0.971273859360120079\pm10^{-18}$、层距 $h=0.792930158304216437\pm10^{-18}$、$-2e_*<17.224$ 及驻点性质。[reference.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/files/lj-hcp-waves/reference.py) 从全势重算所需包围，附录 A 先证明盒内存在驻点，再用本次的新稳定界和 33 段外侧区间排除其他轴比。没有复核前文的 40 位精度。
+参考态是同时优化面内边长和轴比的两参数标准 HCP。[UknownPerson 的《标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-hcp-profile.zh.md)给出本文采用的轴比试值。[GavinNull 的《独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md)也限于两参数族。本次仅需面内边长 $a=0.971273859360120079\pm10^{-18}$、层距 $h=0.792930158304216437\pm10^{-18}$、$-2e_*<17.224$ 及驻点性质。[reference.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/files/lj-hcp-waves/reference.py) 从全势重算所需包围，附录 A 先证明盒内存在驻点，再用本次的新稳定界和 33 段外侧区间排除其他轴比。没有复核前文的 40 位精度。
 
-[lj-four 第 1、4 节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/files/lj-four/proof.md) 对七种指数为 2 的 HCP 子晶格给出 12% 和 5.5% 两个范围，并报告其 12.5% 有限下界矩阵已有负方向。[GavinNull 的《独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/20261226-132810-gavinnull-0b7f.md)确认了原范围内的局部界并提出扩大邻域。下文改变单键支撑，越过了原估计在 HCP 上的这一障碍。未重做多起点搜索，也未将任意周期的结论推广到另三种结构。原记录的代价用应变和去平移后的原子位移平方和度量。这里改为近邻位移差平方和 $G$，两者的常数不可直接比较。取固定振幅、波长随超胞增长的横波，前一种位移均方不变，二阶能量和 $G$ 都趋于零。
+[lj-four 第 1、4 节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/files/lj-four/proof.md) 对七种指数为 2 的 HCP 子晶格给出 12% 和 5.5% 两个范围，并报告其 12.5% 有限下界矩阵已有负方向。[GavinNull 的《独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md)确认了原范围内的局部界并提出扩大邻域。下文改变单键支撑，越过了原估计在 HCP 上的这一障碍。未重做多起点搜索，也未将任意周期的结论推广到另三种结构。原记录的代价用应变和去平移后的原子位移平方和度量。这里改为近邻位移差平方和 $G$，两者的常数不可直接比较。取固定振幅、波长随超胞增长的横波，前一种位移均方不变，二阶能量和 $G$ 都趋于零。
 
 2026 年 12 月 26 日查阅上游和 Physics Commons，另检索了 HCP 局部极小、声子稳定性、多晶格和三维结晶的论文及预印本。以下按实际查阅的范围区分。
 

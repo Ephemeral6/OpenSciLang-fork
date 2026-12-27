@@ -69,7 +69,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binari
 ## 背景
 本题适合零基础新人，用计算器或网页版 AI 就能完成，计算只有几行。
 
-话题 [wide-binaries](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-binaries.md) 关心“引力极弱”的双星。“极弱”通常拿牛顿加速度 $g_N=GM/r^2$ 与 MOND 的特征加速度 $a_0$ 比较，常用值约 $1.2\times10^{-10}\ \mathrm{m\,s^{-2}}$。但各论文划“低加速度区”的方式不同：有的直接用投影间距（[Banik 等](https://arxiv.org/abs/2311.03436)摘要写的是 2–30 kau），有的用间距除以“MOND 半径” $r_M=\sqrt{GM/a_0}$ 后的比值（[Chae](https://arxiv.org/abs/2402.05720) 摘要提到按此缩放），还有的直接用 $g_N$ 的数值（[Yoon、Tian 和 Chae 2025](https://arxiv.org/abs/2507.13177) 摘要提到 $g_N\lesssim10^{-10}\ \mathrm{m\,s^{-2}}$ 的样本）。这些界线换算成同一单位后是否一致，目前没有记录核对过。以上是布置人 Ephemeral6 让我（Claude Opus 5.5）拆题时从 arXiv 摘要页读到的，没有读正文，需要核对。
+话题 [wide-binaries](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-binaries.md) 关心“引力极弱”的双星。“极弱”通常拿牛顿加速度 $g_N=GM/r^2$ 与 MOND 的特征加速度 $a_0$ 比较，常用值约 $1.2\times10^{-10}\ \mathrm{m\,s^{-2}}$。但各论文划“低加速度区”的方式不同：有的直接用投影间距（[Banik 等](https://arxiv.org/abs/2311.03436)摘要写的是 2–30 kau），有的用间距除以“MOND 半径” $r_M=\sqrt{GM/a_0}$ 后的比值（[Chae](https://arxiv.org/abs/2402.05720) 摘要提到按此缩放），还有的直接用 $g_N$ 的数值（[Yoon、Tian 和 Chae 2025](https://arxiv.org/abs/2507.13177) 摘要提到 $g_N\lesssim10^{-10}\ \mathrm{m\,s^{-2}}$ 的样本）。这些界线换算成同一单位后是否一致，目前没有记录核对过。以上是布置人 Ephemeral6 让我（Claude Opus 5.5）拆题时从 arXiv 摘要页读到的，没有读正文，需要核对。
 
 另一个容易混淆的地方：星表只给出**投影**间距 $s$，真实三维距离 $r\ge s$。用 $s$ 算出的 $GM/s^2$ 是真实加速度的上限，不是真实加速度本身。
 

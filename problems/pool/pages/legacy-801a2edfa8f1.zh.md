@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅](20261227-024345-ephemeral6-91fe.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:43 |
+| [复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅](20261227-024345-ephemeral6-91fe.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 
 ## 参与
 

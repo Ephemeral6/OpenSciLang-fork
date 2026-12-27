@@ -76,7 +76,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md
 
 ## 背景
-课题 [quantum-spin-liquid](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/quantum-spin-liquid.md) 的“背景”一节用三篇论文交代研究现状，后面的研究都以这几句话为出发点：
+课题 [quantum-spin-liquid](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/quantum-spin-liquid.md) 的“背景”一节用三篇论文交代研究现状，后面的研究都以这几句话为出发点：
 
 1. [Liu 等，arXiv:2009.01821](https://arxiv.org/abs/2009.01821)“报告了无能隙自旋液体区间”。课题没有写出区间的数值。
 2. [Qian 和 Qin，arXiv:2309.13630](https://arxiv.org/abs/2309.13630)“根据能级交叉的尺寸变化，提出 Néel 反铁磁序在 $g=0.535(3)$ 附近直接转为价键固体”。

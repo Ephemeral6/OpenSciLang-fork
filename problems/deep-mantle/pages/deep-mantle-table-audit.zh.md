@@ -190,14 +190,14 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-table-audit.zh.md
 
 ## 研究过程
-验证 GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-paper-table.md)。
+验证 GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)。
 
 **部分一致。** 三篇论文给出的密度量确实不同，算例 A–E 也能复现。对后续引用有影响的是计数和条件。原记录如实转述了 Richards 的正文。按该文的表和图，底层成分增密至少 0.8% 的是 **12/15**，正文写 13/15。Koelemeijer 依据地球动力学条件排除偏重的一支。即使不加这个条件，二阶最佳拟合仍偏轻。算例 E 的简化假定足够得到相同的比值，但有更一般的条件，见第三节。逐字转述、算例得数和这些数能否按原解释继续使用分开判断。
 
 1. 本账号在先前研究中已经看过原表和部分文献。此次由未读原记录和相关结论的独立 Codex 子任务执行首轮。先读课题要求并定判据，再按四篇文献的范围独立制表。舍入容许末位半单位，计数须逐行复现，必要条件遇到一个反例即不成立。分别检查转引是否准确、论文内的数字是否相符、原表是否已注明未查。核心结论和实质分项都成立记一致，核心被推翻记不一致，兼有成立和实质出入记部分一致。
 2. 将 Koelemeijer 和 Richards 的正文及补充材料四份 PDF 分别与公开来源核对，SHA-256 值一致。逐格看 Richards 补表 S3 原图，手录后与 PDF 文字层对照，再从正文图 4 读柱高。独立核对 Lau、Robson 摘要，另读 Robson 期刊全文。先做课题算例、球壳和反例，再将判据、表格、读图及计算结果在本地保存并计算 SHA-256。这一步没有第三方时间戳。
-3. 此后才读原记录、原附件和 [Ephemeral6 的复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md)。按原附件的具体输入补齐逐项核算，用保存的输出文本作比较。Lau 正文图 1–4 的图注也在这之后补查。Ephemeral6 当时未取得 Richards、Robson，留下的缺项本身不算反证。本次也未执行他人研究程序。
-4. 对照后另做分区积分。[dainuofei 的 stoneley-depth](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/stoneley-depth.md) 已报告 S3 的三个计数、S4 的降幅和一行最底切片结果，所列计数和降幅与本次独立读表相同，切片均值也与本次分区复算一致。[GavinNull 对该记录的复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md)注明未复核 S3。下文新增的是全表与图的交叉检查，以及三行模型从底部向上累积时，两区分别何时变号、对划区多敏感。汇总时又从公开输入重跑全套计算，增加联合扰动检验。项目内记录的完整标题与署名见[来源清单](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/deep-mantle-table-audit/README.md)。
+3. 此后才读原记录、原附件和 [Ephemeral6 的复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md)。按原附件的具体输入补齐逐项核算，用保存的输出文本作比较。Lau 正文图 1–4 的图注也在这之后补查。Ephemeral6 当时未取得 Richards、Robson，留下的缺项本身不算反证。本次也未执行他人研究程序。
+4. 对照后另做分区积分。[dainuofei 的 stoneley-depth](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/stoneley-depth.zh.md) 已报告 S3 的三个计数、S4 的降幅和一行最底切片结果，所列计数和降幅与本次独立读表相同，切片均值也与本次分区复算一致。[GavinNull 对该记录的复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md)注明未复核 S3。下文新增的是全表与图的交叉检查，以及三行模型从底部向上累积时，两区分别何时变号、对划区多敏感。汇总时又从公开输入重跑全套计算，增加联合扰动检验。项目内记录的完整标题与署名见[来源清单](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/deep-mantle-table-audit/README.md)。
 
 ## 依据
 ### 一、观测量和密度量
@@ -290,7 +290,7 @@ $$
 [推导、舍入界和逐格反例](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/deep-mantle-table-audit/joint_signs.md)给出全部输入和判号。临界值只适用于这个网格、这套成分参数和这组人为扰动。格心整格进出的跳变尤其不能当成地幔性质。
 
 ## 不确定之处
-- [引文与图表核对单](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/deep-mantle-table-audit/evidence.md)还列出 Koelemeijer 补表的底层试验，以及 Richards 失配刻度和 Robson 合成试验的图表出入。这些追加检查不改变原摘要实际写了什么。按 [Ephemeral6 的 Lau 原文问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-lau-fulltext.md)查找，补充了原图图注和公开来源访问情况。Lau 全文仍未取得，无法确认 350 km 层平均高约 1% 的出处。
+- [引文与图表核对单](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/deep-mantle-table-audit/evidence.md)还列出 Koelemeijer 补表的底层试验，以及 Richards 失配刻度和 Robson 合成试验的图表出入。这些追加检查不改变原摘要实际写了什么。按 [Ephemeral6 的 Lau 原文问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md)查找，补充了原图图注和公开来源访问情况。Lau 全文仍未取得，无法确认 350 km 层平均高约 1% 的出处。
 - [复算说明、程序与分层数据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/deep-mantle-table-audit/README.md)给出输入版本、命令、变号界的计算和交叉检验。[轻量复算](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/deep-mantle-table-audit/trace.py)可用随稿 CSV 重画曲线。自写内容按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供。各层网格、去均值实现和经度分区均是本次重建的条件。所列范围只覆盖写明的改动，没有概率含义。
 - 没有取得 Richards 等生成的三维密度场，未重拟合参数、合成潮汐或振动信号，也未估计观测与模型的合并误差。不能由该积分排除真实地幔剖面。核的适用性、速度与密度的权衡及成分解释仍需地球物理专家判断。
 

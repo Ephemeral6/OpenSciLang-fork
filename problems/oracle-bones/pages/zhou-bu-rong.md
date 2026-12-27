@@ -51,7 +51,7 @@ This record is written in Chinese. Original title: H7007 的“不戎”有否�
 - H176「貞乎帚好擇」：同片第 9 条也见这种长短差别，不能据此认定两处一定指同一人。
 - H17380「貞王夢帚好不隹薛」：[朱文第 8 页](https://chinese.thu.edu.tw/upload/newspaper_upload/19/01.pdf#page=8)按“婦好”理解。和 H2835 的“不”一样，此处“好”的字框整体在“帚”框的右上方。60 处“帚好”中 H2642、H17380 符合这个条件。H7007 的“不”在“帚”正下方，水平方向有重合，另有 25 处“帚好”也是如此。所以连读的“帚好”也可以有这两种排布。
 
-**复算。** [字框表](../files/zhou-bu-rong/boxes.tsv)据 Bang Li 等的 OBIMD 整理，坐标为左、上、宽、高，片内行及项位从 1 起算。“右上”要求后一框左边不小于前一框右边，且下边不大于前一框上边。数据集标注 CC BY 4.0，许可与来源见[资料说明](../SOURCE.zh.md)。在仓库根目录用 Python 3.9 或以上版本运行下面的脚本，可复算句例和表中位置分类。另加 `--data data.json` 可用[原标注](https://huggingface.co/datasets/KLOBIP/OBIMD/resolve/4820d2f11a8f45f3347591fdcd5f6466706b0dce/data.json)核对编号、坐标和 H7003 的次序，再加 `--tsv` 可重建字框表。
+**复算。** [字框表](../files/zhou-bu-rong/boxes.tsv)据 Bang Li 等的 OBIMD 整理，坐标为左、上、宽、高，片内行及项位从 1 起算。“右上”要求后一框左边不小于前一框右边，且下边不大于前一框上边。数据集标注 CC BY 4.0，许可与来源见[资料说明](../SOURCE.md)。在仓库根目录用 Python 3.9 或以上版本运行下面的脚本，可复算句例和表中位置分类。另加 `--data data.json` 可用[原标注](https://huggingface.co/datasets/KLOBIP/OBIMD/resolve/4820d2f11a8f45f3347591fdcd5f6466706b0dce/data.json)核对编号、坐标和 H7003 的次序，再加 `--tsv` 可重建字框表。
 
 ```sh
 python3 problems/oracle-bones/files/zhou-bu-rong/compare.py
@@ -83,12 +83,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](20261226-122413-gavinnull-7de1.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
+| [Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels](20261226-122413-gavinnull-7de1.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
 
 ## Cited by
 
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](rong-pairs.md)
-- ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated"](20261227-022801-ephemeral6-d28d.md)
+- [Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated](20261227-022801-ephemeral6-d28d.md)
 
 ## Participate
 
@@ -132,7 +132,7 @@ Material:
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/zhou-bu-rong.md
 
 ## Method
-[UknownPerson](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261224-151743-uknownperson-b1dc.md)指出两片都有“帚不”接动作，因而不能排除同一个称呼。[GavinNull](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md)另问“戎于”后面是交战方还是地点。这里先处理“戎”前面的断句。
+[UknownPerson](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md)指出两片都有“帚不”接动作，因而不能排除同一个称呼。[GavinNull](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md)另问“戎于”后面是交战方还是地点。这里先处理“戎”前面的断句。
 
 **我会先试读为“帚／不戎于……”**。理由是“戎”前单用“不”有同组文例，“帚不往”也有“帚好不往”可比。后一例削弱了把两片合当作人名证据的理由。以下保留“帚”的写法，不给它指定读音、身份或所指。
 
@@ -169,7 +169,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bone
 - H176「貞乎帚好擇」：同片第 9 条也见这种长短差别，不能据此认定两处一定指同一人。
 - H17380「貞王夢帚好不隹薛」：[朱文第 8 页](https://chinese.thu.edu.tw/upload/newspaper_upload/19/01.pdf#page=8)按“婦好”理解。和 H2835 的“不”一样，此处“好”的字框整体在“帚”框的右上方。60 处“帚好”中 H2642、H17380 符合这个条件。H7007 的“不”在“帚”正下方，水平方向有重合，另有 25 处“帚好”也是如此。所以连读的“帚好”也可以有这两种排布。
 
-**复算。** [字框表](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/files/zhou-bu-rong/boxes.tsv)据 Bang Li 等的 OBIMD 整理，坐标为左、上、宽、高，片内行及项位从 1 起算。“右上”要求后一框左边不小于前一框右边，且下边不大于前一框上边。数据集标注 CC BY 4.0，许可与来源见[资料说明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/SOURCE.zh.md)。在仓库根目录用 Python 3.9 或以上版本运行下面的脚本，可复算句例和表中位置分类。另加 `--data data.json` 可用[原标注](https://huggingface.co/datasets/KLOBIP/OBIMD/resolve/4820d2f11a8f45f3347591fdcd5f6466706b0dce/data.json)核对编号、坐标和 H7003 的次序，再加 `--tsv` 可重建字框表。
+**复算。** [字框表](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/files/zhou-bu-rong/boxes.tsv)据 Bang Li 等的 OBIMD 整理，坐标为左、上、宽、高，片内行及项位从 1 起算。“右上”要求后一框左边不小于前一框右边，且下边不大于前一框上边。数据集标注 CC BY 4.0，许可与来源见[资料说明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/SOURCE.md)。在仓库根目录用 Python 3.9 或以上版本运行下面的脚本，可复算句例和表中位置分类。另加 `--data data.json` 可用[原标注](https://huggingface.co/datasets/KLOBIP/OBIMD/resolve/4820d2f11a8f45f3347591fdcd5f6466706b0dce/data.json)核对编号、坐标和 H7003 的次序，再加 `--tsv` 可重建字框表。
 
 ```sh
 python3 problems/oracle-bones/files/zhou-bu-rong/compare.py

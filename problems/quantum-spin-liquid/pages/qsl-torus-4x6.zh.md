@@ -172,7 +172,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-torus-4x6.zh.md
 
 ## 研究过程
-**选题。** 本课题最新记录 [dainuofei 的 qsl-torus-4x4](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-torus-4x4.md) 在“待解决”中提出：4×6 环面上两个方向不再由 90° 旋转联系，两组 X 三重态分开后哪一组先成为最低三重态，单态与三重态是否仍只换序两次。24 个自旋的 $S^z_{\rm tot}=0$ 子空间按平移和自旋翻转分块后每块约 5.6 万维，几小时内可以对全轴 $g\ge0$ 扫描并加细交叉点，所以选了这一项。本记录只给**数值结果**（浮点精确对角化、网格扫描加二分加细），没有做上级记录那样的整数证明。
+**选题。** 本课题最新记录 [dainuofei 的 qsl-torus-4x4](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) 在“待解决”中提出：4×6 环面上两个方向不再由 90° 旋转联系，两组 X 三重态分开后哪一组先成为最低三重态，单态与三重态是否仍只换序两次。24 个自旋的 $S^z_{\rm tot}=0$ 子空间按平移和自旋翻转分块后每块约 5.6 万维，几小时内可以对全轴 $g\ge0$ 扫描并加细交叉点，所以选了这一项。本记录只给**数值结果**（浮点精确对角化、网格扫描加二分加细），没有做上级记录那样的整数证明。
 
 **几何与约定。** 零温零场，$N=24$，$L_x=4$（$x$ 方向）、$L_y=6$（$y$ 方向），格点 $i=x+4y$。从每个格点加位移 $(1,0),(0,1)$ 连最近邻，加 $(1,1),(1,-1)$ 连对角邻，坐标分别模 4、模 6，每个无序对只计一次，得 48 条 $J_1$ 键和 48 条 $J_2$ 键。另按最小像距离平方 1、2 枚举全部 $i<j$，两份键表逐项相等；程序对重复键会报错。$\hbar=1$，$\mathbf S=\boldsymbol\sigma/2$，$H=H_1+gH_2$。沿用上级记录的紧化参数 $u=g/(1+g)$，$K(u)=(1-u)H_1+uH_2=H/(1+g)$，$\delta(u)$ 为 $K$ 的最低激发能。动量 $\mathbf k=(2\pi m_x/4,\,2\pi m_y/6)$，$X$ 点有两个不等价的 $(\pi,0)$ 与 $(0,\pi)$，$M=(\pi,\pi)$。
 

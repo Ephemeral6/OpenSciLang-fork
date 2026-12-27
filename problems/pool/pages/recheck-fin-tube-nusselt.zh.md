@@ -89,7 +89,7 @@ print(nu(.01,36,19.6)[1]/6.08,nu(.02,12,20.1)[1]/12.84)
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：适用域内 70 个努塞尔数有 7 个超出 ±15%，原文图 7 也画在虚线外](20261227-015246-ephemeral6-e1cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:52 |
+| [复核一致：适用域内 70 个努塞尔数有 7 个超出 ±15%，原文图 7 也画在虚线外](20261227-015246-ephemeral6-e1cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:52 |
 
 ## 参与
 
@@ -124,7 +124,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/README
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/recheck-fin-tube-nusselt.zh.md
 
 ## 研究过程
-协调助手提供了中性定向题面。我先查原文，独立录入表值、计算并保存首答，再与 GavinNull 的 [legacy-03ef986e3e90](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-03ef986e3e90.md) 比对，未复用其答案、代码或中间数值。
+协调助手提供了中性定向题面。我先查原文，独立录入表值、计算并保存首答，再与 GavinNull 的 [legacy-03ef986e3e90](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-03ef986e3e90.zh.md) 比对，未复用其答案、代码或中间数值。
 
 检验第 3 节图 7 旁的 ±15% 若解释为逐点误差界，能否覆盖表 3 在适用域内的全部中心值。记表列努塞尔数为 U，式（13）预测为 P，取误差 100(P/U − 1)%。只要一个域内点的绝对误差超过 15% 就能否定这一解释。
 

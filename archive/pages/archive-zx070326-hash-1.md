@@ -5,7 +5,7 @@
 
 [Engineering archive](../README.md)
 
-This record is written in Chinese. Original title: zx070326-hash 的贡献追踪、复核路径与配对灵敏度检查
+The import notes are in Chinese. Original title: zx070326-hash 的贡献追踪、复核路径与配对灵敏度检查
 
 Original author: zx070326-hash
 

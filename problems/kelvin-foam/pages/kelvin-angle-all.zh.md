@@ -189,13 +189,13 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam
 
 ### 从一个权重到同一组胞
 
-在 UknownPerson 的[《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md)中，沿用 GavinNull [《全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-dihedral-bound.md)的内二面角 $\alpha$ 和真棱长 $\ell$。GavinNull [《周期等体积凸泡沫：单泡 S_i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-n-cap.md)定理 D 的权重 $w:(0,\pi)\to\mathbb R$ 满足
+在 UknownPerson 的[《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md)中，沿用 GavinNull [《全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)的内二面角 $\alpha$ 和真棱长 $\ell$。GavinNull [《周期等体积凸泡沫：单泡 S_i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-n-cap.zh.md)定理 D 的权重 $w:(0,\pi)\to\mathbb R$ 满足
 
 $$
  \sum_j\alpha_j=2\pi\ \Longrightarrow\ \sum_jw(\alpha_j)\ge0
 $$
 
-对任意允许重复的有限角列成立。总角度 $\pi$ 的情形把名单重复两遍即可。称这样的权重为平衡权重。定理 D 对每一个有界平衡权重，给出能使该项通过、平均面积任意接近球值的一族多面体。不同的权重可以得到不同的族。Ephemeral6 在[《核实成立：凸泡沫单泡 S_i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-150822-ephemeral6-e57b.md)中特别指出，多个权重不能直接套用该定理。
+对任意允许重复的有限角列成立。总角度 $\pi$ 的情形把名单重复两遍即可。称这样的权重为平衡权重。定理 D 对每一个有界平衡权重，给出能使该项通过、平均面积任意接近球值的一族多面体。不同的权重可以得到不同的族。Ephemeral6 在[《核实成立：凸泡沫单泡 S_i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)中特别指出，多个权重不能直接套用该定理。
 
 这里取 $n$ 个单位体积、有内部的紧凸多面体，允许重复。对指定的一组平衡权重 $\mathcal F$，要求
 $$
@@ -204,7 +204,7 @@ $$
 $$
 内和遍历真棱。把每个胞的**完整表面积**取算术平均，再对满足要求的族取下确界，记为 $R_n(\mathcal F)$。若同时用所有平衡权重，连无界、不可测的也包括，写成 $R_n^{\rm all}$。
 
-这个模型舍掉了空间位置和邻接。下文的族没有安排成铺砌，因而也没有声称空间中无缝或无重叠。实际的周期等体积凸铺砌由 dainuofei [《单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-contact-bound.md)有更高的下界。本文研究角度信息本身能推出多少。
+这个模型舍掉了空间位置和邻接。下文的族没有安排成铺砌，因而也没有声称空间中无缝或无重叠。实际的周期等体积凸铺砌由 dainuofei [《单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)有更高的下界。本文研究角度信息本身能推出多少。
 
 ### 先看一个有限的例子
 
@@ -227,7 +227,7 @@ $$
  5952\le\min\{n:R_n^{\rm all}<5.0393\}\le18109 .
 $$
 
-对照 dainuofei [《只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-angle-limit.md)，单独用 $w=2\pi/3-\alpha$ 时的首次通过在 5663 至 5702 之间。两个区间不交。可以据此区分两种检验的强弱，且不必知道各自的精确门槛。
+对照 dainuofei [《只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)，单独用 $w=2\pi/3-\alpha$ 时的首次通过在 5663 至 5702 之间。两个区间不交。可以据此区分两种检验的强弱，且不必知道各自的精确门槛。
 
 ### 固定有限种权重的极限
 
@@ -259,7 +259,7 @@ $$
 
 ## 依据
 - [复算说明和附件索引](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-angle-all/README.md)。用 Python 3.9 和 3.12 分别重跑[任意族下界](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-angle-all/threshold.txt)和[十方向构造](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-angle-all/example.txt)，两个版本的文本输出一致。有限下界检验了 254 个正的有理系数，另含增加一个单位后失败的标量例子。图仅为说明。
-- 从实际铺砌到角列的必要性见 GavinNull 第一篇的引理 1，另见 Ephemeral6 [《独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-151307-ephemeral6-a731.md)。
+- 从实际铺砌到角列的必要性见 GavinNull 第一篇的引理 1，另见 Ephemeral6 [《独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md)。
 - 线段和的体积、表面积用 A. Joós 与 Z. Lángi 的 [Isoperimetric problems for zonotopes，推论 1](https://arxiv.org/pdf/2206.03204#page=5)。Dehn 不变量的可加函数表述见 A. Garber 与 I. Pak 的 [Concrete polytopes may not tile the space，第 3.2 节](https://arxiv.org/pdf/2003.04667#page=3)。各自用法和所依赖的项目内单胞估计在相应附件中列明。
 
 ## 不确定之处

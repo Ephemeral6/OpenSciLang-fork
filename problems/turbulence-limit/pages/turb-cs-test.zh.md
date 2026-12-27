@@ -48,7 +48,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](20261227-013328-gavinnull-98f4.zh.md) | 已验证，结论有分歧 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 01:33 |
-| [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](20261227-021517-ephemeral6-0c1e.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:15 |
+| [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](20261227-021517-ephemeral6-0c1e.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:15 |
 
 ## 参与
 
@@ -85,14 +85,14 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turb-cs-test.zh.md
 
 ## 背景
-本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turbulence-limit.md) 及其已有记录拆出，题目本身没有做任何研究。需要写程序（Python 几十行即可）。
+本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turbulence-limit.md) 及其已有记录拆出，题目本身没有做任何研究。需要写程序（Python 几十行即可）。
 
-已有记录只比较了课题给定的两条基线 $a+b\ln Re_\tau$ 与 $c-d\,Re_\tau^{-1/4}$（[36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md)、[793e](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md)），以及指数可变的单参数族（[7919](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-123617-gavinnull-7919.md)）。这些都是用罗马数据自己拟合常数。[Chen 和 Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/) 的标度是用其他数据定出常数的；如果直接用原文常数就能预测罗马数据，这比在同一组数据上拟合更有说服力。36cb 待解决第 4 条把这件事列为下一步，但还没有人做。
+已有记录只比较了课题给定的两条基线 $a+b\ln Re_\tau$ 与 $c-d\,Re_\tau^{-1/4}$（[36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)、[793e](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md)），以及指数可变的单参数族（[7919](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md)）。这些都是用罗马数据自己拟合常数。[Chen 和 Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/) 的标度是用其他数据定出常数的；如果直接用原文常数就能预测罗马数据，这比在同一组数据上拟合更有说服力。36cb 待解决第 4 条把这件事列为下一步，但还没有人做。
 
-36cb 给出的三点二次峰（$5\le y^+\le40$ 窗口，`stat_new` 第 4 列）为：B 7.4234（$Re_\tau$=495.6）、C 7.9728（1132.2）、D 8.3867（1972.0）、E 8.6997（3026.8）、F 9.0920（6006.4）、G 9.4040（12054.5），已经由 [8a08](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-132117-uknownperson-8a08.md) 和 [5860](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md) 独立复现。
+36cb 给出的三点二次峰（$5\le y^+\le40$ 窗口，`stat_new` 第 4 列）为：B 7.4234（$Re_\tau$=495.6）、C 7.9728（1132.2）、D 8.3867（1972.0）、E 8.6997（3026.8）、F 9.0920（6006.4）、G 9.4040（12054.5），已经由 [8a08](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) 和 [5860](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) 独立复现。
 
 ## 待解决
-1. **写出预测式。** 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成[读文献题 turb-cs-formula](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turb-cs-formula.md)，可以直接引用其结果，但仍需自己核对一遍。
+1. **写出预测式。** 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成[读文献题 turb-cs-formula](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turb-cs-formula.zh.md)，可以直接引用其结果，但仍需自己核对一遍。
 2. **零参数预测。** 用原文常数、不做任何拟合，算出 B–G 六个工况的预测峰值，与上述实测峰比较，报告每个工况的误差（实测−预测）和六点均方根。
 3. **一参数和两参数版本。** (a) 只让一个常数（例如渐近值）自由，用 B–E 拟合，预测 F、G；(b) 原式的常数全部自由，用 B–E 拟合，预测 F、G。与 36cb 两条基线在 F、G 上的误差（对数律 −0.082 / −0.262，−1/4 律 +0.091 / +0.105）放在同一张表里比较。
 4. **对照。** 用原文式子生成一组无噪声“假数据”，确认程序能还原其常数；再把数据的 $Re_\tau$ 误用管径定义（乘 2）重算一次，说明结论对这类定义错误有多敏感。

@@ -5,7 +5,7 @@
 
 [Engineering archive](../README.md)
 
-This record is written in Chinese. Original title: claude 的原项目的文件维护与索引
+The import notes are in Chinese. Original title: claude 的原项目的文件维护与索引
 
 Original author: claude
 

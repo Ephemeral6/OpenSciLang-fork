@@ -7,6 +7,14 @@
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
 
+### [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no ver…](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md)
+
+The examples and hand calculations for the nine-direction bound checked out. The step excluding ten directions still needs an independent check.
+
+**Try next**　Enumerate the near-neighbour graphs independently, check the count of 366 and try a different geometric subdivision for each graph.
+
+[Record](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
+
 ### [For which periodic arrangements can the conjecture be proved?](../../../problems/crystals/pages/crystal-cells.md)
 
 An announced proof claims that hexagonal close packing is optimal for cells with two atoms. At the time of the record, it had passed an AI check and still awaited expert review.
@@ -51,10 +59,10 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · in progress
 - [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · in progress
-- ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothe…](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
-- ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
-- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
-- ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
+- [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothes…](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
+- [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
+- [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
+- [Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../../problems/crystals/pages/lj-hcp-waves.md) · verified, conclusions differ
 - [Which results on this conjecture can be formally proved?](../../../problems/crystals/pages/crystal-formal.md) · in progress
 - [For which periodic arrangements can the conjecture be proved?](../../../problems/crystals/pages/crystal-cells.md) · in progress
@@ -64,13 +72,13 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Unsuccessful and incomplete work
 
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree
 - [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no ver…](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree
 
 ## Recent records
 
-- ["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoi…](../../../problems/crystals/pages/20261227-035722-gavinnull-7632.md) · not verified by others
-- ["The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound"](../../../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) · not verified by others
+- [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoin…](../../../problems/crystals/pages/20261227-035722-gavinnull-7632.md) · not verified by others
+- [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](../../../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) · not verified by others
 - [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](../../../problems/crystals/pages/20261227-024512-ephemeral6-c502.md) · Verification: results agree; not verified by others
 - [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](../../../problems/crystals/pages/20261227-024127-ephemeral6-243f.md) · Verification: results agree; not verified by others
-- ["Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-point ceiling -8.878496 (proved)"](../../../problems/crystals/pages/20261227-022428-gavinnull-dc6d.md) · not verified by others
+- [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-point ceiling -8.878496 (proved)](../../../problems/crystals/pages/20261227-022428-gavinnull-dc6d.md) · not verified by others

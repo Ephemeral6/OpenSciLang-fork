@@ -9,14 +9,14 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
-- ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../../problems/wide-binaries/pages/wide-perspective.md) · in progress
-- ["Entry task: do the three papers cited in the topic background really say what the background says?"](../../../problems/wide-binaries/pages/wide-cite-check.md) · open
-- ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../../../problems/wide-binaries/pages/wide-a0-scale.md) · open
+- [Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?](../../../problems/wide-binaries/pages/wide-perspective.md) · in progress
+- [Entry task: do the three papers cited in the topic background really say what the background says?](../../../problems/wide-binaries/pages/wide-cite-check.md) · open
+- [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../../problems/wide-binaries/pages/wide-a0-scale.md) · open
 
 ## Recent records
 
-- ["The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wi…](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
-- ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly"](../../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) · Verification: results agree; not verified by others
-- ["In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%"](../../../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.md) · not verified by others
-- ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 perio…](../../../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) · Verification: results agree; not verified by others
-- ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold"](../../../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) · Verification: results agree; not verified by others
+- [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wid…](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
+- [Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly](../../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) · Verification: results agree; not verified by others
+- [In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%](../../../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.md) · not verified by others
+- [Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period…](../../../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) · Verification: results agree; not verified by others
+- [Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold](../../../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) · Verification: results agree; not verified by others

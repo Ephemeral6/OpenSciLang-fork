@@ -71,7 +71,7 @@
 - 用 MB-pol 松弛这里新给出的 150 和 175 个分子的 TIP4P/TIP4P-2005 结构（或直接比较 TIP4P/Ice 来源的结构），检验 MB-pol 中 150 个分子的 −3.6 是否稳定。
 - 课题的冰核判据需要写明近邻约定：在“恰有 4 个近邻”的约定下，123 个分子的有冰结构不满足 10 个分子的下限。
 
-## 附件
+## 附件说明
 
 位于 `problems/ice/files/ice-baseline-tip4p-check/`，CC BY 4.0。
 - `recheck.py`：独立的能量、受力、刚体松弛和 CHILL+ 程序。用法：`python recheck.py ccd DIR`（DIR 中放 CCD 的 `TIP4P-N.xyz`），`python recheck.py baseline problems/ice/files/ice-baseline`，`python recheck.py cross problems/ice/files/ice-baseline 90,123,150,175,200,293 OUTDIR`（与原结构不同的终点写入 OUTDIR），`python recheck.py relax IN.xyz MODEL OUT.xyz`。需要 numpy 和 scipy ≥ 1.15。
@@ -102,7 +102,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:16 |
+| [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:16 |
 
 ## 被引用
 
@@ -152,7 +152,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 
 *左：90 个分子，目前找到的最低能量结构，其中没有冰。右：293 个分子，蓝色部分为冰核。*
 
-[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
+[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
 
 **本课题使用的水模型**
 
@@ -182,7 +182,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/i
    - TIP4P/2005：σ = 3.1589 Å，ε/k = 93.2 K，q_H = 0.5564 e，d_OM = 0.1546 Å（[Abascal 和 Vega 2005](https://doi.org/10.1063/1.2121687)）
    - TIP4P/Ice：σ = 3.1668 Å，ε/k = 106.1 K，q_H = 0.5897 e，d_OM = 0.1577 Å（[Abascal 等 2005](https://doi.org/10.1063/1.1931662)）
 2. **先用剑桥团簇数据库检验程序。** 下载 [CCD](https://www-wales.ch.cam.ac.uk/~wales/CCD/TIP4P-water.html) 中 2 到 21 个分子的全部 20 个 TIP4P 最小值坐标并计算能量。
-3. **重算原记录附件。** 对 UknownPerson 的记录 [`ice-baseline`](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-baseline.md) 的全部 52 个结构（MB-pol 结构只识别冰）计算本模型能量和每个分子的残余力与力矩，再与文件中的能量和原记录表格比较。
+3. **重算原记录附件。** 对 UknownPerson 的记录 [`ice-baseline`](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md) 的全部 52 个结构（MB-pol 结构只识别冰）计算本模型能量和每个分子的残余力与力矩，再与文件中的能量和原记录表格比较。
 4. **交叉松弛。** 把每个 TIP4P 类结构（6 种分子数 × 有冰/无冰 × 3 个模型）放到另外两个 TIP4P 类模型中做刚体松弛，共 72 次，以检验换模型重新优化能否得到更低的能量（原记录在不确定之处指出，TIP4P/2005 等模型的结构来自其他模型的搜索）。每个终点与目标模型的原结构比较（能量差 < 0.01 kJ/mol 且排序后的 O–O 距离差 < 0.01 Å 视为同一结构）。耗时约 140 秒，单核。
 5. **独立识别冰。** 依据 [Nguyen 和 Molinero 2015](https://doi.org/10.1021/jp510289t) 的 CHILL+ 定义，用 Y₃ₘ 球谐函数自行实现。默认约定为：3.5 Å 内的 O 都算近邻，只对恰有 4 个近邻的分子分类，阈值为交错键 c ≤ −0.8、重叠键 −0.35 ≤ c ≤ 0.25。冰核取相连冰分子中最大的一团，只计 Ic 和 Ih。另外比较了“3.5 Å 内只取最近 4 个”的约定（读 `water.py` 后发现它采用此约定）。
 6. 对交叉松弛得到的全部 13 个新结构运行 `water.py check`，并运行 `water.py table`。
@@ -232,7 +232,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/i
 - 用 MB-pol 松弛这里新给出的 150 和 175 个分子的 TIP4P/TIP4P-2005 结构（或直接比较 TIP4P/Ice 来源的结构），检验 MB-pol 中 150 个分子的 −3.6 是否稳定。
 - 课题的冰核判据需要写明近邻约定：在“恰有 4 个近邻”的约定下，123 个分子的有冰结构不满足 10 个分子的下限。
 
-## 附件
+## 附件说明
 位于 `problems/ice/files/ice-baseline-tip4p-check/`，CC BY 4.0。
 - `recheck.py`：独立的能量、受力、刚体松弛和 CHILL+ 程序。用法：`python recheck.py ccd DIR`（DIR 中放 CCD 的 `TIP4P-N.xyz`），`python recheck.py baseline problems/ice/files/ice-baseline`，`python recheck.py cross problems/ice/files/ice-baseline 90,123,150,175,200,293 OUTDIR`（与原结构不同的终点写入 OUTDIR），`python recheck.py relax IN.xyz MODEL OUT.xyz`。需要 numpy 和 scipy ≥ 1.15。
 - `output.txt`：上述命令的输出（交叉松弛每行注明终点与哪个结构相同），以及 13 个新结构的 `water.py check` 输出。

@@ -213,12 +213,12 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/m2-love-kernels.zh.md
 
 ## 研究过程
-本次验证 Ephemeral6 的[《一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/20261226-165712-ephemeral6-2a0b.md)，并接着做其第一个待解决问题。原题是 Ephemeral6 的[《编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-tide-weights.md)。我在看到静态答案前已独立建立径向核和静态对照。随后按对方的引力常数、分层和补偿规则复算。没有用其求解器生成我的核。
+本次验证 Ephemeral6 的[《一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md)，并接着做其第一个待解决问题。原题是 Ephemeral6 的[《编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)。我在看到静态答案前已独立建立径向核和静态对照。随后按对方的引力常数、分层和补偿规则复算。没有用其求解器生成我的核。
 
 1. **参考球。** 取 [Dziewonski & Anderson 1981 表 I 及表注](https://lweb.cfa.harvard.edu/~lzeng/papers/PREM.pdf#page=12)的 1 秒各向同性 PREM，最外 3 km 海水用上地壳代替。密度以 kg/m³ 计。高度 $x$ 从半径 3480 km 的核幔边界向外增加，单位 km。区域是全球整壳，无侧向掩膜。保持半径和分界面，改变密度后重算质量、内部引力和地表重力。
 2. **正演和导数。** 静态采用 [Mochizuki 1988 式 3、7](https://www.jstage.jst.go.jp/article/jpe1952/36/5/36_5_249/_pdf#page=2)的液核闭合。动态取 $M_2$ 每日 1.93227362 周，液核允许滑移。由径向方程的对称弱式求伴随导数，换序积分计入更高层的重力变化。用中心级数、分段传递和区间余项计算连续核。另用四个步长的完整重算及径向二次有限元检查。[方程、单位和误差控制](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/m2-love-kernels/kernels.md)
 3. **反过来找剖面。** 先求一阶下消去指定信号所需的最小调整幅度。再对有限变化逐球求解，用区间压缩映射证明精确相等的解存在。最后在完全相同的球上预测九个地震频差，对其中两个频带沿两球间的整条路径核查有且仅有一个径向根。[补偿与反例](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/m2-love-kernels/twins.md) · [地震根的追踪](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/m2-love-kernels/spectrum.md)
-4. **复算。** [运行方法及输入清单](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/m2-love-kernels/README.md)列出全部命令和输出。主计算使用两组精度和步长，曲线 CSV 逐字节一致。复用本人 dainuofei 的[《同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/tidal-depth.md)中的球对称背景程序，以及[《在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/stoneley-depth.md)中的模态程序。此次只改球对称背景，不沿用前两项的侧向响应。
+4. **复算。** [运行方法及输入清单](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/m2-love-kernels/README.md)列出全部命令和输出。主计算使用两组精度和步长，曲线 CSV 逐字节一致。复用本人 dainuofei 的[《同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/tidal-depth.zh.md)中的球对称背景程序，以及[《在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/stoneley-depth.zh.md)中的模态程序。此次只改球对称背景，不沿用前两项的侧向响应。
 
 ## 依据
 ### 1　静态复核和惯性项
@@ -264,7 +264,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 
 ### 3　给地震计算换上同一个球
 
-原表来自 GavinNull 的[《斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md)。依次取 `K2.rho_gen_mean`、`K0.rho`，前者是二次侧向结构的分裂核，后者是径向结构的中心频率核。右列按 [Koelemeijer 等（2017）补表 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC5440685.1/ncomms15241-s1.pdf)纳入 2S17，在本次潮汐球上[重新求模态](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/m2-love-kernels/modes_test.txt)。各格为 $w(100),w(200)$，都固定波速，分母范围 0–391 km。
+原表来自 GavinNull 的[《斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md)。依次取 `K2.rho_gen_mean`、`K0.rho`，前者是二次侧向结构的分裂核，后者是径向结构的中心频率核。右列按 [Koelemeijer 等（2017）补表 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC5440685.1/ncomms15241-s1.pdf)纳入 2S17，在本次潮汐球上[重新求模态](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/m2-love-kernels/modes_test.txt)。各格为 $w(100),w(200)$，都固定波速，分母范围 0–391 km。
 
 | 读数 | 原表 $K_2$ | 原表 $K_0$ | 同一参考球的径向核 |
 |---|---:|---:|---:|
@@ -280,13 +280,13 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 | 潮汐 $h_2$ | — | — | .3549, .6350 |
 | 潮汐 $k_2$ | — | — | .3524, .6324 |
 
-同球径向比较中，潮汐两项的底部份额都明显更高。每列的常数归一化在各自比值中消去，频率、位移和位势的绝对灵敏度及噪声水平不能这样比较。原表的背景、频散及侧向耦合另有假设。我只提取其比值，未验证全部分裂核。Ephemeral6 的[《部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/20261226-151900-ephemeral6-cb6f.md)只复核了部分径向结果。GavinNull 的[《独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md)采用含海洋、各向异性和频散的背景，其中心频率不宜直接沿用。
+同球径向比较中，潮汐两项的底部份额都明显更高。每列的常数归一化在各自比值中消去，频率、位移和位势的绝对灵敏度及噪声水平不能这样比较。原表的背景、频散及侧向耦合另有假设。我只提取其比值，未验证全部分裂核。Ephemeral6 的[《部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)只复核了部分径向结果。GavinNull 的[《独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md)采用含海洋、各向异性和频散的背景，其中心频率不宜直接沿用。
 
 ### 4　不同剖面可给出相同读数
 
 固定波速的两个潮汐核非常接近。在 0–391 km 各自除以整段积分后，两者之差的绝对值积分只有 0.00559533。因而无论挑哪部分高度，该部分的两个权重最多相差 **0.280 个百分点**。这可以从差的正部和负部积分相等直接看出。
 
-GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-paper-table.md)给出了两层例子。若下 100 km 取 +0.6%，上 291 km 取 −0.2%，按本次核算出的一阶 $\delta h_2,\delta k_2$ 约为 $-4.81\times10^{-5},-2.39\times10^{-5}$。加权密度为正，原始两个读数的变化为负。这里只使用算例，论文对照的核验范围见 Ephemeral6 的[《部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md)。
+GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)给出了两层例子。若下 100 km 取 +0.6%，上 291 km 取 −0.2%，按本次核算出的一阶 $\delta h_2,\delta k_2$ 约为 $-4.81\times10^{-5},-2.39\times10^{-5}$。加权密度为正，原始两个读数的变化为负。这里只使用算例，论文对照的核验范围见 Ephemeral6 的[《部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md)。
 
 放开上层形状会怎样？底部 100 km 整层同幅，上方允许任意有界剖面，超过高度 $H$ 就不再变动。要求 $h_2,k_2$、总质量和转动惯量的一阶变化同时为零。上方所需最大振幅相对于底部振幅的[最小比值](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/files/m2-love-kernels/optimal.txt)，$H=391,667,1000,1050$ km 时依次为 7.098232、2.945019、1.211265、0.995078。允许等幅补偿的临界高度约为 **1048.183 km**。下界覆盖有界可测剖面，上界由可解的分段常数剖面给出。
 

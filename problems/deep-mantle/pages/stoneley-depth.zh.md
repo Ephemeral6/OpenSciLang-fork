@@ -228,7 +228,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 ## 研究过程
 用三个斯通利模态拟合地幔低速区上层的密度标度，再预测两个更高频模态的分裂系数。我想知道，底部 200 km 变重能否让预测更接近观测。**在 SP12RTS 波速背景下，上层顶离核幔边界 391 km 时，增密带来的平均平方失配降幅大于顶高 591 km 时。** 只看二阶的五个实分量并等权计分，抬高顶后增密反而使两个模态的预测都变差。纳入全部已报阶数后，抬高顶时平均预测仍略有改善。换波速背景还能反转两种几何的相对优劣。这些对照不能排除任何一类真实密度剖面。
 
-这项工作接续 GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-paper-table.md)（CC BY 4.0）。我实际读取了作者公开的分裂系数和误差，核对了前条列为待查的两份补充材料，独立编写了 PREM 正常模态及响应核计算程序。主要检验来自一个读表细节。Koelemeijer 等把底层从 100 改到 200 km 时，同时把上层整体抬高了 100 km。如果只改变内部的分界，会得出一样的预测吗？
+这项工作接续 GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)（CC BY 4.0）。我实际读取了作者公开的分裂系数和误差，核对了前条列为待查的两份补充材料，独立编写了 PREM 正常模态及响应核计算程序。主要检验来自一个读表细节。Koelemeijer 等把底层从 100 改到 200 km 时，同时把上层整体抬高了 100 km。如果只改变内部的分界，会得出一样的预测吗？
 
 1. 从 [Paula Koelemeijer 的牛津数据页](https://users.ox.ac.uk/~univ4152/downloads_stoneley.html)读 `cst-coef.dat` 及同源分裂图。按 Koelemeijer、Deuss、Ritsema [2017 年论文](https://www.nature.com/articles/ncomms15241)（下称 KDR17）的[补表 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC5440685.1/ncomms15241-s1.pdf)选九个模态。读论文的补图 2–5、补表 3–4、补充说明 11，并核对 Richards 等 2023 年的[补表 S3–S4](https://ars.els-cdn.com/content/image/1-s2.0-S0012821X22006008-mmc1.pdf)。
 2. 用 Dziewonski 和 Anderson 的 [PREM](https://data.earthscope.org/app/products/portal/emc_model_viewer.html?id=EMC-PREM) 1 秒径向表，解含自引力、径向各向异性、海洋和近似频散的球型模态。地球半径 6371 km，核幔边界半径 3480 km，向上高度 $h=2891-\text{深度}$，单位 km。对每个实测偶数阶构造 P 速、S 速、密度及界面起伏的一阶自耦合核。用有限差分、直接角积分、加密网格及作者的预测图差分分别检查。

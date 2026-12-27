@@ -194,7 +194,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 ## 研究过程
 **问题与结果。** 若允许两套直接数值模拟（DNS）各有固定偏移，哪些数据还能区分近壁峰的增长律？我用另一求解器的四个工况检验罗马 B–E 的外推，再求两套剖面同时符合一条律所需的最小系统偏差变化。按下文的一倍逐点扰动范围，从约 1000 起，$-1/4$ 律仅靠各系列固定偏移即可相容。对数律要求至少一个系列的系统偏差变化率达到每翻倍约 **0.0453** 个方差单位。只留约 2000 以上的剖面，两律都允许固定偏移。加入两个系列各自的最低工况，两律又都需要额外偏差。另允许摩擦速度按工况各自变化约 0.171%，对数律也可只靠固定偏移和上述扰动成立。实际的采样误差和系统偏差变化尚不清楚，现有数据不足以无条件区分两律，更不能确定无限雷诺数极限。
 
-GavinNull 的[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md)已经给出罗马 B–E 对 F、G 的预测，[第二条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md)做过 F→G 增量与间接采样误差分析。Yao 等（2023，第 3 节、图 6）也已比较过两律和 2021 版罗马剖面。这里新增的是当期剖面与外部工况的保留预测、共用训练数据的误差传播，以及允许峰点切换的偏差下界。
+GavinNull 的[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)已经给出罗马 B–E 对 F、G 的预测，[第二条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md)做过 F→G 增量与间接采样误差分析。Yao 等（2023，第 3 节、图 6）也已比较过两律和 2021 版罗马剖面。这里新增的是当期剖面与外部工况的保留预测、共用训练数据的误差传播，以及允许峰点切换的偏差下界。
 
 **资料与提峰。** 2026-12-26 UTC 读取以下两套充分发展、恒流量、不可压缩光滑圆管 DNS。用管半径 $R$ 定义 $Re_\tau=u_\tau R/\nu$，流量雷诺数 $Re_b=2RU_b/\nu$ 用管径。记 $y^+=(R-r)u_\tau/\nu$，$P$ 为 $5\le y^+\le40$ 内轴向脉动方差 $\langle (u'_z)^2\rangle/u_\tau^2$ 的峰高。先取网格最大，再在实际 $y^+$ 上用该点及左右各一点的抛物线顶点。两种方法分列，外推默认用三点峰。十个峰均在窗口内部，换成 [3,30]、[8,25]、[5,60] 选点不变。
 

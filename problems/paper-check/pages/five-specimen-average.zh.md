@@ -49,7 +49,7 @@
 
 ## 科学命题
 
-The five printed failure loads average 1308.608 N. The reported mean of 1228.79 N is incompatible with equal weighting of all five specimens even allowing for display rounding.
+五个印出的失效载荷平均为 1308.608 N。即使考虑显示时的舍入，报告的 1228.79 N 也与五个试件等权平均不相容。
 
 [配套示例](../../../tools/examples/five-specimen-average/claim.json) · [复算指南](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.zh.md)
 
@@ -57,7 +57,7 @@ The five printed failure loads average 1308.608 N. The reported mean of 1228.79 
 
 `python3 tools/hub.py replay five-specimen-average`
 
-待证明的命题 · Determine whether abs(s - n * m) ＜= n is necessary and sufficient for the possible equal-weight means to intersect the rounding interval of the reported mean.
+待证明的命题 · 判断 abs(s - n * m) ≤ n 是否为所有可能的等权平均值与公布平均值的舍入区间相交的充要条件。
 
 ## 验证记录
 

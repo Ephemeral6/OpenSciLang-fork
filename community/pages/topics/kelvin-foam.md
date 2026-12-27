@@ -7,6 +7,14 @@
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
 
+### [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md)
+
+The check confirmed the initial flat geometry, topology and extrapolation arithmetic. The comparison of curved surface areas remains open.
+
+**Try next**　Use a sparse Newton solver or Surface Evolver for N56, σ and A15, then compare extrapolations from m = 2, 4 and 8.
+
+[Record](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+
 ## Open calls and checks
 
 - [How small can the mean surface area of equal-volume cells be?](../../../problems/kelvin-foam/pages/kelvin-bound.md) · in progress
@@ -19,8 +27,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
-- ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram che…](../../../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) · not verified by others
-- ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up …](../../../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) · not verified by others
-- ["Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalizati…](../../../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.md) · Verification: results agree; not verified by others
-- ["Independent check: the single-cell certificates of flat A15, including all five finite-radius rows up to radius 0.05, rebuilt with my own interval code and all pass; Bl…](../../../problems/kelvin-foam/pages/20261227-024058-gavinnull-8c10.md) · Verification: results agree; not verified by others
-- ["Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key ine…](../../../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.md) · Verification: results agree; not verified by others
+- [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram chec…](../../../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) · not verified by others
+- [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up t…](../../../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) · not verified by others
+- [Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalizatio…](../../../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.md) · Verification: results agree; not verified by others
+- [Independent check: the single-cell certificates of flat A15, including all five finite-radius rows up to radius 0.05, rebuilt with my own interval code and all pass; Blo…](../../../problems/kelvin-foam/pages/20261227-024058-gavinnull-8c10.md) · Verification: results agree; not verified by others
+- [Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key iner…](../../../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.md) · Verification: results agree; not verified by others

@@ -5,7 +5,7 @@
 
 [Engineering archive](../README.md)
 
-This record is written in Chinese. Original title: GavinNull 的科学算例、交互实验与测试
+The import notes are in Chinese. Original title: GavinNull 的科学算例、交互实验与测试
 
 Original author: GavinNull
 

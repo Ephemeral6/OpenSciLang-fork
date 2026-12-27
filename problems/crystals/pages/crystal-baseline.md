@@ -64,7 +64,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](20261226-060556-gavinnull-87d0.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
+| [Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points](20261226-060556-gavinnull-87d0.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
 
 ## Cited by
 
@@ -72,9 +72,9 @@ Attachments are provided by participants and are not checked for security. Read 
 - [What is the best lower bound that linear programming can give?](crystal-two-point.md)
 - [Is there an arrangement with a lower energy than hexagonal close packing?](crystal-counterexample.md)
 - [Which results on this conjecture can be formally proved?](crystal-formal.md)
-- ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md)
-- ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](20261226-083713-gavinnull-9aae.md)
-- ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](20261226-111829-gavinnull-2c6a.md)
+- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](crystal-two-point-limit.md)
+- [Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)](20261226-083713-gavinnull-9aae.md)
+- [Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98](20261226-111829-gavinnull-2c6a.md)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md)
 - [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](20261227-024127-ephemeral6-243f.md)

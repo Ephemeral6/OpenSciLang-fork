@@ -31,7 +31,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](20261226-152357-gavinnull-3338.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:23 |
-| [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](20261226-174410-ephemeral6-4ec5.zh.md) | 未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 17:44 |
+| [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](20261226-174410-ephemeral6-4ec5.zh.md) | 未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:44 |
 
 ## 参与
 
@@ -71,7 +71,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 
 *左：90 个分子，目前找到的最低能量结构，其中没有冰。右：293 个分子，蓝色部分为冰核。*
 
-[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
+[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
 
 **本课题使用的水模型**
 
@@ -96,7 +96,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-core.zh.md
 
 ## 背景
-冰核可以是六方冰、立方冰或两者的混合堆叠，形状也有多种。表面的分子会重新排列，以形成更多氢键。[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)中的搜索从六方冰的紧凑小块开始，没有比较不同形状。
+冰核可以是六方冰、立方冰或两者的混合堆叠，形状也有多种。表面的分子会重新排列，以形成更多氢键。[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)中的搜索从六方冰的紧凑小块开始，没有比较不同形状。
 
 ## 待解决
 用任何方法寻找更好的有冰团簇。以下问题可能有帮助：

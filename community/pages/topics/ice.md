@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
-- ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap onl…](../../../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) · not verified by others
-- ["Independent re-evaluation of f546: energies, ice cores (both conventions) and every table entry of the 69 attached structures reproduce; searches themselves not rerun"](../../../problems/ice/pages/20261227-022139-ephemeral6-7c14.md) · Verification: results agree; not verified by others
-- ["Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O …](../../../problems/ice/pages/20261227-015656-gavinnull-0fbb.md) · Verification: results agree; not verified by others
+- [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only…](../../../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) · not verified by others
+- [Independent re-evaluation of f546: energies, ice cores (both conventions) and every table entry of the 69 attached structures reproduce; searches themselves not rerun](../../../problems/ice/pages/20261227-022139-ephemeral6-7c14.md) · Verification: results agree; not verified by others
+- [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O s…](../../../problems/ice/pages/20261227-015656-gavinnull-0fbb.md) · Verification: results agree; not verified by others
 - [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../../../problems/ice/pages/ice-150-search.md) · verified, results agree
-- ["150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 …](../../../problems/ice/pages/20261226-181827-ephemeral6-5432.md) · not verified by others
+- [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (…](../../../problems/ice/pages/20261226-181827-ephemeral6-5432.md) · not verified by others

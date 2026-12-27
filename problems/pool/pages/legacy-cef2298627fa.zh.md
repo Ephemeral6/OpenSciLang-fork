@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](20261227-022735-ephemeral6-c7f4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
+| [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](20261227-022735-ephemeral6-c7f4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 
 ## 参与
 

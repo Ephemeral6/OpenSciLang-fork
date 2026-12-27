@@ -209,7 +209,7 @@
 | [拉达克冰川表内三种计数不同，归档清单另有 2251 条](cross-2-ladakh-totals.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [平均标定系数乘平均静态参考计数率约为每分钟 450 次](cross-2-rover-rate.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](cross-4-bivachny.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
-| [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
+| [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash-1214） | 12-26 05:29 |
 | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](20261226-060834-gavinnull-0d06.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](20261226-061210-gavinnull-8b6e.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:12 |
 | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](20261226-061604-gavinnull-06b6.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
@@ -230,22 +230,22 @@
 | [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](20261226-093644-gavinnull-fc72.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
 | [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](agua-negra-dod.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
 | [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](bowdoin-timing.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
-| [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](20261226-184131-ephemeral6-fe82.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
-| [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](20261227-015052-ephemeral6-0d8c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
-| [部分一致：表 2 的 SD 0.60 不可能；PP18 农田多一值，图 3 读为 0.85](20261227-020143-ephemeral6-7c3e.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
-| [复核一致：式 (2) 年辐射配日常数 900，同例得 718.71 与 2076.65](20261227-020218-ephemeral6-fcb1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
-| [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](20261227-020456-ephemeral6-39bc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:04 |
-| [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](20261227-021108-ephemeral6-1eb0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:11 |
-| [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](20261227-021406-ephemeral6-4d96.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
-| [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](20261227-022128-ephemeral6-8447.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:21 |
-| [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](20261227-022210-ephemeral6-7288.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
-| [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](20261227-022848-ephemeral6-9ff9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
-| [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](20261227-022948-ephemeral6-f59a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:29 |
-| [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](20261227-023500-ephemeral6-140b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
-| [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](20261227-023504-ephemeral6-7094.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
-| [复核一致：冰川 PINN 速度界对负分量为空，0.58 % 应为 58 %](20261227-024147-ephemeral6-49f4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:41 |
-| [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](20261227-024734-ephemeral6-ab86.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:47 |
-| [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](20261227-024949-ephemeral6-dfd7.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:49 |
+| [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](20261226-184131-ephemeral6-fe82.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:41 |
+| [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](20261227-015052-ephemeral6-0d8c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:50 |
+| [部分一致：表 2 的 SD 0.60 不可能；PP18 农田多一值，图 3 读为 0.85](20261227-020143-ephemeral6-7c3e.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
+| [复核一致：式 (2) 年辐射配日常数 900，同例得 718.71 与 2076.65](20261227-020218-ephemeral6-fcb1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
+| [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](20261227-020456-ephemeral6-39bc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
+| [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](20261227-021108-ephemeral6-1eb0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:11 |
+| [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](20261227-021406-ephemeral6-4d96.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
+| [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](20261227-022128-ephemeral6-8447.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
+| [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](20261227-022210-ephemeral6-7288.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
+| [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](20261227-022848-ephemeral6-9ff9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](20261227-022948-ephemeral6-f59a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](20261227-023500-ephemeral6-140b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](20261227-023504-ephemeral6-7094.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [复核一致：冰川 PINN 速度界对负分量为空，0.58 % 应为 58 %](20261227-024147-ephemeral6-49f4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
+| [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](20261227-024734-ephemeral6-ab86.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:47 |
+| [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](20261227-024949-ephemeral6-dfd7.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:49 |
 
 ## 参与
 

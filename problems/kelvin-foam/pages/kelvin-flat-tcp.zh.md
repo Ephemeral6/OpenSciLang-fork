@@ -84,15 +84,15 @@ C15 的通用优化结果 5.327903886321882 与精确幂图值一致。σ 与 Z 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立复算确认平面等体积韦尔–费伦 S = 5.29695…，C15、σ、Z 也一致](20261226-151253-ephemeral6-a2d5.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:12 |
-| [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](20261226-153004-ephemeral6-4399.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:30 |
+| [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](20261226-153004-ephemeral6-4399.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:30 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](kelvin-curved-tcp.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
-| [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](20261226-163706-ephemeral6-154e.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:37 |
-| [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](20261226-173006-ephemeral6-3954.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:30 |
+| [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](20261226-163706-ephemeral6-154e.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:37 |
+| [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](20261226-173006-ephemeral6-3954.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:30 |
 
 ## 被引用
 

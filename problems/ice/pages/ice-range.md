@@ -27,10 +27,10 @@ Improve the comparison at any size, or add new sizes. The change may not happen 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165"](20261226-115759-gavinnull-f546.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:57 |
+| [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](20261226-115759-gavinnull-f546.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:57 |
 | [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](ice-150-search.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:45 |
-| ["Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indep…](20261227-015656-gavinnull-0fbb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:56 |
-| ["Independent re-evaluation of f546: energies, ice cores (both conventions) and every table entry of the 69 attached structures reproduce; searches themselves not rerun"](20261227-022139-ephemeral6-7c14.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:21 |
+| [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](20261227-015656-gavinnull-0fbb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:56 |
+| [Independent re-evaluation of f546: energies, ice cores (both conventions) and every table entry of the 69 attached structures reproduce; searches themselves not rerun](20261227-022139-ephemeral6-7c14.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
 
 ## Participate
 

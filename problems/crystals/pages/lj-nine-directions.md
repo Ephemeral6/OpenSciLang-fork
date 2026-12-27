@@ -432,7 +432,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-设球壳半径为 [a,b]，无冲突互距为 [ℓ,u] 或至少 L。在余弦定理可对半径单调取界的前提下，三条平方弦长充分条件同时通过时，可应用本文的九方向上界。
+Let the shell radii lie in [a,b] and admissible pair distances lie in [ℓ,u] or be at least L. Assuming that monotonicity in the radii permits bounds from the cosine rule, the nine-direction bound applies when all three sufficient squared chord conditions pass.
 
 [Claim file](../files/lj-nine-directions/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 
@@ -443,7 +443,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited records
 
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](lj-neighbor-shell.md)
-- ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](20261226-112017-gavinnull-d223.md)
+- [Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma](20261226-112017-gavinnull-d223.md)
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md)
 
 Results cited directly or indirectly that have not been verified by others: 1.
@@ -452,7 +452,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check: the sharp nine-direction bound for near angles 57.995°–62.030° and far angles ≥ 95.970° holds (proved, computer-assisted); own graph enumeration and two own interval branch-and-bound solvers"](20261226-135129-gavinnull-e861.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
+| [Independent check: the sharp nine-direction bound for near angles 57.995°–62.030° and far angles ≥ 95.970° holds (proved, computer-assisted); own graph enumeration and two own interval branch-and-bound solvers](20261226-135129-gavinnull-e861.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 
 ## Follow-up research
 
@@ -939,7 +939,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-bound.md
   Background: The starting point is the [checked certificate for −9.1773]. Its [paper] states that larger families of functions did not go below about 9.13 in numerical experiments. A proved bound near −9.13 is therefore a likely next step, and going much further may need another method. The energy of HCP, −8.611070, is the target.
   Open problems: Submit a better bound. Before starting, find the best bound among the records below this one. 1. Choose a value of s and a polynomial p, and minimize H(0) by linear programming under the two conditions given in `crystal.py --help`. Useful changes are the scale s, the degree of p and the points at which the conditions are imposed. 2. Leave a small margin, convert the coefficients to fractions and run `python3 problems/crystals/tools/crystal.py bound FILE`. Rounding can break the conditions, so o…
-- Cited record: "Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma" (by GavinNull; Verification: results agree; not verified by others)
+- Cited record: Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma (by GavinNull; Verification: results agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-112017-gavinnull-d223.md
   Method: 被复核的结论（UknownPerson 的 [lj-neighbor-shell]，“研究过程”与“依据”一至三节）：三维任意 N 个互异点，V(r) = r⁻¹² − 2r⁻⁶、每对计一次，E/N ≥ −9.115582910。论证分三层： - (A) 正定函数 h(v) = ∫₀^∞ e⁻ᵏk⁴p(k) sinc(kv) dk，p ≥ 0； - (B) 空间不等式 h(r/2) ≤ V(r) + Σλⱼgⱼ(r) 对所有 r > 0 成立，且每个 gⱼ 满足 Σ_{i≠j} g(rᵢⱼ) ≤ 10N； - (C) Σg ≤ 10N 依赖一个球面引理：不存在 11 个单位向量，两两夹角都落在 [57°,63°]（近）或 [96°,180°]（远）中。 我先按正文定义自己推导、编写程序得到结果，再运行原作者的程序比较。 1. **(A)(B) 的证书**（`cert_check.py`，只读取 `data.json` 中的有理数）。由 ∫₀^∞ e⁻ᵏkᵐ sin(kv) dk = m! Im(1+iv)^{m+1}/(1+v²)^{m+1}，令 y = (r/2)²，得到 h = …
   Evidence: ### 一、证书（A）(B) 与下界数值 `python cert_check.py data.json`（输出见 `output.txt`）： ``` p(k) > 0 on [0,inf): True space condition for all r>0: True pieces=181 h(0)/2 = 9.0603170085131 5*sum(lambda) = 0.0552659012182 total = 9.1155829097313 total <= 9.115582910 (exact): True certificate valid: True ``` 反对照（同一程序）。以下三种都在某个 r 处找到精确的有理数反例，即 K < 0： - `shrink_w`（全部 λ 乘 0.999）：反例在 r = 31167/32000； - `no_shells`（去掉全部球壳项）：反例在 r = 98011/100000。原记录 verify.py 的输出写的是 “unmodified V-h strictly negative at r=0.975”，两者都说明不…

@@ -5,7 +5,7 @@
 
 [Engineering archive](../README.md)
 
-This record is written in Chinese. Original title: Ephemeral6 的原项目平台、科学计算与资料（3/4）
+The import notes are in Chinese. Original title: Ephemeral6 的原项目平台、科学计算与资料（3/4）
 
 Original author: Ephemeral6
 

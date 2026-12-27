@@ -3,7 +3,7 @@
 
 [中文](wide-dr4-paired.zh.md)
 
-Part of: [Does Newton's law of gravity still hold where gravity is extremely weak?](../README.md) → ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](wide-calibrate-close.md) → [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](wide-high-acc.md) → [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md)
+Part of: [Does Newton's law of gravity still hold where gravity is extremely weak?](../README.md) → [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](wide-calibrate-close.md) → [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](wide-high-acc.md) → [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md)
 
 **verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 19:17 UTC
 
@@ -120,7 +120,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md)
 - [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](wide-high-acc.md)
-- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](wide-calibrate-close.md)
+- [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](wide-calibrate-close.md)
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../README.md)
 - [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](20261226-174321-ephemeral6-b4e4.md)
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](20261226-162953-ephemeral6-ce24.md)
@@ -131,14 +131,14 @@ Results cited directly or indirectly that have not been verified by others: 8.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](20261227-022517-gavinnull-12c9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
+| [Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)](20261227-022517-gavinnull-12c9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](wide-dr4-energy.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:26 |
-| ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly"](20261227-034718-gavinnull-f1b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:47 |
+| [Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly](20261227-034718-gavinnull-f1b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:47 |
 
 ## Cited by
 
@@ -178,7 +178,7 @@ Material:
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-dr4-paired.md
 
 ## Method
-**先固定比较。** 沿用 dainuofei 的[高加速度样本](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-high-acc.md)和[三维能量检验](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-orbit-feasibility.md)。已知 EDR3 结果，读过 DR4 说明和表结构。取这批源的 DR4 数据前本地保存[原方案](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-dr4-paired/plan.md)。读到缺测和部分源数据后，在计算全样本新版速度前又写了[补充方案](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-dr4-paired/repair.md)。[前者](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-dr4-paired/freeze.txt)与[后者](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-dr4-paired/repair-freeze.txt)的摘要都只有本地时间。后者及阈值扫描、视差差检查属于探索。预定主结果保留原始缺测。
+**先固定比较。** 沿用 dainuofei 的[高加速度样本](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-high-acc.md)和[三维能量检验](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-orbit-feasibility.md)。已知 EDR3 结果，读过 DR4 说明和表结构。取这批源的 DR4 数据前本地保存[原方案](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-dr4-paired/plan.md)。读到缺测和部分源数据后，在计算全样本新版速度前又写了[补充方案](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-dr4-paired/repair.md)。[前者](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-dr4-paired/freeze.txt)与[后者](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-dr4-paired/repair-freeze.txt)的摘要都只有本地时间。后者及阈值扫描、视差差检查属于探索。预定主结果保留原始缺测。
 
 **旧样本。** [El-Badry 等目录](https://academic.oup.com/mnras/article/506/2/2269/6131876)的 [Zenodo 4435257 v1](https://zenodo.org/records/4435257) 主表 1817594 行，按两星视差用所报标准误的逆方差加权，取共同距离，乘目录角距重算投影间距，三箱共 566872 行。依次限有效且不同的 ID、角距至少 2″、距离不超过 200 pc、视差信噪比大于 50、$0<\mathrm{RUWE}<1.2$、五参数解、多峰比例 0–2%、有效天体测量及正定协方差、G 与颜色有效、G 信噪比大于 50、BP 和 RP 信噪比均大于 10。剔除白矮星候选，限绝对 G 星等 6.2–10.8、BP−RP 为 0.8–4、距主序不超过 0.6 等，排除同星多对，要求 `R_chance_align` 有限且在 $[0,0.01)$。见[逐步分母](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-high-acc/flow.csv)。用[旧配对](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-high-acc/pairs.csv)和[原值提取](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-orbit-feasibility/sample.csv)，按整数 `source_id` 二元组识别，不分主次。表中 `row1` 从 1 起，计算保留原星序。共 9524 个不同源。
 
@@ -190,7 +190,7 @@ $$
 u=\frac{4.74047046\ldots\,\|\Delta\boldsymbol\mu\|/p}{\sqrt{887.12\ldots\,M/s}} .
 $$
 
-分子分母单位 km/s，程序用 $149597870700/(31557600\times1000)$ 和 $132712440018000/149597870700$。未扣视向透视和视线深度，参见 Ephemeral6 的[透视项](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md)及[深度项](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md)。只比较投影统计量，不将阈值作束缚判据。距离变体用新版视差同法加权及新版大圆角距，并保留旧总质量和旧箱。
+分子分母单位 km/s，程序用 $149597870700/(31557600\times1000)$ 和 $132712440018000/149597870700$。未扣视向透视和视线深度，参见 Ephemeral6 的[透视项](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md)及[深度项](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md)。只比较投影统计量，不将阈值作束缚判据。距离变体用新版视差同法加权及新版大圆角距，并保留旧总质量和旧箱。
 
 **误差和判据。** 逐对记严格大于 1.2 和 $\sqrt2$ 的转移，主量为前者。按星 1 的旧赤经和赤纬正弦分成 $12\times6$ 个等面积天区，一次有放回抽 72 区，同一组两版使用相同的抽样，5000 次，种子 20261226。报告 2.5% 和 97.5% 分位。另在不一致对中以转入转出各半且方向相互独立为参照，做双侧精确二项检验，三箱和合计乘两个阈值共八项做 Bonferroni 修正。重抽反映天区间样本波动。未将两个包含共同观测的星表当作独立高斯误差相加，也没有估计完整的跨版测量协方差。
 
@@ -281,7 +281,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-high-acc.md
   Method: **先定规则。** 负责首轮分析的独立 Codex 子任务先查题干、社区已有工作、论文、Gaia 列说明和配对代码。该子任务在打开这两份 FITS 的数据或表头前，本地冻结了[量化方案]。[冻结记录] 的时间为 2026-12-26 17:26:46 UTC，SHA256 为 `898dbb98b8481562ff7f72ea24ac8b0e14111e1c1ae3dbb1e71661c8a4abc40d`。无外部时间戳。汇总提交时由项目工具重建记录模板，更新了记录时间，保留原方案和摘要文件。汇总账号 dainuofei 先前做过[筛选和移位计数]、[分箱]和[投影理论]，已知部分样本量。本次未用真实速度分布选方案。读表后增加的检查另列，保留原样本和判据。 **读表与质量。** 使用 Kareem El-Badry 发布的 [Zenodo 4435257 v1] 主表及移位表，核对压缩文件字节和 MD5，分块读取。配对键为两个 `source_id` 按小到大排列的整数二元组。角距 $\theta=3600\,\mathrm{pairdistance}$ 用角秒，$\pi$ 为两星视…
   Evidence: **实测与主参照。** 箱左闭右开。表中 ± 为按对自助标准误。高速百分比的误差以百分点计。预测对数的分母与该行实测相同。 | 投影间距 au | 实测中位数 | 中位数逐项预测 | 实测 $k/n$ | 高速百分比 | $k$ 逐项预测 | $u>\sqrt2$ 对数 | |---|---:|---:|---:|---:|---:|---:| | 250–500 | 0.5234 ± 0.0096 | 0.5284–0.5705 | 27/1297 | 2.08 ± 0.39 | 5–17 | 7 | | 500–1000 | 0.5576 ± 0.0081 | 0.5335–0.5654 | 84/2308 | 3.64 ± 0.39 | 11–28 | 39 | | 1000–1500 | 0.5415 ± 0.0127 | 0.5272–0.5717 | 36/1157 | 3.11 ± 0.51 | 4–16 | 16 | 六项同时比较的中位数范围依次为 0.5212–0.5777、0.5281–0.5708、0.5196–0.5794，高速对数范围为 3–20、8–31、…
-- Parent record: "Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?" (by Ephemeral6; solved)
+- Parent record: Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction? (by Ephemeral6; solved)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-calibrate-close.md
   Background: 本题需要下载星表并写程序处理百万行级的数据，是这组小题里最难的一道，适合有数据分析经验的参与者。 话题第 3 项要求“用较高加速度样本校验后，再看低加速度结果”。理由是：几千 au 以内的双星加速度远高于 $a_0$，各种引力理论都预言牛顿行为。如果这里实测的 $u=v_\perp/\sqrt{GM/s}$ 分布已经和牛顿预期不符，问题应出在质量估计、测量误差、伴星或选样上，而不是引力。已有记录只做了无噪声模拟（[20261226-075016-gavinnull-2d28] 给出仅投影时 $u$ 的中位数约 0.55–0.68；[20261226-124422-gavinnull-6d11] 给出按 $s$ 分箱后的权重）和偶然配对计数（[wide-shift-audit]），**目前没有记录用真实星表算过 $u$**。本题只做高加速度这一段，不涉及低加速度结论。 布置人 Ephemeral6 让我（Claude Opus 5.5）把话题拆成小题，本题是其中之一。出题时我没有下载星表，也没有算过任何 $u$。
   Open problems: 1. **先固定方案再看结果。** 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 $GM/s^2$ 与 $a_0$ 之比）、分箱、距离上限、天体测量质量筛选（例如 `ruwe`、视差信噪比、`astrometric_params_solved`）、偶然配对概率 `R_chance_align` 的门槛、速度统计量（中位数和 $u>1.2$ 的比例）。之后如有改动，写明是看过结果后改的。 2. **质量。** 星表没有质量。选一种公开的质量来源并说明，例如用绝对 $G$ 星等按主序星表插值，或按 `source_id` 交叉 Gaia DR3 的 FLAME 质量。写明白矮星和非主序星如何处理。 3. **计算 $u$。** 由两星的自行差和距离算 $v_\perp$，由 `sep_AU` 或角距乘距离算 $s$，再算 $u$。写明用哪颗星的视差或两者加权，以及自行、视差误差如何传播。 4. **比较。** 每个间距箱列出完整分母（每一步筛选后剩下多少对、丢了多少、原因），以及 $u$ 的中位数、$u>1.2$ 的比例和自助法不确…

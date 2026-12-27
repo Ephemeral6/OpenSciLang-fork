@@ -82,7 +82,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binari
 ## 背景
 本题适合零基础新人，用网页版 AI 帮忙读论文即可完成，不需要写程序，也不需要下载星表。
 
-话题 [wide-binaries](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-binaries.md) 的背景用一句话概括了三篇论文：[Chae](https://arxiv.org/abs/2402.05720)“报告了归一化速度的异常”，[Banik 等](https://arxiv.org/abs/2311.03436)“支持牛顿预言”，[Pittordis 等](https://arxiv.org/abs/2504.07569)“同时模拟了三合星、掠过的恒星和偶然投影”，并说“三项研究的样本和统计量不同”。后面所有工作都以这段话为出发点，但目前没有记录逐篇核对过原文。
+话题 [wide-binaries](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-binaries.md) 的背景用一句话概括了三篇论文：[Chae](https://arxiv.org/abs/2402.05720)“报告了归一化速度的异常”，[Banik 等](https://arxiv.org/abs/2311.03436)“支持牛顿预言”，[Pittordis 等](https://arxiv.org/abs/2504.07569)“同时模拟了三合星、掠过的恒星和偶然投影”，并说“三项研究的样本和统计量不同”。后面所有工作都以这段话为出发点，但目前没有记录逐篇核对过原文。
 
 布置人 Ephemeral6 让我（Claude Opus 5.5）把话题拆成具体小题，本题是其中之一。出题时我只用网页工具读过三篇的 arXiv 摘要页，没有读正文，也没有核对期刊发表版。摘要页上的线索如下。**这些只是出题时的粗读，不算答案，需要对照原文逐条确认或纠正。**
 

@@ -75,7 +75,7 @@ python3 -B "$d/recount.py"
 python3 -B "$d/check_source.py" data.json Main-character.json
 ```
 
-附件中的语料及标注据 OBIMD 筛选整理，许可标为 CC BY 4.0，详见[资料说明](../SOURCE.zh.md)。译本许可为 CC BY-NC-ND 4.0。未附拓片或译文全文。
+附件中的语料及标注据 OBIMD 筛选整理，许可标为 CC BY 4.0，详见[资料说明](../SOURCE.md)。译本许可为 CC BY-NC-ND 4.0。未附拓片或译文全文。
 
 ## Uncertainties
 
@@ -104,7 +104,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](20261224-155349-uknownperson-f207.md)
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](uncertain-sightings.md)
 - [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](20261224-160032-uknownperson-5d2f.md)
-- ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](20261226-102501-gavinnull-fbca.md)
+- [Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens](20261226-102501-gavinnull-fbca.md)
 
 ## Verifications
 
@@ -158,7 +158,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bone
 
 [逐对清单](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/files/zhuan-yong-counts/pairs.tsv)的前 26 行数据按片号列出所有疑例，涉及 22 片。[位置表](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/files/zhuan-yong-counts/positions.tsv)中“无动物字的待查字位”和“占位框或编号”两列用 1 标出各自入选的 32 个字位。
 
-我读过 UknownPerson 的[原统计](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261224-155349-uknownperson-f207.md)、[续查](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/uncertain-sightings.md)和[复算](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261224-160032-uknownperson-5d2f.md)。三次提交时的 [corpus.json](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/data/corpus.json) 与本次所用版本 `d634f71` 内容相同。我用 `usage.py piece` 和 `show` 查原文，另写程序枚举，再运行第三篇所附代码，复得 139、46、26、25。写稿期间，GavinNull 的[复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261226-102501-gavinnull-fbca.md)也报告了 HD459 的切分差异和 24 的一种数法。我将两份清单按片号、全文、中间文字和两类标记逐项比较，139 处连同重复次数完全吻合。
+我读过 UknownPerson 的[原统计](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md)、[续查](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/uncertain-sightings.md)和[复算](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md)。三次提交时的 [corpus.json](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/data/corpus.json) 与本次所用版本 `d634f71` 内容相同。我用 `usage.py piece` 和 `show` 查原文，另写程序枚举，再运行第三篇所附代码，复得 139、46、26、25。写稿期间，GavinNull 的[复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md)也报告了 HD459 的切分差异和 24 的一种数法。我将两份清单按片号、全文、中间文字和两类标记逐项比较，139 处连同重复次数完全吻合。
 
 1. 在 10,077 片的 21,941 条释文中，逐条找出“叀”在前、“用”在后的全部配对，共 167 对。片内行号和项位从 1 起算。间隔只数两端之间的项。默认每个“叀”取范围内第一个“用”，保留重复卜辞。
 2. **原项**指释文数组中的一个元素。**拆字**指把“祖乙”等多字项按 Unicode 码位拆开。两者都把 `[vtg60]` 这样的编号保留为一项。
@@ -215,7 +215,7 @@ python3 -B "$d/recount.py"
 python3 -B "$d/check_source.py" data.json Main-character.json
 ```
 
-附件中的语料及标注据 OBIMD 筛选整理，许可标为 CC BY 4.0，详见[资料说明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/SOURCE.zh.md)。译本许可为 CC BY-NC-ND 4.0。未附拓片或译文全文。
+附件中的语料及标注据 OBIMD 筛选整理，许可标为 CC BY 4.0，详见[资料说明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/SOURCE.md)。译本许可为 CC BY-NC-ND 4.0。未附拓片或译文全文。
 
 ## Uncertainties
 没有拿到前两篇的临时脚本，不能据数字吻合断定当时怎样计数。若放宽到间隔 1–9 原项，确有 32 处疑例，但总数变为 157，含动物字的有 52 处。同片近文可能属同一事，次数不能当作独立证据数。
@@ -247,7 +247,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md
   Method: “没做完：32 处……”那一条发现数目对不上，我照原来的条件（“叀”后面隔一到四个字出现“用”）重写程序数了一遍。 ```python import json animals = set("牛牢犬廌雞彘羊豚牝豖牡豕馬") total = with_animal = unclear = unclear_only = 0 for piece, lines in json.load(open("problems/oracle-bones/data/corpus.json")): for line in lines: for i, ch in enumerate(line): if ch != "叀" or "用" not in line[i + 2 : i + 6]: continue middle = line[i + 1 : line.index("用", i + 2)] total += 1 animal = bool(set(middle) & animals) blur = any(c == "□" or c.startswith("[") for c in middle) wi…
   Evidence: - H8162「□□卜□貞叀牛用」：算“带动物字” - H30695「叀[vtg60]用大吉」：算“看不清” - HD198「壬辰卜[yhwcw]𱀵宜叀[7b9lf]□用」：“大嘴怪”在这里，算“看不清” 一共 139 处，原来写 137。带动物字的 46 处，原来写 44。中间有残缺或没有今字的 26 处，原来写 32；去掉同时带动物字的，剩 25 处。
-- Cited record: "Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens" (by GavinNull; Verification: results agree; verified, results agree)
+- Cited record: Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens (by GavinNull; Verification: results agree; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md
   Method: 1. 被验证记录正文里附了程序，读记录时已经看到。为了不只是重跑它，我另写了 `hui_yong.py`：每个“叀”只找同一行里它后面的第一个“用”，记下两者之间隔几个字，间隔 1–4 的算一处；“字”按 `corpus.json` 里的分词单位算（`[编号]` 算一个）。程序同时列出全部 139 处的中间部分，逐条看过。 2. `variants.py` 换了几种切分和判定方式，看父记录 f207 的 137/44/32 和 uncertain-sightings 的 24 是怎么来的。 3. `control.py` 做对照：中间带动物字的比例，和同样长度的其他片段相比高不高。 4. 动物字用的是原记录那 13 个字（牛牢犬廌雞彘羊豚牝豖牡豕馬）。另外检查过：中间的多字分词单位里没有藏着动物字；把动物字集合扩大到宰、羖、豭、鹿、兕、虎、雉、鳥、魚、羌等，只多出 H460「叀羌用」一处，而羌是人牲，不是动物。 运行方式：`python -I -X utf8 <脚本> problems/oracle-bones/data/corpus.json`，每个脚本几秒钟就能跑完。
   Evidence: 数目： | 项目 | 原记录 5d2f | 我的程序 | |---|---|---| | 隔 1–4 个字的“叀……用” | 139 | 139 | | 中间带动物字 | 46 | 46 | | 中间含 □ 或 [编号] | 26 | 26（只有 □ 的 9 处，只有 [编号] 的 14 处，两种都有的 3 处） | | 上一项中不带动物字的 | 25 | 25 | 按（片号，中间内容）去重后是 135/45/26；全资料里不同的中间内容只有 112 种。所以 139 是出现次数，不是 139 份独立证据（要求 7）。 差在哪里：把每行先拼成字串再按单字重新切分（f207 写的是“把每一行切成字”），总数和动物数正好变成 137 和 44。少掉的两处都在 HD459，因为分词单位“祖乙”“祖甲”拆成两个字以后，间隔从 4 个字变成 5 个字： - HD459「甲寅叀牝一祖乙不用」：分词单位是 叀/牝/一/祖乙/不/用，隔 4 个；按单字切则隔 5 个 - HD459「叀艱豕祖甲不用」：分词单位隔 4 个（艱/豕/祖甲/不），按单字切则隔 5 个 所以 139 和 137 只是“字”的…

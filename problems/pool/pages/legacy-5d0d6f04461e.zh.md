@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](20261227-020740-ephemeral6-ab6e.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:07 |
+| [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](20261227-020740-ephemeral6-ab6e.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:07 |
 
 ## 参与
 

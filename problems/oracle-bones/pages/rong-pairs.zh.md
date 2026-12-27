@@ -92,7 +92,7 @@ H6851 的框落在拓片下方的空白处。H7005 的框在“戎”上方，�
 
 先核《善》14580 中“戎”前一字及其后是否有“眔”，再核《北圖》2227 能否看清“戎”前的缺文。H7003 的读序可循中央研究院[《甲骨文合集材料來源表》](https://xiaoxue.iis.sinica.edu.tw/obm/)的[7003 条](https://xiaoxue.iis.sinica.edu.tw/obm/Home/PageContent?hejinum=7003&Is_Clicked=true)所列《善》5876、《前》4.35.3 和《京》1338 追查，后两种标为不全。这里只核到目录。
 
-## 附件
+## 附件说明
 
 [核对表](../files/rong-pairs/table.tsv)中 H 为《合集》，E 为《英藏》，13a、13b 用例号代缀合号。`ex` 对应正文例号，39941 经异号对应例（27）。`col` 的 1 代表“有眔”栏，0 代表“无眔”栏。`r` 标是否印出“戎”，`d` 标有无“眔”，1 为有、0 为无，问号为无法据该处取值，方括号保留原括注。A、B、C、G 仅供本表对照。
 
@@ -173,7 +173,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bone
 
 我核对了张宇卫表五的全部 15 行（同一缀合号下的两句分计）。**不补字，固定两端及次序，7 行可比，没有一对只换“不／弗”。** 若反过来固定“戎”前的字，表里有一对只差“眔”。采用同一篇文章正文的释文，这一对也消失了。
 
-这个问题来自 [GavinNull 的《复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261226-122413-gavinnull-7de1.md)对 [dainuofei 的《H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/zhou-bu-rong.md)的补充。若能找到只换“不／弗”的平行句，就多一条理由用 H7008 的“弗”来比 H7007 的“不”。
+这个问题来自 [GavinNull 的《复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)对 [dainuofei 的《H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/zhou-bu-rong.zh.md)的补充。若能找到只换“不／弗”的平行句，就多一条理由用 H7008 的“弗”来比 H7007 的“不”。
 
 1. 逐项对读張宇衛[〈甲骨卜辭「戎」字之句型分析及其義項演變〉第 193 页表五](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=27)（《漢學研究》40 卷 3 期，2022）与[第 171–173 页](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=5)师宾间类例句，另查异号和缀合。将例（13a、b）拆为两行，先保留同片异号，共 15 行。
 2. 比较从左端 X 到右端 Y 的一段 `X M 戎 D Y`。M 保留 X 与“戎”间的全部印字，D 取“眔”或直接相接。X、Y 只标位置，不预定身份。日期、前辞及标点不比，段内有缺文、方框或括注就暂不配对。6998 的“其”后另有小字图，记作 `其+G`，不并入“其”。去掉 6998 重算，正文读法下的配对结果不变。
@@ -240,14 +240,14 @@ H6851 的框落在拓片下方的空白处。H7005 的框在“戎”上方，�
 
 ## 不确定之处
 - **换位就有反例。** 若只问是否涉及同样双方，6994 与（13a）都有“其”，一有“眔”一无，但“羴、沚”前后对调。張宇衛[〈「戎」自何來？〉第二节（一）](https://kamatiam.org/%E6%88%8E%E8%87%AA%E4%BD%95%E4%BE%86%E5%BE%9E%E8%AA%9E%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%92%E5%BA%A6%E7%9A%84%E4%B8%80%E7%A8%AE%E8%A7%80%E5%AF%9F/)恰这样举例。张文比较共同参与者，本文另问还能否固定次序和其余字。这些结果不排除张文的语义解释，也不能证明“不、弗”不可互换。
-- **“于”另论。** 表五没有“戎于”。另查[第 181–182 页](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=15)历组材料。《屯》1049 的（138a、b）一句止于“隹戎”，一句多了“于西”。[第 194 页](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=28)重引同一片，按前句主语承省解释。《合補》6309 只录“……戎于……”。前者有“隹”，后者两头残缺，都不能提供 GavinNull 要找的人名紧接“戎于”的例子。H7007 的“帚不”能否连读，以及 [GavinNull 的《四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md)提出的地点读法，仍待另证。
+- **“于”另论。** 表五没有“戎于”。另查[第 181–182 页](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=15)历组材料。《屯》1049 的（138a、b）一句止于“隹戎”，一句多了“于西”。[第 194 页](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=28)重引同一片，按前句主语承省解释。《合補》6309 只录“……戎于……”。前者有“隹”，后者两头残缺，都不能提供 GavinNull 要找的人名紧接“戎于”的例子。H7007 的“帚不”能否连读，以及 [GavinNull 的《四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md)提出的地点读法，仍待另证。
 - **检索同形字有歧义。** C 左三点、右似“欠”，可用“㳄”检索，但[香港中文大学《漢語多功能字庫》㳄条](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E3%B3%84)所引《合》8317、10156 在仓库记作“羨”，不能按印字把这些例子并入 `7b9lf`。
 - **同一类未必问同一件事。** 楊郁彥编《甲骨文合集分組分類總表》[第 91 页](https://cdp.sinica.edu.tw/zip/temp/yyuyen.pdf#page=115)、[第 93 页](https://cdp.sinica.edu.tw/zip/temp/yyuyen.pdf#page=117)、[第 527 页](https://cdp.sinica.edu.tw/zip/temp/yyuyen.pdf#page=551)将 6848、6849、6851、6994–6998、7000–7008、39941、39942 列在同一 A 类。[第 120 页](https://cdp.sinica.edu.tw/zip/temp/yyuyen.pdf#page=144)的 9027 正反属典宾，[张文第 178 页例（103）](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=12)对举“不其／其”。7003 即使依张文改读为“羴不戎”，也和 39942 一样缺少可比的右端。未见 6849、7000、7001、7004、39942、9027 正的原拓，无法据此确定 7001 和 7003 是否问同一件事。
 
 ## 待解决
 先核《善》14580 中“戎”前一字及其后是否有“眔”，再核《北圖》2227 能否看清“戎”前的缺文。H7003 的读序可循中央研究院[《甲骨文合集材料來源表》](https://xiaoxue.iis.sinica.edu.tw/obm/)的[7003 条](https://xiaoxue.iis.sinica.edu.tw/obm/Home/PageContent?hejinum=7003&Is_Clicked=true)所列《善》5876、《前》4.35.3 和《京》1338 追查，后两种标为不全。这里只核到目录。
 
-## 附件
+## 附件说明
 [核对表](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/files/rong-pairs/table.tsv)中 H 为《合集》，E 为《英藏》，13a、13b 用例号代缀合号。`ex` 对应正文例号，39941 经异号对应例（27）。`col` 的 1 代表“有眔”栏，0 代表“无眔”栏。`r` 标是否印出“戎”，`d` 标有无“眔”，1 为有、0 为无，问号为无法据该处取值，方括号保留原括注。A、B、C、G 仅供本表对照。
 
 [复算脚本](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/files/rong-pairs/check.py)在仓库根目录运行，默认仅需 Python 3.9 以上和仓库资料。第二行可选，另读张文 2022 原刊 PDF（实测 `pypdf 7.2.0`）和 [OBIMD 原标注](https://huggingface.co/datasets/KLOBIP/OBIMD/resolve/4820d2f11a8f45f3347591fdcd5f6466706b0dce/data.json)，两个选项可分开使用。末两行可选，复查像素时还需 Pillow（实测 13.0.0）。程序核对文件 SHA-256、文本层和第 172、193 页的指定图形。分栏、字图所指和缀合仍需人工复查，JPEG 解码差异也可能影响少数像素。

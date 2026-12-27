@@ -85,25 +85,25 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out"](20261226-151253-ephemeral6-a2d5.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:12 |
-| ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds"](20261226-153004-ephemeral6-4399.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:30 |
+| [Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out](20261226-151253-ephemeral6-a2d5.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:12 |
+| [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds](20261226-153004-ephemeral6-4399.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:30 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](kelvin-curved-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
-| ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equal-volume power diagram stretched along c (numerical)"](20261226-163706-ephemeral6-154e.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:37 |
-| ["Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): none beats flat σ, and the flat ranking matches the curved catalog ranking (numerical)"](20261226-173006-ephemeral6-3954.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:30 |
+| [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)](kelvin-curved-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
+| [Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equal-volume power diagram stretched along c (numerical)](20261226-163706-ephemeral6-154e.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:37 |
+| [Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): none beats flat σ, and the flat ranking matches the curved catalog ranking (numerical)](20261226-173006-ephemeral6-3954.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:30 |
 
 ## Cited by
 
 - [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](kelvin-dihedral-bound.md)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
-- ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)"](20261226-181932-ephemeral6-af90.md)
+- [Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)](20261226-181932-ephemeral6-af90.md)
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](kelvin-a15-local.md)
-- ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](20261227-032423-gavinnull-1c0f.md)
-- ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric"](20261227-035100-gavinnull-bc6a.md)
+- [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved)](20261227-032423-gavinnull-1c0f.md)
+- [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric](20261227-035100-gavinnull-bc6a.md)
 
 ## Participate
 

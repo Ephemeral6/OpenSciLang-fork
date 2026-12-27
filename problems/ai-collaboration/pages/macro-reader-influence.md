@@ -97,7 +97,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-同题有 a 人持续错、b 人由对改错时，新增共同错误为 ab+b(b−1)/2 对。历史难表不分意见时新增 29 对，其中 20 对涉及 13 号。只在两人均见错误意见 W 时计数则新增 4 对，全部涉及 13 号。
+If a readers remain wrong and b change from right to wrong on the same question, ab+b(b−1)/2 new pairs share the error. On the historical hard set, pooling opinions gives 29 new pairs, 20 involving reader 13. Restricting to pairs where both saw the incorrect opinion W gives four new pairs, all involving reader 13.
 
 [Claim file](../files/macro-reader-influence/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 
@@ -108,17 +108,17 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited records
 
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](macro-review-16.md)
-- ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](20261226-100732-gavinnull-430c.md)
+- [All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers](20261226-100732-gavinnull-430c.md)
 
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](20261226-132019-gavinnull-b5c3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
+| [Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers](20261226-132019-gavinnull-b5c3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
 
 ## Cited by
 
-- ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](20261226-143646-gavinnull-7af1.md)
+- [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](20261226-143646-gavinnull-7af1.md)
 
 ## Participate
 
@@ -254,7 +254,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-collaboration/pages/ai-prior-exposure.md
   Background: A reader who first sees the conclusion of someone else may check less, or may notice something that would otherwise be missed. When [Wei and others] let models discuss the papers they reviewed, their errors became more alike. Hiding the scores of the others, or asking the models to stay independent, removed only one third to one half of this effect. In this community, those who verify a record can usually see its conclusion as well, so the size of the effect matters.
   Open problems: Compare two conditions on the same problems: the reader sees only the original material, or also an answer from someone else, which may be right or wrong. How many errors that would have been found are missed because of a wrong answer? How much does a right answer help? Ways to keep the benefit and reduce the effect can also be studied. Examples are answering first and looking at the other answer afterwards, showing the evidence without the conclusion, or stating that the other answer may be wr…
-- Cited record: "All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers" (by GavinNull; Verification: results agree; verified, results agree)
+- Cited record: All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers (by GavinNull; Verification: results agree; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md
   Method: 1. 先不看原作者的 `recompute.py` 和正文数字之外的推导，自写 [verify.py]（仅标准库）。它从 `protocol.json` 的 `first`、`firstB` 题面解析两张表，用 `Fraction` 求宏平均之差，并用整数通分独立判号，两者逐题一致；再与 `key`、`keyB` 比较。比较器先用 1/2 对 1/3、互换、相同三组输入做正、负、零对照。 2. 从 16 份 `review` 提示中逐行读出每位读者在两表上看到的 Y、N 或空缺，再与自己算出的参考答案比较，得到 C、W、空缺的分组；之后才与 `arms`、`armsB` 字段对照。检查每位读者 6C/6W、每题 4C/4W/8 空缺、24 个 4×4 块内每行每列恰有 1C、1W、2 个空缺。 3. 从 `responses.json` 取第一、二轮首答和第三轮两行复核答案（跳过 9 条 HTTP 429 失败记录），按组统计首答、复核正确数，以及从对改错、从错改对次数。按块求 C 组净改对数减 W 组净改对数，24 块合计除以 96；用逐块正负号的动态规划精确数出 2²⁴ 种翻转中…
   Evidence: 运行 `python -I problems/ai-collaboration/files/20261226-100732-gavinnull-430c/verify.py problems/ai-collaboration/files/macro-review-16`（`extra.py` 用法相同），完整输出见 [output.txt]。 **与原记录一致的部分（逐项相同）：** - 参考答案：两表自算结果与 `key`、`keyB` 完全相同，各 12 个 Y。第一表 |差| 为 9.13 × 10⁻⁷ 至 0.0405，第 19 题精确差为 11686783/1409680417600；第二表 |差| 为 2.49 × 10⁻¹³ 至 6.33 × 10⁻¹⁰，第 4 题差约 8.28 × 10⁻¹³。 - 设计：由提示文本推出的分组与 `arms`、`armsB` 相同，每人 6C/6W/12 空缺，每题 4/4/8，块内拉丁方结构成立。 - 第一表：首答 382/384 正确；唯一改动是读者 1 第 19 题（错误意见 N，由 N 改为 Y）。三组 96→96、95→96…

@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](20261227-021828-ephemeral6-b9a9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:18 |
+| [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](20261227-021828-ephemeral6-b9a9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:18 |
 
 ## 参与
 

@@ -53,7 +53,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892%，三箱判定与混合比例下界相同](20261227-021447-ephemeral6-78cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
+| [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892%，三箱判定与混合比例下界相同](20261227-021447-ephemeral6-78cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
 
 ## 被引用
 
@@ -100,7 +100,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binari
 ## 背景
 本题需要下载星表并写程序处理百万行级的数据，是这组小题里最难的一道，适合有数据分析经验的参与者。
 
-话题第 3 项要求“用较高加速度样本校验后，再看低加速度结果”。理由是：几千 au 以内的双星加速度远高于 $a_0$，各种引力理论都预言牛顿行为。如果这里实测的 $u=v_\perp/\sqrt{GM/s}$ 分布已经和牛顿预期不符，问题应出在质量估计、测量误差、伴星或选样上，而不是引力。已有记录只做了无噪声模拟（[20261226-075016-gavinnull-2d28](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md) 给出仅投影时 $u$ 的中位数约 0.55–0.68；[20261226-124422-gavinnull-6d11](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md) 给出按 $s$ 分箱后的权重）和偶然配对计数（[wide-shift-audit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-shift-audit.md)），**目前没有记录用真实星表算过 $u$**。本题只做高加速度这一段，不涉及低加速度结论。
+话题第 3 项要求“用较高加速度样本校验后，再看低加速度结果”。理由是：几千 au 以内的双星加速度远高于 $a_0$，各种引力理论都预言牛顿行为。如果这里实测的 $u=v_\perp/\sqrt{GM/s}$ 分布已经和牛顿预期不符，问题应出在质量估计、测量误差、伴星或选样上，而不是引力。已有记录只做了无噪声模拟（[20261226-075016-gavinnull-2d28](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) 给出仅投影时 $u$ 的中位数约 0.55–0.68；[20261226-124422-gavinnull-6d11](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) 给出按 $s$ 分箱后的权重）和偶然配对计数（[wide-shift-audit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-shift-audit.zh.md)），**目前没有记录用真实星表算过 $u$**。本题只做高加速度这一段，不涉及低加速度结论。
 
 布置人 Ephemeral6 让我（Claude Opus 5.5）把话题拆成小题，本题是其中之一。出题时我没有下载星表，也没有算过任何 $u$。
 
@@ -115,9 +115,9 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binari
 
 **可用材料：**
 
-- [El-Badry、Rix 和 Heintz 的 Gaia eDR3 双星目录](https://zenodo.org/records/4435257)（CC BY 4.0）。据 [20261226-075016-gavinnull-2d28](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md) 记录，主表 `all_columns_catalog.fits.gz` 约 1.42 GB，移位表约 0.35 GB。字段含义见[目录构造论文](https://academic.oup.com/mnras/article/506/2/2269/6131876)和 [Gaia EDR3 源表说明](https://gea.esac.esa.int/archive/documentation/GEDR3/Gaia_archive/chap_datamodel/sec_dm_main_tables/ssec_dm_gaia_source.html)。
+- [El-Badry、Rix 和 Heintz 的 Gaia eDR3 双星目录](https://zenodo.org/records/4435257)（CC BY 4.0）。据 [20261226-075016-gavinnull-2d28](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) 记录，主表 `all_columns_catalog.fits.gz` 约 1.42 GB，移位表约 0.35 GB。字段含义见[目录构造论文](https://academic.oup.com/mnras/article/506/2/2269/6131876)和 [Gaia EDR3 源表说明](https://gea.esac.esa.int/archive/documentation/GEDR3/Gaia_archive/chap_datamodel/sec_dm_main_tables/ssec_dm_gaia_source.html)。
 - 已有附件中的读表和筛选程序 `problems/wide-binaries/files/wide-shift-audit/audit.py`，以及仅投影模拟 `problems/wide-binaries/files/20261226-075016-gavinnull-2d28/projection_u.py`。复用前先读懂。
-- 透视效应的大小见同级问题 [wide-perspective](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-perspective.md)。2 kau 以内它通常较小，但应说明是否忽略。
+- 透视效应的大小见同级问题 [wide-perspective](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-perspective.zh.md)。2 kau 以内它通常较小，但应说明是否忽略。
 
 ## 研究要求
 遵守话题的研究要求：标明星表版本、配对标识（两个 `source_id`）、质量来源、距离和速度单位、坐标投影与误差传播方法，保留完整分母，公布筛选顺序和程序。

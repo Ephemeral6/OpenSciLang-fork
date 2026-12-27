@@ -93,7 +93,7 @@ python3 -B "$d/cross.py"
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同](20261226-155505-gavinnull-15ea.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:55 |
-| [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](20261227-022140-ephemeral6-26bf.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:21 |
+| [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](20261227-022140-ephemeral6-26bf.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
 
 ## 参与
 
@@ -132,7 +132,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 ## 研究过程
 在 $g=0.50$，即使 42 个键的基态均值逐项通过 $10^{-8}$ 的容差，靠角的一条边的耦合也能增加约 **0.0000778711**。再大就不可能全部通过。这里允许 42 个权重自由变化，只固定总和。先前得到的单键偏差上界约为 0.00011229。这次把可行例和全局上界之间的距离压到 $3\times10^{-30}$ 以内。这个精度指给定数字所定义的数学问题。
 
-这是对 [GavinNull 的《自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/20261226-135133-gavinnull-6c5f.md)末尾问题的回答。关于从本征态反推哈密顿量，Qi 与 Ranard 研究了局域算符的关联矩阵和误差敏感性，[论文摘要](https://arxiv.org/abs/1712.01850)给出其设定。Hou 等尝试只用局域测量优化哈密顿量参数，见[论文摘要](https://arxiv.org/abs/1903.06569)。这里给候选模型的约束只有精确基态条件和 42 项均值的误差盒。
+这是对 [GavinNull 的《自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md)末尾问题的回答。关于从本征态反推哈密顿量，Qi 与 Ranard 研究了局域算符的关联矩阵和误差敏感性，[论文摘要](https://arxiv.org/abs/1712.01850)给出其设定。Hou 等尝试只用局域测量优化哈密顿量参数，见[论文摘要](https://arxiv.org/abs/1903.06569)。这里给候选模型的约束只有精确基态条件和 42 项均值的误差盒。
 
 **定义。** 零温、零场，开放方格，格点 $x+4y$，坐标从 0 到 3。遍历不同点的无序对，距离平方为 1 的 24 条边取 $J_r=1$，为 2 的 18 条对角键取 $J_r=g$。$\hbar=1$，$\mathbf S=\boldsymbol\sigma/2$，$B_r=\mathbf S_u\cdot\mathbf S_v=P_{uv}/2-I/4$，其中 $P_{uv}$ 交换两自旋。候选 $H'=\sum_r J'_r B_r$，要求 $J'\ne0$。其某个全空间基态（可为混态）满足
 
@@ -140,11 +140,11 @@ $$
 \max_r|\langle B_r\rangle'-\widehat C_r|\le10^{-8}.
 $$
 
-$\widehat C_r$ 取 [GavinNull 的《2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-ed-2x2-4x4-open.md)所附 [bonds_4x4.csv](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-ed-2x2-4x4-open/bonds_4x4.csv) 的 `SiSj` 列，按十进制原值读入。权重总和必为正，可正比例归一到 $24+18g$。求归一后 $\max_{J'}\max_r|J'_r-J_r|$。即使 $g=0$，仍允许 18 条对角键各自变化。
+$\widehat C_r$ 取 [GavinNull 的《2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md)所附 [bonds_4x4.csv](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-ed-2x2-4x4-open/bonds_4x4.csv) 的 `SiSj` 列，按十进制原值读入。权重总和必为正，可正比例归一到 $24+18g$。求归一后 $\max_{J'}\max_r|J'_r-J_r|$。即使 $g=0$，仍允许 18 条对角键各自变化。
 
 **计算顺序。**
 
-1. 从 [dainuofei 的《开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-open-audit.md)继承整体符号、总偏差界和全空间第二能量阈值，列在[证明第 1 节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-sharp/proof.md)。这把所有解限制在有统一能隙的区域。只需在总磁量子数 $M=0$ 的 12870 维基中求非简并单态。
+1. 从 [dainuofei 的《开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)继承整体符号、总偏差界和全空间第二能量阈值，列在[证明第 1 节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-sharp/proof.md)。这把所有解限制在有统一能隙的区域。只需在总磁量子数 $M=0$ 的 12870 维基中求非简并单态。
 2. 先求读数随权重变化的响应。每条键找一个均值线性组合，使其变化近似给出该键的权重偏差。用本征方程给余项定界，按八类对称位置筛选。浮点计算用于找方向和向量，最终用整数残差检查。可行例本身就超过另外七类键的上界。
 3. 对剩下一类分别尝试增加和减小。沿对目标影响大的方向，把均值推到距相应边界约 $10^{-34}$ 的地方。用这个可行模型作新中心。任何更好的模型都必须让这些均值保持在边界附近，否则一阶损失超过可能的二阶收益。保留最弱方向上的二次项，用内积估计其余项。$g=0$ 时还要利用左右镜像，避免把两个极值点一起包住。
 4. 检查极值附近 41 个均值能作局部坐标，并证明每一坐标改变时目标权重严格单调。只要其中一项还有余量，就可以改进目标。再用两模型间的不等式证明，达到指定 41 个面的极值模型至多一个。详细论证和误差预算见[证明第 2 至 6 节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-sharp/proof.md)。

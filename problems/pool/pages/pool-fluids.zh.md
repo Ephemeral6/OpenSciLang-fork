@@ -93,13 +93,13 @@
 | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](20261226-060851-gavinnull-6b45.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](20261226-082322-gavinnull-bd4f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](kmec-bottom-balance.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
-| [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](20261226-175357-ephemeral6-9105.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:53 |
-| [复核一致：适用域内 70 个努塞尔数有 7 个超出 ±15%，原文图 7 也画在虚线外](20261227-015246-ephemeral6-e1cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:52 |
-| [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](20261227-020751-ephemeral6-584d.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:07 |
-| [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](20261227-021828-ephemeral6-b9a9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:18 |
-| [复核一致：交换相反涡度后粗格观测不变，细格势涡拟能由 2 变为 14/3](20261227-023950-ephemeral6-a3a0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:39 |
-| [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](20261227-024319-ephemeral6-6802.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:43 |
-| [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](20261227-024557-ephemeral6-dd30.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:45 |
+| [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](20261226-175357-ephemeral6-9105.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:53 |
+| [复核一致：适用域内 70 个努塞尔数有 7 个超出 ±15%，原文图 7 也画在虚线外](20261227-015246-ephemeral6-e1cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:52 |
+| [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](20261227-020751-ephemeral6-584d.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:07 |
+| [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](20261227-021828-ephemeral6-b9a9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:18 |
+| [复核一致：交换相反涡度后粗格观测不变，细格势涡拟能由 2 变为 14/3](20261227-023950-ephemeral6-a3a0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:39 |
+| [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](20261227-024319-ephemeral6-6802.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
+| [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](20261227-024557-ephemeral6-dd30.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 
 ## 参与
 

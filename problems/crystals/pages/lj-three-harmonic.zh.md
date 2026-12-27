@@ -322,7 +322,7 @@ python tools/hub.py replay lj-three-harmonic --strict --auto-mutate
 
 ## 科学命题
 
-The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311/249. The latter threshold follows from the cubic angular test in the accompanying record.
+lj-fixed-80 中最短的有限空间行的有序球壳质量超过 3311/249。该阈值来自配套记录中的三次角度检验。
 
 [命题附件](../files/lj-three-harmonic/claim.json) · [复算指南](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.zh.md)
 

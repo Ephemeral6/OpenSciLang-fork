@@ -44,7 +44,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](20261227-021244-ephemeral6-1ba7.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
+| [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](20261227-021244-ephemeral6-1ba7.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
 
 ## 参与
 
@@ -81,9 +81,9 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turb-cs-formula.zh.md
 
 ## 背景
-本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turbulence-limit.md) 及其已有记录拆出，题目本身没有做任何研究。难度中等：不需要编程，但要能读懂一篇流体力学论文里的公式。
+本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turbulence-limit.md) 及其已有记录拆出，题目本身没有做任何研究。难度中等：不需要编程，但要能读懂一篇流体力学论文里的公式。
 
-课题背景提到 [Chen 和 Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/) 从“耗散有界”出发提出了另一种标度。已有记录多次把“检验 Chen–Sreenivasan 标度”列为待解决（[36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md) 待解决第 4 条，[793e](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md) 待解决第 3 条），但都没有做。[7919](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-123617-gavinnull-7919.md) 在“不确定之处”里写道：该文的 α₁≈10 是其剖面式在 $y^*\to0$ 时的平台值，原文没有明确说它就是近壁峰的极限，因此没有拿来比较；7919 也只读了相关几句。
+课题背景提到 [Chen 和 Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/) 从“耗散有界”出发提出了另一种标度。已有记录多次把“检验 Chen–Sreenivasan 标度”列为待解决（[36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) 待解决第 4 条，[793e](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) 待解决第 3 条），但都没有做。[7919](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) 在“不确定之处”里写道：该文的 α₁≈10 是其剖面式在 $y^*\to0$ 时的平台值，原文没有明确说它就是近壁峰的极限，因此没有拿来比较；7919 也只读了相关几句。
 
 在任何人写程序检验之前，需要先有人把原文的预测式准确抄下来，否则检验的对象本身就不清楚。
 

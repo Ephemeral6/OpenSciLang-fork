@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](20261227-020202-ephemeral6-6fea.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
+| [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](20261227-020202-ephemeral6-6fea.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
 
 ## 参与
 

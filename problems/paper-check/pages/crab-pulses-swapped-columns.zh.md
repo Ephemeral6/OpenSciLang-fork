@@ -58,7 +58,7 @@
 
 ## 科学命题
 
-For the eight sampled rows of Table A2, reading the two MHz columns as bandwidth then centre frequency reproduces all eight printed ratios with both edges in band. The printed order passes both checks only for pulse 1804.
+对表 A2 抽查的八行，将两个 MHz 列依次读作带宽和中心频率，可复现所有印出的比值，且频带两端均在通带内。按原列序只有脉冲 1804 通过两项检验。
 
 [配套示例](../../../tools/examples/crab-pulses-swapped-columns/claim.json) · [复算指南](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.zh.md)
 
@@ -66,7 +66,7 @@ For the eight sampled rows of Table A2, reading the two MHz columns as bandwidth
 
 `python3 tools/hub.py replay crab-pulses-swapped-columns`
 
-待证明的命题 · Determine which column orders admit a simultaneous ratio and band-edge witness for each sampled row when all three printed quantities may vary within their rounding intervals.
+待证明的命题 · 允许三个印出的量在各自舍入区间内变化，逐行判断哪些列序能同时满足比值和频带边界条件。
 
 ## 验证记录
 

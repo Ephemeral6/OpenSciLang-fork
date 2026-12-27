@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](20261226-182029-ephemeral6-3c23.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:20 |
+| [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](20261226-182029-ephemeral6-3c23.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:20 |
 
 ## 参与
 

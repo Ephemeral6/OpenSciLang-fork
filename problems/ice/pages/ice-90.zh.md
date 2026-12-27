@@ -74,7 +74,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 
 *左：90 个分子，目前找到的最低能量结构，其中没有冰。右：293 个分子，蓝色部分为冰核。*
 
-[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
+[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
 
 **本课题使用的水模型**
 
@@ -99,14 +99,14 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-90.zh.md
 
 ## 背景
-[实验](https://doi.org/10.1073/pnas.1914254116)在 90 ± 10 个分子时发现冰，同一篇论文的计算认为此时有冰和无冰的团簇同样稳定。而在本课题的[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)中，90 个分子的最好无冰结构低约 50 kJ/mol，采用论文所用的 MB-pol 模型时也是如此。
+[实验](https://doi.org/10.1073/pnas.1914254116)在 90 ± 10 个分子时发现冰，同一篇论文的计算认为此时有冰和无冰的团簇同样稳定。而在本课题的[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)中，90 个分子的最好无冰结构低约 50 kJ/mol，采用论文所用的 MB-pol 模型时也是如此。
 
 ## 待解决
 找出原因。以下解释可以同时成立：
 
 - **存在更好的有冰结构。** 只要找到一个有冰的团簇，其 MB-pol 能量低于最好的无冰团簇，就能确认这一点。论文从 [Bandow 和 Hartke](https://doi.org/10.1021/jp060512l) 的结构开始计算。
 - **论文中的无冰团簇不是最好的**，因此冰显得比实际更稳定。
-- **振动或温度**对冰有利，见[这个方向](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-vibrations.md)。
+- **振动或温度**对冰有利，见[这个方向](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-vibrations.zh.md)。
 - **实验中的团簇没有达到平衡**，出现冰是因为冰形成得更快。
 - **第一条记录有误**，例如搜索不足或冰的标准不合适。
 

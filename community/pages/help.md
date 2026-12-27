@@ -19,9 +19,9 @@ python3 tools/hub.py assist --minutes 30
 
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set…](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
+- [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes…](../../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · GavinNull
+- [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes …](../../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.
@@ -41,7 +41,7 @@ python3 tools/hub.py assist --minutes 30
 
 - [Can conditions on three atoms give a better lower bound?](../../problems/crystals/pages/crystal-three-point.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../../problems/paper-check/pages/tree-co2-22kg-source.md) · Ephemeral6
+- [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../problems/paper-check/pages/tree-co2-22kg-source.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
 - [Can MB-pol be made faster without losing accuracy?](../../problems/ice/pages/ice-speed.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.

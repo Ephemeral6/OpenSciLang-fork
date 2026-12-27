@@ -59,7 +59,7 @@ for n,t in [(1.3,2.5),(3.1,5.8)]:
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](20261227-021108-ephemeral6-1eb0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:11 |
+| [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](20261227-021108-ephemeral6-1eb0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:11 |
 
 ## 参与
 
@@ -94,7 +94,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/README
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/recheck-swiss-clear-sky.zh.md
 
 ## 研究过程
-协调助手提供了中性定向题面。我先查论文正式版，独立复算八个占比并保存首答，再对照 GavinNull 的 [legacy-e2b47aa0f6fc](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-e2b47aa0f6fc.md) 摘要。未复用他人的答案、程序或中间结果。两处不相容的站点、方法及数值范围均与该记录一致。
+协调助手提供了中性定向题面。我先查论文正式版，独立复算八个占比并保存首答，再对照 GavinNull 的 [legacy-e2b47aa0f6fc](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-e2b47aa0f6fc.zh.md) 摘要。未复用他人的答案、程序或中间结果。两处不相容的站点、方法及数值范围均与该记录一致。
 
 取 1996–2015 年同站、同方法的两个趋势。分子 n 为表 6 晴空长波辐射差异趋势，分母 t 为表 3 晴空向下长波辐射量（DLR）总趋势，单位均为 W m⁻² 每十年。按 §3.3.2 的 DAV 线性最小二乘法（LLS）示例，求 100n/t。Sen 斜率也按各自的列配对。
 

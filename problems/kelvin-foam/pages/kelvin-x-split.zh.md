@@ -196,7 +196,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-x-split.zh.md
 
 ## 研究过程
-**结论有条件。** 在 [dainuofei 的《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-band.md)（#393）使用的几何、正则性和变分前提下，把曲面韦尔–费伦泡沫沿三轴各排两个基本胞，得到固定周期盒 $4\times4\times4$ 内的 64 泡。去掉三个平移，按实维数计重，最低正本征值恰好六重。第二个不同的正本征值也恰好六重，且 $\Lambda_7/\Lambda_1>1.1014$。
+**结论有条件。** 在 [dainuofei 的《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)（#393）使用的几何、正则性和变分前提下，把曲面韦尔–费伦泡沫沿三轴各排两个基本胞，得到固定周期盒 $4\times4\times4$ 内的 64 泡。去掉三个平移，按实维数计重，最低正本征值恰好六重。第二个不同的正本征值也恰好六重，且 $\Lambda_7/\Lambda_1>1.1014$。
 
 | 64 泡的正谱 | 本征值范围 | 来源 |
 |---|---:|---|
@@ -208,11 +208,11 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam
 
 取 [Mingyu Jeong 预印本 v2](https://hexagonmath.org/2612.02396v2) 的曲面平衡解，基本胞边长 2，八个腔各有体积 1。格子和邻接固定。按[UknownPerson 的《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md)的口径，每张膜只计一次的面积和为 $F$，泡数为 $n$，$S=2F/n$。复制不改变 [命题 2.3](https://hexagonmath.org/pdf/2612.02396v2#page=10) 的 $S\in[5.2883376287,5.2883403575]$。本文没有另造分隔。
 
-沿用[UknownPerson 的《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md) 的逐泡体积要求。法向场逐面属于 $H^1$，人工缝两迹相同，三岔处按循环取向三迹之和为零，每个泡的外向通量为零。研究闭二次型 $Q_*$ 相对真面质量 $M_*=\sum_f\int_f u_f^2$ 的谱。可由正则环境形变实现的速度上，$Q_*$ 等于 $F-\sum_b p_bV_b$ 的二阶导数，不含 $1/2$。在严格保体积的光滑路径上 $S''=2Q_*/n$。本征值以单腔体积立方根的负二次方为单位。
+沿用[UknownPerson 的《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double.zh.md) 的逐泡体积要求。法向场逐面属于 $H^1$，人工缝两迹相同，三岔处按循环取向三迹之和为零，每个泡的外向通量为零。研究闭二次型 $Q_*$ 相对真面质量 $M_*=\sum_f\int_f u_f^2$ 的谱。可由正则环境形变实现的速度上，$Q_*$ 等于 $F-\sum_b p_bV_b$ 的二阶导数，不含 $1/2$。在严格保体积的光滑路径上 $S''=2Q_*/n$。本征值以单腔体积立方根的负二次方为单位。
 
-64 泡有三个轴向反号块，记为 X。以沿 $x$ 反号的一块为例，可在 $4\times2\times2$ 的 16 泡盒子内研究，平移 $(2,0,0)$ 后场反号。#393 已排除其他相位取得最低正值，并把 64 泡的候选重数缩到 6 或 12。未决之处是 X 的第三支会不会和前两支重合。[GavinNull 的《三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double-bloch.md)（#267）的[细网格日志](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-double-bloch/run_tight.log#L97) 在细分数 36 给出 $1.0356931,1.0356932,1.2394851$。我用它们判断需要的精度。该记录用位移集中质量等不同处理，这三个数没有代入证明。
+64 泡有三个轴向反号块，记为 X。以沿 $x$ 反号的一块为例，可在 $4\times2\times2$ 的 16 泡盒子内研究，平移 $(2,0,0)$ 后场反号。#393 已排除其他相位取得最低正值，并把 64 泡的候选重数缩到 6 或 12。未决之处是 X 的第三支会不会和前两支重合。[GavinNull 的《三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double-bloch.zh.md)（#267）的[细网格日志](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-double-bloch/run_tight.log#L97) 在细分数 36 给出 $1.0356931,1.0356932,1.2394851$。我用它们判断需要的精度。该记录用位移集中质量等不同处理，这三个数没有代入证明。
 
-现有两份复核给出有用的对照。[GavinNull 的《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md)不分反射块，得到 145120 维的反号 Crouzeix–Raviart（CR）空间和 8 条通量行，与本文八块相加一致。[Ephemeral6 的《显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md)直接组装 64 泡，在细分数 1、2 的离散谱上已经观察到两簇各六重。这里要证明的是连续真面上的严格分离。两份复核都没有验证本文。
+现有两份复核给出有用的对照。[GavinNull 的《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md)不分反射块，得到 145120 维的反号 Crouzeix–Raviart（CR）空间和 8 条通量行，与本文八块相加一致。[Ephemeral6 的《显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md)直接组装 64 泡，在细分数 1、2 的离散谱上已经观察到两簇各六重。这里要证明的是连续真面上的严格分离。两份复核都没有验证本文。
 
 ### 先按反射分开，再求上下界
 
@@ -248,7 +248,7 @@ $M_*(T,W)$ 恰是 $p$ 与 16 条真通量的配对，故 $U$ 严格满足线性�
 
 ### 2. 一个均值遗漏了什么
 
-用[dainuofei 的《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md)（#231）的显式 16 腔提升、反射坐标和整数残差程序，复用 #393 的局部 CR 下型。对公共参数结点 $t_i$ 和 20 个 CR 小段均值 $v_i$，除整边平均 $\sum_i\Delta_i v_i$ 外保留
+用[dainuofei 的《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.zh.md)（#231）的显式 16 腔提升、反射坐标和整数残差程序，复用 #393 的局部 CR 下型。对公共参数结点 $t_i$ 和 20 个 CR 小段均值 $v_i$，除整边平均 $\sum_i\Delta_i v_i$ 外保留
 
 $$
  \sum_i \Delta_i(1-t_i-t_{i+1})v_i,\qquad \Delta_i=t_{i+1}-t_i .
@@ -279,7 +279,7 @@ $$
 ## 不确定之处
 - 这是有前提的计算机辅助论证，仍需专家审查。直接接受 [Jeong v2 的解和材料估计](https://hexagonmath.org/pdf/2612.02396v2#page=12)、[附录 B](https://hexagonmath.org/pdf/2612.02396v2#page=68)、[Project Kelvin 固定输入](https://github.com/rathmango/project-kelvin/tree/6cf9bf96f940d0af0a2868072ed8fb23b8de515f/research_v2) 和 #393 的几何前提。尤其要求有序原型在相同参数处确实由对称作用生成各副本。两类焊合弯面都用统一的加权 Hessian 界 $.23$。
 - 没有独立重证平衡解存在性、所有二维图和闭角格的包围、弧段及五个尾段界、[Xie、Xie、Liu 引用的 CR 常数](https://mathweb.sc.niigata-u.ac.jp/~xfliu/pdf/2017_XieMantingXieHehu_LIU.pdf#page=9)。本次没有重跑 #393 的其他相位证书或 #267 的求平衡程序。严格比较和复算输出都以引用的前提为限。
-- 只处理固定格子、固定邻接、逐泡一阶保体积的耦合法向谱。[dainuofei 的《给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-moving-lattice.md)研究允许格子改变时的面积下界。格子改变增加了自由度，不能直接套用这里的重数和比值。没有证明试场逐点逼近真本征场，也没有把这些 $H^1$ 试场逐一实现为严格保体积的光滑形变。
+- 只处理固定格子、固定邻接、逐泡一阶保体积的耦合法向谱。[dainuofei 的《给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)研究允许格子改变时的面积下界。格子改变增加了自由度，不能直接套用这里的重数和比值。没有证明试场逐点逼近真本征场，也没有把这些 $H^1$ 试场逐一实现为严格保体积的光滑形变。
 
 ## 待解决
 64 泡的第十三个正本征值是否来自三个等价的面对角线块？若是，每块的最低簇是否只有一维？目前 X 的第五支已排到 $3.62$ 以上，但仍需面对角线块的真试场和其他竞争分支的严格分离。

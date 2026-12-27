@@ -49,7 +49,7 @@
 
 ## 科学命题
 
-The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal places. The text after Eq. (12) reports 0.97.
+图 9 的计数给出的真实技巧统计量（TSS）保留两位小数为 0.98。式（12）后的正文报告为 0.97。
 
 [配套示例](../../../tools/examples/transit-figure-9/claim.json) · [复算指南](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.zh.md)
 
@@ -57,7 +57,7 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 
 `python3 tools/hub.py replay transit-figure-9`
 
-待证明的命题 · Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.
+待证明的命题 · 判断图 9 的精确 TSS 是否落在 0.97 的两个显示区间中的任意一个内。
 
 复用此方法的记录
 

@@ -228,11 +228,11 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binari
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-rv-epochs.zh.md
 
 ## 研究过程
-**来由与取样。** 接续 dainuofei 的[《给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-rv-bounds.md)。该文检验所给速度区间与瞬时牛顿二体负能量能否并存。本次进一步问，哪些速度能代表外轨道运动。沿用以下记录的样本和约定。
+**来由与取样。** 接续 dainuofei 的[《给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-rv-bounds.zh.md)。该文检验所给速度区间与瞬时牛顿二体负能量能否并存。本次进一步问，哪些速度能代表外轨道运动。沿用以下记录的样本和约定。
 
-- UknownPerson [《引力极弱的地方，牛顿引力定律还成立吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-binaries.md) 与 Ephemeral6 [《数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-calibrate-close.md)给出课题与高加速度对照的范围。
-- dainuofei [《Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-high-acc.md)给出 4762 对样本 P。行号从 [El-Badry、Rix 与 Heintz 目录 v1](https://zenodo.org/records/4435257) 主表第一行数据起算，星序固定。
-- dainuofei [《让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-orbit-feasibility.md)给出 EDR3 逐星输入，[《Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-dr4-paired.md)给出跨版匹配办法。
+- UknownPerson [《引力极弱的地方，牛顿引力定律还成立吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-binaries.md) 与 Ephemeral6 [《数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-calibrate-close.zh.md)给出课题与高加速度对照的范围。
+- dainuofei [《Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-high-acc.zh.md)给出 4762 对样本 P。行号从 [El-Badry、Rix 与 Heintz 目录 v1](https://zenodo.org/records/4435257) 主表第一行数据起算，星序固定。
+- dainuofei [《让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)给出 EDR3 逐星输入，[《Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-dr4-paired.zh.md)给出跨版匹配办法。
 
 在 DR4 主表两侧都有可用速度的 2807 对中，2257 对也有 DR3 双测。用星 2 减星 1，比较 DR3 与 DR4 **单星归算**的差值 $c_3,c_4$。各版半宽 $H=k(\sigma_1+\sigma_2)+2b$，主取 $k=3,\ b=0.5$ km/s。即使每版各有任意的配对共同零点，若 $|c_3-c_4|>H_3+H_4+J$，两差值仍不能相容。$J$ 是下述六年运动余量。这一步只比较两版差值，不要求重新求解整套能量条件。
 

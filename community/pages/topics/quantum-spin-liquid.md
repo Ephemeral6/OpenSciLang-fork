@@ -9,13 +9,13 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
-- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · in progress
-- ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
+- [Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · in progress
+- [Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
 
 ## Recent records
 
-- ["Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on 16-, 18- and 20-site tori, and the hold-out test, all agree"](../../../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.md) · Verification: results agree; not verified by others
+- [Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on 16-, 18- and 20-site tori, and the hold-out test, all agree](../../../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.md) · Verification: results agree; not verified by others
 - [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the der…](../../../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.md) · Verification: results agree; not verified by others
-- ["Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and …](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) · not verified by others
-- ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated"](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) · verified, results agree
-- ["On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site di…](../../../problems/quantum-spin-liquid/pages/qsl-torus-4x6.md) · not verified by others
+- [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0…](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) · not verified by others
+- [On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) · verified, results agree
+- [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site dir…](../../../problems/quantum-spin-liquid/pages/qsl-torus-4x6.md) · not verified by others

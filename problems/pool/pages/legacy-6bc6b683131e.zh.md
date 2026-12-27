@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](20261226-180043-ephemeral6-688a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:00 |
+| [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](20261226-180043-ephemeral6-688a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:00 |
 
 ## 参与
 

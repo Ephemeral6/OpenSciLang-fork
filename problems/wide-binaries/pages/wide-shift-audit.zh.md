@@ -177,7 +177,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binari
 ## 研究过程
 **同一项筛选，合计和分箱可以给出相反的印象。** 在 Gaia eDR3 宽双星候选中，先要求两颗星的视差和天体测量拟合质量都过关，再限用五参数解。移位对照表行数除以主表行数，从 1.885% 升到 2.287%。但在十个投影间距箱中的八个，这个比值下降。如果保留筛选前各箱在主表中的占比，筛选后的合计只有 1.724%。小间距箱的候选被大量筛去，改变了合计时的权重。
 
-这项工作接续 [UknownPerson 课题的第 2 问](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-binaries.md)和 [GavinNull 在投影核对后列出的偶然配对问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md)。取 El-Badry、Rix 和 Heintz 的 [Wide binaries from Gaia eDR3，Zenodo 4435257](https://zenodo.org/records/4435257)，从两个压缩 FITS 独立计数。未使用既有投影模拟的数值，也未拟合速度或引力模型。
+这项工作接续 [UknownPerson 课题的第 2 问](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-binaries.md)和 [GavinNull 在投影核对后列出的偶然配对问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md)。取 El-Badry、Rix 和 Heintz 的 [Wide binaries from Gaia eDR3，Zenodo 4435257](https://zenodo.org/records/4435257)，从两个压缩 FITS 独立计数。未使用既有投影模拟的数值，也未拟合速度或引力模型。
 
 **先定比较口径。** 在计算行统计前已读目录说明、表头、作者配对程序和[论文第 2、3 节及图 3–4](https://academic.oup.com/mnras/article/506/2/2269/6131876)。先在本地写下以下分箱、累计筛选、主要样本 Q、大间距尺度检查和天区留一检查。没有公开预注册。天极移位规则、微小的单位系数及合计比的分解都是查看数据后追加的检验。
 

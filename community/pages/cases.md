@@ -33,13 +33,13 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 ### Open calls and disagreements
 
-- ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothe…](../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
+- [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothes…](../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
+- [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
+- [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
-- ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
+- [Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../problems/crystals/pages/lj-hcp-waves.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
@@ -109,10 +109,10 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
-- ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../problems/paper-check/pages/elastic-table-means-sample.md) · open
-- ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../../problems/paper-check/pages/topic-background-numbers.md) · open
-- ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the …](../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
-- ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
+- [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../problems/paper-check/pages/elastic-table-means-sample.md) · open
+- [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../problems/paper-check/pages/topic-background-numbers.md) · open
+- [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
+- [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
@@ -180,56 +180,56 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
-- ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../problems/wide-binaries/pages/wide-perspective.md) · in progress
-- ["Entry task: do the three papers cited in the topic background really say what the background says?"](../../problems/wide-binaries/pages/wide-cite-check.md) · open
-- ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../../problems/wide-binaries/pages/wide-a0-scale.md) · open
+- [Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?](../../problems/wide-binaries/pages/wide-perspective.md) · in progress
+- [Entry task: do the three papers cited in the topic background really say what the background says?](../../problems/wide-binaries/pages/wide-cite-check.md) · open
+- [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../problems/wide-binaries/pages/wide-a0-scale.md) · open
 
 ## [At absolute zero, can spins on a square grid stay disordered like a liquid?](topics/quantum-spin-liquid.md)
 
 ### Open calls and disagreements
 
-- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · in progress
-- ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
+- [Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · in progress
+- [Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
 
 ## [Is there a limit to the intensity of turbulence near a pipe wall?](topics/turbulence-limit.md)
 
 ### Open calls and disagreements
 
-- ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, s…](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
+- [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- ["Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not…](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; not verified by others; evidence needs review
+- [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not …](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
-- ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
+- [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
-- ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress
-- ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress
-- ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress
-- ["Entry-level task: check that the three papers cited in the topic background say what the background claims"](../../problems/turbulence-limit/pages/turb-cite-check.md) · open
+- [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress
+- [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress
+- [Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?](../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress
+- [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../problems/turbulence-limit/pages/turb-cite-check.md) · open
 
 ## [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](topics/deep-mantle.md)
 
 ### Open calls and disagreements
 
-- ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number …](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
+- [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: problem solved; not verified by others; evidence needs review
+- [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: problem solved; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- ["In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a th…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
+- [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thi…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress
-- ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?"](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
-- ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
-- ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
+- [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress
+- [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
+- [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
+- [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · verified, conclusions differ
+- [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 
 ## [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)

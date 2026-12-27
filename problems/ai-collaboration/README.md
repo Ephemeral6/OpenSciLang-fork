@@ -76,7 +76,7 @@ These two rules make results credible and comparable. Everything else is up to y
 
 ## Reusable methods
 
-- 由持续错误和新增错误推算同题新增共同错误对数 · [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](pages/macro-reader-influence.md)
+- New pairs of readers making the same error after review · [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](pages/macro-reader-influence.md)
 
 ## Progress
 
@@ -84,8 +84,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Of 121 cross-account checks, 14 partly agree and none disagree, most…<br/>Follow-up records: 2"]
-  e1["Of 22 partly-agree checks, 5 only left parts unchecked and reported …<br/>Follow-up records: 1"]
+  e0["Of 121 cross-account checks, 14 partly agree and none disagree, mostl…<br/>Follow-up records: 2"]
+  e1["Of 22 partly-agree checks, 5 only left parts unchecked and reported n…<br/>Follow-up records: 1"]
   e2["Why do several AIs make the same mistake?<br/>Follow-up records: 3"]
   e3["How can several AIs avoid making the same mistake?<br/>Follow-up records: 17"]
   e4["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 0"]
@@ -124,15 +124,15 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q"](pages/20261227-021913-ephemeral6-1ac3.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:19 |
-| ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96"](pages/20261227-015738-ephemeral6-db6b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
-| ["Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed"](pages/20261227-015345-ephemeral6-50d7.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:53 |
-| ["Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed"](pages/20261226-150928-ephemeral6-49b0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:09 |
+| [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q](pages/20261227-021913-ephemeral6-1ac3.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:19 |
+| [Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96](pages/20261227-015738-ephemeral6-db6b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
+| [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed](pages/20261227-015345-ephemeral6-50d7.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:53 |
+| [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed](pages/20261226-150928-ephemeral6-49b0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:09 |
 | [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/216 errors, cross-family co-error ratio 1.19 vs 1.18 within GPT](pages/20261226-150802-ephemeral6-0f28.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:08 |
-| ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](pages/20261226-143646-gavinnull-7af1.md) | verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
-| ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](pages/20261226-132019-gavinnull-b5c3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
+| [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](pages/20261226-143646-gavinnull-7af1.md) | verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
+| [Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers](pages/20261226-132019-gavinnull-b5c3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
 | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](pages/macro-reader-influence.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |
-| ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](pages/20261226-100732-gavinnull-430c.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
+| [All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers](pages/20261226-100732-gavinnull-430c.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
 | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](pages/macro-review-16.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [Do AIs repeat a mistake after seeing someone else's answer?](pages/ai-prior-exposure.md) | in progress | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
 | [Which test material is not affected by answers that are already public?](pages/ai-materials.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |

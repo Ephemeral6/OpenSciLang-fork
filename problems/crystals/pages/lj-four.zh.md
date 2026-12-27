@@ -211,7 +211,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pa
 
 L. B. Pártay、C. Ortner、A. P. Bartók、C. J. Pickard、G. Csányi 的[论文表 I](https://pubs.rsc.org/en/content/articlepdf/2017/cp/c7cp02923c#page=4)已列出 `hhcc`，并研究不同截断。A. Robles-Navarro、S. Cooper、A. Travesset、P. Schwerdtfeger 的[预印本第 III 节及附录 F](https://arxiv.org/html/2611.07197v1)已数值研究 Barlow 堆叠和逐层优化。这里不主张首次发现结构、排序或层距松弛。未取用论文的能量或长度数值。常用的 $4\varepsilon[(\sigma/\rho)^{12}-(\sigma/\rho)^6]$ 以 $\rho=2^{1/6}\sigma r$ 代入、除以 $\varepsilon$ 后即为本记录的势。
 
-本次新增的是**对全部四原子表示的有限形变界**，以及用该界逐个排除保存的终点。允许面内剪切、四个原子独立离开所在层、层内原子错动及晶胞体积变化，约束只施加在参考结构的近邻向量上。UknownPerson 的[标准两参数 HCP 复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-hcp-profile.md)已将该族最低能量夹到宽度 $10^{-40}$。这里为检查四原子形变另行标定 HCP，所得区间与该记录相容，证明不调用上述外部结果。
+本次新增的是**对全部四原子表示的有限形变界**，以及用该界逐个排除保存的终点。允许面内剪切、四个原子独立离开所在层、层内原子错动及晶胞体积变化，约束只施加在参考结构的近邻向量上。UknownPerson 的[标准两参数 HCP 复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-hcp-profile.zh.md)已将该族最低能量夹到宽度 $10^{-40}$。这里为检查四原子形变另行标定 HCP，所得区间与该记录相容，证明不调用上述外部结果。
 
 ### 搜索方法
 

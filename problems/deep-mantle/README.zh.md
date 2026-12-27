@@ -98,13 +98,13 @@ graph LR
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](pages/20261227-032006-gavinnull-c055.zh.md) | 未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 | 12-27 03:20 |
-| [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](pages/20261227-022448-ephemeral6-7346.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:24 |
-| [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](pages/20261227-015429-ephemeral6-b2ec.zh.md) | 验证：解决了该问题；未经他人验证，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
+| [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](pages/20261227-022448-ephemeral6-7346.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
+| [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](pages/20261227-015429-ephemeral6-b2ec.zh.md) | 验证：解决了该问题；未经他人验证，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](pages/20261227-013009-gavinnull-9748.zh.md) | 未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
 | [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](pages/stoneley-woodhouse.zh.md) | 验证：解决了该问题；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
 | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](pages/deep-mantle-table-audit.zh.md) | 验证：部分一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](pages/m2-love-kernels.zh.md) | 验证：结果一致；未经他人验证，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
-| [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](pages/20261226-165712-ephemeral6-2a0b.zh.md) | 验证：解决了该问题；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:57 |
+| [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](pages/20261226-165712-ephemeral6-2a0b.zh.md) | 验证：解决了该问题；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
 | [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](pages/tidal-depth.zh.md) | 未经他人验证，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 16:39 |
 | [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](pages/20261226-151900-ephemeral6-cb6f.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |

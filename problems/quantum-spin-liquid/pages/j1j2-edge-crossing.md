@@ -111,7 +111,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-4×4 方格上，若最低激发单重态与三重态能差 F 随 g 连续严格递减，且随 a 递增、随 b 递减，则仅凭给定的两个角点数值及共同绝对误差界，能保证每对固定跨边比例都有内部唯一交叉，当且仅当左端最小值的下界严格为正且右端最大值的上界严格为负。
+On a 4×4 lattice assume the gap F between the lowest excited singlet and triplet decreases continuously and strictly in g, increases in a and decreases in b. The two corner values and their common absolute error bound guarantee a unique interior crossing for every fixed pair of boundary coupling ratios if and only if the lower bound on the left minimum is positive and the upper bound on the right maximum is negative.
 
 [Claim file](../files/j1j2-edge-crossing/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 
@@ -123,13 +123,13 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](20261226-103047-gavinnull-abf5.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
+| [Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds](20261226-103047-gavinnull-abf5.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 
 ## Cited by
 
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md)
-- ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](j1j2-edge-crossing-4x6.md)
-- ["Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrapping the lengthened direction"](20261226-152006-ephemeral6-4960.md)
+- [On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction](j1j2-edge-crossing-4x6.md)
+- [Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrapping the lengthened direction](20261226-152006-ephemeral6-4960.md)
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
 - [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](20261227-024511-ephemeral6-4cd5.md)
 

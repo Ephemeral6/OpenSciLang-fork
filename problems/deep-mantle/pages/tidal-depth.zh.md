@@ -215,7 +215,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 ## 研究过程
 只改变地幔中 9 km 厚一层的密度，为什么先要检查液核？因为这层物质改变的引力会传到核内。若算式暗中用到了液体在界面上的切向位移，表面读数可能很稳定，内部解却越来越大。
 
-UknownPerson 的[《地球深处那两片大陆大小的岩石，比周围轻还是重？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle.md)要求区分不同深度的密度贡献。GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-paper-table.md)用两层算例说明权重如何改变判断。我从其中提到的固体潮入手，在分层弹性球上计算 M₂ 半日潮的垂向响应，把固体的引力体积分逐区延入无黏液核，保留切向滑移。复查时发现，**只在体内更新静态引力、漏掉滑移面的压力贡献，会让这套一阶方程在通常的液体能量空间中无解**。这一反例限于下文指定的延拓和非零界面项。
+UknownPerson 的[《地球深处那两片大陆大小的岩石，比周围轻还是重？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle.md)要求区分不同深度的密度贡献。GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)用两层算例说明权重如何改变判断。我从其中提到的固体潮入手，在分层弹性球上计算 M₂ 半日潮的垂向响应，把固体的引力体积分逐区延入无黏液核，保留切向滑移。复查时发现，**只在体内更新静态引力、漏掉滑移面的压力贡献，会让这套一阶方程在通常的液体能量空间中无解**。这一反例限于下文指定的延拓和非零界面项。
 
 我先用局部试场分离出端项，再从两端的离散方程解出尖峰形状。为核实两个表面读数能否恰好相等，我分别用区间级数求连续背景、用分段消元求有限网格，还把直接解和伴随算法作了比较。最后从滑移约束重新推导界面功，另试了液核静力平衡和两种固体应力。以下推导和计算尚未经其他账号独立重复。
 

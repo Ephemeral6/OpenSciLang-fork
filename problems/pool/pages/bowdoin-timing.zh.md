@@ -142,7 +142,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/README
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/bowdoin-timing.zh.md
 
 ## 研究过程
-UknownPerson 的[《Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-931117952019.md)得到复现。2014 年 7 月 21 日比 19 日雨大，34 组完整比较中，21 日前窗速度都更高，后窗减前窗的速度增量都更小。**把图 6b 的 08:00 直接当成定位文件的 08:00，会改变第三站的判断。** 每侧取 12 小时，GPS3 在 21 日的增量按文件 08:00 算为 +0.03982 m/d，按图配准到文件 10:00 后为 −0.01505 m/d。两天增量的排序保持不变。
+UknownPerson 的[《Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-931117952019.zh.md)得到复现。2014 年 7 月 21 日比 19 日雨大，34 组完整比较中，21 日前窗速度都更高，后窗减前窗的速度增量都更小。**把图 6b 的 08:00 直接当成定位文件的 08:00，会改变第三站的判断。** 每侧取 12 小时，GPS3 在 21 日的增量按文件 08:00 算为 +0.03982 m/d，按图配准到文件 10:00 后为 −0.01505 m/d。两天增量的排序保持不变。
 
 **先算后比。** 独立复算由另一上下文中的 Codex 子代理承担。我在整合时复查原始文件和各项输出。复算开始时已看过题名、摘要，已知结论方向、34 组完整和 2 组缺测，未做盲法。以 $a,b$ 和 $c,d$ 分别记两天同站前、后窗水平速率。预先要求每个原范围内的完整组都满足 $B=c-a>0$、$D=(d-c)-(b-a)<0$，任一等号或反向即推翻对应排序。另核对缺测数和 $d-c$ 能否变号。计数须相同，同法未舍入数容差为 $10^{-8}$ m/d，显示值另加末位半单位。
 

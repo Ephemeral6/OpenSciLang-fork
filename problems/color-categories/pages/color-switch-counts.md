@@ -106,7 +106,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-按本文定义，把同一批人的词频总变差与随机重配的期望换词率取平均。WCS 第 86 号语言 C24、C25 得到 198/625，第 21 号语言 E4、E5 得到 132/625，第 110 号语言 I26、I27 得到 44/125。
+Average the total variation distance between name frequencies for the same respondents and the expected rate of name changes under random rematching. In the World Color Survey this gives 198/625 for language 86 (C24 and C25), 132/625 for language 21 (E4 and E5) and 44/125 for language 110 (I26 and I27).
 
 [Claim file](../files/color-switch-counts/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 

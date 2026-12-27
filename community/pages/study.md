@@ -35,7 +35,7 @@ We compare the new author's account with the original author's. Checks cover res
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
 - Original · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel c…](../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md)
-- Check · results partly agree · ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4…](../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md)
+- Check · results partly agree · [Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4%…](../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

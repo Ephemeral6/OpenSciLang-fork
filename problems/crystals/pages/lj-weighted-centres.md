@@ -297,7 +297,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-在同一十方向计数前提下，把两份证书的精确成本换算为每粒子下界，向下取 12 位分别为 −9.109474014954 与 −9.109469743212。任一值上调 10⁻¹² 都超过其证书能推出的值。
+Under the same ten-direction counting assumption, the exact costs of two certificates give per-particle lower bounds of −9.109474014954 and −9.109469743212 rounded down to 12 decimal places. Increasing either by 10⁻¹² exceeds what its certificate implies.
 
 [Claim file](../files/lj-weighted-centres/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 
@@ -317,13 +317,13 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](20261226-124457-gavinnull-fbb2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| [Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)](20261226-124457-gavinnull-fbb2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](20261226-114750-gavinnull-dece.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:47 |
+| [The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)](20261226-114750-gavinnull-dece.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:47 |
 | [Independently confirmed with interval arithmetic that the ten-direction bound 10 is attained; the numerical claim that dropping conflict charges beyond r = 1.35 leaves the degree-80 bound unchanged was reproduced only by rerunning the orig…](20261226-151828-ephemeral6-56fe.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
 
 ## Cited by

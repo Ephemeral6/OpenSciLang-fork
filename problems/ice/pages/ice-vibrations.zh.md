@@ -62,7 +62,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 
 *左：90 个分子，目前找到的最低能量结构，其中没有冰。右：293 个分子，蓝色部分为冰核。*
 
-[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
+[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
 
 **本课题使用的水模型**
 
@@ -87,7 +87,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-vibrations.zh.md
 
 ## 背景
-最低能量没有考虑分子的振动，而分子即使在绝对零度也在振动。振动能量与结构有关。温度升高后，熵也会起作用，团簇会是许多结构的混合。[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)对一对团簇作了初步估计。[已发表的计算](https://doi.org/10.1073/pnas.1914254116)在 100 和 150 K 用类似的近似研究了 70 到 293 个分子。
+最低能量没有考虑分子的振动，而分子即使在绝对零度也在振动。振动能量与结构有关。温度升高后，熵也会起作用，团簇会是许多结构的混合。[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)对一对团簇作了初步估计。[已发表的计算](https://doi.org/10.1073/pnas.1914254116)在 100 和 150 K 用类似的近似研究了 70 到 293 个分子。
 
 ## 待解决
 - 计算更多结构和分子数的振动，例如使用 `mbpol.py vibrations`，并检验简谐近似在多大程度上可靠。

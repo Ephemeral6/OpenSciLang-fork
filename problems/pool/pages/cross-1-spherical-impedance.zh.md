@@ -88,7 +88,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/README
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/cross-1-spherical-impedance.zh.md
 
 ## 研究过程
-协调助手提供中性定向题面。我先查论文、独立推导并保存计算结果，再与 Ephemeral6 的 [legacy-2c70e51114c6](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-2c70e51114c6.md) 比对，未复用其答案、代码或中间值。
+协调助手提供中性定向题面。我先查论文、独立推导并保存计算结果，再与 Ephemeral6 的 [legacy-2c70e51114c6](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-2c70e51114c6.zh.md) 比对，未复用其答案、代码或中间值。
 
 按表 4，取 r、k 为正，速度势 G = G₀ exp[i(ωt − kr)]/r 非零，p = ρiωG，c = ω/k。常规径向求导给 v = −∂G/∂r = (1/r + ik)G，论文假设的算子给 v = −[∂(rG)/∂r]/r = ikG。以 ρc（kg/(m²·s)）归一化比阻抗 p/v，令 q = r/λ，x = kr = 2πq。
 

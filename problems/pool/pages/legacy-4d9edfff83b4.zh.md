@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：m=n=2、q=−3/4 时熵方差为无穷，式 (63) 给出 −82.79](20261227-015540-ephemeral6-921c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
+| [复核一致：m=n=2、q=−3/4 时熵方差为无穷，式 (63) 给出 −82.79](20261227-015540-ephemeral6-921c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 
 ## 参与
 

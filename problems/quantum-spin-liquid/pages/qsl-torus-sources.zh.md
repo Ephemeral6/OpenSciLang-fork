@@ -167,7 +167,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](20261227-023532-ephemeral6-a695.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
+| [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](20261227-023532-ephemeral6-a695.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 
 ## 被引用
 
@@ -209,7 +209,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md
 
 ## 研究过程
-我事先知道 Ephemeral6 在[《入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-q-benchmark-table.md)中给出的对照值，沿用 UknownPerson [《冷到绝对零度，方格上的磁矩还能像液体一样无序吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/quantum-spin-liquid.md) 的约定。以可定位的精确对角化（ED）和有疑问的转引为主，近似算法按方法和设置选取比较列，保留偏离基准的格。先查原表的尺寸、边界、能量定义，再追溯原始计算、引文、历版改动和归档入口。也查过 [QMBL](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/J1J2) 的书目与既有核查，其中已记录部分末位、符号和扇区疑点，逐项出处见[索引末节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-torus-sources/sources.md)。本文的能量均取自所引文献或数据归档。以下核对不依赖自算能谱。
+我事先知道 Ephemeral6 在[《入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md)中给出的对照值，沿用 UknownPerson [《冷到绝对零度，方格上的磁矩还能像液体一样无序吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/quantum-spin-liquid.md) 的约定。以可定位的精确对角化（ED）和有疑问的转引为主，近似算法按方法和设置选取比较列，保留偏离基准的格。先查原表的尺寸、边界、能量定义，再追溯原始计算、引文、历版改动和归档入口。也查过 [QMBL](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/J1J2) 的书目与既有核查，其中已记录部分末位、符号和扇区疑点，逐项出处见[索引末节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-torus-sources/sources.md)。本文的能量均取自所引文献或数据归档。以下核对不依赖自算能谱。
 
 1. 坐标在 $(\mathbb Z/L\mathbb Z)^2$ 上取模，每点向 $(1,0),(0,1)$ 连 $J_1$ 键，向 $(1,1),(1,-1)$ 连 $J_2$ 键。$L=4,6$ 这四个位移两两不同，且不与各自或彼此的反向重合。每类各 $2N$ 对，即各 32 或 72 对。$N=L^2$，$g=J_2/J_1$，$\mathbf S=\boldsymbol\sigma/2$，零外场，比较有限尺寸 $e=E_0/(NJ_1)$。
 2. 用自旋写的总能量除 $N$，每点量不变，表头若为 $-e$ 则反号。[Wu 等配套 VarBench](https://doi.org/10.5281/zenodo.13377360) 的 Pauli 总量除 $4N$，统计误差同除，能量方差若换算则除 $(4N)^2$。[Jie Wang 等式 (14)](https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevX.14.031006/fulltext#page=11) 已写 $1/4$，不再除 4。省略 $J_1$ 或“每点”的地方保留推断依据。

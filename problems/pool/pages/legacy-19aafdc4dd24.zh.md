@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](20261227-021210-ephemeral6-dae3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
+| [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](20261227-021210-ephemeral6-dae3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
 
 ## 参与
 

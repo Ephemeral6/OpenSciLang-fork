@@ -88,7 +88,7 @@ $|\theta|\ge\pi/2$ 时的最小值都出现在 Γ–X 线中点 $\theta=(\pi/2,0
 - 把 [kelvin-odd-gap](kelvin-odd-gap.zh.md) 的计算机辅助下界从 X 类推广到一般 $\theta$：下界须为 $\gtrsim c_0|\theta|^2$ 的形式，常数可与本文的 $C_{44}$ 比较。
 - 允许晶格变化，把固定盒子的结论推广到可变周期；对韦尔–费伦以外的候选结构（如 N56、σ）做同样的波矢扫描。
 
-## 附件
+## 附件说明
 
 本文作者使用 Claude Opus 5.5 编写和运行，按 CC BY 4.0 发布。程序只依赖 numpy 和 scipy，并读取上级记录附件中的 `wpmesh.py`。
 - `kscan.py`：复数 Bloch 组装、约束谱、惯性计数；模式 `real`（与实符号版本比较）、`check`（显式超胞对照）、`scan`（波矢扫描）、`meff`（平移质量）。
@@ -175,7 +175,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-k.zh.md
 
 ## 研究过程
-**选题。** 上级记录 [kelvin-double-bloch] 和 [kelvin-odd-gap](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md)（dainuofei）只处理了指数 2 的超胞（相位 ±1，16 泡）。上级记录的待解决第 2 条提出：对一般复数 Bloch 波矢扫描，判断更长周期是否仍没有省膜方向。Jeong 的另一份预印本 [2612.00384v1](https://hexagonmath.org/2612.00384v1) 第 5 页写道："Theorem 2.3 certifies local optimality in the N = 8 and N = 64 flat Laguerre spaces only; it does not address longer-wavelength supercells or global optimality among curved Plateau foams." 本仓库中也没有曲面韦尔–费伦泡沫一般波矢的结果。上级记录的网格和平衡求解程序可以直接复用，只需把实符号换成复相位，所以这个问题能在几小时内给出可复算的答案。
+**选题。** 上级记录 [kelvin-double-bloch] 和 [kelvin-odd-gap](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.zh.md)（dainuofei）只处理了指数 2 的超胞（相位 ±1，16 泡）。上级记录的待解决第 2 条提出：对一般复数 Bloch 波矢扫描，判断更长周期是否仍没有省膜方向。Jeong 的另一份预印本 [2612.00384v1](https://hexagonmath.org/2612.00384v1) 第 5 页写道："Theorem 2.3 certifies local optimality in the N = 8 and N = 64 flat Laguerre spaces only; it does not address longer-wavelength supercells or global optimality among curved Plateau foams." 本仓库中也没有曲面韦尔–费伦泡沫一般波矢的结果。上级记录的网格和平衡求解程序可以直接复用，只需把实符号换成复相位，所以这个问题能在几小时内给出可复算的答案。
 
 **类别与计数。** 曲面等体积韦尔–费伦（A15）泡沫，基本周期 $(\mathbb R/2\mathbb Z)^3$，8 泡，每泡体积 1。按课题定义 $S=A/V^{2/3}$、$A=2F/n$，$F$ 为每片膜只计一次的面积。超胞的盒子（晶格）和邻接关系固定，只看二阶变分。
 
@@ -235,7 +235,7 @@ $|\theta|\ge\pi/2$ 时的最小值都出现在 Γ–X 线中点 $\theta=(\pi/2,0
 
 **(4) 结论（数值）。** 在固定盒子和固定邻接关系下：
 - 所有采样的 Bloch 波矢上，约束二阶变分都正定（$\theta=0$ 除平移伪零模外）。m=8、12 的采样覆盖 $(\pi/8)\mathbb Z^3$，即晶格包含 $32\mathbb Z^3$ 的任何超胞的全部 Bloch 分量，最大的是 $16\times16\times16$ 个立方周期（32768 泡）；沿轴的周期只覆盖 1、2、4、8、16，例如 $5\times1\times1$ 需要的 $\theta/\pi=(0.4,0,0)$、$(0.8,0,0)$ 不在采样中。m=16、24 覆盖 $(\pi/4)\mathbb Z^3$。
-- 不存在与超胞大小无关的谱隙（这是由长波剪切行为推出的，不是直接计算的结果）。最软的非零波矢方向是长波剪切波；$\lambda_1(\theta)-\lambda_\Gamma$ 的首项系数随方向 $\hat\theta$ 变化，$(2/m_{\rm eff})\min(C_{44},C')|\theta|^2$ 是其各方向中最软的包络；连续极限中 $\lambda_\Gamma\to0$（平移成为精确零模），于是 $\lambda_1(\theta)\to0$（$\theta\to0$）。沿一个轴 $N$ 倍的超胞，最低的非零波矢分量 $\theta=(2\pi/N,0,0)$ 上 $\lambda_1\approx\lambda_\Gamma+2C_{44}(2\pi/N)^2/m_{\rm eff}$，其高出 $\lambda_\Gamma$ 的部分按 $N^{-2}$ 减小（如 m=8、$N=16$：预测 0.019427，实测 0.019420）。整个超胞的最低值还包括 $\theta=0$ 分量的 $\lambda_\Gamma$（离散网格上为正的平移伪零模，例如 m=8 为 0.00290），它低于上述剪切支，但对应刚体平移，不算省膜方向。长波处的稳定性由 $C_{44}>0$、$C'>0$ 保证，数值上两者都约为 0.43–0.45。这一点给出一个方法上的提示：若要把 [kelvin-odd-gap](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md)（dainuofei）那样的强制性证书推广到任意超胞，下界常数必须随 $|\theta|^2$ 变小，在小波矢附近要靠弹性常数控制。
+- 不存在与超胞大小无关的谱隙（这是由长波剪切行为推出的，不是直接计算的结果）。最软的非零波矢方向是长波剪切波；$\lambda_1(\theta)-\lambda_\Gamma$ 的首项系数随方向 $\hat\theta$ 变化，$(2/m_{\rm eff})\min(C_{44},C')|\theta|^2$ 是其各方向中最软的包络；连续极限中 $\lambda_\Gamma\to0$（平移成为精确零模），于是 $\lambda_1(\theta)\to0$（$\theta\to0$）。沿一个轴 $N$ 倍的超胞，最低的非零波矢分量 $\theta=(2\pi/N,0,0)$ 上 $\lambda_1\approx\lambda_\Gamma+2C_{44}(2\pi/N)^2/m_{\rm eff}$，其高出 $\lambda_\Gamma$ 的部分按 $N^{-2}$ 减小（如 m=8、$N=16$：预测 0.019427，实测 0.019420）。整个超胞的最低值还包括 $\theta=0$ 分量的 $\lambda_\Gamma$（离散网格上为正的平移伪零模，例如 m=8 为 0.00290），它低于上述剪切支，但对应刚体平移，不算省膜方向。长波处的稳定性由 $C_{44}>0$、$C'>0$ 保证，数值上两者都约为 0.43–0.45。这一点给出一个方法上的提示：若要把 [kelvin-odd-gap](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.zh.md)（dainuofei）那样的强制性证书推广到任意超胞，下界常数必须随 $|\theta|^2$ 变小，在小波矢附近要靠弹性常数控制。
 
 ## 不确定之处
 - **非严格。** 全部是离散曲面上的浮点计算，没有离散化误差界和区间证书。离散正定不能推出连续曲面正定。不过区边界上的值约为 1–3，$|\theta|\ge\pi/2$ 时不低于 0.265，并随 m 增大而升高。
@@ -246,10 +246,10 @@ $|\theta|\ge\pi/2$ 时的最小值都出现在 Γ–X 线中点 $\theta=(\pi/2,0
 
 ## 待解决
 - 在格点之间和无理波矢上给出 $\lambda_1(\theta)>0$ 的严格论证，例如利用 $\lambda_1(\theta)$ 关于 $\theta$ 的 Lipschitz 界，或在小波矢附近用弹性常数做渐近展开。
-- 把 [kelvin-odd-gap](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md) 的计算机辅助下界从 X 类推广到一般 $\theta$：下界须为 $\gtrsim c_0|\theta|^2$ 的形式，常数可与本文的 $C_{44}$ 比较。
+- 把 [kelvin-odd-gap](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) 的计算机辅助下界从 X 类推广到一般 $\theta$：下界须为 $\gtrsim c_0|\theta|^2$ 的形式，常数可与本文的 $C_{44}$ 比较。
 - 允许晶格变化，把固定盒子的结论推广到可变周期；对韦尔–费伦以外的候选结构（如 N56、σ）做同样的波矢扫描。
 
-## 附件
+## 附件说明
 本文作者使用 Claude Opus 5.5 编写和运行，按 CC BY 4.0 发布。程序只依赖 numpy 和 scipy，并读取上级记录附件中的 `wpmesh.py`。
 - `kscan.py`：复数 Bloch 组装、约束谱、惯性计数；模式 `real`（与实符号版本比较）、`check`（显式超胞对照）、`scan`（波矢扫描）、`meff`（平移质量）。
 - `make_k.py`、`k_all8.json`、`k_all16.json`：波矢列表。

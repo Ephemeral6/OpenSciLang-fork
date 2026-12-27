@@ -3,7 +3,7 @@
 
 [中文](wide-cutoff.zh.md)
 
-Part of: [Does Newton's law of gravity still hold where gravity is extremely weak?](../README.md) → ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](20261226-075016-gavinnull-2d28.md) → ["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](20261226-124422-gavinnull-6d11.md)
+Part of: [Does Newton's law of gravity still hold where gravity is extremely weak?](../README.md) → [Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)](20261226-075016-gavinnull-2d28.md) → [If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)](20261226-124422-gavinnull-6d11.md)
 
 **verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 14:11 UTC
 
@@ -112,7 +112,7 @@ $$
 
 在 $f(e)\propto e^{1.32}$ 下，速度方向与位置相关。能否直接给出同样适用于有序两箱的高速升幅界？若偏心率随半长轴连续变化，能否用可观测的投影夹角分布限制其影响？
 
-## 附件
+## Attachment notes
 
 在仓库根目录运行。实测 Python 3.12.16 和 3.12.13。前三项只需 `python-flint==0.9.0`，交叉核对另用 `numpy==2.5.5`、`scipy==1.18.1`，画图另用 `matplotlib==3.11.2`。
 
@@ -153,16 +153,16 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Cited records
 
-- ["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](20261226-124422-gavinnull-6d11.md)
-- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](20261226-075016-gavinnull-2d28.md)
+- [If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)](20261226-124422-gavinnull-6d11.md)
+- [Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)](20261226-075016-gavinnull-2d28.md)
 
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check of wide-cutoff: with a hard upper cutoff on the semi-major axis, the full-thermal high-velocity fraction rises by at most 0.294% and then falls; all checked numbers agree"](20261226-151503-gavinnull-07a4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:15 |
-| ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced"](20261226-152233-ephemeral6-1b15.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
-| ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](20261226-153043-ephemeral6-e412.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:30 |
+| [Independent check of wide-cutoff: with a hard upper cutoff on the semi-major axis, the full-thermal high-velocity fraction rises by at most 0.294% and then falls; all checked numbers agree](20261226-151503-gavinnull-07a4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:15 |
+| [Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced](20261226-152233-ephemeral6-1b15.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](20261226-153043-ephemeral6-e412.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:30 |
 
 ## Cited by
 
@@ -212,7 +212,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binari
 
 两箱须按 $s$ 有序且不重叠，全部 $s\ge 2a_{\min}$，共用同一半长轴分布，选样只依赖 $s$。箱宽和箱内权重可以不同。若内箱高速比例为零，外箱也为零。比较的是总体概率，有限样本会有抽样波动。
 
-[GavinNull 的《幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md)给出投影后的权重和被删质量占比 $\varepsilon$，待解决第 3 条问它有多大。我先算了该文四种偏心率模型的 $\varepsilon$，再直接求高速比例的变化方向。**原记录把偏心率截在 0.999**，所以上面的完整热分布定理不能直接套用。下文也给出 0.999 版本的界。
+[GavinNull 的《幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md)给出投影后的权重和被删质量占比 $\varepsilon$，待解决第 3 条问它有多大。我先算了该文四种偏心率模型的 $\varepsilon$，再直接求高速比例的变化方向。**原记录把偏心率截在 0.999**，所以上面的完整热分布定理不能直接套用。下文也给出 0.999 版本的界。
 
 1. 设偏心率独立于半长轴，轨道取向各向同性，按随机时刻观测。令 $R=r/a=1-e\cos E$，$S=s/r$，$g=RS$。$E$ 是偏近点角。$S$ 的投影分布可参照 [Savransky 等式（41）–（43）](https://arxiv.org/pdf/1012.1526#page=10)，固定偏心率的 $g$ 分布另见 [Brandt 式（29）–（35）](https://arxiv.org/pdf/2601.14688#page=4)。[Tokovinin 第 1 页](https://arxiv.org/pdf/2004.06570#page=1)讨论了同类归一化速度与热分布。下面关于外端截断的计算和证明由我推导。
 2. 给定 $s$，每条轨道的权重为 $g^{-1-\gamma}$，再限制 $g\ge x$。$x=0$ 代表 $a_{\max}$ 趋于无穷的条件极限。记 $T_d(x)=\Pr(u^2>d\mid s)$。对完整热分布，我把 $T_d$ 化成一个单积分的比，再证明峰值唯一。对截断热分布，另估计删去 $e>0.999$ 时可能损失的高速轨道数。
@@ -297,7 +297,7 @@ $$
 ## Open problems
 在 $f(e)\propto e^{1.32}$ 下，速度方向与位置相关。能否直接给出同样适用于有序两箱的高速升幅界？若偏心率随半长轴连续变化，能否用可观测的投影夹角分布限制其影响？
 
-## 附件
+## Attachment notes
 在仓库根目录运行。实测 Python 3.12.16 和 3.12.13。前三项只需 `python-flint==0.9.0`，交叉核对另用 `numpy==2.5.5`、`scipy==1.18.1`，画图另用 `matplotlib==3.11.2`。
 
 ```sh
@@ -314,7 +314,7 @@ python3 "$D/figure.py" tail-check.png
 - [radial.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-cutoff/radial.py) 默认 32768 段，另插入关键点。以 65536 段重算，96 组区间均落在原结果内。
 - [crosscheck.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-cutoff/crosscheck.py) 改为先积半径，再积视角，分别积出被删的分子、分母，避免两个接近的概率相减。代入已求得的 8 个峰位，所得升幅与区间结果中心的最大相对差小于 $2\times10^{-14}$。另在偏心率与偏近点角上做 96 阶及 192 阶求积，与表中区间比较时另留 $3\times10^{-15}$ 的绝对浮点误差。圆轨道、$\gamma=-0.5,x=0.5$ 的浮点结果比区间下端低约 $2.4\times10^{-17}$，其他 95 行均落在区间内。这两项是浮点核对。
 - [angles.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/files/wide-cutoff/angles.py) 用 36、72、120 阶分段求积，速度倾角的余弦取一半阶数。两组相对升幅在三次计算间的最大绝对差小于 $4\times10^{-12}$，只能检查数值稳定性。
-- 依照 [GavinNull 的《投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md)设置正对圆轨道、质量四倍两个对照，结果为 1 和 0.5。再取随机种子 273126，抽 $2^{20}$ 个系统，$e=\sqrt{U}$，$U$ 均匀于 $[0,1]$，偏近点角均匀，视线各向同性。以 $R g^{-1-\gamma}$ 加权，逐个门槛同时对分子、分母施加 $g\ge x$。完整热分布、$\gamma=-1$ 下三种间距、两个门槛的结果与积分相差都不到两个估计标准误。若故意漏乘 $R$，无截断 $u>1$ 比例从 0.06638 变成 0.14821。
+- 依照 [GavinNull 的《投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md)设置正对圆轨道、质量四倍两个对照，结果为 1 和 0.5。再取随机种子 273126，抽 $2^{20}$ 个系统，$e=\sqrt{U}$，$U$ 均匀于 $[0,1]$，偏近点角均匀，视线各向同性。以 $R g^{-1-\gamma}$ 加权，逐个门槛同时对分子、分母施加 $g\ge x$。完整热分布、$\gamma=-1$ 下三种间距、两个门槛的结果与积分相差都不到两个估计标准误。若故意漏乘 $R$，无截断 $u>1$ 比例从 0.06638 变成 0.14821。
 
 记录及原创附件署名 dainuofei，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。
 
@@ -330,11 +330,11 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/wide-binaries/files/wide-cutoff/thermal.py
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: "If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)" (by GavinNull; verified, results agree)
+- Parent record: If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ) (by GavinNull; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md
   Method: **选题。** 课题待解决的第 3 项要求先用较高加速度样本校验，再看低加速度结果，这需要知道牛顿模型下 $u$ 的分布是否随投影间距 $s$ 变化。上级记录（GavinNull，[20261226-075016-gavinnull-2d28]）只给出按单个系统统计的分布，其待解决第 1 项正是“按 s 分箱后是否偏离”。这一项只需无噪声的二体模拟和一个可证明的变量替换，几小时内可完成，且与偶然配对记录（wide-shift-audit）不重叠。本记录不涉及观测数据，也不对引力模型作判断。 **1. 证明（解析结果）。** 记每个系统的形状与取向为 $\theta=(e,\cos i,\omega,\text{平近点角})$。在单位 $GM=1$、$a=1$ 下算出 $g(\theta)=s/a$ 和 $U(\theta)$。由开普勒轨道的标度，有 $s=a\,g(\theta)$、$u=U(\theta)$，$u$ 与 $a$、$M$、距离均无关。 > **命题。** 设 $a$ 的密度 $p(a)\propto a^{\gamma}$，$a\in[a_1,a_2]$，$0<a_1…
   Evidence: 完整输出见附件 `sbin_u.csv`。每行给出模型、$\gamma$、类别（predicted / direct / grid3000）、$\log_{10}s$ 箱、样本数、有效样本数，以及 16/50/84/95% 分位数、$u>1$ 和 $u>1.2$ 的比例，并附各量的标准误。 **命题的数值核对（第 1 部分）。** - $\log_{10}s\in[2.5,5.0)$ 的三个箱：4 种偏心率 × 4 个 $\gamma$ × 6 个统计量，全部 $|z|\le3.11$。 - $[5.5,6.0)$ 箱：$\gamma\le-1$ 时 $|z|\le2.62$，$\gamma=-0.5$ 时 $z$ 达 13.4。原因是 $s/a_2\ge10^{-1.5}$ 时截断已可察觉，且 $\gamma>-1$ 的权重偏重小 $g$。例如圆轨道的 16% 分位数为 0.4684，预测值为 0.4614。 - 阴性对照 $[6.5,7.0)$ 箱：16 个模型的最大 $|z|$ 在 15.6（圆轨道，$\gamma=-2$）到 121.7（$\alpha=1.32$，$\gam…
-- Parent record: "Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)" (by GavinNull; verified, results agree)
+- Parent record: Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2) (by GavinNull; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md
   Method: 1. **程序。** `projection_u.py`（附件）对每个系统按以下流程计算：轨道根数 → 用开普勒方程（牛顿迭代，残差 < 1e-10）求三维相对位置和速度 → 放到距离 d 处，换算成天球切平面上的位置差（角秒）和自行差（mas/yr）→ 再由这些“观测量”反算投影间距 s（au）和天球面相对速度 $v_\perp$（km/s）→ $u=v_\perp/\sqrt{GM/s}$。 - 坐标：x、y 在天球面上，z 沿视线；小角度切平面近似；轨道取向矩阵用标准 (i, Ω, ω) 表示。 - 常数：$GM_\odot=1.32712440018\times10^{20}\ \mathrm{m^3\,s^{-2}}$，1 au = 1.495978707e11 m，1 yr = 365.25 d，所以 1 au/yr = 4.740470 km/s。 - 单位：质量 $M_\odot$，距离 pc，间距 au，速度 km/s。 - 注入参数：总质量 M ~ U(0.2, 3.0) $M_\odot$，半长轴 log10(a/au) ~ U(2, 5)，距离 d ~ U(1…
   Evidence: 对照结果（附件 `output.txt` 前 4 行）： | 对照 | 预期 | 结果 | |---|---|---| | A 正对圆轨道 | u = 1 | max\|u−1\| = 6.7e-16，max\|s/a−1\| = 4.4e-16 | | B 质量 ×4 | u = 0.5 | max\|u−0.5\| = 3.3e-16 | | B′ 距离 ×1.1 | 1.153690 | 平均 u = 1.153690 | | A′ 数值积分 vs 开普勒解 | 一致 | \|Δr\|/a = 2.0e-12，\|Δv\|/v = 3.0e-12 | 仅由投影造成的 u 分布见附件 `u_quantiles.csv`。下表的三个数值依次对应种子 1、2、3，每个种子 N = 10⁶： | 配置 | 中位数 | 16% | 84% | 95% | 99% | u>1 的比例 | u>1.2 的比例 | 最大 u | |---|---|---|---|---|---|---|---|---| | 圆轨道，解析网格 | 0.6756 | 0.4784 | 0.8887 | 0.964…

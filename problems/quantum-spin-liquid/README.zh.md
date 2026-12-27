@@ -94,7 +94,7 @@ graph LR
 | [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](pages/qsl-q-cite-check.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](pages/qsl-q-lswt-mag.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](pages/qsl-q-torus-4x4.zh.md) | 已解决 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
-| [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](pages/20261227-024511-ephemeral6-4cd5.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:45 |
+| [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](pages/20261227-024511-ephemeral6-4cd5.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 
 ## 被引用
 
@@ -104,18 +104,18 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](pages/20261227-030042-gavinnull-86cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:00 |
-| [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](pages/20261227-024511-ephemeral6-4cd5.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:45 |
+| [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](pages/20261227-030042-gavinnull-86cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:00 |
+| [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](pages/20261227-024511-ephemeral6-4cd5.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](pages/20261227-024313-gavinnull-5179.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:43 |
-| [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](pages/20261227-024004-ephemeral6-499e.zh.md) | 已验证，结果一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-27 02:40 |
+| [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](pages/20261227-024004-ephemeral6-499e.zh.md) | 已验证，结果一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-27 02:40 |
 | [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](pages/qsl-torus-4x6.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
-| [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](pages/20261227-023532-ephemeral6-a695.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
-| [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](pages/20261227-022943-ephemeral6-785a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:29 |
-| [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](pages/20261227-022140-ephemeral6-26bf.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:21 |
+| [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](pages/20261227-023532-ephemeral6-a695.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](pages/20261227-022943-ephemeral6-785a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](pages/20261227-022140-ephemeral6-26bf.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
 | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](pages/qsl-torus-4x4.zh.md) | 验证：解决了该问题；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:10 |
 | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](pages/qsl-torus-sources.zh.md) | 验证：解决了该问题；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:49 |
-| [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](pages/20261226-171302-ephemeral6-3224.zh.md) | 未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 17:13 |
-| [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](pages/20261226-161039-ephemeral6-e3c4.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:10 |
+| [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](pages/20261226-171302-ephemeral6-3224.zh.md) | 未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:13 |
+| [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](pages/20261226-161039-ephemeral6-e3c4.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:10 |
 | [独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同](pages/20261226-155505-gavinnull-15ea.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:55 |
 | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](pages/qsl-sharp.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:21 |
 | [独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](pages/20261226-152006-ephemeral6-4960.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |

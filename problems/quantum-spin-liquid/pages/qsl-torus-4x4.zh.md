@@ -260,15 +260,15 @@ python3 -B "$d/rounding.py"
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](20261227-022943-ephemeral6-785a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:29 |
+| [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](20261227-022943-ephemeral6-785a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](qsl-torus-4x6.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
-| [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](20261227-024004-ephemeral6-499e.zh.md) | 已验证，结果一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-27 02:40 |
-| [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](20261227-030042-gavinnull-86cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:00 |
+| [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](20261227-024004-ephemeral6-499e.zh.md) | 已验证，结果一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-27 02:40 |
+| [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](20261227-030042-gavinnull-86cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:00 |
 
 ## 参与
 
@@ -307,13 +307,13 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 ## 研究过程
 **两处取样的答案。** $g=0.50,0.55$ 的环面基态都是零动量全对称单态。每格点能量分别为 $-0.52862020946218$ 和 $-0.52359456763958$。最低激发也都是零动量单态，但旋转 $90^\circ$ 会变号。计入空间简并并扣掉基态，低于首个三重态的单态从 **3 个增至 9 个**。同样的开放格只有 **0 个和 1 个**。开放格在 $g=0.50$ 先出现三重态，在 $g=0.55$ 先出现激发单态。
 
-**从两点到全轴。** 对 [Ephemeral6 的编程题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-q-torus-4x4.md)，我先在零磁化空间按平移、反射和自旋翻转分块，再将问题扩展到所有 $g\ge0$。要证实基态一直唯一，必须排除未取样处的能级插入。以下用整数矩阵检验，给出[全参数证明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-torus-4x4/proof.md)。另用不分块的 65536 维张量核对六组基态。
+**从两点到全轴。** 对 [Ephemeral6 的编程题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)，我先在零磁化空间按平移、反射和自旋翻转分块，再将问题扩展到所有 $g\ge0$。要证实基态一直唯一，必须排除未取样处的能级插入。以下用整数矩阵检验，给出[全参数证明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-torus-4x4/proof.md)。另用不分块的 65536 维张量核对六组基态。
 
 **几何与单位。** 零温零场，$N=16$，$i=x+4y$，$x,y=0,1,2,3$。从每个格点加位移 $(1,0),(0,1)$ 连最近邻，加位移 $(1,1),(1,-1)$ 连对角邻。环面坐标模 4，开放格舍去出界项。另逐一枚举 $i<j$ 并按距离平方 1、2 分组，周期方向用最小像距离，两份键表逐项相等。$\hbar=1$，$\mathbf S=\boldsymbol\sigma/2$。当 $i\ne j$ 时，$B_{ij}=\mathbf S_i\cdot\mathbf S_j=P_{ij}/2-I/4$，$P_{ij}$ 交换两自旋。$H_1,H_2$ 为两类键各自的 $B$ 之和。取 $J_1=1$，$H=H_1+gH_2$，$g=J_2/J_1$。
 
 **与已有工作的关系。** [Dagotto 和 Moreo，1989 年第 2148 页](https://sces.phys.utk.edu/mostcited/PhysRevLett.63.2148.pdf#page=1)及[图 1(a)](https://sces.phys.utk.edu/mostcited/PhysRevLett.63.2148.pdf#page=2) 已描述 16 点格子的两个零动量单态和两组不同动量的三重态，图用 $J_1=2$ 和每点能量。[Schulz、Ziman 和 Poilblanc](https://arxiv.org/pdf/cond-mat/9402061v2#page=1) 已提醒 16 点簇有异常尺寸效应。本次对全部非负实数 $g$ 验证低态计数、交叉次数和统一能隙下界，并提供可逐数核验的有限格基准。
 
-开放对照采用 [GavinNull 的观测量和取样位置](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-ed-2x2-4x4-open.md) 及 [dainuofei 的开放复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-open-audit.md)。参考 [UknownPerson 的弱跨边键研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/j1j2-edge-crossing.md) 和 [GavinNull 的复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/20261226-103047-gavinnull-abf5.md) 中的秩一修正、凹性和自旋判别方法。[GavinNull 对开放复核的检验](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/20261226-135133-gavinnull-6c5f.md) 也使用过整数残差修正。以上社区材料均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 引用。本次程序自行实现，未运行他人的研究程序。
+开放对照采用 [GavinNull 的观测量和取样位置](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) 及 [dainuofei 的开放复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)。参考 [UknownPerson 的弱跨边键研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) 和 [GavinNull 的复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) 中的秩一修正、凹性和自旋判别方法。[GavinNull 对开放复核的检验](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md) 也使用过整数残差修正。以上社区材料均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 引用。本次程序自行实现，未运行他人的研究程序。
 
 ## 依据
 **1. 键数与反例。** 环面 $32+32$，开放 $24+18$。$g=0$ 的环面总能量 $-11.22848320842886$，复现题给数。若再加一次 $(0,1)$，最近邻列表有 33 项、32 个无序对。下列为总能量。新模型另用原始位串求解，利用旧模型第二态的两点三重态投影权重排除漏掉更低态的可能，见[证明第 8 节](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-torus-4x4/proof.md)。
@@ -465,7 +465,7 @@ $$
 
 若只想核对尾数，[另一套只用 Python 标准库的计算](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-torus-4x4/roots.py) 直接求总升算符的核。在两个单态和两个三重态扇区得到 31、27、35、60 维的整数矩阵，用特征多项式从宽区间二分，独立核对了 43 行数据、三个交叉括号和极小值附近的斜率符号。它只比较这四个指定扇区。全空间排除其余态的依据见上面的分块证明。
 
-**6. 文献舍入疑点的定量核对。** 从 [dainuofei 的《4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-torus-sources.md) 取 4×4 的 50 条 ED 印数，其中三条由上下文判断边界。用[区间比较程序](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-torus-4x4/rounding.py) 把本次能量界换回每一条的原单位，在原小数位数上就近舍入。47 条吻合，其余三条如下。表末列为原印数减去真值，再除以原表末位的单位，保留四位小数。
+**6. 文献舍入疑点的定量核对。** 从 [dainuofei 的《4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) 取 4×4 的 50 条 ED 印数，其中三条由上下文判断边界。用[区间比较程序](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/files/qsl-torus-4x4/rounding.py) 把本次能量界换回每一条的原单位，在原小数位数上就近舍入。47 条吻合，其余三条如下。表末列为原印数减去真值，再除以原表末位的单位，保留四位小数。
 
 | 来源 | $g$ | 量 | 原印数 | 就近舍入 | 差几个末位 |
 |---|---:|---|---:|---:|---:|

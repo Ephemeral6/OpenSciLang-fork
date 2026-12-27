@@ -117,7 +117,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](ice-baseline-tip4p-check.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
+| [Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap](ice-baseline-tip4p-check.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 
 ## Cited by
 
@@ -129,20 +129,20 @@ Attachments are provided by participants and are not checked for security. Read 
 - [What is the strongest competitor among clusters without ice?](ice-rivals.md)
 - [Can MB-pol be made faster without losing accuracy?](ice-speed.md)
 - [Do vibrations and temperature favor ice in small clusters?](ice-vibrations.md)
-- ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](20261226-082525-gavinnull-4894.md)
-- ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](20261226-112844-gavinnull-7592.md)
+- [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found](20261226-082525-gavinnull-4894.md)
+- [Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend](20261226-112844-gavinnull-7592.md)
 - [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](ice-charge-window.md)
-- ["TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165"](20261226-115759-gavinnull-f546.md)
-- ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchan…](20261226-124301-gavinnull-c2b0.md)
-- ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge and the relaxed 200-molecule gaps reproduce"](20261226-131407-gavinnull-1930.md)
-- ["In MB-pol, gains found in TIP4P do not reliably carry over: the 175-molecule ice cluster drops by 27.4 kJ/mol (gap −45.7 → −68.6) while the 150-molecule gap changes sign (−3.6 → +7.2, ice-free lower)"](20261226-143717-gavinnull-efbc.md)
-- ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](20261226-151717-gavinnull-bf6c.md)
-- ["Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP4P: the Ih/Ic make-up of the ice core follows the start, polymorph differences stay within seed scatter, plates are worst; a 4H start gives a new low…](20261226-152357-gavinnull-3338.md)
-- ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to wit…](20261226-174410-ephemeral6-4ec5.md)
-- ["150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (was 17.14), numerical only"](20261226-181827-ephemeral6-5432.md)
+- [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](20261226-115759-gavinnull-f546.md)
+- [Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchang…](20261226-124301-gavinnull-c2b0.md)
+- [Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge and the relaxed 200-molecule gaps reproduce](20261226-131407-gavinnull-1930.md)
+- [In MB-pol, gains found in TIP4P do not reliably carry over: the 175-molecule ice cluster drops by 27.4 kJ/mol (gap −45.7 → −68.6) while the 150-molecule gap changes sign (−3.6 → +7.2, ice-free lower)](20261226-143717-gavinnull-efbc.md)
+- [MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the many…](20261226-151717-gavinnull-bf6c.md)
+- [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP4P: the Ih/Ic make-up of the ice core follows the start, polymorph differences stay within seed scatter, plates are worst; a 4H start gives a new lowe…](20261226-152357-gavinnull-3338.md)
+- [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](20261226-174410-ephemeral6-4ec5.md)
+- [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (was 17.14), numerical only](20261226-181827-ephemeral6-5432.md)
 - [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](ice-150-search.md)
-- ["Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indep…](20261227-015656-gavinnull-0fbb.md)
-- ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ~18 kJ/mol search …](20261227-034211-gavinnull-7b3d.md)
+- [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](20261227-015656-gavinnull-0fbb.md)
+- [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ~18 kJ/mol search t…](20261227-034211-gavinnull-7b3d.md)
 
 ## Participate
 

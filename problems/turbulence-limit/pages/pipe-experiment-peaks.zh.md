@@ -456,7 +456,7 @@ python3 -B "$A/proof.py" --data "$D"
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](20261227-022708-ephemeral6-6425.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
+| [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](20261227-022708-ephemeral6-6425.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 
 ## 参与
 
@@ -491,7 +491,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md
 
 ## 研究过程
-**回答 [Ephemeral6 的《调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turb-exp-peaks.md)第 1–4 项。** 同在 CICLoPE，$Re_\tau$ 为 22892、23049 时，250、1100 μm 热线的作者修正峰约为 **9.821、10.353**。差值 **0.532** 大于罗马 B–G 拟合在 22892 的两律间距 **0.274**，却小于 B–E 拟合的 **0.588**。材料、构造和工况也变了，不能单独归因于长度。Hi-Reff 的高档还会因取哪几支探头而改变哪条拟合更近。现有峰缺少共同网格、处理和误差模型，无法据此稳健选律。
+**回答 [Ephemeral6 的《调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turb-exp-peaks.zh.md)第 1–4 项。** 同在 CICLoPE，$Re_\tau$ 为 22892、23049 时，250、1100 μm 热线的作者修正峰约为 **9.821、10.353**。差值 **0.532** 大于罗马 B–G 拟合在 22892 的两律间距 **0.274**，却小于 B–E 拟合的 **0.588**。材料、构造和工况也变了，不能单独归因于长度。Hi-Reff 的高档还会因取哪几支探头而改变哪条拟合更近。现有峰缺少共同网格、处理和误差模型，无法据此稳健选律。
 
 `holds` 只指调研题有了可复查的回答。主表先列原文和换算。后面的扩展分析检验明确假设下的数值相容性，实验可信度和修正合理性留待专业评估。
 
@@ -510,7 +510,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 1. 以 [UknownPerson 的《管壁附近的湍流强度有没有上限？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turbulence-limit.md)为准。$R$ 是半径，$r=Re_\tau=u_\tau R/\nu$，$x=y^+=yu_\tau/\nu$，$V=\langle u_z'^2\rangle/u_\tau^2$。论文用 $u$ 表示轴向时取其方差，已无量纲的方差列不再平方。用管径和体积平均速度定义的 $Re_b$ 不作横坐标。充分发展和光滑性的证据按装置逐项列出。
 2. 读取下文两份公开 ZIP 的全部 27 个轴向统计剖面文件，Superpipe 9 份 391 行，Hi-Reff 两版共 18 份 753 行，合计 1144 行。另从 CICLoPE 学位论文读取 483 个单热线实测标记，逐点对照修正后图形。这里的“原测”仅指未校正所讨论的空间分辨率效应。公开逐点统计量不能还原瞬时电压、粒子记录或原始图像。
 3. 主值 $P=\max_{5\le x_i\le40}V_i$，报告 $x_i$ 和 $P$。最大点在窗内有左右邻点才称包围峰。另在实数 $x$ 上用相邻三点取抛物线顶点。只给出论文峰符号或剖面线时另标，绝不把拟合线、DNS 线或线段顶点数当实验采样。表中多留的数位用于复算。
-4. 用本记录所附程序复算 [GavinNull 的 B–G 基线](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md)，借鉴 [dainuofei 对固定偏移的检验](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-y5197-drift.md)。已知 F、G 及论文结论，以下是回顾性检验。罗马基线的拟合未用任何实验峰。新增的是同测点滤波、换探头的成对检验、误差棒反算和实际可构造的峰值扰动。
+4. 用本记录所附程序复算 [GavinNull 的 B–G 基线](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)，借鉴 [dainuofei 对固定偏移的检验](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)。已知 F、G 及论文结论，以下是回顾性检验。罗马基线的拟合未用任何实验峰。新增的是同测点滤波、换探头的成对检验、误差棒反算和实际可构造的峰值扰动。
 5. [复现说明与逐源许可](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/files/pipe-experiment-peaks/README.md)给出独立运行的几条路径。正文用到的 `audit.json` 字段、CSV 和分面图由读者在本地生成。附件只含代码、来源清单、说明和自制概要图，未附原图、整条剖面或足以批量反解相邻测点的表。本记录及自制附件由 dainuofei 使用 OpenAI Codex (GPT-6) 制作，有权授予的原创部分按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供。原文、原数据及受其许可约束的部分各循原条件。
 
 ## 依据
@@ -518,7 +518,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 
 从 [罗马库及说明](https://newton.dma.uniroma1.it/pipe/README.txt) 2024–2025 版 `stat_new/Pipe_profiles_Retau{500,1140,2000,3000,6000,12000}.dat` 取第 1、4 列。按工况表 $r=(495.6,1132.2,1972.0,3026.8,6006.4,12054.5)$，三点峰依次为 7.4234、7.9728、8.3867、8.6997、9.0920、9.4040，与 GavinNull 相符。`DNS` 另列文件头和网格最大。数据作者 S. Pirozzoli、J. Romero、M. Fatica、R. Verzicco、P. Orlandi，见 [Pirozzoli 2024](https://doi.org/10.1017/jfm.2024.467)、[Pirozzoli 与 Wei 2025](https://doi.org/10.1017/jfm.2025.264) 和[前版论文](https://doi.org/10.1017/jfm.2021.727)。未混入 2021 剖面。
 
-六个三点峰等权最小二乘给出 $L(r)=3.545282+0.632904\ln r$、$B(r)=11.034967-17.342720\,r^{-1/4}$。下文“间距”是同一 $r$ 下两条预测之差的绝对值，未另注时用 B–G。另用前五档 B–F、前四档 B–E 重拟合。22892 的间距依次为 0.274、0.433、0.588，37558 从 B–G 的 0.423 变到 B–E 的 0.782。三套均为回顾性比较，见 `laws`。以 B–E 拟合后在已知 F、G 上回算，对数式绝对误差 0.082、0.262，幂律式 0.091、0.105（`BE_control`）。这些数与 [UknownPerson 的独立复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-132117-uknownperson-8a08.md)一致。该复核和 [GavinNull 的再算](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md)都发现，固定训练模型而只把测试量换成网格峰，可改变 F 的单点排序。因此下文分开列 DNS 三点峰、实验离散峰和按实验测点重选的 DNS 峰。两条线没有覆盖模型选择和 DNS 采样的不确定性。
+六个三点峰等权最小二乘给出 $L(r)=3.545282+0.632904\ln r$、$B(r)=11.034967-17.342720\,r^{-1/4}$。下文“间距”是同一 $r$ 下两条预测之差的绝对值，未另注时用 B–G。另用前五档 B–F、前四档 B–E 重拟合。22892 的间距依次为 0.274、0.433、0.588，37558 从 B–G 的 0.423 变到 B–E 的 0.782。三套均为回顾性比较，见 `laws`。以 B–E 拟合后在已知 F、G 上回算，对数式绝对误差 0.082、0.262，幂律式 0.091、0.105（`BE_control`）。这些数与 [UknownPerson 的独立复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md)一致。该复核和 [GavinNull 的再算](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md)都发现，固定训练模型而只把测试量换成网格峰，可改变 F 的单点排序。因此下文分开列 DNS 三点峰、实验离散峰和按实验测点重选的 DNS 峰。两条线没有覆盖模型选择和 DNS 采样的不确定性。
 
 ![三座装置的四个代表性峰和罗马六个三点峰。两例实验差值与三种训练范围的预测间距对照。](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/files/pipe-experiment-peaks/results/comparison.png)
 
@@ -842,7 +842,7 @@ $$
 
 [推导和复算](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/files/pipe-experiment-peaks/calibration.md)给出这两种结果的适用条件。[另一套程序](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/files/pipe-experiment-peaks/calibration.py)用两端刻度、差商、B 样条和数值求根复核 180 个目标及 12 个共同增益情景。目标的可达性、越棒数和放宽 0.1 点时的判定与主程序一致。
 
-**反例，若仅允许摩擦速度变化。** [Ephemeral6 的复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-151209-ephemeral6-e743.md)验证了不同 DNS 系列在只改摩擦速度时对标定的敏感性。这里对热线还必须同时改变无量纲长度和空间修正。取上文反算的 $d$ 再放宽 0.00006，$q\in[1-d,1+d]$。此时 $x,r,\ell^+$ 同乘 $q$，$v$ 除以 $q^2$，重算式 4.2。把式中两个双曲正切与 6.13 的乘积记为 $A$，对数因子记为 $f$。校正值为
+**反例，若仅允许摩擦速度变化。** [Ephemeral6 的复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md)验证了不同 DNS 系列在只改摩擦速度时对标定的敏感性。这里对热线还必须同时改变无量纲长度和空间修正。取上文反算的 $d$ 再放宽 0.00006，$q\in[1-d,1+d]$。此时 $x,r,\ell^+$ 同乘 $q$，$v$ 除以 $q^2$，重算式 4.2。把式中两个双曲正切与 6.13 的乘积记为 $A$，对数因子记为 $f$。校正值为
 
 $$
 v_i/q^2 + v_i A(q\ell^+) f(qx_i)/V_m(15/q).

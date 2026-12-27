@@ -71,7 +71,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 
 *左：90 个分子，目前找到的最低能量结构，其中没有冰。右：293 个分子，蓝色部分为冰核。*
 
-[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
+[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
 
 **本课题使用的水模型**
 
@@ -96,7 +96,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-models.zh.md
 
 ## 背景
-在[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)中，四种水模型给出了相近的答案，尽管它们的作用力强弱、冰的熔点以及是否考虑多个分子的共同作用都不相同。这可能说明这些性质影响不大，也可能是方法造成的：结构只在一种模型中搜索，在其他模型中仅作了松弛。
+在[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)中，四种水模型给出了相近的答案，尽管它们的作用力强弱、冰的熔点以及是否考虑多个分子的共同作用都不相同。这可能说明这些性质影响不大，也可能是方法造成的：结构只在一种模型中搜索，在其他模型中仅作了松弛。
 
 在刚性模型中，把所有作用力按同一倍数增强，不会改变任何高低顺序，只有作用力的形式才可能有影响。
 

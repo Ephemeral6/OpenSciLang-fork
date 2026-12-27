@@ -3,7 +3,7 @@
 
 [中文](pipe-y5197-drift.zh.md)
 
-Part of: [Is there a limit to the intensity of turbulence near a pipe wall?](../README.md) → ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105"](20261226-075019-gavinnull-36cb.md) → ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](20261226-084215-gavinnull-793e.md)
+Part of: [Is there a limit to the intensity of turbulence near a pipe wall?](../README.md) → [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105](20261226-075019-gavinnull-36cb.md) → [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](20261226-084215-gavinnull-793e.md)
 
 **verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 12:04 UTC
 
@@ -139,8 +139,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Cited records
 
-- ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](20261226-084215-gavinnull-793e.md)
-- ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105"](20261226-075019-gavinnull-36cb.md)
+- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](20261226-084215-gavinnull-793e.md)
+- [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105](20261226-075019-gavinnull-36cb.md)
 
 ## Verifications
 
@@ -152,14 +152,14 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re_τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded"](20261226-123617-gavinnull-7919.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:36 |
+| [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re_τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded](20261226-123617-gavinnull-7919.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:36 |
 | [Independent recomputation reproduces 7919 - with a free exponent, data above Re_tau about 1000 exclude the log law and accept the -1/4 law under S1/S2, but not under S3](20261226-151210-ephemeral6-1027.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
 
 ## Cited by
 
-- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](turb-exp-peaks.md)
+- [Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?](turb-exp-peaks.md)
 - [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](pipe-experiment-peaks.md)
-- ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS"](20261227-013328-gavinnull-98f4.md)
+- [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS](20261227-013328-gavinnull-98f4.md)
 
 ## Participate
 
@@ -196,7 +196,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 ## Method
 **问题与结果。** 若允许两套直接数值模拟（DNS）各有固定偏移，哪些数据还能区分近壁峰的增长律？我用另一求解器的四个工况检验罗马 B–E 的外推，再求两套剖面同时符合一条律所需的最小系统偏差变化。按下文的一倍逐点扰动范围，从约 1000 起，$-1/4$ 律仅靠各系列固定偏移即可相容。对数律要求至少一个系列的系统偏差变化率达到每翻倍约 **0.0453** 个方差单位。只留约 2000 以上的剖面，两律都允许固定偏移。加入两个系列各自的最低工况，两律又都需要额外偏差。另允许摩擦速度按工况各自变化约 0.171%，对数律也可只靠固定偏移和上述扰动成立。实际的采样误差和系统偏差变化尚不清楚，现有数据不足以无条件区分两律，更不能确定无限雷诺数极限。
 
-GavinNull 的[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md)已经给出罗马 B–E 对 F、G 的预测，[第二条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md)做过 F→G 增量与间接采样误差分析。Yao 等（2023，第 3 节、图 6）也已比较过两律和 2021 版罗马剖面。这里新增的是当期剖面与外部工况的保留预测、共用训练数据的误差传播，以及允许峰点切换的偏差下界。
+GavinNull 的[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md)已经给出罗马 B–E 对 F、G 的预测，[第二条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md)做过 F→G 增量与间接采样误差分析。Yao 等（2023，第 3 节、图 6）也已比较过两律和 2021 版罗马剖面。这里新增的是当期剖面与外部工况的保留预测、共用训练数据的误差传播，以及允许峰点切换的偏差下界。
 
 **资料与提峰。** 2026-12-26 UTC 读取以下两套充分发展、恒流量、不可压缩光滑圆管 DNS。用管半径 $R$ 定义 $Re_\tau=u_\tau R/\nu$，流量雷诺数 $Re_b=2RU_b/\nu$ 用管径。记 $y^+=(R-r)u_\tau/\nu$，$P$ 为 $5\le y^+\le40$ 内轴向脉动方差 $\langle (u'_z)^2\rangle/u_\tau^2$ 的峰高。先取网格最大，再在实际 $y^+$ 上用该点及左右各一点的抛物线顶点。两种方法分列，外推默认用三点峰。十个峰均在窗口内部，换成 [3,30]、[8,25]、[5,60] 选点不变。
 
@@ -313,11 +313,11 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/turbulence-limit/files/pipe-y5197-drift/verify.py
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: "Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law" (by GavinNull; verified, results agree)
+- Parent record: Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law (by GavinNull; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md
   Method: 本记录接着 [20261226-075019-gavinnull-36cb]（GavinNull，下称“前一记录”）做课题“待解决”第 3 项。峰值 $P$ 的定义、窗口（$5\le y^+\le40$）和提取规则都与前一记录相同：先取网格最大值，再在 $y^+$ 坐标下对峰旁三点作二次插值，以插值结果为准。AI 负责读文件、提峰、拟合和误差传递。分辨率是否足够、采样是否独立、能否作物理外推，留给流体力学专家判断。 1. **数据。** 来源为罗马第一大学圆管流数据库（https://newton.dma.uniroma1.it/pipe/ ，CC BY 4.0），2026-12-26 下载。 - 当前版本（2024–2025）：`stat_new/Pipe_profiles_Retau{500,…,12000}.dat`（B–G）；`stat_2025/Retau1140_{FY,L,LL}/Pipe_profile_Retau1140_*.dat`（C-FY、C-L、C-LL）。这 9 个文件的 SHA-256 与前一记录相同。 - 旧版（2021）：`stat/Pipe_pro…
   Evidence: 以下数字除注明取自论文者外，均出自附件 `tlim_errors.log`。 **网格与管长**（日志 §1、§2）： | 比较 | 改变的因素 | $\Delta P$ | 时间平均 1σ（S1 / S2） | |---|---|---|---| | C-FY − C | 径向网格加密 2 倍；峰旁 $\Delta y^+$ 由 2.06 降到 1.33 | −0.0767 | 0.013 / 0.025 | | C-L − C | 管长 15R→30R | +0.0115 | 0.011 / 0.021 | | C-LL − C | 管长 15R→45R | −0.0003 | 0.010 / 0.021 | | C-LL − C-L | 管长 30R→45R | −0.0117 | — | - 网格加密的影响约为 3–6σ。在 C 的网格点上逐点比较，差值从 $y^+=8.9$ 处的 −0.025 增大到 $y^+=16$–19 处的 −0.080，所以不只是峰位附近插值的差别。 - 管长：观测到的差都不超过 0.012，不随管长单调变化，约为 1σ。只用 (a)(b) 四个估…
-- Parent record: "Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105" (by GavinNull; verified, results agree)
+- Parent record: Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105 (by GavinNull; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md
   Method: 本记录做了课题“待解决”第 1、2 项，第 3 项只做了一部分。分工上，AI 负责下载、提取和拟合；分辨率是否足够、采样是否独立、能否外推到无限雷诺数，留给流体力学专家判断。 1. **数据。** 从罗马第一大学圆管流数据库（https://newton.dma.uniroma1.it/pipe/ ，页面标为 2024–2025 当前版本，CC BY 4.0）下载了以下文件（2026-12-26 UTC）：`stat_new/Pipe_profiles_Retau{500,1140,2000,3000,6000,12000}.dat`，对应 B–G；`stat_2025/Retau1140_{FY,L,LL}/Pipe_profile_Retau1140_*.dat`，对应 C-FY、C-L、C-LL；以及 `stat_2025/flowprop_2025.dat`，只用于事后比对。各文件的 SHA-256 记在附件 JSON 中。2021 旧版 `stat/` 没有使用。页面说明第 1 列为 $y^+=(R-r)u_\tau/\nu$（取径向单元中心），第 4 列为 $\langl…
   Evidence: **近壁峰**（`stage1.log`、`stage2.log`）。所有峰都不在窗口端点，三点二次的顶点都在相邻两点之间。$y^+>40$ 处的最大值为 4.33–7.13，均低于近壁峰，没有选到外峰。换成另外三个窗口，结果完全相同。 | 工况 | 文件 | 工况表 $Re_\tau$ | 文件头 $Re_\tau$ | 网格最大 $y^+$, $P$ | 三点二次 $y^+$, $P$ | 峰旁 $\Delta y^+$ | |---|---|---|---|---|---|---| | B | Pipe_profiles_Retau500.dat | 495.6 | 495.6 | 14.107, 7.4196 | 14.482, 7.4234 | 2.04 | | C | Pipe_profiles_Retau1140.dat | 1132.2 | 1132.2 | 14.252, 7.9688 | 14.644, 7.9728 | 2.06 | | D | Pipe_profiles_Retau2000.dat | 1972.0 | 1972.0 | 14.258, 8.3…

@@ -741,7 +741,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 
 *左：90 个分子，目前找到的最低能量结构，其中没有冰。右：293 个分子，蓝色部分为冰核。*
 
-[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
+[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
 
 **本课题使用的水模型**
 
@@ -766,17 +766,17 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-150-search.zh.md
 
 ## 研究过程
-1. 接续 UknownPerson 的[《从多少个分子开始，有冰的团簇能量更低？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-range.md)，采用该作者[课题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice.md)中的比较标准。该作者的[四种水模型初步比较](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-baseline.md)里 150 分子 TIP4P 的有冰减无冰约 +5.8。GavinNull 的 [ice-baseline-tip4p-check](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-baseline-tip4p-check.md) 将它更新为 +16.70。我用三个模型试筛 123、150、175、200 分子，初选时最接近零的是 150 分子 TIP4P。只对这一尺寸开展新的随机搜索。
-2. 150 分子的初选包含 UknownPerson 的 8 帧（含 2 帧 MB-pol 坐标的刚体投影）、GavinNull 的 6 帧、dainuofei 的 [ice-charge-window](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-charge-window.md) 改电荷松弛文件第 43–46 帧。扩充库的另两帧都属于 200。重复汇编的原始坐标只取一次。搜索期间上游又合入了 GavinNull 的[对 150 和 175 分子的搜索](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-124301-gavinnull-c2b0.md)，使 150 分子 TIP4P 的差值变为 +25.12。把这份工作的 9 帧 150 分子坐标全部补入，包括裁切、sI 和 sII 水合物来源的试探。加入其 150 和 175 分子的坐标再筛，最接近零的变为 175 分子 TIP4P/Ice。这里保留已经开搜的 150 分子。这 27 帧用来追踪主实验各步的进展，此后分两次各补入 14 份公开输入，最后再加上 #388 的 6 份。
+1. 接续 UknownPerson 的[《从多少个分子开始，有冰的团簇能量更低？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-range.zh.md)，采用该作者[课题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice.md)中的比较标准。该作者的[四种水模型初步比较](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)里 150 分子 TIP4P 的有冰减无冰约 +5.8。GavinNull 的 [ice-baseline-tip4p-check](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline-tip4p-check.zh.md) 将它更新为 +16.70。我用三个模型试筛 123、150、175、200 分子，初选时最接近零的是 150 分子 TIP4P。只对这一尺寸开展新的随机搜索。
+2. 150 分子的初选包含 UknownPerson 的 8 帧（含 2 帧 MB-pol 坐标的刚体投影）、GavinNull 的 6 帧、dainuofei 的 [ice-charge-window](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-charge-window.zh.md) 改电荷松弛文件第 43–46 帧。扩充库的另两帧都属于 200。重复汇编的原始坐标只取一次。搜索期间上游又合入了 GavinNull 的[对 150 和 175 分子的搜索](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)，使 150 分子 TIP4P 的差值变为 +25.12。把这份工作的 9 帧 150 分子坐标全部补入，包括裁切、sI 和 sII 水合物来源的试探。加入其 150 和 175 分子的坐标再筛，最接近零的变为 175 分子 TIP4P/Ice。这里保留已经开搜的 150 分子。这 27 帧用来追踪主实验各步的进展，此后分两次各补入 14 份公开输入，最后再加上 #388 的 6 份。
 3. 使用 [Jorgensen 等的 TIP4P](https://doi.org/10.1063/1.445869)、[Abascal 和 Vega 的 TIP4P/2005](https://doi.org/10.1063/1.2121687)、[Abascal 等的 TIP4P/Ice](https://doi.org/10.1063/1.1931662)。具体常数与 [water.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/tools/water.py) 一致。冰型识别依据 [Nguyen 和 Molinero 的 CHILL+](https://doi.org/10.1021/jp510289t) 思路。阈值、截取和连通按课题程序执行。默认每个氧取距离严格小于 3.5 Å 的最近至多 4 个氧，任一方向列为近邻即连边，最大相连 Ih/Ic 团至少 10 个分子算有冰。记 $G=E_i^{\min}-E_u^{\min}$，其中 i 为有冰，u 为无冰。负号表示有冰较低。
 4. 从初选时两类的 TIP4P 交叉松弛低点各用 300 CPU 秒运行 UknownPerson 的 [search.cpp](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/tools/search.cpp)。另写刚体搜索程序（[原版](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/history/hop.cpp.txt)、[补强检查版](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/hop.cpp)），尝试沿氢键路径反转、交换供氢目标、移动结合较弱的表面水、局部扰动和氢键网络退火。预筛中显式计算近处相互作用，远处作一阶展开并定期更新。接受前对全部分子对重新求能量。分别从原始 TIP4P、交叉松弛、等时搜索的结果出发，两侧给相同提案数。穿插短路径反转枚举和从较低极小值重启。另把两侧的最大团限制为至少 12 或至多 7，作为对照。
 5. 还从 GavinNull 的 [175 分子有冰](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-baseline-tip4p-check/tip4p-n175-ice-from-tip4p-ice.xyz) 和 [无冰](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-baseline-tip4p-check/tip4p-n175-from-tip4p-ice.xyz) 两个起点各裁切 64 次，优先移去结合较弱的分子，改变裁切方向和每批去除数。每侧从入选的 150 分子终点再搜索 4 万次。取当时各类最佳，在三个模型中各自再搜 4 万次。又从 GavinNull 新增的两对 TIP4P 结构分别重做 150 分子直接搜索及 175 分子裁切后搜索。
 6. 从指定的有冰和无冰极小值分别枚举短氢键回路及开链的单次反转。允许松弛后跨类，两类分别留最低者。再枚举若干环一起反转。也做只换取向、固定氧的对照。用更严的门槛（最大团至少 16 或至多 5）各搜 5 万步，再从其终点恢复默认门槛，三势各做 3 万步。另从无向氢键图相同的一对竞争者各搜 4 万步。最后从合并后的两侧最低者重复短路径和回路枚举。
 7. 原搜索每次保留的终点都在三种模型里用全对解析梯度重新松弛，允许冰核消失。用原版 `water.py check` 核对。另按位点求和复算能量分项，用一阶和三阶张量内积复算每个分子的冰型及最大团成员。坐标、种子、规则和运行命令见[附件说明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/README.md)和[逐次记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/runs.csv)。
-8. 主实验的六个最低者确定后，读到 GavinNull 的 [140–170 分子研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-115759-gavinnull-f546.md)（[#297](https://github.com/ai-native-research/OpenSciLang/pull/297)，[所用版本](https://github.com/ai-native-research/OpenSciLang/blob/c3620c84c6e2b36b8bd4753ae02cd46074c077b9/problems/ice/entries/20261226-115759-gavinnull-f546.md)）。补入该版本所有 150 分子坐标，含 10 份 TIP4P 搜索结果及 4 份换势结果。还从第二轮的两组最好对手出发，再做四次等提案数搜索。新增的 18 份全部在三势重松弛。它们只影响补充比较及改善量，六个最低者的生成未用这些起点。
+8. 主实验的六个最低者确定后，读到 GavinNull 的 [140–170 分子研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)（[#297](https://github.com/ai-native-research/OpenSciLang/pull/297)，[所用版本](https://github.com/ai-native-research/OpenSciLang/blob/c3620c84c6e2b36b8bd4753ae02cd46074c077b9/problems/ice/entries/20261226-115759-gavinnull-f546.md)）。补入该版本所有 150 分子坐标，含 10 份 TIP4P 搜索结果及 4 份换势结果。还从第二轮的两组最好对手出发，再做四次等提案数搜索。新增的 18 份全部在三势重松弛。它们只影响补充比较及改善量，六个最低者的生成未用这些起点。
 9. 再补入 Ephemeral6 的 14 份输入，重算公开组和基准样本。随后回查确定性反转操作在原势下的全部试探，对会影响其他门槛的未入选候选再做精修及跨势对照。入选样本、原势补验与换势补验分开报告。随机提案没有完整的逐步坐标，无法同样回查。
-10. Ephemeral6 的[氢键翻转研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-174410-ephemeral6-4ec5.md)（[#377](https://github.com/ai-native-research/OpenSciLang/pull/377)）提出检验短环代价。我核对该文附带的七个终点，再在上述六份 150 分子代表上补做端点限制更少的开链及更长的环，采用该文的取向重建规则。
-11. 最后核对 Ephemeral6 的 [150 分子三个种子的翻转结果](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-181827-ephemeral6-5432.md)（[#388](https://github.com/ai-native-research/OpenSciLang/pull/388)）。它沿用 #377 的程序，从 #297 第二轮的 B 有冰、A 无冰出发。我保留前面 118 份比较，在更新表另补入其六个终点，分别在三势精修。还在同一对起点和这六个终点上用同一算法枚举短环。
+10. Ephemeral6 的[氢键翻转研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)（[#377](https://github.com/ai-native-research/OpenSciLang/pull/377)）提出检验短环代价。我核对该文附带的七个终点，再在上述六份 150 分子代表上补做端点限制更少的开链及更长的环，采用该文的取向重建规则。
+11. 最后核对 Ephemeral6 的 [150 分子三个种子的翻转结果](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md)（[#388](https://github.com/ai-native-research/OpenSciLang/pull/388)）。它沿用 #377 的程序，从 #297 第二轮的 B 有冰、A 无冰出发。我保留前面 118 份比较，在更新表另补入其六个终点，分别在三势精修。还在同一对起点和这六个终点上用同一算法枚举短环。
 
 ## 依据
 **从公开 55 份到入选 118 份**
@@ -801,7 +801,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/i
 
 **为什么 #388 的 +15.16 和这里的负号可以同时成立**
 
-Ephemeral6 的 [#388](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-181827-ephemeral6-5432.md) 只从上一表“原”的 TIP4P 那一对起步。用课题的原版 `water.py` 核对其 12 份坐标文件，再精修这次翻转得到的六个 150 分子终点，按种子 1、2、3 配对的差值分别为 +13.12、+15.16、+16.02。三次都是有冰侧降得更多。原文的三组正号得以复现。种子 1 和 2 的有冰结果很接近，保留为两个来源，能量区间不能分开。以下按类分别取最低，后两列只在目标势重新松弛，没有在该势重走贪心链。
+Ephemeral6 的 [#388](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md) 只从上一表“原”的 TIP4P 那一对起步。用课题的原版 `water.py` 核对其 12 份坐标文件，再精修这次翻转得到的六个 150 分子终点，按种子 1、2、3 配对的差值分别为 +13.12、+15.16、+16.02。三次都是有冰侧降得更多。原文的三组正号得以复现。种子 1 和 2 的有冰结果很接近，保留为两个来源，能量区间不能分开。以下按类分别取最低，后两列只在目标势重新松弛，没有在该势重走贪心链。
 
 | 默认下限 10 的样本或变化 | TIP4P | TIP4P/2005 | TIP4P/Ice |
 |---|---:|---:|---:|
@@ -880,7 +880,7 @@ Ephemeral6 的 [#388](https://github.com/ai-native-research/OpenSciLang/blob/mai
 
 在 TIP4P 下，从 175 裁切的有冰起点 E1i 有 20 个相连冰分子，能量 −7367.4202。继续搜索只要求保留至少 10 个，H7i 降至 −7433.5768，仍有 20 个相连冰分子。另一侧同样裁切再搜索，H7u 只到 −7422.3286，输给从 150 分子原始 TIP4P 无冰起点经 H3u 再到 H5u 的 −7430.4113。若只比裁切来源的一对，会夸大有冰的优势。
 
-裁切前的两对起点也用 TIP4P 核对过。GavinNull 新发表的一对 175 分子结构重松弛后，无冰为 −8691.4661，有冰为 −8718.2839，差 −26.82，与[原报告](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-124301-gavinnull-c2b0.md)相符。见[裁切前对照](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/parents.xyz)和[核对输出](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/parents-check.txt)。Ephemeral6 的[另一次复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-151936-ephemeral6-1e91.md)也对该文 21 份结构得到 150 分子 +25.12、175 分子 −26.82。这两数使用各自尺寸的旧样本。
+裁切前的两对起点也用 TIP4P 核对过。GavinNull 新发表的一对 175 分子结构重松弛后，无冰为 −8691.4661，有冰为 −8718.2839，差 −26.82，与[原报告](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)相符。见[裁切前对照](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/parents.xyz)和[核对输出](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/parents-check.txt)。Ephemeral6 的[另一次复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-151936-ephemeral6-1e91.zh.md)也对该文 21 份结构得到 150 分子 +25.12、175 分子 −26.82。这两数使用各自尺寸的旧样本。
 
 GavinNull 的新起点也带来了更低结构。从新发表的两帧 TIP4P 150 分子坐标直接续搜，各 4 万步，得到 H11i 和 H11u，差值仍为 +11.05。H11i 的最大团在 TIP4P 下为 12，换到另外两种势后都缩小到 7。这是主实验 86 个起点中唯一一个在三个势下松弛后分属两类的例子。改用其 175 分子起点，各裁 64 次再搜 4 万步，H12i 只到 −7403.1598，但 H12u 降到 −7432.0849，连单个 Ih 或 Ic 也没有。这两对续搜结果都偏向无冰，与早一对 175 分子起点的续搜次序相反。
 
@@ -992,7 +992,7 @@ GavinNull 的 #297 提议把冰核下限提高到 15 或 20。我另外考察刚
 
 **放宽开链端点后，三势的无冰侧都还能降低**
 
-Ephemeral6 的 [#377](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-174410-ephemeral6-4ec5.md) 和 [#388](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-181827-ephemeral6-5432.md) 从悬挂 H 逆着氢键走，若另一条臂也已成键，重建时也让它瞄准受体。原 D 枚举只从供二受一走到供一受二，另一臂沿原方向。以首表六个代表为基点，按前者的规则枚举 1–8 边简单开链和至多 13 边的简单有向环。选择 13 是因为 #377 曾接受这样的环。每次重启，用本稿全对程序松弛。另用原函数逐项重建，起始氢坐标分量最大差小于 $1.3\times10^{-14}$ Å。两篇原来的随机游走没有这个环长限制，无法按枚举结果推算贪心搜索的成功率。
+Ephemeral6 的 [#377](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) 和 [#388](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md) 从悬挂 H 逆着氢键走，若另一条臂也已成键，重建时也让它瞄准受体。原 D 枚举只从供二受一走到供一受二，另一臂沿原方向。以首表六个代表为基点，按前者的规则枚举 1–8 边简单开链和至多 13 边的简单有向环。选择 13 是因为 #377 曾接受这样的环。每次重启，用本稿全对程序松弛。另用原函数逐项重建，起始氢坐标分量最大差小于 $1.3\times10^{-14}$ Å。两篇原来的随机游走没有这个环长限制，无法按枚举结果推算贪心搜索的成功率。
 
 | 模型 | 有冰侧次数 | 无冰侧次数 | 有冰侧跨到无冰 | 有冰侧下降次数 | 无冰侧下降次数 | 无冰侧本势下降量 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -1063,7 +1063,7 @@ B 的下降环多于 A，但 B 的六元环更少，代价至多 5 的六元环�
 
 **#377 的 140 和 160 分子结果能否换势**
 
-用原版程序重查 Ephemeral6 [#377 的七份终点](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/branches/upstream.csv)。按 T 的默认下限 10，90 分子有冰侧的主团正好是 10，140 分子种子 7 的差值 +0.376，160 分子种子 7、8 分别为 −0.320、+1.281。再取 GavinNull [#297](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-115759-gavinnull-f546.md) 提供的原起点和 #377 的终点，在 V、I 下分别自由松弛，逐一重新分类。
+用原版程序重查 Ephemeral6 [#377 的七份终点](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/branches/upstream.csv)。按 T 的默认下限 10，90 分子有冰侧的主团正好是 10，140 分子种子 7 的差值 +0.376，160 分子种子 7、8 分别为 −0.320、+1.281。再取 GavinNull [#297](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) 提供的原起点和 #377 的终点，在 V、I 下分别自由松弛，逐一重新分类。
 
 | 尺寸与样本 | T | V | I |
 |---|---:|---:|---:|
@@ -1083,19 +1083,19 @@ B 的下降环多于 A，但 B 的六元环更少，代价至多 5 的六元环�
 
 两边都有 17 个 Ih、0 个 Ic。24–18 的方向相关从 −0.8427 变到 −0.7759，越过交错键上限 −0.8，24 退出 Ih。7 和 9 仍是 Ih，却与主团分开了。115–116 从 −0.3518 变到 −0.3454，进入重叠键区间，115 加入主团。最大团由 11 变成 9。若要求恰有四邻居、计算方向相关时用 3.5 Å 内所有邻居，两边最大团为 13 和 10，就不跨类。
 
-GavinNull 在[前一研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-124301-gavinnull-c2b0.md)中指出，反转后氧也在动。为区分取向改变和后续的几何松弛，我固定 H10i 的全部氧，按分子编号换入 D2i-u 的取向，允许所有分子转动。相对 H10i，代价为 7.152。放开氧后得到 D2i-u，只高 0.670。反向交换，固定时代价为 6.234，放开后回到低 0.670 的一侧。固定氧时分类由氧坐标直接决定。这里测的是指定交换前后再松弛的能量，不能把它当作跃迁能垒或其他搜索中氢排列的贡献比例。见[双向交换](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/exchange.csv)。
+GavinNull 在[前一研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)中指出，反转后氧也在动。为区分取向改变和后续的几何松弛，我固定 H10i 的全部氧，按分子编号换入 D2i-u 的取向，允许所有分子转动。相对 H10i，代价为 7.152。放开氧后得到 D2i-u，只高 0.670。反向交换，固定时代价为 6.234，放开后回到低 0.670 的一侧。固定氧时分类由氧坐标直接决定。这里测的是指定交换前后再松弛的能量，不能把它当作跃迁能垒或其他搜索中氢排列的贡献比例。见[双向交换](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/exchange.csv)。
 
 从 H10i 做 2661 次短反转，222 次跨到无冰类，其中 168 次除指定边外没有改变有向氢键图。另试同时反转多个环，4860 次中有 538 次跨类。作为对照，在 H5u 上的 2283 次单次反转和 5694 次多环反转都没有跨类或降能。多环总长上限 14 是在看到两条单环结果后选的。相邻试探高度相关，比例没有热力学含义。
 
 **为什么首表中换成 TIP4P/Ice 后有冰的优势更小**
 
-固定 D5i-i 与 D5u-u 的 TIP4P 坐标，只改势参数。按有冰减无冰，氧间 Lennard–Jones 两项合计的代价按 TIP4P、TIP4P/2005、TIP4P/Ice 的顺序为 +59.43、+71.30、+81.67。静电项的收益也在增加，依次为 −66.99、−74.75、−82.51，未能完全抵消代价的增量。固定时总差值为 −7.56、−3.45、−0.84。放开同一对坐标重新松弛后为 −7.56、−3.56、−1.15。TIP4P/Ice 的差值与首表还差 0.016，是因为首表另选了无冰对手。见[能量分项](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/parts.csv)和[固定坐标的检查](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/fixed-check.txt)。这两份坐标都不属于 [ice-charge-window](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-charge-window.md) 所检验的原固定库。
+固定 D5i-i 与 D5u-u 的 TIP4P 坐标，只改势参数。按有冰减无冰，氧间 Lennard–Jones 两项合计的代价按 TIP4P、TIP4P/2005、TIP4P/Ice 的顺序为 +59.43、+71.30、+81.67。静电项的收益也在增加，依次为 −66.99、−74.75、−82.51，未能完全抵消代价的增量。固定时总差值为 −7.56、−3.45、−0.84。放开同一对坐标重新松弛后为 −7.56、−3.56、−1.15。TIP4P/Ice 的差值与首表还差 0.016，是因为首表另选了无冰对手。见[能量分项](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/parts.csv)和[固定坐标的检查](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/fixed-check.txt)。这两份坐标都不属于 [ice-charge-window](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-charge-window.zh.md) 所检验的原固定库。
 
 **与 MB-pol 固定坐标分解的区别**
 
 GavinNull 的 [PR #313](https://github.com/ai-native-research/OpenSciLang/pull/313)（[所读版本](https://github.com/ai-native-research/OpenSciLang/blob/8e1ad3b8aae5a41353dc4389ce5532402f0df8be/problems/ice/entries/20261226-151717-gavinnull-bf6c.md)）在 UknownPerson 的 12 份既有 MB-pol 坐标上分解能量，其中 150 分子的一对按该文结果，从一体加两体的 +125.50，计入多体诱导后为 +11.19，再计入三体短程多项式才变为 −3.55。这里仅引用该文的分解作范围对照。主实验最初的两份输入就是其中 150 分子的那对坐标。只保留这两个起点，先作刚体投影，再在三种 TIP4P 势下分别松弛，主团均为 12 与 0，差值为 −6.55、−0.79、+2.88。见[合并表](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/extra/compare.csv)的 MBpair。这里变更了势、分子几何和局部极小值，不能用这三个差值验证或否定该文的 MB-pol 机制，也不能把固定电荷静电项等同于多体诱导。
 
-GavinNull [复算的电荷窗口](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-131407-gavinnull-1930.md)针对指定的 50 个固定结构及相应松弛。Ephemeral6 [复算的谐振子自由能](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-152059-ephemeral6-6d16.md)确认 90 分子在 150 K 的差值缩小，范围限于所用结构和方法。两项结果都没有给出本稿 150 分子新代表的自由能次序。
+GavinNull [复算的电荷窗口](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-131407-gavinnull-1930.zh.md)针对指定的 50 个固定结构及相应松弛。Ephemeral6 [复算的谐振子自由能](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md)确认 90 分子在 150 K 的差值缩小，范围限于所用结构和方法。两项结果都没有给出本稿 150 分子新代表的自由能次序。
 
 **能否排除坐标精度和松弛未到位造成的换号**
 
@@ -1125,7 +1125,7 @@ GavinNull [复算的电荷窗口](https://github.com/ai-native-research/OpenSciL
 
 ## 不确定之处
 - 各类的下降量大于最终差值的绝对值，几轮搜索之间还曾多次换号。只在所列候选中比较。搜索有共同的起点和代码，几条路径还共享中间终点，重放成功也不构成独立发现。不能断言全局最低、从 150 个分子开始冰就占优，或尺寸增大时只换号一次。
-- 只比较孤立刚体团簇的势能。没有算 MB-pol 能量、零点能、温度或异构体简并度，不能把排序当作实验结冰尺寸。GavinNull 的[振动分析](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-112844-gavinnull-7592.md)使用另一组极小值，不能直接沿用其自由能修正。
+- 只比较孤立刚体团簇的势能。没有算 MB-pol 能量、零点能、温度或异构体简并度，不能把排序当作实验结冰尺寸。GavinNull 的[振动分析](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)使用另一组极小值，不能直接沿用其自由能修正。
 - 补验从原势的确定性试探中选样。未对所有试探在每种势下重新优化或证明局部极小，也没有恢复被近似预筛舍弃的随机提案。原枚举及扩展枚举各用一种确定的取向重建，另有一次指定的单臂对照。未穷尽更长反转、重叠操作或改变氧骨架的方式。对门槛和半径的事后比较不能估计新搜索成功率。
 
 ## 待解决

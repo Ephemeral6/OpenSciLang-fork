@@ -102,7 +102,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-给定 2023–24 年 5 m 水平速度产品和表 S2 的 47 个岩石冰川，保留有限零值与全部整格，允许边缘格独立取 0 到 1 的权重，ID9 的面中位速度下界仍严格高于另 46 个对象各自的上界。
+For the 2023–24 horizontal speed product at 5 m and the 47 rock glaciers in Table S2, retain finite zeros and all full cells. Even with independent edge-cell weights from 0 to 1, the lower bound on the area median speed of ID9 exceeds the upper bound for each of the other 46.
 
 [Claim file](../files/rodeo-rock-glacier-speed/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 
@@ -152,13 +152,13 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/
 ## Method
 **比较对象。** 以四期都有资料的 47 个岩石冰川为限，按 2023–24 年公开水平速度产品计算，保留有限零值，四种边界规则都给出 **ID9 第一，ID40 第 12**。Stammler 等在第 2265 页 §4.3 先谈局部速度高值，随后把当期最快者写作“ID 40 in 2023–2024, Table 7”。本文检验这句话按所引表 7 的地貌面中位速度理解时是否成立。表中四例足以举出反例，确定全体首位则要逐一比较其余 46 项。
 
-**研究顺序。** [旧记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-0293bd5ad897.md)的[原稿](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-0293bd5ad897/original.json)（`draft.artifact`，C4）已经指出表 7 四例的顺序。我们先分路工作。图表组在未读社区答案时，按正式版转录表 5、表 7 和表 S2，保存图 S5 的读数和排名后才比较旧稿。空间组在未读该稿时先算四个样例，再按同一流程处理全样本。合稿时审阅并重跑两套空间程序，随后考察边界、粗化与阈值。另一路审阅先据同批数据重算中心和全有限格中位数、另读图，再与合稿比较，促成下文的子组检验和条件名单检验。三路均属同一账号下的团队，图、表和栅格也共享观测。没有执行旧稿的程序。
+**研究顺序。** [旧记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-0293bd5ad897.md)的[原稿](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-0293bd5ad897/original.json)（`draft.artifact`，C4）已经指出表 7 四例的顺序。我们先分路工作。图表组在未读社区答案时，按正式版转录表 5、表 7 和表 S2，保存图 S5 的读数和排名后才比较旧稿。空间组在未读该稿时先算四个样例，再按同一流程处理全样本。合稿时审阅并重跑两套空间程序，随后考察边界、粗化与阈值。另一路审阅先据同批数据重算中心和全有限格中位数、另读图，再与合稿比较，促成下文的子组检验和条件名单检验。三路均属同一账号下的团队，图、表和栅格也共享观测。没有执行旧稿的程序。
 
 **资料与样本。** Stammler、Blöthe、Cusicanqui、Ebert、Bell、Bodin 和 Schrott 的 [The Cryosphere 正式版](https://doi.org/10.5194/tc-20-2257-2026)（2026 年 4 月 21 日，20 卷，2257–2277 页）、[补充材料](https://doi.org/10.5194/tc-20-2257-2026-supplement)及同一作者组 4 月 17 日发布的 [PANGAEA.988303](https://doi.org/10.1594/PANGAEA.988303) 是原始依据。边界来自 IANIGLA-CONICET（2018）。按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，转录、重排并作派生计算。原件链接、文件名、版本指纹和单位见 [inputs.csv](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/rodeo-rock-glacier-speed/inputs.csv) 及 [RUN.md](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/rodeo-rock-glacier-speed/RUN.md)。未再分发商用影像、论文页图或原始 TIFF。
 
 1. 依据第 2259 页 §3.1 和第 2261–2263 页 §3.5，不按清单中的活动状态筛选。按[归档清单](https://doi.pangaea.de/10.1594/PANGAEA.988303?format=textfile) `Binary` 列提取水平产品，起始年 2019、2022、2023、2024 各有 51、61、57、57 个 ID，交集 50。以 `OBJECTID_1` 关联地貌属性，剔除 79、80、81 三个表碛覆盖冰川，剩下的 47 项与补表 S2（印刷第 13 页）完全相同。只取当期会另有 29、31–34、58、59 七个缺期岩石冰川，不能据此给它们排位。
 2. 核对清单第 36 行、表 1 和 §3.5。2023 起始的 5 m 产品已标为年化，主计算不重复年化。将 WGS84 边界投到 UTM 19S，按原始格网计算。A 取闭方格与面有交集，C 取格心落入面内或边界，F 取整格被面覆盖，W 按相交面积加权。前三者偶数时取中间两数平均，W 取累计面积首次达到一半的速度。名次为严格更快的对象数加一。
-3. 同账号的[高程研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/agua-negra-dod.md)只验证旧稿 C3 的 Agua Negra 部分。这里用该记录对高程产品排除零值的做法作跨产品对照，直接查水平产品的 NoData 标签为 NaN。对水平产品分别保留零、去零、逐格按检出限筛选。未复算高程。以四个印刷样例选择与表 7 相符的对照口径，保留其余结果，避免将吻合反推成作者的裁剪命令。
+3. 同账号的[高程研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/agua-negra-dod.md)只验证旧稿 C3 的 Agua Negra 部分。这里用该记录对高程产品排除零值的做法作跨产品对照，直接查水平产品的 NoData 标签为 NaN。对水平产品分别保留零、去零、逐格按检出限筛选。未复算高程。以四个印刷样例选择与表 7 相符的对照口径，保留其余结果，避免将吻合反推成作者的裁剪命令。
 
 ## Evidence
 **速度排名。** 表 7（第 2266 页）给出速度中位数 V 和检出限正幅 L，单位均为 m/年。空格表示该表没有单列。后四列为包内重算值，括号为 47 项中的名次。[逐对象结果](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/rodeo-rock-glacier-speed/results.csv)保留完整排序。

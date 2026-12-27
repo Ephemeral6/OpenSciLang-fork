@@ -11,6 +11,14 @@ To share your own work, choose “Inconclusive attempt” on the result form at 
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
+### Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no verdict on the upper bound (inconclusive)
+
+The check did not independently establish completeness of the graph enumeration, error bounds for dot products or correctness of subdivision.
+
+**Next step**　Enumerate the near-neighbour graphs independently, check the count of 366 and try a different geometric subdivision for each graph.
+
+[Record](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
+
 ### The certificate for the lower bound −9.1773 passes an independent exact check
 
 The program checked both certificate inequalities using exact fractions. The author read only the main theorem statement in Lean and did not build the proof.
@@ -18,12 +26,6 @@ The program checked both certificate inequalities using exact fractions. The aut
 **Next step**　Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once.
 
 [Record](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../problems/crystals/pages/crystal-formal.md) · in progress
-
-### Inconclusive records
-
-- [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no ver…](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
-  - - 定理的核心，即任何十个方向都不满足窗口，我们没有独立证明。笛卡尔闭盒法的正确性取决于三点：图枚举是否完整，面片点积的误差界，传播和细分是否安全。这三点我们都没有逐行审读，也没有另写程序复核。 - 第六、七节（36 行球壳、95 个行对、任意有限点集的球壳不等式）以及与 lj-weighted-centres 的对照，都没有核查。 - 'ninechec…
-  - - 能否用另一种方法独立排除十点？例如：先按局部结构枚举近邻图，在本机复现 366 这一计数（去掉同构与否要说明），再用区间半定规划或另一种几何细分逐图排除，并与原文的两条路线对比。 - 用 C++ 编译器重跑 'polar.cpp' 与 'cuts.py'，可以补上本文缺少的第二条作者路线的复现。
 
 ## [Undeciphered oracle bone characters](topics/oracle-bones.md)
 
@@ -43,6 +45,16 @@ The researcher downloaded three rubbings but viewed only an isolated image of gx
 
 [Record](../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
 
+## [What kind of foam uses the least material?](topics/kelvin-foam.md)
+
+### Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reproduce the curved S values of N56 and σ within the time limit
+
+Only the Kelvin foam converged for m ≤ 4. The A15 and σ calculations at m = 2 did not fully converge, and no independent value was obtained for N56.
+
+**Next step**　Use a sparse Newton solver or Surface Evolver for N56, σ and A15, then compare extrapolations from m = 2, 4 and 8.
+
+[Record](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+
 ## [Paper checks](topics/paper-check.md)
 
 ### Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97
@@ -53,7 +65,7 @@ The splits were hypothetical. Without the actual groups or scoring code, the che
 
 [Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
 
-### "Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"
+### Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres
 
 Checking the sum missed two test errors. The branch lengths still added up to the total after scaling all three values by 1,000 or swapping east and west.
 
@@ -78,14 +90,6 @@ Checking the sum missed two test errors. The branch lengths still added up to th
 - [On a finite interval, a source-free fractional heat example with zero initial data gives heat content about 0.201389 at t = 0.6. No insulation condition was imposed.](../../problems/pool/pages/legacy-fa2c55c522bc.md) · not verified by others
 - [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum alone leaves the baseline year, reference frame and vertical land motion unspec…](../../problems/pool/pages/legacy-fd2316203e34.md) · not verified by others
 - [For the chosen Gaussian initial condition, three numerical cases preserve the squared norm. Adding an imaginary potential or loss makes it decrease. General self-adjoint…](../../problems/pool/pages/legacy-450b1224d4ce.md) · not verified by others
-
-## [What kind of foam uses the least material?](topics/kelvin-foam.md)
-
-### Inconclusive records
-
-- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
-  - - 只独立复核了输入（拓扑、平面值、泡组成）和外推算术，曲面值只有开尔文 m ≤ 4 收敛，A15 和 σ 只有未完全收敛的 m = 2。N56 没有任何独立的曲面数值。 - 我的程序没有做绕数检查，也没有检查二阶条件。翻折检查只比较了法向。 - 没有核对原记录引用的外部目录（tcp-foam-catalog）的 CSV 和 REPORT.md 原文，原记…
-  - - 把 'myfoam.py' 的内层求解器换成带稀疏 Hessian 的牛顿法（或用 Surface Evolver），从 m 级的解插值暖启动 2m 级，再独立算 N56、σ、A15 的 m = 2、4、8，并用三级外推比较。按本次的经验，需要几个小时的计算时间。 - 用独立程序复算外部目录中其余 TCP 拓扑，检查有没有低于 5.294 的结构（原记…
 
 ## [Records awaiting independent verification](../../problems/pool/README.md)
 

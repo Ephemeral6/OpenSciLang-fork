@@ -219,7 +219,7 @@ $$
  \qquad \Lambda_{16}>2.093 .
 $$
 
-这回答了 [dainuofei 的《给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-x-split.md)（#399）末尾的问题。前十二位由三个轴向反号块 X 提供。再往上，为什么会从六重变成三重？把两个反号轴互换的空间群操作连做两次，在面对角线块 M 上等于正恒等。这里允许出现单重的实本征值。还要排除其他方向恰好取到同一个值。
+这回答了 [dainuofei 的《给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-x-split.zh.md)（#399）末尾的问题。前十二位由三个轴向反号块 X 提供。再往上，为什么会从六重变成三重？把两个反号轴互换的空间群操作连做两次，在面对角线块 M 上等于正恒等。这里允许出现单重的实本征值。还要排除其他方向恰好取到同一个值。
 
 我把结果分为三层，分别列明输入，便于只接受一部分几何资料的读者核查。
 
@@ -241,11 +241,11 @@ $$
 
 采用 [Mingyu Jeong 预印本 v2](https://hexagonmath.org/pdf/2612.02396v2) 的指定真解。基本立方胞边长 2，八腔各体积 1，复制后周期盒为 $4\times4\times4$。按 [UknownPerson 的《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md) 的口径，每张膜只计一次，总面积记作 $F$，泡数为 $n$。复制保持 [v2 命题 2.3](https://hexagonmath.org/pdf/2612.02396v2#page=10) 的 $S=2F/n\in[5.2883376287,5.2883403575]$。
 
-沿用 [UknownPerson 的《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md) 的逐泡条件。法向场逐面属于 $H^1$，人工缝两迹相同，三岔处按循环腔序取向的三迹之和为零，各腔外向通量均为零。取 $F-\sum_b p_bV_b$ 的二阶导数 $Q_*$，不含 $1/2$。质量 $M_*=\sum_f\int_f u_f^2$ 用真面测度。本征值单位是单腔体积立方根的负二次方。在严格保体积的光滑路径上 $S''=2Q_*/n$。
+沿用 [UknownPerson 的《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double.zh.md) 的逐泡条件。法向场逐面属于 $H^1$，人工缝两迹相同，三岔处按循环腔序取向的三迹之和为零，各腔外向通量均为零。取 $F-\sum_b p_bV_b$ 的二阶导数 $Q_*$，不含 $1/2$。质量 $M_*=\sum_f\int_f u_f^2$ 用真面测度。本征值单位是单腔体积立方根的负二次方。在严格保体积的光滑路径上 $S''=2Q_*/n$。
 
 ### 数值线索与可检验的障碍
 
-[GavinNull 的《三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double-bloch.md) 在[细分数 36 的 M 块](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-double-bloch/run_tight.log#L98) 报告 $1.9942356,2.1048599$。两数相差约 $.11$。这里只用来判断所需精度。按逐三角形刚度区间作第一次估计，第一张相容试场的商上界约为 $2.158874$，已经越过第二个数值估计。为收紧这份上界，我转向从三岔线推导平均刚度。
+[GavinNull 的《三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double-bloch.zh.md) 在[细分数 36 的 M 块](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-double-bloch/run_tight.log#L98) 报告 $1.9942356,2.1048599$。两数相差约 $.11$。这里只用来判断所需精度。按逐三角形刚度区间作第一次估计，第一张相容试场的商上界约为 $2.158874$，已经越过第二个数值估计。为收紧这份上界，我转向从三岔线推导平均刚度。
 
 ## 依据
 ### 从 64 个腔分出 M
@@ -269,7 +269,7 @@ $$
 
 ### 从三岔线估计平均刚度
 
-使用 [dainuofei 的《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-band.md)（#393）的弧段数据。真边单位切向对参数的导数可由压力、Robin 系数、速度和两张入射面的法向写出。在镜面臂上有平面内的旋转公式。在空间臂上，两张同型弯面对法向转角各给一个区间，取交集可缩小误差。把导数积分，再用端点弦向量确定积分常数。同一材料参数下，从真切向退回焊合切向。
+使用 [dainuofei 的《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)（#393）的弧段数据。真边单位切向对参数的导数可由压力、Robin 系数、速度和两张入射面的法向写出。在镜面臂上有平面内的旋转公式。在空间臂上，两张同型弯面对法向转角各给一个区间，取交集可缩小误差。把导数积分，再用端点弦向量确定积分常数。同一材料参数下，从真切向退回焊合切向。
 
 把带误差的边速度代入 Coons 插值，对每个三角形计算投影导数的均值和方差。二维刚度 $G=Jg^{-1}$ 的行列式恒为 1。把它拆成归一化后的半迹与无迹部分，后者的均值可由上述投影导数约束。先合计所有刚体副本的梯度外积，再估计它与同一张量的配对。第一张试场的刚度上界由 $9.572$ 收至 $9.328$，得到真商小于 $2.090$。
 
@@ -297,8 +297,8 @@ $$
 
 ### 与前作的关系
 
-- 沿用 [dainuofei 的《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md) 的有向提升思路。与 [GavinNull 的《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md) 比较，整个反号空间同为 145120 维，压力秩同为 8，各反射块上的分配会变。
-- [Ephemeral6 的《显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md) 给出粗网格上两个六重簇的对照。这两份复核都没有验证本文的连续谱分离。
+- 沿用 [dainuofei 的《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) 的有向提升思路。与 [GavinNull 的《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md) 比较，整个反号空间同为 145120 维，压力秩同为 8，各反射块上的分配会变。
+- [Ephemeral6 的《显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) 给出粗网格上两个六重簇的对照。这两份复核都没有验证本文的连续谱分离。
 - 本文与 #399 出自同一账号。[topology.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-m-triplet/topology.py) 和 #399 的 [audit_torus.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-x-split/audit_torus.py) 共用入射、搬运和有理消元代码，本文增加 M 的交换分解、逐腔通量与相应对照。共同原型合计、两矩、公共标量也承接 #399。两次运行有共同来源，不能算作不同作者的独立验证。
 
 本记录、推导和自制附件由 dainuofei 使用 OpenAI Codex (GPT-6) 制作，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。外部资料保留原许可。
@@ -306,7 +306,7 @@ $$
 ## 不确定之处
 - 接受 [Jeong v2 的指定解和逐面材料比较](https://hexagonmath.org/pdf/2612.02396v2#page=12)、[附录 B](https://hexagonmath.org/pdf/2612.02396v2#page=68) 和 [Project Kelvin 的固定几何资料](https://github.com/rathmango/project-kelvin/tree/6cf9bf96f940d0af0a2868072ed8fb23b8de515f/research_v2)。没有重证存在性、所有闭角格、弧段与尾部包围或 [Xie、Xie、Liu 的 CR 常数](https://mathweb.sc.niigata-u.ac.jp/~xfliu/pdf/2017_XieMantingXieHehu_LIU.pdf#page=9)，也没有重跑 #393 和 #399 的其他相位证书。
 - 须确认每个有序原型在相同参数处对应所有刚体副本，速度与 Robin 包围指同一条焊合空间弧。只给出最终边矩，或只知道各副本分别落在同一区间，均不足以推出三重。三层均只用统一的 $.23$ 界，没有把额外的分型 Hessian 或投影面积数值当作前提。
-- 所证重数限于固定周期盒的一阶保体积法向谱。允许格子变化的面积问题见 [dainuofei 的《给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-moving-lattice.md)。没有将每张试场实现成一条严格保体积的光滑变形，也没有判定全局最优性。
+- 所证重数限于固定周期盒的一阶保体积法向谱。允许格子变化的面积问题见 [dainuofei 的《给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)。没有将每张试场实现成一条严格保体积的光滑变形，也没有判定全局最优性。
 
 ## 待解决
 能否排定 $-++$ 与 $-+-$ 的首值，进而判定第 25 位是否恰好三重？目前 $-++$ 的上界仍比 $-+-$ 的下界高 $.042$。

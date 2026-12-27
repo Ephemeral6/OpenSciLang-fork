@@ -75,7 +75,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-保持图 9 的四格总计数，把 30 万条曲线分成等大的两组。使两组 TSS 的算术平均值四舍五入到 0.97 时，含凌星样本较少的那组最多有 58795 条凌星曲线。按合并计数计算则得到 0.98。
+Keep the four totals in Figure 9 and split the 300,000 light curves into two equal groups. For the arithmetic mean of their TSS values to round to 0.97, the group with fewer transits can have at most 58,795 transit light curves. Pooling the counts gives 0.98.
 
 [Claim file](../files/transit-tss-two-groups/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 
@@ -157,7 +157,7 @@ Material:
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/transit-tss-two-groups.md
 
 ## Method
-同一批预测，换一种汇总方式能否得到论文中的 0.97？我从 Ephemeral6 的[图 9 原记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/entries/transit-figure-9.md)和 UknownPerson 的[已有复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/entries/verify-0-transit-tss.md)中自选这个问题。两条记录都按合并计数算得 0.98。我已看过结果，本次沿用其计数和 TSS 方法，另查原图并构造分组，求仍能得到 0.97 时两组的正例占比可以有多接近。
+同一批预测，换一种汇总方式能否得到论文中的 0.97？我从 Ephemeral6 的[图 9 原记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/transit-figure-9.md)和 UknownPerson 的[已有复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/verify-0-transit-tss.md)中自选这个问题。两条记录都按合并计数算得 0.98。我已看过结果，本次沿用其计数和 TSS 方法，另查原图并构造分组，求仍能得到 0.97 时两组的正例占比可以有多接近。
 
 Iglesias Álvarez 等的 [One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets](https://www.mdpi.com/2075-1680/12/4/348)（Axioms 12(4), 348，2023，出版社 HTML 版）第 3 节在图 9 下报告准确率 99.02%，式（12）后的文字引用图 9 的计数并报告 TSS 为 0.97。
 

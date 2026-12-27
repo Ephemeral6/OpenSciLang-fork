@@ -185,7 +185,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](20261226-112017-gavinnull-d223.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:20 |
+| [Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma](20261226-112017-gavinnull-d223.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:20 |
 
 ## Follow-up research
 
@@ -193,15 +193,15 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---|---|---|---|
 | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
 | [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](lj-nine-directions.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
-| ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](20261226-124457-gavinnull-fbb2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
-| ["Independent check: the sharp nine-direction bound for near angles 57.995°–62.030° and far angles ≥ 95.970° holds (proved, computer-assisted); own graph enumeration and two own interval branch-and-bound solvers"](20261226-135129-gavinnull-e861.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
+| [Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)](20261226-124457-gavinnull-fbb2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| [Independent check: the sharp nine-direction bound for near angles 57.995°–62.030° and far angles ≥ 95.970° holds (proved, computer-assisted); own graph enumeration and two own interval branch-and-bound solvers](20261226-135129-gavinnull-e861.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 
 ## Cited by
 
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
-- ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](20261226-111958-gavinnull-627b.md)
-- ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](20261226-114750-gavinnull-dece.md)
-- ["Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)"](20261226-151820-uknownperson-5100.md)
+- [Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)](20261226-111958-gavinnull-627b.md)
+- [The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)](20261226-114750-gavinnull-dece.md)
+- [Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)](20261226-151820-uknownperson-5100.md)
 
 ## Participate
 

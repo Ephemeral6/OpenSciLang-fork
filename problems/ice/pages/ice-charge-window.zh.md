@@ -183,7 +183,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 
 *左：90 个分子，目前找到的最低能量结构，其中没有冰。右：293 个分子，蓝色部分为冰核。*
 
-[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
+[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
 
 **本课题使用的水模型**
 
@@ -208,7 +208,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-charge-window.zh.md
 
 ## 研究过程
-1. 从 UknownPerson 的 [ice-models](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-models.md) 出发，合并 UknownPerson 的 [ice-baseline](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-baseline.md) 和 GavinNull 的 [ice-baseline-tip4p-check](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-baseline-tip4p-check.md) 中 90 至 293 分子的全部 TIP4P 类坐标，共 37 + 13 帧。后者已做过三个模型之间的交叉松弛。这里研究连续参数范围，另做只改电荷的干预。同一结构的不同松弛版本只用作候选。GavinNull 的[谐振动研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-112844-gavinnull-7592.md)也从这 50 帧出发，研究温度对自由能的影响。本文只比较势能。
+1. 从 UknownPerson 的 [ice-models](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-models.md) 出发，合并 UknownPerson 的 [ice-baseline](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-baseline.md) 和 GavinNull 的 [ice-baseline-tip4p-check](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-baseline-tip4p-check.md) 中 90 至 293 分子的全部 TIP4P 类坐标，共 37 + 13 帧。后者已做过三个模型之间的交叉松弛。这里研究连续参数范围，另做只改电荷的干预。同一结构的不同松弛版本只用作候选。GavinNull 的[谐振动研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)也从这 50 帧出发，研究温度对自由能的影响。本文只比较势能。
 2. 先按 [water.py](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/tools/water.py) 重建刚性分子并固定坐标。按其 CHILL+ 实现取 3.5 Å 内最近的至多四个氧，最大相连 Ic/Ih 团至少 10 个分子算有冰。对每个分子数和同一套参数，记 $G=\min E_{有冰}-\min E_{无冰}$，负值有利于冰。能量和能量差均用每摩尔团簇 kJ/mol。每个原模型都计算全部 50 帧。
 3. 采用题目程序的 TIP4P、TIP4P/2005、TIP4P/Ice 常数。模型出处分别为 [Jorgensen 等](https://doi.org/10.1063/1.445869)、[Abascal 和 Vega](https://doi.org/10.1063/1.2121687)、[Abascal 等](https://doi.org/10.1063/1.1931662)。后两组的四个可变参数与 [Míguez 等表 II](https://doi.org/10.1063/1.4916119) 对照。O–H 和 H–O–H 统一按仓库工具取 0.9572 Å 和 104.52°。Míguez 等表 II 的 TIP4P/Ice 角度只列至 104.5°，本次没有用表中舍入后的角度替换程序常量。以下区间取各参数在这三个模型中的最小值到最大值，含端点。
 

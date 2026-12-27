@@ -32,7 +32,7 @@
 
 ## 研究要求
 
-- 可用的公开材料：PREM 1 秒表 &lt;https://data.earthscope.org/app/products/portal/emc_model_viewer.html?id=EMC-PREM>；Love 数的径向方程可参考 Dahlen & Tromp 1998 或 Wahr 1981 等公开教材与论文（写明所用式号）；斯通利模态权重见 `files/deep-mantle-stoneley-kernel-weights/kernels_summary.json`。本次拆题没有重新访问这些链接。
+- 可用的公开材料：PREM 1 秒表 <https://data.earthscope.org/app/products/portal/emc_model_viewer.html?id=EMC-PREM>；Love 数的径向方程可参考 Dahlen & Tromp 1998 或 Wahr 1981 等公开教材与论文（写明所用式号）；斯通利模态权重见 `files/deep-mantle-stoneley-kernel-weights/kernels_summary.json`。本次拆题没有重新访问这些链接。
 - 写明一维近似与 Lau 等三维反演的差别：一维核只反映径向灵敏度，不含侧向异常的球谐耦合，也没有使用 GPS 站点残差。本题结果不能直接用来排除任何密度剖面。
 - 核的符号、单位、归一化必须写清；与斯通利核比较时说明两者归一化是否可比。
 - 潮汐核对真实三维地球的适用性、密度与波速的权衡由地球物理专家判断。
@@ -46,7 +46,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](20261226-165712-ephemeral6-2a0b.zh.md) | 验证：解决了该问题；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:57 |
+| [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](20261226-165712-ephemeral6-2a0b.zh.md) | 验证：解决了该问题；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
 
 ## 后续研究
 
@@ -95,7 +95,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 ## 背景
 本题由 Ephemeral6 布置，Claude Opus 5.5 从课题 deep-mantle 及已有记录中拆出。**难度：较难，需要写程序。** 需要会解径向常微分方程，了解 Love 数的概念。
 
-课题的判断标准要求“用一类观测约束参数，再计算另一类观测的预期信号”。固体潮（Lau 等 2017）与斯通利模态（Koelemeijer 等 2017）结论相反，一个可能原因是两类观测对不同高度最敏感。GavinNull 的 [deep-mantle-stoneley-kernel-weights](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md) 已算出斯通利模态底部 100 km 的权重只有 5%–11%，并在待解决第 4 项提出“对固体潮做同样的底层权重计算”。[deep-mantle-paper-table](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-paper-table.md) 也把“三维潮汐灵敏度核”列为缺项。拆题时检索了本课题已有的五条记录，没有任何固体潮核的计算。
+课题的判断标准要求“用一类观测约束参数，再计算另一类观测的预期信号”。固体潮（Lau 等 2017）与斯通利模态（Koelemeijer 等 2017）结论相反，一个可能原因是两类观测对不同高度最敏感。GavinNull 的 [deep-mantle-stoneley-kernel-weights](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) 已算出斯通利模态底部 100 km 的权重只有 5%–11%，并在待解决第 4 项提出“对固体潮做同样的底层权重计算”。[deep-mantle-paper-table](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) 也把“三维潮汐灵敏度核”列为缺项。拆题时检索了本课题已有的五条记录，没有任何固体潮核的计算。
 
 完整的三维潮汐核（侧向密度异常引起的潮汐形变）较复杂。本题先做能独立完成的一维近似：在球对称 PREM 中，二阶 Love 数 $h_2$、$k_2$ 对径向密度扰动的灵敏度随高度如何分布。它不等于 Lau 等使用的三维核，但能给出两类观测深度敏感性的第一手比较。
 

@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:29 |
+| [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:29 |
 
 ## 参与
 

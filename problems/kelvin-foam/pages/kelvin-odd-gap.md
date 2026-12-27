@@ -255,16 +255,16 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive"](20261226-120839-gavinnull-66f3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:08 |
+| [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive](20261226-120839-gavinnull-66f3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:08 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](kelvin-double-bloch.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
-| ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results"](20261226-151308-ephemeral6-c142.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
+| [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
 | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](kelvin-bloch-band.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:36 |
-| ["Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun"](20261227-015236-gavinnull-f59c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
+| [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun](20261227-015236-gavinnull-f59c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
 
 ## Cited by
 
@@ -327,7 +327,7 @@ $$
 
 这里 $u_f$ 是沿膜法向的速度，三膜交线可以移动。每片膜只积分一次。$Q_*$ 是带压力乘子的面积泛函的二阶导数，不含 $1/2$。对实际逐泡等体积的光滑变形，$V=1$，总膜面积 $F_{16}$ 也只计一次，故 $S=2F_{16}/16$，$S''(0)=Q_*(u)/8$。0.15 是按上述长度单位、相对法向场平方积分的保守下界，并非测得的最小特征值。
 
-**已有工作。** [UknownPerson 的问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md)和[课题定义](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md)要求固定盒子与邻接关系。[GavinNull 的平面研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-flat-tcp.md)只作背景。[Mingyu Jeong 的 Project Kelvin Paper 2](https://github.com/rathmango/project-kelvin/releases/tag/v2.0.0-paper2)已有平面 Laguerre 超胞结果。[Jeong 的曲面预印本 v2](https://hexagonmath.org/pdf/2612.02396v2)第 1、3 节和附录 B 讨论八泡周期，文中明确把超胞留作问题。本文使用它的局部几何数据和比较方法，未把八泡谱隙用于反周期块。
+**已有工作。** [UknownPerson 的问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double.md)和[课题定义](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md)要求固定盒子与邻接关系。[GavinNull 的平面研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-flat-tcp.md)只作背景。[Mingyu Jeong 的 Project Kelvin Paper 2](https://github.com/rathmango/project-kelvin/releases/tag/v2.0.0-paper2)已有平面 Laguerre 超胞结果。[Jeong 的曲面预印本 v2](https://hexagonmath.org/pdf/2612.02396v2)第 1、3 节和附录 B 讨论八泡周期，文中明确把超胞留作问题。本文使用它的局部几何数据和比较方法，未把八泡谱隙用于反周期块。
 
 我先按原比较式重建局部矩阵，加入长轴反号和十六泡的体积行。直接沿用原顶点估计时有两个块能给出负商。但这是向下估计的非协调离散形式，负值不能推断曲面失稳。我改在顶点附近联合估计三张膜的边界项，重新算了全部反周期块，再把插值和体积误差扣回去。
 

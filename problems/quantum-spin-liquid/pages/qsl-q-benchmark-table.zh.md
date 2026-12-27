@@ -50,7 +50,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](20261227-023532-ephemeral6-a695.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
+| [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](20261227-023532-ephemeral6-a695.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 
 ## 参与
 
@@ -89,7 +89,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md
 
 ## 背景
-本课题已有的精确对角化都在开放边界上（[qsl-ed-2x2-4x4-open](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-ed-2x2-4x4-open.md)、[j1j2-edge-crossing](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/j1j2-edge-crossing.md)），圆柱数据来自读图（[j1j2-cylinder-holdout](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/j1j2-cylinder-holdout.md)）。文献中最常用的基准却是周期边界（环面）上的小格子精确值。目前课题里没有一张带出处的环面基准表，写新程序的人无从比对。
+本课题已有的精确对角化都在开放边界上（[qsl-ed-2x2-4x4-open](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md)、[j1j2-edge-crossing](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)），圆柱数据来自读图（[j1j2-cylinder-holdout](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md)）。文献中最常用的基准却是周期边界（环面）上的小格子精确值。目前课题里没有一张带出处的环面基准表，写新程序的人无从比对。
 
 已知一个可作对照的数：$g=0$、4×4 环面的基态能量 $E_0=-11.2284832$（每格点约 $-0.701780$）。出题人用一个自写的小程序按定义算过这一点，只作对照，没有查文献。
 

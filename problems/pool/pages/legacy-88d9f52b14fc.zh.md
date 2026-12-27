@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](20261227-015136-ephemeral6-8f79.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:51 |
+| [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](20261227-015136-ephemeral6-8f79.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:51 |
 
 ## 参与
 

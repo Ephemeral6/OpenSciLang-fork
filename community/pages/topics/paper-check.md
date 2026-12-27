@@ -23,7 +23,7 @@ The estimate for Earth’s mean temperature differed from NASA’s value by abou
 
 [Record](../../../problems/paper-check/pages/verify-0-planet-temperature.md) · Verification: results agree; verified, results agree · [Source 1](../../../problems/paper-check/pages/planet-temperature-percent.md) · verified, results agree
 
-### ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](../../../problems/paper-check/pages/breast-cancer-deaths-1308.md)
+### [“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died](../../../problems/paper-check/pages/breast-cancer-deaths-1308.md)
 
 Despite inconsistent wording in the original paper, its abstract and inclusion criteria indicate that 708 of 5,411 patients (13.08%) died of breast cancer. Two later papers used all deaths and all cancer deaths as denominators.
 
@@ -31,7 +31,7 @@ Despite inconsistent wording in the original paper, its abstract and inclusion c
 
 [Record](../../../problems/paper-check/pages/breast-cancer-deaths-1308.md) · verified, results agree
 
-### ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../../../problems/paper-check/pages/glacier-length-units.md)
+### [Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres](../../../problems/paper-check/pages/glacier-length-units.md)
 
 GlaThiDa changed the unit of total survey profile length from metres to kilometres for surveys 2085 to 2089. All five lengths match across versions after conversion.
 
@@ -39,7 +39,7 @@ GlaThiDa changed the unit of total survey profile length from metres to kilometr
 
 [Record](../../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
 
-### ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md)
+### [The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md)
 
 Only 4 rows in the online Table A2 match both the printed ratio and the receiver band as labelled. Swapping bandwidth and centre frequency makes all 372 rows pass.
 
@@ -50,12 +50,12 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Open calls and checks
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
-- ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
+- [The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
 - [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
-- ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
-- ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../../../problems/paper-check/pages/topic-background-numbers.md) · open
-- ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the …](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
-- ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
+- [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
+- [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../../problems/paper-check/pages/topic-background-numbers.md) · open
+- [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
+- [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
@@ -76,7 +76,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Unsuccessful and incomplete work
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
-- ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
+- [Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres](../../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
 - [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
 - [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../../problems/pool/pages/legacy-9a403026a657.md) · not verified by others
 - [The editorial provides no update equation. In a separate Rusanov test over a sloping bed, one step leaves a dry cell carrying nonzero discharge despite nonnegative depth.](../../../problems/pool/pages/legacy-017d7c5b42e0.md) · not verified by others
@@ -95,8 +95,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
-- ["2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tab…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · not verified by others
-- ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Verification: results agree; not verified by others
-- ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../../../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) · Verification: results agree; not verified by others
-- ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8…](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Verification: results partly agree; not verified by others
-- ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](../../../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.md) · Verification: results agree; not verified by others
+- [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · not verified by others
+- [Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Verification: results agree; not verified by others
+- [Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points](../../../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) · Verification: results agree; not verified by others
+- [Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8;…](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Verification: results partly agree; not verified by others
+- [Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K](../../../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.md) · Verification: results agree; not verified by others

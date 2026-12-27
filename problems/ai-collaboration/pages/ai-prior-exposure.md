@@ -26,8 +26,8 @@ Ways to keep the benefit and reduce the effect can also be studied. Examples are
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](macro-review-16.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
-| ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](20261226-100732-gavinnull-430c.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
-| ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96"](20261227-015738-ephemeral6-db6b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
+| [All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers](20261226-100732-gavinnull-430c.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
+| [Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96](20261227-015738-ephemeral6-db6b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
 
 ## Participate
 

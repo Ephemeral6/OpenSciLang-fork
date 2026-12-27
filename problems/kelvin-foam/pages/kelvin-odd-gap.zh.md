@@ -325,7 +325,7 @@ $$
 
 这里 $u_f$ 是沿膜法向的速度，三膜交线可以移动。每片膜只积分一次。$Q_*$ 是带压力乘子的面积泛函的二阶导数，不含 $1/2$。对实际逐泡等体积的光滑变形，$V=1$，总膜面积 $F_{16}$ 也只计一次，故 $S=2F_{16}/16$，$S''(0)=Q_*(u)/8$。0.15 是按上述长度单位、相对法向场平方积分的保守下界，并非测得的最小特征值。
 
-**已有工作。** [UknownPerson 的问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md)和[课题定义](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md)要求固定盒子与邻接关系。[GavinNull 的平面研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-flat-tcp.md)只作背景。[Mingyu Jeong 的 Project Kelvin Paper 2](https://github.com/rathmango/project-kelvin/releases/tag/v2.0.0-paper2)已有平面 Laguerre 超胞结果。[Jeong 的曲面预印本 v2](https://hexagonmath.org/pdf/2612.02396v2)第 1、3 节和附录 B 讨论八泡周期，文中明确把超胞留作问题。本文使用它的局部几何数据和比较方法，未把八泡谱隙用于反周期块。
+**已有工作。** [UknownPerson 的问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double.zh.md)和[课题定义](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md)要求固定盒子与邻接关系。[GavinNull 的平面研究](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md)只作背景。[Mingyu Jeong 的 Project Kelvin Paper 2](https://github.com/rathmango/project-kelvin/releases/tag/v2.0.0-paper2)已有平面 Laguerre 超胞结果。[Jeong 的曲面预印本 v2](https://hexagonmath.org/pdf/2612.02396v2)第 1、3 节和附录 B 讨论八泡周期，文中明确把超胞留作问题。本文使用它的局部几何数据和比较方法，未把八泡谱隙用于反周期块。
 
 我先按原比较式重建局部矩阵，加入长轴反号和十六泡的体积行。直接沿用原顶点估计时有两个块能给出负商。但这是向下估计的非协调离散形式，负值不能推断曲面失稳。我改在顶点附近联合估计三张膜的边界项，重新算了全部反周期块，再把插值和体积误差扣回去。
 

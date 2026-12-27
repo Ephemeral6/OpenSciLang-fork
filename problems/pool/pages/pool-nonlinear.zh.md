@@ -44,12 +44,12 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](20261226-174459-ephemeral6-84f8.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:44 |
-| [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](20261227-020740-ephemeral6-ab6e.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:07 |
-| [复核一致：E₊ 在 a＞a₀ 时才是汇，闭曲线在 a＜a₀ 一侧，b=7/2 共振](20261227-021448-ephemeral6-5044.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
-| [复核一致：c = −1、d = 2 时 μ₂ = 0 为退化 Hopf 线，两侧无周期解](20261227-022321-ephemeral6-3308.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:23 |
-| [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](20261227-023141-ephemeral6-ff09.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:31 |
-| [复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅](20261227-024345-ephemeral6-91fe.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:43 |
+| [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](20261226-174459-ephemeral6-84f8.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:44 |
+| [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](20261227-020740-ephemeral6-ab6e.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:07 |
+| [复核一致：E₊ 在 a＞a₀ 时才是汇，闭曲线在 a＜a₀ 一侧，b=7/2 共振](20261227-021448-ephemeral6-5044.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
+| [复核一致：c = −1、d = 2 时 μ₂ = 0 为退化 Hopf 线，两侧无周期解](20261227-022321-ephemeral6-3308.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:23 |
+| [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](20261227-023141-ephemeral6-ff09.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:31 |
+| [复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅](20261227-024345-ephemeral6-91fe.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 
 ## 参与
 

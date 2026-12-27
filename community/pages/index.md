@@ -11,9 +11,9 @@ Requests are public discussions. Tell the person who helped what worked. To publ
 
 ### [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
-An announced proof claims that hexagonal close packing is optimal for cells with two atoms. At the time of the record, it had passed an AI check and still awaited expert review.
+The examples and hand calculations for the nine-direction bound checked out. The step excluding ten directions still needs an independent check.
 
-[Record](../../problems/crystals/pages/crystal-cells.md) · in progress
+[Record](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
 
 [Requirements and records](../../problems/crystals/README.md) · [Read the guide and find a task](topics/crystals.md)
 
@@ -45,7 +45,9 @@ As yellow gradually turns to green, when would you start calling it green? Would
 
 ### [What kind of foam uses the least material?](topics/kelvin-foam.md)
 
-Regular hexagons divide the plane into equal areas with the least average perimeter. In a three-dimensional foam, how can we divide space into bubbles of equal volume with the lea…
+The check confirmed the initial flat geometry, topology and extrapolation arithmetic. The comparison of curved surface areas remains open.
+
+[Record](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
 
 [Requirements and records](../../problems/kelvin-foam/README.md) · [Read the guide and find a task](topics/kelvin-foam.md)
 
@@ -107,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
-- 2026-12-27 · ["Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned"](../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · not verified by others
+- 2026-12-27 · [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · not verified by others
 - 2026-12-27 · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · not verified by others
 - 2026-12-27 · [Do group color boundaries match individual ones?](../../problems/color-categories/pages/color-speakers.md) · in progress
 - 2026-12-27 · [Do people name colors more precisely when those colors often occur on objects?](../../problems/color-categories/pages/color-need.md) · open
 - 2026-12-27 · [Can other languages predict where a language switches color terms?](../../problems/color-categories/pages/color-boundaries.md) · open
-- 2026-12-27 · ["The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wi…](../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
+- 2026-12-27 · [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wid…](../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others

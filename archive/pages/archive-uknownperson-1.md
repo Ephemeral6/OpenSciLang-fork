@@ -5,7 +5,7 @@
 
 [Engineering archive](../README.md)
 
-This record is written in Chinese. Original title: UknownPerson 的论文计算、数据核对与测试
+The import notes are in Chinese. Original title: UknownPerson 的论文计算、数据核对与测试
 
 Original author: UknownPerson
 

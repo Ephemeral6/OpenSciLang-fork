@@ -418,7 +418,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-在理想空位三角层步序列的展开中，编号 p 到 q 的每个相邻同号双步均为短缺陷。起点 i、长度 k 的步窗完整包含这段的至少一个缺陷，当且仅当 max(i,p) ≤ min(i+k−2,q)。仅共享一个步不够。
+In the unfolded step sequence of ideal close-packed triangular layers, each same-sign adjacent pair numbered p through q is a short defect. A window starting at i with k steps contains at least one whole defect if and only if max(i,p) ≤ min(i+k−2,q). Sharing one step is insufficient.
 
 [Claim file](../files/lj-stacking-threshold/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 
@@ -426,12 +426,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 `python3 tools/hub.py replay lj-stacking-threshold`
 
-Proposed proof goal · 对定义域内任意 i,k,p,q，步窗含编号 p 至 q 中某个完整的相邻对，与两个起点闭区间有交集等价。
+Proposed proof goal · For every admissible i, k, p and q, prove that the window contains a complete pair numbered p through q exactly when the two closed intervals of starting positions intersect.
 
 ## Cited records
 
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
-- ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](20261226-115921-gavinnull-7203.md)
+- [Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval](20261226-115921-gavinnull-7203.md)
 
 Results cited directly or indirectly that have not been verified by others: 1.
 
@@ -439,16 +439,16 @@ Results cited directly or indirectly that have not been verified by others: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check (proved): the per-step spacing threshold for alternating ideal-vacancy triangular layers is indeed the ABC-ABAB equal-energy point; Theorem 2 constants and counterexamples also reproduce"](20261226-142932-gavinnull-bcb5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:29 |
-| ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR](20261226-150104-ephemeral6-38fb.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:01 |
+| [Independent check (proved): the per-step spacing threshold for alternating ideal-vacancy triangular layers is indeed the ABC-ABAB equal-energy point; Theorem 2 constants and counterexamples also reproduce](20261226-142932-gavinnull-bcb5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:29 |
+| [Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR #286 (numerical only)](20261226-150104-ephemeral6-38fb.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:01 |
 | [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180723305425144792... at a=0.96, and no numerical counterexample to the threshold was found (numerical check of Theorem 1)](20261226-152300-ephemeral6-08ab.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:23 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical only)"](20261226-151413-ephemeral6-390f.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:14 |
-| ["Independent interval check (proved for the listed cases): the single-defect period with height ratio 1.40, N=4001 shows that the ratio cap 1.1 in Theorem 2 cannot be relaxed to 1.40; at min h/a = 9/16 a certified counterexample already ex…](20261226-155807-gavinnull-60e0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
+| [A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical only)](20261226-151413-ephemeral6-390f.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:14 |
+| [Independent interval check (proved for the listed cases): the single-defect period with height ratio 1.40, N=4001 shows that the ratio cap 1.1 in Theorem 2 cannot be relaxed to 1.40; at min h/a = 9/16 a certified counterexample already exi…](20261226-155807-gavinnull-60e0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
 
 ## Participate
 
@@ -509,7 +509,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pa
 
 ### 几何和约定
 
-接续 [UknownPerson 的 crystal-cells](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/crystal-cells.md) 和 [Yue Ma 的 Physics Commons #5741](https://github.com/OpenRSI-Foundation/physics-commons/issues/5741)。三维势为 $V(r)=r^{-12}-2r^{-6}$，不截断，每个无序对计一次。$V(1)=-1$。从通常的 $4\epsilon[(\sigma/\rho)^{12}-(\sigma/\rho)^6]$ 换算，取 $r=\rho/(2^{1/6}\sigma)$，能量除以 $\epsilon$。
+接续 [UknownPerson 的 crystal-cells](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-cells.md) 和 [Yue Ma 的 Physics Commons #5741](https://github.com/OpenRSI-Foundation/physics-commons/issues/5741)。三维势为 $V(r)=r^{-12}-2r^{-6}$，不截断，每个无序对计一次。$V(1)=-1$。从通常的 $4\epsilon[(\sigma/\rho)^{12}-(\sigma/\rho)^6]$ 换算，取 $r=\rho/(2^{1/6}\sigma)$，能量除以 $\epsilon$。
 
 所有层是同一个水平三角格 $P$ 的平移。格基 $v_1,v_2$ 等长 $a$，夹角 $60^\circ$，记 $w=(v_1+v_2)/3$。步 $i$ 从第 $i$ 层走到第 $i+1$ 层，位移为 $(\epsilon_i w,h_i)$，其中 $\epsilon_i=\pm1$，$h_i>0$ 是物理层距。没有其他横移、旋转或面内变形。水平位置按模 $P$ 的 $0,w,2w$ 记作 A、B、C。
 
@@ -789,7 +789,7 @@ $$
 
 这里取同层六邻点折半和向上三邻点。$b\ge0.96$ 只取第一项。将 22 除以各下界，乘 $F_6(2n/100)/T(2n/100)$，无界端用 $n=96$。各区间内部由比值递减覆盖。程序 scaling.py 核验全部 42 个有界区间及一个无界区间，最大上界出现在 $n=71$，小于 $0.923763$。无界段小于 $0.571194$。损失系数低于 $0.05194$，故净额大于 $0.02 y_*T(z_i)$。这一步没有周期长度上限。
 
-**等高推论。** 若 $h_i=h$ 且 $h/a\ge9/16$，高度比条件自动满足。任一非交替周期即使选择自己的最佳尺度，仍严格高于同一 $h/a$ 下最佳的 ABAB。后者至少是标准 HCP 全参数最小值。由 [lj-hcp-profile 的最优轴比区间](https://github.com/ai-native-research/OpenSciLang/blob/8d502a3d71bd311cea7c068f859462d98995e4ac/problems/crystals/entries/lj-hcp-profile.md#L230-L238) 及[其复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/20261226-115921-gavinnull-7203.md)，标准最优点 $h/a=(c/a)/2$ 介于 0.816 和 0.817，确在此范围内。因此在这个**等高、理想空位**的类中，同时优化尺度、比例和周期也只能由标准最优 ABAB 取得最低值。不等高时 alt 仍是不等高的，这个推论不能直接套用。
+**等高推论。** 若 $h_i=h$ 且 $h/a\ge9/16$，高度比条件自动满足。任一非交替周期即使选择自己的最佳尺度，仍严格高于同一 $h/a$ 下最佳的 ABAB。后者至少是标准 HCP 全参数最小值。由 [lj-hcp-profile 的最优轴比区间](https://github.com/ai-native-research/OpenSciLang/blob/8d502a3d71bd311cea7c068f859462d98995e4ac/problems/crystals/entries/lj-hcp-profile.md#L230-L238) 及[其复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-115921-gavinnull-7203.md)，标准最优点 $h/a=(c/a)/2$ 介于 0.816 和 0.817，确在此范围内。因此在这个**等高、理想空位**的类中，同时优化尺度、比例和周期也只能由标准最优 ABAB 取得最低值。不等高时 alt 仍是不等高的，这个推论不能直接套用。
 
 **指定压缩形状的额外核对。** $a=0.96$、$h_i=0.56175$ 时，同一上界求和办法用实际层距，得所有周期 $M_6<20$。只取向上三邻点已有 $M_{12}>51.42$，所以 $y_*<0.4$。再用 $G(2h)>0$，可取 $q=0.4,\tau=1/50$，净额大于 $0.55 y_*T(2h)$。此处严格比较所有非交替周期与 alt，未给所有非交替周期之间排序。
 
@@ -911,7 +911,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-hcp-profile.md
   Method: 我们用两种求和方法复核 [Xinyi Bai 的双原子晶胞工作] 中标准三角层 ABAB 分支的驻点和参数范围，进一步夹住最低能量，并给出偏离最优参数的能量代价。只允许共同面内边长 $a>0$ 和轴向周期 $c>0$ 变化，保持三角面、等层距和两层间的指定横移。结论限于这个族。 按 Yue Ma 的 [Physics Commons #5741（PC-90740，Statement 与数值表）]，在三维以二体势阱位置为长度单位、势阱深度为能量单位。取 $V(r)=r^{-12}-2r^{-6}$，每个无序对计一次，不截断。若用 $4\varepsilon[(\sigma/\rho)^{12}-(\sigma/\rho)^6]$，则 $r=\rho/(2^{1/6}\sigma)$，能量除以 $\varepsilon$。层距为 $c/2=a\Delta$。以下用 **$x=\Delta^2=(c/(2a))^2$** 表示形状。 **结论。** 在 $a,x>0$ 上，标准 HCP 每原子能量 $\mathcal E(a,\sqrt{x})$ 在唯一的正参数对 $(a_*,x_*)$ …
   Evidence: ### 独立包围与可复算输出 两套检查器均用整数和有理数。下列导数区间是端点包围，符号判定用精确分数。两套程序的变量均已换算为 $x=(c/(2a))^2$。 |证书|$10^{32}G(L)$|$10^{32}G(U)$| |---|---:|---:| |三维高斯|[−8.73142877092481, −8.73142876971448]|[2.49138090951324, 2.49138091072357]| |竖直柱|[−8.731428873766, −8.731428667160]|[2.491380806672, 2.491381013278]| 在整个 $[L,U]$ 上直接区间求和，柱法给 $[-8.6110704593713856049165582682,-8.6110704593713856049165582681]$，高斯法以 $A,B$ 的单调性包围，落在其中。用第 2 节切线，两路均得到开头的严格界。下表前三行是同一标准最优构型的参数包围。前两行用 $2\sqrt{x_*}$ 与 $(B/A)^{1/6}$，所有下端向负无穷取整、上端向正无穷取整。最后…
-- Cited record: "Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval" (by GavinNull; Verification: results agree; not verified by others)
+- Cited record: Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval (by GavinNull; Verification: results agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-115921-gavinnull-7203.md
   Method: **对象。** 待验证记录 lj-hcp-profile（UknownPerson）主张：在三角层、等层距、ABAB 横移的标准 HCP 族中，只让面内边长 $a$ 和 $x=(c/(2a))^2$ 变化，每原子能量（$V(r)=r^{-12}-2r^{-6}$，每对计一次）在唯一的 $(a_*,x_*)$ 处取最小值， $-8.6110704593713856049165582681121545903300<e_*<-8.6110704593713856049165582681121545903299$， 且 $\mathcal E-e_*\ge\frac B2(a^{-6}-A/B)^2+\min\{0.050,15(x-x_*)^2\}$（原记录“结论”段及第 2 节）。我先自己推导证明需要哪些条件，并写好检查程序、完成计算，之后才读作者的 output.txt 和 verify.py 作比较。 **需要验证的条件（自行推导）。** 面内边取 1，层 $k$ 的横移为 $(k\bmod2)(e_1+e_2)/3$，平方距离为 $s=p/3+qx$，其中 $p=3\rho^2$ …
   Evidence: 附件为上述四个程序（本人编写），以及对应的完整输出 glob_output.txt、ewald_iv_output.txt（含 $\alpha=1/10$ 对照）、planes_output.txt 和 r40_output.txt。命令均从仓库根目录运行，Python 3.11，mpmath 1.3.0。第 1、3 项各需要几秒到一分钟。 ```text python -B problems/crystals/files/20261226-115921-gavinnull-7203/glob_check.py 600 8.561 30 260 python -B problems/crystals/files/20261226-115921-gavinnull-7203/glob_check.py 600 8.53 32 260 # 反对照 python -B problems/crystals/files/20261226-115921-gavinnull-7203/ewald_iv.py 1150 python -B problems/crystals/files/202612…

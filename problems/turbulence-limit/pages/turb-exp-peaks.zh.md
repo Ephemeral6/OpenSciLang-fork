@@ -45,7 +45,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](20261227-022708-ephemeral6-6425.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
+| [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](20261227-022708-ephemeral6-6425.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 
 ## 参与
 
@@ -82,9 +82,9 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turb-exp-peaks.zh.md
 
 ## 背景
-本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turbulence-limit.md) 及其已有记录拆出，题目本身没有做任何研究。下文提到的实验装置只是检索方向，我没有核对其中任何数值。难度中等：以查文献、整理表格为主，最后一步可用电子表格或少量程序。
+本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turbulence-limit.md) 及其已有记录拆出，题目本身没有做任何研究。下文提到的实验装置只是检索方向，我没有核对其中任何数值。难度中等：以查文献、整理表格为主，最后一步可用电子表格或少量程序。
 
-本课题已有记录全部使用直接数值模拟（DNS）：罗马数据库 B–G（$Re_\tau$ 约 500–12000）和 Yao 等的 Y 系列（见 [pipe-y5197-drift](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-y5197-drift.md)）。DNS 的上限约 12000，而两条基线在 24000 处只差约 0.29（[36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md)）。高雷诺数的圆管实验（例如普林斯顿 Superpipe、意大利 CICLoPE 等大型管道）的 $Re_\tau$ 可以高得多，但近壁峰会被热线或其他探头的有限尺寸“抹平”（空间滤波），测得的峰偏低，需要修正。实验能否为本课题提供有用的约束，目前没有记录讨论。
+本课题已有记录全部使用直接数值模拟（DNS）：罗马数据库 B–G（$Re_\tau$ 约 500–12000）和 Yao 等的 Y 系列（见 [pipe-y5197-drift](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)）。DNS 的上限约 12000，而两条基线在 24000 处只差约 0.29（[36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)）。高雷诺数的圆管实验（例如普林斯顿 Superpipe、意大利 CICLoPE 等大型管道）的 $Re_\tau$ 可以高得多，但近壁峰会被热线或其他探头的有限尺寸“抹平”（空间滤波），测得的峰偏低，需要修正。实验能否为本课题提供有用的约束，目前没有记录讨论。
 
 ## 待解决
 1. **列出数据来源。** 检索至少 3 项报告了光滑圆管近壁轴向速度方差峰的实验研究（充分发展、不可压缩）。对每项给出：文献（作者、年份、期刊、DOI）、装置、$Re_\tau$ 范围、测量方法、探头长度的壁面单位 $\ell^+$、是否做了空间滤波修正及用的什么方法。

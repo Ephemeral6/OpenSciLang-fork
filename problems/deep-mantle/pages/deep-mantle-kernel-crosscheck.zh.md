@@ -30,7 +30,7 @@
 
 ## 研究要求
 
-- 可用的公开材料：PREM 1 秒表 &lt;https://data.earthscope.org/app/products/portal/emc_model_viewer.html?id=EMC-PREM>；Koelemeijer、Deuss、Ritsema 2013 的 PDF（表 2 有 PREM 频率）&lt;https://users.ox.ac.uk/~univ4152/files/koelemeijer_etal_2013_stoneley.pdf>；已有记录附件 `files/deep-mantle-stoneley-kernel-weights/kernels_summary.json`（含 h = −300…600 km 的核剖面，可直接比较曲线形状）。MINEOS 可从 CIG（Computational Infrastructure for Geodynamics）获取，使用时注明版本和许可。本次拆题没有重新访问这些链接。
+- 可用的公开材料：PREM 1 秒表 <https://data.earthscope.org/app/products/portal/emc_model_viewer.html?id=EMC-PREM>；Koelemeijer、Deuss、Ritsema 2013 的 PDF（表 2 有 PREM 频率）<https://users.ox.ac.uk/~univ4152/files/koelemeijer_etal_2013_stoneley.pdf>；已有记录附件 `files/deep-mantle-stoneley-kernel-weights/kernels_summary.json`（含 h = −300…600 km 的核剖面，可直接比较曲线形状）。MINEOS 可从 CIG（Computational Infrastructure for Geodynamics）获取，使用时注明版本和许可。本次拆题没有重新访问这些链接。
 - 写明参考模型（各向同性还是横向各向同性、是否含海洋层）、核的符号、单位和归一化（惯量归一、角频率还是循环频率）。
 - 先独立算完，再与已有记录比较。运行他人附件程序前先读懂；若直接复用已有记录的泛函代码，就不算独立公式检验。
 - 核函数是否适用于真实三维地球，由地球物理专家判断。
@@ -53,7 +53,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](20261227-022448-ephemeral6-7346.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:24 |
+| [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](20261227-022448-ephemeral6-7346.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
 
 ## 参与
 
@@ -92,7 +92,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 ## 背景
 本题由 Ephemeral6 布置，Claude Opus 5.5 从课题 deep-mantle 及已有记录中拆出。**难度：较难，需要写程序。** 需要会用 Python 或 Fortran，了解正常模态的基本概念；可以借助公开的 MINEOS 程序。
 
-课题的核心问题之一是：斯通利模态对低速区最底部约 100 km 的密度到底有多敏感。GavinNull 的 [deep-mantle-stoneley-kernel-weights](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md) 用自编有限元求解器在各向同性 PREM 上算出，底部 100 km 只占 0–391 km 密度核积分的 5%–11%（例如 1S11 的 w(100) = 0.107）。dainuofei 的 [stoneley-depth](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/stoneley-depth.md) 用另一套程序给出了 $B_{100}$、$B_{391}$ 表；按其表中印刷值相除，1S11 为 0.086/0.803 ≈ 0.107，与前者相合（这一除法是拆题时手算的）。GavinNull 的复核 [20261226-134121-gavinnull-0687](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md) 又用 Takeuchi–Saito 型 ODE 独立重算了 B 表。
+课题的核心问题之一是：斯通利模态对低速区最底部约 100 km 的密度到底有多敏感。GavinNull 的 [deep-mantle-stoneley-kernel-weights](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) 用自编有限元求解器在各向同性 PREM 上算出，底部 100 km 只占 0–391 km 密度核积分的 5%–11%（例如 1S11 的 w(100) = 0.107）。dainuofei 的 [stoneley-depth](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/stoneley-depth.zh.md) 用另一套程序给出了 $B_{100}$、$B_{391}$ 表；按其表中印刷值相除，1S11 为 0.086/0.803 ≈ 0.107，与前者相合（这一除法是拆题时手算的）。GavinNull 的复核 [20261226-134121-gavinnull-0687](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) 又用 Takeuchi–Saito 型 ODE 独立重算了 B 表。
 
 但这三套程序**用的是同一种能量泛函形式**（静水初应力、自推导的引力项）。kernel-weights 记录在“不确定之处”中写明：二阶核中的引力项是本人推导，没有与 Woodhouse 1980 或 Dahlen & Tromp 1998 的公式逐项核对；GavinNull 的复核也写明这一泛函形式“属于共同的物理假设”。所以目前的一致只说明实现彼此相符，没有检验公式本身。
 

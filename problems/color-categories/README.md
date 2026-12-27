@@ -65,7 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Reusable methods
 
-- 从配对样本的两组词频估计换词率 · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
+- Estimating name changes from paired frequency counts · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
 
 ## Progress
 

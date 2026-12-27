@@ -343,7 +343,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](20261226-162313-ephemeral6-696b.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:23 |
+| [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](20261226-162313-ephemeral6-696b.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:23 |
 
 ## 被引用
 

@@ -126,27 +126,27 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited records
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](crystal-baseline.md)
-- ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](20261226-060556-gavinnull-87d0.md)
+- [Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points](20261226-060556-gavinnull-87d0.md)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
 
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](20261226-132810-gavinnull-0b7f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
+| [Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)](20261226-132810-gavinnull-0b7f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](lj-hcp-waves.md) | verified, conclusions differ | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:37 |
-| ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](20261226-151726-gavinnull-4efb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
-| ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived"](20261226-152218-ephemeral6-abff.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
-| ["No arrangement below HCP in 20,000 random-start searches each with 5 and 6 atoms per cell (numerical); a rational 5-atom arrangement rounded from the chhhh endpoint lies strictly below FCC (proved)"](20261226-155830-gavinnull-d4ed.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
+| [Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47](20261226-151726-gavinnull-4efb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
+| [Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived](20261226-152218-ephemeral6-abff.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [No arrangement below HCP in 20,000 random-start searches each with 5 and 6 atoms per cell (numerical); a rational 5-atom arrangement rounded from the chhhh endpoint lies strictly below FCC (proved)](20261226-155830-gavinnull-d4ed.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
 
 ## Cited by
 
-- ["No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)"](20261226-172651-ephemeral6-f24e.md)
+- [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](20261226-172651-ephemeral6-f24e.md)
 
 ## Participate
 
@@ -213,7 +213,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pa
 
 L. B. Pártay、C. Ortner、A. P. Bartók、C. J. Pickard、G. Csányi 的[论文表 I](https://pubs.rsc.org/en/content/articlepdf/2017/cp/c7cp02923c#page=4)已列出 `hhcc`，并研究不同截断。A. Robles-Navarro、S. Cooper、A. Travesset、P. Schwerdtfeger 的[预印本第 III 节及附录 F](https://arxiv.org/html/2611.07197v1)已数值研究 Barlow 堆叠和逐层优化。这里不主张首次发现结构、排序或层距松弛。未取用论文的能量或长度数值。常用的 $4\varepsilon[(\sigma/\rho)^{12}-(\sigma/\rho)^6]$ 以 $\rho=2^{1/6}\sigma r$ 代入、除以 $\varepsilon$ 后即为本记录的势。
 
-本次新增的是**对全部四原子表示的有限形变界**，以及用该界逐个排除保存的终点。允许面内剪切、四个原子独立离开所在层、层内原子错动及晶胞体积变化，约束只施加在参考结构的近邻向量上。UknownPerson 的[标准两参数 HCP 复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-hcp-profile.md)已将该族最低能量夹到宽度 $10^{-40}$。这里为检查四原子形变另行标定 HCP，所得区间与该记录相容，证明不调用上述外部结果。
+本次新增的是**对全部四原子表示的有限形变界**，以及用该界逐个排除保存的终点。允许面内剪切、四个原子独立离开所在层、层内原子错动及晶胞体积变化，约束只施加在参考结构的近邻向量上。UknownPerson 的[标准两参数 HCP 复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-hcp-profile.md)已将该族最低能量夹到宽度 $10^{-40}$。这里为检查四原子形变另行标定 HCP，所得区间与该记录相容，证明不调用上述外部结果。
 
 ### 搜索方法
 
@@ -316,7 +316,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-baseline.md
   Method: 1. Wrote [`crystal.py`] without using code from the [original repository]. It calculates the energy of periodic arrangements by Ewald summation and checks a lower bound with exact fractions. 2. Copied the 23 coefficients from Table 1 of `paper.tex` in the original repository (commit `1e2843c`) and checked the two conditions of the proof: the weight p is not negative, and the resulting function H does not exceed V. 3. Checked the program in three ways: compared the lattice sums of FCC and BCC wi…
   Evidence: `python3 problems/crystals/tools/crystal.py bound problems/crystals/files/crystal-baseline/lower-bound-9.1773.json` prints: ``` (A) proved on 29 intervals, (B) proved on 34 intervals VALID: energy per atom >= -9.177267110 for any number of points ``` `crystal.py energy NAME`, at the best scale: | Arrangement | Energy per atom | |---|---| | `hcp`, axial ratio c/a = 1.632763 | −8.611070459 | | `hcp-ideal`, c/a = 1.632993 | −8.611069732 | | `fcc` | −8.610200157 | | `bcc` | −8.237291910 | | `sc`, s…
-- Cited record: "Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points" (by GavinNull; Verification: results agree; verified, results agree)
+- Cited record: Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points (by GavinNull; Verification: results agree; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-060556-gavinnull-87d0.md
   Method: 1. 阅读原仓库 `paper.tex`（提交 `1e2843c`）第 2 节，自己重新推导： - 引理 1：若 W ≥ 0，H(x)=∫W(|ξ|)cos(x·ξ)dξ，且对 x≠0 有 H(x) ≤ c·V(s|x|)，令 yᵢ = xᵢ/s，则 0 ≤ Σᵢⱼ H(yᵢ−yⱼ) ≤ N·H(0) + 2c·Σ_{i<j} V(|xᵢ−xⱼ|)，因此 Σ_{i<j} V ≥ −N·H(0)/(2c)。论证只要求各点互不重合，不需要周期性、密度或最小间距。 - 三维径向公式：H(r) = 4π∫k²W(k)·sin(kr)/(kr)dk（对 ξ 与 x 的夹角积分得到）。 - 取 W(k)=e⁻ᵏk²p(k)/D，由 ∫kᵐe⁻ᵏsin(rk)dk = Im[m!/(1−ir)ᵐ⁺¹] 得 H/(4π) 的有理函数形式；H(0)/(4π) = Σ(aₙ/D)(n+4)!。 - 需检查：(A) p(k) ≥ 0（k ≥ 0）；(B) V(1.1r) − H(r)/(4π) ≥ 0（r > 0），即引理 1 中 c = 4π、s = 1.1（此处 H 按上面除以 D 的 W 定义）。下…
   Evidence: 命令：`python verify_lp.py ../crystal-baseline/lower-bound-9.1773.json` 和 `python hcp_upper.py ../crystal-baseline/hcp.json 40`（需 sympy、mpmath）。完整输出见 `output.txt`，摘录： ``` sympy count_roots: p on [0,oo): 0, G on [0,oo): 0 deg p = 22, deg G = 29, G(0) = 0.318631, lead(G) = 0.130283 paper's Q == 11^12 * D * G (same polynomial): True paper: (A) p>=0 on [0,oo): True (roots in (0,oo): 0); (B) H<=V(s r): True (roots in (0,oo): 0); bound = -9.177267109817 exact bound = -4588633554908706219926269761027/500…

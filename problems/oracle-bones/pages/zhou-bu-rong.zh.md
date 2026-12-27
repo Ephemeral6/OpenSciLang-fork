@@ -130,7 +130,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bone
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/zhou-bu-rong.zh.md
 
 ## 研究过程
-[UknownPerson](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261224-151743-uknownperson-b1dc.md)指出两片都有“帚不”接动作，因而不能排除同一个称呼。[GavinNull](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md)另问“戎于”后面是交战方还是地点。这里先处理“戎”前面的断句。
+[UknownPerson](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)指出两片都有“帚不”接动作，因而不能排除同一个称呼。[GavinNull](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md)另问“戎于”后面是交战方还是地点。这里先处理“戎”前面的断句。
 
 **我会先试读为“帚／不戎于……”**。理由是“戎”前单用“不”有同组文例，“帚不往”也有“帚好不往”可比。后一例削弱了把两片合当作人名证据的理由。以下保留“帚”的写法，不给它指定读音、身份或所指。
 

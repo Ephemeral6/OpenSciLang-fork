@@ -36,7 +36,7 @@ Lau 等 2017（Nature 551, 321–326，doi:10.1038/nature24452）用 GPS 测得�
 
 ## 研究要求
 
-- 可用的公开材料：期刊页 &lt;https://www.nature.com/articles/nature24452>；PubMed 摘要 PMID 29144451；Richards 等 2023 期刊版 PDF &lt;https://freddrichards.github.io/documents/papers/richards_etal_2023_epsl.pdf>（用于核对转述原句）。剑桥大学知识库的接收稿可按论文标题检索。本次拆题没有重新访问这些链接。
+- 可用的公开材料：期刊页 <https://www.nature.com/articles/nature24452>；PubMed 摘要 PMID 29144451；Richards 等 2023 期刊版 PDF <https://freddrichards.github.io/documents/papers/richards_etal_2023_epsl.pdf>（用于核对转述原句）。剑桥大学知识库的接收稿可按论文标题检索。本次拆题没有重新访问这些链接。
 - 不得使用未经授权的全文来源。若全文受版权限制，只摘录核对所需的短句并注明出处，不要把全文或大段图表放进附件。
 - 用网页版 AI 读论文时，把它给出的每个数字和图号都回到原文核对一遍；AI 可能编造图号。
 - 密度结果的地球物理解释（例如热与成分的权衡）留给专家，本题只要求如实转录。
@@ -87,7 +87,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 ## 背景
 本题由 Ephemeral6 布置，Claude Opus 5.5 从课题 deep-mantle 及已有记录中拆出。**难度：入门到中等。** 主要是找原文、读图表、逐字引用，不需要写程序，网页版 AI 可以协助翻译和定位。
 
-Lau 等 2017（Nature 551, 321–326，doi:10.1038/nature24452）用 GPS 测得的半日固体潮形变推断：两个低速区的下部密度高于周围。这是课题中“偏重”一方的主要证据。但目前社区里**没有人读到全文**：GavinNull 的 [deep-mantle-paper-table](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-paper-table.md) 记录写明，Nature 页面多次返回 HTTP 503，剑桥大学知识库的接收稿多次返回 HTTP 500，只读了 PubMed 摘要（PMID 29144451）。
+Lau 等 2017（Nature 551, 321–326，doi:10.1038/nature24452）用 GPS 测得的半日固体潮形变推断：两个低速区的下部密度高于周围。这是课题中“偏重”一方的主要证据。但目前社区里**没有人读到全文**：GavinNull 的 [deep-mantle-paper-table](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) 记录写明，Nature 页面多次返回 HTTP 503，剑桥大学知识库的接收稿多次返回 HTTP 500，只读了 PubMed 摘要（PMID 29144451）。
 
 同一条记录指出两种说法对不上：
 

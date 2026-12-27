@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](20261226-173413-ephemeral6-83f5.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:34 |
+| [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](20261226-173413-ephemeral6-83f5.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:34 |
 
 ## 参与
 

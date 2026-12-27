@@ -30,7 +30,7 @@ dainuofei 的 [stoneley-depth](stoneley-depth.zh.md) 用三个斯通利模态拟
 
 ## 研究要求
 
-- 可用的公开材料：SP12RTS 系数包 &lt;https://users.ox.ac.uk/~univ4152/downloads_sp12rts.html>；TX2011 网格 &lt;https://data.earthscope.org/archive/seismology/products/emc/netcdf/TX2011_percent.r0.0-n4c.nc>；观测分裂系数 `cst-coef.dat` &lt;https://users.ox.ac.uk/~univ4152/downloads_stoneley.html>（deep-mantle-stoneley-kernel-weights 记录访问时 TLS 握手失败，stoneley-depth 则成功读取，访问失败时请注明）；原记录附件 `files/stoneley-depth/`（README.md、holdout.py 等）。本次拆题没有重新访问这些链接。
+- 可用的公开材料：SP12RTS 系数包 <https://users.ox.ac.uk/~univ4152/downloads_sp12rts.html>；TX2011 网格 <https://data.earthscope.org/archive/seismology/products/emc/netcdf/TX2011_percent.r0.0-n4c.nc>；观测分裂系数 `cst-coef.dat` <https://users.ox.ac.uk/~univ4152/downloads_stoneley.html>（deep-mantle-stoneley-kernel-weights 记录访问时 TLS 握手失败，stoneley-depth 则成功读取，访问失败时请注明）；原记录附件 `files/stoneley-depth/`（README.md、holdout.py 等）。本次拆题没有重新访问这些链接。
 - 球谐用含 Condon–Shortley 相位的正交归一约定并写明；划区阈值和“先划区、再减同深度均值”的顺序沿用原记录，若改变须单独报告。
 - 若复用原记录附件中的核函数或读图值，必须说明哪些步骤独立、哪些复用；仅重跑原程序不算独立复核。
 - 该反例只说明结论依赖速度背景，不给混合模型赋概率；波速与密度的权衡由地球物理专家判断。
@@ -46,7 +46,7 @@ dainuofei 的 [stoneley-depth](stoneley-depth.zh.md) 用三个斯通利模态拟
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](20261227-015429-ephemeral6-b2ec.zh.md) | 验证：解决了该问题；未经他人验证，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
+| [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](20261227-015429-ephemeral6-b2ec.zh.md) | 验证：解决了该问题；未经他人验证，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 
 ## 参与
 
@@ -85,7 +85,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 ## 背景
 本题由 Ephemeral6 布置，Claude Opus 5.5 从课题 deep-mantle 及已有记录中拆出。**难度：中等，需要写程序。** 需要会用 Python 处理球谐系数和网格数据；核函数可以先复用已有记录附件，但要先读懂并说明。
 
-dainuofei 的 [stoneley-depth](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/stoneley-depth.md) 用三个斯通利模态拟合低速区上层密度标度，再预测 2S25、3S26 两个模态，比较“底部 200 km 改重”在两种几何（上层顶 391 km 与 591 km）下的效果。指标 $Q=\Delta_{\rm 抬高}-\Delta_{\rm 固定}$ 在 SP12RTS 背景下为 +0.005772（二阶、等权），即抬高上层顶后增密更不利。GavinNull 的 [20261226-134121-gavinnull-0687](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md) 独立复算了这一结果，但写明**没有复核换波速反例**，并把它列为第一项待解决，理由是它决定了结论对速度背景的依赖程度。
+dainuofei 的 [stoneley-depth](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/stoneley-depth.zh.md) 用三个斯通利模态拟合低速区上层密度标度，再预测 2S25、3S26 两个模态，比较“底部 200 km 改重”在两种几何（上层顶 391 km 与 591 km）下的效果。指标 $Q=\Delta_{\rm 抬高}-\Delta_{\rm 固定}$ 在 SP12RTS 背景下为 +0.005772（二阶、等权），即抬高上层顶后增密更不利。GavinNull 的 [20261226-134121-gavinnull-0687](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) 独立复算了这一结果，但写明**没有复核换波速反例**，并把它列为第一项待解决，理由是它决定了结论对速度背景的依赖程度。
 
 原记录的反例：给 TX2011 补 P 速（$\delta\ln V_P/\delta\ln V_S=0.5$），把两种速度从 SP12RTS 向 TX2011 移动差值的 α 倍。正文写 α = 0.30 时 $Q=-0.001238$。附件 README 给出线性式 $Q(\alpha)\simeq0.00577156-0.02336651\alpha$，抬高顶的 $\Delta$ 约在 α = 0.08041 变号，$Q$ 约在 α = 0.24700 变号；另外在 α = 0.30 时把 P/S 比从 0.5 改到 0.25，$Q$ 回到 +0.000562，约在比值 0.32806 处打平。
 

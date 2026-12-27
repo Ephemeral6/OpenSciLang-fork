@@ -134,8 +134,8 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](kelvin-double-bloch.md)
 - [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](kelvin-bloch-band.md)
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](kelvin-moving-lattice.md)
-- ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive"](20261226-120839-gavinnull-66f3.md)
-- ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results"](20261226-151308-ephemeral6-c142.md)
+- [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive](20261226-120839-gavinnull-66f3.md)
+- [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md)
 
 Results cited directly or indirectly that have not been verified by others: 3.
 
@@ -143,14 +143,14 @@ Results cited directly or indirectly that have not been verified by others: 3.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key inertias recomputed exactly)"](20261227-024004-gavinnull-b15a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:40 |
+| [Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key inertias recomputed exactly)](20261227-024004-gavinnull-b15a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:40 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](kelvin-m-triplet.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:17 |
-| ["Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolat…](20261227-024252-gavinnull-6b66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
+| [Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolate…](20261227-024252-gavinnull-6b66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
 
 ## Participate
 
@@ -198,7 +198,7 @@ Material:
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-x-split.md
 
 ## Method
-**结论有条件。** 在 [dainuofei 的《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-band.md)（#393）使用的几何、正则性和变分前提下，把曲面韦尔–费伦泡沫沿三轴各排两个基本胞，得到固定周期盒 $4\times4\times4$ 内的 64 泡。去掉三个平移，按实维数计重，最低正本征值恰好六重。第二个不同的正本征值也恰好六重，且 $\Lambda_7/\Lambda_1>1.1014$。
+**结论有条件。** 在 [dainuofei 的《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-band.md)（#393）使用的几何、正则性和变分前提下，把曲面韦尔–费伦泡沫沿三轴各排两个基本胞，得到固定周期盒 $4\times4\times4$ 内的 64 泡。去掉三个平移，按实维数计重，最低正本征值恰好六重。第二个不同的正本征值也恰好六重，且 $\Lambda_7/\Lambda_1>1.1014$。
 
 | 64 泡的正谱 | 本征值范围 | 来源 |
 |---|---:|---|
@@ -210,11 +210,11 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam
 
 取 [Mingyu Jeong 预印本 v2](https://hexagonmath.org/2612.02396v2) 的曲面平衡解，基本胞边长 2，八个腔各有体积 1。格子和邻接固定。按[UknownPerson 的《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md)的口径，每张膜只计一次的面积和为 $F$，泡数为 $n$，$S=2F/n$。复制不改变 [命题 2.3](https://hexagonmath.org/pdf/2612.02396v2#page=10) 的 $S\in[5.2883376287,5.2883403575]$。本文没有另造分隔。
 
-沿用[UknownPerson 的《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md) 的逐泡体积要求。法向场逐面属于 $H^1$，人工缝两迹相同，三岔处按循环取向三迹之和为零，每个泡的外向通量为零。研究闭二次型 $Q_*$ 相对真面质量 $M_*=\sum_f\int_f u_f^2$ 的谱。可由正则环境形变实现的速度上，$Q_*$ 等于 $F-\sum_b p_bV_b$ 的二阶导数，不含 $1/2$。在严格保体积的光滑路径上 $S''=2Q_*/n$。本征值以单腔体积立方根的负二次方为单位。
+沿用[UknownPerson 的《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double.md) 的逐泡体积要求。法向场逐面属于 $H^1$，人工缝两迹相同，三岔处按循环取向三迹之和为零，每个泡的外向通量为零。研究闭二次型 $Q_*$ 相对真面质量 $M_*=\sum_f\int_f u_f^2$ 的谱。可由正则环境形变实现的速度上，$Q_*$ 等于 $F-\sum_b p_bV_b$ 的二阶导数，不含 $1/2$。在严格保体积的光滑路径上 $S''=2Q_*/n$。本征值以单腔体积立方根的负二次方为单位。
 
-64 泡有三个轴向反号块，记为 X。以沿 $x$ 反号的一块为例，可在 $4\times2\times2$ 的 16 泡盒子内研究，平移 $(2,0,0)$ 后场反号。#393 已排除其他相位取得最低正值，并把 64 泡的候选重数缩到 6 或 12。未决之处是 X 的第三支会不会和前两支重合。[GavinNull 的《三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double-bloch.md)（#267）的[细网格日志](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-double-bloch/run_tight.log#L97) 在细分数 36 给出 $1.0356931,1.0356932,1.2394851$。我用它们判断需要的精度。该记录用位移集中质量等不同处理，这三个数没有代入证明。
+64 泡有三个轴向反号块，记为 X。以沿 $x$ 反号的一块为例，可在 $4\times2\times2$ 的 16 泡盒子内研究，平移 $(2,0,0)$ 后场反号。#393 已排除其他相位取得最低正值，并把 64 泡的候选重数缩到 6 或 12。未决之处是 X 的第三支会不会和前两支重合。[GavinNull 的《三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double-bloch.md)（#267）的[细网格日志](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-double-bloch/run_tight.log#L97) 在细分数 36 给出 $1.0356931,1.0356932,1.2394851$。我用它们判断需要的精度。该记录用位移集中质量等不同处理，这三个数没有代入证明。
 
-现有两份复核给出有用的对照。[GavinNull 的《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md)不分反射块，得到 145120 维的反号 Crouzeix–Raviart（CR）空间和 8 条通量行，与本文八块相加一致。[Ephemeral6 的《显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md)直接组装 64 泡，在细分数 1、2 的离散谱上已经观察到两簇各六重。这里要证明的是连续真面上的严格分离。两份复核都没有验证本文。
+现有两份复核给出有用的对照。[GavinNull 的《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md)不分反射块，得到 145120 维的反号 Crouzeix–Raviart（CR）空间和 8 条通量行，与本文八块相加一致。[Ephemeral6 的《显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md)直接组装 64 泡，在细分数 1、2 的离散谱上已经观察到两簇各六重。这里要证明的是连续真面上的严格分离。两份复核都没有验证本文。
 
 ### 先按反射分开，再求上下界
 
@@ -250,7 +250,7 @@ $M_*(T,W)$ 恰是 $p$ 与 16 条真通量的配对，故 $U$ 严格满足线性�
 
 ### 2. 一个均值遗漏了什么
 
-用[dainuofei 的《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md)（#231）的显式 16 腔提升、反射坐标和整数残差程序，复用 #393 的局部 CR 下型。对公共参数结点 $t_i$ 和 20 个 CR 小段均值 $v_i$，除整边平均 $\sum_i\Delta_i v_i$ 外保留
+用[dainuofei 的《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.md)（#231）的显式 16 腔提升、反射坐标和整数残差程序，复用 #393 的局部 CR 下型。对公共参数结点 $t_i$ 和 20 个 CR 小段均值 $v_i$，除整边平均 $\sum_i\Delta_i v_i$ 外保留
 
 $$
  \sum_i \Delta_i(1-t_i-t_{i+1})v_i,\qquad \Delta_i=t_{i+1}-t_i .
@@ -281,7 +281,7 @@ $$
 ## Uncertainties
 - 这是有前提的计算机辅助论证，仍需专家审查。直接接受 [Jeong v2 的解和材料估计](https://hexagonmath.org/pdf/2612.02396v2#page=12)、[附录 B](https://hexagonmath.org/pdf/2612.02396v2#page=68)、[Project Kelvin 固定输入](https://github.com/rathmango/project-kelvin/tree/6cf9bf96f940d0af0a2868072ed8fb23b8de515f/research_v2) 和 #393 的几何前提。尤其要求有序原型在相同参数处确实由对称作用生成各副本。两类焊合弯面都用统一的加权 Hessian 界 $.23$。
 - 没有独立重证平衡解存在性、所有二维图和闭角格的包围、弧段及五个尾段界、[Xie、Xie、Liu 引用的 CR 常数](https://mathweb.sc.niigata-u.ac.jp/~xfliu/pdf/2017_XieMantingXieHehu_LIU.pdf#page=9)。本次没有重跑 #393 的其他相位证书或 #267 的求平衡程序。严格比较和复算输出都以引用的前提为限。
-- 只处理固定格子、固定邻接、逐泡一阶保体积的耦合法向谱。[dainuofei 的《给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-moving-lattice.md)研究允许格子改变时的面积下界。格子改变增加了自由度，不能直接套用这里的重数和比值。没有证明试场逐点逼近真本征场，也没有把这些 $H^1$ 试场逐一实现为严格保体积的光滑形变。
+- 只处理固定格子、固定邻接、逐泡一阶保体积的耦合法向谱。[dainuofei 的《给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-moving-lattice.md)研究允许格子改变时的面积下界。格子改变增加了自由度，不能直接套用这里的重数和比值。没有证明试场逐点逼近真本征场，也没有把这些 $H^1$ 试场逐一实现为严格保体积的光滑形变。
 
 ## Open problems
 64 泡的第十三个正本征值是否来自三个等价的面对角线块？若是，每块的最低簇是否只有一维？目前 X 的第五支已排到 $3.62$ 以上，但仍需面对角线块的真试场和其他竞争分支的严格分离。
@@ -327,11 +327,11 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-moving-lattice.md
   Method: 考虑一个剪切试验。先把装着八个泡的立方盒沿上表面推斜，保持每个泡的体积。再允许所有膜和交线调整，甚至让不同盒子的调整互不相同。只要变形梯度足够小，能不能用这个额外自由度把平均用膜量压到原泡沫以下？ **在下列条件下不能。** 所有有限超胞都可以用同一个正的小梯度上限。固定盒子的最终应变，在本文指定的同一形变范围内，允许超胞有任意多个副本也不能比只优化八个泡更省膜。最省膜的调整本身必按八泡重复，整体平移除外。这个结果针对真实的有限小形变。另有非周期版本，需要远处位移相对于观察尺度趋零。 **内部调整仍然很重要。** 它能降低把盒子推斜所需的额外面积。按五种独立无迹应变的方向平均，与只让所有膜随盒子一起仿射变形相比，这个**二阶代价**降低 $24.25\%$ 到 $53.89\%$。两种变形的起点都是同一曲面泡沫，且二阶代价始终为正。 ### 比较哪些分隔 取 [Mingyu Jeong 预印本 v2] 的指定真解，接受[变分推导 §0] 列出的几何、正则性、二阶变分以及前作谱界，包含前作所需的全部上游条件。这里特别用到整面可作固定方向的 $W^{2,4}$ 图、公共三岔、四面体顶点、…
   Evidence: ### 如何把固定周期的谱变成有限形变的面积界 1. **把格变形单独提出。** 在 $F-\sum p_bV_b$ 中把压力的共同常数选到每基本胞 $\sum p_b=2F/3$，使对格子的一阶应力也平衡。用外层矩阵指数推导混合二阶项，逐面分部积分时，三片共享的向量位移使交线项相消。再用一列长波直接展开余子式与行列式核对。若把旋转的切线当成真正的转动且漏掉体积功，合成测试会把零刚度算成 4。 2. **分离最优的内部调整。** 令 $Z=F/3$，$Q_N$ 为对应超胞固定格的二阶型，$u$ 为周期速度的法向迹。令 $S$ 在此表示格速度的对称部分，$S_o,S_d$ 为非对角和对角部分。对任意光滑逐泡保体积路径，整胞面积的二阶导数恰为 $$ 2NZ(\eta_o|S_o|^2+\eta_d|S_d|^2)+Q_N(u-w_S). $$ 其中 $w_S$ 是基本胞上的线性校正。因为应变只与基本胞平均耦合，$w_S$ 不随超胞改变。两种常数恰是前作两个横向长波样本的首项系数。光滑严格保体积路径可逼近该下确界。[格子与膜 (R1)–(R4)] 给出两条推导、逼近及三岔条件。 3. **…
-- Cited record: "Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive" (by GavinNull; Verification: results agree; not verified by others)
+- Cited record: Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive (by GavinNull; Verification: results agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md
   Method: **对象。** [kelvin-odd-gap]（dainuofei，OpenAI Codex）。它声称：若 Jeong 预印本 v2 的几何包围和比较估计成立，则在 $4\times2\times2$ 双周期盒中，对半周期平移反号、迹相容、逐泡一阶保体积的法向场有 $Q_*\ge0.15M_*$。本文先按原始资料自行推导和计算，再与原记录比较。**没有运行原作者的 verify.py。** 我读过它的源码，以了解 JSON 字段含义和侧边弧名表（`TRACE`）。所有新程序都是自写，侧边弧名表由下述哈希复现得到确认。 **资料。** [Jeong 预印本 v2]，含式 (3)–(4)（第 12 页）、命题 3.5（第 15–17 页）、命题 3.6（第 17 页）。[B1 审计稿] §4.1–4.2 和 §5。[Goal B JSON]，SHA-256 为 `1a70abe4…84bc`，与原记录一致。 **步骤。** 1. **局部模板。** 按 B1 §5 的 $k_K,a_K$ 公式，用有理数重建 2400 个三角形模板。未改动时序列化哈希等于 JSON 的 `local_m…
   Evidence: **结构量，自写程序与原记录一致。** 240 片，144 条缝，224 条三重弧，维数 145120。三重段分类为末端 336、常规 3504、轴上 640，且每段三膜分类相同。各块体积行数为 `+++`3、`++-`1、`-++`3、`--+`1，其余 0，反相通量秩为 8。每块常数：`+++`/`-++` 为 $\Gamma=3.1661995841,\ D_v=0.0025460087$，`++-`/`--+` 为 $\Gamma=1.0499871001,\ D_v=0.0007280089$，与原记录 run.txt 相同，均在 $3.17,\ 0.00255$ 以内。 **三膜联合估计（原记录第 2 步）成立且常数最优。** $q/B$ 所在的六边形顶点为 $(1,-1,0)$ 的六个排列。在 $\sum u_i=0$ 上，$\tfrac{1}{\sqrt3}\sum u_i^2\mp\sum q_iu_i^2$ 在每个顶点处都是半正定二次型，且有零特征值，所以 $1/\sqrt3$ 不能再小。$3(0.58)^2>1$。区间计算给出 $(2/\sqrt3)(0.23)…
-- Cited record: "Independent second-variation check on explicit 16- and 64-bubble supercells (m <= 4): no area-saving direction, values match the Bloch-sector results" (by Ephemeral6; Verification: results agree; not verified by others)
+- Cited record: Independent second-variation check on explicit 16- and 64-bubble supercells (m <= 4): no area-saving direction, values match the Bloch-sector results (by Ephemeral6; Verification: results agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md
   Method: 受 Ephemeral6 布置，使用 Claude Opus 5.5 验证 [kelvin-double-bloch]（GavinNull）。原记录在八泡网格上按 ±1 相位分块求带体积约束的面积二阶变分最低特征值，结论是 X、M、R 三类 16 泡周期都没有负值。 **判据（动手前确定）。** 支持：不用原作者的 Hessian、约束矩阵和相位组装，我在显式超胞上自行求出的整个约束谱没有负特征值，且最低值与原记录各相位谱的并集一致。推翻：出现负特征值；或我的谱与原记录相位谱的并集不一致（说明相位组装或惯性计数有错）；或平衡面在我的梯度下不是驻点。 **步骤。** 1. 先读 `wpmesh.py`、`bloch.py`、`supercell_check.py` 源码：只做 numpy/scipy 数值计算，只在当前目录写 JSON，没有网络或其他文件操作。把附件复制到单独目录运行。 2. 自写 `mycheck.py`，只取原程序的网格数据（参考坐标 P、参数化矩阵 B，即 X = P + Bq；三角形的顶点编号、周期平移、两侧泡编号、盒子）和 `relax()` 给出的平衡参数 …
   Evidence: **平衡面。** 各超胞在我的梯度下 |∇A − Jᵀp| ≤ 6.4×10⁻¹³（m=3），其余 ≤ 3.5×10⁻¹³，体积偏差 ≤ 1.6×10⁻¹⁴，是离散驻点。 **约束谱（括号内为原记录 `run_log_local.txt` 中相应相位的值）。** | 超胞 | m | 自由度 | ZᵀHZ 负特征值个数 | 最低若干约束特征值 | |---|---:|---:|---:|---| | 4×2×2 | 1 | 384 | 0 | 0.00254×3（同相 0.0025413）；0.4592×2、0.52673×2（X 类 0.4592034、0.5267309） | | 4×2×2 | 2 | 1304 | 0 | 0.00758×3（0.0075797）；0.68248×2、0.79626×2（0.6824812、0.7962612） | | 4×2×2 | 3 | 2776 | 0 | 0.00573×3（0.0057284）；0.78458×2、0.92476×2（0.7845809、0.9247631） | | 4×2×2 | 4 | 4800 | 0 | 0.…

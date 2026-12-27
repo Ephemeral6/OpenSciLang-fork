@@ -459,12 +459,12 @@ $$
 | 作者和记录 | 本文怎样使用 |
 |---|---|
 | UknownPerson [什么样的泡沫最省材料？](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md) | 沿用等体积、面积计数与判断标准。 |
-| UknownPerson [八个泡看不出的变形，十六个泡能省膜吗？](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md) | 从沿一轴加倍后的反号变形出发，推广周期。 |
-| dainuofei [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md)（#231） | 上级记录给 $X$ 块至少 $.15$。直接调用其[核查程序](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-odd-gap/verify.py)的网格、旧模板检查和整数残差例程。重新估计边界和体势，不以旧谱隙代入。 |
-| GavinNull [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md)（#258） | 先前用另一套装配和惯性检验复核 #231。本文另检查本次的有理装配和相位检验。 |
-| GavinNull [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double-bloch.md)（#267） | 给出 $X,M,R$ 及离散最低簇的对照。 |
-| GavinNull [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-k.md)（#292） | 提供复相位扫描、长波方向和质量单位对照。本文给节点之间的界及两支首项公式。 |
-| Ephemeral6 [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md)（#303） | 对照显式超胞与相位分块的计数及适用网格。 |
+| UknownPerson [八个泡看不出的变形，十六个泡能省膜吗？](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double.zh.md) | 从沿一轴加倍后的反号变形出发，推广周期。 |
+| dainuofei [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.zh.md)（#231） | 上级记录给 $X$ 块至少 $.15$。直接调用其[核查程序](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-odd-gap/verify.py)的网格、旧模板检查和整数残差例程。重新估计边界和体势，不以旧谱隙代入。 |
+| GavinNull [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md)（#258） | 先前用另一套装配和惯性检验复核 #231。本文另检查本次的有理装配和相位检验。 |
+| GavinNull [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double-bloch.zh.md)（#267） | 给出 $X,M,R$ 及离散最低簇的对照。 |
+| GavinNull [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-k.zh.md)（#292） | 提供复相位扫描、长波方向和质量单位对照。本文给节点之间的界及两支首项公式。 |
+| Ephemeral6 [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md)（#303） | 对照显式超胞与相位分块的计数及适用网格。 |
 
 [Jeong 的曲面论文 v2](https://hexagonmath.org/2612.02396v2) 第 3 节处理八泡固定周期，[§7.3](https://hexagonmath.org/pdf/2612.02396v2#page=59) 把更大的超胞列为未决。[Jeong 的另一项研究](https://hexagonmath.org/pdf/2612.00384v1#page=5) 和 [Köksal Berkay Denktaş 的全波长工作](https://github.com/KoksalBerkay/weaire-phelan-bloch-stability) 考察平面 Laguerre 模型。这里研究真曲面上的耦合法向场。没有作全球优先权判断。
 

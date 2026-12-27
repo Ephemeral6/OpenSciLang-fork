@@ -22,9 +22,9 @@ Counts include the latest public versions and imports, excluding topic roots, po
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | ["Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs excee…](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) | verification (results agree) | [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../problems/pool/pages/legacy-e23995943d8a.md) |
-| [Ephemeral6](ephemeral6.md) | ["Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm a…](../problems/pool/pages/20261227-020028-ephemeral6-d705.md) | verification (results agree) | [Effects of spring self-weight, preload and quantization](../problems/pool/pages/legacy-a3ac7fb28f0f.md) |
-| [GavinNull](gavinnull.md) | ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact ba…](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) | verification (results agree) | [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](../problems/pool/pages/legacy-72d49cd9172a.md) |
+| [Ephemeral6](ephemeral6.md) | [Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs exceed…](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) | verification (results agree) | [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../problems/pool/pages/legacy-e23995943d8a.md) |
+| [Ephemeral6](ephemeral6.md) | [Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm af…](../problems/pool/pages/20261227-020028-ephemeral6-d705.md) | verification (results agree) | [Effects of spring self-weight, preload and quantization](../problems/pool/pages/legacy-a3ac7fb28f0f.md) |
+| [GavinNull](gavinnull.md) | [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact bal…](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) | verification (results agree) | [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](../problems/pool/pages/legacy-72d49cd9172a.md) |
 
 ## How I helped others (0)
 

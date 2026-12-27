@@ -53,7 +53,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](20261226-162157-ephemeral6-ced6.zh.md) | 验证：解决了该问题；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:21 |
+| [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](20261226-162157-ephemeral6-ced6.zh.md) | 验证：解决了该问题；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:21 |
 
 ## 参与
 
@@ -90,16 +90,16 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turb-flowprop-gap.zh.md
 
 ## 背景
-本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/turbulence-limit.md) 及其已有记录拆出。拆题时我只下载并阅读了数据库 README 和汇总表 `stat_2025/flowprop_2025.dat`（2026-12-26），核对了下面表中汇总表的数字，没有做任何分析；剖面峰取自 36cb。需要写程序。
+本题由 Ephemeral6 布置拆题，Claude Opus 5.5 根据课题 [turbulence-limit](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/turbulence-limit.md) 及其已有记录拆出。拆题时我只下载并阅读了数据库 README 和汇总表 `stat_2025/flowprop_2025.dat`（2026-12-26），核对了下面表中汇总表的数字，没有做任何分析；剖面峰取自 36cb。需要写程序。
 
-罗马数据库 README 说明，汇总表第 6 列（近壁峰 $\langle u_z'^2\rangle^+$）是“对离散最大值附近三点作抛物线拟合”得到的，与本课题的三点二次规则相同。[36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md) 发现，9 行中有 7 行与按此规则从剖面文件算出的峰相差不到 $10^{-9}$，但两行不同：
+罗马数据库 README 说明，汇总表第 6 列（近壁峰 $\langle u_z'^2\rangle^+$）是“对离散最大值附近三点作抛物线拟合”得到的，与本课题的三点二次规则相同。[36cb](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) 发现，9 行中有 7 行与按此规则从剖面文件算出的峰相差不到 $10^{-9}$，但两行不同：
 
 | 工况 | 汇总表第 6 列 | 剖面文件三点二次峰（36cb） | 汇总表第 2 列 $Re_\tau$ | README 工况表 $Re_\tau$ |
 |---|---|---|---|---|
 | C | 7.97773 | 7.9728 | 1132.22 | 1132.2 |
 | F | 9.08523 | 9.0920 | 6007.86 | 6006.4 |
 
-36cb 和 [793e](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md) 都把这个差别列为未解释；[5860](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md) 用汇总表值替换剖面峰做过敏感性检查，F 单点的两式排序会随之变化，所以这不是纯粹的记账问题。
+36cb 和 [793e](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) 都把这个差别列为未解释；[5860](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) 用汇总表值替换剖面峰做过敏感性检查，F 单点的两式排序会随之变化，所以这不是纯粹的记账问题。
 
 拆题时注意到的线索（未验证）：F 的汇总表 $Re_\tau$ 与 36cb 记下的剖面文件头 6007.9 一致，而不是 README 工况表的 6006.4；README 还写明 TKE 收支文件中 D、E、F 只对剖面平均区间的最后一段求平均（$Tu_\tau/R$ = 10.6、10.7、3.7）。这提示两类文件可能用了不同的平均区间或归一化，但 C 的 $Re_\tau$ 却与工况表一致，所以这个线索不一定成立。
 

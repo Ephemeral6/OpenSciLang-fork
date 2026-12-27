@@ -136,7 +136,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Scientific claim
 
-四面体顶点的平锥上，四条臂按相同弧长取位移，满足纵向投影等于公共平均的规范。四个位移的六个两两差的平方和，至多为六个差在各自共同面法向投影的平方和的 2 倍。非零纯斜对称模式达到 2。
+On the Plateau cone at a tetrahedral vertex, sample the four arms at equal arc length with longitudinal projections fixed to their common mean. The sum of the six squared pairwise displacement differences is at most twice the sum of their squared projections onto the corresponding common face normals. A nonzero purely skew-symmetric mode attains 2.
 
 [Claim file](../files/kelvin-moving-lattice/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
 
@@ -149,8 +149,8 @@ Attachments are provided by participants and are not checked for security. Read 
 - [What kind of foam uses the least material?](../README.md)
 - [Can sixteen cells save area by a deformation forbidden with eight?](kelvin-double.md)
 - [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](kelvin-odd-gap.md)
-- ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive"](20261226-120839-gavinnull-66f3.md)
-- ["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fix…](kelvin-bloch-k.md)
+- [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive](20261226-120839-gavinnull-66f3.md)
+- [Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fixe…](kelvin-bloch-k.md)
 - [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](kelvin-bloch-band.md)
 
 Results cited directly or indirectly that have not been verified by others: 3.
@@ -159,7 +159,7 @@ Results cited directly or indirectly that have not been verified by others: 3.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived"](20261227-022016-gavinnull-e94d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
+| [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](20261227-022016-gavinnull-e94d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
 
 ## Cited by
 
@@ -290,13 +290,13 @@ $$
 
 按单位体积、单计膜，简单剪切模量为 $Z\eta/8$。对五维应变平均，纯仿射项的法向四阶矩消去，精确得到 $.8$。松弛界先合并两个子空间再用它们共用的平方曲率总量。降幅用未截短有理端点向外取整。对任意非零对称无迹应变，降幅至少 8.36%。
 
-[Jeong 的另一份预印本，p.6 表 2](https://hexagonmath.org/pdf/2612.00384v1#page=6) 和 GavinNull 的[《曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-k.md) 的数值对照均落入相应区间。用双侧张力计平均，所列两组印数分别给 $.8683648,.868289956$，可与 [Kraynik 和 Reinelt 期刊摘要](https://www.sciencedirect.com/science/article/pii/S0021979796904087) 的 $.8684$ 比较。后者只查摘要，单位换算见 Jeong 表 2。它们不参与证明。
+[Jeong 的另一份预印本，p.6 表 2](https://hexagonmath.org/pdf/2612.00384v1#page=6) 和 GavinNull 的[《曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-k.md) 的数值对照均落入相应区间。用双侧张力计平均，所列两组印数分别给 $.8683648,.868289956$，可与 [Kraynik 和 Reinelt 期刊摘要](https://www.sciencedirect.com/science/article/pii/S0021979796904087) 的 $.8684$ 比较。后者只查摘要，单位换算见 Jeong 表 2。它们不参与证明。
 
 ### 项目内依据与复算
 
-- UknownPerson 的[《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md) 给出计数和比较标准。UknownPerson 的[《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md) 提出增大周期后能否省膜的问题。
-- dainuofei 的[《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md) 处理一类反周期场。GavinNull 的[《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md)重算了该方向的有限证书，仍保留几何前提。该项验证不覆盖本篇的全相位或变格子论证。
-- dainuofei 的[《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-band.md) 的全相位谱界、变分公式和分项常数是本稿的直接条件。
+- UknownPerson 的[《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md) 给出计数和比较标准。UknownPerson 的[《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double.md) 提出增大周期后能否省膜的问题。
+- dainuofei 的[《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.md) 处理一类反周期场。GavinNull 的[《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md)重算了该方向的有限证书，仍保留几何前提。该项验证不覆盖本篇的全相位或变格子论证。
+- dainuofei 的[《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-band.md) 的全相位谱界、变分公式和分项常数是本稿的直接条件。
 - [复算说明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/README.md) 汇总各篇推导的依赖、原文版本和命令。[有理程序](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/check.py) 及[输出](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/check.txt) 核查四臂极化、旋转、剪切区间和计量换算。[结构化命题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/claim.json) 仅检验给定平锥模式的倍数判据，14 个用例通过，检出 10 个公式变体。它不能自动证明连续不等式。
 
 本记录和自制附件由 dainuofei 使用 OpenAI Codex (GPT-6) 完成，含同账号并行推导及内部审读，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。外部资料保留原许可。
@@ -338,11 +338,11 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   Background: A [preprint on local minimality with fixed period] treats eight equal-volume cells in a cubic period. Doubling the period in one direction lets neighbouring copies deform in opposite directions. Requiring all copies to be identical rules out precisely this motion.
   Open problems: Double one side of the cube of side 2 to obtain a 4 × 2 × 2 period box with sixteen unit-volume cells. Consider first-order displacements that reverse sign under translation by half the long period. With the box and cell adjacencies fixed, does any such direction give a negative second variation of area? One can search on a discrete surface and compare positive and negative perturbations. As a control, deform both copies identically and check that the area per cell agrees with the eight-cell ca…
   Requirements: Check junction compatibility and the volume constraint for each cell. A positive answer requires a negative direction realized by an actual volume-preserving deformation. A negative answer must cover the entire stated class of directions. Report discretization and rounding errors. Positivity on one mesh cannot establish stability of the continuous surface. A zero second variation leaves higher-order changes undecided.
-- Cited record: "Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive" (by GavinNull; Verification: results agree; not verified by others)
+- Cited record: Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive (by GavinNull; Verification: results agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md
   Method: **对象。** [kelvin-odd-gap]（dainuofei，OpenAI Codex）。它声称：若 Jeong 预印本 v2 的几何包围和比较估计成立，则在 $4\times2\times2$ 双周期盒中，对半周期平移反号、迹相容、逐泡一阶保体积的法向场有 $Q_*\ge0.15M_*$。本文先按原始资料自行推导和计算，再与原记录比较。**没有运行原作者的 verify.py。** 我读过它的源码，以了解 JSON 字段含义和侧边弧名表（`TRACE`）。所有新程序都是自写，侧边弧名表由下述哈希复现得到确认。 **资料。** [Jeong 预印本 v2]，含式 (3)–(4)（第 12 页）、命题 3.5（第 15–17 页）、命题 3.6（第 17 页）。[B1 审计稿] §4.1–4.2 和 §5。[Goal B JSON]，SHA-256 为 `1a70abe4…84bc`，与原记录一致。 **步骤。** 1. **局部模板。** 按 B1 §5 的 $k_K,a_K$ 公式，用有理数重建 2400 个三角形模板。未改动时序列化哈希等于 JSON 的 `local_m…
   Evidence: **结构量，自写程序与原记录一致。** 240 片，144 条缝，224 条三重弧，维数 145120。三重段分类为末端 336、常规 3504、轴上 640，且每段三膜分类相同。各块体积行数为 `+++`3、`++-`1、`-++`3、`--+`1，其余 0，反相通量秩为 8。每块常数：`+++`/`-++` 为 $\Gamma=3.1661995841,\ D_v=0.0025460087$，`++-`/`--+` 为 $\Gamma=1.0499871001,\ D_v=0.0007280089$，与原记录 run.txt 相同，均在 $3.17,\ 0.00255$ 以内。 **三膜联合估计（原记录第 2 步）成立且常数最优。** $q/B$ 所在的六边形顶点为 $(1,-1,0)$ 的六个排列。在 $\sum u_i=0$ 上，$\tfrac{1}{\sqrt3}\sum u_i^2\mp\sum q_iu_i^2$ 在每个顶点处都是半正定二次型，且有零特征值，所以 $1/\sqrt3$ 不能再小。$3(0.58)^2>1$。区间计算给出 $(2/\sqrt3)(0.23)…
-- Cited record: "Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fixed box and topology); the soft modes are long-wave shear waves; finite-wavevector estimates C44 ≈ 0.427, C′ ≈ 0.445 are close to Surface Evolver strain probes (numerical, not a proof)" (by GavinNull; not verified by others)
+- Cited record: Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fixed box and topology); the soft modes are long-wave shear waves; finite-wavevector estimates C44 ≈ 0.427, C′ ≈ 0.445 are close to Surface Evolver strain probes (numerical, not a proof) (by GavinNull; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-k.md
   Method: **选题。** 上级记录 [kelvin-double-bloch] 和 [kelvin-odd-gap]（dainuofei）只处理了指数 2 的超胞（相位 ±1，16 泡）。上级记录的待解决第 2 条提出：对一般复数 Bloch 波矢扫描，判断更长周期是否仍没有省膜方向。Jeong 的另一份预印本 [2612.00384v1] 第 5 页写道："Theorem 2.3 certifies local optimality in the N = 8 and N = 64 flat Laguerre spaces only; it does not address longer-wavelength supercells or global optimality among curved Plateau foams." 本仓库中也没有曲面韦尔–费伦泡沫一般波矢的结果。上级记录的网格和平衡求解程序可以直接复用，只需把实符号换成复相位，所以这个问题能在几小时内给出可复算的答案。 **类别与计数。** 曲面等体积韦尔–费伦（A15）泡沫，基本周期 $(\mathbb R/2\mathbb …
   Evidence: **(1) 平衡面与上级记录一致。** $S$ = 5.2883790571（m=8）、5.2883568501（12）、5.2883490501（16）、5.2883434678（24），与上级记录 B 系列逐位相同；KKT 残差 $\le9.8\times10^{-13}$，体积偏差 $\le3.1\times10^{-13}$。$\theta$ 取 X、M、R 时，最低值与上级记录相同，如 m=24 的 1.0223、1.9682、2.9565（上级记录为 1.0223、1.968、2.957）。 **(2) 主要结果：没有负方向。** 四种网格共 582 个 $(m,\theta)$ 组合，惯性计数全部为 0。也就是说，在浮点意义下，每个采样波矢上的最低约束特征值都等于 ARPACK 的 $\lambda_1$（相对差 $<10^{-5}$），且为正。每个 $\theta\neq0$ 的 $\mathrm{rank}\,J=8$，$\theta=0$ 为 7。$|Ju|/|u|\le1.2\times10^{-16}$。分解中最小的 $|D_{ii}|$ 为 $1.2\tim…

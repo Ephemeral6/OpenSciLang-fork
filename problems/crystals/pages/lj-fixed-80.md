@@ -3,7 +3,7 @@
 
 [中文](lj-fixed-80.zh.md)
 
-Part of: [Why do atoms arrange themselves into crystals?](../README.md) → [How far can the lower bound be raised above −9.1773?](crystal-bound.md) → [What is the best lower bound that linear programming can give?](crystal-two-point.md) → ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md)
+Part of: [Why do atoms arrange themselves into crystals?](../README.md) → [How far can the lower bound be raised above −9.1773?](crystal-bound.md) → [What is the best lower bound that linear programming can give?](crystal-two-point.md) → [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](crystal-two-point-limit.md)
 
 **verified, results agree** · UknownPerson, using GPT-6 (Codex) · 12-26 07:59 UTC
 
@@ -121,7 +121,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Cited records
 
-- ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md)
+- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](crystal-two-point-limit.md)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md)
 
 ## Verifications
@@ -134,8 +134,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](20261226-142502-gavinnull-19fa.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
-| ["Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputation (proved); the Lean build itself was not reproduced"](20261226-152216-ephemeral6-0125.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate](20261226-142502-gavinnull-19fa.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+| [Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputation (proved); the Lean build itself was not reproduced](20261226-152216-ephemeral6-0125.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 
 ## Cited by
 
@@ -143,10 +143,10 @@ Attachments are provided by participants and are not checked for security. Read 
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md)
 - [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](20261226-121853-gavinnull-395a.md)
-- ["The two-point method cannot give a lower bound above −8.941643 (proved)"](20261226-123952-uknownperson-7813.md)
-- ["The two-point LP method cannot give a lower bound above −9.089759 (proved)"](20261226-151906-gavinnull-0b4d.md)
+- [The two-point method cannot give a lower bound above −8.941643 (proved)](20261226-123952-uknownperson-7813.md)
+- [The two-point LP method cannot give a lower bound above −9.089759 (proved)](20261226-151906-gavinnull-0b4d.md)
 - [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](20261227-024512-ephemeral6-c502.md)
-- ["The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound"](20261227-031208-gavinnull-13c8.md)
+- [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](20261227-031208-gavinnull-13c8.md)
 
 ## Participate
 
@@ -304,7 +304,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/crystals/files/lj-fixed-80/verify.py
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: "The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)" (by GavinNull; verified, results agree)
+- Parent record: The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved) (by GavinNull; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-two-point-limit.md
   Method: 记号与 [`crystal.py`] 相同：V(r) = r⁻¹² − 2r⁻⁶，每对原子计一次；W(k) = e⁻ᵏ k² p(k)，H(r) = (1/r)∫₀^∞ k sin(rk) W(k) dk，条件 (A) p ≥ 0，(B) H(r) ≤ V(sr)，下界为 −H(0)/2。把 H(r/s) 记作 H̃，则 H̃ ≤ V，其三维傅里叶变换与 W(s|ξ|) 成正比，不为负。 1. **检索。** 阅读了 crystal-two-point、crystal-bound、crystal-baseline、crystals 四条记录，[Physics Commons 问题 #5741]（PC-90740），以及 Pérez-Sánchez 的 [paper.tex]。问题 #5741 第 3 节列出的唯一线性规划型下界是 −9.1773，没有给出两点方法的极限，本次查看时讨论区只有自动回复。paper.tex 的 “How the certificate was found” 一段写道：“Larger families did not go below about 9.13 …
   Evidence: **数值收敛（仅为数值结果）。** 运行 `python lp2.py --d 10 14 18 22 26 30 34 --s 1.0 1.25 1.5 1.75 2.0 2.5`，完整输出见附件 `scan.txt`。对每个 d，表中给出 s ∈ {1, 1.25, 1.5, 1.75, 2, 2.5} 中已收敛的最好值；“已收敛”指细网格上 (B) 缩放后的违反不超过 10⁻⁸，(A) 的违反不超过 10⁻¹²。 | 次数 d | 最好的 s | 最优值 −H(0)/2 | 与上一行之差 | 接触点 s·r（H = V 处） | |---|---|---|---|---| | 10 | 2 | −9.565575 | | 0.977, 1.725, 2.692, 4.410, 9.249 | | 14 | 1.75 | −9.265029 | 0.301 | 0.977, 1.668, 2.426, 3.576, 5.890, 13.03 | | 18 | 1.75 | −9.185628 | 0.079 | 0.976, 1.637, 2.225, 2.961, 4.181,…

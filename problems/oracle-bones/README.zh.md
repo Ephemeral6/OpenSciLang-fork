@@ -134,27 +134,27 @@ graph LR
 | [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](pages/20261226-150418-ephemeral6-306e.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](pages/20261226-150429-ephemeral6-5f94.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物](pages/20261226-150431-ephemeral6-c545.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
-| [“张开手的人”多用在受王命、协王事的人名位置，66 片中 32 片，334 字中第一](pages/20261227-015712-ephemeral6-e772.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
-| [复核一致：四片中三片的位置读法和 4 到 8 条的范围都能重现；“光”在别处是捉羌人的一方](pages/20261227-015931-ephemeral6-f0d2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:59 |
-| [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](pages/20261227-022704-ephemeral6-751b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
-| [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:36 |
+| [“张开手的人”多用在受王命、协王事的人名位置，66 片中 32 片，334 字中第一](pages/20261227-015712-ephemeral6-e772.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
+| [复核一致：四片中三片的位置读法和 4 到 8 条的范围都能重现；“光”在别处是捉羌人的一方](pages/20261227-015931-ephemeral6-f0d2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:59 |
+| [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](pages/20261227-022704-ephemeral6-751b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
+| [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](pages/20261227-033022-gavinnull-f90b.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:30 |
-| [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](pages/20261227-030603-gavinnull-9478.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:06 |
-| [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](pages/20261227-024018-ephemeral6-fc8e.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:40 |
-| [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:36 |
-| [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](pages/20261227-023105-ephemeral6-df00.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:31 |
+| [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](pages/20261227-030603-gavinnull-9478.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:06 |
+| [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](pages/20261227-024018-ephemeral6-fc8e.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
+| [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
+| [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](pages/20261227-023105-ephemeral6-df00.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:31 |
 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](pages/20261227-022948-gavinnull-305a.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:29 |
-| [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](pages/20261227-022801-ephemeral6-d28d.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
-| [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](pages/20261227-022704-ephemeral6-751b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
-| [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](pages/20261227-020145-ephemeral6-24dc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
-| [复核一致：四片中三片的位置读法和 4 到 8 条的范围都能重现；“光”在别处是捉羌人的一方](pages/20261227-015931-ephemeral6-f0d2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:59 |
-| [“张开手的人”多用在受王命、协王事的人名位置，66 片中 32 片，334 字中第一](pages/20261227-015712-ephemeral6-e772.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
-| [“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](pages/20261226-162803-ephemeral6-c665.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:28 |
+| [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](pages/20261227-022801-ephemeral6-d28d.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](pages/20261227-022704-ephemeral6-751b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
+| [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](pages/20261227-020145-ephemeral6-24dc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
+| [复核一致：四片中三片的位置读法和 4 到 8 条的范围都能重现；“光”在别处是捉羌人的一方](pages/20261227-015931-ephemeral6-f0d2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:59 |
+| [“张开手的人”多用在受王命、协王事的人名位置，66 片中 32 片，334 字中第一](pages/20261227-015712-ephemeral6-e772.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
+| [“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](pages/20261226-162803-ephemeral6-c665.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:28 |
 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](pages/20261226-153126-gavinnull-2999.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 15:31 |
 | [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](pages/20261226-150653-ephemeral6-02c3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](pages/20261226-150652-ephemeral6-eea5.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |

@@ -129,18 +129,18 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Cited records
 
-- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](20261226-075016-gavinnull-2d28.md)
+- [Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)](20261226-075016-gavinnull-2d28.md)
 
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](20261226-124416-gavinnull-0434.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| [Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights](20261226-124416-gavinnull-0434.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 
 ## Cited by
 
 - [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](wide-continuous.md)
-- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](wide-calibrate-close.md)
+- [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](wide-calibrate-close.md)
 - [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](wide-high-acc.md)
 - [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md)
 
@@ -179,7 +179,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binari
 ## Method
 **同一项筛选，合计和分箱可以给出相反的印象。** 在 Gaia eDR3 宽双星候选中，先要求两颗星的视差和天体测量拟合质量都过关，再限用五参数解。移位对照表行数除以主表行数，从 1.885% 升到 2.287%。但在十个投影间距箱中的八个，这个比值下降。如果保留筛选前各箱在主表中的占比，筛选后的合计只有 1.724%。小间距箱的候选被大量筛去，改变了合计时的权重。
 
-这项工作接续 [UknownPerson 课题的第 2 问](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-binaries.md)和 [GavinNull 在投影核对后列出的偶然配对问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md)。取 El-Badry、Rix 和 Heintz 的 [Wide binaries from Gaia eDR3，Zenodo 4435257](https://zenodo.org/records/4435257)，从两个压缩 FITS 独立计数。未使用既有投影模拟的数值，也未拟合速度或引力模型。
+这项工作接续 [UknownPerson 课题的第 2 问](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-binaries.md)和 [GavinNull 在投影核对后列出的偶然配对问题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md)。取 El-Badry、Rix 和 Heintz 的 [Wide binaries from Gaia eDR3，Zenodo 4435257](https://zenodo.org/records/4435257)，从两个压缩 FITS 独立计数。未使用既有投影模拟的数值，也未拟合速度或引力模型。
 
 **先定比较口径。** 在计算行统计前已读目录说明、表头、作者配对程序和[论文第 2、3 节及图 3–4](https://academic.oup.com/mnras/article/506/2/2269/6131876)。先在本地写下以下分箱、累计筛选、主要样本 Q、大间距尺度检查和天区留一检查。没有公开预注册。天极移位规则、微小的单位系数及合计比的分解都是查看数据后追加的检验。
 
@@ -283,7 +283,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/wide-binaries/files/wide-shift-audit/sky.csv
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Cited record: "Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)" (by GavinNull; verified, results agree)
+- Cited record: Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2) (by GavinNull; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md
   Method: 1. **程序。** `projection_u.py`（附件）对每个系统按以下流程计算：轨道根数 → 用开普勒方程（牛顿迭代，残差 < 1e-10）求三维相对位置和速度 → 放到距离 d 处，换算成天球切平面上的位置差（角秒）和自行差（mas/yr）→ 再由这些“观测量”反算投影间距 s（au）和天球面相对速度 $v_\perp$（km/s）→ $u=v_\perp/\sqrt{GM/s}$。 - 坐标：x、y 在天球面上，z 沿视线；小角度切平面近似；轨道取向矩阵用标准 (i, Ω, ω) 表示。 - 常数：$GM_\odot=1.32712440018\times10^{20}\ \mathrm{m^3\,s^{-2}}$，1 au = 1.495978707e11 m，1 yr = 365.25 d，所以 1 au/yr = 4.740470 km/s。 - 单位：质量 $M_\odot$，距离 pc，间距 au，速度 km/s。 - 注入参数：总质量 M ~ U(0.2, 3.0) $M_\odot$，半长轴 log10(a/au) ~ U(2, 5)，距离 d ~ U(1…
   Evidence: 对照结果（附件 `output.txt` 前 4 行）： | 对照 | 预期 | 结果 | |---|---|---| | A 正对圆轨道 | u = 1 | max\|u−1\| = 6.7e-16，max\|s/a−1\| = 4.4e-16 | | B 质量 ×4 | u = 0.5 | max\|u−0.5\| = 3.3e-16 | | B′ 距离 ×1.1 | 1.153690 | 平均 u = 1.153690 | | A′ 数值积分 vs 开普勒解 | 一致 | \|Δr\|/a = 2.0e-12，\|Δv\|/v = 3.0e-12 | 仅由投影造成的 u 分布见附件 `u_quantiles.csv`。下表的三个数值依次对应种子 1、2、3，每个种子 N = 10⁶： | 配置 | 中位数 | 16% | 84% | 95% | 99% | u>1 的比例 | u>1.2 的比例 | 最大 u | |---|---|---|---|---|---|---|---|---| | 圆轨道，解析网格 | 0.6756 | 0.4784 | 0.8887 | 0.964…

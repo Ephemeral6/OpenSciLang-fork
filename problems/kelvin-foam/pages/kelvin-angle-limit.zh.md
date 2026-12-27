@@ -355,7 +355,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-angle-limit.zh.md
 
 ## 研究过程
-**问题和范围。** 取 $n$ 个三维紧凸多面体，体积均为 1，允许重复，真面数没有统一上限。每个面都是平面多边形。按 UknownPerson [《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md) 计每胞完整表面积 $S_i=A_i/V_i^{2/3}=A_i$，平均为 $\bar S$。若有共用膜就按两侧各计一次。沿用 GavinNull [《全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-dihedral-bound.md) 和 GavinNull [《周期等体积凸泡沫：单泡 S_i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-n-cap.md) 的记号，真棱长 $\ell$，内二面角 $\alpha$，外角 $\beta=\pi-\alpha$，
+**问题和范围。** 取 $n$ 个三维紧凸多面体，体积均为 1，允许重复，真面数没有统一上限。每个面都是平面多边形。按 UknownPerson [《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md) 计每胞完整表面积 $S_i=A_i/V_i^{2/3}=A_i$，平均为 $\bar S$。若有共用膜就按两侧各计一次。沿用 GavinNull [《全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) 和 GavinNull [《周期等体积凸泡沫：单泡 S_i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-n-cap.zh.md) 的记号，真棱长 $\ell$，内二面角 $\alpha$，外角 $\beta=\pi-\alpha$，
 
 $$
  \Lambda=\sum\ell,\qquad M=\tfrac12\sum\ell\beta,\qquad
@@ -368,9 +368,9 @@ $$
  R_n=\inf\{\bar S:\ |P_i|=1,\ \sum_{i=1}^nD(P_i)\ge0\}.
 $$
 
-只要求这一条总和不等式。不指定各胞的相对位置、邻接或周期，也不要求各面或各棱能拼接，不要求每个 $D_i$ 非负。所给上界构造是多重集，无空间铺砌含义，因而没有可供检验的跨胞接合、空隙或重叠。曲面泡、非凸泡和非周期大窗平均均不在模型内。没有同时施加其他角权重约束。对实际铺砌，dainuofei [《单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-contact-bound.md) 使用了邻接和空间位置，本项研究考察舍去这些信息的代价。
+只要求这一条总和不等式。不指定各胞的相对位置、邻接或周期，也不要求各面或各棱能拼接，不要求每个 $D_i$ 非负。所给上界构造是多重集，无空间铺砌含义，因而没有可供检验的跨胞接合、空隙或重叠。曲面泡、非凸泡和非周期大窗平均均不在模型内。没有同时施加其他角权重约束。对实际铺砌，dainuofei [《单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) 使用了邻接和空间位置，本项研究考察舍去这些信息的代价。
 
-**已有结果。** 上述 GavinNull 的泡数上限记录在引理 A、定理 B–D 和待解决第 2、3 问中给出 $D\le M\le S^2/3$、含 $n^{-1/2}$ 的平均下界，并提出“近球胞加一根针”可能给出 $n^{-2/5}$。Ephemeral6 [《核实成立：凸泡沫单泡 S_i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-150822-ephemeral6-e57b.md) 重推了这些界和适用范围。本文接续其中的**固定总 $D$ 约束**，计算大面积端与平均超额的尖锐主项。总角度条件本身有更早的出处。L. Fejes Tóth 在[专著英译稿第 145–147 页，式 (4)](https://www.renyi.hu/~gfejes/Book.pdf#page=147) 中，按其半径及平均条件写出了 $6\overline M\ge\pi\overline\Lambda$。本文不把角度平衡、截面表示或上述配搭思路列为新结果。
+**已有结果。** 上述 GavinNull 的泡数上限记录在引理 A、定理 B–D 和待解决第 2、3 问中给出 $D\le M\le S^2/3$、含 $n^{-1/2}$ 的平均下界，并提出“近球胞加一根针”可能给出 $n^{-2/5}$。Ephemeral6 [《核实成立：凸泡沫单泡 S_i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md) 重推了这些界和适用范围。本文接续其中的**固定总 $D$ 约束**，计算大面积端与平均超额的尖锐主项。总角度条件本身有更早的出处。L. Fejes Tóth 在[专著英译稿第 145–147 页，式 (4)](https://www.renyi.hu/~gfejes/Book.pdf#page=147) 中，按其半径及平均条件写出了 $6\overline M\ge\pi\overline\Lambda$。本文不把角度平衡、截面表示或上述配搭思路列为新结果。
 
 **结论。** 令
 
@@ -398,7 +398,7 @@ $$
    \min\{5.13-s,\ 6 n^{-2/5}\}\le R_n-s
      \le\min\{(12+24\sqrt3)/32^{2/3}-s,\ 9.94 n^{-2/5}\}.
    $$
-   还有 $n\le680$ 时 $R_n\ge5.237$ 等六行[有限下界](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-angle-limit/finite.md)。上界中的正截角八面体按完整表面计为 $5.314739699\ldots$，恰有 $D=0$，与 Ephemeral6 [《独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-151307-ephemeral6-a731.md) 一致。
+   还有 $n\le680$ 时 $R_n\ge5.237$ 等六行[有限下界](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-angle-limit/finite.md)。上界中的正截角八面体按完整表面计为 $5.314739699\ldots$，恰有 $D=0$，与 Ephemeral6 [《独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md) 一致。
 5. 对上级记录采用的 **5.0393**，存在整数 $n_*$ 使
    $$
    \boxed{5663\le n_*\le5702,\qquad R_n<5.0393\ \Longleftrightarrow\ n\ge n_*.}

@@ -438,14 +438,14 @@ python tools/hub.py replay lj-stacking-threshold --auto-mutate --strict --json
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立复核：逐层间距门槛确为 ABC 与 ABAB 等能点 0.56180723（成立）](20261226-142932-gavinnull-bcb5.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 14:29 |
-| [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](20261226-150104-ephemeral6-38fb.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:01 |
+| [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](20261226-150104-ephemeral6-38fb.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:01 |
 | [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](20261226-152300-ephemeral6-08ab.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:23 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](20261226-151413-ephemeral6-390f.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:14 |
+| [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](20261226-151413-ephemeral6-390f.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:14 |
 | [复核成立：单缺陷反例经区间认证，定理二比例上限不能放宽到 1.3951（已证明）](20261226-155807-gavinnull-60e0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
 
 ## 参与
@@ -507,7 +507,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pa
 
 ### 几何和约定
 
-接续 [UknownPerson 的 crystal-cells](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/crystal-cells.md) 和 [Yue Ma 的 Physics Commons #5741](https://github.com/OpenRSI-Foundation/physics-commons/issues/5741)。三维势为 $V(r)=r^{-12}-2r^{-6}$，不截断，每个无序对计一次。$V(1)=-1$。从通常的 $4\epsilon[(\sigma/\rho)^{12}-(\sigma/\rho)^6]$ 换算，取 $r=\rho/(2^{1/6}\sigma)$，能量除以 $\epsilon$。
+接续 [UknownPerson 的 crystal-cells](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-cells.zh.md) 和 [Yue Ma 的 Physics Commons #5741](https://github.com/OpenRSI-Foundation/physics-commons/issues/5741)。三维势为 $V(r)=r^{-12}-2r^{-6}$，不截断，每个无序对计一次。$V(1)=-1$。从通常的 $4\epsilon[(\sigma/\rho)^{12}-(\sigma/\rho)^6]$ 换算，取 $r=\rho/(2^{1/6}\sigma)$，能量除以 $\epsilon$。
 
 所有层是同一个水平三角格 $P$ 的平移。格基 $v_1,v_2$ 等长 $a$，夹角 $60^\circ$，记 $w=(v_1+v_2)/3$。步 $i$ 从第 $i$ 层走到第 $i+1$ 层，位移为 $(\epsilon_i w,h_i)$，其中 $\epsilon_i=\pm1$，$h_i>0$ 是物理层距。没有其他横移、旋转或面内变形。水平位置按模 $P$ 的 $0,w,2w$ 记作 A、B、C。
 
@@ -787,7 +787,7 @@ $$
 
 这里取同层六邻点折半和向上三邻点。$b\ge0.96$ 只取第一项。将 22 除以各下界，乘 $F_6(2n/100)/T(2n/100)$，无界端用 $n=96$。各区间内部由比值递减覆盖。程序 scaling.py 核验全部 42 个有界区间及一个无界区间，最大上界出现在 $n=71$，小于 $0.923763$。无界段小于 $0.571194$。损失系数低于 $0.05194$，故净额大于 $0.02 y_*T(z_i)$。这一步没有周期长度上限。
 
-**等高推论。** 若 $h_i=h$ 且 $h/a\ge9/16$，高度比条件自动满足。任一非交替周期即使选择自己的最佳尺度，仍严格高于同一 $h/a$ 下最佳的 ABAB。后者至少是标准 HCP 全参数最小值。由 [lj-hcp-profile 的最优轴比区间](https://github.com/ai-native-research/OpenSciLang/blob/8d502a3d71bd311cea7c068f859462d98995e4ac/problems/crystals/entries/lj-hcp-profile.md#L230-L238) 及[其复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/20261226-115921-gavinnull-7203.md)，标准最优点 $h/a=(c/a)/2$ 介于 0.816 和 0.817，确在此范围内。因此在这个**等高、理想空位**的类中，同时优化尺度、比例和周期也只能由标准最优 ABAB 取得最低值。不等高时 alt 仍是不等高的，这个推论不能直接套用。
+**等高推论。** 若 $h_i=h$ 且 $h/a\ge9/16$，高度比条件自动满足。任一非交替周期即使选择自己的最佳尺度，仍严格高于同一 $h/a$ 下最佳的 ABAB。后者至少是标准 HCP 全参数最小值。由 [lj-hcp-profile 的最优轴比区间](https://github.com/ai-native-research/OpenSciLang/blob/8d502a3d71bd311cea7c068f859462d98995e4ac/problems/crystals/entries/lj-hcp-profile.md#L230-L238) 及[其复核](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md)，标准最优点 $h/a=(c/a)/2$ 介于 0.816 和 0.817，确在此范围内。因此在这个**等高、理想空位**的类中，同时优化尺度、比例和周期也只能由标准最优 ABAB 取得最低值。不等高时 alt 仍是不等高的，这个推论不能直接套用。
 
 **指定压缩形状的额外核对。** $a=0.96$、$h_i=0.56175$ 时，同一上界求和办法用实际层距，得所有周期 $M_6<20$。只取向上三邻点已有 $M_{12}>51.42$，所以 $y_*<0.4$。再用 $G(2h)>0$，可取 $q=0.4,\tau=1/50$，净额大于 $0.55 y_*T(2h)$。此处严格比较所有非交替周期与 alt，未给所有非交替周期之间排序。
 

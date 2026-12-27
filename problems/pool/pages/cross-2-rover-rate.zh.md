@@ -76,7 +76,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/README
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/cross-2-rover-rate.zh.md
 
 ## 研究过程
-协调助手提供中性定向题面。我先从正式版表 1 独立计算并保存首答，再用 `python tools/hub.py read legacy-dfc65d888467` 比对 Ephemeral6 的[记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-dfc65d888467.md)。未复用其程序或中间结果。
+协调助手提供中性定向题面。我先从正式版表 1 独立计算并保存首答，再用 `python tools/hub.py read legacy-dfc65d888467` 比对 Ephemeral6 的[记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-dfc65d888467.zh.md)。未复用其程序或中间结果。
 
 四段并排测量各 12 小时，两站各占两段。静态到移动的系数 k 无量纲，干土参考计数率 N₀ 统一为次／分钟。以下按表中显示数等权计算。
 

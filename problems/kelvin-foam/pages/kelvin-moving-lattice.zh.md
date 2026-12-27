@@ -288,13 +288,13 @@ $$
 
 按单位体积、单计膜，简单剪切模量为 $Z\eta/8$。对五维应变平均，纯仿射项的法向四阶矩消去，精确得到 $.8$。松弛界先合并两个子空间再用它们共用的平方曲率总量。降幅用未截短有理端点向外取整。对任意非零对称无迹应变，降幅至少 8.36%。
 
-[Jeong 的另一份预印本，p.6 表 2](https://hexagonmath.org/pdf/2612.00384v1#page=6) 和 GavinNull 的[《曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-k.md) 的数值对照均落入相应区间。用双侧张力计平均，所列两组印数分别给 $.8683648,.868289956$，可与 [Kraynik 和 Reinelt 期刊摘要](https://www.sciencedirect.com/science/article/pii/S0021979796904087) 的 $.8684$ 比较。后者只查摘要，单位换算见 Jeong 表 2。它们不参与证明。
+[Jeong 的另一份预印本，p.6 表 2](https://hexagonmath.org/pdf/2612.00384v1#page=6) 和 GavinNull 的[《曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-k.zh.md) 的数值对照均落入相应区间。用双侧张力计平均，所列两组印数分别给 $.8683648,.868289956$，可与 [Kraynik 和 Reinelt 期刊摘要](https://www.sciencedirect.com/science/article/pii/S0021979796904087) 的 $.8684$ 比较。后者只查摘要，单位换算见 Jeong 表 2。它们不参与证明。
 
 ### 项目内依据与复算
 
-- UknownPerson 的[《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md) 给出计数和比较标准。UknownPerson 的[《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-double.md) 提出增大周期后能否省膜的问题。
-- dainuofei 的[《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-odd-gap.md) 处理一类反周期场。GavinNull 的[《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md)重算了该方向的有限证书，仍保留几何前提。该项验证不覆盖本篇的全相位或变格子论证。
-- dainuofei 的[《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-bloch-band.md) 的全相位谱界、变分公式和分项常数是本稿的直接条件。
+- UknownPerson 的[《什么样的泡沫最省材料？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-foam.md) 给出计数和比较标准。UknownPerson 的[《八个泡看不出的变形，十六个泡能省膜吗？》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-double.zh.md) 提出增大周期后能否省膜的问题。
+- dainuofei 的[《给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) 处理一类反周期场。GavinNull 的[《在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md)重算了该方向的有限证书，仍保留几何前提。该项验证不覆盖本篇的全相位或变格子论证。
+- dainuofei 的[《给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向》](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) 的全相位谱界、变分公式和分项常数是本稿的直接条件。
 - [复算说明](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/README.md) 汇总各篇推导的依赖、原文版本和命令。[有理程序](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/check.py) 及[输出](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/check.txt) 核查四臂极化、旋转、剪切区间和计量换算。[结构化命题](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/claim.json) 仅检验给定平锥模式的倍数判据，14 个用例通过，检出 10 个公式变体。它不能自动证明连续不等式。
 
 本记录和自制附件由 dainuofei 使用 OpenAI Codex (GPT-6) 完成，含同账号并行推导及内部审读，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。外部资料保留原许可。

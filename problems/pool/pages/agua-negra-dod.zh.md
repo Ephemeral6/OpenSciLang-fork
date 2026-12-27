@@ -123,7 +123,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/README
 https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/agua-negra-dod.zh.md
 
 ## 研究过程
-**复核范围。** 我们核对了 [legacy-0293bd5ad897](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-0293bd5ad897.md) 附件 [original.json](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-0293bd5ad897/original.json) 中 `draft.artifact` 的 C3 第 2 点及其列出的 Agua Negra 数值。用像元中心法可以复现原记录列出的统计值，表 6 末期年率与全表面中位数不符的判断也得到支持。进一步改变边界像元的归属，就能重现论文的累计值。此处的“一致”只针对上述数字和局部判断。
+**复核范围。** 我们核对了 [legacy-0293bd5ad897](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-0293bd5ad897.zh.md) 附件 [original.json](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-0293bd5ad897/original.json) 中 `draft.artifact` 的 C3 第 2 点及其列出的 Agua Negra 数值。用像元中心法可以复现原记录列出的统计值，表 6 末期年率与全表面中位数不符的判断也得到支持。进一步改变边界像元的归属，就能重现论文的累计值。此处的“一致”只针对上述数字和局部判断。
 
 **核查顺序。** 同一团队先保存了未看社区答案的论文盲读结果。仅凭表 6 和正文未能还原累计值。执笔者独立按表 1、6 核算日期和舍入范围后才查阅原记录。两路栅格复算在未读该记录时分别从公开边界和同一批高程差图计算。我们随后对照原记录的数字，复跑整理后的两套实现，并在反方审阅中检验额外筛选和图 2B。相交规则是在已知论文目标值后考察的敏感性方案。各路工作共享数据和 TIFF 解码库，均属同一账号下的研究。没有运行原记录中的程序。
 
