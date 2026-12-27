@@ -1,0 +1,7 @@
+tip4p-n140-ice-hr.xyz: tip4p  n = 140  E = -6911.5363 kJ/mol  per molecule -49.3681  hydrogen bonds 261  Ih 12  Ic 1  largest group 13  ice core: yes
+tip4p-n140-noice-hr.xyz: tip4p  n = 140  E = -6909.4127 kJ/mol  per molecule -49.3529  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+tip4p-n160-ice-hr-b.xyz: tip4p  n = 160  E = -7938.5570 kJ/mol  per molecule -49.6160  hydrogen bonds 298  Ih 12  Ic 0  largest group 12  ice core: yes
+tip4p-n160-ice-hr.xyz: tip4p  n = 160  E = -7940.9614 kJ/mol  per molecule -49.6310  hydrogen bonds 298  Ih 16  Ic 1  largest group 15  ice core: yes
+tip4p-n160-noice-hr.xyz: tip4p  n = 160  E = -7940.2970 kJ/mol  per molecule -49.6269  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+tip4p-n90-ice-hr.xyz: tip4p  n = 90  E = -4343.9800 kJ/mol  per molecule -48.2664  hydrogen bonds 161  Ih 11  Ic 0  largest group 10  ice core: yes
+tip4p-n90-noice-hr.xyz: tip4p  n = 90  E = -4396.9891 kJ/mol  per molecule -48.8554  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
