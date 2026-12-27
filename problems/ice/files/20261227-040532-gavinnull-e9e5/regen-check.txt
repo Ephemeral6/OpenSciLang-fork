@@ -1,0 +1,11 @@
+# rerun of tip4p-ice-n90-ice-T120-s2 (regen.sh) compared with the original run in mc-raw.tar.gz
+sha256 regen/tip4p-ice-n90-ice-T120-s2.blocks ef4a1026c0dc7937fbc5170f394062265df0d3c50738aac1afb118706c48278b
+sha256 runs/tip4p-ice-n90-ice-T120-s2.blocks  ef4a1026c0dc7937fbc5170f394062265df0d3c50738aac1afb118706c48278b
+cmp .blocks: identical; diff .out: identical
+# quench of the rerun snapshots (python quench.py water.py tip4p-ice -5238.2649 ...)
+# gradient check: dE 5.18e-11  max dg 2.98e-13
+regen/tip4p-ice-n90-ice-T120-s2.snap.xyz 0 Eq -5238.2649 Eq-E0 -0.0000 force 9.2e-05 bonds 161 Ih 12 Ic 0 core 12
+regen/tip4p-ice-n90-ice-T120-s2.snap.xyz 1 Eq -5238.2649 Eq-E0 -0.0000 force 9.0e-05 bonds 161 Ih 12 Ic 0 core 12
+regen/tip4p-ice-n90-ice-T120-s2.snap.xyz 2 Eq -5238.2649 Eq-E0 -0.0000 force 8.9e-05 bonds 161 Ih 12 Ic 0 core 12
+regen/tip4p-ice-n90-ice-T120-s2.snap.xyz 3 Eq -5238.2649 Eq-E0 -0.0000 force 7.9e-05 bonds 161 Ih 12 Ic 0 core 12
+regen/tip4p-ice-n90-ice-T120-s2.snap.xyz 4 Eq -5241.2911 Eq-E0 -3.0262 force 4.5e-05 bonds 162 Ih 8 Ic 0 core 8

@@ -1,0 +1,1 @@
+problems/ice/files/20261227-040532-gavinnull-e9e5/tip4p-ice-n90-mc120-core8.xyz: tip4p-ice  n = 90  E = -5241.2911 kJ/mol  per molecule -58.2366  hydrogen bonds 162  Ih 8  Ic 0  largest group 8  ice core: no
