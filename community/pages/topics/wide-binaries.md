@@ -15,8 +15,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Recomputation agrees: the depth term is 0.72–0.91 times the equal-distance term and radial velocities do not remove it; the "about 40%" share depends on the orbit distri…](../../../problems/wide-binaries/pages/20261227-093931-gavinnull-add9.md) · Verification: results agree; not verified by others
 - [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wid…](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
 - [Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly](../../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) · Verification: results agree; not verified by others
 - [In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%](../../../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.md) · not verified by others
 - [Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period…](../../../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) · Verification: results agree; not verified by others
-- [Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold](../../../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) · Verification: results agree; not verified by others

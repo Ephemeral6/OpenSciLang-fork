@@ -23933,7 +23933,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "cap_check.py",
@@ -24361,7 +24361,7 @@
   "about": "wide-calibrate-close",
   "result": "holds",
   "status": "已验证，结果一致",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "README.md",
    "R_rejected.csv",
@@ -24762,7 +24762,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "README.md",
    "box.md",
@@ -24808,7 +24808,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "README.md",
    "audit.py",
@@ -25281,7 +25281,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "README.md",
    "cases.py",
@@ -25584,7 +25584,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "README.md",
    "agis_rv.csv",
@@ -25808,7 +25808,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "README.md",
    "amplitude.png",
@@ -26401,7 +26401,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "criteria.md",
    "output.txt",
@@ -28062,7 +28062,7 @@
   "about": "wide-orbit-feasibility",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "decisions.csv",
    "extract_mine.py",
@@ -28095,7 +28095,7 @@
   "about": "wide-dr4-paired",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "analyze.py",
    "fetch.py",
@@ -28124,7 +28124,7 @@
   "about": "wide-rv-bounds",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "fetch.py",
    "mc.py",
@@ -29221,7 +29221,7 @@
   "about": "wide-rv-epochs",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "common.py",
    "out_12pairs.json",
@@ -30144,7 +30144,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 10,
+  "unchecked": 9,
   "files": [
    "apply.py",
    "criteria.md",
@@ -30325,7 +30325,7 @@
   "about": "wide-dr4-energy",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "claimed.py",
    "compare.py",
@@ -30467,7 +30467,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 9,
+  "unchecked": 8,
   "files": [
    "check_dvarpi.py",
    "dvarpi.json",
@@ -31105,6 +31105,35 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-igra-paired-days.md"
+ },
+ {
+  "id": "20261227-093931-gavinnull-add9",
+  "problem": "wide-binaries",
+  "title": "复算一致：深度项为等距项的 0.72–0.91 倍，视向速度扣不掉；“约四成”依赖轨道分布",
+  "titles": {
+   "en": "Recomputation agrees: the depth term is 0.72–0.91 times the equal-distance term and radial velocities do not remove it; the \"about 40%\" share depends on the orbit distribution"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-093931",
+  "up": "20261226-162953-ephemeral6-ce24",
+  "uses": [],
+  "about": "20261226-174321-ephemeral6-b4e4",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep.py",
+   "indep2.py",
+   "indep2_out.txt",
+   "indep_out.txt",
+   "seeds.py",
+   "seeds_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261227-093931-gavinnull-add9.md"
  },
  {
   "id": "20261227-094539-gavinnull-d8d6",
