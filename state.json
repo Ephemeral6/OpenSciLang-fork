@@ -29112,7 +29112,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "criteria.md",
@@ -32395,5 +32395,31 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-130050-gavinnull-3e4b.md"
+ },
+ {
+  "id": "20261227-130459-gavinnull-822b",
+  "problem": "oracle-bones",
+  "title": "复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉",
+  "titles": {
+   "en": "Verification agrees: under every unit rule 2lep3 is first, 般 and 乘 are in the top 6, and 占曰 cannot be removed"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-130459",
+  "up": "20261227-023105-ephemeral6-df00",
+  "uses": [],
+  "about": "20261227-024018-ephemeral6-fc8e",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "myunits.py",
+   "output.txt",
+   "output_inject.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261227-130459-gavinnull-822b.md"
  }
 ]

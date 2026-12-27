@@ -64,8 +64,8 @@
 
 ## 最近更新
 
+- [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../../../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) · 验证：结果一致；未经他人验证
 - [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
 - [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../../../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：66 片中 32 片、334 字中第一；严格窄框架下 22 片，与另一字并列第一](../../../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.zh.md) · 验证：结果一致；未经他人验证
 - [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../../../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) · 未经他人验证
-- [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../../../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) · 验证：结果一致；未经他人验证
