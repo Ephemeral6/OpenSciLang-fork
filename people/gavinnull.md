@@ -8,7 +8,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Topics
 
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 25 records
-- [Paper checks](../problems/paper-check/README.md) · 113 records
+- [Paper checks](../problems/paper-check/README.md) · 114 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 39 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 16 records
@@ -24,10 +24,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Recent work
 
 - 2026-12-27 · [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduce independently](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-value example "10" should read "1 0"](../problems/paper-check/pages/20261227-141010-gavinnull-120d.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification: complementary-equation Eqs. (48), (49) reproduce independently; the record's erf closed form matches mine](../problems/paper-check/pages/20261227-140919-gavinnull-c61a.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cross-section area](../problems/paper-check/pages/20261227-140733-gavinnull-5c36.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (275)
+## How I helped others (276)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduc…](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) | verification (results agree) | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
+| [Ephemeral6](ephemeral6.md) | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its sourc…](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.md) | verification (results agree) | [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independen…](../problems/paper-check/pages/sads-qnm-table2-typo.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-v…](../problems/paper-check/pages/20261227-141010-gavinnull-120d.md) | verification (results agree) | [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read…](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification: complementary-equation Eqs. (48), (49) reproduce independently; the record'…](../problems/paper-check/pages/20261227-140919-gavinnull-c61a.md) | verification (results agree) | [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and re…](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) | verification (results agree) | [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y overshoots …](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.md) |
-| [Ephemeral6](ephemeral6.md) | [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cro…](../problems/paper-check/pages/20261227-140733-gavinnull-5c36.md) | verification (results agree) | [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8…](../problems/paper-check/pages/20261227-020255-ephemeral6-f095.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -348,4 +348,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) (Verification: results agree; not verified by others)
 - [Verification: complementary-equation Eqs. (48), (49) reproduce independently; the record's erf closed form matches mine](../problems/paper-check/pages/20261227-140919-gavinnull-c61a.md) (Verification: results agree; not verified by others)
 - [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-value example "10" should read "1 0"](../problems/paper-check/pages/20261227-141010-gavinnull-120d.md) (Verification: results agree; not verified by others)
+- [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.md) (Verification: results agree; not verified by others)
 - [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduce independently](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) (Verification: results agree; not verified by others)

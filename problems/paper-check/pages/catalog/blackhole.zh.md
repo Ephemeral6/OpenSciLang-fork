@@ -16,7 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [Impact of black hole spin on low-mass black hole–neutron star mergers](https://doi.org/10.1093/mnras/stag652)  | `blackhole-708fabefb185` | [1](../../../pool/pages/legacy-8100ad84c01e.zh.md) |
-| 2025 | [Analytical perturbation of Schwarzschild AdS black hole quasinormal modes](https://doi.org/10.1088/1742-6596/2934/1/012035)  | `blackhole-1a9da1237490` | [1](../../../paper-check/pages/sads-qnm-table2-typo.zh.md) |
+| 2025 | [Analytical perturbation of Schwarzschild AdS black hole quasinormal modes](https://doi.org/10.1088/1742-6596/2934/1/012035)  | `blackhole-1a9da1237490` | [1](../../../paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md) [2](../../../paper-check/pages/sads-qnm-table2-typo.zh.md) |
 | 2025 | [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440)  | `blackhole-460a93333574` | [1](../../../pool/pages/legacy-66dbe6f7ce80.zh.md) |
 | 2025 | [Transition between Schwarzschild black hole and string black hole](https://doi.org/10.1103/mxdb-2j39)  | `blackhole-90ca75ace4d7` | [1](../../../pool/pages/legacy-babadd8a25fd.zh.md) |
 | 2020 | [Strong cosmic censorship in the BTZ black hole](https://doi.org/10.1007/jhep06%282020%29038)  | `blackhole-463fb71c4d4b` | [1](../../../pool/pages/legacy-21c664200896.zh.md) |
