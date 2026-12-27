@@ -1,0 +1,10 @@
+Mi 2014        ZT = 0.597
+Duan 2016      ZT = 0.698
+Ballikaya 2019 ZT = 0.239
+Jood 2020      ZT = 0.547
+Chen 2020      ZT = 0.698
+Li 2020        ZT = 0.568
+Huang 2021     ZT = 0.727
+Chandra 2021   ZT = 0.279
+Palaporn 2023  ZT = 0.897
+This work      ZT = 0.619
