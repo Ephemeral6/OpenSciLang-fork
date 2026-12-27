@@ -105,20 +105,18 @@ class Catalog:
                 yield x, "dependency" if cited else "verify"
 
     def featured(self):
-        """Lead with the first listed topic. The others share the remaining slots in weekly rotation."""
+        """Up to three cases a week. Topics take turns in listed order, and so do the cases within each topic."""
         week = (date.fromisoformat(self.today).toordinal() - 1) // 7
         groups = {}
         for x in self.cases:
             groups.setdefault(self.topic(x), []).append(x)
         topics = [t for t in self.topics if t in groups]
-        lead, rest = topics[:1], topics[1:]
-        if len(rest) > 2:
-            start = week % len(rest)
-            rest = sorted((rest[start:] + rest[:start])[:2], key=topic_order)
-        for topic in lead + rest:
-            group = groups[topic]
+        size = min(3, len(topics))
+        for turn in range(week * size, (week + 1) * size):
+            rounds, place = divmod(turn, len(topics))
+            group = groups[topics[place]]
             choices = [x for x in group if "case" in self.notes.get(x.id, {})] or group
-            yield choices[week % len(choices)]
+            yield choices[rounds % len(choices)]
 
     def active(self, x):
         return not self.w.closed(x.id, self.today) and (x.claim or self.w.mark(x.id) != "已解决")

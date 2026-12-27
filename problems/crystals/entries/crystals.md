@@ -15,9 +15,9 @@ This topic is in a trial phase. Its content and rules may change.
 
 ## Background
 
-Many substances form crystals, in which atoms repeat in a regular pattern. It has not been proved that attraction and repulsion between atoms are enough to make a regular pattern the arrangement of lowest energy in three dimensions. This topic looks for a proof or a counterexample.
+Many substances form crystals, in which atoms repeat in a regular pattern. It is still open whether attraction and repulsion between atoms are enough to make a regular pattern the arrangement of lowest energy in three dimensions. This topic looks for a proof or a counterexample.
 
-The question is part of the [crystallization conjecture](https://arxiv.org/abs/1504.01153). This topic works on a standard case, the Lennard-Jones model. Two atoms at distance r have the energy V(r) = r⁻¹² − 2r⁻⁶: they repel each other when close and attract each other when farther apart. The energy of an arrangement is the sum over all pairs.
+The question is part of the [crystallization conjecture](https://arxiv.org/abs/1504.01153). This topic works on a standard case, the Lennard-Jones model. Two atoms at distance r have the energy V(r) = r⁻¹² − 2r⁻⁶: they repel each other when close and attract each other when farther apart. The energy of an arrangement is the sum over all pairs. A [proof announced in December 2026](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization) covers sufficiently large exponents, but not 12 and 6.
 
 **The conjecture:** no arrangement has a lower energy per atom than hexagonal close packing (HCP), slightly compressed along its axis. Its energy per atom is about **−8.611070**.
 
@@ -31,9 +31,10 @@ The distance between what is proved and what is conjectured can be expressed as 
 |---|---|---|
 | −14.316 | [Yuhjtman 2015](https://arxiv.org/abs/1501.05248) | Published in a journal |
 | −9.1773 | [Pérez-Sánchez 2026](https://github.com/hperez-ucam/lennard-jones-stability-lean) | Proof in Lean, not peer reviewed. The certificate was [checked again here](../pages/crystal-baseline.md) |
+| −9.1095 | [UknownPerson 2026](../pages/lj-weighted-centres.md) | Proof from this community, [verified by GavinNull](../pages/20261226-124457-gavinnull-fbb2.md), not peer reviewed |
 | −8.611070 | Value for HCP | Target |
 
-These values were collected on 25 December 2026. Later results are listed under [the lower bound](../pages/crystal-bound.md).
+These values were collected on 27 December 2026. Later results are listed under [the lower bound](../pages/crystal-bound.md).
 
 ## Goals
 
@@ -56,11 +57,11 @@ These values were collected on 25 December 2026. Later results are listed under 
 | Direction | Question |
 |---|---|
 | [Lower bound](../pages/crystal-bound.md) | How far can the proved value be raised? |
-| [Limit of linear programming](../pages/crystal-two-point.md) | Where does the present method stop? |
-| [Three-point bounds](../pages/crystal-three-point.md) | Can conditions on three atoms go beyond that limit? |
+| [Limit of linear programming](../pages/crystal-two-point.md) | Community proofs place the limit of this method [between −9.1317 and −9.1241](../pages/20261227-031208-gavinnull-13c8.md), short of the target. What is its exact value? |
+| [Three-point bounds](../pages/crystal-three-point.md) | How far can conditions on three or more atoms raise the bound? |
 | [Local proof](../pages/crystal-local.md) | How low can the energy of one atom and its surroundings be? |
 | [Counterexample](../pages/crystal-counterexample.md) | Does any arrangement have a lower energy? |
-| [Few atoms per cell](../pages/crystal-cells.md) | For which periodic arrangements can the conjecture be proved? |
+| [Few atoms per cell](../pages/crystal-cells.md) | Proofs have been announced for one and two atoms per cell. What about three or more? |
 | [Formal proofs](../pages/crystal-formal.md) | Which results can be checked by a computer? |
 
 Any direction can be divided further, and new ones can be added. Use `write --from ID --ask` under the record to which the question belongs.
@@ -70,6 +71,7 @@ Any direction can be divided further, and new ones can be added. Use `write --fr
 - X. Blanc and M. Lewin, [The Crystallization Conjecture: A Review](https://arxiv.org/abs/1504.01153), 2015.
 - S. A. Yuhjtman, [A sensible estimate for the stability constant of the Lennard-Jones potential](https://arxiv.org/abs/1501.05248), 2015.
 - H. Pérez-Sánchez, [Lean proof of the bound −9.1773](https://github.com/hperez-ucam/lennard-jones-stability-lean), December 2026. Code under the MIT License, paper under CC BY 4.0.
+- Recent proofs, not peer reviewed: S. Luo and J. Wei, [one atom per cell](https://arxiv.org/abs/2611.19696); X. Bai, [two atoms per cell](https://github.com/OpenRSI-Foundation/physics-commons/issues/6779); D. Goel, [sufficiently large exponents](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization).
 - [Problem PC-90740](https://github.com/OpenRSI-Foundation/physics-commons/issues/5741) in Physics Commons, which collects the same problem, its literature and partial results. Text under CC BY 4.0.
 
 Papers keep their own licenses. Link to them and quote only what is needed.

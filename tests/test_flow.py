@@ -1216,6 +1216,15 @@ class Languages(unittest.TestCase):
         self.assertIn("- [问题 oracle-bones](../problems/oracle-bones/README.zh.md)", home)
         self.assertFalse((ROOT / "README.zh.md").exists())
 
+    def test_front(self):
+        """首页的课题列表默认收起，标题中的数量与列出的课题一致。"""
+        build.build()
+        for name, label in (("README.md", "Show all {} topics"), ("zh/README.md", "查看全部 {} 个课题")):
+            block = (ROOT / name).read_text(encoding="utf-8").split("<!-- BEGIN GENERATED -->\n")[1].split("\n<!-- END GENERATED -->")[0]
+            count = len(re.findall(r"^- \[", block, re.M))
+            self.assertTrue(block.startswith(f"<details>\n<summary>{label.format(count)}</summary>\n\n- ["), name)
+            self.assertTrue(block.endswith("\n\n</details>"), name)
+
     def test_record_links(self):
         """正文中指向其他记录的链接，在两种语言的页面中都指向当前语言的版本；代码、外部链接和不存在的页面不变。"""
         same = "`[甲](way.md)` [乙](https://example.org/way.md) [丙](missing.md)\n\n```\n[丁](way.md)\n```"

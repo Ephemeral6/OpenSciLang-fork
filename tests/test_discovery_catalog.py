@@ -42,18 +42,25 @@ class DiscoveryCatalog(unittest.TestCase):
         self.assertEqual(pick("2026-01-05"), pick("2026-01-11"))
         self.assertNotEqual(pick("2026-01-11"), pick("2026-01-12"))
 
-    def test_first_topic_always_leads_the_weekly_picks(self):
-        rows = [r for t in ("archery", "birds", "clouds", "papers")
-                for r in (record(t, t), record(t + "-ask", t, question=True, call="yes"))]
-        w = world(record("ask", question=True, call="yes"), *rows)
-        with unittest.mock.patch.dict(lib.CONFIG, {"order": ["crystals"], "last": ["papers"]}):
-            weeks = [[x.problem for x in Catalog(w, notes={}, today=f"2026-01-{day:02}").featured()]
-                     for day in (5, 12, 19, 26)]
-        for picks in weeks:
-            self.assertEqual(len(picks), 3)
-            self.assertEqual(picks[0], "crystals")
-            self.assertNotIn("papers", picks[:-1])
-        self.assertEqual({t for picks in weeks for t in picks}, {"crystals", "archery", "birds", "clouds", "papers"})
+    def test_topics_and_their_cases_take_turns_in_the_weekly_picks(self):
+        topics = ("crystals", "archery", "birds", "clouds", "dunes", "papers")
+        asks = [record(f"{t}-{n}", t, question=True, call="yes") for t in topics for n in (1, 2)]
+        w = world(*(record(t, t) for t in topics[1:]), *asks)
+        weeks = [list(Catalog(w, notes={}, today=f"2026-01-{day:02}").featured()) for day in (5, 12, 19, 26)]
+        for this, following in zip(weeks, weeks[1:]):
+            self.assertFalse({x.problem for x in this} & {x.problem for x in following})
+        # Six topics with two cases each fill four weeks without repeating a case.
+        self.assertCountEqual([x.id for picks in weeks for x in picks], [f"{t}-{n}" for t in topics for n in (1, 2)])
+
+    def test_weekly_picks_with_few_topics(self):
+        for others, overlap in (((), 1), (("archery", "birds"), 3), (("archery", "birds", "clouds"), 2)):
+            topics = ("crystals", *others)
+            w = world(*(record(t, t) for t in others), *(record(t + "-ask", t, question=True, call="yes") for t in topics))
+            weeks = [{x.problem for x in Catalog(w, notes={}, today=f"2026-01-{day:02}").featured()} for day in (5, 12, 19, 26)]
+            for this, following in zip(weeks, weeks[1:]):
+                self.assertEqual(len(this), min(3, len(topics)))
+                self.assertEqual(len(this & following), overlap)
+            self.assertEqual(set().union(*weeks), set(topics))
 
     def test_hidden_result_is_not_reclassified_as_a_solved_question(self):
         w = world(record("hidden", hidden="隐私"), record("check", by="bob", about="hidden", result="holds"))

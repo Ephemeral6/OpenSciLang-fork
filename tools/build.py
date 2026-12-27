@@ -389,14 +389,15 @@ def opening(text):
 
 
 def front(w, catalog=None):
-    """首页的课题列表：名称和简介。"""
+    """首页的课题列表：名称和简介，放在默认收起的折叠块中。"""
     here = tr("zh/README.md", "README.md")
-    lines = []
-    for p in (catalog or Catalog(w)).topics:
+    topics = (catalog or Catalog(w)).topics
+    lines = ["<details>", tr(f"<summary>查看全部 {len(topics)} 个课题</summary>", f"<summary>Show all {len(topics)} topics</summary>"), ""]
+    for p in topics:
         top = w.entries[p]
         about = safe(opening(top.sections().get("背景", "").strip().split("\n\n")[0]), 400)
         lines += [f"- {link(top, here)}", *(["", f"  {about}"] if about else []), ""]
-    return here, replace_section((ROOT / here).read_text(encoding="utf-8"), "GENERATED", "\n".join(lines).rstrip())
+    return here, replace_section((ROOT / here).read_text(encoding="utf-8"), "GENERATED", "\n".join([*lines, "</details>"]))
 
 
 def build():

@@ -13,7 +13,7 @@ In 1887 Kelvin proposed repeating one type of fourteen-faced cell with slightly 
 | Partition | S | Basis |
 |---|---:|---|
 | Cubes | 6 | Six square faces |
-| Regular truncated octahedra with flat faces | 5.314740 | From the coordinates below |
+| Regular truncated octahedra with flat faces | 5.314740 | From the coordinates below. Least area among convex polyhedra that tile space by translation (2026 preprints [1](https://arxiv.org/abs/2609.00997), [2](https://arxiv.org/abs/2609.02384)) |
 | Kelvin foam with curved faces | About 5.3063 | Numerical estimate |
 | Weaire–Phelan foam | About 5.288339 | Numerical estimate, global optimality open |
 
@@ -35,9 +35,9 @@ In 1887 Kelvin proposed repeating one type of fourteen-faced cell with slightly 
 
 | Direction | A first independent contribution |
 |---|---|
-| [Search for a better foam](../pages/kelvin-search.md) | Change which cells meet while keeping equal volumes. Give a reproducible construction and an upper bound on area. |
-| [Double the period from eight cells to sixteen](../pages/kelvin-double.md) | Deform adjacent copies in opposite directions and test whether a deformation forbidden by the eight-cell period can save area. |
-| [Raise the lower bound](../pages/kelvin-bound.md) | Use the fact that neighbours share the same film to improve on the single-sphere bound for a class of partitions. |
+| [Search for a better foam](../pages/kelvin-search.md) | Weaire–Phelan remains the best of [131 tetrahedrally close-packed structures](https://doi.org/10.5281/zenodo.24111160) computed so far (numerical, 2026). Try other patterns of neighbours at equal volumes. Give a reproducible construction and an upper bound on area. |
+| [Double the period from eight cells to sixteen](../pages/kelvin-double.md) | The three kinds of sixteen-cell period [show no deformation direction that saves area](../pages/kelvin-double-bloch.md) (community numerical result, verified by others). For the [proof covering every period](../pages/kelvin-moving-lattice.md), only the algebra has been checked independently. Check its continuum estimates, or test deformations that change which cells meet. |
+| [Raise the lower bound](../pages/kelvin-bound.md) | A single sphere gives S ≥ 4.836. A [December 2026 preprint](https://github.com/nathanorlandogowda/kelvin-lower-bound) raises the bound for all equal-volume partitions to 5.11 and awaits specialist review. Its author does not expect the method to exceed 5.12. Going further requires using how neighbouring cells fit together. |
 
 ## Sources
 

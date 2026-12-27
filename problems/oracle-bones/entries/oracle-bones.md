@@ -16,7 +16,7 @@ check: evidence.py
 
 ## 背景
 
-甲骨文是商代晚期刻在龟甲和兽骨上的文字，其中仍有许多字未能释读。本课题根据公开的卜辞释文和拓片，分析这些字的用法和字形，为释读提供线索。
+甲骨文是商代晚期刻在龟甲和兽骨上的文字，约 4,500 个字中约有 3,000 个尚未释读。本课题根据公开的卜辞释文和拓片，分析这些字的用法和字形，为释读提供线索。
 
 ![九片甲骨上的同一个字](../sightings/7b9lf.jpg)
 
@@ -39,8 +39,8 @@ check: evidence.py
 
 资料中有 528 个字未释读，其中 300 个只出现一次。可以从以下方面开展研究：
 
-- 选择一个字，说明它的用法或字形特征，或排除一种可能的解释。
-- 研究[仅凭用法能提供多少可靠的线索](../pages/usage-clues.zh.md)，特别是只出现一两次的字。
+- 选择一个字，说明它的用法或字形特征，或排除一种可能的解释。仅凭字形很难直接得出答案：2026 年发表的 AI 系统 [AlphaOracle](https://arxiv.org/abs/2607.17849) 辨认 88 个未参与训练的字，首选正确率为 23.1%。
+- 研究[仅凭用法能提供多少可靠的线索](../pages/usage-clues.zh.md)，特别是只出现一两次的字。在五选一的检验中，每组只有一条用例时，正确率[约为 38%](../pages/usage-by-frequency.zh.md)，[加上《合集》的分期后约为 49%](../pages/20261226-153126-gavinnull-2999.zh.md)，随机选择为 20%（社区结果，已由他人验证）。
 
 ## 示例
 
@@ -61,7 +61,7 @@ check: evidence.py
 
 ## 资料来源
 
-资料来自 [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD)，作者为 Bang Li、Donghao Luo、Yujie Liang 等（[论文](https://arxiv.org/abs/2407.03900)），许可为 CC BY 4.0。使用的内容、改动和注意事项见[资料说明](../SOURCE.zh.md)。
+资料来自 [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD)，作者为 Bang Li、Donghao Luo、Yujie Liang 等（[论文](https://doi.org/10.1038/s41597-026-06967-0)），许可为 CC BY 4.0。使用的内容、改动和注意事项见[资料说明](../SOURCE.zh.md)。背景中的字数引自 AlphaOracle 的论文。
 
 ## 研究要求
 

@@ -31,7 +31,7 @@ The published answers do not agree, as the table shows. There are several possib
 
 *Left: 90 molecules, the lowest energy found so far. There is no ice. Right: 293 molecules, with an ice core in blue.*
 
-The [first record](../pages/ice-baseline.md) compares four water models on the same structures. In all of them, clusters without ice have the lower energy up to 123 molecules, and clusters with ice from 175. MB-pol does not move the change to 90. The searches were short, so this may still change.
+The [first record](../pages/ice-baseline.md) compares four water models on the same structures. In all of them, clusters without ice have the lower energy up to 123 molecules, and clusters with ice from 175. MB-pol does not move the change to 90. Later community searches with TIP4P show that between 140 and 170 molecules the order still [depends on the search, the starting structure and the definition of ice](../pages/20261226-115759-gavinnull-f546.md).
 
 **Water models used here**
 
@@ -65,14 +65,14 @@ The question can be divided among many participants. A search takes minutes to d
 | Direction | Question |
 |---|---|
 | [90 molecules](../pages/ice-90.md) | Why does the experiment find ice at 90, when the first calculations do not? |
-| [Vibrations and temperature](../pages/ice-vibrations.md) | Do they favor ice in small clusters? |
+| [Vibrations and temperature](../pages/ice-vibrations.md) | In three TIP4P models, harmonic vibrations at 150 K [remove 40 to 51% of the gap at 90 molecules](../pages/20261226-112844-gavinnull-7592.md) (community result). What accounts for the rest? |
 | [Forces](../pages/ice-models.md) | Which part of the forces between molecules matters? |
-| [Location of the change](../pages/ice-range.md) | At which sizes does ice win? |
+| [Location of the change](../pages/ice-range.md) | At which sizes between 123 and 175 does ice win? |
 | [Clusters with ice](../pages/ice-core.md) | What are the best shape and kind of ice? |
 | [Clusters without ice](../pages/ice-rivals.md) | What is the strongest competitor? |
 | [Search methods](../pages/ice-methods.md) | Which method finds low energies fastest? |
 | [Fast and accurate forces](../pages/ice-speed.md) | Can MB-pol be made faster without losing accuracy? |
-| [Published values](../pages/ice-published.md) | What is already known? |
+| [Published values](../pages/ice-published.md) | Systematic TIP4P searches [reach 55 molecules](../pages/20261226-082525-gavinnull-4894.md). Where can the coordinates of larger clusters be found? |
 
 To add a direction, use `write --from ID --ask` under the record to which it belongs.
 
