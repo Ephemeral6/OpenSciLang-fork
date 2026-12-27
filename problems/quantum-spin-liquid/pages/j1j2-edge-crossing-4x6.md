@@ -244,4 +244,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
+The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=j1j2-edge-crossing-4x6).
+
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/j1j2-edge-crossing-4x6.md)

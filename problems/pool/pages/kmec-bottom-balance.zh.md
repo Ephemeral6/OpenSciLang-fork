@@ -439,4 +439,6 @@ python tools/hub.py replay kmec-bottom-balance --strict --auto-mutate --json
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=kmec-bottom-balance)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/kmec-bottom-balance.md)

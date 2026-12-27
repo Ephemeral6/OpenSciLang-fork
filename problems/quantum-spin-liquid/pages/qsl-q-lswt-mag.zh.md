@@ -103,4 +103,6 @@ $m(g)=\tfrac12-\tfrac12\left[\big\langle A_{\mathbf k}/\sqrt{A_{\mathbf k}^2-B_{
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=qsl-q-lswt-mag)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-q-lswt-mag.md)

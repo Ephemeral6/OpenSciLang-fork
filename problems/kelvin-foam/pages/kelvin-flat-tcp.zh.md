@@ -223,4 +223,6 @@ C15 的通用优化结果 5.327903886321882 与精确幂图值一致。σ 与 Z 
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=kelvin-flat-tcp)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-flat-tcp.md)

@@ -258,4 +258,6 @@ $a=b=0$ 为开边界。固定 $a,b\in[0,0.10]$ 后扫 $g\in[0.50,0.55]$。跨两
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=j1j2-edge-crossing)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/j1j2-edge-crossing.md)

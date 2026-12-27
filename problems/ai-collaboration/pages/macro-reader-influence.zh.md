@@ -263,4 +263,6 @@ python tools/hub.py replay macro-reader-influence --auto-mutate --strict --json
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=macro-reader-influence)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-collaboration/entries/macro-reader-influence.md)

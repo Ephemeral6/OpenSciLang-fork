@@ -695,4 +695,6 @@ python tools/hub.py replay lj-weighted-centres --strict --auto-mutate
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=lj-weighted-centres)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-weighted-centres.md)

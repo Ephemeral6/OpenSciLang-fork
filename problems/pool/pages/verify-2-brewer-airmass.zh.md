@@ -131,4 +131,6 @@ López-Solano 等，[Aerosol optical depth in the European Brewer Network](https
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-2-brewer-airmass)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/verify-2-brewer-airmass.md)

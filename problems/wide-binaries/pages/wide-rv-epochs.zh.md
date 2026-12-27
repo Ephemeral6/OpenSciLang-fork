@@ -408,4 +408,6 @@ $Q$ 比较预测残差平方和与始终使用训练段均值的残差平方和�
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=wide-rv-epochs)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-rv-epochs.md)

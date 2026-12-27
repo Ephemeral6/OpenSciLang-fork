@@ -107,4 +107,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=qsl-q-cite-check)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-q-cite-check.md)

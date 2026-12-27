@@ -109,4 +109,6 @@ for s in (-1, 1):
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-6-lattice-scale)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/verify-6-lattice-scale.md)

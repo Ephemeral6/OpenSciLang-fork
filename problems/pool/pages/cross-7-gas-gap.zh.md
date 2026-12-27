@@ -123,4 +123,6 @@ for k,dt in [(F("0.02598"),10),(F("0.026"),10),(F("0.026"),5)]:
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=cross-7-gas-gap)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/cross-7-gas-gap.md)

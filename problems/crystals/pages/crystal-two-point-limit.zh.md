@@ -266,4 +266,6 @@ VALID: every two-point LP lower bound -H(0)/2 is <= E = -8.847483574253 <= -8.84
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=crystal-two-point-limit)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/crystal-two-point-limit.md)

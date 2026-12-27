@@ -165,4 +165,6 @@ for N,n,C,c,h,P,p,a,b,r in [
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-8-battery-soe)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/verify-8-battery-soe.md)

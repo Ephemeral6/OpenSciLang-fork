@@ -228,4 +228,6 @@ UknownPerson 的[《Bowdoin 冰川 34 组完整同站比较中，雨量较大那
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=bowdoin-timing)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/bowdoin-timing.md)

@@ -203,4 +203,6 @@ print(nu(.01,36,19.6)[1]/6.08,nu(.02,12,20.1)[1]/12.84)
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=recheck-fin-tube-nusselt)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/recheck-fin-tube-nusselt.md)

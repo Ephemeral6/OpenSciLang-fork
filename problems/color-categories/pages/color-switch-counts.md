@@ -250,4 +250,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
+The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=color-switch-counts).
+
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-switch-counts.md)

@@ -320,4 +320,6 @@ python3 problems/crystals/tools/crystal.py upper "$d/example.json" --radius 20
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=lj-hcp-waves)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/lj-hcp-waves.md)

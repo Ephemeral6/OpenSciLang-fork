@@ -285,4 +285,6 @@ python tools/hub.py replay solarwind-sweeping --strict --auto-mutate
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=solarwind-sweeping)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/solarwind-sweeping.md)

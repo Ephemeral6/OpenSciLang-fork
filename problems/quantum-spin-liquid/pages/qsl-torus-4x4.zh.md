@@ -564,4 +564,6 @@ python3 -B "$d/rounding.py"
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=qsl-torus-4x4)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-torus-4x4.md)

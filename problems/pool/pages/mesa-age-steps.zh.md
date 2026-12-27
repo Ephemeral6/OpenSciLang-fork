@@ -272,4 +272,6 @@ r7385 默认历史输出间隔为五步，另有强制输出。接受稿和机�
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=mesa-age-steps)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/mesa-age-steps.md)

@@ -276,4 +276,6 @@ S = A/V^(2/3) ≥ max_{c≥0} (36π)^(1/3)(1 + cπ/12)^(2/3)/(1 + c²/6) = 5.039
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=kelvin-dihedral-bound)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/entries/kelvin-dihedral-bound.md)

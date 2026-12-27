@@ -117,4 +117,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/i
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=ice-core)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-core.md)

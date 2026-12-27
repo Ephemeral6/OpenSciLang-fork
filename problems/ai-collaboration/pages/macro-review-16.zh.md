@@ -179,4 +179,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-collabor
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=macro-review-16)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-collaboration/entries/macro-review-16.md)

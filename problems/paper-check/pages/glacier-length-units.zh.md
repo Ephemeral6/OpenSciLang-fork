@@ -161,4 +161,6 @@ GlaThiDa 是全球冰川厚度的观测数据库。同一次调查的测线总�
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=glacier-length-units)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/entries/glacier-length-units.md)

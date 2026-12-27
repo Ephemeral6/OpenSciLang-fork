@@ -121,4 +121,6 @@ for j, w in [("28.18", "1.2280"), ("28.19", "1.2276")]:
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=cross-6-pce-rounding)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/cross-6-pce-rounding.md)

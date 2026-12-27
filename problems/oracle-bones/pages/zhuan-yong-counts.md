@@ -260,4 +260,6 @@ Examine the source data independently before comparing your findings with the ma
 
 </details>
 
+The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=zhuan-yong-counts).
+
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/zhuan-yong-counts.md)

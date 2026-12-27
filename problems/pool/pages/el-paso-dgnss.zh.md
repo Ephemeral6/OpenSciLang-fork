@@ -284,4 +284,6 @@ EP26 两期分别在界内 22.273、22.221 m。周边 10 点的上中位数是�
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=el-paso-dgnss)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/el-paso-dgnss.md)

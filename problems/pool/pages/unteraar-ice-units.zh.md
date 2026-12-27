@@ -216,4 +216,6 @@ python3 -I problems/pool/files/unteraar-ice-units/unteraar.py .cache/ua-fetch
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=unteraar-ice-units)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/unteraar-ice-units.md)

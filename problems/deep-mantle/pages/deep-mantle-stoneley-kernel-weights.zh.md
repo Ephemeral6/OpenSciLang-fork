@@ -286,4 +286,6 @@ w(d) = I(0–d) / I(0–391)，其中 I 为 K2_ρ 在相应高度段上的积分
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=deep-mantle-stoneley-kernel-weights)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md)

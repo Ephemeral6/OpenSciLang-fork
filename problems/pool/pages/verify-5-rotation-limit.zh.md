@@ -121,4 +121,6 @@ Annila 与 Wikström，[Dark matter and dark energy denote the gravitation of th
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=verify-5-rotation-limit)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/verify-5-rotation-limit.md)

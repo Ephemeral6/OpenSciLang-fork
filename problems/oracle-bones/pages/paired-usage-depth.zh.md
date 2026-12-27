@@ -200,4 +200,6 @@ PYTHONHASHSEED=0 python3 paired.py 2 > run2.json
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=paired-usage-depth)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/paired-usage-depth.md)

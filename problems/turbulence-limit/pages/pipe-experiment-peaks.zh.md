@@ -935,4 +935,6 @@ python3 -B "$A/proof.py" --data "$D"
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=pipe-experiment-peaks)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-experiment-peaks.md)

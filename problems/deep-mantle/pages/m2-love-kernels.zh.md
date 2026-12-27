@@ -386,4 +386,6 @@ GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=m2-love-kernels)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/entries/m2-love-kernels.md)

@@ -106,4 +106,6 @@ T型直径比为2.8/178.3，五次方约为9.55066×10⁻¹⁰。表6的1/32,360
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=legacy-4be4fbd73cf6)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-4be4fbd73cf6.md)

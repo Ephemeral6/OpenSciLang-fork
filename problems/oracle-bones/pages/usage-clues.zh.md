@@ -119,4 +119,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bone
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=usage-clues)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/usage-clues.md)

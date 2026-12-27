@@ -100,4 +100,6 @@ Rn 共 149 站、269226 条，Rd 共 148 站、365348 条。剔除无 Rd 的 DK-
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=legacy-fa3ccb95e01c)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-fa3ccb95e01c.md)

@@ -260,4 +260,6 @@ $g=0$ 时能量 0 的七重简并来自 $(S_A,S_B)=(1,0)$、$(0,1)$ 两个三重
 
 </details>
 
+作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=qsl-ed-2x2-4x4-open)。
+
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/qsl-ed-2x2-4x4-open.md)
