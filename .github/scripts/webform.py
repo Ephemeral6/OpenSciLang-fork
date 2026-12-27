@@ -18,6 +18,8 @@ LABELS = {"zh": {"相关记录编号": "target", "提交类型": "how", "结论"
           "en": {"Record ID": "target", "Type of submission": "how", "Conclusion": "title", "Method": "did", "Evidence": "proof", "Uncertainties": "unsure", "Open problems": "gap", "AI used": "ai", "Question": "title", "Details": "gap"}}
 HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "solved", "未得到结论的尝试": "inconclusive",
        "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved", "Inconclusive attempt": "inconclusive"}
+# 记录已有新版时，在编号后注明“旧版”，表示提交针对旧版
+OLD = re.compile(r"\s*[（(]?\s*(?:旧版|old version)\s*[）)]?$", re.I)
 
 
 def read_form(body, title=""):
@@ -52,7 +54,8 @@ def para(text):
 
 def to_entry(form, issue, w):
     """返回 (路径, 内容, 错误)。"""
-    target = one(form.get("target", "")).strip("`")
+    given = one(form.get("target", "")).replace("`", "")
+    target = OLD.sub("", given)
     if target not in w.entries:
         return "", "", [tr(f"“相关记录编号”中的“{target}”不存在。编号显示在记录页面的“参与”一节，也是页面网址的最后一段", f"The record “{target}” given in “Record ID” does not exist. The ID is shown under “Participate” on the page of the record, and is the last part of its address")]
     question = "how" not in form
@@ -60,7 +63,12 @@ def to_entry(form, issue, w):
         return "", "", [tr("“提交类型”需要从选项中选择", "Choose one of the options for “Type of submission”")]
     if not question and not form.get("proof"):
         return "", "", [tr("“依据”未填写。如果还没有研究结果，请使用“提出问题”表单", "“Evidence” is empty. If there is no result yet, use the form “Ask a question”")]
-    x = w.entries[w.latest(target)]
+    new = w.latest(target)
+    if new != target and given == target:
+        if not question:
+            return "", "", [tr(f"记录 {target} 已有新版 {new}。请确认本次提交针对哪一版：针对新版时，将“相关记录编号”改为新版的编号；针对旧版时，在原编号后加上“旧版”", f"Record {target} has a newer version, {new}. Confirm which version this submission is about: for the new version, change “Record ID” to the new ID; for the old version, add “old version” after the current ID")]
+        target = new
+    x = w.entries[target]
     how = "" if question else HOW[form["how"]]
     inconclusive = how == "inconclusive"
     if inconclusive:

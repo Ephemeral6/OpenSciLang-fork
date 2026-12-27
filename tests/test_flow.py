@@ -658,6 +658,23 @@ class Web(unittest.TestCase):
             self.assertEqual((errors, x.claim, x.get("from"), x.get("kind")), ([], True, "way", "未得到结论"))
             self.assertFalse(x.get("about") or x.get("result"))
 
+    def test_newer_version_needs_confirmation(self):
+        """记录已有新版时，提交结果需要确认针对哪一版。提出问题时直接关联新版。"""
+        new = claim(2, about=self.first, result="replaces")
+        for form, record, kind, value, mark in [(FORM, "相关记录编号", "提交类型", "验证：结果一致", "旧版"),
+                                                (FORM_EN, "Record ID", "Type of submission", "Verification: results agree", "old version")]:
+            x, errors = self.form(form, **{record: self.first, kind: value})
+            self.assertIsNone(x)
+            self.assertIn(new, "".join(errors))
+            for given, about in [(new, new), (f"{self.first} {mark}", self.first), (f"`{self.first}`（{mark}）", self.first)]:
+                x, errors = self.form(form, **{record: given, kind: value})
+                self.assertEqual((errors, x.get("about")), ([], about))
+        self.assertIsNone(self.form(相关记录编号=self.first)[0])
+        x, errors = self.form(相关记录编号=f"{self.first} 旧版")
+        self.assertEqual((errors, x.get("from"), x.list("uses")), ([], self.first, [self.first]))
+        x, errors = self.form(QUESTION, 相关记录编号=self.first)
+        self.assertEqual((errors, x.get("from")), ([], new))
+
     def test_wrong_type(self):
         self.assertIn("不是问题", "".join(self.form(相关记录编号=self.first, 提交类型="解决了该问题")[1]))
         self.assertIn("不是研究结果", "".join(self.form(提交类型="验证：结果一致")[1]))
