@@ -5,7 +5,7 @@
 
 以下是研究线索，不计入正式研究成果。选择方向，再按题名打开原文。盲读时只给新会话发送题面。
 
-候选论文 **10,000** · 已有记录关联的论文 **483** · 默认抽样排除 **13**
+候选论文 **10,000** · 已有记录关联的论文 **485** · 默认抽样排除 **13**
 
 [全部研究记录（含结论）](records.zh.md)
 
@@ -73,8 +73,8 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [钙钛矿光伏](perovskite.zh.md) | 286 | 4 | [2](perovskite.zh.md#pending) |
-| [热电输运](thermoelectric.zh.md) | 286 | 7 | [7](thermoelectric.zh.md#pending) |
-| [风力机](turbine.zh.md) | 285 | 18 | [16](turbine.zh.md#pending) |
+| [热电输运](thermoelectric.zh.md) | 286 | 8 | [8](thermoelectric.zh.md#pending) |
+| [风力机](turbine.zh.md) | 285 | 19 | [17](turbine.zh.md#pending) |
 | [光伏系统](photovoltaic.zh.md) | 285 | 6 | [4](photovoltaic.zh.md#pending) |
 | [锂离子电池](battery.zh.md) | 268 | 4 | [3](battery.zh.md#pending) |
 | [储热](storage.zh.md) | 285 | 5 | [4](storage.zh.md#pending) |

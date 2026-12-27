@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**644 related records** including 45 in this topic and 599 from the verification pool.
+**646 related records** including 47 in this topic and 599 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 45"]
+  e4["Paper checks<br/>Follow-up records: 47"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -183,13 +183,17 @@ graph LR
 | [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
 | ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](pages/20261227-020924-ephemeral6-9586.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:09 |
+| [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
+| [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](pages/20261227-021420-ephemeral6-228c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](pages/20261227-021420-ephemeral6-228c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 | ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
+| [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](pages/20261227-020924-ephemeral6-9586.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:09 |
 | [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
 | [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
@@ -207,8 +211,6 @@ graph LR
 | [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](pages/20261226-175029-ephemeral6-226d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:50 |
 | [Scalar-era GW paper - benchmark numbers reproduce; quoted T_RD is 3.6% below closed-form Eq. (9)](pages/scalar-era-gw-benchmark.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:37 |
 | [MGE lens-light paper Eq. (18) - mean convergence inside R_E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](pages/lens-epl-einstein-convention.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:14 |
-| [Pt/CoFe2O4 SMR paper - G_r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](pages/smr-cofe2o4-eq2-factor.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:00 |
-| [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](pages/chaos-antisync-fractional-time.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:49 |
 
 ## Participate
 

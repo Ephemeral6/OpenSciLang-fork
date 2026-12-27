@@ -23,6 +23,7 @@
 | 2025 | [Direct integration of non-axisymmetric Gaussian wind-turbine wake including yaw and wind-veer effects](https://doi.org/10.5194/wes-10-511-2025)  | `turbine-9e33551bd8a5` | [1](../../../pool/pages/legacy-a8815f96df10.zh.md) |
 | 2022 | [Along-Wind Aerodynamic Damping of Wind Turbine Towers: Determination by Wind Tunnel Tests and Impact on Tower Lifetime](https://doi.org/10.3390/en15061984)  | `turbine-87e8903aab2a` | [1](../../../pool/pages/legacy-d5bb728c6883.zh.md) |
 | 2022 | [Structural Testing by Torsion of Scalable Wind Turbine Blades](https://doi.org/10.3390/polym14193937)  | `turbine-554fe6d6a90b` | [1](../../../pool/pages/legacy-b8df453e94f8.zh.md) |
+| 2021 | [Enhancing Wind Turbine Power Forecast via Convolutional Neural Network](https://doi.org/10.3390/electronics10030261)  | `turbine-d257a56927b7` | [1](../../../paper-check/pages/20261227-021420-ephemeral6-228c.zh.md) |
 | 2021 | [Numerical Modelling of a Floating Wind Turbine Semi-Submersible Platform](https://doi.org/10.3390/app112311270)  | `turbine-8cb04dae93de` | [1](../../../pool/pages/legacy-36c413df6958.zh.md) |
 | 2021 | [Wind turbine load validation in wakes using wind field reconstruction techniques and nacelle lidar wind retrievals](https://doi.org/10.5194/wes-6-841-2021)  | `turbine-ae551b7f523b` | [1](../../../pool/pages/legacy-ba1e05fc9bf2.zh.md) |
 | 2021 | [Wind Turbine Tower Deformation Measurement Using Terrestrial Laser Scanning on a 3.4 MW Wind Turbine](https://doi.org/10.3390/en14113255)  | `turbine-c35a17ea6621` | [1](../../../pool/pages/legacy-36f4513e650a.zh.md) |
@@ -202,7 +203,6 @@
 | 2021 | [Control Algorithm for Parallel Connected Offshore Wind Turbine Generators](https://doi.org/10.3390/en14154670)  | `turbine-851301ad5658` | — |
 | 2021 | [Control of a Variable Blade Pitch Wind Turbine Subject to Gust Wind and Actuators Saturation](https://doi.org/10.3390/app11177865)  | `turbine-72322a716407` | — |
 | 2021 | [Dynamic Aeroelastic Response of Stall-Controlled Wind Turbine Rotors in Turbulent Wind Conditions](https://doi.org/10.3390/app11156886)  | `turbine-ab23110400cd` | — |
-| 2021 | [Enhancing Wind Turbine Power Forecast via Convolutional Neural Network](https://doi.org/10.3390/electronics10030261)  | `turbine-d257a56927b7` | — |
 | 2021 | [Failure Analysis of Wind Turbine Planetary Gear](https://doi.org/10.3390/en14206768)  | `turbine-d95c91351ba2` | — |
 | 2021 | [Fast Numerical Wind Turbine Candidate Site Evaluation](https://doi.org/10.3390/app11072953)  | `turbine-9fe01282136c` | — |
 | 2021 | [Finite Element Analysis of Wind Turbine Blade Vibrations](https://doi.org/10.3390/vibration4020020)  | `turbine-d915b7f902d8` | — |

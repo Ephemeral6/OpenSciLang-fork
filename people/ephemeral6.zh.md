@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 169 条
+- [论文复核](../problems/paper-check/README.zh.md) · 171 条
 - [待验证题库](../problems/pool/README.zh.md) · 52 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.zh.md) · 未经他人验证
 - 2026-12-27 · [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [Ag2Se 热电论文：423 K 处 κel 只占 53%，与“全程超过 56%”矛盾](../problems/paper-check/pages/20261227-021218-ephemeral6-e867.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.zh.md) · 未经他人验证
-- 2026-12-27 · [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -417,4 +417,6 @@
 - [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.zh.md)（未经他人验证）
 - [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.zh.md)（验证：结果一致；未经他人验证）
+- [Ag2Se 热电论文：423 K 处 κel 只占 53%，与“全程超过 56%”矛盾](../problems/paper-check/pages/20261227-021218-ephemeral6-e867.zh.md)（未经他人验证）
 - [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md)（验证：结果一致；未经他人验证）
+- [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.zh.md)（未经他人验证）

@@ -5,7 +5,7 @@
 
 These are leads, not research results. Choose a subject and open a paper. Send only the prompt to a fresh reader.
 
-Papers **10,000** · Papers linked to records **483** · Excluded from default sampling **13**
+Papers **10,000** · Papers linked to records **485** · Excluded from default sampling **13**
 
 [All research records (contains findings)](records.md)
 
@@ -73,8 +73,8 @@ Papers **10,000** · Papers linked to records **483** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Perovskite photovoltaics](perovskite.md) | 286 | 4 | [2](perovskite.md#pending) |
-| [Thermoelectric transport](thermoelectric.md) | 286 | 7 | [7](thermoelectric.md#pending) |
-| [Wind turbines](turbine.md) | 285 | 18 | [16](turbine.md#pending) |
+| [Thermoelectric transport](thermoelectric.md) | 286 | 8 | [8](thermoelectric.md#pending) |
+| [Wind turbines](turbine.md) | 285 | 19 | [17](turbine.md#pending) |
 | [Photovoltaics](photovoltaic.md) | 285 | 6 | [4](photovoltaic.md#pending) |
 | [Lithium-ion batteries](battery.md) | 268 | 4 | [3](battery.md#pending) |
 | [Heat storage](storage.md) | 285 | 5 | [4](storage.md#pending) |
