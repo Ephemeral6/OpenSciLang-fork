@@ -2,7 +2,7 @@
   "name": "OpenSciLang",
   "repo": "ai-native-research/OpenSciLang",
   "per_day": 100,
-  "per_day_exempt_ids": [251460380, 268794801, 60729484, 42833661],
+  "per_day_exempt_ids": [251460380, 268794801, 60729484, 42833661, 280375937],
   "legacy_github_ids": {
     "Ephemeral6": 251460380,
     "GavinNull": 268794801,
