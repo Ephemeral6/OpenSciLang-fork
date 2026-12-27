@@ -1,0 +1,7 @@
+﻿Blind acceptance criteria (written before reading record 20261226-162953-ephemeral6-ce24 details)
+Claim: perspective dv grows as s^1.5/d; at 20 kau, 100 pc approx 0.1 of sqrt(GM/s).
+Expectation: first order dv = theta*sqrt((V.e)^2+(V.n)^2) for 3D difference; theta*|V.n| if projected to common tangent plane.
+theta(20kau,100pc)=9.696e-4 rad; vc(M=1)=0.2106 km/s, vc(M=1.5)=0.258 km/s.
+V=40 isotropic: median |V_r|=20 -> ratio 0.075 (M=1.5) / 0.092 (M=1); 3D-diff median 34.6 -> 0.13 / 0.16.
+Confirm: scaling exponent 1.5 in s and -1 in d (first order); 20kau/100pc median ratio in ~0.07-0.16 consistent with 'about 10%' given stated convention; controls V=0 ->0, V perp to plane of n1,n2 -> 0 exactly, theta x2 -> dv x2.
+Refute: ratio off by >2x from 0.1 under the record's own convention/velocity model, wrong scaling, failing controls, misquoted El-Badry 2019.
