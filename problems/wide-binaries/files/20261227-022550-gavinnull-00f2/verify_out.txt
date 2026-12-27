@@ -1,0 +1,33 @@
+DR3 ids 9524 unique DR4 matches 9524 changed ids 32
+stars with usable DR4 RV 7033
+pairs with both RVs 2807
+max |mine - record| over delta, half-width, Dmax (km/s): 4e-08
+certified out (|c|-H-Dmax > 0, interval lower bound): 41  undecided: 0
+same set as record excess_kms>0: True 41
+smallest certified margins (row, lower bound km/s, record excess):
+   449357 0.746314 0.7463143552
+   1405843 1.619286 1.619285863
+   1497041 1.880606 1.880605871
+   1069501 1.967982 1.967981766
+   1133225 2.858339 2.858339243
+origins among out: ['all_source_rvs']
+max |k_lower mine - record| over the 41: 4.41e-09
+negative controls (shifted centre / raised k) still excluding: 0 (expected 0)
+sensitivity: with M+ doubled still excluded: 40 of 41
+41 pairs with equal-parallax witnesses for BOTH one-sided problems: 40 ; failures: [('923494', [(False, 1.0100026963610096), (False, 1.0101542091778406)])]
+   own optimiser search, row 923494 left : feasible=True ratio=0.74875 cost=24.9900 r=866 au
+   own optimiser search, row 923494 right : feasible=True ratio=0.74885 cost=24.9900 r=866 au
+   G-magnitude range spanned by the bounds so far: 6.164 .. 10.884
+negative control: same construction with both intervals feasible for 0 (expected 0)
+largest one-sided energy ratio r|V|^2/(2G lam M) (upper bounds): [('1.0102', '923494'), ('1.0100', '923494'), ('0.8065', '1280315'), ('0.8032', '1280315')]
+perturbed witnesses accepted (mass scaled below threshold / v1 0.01 or one ulp outside interval): 0 (expected 0)
+float RV intervals not inside the exact decimal intervals: 0 (expected 0)
+forced class (T < L < Dmax, interval-certified): 7 same as seven.csv: True
+  row 12283: r < 1026.5 au (interval upper end 1026.499116; record upper_au 1027); near witness ok=True r=725.0 (record 724.9893695); far witness r=3123 au (ratio 0.335)
+  row 310107: r < 2923.9 au (interval upper end 2923.823947; record upper_au 2924); near witness ok=True r=660.6 (record 660.5889486); far witness r=26854 au (ratio 0.776)
+  row 439665: r < 317.5 au (interval upper end 317.437395; record upper_au 318); near witness ok=True r=287.8 (record 287.8117806); far witness r=8964 au (ratio 0.544)
+  row 930783: r < 2396.1 au (interval upper end 2396.032795; record upper_au 2397); near witness ok=True r=705.9 (record 705.9056389); far witness r=158750 au (ratio 0.828)
+  row 943378: r < 308597.6 au (interval upper end 308597.530076; record upper_au 308598); near witness ok=True r=1048.8 (record 1048.750451); far witness r=330542 au (ratio 0.403)
+  row 1255861: r < 1739.8 au (interval upper end 1739.735999; record upper_au 1740); near witness ok=True r=297.1 (record 297.0637845); far witness r=189477 au (ratio 0.264)
+  row 1726500: r < 2745.3 au (interval upper end 2745.281569; record upper_au 2746); near witness ok=True r=675.0 (record 674.9993072); far witness r=60758 au (ratio 0.711)
+AGIS astrometry: of 41 of the 41 with DR4 AGIS rows, still certified out: 41
