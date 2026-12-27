@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "statement": "在给定投影间距、各向同性取向、按时间均匀取相位的开普勒模型里，若每个偏心率下对数半长轴密度不随半长轴增加，u 大于 1.2 的比例低于 1.94%。容许该密度在外侧至多增强 k 倍时，可放宽相应的概率上界。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-all-e-tail.md",
+    "version": "1",
+    "locator": "本文的整数包络、certificate.csv 及放宽密度条件时的赔率换算。"
+  },
+  "assumptions": [
+    "固定真实总质量并用同一单位。u 为天球面相对速度除以投影间距对应的圆轨道速度。",
+    "基准上界 b 介于 0 与 1 之间。k 至少为 1，同一偏心率下任意较大半长轴处的对数密度不能超过较小处的 k 倍。"
+  ],
+  "falsifier": "存在符合密度和观测条件的分布，使给定投影间距下的总体高速概率严格大于换算出的上界。",
+  "limitations": [
+    "这里只校验赔率换算，主上界另由整数程序检验。未计测量误差、其他伴星、质量偏差和速度依赖的选样。"
+  ],
+  "method": {
+    "name": "对数半长轴密度容许上升时的高速比例界",
+    "description": "将基准上界 b 的赔率乘以 k，再转回概率。",
+    "variables": {
+      "b": {
+        "description": "基准概率上界",
+        "type": "rational",
+        "unit": "1"
+      },
+      "k": {
+        "description": "外侧密度相对内侧的允许上升倍数",
+        "type": "rational",
+        "unit": "1"
+      }
+    },
+    "domain": "0 <= b <= 1 and k >= 1",
+    "expression": "b*k / (1 - b + b*k)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "identity",
+      "kind": "positive",
+      "inputs": {
+        "b": "97/5000",
+        "k": 1
+      },
+      "expected": "97/5000"
+    },
+    {
+      "name": "twice",
+      "kind": "example",
+      "inputs": {
+        "b": "97/5000",
+        "k": 2
+      },
+      "expected": "194/5097"
+    },
+    {
+      "name": "benchmark",
+      "kind": "positive",
+      "inputs": {
+        "b": "97/5000",
+        "k": "720741/447655"
+      },
+      "expected": "147/4762"
+    },
+    {
+      "name": "negative control",
+      "kind": "negative",
+      "inputs": {
+        "b": "1/2",
+        "k": 3
+      },
+      "expected": "3/4"
+    },
+    {
+      "name": "quarter",
+      "kind": "example",
+      "inputs": {
+        "b": "1/4",
+        "k": 2
+      },
+      "expected": "2/5"
+    },
+    {
+      "name": "low zero",
+      "kind": "boundary",
+      "inputs": {
+        "b": 0,
+        "k": 2
+      },
+      "expected": 0
+    },
+    {
+      "name": "unit",
+      "kind": "boundary",
+      "inputs": {
+        "b": 1,
+        "k": 2
+      },
+      "expected": 1
+    },
+    {
+      "name": "outside",
+      "kind": "invalid",
+      "inputs": {
+        "b": "1/5",
+        "k": "1/2"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "直接乘概率",
+      "expression": "k*b"
+    },
+    {
+      "name": "忽略放宽",
+      "expression": "b"
+    }
+  ]
+}
