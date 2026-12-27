@@ -1,0 +1,31 @@
+Rerun of the kelvin-m-triplet checker (author's code, not independent) and negative controls
+=========================================================================================
+Machine: remote Linux server, Intel Xeon Gold 6530, Python 3.12.3 (system, stdlib only),
+PYTHONHASHSEED=399, single process each, run from a copy of the repository root.
+Inputs: the four pinned Project Kelvin files (commit 6cf9bf96), downloaded separately;
+SHA-256 identical to the values in inputs.py; arcs and moments.json of kelvin-bloch-band.
+
+check_m.py <I>                       exit 0, 94 s;  stdout identical to the attached run.txt
+                                     (diff empty); last lines
+                                     "PASS full: ranks 25-30 at M; 25-27 below 2.452; 28-30 in (2.410,2.517)"
+                                     "PASS stored certificate: all requested rows and matrix digests agree"
+check_m.py <I> --finer --alternate   exit 0, 131 s; stdout identical to the attached finer.txt
+
+Margins read from that output (lower / upper bounds, continuum):
+  +-+ (R=+1)  upper 2.089931996 (claim < 2.090)   lower 1.961010802 (claim > 1.960)
+  ++-/---     lower 2.093622308 (claim > 2.093)   -> gap 2.0899 < 2.0936 separates rank 13-15 from 16
+  strong:     +-+ (1.973973947, 2.077626845)  ++- (2.100601159, 2.179511584)  +-- (2.180852891, 2.292669612)
+              -++ lower 2.295409600            -+- (2.410590647, 2.516505494)   +++ lower 2.454812718
+
+Negative controls (nc_make.py; each copy changes one item; all must fail)
+  id  change                                              level    result (failing assertion)                         s
+  1   one integer of the +-+ field (+1 unit of 2^-26)    coarse   topology.py:414 check_full  assert count == 0       12
+  2   coarse cap of +-+ 2.159 -> 2.158                     coarse   check_m.py:145  assert est.coarse < Q(cap)          15
+  3   upper bound of rank 13: 2.090 -> 2.0899              triplet  check_m.py:169  assert val < Q(upper)               34
+  4   lower bound of ++-/---: 2.093 -> 2.0937              triplet  check_m.py:182  assert low > Q(lower)               40
+  5   count2295 expected nets: -++ entry 1 -> 0            split    check_m.py:67   assert net == expected              49
+  6   certificate.json 'coarse +-+' shifted by 1e-9        coarse   check_m.py:321  stored-certificate comparison       22
+All six exit with status 1 at the intended assertion.  Control 5 corrupts an expected
+upper count of the relaxed preliminary matrix (run.txt:76 net 1; strengthened net 0 at the
+same threshold, run.txt:98); it tests the count bookkeeping only.  Control 1 is caught by the
+64 x 1323 flux-column test; 3 and 4 show that the margins 7e-5 and 6e-4 are real.

@@ -1,0 +1,16 @@
+1. Pm-3n operations mapping the A15 sites onto themselves: 48 of 48
+   controls (must be False): swap x,y without tau False | cyclic with tau False | translation (1,0,0) False
+2. operations preserving the M sector (1,1,0): 16
+   cocycle entries equal to -1: 64 of 256
+3. centre dimension 10 -> (number of 1-dim, 2-dim irreps) with sum d^2 = 16: [(8, 2)]
+4. relations on the M sector (scalar = translation character):
+   R^2 = 1 * identity
+   R sx R^-1 = -1 * sy
+   R sy R^-1 = -1 * sx
+   R sz R^-1 = +1 * sz
+   reflection signs (sx,sy,sz) -> (-sy,-sx,sz)
+   R-invariant blocks (R^2=+1 inside, split into R=+1 and R=-1, real 1-dim irreps): ['+-+', '+--', '-++', '-+-']
+   exchanged pairs (isospectral, 2-dim irreps): [('---', '++-'), ('--+', '+++')]
+   control at X (1,0,0): swap(y,z)+tau squared gives character -1 (-1 forces even real multiplicity there)
+5. C(x,y,z)=(z,x,y) maps arms: [((1, 1, 0), (0, 1, 1)), ((0, 1, 1), (1, 0, 1)), ((1, 0, 1), (1, 1, 0))]
+RESULT: per M arm the symmetry-forced real multiplicities are 1 (blocks +-+, +--, -++, -+-, each with R=+1 or R=-1) and 2 (pairs ++-/---, +++/--+); whole box 3 or 6.
