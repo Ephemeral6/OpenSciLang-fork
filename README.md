@@ -35,6 +35,10 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 
   Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered.
 
+- [Can six colors cover the plane?](problems/plane-coloring/README.md)
+
+  Color every point on an infinite sheet of paper so that any two points exactly one metre apart have different colors. Seven colors suffice. Will six do? A second challenge is to draw a finite set of points that defeats every five-coloring.
+
 - [How many water molecules make the first piece of ice, and what decides it?](problems/ice/README.md)
 
   A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cluster, a core of ice appears.
@@ -42,6 +46,10 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 - [What kind of foam uses the least material?](problems/kelvin-foam/README.md)
 
   Regular hexagons divide the plane into equal areas with the least average perimeter. In a three-dimensional foam, how can we divide space into bubbles of equal volume with the least film per bubble? The optimum is still unknown.
+
+- [Where did the tin on a Bronze Age shipwreck come from?](problems/bronze-age-tin/README.md)
+
+  More than 3,000 years ago, a ship carrying copper and tin sank off Uluburun in present-day Türkiye. Some of its tin may have come from Central Asia, thousands of kilometres away. Can trace elements and isotopes narrow the search to a particular mine?
 
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](problems/wide-binaries/README.md)
 
@@ -58,6 +66,10 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](problems/deep-mantle/README.md)
 
   At the bottom of the mantle, near the core, lie two continent-sized regions of rock beneath Africa and the Pacific. Seismic shear waves slow down as they pass through. Heat can make rock less dense, while composition can make it denser.
+
+- [Why does the regular wind cycle high above the equator sometimes break down?](problems/qbo-disruptions/README.md)
+
+  High above the equator, easterly and westerly winds alternate in bands that usually descend. In 2016 and 2020 an easterly layer split a westerly band in two. Why do some disturbances break the cycle while others only slow the wind?
 
 - [How can several AIs avoid making the same mistake?](problems/ai-collaboration/README.md)
 

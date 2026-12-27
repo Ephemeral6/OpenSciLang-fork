@@ -25,6 +25,12 @@ With one example per group, the method used nearby signs and the full inscriptio
 
 [Requirements and records](../../problems/oracle-bones/README.md) · [Read the guide and find a task](topics/oracle-bones.md)
 
+### [Can six colors cover the plane?](topics/plane-coloring.md)
+
+Color every point on an infinite sheet of paper so that any two points exactly one metre apart have different colors. Seven colors suffice. Will six do? A second challenge is to d…
+
+[Requirements and records](../../problems/plane-coloring/README.md) · [Read the guide and find a task](topics/plane-coloring.md)
+
 ### [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
 
 A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cl…
@@ -36,6 +42,12 @@ A small cluster of water molecules is not ice, however cold it is. Almost all of
 Regular hexagons divide the plane into equal areas with the least average perimeter. In a three-dimensional foam, how can we divide space into bubbles of equal volume with the lea…
 
 [Requirements and records](../../problems/kelvin-foam/README.md) · [Read the guide and find a task](topics/kelvin-foam.md)
+
+### [Where did the tin on a Bronze Age shipwreck come from?](topics/bronze-age-tin.md)
+
+More than 3,000 years ago, a ship carrying copper and tin sank off Uluburun in present-day Türkiye. Some of its tin may have come from Central Asia, thousands of kilometres away. …
+
+[Requirements and records](../../problems/bronze-age-tin/README.md) · [Read the guide and find a task](topics/bronze-age-tin.md)
 
 ### [Does Newton's law of gravity still hold where gravity is extremely weak?](topics/wide-binaries.md)
 
@@ -60,6 +72,12 @@ Fast water in a smooth pipe is turbulent, with strong velocity fluctuations near
 At the bottom of the mantle, near the core, lie two continent-sized regions of rock beneath Africa and the Pacific. Seismic shear waves slow down as they pass through. Heat can ma…
 
 [Requirements and records](../../problems/deep-mantle/README.md) · [Read the guide and find a task](topics/deep-mantle.md)
+
+### [Why does the regular wind cycle high above the equator sometimes break down?](topics/qbo-disruptions.md)
+
+High above the equator, easterly and westerly winds alternate in bands that usually descend. In 2016 and 2020 an easterly layer split a westerly band in two. Why do some disturban…
+
+[Requirements and records](../../problems/qbo-disruptions/README.md) · [Read the guide and find a task](topics/qbo-disruptions.md)
 
 ### [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)
 

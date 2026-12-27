@@ -30272,5 +30272,71 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
+ },
+ {
+  "id": "bronze-age-tin",
+  "problem": "bronze-age-tin",
+  "title": "三千多年前沉船里的锡，来自哪里？",
+  "titles": {
+   "en": "Where did the tin on a Bronze Age shipwreck come from?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-041555",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/bronze-age-tin/entries/bronze-age-tin.md"
+ },
+ {
+  "id": "plane-coloring",
+  "problem": "plane-coloring",
+  "title": "给无限平面涂色，六种颜色够吗？",
+  "titles": {
+   "en": "Can six colors cover the plane?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-041556",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/plane-coloring/entries/plane-coloring.md"
+ },
+ {
+  "id": "qbo-disruptions",
+  "problem": "qbo-disruptions",
+  "title": "赤道高空周期性变化的风，为什么会突然中断？",
+  "titles": {
+   "en": "Why does the regular wind cycle high above the equator sometimes break down?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-041558",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-disruptions.md"
  }
 ]
