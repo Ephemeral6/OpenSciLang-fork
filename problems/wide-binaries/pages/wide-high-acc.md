@@ -224,7 +224,8 @@ Results cited directly or indirectly that have not been verified by others: 8.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
+| [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
+| ["Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair"](20261227-022452-gavinnull-d609.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
 
 ## Cited by
 

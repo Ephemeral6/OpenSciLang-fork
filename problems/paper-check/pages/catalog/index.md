@@ -17,7 +17,7 @@ Papers **10,000** · Papers linked to records **487** · Excluded from default s
 |---|---:|---:|---:|
 | [Wave equation](wave.md) | 180 | 6 | [3](wave.md#pending) |
 | [Heat equation](heat.md) | 53 | 6 | [4](heat.md#pending) |
-| [Schrödinger equation](schrodinger.md) | 41 | 5 | [4](schrodinger.md#pending) |
+| [Schrödinger equation](schrodinger.md) | 41 | 5 | [3](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [4](maxwell.md#pending) |
 | [Diffusion](diffusion.md) | 192 | 8 | [3](diffusion.md#pending) |
 | [Acoustics](acoustic.md) | 160 | 11 | [7](acoustic.md#pending) |
@@ -90,7 +90,7 @@ Papers **10,000** · Papers linked to records **487** · Excluded from default s
 | [Evapotranspiration](evap.md) | 286 | 24 | [17](evap.md#pending) |
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [19](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
-| [Sea surface temperature](ocean.md) | 285 | 16 | [12](ocean.md#pending) |
+| [Sea surface temperature](ocean.md) | 285 | 16 | [11](ocean.md#pending) |
 | [Cloud radiation](cloud.md) | 45 | 22 | [18](cloud.md#pending) |
 
 ## Nonlinear systems

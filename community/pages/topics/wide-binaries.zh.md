@@ -16,7 +16,7 @@
 ## 最近更新
 
 - [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
+- [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../../../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md) · 验证：结果一致；未经他人验证
 - [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892%，三箱判定与混合比例下界相同](../../../problems/wide-binaries/pages/20261227-021447-ephemeral6-78cc.zh.md) · 验证：结果一致；未经他人验证
 - [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) · 未经他人验证
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../../../problems/wide-binaries/pages/wide-rv-epochs.zh.md) · 未经他人验证
-- [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../../../problems/wide-binaries/pages/wide-rv-bounds.zh.md) · 未经他人验证

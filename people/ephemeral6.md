@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 187 records
+- [Paper checks](../problems/paper-check/README.md) · 189 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 10 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint"](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes collide at ηΔt = 3/5"](../problems/pool/pages/20261227-023250-ephemeral6-249c.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at most)"](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) · not verified by others
 - 2026-12-27 · ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does not force symmetry"](../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated"](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
 
-## How I helped others (197)
+## How I helped others (199)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each…](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) | verification (results agree) | [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) |
 | [UknownPerson](uknownperson.md) | ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes …](../problems/pool/pages/20261227-023250-ephemeral6-249c.md) | verification (results agree) | [Under the printed explicit update at γ = 0, the weighted node sum can change even with fi…](../problems/pool/pages/legacy-3d665f36b6ef.md) |
 | [UknownPerson](uknownperson.md) | ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solutio…](../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) | verification (results agree) | [A conservative rotating pendulum admits a finite-amplitude Jacobi cn example with nonzero…](../problems/pool/pages/legacy-ad25293dd0c8.md) |
 | [Monkeypox966](monkeypox966.md) | ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone doe…](../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) | verification (results agree) | [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. …](../problems/pool/pages/legacy-7c50ecf24786.md) |
-| [GavinNull](gavinnull.md) | ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the or…](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) | verification (results agree) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) |
-| [dainuofei](dainuofei.md) | ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the or…](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) | citation | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
+| [Feynman724](feynman724.md) | ["Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.0…](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.md) | verification (results agree) | [Counterexample audit of alpha＿UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez…](../problems/pool/pages/legacy-7e0c56b0e87b.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -444,7 +444,9 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked"](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) (Verification: results agree; not verified by others)
 - ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end temperatures and exact conservation with mirrored zero flux; an equal-weight mean falsely shows −1/24"](../problems/pool/pages/20261227-022735-ephemeral6-c7f4.md) (Verification: results agree; not verified by others)
 - ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated"](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) (Verification: results agree; not verified by others)
+- ["Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.015"](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.md) (Verification: results agree; not verified by others)
 - ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does not force symmetry"](../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) (Verification: results agree; not verified by others)
 - ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at most)"](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) (not verified by others)
 - ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) (Verification: results agree; not verified by others)
 - ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes collide at ηΔt = 3/5"](../problems/pool/pages/20261227-023250-ephemeral6-249c.md) (Verification: results agree; not verified by others)
+- ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint"](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) (Verification: results agree; not verified by others)

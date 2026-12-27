@@ -56,12 +56,12 @@ graph LR
   e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 2"]
   e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 1"]
   e5["Entry task: at what projected separation does the Newtonian accelera…<br/>Follow-up records: 0"]
-  e6["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 28"]
-  e7["Data task: in the high-acceleration separation bins of the El-Badry …<br/>Follow-up records: 8"]
+  e6["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 29"]
+  e7["Data task: in the high-acceleration separation bins of the El-Badry …<br/>Follow-up records: 9"]
   e8["Entry task: do the three papers cited in the topic background really…<br/>Follow-up records: 0"]
   e9["For 4762 fixed pairs the number without a negative-energy solution ri…<br/>Follow-up records: 2"]
   e10["After recovering missing Gaia DR4 motions the high-speed count falls …<br/>Follow-up records: 3"]
-  e11["More fast Gaia eDR3 pairs than predicted by projection alone in all t…<br/>Follow-up records: 6"]
+  e11["More fast Gaia eDR3 pairs than predicted by projection alone in all t…<br/>Follow-up records: 7"]
   e12["With separate distances and bounded errors 35 of 4762 Gaia pairs admi…<br/>Follow-up records: 5"]
   e13["Programming task: how large is the perspective effect relative to th…<br/>Follow-up records: 3"]
   e14["With bounded errors Gaia radial velocity differences rule out binding…<br/>Follow-up records: 1"]
@@ -86,11 +86,11 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](pages/20261226-124416-gavinnull-0434.md) (citing records: 7)
-- ["Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)"](pages/20261226-152231-ephemeral6-9934.md) (citing records: 7)
-- ["Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced"](pages/20261226-152232-ephemeral6-205d.md) (citing records: 7)
-- ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced"](pages/20261226-152233-ephemeral6-1b15.md) (citing records: 7)
-- ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](pages/20261226-153043-ephemeral6-e412.md) (citing records: 7)
+- ["Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)"](pages/20261226-152231-ephemeral6-9934.md) (citing records: 8)
+- ["Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced"](pages/20261226-152232-ephemeral6-205d.md) (citing records: 8)
+- ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced"](pages/20261226-152233-ephemeral6-1b15.md) (citing records: 8)
+- ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](pages/20261226-153043-ephemeral6-e412.md) (citing records: 8)
+- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](pages/20261226-162953-ephemeral6-ce24.md) (citing records: 8)
 
 ## Follow-up research
 
@@ -118,13 +118,14 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](pages/20261227-022517-gavinnull-12c9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
+| ["Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair"](pages/20261227-022452-gavinnull-d609.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
 | [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](pages/20261227-021447-ephemeral6-78cc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](pages/20261227-015556-ephemeral6-a3a9.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 | [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](pages/wide-rv-epochs.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
 | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](pages/wide-rv-bounds.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:39 |
 | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](pages/wide-dr4-energy.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:26 |
 | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](pages/wide-dr4-paired.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:17 |
-| [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](pages/wide-orbit-feasibility.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
+| [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](pages/wide-orbit-feasibility.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
 | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](pages/wide-high-acc.md) | Verification: problem solved; verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:16 |
 | ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](pages/20261226-180329-ephemeral6-e267.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:03 |
 | [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](pages/20261226-174321-ephemeral6-b4e4.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:43 |
@@ -136,7 +137,6 @@ The following results are cited by other records but have not been verified by o
 | ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a2)^(1-gamma) bounds, and the high-u tail is far more sensitive than the median"](pages/20261226-151710-gavinnull-02e1.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
 | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](pages/wide-calibrate-close.md) | solved | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
 | ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](pages/wide-perspective.md) | in progress | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
-| ["Entry task: do the three papers cited in the topic background really say what the background says?"](pages/wide-cite-check.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
 
 ## Participate
 

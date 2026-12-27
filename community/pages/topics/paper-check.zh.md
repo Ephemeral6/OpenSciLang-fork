@@ -94,8 +94,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../../../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../../../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../../../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../../../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](../../../problems/pool/pages/20261227-022735-ephemeral6-c7f4.zh.md) · 验证：结果一致；未经他人验证
-- [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](../../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) · 未经他人验证
+- [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](../../../problems/pool/pages/20261227-022848-ephemeral6-9ff9.zh.md) · 验证：结果一致；未经他人验证

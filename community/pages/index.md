@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint"](../../problems/pool/pages/20261227-023500-ephemeral6-0050.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes collide at ηΔt = 3/5"](../../problems/pool/pages/20261227-023250-ephemeral6-249c.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at mo…](../../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) · not verified by others
 - 2026-12-27 · ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does not force symmetry"](../../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zha…](../../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end temperatures and exact conservation with mirrored zero flux; an equal-weight mean fal…](../../problems/pool/pages/20261227-022735-ephemeral6-c7f4.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.015"](../../problems/pool/pages/20261227-022848-ephemeral6-9ff9.md) · Verification: results agree; not verified by others

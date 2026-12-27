@@ -94,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint"](../../../problems/pool/pages/20261227-023500-ephemeral6-0050.md) · Verification: results agree; not verified by others
 - ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes collide at ηΔt = 3/5"](../../../problems/pool/pages/20261227-023250-ephemeral6-249c.md) · Verification: results agree; not verified by others
 - ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../../../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) · Verification: results agree; not verified by others
 - ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does not force symmetry"](../../../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) · Verification: results agree; not verified by others
-- ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end temperatures and exact conservation with mirrored zero flux; an equal-weight mean fal…](../../../problems/pool/pages/20261227-022735-ephemeral6-c7f4.md) · Verification: results agree; not verified by others
-- [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](../../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) · not verified by others
+- ["Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.015"](../../../problems/pool/pages/20261227-022848-ephemeral6-9ff9.md) · Verification: results agree; not verified by others

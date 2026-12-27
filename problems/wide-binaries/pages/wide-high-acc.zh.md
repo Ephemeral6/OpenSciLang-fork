@@ -222,7 +222,8 @@ Ephemeral6 对前两项的[独立模拟](20261226-152231-ephemeral6-9934.zh.md)�
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](wide-orbit-feasibility.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
+| [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](wide-orbit-feasibility.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
+| [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](20261227-022452-gavinnull-d609.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
 
 ## 被引用
 

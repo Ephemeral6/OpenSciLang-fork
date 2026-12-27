@@ -17,7 +17,7 @@
 |---|---:|---:|---:|
 | [波动方程](wave.zh.md) | 180 | 6 | [3](wave.zh.md#pending) |
 | [热方程](heat.zh.md) | 53 | 6 | [4](heat.zh.md#pending) |
-| [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [4](schrodinger.zh.md#pending) |
+| [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [3](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [4](maxwell.zh.md#pending) |
 | [扩散方程](diffusion.zh.md) | 192 | 8 | [3](diffusion.zh.md#pending) |
 | [声波](acoustic.zh.md) | 160 | 11 | [7](acoustic.zh.md#pending) |
@@ -90,7 +90,7 @@
 | [蒸散发](evap.zh.md) | 286 | 24 | [17](evap.zh.md#pending) |
 | [气溶胶光学厚度](aerosol.zh.md) | 285 | 22 | [19](aerosol.zh.md#pending) |
 | [地震动](quake.zh.md) | 131 | 8 | [8](quake.zh.md#pending) |
-| [海面温度](ocean.zh.md) | 285 | 16 | [12](ocean.zh.md#pending) |
+| [海面温度](ocean.zh.md) | 285 | 16 | [11](ocean.zh.md#pending) |
 | [云辐射](cloud.zh.md) | 45 | 22 | [18](cloud.zh.md#pending) |
 
 ## 非线性系统

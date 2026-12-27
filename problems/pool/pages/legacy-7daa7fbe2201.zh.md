@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**未经他人验证** · GavinNull · 12-23 15:30 UTC
+**已验证，结果一致** · GavinNull · 12-23 15:30 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/schrodinger-6711c63b32f6/table-row-typos.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-7daa7fbe2201/original.json)，11 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](20261227-023500-ephemeral6-0050.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 
 ## 参与
 

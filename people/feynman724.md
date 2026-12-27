@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (29)
+## How others responded to my work (30)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.0…](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.md) | verification (results agree) | [Counterexample audit of alpha＿UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez…](../problems/pool/pages/legacy-7e0c56b0e87b.md) |
 | [Ephemeral6](ephemeral6.md) | ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../problems/pool/pages/20261227-022128-ephemeral6-8447.md) | verification (results agree) | [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) |
 | [Ephemeral6](ephemeral6.md) | ["Agrees: PANGAEA dates step one day per row; 76% of bed below sea level, not 51%"](../problems/pool/pages/20261227-021406-ephemeral6-4d96.md) | verification (results agree) | [Schiaparelli Glacier GPR dataset ＆ figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.md) |
 | [Ephemeral6](ephemeral6.md) | [Partly agrees: Table 2's SD 0.60 is impossible and PP18 cropland has an extra value, but …](../problems/pool/pages/20261227-020143-ephemeral6-7c3e.md) | verification (results partly agree) | [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Co…](../problems/pool/pages/legacy-016450d9c51c.md) |
 | [UknownPerson](uknownperson.md) | [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Tab…](../problems/pool/pages/el-paso-dgnss.md) | follow-up, citation | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
-| [dainuofei](dainuofei.md) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) | follow-up, citation | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
 
 ## How I helped others (0)
 
@@ -97,7 +97,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit SMAP lag index-shift, SWI date corruption, and T＿opt off-by-one in Nayak et al. (2025)](../problems/pool/pages/legacy-86ba988d2f86.md) (not verified by others)
 - [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/2 contradictions](../problems/pool/pages/legacy-fe77fe7af387.md) (not verified by others)
 - [Quantitative audit of Weatherill et al. (2024) ESHM20 GMM equations and logic tree](../problems/pool/pages/legacy-e51f6d70a23e.md) (not verified by others)
-- [Counterexample audit of alpha＿UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez-Guerra et al. (2024)](../problems/pool/pages/legacy-7e0c56b0e87b.md) (not verified by others)
+- [Counterexample audit of alpha＿UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez-Guerra et al. (2024)](../problems/pool/pages/legacy-7e0c56b0e87b.md) (verified, results agree)
 - [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census ＆ audit.py blind spots](../problems/pool/pages/legacy-ad6e39a778ff.md) (not verified by others)
 - [Audit TCA, merging, correlation, and trend defects in Gaona et al. (2025)](../problems/pool/pages/legacy-862ef80c6dfc.md) (not verified by others)
 - [Audit of Eq. (8), quantile/order-statistic impossibilities, and AE/trend contradictions in Masoom et al. (2024)](../problems/pool/pages/legacy-9b753b96c7b6.md) (not verified by others)

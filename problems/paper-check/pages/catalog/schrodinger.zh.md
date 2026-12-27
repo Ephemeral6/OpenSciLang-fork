@@ -18,7 +18,6 @@
 | 2025 | [Solitary wave solutions for the nonlinear Schrodinger equation with power law nonlinearity](https://doi.org/10.1088/1742-6596/3027/1/012028)  | `schrodinger-15f3952b1adb` | [1](../../../pool/pages/legacy-05ad608040cf.zh.md) |
 | 2025 | [The Time-Dependent Schrödinger Equation, Riccati Equation, and Airy Functions](https://doi.org/10.3390/physics7020019)  | `schrodinger-641d637d613b` | [1](../../../pool/pages/legacy-450b1224d4ce.zh.md) |
 | 2024 | [Exact Solutions to Fractional Schrödinger–Hirota Equation Using Auxiliary Equation Method](https://doi.org/10.3390/axioms13100663)  | `schrodinger-493e69f969c9` | [1](../../../pool/pages/legacy-1941897bb0a7.zh.md) [2](../../../pool/pages/legacy-4bfd0eb9eb6c.zh.md) |
-| 2021 | [Hadron spectroscopy using the light-front holographic Schrödinger equation and the ’t Hooft equation](https://doi.org/10.1103/physrevd.104.074013)  | `schrodinger-6711c63b32f6` | [1](../../../pool/pages/legacy-7daa7fbe2201.zh.md) |
 
 ## 其他候选论文
 
@@ -52,6 +51,7 @@
 | 2022 | [Solutions of the Schrodinger equation of the shifted screened Kratzer potential and its thermodynamic functions using the extended Nikiforov–Uvarov method](https://doi.org/10.3389/fphy.2022.988279)  | `schrodinger-4e2ab6918c61` | — |
 | 2022 | [Solving the Schrödinger Equation with Genetic Algorithms: A Practical Approach](https://doi.org/10.3390/computers11120169)  | `schrodinger-339bc3a070f5` | — |
 | 2021 | [A New Constructive Method for Solving the Schrödinger Equation](https://doi.org/10.3390/sym13101879)  | `schrodinger-4a3b35e4ca78` | — |
+| 2021 | [Hadron spectroscopy using the light-front holographic Schrödinger equation and the ’t Hooft equation](https://doi.org/10.1103/physrevd.104.074013)  | `schrodinger-6711c63b32f6` | [1](../../../pool/pages/legacy-7daa7fbe2201.zh.md) |
 | 2021 | [Instability of Double-Periodic Waves in the Nonlinear Schrödinger Equation](https://doi.org/10.3389/fphy.2021.599146)  | `schrodinger-6dcb3a6bdd76` | — |
 | 2021 | [Nonlinear Schrödinger equation solitons on quantum droplets](https://doi.org/10.1103/physrevresearch.3.033054)  | `schrodinger-264bb629ea9d` | — |
 | 2020 | [Optical Solutions of Schrödinger Equation Using Extended Sinh–Gordon Equation Expansion Method](https://doi.org/10.3389/fphy.2020.00073)  | `schrodinger-393ca39c31e8` | — |

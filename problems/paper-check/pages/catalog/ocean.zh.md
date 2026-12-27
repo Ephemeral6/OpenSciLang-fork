@@ -19,7 +19,6 @@
 | 2026 | [Long-term sea surface temperature time series from Malin Head, Ireland](https://doi.org/10.5194/essd-18-333-2026)  | `ocean-bc8ace115cb4` | [1](../../../pool/pages/legacy-b3c3cda62ce2.zh.md) |
 | 2026 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026)  | `ocean-0707e3bbbd16` | [1](../../../pool/pages/legacy-47b4a255eb46.zh.md) |
 | 2025 | [A climate data record of atmospheric moisture and sea surface temperature from satellite observations](https://doi.org/10.5194/essd-17-4651-2025)  | `ocean-c771fb765472` | [1](../../../pool/pages/legacy-16d86ac46e95.zh.md) |
-| 2024 | [Intensified upwelling: normalized sea surface temperature trends expose climate change in coastal areas](https://doi.org/10.5194/os-20-1291-2024)  | `ocean-a0b190d88b56` | [1](../../../pool/pages/legacy-7e0c56b0e87b.zh.md) |
 | 2022 | [The bulk parameterizations of turbulent air–sea fluxes in NEMO4: the origin of sea surface temperature differences in a global model study](https://doi.org/10.5194/gmd-15-6873-2022)  | `ocean-a57f7363aa72` | [1](../../../pool/pages/legacy-f5ce607196e0.zh.md) |
 | 2021 | [A new global gridded sea surface temperature data product based on multisource data](https://doi.org/10.5194/essd-13-2111-2021)  | `ocean-0328b862d50d` | [1](../../../pool/pages/legacy-058b8b1951b5.zh.md) |
 | 2021 | [CMIP5-Based Projection of Decadal and Seasonal Sea Surface Temperature Variations in East China Shelf Seas](https://doi.org/10.3390/jmse9040367)  | `ocean-480923cb88ad` | [1](../../../paper-check/pages/jmse-sst-2100-horizon.zh.md) |
@@ -126,6 +125,7 @@
 | 2024 | [Himawari-8 Sea Surface Temperature Products from the Australian Bureau of Meteorology](https://doi.org/10.3390/rs16183381)  | `ocean-b38c1e6373fb` | — |
 | 2024 | [Improved Surface Currents from Altimeter-Derived and Sea Surface Temperature Observations: Application to the North Atlantic Ocean](https://doi.org/10.3390/rs16040640)  | `ocean-50eeca5b16e0` | — |
 | 2024 | [Influence of mesoscale sea surface temperature anomaly on polar lows](https://doi.org/10.1088/1748-9326/ad9ec6)  | `ocean-285ba6db1232` | — |
+| 2024 | [Intensified upwelling: normalized sea surface temperature trends expose climate change in coastal areas](https://doi.org/10.5194/os-20-1291-2024)  | `ocean-a0b190d88b56` | [1](../../../pool/pages/legacy-7e0c56b0e87b.zh.md) |
 | 2024 | [Intrinsic Mode-Based Network Approach to Examining Multiscale Characteristics of Sea Surface Temperature Variability](https://doi.org/10.3390/app14051752)  | `ocean-ff79a74fd55e` | — |
 | 2024 | [Machine learning methods to predict sea surface temperature and marine heatwave occurrence: a case study of the Mediterranean Sea](https://doi.org/10.5194/os-20-417-2024)  | `ocean-37a68e2c5971` | — |
 | 2024 | [MAESSTRO: Masked Autoencoders for Sea Surface Temperature Reconstruction under Occlusion](https://doi.org/10.5194/os-20-1309-2024)  | `ocean-c061fcb6947c` | — |

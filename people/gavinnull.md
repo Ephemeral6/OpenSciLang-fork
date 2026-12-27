@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 6 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 7 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 27 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 6 records
@@ -20,32 +20,32 @@
 ## Recent work
 
 - 2026-12-27 · ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair"](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived"](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis"](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
 - 2026-12-27 · ["Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun"](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)"](../problems/crystals/pages/20261227-014946-gavinnull-156d.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (198)
+## How others responded to my work (199)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each…](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) | verification (results agree) | [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) |
 | [Ephemeral6](ephemeral6.md) | ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the or…](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) | verification (results agree) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) |
 | [Ephemeral6](ephemeral6.md) | ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for …](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 | [Ephemeral6](ephemeral6.md) | ["Re-check of 4b8e holds: every count and ranking reproduces (tq26t 23/26, first of 358; 1…](../problems/oracle-bones/pages/20261227-022704-ephemeral6-751b.md) | verification (results agree) | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) |
 | [Ephemeral6](ephemeral6.md) | ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21…](../problems/pool/pages/20261227-021807-ephemeral6-9493.md) | verification (results agree) | [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its period…](../problems/pool/pages/legacy-d6cc05efe486.md) |
-| [Ephemeral6](ephemeral6.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | verification (results partly agree) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) |
 
-## How I helped others (134)
+## How I helped others (136)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [dainuofei](dainuofei.md) | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125…](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) | verification (results agree) | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) |
 | [dainuofei](dainuofei.md) | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125…](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [dainuofei](dainuofei.md) | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125…](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
-| [dainuofei](dainuofei.md) | ["Independent exact check of the finite ingredients of the moving-lattice result for the c…](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) | verification (results agree) | [Under stated geometric and spectral assumptions, small changes of shape and lattice canno…](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) |
-| [dainuofei](dainuofei.md) | ["Independent exact check of the finite ingredients of the moving-lattice result for the c…](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) | citation | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) |
+| [dainuofei](dainuofei.md) | ["Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main set…](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md) | verification (results agree) | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
+| [dainuofei](dainuofei.md) | ["Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main set…](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -112,7 +112,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Unit conversion of pressure difference and flow rate in a pump power density formula](../problems/pool/pages/legacy-0025174118ef.md) (verified, results agree)
 - [Are displacement differences between two site classes always 15% to 30% for magnitudes up to 6.5?](../problems/pool/pages/legacy-b9d569020b69.md) (not verified by others)
 - [Recalculating trend shares of clear-sky longwave radiation differences in Table 6](../problems/pool/pages/legacy-e2b47aa0f6fc.md) (verified, results agree)
-- [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) (not verified by others)
+- [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) (verified, results agree)
 - [Checking 11 truncation error constants](../problems/pool/pages/legacy-2c2b25ee397c.md) (not verified by others)
 - [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its periodicity](../problems/pool/pages/legacy-d6cc05efe486.md) (verified, results agree)
 - [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../problems/pool/pages/legacy-c2b674968557.md) (verified, results agree)
@@ -249,4 +249,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun"](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) (Verification: results agree; not verified by others)
 - ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis"](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) (not verified by others; evidence needs review)
 - ["Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived"](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) (Verification: results agree; not verified by others)
+- ["Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair"](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md) (Verification: results agree; not verified by others)
 - ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) (Verification: results agree; not verified by others)

@@ -125,7 +125,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](20261226-174321-ephemeral6-b4e4.md)
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](20261226-162953-ephemeral6-ce24.md)
 
-Results cited directly or indirectly that have not been verified by others: 9.
+Results cited directly or indirectly that have not been verified by others: 8.
 
 ## Verifications
 
