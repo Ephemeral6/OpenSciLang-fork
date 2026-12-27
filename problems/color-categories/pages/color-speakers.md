@@ -28,6 +28,7 @@ Check the method on both examples above. Document pair selection, matched sample
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](color-switch-counts.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
+| [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](color-focus-neighbors.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:10 |
 
 ## Cited by
 

@@ -31949,5 +31949,50 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-121021-gavinnull-4683.md"
+ },
+ {
+  "id": "color-focus-neighbors",
+  "problem": "color-categories",
+  "title": "典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点",
+  "titles": {
+   "en": "Near a best example, its chooser uses the word 1.12 percentage points more often than peers"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-121058",
+  "up": "color-speakers",
+  "uses": [
+   "color-speakers",
+   "color-switch-counts",
+   "color-four-chip-cycle",
+   "color-categories"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "claim.json",
+   "filters.csv",
+   "focal.py",
+   "joint.csv",
+   "joint.py",
+   "joint_summary.csv",
+   "languages.csv",
+   "plot.py",
+   "profile.png",
+   "quota.csv",
+   "recheck.py",
+   "report.py",
+   "same_people.csv",
+   "sensitivity.py",
+   "shift.csv",
+   "simulation.csv",
+   "summary.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-focus-neighbors.md"
  }
 ]

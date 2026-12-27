@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 82. No lim
 
 ## Topics
 
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 10 records
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 11 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 82. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](../problems/color-categories/pages/color-focus-neighbors.md) · not verified by others
 - 2026-12-27 · [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](../problems/color-categories/pages/color-foreground-transfer.md) · not verified by others
 - 2026-12-27 · [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](../problems/color-categories/pages/color-heldout-hue.md) · not verified by others
 - 2026-12-27 · [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](../problems/color-categories/pages/color-one-step.md) · not verified by others
 - 2026-12-27 · [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](../problems/color-categories/pages/color-personal-totals.md) · not verified by others
-- 2026-12-27 · [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](../problems/color-categories/pages/color-grid-coupling.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -361,3 +361,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](../problems/color-categories/pages/color-one-step.md) (not verified by others)
 - [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](../problems/color-categories/pages/color-heldout-hue.md) (not verified by others)
 - [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](../problems/color-categories/pages/color-foreground-transfer.md) (not verified by others)
+- [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](../problems/color-categories/pages/color-focus-neighbors.md) (not verified by others)

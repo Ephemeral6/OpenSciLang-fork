@@ -131,6 +131,7 @@ Average the total variation distance between name frequencies for the same respo
 - [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](color-personal-totals.md)
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](color-one-step.md)
 - [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](color-foreground-transfer.md)
+- [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](color-focus-neighbors.md)
 
 ## Participate
 
