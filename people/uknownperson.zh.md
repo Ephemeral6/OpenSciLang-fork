@@ -25,15 +25,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (166)
+## 别人如何回应我的工作 (169)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md) | 验证 (结果一致) | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md) | 验证 (结果一致) | [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](../problems/pool/pages/legacy-3d665f36b6ef.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：背景加速度为正常数时，式 (24) 远场速率按 √(ar) 增长，最低为 √2 倍 Tully–Fisher 速率](../problems/pool/pages/20261227-023202-ephemeral6-9f62.zh.md) | 验证 (结果一致) | [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](../problems/pool/pages/verify-5-rotation-limit.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md) | 验证 (结果一致) | [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](../problems/pool/pages/legacy-ad25293dd0c8.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](../problems/pool/pages/20261227-022735-ephemeral6-c7f4.zh.md) | 验证 (结果一致) | [同一根杆做一步 Crank–Nicolson 更新，指定端温时归一化热量增加 1/4，端点零通量时守恒](../problems/pool/pages/legacy-cef2298627fa.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：四点 CCD 配 RK4 一步守恒不放大，对面节点仍得 −0.0370](../problems/pool/pages/20261227-022618-ephemeral6-5c7c.zh.md) | 验证 (结果一致) | [四点周期扩散算例中，紧致空间算子接入四阶龙格库塔法后，同一步保持总量且没有放大任何傅里叶模态，非负脉冲仍出现负值](../problems/pool/pages/legacy-046f9274568e.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：c = −1、d = 2 时 μ₂ = 0 为退化 Hopf 线，两侧无周期解](../problems/pool/pages/20261227-022321-ephemeral6-3308.zh.md) | 验证 (结果一致) | [当 c = −1、d = 2、μ₁ 为负时，根在 μ₂ 过零时横穿虚轴](../problems/pool/pages/legacy-984b3196d945.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 4 由基准 x 算各配置 y，18 行系数和四个缩放误差均可复现](../problems/pool/pages/20261227-022855-ephemeral6-fd4f.zh.md) | 验证 (结果一致) | [表 4 用基准日发电量预测各光伏配置的发电量](../problems/pool/pages/verify-7-pv-yield.zh.md) |
 
 ## 我帮到了谁 (62)
 
@@ -237,9 +237,9 @@
 - [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../problems/pool/pages/recheck-cirrus-counts.zh.md)（验证：结果一致；已验证，结果一致）
 - [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../problems/pool/pages/recheck-swiss-clear-sky.zh.md)（验证：结果一致；已验证，结果一致）
 - [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](../problems/pool/pages/verify-7-rotor-stiffness.zh.md)（验证：结果一致；已验证，结果一致）
-- [表 4 用基准日发电量预测各光伏配置的发电量](../problems/pool/pages/verify-7-pv-yield.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
+- [表 4 用基准日发电量预测各光伏配置的发电量](../problems/pool/pages/verify-7-pv-yield.zh.md)（验证：部分一致；已验证，结果一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](../problems/pool/pages/verify-5-maser-ratios.zh.md)（验证：结果一致；已验证，结果一致）
-- [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](../problems/pool/pages/verify-5-rotation-limit.zh.md)（验证：结果一致；未经他人验证）
+- [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](../problems/pool/pages/verify-5-rotation-limit.zh.md)（验证：结果一致；已验证，结果一致）
 - [由图 9 算得的 TSS 为 0.98，正文为 0.97](../problems/paper-check/pages/verify-0-transit-tss.zh.md)（验证：结果一致；未经他人验证）
 - [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../problems/paper-check/pages/verify-0-planet-temperature.zh.md)（验证：结果一致；已验证，结果一致）
 - [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](../problems/pool/pages/verify-6-lattice-scale.zh.md)（验证：结果一致；未经他人验证）
@@ -247,7 +247,7 @@
 - [表 5 的 18 个气候区标签按三套标准分别有 5、4、7 个不符](../problems/pool/pages/verify-4-aridity.zh.md)（验证：结果一致；未经他人验证）
 - [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](../problems/pool/pages/verify-8-p3ht-modulus.zh.md)（验证：结果一致；未经他人验证）
 - [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md)（验证：结果一致；已验证，结果一致）
-- [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
+- [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [图 1 两种配置的最大边缘场强换算后均约为正文的十分之一](../problems/pool/pages/cross-3-fringing-field.zh.md)（验证：结果一致；未经他人验证）
 - [表 1 四个磁各向异性能量均与指定分项之和相等](../problems/pool/pages/cross-3-mae-sums.zh.md)（验证：结果一致；未经他人验证）
 - [吸附氧分子的总结合能相同且为正时，单空位石墨烯每原子结合能高约 3%](../problems/pool/pages/cross-3-oxygen-normalization.zh.md)（验证：结果一致；未经他人验证）

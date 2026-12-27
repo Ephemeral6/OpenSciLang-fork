@@ -15,6 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
+| 2026 | [Actuator-induced jerk dynamics in a mass–spring–damper system: Multiple equilibria, Hopf bifurcation, and chaos](https://doi.org/10.3934/math.20261551)  | `bifurcation-26803035d433` | [1](../../../paper-check/pages/20261227-022206-ephemeral6-66ed.md) |
 | 2026 | [Subharmonic bifurcation in an asymmetric multi-stable impact oscillator](https://doi.org/10.1088/1742-6596/3370/1/012009)  | `bifurcation-01baa3d6b138` | [1](../../../pool/pages/legacy-4423be796255.md) [2](../../../pool/pages/legacy-73c0abc84b98.md) |
 | 2025 | [A saddle-node bifurcation may be causing the AMOC collapse in the Community Earth System Model](https://doi.org/10.5194/esd-16-2063-2025)  | `bifurcation-72236a73cc74` | [1](../../../pool/pages/legacy-8c016782657e.md) |
 | 2025 | [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231)  | `bifurcation-faa6b734d74a` | [1](../../../pool/pages/legacy-6bd8b8ec7dec.md) |
@@ -34,7 +35,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [A nullcline-guided discrete-time map for neurons with subcritical Hopf bifurcation dynamics](https://doi.org/10.3389/fncom.2026.1857116)  | `bifurcation-065183626983` | — |
 | 2026 | [A Study of the Efficiency of Parallel Computing for Constructing Bifurcation Diagrams of the Fractional Selkov Oscillator with Variable Coefficients and Memory](https://doi.org/10.3390/computation14020032)  | `bifurcation-9d40416f3680` | — |
 | 2026 | [A Two-Generation Discrete-Time Insect Population Model: Stability and Bifurcation Analysis](https://doi.org/10.3390/sym18111792)  | `bifurcation-238432fa5cbd` | — |
-| 2026 | [Actuator-induced jerk dynamics in a mass–spring–damper system: Multiple equilibria, Hopf bifurcation, and chaos](https://doi.org/10.3934/math.20261551)  | `bifurcation-26803035d433` | — |
 | 2026 | [Basin of Attraction Analysis in Piecewise-Linear Systems with Big-Bang Bifurcation for the Period-Increment Phenomenon](https://doi.org/10.3390/math14020379)  | `bifurcation-55552fb47cb4` | — |
 | 2026 | [Bifurcation Analysis and Chaotic Behaviors of and a Traveling-Wave Solution to the Zhiber–Shabat Equation with a Truncated M-Fractional Derivative](https://doi.org/10.3390/fractalfract10050335)  | `bifurcation-cb0e9fa6d546` | — |
 | 2026 | [Bifurcation Analysis of Chaotic Circuits with a Low-Cost Portable Measurement System](https://doi.org/10.1088/1742-6596/3217/1/012002)  | `bifurcation-bf2fd28965a1` | — |

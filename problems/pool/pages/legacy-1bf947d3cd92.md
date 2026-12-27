@@ -44,7 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Table 4 uses the reference yield to predict daily output for each PV configuration](verify-7-pv-yield.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
+| [Table 4 uses the reference yield to predict daily output for each PV configuration](verify-7-pv-yield.md) | Verification: results partly agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:34 |
 
 ## Participate
 

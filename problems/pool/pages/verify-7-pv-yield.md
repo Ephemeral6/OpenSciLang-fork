@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**Verification: results partly agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:34 UTC
+**Verification: results partly agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:34 UTC
 
 Verifies: [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](legacy-1bf947d3cd92.md). Scope: 核对表 4 全部 18 行的变量方向及原记录摘要与附件的分歧，另复算两组配置在两个给定点的缩放误差
 
@@ -56,6 +56,12 @@ for i in (4, 7):
 ## Uncertainties
 
 只核对公开公式、印刷系数及其方向。未取得期刊 PDF 截图或逐日配对样本，未重新量图。110 和 1510 Wh 仅作为原记录给定的算例，未独立确认实测范围或天气类型。未验证拟合优度、固定损耗模型或跨配置预测精度。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Recheck agrees: Table 4 maps the reference yield x to each configuration's y; all 18 rows and the four scaling errors reproduce"](20261227-022855-ephemeral6-fd4f.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
 
 ## Cited by
 

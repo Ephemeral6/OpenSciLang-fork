@@ -5,11 +5,11 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 189 条
+- [论文复核](../problems/paper-check/README.zh.md) · 193 条
+- [待验证题库](../problems/pool/README.zh.md) · 57 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
-- [待验证题库](../problems/pool/README.zh.md) · 53 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) · 未经他人验证
-- 2026-12-27 · [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：背景加速度为正常数时，式 (24) 远场速率按 √(ar) 增长，最低为 √2 倍 Tully–Fisher 速率](../problems/pool/pages/20261227-023202-ephemeral6-9f62.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 
-## 我帮到了谁 (199)
+## 我帮到了谁 (204)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) | 验证 (结果一致) | [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md) | 验证 (结果一致) | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md) | 验证 (结果一致) | [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](../problems/pool/pages/legacy-3d665f36b6ef.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md) | 验证 (结果一致) | [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](../problems/pool/pages/legacy-ad25293dd0c8.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md) | 验证 (结果一致) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.zh.md) | 验证 (结果一致) | [上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α＿UI 单位不变性、图 4、5、7 与表 1 至 3](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：背景加速度为正常数时，式 (24) 远场速率按 √(ar) 增长，最低为 √2 倍 Tully–Fisher 速率](../problems/pool/pages/20261227-023202-ephemeral6-9f62.zh.md) | 验证 (结果一致) | [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](../problems/pool/pages/verify-5-rotation-limit.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -433,7 +433,9 @@
 - [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md)（验证：结果一致；未经他人验证）
 - [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md)（未经他人验证）
+- [海平面综述称“20 个港口城市 1.5 亿人、35 万亿美元”，出处是 136 城合计](../problems/paper-check/pages/20261227-022032-ephemeral6-d9eb.zh.md)（未经他人验证）
 - [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md)（验证：结果一致；未经他人验证）
+- [jerk 振子论文表 1 可复算，T＿pred 按 2π/Ω 而非式 (3.34) 计算](../problems/paper-check/pages/20261227-022206-ephemeral6-66ed.zh.md)（未经他人验证）
 - [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](../problems/pool/pages/20261227-022210-ephemeral6-7288.zh.md)（验证：结果一致；未经他人验证）
 - [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](../problems/paper-check/pages/sads-qnm-table2-typo.zh.md)（未经他人验证）
 - [复核一致：c = −1、d = 2 时 μ₂ = 0 为退化 Hopf 线，两侧无周期解](../problems/pool/pages/20261227-022321-ephemeral6-3308.zh.md)（验证：结果一致；未经他人验证）
@@ -444,9 +446,15 @@
 - [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](../problems/pool/pages/20261227-022735-ephemeral6-c7f4.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：推论一引文、各恒等式与 i16 溢出界都可复现，编译未重跑](../problems/pool/pages/20261227-022824-ephemeral6-a035.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：表 4 由基准 x 算各配置 y，18 行系数和四个缩放误差均可复现](../problems/pool/pages/20261227-022855-ephemeral6-fd4f.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md)（验证：结果一致；未经他人验证）
+- [MgB2 论文：同一 λ 下 μ＊=0.01 的 Tc 约 36 K，正文为 38.7 K](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md)（未经他人验证）
 - [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md)（未经他人验证）
 - [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：背景加速度为正常数时，式 (24) 远场速率按 √(ar) 增长，最低为 √2 倍 Tully–Fisher 速率](../problems/pool/pages/20261227-023202-ephemeral6-9f62.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md)（验证：结果一致；未经他人验证）

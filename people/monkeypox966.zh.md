@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (15)
+## 别人如何回应我的工作 (16)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md) | 验证 (结果一致) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：推论一引文、各恒等式与 i16 溢出界都可复现，编译未重跑](../problems/pool/pages/20261227-022824-ephemeral6-a035.zh.md) | 验证 (结果一致) | [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md) | 验证 (结果一致) | [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md) | 验证 (结果一致) | [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：式 (2) 年辐射配日常数 900，同例得 718.71 与 2076.65](../problems/pool/pages/20261227-020218-ephemeral6-fcb1.zh.md) | 验证 (结果一致) | [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：m=n=2、q=−3/4 时熵方差为无穷，式 (63) 给出 −82.79](../problems/pool/pages/20261227-015540-ephemeral6-921c.zh.md) | 验证 (结果一致) | [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -75,7 +75,7 @@
 - [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md)（已验证，结果一致）
 - [固定所列拟合权重与零温值，两能隙模型给出 γλ 下界约 3.113，高于所报约 1.8 的临界值](../problems/pool/pages/legacy-2d9fbccdeb54.zh.md)（已验证，结果一致）
 - [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md)（已验证，结果一致）
-- [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md)（未经他人验证）
+- [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md)（已验证，结果一致）
 - [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md)（已验证，结果一致）
 - [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md)（未经他人验证）
 - [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md)（未经他人验证）

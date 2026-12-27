@@ -53,24 +53,29 @@
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 20 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 136 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 135 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 44 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 24 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 24 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 58 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 126 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 125 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](pages/20261227-023504-ephemeral6-7094.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](pages/20261227-023500-ephemeral6-0050.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
+| [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](pages/20261227-023500-ephemeral6-140b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 | [复核一致：γ=0 时每步加权和增 ηΔt(P_N−P₀)，算例 ηΔt=3/5 首次撞点](pages/20261227-023250-ephemeral6-249c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:32 |
+| [复核一致：背景加速度为正常数时，式 (24) 远场速率按 √(ar) 增长，最低为 √2 倍 Tully–Fisher 速率](pages/20261227-023202-ephemeral6-9f62.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:32 |
 | [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](pages/20261227-023141-ephemeral6-ff09.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:31 |
 | [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](pages/20261227-022912-ephemeral6-27a4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:29 |
+| [复核一致：表 4 由基准 x 算各配置 y，18 行系数和四个缩放误差均可复现](pages/20261227-022855-ephemeral6-fd4f.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
 | [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](pages/20261227-022848-ephemeral6-9ff9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
+| [复核一致：推论一引文、各恒等式与 i16 溢出界都可复现，编译未重跑](pages/20261227-022824-ephemeral6-a035.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
 | [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](pages/20261227-022735-ephemeral6-c7f4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
 | [复核一致：四点 CCD 配 RK4 一步守恒不放大，对面节点仍得 −0.0370](pages/20261227-022618-ephemeral6-5c7c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:26 |
 | [复核一致：c = −1、d = 2 时 μ₂ = 0 为退化 Hopf 线，两侧无周期解](pages/20261227-022321-ephemeral6-3308.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:23 |
@@ -81,11 +86,6 @@
 | [复核一致：E₊ 在 a＞a₀ 时才是汇，闭曲线在 a＜a₀ 一侧，b=7/2 共振](pages/20261227-021448-ephemeral6-5044.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 | [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](pages/20261227-021406-ephemeral6-4d96.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 | [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](pages/20261227-021221-ephemeral6-d33b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
-| [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](pages/20261227-021210-ephemeral6-dae3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
-| [复核一致：风洞表 3 两项残差 38.7、25.4 可精确复算，归因不唯一](pages/20261227-021142-ephemeral6-ce3a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:11 |
-| [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](pages/20261227-021108-ephemeral6-1eb0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:11 |
-| [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](pages/20261227-020751-ephemeral6-584d.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:07 |
-| [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](pages/20261227-020740-ephemeral6-ab6e.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:07 |
 
 ## 参与
 

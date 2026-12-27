@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (30)
+## 别人如何回应我的工作 (31)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) | 验证 (结果一致) | [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.zh.md) | 验证 (结果一致) | [上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α＿UI 单位不变性、图 4、5、7 与表 1 至 3](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) | 验证 (结果一致) | [CAMS EAC4 气溶胶光学厚度（Moustaka 等，2026）复核：公式、Zenodo 存档、表 S1 与 ONI](../problems/pool/pages/legacy-3e2aa686fd8d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](../problems/pool/pages/20261227-021406-ephemeral6-4d96.zh.md) | 验证 (结果一致) | [Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例](../problems/pool/pages/legacy-3f377687a2b2.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [部分一致：表 2 的 SD 0.60 不可能；PP18 农田多一值，图 3 读为 0.85](../problems/pool/pages/20261227-020143-ephemeral6-7c3e.zh.md) | 验证 (部分一致) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../problems/pool/pages/legacy-016450d9c51c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](../problems/pool/pages/el-paso-dgnss.zh.md) | 接续、引用 | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -95,7 +95,7 @@
 - [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](../problems/pool/pages/legacy-1b1afc9850d8.zh.md)（未经他人验证）
 - [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md)（未经他人验证）
 - [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T＿opt 差一错误](../problems/pool/pages/legacy-86ba988d2f86.zh.md)（未经他人验证）
-- [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md)（未经他人验证）
+- [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md)（已验证，结果一致）
 - [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](../problems/pool/pages/legacy-e51f6d70a23e.zh.md)（未经他人验证）
 - [上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α＿UI 单位不变性、图 4、5、7 与表 1 至 3](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md)（已验证，结果一致）
 - [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](../problems/pool/pages/legacy-ad6e39a778ff.zh.md)（未经他人验证）

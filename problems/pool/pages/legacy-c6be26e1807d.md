@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Equation (24) predicts a rotation speed growing as the square root of radius for constant positive background acceleration](verify-5-rotation-limit.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Equation (24) predicts a rotation speed growing as the square root of radius for constant positive background acceleration](verify-5-rotation-limit.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

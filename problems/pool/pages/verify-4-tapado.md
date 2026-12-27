@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:39 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:39 UTC
 
 Verifies: [Recalculating areas and densities in Table 4 of a glacier study](legacy-16e5fa11fd36.md). Scope: 表 3 与表 4 六行的面积匹配及两组密度换算，仅判定这两项主结论
 
@@ -59,6 +59,12 @@ for h,s,b,g,k,v,u in rows:
 ## Uncertainties
 
 与原记录的面积匹配和密度判断一致。表 3 仅给到 0.01 km²，无法据此确认实际选区或运算顺序。u/s 只检验同一乘数能否重现两列，未验证第 4.3 节完整的误差传播。未取得原始高程栅格、分带面积或作者代码，未核对原记录其余段落的判断。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Recheck agrees: Table 4 volume rates equal h times end-date clean-ice area in all six rows; 1956–2020 implies 1235–1533 kg/m³"](20261227-023500-ephemeral6-140b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 
 ## Cited by
 

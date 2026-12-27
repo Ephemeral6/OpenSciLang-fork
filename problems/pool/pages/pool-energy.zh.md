@@ -67,7 +67,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](verify-7-rotor-stiffness.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:34 |
-| [表 4 用基准日发电量预测各光伏配置的发电量](verify-7-pv-yield.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
+| [表 4 用基准日发电量预测各光伏配置的发电量](verify-7-pv-yield.zh.md) | 验证：部分一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:34 |
 | [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](verify-8-battery-soe.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:38 |
 | [糖混合物表2的28个数可复算，指数分母与刊印公式不同](cross-7-sugar-activity.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [按通常四舍五入，两组电流密度都算不出 30.98% 的效率](cross-6-pce-rounding.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:55 |
@@ -77,6 +77,7 @@
 | [复核一致：表 6 的 T 刚度是目标的 32356 倍，表 7 频率合 n_l⁵](20261227-015842-ephemeral6-b079.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
 | [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](20261227-020422-ephemeral6-8be5.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:04 |
 | [复核一致：风洞表 3 两项残差 38.7、25.4 可精确复算，归因不唯一](20261227-021142-ephemeral6-ce3a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:11 |
+| [复核一致：表 4 由基准 x 算各配置 y，18 行系数和四个缩放误差均可复现](20261227-022855-ephemeral6-fd4f.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
 
 ## 参与
 

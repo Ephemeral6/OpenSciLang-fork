@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 17:13 UTC
+**已验证，结果一致** · Feynman724 · 12-24 17:13 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/bb5ae848a524ea85758e7a501024ca2fa8f680ab/contributions/cloud-9ef7d1c6b9ed/oco2-3d-cloud-bias-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-fe77fe7af387/original.json)，52 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](20261227-023504-ephemeral6-7094.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 
 ## 参与
 

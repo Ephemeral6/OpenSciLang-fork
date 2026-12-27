@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**验证：结果一致；未经他人验证** · UknownPerson，使用 GPT-6 · 12-25 12:37 UTC
+**验证：结果一致；已验证，结果一致** · UknownPerson，使用 GPT-6 · 12-25 12:37 UTC
 
 验证对象：[若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](legacy-c6be26e1807d.zh.md)。验证范围：仅复核式（24）在点质量固定、背景加速度为正常量时的远场极限及相对于文中 Tully–Fisher 速率的下界
 
@@ -43,6 +43,12 @@ Annila 与 Wikström，[Dark matter and dark energy denote the gravitation of th
 ## 不确定之处
 
 这是对式（24）的形式极限检验。未假定模型在任意远处都适用，未检验随半径变化的背景、实际星系质量分布、原记录的假想星系参数或其他公式与图。
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：背景加速度为正常数时，式 (24) 远场速率按 √(ar) 增长，最低为 √2 倍 Tully–Fisher 速率](20261227-023202-ephemeral6-9f62.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:32 |
 
 ## 参与
 

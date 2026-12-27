@@ -16,6 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2024 | [Multiband Superconductivity, Polarons, Jahn-Teller Polarons, Heterogeneity, and High-Temperature Superconductivity](https://doi.org/10.3390/condmat9040056)  | `superconductivity-10cd8e6dbfc2` | [1](../../../pool/pages/legacy-c21aa80b48ac.md) |
+| 2022 | [The effect of strain and pressure on the electron-phonon coupling and superconductivity in MgB2—Benchmark of theoretical methodologies and outlook for nanostructure design](https://doi.org/10.1063/5.0078765)  | `superconductivity-3b73ec818211` | [1](../../../paper-check/pages/20261227-023048-ephemeral6-b1e5.md) |
 
 ## Other candidates
 
@@ -170,7 +171,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Superconductivity of MoBe22 and WBe22 at ambient- and under applied-pressure conditions](https://doi.org/10.1103/physrevmaterials.6.064804)  | `superconductivity-94fd98289556` | — |
 | 2022 | [The 2021 room-temperature superconductivity roadmap](https://doi.org/10.1088/1361-648x/ac2864)  | `superconductivity-96558b4ef19a` | — |
 | 2022 | [The Effect of Scandium on the Structure, Microstructure and Superconductivity of Equimolar Sc-Hf-Nb-Ta-Ti-Zr Refractory High-Entropy Alloys](https://doi.org/10.3390/ma15031122)  | `superconductivity-b25940de1090` | — |
-| 2022 | [The effect of strain and pressure on the electron-phonon coupling and superconductivity in MgB2—Benchmark of theoretical methodologies and outlook for nanostructure design](https://doi.org/10.1063/5.0078765)  | `superconductivity-3b73ec818211` | — |
 | 2022 | [Topological superconductivity induced by magnetic texture crystals](https://doi.org/10.1103/physrevresearch.4.013225)  | `superconductivity-e60bcf70e090` | — |
 | 2022 | [Tunneling spectroscopy of few-monolayerNbSe2in high magnetic fields: Triplet superconductivity and Ising protection](https://doi.org/10.1103/physrevb.106.184514)  | `superconductivity-15d95056ffab` | — |
 | 2021 | [Charge Order and Suppression of Superconductivity in HgBa2CuO4+d at High Pressures](https://doi.org/10.3390/condmat6030025)  | `superconductivity-1d4c0c5d221a` | — |

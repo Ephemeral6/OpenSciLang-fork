@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:44 UTC
+**verified, results agree** · Monkeypox966 · 12-19 17:44 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/newton-source/rattle-parallelogram-kernel.json).
 
@@ -59,6 +59,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Page number and proof premises of Corollary I in Motte's English translation](legacy-7a764e1d68cc.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fe8e5f3f3f5b/original.json)
   - [Checking the geometric construction in Newton's Corollary I](legacy-b84be24a69df.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Re-check of legacy-fe8e5f3f3f5b: Corollary I quotes, all algebraic identities and i16 overflow bounds reproduce; the Rattle build itself was not rerun"](20261227-022824-ephemeral6-a035.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
 
 ## Participate
 

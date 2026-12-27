@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [With positive constant background acceleration a, equation (24) gives a rotation speed growing as √(ar) at large radius. This rules out a flat outer curve under that additive model.](legacy-c6be26e1807d.md). Scope: 仅复核式（24）在点质量固定、背景加速度为正常量时的远场极限及相对于文中 Tully–Fisher 速率的下界
 
@@ -45,6 +45,12 @@ Annila 与 Wikström，[Dark matter and dark energy denote the gravitation of th
 ## Uncertainties
 
 这是对式（24）的形式极限检验。未假定模型在任意远处都适用，未检验随半径变化的背景、实际星系质量分布、原记录的假想星系参数或其他公式与图。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Recheck agrees: with constant a ＞ 0, Eq. (24) gives v → √(ar) and v ≥ √2·(aGM_o)^{1/4}, so the far-field curve is not flat"](20261227-023202-ephemeral6-9f62.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:32 |
 
 ## Participate
 

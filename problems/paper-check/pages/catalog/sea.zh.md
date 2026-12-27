@@ -29,6 +29,7 @@
 | 2019 | [Simulating barrier island response to sea level rise with the barrier island and inlet environment (BRIE) model v1.0](https://doi.org/10.5194/gmd-12-4013-2019)  | `sea-b0ec741b8608` | [1](../../../pool/pages/legacy-d12837429092.zh.md) |
 | 2019 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019)  | `sea-206035b0cc57` | [1](../../../pool/pages/legacy-024bb96b94fa.zh.md) |
 | 2017 | [Land Subsidence in Chiayi, Taiwan, from Compaction Well, Leveling and ALOS/PALSAR: Aquaculture-Induced Relative Sea Level Rise](https://doi.org/10.3390/rs10010040)  | `sea-26434c290684` | [1](../../../pool/pages/legacy-25bced33bd62.zh.md) |
+| 2016 | [Resilience of Infrastructure Systems to Sea-Level Rise in Coastal Areas: Impacts, Adaptation Measures, and Implementation Challenges](https://doi.org/10.3390/su8111115)  | `sea-0bf456208c81` | [1](../../../paper-check/pages/20261227-022032-ephemeral6-d9eb.zh.md) |
 
 ## 其他候选论文
 
@@ -302,7 +303,6 @@
 | 2017 | [Should We Leave? Attitudes towards Relocation in Response to Sea Level Rise](https://doi.org/10.3390/w9120941)  | `sea-6b43bb5da55f` | — |
 | 2017 | [Spatial Variation of Sea Level Rise at Atlantic and Mediterranean Coastline of Europe](https://doi.org/10.3390/w9070522)  | `sea-29727fa70433` | — |
 | 2016 | [Evolution of Two Urbanized Estuaries: Environmental Change, Legal Framework, and Implications for Sea-Level Rise Vulnerability](https://doi.org/10.3390/w8110535)  | `sea-b1dd5cf7de2f` | — |
-| 2016 | [Resilience of Infrastructure Systems to Sea-Level Rise in Coastal Areas: Impacts, Adaptation Measures, and Implementation Challenges](https://doi.org/10.3390/su8111115)  | `sea-0bf456208c81` | — |
 | 2016 | [Sea-Level Rise and Land Subsidence: Impacts on Flood Projections for the Mekong Delta’s Largest City](https://doi.org/10.3390/su8090959)  | `sea-bab33cff1511` | — |
 | 2016 | [Uncertainties in Tidally Adjusted Estimates of Sea Level Rise Flooding (Bathtub Model) for the Greater London](https://doi.org/10.3390/rs8050366)  | `sea-36f0a4bdd018` | — |
 | 2015 | [Risks of Coastal Storm Surge and the Effect of Sea Level Rise in the Red River Delta, Vietnam](https://doi.org/10.3390/su7066553)  | `sea-86ebcb8d0ca6` | — |

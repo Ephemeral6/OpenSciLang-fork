@@ -31,7 +31,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [Assessing the cloud radiative bias at Macquarie Island in the ACCESS-AM2 model](https://doi.org/10.5194/acp-23-14691-2023)  | `cloud-11e6a2518c7d` | [1](../../../pool/pages/legacy-f94ebe7d162a.md) |
 | 2023 | [Cloud-radiative impact on the dynamics and predictability of an idealized extratropical cyclone](https://doi.org/10.5194/wcd-4-115-2023)  | `cloud-20a19513b79e` | [1](../../../pool/pages/legacy-45b9865f9cab.md) |
 | 2023 | [How does cloud-radiative heating over the North Atlantic change with grid spacing, convective parameterization, and microphysics scheme in ICON version 2.1.00?](https://doi.org/10.5194/gmd-16-3535-2023)  | `cloud-cbfebc1d3202` | [1](../../../pool/pages/legacy-8a130eda731d.md) |
-| 2023 | [Insights into 3D cloud radiative transfer effects for the Orbiting Carbon Observatory](https://doi.org/10.5194/amt-16-2145-2023)  | `cloud-9ef7d1c6b9ed` | [1](../../../pool/pages/legacy-fe77fe7af387.md) |
 | 2021 | [Vertical structure of cloud radiative heating in the tropics: confronting the EC-Earth v3.3.1/3P model with satellite observations](https://doi.org/10.5194/gmd-14-4087-2021)  | `cloud-52e46990f1da` | [1](../../../pool/pages/legacy-9823885ca8f3.md) |
 
 ## Other candidates
@@ -47,6 +46,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Atmospheric cloud-radiative heating in CMIP6 and observations and its response to surface warming](https://doi.org/10.5194/acp-24-9749-2024)  | `cloud-6390d1627d86` | — |
 | 2024 | [Estimation of Top-of-Atmosphere Longwave Cloud Radiative Forcing Using FengYun-4A Geostationary Satellite Data](https://doi.org/10.3390/rs16081415)  | `cloud-7fbe070019a8` | — |
 | 2024 | [Impact of cloud radiative forcing on tropical cyclone frequency and intensity through tuning the cloud ice-to-snow diameter threshold](https://doi.org/10.1088/1748-9326/ad9b3c)  | `cloud-e8f348747761` | — |
+| 2023 | [Insights into 3D cloud radiative transfer effects for the Orbiting Carbon Observatory](https://doi.org/10.5194/amt-16-2145-2023)  | `cloud-9ef7d1c6b9ed` | [1](../../../pool/pages/legacy-fe77fe7af387.md) |
 | 2023 | [Sensitivities of cloud radiative effects to large-scale meteorology and aerosols from global observations](https://doi.org/10.5194/acp-23-10775-2023)  | `cloud-30e15c584036` | — |
 | 2023 | [Uncertainty in aerosol–cloud radiative forcing is driven by clean conditions](https://doi.org/10.5194/acp-23-4115-2023)  | `cloud-65b8f7bc7856` | — |
 | 2022 | [Evaluation of CanESM Cloudiness, Cloud Type and Cloud Radiative Forcing Climatologies Using the CALIPSO-GOCCP and CERES Datasets](https://doi.org/10.3390/rs14153668)  | `cloud-cd12255869e3` | — |

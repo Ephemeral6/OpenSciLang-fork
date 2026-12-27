@@ -5,7 +5,7 @@
 
 以下是研究线索，不计入正式研究成果。选择方向，再按题名打开原文。盲读时只给新会话发送题面。
 
-候选论文 **10,000** · 已有记录关联的论文 **487** · 默认抽样排除 **13**
+候选论文 **10,000** · 已有记录关联的论文 **490** · 默认抽样排除 **13**
 
 [全部研究记录（含结论）](records.zh.md)
 
@@ -52,7 +52,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [超导](superconductivity.zh.md) | 210 | 5 | [1](superconductivity.zh.md#pending) |
+| [超导](superconductivity.zh.md) | 210 | 6 | [2](superconductivity.zh.md#pending) |
 | [铁电性](ferro.zh.md) | 181 | 5 | [4](ferro.zh.md#pending) |
 | [声子](phonon.zh.md) | 286 | 7 | [6](phonon.zh.md#pending) |
 | [纠缠熵](entropy.zh.md) | 141 | 4 | [3](entropy.zh.md#pending) |
@@ -83,7 +83,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [海平面变化](sea.zh.md) | 286 | 18 | [14](sea.zh.md#pending) |
+| [海平面变化](sea.zh.md) | 286 | 19 | [15](sea.zh.md#pending) |
 | [冰川](glacier.zh.md) | 286 | 37 | [28](glacier.zh.md#pending) |
 | [土壤水分](moisture.zh.md) | 286 | 15 | [11](moisture.zh.md#pending) |
 | [降水](rain.zh.md) | 238 | 17 | [15](rain.zh.md#pending) |
@@ -91,7 +91,7 @@
 | [气溶胶光学厚度](aerosol.zh.md) | 285 | 22 | [19](aerosol.zh.md#pending) |
 | [地震动](quake.zh.md) | 131 | 8 | [8](quake.zh.md#pending) |
 | [海面温度](ocean.zh.md) | 285 | 16 | [11](ocean.zh.md#pending) |
-| [云辐射](cloud.zh.md) | 45 | 22 | [18](cloud.zh.md#pending) |
+| [云辐射](cloud.zh.md) | 45 | 22 | [17](cloud.zh.md#pending) |
 
 ## 非线性系统
 
@@ -99,4 +99,4 @@
 |---|---:|---:|---:|
 | [振子](oscillator.zh.md) | 191 | 10 | [7](oscillator.zh.md#pending) |
 | [混沌动力学](chaos.zh.md) | 85 | 4 | [4](chaos.zh.md#pending) |
-| [分岔](bifurcation.zh.md) | 270 | 8 | [6](bifurcation.zh.md#pending) |
+| [分岔](bifurcation.zh.md) | 270 | 9 | [7](bifurcation.zh.md#pending) |
