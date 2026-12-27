@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 22 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) · not verified by others; evidence needs review
 - 2026-12-27 · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) · not verified by others; evidence needs review
 - 2026-12-27 · [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · not verified by others
 - 2026-12-27 · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../problems/color-categories/pages/color-switch-counts.md) · not verified by others
-- 2026-12-27 · [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) · in progress
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) | follow-up, citation | [The two-point method cannot give a lower bound above −8.941643 (proved)](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
 | [GavinNull](gavinnull.md) | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (66)
+## How I helped others (71)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [GavinNull](gavinnull.md) | [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) | follow-up, citation | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
-| [GavinNull](gavinnull.md) | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) | verification (results agree) | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
-| [GavinNull](gavinnull.md) | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) | citation | [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) |
-| [Ephemeral6](ephemeral6.md) | [Mechanism established: eight WALS 95A–97A combinations were left behind after their compo…](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) | follow-up, citation | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
-| [GavinNull](gavinnull.md) | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-…](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) | verification (results agree) | [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law under…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
+| [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | follow-up, citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
+| [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) |
+| [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-a…](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) |
+| [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its t…](../problems/crystals/pages/20261227-020310-gavinnull-d28b.md) |
+| [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -347,3 +347,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) (not verified by others)
 - [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) (Verification: results agree; not verified by others)
 - [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) (not verified by others; evidence needs review)
+- [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) (not verified by others; evidence needs review)

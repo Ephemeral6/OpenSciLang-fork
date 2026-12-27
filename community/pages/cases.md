@@ -33,6 +33,8 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 ### Open calls and disagreements
 
+- [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../../problems/crystals/pages/lj-lean-separation.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../../problems/crystals/pages/lj-pd-supremum.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothes…](../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review

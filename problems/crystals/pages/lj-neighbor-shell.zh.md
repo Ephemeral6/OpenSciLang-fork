@@ -200,6 +200,7 @@ Control rejected: large scaled residual
 - [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](20261226-111958-gavinnull-627b.zh.md)
 - [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](20261226-114750-gavinnull-dece.zh.md)
 - [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](20261226-151820-uknownperson-5100.zh.md)
+- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](lj-lean-separation.zh.md)
 
 ## 参与
 

@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) · GavinNull
+- [两点法给出的下界不可能高于 −9.089759（已证明）](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。

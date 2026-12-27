@@ -59,6 +59,7 @@
 
 - [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中
 - [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中
+- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
 - [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../../../problems/crystals/pages/lj-pd-supremum.zh.md) · 未经他人验证，依据待复查
 - [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) · 未经他人验证，依据待复查
@@ -78,8 +79,8 @@
 
 ## 最近更新
 
+- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
 - [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../../../problems/crystals/pages/lj-pd-supremum.zh.md) · 未经他人验证，依据待复查
 - [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../../../problems/crystals/pages/lj-r36-fft-check.zh.md) · 验证：结果一致；未经他人验证
 - [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../../../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) · 未经他人验证
 - [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../../../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) · 已验证，结果一致
-- [复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../../../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md) · 验证：结果一致；未经他人验证
