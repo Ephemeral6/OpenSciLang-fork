@@ -1,0 +1,5 @@
+deg 87
+isolating intervals (endpoints as floats): [(-1.0, 0.0, 1)]
+refined: -0.03524926426783945 -0.035249264266989586
+Q(0) > 0: True  sign Q(0) = 1
+Sturm count on [0, oo): 0

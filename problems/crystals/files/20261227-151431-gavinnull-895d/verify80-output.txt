@@ -1,0 +1,18 @@
+degree of p: 80
+den bits: 541
+den80 == lcm(denominators): True
+pc80 == den*p termwise: True (81 vs 81 terms)
+deg Q: 87  Q == bigQlit: True
+u=0.35: quad=1.7185354054514287163 closed=1.7185354054514287163 rel.diff=1.77e-53
+u=0.5: quad=-1.0184444911936826837 closed=-1.0184444911936826837 rel.diff=1.37e-54
+u=0.7: quad=-0.285978935323241287 closed=-0.285978935323241287 rel.diff=2.84e-56
+p (A): deg=80 value at 0 = +, LC>0=True, real roots total=0, roots in [0,91141637647703052175735848658101267190479606132274098484386513090046612706851614283055693910326081703124921] (Sturm)=0, isolating intervals touching [0,inf)=0, squarefree=True  [150.7s]
+Q (B): deg=87 value at 0 = +, LC>0=True, real roots total=1, roots in [0,185585141025605774373962228021429827031444122] (Sturm)=0, isolating intervals touching [0,inf)=1, squarefree=True  [318.8s]
+bound = -h(0)/2 = -101821585025092267542099914605957202960970745610344797620777897 / 11150372599265311570767859136324180752990208000000000000000000
+        ~ -9.13167556676995743806
+bound >= -9.131675567: True ; bound >= -9.131675566: False
+min of p on grid [0,300): 0.000623221 at k = 16.8
+control A: p - 1.001*min p: deg=80 value at 0 = +, LC>0=True, real roots total=16, roots in [0,91141637647703052175735848658101267190479606132274098484386513090046612706851614283055693910326081703124921] (Sturm)=16, isolating intervals touching [0,inf)=16, squarefree=True  [160.1s]
+control B: h*(1-1/1000000): deg=87 value at 0 = +, LC>0=True, real roots total=43, roots in [0,185637162777397140262313265344537783335900876] (Sturm)=42, isolating intervals touching [0,inf)=43, squarefree=True  [350.8s]
+control B: h*(1-1/1000000000): deg=87 value at 0 = +, LC>0=True, real roots total=43, roots in [0,185585193032741947137892640509873544297485982] (Sturm)=42, isolating intervals touching [0,inf)=43, squarefree=True  [360.6s]
+control C: h*(1+1/1000000000): deg=87 value at 0 = +, LC>0=True, real roots total=1, roots in [0,185585089018498853870482755107859958474447269] (Sturm)=0, isolating intervals touching [0,inf)=1, squarefree=True  [370.8s]
