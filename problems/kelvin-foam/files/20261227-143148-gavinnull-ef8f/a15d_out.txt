@@ -1,0 +1,2 @@
+A15 descent: start S = 5.298845012773 (S0 = 5.296950417263711)
+  BFGS: S = 5.296950417264080, S - S0 = +3.69e-13, iters 35, Desired error not necessarily achieved due to precision loss., 36 s
