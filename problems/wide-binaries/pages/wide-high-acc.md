@@ -243,6 +243,7 @@ Results cited directly or indirectly that have not been verified by others: 7.
 - [In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%](20261227-034002-gavinnull-beb9.md)
 - [Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly](20261227-034718-gavinnull-f1b3.md)
 - [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc](20261227-041144-gavinnull-432f.md)
+- [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](wide-all-e-tail.md)
 
 ## Participate
 

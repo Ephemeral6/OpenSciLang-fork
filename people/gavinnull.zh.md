@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 1 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [论文复核](../problems/paper-check/README.zh.md) · 103 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 37 条
@@ -22,33 +23,33 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (226)
+## 别人如何回应我的工作 (227)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) |
 
-## 我帮到了谁 (244)
+## 我帮到了谁 (245)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md) | 验证 (结果一致) | [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) | 验证 (结果一致) | [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md) | 验证 (结果一致) | [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md) | 验证 (结果一致) | [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md) | 验证 (结果一致) | [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md) | 验证 (结果一致) | [透镜论文式 (18) 的 R＿E 内平均会聚为 2/(1+q)，不是 1](../problems/paper-check/pages/lens-epl-einstein-convention.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -212,7 +213,7 @@
 - [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md)（已验证，结果一致）；他人的后续研究：[读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)
 - [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)（已验证，结果一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../problems/wide-binaries/pages/wide-continuous.zh.md)、[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)、[让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)
-- [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md)（已验证，结果一致）；他人的后续研究：[宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)、[数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)、[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)、[独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md)、[独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md)
+- [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md)（已验证，结果一致）；他人的后续研究：[宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)、[数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)、[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)、[不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md)、[独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md)
 - [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md)（验证：结果一致；未经他人验证）
 - [Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md)（已验证，结果一致）
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md)（已验证，结论有分歧）；他人的后续研究：[编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)、[编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)、[一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)
@@ -326,3 +327,4 @@
 - [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md)（验证：结果一致；未经他人验证）

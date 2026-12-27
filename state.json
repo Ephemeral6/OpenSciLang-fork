@@ -16992,7 +16992,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18724,7 +18724,7 @@
    "selection.png",
    "sky.csv"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  },
  {
@@ -19437,7 +19437,7 @@
    "recount.json",
    "verify.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
@@ -19462,7 +19462,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -19637,7 +19637,7 @@
    "sensitivity.png",
    "smooth.csv"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
@@ -20222,7 +20222,7 @@
    "tail.png",
    "thermal.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
@@ -20313,7 +20313,7 @@
    "recount.out",
    "recount.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  },
  {
@@ -22616,7 +22616,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -22639,7 +22639,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -22664,7 +22664,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -22882,7 +22882,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -23396,7 +23396,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -23946,7 +23946,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -24414,7 +24414,7 @@
    "variants.csv",
    "versions.json"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
@@ -30657,7 +30657,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "bounds.py",
@@ -30982,7 +30982,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "audit.py",
    "claim.json",
@@ -31333,7 +31333,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "audit.py",
    "bounds.csv",
@@ -31382,7 +31382,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "balance.cpp",
    "claim.json",
@@ -31466,7 +31466,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "axes.csv",
    "bounds.csv",
@@ -31840,7 +31840,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "board.py",
    "claim.json",
@@ -32079,7 +32079,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "claim.json",
    "filters.csv",
@@ -32157,7 +32157,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 4,
   "files": [
    "alternative_routes.csv",
    "alternatives.csv",
@@ -32280,7 +32280,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 6,
+  "unchecked": 5,
   "files": [
    "check_counts.py",
    "claim.json",
@@ -32350,7 +32350,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "audit_mix.py",
    "claim.json",
@@ -32446,5 +32446,68 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261227-130459-gavinnull-822b.md"
+ },
+ {
+  "id": "20261227-131018-gavinnull-74b3",
+  "problem": "color-categories",
+  "title": "复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点",
+  "titles": {
+   "en": "Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-131018",
+  "up": "color-speakers",
+  "uses": [],
+  "about": "color-switch-counts",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "out_more.txt",
+   "out_switch.txt",
+   "wcs_more.py",
+   "wcs_switch.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/20261227-131018-gavinnull-74b3.md"
+ },
+ {
+  "id": "wide-all-e-tail",
+  "problem": "wide-binaries",
+  "title": "不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件",
+  "titles": {
+   "en": "A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-131304",
+  "up": "wide-cutoff",
+  "uses": [
+   "wide-cutoff",
+   "20261226-124422-gavinnull-6d11",
+   "wide-high-acc"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "certificate.csv",
+   "claim.json",
+   "enclose.py",
+   "experiment.py",
+   "independent.py",
+   "limit.py",
+   "plot.py",
+   "simulation.csv",
+   "tail.png"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-all-e-tail.md"
  }
 ]

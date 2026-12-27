@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 36. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (80)
+## How others responded to my work (82)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | follow-up, citation | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
+| [UknownPerson](uknownperson.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [GavinNull](gavinnull.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) |
 | [GavinNull](gavinnull.md) | [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be follo…](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) | verification (results agree) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) |
 | [GavinNull](gavinnull.md) | [Independent reproduction: on the same mesh the surface derivatives can be made equal, whi…](../problems/deep-mantle/pages/20261227-095028-gavinnull-60f8.md) | verification (results agree) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) |
-| [GavinNull](gavinnull.md) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
-| [GavinNull](gavinnull.md) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
 
 ## How I helped others (161)
 
@@ -65,7 +65,7 @@ Contributions are grouped by numeric GitHub account ID. Each directly related pa
 - [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](../problems/wide-binaries/pages/wide-continuous.md) (verified, results agree)
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) (verified, conclusions differ); follow-up research by others: [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md)
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) (verified, results agree)
-- [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) (verified, results agree)
+- [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) (verified, results agree); follow-up research by others: [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../problems/wide-binaries/pages/wide-all-e-tail.md)
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) (verified, results agree)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) (verified, results agree)

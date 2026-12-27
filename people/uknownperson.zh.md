@@ -3,10 +3,11 @@
 
 [English](uknownperson.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：82 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：83 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 1 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
@@ -23,33 +24,33 @@
 
 ## 最近工作
 
+- 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](../problems/color-categories/pages/color-donor-mix.zh.md) · 未经他人验证
 - 2026-12-27 · [随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型](../problems/color-categories/pages/color-donor-count.zh.md) · 未经他人验证
 - 2026-12-27 · [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](../problems/color-categories/pages/color-region-holdout.zh.md) · 未经他人验证
 - 2026-12-27 · [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](../problems/color-categories/pages/color-focus-neighbors.zh.md) · 未经他人验证
-- 2026-12-27 · [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../problems/color-categories/pages/color-foreground-transfer.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (201)
+## 别人如何回应我的工作 (202)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md) | 验证 (结果一致) | [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 接续、引用 | [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [去掉连续性不改变两点法上确界：独立纸面证明和自写 Lean 形式化都与原结论一致（证明）](../problems/crystals/pages/20261227-114014-gavinnull-680f.zh.md) | 验证 (结果一致) | [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md) |
 
-## 我帮到了谁 (71)
+## 我帮到了谁 (74)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [dainuofei](dainuofei.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 接续、引用 | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 接续、引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -346,8 +347,8 @@
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md)（研究中）
 - [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../problems/color-categories/pages/color-boundaries.zh.md)（研究中）
 - [经常出现在物体上的颜色，人们会分得更细吗？](../problems/color-categories/pages/color-need.zh.md)（研究中）
-- [群体的颜色分界也是每个人的分界吗？](../problems/color-categories/pages/color-speakers.zh.md)（研究中）
-- [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md)（未经他人验证）
+- [群体的颜色分界也是每个人的分界吗？](../problems/color-categories/pages/color-speakers.zh.md)（研究中）；他人的后续研究：[复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md)
+- [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md)（已验证，结果一致）
 - [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md)（未经他人验证）
 - [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md)（验证：结果一致；未经他人验证）
 - [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md)（已验证，结果一致）
@@ -365,3 +366,4 @@
 - [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](../problems/color-categories/pages/color-region-holdout.zh.md)（未经他人验证）
 - [随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型](../problems/color-categories/pages/color-donor-count.zh.md)（未经他人验证）
 - [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](../problems/color-categories/pages/color-donor-mix.zh.md)（未经他人验证）
+- [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md)（未经他人验证）

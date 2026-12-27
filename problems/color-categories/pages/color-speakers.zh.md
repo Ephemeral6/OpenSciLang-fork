@@ -27,8 +27,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](color-switch-counts.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
+| [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](color-switch-counts.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
 | [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](color-focus-neighbors.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 12:10 |
+| [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](20261227-131018-gavinnull-74b3.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:10 |
 
 ## 被引用
 

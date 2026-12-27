@@ -15,8 +15,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: the depth term is 0.72–0.91 times the equal-distance term and radial velocities do not remove it; the "about 40%" share depends on the orbit distri…](../../../problems/wide-binaries/pages/20261227-093931-gavinnull-add9.md) · Verification: results agree; not verified by others
 - [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wid…](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
 - [Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly](../../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) · Verification: results agree; not verified by others
-- [In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%](../../../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.md) · not verified by others

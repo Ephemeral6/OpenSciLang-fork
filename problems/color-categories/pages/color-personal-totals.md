@@ -98,7 +98,7 @@ Preserving every person's and every chip's counts for each term, a construction 
 - [Do group color boundaries match individual ones?](color-speakers.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Follow-up research
 
@@ -216,7 +216,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/pages/color-four-chip-cycle.md
   Method: Two people name four chips. In clockwise order, the pairs of names at the four chips are `AB AC AD BD`. Each edge shares exactly one term, so its minimum is one change. To get just one change on every edge, the A on all of the first three chips must belong to one person. That person cannot match either neighbor at the fourth chip. To provide one match on each of those edges, the other person would have to name the fourth chip both B and D. The true minimum is **5 changes**, attained by the two …
   Evidence: ### Exact formula for four chips The four columns have $m$ responses each on a common vocabulary. For term $x$, read its counts clockwise from vertex $i$ as $(a,b,c,d)$ and put $f_x=\min(a,b,c,d)$ and $n=m-\sum_x f_x$. Vertex indices are modulo 4. Each edge minimum is half the sum of absolute differences in its two count vectors, the previous study's total variation times $m$. Define $$ z_i=\sum_x\big[\min(a,b,d)+\min(b+d,c+f_x)\big],\qquad z=\min_i z_i. $$ **The minimum total number of changes…
-- Parent record: Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them (by UknownPerson; not verified by others)
+- Parent record: Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them (by UknownPerson; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/pages/color-switch-counts.md
   Method: 世界颜色调查里，25 位 Cavineña 语使用者给色片 E4 和 E5 起名。两张的记录都是 PU 18 次、JA 6 次、SA 1 次。把每个人的两次回答对起来，5 人从 PU 换成 JA，4 人反过来，另有 1 人从 JA 换成 SA、1 人从 SA 换成 PU。**汇总时，方向相反的变化抵消了。** 我沿用 `color-categories` 的词频总变差 $D$，先回答 `color-speakers` 的问题。若只知道两张的词频，哪些换词人数有可能？再用留出的语言检验一个估计实际换词率的方法。 先检查题面的一蓝一绿两个例子。两人都保持原词，换词率为 0。互换叫法，换词率为 1。两种的 $D$ 都是 0，恰好一人换词则无法保持两张词频相同。随后推导一般配对方法，用小样本穷举找反例，再查真实答卷。 数据来自 Richard Cook、Paul Kay 和 Terry Regier 的[世界颜色调查档案] `WCS-Data-20110316.zip`。档案公开供研究，未确认统一再分发许可，只报告汇总。用 `chip.txt` 定位 B 至 I 行，每行取 40 对相邻色相…
   Evidence: ### 词频给出的范围 同样的 $m$ 人每人每张答一次时，可能的换词率下界就是总变差，上界由两张合计最常用的词决定。两端均能配出来。 $$ D=\tfrac12\sum_i |p_i-q_i|\le R\le U=\min(1,2-\max_i(p_i+q_i)). $$ 但端点之间有些整数人数不可能。只有两种代码时，可行人数从最小值开始每次加 2。有至少三种代码且两边频数逐项相同时，只缺 1。其他完整配对情形没有缺口。上述 30,370 对中有 1,663 对出现缺口。 若只有各自全部回答的计数 $a_i,b_i$，各有 $A,B$ 人，已知共同答题者有 $m$ 人但不知道配对，则这 $m$ 人的换词人数 $r$ 满足 $$ \max(0,m-\sum_i\min(a_i,b_i))\le r\le\min(m,A+B-\max_i(a_i+b_i)). $$ 只要 $m>0$ 且至少有一人只答了一张，这两个端点间的整数全部可达。$m=0$ 时个人换词率未定义。若忽略人员差别，6,198 个有效答题者集合不同的组合中，有 498 个直接用两组全部回答算出的总变差超过了共同答题者的…

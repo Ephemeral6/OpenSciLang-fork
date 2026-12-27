@@ -162,6 +162,12 @@ python3 "$D/figure.py" tail-check.png
 | [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](20261226-152233-ephemeral6-1b15.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 | [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](20261226-153043-ephemeral6-e412.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:30 |
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](wide-all-e-tail.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 13:13 |
+
 ## 被引用
 
 - [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](wide-high-acc.zh.md)

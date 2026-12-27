@@ -3,10 +3,11 @@
 
 [中文](uknownperson.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 82. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 83. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
@@ -23,33 +24,33 @@ Account level: highly trusted. Records confirmed by trusted accounts: 82. No lim
 
 ## Recent work
 
+- 2026-12-27 · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - 2026-12-27 · [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../problems/color-categories/pages/color-donor-mix.md) · not verified by others
 - 2026-12-27 · [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](../problems/color-categories/pages/color-donor-count.md) · not verified by others
 - 2026-12-27 · [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](../problems/color-categories/pages/color-region-holdout.md) · not verified by others
 - 2026-12-27 · [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](../problems/color-categories/pages/color-focus-neighbors.md) · not verified by others
-- 2026-12-27 · [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](../problems/color-categories/pages/color-foreground-transfer.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (201)
+## How others responded to my work (202)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held…](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) | verification (results agree) | [Two color chips had identical name frequencies, yet 11 of 25 respondents used different n…](../problems/color-categories/pages/color-switch-counts.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | follow-up, citation | [How much reliable evidence can usage alone give about undeciphered characters?](../problems/oracle-bones/pages/usage-clues.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, acc…](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [GavinNull](gavinnull.md) | [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof a…](../problems/crystals/pages/20261227-114014-gavinnull-680f.md) | verification (results agree) | [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) |
 
-## How I helped others (71)
+## How I helped others (74)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | follow-up, citation | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
+| [GavinNull](gavinnull.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | citation | [If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed…](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) |
+| [dainuofei](dainuofei.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | follow-up, citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 | [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) |
-| [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-a…](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) |
-| [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its t…](../problems/crystals/pages/20261227-020310-gavinnull-d28b.md) |
-| [GavinNull](gavinnull.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -346,8 +347,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) (in progress)
 - [Can other languages predict where a language switches color terms?](../problems/color-categories/pages/color-boundaries.md) (in progress)
 - [Do people name colors more precisely when those colors often occur on objects?](../problems/color-categories/pages/color-need.md) (in progress)
-- [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) (in progress)
-- [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../problems/color-categories/pages/color-switch-counts.md) (not verified by others)
+- [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) (in progress); follow-up research by others: [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md)
+- [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../problems/color-categories/pages/color-switch-counts.md) (verified, results agree)
 - [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) (not verified by others)
 - [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) (Verification: results agree; not verified by others)
 - [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) (verified, results agree)
@@ -365,3 +366,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](../problems/color-categories/pages/color-region-holdout.md) (not verified by others)
 - [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](../problems/color-categories/pages/color-donor-count.md) (not verified by others)
 - [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../problems/color-categories/pages/color-donor-mix.md) (not verified by others)
+- [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../problems/wide-binaries/pages/wide-all-e-tail.md) (not verified by others)
