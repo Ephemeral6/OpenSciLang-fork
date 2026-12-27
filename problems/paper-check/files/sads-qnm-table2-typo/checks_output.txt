@@ -1,0 +1,22 @@
+== Positive controls ==
+r+=1000: computed ['1500.0047897']
+        reference [1500.004789]  max|diff|=6.77e-07
+r+=50: computed ['75.0959881', '149.6543652', '226.9561884', '291.7433132']
+        reference [75.0959881, 149.6543652, 226.9561884, 291.7433132]  max|diff|=4.79e-08
+r+=100: computed ['150.0479208', '299.8262910', '450.9457452', '595.3691373']
+        reference [150.0479, 299.8263, 450.9458, 595.3691]  max|diff|=5.48e-05
+number of purely imaginary roots found below 620 at r+=100: 4
+== Convergence (series order N, matching point delta) for r+=100 first mode ==
+N=40 delta=0.05: 150.047920848
+N=60 delta=0.05: 150.047920848
+N=40 delta=0.02: 150.047920848
+N=80 delta=0.1: 150.047920848
+== Analytic column, Eq.(24): omega = -i*kappa*(n -/+ 1) ==
+r+=50: kappa=75.010000; multiples 1..4: [75.01, 150.02, 225.03, 300.04]
+r+=100: kappa=150.005000; multiples 1..4: [150.005, 300.01, 450.015, 600.02]
+r+=100 relative gap of kappa to true first mode: 2.86e-04 (vs printed -150.00479: -1.40e-06)
+== Negative controls ==
+a) residual |g| at true mode 1.40e+30; at printed 150.00479: 5.86e+42; at +/-0.5 reference scale 6.88e+43
+b) outgoing horizon condition (s=-1) roots below 620: []
+c) r+=100.03 (perturbed parameter) first mode: 150.0929065 (shift 0.0450)
+d) criterion: |Om-150.0479|<1e-3: True ; |Om-150.00479|>1e-2: True

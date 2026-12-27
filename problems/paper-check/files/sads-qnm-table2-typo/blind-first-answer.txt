@@ -1,0 +1,58 @@
+（存档说明：以下为盲读子 agent 首答原文，仅把文中本机路径替换为“[已删除本机路径]”，其余未改动。）
+
+## Report: Musiri, "Analytical perturbation of Schwarzschild AdS black hole quasinormal modes", J. Phys.: Conf. Ser. 2934 (2025) 012035
+
+**The claim I tested is wrong as printed.** In Table 2, the "numerical" n=0 frequency attributed to ref. [1] is miscopied. The source gives **-150.0479i**, not -150.00479i. The paper's analytic value (-150.005i) therefore matches the true number to about 3×10⁻⁴ relative (off by 0.043), not about 10⁻⁶ as the table makes it look. Its formula is still a good leading-order approximation for large black holes, but the five-figure agreement shown is an artifact of the copying error.
+
+**Edition read.** The published IOP PDF, open access (CC-BY), from https://iopscience.iop.org/article/10.1088/1742-6596/2934/1/012035/pdf. The PDF has 8 pages: a cover page, then journal pp. 1–7. I read it without looking at any community records.
+
+**The claim.** On p.4, Table 2 covers the electromagnetic case (s=1, ν=0) with r+=100, R=1, ℓ=1. For n=0 it lists analytic -150.005i against numerical -150.00479i, citing [1] (Cardoso, Konoplya & Lemos, PRD 68, 044024, 2003). The paper's conclusion (p.5) says the analytic and numerical frequencies agree.
+
+**1. How the analytic column is produced.** The printed Eq. (24) is garbled in the text layer. Reading it together with Eqs. (3), (6), (19)–(20) and the table values, it amounts to:
+- ω = -i·κ·[n + 1 - λ₀ ± √((1+λ₀)² - k₂)], with κ = (r+ - r₂)(r+ - r₃)/(2r+R²) = f′(r+)/2 = (1/r+ + 3r+/R²)/2, the surface gravity.
+- For the EM case, λ₀=1 and k₂ = 1 - s² + 3λ₀ = 3, so the bracket is n ± 1.
+- For r+=100 this gives κ = 150.005. The Table 2 entries 0, -150.005, -300.01, -450.015, -600.02 follow exactly as κ times an integer.
+- For r+=50 it gives κ = 75.01, which reproduces Table 1 (0, -75.01, -150.02, -225.03, -300.04).
+
+The rounding is consistent; the analytic column is internally correct.
+
+**2. Tracing the cited number.** I read the arXiv version of ref. [1] (gr-qc/0305037v2, 23 Jul 2003), Table 5 on p.10: "QNMs corresponding to l = 1 electromagnetic perturbations of a large Schwarzschild-AdS BH (r+ = 100)". It lists:
+
+| n | Re | Im |
+|---|---|---|
+| 0 | 0 | -150.0479 |
+| 1 | 0 | -299.8263 |
+| 2 | 0 | -450.9458 |
+| 3 | 0 | -595.3691 |
+
+Musiri copied the other three values correctly; only n=0 has an extra "0". Caveat: I checked the arXiv version, not the PRD print.
+
+**3. My own recomputation.** I wrote a Horowitz–Hubeny series in x=1/r using ingoing Eddington–Finkelstein coordinates: (Fψ_x)_x + 2iωψ_x - ℓ(ℓ+1)ψ = 0, with F = 1 + x² - r_s x³. I imposed regularity at the horizon and ψ(x=0)=0 (the Dirichlet condition of the paper's Eq. 5), and found roots with mpmath at 80 digits. Truncating the series at 600, 900 or 1400 terms gives the same results.
+- **r+=100:** -150.0479208i, -299.8262910i, -450.9457452i, -595.3691373i. This confirms the source's -150.0479 and refutes -150.00479.
+- **Control, r+=50:** -75.0959881i and -149.6543652i. These match the Table 1 values attributed to Daghigh et al. 2023 [5].
+- **Control, r+=1000:** -1500.004790i, matching the r+=1000 entry (-1500.004789) in Table 4 of [1].
+
+**4. Checking whether -150.0479 could be the typo instead.**
+- The gap between the true mode and κ scales cleanly as about 4.29/r+: δ·r+ = 4.2897 at r+=1000, 4.2921 at r+=100, about 4.30 at r+=50.
+- A value of 150.00479 would break that scaling.
+- It looks like "150.0479" with a zero inserted; the r+=1000 digits "1500.004789" may have played a part, but I can't establish that.
+
+**Other observations from the same tables (not separately pursued):**
+- **Pairing:** the formula gives each multiple of κ twice (for example, n=0 "+" and n=2 "−" both give -150.005i) and also a trivial ω=0 root. The numerics have one mode per level.
+- **Growing gap:** the deviation grows with overtone, reaching 0.8% for the fourth mode (595.37 vs 600.02).
+- **Mode count:** [1] finds only four purely imaginary modes at r+=100 (eight at r+=1000). The formula predicts infinitely many.
+- **Table 1 layout:** it has no n=0 row (-75.01i is missing), and its numerical column is offset against the analytic rows.
+
+**Limitations.**
+- I reconstructed Eq. (24) from a garbled text layer. The reconstruction reproduces every analytic table entry, but I did not view the typeset equation image.
+- I did not re-derive the paper's perturbation method or check the Appendix recurrences (Eqs. 25–32).
+- I did not read the PRD print of [1] or the paper of ref. [5] directly.
+- My solver uses the same Dirichlet condition as [1] and the paper. Robin-type electromagnetic boundary conditions would give different modes.
+
+**Files** (all in the scratchpad):
+- Paper text: [已删除本机路径]
+- Ref. [1] text: [已删除本机路径]
+- Solver: [已删除本机路径]
+- r+=1000 rerun and δ·r+ check: [已删除本机路径]
+
+I made no repository changes, Issue comments or contribution files.
