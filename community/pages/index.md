@@ -110,8 +110,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-27 · [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](../../problems/color-categories/pages/color-focus-neighbors.md) · not verified by others
+- 2026-12-27 · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others
 - 2026-12-27 · [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster…](../../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](../../problems/color-categories/pages/color-foreground-transfer.md) · not verified by others
 - 2026-12-27 · [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](../../problems/kelvin-foam/pages/kelvin-bv-lattice.md) · not verified by others
-- 2026-12-27 · [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day…](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) · Verification: results agree; not verified by others

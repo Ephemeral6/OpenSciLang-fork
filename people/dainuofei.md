@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 36. No lim
 
 ## Topics
 
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 10 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 11 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
@@ -19,11 +19,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 36. No lim
 
 ## Recent work
 
+- 2026-12-27 · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others
 - 2026-12-27 · [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) · not verified by others
 - 2026-12-26 · [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../problems/wide-binaries/pages/wide-rv-epochs.md) · verified, results agree
 - 2026-12-26 · [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../problems/kelvin-foam/pages/kelvin-m-triplet.md) · verified, results agree
 - 2026-12-26 · [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · Verification: problem solved; verified, results agree
-- 2026-12-26 · [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · Verification: problem solved; verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [GavinNull](gavinnull.md) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
 
-## How I helped others (149)
+## How I helped others (152)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) | citation | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
+| [Ephemeral6](ephemeral6.md) | [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
+| [GavinNull](gavinnull.md) | [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) | citation | [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5…](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) |
 | [UknownPerson](uknownperson.md) | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with varia…](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) | citation | [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) |
 | [GavinNull](gavinnull.md) | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with varia…](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) | citation | [Independent exact check of the finite ingredients of the moving-lattice result for the cu…](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) |
-| [GavinNull](gavinnull.md) | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with varia…](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) | citation | [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet inpu…](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) |
-| [Ephemeral6](ephemeral6.md) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) | citation | [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the obs…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
-| [UknownPerson](uknownperson.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -92,3 +92,4 @@ Contributions are grouped by numeric GitHub account ID. Each directly related pa
 - [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../problems/kelvin-foam/pages/kelvin-m-triplet.md) (verified, results agree)
 - [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../problems/wide-binaries/pages/wide-rv-epochs.md) (verified, results agree)
 - [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) (not verified by others)
+- [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) (not verified by others)
