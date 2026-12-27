@@ -1,0 +1,24 @@
+Q1 Q(t) = 2*t + 4/3 ; dQ = 1/4 ; k*(q(0)-q(1)) = 1/4
+alpha = 1/2 u = [Fraction(24, 1), Fraction(30, 1), Fraction(48, 1)] v(dirichlet) = [Fraction(30, 1), Fraction(36, 1), Fraction(54, 1)] s(mirror) = [Fraction(29, 1), Fraction(33, 1), Fraction(37, 1)]
+Q4 trapezoid heat u,v,s = [Fraction(11, 8), Fraction(13, 8), Fraction(11, 8)] ; times 96: [Fraction(132, 1), Fraction(156, 1), Fraction(132, 1)]
+Q5 equal-weight mean u,s = [Fraction(17, 12), Fraction(11, 8)] difference -1/24
+G1 mirror ghost: trapezoid sum conserved in 40/40 random cases: True; equal-weight sum changed in 40/40
+G2 interior-sum flux identity holds in 40/40 random Dirichlet cases: True
+control Example 1 (h=0.1,k=0.01,T=0.5): w(0.5,0.5) CN=0.00745954 exact=0.00719188 max err=2.677e-04; h=0.05,k=0.0025: 7.148e-05, ratio 3.74
+side: this CN at x=0.2, 0.4: 0.004385 0.007094; exact 0.004227 0.006840; paper Table 2 CNM 0.004517 0.007309
+N1 alpha=k/h: [Fraction(30, 1), Fraction(168, 5), Fraction(54, 1)]
+N2 ghost w_-1=w_0: [Fraction(948, 35), Fraction(234, 7), Fraction(1452, 35)] trapezoid*96/24: 948/7 vs 132
+N3 f2=2+t: heat increase 5/24
+
+PASS Q1 PDE+IC+BC
+PASS Q1 heat balance
+PASS Q2 dirichlet = exact
+PASS Q3 mirror
+PASS Q4 trapezoid
+PASS Q5 equal-weight false loss
+PASS G1 mirror conserves trapezoid
+PASS G2 interior flux identity
+PASS control Example 1 O(h^2)
+PASS N1 wrong alpha detected
+PASS N2 copy ghost breaks conservation
+PASS N3 wrong f2 detected
