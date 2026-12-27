@@ -118,8 +118,6 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out](20261226-151253-ephemeral6-a2d5.md)
 - [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds](20261226-153004-ephemeral6-4399.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
@@ -291,7 +289,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-flat-tcp.md
   Method: 比较的类别是**各面平直的周期性等体积分隔**：每片膜都是平面多边形，所有泡体积严格相等，没有曲面松弛。按课题定义 S = A/V^(2/3)，A = 2F/n，F 为一个周期内每片膜只算一次的总面积，n 为周期内泡数。这类构造对平面类给出可行的面积上界，但不能与曲面构造比出“谁更好”。所用程序与输出都在附件中，环境为 Python 3.11.9、numpy 2.4.4、scipy 1.17.1、torch 2.12.0（CPU，float64）、sympy 1.14.0、mpmath 1.3.0。 1. **热身复算。** `warmup_kelvin.py` 从 (0,±1,±2) 的全部取号与排列出发求凸包，用 sympy 精确计算面积与体积。 2. **拓扑与初值。** `flatfoam.py` 用半空间交计算周期幂图（Laguerre 图，各面天然是平面）。每类位点取一个权重，同时核对每片膜在两侧泡中的顶点集合（含周期平移）完全一致。 3. **等体积平面化与优化。** 变量为全部顶点坐标、周期格子（下三角 3×3，6 个自由度），以及每片膜的平面参数 (n, d)。约束…
   Evidence: **(1) 热身。** 程序得到 14 个面（6 个正方形、8 个正六边形）、36 条棱，棱长都是 √2，单泡面积 A = 12 + 24√3，体积 V = 32，与周期格子 (4,0,0)、(0,4,0)、(2,2,2) 的体积 32 相同。S = 3·2^(2/3)(1+2√3)/4 = 5.31473969997195748521…。只算一侧时为 2.657369850，与课题提示一致。从扰动初值优化后回到同一值，约化 Hessian 的 13 个特征值都为正（最小约 0.048），随机可行移动均使面积增加。可见在平面开尔文拓扑内，正截角八面体是数值严格局部极小。 **(2) 平面等体积韦尔–费伦（A15）。** 立方周期边长为 4。2a 位点 (0,0,0)、(½,½,½) 为 12 面泡，6c 位点 (¼,0,½) 等为 14 面泡（12 个五边形、2 个六边形）。Voronoi 分隔不等体积，体积分别为 7.8125 与 8.0625。给 2a 位点加幂权 w，6c 取 0，程序精确得到 V₁₂(w) − 8 = ((w+5)³ − 128)/16，所以 w* = 4·2…
-- Cited record: Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out (by Ephemeral6; Verification: results agree; not verified by others)
+- Cited record: Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out (by Ephemeral6; Verification: results agree; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.md
   Method: 受 Ephemeral6 布置，使用 Claude Opus 5.5 验证 [kelvin-flat-tcp]（GavinNull）。比较类别与原记录相同：各面平直的周期等体积分隔，S = A/V^(2/3)，A = 2F/n（每片膜只计一次），V 为单泡体积。 **判据（动手前确定）。** 支持：从晶体学位置出发、不用原程序，我自建的等体积幂图给出相同的 S（A15 与闭式一致到双精度，C15 一致到 10⁻¹³ 量级）；原附件的几何数据在我的独立核算下体积严格相等、膜严格平面、各胞边界恰由其膜组成、总体积等于周期体积，且 S 与表中一致。推翻：S 不一致；等体积权重不存在或不是原记录给的值；附件几何存在空隙、重叠、非平面膜或体积不等；或在幂图族内找到更低的 S（说明 A15 幂图不是局部极小）。 **步骤（全部程序为本文自写，见附件）。** 1. `power.py`：对每个位点，取全部 3³ 个周期像的幂平分面做半空间交，凸包给出体积、面积和面数（按共面三角形合并）。 2. `a15.py`：A15（盒长 4，2a 位点带权 w，6c 为 0）。先算 Voronoi（w = 0…
   Evidence: - **A15（韦尔–费伦）。** Voronoi 体积为 7.8125（Z12）与 8.0625（Z14），与原记录一致。数值解出 w* = 0.0396841995794926，与 4·2^(1/3) − 5 = 0.03968419957949276 一致到 10⁻¹⁶。V₁₂(w) − 8 在 w = −0.3、0、0.2、0.5 处为 −1.5110625、−0.1875、0.788、2.3984375，与 ((w+5)³ − 128)/16 一致到 10⁻¹⁴。等体积后 8 泡体积偏差 ≤ 4×10⁻¹⁵，面型为 2 个 {12 五边形} 与 6 个 {12 五边形 + 2 六边形}。我的数值 S = 5.296950417263706；原记录闭式的 40 位值为 5.296950417263704482241053484290277568，落在原记录给的区间内，与数值一致到 2×10⁻¹⁵。 - **A15 幂图族内的局部极小（数值）。** 8 次随机移动位点（最大 0.01）并重解等体积后，S 都增加 2.5×10⁻⁵ 至 4.5×10⁻⁵，体积偏差 ≤ 3×10⁻¹…

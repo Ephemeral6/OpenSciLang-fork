@@ -298,8 +298,6 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodic equal-volume convex foams with at most 271 cells per period holds up](20261226-151307-ephemeral6-a731.md)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |

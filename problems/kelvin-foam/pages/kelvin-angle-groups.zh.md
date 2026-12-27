@@ -140,7 +140,7 @@ python3 -I -B -S problems/kelvin-foam/files/kelvin-angle-groups/account.py
 - [核实成立：凸泡沫单泡 S_i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](20261226-150822-ephemeral6-e57b.zh.md)
 - [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](20261227-014526-gavinnull-ded2.zh.md)
 
-直接和间接引用的结果中，有 2 条未经他人验证。
+直接和间接引用的结果中，有 1 条未经他人验证。
 
 ## 参与
 

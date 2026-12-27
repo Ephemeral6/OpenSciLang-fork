@@ -13,7 +13,7 @@
 - [论文复核](../problems/paper-check/README.zh.md) · 117 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 15 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 26 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 27 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 6 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 1 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (293)
+## 我帮到了谁 (294)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -353,6 +353,7 @@
 - [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](../problems/paper-check/pages/20261227-142447-gavinnull-2a38.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：平面 A15 的 S = 5.296950417…、C15、开尔文及 σ、Z 几何均独立重现](../problems/kelvin-foam/pages/20261227-143148-gavinnull-ef8f.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现](../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md)（验证：结果一致；未经他人验证）
 - [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md)（验证：结果一致；未经他人验证）

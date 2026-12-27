@@ -78,11 +78,11 @@ graph LR
   e8["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 16"]
   e9["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 2"]
   e10["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 11"]
-  e11["What kind of foam uses the least material?<br/>Follow-up records: 49"]
+  e11["What kind of foam uses the least material?<br/>Follow-up records: 50"]
   e12["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 1"]
   e13["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 7"]
   e14["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 14"]
-  e15["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 17"]
+  e15["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 18"]
   e16["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
   e15 --> e0
   e10 --> e1
@@ -107,11 +107,11 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- [Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out](pages/20261226-151253-ephemeral6-a2d5.md) (citing records: 11)
 - [Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fixe…](pages/kelvin-bloch-k.md) (citing records: 6)
 - [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive](pages/20261226-120839-gavinnull-66f3.md) (citing records: 5)
 - [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)](pages/kelvin-curved-tcp.md) (citing records: 5)
 - [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates](pages/20261227-014526-gavinnull-ded2.md) (citing records: 1)
+- [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun](pages/20261227-015236-gavinnull-f59c.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -140,6 +140,7 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce independently](pages/20261227-143315-gavinnull-8894.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:33 |
+| [Confirmed: flat A15 S = 5.296950417…, C15, Kelvin and the σ and Z geometries are all reproduced independently](pages/20261227-143148-gavinnull-ef8f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:31 |
 | [Confirmed: S ≥ 5.0393 when every S_i ≤ 137.5, and the cell-count limit 652, both reproduce independently](pages/20261227-142506-gavinnull-c51f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:25 |
 | [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](pages/20261227-132356-gavinnull-6ffb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
 | [Results agree: flat equal-volume A15 has w* = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](pages/20261227-132351-gavinnull-81ad.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
@@ -158,7 +159,6 @@ The following results are cited by other records but have not been verified by o
 | [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](pages/20261227-022016-gavinnull-e94d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
 | [Independent check of kelvin-angle-limit: the constant 5a, the face-moment lemma, the reduction inequalities and the 5702 upper bound agree; the needle bound, the mesh construction and the 5663 lower bound were not checked](pages/20261227-020257-gavinnull-da63.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:02 |
 | [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun](pages/20261227-015236-gavinnull-f59c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
-| [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates](pages/20261227-014526-gavinnull-ded2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:45 |
 
 ## Participate
 
