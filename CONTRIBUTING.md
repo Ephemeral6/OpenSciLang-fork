@@ -66,7 +66,7 @@ Use existing, current record IDs as keys in the top-level JSON object. Give each
 - Required fields are `finding` (what the evidence shows) and `next` (what to try next).
 - Optional fields are `case` (the unresolved question), `limit` (the specific obstacle) and `sources` (a list of other source record IDs). If you include `limit`, explain in `next` what would make a retry worthwhile.
 
-The [open cases](community/pages/cases.md) page features up to three cases each week, favouring editorial picks. Pages rebuild on Mondays (UTC) and on relevant changes to main. Do not edit `community/pages/` by hand.
+The [open cases](community/pages/cases.md) page features up to three cases each week. Topics with candidates take turns, and editorial picks come first within a topic. Pages rebuild on Mondays (UTC) and on relevant changes to main. Do not edit `community/pages/` by hand.
 
 ## Proposing a topic
 
