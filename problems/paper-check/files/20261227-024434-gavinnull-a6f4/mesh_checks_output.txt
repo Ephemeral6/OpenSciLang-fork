@@ -1,0 +1,41 @@
+1) one-cell-thick nx*ny hexahedral grid: E = nx*ny, N = 2(nx+1)(ny+1)
+  Pipe (Short): nx+ny=1650, disc=2458624=1568^2 -> nx=1609, ny=41; check E=65969, N=135240 True; L/nx=4.0398 mm
+  Tesla Valve: nx+ny=3236, disc=9905124 not a perfect square (sqrt=3147.241)
+  Pipe (Long): nx+ny=6590, disc=42354064=6508^2 -> nx=6549, ny=41; check E=268509, N=550200 True; L/nx=4.0464 mm
+  Tesla Valve with Pipes: nx+ny=8320, disc=67826492 not a perfect square (sqrt=8235.684)
+2) rows across 100 mm: first 0.4 mm, growth 1.2, core cells 4 mm
+  uniform 4 mm: 25 rows
+   3 layers/side: layer stack 1.46 mm, core 97.09 mm -> 30 rows
+   4 layers/side: layer stack 2.15 mm, core 95.71 mm -> 32 rows
+   5 layers/side: layer stack 2.98 mm, core 94.05 mm -> 34 rows
+   6 layers/side: layer stack 3.97 mm, core 92.06 mm -> 35 rows
+   7 layers/side: layer stack 5.17 mm, core 89.67 mm -> 36 rows
+   8 layers/side: layer stack 6.60 mm, core 86.80 mm -> 38 rows
+   9 layers/side: layer stack 8.32 mm, core 83.36 mm -> 39 rows
+  10 layers/side: layer stack 10.38 mm, core 79.23 mm -> 40 rows
+  11 layers/side: layer stack 12.86 mm, core 74.28 mm -> 41 rows
+  12 layers/side: layer stack 15.83 mm, core 68.34 mm -> 41 rows
+  13 layers/side: layer stack 19.40 mm, core 61.20 mm -> 41 rows
+  14 layers/side: layer stack 23.68 mm, core 52.64 mm -> 41 rows
+  15 layers/side: layer stack 28.81 mm, core 42.37 mm -> 41 rows
+  16 layers/side: layer stack 34.98 mm, core 30.05 mm -> 40 rows
+  17 layers/side: layer stack 42.37 mm, core 15.26 mm -> 38 rows
+3) span thickness and areas
+  Pipe (Short): V/(L h) = 4.000 mm; area 2(Lh+Lw+hw) = 1.3528 m^2 (Table 1.35)
+  Pipe (Long): V/(L h) = 4.000 mm; area 2(Lh+Lw+hw) = 5.5128 m^2 (Table 5.51)
+  literal 0.004 mm: short-pipe volume 2.60e-06 m^3; cells ~ 4.1e+10
+  TV + added long-pipe area: 2.98 + (5.51 - 1.35) = 7.14 m^2 (Table 7.15); volume 0.0058 + 0.0080 = 0.0138 (Table 0.0138)
+4) y+ at U = 1 m/s, first cell 0.4 mm (cell-centre 0.2 mm and wall-adjacent 0.4 mm)
+  nu=8.90e-07: Colebrook f=0.0186, y+=10.8-21.7; Schlichting cf=0.00571, y+=12.0-24.0
+  nu=1.00e-06: Colebrook f=0.0188, y+=9.7-19.4; Schlichting cf=0.00585, y+=10.8-21.6
+  literal 0.0004 mm: y+ ~ 0.019
+5) Joukowsky dp = dv*sqrt(B*rho0), period 4L/a
+  B=2.0 GPa rho0=997: a=1416.3 m/s, dp(0.2)=2.8242 bar, dp(0.8)=11.297 bar, 4L/a: 6.5 m 0.0184 s, 26.5 m 0.0748 s
+  B=2.0 GPa rho0=1000: a=1414.2 m/s, dp(0.2)=2.8284 bar, dp(0.8)=11.314 bar, 4L/a: 6.5 m 0.0184 s, 26.5 m 0.0750 s
+  B=2.1 GPa rho0=997: a=1451.3 m/s, dp(0.2)=2.8939 bar, dp(0.8)=11.576 bar, 4L/a: 6.5 m 0.0179 s, 26.5 m 0.0730 s
+  B=2.1 GPa rho0=1000: a=1449.1 m/s, dp(0.2)=2.8983 bar, dp(0.8)=11.593 bar, 4L/a: 6.5 m 0.0179 s, 26.5 m 0.0731 s
+  B=2.2 GPa rho0=997: a=1485.5 m/s, dp(0.2)=2.9620 bar, dp(0.8)=11.848 bar, 4L/a: 6.5 m 0.0175 s, 26.5 m 0.0714 s
+  B=2.2 GPa rho0=1000: a=1483.2 m/s, dp(0.2)=2.9665 bar, dp(0.8)=11.866 bar, 4L/a: 6.5 m 0.0175 s, 26.5 m 0.0715 s
+  ideal first trough after inlet reflection: 5 - dp = 2.102-2.106 bar
+  a needed for 4*6.5/a = 0.060 s: 433 m/s -> dp(0.2) = 0.864 bar
+  length for 4L/a = 0.059 s at a=1451: 21.4 m
