@@ -1,0 +1,14 @@
+image 1770x710
+horizontal grid rows (px): [36.5, 143.5, 254.0, 361.5, 469.0, 579.0]
+vertical grid cols (px): [211.54, 474.01, 736.5, 998.98, 1261.5, 1523.5]
+calibration: 0.01844 bar/px, 0.00381 s/px; max residual 0.0192 bar, 0.00084 s
+steady state (3.0-4.9 s, blue centre median): 4.986 bar
+line thickness 5 px -> half width 0.046 bar
+Pipe max outer edge 7.955 bar at t=0.0053 s -> centre 7.909 bar
+Pipe min outer edge 1.962 bar at t=0.0472 s -> centre 2.008 bar
+rise  (centre) 2.922 bar; rise (edge, no width correction) 2.968 bar
+drop  (centre) 2.978 bar
+Pipe: 12 peaks; first times [0.0072, 0.0662, 0.1367, 0.1844, 0.2434, 0.3044]
+Pipe: median peak spacing 0.0591 s (n=11)
+TV: 17 peaks; first times [0.0072, 0.091, 0.1615, 0.232, 0.3044, 0.3787]
+TV: median peak spacing 0.0705 s (n=16)
