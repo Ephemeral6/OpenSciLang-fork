@@ -25979,5 +25979,59 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-022210-ephemeral6-7288.md"
+ },
+ {
+  "id": "sads-qnm-table2-typo",
+  "problem": "paper-check",
+  "title": "AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-022244",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "blind-first-answer.txt",
+   "checks.py",
+   "checks_output.txt",
+   "criteria.md",
+   "shoot.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/sads-qnm-table2-typo.md"
+ },
+ {
+  "id": "tesla-valve-joukowsky-mesh",
+  "problem": "paper-check",
+  "title": "特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-022633",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "blind-first-answer.txt",
+   "checks.py",
+   "checks_output.txt",
+   "criteria.md",
+   "digitize.py",
+   "fig8_output.txt",
+   "period.py",
+   "period_output.txt",
+   "synthetic_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/tesla-valve-joukowsky-mesh.md"
  }
 ]

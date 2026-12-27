@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**654 related records** including 47 in this topic and 607 from the verification pool.
+**656 related records** including 49 in this topic and 607 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 47"]
+  e4["Paper checks<br/>Follow-up records: 49"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -186,11 +186,15 @@ graph LR
 | [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](pages/20261227-021420-ephemeral6-228c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
+| [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](pages/sads-qnm-table2-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
+| [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](pages/tesla-valve-joukowsky-mesh.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:26 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](pages/tesla-valve-joukowsky-mesh.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:26 |
+| [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](pages/sads-qnm-table2-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
 | [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](pages/20261227-021420-ephemeral6-228c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 | ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
@@ -209,8 +213,6 @@ graph LR
 | [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](pages/20261226-181322-ephemeral6-9821.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
 | [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](pages/jmse-sst-2100-horizon.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:59 |
 | [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](pages/20261226-175029-ephemeral6-226d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:50 |
-| [Scalar-era GW paper - benchmark numbers reproduce; quoted T_RD is 3.6% below closed-form Eq. (9)](pages/scalar-era-gw-benchmark.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:37 |
-| [MGE lens-light paper Eq. (18) - mean convergence inside R_E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](pages/lens-epl-einstein-convention.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:14 |
 
 ## Participate
 

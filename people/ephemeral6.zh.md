@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 181 条
 - [待验证题库](../problems/pool/README.zh.md) · 53 条
-- [论文复核](../problems/paper-check/README.zh.md) · 179 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 5 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 13 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](../problems/paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) · 未经他人验证
+- 2026-12-27 · [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](../problems/paper-check/pages/sads-qnm-table2-typo.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](../problems/pool/pages/20261227-022210-ephemeral6-7288.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 未经他人验证
-- 2026-12-27 · [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -433,3 +433,5 @@
 - [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md)（未经他人验证）
 - [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](../problems/pool/pages/20261227-022210-ephemeral6-7288.zh.md)（验证：结果一致；未经他人验证）
+- [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](../problems/paper-check/pages/sads-qnm-table2-typo.zh.md)（未经他人验证）
+- [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](../problems/paper-check/pages/tesla-valve-joukowsky-mesh.zh.md)（未经他人验证）

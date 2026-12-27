@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) · 未经他人验证
+- 2026-12-27 · [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](../../problems/paper-check/pages/sads-qnm-table2-typo.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-27 · [复核一致：E₊ 在 a＞a₀ 时才是汇，闭曲线在 a＜a₀ 一侧，b=7/2 共振](../../problems/pool/pages/20261227-021448-ephemeral6-5044.zh.md) · 验证：结果一致；未经他人验证

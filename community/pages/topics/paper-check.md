@@ -94,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](../../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) · not verified by others
+- [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](../../../problems/paper-check/pages/sads-qnm-table2-typo.md) · not verified by others
 - ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../../../problems/pool/pages/20261227-022128-ephemeral6-8447.md) · Verification: results agree; not verified by others
 - ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../../../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) · Verification: results agree; not verified by others
 - ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21.22; Table A1 numerical column is off by 6.5e-6"](../../../problems/pool/pages/20261227-021807-ephemeral6-9493.md) · Verification: results agree; not verified by others
-- [Reproduced: E+ is a sink for a ＞ a0 and the stable closed curve lies at a ＜ a0; b = 7/2 is a 1:3 resonance; printed L is also wrong](../../../problems/pool/pages/20261227-021448-ephemeral6-5044.md) · Verification: results agree; not verified by others
-- [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](../../../problems/paper-check/pages/20261227-021420-ephemeral6-228c.md) · not verified by others

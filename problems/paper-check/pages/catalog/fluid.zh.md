@@ -19,6 +19,7 @@
 | 2025 | [Aero-servo simulations of an airborne wind energy system using geometry-resolved computational fluid dynamics](https://doi.org/10.5194/wes-10-2663-2025)  | `fluid-7a7311f380b7` | [1](../../../pool/pages/legacy-9f5b1de5bf0b.zh.md) |
 | 2025 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602)  | `fluid-0f05a069438c` | [1](../../../pool/pages/legacy-72a84cdb18cd.zh.md) |
 | 2024 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) 社论 | `fluid-2198b0a62795` | [1](../../../pool/pages/legacy-f45b4b35517f.zh.md) |
+| 2024 | [Transient Flow Dynamics in Tesla Valve Configurations: Insights from Computational Fluid Dynamics Simulations](https://doi.org/10.3390/w16233492)  | `fluid-38fdac69bccd` | [1](../../../paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) |
 | 2022 | [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874)  | `fluid-b05ef02d4987` | [1](../../../pool/pages/legacy-94c68bc9b552.zh.md) |
 
 ## 其他候选论文
@@ -96,7 +97,6 @@
 | 2024 | [Review of Computational Fluid Dynamics in the Design of Floating Offshore Wind Turbines](https://doi.org/10.3390/en17174269)  | `fluid-42be6171da97` | — |
 | 2024 | [The Role of Fully Coupled Computational Fluid Dynamics for Floating Wind Applications: A Review](https://doi.org/10.3390/en17194836)  | `fluid-85171d643308` | — |
 | 2024 | [Thermal Computational Fluid Dynamics Simulation of Two Designs of Direct Dehydrators for Agricultural Products](https://doi.org/10.3390/app14188472)  | `fluid-e207f89a6c1c` | — |
-| 2024 | [Transient Flow Dynamics in Tesla Valve Configurations: Insights from Computational Fluid Dynamics Simulations](https://doi.org/10.3390/w16233492)  | `fluid-38fdac69bccd` | — |
 | 2023 | [Bifurcation Analysis Software and Chaotic Dynamics for Some Problems in Fluid Dynamics Laminar–Turbulent Transition](https://doi.org/10.3390/math11183875)  | `fluid-559c03198cde` | — |
 | 2023 | [BIM and Computational Fluid Dynamics Analysis for Thermal Management Improvement in Data Centres](https://doi.org/10.3390/buildings13102636)  | `fluid-aa4682bdf27f` | — |
 | 2023 | [Computational fluid dynamics (CFD) modeling of actual eroded wind turbine blades](https://doi.org/10.5194/wes-8-41-2023)  | `fluid-18706b7ef76a` | — |
