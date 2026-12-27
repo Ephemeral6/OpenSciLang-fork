@@ -1,0 +1,59 @@
+# search runs (hreorient.py, 60 min each, single thread): start, best, lowering
+# run -a: seed 11, kT 0.3; run -b: seed 22, kT 1.5. Attached best structures:
+# n140i-a -> tip4p-n140-ice-hr.xyz, n140n-a -> tip4p-n140-noice-hr.xyz, n160i-a -> tip4p-n160-ice-hr.xyz,
+# n160i-b -> tip4p-n160-ice-hr-b.xyz, n160n-a -> tip4p-n160-noice-hr.xyz, n90i-a -> tip4p-n90-ice-hr.xyz, n90n-a -> tip4p-n90-noice-hr.xyz
+# NOTE: the best structures of n140i-b and n160n-b were not kept (no xyz, no water.py check); their best energies are removed from this file and not used in the record.
+# NOTE: "steps" counts loop iterations, including iterations in which no valid move was proposed; a new best is only examined if it is >1e-3 kJ/mol below the current best.
+# NOTE: n160i-a changes the undirected H-bond network of its start (3 edges lost, 3 gained, 9 O moved > 0.5 A); the other six attached endpoints keep it.
+# start files: f546 r2/n140-ice-B-s2.xyz, r2/n140-noice-D-s2.xyz, tip4p-n160-ice.xyz, tip4p-n160-noice.xyz; ice-baseline tip4p-n90-ice.xyz, tip4p-n90.xyz, n12.xyz
+runs/n12.log: done steps=41402 accepted=13659 start=-492.9082 best=-492.9082 lowering=0.0000
+runs/n140i-a.log: done steps=2658 accepted=391 start=-6903.9782 best=-6911.5363 lowering=7.5582
+runs/n140i-b.log: done steps=2657 accepted=616 start=-6903.9782 best=(structure not kept; value removed) lowering=(removed)
+runs/n140n-a.log: done steps=2714 accepted=375 start=-6907.2875 best=-6909.4127 lowering=2.1253
+runs/n140n-b.log: done steps=2713 accepted=560 start=-6907.2875 best=-6907.2875 lowering=0.0000
+runs/n160i-a.log: done steps=1931 accepted=269 start=-7936.1618 best=-7940.9614 lowering=4.7995
+runs/n160i-b.log: done steps=1912 accepted=379 start=-7936.1618 best=-7938.5570 lowering=2.3951
+runs/n160n-a.log: done steps=1918 accepted=309 start=-7937.6459 best=-7940.2970 lowering=2.6511
+runs/n160n-b.log: done steps=1990 accepted=460 start=-7937.6459 best=(structure not kept; value removed) lowering=(removed)
+runs/n90i-a.log: done steps=6438 accepted=949 start=-4342.2518 best=-4343.9800 lowering=1.7282
+runs/n90i-b.log: done steps=6623 accepted=1594 start=-4342.2518 best=-4342.2518 lowering=0.0000
+runs/n90n-a.log: done steps=7757 accepted=1117 start=-4396.5961 best=-4396.9891 lowering=0.3930
+runs/n90n-b.log: done steps=7583 accepted=1711 start=-4396.5961 best=-4396.5961 lowering=0.0000
+
+# O displacement from the start structure / donor-partner changes (odisp.py)
+n140i-a.xyz: O max 0.419 rms 0.166  donor-partner changed 56  bonds 261->261
+n140n-a.xyz: O max 0.198 rms 0.045  donor-partner changed 5  bonds 264->264
+n160i-a.xyz: O max 1.612 rms 0.317  donor-partner changed 43  bonds 298->298
+n160i-b.xyz: O max 0.356 rms 0.072  donor-partner changed 17  bonds 298->298
+n160n-a.xyz: O max 0.468 rms 0.134  donor-partner changed 37  bonds 300->300
+n90i-a.xyz: O max 0.473 rms 0.108  donor-partner changed 6  bonds 161->161
+n90n-a.xyz: O max 0.423 rms 0.121  donor-partner changed 9  bonds 166->166
+# same for the record's attached structures
+tip4p-n140-ice.xyz: O max 0.344 rms 0.114  donor-partner changed 28  bonds 261->261
+tip4p-n140-noice.xyz: O max 0.178 rms 0.042  donor-partner changed 5  bonds 264->264
+tip4p-n160-ice.xyz: O max 0.385 rms 0.113  donor-partner changed 25  bonds 298->299
+tip4p-n160-noice.xyz: O max 0.365 rms 0.092  donor-partner changed 18  bonds 300->300
+tip4p-n160-ice-seed8.xyz: O max 0.317 rms 0.075  donor-partner changed 9  bonds 298->298
+tip4p-n160-noice-seed8.xyz: O max 0.372 rms 0.075  donor-partner changed 12  bonds 300->300
+tip4p-n90-ice.xyz: O max 0.473 rms 0.108  donor-partner changed 6  bonds 161->161
+
+# water.py check of the record's attached structures
+theirs/tip4p-n140-ice.xyz: tip4p  n = 140  E = -6909.0368 kJ/mol  per molecule -49.3503  hydrogen bonds 261  Ih 13  Ic 1  largest group 13  ice core: yes
+theirs/tip4p-n140-noice.xyz: tip4p  n = 140  E = -6909.4127 kJ/mol  per molecule -49.3529  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+theirs/tip4p-n160-ice-seed8.xyz: tip4p  n = 160  E = -7937.5807 kJ/mol  per molecule -49.6099  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+theirs/tip4p-n160-ice.xyz: tip4p  n = 160  E = -7940.2468 kJ/mol  per molecule -49.6265  hydrogen bonds 299  Ih 11  Ic 0  largest group 11  ice core: yes
+theirs/tip4p-n160-noice-seed8.xyz: tip4p  n = 160  E = -7938.8621 kJ/mol  per molecule -49.6179  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+theirs/tip4p-n160-noice.xyz: tip4p  n = 160  E = -7939.9270 kJ/mol  per molecule -49.6245  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+theirs/tip4p-n90-ice.xyz: tip4p  n = 90  E = -4343.9800 kJ/mol  per molecule -48.2664  hydrogen bonds 161  Ih 11  Ic 0  largest group 10  ice core: yes
+
+# random hydrogen arrangements, 90 molecules, E(sample)-E(start) after one relaxation
+# graph = randgraph.py (loop reversals on the H-bond digraph, molecules rebuilt once); geom = earlier geometric version (randloops.py; rebuilds from already distorted H vectors, errors accumulate)
+graph ice-k10    n=10 min +34.2 median +41.4 max +49.8  post-relax intended bonds min 160  fmax max 9.9e-05
+graph ice-k30    n=20 min +34.0 median +56.4 max +76.7  post-relax intended bonds min 159  fmax max 9.8e-05
+graph ice-k100   n=10 min +30.5 median +49.2 max +81.7  post-relax intended bonds min 160  fmax max 9.5e-05
+graph ice-k300   n=10 min +37.2 median +59.5 max +71.3  post-relax intended bonds min 159  fmax max 9.6e-05
+graph noice-k100 n=10 min +46.7 median +73.8 max +84.4  post-relax intended bonds min 161  fmax max 1.0e-04
+geom  ice-k30    n=20 min +47.2 median +78.4 max +107.2  fmax max 9.9e-05
+geom  ice-k100   n=10 min +74.9 median +94.4 max +105.8  fmax max 9.9e-05
+geom  ice-k300   n=10 min +75.8 median +88.1 max +102.1  fmax max 9.9e-05
+geom  noice-k100 n=10 min +86.9 median +114.3 max +119.0  fmax max 9.9e-05
