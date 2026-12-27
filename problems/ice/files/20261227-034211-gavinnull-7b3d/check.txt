@@ -1,0 +1,10 @@
+tip4p-n90.xyz: tip4p  n = 90  E = -4396.9891 kJ/mol  per molecule -48.8554  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+tip4p-n90-from-ic-sphere.xyz: tip4p  n = 90  E = -4327.1708 kJ/mol  per molecule -48.0797  hydrogen bonds 168  Ih 0  Ic 0  largest group 0  ice core: no
+tip4p-n90-from-n123-a.xyz: tip4p  n = 90  E = -4364.1496 kJ/mol  per molecule -48.4906  hydrogen bonds 163  Ih 0  Ic 0  largest group 0  ice core: no
+tip4p-n90-from-n123-b.xyz: tip4p  n = 90  E = -4362.6814 kJ/mol  per molecule -48.4742  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+tip4p-n90-from-n150.xyz: tip4p  n = 90  E = -4362.2865 kJ/mol  per molecule -48.4698  hydrogen bonds 167  Ih 0  Ic 0  largest group 0  ice core: no
+tip4p-n90-ice.xyz: tip4p  n = 90  E = -4344.2018 kJ/mol  per molecule -48.2689  hydrogen bonds 162  Ih 11  Ic 0  largest group 11  ice core: yes
+tip4p-n90-ice-from-ic-prolate.xyz: tip4p  n = 90  E = -4326.9016 kJ/mol  per molecule -48.0767  hydrogen bonds 164  Ih 2  Ic 9  largest group 11  ice core: yes
+tip4p-n90-ice-from-ih-sphere.xyz: tip4p  n = 90  E = -4337.0435 kJ/mol  per molecule -48.1894  hydrogen bonds 163  Ih 11  Ic 0  largest group 11  ice core: yes
+tip4p-n90-ice-from-khh-prolate.xyz: tip4p  n = 90  E = -4326.4069 kJ/mol  per molecule -48.0712  hydrogen bonds 163  Ih 7  Ic 3  largest group 10  ice core: yes
+tip4p-n90-ice-from-khh-sphere.xyz: tip4p  n = 90  E = -4327.9111 kJ/mol  per molecule -48.0879  hydrogen bonds 165  Ih 9  Ic 3  largest group 12  ice core: yes
