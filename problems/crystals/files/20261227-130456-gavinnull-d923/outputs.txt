@@ -1,0 +1,100 @@
+### environment
+3.12.3 2.5.5 1.18.1
+
+### python conv.py   (FCC / HCP controls, smooth lattice sum convergence)
+(10, 20) FCC -8.610200155723 HCP opt c/a 1.632763290 E -8.611070458512
+(12, 24) FCC -8.610200156687 HCP opt c/a 1.632763291 E -8.611070459300
+(14, 28) FCC -8.610200156720 HCP opt c/a 1.632763291 E -8.611070459392
+
+### python summ.py out/r5_*.json out/b5_*.json   (N=5, all 14000 endpoints)
+runs 14000 ok 14000 failed 0
+lowest 15 (search-stage best-scale energy, smooth sum R1=4,R2=9): [-8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896, -8.610896]
+count E < -8.6111 0
+count E < -8.61105 0
+count E < -8.6105 82
+count E < -8.61 6472
+count E < -8.605 6472
+count E < -8.6 6472
+count E < -8.5 6472
+count E < -8.0 6830
+classes below -8.6 (energy rounded to 1e-5: count):
+  -8.61090  29
+  -8.61055  53
+  -8.61020  6390
+min over all endpoints: -8.610896142
+
+### python summ.py out/r6_*.json out/b6_*.json   (N=6, all 14000 endpoints)
+runs 14000 ok 14000 failed 0
+lowest 15 (search-stage best-scale energy, smooth sum R1=4,R2=9): [-8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071, -8.611071]
+count E < -8.6111 0
+count E < -8.61105 1352
+count E < -8.6105 2159
+count E < -8.61 5774
+count E < -8.605 5774
+count E < -8.6 5774
+count E < -8.5 5774
+count E < -8.0 6068
+classes below -8.6 (energy rounded to 1e-5: count):
+  -8.61107  1352
+  -8.61078  807
+  -8.61049  14
+  -8.61020  3601
+min over all endpoints: -8.611070697
+
+### python rescore.py -8.6105 12 24 out/r6_*.json out/b6_*.json
+endpoints rescored: 2159
+accurate min -8.611070256166  max -8.610779726113
+search-minus-accurate: min -4.40e-07 max -5.42e-08
+count accurate < -8.611070459371 - 1e-9: 0
+
+### python rescore.py -8.6105 12 24 out/r5_*.json out/b5_*.json
+endpoints rescored: 82
+accurate min -8.610895930663  max -8.610547626844
+search-minus-accurate: min -3.38e-07 max -9.00e-08
+count accurate < -8.611070459371 - 1e-9: 0
+
+### python polish.py 5 10 20 pol5.json out/r5_*.json out/b5_*.json
+classes below -8.6: 3
+search -8.610896142 count 29  start -8.6108959309  polished -8.6108961040  |g| 9.5e-08
+search -8.610547994 count 53  start -8.6105479040  polished -8.6105479590  |g| 3.5e-08
+search -8.610200588 count 6390  start -8.6102001576  polished -8.6102001576  |g| 1.1e-07
+
+### python polish.py 6 10 20 pol6.json out/r6_*.json out/b6_*.json
+classes below -8.6: 4
+search -8.611070697 count 1352  start -8.6110702568  polished -8.6110704600  |g| 8.0e-09
+search -8.610780100 count 807  start -8.6107799671  polished -8.6107800867  |g| 4.4e-09
+search -8.610490085 count 14  start -8.6104899442  polished -8.6104899860  |g| 1.4e-08
+search -8.610200588 count 3601  start -8.6102001576  polished -8.6102001576  |g| 9.2e-07
+
+### python final.py pol5.json pol6.json
+pol5.json  hits    29  polished(10,20) -8.6108961040  final(14,28) -8.610896103729  minus HCP +1.7436e-04
+pol5.json  hits    53  polished(10,20) -8.6105479590  final(14,28) -8.610547959093  minus HCP +5.2250e-04
+pol5.json  hits  6390  polished(10,20) -8.6102001576  final(14,28) -8.610200156704  minus HCP +8.7030e-04
+pol6.json  hits  1352  polished(10,20) -8.6110704600  final(14,28) -8.611070459360  minus HCP +1.1497e-11
+pol6.json  hits   807  polished(10,20) -8.6107800867  final(14,28) -8.610780086713  minus HCP +2.9037e-04
+pol6.json  hits    14  polished(10,20) -8.6104899860  final(14,28) -8.610489985901  minus HCP +5.8047e-04
+pol6.json  hits  3601  polished(10,20) -8.6102001576  final(14,28) -8.610200156704  minus HCP +8.7030e-04
+
+### python stackpolish.py
+-       h=0/1  E(14,28) -8.610200156704  minus HCP +8.7030e-04
+-+      h=2/2  E(14,28) -8.611070459360  minus HCP +1.1504e-11
+--+     h=2/3  E(14,28) -8.610779879244  minus HCP +2.9058e-04
+---+    h=2/4  E(14,28) -8.610634923683  minus HCP +4.3554e-04
+--++    h=2/4  E(14,28) -8.610634616514  minus HCP +4.3584e-04
+----+   h=2/5  E(14,28) -8.610547959093  minus HCP +5.2250e-04
+---++   h=2/5  E(14,28) -8.610547712259  minus HCP +5.2275e-04
+--+-+   h=4/5  E(14,28) -8.610896103729  minus HCP +1.7436e-04
+-----+  h=2/6  E(14,28) -8.610489985901  minus HCP +5.8047e-04
+----++  h=2/6  E(14,28) -8.610489780123  minus HCP +5.8068e-04
+---+-+  h=4/6  E(14,28) -8.610780086713  minus HCP +2.9037e-04
+---+++  h=2/6  E(14,28) -8.610489779148  minus HCP +5.8068e-04
+--+-++  h=4/6  E(14,28) -8.610779880499  minus HCP +2.9058e-04
+
+### python crystal.py energy (topic tool) on the polished structures my5_*.json, my6_*.json
+my5_0.json: energy per atom = -8.610896104 at scale 0.991773309 (floating point, not a proof)
+my5_1.json: energy per atom = -8.610547959 at scale 0.991765824 (floating point, not a proof)
+my5_2.json: energy per atom = -8.610200157 at scale 0.991745953 (floating point, not a proof)
+my6_0.json: energy per atom = -8.611070459 at scale 0.991739267 (floating point, not a proof)
+my6_1.json: energy per atom = -8.610780087 at scale 0.991770628 (floating point, not a proof)
+my6_2.json: energy per atom = -8.610489986 at scale 0.991763091 (floating point, not a proof)
+my6_3.json: energy per atom = -8.610200157 at scale 0.991745844 (floating point, not a proof)
