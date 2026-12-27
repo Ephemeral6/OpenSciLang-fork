@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 3 条
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 4 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 20 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 1 条
 - [待验证题库](../problems/pool/README.zh.md) · 2 条
@@ -18,11 +18,11 @@
 
 ## 最近工作
 
-- 2026-12-27 · [群体的颜色分界也是每个人的分界吗？](../problems/color-categories/pages/color-speakers.zh.md) · 待研究
+- 2026-12-27 · [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md) · 未经他人验证
+- 2026-12-27 · [群体的颜色分界也是每个人的分界吗？](../problems/color-categories/pages/color-speakers.zh.md) · 研究中
 - 2026-12-27 · [经常出现在物体上的颜色，人们会分得更细吗？](../problems/color-categories/pages/color-need.zh.md) · 待研究
 - 2026-12-27 · [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../problems/color-categories/pages/color-boundaries.zh.md) · 待研究
 - 2026-12-26 · [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md) · 已验证，结果一致
-- 2026-12-26 · [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) · 验证：结果一致；已验证，结果一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -341,4 +341,5 @@
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md)（待研究）
 - [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../problems/color-categories/pages/color-boundaries.zh.md)（待研究）
 - [经常出现在物体上的颜色，人们会分得更细吗？](../problems/color-categories/pages/color-need.zh.md)（待研究）
-- [群体的颜色分界也是每个人的分界吗？](../problems/color-categories/pages/color-speakers.zh.md)（待研究）
+- [群体的颜色分界也是每个人的分界吗？](../problems/color-categories/pages/color-speakers.zh.md)（研究中）
+- [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md)（未经他人验证）

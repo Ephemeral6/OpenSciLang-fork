@@ -63,6 +63,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [hue-counts.csv](files/color-categories/hue-counts.csv), 49 KB
 
+## Reusable methods
+
+- 从配对样本的两组词频估计换词率 · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
+
 ## Progress
 
 Arrows point to follow-up research. An orange border means that the evidence needs review.
@@ -70,9 +74,9 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 0"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 3"]
+  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 4"]
   e2["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 0"]
-  e3["Do group color boundaries match individual ones?<br/>Follow-up records: 0"]
+  e3["Do group color boundaries match individual ones?<br/>Follow-up records: 1"]
   e1 --> e0
   e1 --> e2
   e1 --> e3
@@ -85,13 +89,18 @@ graph LR
 |---|---|---|---|---|
 | [Can other languages predict where a language switches color terms?](pages/color-boundaries.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Do people name colors more precisely when those colors often occur on objects?](pages/color-need.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
-| [Do group color boundaries match individual ones?](pages/color-speakers.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
+| [Do group color boundaries match individual ones?](pages/color-speakers.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
+
+## Cited by
+
+- [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Do group color boundaries match individual ones?](pages/color-speakers.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
+| [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
+| [Do group color boundaries match individual ones?](pages/color-speakers.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Do people name colors more precisely when those colors often occur on objects?](pages/color-need.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Can other languages predict where a language switches color terms?](pages/color-boundaries.md) | open | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 

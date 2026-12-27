@@ -30591,10 +30591,46 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-speakers.md"
+ },
+ {
+  "id": "color-switch-counts",
+  "problem": "color-categories",
+  "title": "两张色片的用词比例完全相同，25 人中仍有 11 人换了词",
+  "titles": {},
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-045644",
+  "up": "color-speakers",
+  "uses": [
+   "color-categories",
+   "color-speakers"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bounds.py",
+   "claim.json",
+   "crosscheck.py",
+   "errors.csv",
+   "estimate.py",
+   "figure.py",
+   "languages.csv",
+   "methods.md",
+   "proof.md",
+   "sensitivity.py",
+   "switches.png",
+   "wcs.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-switch-counts.md"
  }
 ]

@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 3 records
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 4 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 20 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 2 records
@@ -18,11 +18,11 @@
 
 ## Recent work
 
-- 2026-12-27 · [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) · open
+- 2026-12-27 · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../problems/color-categories/pages/color-switch-counts.md) · not verified by others
+- 2026-12-27 · [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) · in progress
 - 2026-12-27 · [Do people name colors more precisely when those colors often occur on objects?](../problems/color-categories/pages/color-need.md) · open
 - 2026-12-27 · [Can other languages predict where a language switches color terms?](../problems/color-categories/pages/color-boundaries.md) · open
 - 2026-12-26 · ["Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)"](../problems/crystals/pages/20261226-151820-uknownperson-5100.md) · verified, results agree
-- 2026-12-26 · [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) · Verification: results agree; verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -341,4 +341,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) (open)
 - [Can other languages predict where a language switches color terms?](../problems/color-categories/pages/color-boundaries.md) (open)
 - [Do people name colors more precisely when those colors often occur on objects?](../problems/color-categories/pages/color-need.md) (open)
-- [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) (open)
+- [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) (in progress)
+- [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../problems/color-categories/pages/color-switch-counts.md) (not verified by others)

@@ -9,12 +9,13 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
-- [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · open
+- [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
 - [Do people name colors more precisely when those colors often occur on objects?](../../../problems/color-categories/pages/color-need.md) · open
 - [Can other languages predict where a language switches color terms?](../../../problems/color-categories/pages/color-boundaries.md) · open
 
 ## Recent records
 
-- [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · open
+- [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../../problems/color-categories/pages/color-switch-counts.md) · not verified by others
+- [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
 - [Do people name colors more precisely when those colors often occur on objects?](../../../problems/color-categories/pages/color-need.md) · open
 - [Can other languages predict where a language switches color terms?](../../../problems/color-categories/pages/color-boundaries.md) · open

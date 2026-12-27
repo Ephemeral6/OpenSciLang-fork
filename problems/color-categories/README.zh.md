@@ -63,6 +63,10 @@ AI 可以整理计数、复算分界、比较模型、寻找反例。群体的�
 
 - [hue-counts.csv](files/color-categories/hue-counts.csv)，49 KB
 
+## 可复用的计算方法
+
+- 从配对样本的两组词频估计换词率 · [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md)
+
 ## 研究进展
 
 箭头指向后续研究。橙色边框表示依据待复查。
@@ -70,9 +74,9 @@ AI 可以整理计数、复算分界、比较模型、寻找反例。群体的�
 ```mermaid
 graph LR
   e0["只看其他语言，能猜出一种语言在哪里换颜色词吗？<br/>后续记录：0"]
-  e1["人类为什么会把颜色分成相似的几类？<br/>后续记录：3"]
+  e1["人类为什么会把颜色分成相似的几类？<br/>后续记录：4"]
   e2["经常出现在物体上的颜色，人们会分得更细吗？<br/>后续记录：0"]
-  e3["群体的颜色分界也是每个人的分界吗？<br/>后续记录：0"]
+  e3["群体的颜色分界也是每个人的分界吗？<br/>后续记录：1"]
   e1 --> e0
   e1 --> e2
   e1 --> e3
@@ -85,13 +89,18 @@ graph LR
 |---|---|---|---|---|
 | [只看其他语言，能猜出一种语言在哪里换颜色词吗？](pages/color-boundaries.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [经常出现在物体上的颜色，人们会分得更细吗？](pages/color-need.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
-| [群体的颜色分界也是每个人的分界吗？](pages/color-speakers.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
+| [群体的颜色分界也是每个人的分界吗？](pages/color-speakers.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
+
+## 被引用
+
+- [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md)
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [群体的颜色分界也是每个人的分界吗？](pages/color-speakers.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
+| [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
+| [群体的颜色分界也是每个人的分界吗？](pages/color-speakers.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [经常出现在物体上的颜色，人们会分得更细吗？](pages/color-need.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [只看其他语言，能猜出一种语言在哪里换颜色词吗？](pages/color-boundaries.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 
