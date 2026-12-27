@@ -1,0 +1,305 @@
+[v2008] values.csv 2610556 bytes sha256=336b127791ecbbca9610721f4598396288a8e7e6a1cf1d671c78fdbf493ecdb1 from https://cdn.jsdelivr.net/gh/cldf-datasets/wals@v2008/cldf/values.csv
+[v2011] values.csv 3611918 bytes sha256=821f2e8d8f0063c276e1e2a873bc80a89375aa601cc229ded905d04d6fbb7d5a from https://cdn.jsdelivr.net/gh/cldf-datasets/wals@v2011/cldf/values.csv
+[v2013] values.csv 3855870 bytes sha256=02e60c15f07a0d521e627b855860b4f824c051363ec0ad27a22bae88dc866c45 from https://raw.githubusercontent.com/cldf-datasets/wals/v2013/cldf/values.csv
+[v2014] values.csv 3855870 bytes sha256=f3a1aca8706e68482e48e87c314571059714eae2c25d27295487a14fb7f7f675 from https://cdn.jsdelivr.net/gh/cldf-datasets/wals@v2014/cldf/values.csv
+[v2020] values.csv 3856171 bytes sha256=0b2f5e315598ba85f9e57de4d67ffa32b6310bb675cf486379163e1db15b77a5 from https://raw.githubusercontent.com/cldf-datasets/wals/v2020/cldf/values.csv
+[v2020.1] values.csv 4641862 bytes sha256=2d672f80dbe8cf1839061af0301650bde60c326bbb486835c93ab7304b5b06cd from https://cdn.jsdelivr.net/gh/cldf-datasets/wals@v2020.1/cldf/values.csv
+[v2020.2] values.csv 4641862 bytes sha256=2d672f80dbe8cf1839061af0301650bde60c326bbb486835c93ab7304b5b06cd from https://cdn.jsdelivr.net/gh/cldf-datasets/wals@v2020.2/cldf/values.csv
+[v2020.3] values.csv 4641862 bytes sha256=2d672f80dbe8cf1839061af0301650bde60c326bbb486835c93ab7304b5b06cd from https://cdn.jsdelivr.net/gh/cldf-datasets/wals@v2020.3/cldf/values.csv
+[v2020.4] values.csv 4641862 bytes sha256=2d672f80dbe8cf1839061af0301650bde60c326bbb486835c93ab7304b5b06cd from https://raw.githubusercontent.com/cldf-datasets/wals/v2020.4/cldf/values.csv
+[v2020.5] values.csv 4641862 bytes sha256=2d672f80dbe8cf1839061af0301650bde60c326bbb486835c93ab7304b5b06cd from https://cdn.jsdelivr.net/gh/cldf-datasets/wals@v2020.5/cldf/values.csv
+[v2020.6] values.csv 4641862 bytes sha256=2d672f80dbe8cf1839061af0301650bde60c326bbb486835c93ab7304b5b06cd from https://raw.githubusercontent.com/cldf-datasets/wals/v2020.6/cldf/values.csv
+codes in v2008:
+83A {'1': 'OV', '2': 'VO', '3': 'No dominant order'}
+85A {'1': 'Postpositions', '2': 'Prepositions', '3': 'Inpositions', '4': 'No dominant order', '5': 'No adpositions'}
+87A {'1': 'Adjective-Noun', '2': 'Noun-Adjective', '3': 'No dominant order', '4': 'Only internally-headed relative clauses'}
+90A {'1': 'Noun-Relative clause', '2': 'Relative clause-Noun', '3': 'Internally headed', '4': 'Correlative', '5': 'Adjoined', '6': 'Doubly headed', '7': 'Mixed'}
+95A {'1': 'OV and Postpositions', '2': 'OV and Prepositions', '3': 'VO and Postpositions', '4': 'VO and Prepositions', '5': 'Other'}
+96A {'1': 'OV and RelN', '2': 'OV and NRel', '3': 'VO and RelN', '4': 'VO and NRel', '5': 'Other'}
+97A {'1': 'OV and AdjN', '2': 'OV and NAdj', '3': 'VO and AdjN', '4': 'VO and NAdj', '5': 'Other'}
+codes in v2020.6:
+83A {'1': 'OV', '2': 'VO', '3': 'No dominant order'}
+85A {'1': 'Postpositions', '2': 'Prepositions', '3': 'Inpositions', '4': 'No dominant order', '5': 'No adpositions'}
+87A {'1': 'Adjective-Noun', '2': 'Noun-Adjective', '3': 'No dominant order', '4': 'Only internally-headed relative clauses'}
+90A {'1': 'Noun-Relative clause', '2': 'Relative clause-Noun', '3': 'Internally headed', '4': 'Correlative', '5': 'Adjoined', '6': 'Doubly headed', '7': 'Mixed'}
+95A {'1': 'OV and Postpositions', '2': 'OV and Prepositions', '3': 'VO and Postpositions', '4': 'VO and Prepositions', '5': 'Other'}
+96A {'1': 'OV and RelN', '2': 'OV and NRel', '3': 'VO and RelN', '4': 'VO and NRel', '5': 'Other'}
+97A {'1': 'OV and AdjN', '2': 'OV and NAdj', '3': 'VO and AdjN', '4': 'VO and NAdj', '5': 'Other'}
+
+== Parameter IDs present in each release (after v2008 ID mapping) ==
+  [v2008] 142 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2011] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2013] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2014] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2020] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2020.1] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2020.2] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2020.3] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2020.4] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2020.5] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2020.6] 192 parameters; 83A/85A/87A/90A/95A/96A/97A present: ['83A', '85A', '87A', '90A', '95A', '96A', '97A']
+  [v2008] parameters.csv matching word-order names: [('48', 'Person Marking on Adpositions'), ('81', 'Order of Subject, Object and Verb'), ('83', 'Order of Object and Verb'), ('85', 'Order of Adposition and Noun Phrase'), ('87', 'Order of Adjective and Noun'), ('90', 'Order of Relative Clause and Noun'), ('95', 'Relationship between the Order of Object and Verb and the Order of Adposition and Noun Phrase'), ('96', 'Relationship between the Order of Object and Verb and the Order of Relative Clause and Noun'), ('97', 'Relationship between the Order of Object and Verb and the Order of Adjective and Noun')]
+
+== Per-version counts (combo with value 1-4 / 5) ==
+[v2008]
+    95A: match=891 mismatch=0 orphan(1-4)=1 | 5:match=100 mismatch=1 orphan=40 | combo-missing-with-both-components=24
+    96A: match=581 mismatch=0 orphan(1-4)=0 | 5:match=110 mismatch=0 orphan=65 | combo-missing-with-both-components=0
+    97A: match=993 mismatch=0 orphan(1-4)=0 | 5:match=154 mismatch=1 orphan=22 | combo-missing-with-both-components=0
+    orphans(1-4): [('kat', '95A', '1')]
+[v2011]
+    95A: match=984 mismatch=0 orphan(1-4)=0 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=25
+    96A: match=666 mismatch=0 orphan(1-4)=0 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1118 mismatch=0 orphan(1-4)=0 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=0
+    orphans(1-4): []
+[v2013]
+    95A: match=981 mismatch=0 orphan(1-4)=3 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=25
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1117 mismatch=0 orphan(1-4)=1 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=1
+    orphans(1-4): [('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('ngb', '95A', '4')]
+[v2014]
+    95A: match=981 mismatch=0 orphan(1-4)=3 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=25
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1117 mismatch=0 orphan(1-4)=1 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=1
+    orphans(1-4): [('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('ngb', '95A', '4')]
+[v2020]
+    95A: match=980 mismatch=0 orphan(1-4)=4 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=26
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1115 mismatch=0 orphan(1-4)=3 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=3
+    orphans(1-4): [('bia', '95A', '4'), ('bia', '97A', '4'), ('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('gbk', '97A', '3'), ('ngb', '95A', '4')]
+[v2020.1]
+    95A: match=980 mismatch=0 orphan(1-4)=4 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=26
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1115 mismatch=0 orphan(1-4)=3 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=3
+    orphans(1-4): [('bia', '95A', '4'), ('bia', '97A', '4'), ('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('gbk', '97A', '3'), ('ngb', '95A', '4')]
+[v2020.2]
+    95A: match=980 mismatch=0 orphan(1-4)=4 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=26
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1115 mismatch=0 orphan(1-4)=3 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=3
+    orphans(1-4): [('bia', '95A', '4'), ('bia', '97A', '4'), ('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('gbk', '97A', '3'), ('ngb', '95A', '4')]
+[v2020.3]
+    95A: match=980 mismatch=0 orphan(1-4)=4 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=26
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1115 mismatch=0 orphan(1-4)=3 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=3
+    orphans(1-4): [('bia', '95A', '4'), ('bia', '97A', '4'), ('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('gbk', '97A', '3'), ('ngb', '95A', '4')]
+[v2020.4]
+    95A: match=980 mismatch=0 orphan(1-4)=4 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=26
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1115 mismatch=0 orphan(1-4)=3 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=3
+    orphans(1-4): [('bia', '95A', '4'), ('bia', '97A', '4'), ('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('gbk', '97A', '3'), ('ngb', '95A', '4')]
+[v2020.5]
+    95A: match=980 mismatch=0 orphan(1-4)=4 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=26
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1115 mismatch=0 orphan(1-4)=3 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=3
+    orphans(1-4): [('bia', '95A', '4'), ('bia', '97A', '4'), ('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('gbk', '97A', '3'), ('ngb', '95A', '4')]
+[v2020.6]
+    95A: match=980 mismatch=0 orphan(1-4)=4 | 5:match=114 mismatch=0 orphan=44 | combo-missing-with-both-components=26
+    96A: match=665 mismatch=0 orphan(1-4)=1 | 5:match=141 mismatch=0 orphan=72 | combo-missing-with-both-components=0
+    97A: match=1115 mismatch=0 orphan(1-4)=3 | 5:match=175 mismatch=0 orphan=23 | combo-missing-with-both-components=3
+    orphans(1-4): [('bia', '95A', '4'), ('bia', '97A', '4'), ('cea', '95A', '3'), ('fni', '95A', '4'), ('fni', '96A', '4'), ('fni', '97A', '4'), ('gbk', '97A', '3'), ('ngb', '95A', '4')]
+
+== Identity of value-5 orphans (language, combo) across releases ==
+   v2008->v2011: n=127->139 added=[('amm', '97A'), ('cam', '96A'), ('cnm', '96A'), ('ddj', '95A'), ('ina', '96A'), ('kyo', '96A'), ('lec', '95A'), ('lec', '96A'), ('lec', '97A'), ('les', '95A'), ('les', '96A'), ('mgq', '96A'), ('mxx', '95A'), ('mxx', '96A'), ('ney', '95A'), ('nrg', '96A'), ('rji', '97A'), ('tik', '95A'), ('tik', '96A')] dropped=[('gnn', '95A'), ('kws', '95A'), ('kws', '96A'), ('kws', '97A'), ('sob', '96A'), ('toz', '96A'), ('yim', '97A')]
+   v2011->v2013: n=139->139 added=[] dropped=[]
+   v2013->v2014: n=139->139 added=[] dropped=[]
+   v2014->v2020: n=139->139 added=[] dropped=[]
+   v2020->v2020.1: n=139->139 added=[] dropped=[]
+   v2020.1->v2020.2: n=139->139 added=[] dropped=[]
+   v2020.2->v2020.3: n=139->139 added=[] dropped=[]
+   v2020.3->v2020.4: n=139->139 added=[] dropped=[]
+   v2020.4->v2020.5: n=139->139 added=[] dropped=[]
+   v2020.5->v2020.6: n=139->139 added=[] dropped=[]
+   v2008 set == v2020.6 set: False
+   value-5 orphans of v2020.6 that had both components in some release: []
+
+== Transitions: language had combo + both components, then lost >=1 component ==
+   v2008->v2011 dog 95A: lost ['83A', '85A'], combo removed too
+   v2008->v2011 hak 95A: lost ['85A'], combo removed too
+   v2008->v2011 hlk 95A: lost ['83A', '85A'], combo removed too
+   v2008->v2011 ing 95A: lost ['83A'], combo removed too
+   v2008->v2011 jia 95A: lost ['83A', '85A'], combo removed too
+   v2008->v2011 awp 96A: lost ['90A'], combo removed too
+   v2008->v2011 dog 96A: lost ['83A', '90A'], combo removed too
+   v2008->v2011 ing 96A: lost ['83A'], combo removed too
+   v2008->v2011 dog 97A: lost ['83A', '87A'], combo removed too
+   v2008->v2011 hlk 97A: lost ['83A', '87A'], combo removed too
+   v2008->v2011 ing 97A: lost ['83A'], combo removed too
+   v2008->v2011 jia 97A: lost ['83A', '87A'], combo removed too
+   v2008->v2011: kept=0 removed=12
+   v2011->v2013 cea 95A=3: lost ['85A'], combo KEPT
+   v2011->v2013 fni 95A=4: lost ['83A', '85A'], combo KEPT
+   v2011->v2013 ngb 95A=4: lost ['83A'], combo KEPT
+   v2011->v2013 fni 96A=4: lost ['83A', '90A'], combo KEPT
+   v2011->v2013 fni 97A=4: lost ['83A', '87A'], combo KEPT
+   v2011->v2013: kept=5 removed=0
+   v2013->v2014: kept=0 removed=0
+   v2014->v2020 bia 95A=4: lost ['83A', '85A'], combo KEPT
+   v2014->v2020 ckr 95A: lost ['83A', '85A'], combo removed too
+   v2014->v2020 nen 95A: lost ['83A', '85A'], combo removed too
+   v2014->v2020 skn 95A: lost ['83A', '85A'], combo removed too
+   v2014->v2020 ckr 96A: lost ['83A', '90A'], combo removed too
+   v2014->v2020 shg 96A: lost ['83A', '90A'], combo removed too
+   v2014->v2020 skn 96A: lost ['83A', '90A'], combo removed too
+   v2014->v2020 bia 97A=4: lost ['83A', '87A'], combo KEPT
+   v2014->v2020 ckr 97A: lost ['83A', '87A'], combo removed too
+   v2014->v2020 gbk 97A=3: lost ['83A', '87A'], combo KEPT
+   v2014->v2020 nen 97A: lost ['83A', '87A'], combo removed too
+   v2014->v2020 shg 97A: lost ['83A', '87A'], combo removed too
+   v2014->v2020: kept=3 removed=9
+   v2020->v2020.1: kept=0 removed=0
+   v2020.1->v2020.2: kept=0 removed=0
+   v2020.2->v2020.3: kept=0 removed=0
+   v2020.3->v2020.4: kept=0 removed=0
+   v2020.4->v2020.5: kept=0 removed=0
+   v2020.5->v2020.6: kept=0 removed=0
+
+== Row history for target languages ==
+  cea 83A: v2008:2[Hive-1948[passim]]  v2011:2[Hive-1948[passim]]  v2013:2[]  v2014:2[]  v2020:2[]  v2020.1:2[]  v2020.2:2[]  v2020.3:2[]  v2020.4:2[]  v2020.5:2[]  v2020.6:2[]
+  cea 85A: v2008:1[Hive-1948[32]]  v2011:1[Hive-1948[32]]  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  cea 87A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  cea 90A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  cea 95A: v2008:3[]  v2011:3[]  v2013:3[]  v2014:3[]  v2020:3[]  v2020.1:3[]  v2020.2:3[]  v2020.3:3[]  v2020.4:3[]  v2020.5:3[]  v2020.6:3[]
+  cea 96A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  cea 97A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  ngb 83A: v2008:2[Thomas-1963[223]]  v2011:2[Thomas-1963[223]]  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  ngb 85A: v2008:-  v2011:2[GrandEury-1991[ 395]]  v2013:2[GrandEury-1991[395]]  v2014:2[GrandEury-1991[395]]  v2020:2[GrandEury-1991[395]]  v2020.1:2[GrandEury-1991[395]]  v2020.2:2[GrandEury-1991[395]]  v2020.3:2[GrandEury-1991[395]]  v2020.4:2[GrandEury-1991[395]]  v2020.5:2[GrandEury-1991[395]]  v2020.6:2[GrandEury-1991[395]]
+  ngb 87A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  ngb 90A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  ngb 95A: v2008:-  v2011:4[]  v2013:4[]  v2014:4[]  v2020:4[]  v2020.1:4[]  v2020.2:4[]  v2020.3:4[]  v2020.4:4[]  v2020.5:4[]  v2020.6:4[]
+  ngb 96A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  ngb 97A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  nbm 83A: v2008:-  v2011:-  v2013:2[Thomas-1963[223]]  v2014:2[Thomas-1963[223]]  v2020:2[Thomas-1963[223]]  v2020.1:2[Thomas-1963[223]]  v2020.2:2[Thomas-1963[223]]  v2020.3:2[Thomas-1963[223]]  v2020.4:2[Thomas-1963[223]]  v2020.5:2[Thomas-1963[223]]  v2020.6:2[Thomas-1963[223]]
+  nbm 85A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  nbm 87A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  nbm 90A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  nbm 95A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  nbm 96A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  nbm 97A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  fni 83A: v2008:2[Arnott-1970[27]]  v2011:2[Arnott-1970[27]]  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  fni 85A: v2008:2[Arnott-1970[24]]  v2011:2[Arnott-1970[24]]  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  fni 87A: v2008:2[Arnott-1970[21]]  v2011:2[Arnott-1970[21]]  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  fni 90A: v2008:1[Arnott-1970[21]]  v2011:1[Arnott-1970[21]]  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  fni 95A: v2008:4[]  v2011:4[]  v2013:4[]  v2014:4[]  v2020:4[]  v2020.1:4[]  v2020.2:4[]  v2020.3:4[]  v2020.4:4[]  v2020.5:4[]  v2020.6:4[]
+  fni 96A: v2008:4[]  v2011:4[]  v2013:4[]  v2014:4[]  v2020:4[]  v2020.1:4[]  v2020.2:4[]  v2020.3:4[]  v2020.4:4[]  v2020.5:4[]  v2020.6:4[]
+  fni 97A: v2008:4[]  v2011:4[]  v2013:4[]  v2014:4[]  v2020:4[]  v2020.1:4[]  v2020.2:4[]  v2020.3:4[]  v2020.4:4[]  v2020.5:4[]  v2020.6:4[]
+  bia 83A: v2008:2[Meinhof-1938-39[285]]  v2011:2[Meinhof-1938-39[285]]  v2013:2[Meinhof-1938-39[285]]  v2014:2[Meinhof-1938-39[285]]  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  bia 85A: v2008:2[Meinhof-1938-39[279]]  v2011:2[Meinhof-1938-39[279]]  v2013:2[Meinhof-1938-39[279]]  v2014:2[Meinhof-1938-39[279]]  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  bia 87A: v2008:2[Meinhof-1938-39[285]]  v2011:2[Meinhof-1938-39[285]]  v2013:2[Meinhof-1938-39[285]]  v2014:2[Meinhof-1938-39[285]]  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  bia 90A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  bia 95A: v2008:4[]  v2011:4[]  v2013:4[]  v2014:4[]  v2020:4[]  v2020.1:4[]  v2020.2:4[]  v2020.3:4[]  v2020.4:4[]  v2020.5:4[]  v2020.6:4[]
+  bia 96A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  bia 97A: v2008:4[]  v2011:4[]  v2013:4[]  v2014:4[]  v2020:4[]  v2020.1:4[]  v2020.2:4[]  v2020.3:4[]  v2020.4:4[]  v2020.5:4[]  v2020.6:4[]
+  brq 83A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:2[Meinhof-1938-39[285]]  v2020.1:2[Meinhof-1938-39[285]]  v2020.2:2[Meinhof-1938-39[285]]  v2020.3:2[Meinhof-1938-39[285]]  v2020.4:2[Meinhof-1938-39[285]]  v2020.5:2[Meinhof-1938-39[285]]  v2020.6:2[Meinhof-1938-39[285]]
+  brq 85A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:2[Meinhof-1938-39[279]]  v2020.1:2[Meinhof-1938-39[279]]  v2020.2:2[Meinhof-1938-39[279]]  v2020.3:2[Meinhof-1938-39[279]]  v2020.4:2[Meinhof-1938-39[279]]  v2020.5:2[Meinhof-1938-39[279]]  v2020.6:2[Meinhof-1938-39[279]]
+  brq 87A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:2[Meinhof-1938-39[285]]  v2020.1:2[Meinhof-1938-39[285]]  v2020.2:2[Meinhof-1938-39[285]]  v2020.3:2[Meinhof-1938-39[285]]  v2020.4:2[Meinhof-1938-39[285]]  v2020.5:2[Meinhof-1938-39[285]]  v2020.6:2[Meinhof-1938-39[285]]
+  brq 90A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  brq 95A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  brq 96A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  brq 97A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbk 83A: v2008:2[Tucker-and-Bryan-1966[102]]  v2011:2[Tucker-and-Bryan-1966[102]]  v2013:2[Tucker-and-Bryan-1966[102]]  v2014:2[Tucker-and-Bryan-1966[102]]  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbk 85A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbk 87A: v2008:1[Tucker-and-Bryan-1966[105]]  v2011:1[Tucker-and-Bryan-1966[105]]  v2013:1[Tucker-and-Bryan-1966[105]]  v2014:1[Tucker-and-Bryan-1966[105]]  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbk 90A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbk 95A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbk 96A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbk 97A: v2008:3[]  v2011:3[]  v2013:3[]  v2014:3[]  v2020:3[]  v2020.1:3[]  v2020.2:3[]  v2020.3:3[]  v2020.4:3[]  v2020.5:3[]  v2020.6:3[]
+  gbs 83A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:2[Tucker-and-Bryan-1966[102]]  v2020.1:2[Tucker-and-Bryan-1966[102]]  v2020.2:2[Tucker-and-Bryan-1966[102]]  v2020.3:2[Tucker-and-Bryan-1966[102]]  v2020.4:2[Tucker-and-Bryan-1966[102]]  v2020.5:2[Tucker-and-Bryan-1966[102]]  v2020.6:2[Tucker-and-Bryan-1966[102]]
+  gbs 85A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbs 87A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:1[Tucker-and-Bryan-1966[105]]  v2020.1:1[Tucker-and-Bryan-1966[105]]  v2020.2:1[Tucker-and-Bryan-1966[105]]  v2020.3:1[Tucker-and-Bryan-1966[105]]  v2020.4:1[Tucker-and-Bryan-1966[105]]  v2020.5:1[Tucker-and-Bryan-1966[105]]  v2020.6:1[Tucker-and-Bryan-1966[105]]
+  gbs 90A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbs 95A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbs 96A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+  gbs 97A: v2008:-  v2011:-  v2013:-  v2014:-  v2020:-  v2020.1:-  v2020.2:-  v2020.3:-  v2020.4:-  v2020.5:-  v2020.6:-
+
+== Source re-attachment check (Thomas-1963, Meinhof, Tucker-and-Bryan) ==
+  [v2008] ngb: {'Thomas-1963': 14}
+  [v2008] nbm: {}
+  [v2008] bia: {'Kutsch-Lojenga-2003': 3, 'Meinhof-1938-39': 6}
+  [v2008] brq: {}
+  [v2008] gbk: {'Monino-and-Roulon-1972': 1, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3, 'Tucker-and-Bryan-1966': 14}
+  [v2008] gbs: {}
+  [v2011] ngb: {'GrandEury-1991': 11, 'Thomas-1963': 21}
+  [v2011] nbm: {}
+  [v2011] bia: {'Kutsch-Lojenga-2003': 13, 'Meinhof-1938-39': 6}
+  [v2011] brq: {}
+  [v2011] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3, 'Tucker-and-Bryan-1966': 25}
+  [v2011] gbs: {}
+  [v2013] ngb: {'GrandEury-1991': 11}
+  [v2013] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2013] bia: {'Kutsch-Lojenga-2003': 13, 'Meinhof-1938-39': 6}
+  [v2013] brq: {}
+  [v2013] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3, 'Tucker-and-Bryan-1966': 25}
+  [v2013] gbs: {}
+  [v2014] ngb: {'GrandEury-1991': 11}
+  [v2014] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2014] bia: {'Kutsch-Lojenga-2003': 13, 'Meinhof-1938-39': 6}
+  [v2014] brq: {}
+  [v2014] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3, 'Tucker-and-Bryan-1966': 25}
+  [v2014] gbs: {}
+  [v2020] ngb: {'GrandEury-1991': 11}
+  [v2020] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2020] bia: {'Kutsch-Lojenga-2003': 13}
+  [v2020] brq: {'Meinhof-1938-39': 6}
+  [v2020] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3}
+  [v2020] gbs: {'Tucker-and-Bryan-1966': 25}
+  [v2020.1] ngb: {'GrandEury-1991': 11}
+  [v2020.1] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2020.1] bia: {'Kutsch-Lojenga-2003': 13}
+  [v2020.1] brq: {'Meinhof-1938-39': 6}
+  [v2020.1] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3}
+  [v2020.1] gbs: {'Tucker-and-Bryan-1966': 25}
+  [v2020.2] ngb: {'GrandEury-1991': 11}
+  [v2020.2] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2020.2] bia: {'Kutsch-Lojenga-2003': 13}
+  [v2020.2] brq: {'Meinhof-1938-39': 6}
+  [v2020.2] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3}
+  [v2020.2] gbs: {'Tucker-and-Bryan-1966': 25}
+  [v2020.3] ngb: {'GrandEury-1991': 11}
+  [v2020.3] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2020.3] bia: {'Kutsch-Lojenga-2003': 13}
+  [v2020.3] brq: {'Meinhof-1938-39': 6}
+  [v2020.3] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3}
+  [v2020.3] gbs: {'Tucker-and-Bryan-1966': 25}
+  [v2020.4] ngb: {'GrandEury-1991': 11}
+  [v2020.4] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2020.4] bia: {'Kutsch-Lojenga-2003': 13}
+  [v2020.4] brq: {'Meinhof-1938-39': 6}
+  [v2020.4] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3}
+  [v2020.4] gbs: {'Tucker-and-Bryan-1966': 25}
+  [v2020.5] ngb: {'GrandEury-1991': 11}
+  [v2020.5] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2020.5] bia: {'Kutsch-Lojenga-2003': 13}
+  [v2020.5] brq: {'Meinhof-1938-39': 6}
+  [v2020.5] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3}
+  [v2020.5] gbs: {'Tucker-and-Bryan-1966': 25}
+  [v2020.6] ngb: {'GrandEury-1991': 11}
+  [v2020.6] nbm: {'GrandEury-1991': 4, 'Thomas-1963': 25}
+  [v2020.6] bia: {'Kutsch-Lojenga-2003': 13}
+  [v2020.6] brq: {'Meinhof-1938-39': 6}
+  [v2020.6] gbk: {'Monino-and-Roulon-1972': 2, 'Roulon-1975': 2, 'Roulon-Doko-1995': 3}
+  [v2020.6] gbs: {'Tucker-and-Bryan-1966': 25}
+
+  ngb Thomas-1963 rows v2011: 21; gone from ngb and present in nbm (same value, Thomas-1963) in v2013: 21
+  nbm present in v2011: False
+  nbm Thomas-1963 outside matched set: 116A=1 [Thomas-1963[250];GrandEury-1991[250]]; ngb v2011: 1 [GrandEury-1991[ 250]]
+  nbm Thomas-1963 outside matched set: 81A=2 [Thomas-1963[221];GrandEury-1991[245, 391]]; ngb v2011: 2 [GrandEury-1991[ 245, 391]]
+  nbm Thomas-1963 outside matched set: 92A=2 [Thomas-1963[250];GrandEury-1991[250]]; ngb v2011: 2 [GrandEury-1991[ 250]]
+  nbm Thomas-1963 outside matched set: 93A=2 [Thomas-1963[251];GrandEury-1991[252-253]]; ngb v2011: 2 [GrandEury-1991[ 252-253]]
+
+== Languages whose combos were removed v2014->v2020: row counts ==
+  ckr: rows v2014=129 v2020=0
+  nen: rows v2014=113 v2020=2
+  skn: rows v2014=11 v2020=0
+  shg: rows v2014=17 v2020=0
+
+== Reverse gap: both components present, combo absent ==
+  95A: v2014=25 v2020.6=26 new=['brq'] 85A-values of gaps v2020.6=['2', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5', '5']
+  96A: v2014=0 v2020.6=0 new=[] 90A-values of gaps v2020.6=[]
+  97A: v2014=1 v2020.6=3 new=['brq', 'gbs'] 87A-values of gaps v2020.6=['1', '2', '2']
+
+== Source field of combo rows in v2020.6 ==
+  95A: rows=1142 empty Source=1142
+  96A: rows=879 empty Source=879
+  97A: rows=1316 empty Source=1316
+  83A: rows=1518 empty Source=30
+
+  names (latest): {'bia': ('Bila', 'bila1255'), 'brq': ('Bera', 'bera1259'), 'cea': ('Cree (Swampy)', 'swam1239'), 'fni': ('Fulfulde (Nigerian)', 'nige1253'), 'gbk': ('Gbaya (Northwest)', 'nort2775'), 'gbs': ('Gbaya (Southwest)', 'sout2785'), 'nbm': ("Ngbaka (Ma'bo)", 'ngba1284'), 'ngb': ('Ngbaka (Minagende)', 'ngba1285')}
