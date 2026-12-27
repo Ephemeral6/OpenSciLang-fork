@@ -32223,5 +32223,49 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/usage-odds.md"
+ },
+ {
+  "id": "color-donor-count",
+  "problem": "color-categories",
+  "title": "随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型",
+  "titles": {
+   "en": "Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-124154",
+  "up": "color-region-holdout",
+  "uses": [
+   "color-region-holdout",
+   "color-switch-counts",
+   "color-categories"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "check_counts.py",
+   "claim.json",
+   "curves.csv",
+   "enumerate_small.py",
+   "examples.csv",
+   "expectation.py",
+   "expectations.csv",
+   "individual_wins.csv",
+   "joint_wins.csv",
+   "languages.csv",
+   "plot.py",
+   "reference.py",
+   "sample.png",
+   "subset_sums.py",
+   "subsets.csv",
+   "summarize.py",
+   "thresholds.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-donor-count.md"
  }
 ]

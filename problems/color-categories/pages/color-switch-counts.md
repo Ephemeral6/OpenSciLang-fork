@@ -133,6 +133,7 @@ Average the total variation distance between name frequencies for the same respo
 - [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](color-foreground-transfer.md)
 - [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](color-focus-neighbors.md)
 - [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](color-region-holdout.md)
+- [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](color-donor-count.md)
 
 ## Participate
 

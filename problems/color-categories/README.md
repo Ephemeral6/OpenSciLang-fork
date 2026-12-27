@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Reusable methods
 
+- First crossing below a benchmark in expected error · [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](pages/color-donor-count.md)
 - One-sided bound for the centered gap · [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](pages/color-focus-neighbors.md)
 - Did error decrease and pass the permutation threshold? · [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](pages/color-foreground-transfer.md)
 - Minimum number of name changes on a four-chip cycle · [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md)
@@ -82,23 +83,25 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 2"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 12"]
+  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 3"]
+  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 13"]
   e2["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 3"]
   e3["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 2"]
-  e4["The mean distance at three edges chosen using Chinese and Korean exce…<br/>Follow-up records: 1"]
+  e4["The mean distance at three edges chosen using Chinese and Korean exce…<br/>Follow-up records: 2"]
   e5["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 1"]
   e6["Keeping each person's total usage of each term fixed still allows 80.…<br/>Follow-up records: 1"]
-  e7["Do group color boundaries match individual ones?<br/>Follow-up records: 6"]
-  e8["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 4"]
+  e7["Another region’s naming boundaries reduce prediction error by 15.6%, …<br/>Follow-up records: 1"]
+  e8["Do group color boundaries match individual ones?<br/>Follow-up records: 6"]
+  e9["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 4"]
   e1 --> e0
-  e8 --> e2
+  e9 --> e2
   e2 --> e3
   e0 --> e4
   e1 --> e5
   e3 --> e6
-  e1 --> e7
-  e7 --> e8
+  e4 --> e7
+  e1 --> e8
+  e8 --> e9
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -121,11 +124,13 @@ graph LR
 - [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](pages/color-foreground-transfer.md)
 - [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](pages/color-focus-neighbors.md)
 - [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](pages/color-region-holdout.md)
+- [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](pages/color-donor-count.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](pages/color-donor-count.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:41 |
 | [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](pages/color-region-holdout.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:29 |
 | [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](pages/color-focus-neighbors.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:10 |
 | [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](pages/color-foreground-transfer.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 11:53 |
