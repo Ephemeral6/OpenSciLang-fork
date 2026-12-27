@@ -1,0 +1,185 @@
+# Inputs (SHA-256)
+# v3 daily: Wayback 20240507155317 snapshot of noaadata.apps.nsidc.org/NOAA/G02135/south/daily/data/S_seaice_extent_daily_v3.0.csv
+# v3 climatology: Wayback 20240507155146 snapshot of .../S_seaice_extent_climatology_1981-2010_v3.0.csv (identical to current v4.0 file)
+# v3 monthly: Wayback 20240206 snapshots of .../south/monthly/data/S_0{6,7,8}_extent_v3.0.csv
+# v4 daily/monthly/climatology: noaadata.apps.nsidc.org/NOAA/G02135/south/, downloaded 2026-12-27
+4c8d46efb8f3966189baa8f6a03284343d978dfc1e16366fbbc03b27b4947b19  S_06_v3.csv
+ccbe22a3b01f37d48405a6f7898fc63fde30e740f45d29d775f526b5ce875b1e  S_06_v4.csv
+e5e50b8d2cefbdae64856b556d6715f94a1f157ffa3ed4baa9a3dbee2a2dbe13  S_07_v3.csv
+eabbacf263faf23a01b8db13252a798485a8a5ef4294a6fbdae5aa0c9af9b527  S_07_v4.csv
+d0b127051e96ed328d37d7635eca47ed84e00f104ea21a0943cd86eb9af8a772  S_08_v3.csv
+64c76142efc35e76f8e593d90e958621cee9ca0a104d3b337494deb3dbcdc2e8  S_08_v4.csv
+18c8e6285ac3805277664ea89acec65e09b8bc6826acdb7dbe5ee2ef3ac5eb41  S_clim_v3.csv
+18c8e6285ac3805277664ea89acec65e09b8bc6826acdb7dbe5ee2ef3ac5eb41  S_clim_v4.csv
+ef86dd5a4e3f90038c61af43502cfdfd04c8ef992bd9dd5100f7ea088119b9c6  S_daily_v3.csv
+266556ff0b99c2a9ae754bc06885ea28975df7b89e7e6fbb5b4a93c56181be73  S_daily_v3_202506.csv
+e5f2f036dc1cfedbcb337e0ed40b021cb7edd14218b84c589a0609a39434c37c  S_daily_v4.csv
+
+$ python recompute.py S_daily_v3.csv S_clim_v3.csv v3
+== v3 (Wayback 2024-05-07): daily obs to 2024-05-06
+
+[Table 2] baseline | smoothing | mean z | min z (date) | mean sd | anom/mean sd
+  paper: NSIDC clim -5.86 (sd 0.41); 1981-2010 -6.01 (0.40); 1991-2020 -4.99 (0.50); 1979-2022 -4.77 (0.51); min -7.15 on 2023-07-25
+  NSIDC clim file | interp_centred  |  -5.86 |  -7.14 (2023-07-26) | 0.41 |  -5.74
+  1981-2010       | interp_centred  |  -5.92 |  -7.28 (2023-07-25) | 0.40 |  -5.79
+  1991-2020       | interp_centred  |  -5.02 |  -6.24 (2023-07-25) | 0.50 |  -4.90
+  1979-2022       | interp_centred  |  -4.81 |  -5.74 (2023-08-10) | 0.50 |  -4.69
+  NSIDC clim file | interp_trailing |  -6.22 |  -7.65 (2023-07-27) | 0.41 |  -6.10
+  1981-2010       | interp_trailing |  -5.88 |  -7.28 (2023-07-27) | 0.41 |  -5.73
+  1991-2020       | interp_trailing |  -4.99 |  -6.24 (2023-07-27) | 0.50 |  -4.85
+  1979-2022       | interp_trailing |  -4.77 |  -5.74 (2023-08-12) | 0.51 |  -4.63
+  NSIDC clim file | raw_centred     |  -5.86 |  -7.14 (2023-07-26) | 0.41 |  -5.74
+  1981-2010       | raw_centred     |  -5.92 |  -7.31 (2023-07-24) | 0.40 |  -5.79
+  1991-2020       | raw_centred     |  -5.02 |  -6.24 (2023-07-25) | 0.50 |  -4.90
+  1979-2022       | raw_centred     |  -4.81 |  -5.73 (2023-08-11) | 0.50 |  -4.68
+  NSIDC clim file | raw_trailing    |  -6.22 |  -7.65 (2023-07-27) | 0.41 |  -6.10
+  1981-2010       | raw_trailing    |  -5.88 |  -7.31 (2023-07-26) | 0.41 |  -5.73
+  1991-2020       | raw_trailing    |  -4.99 |  -6.24 (2023-07-27) | 0.50 |  -4.85
+  1979-2022       | raw_trailing    |  -4.77 |  -5.73 (2023-08-13) | 0.51 |  -4.63
+  z, 21-29 Jul 2023 (centred, NSIDC file): 21:-6.68 22:-7.08 23:-7.12 24:-7.11 25:-7.11 26:-7.14 27:-7.08 28:-6.74 29:-6.63
+  own 1981-2010 clim (interp_centred) vs NSIDC file: max|d mean| 0.060, max|d sd| 0.035
+  own 1981-2010 clim (interp_trailing) vs NSIDC file: max|d mean| 0.508, max|d sd| 0.068
+  own 1981-2010 clim (raw_trailing) vs NSIDC file: max|d mean| 0.513, max|d sd| 0.063
+
+[clim min/max] NSIDC file: min 2.88 (DOY 51), max 18.58 (DOY 265); paper 2.88 / 18.57
+  own (interp_centred): min 2.88 (DOY 52), max 18.57 (DOY 266)
+  own (interp_trailing): min 2.88 (DOY 54), max 18.57 (DOY 268)
+
+[Table 1] paper: 2023 13.34/-2.34; 2022 14.75/-0.93; 2002 14.95/-0.73; 2017 14.97/-0.71; 1986 15.00/-0.69
+  daily_interp     base 15.70 | 2023 13.36/-2.34; 2022 14.78/-0.92; 2002 14.98/-0.72; 2017 15.00/-0.70; 1986 15.00/-0.70; 2019 15.04/-0.66
+  daily_raw        base 15.71 | 2023 13.36/-2.35; 2022 14.78/-0.93; 2002 14.98/-0.73; 2017 15.00/-0.71; 2019 15.04/-0.67; 1986 15.04/-0.67
+  interp_centred   base 15.70 | 2023 13.36/-2.34; 2022 14.78/-0.92; 2002 14.98/-0.72; 1986 15.00/-0.70; 2017 15.00/-0.70; 2019 15.04/-0.66
+  interp_trailing  base 15.56 | 2023 13.21/-2.35; 2022 14.63/-0.93; 2002 14.82/-0.73; 1986 14.84/-0.72; 2017 14.84/-0.71; 2019 14.87/-0.69
+  monthly_of_daily base 15.68 | 2023 13.34/-2.34; 2022 14.75/-0.93; 2002 14.95/-0.72; 2017 14.97/-0.70; 1986 14.98/-0.70; 2019 15.01/-0.67
+
+[monthly, mean of daily] 2023 Jun 11.02 Jul 13.49 Aug 15.50; Jul 1981-2010 mean 15.96; Jul anomaly -2.47 (-15.5%)
+  paper-internal: 13.49 at -15.2% implies clim 15.91, gap 2.42; gap 2.47 implies 15.5%
+  [Jan-Mar min] daily_raw       2022 1.957 (2022-02-25), 2023 1.766 (2023-02-19), ratio-1 -9.8%
+  [Jan-Mar min] interp_centred  2022 1.976 (2022-02-23), 2023 1.788 (2023-02-19), ratio-1 -9.5%
+  [Jan-Mar min] interp_trailing 2022 1.976 (2022-02-25), 2023 1.788 (2023-02-21), ratio-1 -9.5%
+
+$ python recompute.py S_daily_v4.csv S_clim_v4.csv v4
+== v4 (downloaded 2026-12-27): daily obs to 2026-12-24
+
+[Table 2] baseline | smoothing | mean z | min z (date) | mean sd | anom/mean sd
+  paper: NSIDC clim -5.86 (sd 0.41); 1981-2010 -6.01 (0.40); 1991-2020 -4.99 (0.50); 1979-2022 -4.77 (0.51); min -7.15 on 2023-07-25
+  NSIDC clim file | interp_centred  |  -5.65 |  -6.95 (2023-07-26) | 0.41 |  -5.53
+  1981-2010       | interp_centred  |  -5.71 |  -7.05 (2023-07-25) | 0.40 |  -5.59
+  1991-2020       | interp_centred  |  -4.85 |  -6.06 (2023-07-26) | 0.50 |  -4.73
+  1979-2022       | interp_centred  |  -4.64 |  -5.60 (2023-08-11) | 0.50 |  -4.52
+  NSIDC clim file | interp_trailing |  -6.02 |  -7.42 (2023-07-27) | 0.41 |  -5.89
+  1981-2010       | interp_trailing |  -5.68 |  -7.05 (2023-07-27) | 0.41 |  -5.53
+  1991-2020       | interp_trailing |  -4.82 |  -6.06 (2023-07-28) | 0.50 |  -4.69
+  1979-2022       | interp_trailing |  -4.60 |  -5.60 (2023-08-13) | 0.51 |  -4.47
+  NSIDC clim file | raw_centred     |  -5.65 |  -6.95 (2023-07-26) | 0.41 |  -5.53
+  1981-2010       | raw_centred     |  -5.71 |  -7.06 (2023-07-24) | 0.40 |  -5.58
+  1991-2020       | raw_centred     |  -4.85 |  -6.06 (2023-07-26) | 0.50 |  -4.73
+  1979-2022       | raw_centred     |  -4.64 |  -5.61 (2023-08-11) | 0.50 |  -4.52
+  NSIDC clim file | raw_trailing    |  -6.02 |  -7.42 (2023-07-27) | 0.41 |  -5.89
+  1981-2010       | raw_trailing    |  -5.67 |  -7.06 (2023-07-26) | 0.41 |  -5.53
+  1991-2020       | raw_trailing    |  -4.82 |  -6.06 (2023-07-28) | 0.50 |  -4.69
+  1979-2022       | raw_trailing    |  -4.60 |  -5.61 (2023-08-13) | 0.51 |  -4.47
+  z, 21-29 Jul 2023 (centred, NSIDC file): 21:-6.48 22:-6.85 23:-6.89 24:-6.88 25:-6.89 26:-6.95 27:-6.90 28:-6.55 29:-6.42
+  own 1981-2010 clim (interp_centred) vs NSIDC file: max|d mean| 0.060, max|d sd| 0.035
+  own 1981-2010 clim (interp_trailing) vs NSIDC file: max|d mean| 0.508, max|d sd| 0.068
+  own 1981-2010 clim (raw_trailing) vs NSIDC file: max|d mean| 0.513, max|d sd| 0.063
+
+[clim min/max] NSIDC file: min 2.88 (DOY 51), max 18.58 (DOY 265); paper 2.88 / 18.57
+  own (interp_centred): min 2.88 (DOY 52), max 18.57 (DOY 266)
+  own (interp_trailing): min 2.88 (DOY 54), max 18.57 (DOY 268)
+
+[Table 1] paper: 2023 13.34/-2.34; 2022 14.75/-0.93; 2002 14.95/-0.73; 2017 14.97/-0.71; 1986 15.00/-0.69
+  daily_interp     base 15.70 | 2023 13.44/-2.26; 2022 14.78/-0.92; 2002 14.98/-0.72; 2017 15.00/-0.70; 1986 15.00/-0.70; 2019 15.04/-0.66
+  daily_raw        base 15.71 | 2023 13.44/-2.27; 2022 14.78/-0.93; 2002 14.98/-0.73; 2017 15.00/-0.71; 2019 15.04/-0.67; 1986 15.04/-0.67
+  interp_centred   base 15.70 | 2023 13.44/-2.26; 2022 14.78/-0.92; 2002 14.98/-0.72; 1986 15.00/-0.70; 2017 15.00/-0.70; 2019 15.04/-0.66
+  interp_trailing  base 15.56 | 2023 13.30/-2.26; 2022 14.63/-0.93; 2002 14.82/-0.73; 1986 14.84/-0.72; 2017 14.84/-0.71; 2019 14.87/-0.69
+  monthly_of_daily base 15.68 | 2023 13.42/-2.26; 2022 14.75/-0.93; 2002 14.95/-0.72; 2017 14.97/-0.70; 1986 14.98/-0.70; 2019 15.01/-0.67
+
+[monthly, mean of daily] 2023 Jun 11.11 Jul 13.57 Aug 15.57; Jul 1981-2010 mean 15.96; Jul anomaly -2.39 (-15.0%)
+  paper-internal: 13.49 at -15.2% implies clim 15.91, gap 2.42; gap 2.47 implies 15.5%
+  [Jan-Mar min] daily_raw       2022 1.957 (2022-02-25), 2023 1.848 (2023-02-21), ratio-1 -5.6%
+  [Jan-Mar min] interp_centred  2022 1.976 (2022-02-23), 2023 1.854 (2023-02-19), ratio-1 -6.2%
+  [Jan-Mar min] interp_trailing 2022 1.976 (2022-02-25), 2023 1.854 (2023-02-21), ratio-1 -6.2%
+
+$ python variants.py S_daily_v3.csv
+interp_centred  doy      ddof=1 |  -5.919  -5.022  -4.807
+interp_centred  doy      ddof=0 |  -6.021  -5.108  -4.863
+interp_centred  monthday ddof=1 |  -5.895  -5.059  -4.835
+interp_centred  monthday ddof=0 |  -5.996  -5.146  -4.891
+interp_trailing doy      ddof=1 |  -5.882  -4.989  -4.767
+interp_trailing doy      ddof=0 |  -5.983  -5.074  -4.822
+interp_trailing monthday ddof=1 |  -5.858  -5.026  -4.796
+interp_trailing monthday ddof=0 |  -5.959  -5.112  -4.851
+raw_centred     doy      ddof=1 |  -5.917  -5.022  -4.806
+raw_centred     doy      ddof=0 |  -6.018  -5.108  -4.862
+raw_centred     monthday ddof=1 |  -5.892  -5.059  -4.833
+raw_centred     monthday ddof=0 |  -5.993  -5.146  -4.889
+raw_trailing    doy      ddof=1 |  -5.879  -4.989  -4.765
+raw_trailing    doy      ddof=0 |  -5.980  -5.074  -4.820
+raw_trailing    monthday ddof=1 |  -5.856  -5.026  -4.794
+raw_trailing    monthday ddof=0 |  -5.956  -5.112  -4.849
+paper:                            |   -6.01   -4.99   -4.77
+rows matching all three: rounded 0, truncated 0
+# Unrounded NSIDC-climatology row (recompute.zstats, v3): interp_centred mean z -5.8575,
+# min -7.1426 (2023-07-26); interp_trailing mean z -6.2237. Under truncation the centred
+# value would print as -5.85 and the trailing 1991-2020 / 1979-2022 values as -4.98 / -4.76.
+
+$ python monthly.py S_06_v3.csv S_07_v3.csv S_08_v3.csv v3
+== monthly files v3 (Wayback 2024-02-06)
+2023: Jun 11.02 Jul 13.49 Aug 15.50 (paper: 11.0 / 13.5 (13.49) / 15.5)
+July 1981-2010 mean 15.960: 2023 anomaly -2.470 (-15.48%)  (paper: 15.2% below; 'missing' 2.47 vs 1981-2010)
+July 1979-2022 mean 15.980: 2023 anomaly -2.490 (-15.58%)  (paper: 15.2% below; 'missing' 2.47 vs 1981-2010)
+July 1991-2020 mean 16.066: 2023 anomaly -2.576 (-16.04%)  (paper: 15.2% below; 'missing' 2.47 vs 1981-2010)
+[Table 1] JJA = mean of the three monthly extents; 1981-2010 base 15.678222
+  2023: 13.336667 (-2.341556)
+  2022: 14.753333 (-0.924889)
+  2002: 14.953333 (-0.724889)
+  2017: 14.976667 (-0.701556)
+  1986: 15.003333 (-0.674889)
+  2019: 15.010000 (-0.668222)
+  paper: 2023 13.34/-2.34; 2022 14.75/-0.93; 2002 14.95/-0.73; 2017 14.97/-0.71; 1986 15.00/-0.69
+  largest positive anomaly 2014 +1.225; largest |anomaly| other than 2023: 2014 +1.225
+  2023 anomaly / largest other negative anomaly (2022): 2.53; |2023 anomaly| / largest other |anomaly|: 1.91 (paper: 'negative anomaly ... twice as large as any other JJA')
+  JJA 1966 (15.5, Nimbus) would rank 16 lowest among 1979-2023 (15 years below 15.5; paper: '16th')
+
+$ python monthly.py S_06_v4.csv S_07_v4.csv S_08_v4.csv v4
+== monthly files v4
+2023: Jun 11.11 Jul 13.57 Aug 15.57 (paper: 11.0 / 13.5 (13.49) / 15.5)
+July 1981-2010 mean 15.960: 2023 anomaly -2.390 (-14.97%)  (paper: 15.2% below; 'missing' 2.47 vs 1981-2010)
+July 1979-2022 mean 15.980: 2023 anomaly -2.410 (-15.08%)  (paper: 15.2% below; 'missing' 2.47 vs 1981-2010)
+July 1991-2020 mean 16.066: 2023 anomaly -2.496 (-15.54%)  (paper: 15.2% below; 'missing' 2.47 vs 1981-2010)
+[Table 1] JJA = mean of the three monthly extents; 1981-2010 base 15.678222
+  2023: 13.416667 (-2.261556)
+  2022: 14.753333 (-0.924889)
+  2002: 14.953333 (-0.724889)
+  2017: 14.976667 (-0.701556)
+  1986: 15.003333 (-0.674889)
+  2019: 15.010000 (-0.668222)
+  paper: 2023 13.34/-2.34; 2022 14.75/-0.93; 2002 14.95/-0.73; 2017 14.97/-0.71; 1986 15.00/-0.69
+  largest positive anomaly 2014 +1.225; largest |anomaly| other than 2023: 2014 +1.225
+  2023 anomaly / largest other negative anomaly (2022): 2.45; |2023 anomaly| / largest other |anomaly|: 1.85 (paper: 'negative anomaly ... twice as large as any other JJA')
+  JJA 1966 (15.5, Nimbus) would rank 16 lowest among 1979-2023 (15 years below 15.5; paper: '16th')
+
+$ python versions.py S_daily_v3.csv S_daily_v4.csv
+old: 0 duplicate dates
+new: 0 duplicate dates
+1978-2022: dates only in old 0 [], only in new 0 []
+new-old 1978-2022: n=14487 max|diff|=0.000 mean=+0.000
+2023-2023: dates only in old 0 [], only in new 0 []
+new-old 2023-2023: n=365 max|diff|=0.186 mean=+0.078
+2024-2024: dates only in old 0 [], only in new 239 ['2024-05-07', '2024-05-08', '2024-05-09']
+new-old 2024-2024: n=127 max|diff|=0.127 mean=+0.060
+2022 sources: old {'NSIDC-0051.002': 365}  new {'NSIDC-0051.002': 365}
+2023 sources: old {'NSIDC-0081.002': 365}  new {'NSIDC-0051.002': 365}
+
+$ python versions.py S_daily_v3.csv S_daily_v3_202506.csv   # v3 Wayback 20250630 snapshot
+old: 0 duplicate dates
+new: 0 duplicate dates
+1978-2022: dates only in old 0 [], only in new 0 []
+new-old 1978-2022: n=14487 max|diff|=0.000 mean=+0.000
+2023-2023: dates only in old 0 [], only in new 0 []
+new-old 2023-2023: n=365 max|diff|=0.186 mean=+0.078
+2024-2024: dates only in old 0 [], only in new 239 ['2024-05-07', '2024-05-08', '2024-05-09']
+new-old 2024-2024: n=127 max|diff|=0.127 mean=+0.060
+2022 sources: old {'NSIDC-0051.002': 365}  new {'NSIDC-0051.002': 365}
+2023 sources: old {'NSIDC-0081.002': 365}  new {'NSIDC-0051.002': 365}
