@@ -1,0 +1,184 @@
+=== Downloads ===
+v2011: https://raw.githubusercontent.com/cldf-datasets/wals/v2011/cldf/values.csv
+  bytes=3611918 sha256=821f2e8d8f0063c276e1e2a873bc80a89375aa601cc229ded905d04d6fbb7d5a
+v2013: https://raw.githubusercontent.com/cldf-datasets/wals/v2013/cldf/values.csv
+  bytes=3855870 sha256=02e60c15f07a0d521e627b855860b4f824c051363ec0ad27a22bae88dc866c45
+v2020.6: https://raw.githubusercontent.com/cldf-datasets/wals/v2020.6/cldf/values.csv
+  bytes=4641862 sha256=2d672f80dbe8cf1839061af0301650bde60c326bbb486835c93ab7304b5b06cd
+
+=== Definite composite values (1-4) by release ===
+v2011 95A: complete=984 agree=984 conflict=0 ambiguous=0 orphan=0
+v2011 96A: complete=666 agree=666 conflict=0 ambiguous=0 orphan=0
+v2011 97A: complete=1118 agree=1118 conflict=0 ambiguous=0 orphan=0
+v2013 95A: complete=981 agree=981 conflict=0 ambiguous=0 orphan=3
+v2013 96A: complete=665 agree=665 conflict=0 ambiguous=0 orphan=1
+v2013 97A: complete=1117 agree=1117 conflict=0 ambiguous=0 orphan=1
+v2020.6 95A: complete=980 agree=980 conflict=0 ambiguous=0 orphan=4
+v2020.6 96A: complete=665 agree=665 conflict=0 ambiguous=0 orphan=1
+v2020.6 97A: complete=1115 agree=1115 conflict=0 ambiguous=0 orphan=3
+
+=== Orphans in v2020.6 ===
+  ('bia', '95A', '4', None, None, '')
+  ('cea', '95A', '3', '2', None, '')
+  ('fni', '95A', '4', None, None, '')
+  ('ngb', '95A', '4', None, '2', '')
+  ('fni', '96A', '4', None, None, '')
+  ('bia', '97A', '4', None, None, '')
+  ('fni', '97A', '4', None, None, '')
+  ('gbk', '97A', '3', None, None, '')
+count: 8
+
+=== Orphans added between v2011 and v2013 ===
+cea 95A
+  cea 95A: value='3' source=''
+  cea 83A: value='2' source='Hive-1948[passim]'
+  cea 85A: value='1' source='Hive-1948[32]'
+  cea 95A: value='3' source=''
+  cea 83A: value='2' source=''
+  cea 85A: value=None source=None
+fni 95A
+  fni 95A: value='4' source=''
+  fni 83A: value='2' source='Arnott-1970[27]'
+  fni 85A: value='2' source='Arnott-1970[24]'
+  fni 95A: value='4' source=''
+  fni 83A: value=None source=None
+  fni 85A: value=None source=None
+fni 96A
+  fni 96A: value='4' source=''
+  fni 83A: value='2' source='Arnott-1970[27]'
+  fni 90A: value='1' source='Arnott-1970[21]'
+  fni 96A: value='4' source=''
+  fni 83A: value=None source=None
+  fni 90A: value=None source=None
+fni 97A
+  fni 97A: value='4' source=''
+  fni 83A: value='2' source='Arnott-1970[27]'
+  fni 87A: value='2' source='Arnott-1970[21]'
+  fni 97A: value='4' source=''
+  fni 83A: value=None source=None
+  fni 87A: value=None source=None
+ngb 95A
+  ngb 95A: value='4' source=''
+  ngb 83A: value='2' source='Thomas-1963[223]'
+  ngb 85A: value='2' source='GrandEury-1991[ 395]'
+  ngb 95A: value='4' source=''
+  ngb 83A: value=None source=None
+  ngb 85A: value='2' source='GrandEury-1991[395]'
+
+=== Cree (Swampy) cea ===
+  cea 83A: value='2' source='Hive-1948[passim]'
+  cea 85A: value='1' source='Hive-1948[32]'
+  cea 95A: value='3' source=''
+  cea 83A: value='2' source=''
+  cea 85A: value=None source=None
+  cea 95A: value='3' source=''
+  cea 83A: value='2' source=''
+  cea 85A: value=None source=None
+  cea 95A: value='3' source=''
+
+=== Ngbaka (Minagende) ngb and Ngbaka (Ma'bo) nbm ===
+  ngb 83A: value='2' source='Thomas-1963[223]'
+  ngb 85A: value='2' source='GrandEury-1991[ 395]'
+  ngb 95A: value='4' source=''
+  ngb 83A: value=None source=None
+  ngb 85A: value='2' source='GrandEury-1991[395]'
+  ngb 95A: value='4' source=''
+  nbm 83A: value='2' source='Thomas-1963[223]'
+  nbm 85A: value=None source=None
+  nbm 95A: value=None source=None
+v2011 ngb rows sourced to Thomas-1963: 21 ['101A', '117A', '125A', '127A', '128A', '143A', '143E', '143F', '143G', '144A', '144B', '144D', '144H', '144I', '144J', '144K', '63A', '70A', '71A', '82A', '83A']
+still in ngb v2013: []
+present in nbm v2013 with Thomas-1963: 21
+
+=== Bila/Bera and Gbaya splits ===
+bia
+  bia 81A: value='2' source='Meinhof-1938-39[285]'
+  bia 82A: value='1' source='Meinhof-1938-39[285]'
+  bia 83A: value='2' source='Meinhof-1938-39[285]'
+  bia 85A: value='2' source='Meinhof-1938-39[279]'
+  bia 86A: value='2' source='Meinhof-1938-39[285]'
+  bia 87A: value='2' source='Meinhof-1938-39[285]'
+  bia 95A: value='4' source=''
+  bia 96A: value=None source=None
+  bia 97A: value='4' source=''
+  bia 81A: value=None source=None
+  bia 82A: value=None source=None
+  bia 83A: value=None source=None
+  bia 85A: value=None source=None
+  bia 86A: value=None source=None
+  bia 87A: value=None source=None
+  bia 95A: value='4' source=''
+  bia 96A: value=None source=None
+  bia 97A: value='4' source=''
+brq
+  brq 81A: value=None source=None
+  brq 82A: value=None source=None
+  brq 83A: value=None source=None
+  brq 85A: value=None source=None
+  brq 86A: value=None source=None
+  brq 87A: value=None source=None
+  brq 95A: value=None source=None
+  brq 96A: value=None source=None
+  brq 97A: value=None source=None
+  brq 81A: value='2' source='Meinhof-1938-39[285]'
+  brq 82A: value='1' source='Meinhof-1938-39[285]'
+  brq 83A: value='2' source='Meinhof-1938-39[285]'
+  brq 85A: value='2' source='Meinhof-1938-39[279]'
+  brq 86A: value='2' source='Meinhof-1938-39[285]'
+  brq 87A: value='2' source='Meinhof-1938-39[285]'
+  brq 95A: value=None source=None
+  brq 96A: value=None source=None
+  brq 97A: value=None source=None
+gbk
+  gbk 81A: value='2' source='Tucker-and-Bryan-1966[102]'
+  gbk 82A: value='1' source='Tucker-and-Bryan-1966[102]'
+  gbk 83A: value='2' source='Tucker-and-Bryan-1966[102]'
+  gbk 85A: value=None source=None
+  gbk 86A: value='2' source='Tucker-and-Bryan-1966[102]'
+  gbk 87A: value='1' source='Tucker-and-Bryan-1966[105]'
+  gbk 95A: value=None source=None
+  gbk 96A: value=None source=None
+  gbk 97A: value='3' source=''
+  gbk 81A: value=None source=None
+  gbk 82A: value=None source=None
+  gbk 83A: value=None source=None
+  gbk 85A: value=None source=None
+  gbk 86A: value=None source=None
+  gbk 87A: value=None source=None
+  gbk 95A: value=None source=None
+  gbk 96A: value=None source=None
+  gbk 97A: value='3' source=''
+gbs
+  gbs 81A: value=None source=None
+  gbs 82A: value=None source=None
+  gbs 83A: value=None source=None
+  gbs 85A: value=None source=None
+  gbs 86A: value=None source=None
+  gbs 87A: value=None source=None
+  gbs 95A: value=None source=None
+  gbs 96A: value=None source=None
+  gbs 97A: value=None source=None
+  gbs 81A: value='2' source='Tucker-and-Bryan-1966[102]'
+  gbs 82A: value='1' source='Tucker-and-Bryan-1966[102]'
+  gbs 83A: value='2' source='Tucker-and-Bryan-1966[102]'
+  gbs 85A: value=None source=None
+  gbs 86A: value='2' source='Tucker-and-Bryan-1966[102]'
+  gbs 87A: value='1' source='Tucker-and-Bryan-1966[105]'
+  gbs 95A: value=None source=None
+  gbs 96A: value=None source=None
+  gbs 97A: value=None source=None
+
+=== Split commit patches ===
+Bira split (#39, 2020-01-27) https://github.com/cldf-datasets/wals/commit/ae957b7d183f87ea121ba8e862a7b7edf299305e.patch
+  target component rows moved to the new language_pk:
+   83A-bia: language_pk 1103 -> 2680
+   87A-bia: language_pk 1103 -> 2680
+   85A-bia: language_pk 1103 -> 2680
+  95A diff lines mentioning the feature:
+  97A diff lines mentioning the feature:
+Gbaya split (#20, 2020-02-14) https://github.com/cldf-datasets/wals/commit/69731a38df1e5196a9b09d1300bae3e157338c76.patch
+  target component rows moved to the new language_pk:
+   83A-gbs: language_pk 1547 -> 2684
+   87A-gbs: language_pk 1547 -> 2684
+  95A diff lines mentioning the feature:
+  97A diff lines mentioning the feature:
