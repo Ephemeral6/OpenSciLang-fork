@@ -1,0 +1,3 @@
+A=11.5 fixed, c fitted on B-E (equal weights): c=20.087673
+pred F 9.218208
+pred G 9.582911

@@ -1,0 +1,37 @@
+NREAL 400 grid 256 256
+== gauss  true Var(Qbar)=7.5306e-02
+   ratio to truth: G0 1.005 | measured z m1-4 0.881  theta n1-4 0.786 | Gaussian z 0.929 theta 0.828
+   mean R_z 0.951  mean R_theta 0.946   (mean over realisations of 4-mode ratio)
+   linear modulation fit beta: mean 0.014  sd 0.348
+   G0 + beta^2 * (field mean)^2, ratio to truth: 1.005
+   G0 scatter: sd/mean 0.190 ; s.e. of truth (chi2 approx) 0.071
+== am     true Var(Qbar)=2.0530e-01
+   ratio to truth: G0 0.470 | measured z m1-4 3.215  theta n1-4 2.343 | Gaussian z 0.442 theta 0.395
+   mean R_z 7.057  mean R_theta 5.778   (mean over realisations of 4-mode ratio)
+   linear modulation fit beta: mean 5.278  sd 0.761
+   G0 + beta^2 * (field mean)^2, ratio to truth: 0.473
+   G0 scatter: sd/mean 0.216 ; s.e. of truth (chi2 approx) 0.071
+== am_m0  true Var(Qbar)=5.4231e-01
+   ratio to truth: G0 0.178 | measured z m1-4 0.253  theta n1-4 5.278 | Gaussian z 0.166 theta 0.159
+   mean R_z 1.492  mean R_theta 30.700   (mean over realisations of 4-mode ratio)
+   linear modulation fit beta: mean 0.038  sd 1.137
+   G0 + beta^2 * (field mean)^2, ratio to truth: 0.178
+   G0 scatter: sd/mean 0.271 ; s.e. of truth (chi2 approx) 0.071
+== gauss_c true Var(Qbar)=7.6784e-02
+   ratio to truth: G0 0.998 | measured z m1-4 0.902  theta n1-4 0.809 | Gaussian z 0.921 theta 0.817
+   mean R_z 0.982  mean R_theta 0.986   (mean over realisations of 4-mode ratio)
+   linear modulation fit beta: mean -0.001  sd 0.366
+   G0 + beta^2 * (field mean)^2, ratio to truth: 1.049
+   G0 scatter: sd/mean 0.202 ; s.e. of truth (chi2 approx) 0.071
+== am_c   true Var(Qbar)=1.2902e+00
+   ratio to truth: G0 0.075 | measured z m1-4 0.478  theta n1-4 0.360 | Gaussian z 0.071 theta 0.064
+   mean R_z 6.653  mean R_theta 5.694   (mean over realisations of 4-mode ratio)
+   linear modulation fit beta: mean 5.269  sd 0.862
+   G0 + beta^2 * (field mean)^2, ratio to truth: 0.757
+   G0 scatter: sd/mean 0.377 ; s.e. of truth (chi2 approx) 0.071
+== am_m0_c true Var(Qbar)=6.5235e+00
+   ratio to truth: G0 0.017 | measured z m1-4 0.022  theta n1-4 0.348 | Gaussian z 0.016 theta 0.015
+   mean R_z 1.401  mean R_theta 25.054   (mean over realisations of 4-mode ratio)
+   linear modulation fit beta: mean 0.015  sd 1.050
+   G0 + beta^2 * (field mean)^2, ratio to truth: 0.022
+   G0 scatter: sd/mean 0.665 ; s.e. of truth (chi2 approx) 0.071
