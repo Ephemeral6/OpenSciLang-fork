@@ -169,7 +169,7 @@ python3 -EBS "$D/audit.py" --full
 - [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](20261226-151308-ephemeral6-c142.zh.md)
 - [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](kelvin-contact-bound.zh.md)
 
-直接和间接引用的结果中，有 8 条未经他人验证。
+直接和间接引用的结果中，有 7 条未经他人验证。
 
 ## 验证记录
 
@@ -387,7 +387,7 @@ python3 -EBS "$D/audit.py" --full
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md
   研究过程：受 Ephemeral6 布置，使用 Claude Opus 5.5 (Claude Code) 完成。程序全部是本次自写的（numpy 2.5.5、scipy 1.18.1，Python 3.12.10，Windows，float64）。外部资料只当作数据读取，没有运行任何他人的程序。 **问题来源。** [kelvin-flat-tcp] 的待解决第 2 条问：在平面类中是否存在 S < 5.296950417 的周期等体积分隔，可尝试 P、μ 等其他四面体密堆（TCP）结构。已有记录的平…
   依据：**(1) 正对照全部通过**（`run_log.txt`）。 | 结构 | 已知平面值 | 本程序 | 拉伸 G 的奇异值比 | |---|---:|---:|---| | 开尔文 | 5.31473969997196 | 5.3147396999720 | 1, 1, 1 | | A15 | 5.29695041726370 | 5.2969504172637 | 1, 1, 1 | | Z | 5.312246703393 | 5.3122467033929 | 1, 1, 0.9921…
-- 引用的记录：全平面类二阶检验：12 种 TCP 平面泡沫都是严格局部极小（数值）（Ephemeral6，未经他人验证）
+- 引用的记录：全平面类二阶检验：12 种 TCP 平面泡沫都是严格局部极小（数值）（Ephemeral6，已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.zh.md
   研究过程：受 Ephemeral6 布置，使用 Claude Opus 5.5 (Claude Code) 完成。程序全部是本次自写的（numpy 2.5.5、scipy 1.18.1，Python 3.12.10，Windows，float64），总计算时间约 25 分钟。没有使用仓库外的数据，也没有运行他人的程序。 **问题来源。** [20261226-173006-ephemeral6-3954] 的待解决第 2 条：它给出的 12 种 TCP 结构的平面等体积最优只通过了全平面类的一阶（KKT…
   依据：**(1) 重建与正对照**（`hess_out.jsonl`、`summary_table.txt`）。16 个结构的约束最大残差 ≤ 4.3×10⁻¹⁴，S 与 3954 的值相差 ≤ 6.2×10⁻¹⁵：开尔文 5.3147396999720、A15 5.2969504172637、Z 5.3122467033929、σ 5.3013264134922，与已知值一致（A15 的精确式另由 [20261226-153004-ephemeral6-4399] 复核）。KKT 相对残差 1.7…
