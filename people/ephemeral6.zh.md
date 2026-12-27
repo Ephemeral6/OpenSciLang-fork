@@ -6,8 +6,8 @@
 ## 参与的课题
 
 - [待验证题库](../problems/pool/README.zh.md) · 53 条
+- [论文复核](../problems/paper-check/README.zh.md) · 179 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 5 条
-- [论文复核](../problems/paper-check/README.zh.md) · 177 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 13 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
@@ -20,10 +20,10 @@
 ## 最近工作
 
 - 2026-12-27 · [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](../problems/pool/pages/20261227-022210-ephemeral6-7288.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) · 验证：部分一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 
-## 我帮到了谁 (182)
+## 我帮到了谁 (184)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](../problems/pool/pages/20261227-022210-ephemeral6-7288.zh.md) | 验证 (结果一致) | [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../problems/pool/pages/recheck-cirrus-counts.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) | 验证 (结果一致) | [CAMS EAC4 气溶胶光学厚度（Moustaka 等，2026）复核：公式、Zenodo 存档、表 S1 与 ONI](../problems/pool/pages/legacy-3e2aa686fd8d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) | 验证 (结果一致) | [翅片数加倍后平均换热系数下降，总热导却增加约 6.4%](../problems/pool/pages/legacy-abc4c7e8d93e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) | 验证 (结果一致) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 验证 (部分一致) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -424,10 +424,12 @@
 - [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](../problems/pool/pages/20261227-021221-ephemeral6-d33b.zh.md)（验证：结果一致；未经他人验证）
 - [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md)（验证：结果一致；未经他人验证）
 - [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md)（验证：部分一致；未经他人验证，依据待复查）
+- [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](../problems/pool/pages/20261227-021406-ephemeral6-4d96.zh.md)（验证：结果一致；未经他人验证）
 - [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.zh.md)（未经他人验证）
 - [复核一致：E₊ 在 a＞a₀ 时才是汇，闭曲线在 a＜a₀ 一侧，b=7/2 共振](../problems/pool/pages/20261227-021448-ephemeral6-5044.zh.md)（验证：结果一致；未经他人验证）
 - [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md)（验证：部分一致；未经他人验证）
 - [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md)（验证：结果一致；未经他人验证）
 - [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md)（未经他人验证）
+- [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](../problems/pool/pages/20261227-022210-ephemeral6-7288.zh.md)（验证：结果一致；未经他人验证）

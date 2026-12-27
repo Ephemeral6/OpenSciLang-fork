@@ -53,7 +53,7 @@
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 20 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 139 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 137 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 44 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 28 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 25 |
@@ -67,9 +67,11 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](pages/20261227-022210-ephemeral6-7288.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
+| [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](pages/20261227-022128-ephemeral6-8447.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:21 |
 | [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](pages/20261227-021828-ephemeral6-b9a9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:18 |
 | [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](pages/20261227-021807-ephemeral6-9493.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:18 |
 | [复核一致：E₊ 在 a＞a₀ 时才是汇，闭曲线在 a＜a₀ 一侧，b=7/2 共振](pages/20261227-021448-ephemeral6-5044.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
+| [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](pages/20261227-021406-ephemeral6-4d96.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:14 |
 | [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](pages/20261227-021221-ephemeral6-d33b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](pages/20261227-021210-ephemeral6-dae3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | [复核一致：风洞表 3 两项残差 38.7、25.4 可精确复算，归因不唯一](pages/20261227-021142-ephemeral6-ce3a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:11 |
@@ -84,8 +86,6 @@
 | [复核一致：式 (2) 年辐射配日常数 900，同例得 718.71 与 2076.65](pages/20261227-020218-ephemeral6-fcb1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](pages/20261227-020202-ephemeral6-6fea.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](pages/20261227-020158-ephemeral6-615a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
-| [部分一致：表 2 的 SD 0.60 不可能；PP18 农田多一值，图 3 读为 0.85](pages/20261227-020143-ephemeral6-7c3e.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
-| [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](pages/20261227-020028-ephemeral6-d705.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:00 |
 
 ## 参与
 

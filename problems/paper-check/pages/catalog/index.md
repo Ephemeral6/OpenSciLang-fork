@@ -84,11 +84,11 @@ Papers **10,000** · Papers linked to records **485** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Sea level](sea.md) | 286 | 18 | [14](sea.md#pending) |
-| [Glaciers](glacier.md) | 286 | 37 | [29](glacier.md#pending) |
+| [Glaciers](glacier.md) | 286 | 37 | [28](glacier.md#pending) |
 | [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
 | [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |
 | [Evapotranspiration](evap.md) | 286 | 24 | [17](evap.md#pending) |
-| [Aerosol optical depth](aerosol.md) | 285 | 22 | [20](aerosol.md#pending) |
+| [Aerosol optical depth](aerosol.md) | 285 | 22 | [19](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
 | [Sea surface temperature](ocean.md) | 285 | 16 | [12](ocean.md#pending) |
 | [Cloud radiation](cloud.md) | 45 | 22 | [18](cloud.md#pending) |

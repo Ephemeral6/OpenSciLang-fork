@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (27)
+## How others responded to my work (29)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../problems/pool/pages/20261227-022128-ephemeral6-8447.md) | verification (results agree) | [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) |
+| [Ephemeral6](ephemeral6.md) | ["Agrees: PANGAEA dates step one day per row; 76% of bed below sea level, not 51%"](../problems/pool/pages/20261227-021406-ephemeral6-4d96.md) | verification (results agree) | [Schiaparelli Glacier GPR dataset ＆ figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.md) |
 | [Ephemeral6](ephemeral6.md) | [Partly agrees: Table 2's SD 0.60 is impossible and PP18 cropland has an extra value, but …](../problems/pool/pages/20261227-020143-ephemeral6-7c3e.md) | verification (results partly agree) | [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Co…](../problems/pool/pages/legacy-016450d9c51c.md) |
 | [UknownPerson](uknownperson.md) | [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Tab…](../problems/pool/pages/el-paso-dgnss.md) | follow-up, citation | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
 | [dainuofei](dainuofei.md) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) | follow-up, citation | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
-| [UknownPerson](uknownperson.md) | [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md) | follow-up, citation | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
-| [UknownPerson](uknownperson.md) | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifyin…](../problems/pool/pages/kmec-bottom-balance.md) | verification (results partly agree) | [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.md) |
 
 ## How I helped others (0)
 
@@ -204,7 +204,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Reversing all three magnetic field components need not reverse the normal projection](../problems/pool/pages/legacy-e90406c6ee87.md) (not verified by others)
 - [pH Eq. (8)/Fig. 4b-c inversion, Nernst-Planck Eq. (12) flux ratio, and velocity/MSD/Table 2 contradictions](../problems/pool/pages/legacy-e463023b61a1.md) (not verified by others)
 - [audit(phonon-81e38ba225b3): brucite Table 6 parity swap, lizardite Birge-Sponer, and Talwar (2024) unitarity defects](../problems/pool/pages/legacy-71f9e587a4ec.md) (not verified by others)
-- [Schiaparelli Glacier GPR dataset ＆ figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.md) (not verified by others)
+- [Schiaparelli Glacier GPR dataset ＆ figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.md) (verified, results agree)
 - [audit(evap-5c95afc0f025): Table 2 PET equation, reproducibility, and metric-table counterexamples (Tanguy et al., 2018)](../problems/pool/pages/legacy-98ef89078314.md) (not verified by others)
 - [Zong (2022) ULF wave-particle equations, Table 1, citation premises ＆ STORM comparison](../problems/pool/pages/legacy-1ef4584b4856.md) (not verified by others)
 - [CLBM/ALM kernel, relaxation, cumulant, limiter ＆ Sect. 7 contradictions (Asmuth et al. 2020)](../problems/pool/pages/legacy-7301fde84a99.md) (not verified by others)
@@ -226,7 +226,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [solar AOD Eq. (3), Fig. S1 R^2/r, Tables S3-S6 quantiles ＆ Fig. 14 trends](../problems/pool/pages/legacy-4709653c4dc1.md) (not verified by others)
 - [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](../problems/pool/pages/legacy-0293bd5ad897.md) (verified, results agree); follow-up research by others: [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md), [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md)
 - [audit(rain-9a009d1c68cf): Table 6 weather-system contradictions ＆ Section 3.1 monthly extrema audit](../problems/pool/pages/legacy-84e89c0f1180.md) (not verified by others)
-- [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) (not verified by others)
+- [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) (verified, results agree)
 - [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup inconsistencies](../problems/pool/pages/legacy-c00dd67f6249.md) (not verified by others)
 - [TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho＿0/rho＿ice melt mismatch, and ESD cross-audit](../problems/pool/pages/legacy-9868316b78a2.md) (not verified by others)
 - [dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit](../problems/pool/pages/legacy-2599d685d6da.md) (not verified by others)

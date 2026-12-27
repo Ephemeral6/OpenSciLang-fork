@@ -21,7 +21,6 @@
 | 2026 | [Recent advances in aerosol optical depth measurements in polar regions: insights from the Polar-AOD Program](https://doi.org/10.5194/acp-26-1809-2026)  | `aerosol-2e64b9021999` | [1](../../../pool/pages/legacy-4709653c4dc1.zh.md) |
 | 2026 | [Retrieval of aerosol composition from spectral aerosol optical depth and optical properties using a machine learning approach](https://doi.org/10.5194/amt-19-421-2026)  | `aerosol-041ec5935d6e` | [1](../../../pool/pages/legacy-f02fc958872a.zh.md) |
 | 2026 | [Synergistic Fusion of Aerosol Optical Depth over India from multi-sensor satellite retrievals with ground-based measurements](https://doi.org/10.5194/amt-19-3687-2026)  | `aerosol-67f39f689fe5` | [1](../../../pool/pages/legacy-e14178c24877.zh.md) |
-| 2026 | [Two decades of aerosol optical depth evolution from CAMS reanalysis](https://doi.org/10.5194/acp-26-18027-2026)  | `aerosol-3aaa62a58798` | [1](../../../pool/pages/legacy-3e2aa686fd8d.zh.md) |
 | 2025 | [Global validation of the Particulate Observing Scanning Polarimeter (POSP) Aerosol Optical Depth products over land](https://doi.org/10.5194/amt-18-5783-2025)  | `aerosol-a6352d0c2b8c` | [1](../../../pool/pages/legacy-68db47bc16a1.zh.md) |
 | 2025 | [Multi-layer retrieval of aerosol optical depth in the troposphere using SEVIRI data: a case study of the European continent](https://doi.org/10.5194/amt-18-1415-2025)  | `aerosol-43a37f15378d` | [1](../../../pool/pages/legacy-1bf9b0b8eb71.zh.md) |
 | 2024 | [Assessment of the impact of NO 2 contribution on aerosol-optical-depth measurements at several sites worldwide](https://doi.org/10.5194/amt-17-5525-2024)  | `aerosol-26608502a2d9` | [1](../../../pool/pages/legacy-9b753b96c7b6.zh.md) |
@@ -50,6 +49,7 @@
 | 2026 | [Monitoring of Vertical Aerosol Optical Depth for Astroparticle Experiments Using a Ceilometer](https://doi.org/10.1088/1742-6596/3379/1/012002)  | `aerosol-4cf2370df6cd` | — |
 | 2026 | [Multi-Source Remote Sensing-Constrained Evaluation of CMAQ Aerosol Optical Depth over Major Urban Clusters in China](https://doi.org/10.3390/rs18081134)  | `aerosol-16d857a546ae` | — |
 | 2026 | [PM2.5 as a proxy for aerosol optical depth in night sky brightness models](https://doi.org/10.1093/mnras/stag712)  | `aerosol-46a80323b8a1` | — |
+| 2026 | [Two decades of aerosol optical depth evolution from CAMS reanalysis](https://doi.org/10.5194/acp-26-18027-2026)  | `aerosol-3aaa62a58798` | [1](../../../pool/pages/legacy-3e2aa686fd8d.zh.md) |
 | 2025 | [30 years of total column ozone and aerosol optical depth measurements using the Brewer spectrophotometer in Poprad-Gánovce, Slovakia](https://doi.org/10.5194/acp-25-16263-2025)  | `aerosol-3c88d80c98ce` | — |
 | 2025 | [A Novel Aerosol Optical Depth Retrieval Method Based on SDAE from Himawari-8/AHI Next-Generation Geostationary Satellite in Hubei Province](https://doi.org/10.3390/rs17081396)  | `aerosol-f4ee5c4b73d3` | — |
 | 2025 | [A novel framework for assessing regional wildfires contributions to biomass burning aerosol optical depth](https://doi.org/10.5194/acp-25-14015-2025)  | `aerosol-b375b84d5aa3` | — |

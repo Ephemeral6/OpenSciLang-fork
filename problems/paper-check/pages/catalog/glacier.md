@@ -39,7 +39,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [Universal differential equations for glacier ice flow modelling](https://doi.org/10.5194/gmd-16-6671-2023)  | `glacier-6dc4bbd5d3e1` | [1](../../../pool/pages/legacy-df2d089f15d6.md) |
 | 2022 | [Coupling a global glacier model to a global hydrological model prevents underestimation of glacier runoff](https://doi.org/10.5194/hess-26-5971-2022)  | `glacier-33a4cc9b1fd2` | [1](../../../pool/pages/legacy-950b492fb018.md) |
 | 2022 | [Halving of Swiss glacier volume since 1931 observed from terrestrial image photogrammetry](https://doi.org/10.5194/tc-16-3249-2022)  | `glacier-6ed51cf83303` | [1](../../../pool/pages/legacy-1e8edd650e40.md) |
-| 2021 | [First ice thickness measurements in Tierra del Fuego at Schiaparelli Glacier, Chile](https://doi.org/10.5194/essd-13-231-2021)  | `glacier-bebf2c4d5914` | [1](../../../pool/pages/legacy-3f377687a2b2.md) |
 | 2021 | [icepack: a new glacier flow modeling package in Python, version 1.0](https://doi.org/10.5194/gmd-14-4593-2021)  | `glacier-5abb138de878` | [1](../../../pool/pages/legacy-8b318ec4a01a.md) |
 | 2020 | [Worldwide version-controlled database of glacier thickness observations](https://doi.org/10.5194/essd-12-3039-2020)  | `glacier-8ba27e0e5ad0` | [1](../../../paper-check/pages/20261226-085904-gavinnull-0715.md) [2](../../../paper-check/pages/glacier-length-units.md) |
 | 2019 | [Glacier thickness estimations of alpine glaciers using data and modeling constraints](https://doi.org/10.5194/tc-13-2189-2019)  | `glacier-a15762390f7b` | [1](../../../pool/pages/legacy-a4345350f1ed.md) |
@@ -210,6 +209,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Debris Emergence Elevations and Glacier Change](https://doi.org/10.3389/feart.2021.709957)  | `glacier-75cc56cb8fe6` | — |
 | 2021 | [Distributed Melt on a Debris-Covered Glacier: Field Observations and Melt Modeling on the Lirung Glacier in the Himalaya](https://doi.org/10.3389/feart.2021.678375)  | `glacier-8dff76fb9b91` | — |
 | 2021 | [Evaluation of ICEYE Microsatellites Sensor for Surface Motion Detection—Jakobshavn Glacier Case Study](https://doi.org/10.3390/en14123424)  | `glacier-a322b7c09e2e` | — |
+| 2021 | [First ice thickness measurements in Tierra del Fuego at Schiaparelli Glacier, Chile](https://doi.org/10.5194/essd-13-231-2021)  | `glacier-bebf2c4d5914` | [1](../../../pool/pages/legacy-3f377687a2b2.md) |
 | 2021 | [Glacier detachments and rock-ice avalanches in the Petra Pervogo range, Tajikistan (1973–2019)](https://doi.org/10.5194/nhess-21-1409-2021)  | `glacier-aa1c3fbe6047` | — |
 | 2021 | [Glacier Velocity Changes in the Himalayas in Relation to Ice Mass Balance](https://doi.org/10.3390/rs13193825)  | `glacier-d382773c6126` | — |
 | 2021 | [Harbor Seals as Sentinels of Ice Dynamics in Tidewater Glacier Fjords](https://doi.org/10.3389/fmars.2021.634541)  | `glacier-ad2a8bd136c6` | — |
