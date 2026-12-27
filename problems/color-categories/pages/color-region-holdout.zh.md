@@ -120,6 +120,10 @@ python -B -X utf8 plot.py out transport.png
 |---|---|---|---|---|
 | [随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型](color-donor-count.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 12:41 |
 
+## 被引用
+
+- [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](color-donor-mix.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

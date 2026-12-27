@@ -15,8 +15,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../../../problems/color-categories/pages/color-donor-mix.md) · not verified by others
 - [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](../../../problems/color-categories/pages/color-donor-count.md) · not verified by others
 - [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](../../../problems/color-categories/pages/color-region-holdout.md) · not verified by others
 - [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](../../../problems/color-categories/pages/color-focus-neighbors.md) · not verified by others
 - [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](../../../problems/color-categories/pages/color-foreground-transfer.md) · not verified by others
-- [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](../../../problems/color-categories/pages/color-heldout-hue.md) · not verified by others

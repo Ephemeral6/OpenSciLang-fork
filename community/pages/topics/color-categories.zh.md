@@ -15,8 +15,8 @@
 
 ## 最近更新
 
+- [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](../../../problems/color-categories/pages/color-donor-mix.zh.md) · 未经他人验证
 - [随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型](../../../problems/color-categories/pages/color-donor-count.zh.md) · 未经他人验证
 - [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](../../../problems/color-categories/pages/color-region-holdout.zh.md) · 未经他人验证
 - [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](../../../problems/color-categories/pages/color-focus-neighbors.zh.md) · 未经他人验证
 - [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../../../problems/color-categories/pages/color-foreground-transfer.zh.md) · 未经他人验证
-- [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../../../problems/color-categories/pages/color-heldout-hue.zh.md) · 未经他人验证

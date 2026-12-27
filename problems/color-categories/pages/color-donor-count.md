@@ -111,6 +111,12 @@ For uniform sampling without replacement within one donor region and prediction 
 
 Results cited directly or indirectly that have not been verified by others: 6.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](color-donor-mix.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:53 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
