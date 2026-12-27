@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (187)
+## 别人如何回应我的工作 (188)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) | 验证 (结果一致) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) | 验证 (结果一致) | [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.zh.md) | 验证 (结果一致) | [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) | 验证 (结果一致) | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md) | 验证 (结果一致) | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：J1947 的 X 射线光度比 5.4 kpc 换算低 2.68 倍，γ 行无误](../problems/pool/pages/20261227-015943-ephemeral6-64ee.zh.md) | 验证 (结果一致) | [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md) |
 
 ## 我帮到了谁 (127)
 
@@ -114,7 +114,7 @@
 - [表 6 中晴空长波辐射差异趋势占比的复算](../problems/pool/pages/legacy-e2b47aa0f6fc.zh.md)（已验证，结果一致）
 - [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md)（未经他人验证）
 - [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md)（未经他人验证）
-- [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md)（未经他人验证）
+- [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md)（已验证，结果一致）
 - [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md)（已验证，结果一致）
 - [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md)（已验证，结果一致）
 - [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md)（已验证，结论有分歧）

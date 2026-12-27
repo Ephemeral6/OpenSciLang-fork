@@ -16,7 +16,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081)  | `maxwell-e3763479a481` | [1](../../../pool/pages/legacy-935976677abe.md) |
-| 2022 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118)  | `maxwell-7993d46b8c7f` | [1](../../../pool/pages/legacy-d6cc05efe486.md) |
 | 2022 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641)  | `maxwell-42c9eb5f7486` | [1](../../../pool/pages/legacy-eb0363e24647.md) |
 | 2019 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899)  | `maxwell-ecc05c6f35b1` | [1](../../../pool/pages/legacy-55ee959f5d24.md) |
 | 2015 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459)  | `maxwell-241a90bc6d70` | [1](../../../pool/pages/legacy-5a0c37c5e919.md) |
@@ -44,6 +43,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [Exact Solutions of Maxwell Equations in Homogeneous Spaces with the Group of Motions G3(VIII)](https://doi.org/10.3390/sym15030648)  | `maxwell-eae81800865a` | — |
 | 2023 | [Rendering Maxwell Equations into the Compressible Inviscid Fluid Dynamics Form](https://doi.org/10.3390/fluids8110284)  | `maxwell-3542b1dcc4e4` | — |
 | 2022 | [(2 + 1)-Maxwell Equations in Split Quaternions](https://doi.org/10.3390/physics4010023)  | `maxwell-d9c9ce101ddd` | — |
+| 2022 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118)  | `maxwell-7993d46b8c7f` | [1](../../../pool/pages/legacy-d6cc05efe486.md) |
 | 2022 | [Charge-dependent directed flows in heavy-ion collisions by Boltzmann-Maxwell equations](https://doi.org/10.1103/physrevresearch.4.033138)  | `maxwell-14b2655b93c4` | — |
 | 2022 | [Maxwell Equations in Homogeneous Spaces with Solvable Groups of Motions](https://doi.org/10.3390/sym14122595)  | `maxwell-7d9c4bf39e22` | — |
 | 2022 | [On the High-Resolution Discretization of the Maxwell Equations in a Composite Tape and the Heating Effects Induced by the Dielectric Losses](https://doi.org/10.3390/computation10020024)  | `maxwell-9d8f485022e9` | — |
