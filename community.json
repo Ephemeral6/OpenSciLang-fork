@@ -20,7 +20,7 @@
   "archives": ["engineering"],
   "order": [
     "crystals", "oracle-bones", "plane-coloring",
-    "ice", "kelvin-foam", "bronze-age-tin",
+    "ice", "color-categories", "kelvin-foam", "bronze-age-tin",
     "wide-binaries", "quantum-spin-liquid", "turbulence-limit", "deep-mantle",
     "qbo-disruptions", "ai-collaboration"
   ],
