@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现](../../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](../../problems/paper-check/pages/20261227-141010-gavinnull-120d.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致](../../problems/paper-check/pages/20261227-140919-gavinnull-c61a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

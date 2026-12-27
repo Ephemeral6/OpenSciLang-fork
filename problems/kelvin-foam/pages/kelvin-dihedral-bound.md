@@ -121,7 +121,8 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S_i ≤ 137.5, and for up to 652 cells per period (proved)](kelvin-n-cap.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 13:12 |
-| [Verified: for periodic equal-volume convex foams with every cell S_i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound re-derived and re-certified independently](20261226-150822-ephemeral6-e57b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:08 |
+| [Verified: for periodic equal-volume convex foams with every cell S_i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound re-derived and re-certified independently](20261226-150822-ephemeral6-e57b.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:08 |
+| [Confirmed: S ≥ 5.0393 when every S_i ≤ 137.5, and the cell-count limit 652, both reproduce independently](20261227-142506-gavinnull-c51f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:25 |
 
 ## Cited by
 

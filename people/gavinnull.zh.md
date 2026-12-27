@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 25 条
 - [论文复核](../problems/paper-check/README.zh.md) · 113 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 24 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 39 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 16 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](../problems/paper-check/pages/20261227-141010-gavinnull-120d.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致](../problems/paper-check/pages/20261227-140919-gavinnull-c61a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：169 cm⁻¹、2.3 μB 可得 χx，χy 比表 S5 高 4–11%](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：Rijke 管基频复算为 73.8 Hz（原文 74 Hz），Q̄ 缺截面积](../problems/paper-check/pages/20261227-140733-gavinnull-5c36.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：式(3)约178 Gyr，ν＿loss按文献［11］约定为25.96 km/s](../problems/paper-check/pages/20261227-140524-gavinnull-c4cb.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (274)
+## 我帮到了谁 (275)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.zh.md) | 验证 (结果一致) | [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](../problems/paper-check/pages/20261227-141010-gavinnull-120d.zh.md) | 验证 (结果一致) | [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致](../problems/paper-check/pages/20261227-140919-gavinnull-c61a.zh.md) | 验证 (结果一致) | [分数阶波动方程论文：互补方程级数式(48)、(49)相符，可化为误差函数闭式](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：169 cm⁻¹、2.3 μB 可得 χx，χy 比表 S5 高 4–11%](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.zh.md) | 验证 (结果一致) | [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：Rijke 管基频复算为 73.8 Hz（原文 74 Hz），Q̄ 缺截面积](../problems/paper-check/pages/20261227-140733-gavinnull-5c36.zh.md) | 验证 (结果一致) | [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](../problems/paper-check/pages/20261227-020255-ephemeral6-f095.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：式(3)约178 Gyr，ν＿loss按文献［11］约定为25.96 km/s](../problems/paper-check/pages/20261227-140524-gavinnull-c4cb.zh.md) | 验证 (结果一致) | [耗散暗物质PRL：式(3)坍缩时间可复算，27 km/s按引文约定约为26](../problems/paper-check/pages/20261227-015754-ephemeral6-91b3.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -348,3 +348,4 @@
 - [复核一致：169 cm⁻¹、2.3 μB 可得 χx，χy 比表 S5 高 4–11%](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.zh.md)（验证：结果一致；未经他人验证）
 - [验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致](../problems/paper-check/pages/20261227-140919-gavinnull-c61a.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](../problems/paper-check/pages/20261227-141010-gavinnull-120d.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.zh.md)（验证：结果一致；未经他人验证）

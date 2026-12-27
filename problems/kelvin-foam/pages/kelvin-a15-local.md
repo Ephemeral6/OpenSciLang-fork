@@ -171,7 +171,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
 
-Results cited directly or indirectly that have not been verified by others: 5.
+Results cited directly or indirectly that have not been verified by others: 4.
 
 ## Verifications
 

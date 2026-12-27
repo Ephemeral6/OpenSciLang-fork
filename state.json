@@ -21564,7 +21564,7 @@
   ],
   "about": "kelvin-n-cap",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "crofton_mc.py",
@@ -23012,7 +23012,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "audit.py",
    "averages.md",
@@ -25345,7 +25345,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 5,
+  "unchecked": 4,
   "files": [
    "a15.py",
    "audit.py",
@@ -25395,7 +25395,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "angles.md",
    "budget.py",
@@ -25541,7 +25541,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "README.md",
    "bounds.py",
@@ -25967,7 +25967,7 @@
   "about": "kelvin-angle-all",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "verify.py",
    "verify.txt"
@@ -30362,7 +30362,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 4,
   "files": [
    "env.txt",
    "out_controls.jsonl",
@@ -32113,7 +32113,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "account.py",
    "account.txt",
@@ -33100,5 +33100,35 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-141010-gavinnull-120d.md"
+ },
+ {
+  "id": "20261227-142506-gavinnull-c51f",
+  "problem": "kelvin-foam",
+  "title": "复核成立：S_i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现",
+  "titles": {
+   "en": "Confirmed: S ≥ 5.0393 when every S_i ≤ 137.5, and the cell-count limit 652, both reproduce independently"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-142506",
+  "up": "kelvin-dihedral-bound",
+  "uses": [
+   "kelvin-dihedral-bound"
+  ],
+  "about": "20261226-150822-ephemeral6-e57b",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cert_neg.txt",
+   "cert_out.txt",
+   "floats_out.txt",
+   "my_cert.py",
+   "my_floats.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261227-142506-gavinnull-c51f.md"
  }
 ]
