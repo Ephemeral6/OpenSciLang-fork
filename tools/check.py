@@ -14,7 +14,7 @@ FIELDS = {"by", "by_id", "moved_by_id", "ai", "decided", "at", "from", "uses", "
 LINK = re.compile(r"https://[^\s<>()\[\]|\"'`]+")  # 会直接写入页面的链接
 SECRETS = [
     (r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|xox[abpr]-\S{10,}|-----BEGIN [A-Z ]*PRIVATE KEY", ("疑似密钥", "what appears to be a secret key")),
-    (r"(?:/home/|/Users/|/root/|/tmp/|/mnt/|[A-Za-z]:\\)[^\s，。；、）)`]+", ("本机路径", "a local file path")),
+    (r"(?:/home/|/Users/|/root/|/tmp/|/mnt/|(?<![A-Za-z])[A-Za-z]:\\)[^\s，。；、）)`]+", ("本机路径", "a local file path")),
 ]
 
 
@@ -50,7 +50,22 @@ def wrong_account(match, author, author_id):
     return match[2].lower() != author.lower()
 
 
-def history(mb, head, paths, author, moved, author_id):
+def review_edit(mb, commit, parent, mails, can_review):
+    """Only flag a follow-up edit for manual review. Git metadata cannot authorize a merge."""
+    if not can_review or parent == mb or mails[0] != mails[1]:
+        return False
+    who = NOREPLY.fullmatch(mails[0])
+    if not who or not github_id(who[1]) or not re.fullmatch(r"[a-zA-Z0-9-]{1,39}", who[2]):
+        return False
+    before = set(git("diff", "--name-only", "--no-renames", "-z", mb, parent).split("\0"))
+    diff = git("diff", "--name-status", "--no-renames", "-z", parent, commit).split("\0")[:-1]
+    if not diff or any(st != "M" or p not in before or not p.endswith(".md")
+                       for st, p in zip(diff[::2], diff[1::2])):
+        return False
+    return can_review(who[2], int(who[1]))
+
+
+def history(mb, head, paths, author, moved, author_id, human, can_review):
     """合并后每个提交都会公开，因此逐个检查作者、删除过的文件和密钥。moved 为 {原作者: 代为搬入的记录编号}。"""
     out, again = [], tr("请运行 python3 tools/hub.py submit，它会将改动合并为一个提交后重新推送", "Run python3 tools/hub.py submit, which combines the changes into one commit and pushes again")
     commits = git("rev-list", f"{mb}..{head}").split()
@@ -62,9 +77,12 @@ def history(mb, head, paths, author, moved, author_id):
         if len(parents.split()) > 1:
             out.append(tr(f"包含合并提交。{again}", f"The branch contains a merge commit. {again}"))
             continue
-        for m in mails[1:] if moved_commit(c, mails, author, moved, author_id) else mails:
-            who = NOREPLY.fullmatch(m)
-            if who and author and wrong_account(who, author, author_id):
+        actors = mails[1:] if moved_commit(c, mails, author, moved, author_id) else mails
+        if author and any((who := NOREPLY.fullmatch(m)) and wrong_account(who, author, author_id) for m in actors):
+            if human and review_edit(mb, c, parents, mails, can_review):
+                human.append(tr(f"提交 {c[:10]} 另有维护者署名，请核对身份和修改内容。",
+                                f"Commit {c[:10]} names another maintainer. Review the identity and edits."))
+            else:
                 out.append(tr(f"有提交使用了其他账号。{again}", f"A commit was made with another account. {again}"))
         for line in git("diff-tree", "-r", "--root", "--no-commit-id", "--no-renames", "--raw", "--no-abbrev", "-z", c).split("\0")[1::2]:
             if line and line not in paths:
@@ -228,7 +246,7 @@ def run_check(problem, name, entry):
     return m.errors(entry) if hasattr(m, "errors") else [tr(f"check 指定的 {name} 不是检查程序", f"The program {name} given in check is not a check program")]
 
 
-def run(base, head=None, author=None, mine=False, *, author_id=None):
+def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=None):
     """mine：提交前在本地检查，不检查中间的提交。
     返回 errors（必须修改）、human（需要维护者审核）、warns（建议）、added（新增记录）、files（附件数量）。"""
     errors, human, warns = [], [], []
@@ -290,8 +308,6 @@ def run(base, head=None, author=None, mine=False, *, author_id=None):
             continue
         if h.get("moved_by"):
             moved.setdefault(account(str(h.get("by")), h.get("by_id")), set()).add(ENTRY_PATH.fullmatch(path)[2])
-    for m in [] if mine else history(mb, head or "HEAD", paths, author, moved, author_id):
-        errors.append(m)
     e, warned = attachments(sizes, lambda p: git("cat-file", "blob", f"{head}:{p}", binary=True) if head else (ROOT / p).read_bytes(),
                             new, human=human, base=base if head else None)
     errors += e
@@ -300,7 +316,10 @@ def run(base, head=None, author=None, mine=False, *, author_id=None):
             if path and "__pycache__" not in path:
                 errors.append(at(path, tr("此文件被 Git 的忽略规则排除，不会提交。请改名或删除", "this file is excluded by Git ignore rules and would not be submitted; rename or delete it")))
     e, h, w, added = entries(read_files(), new, author, author_id=author_id)
-    return dict(errors=errors + e, human=human + h, warns=warned + w, added=added, files=len(sizes))
+    human += h
+    if not mine:
+        errors += history(mb, head or "HEAD", paths, author, moved, author_id, human, can_review)
+    return dict(errors=errors + e, human=human, warns=warned + w, added=added, files=len(sizes))
 
 
 def entries(files, new, author, system=(), *, author_id=None):
