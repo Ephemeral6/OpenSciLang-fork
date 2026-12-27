@@ -1,0 +1,26 @@
+Q1 R1 - 2 S0/(l(u^2+1)^2) = 0
+Q2 S0 powers of cn present: [1, 3]
+Q2 solutions of C1=C3=0: [{m: A**2*(A**2*Omega2*l + A**2*g + g)/((A**2 + 1)*(A**2*Omega2*l + A**2*g - Omega2*l + g)), omega: (A**2*Omega2*l + A**2*g - Omega2*l + g)/(l*(A**2 + 1))}]
+N3 flipped rotation sign, residual coefficients with eq (10): [2*A*Omega2*l, -2*A**3*Omega2*l]
+Q3 m = 21/85  omega = 17/20
+Q6 m=22/85: S0(c=1) = 0  S0(c=1/2) = 3/640  R1 = 12/1445 ; correct m at c=1/2: 0
+Q4 record case: m=0.247058823529 omega=0.850000000000 max|theta_ODE - theta_cn| over 5 periods = 1.480e-11; T=4K/sqrt(w)=7.306914122127, T from ODE zero crossings=7.306914122125, rel diff 2.4e-13; T_lin=7.255197456937
+Q4 max |R1| along closed form (analytic derivatives) = 5.66e-15
+N4 2K/sqrt(w) = 3.653457 vs ODE period 7.306914
+control paper parameters (9.81,10,1/120,pi/8,0): m=0.038062825632 omega=0.980935841699 max|theta_ODE - theta_cn| over 5 periods = 1.020e-12; T=4K/sqrt(w)=6.405642114382, T from ODE zero crossings=6.405642114382, rel diff 2.2e-14; T_lin=6.343964396049
+N1 m passed as modulus (parameter m^2): m=0.061038062284 omega=0.850000000000 max|theta_ODE - theta_cn| over 5 periods = 1.357e+00; T=4K/sqrt(w)=7.306914122127, T from ODE zero crossings=7.306914122125, rel diff 2.4e-13; T_lin=7.255197456937
+N2 m=22/85: m=0.258823529412 omega=0.850000000000 max|theta_ODE - theta_cn| over 5 periods = 1.053e-01; T=4K/sqrt(w)=7.306914122127, T from ODE zero crossings=7.306914122125, rel diff 2.4e-13; T_lin=7.255197456937
+
+PASS Q1 eq (5)-(6)
+PASS Q2 no cn^5
+PASS Q2 eq (9)
+PASS Q2 eq (10)
+PASS N3 sign flip detected
+PASS Q3 m=21/85, omega=17/20
+PASS Q6 wrong-m residuals
+PASS Q4 closed form = ODE
+PASS Q5 period
+PASS N4 half period detected
+PASS control paper case
+PASS N1 modulus confusion detected
+PASS N2 wrong m detected

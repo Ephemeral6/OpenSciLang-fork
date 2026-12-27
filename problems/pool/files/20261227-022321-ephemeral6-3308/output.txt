@@ -1,0 +1,43 @@
+Q1 P_E-(lam) = -b*lam - c*lam**2 + d*lam*r + lam**3 + 2*r
+Q1 a2*a1-a0 = b*c - c*d*r - 2*r ; paper: c*mu2-(2+c*d)*r = b*c - c*d*r - 2*r
+Q2 residuals (v', E', W') d=2: (0, 0, 0)
+N1 residuals with v=z-x^2-r^2: (-2*r**2, 2*r**2*y, 2*r**2*(-b*y + r**2 + x**2 - z))
+Q5 general d: W' = -(-r**2 + x**2 - z)*(d*x*y - r**2 + x**2 - 2*x*y - z) ; minus claimed: 0
+Q5 point values d=2,3: [-1/16, 3/16]
+Q4 Routh a2*a1-a0 (c=-1,d=2) = -b
+Q4 max Re root r=1/2, b=-0.1,0,0.1: [np.float64(-0.024967236682), np.float64(-0.0), np.float64(0.024970342215)]
+Q4 r=0.5: numeric dRe/db=0.2499999998  formula 1/(2(1+2r))=0.2500000000
+Q4 r=0.2: numeric dRe/db=0.3571428570  formula 1/(2(1+2r))=0.3571428571
+Q4 r=2.0: numeric dRe/db=0.1000000002  formula 1/(2(1+2r))=0.1000000000
+N3 const -2r, b=-0.1: max Re = 0.525729
+Q6 2916 grid points, all ok=True, max p=32, max q=24
+Q3 b=0 delta=0.01: periods [6.2834454 6.2834454 6.2834454], return gap 3.36e-13
+Q3 b=0 delta=0.1: periods [6.3079929 6.3079929 6.3079929], return gap 3.94e-13
+Q3 b=0 delta=0.3: periods [6.49729718 6.49729718 6.49729718], return gap 1.59e-12
+Q3 b=0 delta=0.6: periods [7.22400684 7.22400684 7.22400684], return gap 7.82e-13
+Q3 linear period 2pi/sqrt(2r) = 6.28318531
+Q3 b=-0.05: max dW step -2.68e-15; distance from E- at successive y=0 crossings [0.133501 0.123352 0.113988 0.105349 0.097376]
+Q3 b=0.05: max dW step -2.68e-15; distance from E- at successive y=0 crossings [0.144528 0.156791 0.170131 0.184649 0.200462]
+N4 v(0),v(5),v(10) = [np.float64(0.010000000000000009), np.float64(6.737946978491172e-05), np.float64(4.5399929268774564e-07)]  expected [np.float64(0.01), np.float64(6.737946999085467e-05), np.float64(4.5399929762484854e-07)]
+N2 Hopf curve for d=3: [r]
+N2 d=3 b=0.499: periodic point [-0.55681986  0.06072617], residual 2.8e-17, amplitude 0.083163, amp^2/(r-b) 6.9162, T 6.291759
+N2 d=3 b=0.498: periodic point [-0.57979753  0.08752882], residual 2.8e-17, amplitude 0.118444, amp^2/(r-b) 7.0145, T 6.300375
+N2 d=3 b=0.496: periodic point [-0.61170405  0.12692946], residual 7.7e-16, amplitude 0.169082, amp^2/(r-b) 7.1472, T 6.317738
+N2 d=3 b=0.494: periodic point [-0.63570119  0.15825804], residual 2.5e-16, amplitude 0.208472, amp^2/(r-b) 7.2434, T 6.335278
+N2 d=2 control: 12 converged Newton solves, max distance from E- 1.15e-09
+
+PASS Q1 Hopf curve
+PASS Q2 identities d=2
+PASS N1 wrong v detected
+PASS Q5 general-d formula
+PASS Q5 point values
+PASS Q4 P
+PASS Q4 factor at b=0
+PASS Q4 Routh signs + speed
+PASS N3 wrong const detected
+PASS Q6 encoding
+PASS Q3 b=0 center family
+PASS Q3 b!=0 W monotone
+PASS N4 v decays e^-t
+PASS N2 d=3 isolated (subcritical) cycles found
+PASS d=2 control: no nonconstant cycle found
