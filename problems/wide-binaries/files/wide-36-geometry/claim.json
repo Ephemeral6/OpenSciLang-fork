@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "statement": "用天球北极作反投影轴、再按主星视线投影时，半径不能保证回到输入的投影间距。对给定的两轴和方向，检查偏差是否超过 5%。",
+  "source": {
+    "url": "https://github.com/seratsaad/wb3d-gamma/blob/4333e9fbb437142ce14e01b9451719a79a0113e7/run_gamma_analysis.py#L249-L257",
+    "version": "4333e9fbb437142ce14e01b9451719a79a0113e7",
+    "locator": "对照第 278、345–357 行的投影和似然，几何分支且没有触及分母截断。"
+  },
+  "assumptions": [
+    "轨道半径方向与两条轴均为单位向量。a、b 分别为对主星视线和天球北极的内积平方。",
+    "只检查几何恒等式。反投影分母不小于 1e-6。"
+  ],
+  "falsifier": "若同一组方向用源码旋转和当地东、北基得到的偏差方向与公式不符，或超过门槛的判定不同，则本判据被推翻。",
+  "limitations": [
+    "只检验单个朝向，没有计算或比较引力参数后验。"
+  ],
+  "method": {
+    "name": "投回的间距是否偏离输入超过 5%",
+    "description": "计算投影间距比的平方 (1−a)/(1−b)，与 0.95 和 1.05 的平方比较。",
+    "variables": {
+      "a": {
+        "description": "主星视线内积平方",
+        "type": "rational",
+        "unit": "1"
+      },
+      "b": {
+        "description": "天球北极内积平方",
+        "type": "rational",
+        "unit": "1"
+      }
+    },
+    "domain": "0 <= a <= 1 and 0 <= b <= 0.999999999999",
+    "expression": "(1-a) / (1-b) > 1.1025 or (1-a) / (1-b) < 0.9025",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "x line",
+      "kind": "positive",
+      "inputs": {
+        "a": "9/25",
+        "b": "16/25"
+      },
+      "expected": true
+    },
+    {
+      "name": "aligned",
+      "kind": "negative",
+      "inputs": {
+        "a": "16/25",
+        "b": "16/25"
+      },
+      "expected": false
+    },
+    {
+      "name": "swap",
+      "kind": "example",
+      "inputs": {
+        "a": "16/25",
+        "b": "9/25"
+      },
+      "expected": true
+    },
+    {
+      "name": "east",
+      "kind": "negative",
+      "inputs": {
+        "a": 0,
+        "b": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "upper",
+      "kind": "boundary",
+      "inputs": {
+        "a": "0.118",
+        "b": "0.2"
+      },
+      "expected": false
+    },
+    {
+      "name": "just above",
+      "kind": "positive",
+      "inputs": {
+        "a": "0.1179",
+        "b": "0.2"
+      },
+      "expected": true
+    },
+    {
+      "name": "lower",
+      "kind": "boundary",
+      "inputs": {
+        "a": "0.278",
+        "b": "0.2"
+      },
+      "expected": false
+    },
+    {
+      "name": "below",
+      "kind": "positive",
+      "inputs": {
+        "a": "0.2781",
+        "b": "0.2"
+      },
+      "expected": true
+    },
+    {
+      "name": "singular",
+      "kind": "invalid",
+      "inputs": {
+        "a": 0,
+        "b": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略缩小",
+      "expression": "(1-a)/(1-b)>1.1025"
+    },
+    {
+      "name": "未平方",
+      "expression": "(1-a)/(1-b) > 1.05 or (1-a)/(1-b)<0.95"
+    }
+  ]
+}
