@@ -1,0 +1,47 @@
+## Report: Olivar-Romero & Rosas-Ortiz, Symmetry 2018, 10(10), 524, doi:10.3390/sym10100524
+
+I picked one claim: the series solution of the "complementary equation" (α=2, β=1), Eq. (48), and its small-ξ limit, Eq. (49). I re-derived it on my own and checked it numerically. **Eq. (48) and Eq. (49) are both correct.** The paper says the solution has nodes, and that holds too. I found no error.
+
+**Version read.** The published MDPI version. I read the HTML at https://www.mdpi.com/2073-8994/10/10/524/htm and the PDF (23 pp.) at https://www.mdpi.com/2073-8994/10/10/524/pdf. I checked the formulas on a rendered image of the PDF page, because both the HTML and the text extraction garble the Greek and the exponents. I did not look at any community records or reviews.
+
+**What the paper says** (PDF page numbers):
+- **Eq. (14):** D^α u − v²_{α,β} D^β u = 0, with a Caputo time derivative and a Riesz space derivative.
+- **Eq. (15), p. 5:** at the vertex α=2, β=1 this becomes the complementary equation ∂²u/∂t² − κ D¹u = 0.
+- **Eqs. (18)–(19), p. 6:** in Fourier space the Riesz operator acts as −|k|^β.
+  - Small typo: Eq. (18) writes s^{α−1} in front of φ̄₂, where Eqs. (17) and (19) have s^{α−2}. It does not matter here because φ₂=0.
+- **Eq. (48), p. 12:** u_C(x,t) = −(2μκ/√π)(t/|x|)² Σ_{n≥0} Γ(n+1)/[Γ(4n+3)Γ(−n−½)] (2κt²/|x|)^{2n}, for x≠0.
+- **Eq. (49):** for ξ≪1, u_C ≈ (μκ/2π)(t/|x|)².
+- **Text on p. 12:** the alternating sign of Γ(−n−½) produces pairs of zeros placed symmetrically about x=0. A first pair appears "at second order of ξ²", more zeros appear as ξ→∞, and u_C goes to 0 from above as |x|→∞.
+
+**Inputs and assumptions.** Initial data φ₁ = μδ(x) and φ₂ = 0, with Riesz symbol −|k|. That gives û(k,t) = μ cos(t√(κ|k|)), so u = (μ/π)∫₀^∞ cos(kx) cos(t√(κk)) dk. This integral does not converge in the ordinary sense; I read it as Abel-regularised, i.e. as a distribution for x≠0. Units: κ is a length per time², so u carries the units of μ per length.
+
+**My derivation.**
+1. Expand the cosine in powers of k and use ∫₀^∞ k^m cos(kx) dk = Re[m!·i^{m+1}]/|x|^{m+1} (Abel sense).
+2. Even m contribute nothing for x≠0. Odd m = 2n+1 give u_C = (μ/(π|x|)) F(z), with F(z) = Σ (−1)^n (2n+1)!/(4n+2)! z^{2n+1} and z = κt²/|x|.
+3. Substitute Γ(−n−½) = (−1)^{n+1} 4^{n+1} (n+1)! √π/(2n+2)! into Eq. (48). Its coefficients reduce term by term to exactly (−1)^n (2n+1)!/(π(4n+2)!).
+4. The n=0 term is μκt²/(2πx²), which is Eq. (49), including the factor ½.
+5. Dimension check: every term scales as 1/|x|, as it should.
+
+**Numerical check.** I used mpmath at 30 digits and three separate methods:
+- (a) Eq. (48) exactly as printed;
+- (b) my factorial series;
+- (c) the integral itself, F(z) = Re∫₀^∞ e^{is} cos√(zs) ds, evaluated by rotating the contour to s = ir. This does not use any series.
+
+All three agree to 12 digits at z = 0.01, 0.5, 1, 2, 4, 8 and 15. Two sample values: F(8) = 0.703000081516 and F(15) = −3.4914548886. At small z, F ≈ z/2, as Eq. (49) says.
+
+**Zeros (my numbers; the paper gives none).** F changes sign at z = κt²/|x| ≈ 9.1898, 22.070, 34.515, 47.151, 59.671, and so on up to the end of my scan at z = 60.
+- Each pair therefore sits at |x| = κt²/z_j, so the nodes move outward like t², not linearly.
+- They come in symmetric pairs, consistent with the paper's claims.
+- Cutting the series after the n=1 term (z/2 − z³/120) puts the first zero at √60 ≈ 7.75. That is presumably what "a first pair at second order" means. The true first zero is at about 9.19, so the truncated estimate is about 16% low.
+
+**Smaller point.** The paper defines ξ = t²/|x| without κ, but the series is in 2κt²/|x|. The qualitative statements are unaffected.
+
+**Limitations.**
+- I checked only the α=2, β=1 case: Eqs. (15), (18)–(19), (48) and (49). I did not check the general H-function solution (Eq. 23), the series for other α and β (Eqs. 24–25), the Gaussian-disturbance case (Eqs. 54–56), the maxima fits in Figures 3–4, or the β = 3 − α line.
+- I did check Eq. (45), the Cauchy/Lorentz profile μk₁t/(π(x² + k₁²t²)), but only by inspection: it is the inverse transform of e^{−k₁|k|t}. I ran no code for it.
+- The whole result relies on the Riesz symbol −|k| and on reading the integral as Abel-regularised. That is standard, but other conventions would change constants.
+- Whether the "complementary equation" describes any physical medium is not something this check can decide.
+
+**Files** (scratchpad, not added to the repo; I made no contribution JSON, PR or Issue comment):
+- Verification script: [已删除本机路径]
+- Downloaded PDF and rendered page 12: [已删除本机路径] and [已删除本机路径]

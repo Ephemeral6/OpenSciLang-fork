@@ -1,0 +1,44 @@
+1) exact coefficients, n = 0..30
+   mismatches: [] | c0 = 1/2 c1 = -1/120
+   Gamma(-n-1/2) identity max rel err (n<=10): 2.67e-51
+
+2) Eq.(48) vs own closed form vs Eq.(24); damped direct integral (eps=1e-3, 5e-4, Richardson)
+   z=  0.01: F48=   0.00499999166666997 Fclosed=   0.00499999166666997 rel48= 6.3e-51 rel24= 2.1e-51
+   z=   0.3: F48=       0.1497750803445 Fclosed=       0.1497750803445 rel48= 2.2e-51 rel24=     0.0 damped-Rich=0.1497753049 (rel 1.5e-6)
+   z=     1: F48=     0.491699677693821 Fclosed=     0.491699677693821 rel48= 2.7e-51 rel24= 5.4e-51
+   z=     3: F48=      1.28291038756761 Fclosed=      1.28291038756761 rel48=     0.0 rel24= 2.1e-51 damped-Rich=1.282911591 (rel 9.4e-7)
+   z=   7.5: F48=       0.9460516103419 Fclosed=       0.9460516103419 rel48= 5.7e-51 rel24= 2.8e-51
+   z=   9.0: F48=     0.122045309400883 Fclosed=     0.122045309400883 rel48= 5.5e-51 rel24= 1.4e-51
+   z=    12: F48=     -1.97531385483451 Fclosed=     -1.97531385483451 rel48=     0.0 rel24= 1.2e-50 damped-Rich=-1.97532061 (rel 3.4e-6)
+   z=    20: F48=     -1.98210362485765 Fclosed=     -1.98210362485765 rel48= 2.3e-50 rel24= 7.0e-50
+   z=    30: F48=      4.34625887640597 Fclosed=      4.34625887640597 rel48= 2.8e-49 rel24= 3.8e-49
+   z=    40: F48=     -5.53000031065616 Fclosed=     -5.53000031065616 rel48= 5.9e-48 rel24= 6.2e-48
+   worst rel diff (48 and 24 vs closed): 6.2e-48
+
+3) Eq.(49): F(z)/(z/2) for small z
+   z=1e-1: 0.999833339947
+   z=1e-2: 0.999998333334
+   z=1e-4: 0.999999999833
+
+4) positive controls
+   transport x=0.2: numeric=0.420409283638969 Eq45=0.420409283638969 rel=6.3e-18
+   transport x=1.0: numeric=0.149541557267553 Eq45=0.149541557267553 rel=0.0
+   transport x=3.0: numeric=0.0234791275372659 Eq45=0.0234791275372659 rel=0.0
+   int_0^oo F(z)/z dz = 1.57080053379753  pi/2 = 1.5707963267949
+
+5) error injection into Eq.(48) (must give rel diff > 1e-3 somewhere in z-grid)
+   gamma4n2   : max rel diff = 94.6 -> DETECTED
+   kappa      : max rel diff = 24.4 -> DETECTED
+   pref       : max rel diff = 0.5 -> DETECTED
+   exp_n      : max rel diff = 33.2 -> DETECTED
+   gamma_half : max rel diff = 47.3 -> DETECTED
+   closed-form phase +pi/4 -> -pi/4: max rel diff vs Eq.48 = 30.2 -> DETECTED
+
+6) sign changes of F on (0, 60], compared with asymptotic zeros 3pi + 4pi m
+   zero 1: z = 9.1897583   asymptotic 3pi+4pi*0 = 9.424778   Eq48 there = -2.78e-51
+   zero 2: z = 22.070476   asymptotic 3pi+4pi*1 = 21.991149   Eq48 there = 1.52e-49
+   zero 3: z = 34.514903   asymptotic 3pi+4pi*2 = 34.557519   Eq48 there = 9.93e-48
+   zero 4: z = 47.151088   asymptotic 3pi+4pi*3 = 47.12389   Eq48 there = 1.17e-46
+   zero 5: z = 59.670986   asymptotic 3pi+4pi*4 = 59.69026   Eq48 there = 6.22e-45
+   two-term truncation z/2 - z^3/120 = 0 at z = sqrt(60) = 7.7459667
+   F at z=40,50,60 (sqrt growth): -5.53, 4.08838, -0.563847
