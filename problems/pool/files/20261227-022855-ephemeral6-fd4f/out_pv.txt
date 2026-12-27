@@ -1,0 +1,50 @@
+Table 3 rows: 7
+   ('APSystems', 'DS-L(1 × 360 Wp)', 1.66, -17.0)
+   ('Bosswerk', 'Mi 300(1 × 215 Wp)', 0.97, 5.0)
+   ('Enphase', 'M 215(1 × 215 Wp)', 1.0, 0.0)
+   ('Envertech', 'EVT 300(1 × 215 Wp)', 1.02, -33.0)
+   ('Involar', 'MAC 500(1 × 215 Wp)', 0.92, 43.0)
+   ('Lidl Parkside', 'PBKW-300-A1(1 × 160 Wp)', 0.67, -41.0)
+   ('Power One/Aurora/ABB', 'Micro-0.25-i(1 × 215 Wp)', 1.01, 26.0)
+Table 4 rows: 18
+   ('APSystems', 'DS-S(2 × 360 Wp)', 3.2, 63.0)
+   ('APSystems', 'DS-M(2 × 405 Wp)', 3.9, 112.0)
+   ('APSystems', 'YC 500(2 × 360 Wp)', 2.95, 255.0)
+   ('Bosswerk', 'Mi 600(2 × 360 Wp)', 3.12, 112.0)
+   ('Deye', 'Sun 600 G3(2 × 215 Wp)', 1.88, 62.0)
+   ('Deye', 'Sun 600 G3(2 × 360 Wp)', 3.12, 92.0)
+   ('Deye', 'Sun 800 G4(2 × 405 Wp)', 3.68, 90.0)
+   ('Envertech', 'EVT 560(2 × 215 Wp)', 1.98, 38.0)
+   ('Envertech', 'EVT 560(2 × 360 Wp)', 3.23, 110.0)
+   ('Hoymiles', 'MI 600(2 × 360 Wp)', 3.19, 168.0)
+   ('Hoymiles', 'MI 700(2 × 360 Wp)', 3.25, 133.0)
+   ('Hoymiles', 'MI 700(2 × 405 Wp)', 3.64, 296.0)
+   ('Hoymiles', 'HM 800–T2(2 × 405 Wp)', 3.81, 142.0)
+   ('Huaju', 'HY 600(2 × 360 Wp)', 3.14, 154.0)
+   ('Involar', 'MAC 500(2 × 360 Wp)', 2.89, 181.0)
+   ('NEP', 'BDM 600(2 × 360 Wp)', 2.7, 276.0)
+   ('Technaxx', 'TX 204(2 × 360 Wp)', 3.16, 190.0)
+   ('WVC', 'WVC 700(2 × 360 Wp)', 2.75, 172.0)
+Table 4 == verify-7 arrays: True
+text contains: 'actual daily average yield (y) against the reference yield (x)' True
+text contains: 'The daily reference yield ( x -axis)' True
+text contains: 'The reference yield ( x -axis)' True
+text contains: 'trivial coefficients a = 1 and b = 0' True
+a range 1.88 3.9 b range 38.0 296.0
+x=500: forward min 1002.00 max 2116.00 n(y>x)=18/18 ; inverse min 56.0440 max 233.3333 n(>x)=0/18
+x=1000: forward min 1942.00 max 4012.00 n(y>x)=18/18 ; inverse min 193.4066 max 498.9362 n(>x)=0/18
+rounding bound 0.005x+0.5: [3.0, 5.5]
+DS-S x=1000: 3263.0 1000.0 swapped-variable y: 292.8125
+Deye Sun 600 G3: s=(1.88, 62.0) l=(3.12, 92.0) y215(110)=268.8000 y360(110)=435.2000 err110=+3.4200% err1510=+1.1233% matches verify-7: True
+Envertech EVT 560: s=(1.98, 38.0) l=(3.23, 110.0) y215(110)=255.8000 y360(110)=465.3000 err110=-7.9484% err1510=+1.6543% matches verify-7: True
+PDF pages: 13
+  page 9: ['4. Universal Yield']
+  page 10: ['Table 3.', 'Table 4.', 'Figure 10.']
+  page 11: ['Table 4.', 'Table 4. Cont', 'Figure 11.']
+Table 4 rows matched in PDF pp.10-11 text (of 18): 18
+negative control: injected 'Sun 600 G3 (2x360) 3.12 +29' found in PDF? False (expect False)
+
+--- negative controls ---
+(i) swapped direction: n(>x) at 500,1000 = 0 0 (expect 0, forward gives 18)
+(ii) Deye 360 b=+29 injected: err110=+20.9252% detected=True
+(iii) altered row passes comparison? False (expect False)
