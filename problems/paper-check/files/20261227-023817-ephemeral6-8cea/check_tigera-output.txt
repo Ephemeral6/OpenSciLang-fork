@@ -1,0 +1,78 @@
+== 1. Characteristic radius and Peclet numbers (Table 1) ==
+r(40 mL) = 54.29 mm (paper: 54 mm)
+exp 1: Pe(r at 40 mL) =  317.11  Pe(r=5.4 cm exact) =  318.81  table = 320
+exp 2: Pe(r at 40 mL) =  158.55  Pe(r=5.4 cm exact) =  159.40  table = 160
+exp 3: Pe(r at 40 mL) =   79.28  Pe(r=5.4 cm exact) =   79.70  table = 80
+exp 4: Pe(r at 40 mL) =   39.64  Pe(r=5.4 cm exact) =   39.85  table = 40
+negative control (Darcy flux instead of pore velocity): 114.2, 57.1, 28.5, 14.3
+negative control (diameter instead of radius, 2r): 158.6, 79.3, 39.6, 19.8
+
+== 2. Critical Peclet range (Sec. 4) ==
+exp 4, V=30 mL: Pe = 45.77;  exp 3, V=30 mL: Pe = 91.54
+exp 4, V=40 mL: Pe = 39.64;  exp 3, V=40 mL: Pe = 79.28
+exp 4, V=60 mL: Pe = 32.36;  exp 3, V=60 mL: Pe = 64.73
+exp 3 volume at which Pe equals exp-4 Pe at 40 mL: 160.0 mL (paper: 160 mL)
+exp 3 volume at which Pe equals exp-4 Pe at 30 mL: 120.0 mL
+
+== 3. Viscosity (Eq. 3, Sharqawy et al. 2010) and mobility ratio ==
+mu(0 C) = 1.7914e-03 Pa s
+mu(11 C) = 1.2693e-03 Pa s
+mu(22 C) = 9.5455e-04 Pa s
+mu(73 C) = 3.8787e-04 Pa s
+mu(100 C) = 2.8193e-04 Pa s
+R(11,73) = 1.1855 (paper 1.2);  R(0,100) = 1.8491 (paper 1.9)
+R from rounded mu (1.3e-3/3.9e-4) = 1.2040
+negative control (ratio inverted, invading/defending): R = -1.1855
+negative control (log10 instead of ln): R = 0.5149
+
+== 4. Density decrease (Sec. 2.2: '2.4% from 11 C to 72 C') ==
+positive control: rho(4 C) = 999.972, rho(25 C) = 997.045, rho(100 C) = 958.364
+11->72 C: (rc-rh)/rc = 2.300 %, (rc-rh)/rh = 2.354 %
+11->73 C: (rc-rh)/rc = 2.358 %, (rc-rh)/rh = 2.415 %
+22->73 C (room -> hot): 2.179 %
+
+== 5. Self-diffusion of water at 22 C (Speedy-Angell fit; parameters from memory, see record) ==
+D(11 C) = 1.572e-05 cm2/s
+D(22 C) = 2.131e-05 cm2/s
+D(25 C) = 2.299e-05 cm2/s
+D(73 C) = 5.890e-05 cm2/s
+
+== 6. Image analysis (raw pixel counts; scale 1306 px per 2 in -> 0.038897 mm/px) ==
+exp 4 perimeters (mm): V  binBL  binTR  d%   morBL  morTR  d%
+  10  1336.2   437.7  -67.2   279.8  216.2  -22.7
+  20  1974.5   888.5  -55.0   329.8  259.4  -21.3
+  30  2735.3  2836.4    3.7   381.9  310.0  -18.8
+  40  3604.3  5135.2   42.5   404.6  535.7   32.4
+  50  4005.3  5882.8   46.9   416.2  648.7   55.9
+  60  3480.6  5021.3   44.3   401.4  581.0   44.7
+binary: max test 5882.8 mm at 50 mL; control same V 4005.3; ratio-1 = 46.88 %  (paper 5883, 4005, 47 %)
+morph : max test 648.7 mm at 50 mL; control same V 416.2; ratio-1 = 55.85 %  (paper 649, 416, 56 %)
+negative control (max test / max control over all V): binary 46.9 %, morph 55.9 %
+negative control (both at 60 mL): binary 44.3 %, morph 44.7 %
+
+runs 1-3 at 60 mL, test vs control perimeter (paper: lower, comparable, lower):
+  run 1: binary  -23.4 %, morph  -26.5 %
+  run 2: binary    6.0 %, morph   -5.1 %
+  run 3: binary  -33.7 %, morph  -25.4 %
+
+Table 2 (final 60 mL areas, mean +- SE over the 4 runs):
+  control binary  mean  6609.5  SE(sd/sqrt4)  149.9  [neg. control: SD  299.8; pop-SE  129.8]
+  control morph   mean  6540.3  SE(sd/sqrt4)  202.1  [neg. control: SD  404.3; pop-SE  175.0]
+  test binary     mean  6107.5  SE(sd/sqrt4)  654.0  [neg. control: SD 1307.9; pop-SE  566.3]
+  test morph      mean  6024.6  SE(sd/sqrt4)  728.1  [neg. control: SD 1456.3; pop-SE  630.6]
+  paper: control 6610+-150 / 6540+-202; test 6108+-654 / 6025+-728
+  all 16 final areas: mean 6320.5, SE 235.5  (paper text: ~6300 +- 200)
+  theoretical cylinder area at 60 mL = 13888.9 mm2; ratio mean/theory = 0.455 (paper: ~half)
+  Welch t control binary vs test binary: t = 0.748, df = 3.31
+  Welch t control morph vs test morph: t = 0.682, df = 3.46
+  Welch t control binary vs control morph: t = 0.275, df = 5.53
+  Welch t test binary vs test morph: t = 0.085, df = 5.93
+  (two-sided 5% critical t: df=3 -> 3.182, df=6 -> 2.447)
+
+theoretical cylinder perimeter vs exp-4 morph control (Sec. 3.2 'slightly larger'):
+  V=10: theory  170.6 mm, control  279.8 mm, ratio 1.640
+  V=20: theory  241.2 mm, control  329.8 mm, ratio 1.367
+  V=30: theory  295.4 mm, control  381.9 mm, ratio 1.293
+  V=40: theory  341.1 mm, control  404.6 mm, ratio 1.186
+  V=50: theory  381.4 mm, control  416.2 mm, ratio 1.091
+  V=60: theory  417.8 mm, control  401.4 mm, ratio 0.961
