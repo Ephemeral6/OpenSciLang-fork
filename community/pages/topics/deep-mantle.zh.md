@@ -22,8 +22,8 @@
 
 ## 最近更新
 
+- [一致：算例和引文可重现（一处 Lau 引文为缩写），Richards 多数条目也相符](../../../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.zh.md) · 验证：结果一致；未经他人验证
 - [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](../../../problems/deep-mantle/pages/20261227-095028-gavinnull-60f8.zh.md) · 验证：结果一致；未经他人验证
 - [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
 - [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](../../../problems/deep-mantle/pages/20261227-022448-ephemeral6-7346.zh.md) · 验证：结果一致；未经他人验证
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
-- [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
