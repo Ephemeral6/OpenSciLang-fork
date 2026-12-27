@@ -1,0 +1,7 @@
+ice 1 O rms 0.138
+ice 2 O rms 0.138
+ice 3 O rms 0.134
+noice 1 O rms 0.066
+noice 2 O rms 0.051
+noice 3 O rms 0.112
+ice seed1 vs seed2 max atom displacement 0.0006329954259924208

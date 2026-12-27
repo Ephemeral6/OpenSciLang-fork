@@ -1,0 +1,12 @@
+out/ice-s1.json start -7406.6114 final -7412.347 tries 1161 accepted 7 cycles 7 paths 0 last accept t 1388.9 core 12 Oshift 0.506
+out/ice-s2.json start -7406.6114 final -7412.347 tries 1118 accepted 9 cycles 9 paths 0 last accept t 1806.4 core 12 Oshift 0.507
+out/ice-s3.json start -7406.6114 final -7412.2609 tries 1128 accepted 7 cycles 7 paths 0 last accept t 1040.7 core 12 Oshift 0.482
+out/ice-s4.json start -7406.6114 final -7412.9741 tries 1164 accepted 9 cycles 9 paths 0 last accept t 2073.8 core 11 Oshift 0.498
+out/ice-s5.json start -7406.6114 final -7412.347 tries 1175 accepted 7 cycles 7 paths 0 last accept t 1435.1 core 12 Oshift 0.506
+out/ice-s6.json start -7406.6114 final -7411.2213 tries 1124 accepted 5 cycles 5 paths 0 last accept t 1808.5 core 12 Oshift 0.48
+out/noice-s1.json start -7423.7498 final -7425.9943 tries 1191 accepted 6 cycles 6 paths 0 last accept t 1073.9 core 1 Oshift 0.281
+out/noice-s2.json start -7423.7498 final -7426.1749 tries 1202 accepted 6 cycles 6 paths 0 last accept t 1990.7 core 1 Oshift 0.285
+out/noice-s3.json start -7423.7498 final -7429.7658 tries 1271 accepted 11 cycles 11 paths 0 last accept t 1965.5 core 1 Oshift 0.385
+out/noice-s4.json start -7423.7498 final -7425.9918 tries 1210 accepted 5 cycles 5 paths 0 last accept t 683.3 core 1 Oshift 0.557
+out/noice-s5.json start -7423.7498 final -7425.9918 tries 1220 accepted 4 cycles 4 paths 0 last accept t 1700.2 core 1 Oshift 0.557
+out/noice-s6.json start -7423.7498 final -7425.9918 tries 1167 accepted 5 cycles 5 paths 0 last accept t 1001.0 core 1 Oshift 0.557

@@ -1,0 +1,12 @@
+out/ice-s1.xyz: tip4p  n = 150  E = -7412.3470 kJ/mol  per molecule -49.4156  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+out/ice-s2.xyz: tip4p  n = 150  E = -7412.3470 kJ/mol  per molecule -49.4156  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+out/ice-s3.xyz: tip4p  n = 150  E = -7412.2609 kJ/mol  per molecule -49.4151  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+out/ice-s4.xyz: tip4p  n = 150  E = -7412.9741 kJ/mol  per molecule -49.4198  hydrogen bonds 279  Ih 11  Ic 0  largest group 11  ice core: yes
+out/ice-s5.xyz: tip4p  n = 150  E = -7412.3470 kJ/mol  per molecule -49.4156  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+out/ice-s6.xyz: tip4p  n = 150  E = -7411.2213 kJ/mol  per molecule -49.4081  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+out/noice-s1.xyz: tip4p  n = 150  E = -7425.9943 kJ/mol  per molecule -49.5066  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+out/noice-s2.xyz: tip4p  n = 150  E = -7426.1749 kJ/mol  per molecule -49.5078  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+out/noice-s3.xyz: tip4p  n = 150  E = -7429.7658 kJ/mol  per molecule -49.5318  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+out/noice-s4.xyz: tip4p  n = 150  E = -7425.9918 kJ/mol  per molecule -49.5066  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+out/noice-s5.xyz: tip4p  n = 150  E = -7425.9918 kJ/mol  per molecule -49.5066  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+out/noice-s6.xyz: tip4p  n = 150  E = -7425.9918 kJ/mol  per molecule -49.5066  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
