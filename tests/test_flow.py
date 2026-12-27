@@ -74,6 +74,44 @@ class Flow(unittest.TestCase):
         r = self.check()
         self.assertEqual((r["errors"], r["human"], len(r["added"])), ([], [], 2))
 
+    def test_new_record_with_translation_is_one_submission(self):
+        xid = claim(2, by="bob", about=self.first, result="holds")
+        path = f"problems/{TOP}/translations/{xid}.en.md"
+        self.addCleanup(shutil.rmtree, ROOT / "problems" / TOP / "translations", True)
+        put(path, "---\nredid: Recounted everything in table #4.\n---\n# Replication\n\n"
+                  "## Method\nRecounted all observations.\n## Evidence\nThree examples.\n"
+                  "## Uncertainties\nFew examples.\n## Open problems\nFind more examples.\n")
+        lib.use("en")
+        self.addCleanup(lib.use, "zh")
+        x = lib.world().entries[xid]
+        self.assertEqual(x.scope(), "Recounted everything in table #4.")
+        self.assertEqual(x.name(), "Replication")
+        self.assertIn("Recounted all observations.", x.sections()["研究过程"])
+        r = self.check()
+        self.assertEqual((r["errors"], r["human"], r["files"]), ([], [], 0))
+        self.assertEqual([a["id"] for a in r["added"]], [xid])
+        self.assertNotIn(path, "\n".join(r["warns"]))
+
+    def test_translation_review_boundary(self):
+        ask("fresh", by="bob")
+        self.addCleanup(shutil.rmtree, ROOT / "problems" / TOP / "translations", True)
+        self.addCleanup(shutil.rmtree, ROOT / "problems/other/translations", True)
+        put(f"problems/{TOP}/translations/way.en.md", "# Existing record\n## Open problems\nWhy?\n")
+        put("problems/other/translations/fresh.en.md", "# Wrong topic\n## Open problems\nWhy?\n")
+        put(f"problems/{TOP}/translations/fields.en.json", "{}")
+        r = self.check()
+        self.assertFalse(r["errors"])
+        self.assertEqual(len(r["human"]), 3)
+        self.assertIn("fresh.en.md", "\n".join(r["warns"]))
+
+    def test_manual_record_without_translation(self):
+        ask("manual", by="bob")
+        path = ROOT / E / "manual.md"
+        path.write_text(path.read_text(encoding="utf-8").replace("ai: 测试", "ai: 未使用"), encoding="utf-8")
+        r = self.check()
+        self.assertFalse(r["errors"] or r["human"])
+        self.assertNotIn("manual.en.md", "\n".join(r["warns"]))
+
     def test_edit_or_delete_old(self):
         f = ROOT / E / f"{self.first}.md"
         f.write_text(f.read_text(encoding="utf-8") + "修改", encoding="utf-8")

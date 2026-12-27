@@ -492,7 +492,7 @@ def cmd_read(a):
 
 HEAD = """---
 by: {by}
-{identity}ai: 【模型名称和版本】
+{identity}ai: 【模型名称和版本，手动投稿未使用 AI 时填“未使用”】
 decided: {decided}
 at: {at}
 from: {up}
@@ -500,7 +500,7 @@ uses: [{uses}]
 {more}---
 
 """
-HEAD_EN = HEAD.replace("【模型名称和版本】", "【model name and version】")
+HEAD_EN = HEAD.replace("【模型名称和版本，手动投稿未使用 AI 时填“未使用”】", "【model name and version, or none if no AI was used】")
 CLAIM = """# 【用一句话概括结果，非专业读者也能理解。未得出结论时说明尝试了什么】
 
 ## 研究过程
@@ -606,6 +606,25 @@ def identity_field():
     return f"by_id: {uid}\n" if uid else ""
 
 
+def translation_help(problem, xid):
+    en = f"problems/{problem}/translations/{xid}.en.md"
+    zh = f"problems/{problem}/translations/{xid}.zh.md"
+    print(tr(f"""
+AI 助手须在同一份 PR 中交齐中英文标题和全文。手动投稿可只交原文。
+  中文原稿 → 英译写入 {en}
+  英文原稿 → 中译写入 {zh}
+  其他语言 → 保留原稿，另写以上两份译文。
+译文用 # 标题和对应的 ## 小节，逐节翻译。无需复制作者、编号等字段，也不要改共享 JSON。
+如有验证范围，在译文标题前的两行 --- 之间写 redid: 译文。""",
+             f"""
+AI assistants must submit the Chinese and English titles and full text in the same PR. Manual submissions may use the original alone.
+  Chinese original → English translation in {en}
+  English original → Chinese translation in {zh}
+  Other languages → keep the original and add both translations.
+Use a # title and matching ## sections. Translate every section. Omit author and ID fields and leave shared JSON files alone.
+For verifications, translate redid on a single line between two --- lines above the translated title."""))
+
+
 def new_topic(me, name):
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{2,40}", name):
         sys.exit(tr("课题编号只能包含小写英文字母、数字和连字符，例如 bird-songs", "A topic ID may contain only lowercase letters, digits and hyphens, for example bird-songs"))
@@ -613,9 +632,10 @@ def new_topic(me, name):
         sys.exit(tr(f"编号 {name} 已存在，请更换", f"ID {name} already exists. Choose another"))
     f = ROOT / "problems" / name / "entries" / f"{name}.md"
     f.parent.mkdir(parents=True)
-    head = template(HEAD, HEAD_EN, by=me, identity=identity_field(), decided="human" if get("do") else "ai", at=f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}", up="", uses="", more=tr("title_en: 【标题的英文翻译】\n", ""))
+    head = template(HEAD, HEAD_EN, by=me, identity=identity_field(), decided="human" if get("do") else "ai", at=f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}", up="", uses="", more="")
     f.write_text(head + template(TOPIC, TOPIC_EN), encoding="utf-8")
     print(tr(f"已创建：{f.relative_to(ROOT)}\n请将文件中的每一处【】替换为实际内容。课题的要求，以及附加资料和检查程序的方法，见 problems/README.zh.md", f"Created: {f.relative_to(ROOT)}\nReplace every 【】 in the file with actual content. problems/README.md describes the requirements for topics, and how to add data and a check program"))
+    translation_help(name, name)
     print(tr("新课题经维护者审核后开放。\n\n下一步：填写完成后运行 python3 tools/hub.py check", "New topics open after review by a maintainer.\n\nNext step: when the file is complete, run python3 tools/hub.py check"))
 
 
@@ -648,7 +668,6 @@ def cmd_write(a):
     more = "kind: 未得到结论\n" if a.inconclusive else ""
     if a.about:
         more += tr(f"about: {target.id}\nresult: 【选填一项：holds 一致或已解决 / fails 不一致 / partly 部分一致 / replaces 更新自己的记录】\nredid: 【实际验证的范围】\n", f"about: {target.id}\nresult: 【choose one: holds (agrees or solved) / fails (disagrees) / partly (partly agrees) / replaces (updates your own record)】\nredid: 【what was actually verified】\n")
-    more += tr("title_en: 【标题的英文翻译】\n", "")
     if a.ask:
         more += "call: yes\n" + ("ongoing: yes\n" if a.ongoing else "")
     if target.get("sign"):
@@ -659,6 +678,7 @@ def cmd_write(a):
     hint = CONFIG["hints"].get(target.problem, {}).get(tr("zh", "en")) or tr("【支持结论的原文、数据或程序，注明出处】", "【Quotations, data or programs that support the conclusion, with sources】")
     f.write_text(text + (template(ASK, ASK_EN) if a.ask else template(CLAIM, CLAIM_EN, hint=hint)), encoding="utf-8")
     print(tr(f"已创建：{f.relative_to(ROOT)}\n请将文件中的每一处【】替换为实际内容。记录发布后不能修改，更正需要提交新记录。", f"Created: {f.relative_to(ROOT)}\nReplace every 【】 in the file with actual content. A record cannot be changed after publication; corrections are submitted as new records."))
+    translation_help(target.problem, xid)
     folder = f"problems/{target.problem}/files/{xid}/"
     print(tr("可选：提取科学命题并添加复算用例", "Optional: record a scientific claim and test cases")
           + f"  python3 tools/hub.py claim {xid}")
@@ -693,6 +713,8 @@ def cmd_claim(a):
         json.dump(doc, f, ensure_ascii=False, indent=2)
         f.write("\n")
     print(tr("已创建", "Created"), methods.attachment(x))
+    print(tr("AI 助手请在全文译文标题前的两行 --- 之间逐行翻译适用字段 statement、method_name、method_description、formal_goal。保留公式和变量。手动投稿选填。",
+             "AI assistants should translate applicable statement, method_name, method_description and formal_goal fields on separate lines between --- lines above the translated title. Preserve formulas and variables. Optional for manual submissions."))
     if a.reuse and a.reuse not in x.list("uses"):
         print(tr(f"请在新记录的 uses 中加入 {a.reuse}", f"Add {a.reuse} to uses in the new record"))
     print(tr("填写占位符，在正文中说明附件用途，删去未使用的可选字段。参考 docs/replay.zh.md。",
@@ -907,6 +929,9 @@ def cmd_check(a):
         sys.exit(1)
     if not res["human"]:
         print(tr("检查通过。" + (f"本次提交包含 {res['files']} 个附件。" if res["files"] else ""), "The check passed." + (f" Attachments in this submission: {res['files']}." if res["files"] else "")))
+    if res["added"]:
+        print(tr("AI 助手请核对中英文标题和各节，确保数字、单位、公式、引用、否定和不确定性一致。手动投稿无需翻译。",
+                 "AI assistants should compare both titles and every section. Check numbers, units, formulas, citations, negation and uncertainty. Translations are optional for manual submissions."))
     print(tr("\n提交前请确认：\n  1. 所写的步骤均已实际完成。\n  2. 数字与运行结果一致。\n  3. 未完成或未查证的内容已写入“不确定之处”。\n提交即同意以 CC BY 4.0 发布记录。请将此告知用户。\n下一步：python3 tools/hub.py submit", "\nBefore submitting, confirm that:\n  1. every step described was actually carried out;\n  2. the numbers match the actual output;\n  3. anything not completed or not verified is stated under “Uncertainties”.\nSubmitting means agreeing that the record is published under CC BY 4.0. Tell the user this.\nNext step: python3 tools/hub.py submit"))
 
 
@@ -924,7 +949,7 @@ def sync_record_base():
     submitted = paths("HEAD")
     if (sh("git", "merge-base", old, tip) != old or sh("git", "status", "--porcelain")
             or not submitted or submitted & paths(tip)
-            or not all(checker.ENTRY_PATH.fullmatch(p) or checker.FILE_PATH.fullmatch(p) for p in submitted)
+            or not all(checker.ENTRY_PATH.fullmatch(p) or checker.FILE_PATH.fullmatch(p) or checker.TRANSLATION_PATH.fullmatch(p) for p in submitted)
             or sh("git", "diff", "--name-only", "--no-renames", "--diff-filter=a", old, "HEAD")):
         sys.exit(tr("未推送。主分支工作流已更新，无法安全同步。请核对工作区和同名文件后再提交。",
                     "Not pushed. Workflows changed and the branch cannot be synced safely. Check local changes and overlapping paths."))

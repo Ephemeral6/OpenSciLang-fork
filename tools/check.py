@@ -3,7 +3,7 @@ import importlib.util, re, subprocess, unicodedata
 import claims, methods
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
-from lib import account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, STAMPED, World, hidden_file, hide, language, parse, read_files, tr, word
+from lib import account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, TRANSLATION_PATH, STAMPED, Entry, World, hidden_file, hide, language, parse, parse_translation, prose_language, read_files, tr, word
 
 MAX_FILES, MAX_BYTES = 40, 100_000
 PER_DAY_EXEMPT = set(CONFIG["per_day_exempt_ids"])
@@ -103,7 +103,7 @@ def moved_commit(c, mails, author, moved, author_id):
         return False
     ids = moved.get(account(who[0][2], who[0][1]), set())
     names = [p for p in git("diff-tree", "-r", "--no-commit-id", "--name-only", "-z", c).split("\0") if p]
-    return bool(names) and all((m := ENTRY_PATH.fullmatch(p) or FILE_PATH.fullmatch(p)) and m[2] in ids for p in names)
+    return bool(names) and all((m := ENTRY_PATH.fullmatch(p) or FILE_PATH.fullmatch(p) or TRANSLATION_PATH.fullmatch(p)) and m[2] in ids for p in names)
 
 
 def bad_name(path):
@@ -246,6 +246,44 @@ def run_check(problem, name, entry):
     return m.errors(entry) if hasattr(m, "errors") else [tr(f"check 指定的 {name} 不是检查程序", f"The program {name} given in check is not a check program")]
 
 
+def check_translations(new, translations, attachments, errors, warns):
+    """A translation belongs to one new record. It never creates a second submission."""
+    for source, text in new.items():
+        try:
+            x = Entry(source, text)
+        except ValueError:
+            continue  # entries() reports the source error.
+        for lang in ("en", "zh"):
+            path = f"problems/{x.problem}/translations/{x.id}.{lang}.md"
+            if path not in translations:
+                if lang != x.source_language and x.get("ai").strip().lower() not in ("", "none", "未使用"):
+                    warns.append(at(source, tr(f"AI 助手请随稿补齐标题和全文译文 {path}。手动投稿可只交原文。",
+                                               f"AI assistants should include a translated title and full text in {path}. Manual submissions may use the original alone.")))
+                continue
+            translated = translations[path]
+            for pat, what in SECRETS:
+                if re.search(pat, translated):
+                    errors.append(at(path, tr(f"译文包含{tr(*what)}，请删除", f"Remove {tr(*what)} from the translation")))
+            if re.search(r"【[^】]{0,80}】", translated):
+                errors.append(at(path, tr("译文中有未填写的内容", "Fill in all translation placeholders")))
+            try:
+                fields, title, parts = parse_translation(translated)
+            except ValueError as exc:
+                errors.append(at(path, str(exc)))
+                continue
+            if not title or not parts or parts.keys() != x.parts.keys() or any(v and not parts[k] for k, v in x.parts.items()):
+                errors.append(at(path, tr("译文需要一级标题和与原文一一对应的完整小节",
+                                          "Include a translated # title and all corresponding sections of the original")))
+            if fields.keys() - {"redid"} and methods.attachment(x) not in attachments:
+                errors.append(at(path, tr("命题和方法的译文须有对应的 claim.json", "Translated claims and methods require a matching claim.json")))
+            if "redid" in fields and not x.get("redid"):
+                errors.append(at(path, tr("原文没有 redid，不能另加验证范围", "The source record has no redid to translate")))
+            elif x.get("redid") and "redid" not in fields:
+                warns.append(at(path, tr("请在译文开头的两行 --- 之间补译 redid", "Translate redid between --- lines above the title")))
+            if prose_language("\n\n".join(parts.values()), lang) != lang:
+                warns.append(at(path, tr("请核对译文语言是否与文件名一致", "Check that the translation language matches the filename")))
+
+
 def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=None):
     """mine：提交前在本地检查，不检查中间的提交。
     返回 errors（必须修改）、human（需要维护者审核）、warns（建议）、added（新增记录）、files（附件数量）。"""
@@ -271,7 +309,11 @@ def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=
         elif len(sizes) <= MAX_ATTACHED:
             # 文件名有问题时不读取，由后续检查说明原因
             sizes[path] = 0 if bad_name(path) else int(git("cat-file", "-s", f"{head}:{path}")) if head else (ROOT / path).stat().st_size
-    new = {}
+    new, translations = {}, {}
+    # Only an added translation paired with an added source in this diff is a record change.
+    # Shared dictionaries and translations of existing records still need maintainer review.
+    paired = {f"problems/{m[1]}/translations/{m[2]}.{lang}.md"
+              for st, p in diff if st == "A" and (m := ENTRY_PATH.fullmatch(p)) for lang in ("zh", "en")}
     for st, path in diff:
         back = tr("撤销修改：", "To undo the change: ") + f"git checkout {mb[:10]} -- {path}"
         if st == "链接":
@@ -285,13 +327,14 @@ def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=
                 errors.append(at(f"{folder}/", tr("记录已隐藏，附件需要一并删除。请使用 python3 tools/hub.py hide", "the record is hidden, so its attachments must be deleted as well. Use python3 tools/hub.py hide")))
         elif ENTRY_PATH.fullmatch(path) and st != "A":
             errors.append(at(path, tr(f"已发布的记录不能修改或删除。补充或更正请提交新记录。{back}", f"published records cannot be changed or deleted. Submit additions and corrections as a new record. {back}")))
-        elif ENTRY_PATH.fullmatch(path):
+        elif ENTRY_PATH.fullmatch(path) or (st == "A" and path in paired):
             if (int(git("cat-file", "-s", f"{head}:{path}")) if head else (ROOT / path).stat().st_size) > MAX_BYTES:
                 errors.append(at(path, tr(f"文件过大，上限为 {MAX_BYTES // 1000} KB", f"the file is too large; the limit is {MAX_BYTES // 1000} KB")))
                 continue
             data = git("cat-file", "blob", f"{head}:{path}", binary=True) if head else (ROOT / path).read_bytes()
             try:
-                new[path] = data.decode("utf-8")
+                target = translations if path in paired else new
+                target[path] = data.decode("utf-8")
             except UnicodeDecodeError:
                 errors.append(at(path, tr("不是文本文件", "not a text file")))
         elif re.match(r"problems/[^/]+/entries/", path):
@@ -315,11 +358,12 @@ def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=
         for path in git("ls-files", "--others", "--ignored", "--exclude-standard", "-z", "--", "problems/*/files/*").split("\0"):
             if path and "__pycache__" not in path:
                 errors.append(at(path, tr("此文件被 Git 的忽略规则排除，不会提交。请改名或删除", "this file is excluded by Git ignore rules and would not be submitted; rename or delete it")))
+    check_translations(new, translations, sizes, errors, warns)
     e, h, w, added = entries(read_files(), new, author, author_id=author_id)
     human += h
     if not mine:
         errors += history(mb, head or "HEAD", paths, author, moved, author_id, human, can_review)
-    return dict(errors=errors + e, human=human, warns=warned + w, added=added, files=len(sizes))
+    return dict(errors=errors + e, human=human, warns=warned + warns + w, added=added, files=len(sizes))
 
 
 def entries(files, new, author, system=(), *, author_id=None):

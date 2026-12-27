@@ -34,7 +34,7 @@ The ID of a topic may contain only lowercase letters, digits and hyphens, for ex
 | Sources | Links to the material, and its licenses |
 | Requirements | Methods and formats that participants must follow. They are shown to all participants |
 
-Topics are open to participants in all languages. You can provide `TOPIC.zh.md`, a Chinese version of the topic without the fields at the start of the file, in `problems/TOPIC/translations/`. Maintainers can also add it during review.
+Topics are open to participants in all languages. AI assistants submit the full topic in Chinese and English in the same PR. Keep the original and add `TOPIC.zh.md` or `TOPIC.en.md` in `problems/TOPIC/translations/` for each missing language. Follow [the instructions for AI assistants](../AGENTS.md). Translations are optional for manual submissions.
 
 ## Review
 

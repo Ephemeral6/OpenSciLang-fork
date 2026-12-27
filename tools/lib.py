@@ -35,6 +35,7 @@ WORDS = {"标题": "Title", "复核": "replication", "反例": "counterexample",
 LANGS = ("zh", "en")
 _lang = "en"
 ENTRY_PATH = re.compile(r"problems/([a-z0-9-]+)/entries/([a-z0-9][a-z0-9-]{1,90})\.md")
+TRANSLATION_PATH = re.compile(r"problems/([a-z0-9-]+)/translations/([a-z0-9][a-z0-9-]{1,90})\.(en|zh)\.md")
 FILE_PATH = re.compile(r"problems/([a-z0-9-]+)/files/([^/]+)/(.+)", re.S)
 IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 STAMPED = re.compile(r"(\d{8}-\d{6})-([a-z0-9-]+?)-[0-9a-f]{4}")
@@ -562,6 +563,27 @@ def read_files(root=ROOT):
 DISPLAY_FIELDS = {"redid", "method_name", "method_description", "statement", "formal_goal"}
 
 
+def parse_translation(text):
+    """A translated title and sections, optionally preceded by display fields only."""
+    text = text.removeprefix("\ufeff").replace("\r\n", "\n").lstrip()
+    fields = {}
+    if text.startswith("---\n"):
+        header, end, text = text[4:].partition("\n---\n")
+        if not end:
+            raise ValueError(tr("译文的字段区须以 --- 结束", "Close the translation header with ---"))
+        for line in header.splitlines():
+            if not line.strip():
+                continue
+            # These are single-line display strings. Keep colons, hashes and brackets verbatim.
+            key, _, value = line.partition(":")
+            key, value = key.strip(), value.strip()
+            if key not in DISPLAY_FIELDS or key in fields or not value:
+                raise ValueError(tr("译文只能包含不重复、非空的显示字段", "Use only unique, nonempty display fields in translations"))
+            fields[key] = value
+    _, title, parts = parse("---\n\n---\n" + text)
+    return fields, title, parts
+
+
 def translate(w, root=ROOT):
     """加载当前课题的全文、标题和显示字段译文，忽略已隐藏的记录。"""
     for p in sorted((root / "problems").glob("*/translations/*")):
@@ -581,12 +603,16 @@ def translate(w, root=ROOT):
                     x.other.setdefault(m[2], (value, None))
                 elif (m[1] == "fields" and isinstance(value, dict) and value and value.keys() <= DISPLAY_FIELDS
                       and all(isinstance(s, str) and s.strip() for s in value.values())):
-                    x.fields[m[2]] = value
+                    # Fields on a record's full translation take precedence regardless of filename order.
+                    x.fields[m[2]] = {**value, **x.fields.get(m[2], {})}
                 else:
                     raise ValueError(tr(f"{p.name} 中 {xid} 的字段译文无效", f"Invalid field translations for {xid} in {p.name}"))
         elif m[3] == "md" and m[1] in w.entries and w.entries[m[1]].problem == topic and not w.entries[m[1]].hidden:
-            _, title, parts = parse("---\nlang: " + m[2] + "\n---\n" + p.read_text(encoding="utf-8"))
-            w.entries[m[1]].other[m[2]] = (title, parts)
+            x = w.entries[m[1]]
+            fields, title, parts = parse_translation(p.read_text(encoding="utf-8"))
+            x.other[m[2]] = (title, parts)
+            if fields:
+                x.fields.setdefault(m[2], {}).update(fields)
     return w
 
 
