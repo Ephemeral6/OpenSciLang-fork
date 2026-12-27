@@ -1,0 +1,44 @@
+rivals: model=tip4p n=175 seconds=600 kT=2.50 seed=201 threads=6 core=no start=../in/bl-tip4p-n175.xyz
+t1 start E=-8666.7744 core=1 valid=1
+t2 start E=-8666.7744 core=1 valid=1
+t3 start E=-8666.7744 core=1 valid=1
+t0 start E=-8666.7744 core=1 valid=1
+t4 start E=-8666.7744 core=1 valid=1
+t5 start E=-8666.7744 core=1 valid=1
+t3 step 5 t=0s best E=-8668.9780 move=1
+t5 step 10 t=1s best E=-8667.1913 move=1
+t0 step 33 t=5s best E=-8668.9780 move=1
+t0 step 111 t=13s best E=-8669.6880 move=1
+t5 step 216 t=21s best E=-8667.8783 move=1
+t5 step 236 t=23s best E=-8669.0178 move=1
+t0 step 736 t=78s best E=-8674.6494 move=1
+t0 step 739 t=78s best E=-8679.5591 move=1
+t0 step 770 t=81s best E=-8680.1843 move=1
+t1 step 1210 t=119s best E=-8669.3557 move=1
+t3 step 1251 t=120s best E=-8670.8777 move=1
+t5 step 1442 t=143s best E=-8670.0339 move=1
+t5 step 1450 t=144s best E=-8670.6475 move=3
+t4 step 1611 t=158s best E=-8668.9780 move=1
+t1 step 1627 t=160s best E=-8671.2662 move=1
+t2 step 2021 t=194s best E=-8668.9780 move=1
+t3 step 2138 t=205s best E=-8671.9280 move=1
+t1 step 2057 t=215s best E=-8671.9492 move=1
+t5 step 2271 t=222s best E=-8671.1123 move=1
+t1 step 2485 t=259s best E=-8672.1424 move=1
+t5 step 2720 t=262s best E=-8674.3147 move=1
+t5 step 2792 t=268s best E=-8674.3430 move=1
+t4 step 3305 t=324s best E=-8669.5387 move=1
+t0 step 3589 t=359s best E=-8680.5879 move=1
+t0 step 3641 t=364s best E=-8681.1276 move=1
+t2 step 4037 t=393s best E=-8669.9510 move=1
+t3 step 4570 t=441s best E=-8672.5411 move=1
+t4 step 4525 t=443s best E=-8670.3715 move=1
+t3 step 5085 t=501s best E=-8673.2352 move=1
+t2 step 5298 t=534s best E=-8670.0659 move=1
+t2 step 5752 t=591s best E=-8670.6921 move=1
+t4 done steps=5889 accepted=1896 rejected_ice=0 moves tried/accepted surface 2365/52 loop 1749/472 turn 901/658 shake 874/714 final E=-8670.371467 maxg=8.62e-06 core=1
+t0 done steps=5651 accepted=1690 rejected_ice=0 moves tried/accepted surface 2241/39 loop 1713/401 turn 834/578 shake 863/672 final E=-8681.127635 maxg=8.26e-06 core=1
+t5 done steps=6061 accepted=1948 rejected_ice=0 moves tried/accepted surface 2457/44 loop 1802/508 turn 899/643 shake 903/753 final E=-8674.343001 maxg=9.15e-06 core=1
+t3 done steps=5881 accepted=1865 rejected_ice=0 moves tried/accepted surface 2315/24 loop 1724/472 turn 932/640 shake 910/729 final E=-8673.235233 maxg=7.42e-06 core=1
+t1 done steps=5502 accepted=1726 rejected_ice=0 moves tried/accepted surface 2177/49 loop 1670/440 turn 821/569 shake 834/668 final E=-8672.142439 maxg=5.12e-06 core=1
+t2 done steps=5810 accepted=1793 rejected_ice=0 moves tried/accepted surface 2324/40 loop 1798/502 turn 856/590 shake 832/661 final E=-8670.692113 maxg=8.64e-06 core=0

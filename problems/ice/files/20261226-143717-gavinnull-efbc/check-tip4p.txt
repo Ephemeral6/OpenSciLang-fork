@@ -1,0 +1,13 @@
+tip4p-bh-f150-t1.xyz: tip4p  n = 150  E = -7420.4331 kJ/mol  per molecule -49.4696  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+tip4p-bh-f175-t0.xyz: tip4p  n = 175  E = -8681.1276 kJ/mol  per molecule -49.6064  hydrogen bonds 329  Ih 1  Ic 0  largest group 1  ice core: no
+tip4p-bh-f175-t1.xyz: tip4p  n = 175  E = -8672.1424 kJ/mol  per molecule -49.5551  hydrogen bonds 327  Ih 1  Ic 0  largest group 1  ice core: no
+tip4p-bh-f175-t2.xyz: tip4p  n = 175  E = -8670.6921 kJ/mol  per molecule -49.5468  hydrogen bonds 328  Ih 0  Ic 0  largest group 0  ice core: no
+tip4p-bh-f175-t3.xyz: tip4p  n = 175  E = -8673.2352 kJ/mol  per molecule -49.5613  hydrogen bonds 328  Ih 1  Ic 0  largest group 1  ice core: no
+tip4p-bh-f175-t4.xyz: tip4p  n = 175  E = -8670.3715 kJ/mol  per molecule -49.5450  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+tip4p-bh-f175-t5.xyz: tip4p  n = 175  E = -8674.3430 kJ/mol  per molecule -49.5677  hydrogen bonds 328  Ih 1  Ic 0  largest group 1  ice core: no
+tip4p-bh-i175-t0.xyz: tip4p  n = 175  E = -8708.3457 kJ/mol  per molecule -49.7620  hydrogen bonds 323  Ih 36  Ic 0  largest group 36  ice core: yes
+tip4p-bh-i175-t1.xyz: tip4p  n = 175  E = -8707.6321 kJ/mol  per molecule -49.7579  hydrogen bonds 325  Ih 33  Ic 0  largest group 33  ice core: yes
+tip4p-bh-i175-t2.xyz: tip4p  n = 175  E = -8703.9985 kJ/mol  per molecule -49.7371  hydrogen bonds 323  Ih 36  Ic 0  largest group 36  ice core: yes
+tip4p-bh-i175-t3.xyz: tip4p  n = 175  E = -8706.7681 kJ/mol  per molecule -49.7530  hydrogen bonds 323  Ih 34  Ic 0  largest group 34  ice core: yes
+tip4p-bh-i175-t4.xyz: tip4p  n = 175  E = -8702.5751 kJ/mol  per molecule -49.7290  hydrogen bonds 323  Ih 33  Ic 1  largest group 34  ice core: yes
+tip4p-bh-i175-t5.xyz: tip4p  n = 175  E = -8703.2839 kJ/mol  per molecule -49.7331  hydrogen bonds 324  Ih 35  Ic 0  largest group 35  ice core: yes

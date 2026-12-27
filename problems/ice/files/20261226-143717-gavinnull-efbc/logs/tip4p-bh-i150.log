@@ -1,0 +1,13 @@
+rivals: model=tip4p n=150 seconds=600 kT=2.50 seed=204 threads=6 core=yes start=../in/gr-tip4p-n150-ice.xyz
+t0 start E=-7392.5433 core=11 valid=1
+t5 start E=-7392.5433 core=11 valid=1
+t4 start E=-7392.5433 core=11 valid=1
+t2 start E=-7392.5433 core=11 valid=1
+t1 start E=-7392.5433 core=11 valid=1
+t3 start E=-7392.5433 core=11 valid=1
+t1 done steps=8612 accepted=2643 rejected_ice=1939 moves tried/accepted surface 3396/56 loop 2631/625 turn 1329/936 shake 1256/1026 final E=-7392.543292 maxg=9.01e-06 core=11
+t2 done steps=8655 accepted=2670 rejected_ice=1912 moves tried/accepted surface 3505/56 loop 2477/574 turn 1331/949 shake 1342/1091 final E=-7392.543292 maxg=9.01e-06 core=11
+t4 done steps=8683 accepted=2644 rejected_ice=1752 moves tried/accepted surface 3443/59 loop 2654/663 turn 1324/932 shake 1262/990 final E=-7392.543292 maxg=9.01e-06 core=11
+t5 done steps=8692 accepted=2610 rejected_ice=1919 moves tried/accepted surface 3521/39 loop 2602/614 turn 1279/935 shake 1290/1022 final E=-7392.543292 maxg=9.01e-06 core=11
+t0 done steps=8700 accepted=2627 rejected_ice=1887 moves tried/accepted surface 3493/55 loop 2617/609 turn 1319/942 shake 1271/1021 final E=-7392.543292 maxg=9.01e-06 core=11
+t3 done steps=8560 accepted=2593 rejected_ice=1693 moves tried/accepted surface 3409/55 loop 2603/643 turn 1310/901 shake 1238/994 final E=-7392.543292 maxg=9.01e-06 core=11
