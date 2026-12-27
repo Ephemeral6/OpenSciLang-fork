@@ -1,0 +1,35 @@
+name    phase                    n S_flat           S-S_A15    curved    flat-cur  G sing. ratios             checks
+Phys27  A15 (Weaire-Phelan)      8 5.2969504172637 0.000e+00 5.288347 0.008603 1.00000000 1.00000000 1.00000000 faces=True nbrs_cat=True valid=True volspread=1.3e-12 |S-S_hull|=1.1e-12
+Phys26  sigma                   30 5.3013264134922 4.376e-03 5.294214 0.007112 1.00000000 1.00000000 0.99673044 faces=True nbrs_cat=True valid=True volspread=3.8e-12 |S-S_hull|=4.4e-13
+        jitter restarts: j11:5.3013264134922, j13:5.3013264134922, j7:5.3013264134922
+Phys25                          30 5.3026782615755 5.728e-03 5.295503 0.007175 1.00000000 0.99925325 0.99612821 faces=True nbrs_cat=True valid=True volspread=1.7e-12 |S-S_hull|=3.3e-13
+        jitter restarts: j11:5.3026782615755, j13:5.3026782615755, j7:5.3026782615755
+E11                             44 5.3049268777386 7.976e-03 5.298205 0.006722 1.00000000 0.99875082 0.99875082 faces=True nbrs_cat=True valid=True volspread=2.6e-12 |S-S_hull|=1.2e-13
+        jitter restarts: j11:5.3049268777386, j13:5.3049268777386, j7:5.3049268777386
+N53                             36 5.3078508603438 1.090e-02 5.301524 0.006327 1.00000000 0.99824557 0.99824557 faces=True nbrs_cat=True valid=True volspread=2.2e-12 |S-S_hull|=3.2e-13
+        jitter restarts: j11:5.3078508603438, j13:5.3078508603438, j7:5.3078508603438
+N54                             36 5.3087364890341 1.179e-02 5.301839 0.006897 1.00000000 0.99838211 0.99838211 faces=True nbrs_cat=True valid=True volspread=1.8e-12 |S-S_hull|=1.8e-14
+        jitter restarts: j11:5.3087364890341, j13:5.3087364890341, j7:5.3087364890341
+E09                             56 5.3111152503049 1.416e-02 5.304789 0.006326 1.00000000 0.99812023 0.99726691 faces=True nbrs_cat=True valid=True volspread=2.3e-12 |S-S_hull|=7.6e-14
+        jitter restarts: j11:5.3111152503049, j13:5.3111152503049, j7:5.3111152503049
+E06                             28 5.3120780478161 1.513e-02 5.305671 0.006407 1.00000000 0.99794156 0.99794156 faces=True nbrs_cat=True valid=True volspread=1.8e-12 |S-S_hull|=9.3e-14
+        jitter restarts: j11:5.3120780478161, j13:5.3120780478161, j7:5.3120780478161
+Phys18  Z (Zr4Al3)               7 5.3122467033929 1.530e-02 5.306703 0.005544 1.00000000 1.00000000 0.99212568 faces=True nbrs_cat=True valid=True volspread=1.2e-12 |S-S_hull|=6.9e-13
+N51                             28 5.3153733842377 1.842e-02 5.308170 0.007203 1.00000000 0.99981996 0.99848640 faces=True nbrs_cat=True valid=True volspread=2.1e-12 |S-S_hull|=2.0e-13
+        jitter restarts: j11:5.3153733842377, j13:5.3153733842377, j7:5.3153733842377
+Phys20  delta (MoNi)            56 5.3155334163238 1.858e-02 5.308473 0.007060 1.00000000 0.99744171 0.99730588 faces=True nbrs_cat=True valid=True volspread=4.9e-12 |S-S_hull|=8.9e-14
+        jitter restarts: j11:5.3155334163238, j13:FAILED(start not solvable), j7:5.3155334163238
+N40                             20 5.3170037469289 2.005e-02 5.311386 0.005618 1.00000000 0.99875019 0.99875019 faces=True nbrs_cat=True valid=True volspread=1.9e-12 |S-S_hull|=1.9e-13
+        jitter restarts: j11:5.3170037469289, j13:5.3170037469289, j7:5.3170037469289
+Phys14  mu (Co7Mo6)             39 5.3184404432813 2.149e-02 5.313922 0.004518 1.00000000 1.00000000 0.99437585 faces=True nbrs_cat=True valid=True volspread=2.5e-12 |S-S_hull|=3.0e-13
+        jitter restarts: j11:5.3184404432812, j13:5.3184404432812, j7:5.3184404432812
+Phys12  K7Cs6                   26 5.3184404668708 2.149e-02 5.313913 0.004527 1.00000000 1.00000000 0.99437754 faces=True nbrs_cat=True valid=True volspread=2.6e-12 |S-S_hull|=2.6e-13
+        jitter restarts: j11:5.3184404668708, j13:5.3184404668708, j7:5.3184404668708
+N02                             19 5.3215582474786 2.461e-02 5.317288 0.004270 1.00000000 1.00000000 0.99603579 faces=True nbrs_cat=True valid=True volspread=2.2e-12 |S-S_hull|=0.0e+00
+        jitter restarts: j11:5.3215582474786, j13:5.3215582474786, j7:5.3215582474786
+flat order  : Phys27 < Phys26 < Phys25 < E11 < N53 < N54 < E09 < E06 < Phys18 < N51 < Phys20 < N40 < Phys14 < Phys12 < N02
+curved order: Phys27 < Phys26 < Phys25 < E11 < N53 < N54 < E09 < E06 < Phys18 < N51 < Phys20 < N40 < Phys12 < Phys14 < N02
+positions differing: [(12, 'Phys14', 'Phys12'), (13, 'Phys12', 'Phys14')]
+S(Phys12)-S(Phys14) = 2.359e-08
+kelvin S=5.3147396999720
+n20_Phys18-nostretch S=5.3122929784496
