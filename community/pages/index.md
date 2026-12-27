@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](../../problems/bronze-age-tin/pages/tin-weight-triangle.md) · not verified by others
 - 2026-12-27 · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others
-- 2026-12-27 · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) · not verified by others
 - 2026-12-27 · [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wid…](../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
 - 2026-12-27 · [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo thermodynamic integration 5-150 K, runs started at given minima): each cluster gains 26-34 k…](../../problems/ice/pages/20261227-040532-gavinnull-e9e5.md) · not verified by others
 - 2026-12-27 · [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day…](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) · Verification: results agree; not verified by others

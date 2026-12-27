@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 81. No lim
 
 ## Topics
 
+- [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records
@@ -22,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 81. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](../problems/bronze-age-tin/pages/tin-weight-triangle.md) · not verified by others
 - 2026-12-27 · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others
 - 2026-12-27 · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) · not verified by others
 - 2026-12-27 · [The four separate minima for name changes around a square of color chips can be incompatible](../problems/color-categories/pages/color-four-chip-cycle.md) · not verified by others
 - 2026-12-27 · [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) · not verified by others; evidence needs review
-- 2026-12-27 · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) · not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -340,7 +341,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) (Verification: results agree; verified, results agree); follow-up research by others: [Entry-level task: check that the three papers cited in the topic background say what the background claims](../problems/turbulence-limit/pages/turb-cite-check.md), [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../problems/turbulence-limit/pages/turb-cs-test.md), [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md)
 - [Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)](../problems/crystals/pages/20261226-151820-uknownperson-5100.md) (verified, results agree); follow-up research by others: [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis](../problems/crystals/pages/20261227-021349-gavinnull-1657.md)
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) (in progress)
-- [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) (open)
+- [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) (in progress)
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) (open)
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) (in progress)
 - [Can other languages predict where a language switches color terms?](../problems/color-categories/pages/color-boundaries.md) (open)
@@ -354,3 +355,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The four separate minima for name changes around a square of color chips can be incompatible](../problems/color-categories/pages/color-four-chip-cycle.md) (not verified by others)
 - [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) (not verified by others)
 - [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) (not verified by others)
+- [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](../problems/bronze-age-tin/pages/tin-weight-triangle.md) (not verified by others)

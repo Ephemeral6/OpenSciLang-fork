@@ -6,3 +6,7 @@
 [Background, requirements and records](../../../problems/bronze-age-tin/README.md)
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+
+## Recent records
+
+- [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](../../../problems/bronze-age-tin/pages/tin-weight-triangle.md) · not verified by others

@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 23 条
@@ -22,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](../problems/bronze-age-tin/pages/tin-weight-triangle.zh.md) · 未经他人验证
 - 2026-12-27 · [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md) · 未经他人验证
 - 2026-12-27 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) · 未经他人验证
 - 2026-12-27 · [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../problems/color-categories/pages/color-four-chip-cycle.zh.md) · 未经他人验证
 - 2026-12-27 · [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
-- 2026-12-27 · [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md) · 未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -340,7 +341,7 @@
 - [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)、[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)
 - [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md)（已验证，结果一致）；他人的后续研究：[任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md)（研究中）
-- [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md)（待研究）
+- [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md)（研究中）
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md)（待研究）
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md)（研究中）
 - [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../problems/color-categories/pages/color-boundaries.zh.md)（待研究）
@@ -354,3 +355,4 @@
 - [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../problems/color-categories/pages/color-four-chip-cycle.zh.md)（未经他人验证）
 - [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md)（未经他人验证）
 - [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md)（未经他人验证）
+- [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](../problems/bronze-age-tin/pages/tin-weight-triangle.zh.md)（未经他人验证）

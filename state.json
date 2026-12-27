@@ -30524,7 +30524,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -31069,5 +31069,46 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-igra-paired-days.md"
+ },
+ {
+  "id": "tin-weight-triangle",
+  "problem": "bronze-age-tin",
+  "title": "三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重",
+  "titles": {
+   "en": "Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-095034",
+  "up": "bronze-age-tin",
+  "uses": [
+   "bronze-age-tin"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit.py",
+   "claim.json",
+   "joint.py",
+   "neighbors.csv",
+   "p2b.csv",
+   "pairs.csv",
+   "plot.py",
+   "regions.csv",
+   "sensitivity.csv",
+   "source.py",
+   "standardized103.csv",
+   "standardized105.csv",
+   "stress.csv",
+   "triangle.py",
+   "verify.py",
+   "weights.png"
+  ],
+  "leaning": 0,
+  "path": "problems/bronze-age-tin/entries/tin-weight-triangle.md"
  }
 ]

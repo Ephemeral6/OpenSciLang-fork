@@ -6,3 +6,7 @@
 [课题背景、研究要求与全部记录](../../../problems/bronze-age-tin/README.zh.md)
 
 以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。
+
+## 最近更新
+
+- [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](../../../problems/bronze-age-tin/pages/tin-weight-triangle.zh.md) · 未经他人验证

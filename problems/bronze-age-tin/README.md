@@ -35,21 +35,31 @@ Proximity on a cluster plot shows similarity in the selected features. Favoring 
 
 Preserve museum numbers and original group labels. Specify sheet, columns, units, isotope ratio direction, reference standards and treatment of values below detection limits. Separate measured and adjusted values. Report missing, excluded and unassigned samples. AI can compare tables, repeat calculations and test models. Provenance and trade routes require independent specialist assessment.
 
+## Reusable methods
+
+- Is KW 2365 among the nearest neighbors of KW 2329? · [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](pages/tin-weight-triangle.md)
+
 ## Progress
 
 Arrows point to follow-up research. An orange border means that the evidence needs review.
 
 ```mermaid
 graph LR
-  e0["Where did the tin on a Bronze Age shipwreck come from?<br/>Follow-up records: 0"]
+  e0["Where did the tin on a Bronze Age shipwreck come from?<br/>Follow-up records: 1"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](pages/tin-weight-triangle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:50 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-
+| [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](pages/tin-weight-triangle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:50 |
 
 ## Participate
 
