@@ -1,0 +1,3 @@
+pooled ratio 4.379; F(48,48) two-sided p 1.04e-06; MC (unequal scales) one-sided p 3.50e-06, two-sided 7.00e-06
+Satterthwaite dof per direction 39.2 (48 if scales equal); F(nu,nu) two-sided p 1.04e-05
+sum log ratios 8.422; MC two-sided p 7.00e-06
