@@ -1,0 +1,19 @@
+1. S' - S = h (P_N - P_0) holds symbolically for N = 2..6 (and flips sign under N1)
+N2. geometric weights in update, arithmetic in sum: dS = 0.5976116532856777 (identity would give 0.5)
+2. displacements / h: [-4/3, 8/3, 1]  new gaps: [1 - 4*hh/3, 4*hh + 1, 1 - 5*hh/3]
+   positive roots of the gaps: [3/5, 3/4]
+   h=1/10: 30*Y=[Fraction(0, 1), Fraction(26, 1), Fraction(68, 1), Fraction(93, 1)], S=187/70, ok min density=15/91, integral=1
+   h=1/5: 30*Y=[Fraction(0, 1), Fraction(22, 1), Fraction(76, 1), Fraction(96, 1)], S=97/35, ok min density=15/77, integral=1
+   h=3/10: 30*Y=[Fraction(0, 1), Fraction(18, 1), Fraction(84, 1), Fraction(99, 1)], S=201/70, ok min density=5/21, integral=1
+   h=2/5: 30*Y=[Fraction(0, 1), Fraction(14, 1), Fraction(92, 1), Fraction(102, 1)], S=104/35, ok min density=25/91, integral=1
+   h=1/2: 30*Y=[Fraction(0, 1), Fraction(10, 1), Fraction(100, 1), Fraction(105, 1)], S=43/14, ok min density=5/21, integral=1
+   h=3/5: 30*Y=[Fraction(0, 1), Fraction(6, 1), Fraction(108, 1), Fraction(108, 1)], S=111/35, collision 
+   h=7/10: 30*Y=[Fraction(0, 1), Fraction(2, 1), Fraction(116, 1), Fraction(111, 1)], S=229/70, crossing 
+N4. h = 3/5 - 1/1000: last gap 1/600 ; h = 3/5: last gap 0
+3. Eq. (1): dM/dt = eta*mass - gamma*M  (checked on p = x^(3/2) e^(-2x))
+N3. page-2 SDE Fokker-Planck: dM/dt = -gamma*M (conserved at gamma = 0)
+   Eq. (1) = SDE Fokker-Planck - d/dx(eta p): Eq. (1) is the CIR law with drift eta - gamma x
+4. (float) gamma=eta=1, N=100, dt=2e-5, t=0.200: max |X(t)-X(0)| on k=10..90 = 1.103e-03; S_X(0)=1.082853, S_X(t)=1.067831
+   moment law prediction dP + (S_X(0)-dP) e^(-t) = 1.067832; Remark 3 would keep 1.082853
+   (float) gamma=0, eta=1, same grid: S(t)-S(0) = 0.19999800; eta*t*(P_N-P_0) = 0.19999800
+ALL CHECKS PASSED

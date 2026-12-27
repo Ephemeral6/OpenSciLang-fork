@@ -1,0 +1,19 @@
+1. det(S+A) - det(S) - kappa^T S kappa expands to 0 for general symbolic S, kappa: OK
+2. det k^{eps I,II,III} = [epsilon*k1**2, epsilon*k2**2, epsilon*k3**2]
+3. hall_witness  det(S)=45, kappa^T S kappa=20, det(K)=65, in D_pos
+3. full_aniso    det(S)=51, kappa^T S kappa=159, det(K)=210, in D_pos
+3. strong_skew   det(S)=6, kappa^T S kappa=630, det(K)=636, in D_pos
+3. huge_skew     det(S)=1, kappa^T S kappa=1000000, det(K)=1000001, in D_pos
+3. isotropic     det(S)=8, kappa^T S kappa=0, det(K)=8, in D_pos
+   Hall witness inverse: [[3/13, 2/13, 0], [-2/13, 3/13, 0], [0, 0, 1/5]]
+   kappa=(0,0,2): det(k^I)=det(k^II)=0, det(k^III)=4*eps; no k^{eps} lies in D_pos
+N2. diag(1,-1,-1): det = 1 > 0 but not in D_pos; dissipation along e2 = -1
+   linear symmetric path diag(1,-1,-1) -> I is singular at t = [1/2]
+4. R_c=0, L=1: q = [30, 20, 0]
+4. R_c=0, L=2: q = [15, 10, 0]
+   R_c=1/6: q1(L=1)=20, q1(L=2)=12, ratio=3/5, k_app=2 -> 12/5
+   adiabatic side walls: effective k = 13/3
+   transverse probe: q2(e1) = 20 , q1(e2) = -20 -> kappa3 = 2, k(12) = 0
+N3. field reversal: q1 unchanged ( 30 ), q2 flips to -20
+N4. 2D: det(A)=c^2 (nonsingular for c != 0); det(S+A) = det S + c^2
+ALL CHECKS PASSED

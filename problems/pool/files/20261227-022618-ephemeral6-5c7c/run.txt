@@ -1,0 +1,20 @@
+Taylor-matched eq(6) coefficients: {al: 7/16, be: -1/16, c1: 15/16}
+Taylor-matched eq(7) coefficients: {c2: 3, de: -1/8, ga: 9/8}
+first monomial violating eq(6)/eq(7): 7 8
+printed eq(6): f=1 -> -15/(8*h) ; f=x^2 with RHS fixed -> -h/4 ; f=x^2 as printed -> -17*h/8
+230 * row 0 of h^2 D_xx (self, right, opposite, left): [Fraction(-837, 1), Fraction(552, 1), Fraction(-267, 1), Fraction(552, 1)]
+symbol of h^2 D_xx: 3*(11*sin(theta)**2 - 8*cos(theta) + 8)/(2*sin(theta)**2 - 20*cos(theta) - 25)
+eigenvalues on 4-node ring: [0, -57/23, -48/5, -57/23]
+float: exact -theta^2 at pi = -9.869604401089358 CCD = -9.6
+RK4 amplification per mode: [Fraction(1, 1), Fraction(316451151227, 358196480000), Fraction(241789, 390625), Fraction(316451151227, 358196480000)] [1.0, 0.8834568983676222, 0.61897984, 0.8834568983676222]
+impulse after one RK4 step: [Fraction(379004744479051, 447745600000000), Fraction(37209, 390625), Fraction(-16559194554699, 447745600000000), Fraction(37209, 390625)] [0.8464734091838111, 0.09525504, -0.03698348918381107, 0.09525504]
+N2 perturbed: constant -> [1.0001997202753203, 1.0000112069848772, 0.9999952578910312, 1.0000112069848772] impulse sum 1.0000112069848772
+N3 mu=3/10 amplifications: [1.0, 0.4771385173634314, 1.15243264, 0.4771385173634314]
+float: RK4 real-axis limit z* = -2.785293563405282 -> mu_max on 4-node ring = 0.2901347461880502
+N4 second-order FD impulse: [Fraction(435409, 480000), Fraction(2719, 60000), Fraction(1087, 480000), Fraction(2719, 60000)] [0.9071020833333333, 0.045316666666666665, 0.0022645833333333333, 0.045316666666666665]
+float: exact semi-discrete flow, opposite node = -0.0370324819789626
+  mu = 1/100 exact-flow opposite node (float): -0.010644975467822159 RK4 opposite node (float): -0.010644958787789848
+  mu = 1/20 exact-flow opposite node (float): -0.03703248197896263 RK4 opposite node (float): -0.03698348918381107
+  mu = 1/5 exact-flow opposite node (float): -0.01793500479685661 RK4 opposite node (float): 0.022743980418023092
+  mu = 1/2 exact-flow opposite node (float): 0.10723945384766816 RK4 opposite node (float): 2.9467390281668875
+ALL CHECKS PASSED
