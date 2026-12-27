@@ -1,0 +1,6 @@
+20g=0 sign=-1: sum(offsets)=0  max|offset|=2.32337524058379369e-04 at (1, 2)  max|C'-Chat|-1e-8 = +3.833e-16  #|dev|>(1-1e-5)eps: 41  interior: [(6, 10)]  gap_even=1.398299 gap_odd=0.502269 S2=9.0e-17
+20g=0 sign=1: sum(offsets)=0  max|offset|=2.32340188178993860e-04 at (1, 2)  max|C'-Chat|-1e-8 = +7.164e-16  #|dev|>(1-1e-5)eps: 41  interior: [(7, 11)]  gap_even=1.398300 gap_odd=0.502270 S2=-1.4e-16
+20g=10 sign=-1: sum(offsets)=0  max|offset|=7.78704717804807554e-05 at (0, 1)  max|C'-Chat|-1e-8 = +1.660e-15  #|dev|>(1-1e-5)eps: 41  interior: [(3, 7)]  gap_even=0.590259 gap_odd=0.549739 S2=-2.1e-17
+20g=10 sign=1: sum(offsets)=0  max|offset|=7.78710747756506511e-05 at (0, 1)  max|C'-Chat|-1e-8 = +3.833e-16  #|dev|>(1-1e-5)eps: 41  interior: [(8, 12)]  gap_even=0.590259 gap_odd=0.549739 S2=6.9e-17
+20g=11 sign=-1: sum(offsets)=0  max|offset|=5.71448129237335441e-05 at (0, 1)  max|C'-Chat|-1e-8 = +1.049e-15  #|dev|>(1-1e-5)eps: 41  interior: [(3, 7)]  gap_even=0.496277 gap_odd=0.543630 S2=1.3e-16
+20g=11 sign=1: sum(offsets)=0  max|offset|=5.71453638495756950e-05 at (0, 1)  max|C'-Chat|-1e-8 = +1.160e-15  #|dev|>(1-1e-5)eps: 41  interior: [(8, 12)]  gap_even=0.496277 gap_odd=0.543630 S2=1.3e-16

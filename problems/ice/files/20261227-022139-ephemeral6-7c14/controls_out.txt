@@ -1,0 +1,18 @@
+P1 addition theorem max error: 2.22e-16
+P2 dimer tip4p      E = -26.0876 kJ/mol = -6.2351 kcal/mol  R_OO = 2.7478 A  max|F| = 3.3e-06
+P2 dimer tip4p-2005 E = -28.7124 kJ/mol = -6.8624 kcal/mol  R_OO = 2.7701 A  max|F| = 3.1e-06
+P2 dimer tip4p-ice  E = -31.3400 kJ/mol = -7.4904 kcal/mol  R_OO = 2.7862 A  max|F| = 2.6e-05
+P4 force comp 0 analytic -1.21833484 finite-diff -1.21833485
+P4 force comp 1 analytic 3.81831201 finite-diff 3.81831200
+P4 force comp 2 analytic -5.42764092 finite-diff -5.42764092
+P4 torque_z analytic 11.40484545 finite-diff 11.40484545
+P3 ideal Ih, 256 O, strict=False: Ih=108 Ic=0 core=96
+P3 ideal Ih, 256 O, strict=True: Ih=108 Ic=0 core=96
+N3 jittered Ih sigma=0.4: Ih=18 Ic=0 core=9
+N3 wrong staggered threshold -0.2 on ideal Ih: Ih=108 Ic=18 core=112
+P3 ideal Ic, 512 O, strict=False: Ih=0 Ic=324 core=324
+P3 ideal Ic, 512 O, strict=True: Ih=0 Ic=324 core=324
+N3 jittered Ic sigma=0.4: Ih=2 Ic=12 core=2
+N3 wrong staggered threshold -0.2 on ideal Ic: Ih=0 Ic=343 core=342
+N1 M on wrong side: E -7415.1426 -> -17119.2770 (diff -9704.1 kJ/mol)
+N2 shift one molecule 0.1 A: E -7415.1426 -> -7413.1581, max|F| 8.5e-06 -> 4.0e+01

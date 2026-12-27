@@ -1,0 +1,69 @@
+140 r1 ice   - E=-6875.7420 core4=12 strict=11 maxF=7.4e-06 maxT=7.9e-06 geomdev=1.1e-08/9.9e-07 tip4p-n140-ice-strict.xyz
+140 r1 ice   - E=-6892.9425 core4=10 strict=4 maxF=1.1e-05 maxT=4.0e-06 geomdev=1.1e-08/9.0e-07 tip4p-n140-ice.xyz
+140 r1 noice - E=-6898.2604 core4=0 strict=1 maxF=7.7e-06 maxT=7.4e-06 geomdev=7.9e-09/6.5e-07 tip4p-n140-noice.xyz
+150 r1 ice   - E=-7397.0664 core4=13 strict=18 maxF=6.1e-06 maxT=5.3e-06 geomdev=1.1e-08/9.9e-07 tip4p-n150-ice.xyz
+150 r1 noice - E=-7415.1426 core4=1 strict=0 maxF=8.5e-06 maxT=8.4e-06 geomdev=1.1e-08/1.1e-06 tip4p-n150-noice.xyz
+155 r1 ice   - E=-7649.6921 core4=11 strict=12 maxF=1.0e-05 maxT=9.0e-06 geomdev=1.2e-08/9.0e-07 tip4p-n155-ice-strict.xyz
+155 r1 ice   - E=-7649.7834 core4=12 strict=9 maxF=8.9e-06 maxT=9.7e-06 geomdev=7.6e-09/6.8e-07 tip4p-n155-ice.xyz
+155 r1 noice - E=-7672.5661 core4=0 strict=0 maxF=5.6e-06 maxT=4.7e-06 geomdev=1.1e-08/8.9e-07 tip4p-n155-noice.xyz
+160 r1 ice   - E=-7936.1618 core4=13 strict=5 maxF=9.6e-06 maxT=5.1e-06 geomdev=1.1e-08/1.0e-06 tip4p-n160-ice.xyz
+160 r1 noice - E=-7937.6459 core4=0 strict=0 maxF=5.5e-06 maxT=3.0e-06 geomdev=1.1e-08/8.6e-07 tip4p-n160-noice.xyz
+165 r1 ice   - E=-8170.2230 core4=11 strict=4 maxF=1.0e-05 maxT=9.7e-06 geomdev=6.4e-09/6.0e-07 tip4p-n165-ice.xyz
+165 r1 noice - E=-8162.4485 core4=0 strict=0 maxF=8.5e-06 maxT=8.4e-06 geomdev=1.1e-08/9.9e-07 tip4p-n165-noice.xyz
+170 r1 ice   - E=-8438.8769 core4=24 strict=19 maxF=1.1e-05 maxT=5.1e-06 geomdev=1.2e-08/1.0e-06 tip4p-n170-ice-strict.xyz
+170 r1 ice   - E=-8439.0416 core4=15 strict=5 maxF=9.7e-06 maxT=5.0e-06 geomdev=8.2e-09/6.9e-07 tip4p-n170-ice.xyz
+170 r1 noice - E=-8417.2059 core4=0 strict=0 maxF=9.7e-06 maxT=5.7e-06 geomdev=1.1e-08/8.2e-07 tip4p-n170-noice.xyz
+140 r2 ice   A E=-6852.7884 core4=11 strict=4 maxF=1.1e-05 maxT=6.0e-06 geomdev=1.4e-08/8.5e-07 r2/n140-ice-A-s2.xyz
+140 r2 ice   B E=-6903.9781 core4=11 strict=9 maxF=7.5e-06 maxT=5.9e-06 geomdev=1.1e-08/1.0e-06 r2/n140-ice-B-s2.xyz
+140 r2 ice   C E=-6859.7821 core4=11 strict=4 maxF=1.3e-05 maxT=7.5e-06 geomdev=1.2e-08/8.9e-07 r2/n140-ice-C-s2.xyz
+140 r2 ice   D E=-6889.8142 core4=10 strict=10 maxF=8.2e-06 maxT=6.9e-06 geomdev=1.1e-08/9.1e-07 r2/n140-ice-D-s2.xyz
+140 r2 noice A E=-6863.8134 core4=0 strict=0 maxF=8.4e-06 maxT=7.6e-06 geomdev=1.1e-08/1.0e-06 r2/n140-noice-A-s2.xyz
+140 r2 noice B E=-6877.0005 core4=0 strict=0 maxF=6.8e-06 maxT=7.7e-06 geomdev=1.1e-08/1.0e-06 r2/n140-noice-B-s2.xyz
+140 r2 noice C E=-6882.4559 core4=0 strict=0 maxF=7.5e-06 maxT=7.3e-06 geomdev=1.1e-08/9.3e-07 r2/n140-noice-C-s2.xyz
+140 r2 noice D E=-6907.2875 core4=0 strict=1 maxF=1.1e-05 maxT=7.8e-06 geomdev=9.4e-09/1.0e-06 r2/n140-noice-D-s2.xyz
+150 r2 ice   A E=-7397.7252 core4=13 strict=10 maxF=7.8e-06 maxT=7.7e-06 geomdev=1.3e-08/1.2e-06 r2/n150-ice-A-s2.xyz
+150 r2 ice   B E=-7406.6114 core4=11 strict=4 maxF=7.8e-06 maxT=7.6e-06 geomdev=1.2e-08/1.1e-06 r2/n150-ice-B-s2.xyz
+150 r2 ice   C E=-7399.1613 core4=10 strict=7 maxF=1.2e-05 maxT=7.3e-06 geomdev=1.1e-08/8.2e-07 r2/n150-ice-C-s2.xyz
+150 r2 ice   D E=-7393.6743 core4=13 strict=8 maxF=8.3e-06 maxT=7.6e-06 geomdev=1.0e-08/1.1e-06 r2/n150-ice-D-s2.xyz
+150 r2 noice A E=-7423.7498 core4=1 strict=0 maxF=8.5e-06 maxT=5.7e-06 geomdev=1.3e-08/1.0e-06 r2/n150-noice-A-s2.xyz
+150 r2 noice B E=-7404.4918 core4=1 strict=1 maxF=6.8e-06 maxT=5.1e-06 geomdev=1.2e-08/1.0e-06 r2/n150-noice-B-s2.xyz
+150 r2 noice C E=-7408.7215 core4=0 strict=0 maxF=9.8e-06 maxT=1.0e-05 geomdev=7.0e-09/5.5e-07 r2/n150-noice-C-s2.xyz
+150 r2 noice D E=-7368.0245 core4=0 strict=0 maxF=7.5e-06 maxT=9.6e-06 geomdev=1.1e-08/1.0e-06 r2/n150-noice-D-s2.xyz
+155 r2 ice   B E=-7661.4391 core4=14 strict=13 maxF=1.2e-05 maxT=8.4e-06 geomdev=1.1e-08/9.8e-07 r2/n155-ice-B-s2.xyz
+155 r2 ice   C E=-7647.3450 core4=10 strict=7 maxF=1.1e-05 maxT=9.5e-06 geomdev=1.1e-08/9.5e-07 r2/n155-ice-C-s2.xyz
+155 r2 ice   D E=-7675.7305 core4=10 strict=12 maxF=9.2e-06 maxT=8.8e-06 geomdev=1.2e-08/1.0e-06 r2/n155-ice-D-s2.xyz
+155 r2 noice B E=-7647.9622 core4=0 strict=0 maxF=5.2e-06 maxT=4.2e-06 geomdev=9.6e-09/9.8e-07 r2/n155-noice-B-s2.xyz
+155 r2 noice C E=-7662.8700 core4=0 strict=0 maxF=8.0e-06 maxT=9.8e-06 geomdev=1.1e-08/8.9e-07 r2/n155-noice-C-s2.xyz
+155 r2 noice D E=-7620.8413 core4=1 strict=1 maxF=9.2e-06 maxT=5.9e-06 geomdev=1.1e-08/9.5e-07 r2/n155-noice-D-s2.xyz
+160 r2 ice   A E=-7907.8114 core4=15 strict=11 maxF=9.1e-06 maxT=6.0e-06 geomdev=1.1e-08/9.8e-07 r2/n160-ice-A-s2.xyz
+160 r2 ice   B E=-7911.0522 core4=20 strict=15 maxF=9.4e-06 maxT=7.3e-06 geomdev=1.2e-08/8.0e-07 r2/n160-ice-B-s2.xyz
+160 r2 ice   C E=-7911.7577 core4=10 strict=10 maxF=6.8e-06 maxT=7.9e-06 geomdev=1.0e-08/1.0e-06 r2/n160-ice-C-s2.xyz
+160 r2 ice   D E=-7902.0726 core4=20 strict=9 maxF=1.0e-05 maxT=5.7e-06 geomdev=7.8e-09/6.4e-07 r2/n160-ice-D-s2.xyz
+160 r2 noice A E=-7907.8962 core4=1 strict=0 maxF=5.2e-06 maxT=4.0e-06 geomdev=1.1e-08/1.0e-06 r2/n160-noice-A-s2.xyz
+160 r2 noice B E=-7901.2506 core4=0 strict=1 maxF=1.1e-05 maxT=8.3e-06 geomdev=1.1e-08/8.1e-07 r2/n160-noice-B-s2.xyz
+160 r2 noice C E=-7894.0303 core4=1 strict=1 maxF=8.1e-06 maxT=6.0e-06 geomdev=1.2e-08/1.0e-06 r2/n160-noice-C-s2.xyz
+160 r2 noice D E=-7889.5860 core4=1 strict=0 maxF=1.1e-05 maxT=5.9e-06 geomdev=1.0e-08/1.1e-06 r2/n160-noice-D-s2.xyz
+tip4p-2005 140 ice E=-7612.1569 core4=10 maxF=8.1e-04 tip4p-2005-n140-ice-from-tip4p.xyz
+tip4p-2005 140 noice E=-7618.4448 core4=0 maxF=8.6e-04 tip4p-2005-n140-noice-from-tip4p.xyz
+tip4p-2005 150 ice E=-8166.3353 core4=13 maxF=7.6e-04 tip4p-2005-n150-ice-from-tip4p.xyz
+tip4p-2005 150 noice E=-8190.8782 core4=1 maxF=7.2e-04 tip4p-2005-n150-noice-from-tip4p.xyz
+tip4p-2005 155 ice E=-8446.3024 core4=12 maxF=6.5e-04 tip4p-2005-n155-ice-from-tip4p.xyz
+tip4p-2005 155 noice E=-8476.0114 core4=0 maxF=7.7e-04 tip4p-2005-n155-noice-from-tip4p.xyz
+tip4p-2005 160 ice E=-8761.8376 core4=13 maxF=7.5e-04 tip4p-2005-n160-ice-from-tip4p.xyz
+tip4p-2005 160 noice E=-8769.1503 core4=0 maxF=7.0e-04 tip4p-2005-n160-noice-from-tip4p.xyz
+tip4p-2005 165 ice E=-9022.1566 core4=11 maxF=6.8e-04 tip4p-2005-n165-ice-from-tip4p.xyz
+tip4p-2005 165 noice E=-9016.7196 core4=0 maxF=8.8e-04 tip4p-2005-n165-noice-from-tip4p.xyz
+tip4p-2005 170 ice E=-9318.3912 core4=15 maxF=9.4e-04 tip4p-2005-n170-ice-from-tip4p.xyz
+tip4p-2005 170 noice E=-9300.6073 core4=0 maxF=6.6e-04 tip4p-2005-n170-noice-from-tip4p.xyz
+tip4p-ice 140 ice E=-8323.4399 core4=10 maxF=9.2e-04 tip4p-ice-n140-ice-from-tip4p.xyz
+tip4p-ice 140 noice E=-8330.5648 core4=0 maxF=7.6e-04 tip4p-ice-n140-noice-from-tip4p.xyz
+tip4p-ice 150 ice E=-8927.9073 core4=13 maxF=9.0e-04 tip4p-ice-n150-ice-from-tip4p.xyz
+tip4p-ice 150 noice E=-8957.3571 core4=1 maxF=7.5e-04 tip4p-ice-n150-noice-from-tip4p.xyz
+tip4p-ice 155 ice E=-9234.5521 core4=12 maxF=7.5e-04 tip4p-ice-n155-ice-from-tip4p.xyz
+tip4p-ice 155 noice E=-9269.6447 core4=0 maxF=8.4e-04 tip4p-ice-n155-noice-from-tip4p.xyz
+tip4p-ice 160 ice E=-9579.1378 core4=13 maxF=6.5e-04 tip4p-ice-n160-ice-from-tip4p.xyz
+tip4p-ice 160 noice E=-9590.4910 core4=0 maxF=5.2e-04 tip4p-ice-n160-noice-from-tip4p.xyz
+tip4p-ice 165 ice E=-9864.8820 core4=11 maxF=7.6e-04 tip4p-ice-n165-ice-from-tip4p.xyz
+tip4p-ice 165 noice E=-9860.7206 core4=0 maxF=9.3e-04 tip4p-ice-n165-noice-from-tip4p.xyz
+tip4p-ice 170 ice E=-10188.3639 core4=18 maxF=6.6e-04 tip4p-ice-n170-ice-from-tip4p.xyz
+tip4p-ice 170 noice E=-10172.6459 core4=0 maxF=4.9e-04 tip4p-ice-n170-noice-from-tip4p.xyz
