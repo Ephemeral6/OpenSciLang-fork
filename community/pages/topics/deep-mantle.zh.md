@@ -9,6 +9,7 @@
 
 ## 正在征集和待核查的问题
 
+- [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查
@@ -22,8 +23,8 @@
 
 ## 最近更新
 
+- [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
 - [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](../../../problems/deep-mantle/pages/20261227-022448-ephemeral6-7346.zh.md) · 验证：结果一致；未经他人验证
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
 - [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；已验证，结果一致
-- [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../../../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) · 验证：部分一致；未经他人验证

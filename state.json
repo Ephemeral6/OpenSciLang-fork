@@ -16606,7 +16606,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
  },
  {
@@ -19305,7 +19305,7 @@
    "run.py",
    "shape.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
  },
  {
@@ -21238,7 +21238,7 @@
   "status": "待研究，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/deep-mantle/entries/deep-mantle-lau-fulltext.md"
  },
  {
@@ -21308,7 +21308,7 @@
   "status": "已解决，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/deep-mantle/entries/deep-mantle-tide-weights.md"
  },
  {
@@ -22003,7 +22003,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md"
  },
  {
@@ -22217,7 +22217,7 @@
    "fe.py",
    "run.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/20261226-151900-ephemeral6-cb6f.md"
  },
  {
@@ -23390,7 +23390,7 @@
    "stations.csv",
    "witness.json"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/tidal-depth.md"
  },
  {
@@ -23455,7 +23455,7 @@
    "kernels_moduli_fixed.csv",
    "love.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/20261226-165712-ephemeral6-2a0b.md"
  },
  {
@@ -23597,7 +23597,7 @@
    "twins.py",
    "twins.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/m2-love-kernels.md"
  },
  {
@@ -29673,6 +29673,38 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261227-030603-gavinnull-9478.md"
+ },
+ {
+  "id": "20261227-032006-gavinnull-c055",
+  "problem": "deep-mantle",
+  "title": "零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-032006",
+  "up": "20261227-013009-gavinnull-9748",
+  "uses": [
+   "20261227-013009-gavinnull-9748",
+   "20261226-165712-ephemeral6-2a0b",
+   "m2-love-kernels"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 6,
+  "files": [
+   "compare.py",
+   "compare_out.txt",
+   "homog_check.py",
+   "homog_out.txt",
+   "love.py",
+   "tide_vs.json",
+   "tide_vs.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261227-032006-gavinnull-c055.md"
  },
  {
   "id": "20261227-032529-gavinnull-0e6f",

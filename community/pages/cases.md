@@ -11,7 +11,7 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
 - Is there a limit to the intensity of turbulence near a pipe wall? · ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../../problems/turbulence-limit/pages/turb-flowprop-gap.md)
-- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md)
+- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number …](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -204,6 +204,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number …](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: problem solved; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - ["In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a th…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review

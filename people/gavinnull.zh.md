@@ -6,13 +6,13 @@
 ## 参与的课题
 
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 8 条
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 14 条
 - [论文复核](../problems/paper-check/README.zh.md) · 97 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 15 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 32 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 6 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 3 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
@@ -20,10 +20,10 @@
 ## 最近工作
 
 - 2026-12-27 · [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
+- 2026-12-27 · [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
 - 2026-12-27 · [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 验证：部分一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 II 第 2 行复杂度 9 应为 5，九个膨胀模型的运动学量均可复现](../problems/pool/pages/20261227-024353-ephemeral6-db86.zh.md) | 验证 (结果一致) | [比较五个宇宙膨胀历史模型](../problems/pool/pages/legacy-fd79671a10be.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](../problems/crystals/pages/20261227-024127-ephemeral6-243f.zh.md) | 验证 (结果一致) | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) |
 
-## 我帮到了谁 (180)
+## 我帮到了谁 (182)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) | 引用 | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) | 引用 | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) | 验证 (结果一致) | [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) | 验证 (结果一致) | [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](../problems/paper-check/pages/20261227-024616-ephemeral6-539c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) | 验证 (结果一致) | [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](../problems/paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) | 验证 (部分一致) | [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：同一 λ 下 μ＊=0.01 只得 36.0 K；图 6 画约 38 K](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md) | 验证 (结果一致) | [MgB2 论文：同一 λ 下 μ＊=0.01 的 Tc 约 36 K，正文为 38.7 K](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -281,4 +281,5 @@
 - [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md)（验证：结果一致；未经他人验证）
 - [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md)（验证：结果一致；未经他人验证）
+- [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md)（未经他人验证，依据待复查）
 - [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md)（未经他人验证，依据待复查）
