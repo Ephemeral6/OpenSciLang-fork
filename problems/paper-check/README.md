@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**699 related records** including 68 in this topic and 631 from the verification pool.
+**700 related records** including 69 in this topic and 631 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 68"]
+  e4["Paper checks<br/>Follow-up records: 69"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -167,7 +167,7 @@ graph LR
 | [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](pages/drought-pakistan-tau-typo.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:39 |
 | [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](pages/chaos-antisync-fractional-time.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:49 |
 | [Pt/CoFe2O4 SMR paper - G_r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](pages/smr-cofe2o4-eq2-factor.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:00 |
-| [MGE lens-light paper Eq. (18) - mean convergence inside R_E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](pages/lens-epl-einstein-convention.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:14 |
+| [MGE lens-light paper Eq. (18) - mean convergence inside R_E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](pages/lens-epl-einstein-convention.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:14 |
 | [Scalar-era GW paper - benchmark numbers reproduce; quoted T_RD is 3.6% below closed-form Eq. (9)](pages/scalar-era-gw-benchmark.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:37 |
 | [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](pages/20261226-175029-ephemeral6-226d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:50 |
 | [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](pages/jmse-sst-2100-horizon.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:59 |
@@ -207,11 +207,13 @@ graph LR
 | [Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10](pages/20261227-030328-gavinnull-4179.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:03 |
 | [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no te…](pages/antarctic-ice-2023-sigma.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](pages/20261227-121021-gavinnull-4683.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
+| [Check agrees: mean κ of Eq. (18) inside R_E is 2/(1+q); mock critical-curve radii differ from R_E by 0.7%–1.6%](pages/20261227-123112-gavinnull-35f5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:31 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check agrees: mean κ of Eq. (18) inside R_E is 2/(1+q); mock critical-curve radii differ from R_E by 0.7%–1.6%](pages/20261227-123112-gavinnull-35f5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:31 |
 | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](pages/20261227-121021-gavinnull-4683.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 | [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no te…](pages/antarctic-ice-2023-sigma.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 | [Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10](pages/20261227-030328-gavinnull-4179.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:03 |
@@ -231,7 +233,6 @@ graph LR
 | [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](pages/tesla-valve-joukowsky-mesh.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:26 |
 | [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](pages/sads-qnm-table2-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
 | [Actuator jerk-oscillator paper: Table 1 Hopf predictions and simulations reproduce; T_pred uses 2*pi/Omega rather than Eq. (3.34) as printed](pages/20261227-022206-ephemeral6-66ed.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
-| [Sea-level-rise review: '150 million people and $35 trillion in 20 port cities' are totals for 136 cities; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-022032-ephemeral6-d9eb.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:20 |
 
 ## Participate
 

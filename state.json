@@ -23676,7 +23676,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -32145,6 +32145,32 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-region-holdout.md"
+ },
+ {
+  "id": "20261227-123112-gavinnull-35f5",
+  "problem": "paper-check",
+  "title": "复核相符：式 (18) 的 R_E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%",
+  "titles": {
+   "en": "Check agrees: mean κ of Eq. (18) inside R_E is 2/(1+q); mock critical-curve radii differ from R_E by 0.7%–1.6%"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-123112",
+  "up": "paper-check",
+  "uses": [],
+  "about": "lens-epl-einstein-convention",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "code_vs_eq18.py",
+   "epl_cc.out.txt",
+   "epl_cc.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-123112-gavinnull-35f5.md"
  },
  {
   "id": "usage-odds",

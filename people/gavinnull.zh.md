@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 100 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 37 条
-- [论文复核](../problems/paper-check/README.zh.md) · 99 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 4 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 21 条
@@ -22,11 +22,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [九方向锐界的例子与引理经精确计算重现，十点排除仍无独立证明，搜索仅为数值结果（一致）](../problems/crystals/pages/20261227-120518-gavinnull-b122.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -40,15 +40,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) |
 
-## 我帮到了谁 (238)
+## 我帮到了谁 (239)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md) | 验证 (结果一致) | [透镜论文式 (18) 的 R＿E 内平均会聚为 2/(1+q)，不是 1](../problems/paper-check/pages/lens-epl-einstein-convention.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) | 验证 (结果一致) | [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md) | 验证 (结果一致) | [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md) | 验证 (结果一致) | [“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md) | 验证 (结果一致) | [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -320,3 +320,4 @@
 - [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md)（验证：结果一致；未经他人验证）

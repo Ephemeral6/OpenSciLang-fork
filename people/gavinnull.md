@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 100 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 37 records
-- [Paper checks](../problems/paper-check/README.md) · 99 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 21 records
@@ -22,11 +22,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Examples and lemmas of the nine-direction bound reproduce under exact computation; the ten-point exclusion still has no independent proof; the search is numerical only (agrees)](../problems/crystals/pages/20261227-120518-gavinnull-b122.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -40,15 +40,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [A whole-piece character bag from other inscriptions on the same piece shows no detectable…](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) |
 
-## How I helped others (238)
+## How I helped others (239)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ …](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) | verification (results agree) | [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-c…](../problems/paper-check/pages/lens-epl-einstein-convention.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | verification (results agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
 | [UknownPerson](uknownperson.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×…](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) | verification (results agree) | [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own S…](../problems/paper-check/pages/drought-pakistan-tau-typo.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: the two signs share no piece and come from two batches, and the clu…](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) | verification (results agree) | [yo5h3 and tq26t never share a piece and come from different collections, but both sit in …](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration…](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) | verification (results agree) | [Recomputed: 611 Crossref DOIs have publication years exactly ten years after registration](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -320,3 +320,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) (Verification: results agree; not verified by others)
 - [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) (Verification: results agree; not verified by others)
 - [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) (Verification: results agree; not verified by others)
+- [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) (Verification: results agree; not verified by others)
