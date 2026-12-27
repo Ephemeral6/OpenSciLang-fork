@@ -1,0 +1,49 @@
+== Item XI ==
+outer: Kepler rule r_aph = 9*sqrt(8/2) = 18.0 -> e(Kepler framework) = 1.0
+outer exact-law e = 0.6954151963  r_aph = 15.258737
+inner: Kepler rule r_per = 4*sqrt(27/(100/3)) = 3.6
+inner exact-law e = 0.1023671026  r_per = 3.5905316  rel diff vs 3.6 = 0.2637 %
+== Item XII ==
+(8, 10) exact : e=0.05572809 G=8.94427191 n=8.93037235 nKep=8.91640786 ratio=2.0046717
+(8, 10) kepler: e=0.05572809 G=8.94427191 n=8.9164944 nKep=8.91640786 ratio=1.0031153
+(20, 24) exact : e=0.04554885 G=21.9089023 n=21.8861633 nKep=21.8633535 ratio=2.003118
+(20, 24) kepler: e=0.04554885 G=21.9089023 n=21.863448 nKep=21.8633535 ratio=1.002079
+limit e->0 ratio: exact-law 2, Kepler-framework 1
+== K0 ==
+K0 = 1.00003777354  (37.7735 ppm)
+inner coeffs k=0..3: [1, 3/4, 45/64, 175/256] ; outer k=1..3: [1/2, 9/16, 75/128]
+== positive controls ==
+inner alpha=1e-3: quad=1.000000750001 (expect ->1)
+outer alpha=1e-2: quad/(alpha^3/2)=1.00011251 (expect ->1)
+Saturn/Jupiter series k<=39 vs quad: 1.310531322134 1.310531322134
+== table (T1, T2a, 2-body, ring k<=3, ring quad, T2a-2b, T2a-ring) ==
+Mercury     +33.01    +39.51    +37.61    +38.19    +38.20     +1.90     +1.31
+Venus       +21.10    +81.82    +35.33    +37.61    +37.82    +46.49    +44.00
+EMB         +27.03    +34.29    +34.73    +34.21    +33.96     -0.44     +0.33
+Mars         +0.36     -3.41    +37.45    +43.59    +43.47    -40.86    -46.88
+Jupiter    -858.29   -727.67   -916.14   -888.39   -887.35   +188.47   +159.67
+Saturn     -182.53  -1079.13   -248.04  -1491.47  -1498.50   -831.09   +419.36
+Uranus     -986.00   -861.96     -5.89  -1364.37  -1364.43   -856.07   +502.46
+Neptune   -1227.95  -1240.69    -13.74  -1368.46  -1369.83  -1226.95   +129.14
+Neptune residual shrink factor = -9.501
+== negative controls (error injection) ==
+flip inner/outer sign: Neptune ring +1346.0 ppm (vs -1369.8)
+AU=149597870 km: K0 shifts by -0.014 ppm
+GM_sun=1.327124e11: K0 shifts by +0.302 ppm
+== Table 2b: mean M-rate correction over a window [T_a,T_b] centuries from J2000 ==
+Jupiter  1800-2050      dLdot=-0.16802 deg/cy  T2a+2b ppm=  -617.02  (T2a   -727.67, T1   -858.29)
+Jupiter  3000BC-3000AD  dLdot=-0.00126 deg/cy  T2a+2b ppm=  -726.84  (T2a   -727.67, T1   -858.29)
+Jupiter  J2000 instant  dLdot=-0.23853 deg/cy  T2a+2b ppm=  -570.58  (T2a   -727.67, T1   -858.29)
+   T1-vs-T2a decomposition: a-term -234.6 ppm, Ldot-term +103.9 ppm
+Saturn   1800-2050      dLdot=+0.41586 deg/cy  T2a+2b ppm= -1758.61  (T2a  -1079.13, T1   -182.53)
+Saturn   3000BC-3000AD  dLdot=+0.00526 deg/cy  T2a+2b ppm= -1087.73  (T2a  -1079.13, T1   -182.53)
+Saturn   J2000 instant  dLdot=+0.58448 deg/cy  T2a+2b ppm= -2033.92  (T2a  -1079.13, T1   -182.53)
+   T1-vs-T2a decomposition: a-term +1516.4 ppm, Ldot-term -619.7 ppm
+Uranus   1800-2050      dLdot=+0.00952 deg/cy  T2a+2b ppm=  -906.37  (T2a   -861.96, T1   -986.00)
+Uranus   3000BC-3000AD  dLdot=-0.00810 deg/cy  T2a+2b ppm=  -824.20  (T2a   -861.96, T1   -986.00)
+Uranus   J2000 instant  dLdot=+0.02368 deg/cy  T2a+2b ppm=  -972.39  (T2a   -861.96, T1   -986.00)
+   T1-vs-T2a decomposition: a-term -185.3 ppm, Ldot-term +61.1 ppm
+Neptune  1800-2050      dLdot=-0.00372 deg/cy  T2a+2b ppm= -1206.63  (T2a  -1240.69, T1  -1227.95)
+Neptune  3000BC-3000AD  dLdot=+0.00639 deg/cy  T2a+2b ppm= -1299.11  (T2a  -1240.69, T1  -1227.95)
+Neptune  J2000 instant  dLdot=-0.01360 deg/cy  T2a+2b ppm= -1116.28  (T2a  -1240.69, T1  -1227.95)
+   T1-vs-T2a decomposition: a-term -39.4 ppm, Ldot-term +52.2 ppm

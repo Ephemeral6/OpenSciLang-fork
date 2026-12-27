@@ -1,0 +1,18 @@
+Eq.(3)-(4) at u=0: f-1=0.166666666666667 f0=0.666666666666667 f+1=0.166666666666667  (expect 1/6, 2/3, 1/6)
+H(f0) = 0.058891517828191727269;  P(6) = 139314069504;  (log P(6) - 12 log 8)/12 = 0.058891517828191727269
+== cases of the original record ==
+alpha=3/2 beta=2/3: end 24f=['3', '18', '3'] act 24f=['4', '16', '4'] mass=1 mom=0 P_end=83682825624 P_act=68719476736 | Eq(2) holds=True | actual H<=H0: True (dH_act=-0.058891518)
+alpha=5/2 beta=3/5: end 24f=['1', '22', '1'] act 24f=['3', '18', '3'] mass=1 mom=0 P_end=570623341222 P_act=83682825624 | Eq(2) holds=False | actual H<=H0: True (dH_act=-0.042474759)
+alpha=5/2 beta=4/5: end 24f=['1', '22', '1'] act 24f=['2', '20', '2'] mass=1 mom=0 P_end=570623341222 P_act=160000000000 | Eq(2) holds=False | actual H<=H0: False (dH_act=0.011536912)
+alpha=3 beta=1/2: end 24f=['0', '24', '0'] act 24f=['3', '18', '3'] mass=1 mom=0 P_end=None P_act=83682825624 | Eq(2) holds=None | actual H<=H0: True (dH_act=-0.042474759)
+P(4) = 68719476736 (equilibrium)
+== negative controls ==
+alpha=5/2 beta=3/5: end 24f=['1', '22', '1'] act 24f=['3', '18', '3'] mass=1 mom=0 P_end=570623341222 P_act=83682825624 | Eq(2) holds=False | actual H<=H0: False (dH_act=0.30409883)
+alpha=5/2 beta=3/5: end 24f=['1', '22', '1'] act 24f=['3', '18', '3'] mass=1 mom=0 P_end=570623341222 P_act=83682825624 | Eq(2) holds=True | actual H<=H0: False (dH_act=0.042474759)
+== critical alpha of Eq.(2) and the paper's Proposition 1 for this state ==
+x = ['-0.33333333', '0.33333333', '-0.33333333'];  exact root of H(alpha)=H(0): alpha_root = 1.92038913818383
+H(2)-H(0) = 0.011536911507  (>0 means standard alpha=2 violates Eq.(2))
+alpha* (Eq.17) = 3.0; alpha_low (Eq.16) = 1.65132122428; alpha_bar (Eq.18) = 4.15888308336
+H_alpha(2) = 0.152715121979; Hbar = 0.202498779443; D = 0.0186494874837; Proposition 1 case 2 alpha = 1.92023657795
+H(alpha_LD)-H(0) = -2.09402560552e-5;  H(alpha_low)-H(0) = -0.0305122894395
+ordering alpha_low <= alpha_LD <= alpha_root: True
