@@ -1,0 +1,50 @@
+NASA mean temperatures (C, F): {'Mercury': (167, 333), 'Venus': (464, 867), 'Earth': (15, 59), 'Mars': (-65, -85), 'Jupiter': (-110, -166), 'Saturn': (-140, -220), 'Uranus': (-195, -320), 'Neptune': (-200, -330)}
+JPL Table 1 a (au): {'Mercury': 0.38709927, 'Venus': 0.72333566, 'Earth': 1.00000261, 'Mars': 1.52371034, 'Jupiter': 5.202887, 'Saturn': 9.53667594, 'Uranus': 19.18916464, 'Neptune': 30.06992276}
+
+planet    model_C     D_K   %|C|_denom  %K_denom
+Mercury    188.24   21.238    12.7177    4.8253
+Venus       64.38  399.623    86.1257   54.2120
+Earth       13.91    1.087     7.2460    0.3772
+Mars       -40.59   24.406    37.5470   11.7250
+Jupiter   -147.30   37.299    33.9084   22.8619
+Saturn    -180.19   40.194    28.7097   30.1867
+Uranus    -207.62   12.619     6.4710   16.1466
+Neptune   -220.80   20.801    10.4003   28.4355
+
+excl. Venus, |C| denominator: 6.4710 (Uranus) .. 37.5470 (Mars); truncated 6-37, rounded 6-38
+excl. Venus, K denominator:  0.3772 (Earth) .. 30.1867 (Saturn)
+excl. Venus+Earth, K denominator min: 4.8253 (Mercury)
+excl. Venus, model K denominator: 0.38 .. 43.24
+excl. Venus, |model C| denominator: 6.08 .. 60.12
+excl. Venus, |NASA F| with D in F denominator: 3.32 .. 51.68
+
+HZ (1 au model, 373.15/273.15 K): inner 0.59182 outer 1.10447 width 0.51265 mid 0.84814
+positive control Earth: model 13.91 C vs NASA 15 C
+k making Earth exact: 1.1343
+
+Sensitivity (T, R) -> |C| range, K range (excl. Venus)
+T=5770 R=6.957e+08: |C| 6.483(Uranus)-37.423(Mars) round 6-37 trunc 6-37 | K 0.412(Earth)-30.211(Saturn)
+T=5770 R=6.96e+08: |C| 6.475(Uranus)-37.500(Mars) round 6-38 trunc 6-37 | K 0.390(Earth)-30.196(Saturn)
+T=5772 R=6.957e+08: |C| 6.471(Uranus)-37.547(Mars) round 6-38 trunc 6-37 | K 0.377(Earth)-30.187(Saturn)
+T=5772 R=6.96e+08: |C| 6.464(Uranus)-37.624(Mars) round 6-38 trunc 6-37 | K 0.356(Earth)-30.172(Saturn)
+T=5778 R=6.957e+08: |C| 5.257(Earth)-37.919(Mars) round 5-38 trunc 5-37 | K 0.274(Earth)-30.114(Saturn)
+T=5778 R=6.96e+08: |C| 4.844(Earth)-37.996(Mars) round 5-38 trunc 4-37 | K 0.252(Earth)-30.099(Saturn)
+T=5780 R=6.957e+08: |C| 4.594(Earth)-38.043(Mars) round 5-38 trunc 4-38 | K 0.239(Earth)-30.090(Saturn)
+T=5780 R=6.96e+08: |C| 4.180(Earth)-38.120(Mars) round 4-38 trunc 4-38 | K 0.218(Earth)-30.075(Saturn)
+K lower over 8 sets: 0.22-0.41; K upper: 30.07-30.21
+
+Venus k (Eq. 1 = NASA 464 C)
+A=0.306: k=2.4679
+A=0.7: k=3.0436
+A=0.75: k=3.1855
+A=0.76: k=3.2182
+A=0.77: k=3.2526
+albedo giving k=3.17: A=0.7451
+k=3.17, A=0.306: model Venus 673.7 C
+
+Negative controls (error injection): does '6-37 (truncated)' still appear?
+baseline reproduces 6-37: True
+Mars sign flipped (+65 C): |C| 6.471(Uranus)-162.453(Mars) -> reproduces 6-37: False -> DETECTED
+distance in km treated as m (au=1.495978707e8): |C| 791.142(Neptune)-58597.214(Earth) -> reproduces 6-37: False -> DETECTED
+k = 1.00: |C| 3.613(Mars)-227.412(Earth) -> reproduces 6-37: False -> DETECTED
+Kelvin offset 273 instead of 273.15 (tolerance test): |C| 6.246(Earth)-37.778(Mars) -> reproduces 6-37: True -> not detected

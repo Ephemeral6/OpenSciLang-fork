@@ -1,0 +1,41 @@
+== Positive control: real 2018 source ==
+PASS methods: total - excluded = analysed patients | 8312 - 2901 = 5411; text says 5411; expected 5411
+PASS abstract: n/d rounds to printed % | 708/5411 = 13.0845% -> 13.08; printed 13.08
+PASS outcome: other-cause deaths censored | phrase search
+PASS table1 Gender: sum=708, pct = n/708 within 0.01 | sum 708 (expect 708); off by >0.01: []; last-digit differences: []
+PASS table1 Marital: sum=708, pct = n/708 within 0.01 | sum 708 (expect 708); off by >0.01: []; last-digit differences: []
+PASS table1 Extent: sum=708, pct = n/708 within 0.01 | sum 708 (expect 708); off by >0.01: []; last-digit differences: []
+PASS table1 Laterality: sum=708, pct = n/708 within 0.01 | sum 708 (expect 708); off by >0.01: []; last-digit differences: []
+PASS table1 Grade: sum=708, pct = n/708 within 0.01 | sum 708 (expect 708); off by >0.01: []; last-digit differences: ['Grade IV (Undiff Anaplastic): 23/708=3.2486 printed 3.24']
+PASS table1 Topography: sum=708, pct = n/708 within 0.01 | sum 708 (expect 708); off by >0.01: []; last-digit differences: []
+PASS region 1432/5411 | 1432/5411 = 26.46; printed 26.46; found=True
+PASS region 1101/5411 | 1101/5411 = 20.35; printed 20.35; found=True
+PASS region 9/5411 | 9/5411 = 0.17; printed 0.17; found=True
+ALL PASS
+
+== Side check: regional deaths by extent (results text) ==
+Riyadh/Makkah/Eastern deaths: 280 146 98
+implied localised (deaths - distant - regional): [132, 27, 5] sum 164
+Table 1 localised total: 86 -> INCONSISTENT (implied > total)
+
+== Citing papers ==
+2019 BMC Womens Health | sentence: The KSA health council 2014 cancer registry reported breast cancer to be the most common cancer in women accounting to 28.7% of all cancers while another study attributed 13.08% of all deaths to breast cancer 98% of which occurred in women and 12% in men [ 3 , 4 ]
+   ref CR3 : 3. Kingdom of Saudi Arabia Saudi Health Council Saudi Cancer Registry. Cancer Incidence Report Saudi Arabia 2014. Available at: https://nhic.gov.sa/eServices/Do
+   ref CR4 : 4. Alotaibi RM, Rezk HR, Juliana CI, Guure C. Breast cancer mortality in Saudi Arabia: Modelling observed and unobserved factors. PLoS One. 2018;13(10):e0206148
+   cites 2018 paper: True | wording contains 'of all deaths' : True
+2025 Int J Breast Cancer | sentence: Additionally, breast cancer contributes to an estimated 13.08% of all cancer©\related deaths in the Kingdom [ 7 ]
+   ref bib-0007 : 7 Alotaibi R. M. , Rezk H. R. , Juliana C. I. , and Guure C. , Breast Cancer Mortality in Saudi Arabia: Modelling Observed and Unobserved Factors , PLoS One . (
+   cites 2018 paper: True | wording contains 'of all cancer' : True
+
+== 2019 wording '98% ... women and 12% in men' vs source ==
+source abstract: True | 12/708 = 1.69 % | 696/708 = 98.31 % | 8,172/8,312 = 98.32 %
+
+== Negative controls (error injection, must FAIL) ==
+CAUGHT denominator 5,411 -> 8,312 in abstract | failing checks: abstract: n/d rounds to printed %
+CAUGHT deaths 708 -> 780 in abstract | failing checks: abstract: n/d rounds to printed %
+CAUGHT remaining records 5,411 -> 5,111 | failing checks: methods: total - excluded = analysed patients
+CAUGHT Table 1 Married 582 -> 528 | failing checks: table1 Marital: sum=654, pct = n/708 within 0.01
+CAUGHT Table 1 Localised pct 12.15 -> 15.12 | failing checks: table1 Extent: sum=708, pct = n/708 within 0.01
+CAUGHT censoring phrase removed | failing checks: outcome: other-cause deaths censored
+negative controls caught: 6/6
+reworded 2025 sentence still says 'of all cancer': False (expect False)
