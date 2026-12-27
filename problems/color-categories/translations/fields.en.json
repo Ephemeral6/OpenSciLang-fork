@@ -1,0 +1,7 @@
+{
+  "color-switch-counts": {
+    "method_name": "Estimating name changes from paired frequency counts",
+    "method_description": "H averages total variation distance and the expected rate of name changes under random rematching. It requires only aggregate name counts for respondents who named both chips.",
+    "statement": "Average the total variation distance between name frequencies for the same respondents and the expected rate of name changes under random rematching. In the World Color Survey this gives 198/625 for language 86 (C24 and C25), 132/625 for language 21 (E4 and E5) and 44/125 for language 110 (I26 and I27)."
+  }
+}

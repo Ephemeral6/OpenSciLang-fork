@@ -1,0 +1,7 @@
+{
+  "wide-rv-epochs": {
+    "method_name": "Joint feasibility of two velocities and their difference",
+    "method_description": "For nonempty intervals A and B, all feasible velocities of star two minus star one form [bl−ah,bh−al]. Test for overlap with the constraint interval C.",
+    "statement": "Three closed intervals constrain two reference velocities and the second minus the first. For row 1641997 after nominal semi-amplitude correction, the difference alone is feasible at three times the errors but the joint constraints fail. At five times they hold. With the factor fixed at 1.02214, feasibility also changes between error multipliers 4.7952 and 4.7953."
+  }
+}

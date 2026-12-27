@@ -10,7 +10,7 @@ PER_DAY_EXEMPT = set(CONFIG["per_day_exempt_ids"])
 NOREPLY = re.compile(r"(?:(\d+)\+)?([^@+]+)@users\.noreply\.github\.com", re.I)
 MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
 GENERATED = re.compile(r"state\.json|people/.+|(?:archive|community)/pages/.+|problems/[a-z0-9-]+/README(\.zh)?\.md|problems/[a-z0-9-]+/pages/.+")
-FIELDS = {"by", "by_id", "moved_by_id", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "ongoing", "until", "handover", "check", "sign", "title_en", "title_zh", "moved_by", "source", "paper", "kind", "pool"}
+FIELDS = {"by", "by_id", "moved_by_id", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "ongoing", "until", "handover", "check", "sign", "title_en", "title_zh", "lang", "moved_by", "source", "paper", "kind", "pool"}
 LINK = re.compile(r"https://[^\s<>()\[\]|\"'`]+")  # 会直接写入页面的链接
 SECRETS = [
     (r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|xox[abpr]-\S{10,}|-----BEGIN [A-Z ]*PRIVATE KEY", ("疑似密钥", "what appears to be a secret key")),
@@ -350,6 +350,8 @@ def entries(files, new, author, system=(), *, author_id=None):
 
 
 def check_entry(w, x, say, human, warn, author, system, author_id):
+    if "lang" in x.head and x.head["lang"] not in ("zh", "en"):
+        say(tr("lang 只能填写 zh 或 en", "lang must be zh or en"))
     odd = set(x.head) - FIELDS - set(system)
     if odd:
         say(tr(f"存在无法识别的字段：{'、'.join(sorted(odd))}，请删除", f"unrecognized fields: {', '.join(sorted(odd))}; delete them"))
@@ -406,6 +408,9 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
     # 内容
     if not x.title:
         say(tr("缺少标题。请用一行“# 结论”概括内容", "the title is missing; summarize the content in one line starting with “# ”"))
+    if not x.get("lang") and x.source_language != language(x.title):
+        warn(tr("标题与正文的语言可能不同。可用 lang: zh 或 lang: en 标明正文语言。",
+                "The title and body may use different languages. Set lang: zh or lang: en to identify the body language."))
     limit, better = (120, 45) if language(x.title) == "zh" else (240, 150)
     if len(x.title) > limit:
         say(tr(f"标题过长（{len(x.title)} 字），上限为 {limit} 字", f"the title is too long ({len(x.title)} characters); the limit is {limit}"))

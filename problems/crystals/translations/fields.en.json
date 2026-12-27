@@ -1,0 +1,33 @@
+{
+  "20261226-105642-uknownperson-6cd9": {
+    "method_name": "Central energy share after adding neighbours on a single shell",
+    "method_description": "Add half the sum of the new edge energies to the given endpoint of the original central half-sum. Compare strictly with the target. The potential minimum is at unit distance and has unit depth.",
+    "statement": "Keep GavinNull’s configuration at d = 0.9031 and split the central edge energies equally. Starting with rational bounds on the original half-sum, adding 65 points on the shell r² = 26532801/156250 leaves the result above −9.9877. Adding 66 puts it strictly below."
+  },
+  "20261226-124538-uknownperson-4080": {
+    "method_name": "Certifying minimum spacing and the central half-sum from interval endpoints",
+    "method_description": "Compare squared distances as fractions. Halve the original central sum, add the upper bound on the signed contribution to the half-sum and subtract the guaranteed decrease. Compare strictly with the lower reference bound.",
+    "statement": "Given a lower bound on the minimum squared pair distance and outward-rounded energy bounds, certify spacing of at least d and a central half-sum strictly below standard HCP. Both the original 0.98-spacing certificate and the extension to reference radius 480 pass. The coarse lower bound −8.611072 alone is insufficient for the latter."
+  },
+  "lj-hcp-profile": {
+    "method_name": "Capped loss bound for the squared HCP layer spacing ratio",
+    "method_description": "Bound |x−x*| below by the distance from q/4 to the closed interval. Cap the quadratic lower bound and check whether the given value reaches it.",
+    "statement": "For standard ABAB stacking let x = (c/a)²/4. If the optimum belongs to the positive closed interval [lo,hi], excess energy is at least min(0.050, 15·dist(x,[lo,hi])²). Replay only checks whether the supplied gap meets this necessary lower bound."
+  },
+  "lj-nine-directions": {
+    "method_name": "Squared chord test for the nine-direction shell bound",
+    "method_description": "Use the outer, inner and outer radii in turn for two near-angle thresholds and one far-angle threshold. True means the sufficient conditions hold.",
+    "statement": "Let the shell radii lie in [a,b] and admissible pair distances lie in [ℓ,u] or be at least L. Assuming that monotonicity in the radii permits bounds from the cosine rule, the nine-direction bound applies when all three sufficient squared chord conditions pass."
+  },
+  "lj-stacking-threshold": {
+    "method_name": "Full containment of an adjacent two-step defect",
+    "method_description": "A window of k steps can contain both steps only at starting positions i through i+k−2. Intersect this closed interval with [p,q].",
+    "statement": "In the unfolded step sequence of ideal close-packed triangular layers, each same-sign adjacent pair numbered p through q is a short defect. A window starting at i with k steps contains at least one whole defect if and only if max(i,p) ≤ min(i+k−2,q). Sharing one step is insufficient.",
+    "formal_goal": "For every admissible i, k, p and q, prove that the window contains a complete pair numbered p through q exactly when the two closed intervals of starting positions intersect."
+  },
+  "lj-weighted-centres": {
+    "method_name": "Rounding the energy lower bound with the ordered ten-direction correction",
+    "method_description": "Return true exactly when the supplied lower bound is at most the exact negative cost. Multiply by 2 first and add the diagonal and ordered correction terms of the positive definite function.",
+    "statement": "Under the same ten-direction counting assumption, the exact costs of two certificates give per-particle lower bounds of −9.109474014954 and −9.109469743212 rounded down to 12 decimal places. Increasing either by 10⁻¹² exceeds what its certificate implies."
+  }
+}

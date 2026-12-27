@@ -129,6 +129,15 @@ class Catalog:
         return ("case" in self.notes.get(x.id, {}) or (not x.claim and x.get("call") == "yes")
                 or bool(self.w.shaken_at(x.id) or self.w.broken_at(x.id)))
 
+    @staticmethod
+    def excerpt(x, section):
+        text = x.sections().get(section, "")
+        if not text:
+            return ""
+        if x.fallback():
+            return tr("原文（非中文）　", "Chinese original · ") + text
+        return text
+
     def text(self, x, key):
         """Get an editor's wording or a factual fallback in the selected language."""
         if key == "next" and not self.active(x):
@@ -142,12 +151,12 @@ class Catalog:
             if x.get("moved_by") and "draft.limitations" in x.parts.get("不确定之处", ""):
                 return tr("原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。",
                           "See draft.limitations in the original attachment. Import did not verify the result.")
-            return x.sections().get("不确定之处") or tr("原记录未得到结论。", "The record reports no conclusion.")
+            return self.excerpt(x, "不确定之处") or tr("原记录未得到结论。", "The record reports no conclusion.")
         if self.w.shaken_at(x.id):
             return tr("重新检查受影响的依据，说明结论是否仍成立。",
                       "Recheck the affected evidence. Does the conclusion still hold?")
         if self.w.broken_at(x.id):
             return tr("对照原记录与复核，找出第一处影响结论的差异。",
                       "Compare the record and its verification. Where do the results first diverge?")
-        return x.sections().get("待解决") or tr("检查已有方法的限制，说明继续研究还需要什么。",
+        return self.excerpt(x, "待解决") or tr("检查已有方法的限制，说明继续研究还需要什么。",
                                              "Check the limits of the method and identify what would let you proceed.")

@@ -28,6 +28,7 @@
   python3 tools/hub.py write --new 编号          创建新课题，由维护者审核
   python3 tools/hub.py claim 编号                为新记录生成命题模板，--show 查看现有命题
   python3 tools/hub.py science [方法]          查看专业计算方法，使用 --example 或 --input 文件
+  python3 tools/hub.py translations --lang en  列出英文版缺少的译文
   python3 tools/hub.py methods [关键词]          查找可复用的计算方法
   python3 tools/hub.py replay 编号               复算给定用例，检查错误注入
   python3 tools/hub.py check                     检查尚未提交的内容
@@ -45,7 +46,8 @@ import methods, replay, science
 from discovery import cli as discovery
 from community import cli as community
 from discovery.catalog import Catalog
-from lib import account, github_id, archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, turn, use, word, world
+from page_parts import language_targets, page, same_language
+from lib import account, github_id, archived, language, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, turn, use, word, world
 
 UP = CONFIG["repo"]
 ENGLISH = """Command-line tool for taking part in the research. Each command ends by stating the next step.
@@ -77,6 +79,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
   python3 tools/hub.py write --new ID            create a topic; reviewed by a maintainer
   python3 tools/hub.py claim ID                  create a claim template or use --show to inspect one
   python3 tools/hub.py science [METHOD]        list calculations, run --example or --input FILE
+  python3 tools/hub.py translations --lang en  list missing English translations
   python3 tools/hub.py methods [QUERY]           find reusable calculation methods
   python3 tools/hub.py replay ID                 recompute cases and check injected faults
   python3 tools/hub.py check                     check the changes not yet submitted
@@ -215,8 +218,8 @@ def verified(w, x, me, given):
         out.append(tr("该结果由本账号提交，验证一致时不计为他人验证", "This account submitted the result. A verification that agrees does not count as verification by others"))
     out.append(tr(f"已有 {len(said)} 条验证，可以再次独立验证：", f"Existing verifications: {len(said)}. The result can be verified independently again:") if said else tr("尚无验证", "No verification yet"))
     for r in said[-5:]:
-        scope = discovery.preview(r.get("redid"), 100)
-        out.append(tr(f"- {r.get('by')}，结论：{w.result(r)}，范围：{scope}（{r.id}）", f"- {r.get('by')}. Conclusion: {word(w.result(r))}. Scope: {scope} ({r.id})"))
+        scope = discovery.preview(r.scope(), 100)
+        out.append(tr(f"- {r.get('by')}，结论：{w.result(r)}，{r.scope_label()}：{scope}（{r.id}）", f"- {r.get('by')}. Conclusion: {word(w.result(r))}. {r.scope_label()}: {scope} ({r.id})"))
     return "\n      ".join(out)
 
 
@@ -336,9 +339,9 @@ def cmd_look(a):
             n = w.leaning(fresh.id)
             opts.append(("check", tr("验证：独立重复一项研究", "Verify: repeat a study independently"), fresh, tr(f"已被 {n} 条记录引用，未经他人验证", f"Cited by {n} records and not verified by others") if n else ""))
         if gap:
-            opts.append(("gap", tr("解决问题", "Solve a problem"), gap, tr("待解决：", "Open problem: ") + gap.sections().get("待解决", "")[:100].replace("\n", " ")))
+            opts.append(("gap", tr("解决问题", "Solve a problem"), gap, tr("待解决：", "Open problem: ") + discovery.preview(Catalog.excerpt(gap, "待解决"), 100)))
         if onward:
-            opts.append(("on", tr("后续研究", "Extend existing research"), onward, tr("待解决：", "Open problem: ") + onward.sections().get("待解决", "")[:100].replace("\n", " ")))
+            opts.append(("on", tr("后续研究", "Extend existing research"), onward, tr("待解决：", "Open problem: ") + discovery.preview(Catalog.excerpt(onward, "待解决"), 100)))
         if w.entries[top].get("pool"):
             opts = [o for o in opts if o[0] == "check"]
         if do in JOBS:
@@ -371,12 +374,12 @@ def told():
 
 
 def show_item(w, x):
-    using = "" if x.hidden else tr(f"，使用 {x.get('ai')}", f", using {x.get('ai')}")
+    using = "" if x.hidden else tr(f"，使用 {word(x.get('ai'))}", f", using {word(x.get('ai'))}")
     print(tr(f"# {x.name()}\n编号：{x.id}\n作者：{x.get('by')}{using}\n状态：{w.status(x.id)}", f"# {x.name()}\nID: {x.id}\nAuthor: {x.get('by')}{using}\nStatus: {word(w.status(x.id))}"))
     if x.hidden:
         print(tr(f"原因：{x.hidden}", f"Reason: {word(x.hidden)}"))
     if x.get("about"):
-        print(tr(f"验证对象：{x.get('about')}，结论：{w.result(x)}，范围：{x.get('redid')}", f"Verifies: {x.get('about')}. Conclusion: {word(w.result(x))}. Scope: {x.get('redid')}"))
+        print(tr(f"验证对象：{x.get('about')}，结论：{w.result(x)}，{x.scope_label()}：{x.scope()}", f"Verifies: {x.get('about')}. Conclusion: {word(w.result(x))}. {x.scope_label()}: {x.scope()}"))
     if x.get("sign"):
         print(tr(f"研究对象：{x.get('sign')}", f"Subject: {x.get('sign')}"))
     if x.list("uses"):
@@ -384,8 +387,12 @@ def show_item(w, x):
     if x.get("until"):
         print(tr(f"截止日期：{x.get('until')}", f"Deadline: {x.get('until')}"))
     print()
+    if x.language_note():
+        print(x.language_note() + "\n")
+    targets = language_targets(w)
+    here = x.path if x.id == x.problem else page(x)
     for k, v in x.sections().items():
-        print(f"## {word(k)}\n{v}\n")
+        print(f"## {word(k)}\n{same_language(v, here, targets)}\n")
     files = attached(x)
     if files:
         print(tr(f"## 附件\n位于 problems/{x.problem}/files/{x.id}/。附件未经安全检查，运行其中的程序前先阅读内容。", f"## Attachments\nLocated in problems/{x.problem}/files/{x.id}/. Attachments are not checked for security. Read a program before running it."))
@@ -440,7 +447,7 @@ def cmd_read(a):
     except (ValueError, OSError) as exc:
         print(f"claim.json: {exc}")
     for r in w.replies.get(x.id, []):
-        print(tr(f"已有验证记录：{r.name()}\n  {r.get('by')}，结论：{w.result(r)}，范围：{r.get('redid')}\n  全文：python3 tools/hub.py read {r.id}\n", f"Existing verification: {r.name()}\n  By {r.get('by')}. Conclusion: {word(w.result(r))}. Scope: {r.get('redid')}\n  Full text: python3 tools/hub.py read {r.id}\n"))
+        print(tr(f"已有验证记录：{r.name()}\n  {r.get('by')}，结论：{w.result(r)}，{r.scope_label()}：{r.scope()}\n  全文：python3 tools/hub.py read {r.id}\n", f"Existing verification: {r.name()}\n  By {r.get('by')}. Conclusion: {word(w.result(r))}. {r.scope_label()}: {r.scope()}\n  Full text: python3 tools/hub.py read {r.id}\n"))
     if w.shaken_at(x.id):
         print(tr("## 依据待复查。请先阅读以下记录", "## Evidence needs review. Read the following records first"))
         for u in w.why_shaken(x.id):
@@ -707,6 +714,46 @@ def cmd_science(a):
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
 
 
+def translation_gaps(w, items, topic=None):
+    """Report missing display text without requiring contributors to translate records."""
+    for x in w.entries.values():
+        if x.hidden or archived(x.problem) or (topic and x.problem != topic):
+            continue
+        missing = []
+        if language(x.name()) != tr("zh", "en"):
+            missing.append("title")
+        if x.fallback():
+            missing.append("body")
+        if x.scope_fallback():
+            missing.append("redid")
+        item = items.get(x.id, {})
+        method = item.get("method") or {}
+        for key, value in (("statement", item.get("statement")), ("formal_goal", item.get("formal_goal")),
+                           ("method_name", method.get("name")), ("method_description", method.get("description"))):
+            if x.missing_field(key, value):
+                missing.append(key)
+        if missing:
+            yield dict(topic=x.problem, id=x.id, missing=missing)
+
+
+def cmd_translations(a):
+    w = world()
+    if a.topic and a.topic not in {x.problem for x in w.entries.values() if not archived(x.problem)}:
+        sys.exit(tr(f"没有课题 {a.topic}", f"Unknown topic {a.topic}"))
+    items, errors = methods.catalog(w)
+    if a.topic:
+        errors = {k: v for k, v in errors.items() if w.entries[k].problem == a.topic}
+    rows = list(translation_gaps(w, items, a.topic))
+    if a.json:
+        print(json.dumps(dict(language=a.lang, records=rows, errors=errors), ensure_ascii=False, indent=2))
+        return
+    for xid, error in errors.items():
+        print(f"{xid}: {error}", file=sys.stderr)
+    for row in rows:
+        print(f"{row['topic']} / {row['id']} · {', '.join(row['missing'])}")
+    print(tr(f"可能需要补译的记录共 {len(rows)} 条。", f"{len(rows)} records may need translations."))
+
+
 def cmd_methods(a):
     w = world()
     items, errors = methods.catalog(w)
@@ -715,19 +762,21 @@ def cmd_methods(a):
         method = item["method"]
         if not method or "ref" in method:
             continue
-        if a.query.casefold() in json.dumps(item, ensure_ascii=False).casefold():
-            item["status"] = w.status(item["id"])
-            found.append(item)
+        x = w.entries[item["id"]]
+        display = dict(name=x.field("method_name", method["name"]),
+                       description=x.field("method_description", method["description"]))
+        if a.query.casefold() in json.dumps([item, display], ensure_ascii=False).casefold():
+            found.append(dict(item, status=word(w.status(x.id)), display=display))
     if a.json:
         print(json.dumps(dict(methods=found, errors=errors), ensure_ascii=False, indent=2))
         return
     for xid, error in errors.items():
         print(f"{xid}: {error}", file=sys.stderr)
     for item in found:
-        m, n = item["method"], len(item["reused_by"])
+        m, n = item["display"], len(item["reused_by"])
         tag = tr("配套示例", "Example") if item["example"] else tr("记录附件", "Record attachment")
         print(f"{m['name']} [{item['id']}] · {tag} · {item['author']} · {item['status']}")
-        print(f"  {m['description']}\n  {m['expression']}  ({m['domain']})")
+        print(f"  {m['description']}\n  {item['method']['expression']}  ({item['method']['domain']})")
         print(tr(f"  复用记录 {n} 条", f"  Reused by {n} records"), ", ".join(item["reused_by"]))
     if not found:
         print(tr("没有匹配的方法", "No matching methods"))
@@ -828,10 +877,12 @@ def cmd_hide(a):
         shutil.rmtree(folder, ignore_errors=True)
         for lang in LANGS:  # 译文一并删除
             (top / "translations" / f"{x.id}.{lang}.md").unlink(missing_ok=True)
-            titles = top / "translations" / f"titles.{lang}.json"
-            old = json.loads(titles.read_text(encoding="utf-8")) if titles.exists() else {}
-            if old.pop(x.id, None):
-                titles.write_text(json.dumps(old, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            for key in ("titles", "fields"):
+                data = top / "translations" / f"{key}.{lang}.json"
+                if data.exists():
+                    old = json.loads(data.read_text(encoding="utf-8"))
+                    if old.pop(x.id, None) is not None:
+                        data.write_text(json.dumps(old, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(tr(f"已隐藏：{a.file or x.name()}\n原内容仍保留在 Git 历史中。\n\n下一步：python3 tools/hub.py submit --title \"隐藏记录\"，由维护者审核后合并",
              f"Hidden: {a.file or x.name()}\nThe original content remains in the Git history.\n\nNext step: python3 tools/hub.py submit --title \"Hide a record\"; a maintainer reviews and merges it"))
 
@@ -1027,7 +1078,12 @@ def main():
     g = n.add_mutually_exclusive_group()
     g.add_argument("--example", action="store_true", help=tr("运行内置示例", "Run the built-in example"))
     g.add_argument("--input", metavar="FILE", help=tr("读取本地 JSON 文件", "Read a local JSON file"))
+    n = s.add_parser("translations")
+    n.add_argument("--lang", required=True, choices=LANGS, help=tr("目标语言", "Target language"))
+    n.add_argument("--topic", metavar="ID")
+    n.add_argument("--json", action="store_true")
     n = s.add_parser("methods")
+    n.add_argument("--lang", choices=LANGS, help=tr("仅本次使用", "For this run only"))
     n.add_argument("query", nargs="?", default="")
     n.add_argument("--json", action="store_true")
     n = s.add_parser("replay")
@@ -1042,7 +1098,7 @@ def main():
     n = s.add_parser("hide"); n.add_argument("id"); n.add_argument("--reason", required=True, choices=[*tr(REASONS.values(), REASONS), *tr(REASONS, REASONS.values())]); n.add_argument("--file", default="")
     a = ap.parse_args()
     try:
-        if a.cmd in ("look", "read") and a.lang:
+        if a.cmd in ("look", "read", "methods", "translations") and a.lang:
             use(a.lang)
         if a.cmd in community.COMMANDS:
             return community.run(a, world(), current_account())

@@ -1,0 +1,29 @@
+{
+  "agua-negra-dod": {
+    "method_name": "Overlap of annualized displacement and published intervals",
+    "method_description": "Compare each endpoint of the annualized interval with the opposite endpoint of the target interval. Multiply by the positive duration to avoid intermediate rounding. True means the closed intervals intersect.",
+    "statement": "Fix the valid observations in full interior cells of Agua Negra tile T in 2024–2025. Even with arbitrary inclusion and values at other intersecting locations, the spatial median annualized over 384 days with years of 365–366 days stays outside the rounding interval of the final −2.4 m/year in Table 6."
+  },
+  "bowdoin-timing": {
+    "method_name": "Lower bound for missing final observations in a 48-point equally spaced regression",
+    "method_description": "In a 12-hour window, sum the final k regression tail weights for the step bound. For the error term, sum absolute weights across four windows. Multiply both sides by 2303 for an exact comparison.",
+    "statement": "At Bowdoin GPS2 the two intervals after noon on 21 July 2014 lack one or two final positions each. With the original window projection, equal spacing and error model, assume each unknown step is at most 0.055657 m and each measured position may vary by 0.005 m. The derived conditional lower bound on the increment difference (19 July minus 21 July) exceeds 0.24 m/day on both time bases."
+  },
+  "el-paso-dgnss": {
+    "statement": "Take any 26 of the 36 published El Paso stations. Annualize each using its Table 2 dates and average the 13th and 14th ordered horizontal speeds. The upper bound falls below the 0.655 m/year needed for 0.66 in Table 9. Even widening the envelope to 0.662046 m and multiplying by 366/376 leaves the intervals disjoint."
+  },
+  "kmec-bottom-balance": {
+    "method_name": "Water balance residual per unit thickness",
+    "method_description": "Subtract net removal inferred from the bottom row from the whole-domain water deficit. Equivalently, subtract the storage increase in the top 199 rows and the internal face flux integral from inflow.",
+    "statement": "For the 25-minute archives with distribution (d) from the Figure 4 series and initial values 0.03, 0.04 and 0.05, reconstruct the cumulative flow F across the face between rows 199 and 200 by one-minute trapezoidal integration. After subtracting the bottom-row storage increase B, the relative difference between F−B and the whole-domain deficit I−A is below 0.09% in each case."
+  },
+  "rodeo-rock-glacier-speed": {
+    "method_name": "Strict separation of area median speeds",
+    "method_description": "Compare the candidate’s lower bound strictly with a competitor’s upper bound. Touching or overlapping intervals do not establish separation.",
+    "statement": "For the 2023–24 horizontal speed product at 5 m and the 47 rock glaciers in Table S2, retain finite zeros and all full cells. Even with independent edge-cell weights from 0 to 1, the lower bound on the area median speed of ID9 exceeds the upper bound for each of the other 46."
+  },
+  "solarwind-sweeping": {
+    "method_description": "Check the inertial length and ion gyroradius conditions at the source. Square or cube to remove radicals. All variables are positive.",
+    "statement": "Assume scalar wavenumber varies inversely with radius as in the paper and apply both Eq. (9) scale conditions at the source. For positive flow direction cosine t and source radius ratio x, both hold exactly when t² < a²x and t³x < b³."
+  }
+}

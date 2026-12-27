@@ -1,0 +1,7 @@
+{
+  "ice-150-search": {
+    "method_name": "Two-sided energy separation with fixed controls and optional candidates",
+    "method_description": "Check that every hit lies below every nonqualifying candidate and all remaining qualifying candidates lie above a fixed nonqualifying one. Both comparisons require strictly separated closed intervals.",
+    "statement": "For 150 molecules, default neighbours and a minimum cluster size of 10, keep the 110 non-E1i inputs and select any of 33 E1i inputs by ID. The sign-determining sets contain 21, 18 and 5 qualifying candidates for T, V and I, respectively. The energy with ice minus that without ice is strictly negative if any member is retained and strictly positive otherwise. The worst-case endpoints in all three groups meet the same two-sided strict separation test."
+  }
+}

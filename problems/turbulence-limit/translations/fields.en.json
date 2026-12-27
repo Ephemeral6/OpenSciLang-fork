@@ -1,0 +1,7 @@
+{
+  "20261226-132117-uknownperson-8a08": {
+    "method_name": "Difference in mean absolute error across two equally weighted conditions",
+    "method_description": "Compute the mean absolute error of Q minus that of L from their signed errors in two conditions. A negative result favours Q.",
+    "statement": "For three-point interpolation, the four observed-minus-predicted errors printed to ten decimal places give a difference of −0.07374319055 between the two equally weighted mean absolute errors (Q minus L)."
+  }
+}
