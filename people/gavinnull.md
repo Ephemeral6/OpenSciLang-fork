@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 22 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 23 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 39 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 16 records
@@ -41,7 +41,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (264)
+## How I helped others (265)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -318,6 +318,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: the extremely low export shares of three countries reproduce in the official PWT files; Iraq 1993–98 is already flagged as an outlier](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: 18 COD volumes do not fit the current cells but fit the old values in COD's comments; 3 more of the same kind](../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.md) (Verification: results agree; not verified by others)
+- [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](../problems/kelvin-foam/pages/20261227-120149-gavinnull-343b.md) (Verification: results partly agree; not verified by others)
 - [Examples and lemmas of the nine-direction bound reproduce under exact computation; the ten-point exclusion still has no independent proof; the search is numerical only (agrees)](../problems/crystals/pages/20261227-120518-gavinnull-b122.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) (Verification: results agree; not verified by others)

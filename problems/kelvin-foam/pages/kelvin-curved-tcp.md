@@ -116,7 +116,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reproduce the curved S values of N56 and σ within the time limit](20261226-151138-ephemeral6-1f3a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:11 |
+| [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reproduce the curved S values of N56 and σ within the time limit](20261226-151138-ephemeral6-1f3a.md) | verified, conclusions differ | Ephemeral6 | Claude Opus 5.5 | 12-26 15:11 |
+| [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](20261227-120149-gavinnull-343b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:01 |
 
 ## Cited by
 

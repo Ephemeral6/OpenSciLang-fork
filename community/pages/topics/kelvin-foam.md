@@ -13,22 +13,23 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 **Try next**　Use a sparse Newton solver or Surface Evolver for N56, σ and A15, then compare extrapolations from m = 2, 4 and 8.
 
-[Record](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+[Record](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
 
 ## Open calls and checks
 
+- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
 - [How small can the mean surface area of equal-volume cells be?](../../../problems/kelvin-foam/pages/kelvin-bound.md) · in progress
 - [Can sixteen cells save area by a deformation forbidden with eight?](../../../problems/kelvin-foam/pages/kelvin-double.md) · in progress
 - [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../../problems/kelvin-foam/pages/kelvin-search.md) · in progress
 
 ## Unsuccessful and incomplete work
 
-- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
 
 ## Recent records
 
 - [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](../../../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) · Verification: results agree; not verified by others
 - [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others
+- [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](../../../problems/kelvin-foam/pages/20261227-120149-gavinnull-343b.md) · Verification: results partly agree; not verified by others
 - [Check holds: the 12 TCP flat foams are indeed strict local minima in the full flat equal-volume class of fixed combinatorics (numerical)](../../../problems/kelvin-foam/pages/20261227-113129-gavinnull-1f55.md) · Verification: results agree; not verified by others
 - [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](../../../problems/kelvin-foam/pages/kelvin-bv-lattice.md) · not verified by others
-- [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](../../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) · Verification: results agree; not verified by others

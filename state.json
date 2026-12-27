@@ -21781,7 +21781,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 1,
   "files": [
    "curved_partial_runs.txt",
@@ -31944,6 +31944,40 @@
   ],
   "leaning": 0,
   "path": "problems/public-data-errors/entries/20261227-115813-gavinnull-261e.md"
+ },
+ {
+  "id": "20261227-120149-gavinnull-343b",
+  "problem": "kelvin-foam",
+  "title": "部分一致：平面值与外推可重现，开尔文 m = 4 同一离散化存在面积更低的可行构形",
+  "titles": {
+   "en": "Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-120149",
+  "up": "kelvin-curved-tcp",
+  "uses": [
+   "kelvin-flat-tcp",
+   "kelvin-curved-tcp"
+  ],
+  "about": "20261226-151138-ephemeral6-1f3a",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "controls.py",
+   "derivtest.py",
+   "extrap.py",
+   "foamcheck.py",
+   "geomcheck.py",
+   "output.txt",
+   "q_kelvin_4_final.npy",
+   "second.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261227-120149-gavinnull-343b.md"
  },
  {
   "id": "20261227-120518-gavinnull-b122",

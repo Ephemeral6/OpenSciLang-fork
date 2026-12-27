@@ -107,6 +107,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved)](20261227-032423-gavinnull-1c0f.md)
 - [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric](20261227-035100-gavinnull-bc6a.md)
 - [Check holds: the 12 TCP flat foams are indeed strict local minima in the full flat equal-volume class of fixed combinatorics (numerical)](20261227-113129-gavinnull-1f55.md)
+- [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](20261227-120149-gavinnull-343b.md)
 
 ## Participate
 

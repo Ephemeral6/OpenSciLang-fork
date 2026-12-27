@@ -47,7 +47,7 @@ As yellow gradually turns to green, when would you start calling it green? Would
 
 The check confirmed the initial flat geometry, topology and extrapolation arithmetic. The comparison of curved surface areas remains open.
 
-[Record](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+[Record](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
 
 [Requirements and records](../../problems/kelvin-foam/README.md) · [Read the guide and find a task](topics/kelvin-foam.md)
 

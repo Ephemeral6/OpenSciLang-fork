@@ -53,7 +53,7 @@ Only the Kelvin foam converged for m ≤ 4. The A15 and σ calculations at m = 2
 
 **Next step**　Use a sparse Newton solver or Surface Evolver for N56, σ and A15, then compare extrapolations from m = 2, 4 and 8.
 
-[Record](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+[Record](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
 
 ## [Paper checks](topics/paper-check.md)
 

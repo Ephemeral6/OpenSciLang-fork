@@ -176,6 +176,8 @@
 
 ### 公开征集与分歧
 
+- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
+  - 用稀疏牛顿法或 Surface Evolver 计算 N56、σ 和 A15，在 m = 2、4、8 三个层级比较外推结果。
 - [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 研究中
 - [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 研究中
 - [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 研究中

@@ -53,7 +53,7 @@
 
 **下一步**　用稀疏牛顿法或 Surface Evolver 计算 N56、σ 和 A15，在 m = 2、4、8 三个层级比较外推结果。
 
-[原记录](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 未经他人验证
+[原记录](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
 
 ## [论文复核](topics/paper-check.zh.md)
 

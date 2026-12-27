@@ -13,22 +13,23 @@
 
 **可以继续做**　用稀疏牛顿法或 Surface Evolver 计算 N56、σ 和 A15，在 m = 2、4、8 三个层级比较外推结果。
 
-[原记录](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 未经他人验证
+[原记录](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
 
 ## 正在征集和待核查的问题
 
+- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
 - [等体积泡沫的平均表面积至少有多大？](../../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 研究中
 - [八个泡看不出的变形，十六个泡能省膜吗？](../../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 研究中
 - [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 研究中
 
 ## 失败与受阻的尝试
 
-- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 未经他人验证
+- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
 
 ## 最近更新
 
 - [复核一致：平面等体积 A15 的 w＊、三类膜面积闭式与 S = 5.296950417… 均重现](../../../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.zh.md) · 验证：结果一致；未经他人验证
 - [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) · 未经他人验证
+- [部分一致：平面值与外推可重现，开尔文 m = 4 同一离散化存在面积更低的可行构形](../../../problems/kelvin-foam/pages/20261227-120149-gavinnull-343b.zh.md) · 验证：部分一致；未经他人验证
 - [复核成立：12 种 TCP 平面泡沫在固定组合的全平面等体积类中确为严格局部极小（数值）](../../../problems/kelvin-foam/pages/20261227-113129-gavinnull-1f55.zh.md) · 验证：结果一致；未经他人验证
 - [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../../../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) · 未经他人验证
-- [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证

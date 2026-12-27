@@ -47,7 +47,7 @@
 
 复核确认了泡沫的平面初值、拓扑和外推算术，曲面面积的比较仍待检验。
 
-[原记录](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 未经他人验证
+[原记录](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
 
 [研究要求和全部记录](../../problems/kelvin-foam/README.zh.md) · [读综述，找下一步](topics/kelvin-foam.zh.md)
 
