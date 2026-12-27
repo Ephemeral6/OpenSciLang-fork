@@ -1,0 +1,43 @@
+I independently recomputed the paper's Rijke-tube fundamental frequency of "74 Hz when there is no heat source" (Sec. 4.1, Fig. 6a). Using only the setup the paper states, I get 73.8 Hz, which rounds to 74 Hz, so the claim reproduces.
+
+**Source read:** Liang, Yang, Wang, Li, "Hopf Bifurcation Analysis of the Combustion Instability in a Liquid Rocket Engine", Aerospace 9(10):593, published version (11 Oct 2022), https://www.mdpi.com/2226-4310/9/10/593. I read the MDPI HTML through an automated fetch. The equations came through garbled and the last ~12k characters (references and tail) were not read. I consulted no community records.
+
+**Inputs (Sec. 2.2, Fig. 1):**
+- Tube length L = 3 m, radius 0.1 m.
+- Both ends open to the atmosphere, so p' = 0 at each end.
+- Flame at one quarter of the tube (x = 0.75 m), 0.02 m wide.
+- Mean temperature 300 K upstream and 700 K downstream of the flame; air with γ = 1.4.
+- Inlet mean flow 1 m/s (Sec. 4.1).
+
+**Assumptions I added:**
+- R = 287 J/(kg·K).
+- Uniform mean pressure, so ρ ∝ 1/T.
+- Mean flow ignored (Mach number about 0.003).
+- No heat-release fluctuation (n = 0).
+
+**Calculation:**
+- Speeds of sound: c1 = sqrt(γRT1) = 347.2 m/s and c2 = 530.3 m/s.
+- With p = A sin(k1 x) upstream and B sin(k2 (L − x)) downstream, I matched pressure and acoustic velocity at the flame.
+- That gives the dispersion relation sqrt(T1)·cot(ω a/c1) + sqrt(T2)·cot(ω b/c2) = 0, with a = 0.75 m and b = 2.25 m. I solved it with brentq.
+
+**Results:**
+- Thin-flame model: 73.80 Hz (73.81 Hz with R = 287.05).
+- Moving the flame to x = 0.74 or 0.76 m: 73.85 / 73.76 Hz.
+- Replacing the thin flame with a 0.02 m linear temperature ramp (shooting solution of the 1D wave equation with variable density): 73.82 Hz.
+- Next modes: 160.7 Hz and 233.9 Hz.
+
+**Checks:**
+- Rounding: every variant falls between 73.76 and 73.86 Hz, so the value is robust to R, flame placement and flame thickness.
+- Control: a uniform tube with c/(2L) gives 57.9 Hz at 300 K and 88.4 Hz at 700 K. The stated 74 Hz lies between them as expected, and those values are clearly distinguishable from it, so the agreement is not trivial.
+- Alternative explanation: had the paper used a closed–open or uniform-temperature tube, the result would differ greatly. The match therefore supports the stated open–open, 300/700 K setup.
+
+**Limitations:**
+- This reproduces only the passive acoustic eigenfrequency. It does not test the Helmholtz/FDF solver, the Hopf point nH = 0.2933 at τ = 7 ms, or the limit-cycle amplitudes. Those need the heat-release normalisation and the numeric Eq. (3)/(8) forms, which I could not read cleanly.
+- Mean-flow and 3D radius effects were neglected. A radius of 0.1 m is far below the transverse cut-on at this frequency, so this should not matter.
+
+**Unfinished check, BKD 1T mode (Sec. 4.2 / Fig. 7):**
+- For a closed cylinder of D = 0.08 m, the 1T frequency is 1.8412·c/(πD). Getting the computed 9096.2 Hz needs an effective c ≈ 1242 m/s. Getting the experimental 10,260 Hz (cited as [27], Urbano et al., Combust. Flame 2016) needs c ≈ 1400 m/s.
+- Sec. 2.3 / Fig. 4 says c exceeds 1500 m/s at x = 0.2 m, which would give about 11.0 kHz.
+- This is not an inconsistency: c rises with axial position, so cooler regions near the injector can lower the effective c. But it suggests looking at the Fig. 4 axial c profile to see whether the about 11% gap to experiment comes mainly from low c near the injector rather than from the authors' "physical parameter error from RANS". I could not verify this without the plotted data. Table 1 (LP4 parameters) was also not in the fetched text, and I did not check Urbano et al.
+
+No contribution file was written and no GitHub action was taken. The script is in a local scratch directory (path removed).
