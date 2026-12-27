@@ -1,0 +1,57 @@
+VOLUME abs(det) seven edges and unit column 8
+LIFT cycles ((-1, -1, 0), (-1, 0, -1), (-1, 0, 0)) det -1
+SITE cliques vs cycles (54, 92, 46, 0) F1/F2 links are 5-cycles
+SHIFT pair (9, 9, 9)
+SHIFT triple (14, 14, 14)
+SHIFT star (5, 5, 5)
+SHIFT same-extra (4, 4, 4)
+SAMPLE (1, 0, 0, 1, 0, 1) mult:count (((2, 27),), ((1, 8), (2, 42)), ((1, 16), (2, 15)), 12) g 0 pressure rank 7
+INDEX 1 sublattices 1 min/max g 0 0
+SAMPLE (1, 0, 1, 1, 1, 2) mult:count (((1, 108),), ((1, 184),), ((1, 92),), 0) g 1/24 pressure rank 15
+SAMPLE (1, 1, 0, 2, 0, 1) mult:count (((1, 72), (2, 18)), ((1, 128), (2, 28)), ((1, 72), (2, 10)), 8) g 1/16 pressure rank 15
+SAMPLE (2, 0, 0, 1, 0, 1) mult:count (((1, 36), (2, 36)), ((1, 72), (2, 56)), ((1, 52), (2, 20)), 16) g 1/8 pressure rank 15
+INDEX 2 sublattices 7 min/max g 1/24 1/8
+INDEX 3 sublattices 13 min/max g 2/27 2/9
+SAMPLE (2, 0, 0, 2, 0, 1) mult:count (((1, 144), (2, 36)), ((1, 256), (2, 56)), ((1, 144), (2, 20)), 16) g 5/32 pressure rank 31
+INDEX 4 sublattices 35 min/max g 3/32 5/16
+INDEX 5 sublattices 31 min/max g 6/55 2/5
+INDEX 6 sublattices 91 min/max g 17/144 35/72
+INDEX 7 sublattices 57 min/max g 6/49 4/7
+SAMPLE (2, 0, 0, 2, 0, 2) mult:count (((1, 432),), ((1, 736),), ((1, 368),), 0) g 29/192 pressure rank 63
+INDEX 8 sublattices 155 min/max g 25/192 21/32
+TOTAL sublattices 390 cells 2534 faces/edges/vertices (136836, 233128, 116564)
+DROP SHIFTS rejected 389 of 389
+TRANSPORT quotients 390 diameter max 8 max routed face load 594 total pair distances 2341890
+TRANSPORT tube 1 unit cost 0
+TRANSPORT tube 2 unit cost 2
+TRANSPORT tube 3 unit cost 2
+TRANSPORT tube 8 unit cost 8
+TRANSPORT tube 63 unit cost 62
+TRANSPORT tube 64 unit cost 64
+TUBE 1 g 0
+TUBE 2 g 1/8
+TUBE 3 g 2/9
+TUBE 4 g 5/16
+TUBE 5 g 2/5
+TUBE 8 g 21/32
+TUBE 17 g 24/17
+TUBE 32 g 341/128
+TUBE 64 g 1365/256
+BOX (2, 2, 2) g 29/192
+BOX (3, 3, 3) g 44/243
+BOX (4, 4, 4) g 1517/7680
+BOX (6, 6, 1) g 3359/10080
+BOX (2, 3, 4) g 128141/665280
+PROFILE 2 min mE/8 2
+PROFILE 3 min mE/8 9/4
+PROFILE 4 min mE/8 2
+PROFILE 5 min mE/8 25/12
+PROFILE 9 min mE/8 81/40
+PROFILE 63 min mE/8 3969/1984
+PROFILE 64 min mE/8 2
+PROFILE exact length/offset checks 2016
+DIRECTION site model Z12 and Z14 maxima (upper areas) [1.4125559, 1.4125560] [1.4428066, 1.4428067]
+DIRECTION M_perp [1.3986170, 1.5555531]
+DIRECTION zero strain limit using rounded inputs [1.9339149, 4.2307747]
+CLAIM direct pair counts [('boundary', 1), ('example', 1), ('invalid', 3), ('negative', 8), ('positive', 8)]
+FINITE CHECKS PASSED
