@@ -1,0 +1,51 @@
+langs 95 combos 30370
+gap-rule brute n=1 K<=4 margin pairs 16, using all 4 codes 0, mismatches 0
+gap-rule brute n=2 K<=4 margin pairs 100, using all 4 codes 6, mismatches 0
+gap-rule brute n=3 K<=4 margin pairs 400, using all 4 codes 92, mismatches 0
+gap-rule brute n=4 K<=4 margin pairs 1225, using all 4 codes 471, mismatches 0
+gap-rule brute n=5 K<=4 margin pairs 3136, using all 4 codes 1584, mismatches 0
+gap-rule brute n=6 K<=4 margin pairs 7056, using all 4 codes 4210, mismatches 0
+gap-rule brute n=7 K<=4 margin pairs 14400, using all 4 codes 9596, mismatches 0
+combos with a gap 1663
+unpaired brute cases 3888 (no one-chip respondent: 174, reachability tested: 3714) endpoint mismatches 0 gap mismatches when someone answered one chip 0
+Patep I34/I35 A 16 B 13 m 10 switch 1 Dfull 30.77
+combos with different valid sets 6198 Dfull>R 498
+odd langs 48 pairs 15347 meanD 20.16 R 33.12 I 48.53 both>=5pp 44 fails [25, 33, 77, 105] persons 369533
+even langs 47 pairs 15023 meanD 19.63 R 32.42 I 47.17 both>=5pp 44 fails [38, 74, 104] persons 361146
+even respondents 1150
+calib D pair-OLS [0.10599862 1.11683825] lang-weighted [0.10597383 1.11679733]
+calib D+I pair-OLS [0.00293515 0.60189839 0.42624688] lang-weighted [0.00292789 0.60188703 0.42624623]
+MAE even D 12.78
+MAE even I 15.09
+MAE even mid 9.56
+MAE even H 5.97
+MAE even calD_pair 9.33
+MAE even calD_w 9.33
+MAE even DI_pair 5.93
+MAE even DI_w 5.93
+H better than D in 46 of 47 exceptions [20]
+calD_pair langs where it beats H [68, 88]
+ mean gain 3.36 pp, 95% 2.86..3.85
+calD_w langs where it beats H [68, 88]
+ mean gain 3.36 pp, 95% 2.86..3.85
+identical-frequency combos 1934 with switches 366
+highest rate [(11, 25, 21, 'E', 4, [18, 6, 1]), (11, 25, 110, 'I', 26, [9, 8, 6, 2])] next [(4, 10, 50, 'D', 38, [5, 5]), (4, 10, 61, 'G', 29, [6, 4]), (10, 25, 66, 'I', 24, [18, 7])]
+max R-D (86, 'C', 24) n 25 R 88.00 D 8.00 I 55.36 H 31.68 Counter({('MA', 'CA'): 11, ('CA', 'MA'): 10, ('GA', 'CA'): 1})
+MAE even regD_clip 7.46
+MAE even regDI_clip 5.87
+MAE even const 16.89
+regD_clip minus H 1.50 pp, 95% 1.14..1.85, H better in 43, other better in [68, 72, 84, 88]
+regDI_clip minus H -0.10 pp, 95% -0.22..0.01, H better in 20, other better in 27
+D minus H 6.82 pp, 95% 5.69..7.93, H better in 46, other better in [20]
+I minus H 9.13 pp, 95% 7.83..10.35, H better in 45, other better in [38, 74]
+mid minus H 3.59 pp, 95% 2.98..4.20, H better in 45, other better in [38, 74]
+const minus H 10.92 pp, 95% 9.95..11.95, H better in 47, other better in []
+10-person expectation: even languages meeting both 42 of 47
+Brier D 0.216017 H 0.193176 I 0.224496
+drop [62] holdout langs 46 pairs 14703 MAE D 12.67 H 5.95
+drop [33, 62, 77, 80, 86, 105] holdout langs 44 pairs 14063 MAE D 12.91 H 5.97
+near-identical sheet pairs lang 33 21
+near-identical sheet pairs lang 77 19
+near-identical sheet pairs lang 80 1
+near-identical sheet pairs lang 86 30
+near-identical sheet pairs lang 105 7

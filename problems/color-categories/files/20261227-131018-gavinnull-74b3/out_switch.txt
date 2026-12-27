@@ -1,0 +1,17 @@
+Cavinena E4 chip 121 E5 chip 125 n 25
+ E4 counts {'PU': 18, 'JA': 6, 'SA': 1}  E5 counts {'JA': 6, 'PU': 18, 'SA': 1}  D 0.0
+ switchers 11  bounds from marginals 0 14
+ transitions {('PU', 'JA'): 5, ('JA', 'PU'): 4, ('JA', 'SA'): 1, ('SA', 'PU'): 1}
+brute n=2 K=2 (min/max mismatches, cases with unattainable intermediate counts): (0, 2)
+brute n=3 K=3 (min/max mismatches, cases with unattainable intermediate counts): (0, 42)
+brute n=4 K=3 (min/max mismatches, cases with unattainable intermediate counts): (0, 162)
+brute n=5 K=3 (min/max mismatches, cases with unattainable intermediate counts): (0, 510)
+brute n=4 K=4 (min/max mismatches, cases with unattainable intermediate counts): (0, 420)
+brute n=6 K=3 (min/max mismatches, cases with unattainable intermediate counts): (0, 1470)
+languages total 110 qualifying 95
+respondents 2337 combos 30370 person-pairs 730679
+lang-equal mean of pair-equal mean D 0.199
+lang-equal mean of pair-equal mean lo 0.199
+lang-equal mean of pair-equal mean hi 0.6179
+lang-equal mean of pair-equal mean k 0.3277
+lang-equal mean of pair-equal mean gap 0.1287
