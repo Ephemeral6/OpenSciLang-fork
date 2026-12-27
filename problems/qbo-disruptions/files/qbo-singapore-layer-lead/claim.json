@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "statement": "在 KIT v30 新加坡月风速中，含三个月趋势的得分 T 严格超过 73/30 m/s 时，2015-12、2019-12 和 2021-01 都触发，2002-07 恰好等于阈值，未触发。",
+  "source": {
+    "url": "https://zenodo.org/records/22238623",
+    "version": "Kerzenmacher & Braesicke, v30",
+    "locator": "qbo.dat 的 50、40、30 hPa 列及三个月前的 40 hPa 列。得分和阈值为本研究定义。"
+  },
+  "assumptions": [
+    "正风向东，输入为 m/s，当月 40 hPa 风速为正。使用未舍入阈值，严格大于才触发。",
+    "三个月变化只外推 40 hPa 一个月，两侧不变。"
+  ],
+  "falsifier": "按档案逐行重算时，若任一所列月份的触发状态不同即推翻该项。",
+  "limitations": [
+    "只检验给定用例的算式。2021-01 为误报。无法以此证明实时预报能力。"
+  ],
+  "method": {
+    "name": "用三个月变化外推中层风速的单步判据",
+    "description": "比较两侧较弱的西风与按三个月趋势外推的中层风速之差和给定阈值。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "当月 50 hPa 风速"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "当月 40 hPa 风速"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "当月 30 hPa 风速"
+      },
+      "lag": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "三个月前 40 hPa 风速"
+      },
+      "cut": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "触发阈值"
+      }
+    },
+    "domain": "b > 0",
+    "expression": "min(a,c) - b + (lag - b) / 3 > cut",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "2015-12",
+      "kind": "example",
+      "inputs": {
+        "a": "5.5",
+        "b": "3.3",
+        "c": "8.9",
+        "lag": "15.1",
+        "cut": "73/30"
+      },
+      "expected": true
+    },
+    {
+      "name": "2019-12",
+      "kind": "example",
+      "inputs": {
+        "a": "4.5",
+        "b": "0.5",
+        "c": "4.8",
+        "lag": "7.8",
+        "cut": "73/30"
+      },
+      "expected": true
+    },
+    {
+      "name": "2021-01",
+      "kind": "positive",
+      "inputs": {
+        "a": "5.3",
+        "b": "4.7",
+        "c": "7.2",
+        "lag": "12.8",
+        "cut": "73/30"
+      },
+      "expected": true
+    },
+    {
+      "name": "2002-07",
+      "kind": "negative",
+      "inputs": {
+        "a": "8.5",
+        "b": "7.8",
+        "c": "10.3",
+        "lag": 13,
+        "cut": "73/30"
+      },
+      "expected": false
+    },
+    {
+      "name": "2019-11",
+      "kind": "negative",
+      "inputs": {
+        "a": "2.8",
+        "b": "3.4",
+        "c": "7.3",
+        "lag": "9.7",
+        "cut": "73/30"
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic rising core",
+      "kind": "negative",
+      "inputs": {
+        "a": 6,
+        "b": 5,
+        "c": 7,
+        "lag": 2,
+        "cut": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic falling core",
+      "kind": "positive",
+      "inputs": {
+        "a": 7,
+        "b": 6,
+        "c": 5,
+        "lag": 12,
+        "cut": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "synthetic flat",
+      "kind": "boundary",
+      "inputs": {
+        "a": 5,
+        "b": 5,
+        "c": 5,
+        "lag": 5,
+        "cut": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic zero core",
+      "kind": "invalid",
+      "inputs": {
+        "a": 5,
+        "b": 0,
+        "c": 3,
+        "lag": 4,
+        "cut": 0
+      }
+    },
+    {
+      "name": "synthetic easterly",
+      "kind": "invalid",
+      "inputs": {
+        "a": 3,
+        "b": -1,
+        "c": 4,
+        "lag": 1,
+        "cut": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "改用较强一侧",
+      "expression": "max(a,c) - b + (lag - b) / 3 > cut"
+    },
+    {
+      "name": "遗漏趋势",
+      "expression": "min(a,c) - b > cut"
+    },
+    {
+      "name": "趋势符号写反",
+      "expression": "min(a,c) - b + (b - lag) / 3 > cut"
+    },
+    {
+      "name": "把三个月变化当一个月变化",
+      "expression": "min(a,c) - b + lag - b > cut"
+    }
+  ]
+}
