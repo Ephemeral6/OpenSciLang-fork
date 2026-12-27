@@ -1,0 +1,15 @@
+m=2 n=3: supercell dofs 1956, KKT 3.6e-15; spectra sizes 1933 / 1933
+  max |supercell - union of Bloch sectors| = 4.92e-12
+  lowest supercell values: [0.0075797 0.0075797 0.0075797 0.3368763 0.3368763 0.3368763 0.3368763
+ 1.269274  1.269274  1.269274 ]
+  min eigenvalue 7.579664e-03  (#negative = 0)
+m=1 n=4: supercell dofs 768, KKT 2.4e-15; spectra sizes 737 / 737
+  max |supercell - union of Bloch sectors| = 1.99e-13
+  lowest supercell values: [0.0025413 0.0025413 0.0025413 0.129301  0.129301  0.129301  0.129301
+ 0.4592034 0.4592034 0.5267309]
+  min eigenvalue 2.541337e-03  (#negative = 0)
+m=1 n=6: supercell dofs 1152, KKT 6.7e-15; spectra sizes 1105 / 1105
+  max |supercell - union of Bloch sectors| = 1.85e-13
+  lowest supercell values: [0.0025413 0.0025413 0.0025413 0.059289  0.059289  0.059289  0.059289
+ 0.2254757 0.2254757 0.2254757]
+  min eigenvalue 2.541337e-03  (#negative = 0)
