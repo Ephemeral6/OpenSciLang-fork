@@ -26262,7 +26262,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -33025,5 +33025,30 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-140855-gavinnull-2dcf.md"
+ },
+ {
+  "id": "20261227-140919-gavinnull-c61a",
+  "problem": "paper-check",
+  "title": "验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致",
+  "titles": {
+   "en": "Verification: complementary-equation Eqs. (48), (49) reproduce independently; the record's erf closed form matches mine"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-140919",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-015502-ephemeral6-778a",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_uc.py",
+   "check_uc_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-140919-gavinnull-c61a.md"
  }
 ]

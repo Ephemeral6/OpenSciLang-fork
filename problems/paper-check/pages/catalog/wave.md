@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/legacy-20c01e9c2f1d.md) |
 | 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/legacy-cbfcd8035d93.md) |
-| 2018 | [Transition from the Wave Equation to Either the Heat or the Transport Equations through Fractional Differential Expressions](https://doi.org/10.3390/sym10100524)  | `wave-d5e4134bece0` | [1](../../../paper-check/pages/20261227-015502-ephemeral6-778a.md) |
 
 ## Other candidates
 
@@ -194,6 +193,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2018 | [Invariant Solutions of the Wave Equation on Static Spherically Symmetric Spacetimes Admitting G7 Isometry Algebra](https://doi.org/10.3390/sym10120665)  | `wave-c2979c3cc015` | — |
 | 2018 | [Modeling Microseism Generation by Inhomogeneous Ocean Surface Waves in Hurricane Bonnie Using the Non-Linear Wave Equation](https://doi.org/10.3390/rs10101624)  | `wave-69c18ef311d6` | — |
 | 2018 | [Numerical Solution of Fractional Diffusion Wave Equation and Fractional Klein–Gordon Equation via Two-Dimensional Genocchi Polynomials with a Ritz–Galerkin Method](https://doi.org/10.3390/computation6030040)  | `wave-66b401a7c2db` | — |
+| 2018 | [Transition from the Wave Equation to Either the Heat or the Transport Equations through Fractional Differential Expressions](https://doi.org/10.3390/sym10100524)  | `wave-d5e4134bece0` | [1](../../../paper-check/pages/20261227-015502-ephemeral6-778a.md) |
 | 2017 | [On Some New Properties of the Fundamental Solution to the Multi-Dimensional Space- and Time-Fractional Diffusion-Wave Equation](https://doi.org/10.3390/math5040076)  | `wave-dc908ccf33a3` | — |
 | 2017 | [Quantum-Wave Equation and Heisenberg Inequalities of Covariant Quantum Gravity](https://doi.org/10.3390/e19070339)  | `wave-50b77c6e4a6e` | — |
 | 2017 | [Wave Equation Datuming Applied to Seismic Data in Shallow Water Environment and Post-Critical Water Bottom Reflection](https://doi.org/10.3390/en10091414)  | `wave-19f62351d3e2` | — |
