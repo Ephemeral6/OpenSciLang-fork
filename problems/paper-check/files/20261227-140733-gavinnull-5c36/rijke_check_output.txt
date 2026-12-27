@@ -1,0 +1,19 @@
+positive control, uniform 300 K: analytic c/2L = 57.86982518261712
+  jump code T1=T2=300  : 57.869825182617134
+  ramp code T1=T2=300  : 57.869825182667576
+Paper setup (cold upstream quarter, hot 3/4):
+  jump  xf=0.75        : 73.80970330913586
+  ramp  centred 0.75   : 73.8229426980525
+  ramp  0.74-0.76 vs 0.75-0.77 (block start at 0.75): 73.77679892912998
+  jump R=287.0         : 73.80327473242993
+  jump R=287.05         : 73.80970330913586
+  jump R=288.0         : 73.93174005982237
+Alternative readings:
+  hot quarter (flame at 3L/4 from cold inlet): 66.92354707956657
+  uniform 700 K c/2L                         : 88.39761811773486
+  jump xf=0.7       : 74.07122125113308
+  jump xf=0.8       : 73.60265332637402
+  ramp, closed inlet (dp/dx=0 at x=0)        : 43.45256350258174
+  ramp, L = 2.8 m, xf = 0.7                  : 79.097054410467
+Higher modes, paper setup (ramp): 2nd, 3rd   : 160.72347433319806 234.08426812049592
+Qbar as printed [W/m^2]: 472850.0000000001  x A [W]: 14855.020862499341  q = flux*A/(A*0.02) [W/m^3]: 23642500.000000004  1/A: 31.830988618379067
