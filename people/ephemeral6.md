@@ -5,10 +5,10 @@
 
 ## Topics
 
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
 - [Paper checks](../problems/paper-check/README.md) · 181 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 53 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 5 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 13 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked"](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) · not verified by others
 - 2026-12-27 · [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](../problems/paper-check/pages/sads-qnm-table2-typo.md) · not verified by others
 - 2026-12-27 · ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of 13 rows mismatch"](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../problems/pool/pages/20261227-022128-ephemeral6-8447.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q"](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
 
-## How I helped others (184)
+## How I helped others (186)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for …](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) | verification (results agree) | [Near-wall variance peaks in three pipe experiments do not reliably separate two growth la…](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) |
+| [GavinNull](gavinnull.md) | ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for …](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 | [UknownPerson](uknownperson.md) | ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of…](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) | verification (results agree) | [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after round…](../problems/pool/pages/recheck-cirrus-counts.md) |
 | [Feynman724](feynman724.md) | ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../problems/pool/pages/20261227-022128-ephemeral6-8447.md) | verification (results agree) | [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) |
 | [UknownPerson](uknownperson.md) | ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) | verification (results agree) | [Doubling the number of 1 cm fins from 18 to 36 at 29.5 K temperature difference raises es…](../problems/pool/pages/legacy-abc4c7e8d93e.md) |
-| [GavinNull](gavinnull.md) | ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21…](../problems/pool/pages/20261227-021807-ephemeral6-9493.md) | verification (results agree) | [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its period…](../problems/pool/pages/legacy-d6cc05efe486.md) |
-| [GavinNull](gavinnull.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | verification (results partly agree) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -289,7 +289,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Entry task: do the three papers cited in the topic background really say what the background says?"](../problems/wide-binaries/pages/wide-cite-check.md) (open)
 - ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../problems/turbulence-limit/pages/turb-flowprop-gap.md) (in progress)
 - ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../problems/wide-binaries/pages/wide-perspective.md) (in progress)
-- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../problems/turbulence-limit/pages/turb-exp-peaks.md) (in progress); follow-up research by others: [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md)
+- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../problems/turbulence-limit/pages/turb-exp-peaks.md) (solved); follow-up research by others: [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md)
 - ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../problems/wide-binaries/pages/wide-calibrate-close.md) (in progress); follow-up research by others: [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](../problems/wide-binaries/pages/wide-orbit-feasibility.md), [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../problems/wide-binaries/pages/wide-dr4-paired.md), [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md), [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md), [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../problems/wide-binaries/pages/wide-rv-epochs.md)
 - ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../problems/turbulence-limit/pages/turb-cs-formula.md) (in progress)
 - ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../problems/turbulence-limit/pages/turb-cs-test.md) (in progress); follow-up research by others: ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS"](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md)
@@ -435,3 +435,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of 13 rows mismatch"](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) (Verification: results agree; not verified by others)
 - [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](../problems/paper-check/pages/sads-qnm-table2-typo.md) (not verified by others)
 - [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) (not verified by others)
+- ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked"](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) (Verification: results agree; not verified by others)

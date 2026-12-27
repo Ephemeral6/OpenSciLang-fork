@@ -5,7 +5,7 @@
 
 Part of: [Is there a limit to the intensity of turbulence near a pipe wall?](../README.md) → ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](turb-exp-peaks.md)
 
-**Verification: problem solved; not verified by others** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 22:17 UTC
+**Verification: problem solved; verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 22:17 UTC
 
 Verifies: ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](turb-exp-peaks.md). Scope: 核对三座设施的离散峰、原话和探头尺寸，分开原测、修正与转引，复算罗马基线。按窗内或全部测点检验误差棒约束，比较训练范围与选点的影响。
 
@@ -453,6 +453,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](20261226-143259-gavinnull-5860.md)
 
 Results cited directly or indirectly that have not been verified by others: 2.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked"](20261227-022708-ephemeral6-6425.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
 
 ## Participate
 

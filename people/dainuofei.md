@@ -25,15 +25,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (36)
+## How others responded to my work (37)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for …](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) | verification (results agree) | [Near-wall variance peaks in three pipe experiments do not reliably separate two growth la…](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) |
 | [Ephemeral6](ephemeral6.md) | ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 w…](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) | citation | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
 | [Ephemeral6](ephemeral6.md) | ["Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone…](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md) | citation | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) |
 | [GavinNull](gavinnull.md) | ["Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet inp…](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) | verification (results agree) | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) |
 | [GavinNull](gavinnull.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | verification (results agree) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) |
-| [GavinNull](gavinnull.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | citation | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) |
 
 ## How I helped others (146)
 
@@ -82,7 +82,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) (not verified by others)
 - [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../problems/kelvin-foam/pages/kelvin-angle-limit.md) (not verified by others); follow-up research by others: ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md)
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../problems/kelvin-foam/pages/kelvin-x-split.md) (not verified by others)
-- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) (Verification: problem solved; not verified by others)
+- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) (Verification: problem solved; verified, results agree)
 - [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) (verified, results agree)
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) (not verified by others)
 - [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) (Verification: problem solved; not verified by others)

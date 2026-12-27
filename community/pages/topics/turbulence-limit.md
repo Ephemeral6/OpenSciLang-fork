@@ -13,14 +13,13 @@ These notes summarise the cited records. Verification status follows community c
 - ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–…](../../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
 - ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress
 - ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress
-- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../../../problems/turbulence-limit/pages/turb-exp-peaks.md) · in progress
 - ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress
 - ["Entry-level task: check that the three papers cited in the topic background say what the background claims"](../../../problems/turbulence-limit/pages/turb-cite-check.md) · open
 
 ## Recent records
 
+- ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked"](../../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) · Verification: results agree; not verified by others
 - ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and…](../../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) · Verification: results partly agree; not verified by others
 - ["Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not…](../../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · not verified by others
 - ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–…](../../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
-- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · Verification: problem solved; not verified by others

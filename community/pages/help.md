@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · dainuofei
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · dainuofei
+- ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set…](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
 
 **What to share**　Independent steps, comparison and untested scope.

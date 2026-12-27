@@ -27,15 +27,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (195)
+## How others responded to my work (196)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for …](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 | [Ephemeral6](ephemeral6.md) | ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21…](../problems/pool/pages/20261227-021807-ephemeral6-9493.md) | verification (results agree) | [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its period…](../problems/pool/pages/legacy-d6cc05efe486.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | verification (results partly agree) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | citation | ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolv…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
-| [Ephemeral6](ephemeral6.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | citation | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) |
 
 ## How I helped others (129)
 

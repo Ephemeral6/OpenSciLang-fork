@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md) · dainuofei
+- [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。
