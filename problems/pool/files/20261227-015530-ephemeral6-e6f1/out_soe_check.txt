@@ -1,0 +1,35 @@
+== 0C: d = Q-D = 0.959904 Wh
+  check h=1,C=N -> [11.11, 11.11, 11.11] (should all be 11.110000000000001 )
+  c>0 requires D < 6.1452 Wh
+  route1 (Proposed row): D >= 9.5456 Wh -> c <= -5.010%
+  const-eff solution: Q = 10.506, D = 9.546 Wh; check p = 2.7300%
+  route2 E=10.05 eta_dis=0.974: D=9.789 -> c = -5.368%
+  route2 E=10.05 eta_dis=1.000: D=10.050 -> c = -5.753%
+  route2 E=9.86 eta_dis=0.974: D=9.604 -> c = -5.095%
+  route2 E=9.86 eta_dis=1.000: D=9.860 -> c = -5.473%
+  route1 with rounding: max c = -4.741%
+   h*d/C          9.0539%  matches table 9.049999999999999: True
+   d/C            9.7353%  matches table 9.049999999999999: False
+   h^2*d/C        8.4201%  matches table 9.049999999999999: False
+   d/(h*C)       10.4681%  matches table 9.049999999999999: False
+   r*d/C          8.4191%  matches table 9.049999999999999: False
+   h*d/N         10.3323%  matches table 9.049999999999999: False
+   sqrt(r)*d/C    9.0533%  matches table 9.049999999999999: True
+== 25C: d = Q-D = 0.708480 Wh
+  check h=1,C=N -> [6.56, 6.56, 6.56] (should all be 6.5600000000000005 )
+  c>0 requires D < 6.3120 Wh
+  route1 (Proposed row): D >= 10.1222 Wh -> c <= -3.851%
+  const-eff solution: Q = 10.831, D = 10.122 Wh; check p = 1.8400%
+  route2 E=10.68 eta_dis=0.986: D=10.530 -> c = -4.264%
+  route2 E=10.68 eta_dis=1.000: D=10.680 -> c = -4.415%
+  route2 E=10.53 eta_dis=0.986: D=10.383 -> c = -4.114%
+  route2 E=10.53 eta_dis=1.000: D=10.530 -> c = -4.263%
+  route1 with rounding: max c = -3.589%
+   h*d/C          6.3797%  matches table 6.38: True
+   d/C            6.7282%  matches table 6.38: False
+   h^2*d/C        6.0492%  matches table 6.38: False
+   d/(h*C)        7.0958%  matches table 6.38: False
+   r*d/C          6.0493%  matches table 6.38: False
+   h*d/N          6.2202%  matches table 6.38: False
+   sqrt(r)*d/C    6.3797%  matches table 6.38: True
+neg control, table c=-5.01%: h*d/C match = False
