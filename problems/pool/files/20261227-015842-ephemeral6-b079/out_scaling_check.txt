@@ -1,0 +1,14 @@
+r exact: {'W': 3.3018518518518523, 'S': 6.6037037037037045, 'T': 63.67857142857144}
+exact diameter ratio, printed exponents: cells not reproduced -> [('Stiffness', 'S', 12558, 12558.5036), ('Stiffness', 'T', 32360, 1047047921.873)]
+T stiffness target r^5 = 1.047048e+09 ; ratio printed/target = r^5/32360 = 32356.24
+with 63.68: r^5 = 1.047165e+09 ; ratio = 32359.87
+r^2.5 exact = 32358.120 ; 63.68^2.5 = 32359.935
+63.68 +- 0.005 -> r^5 in [1.04675e+09, 1.04758e+09]
+T stiffness exponent 2.5 (exact r): cells not reproduced -> [('Stiffness', 'S', 12558, 12558.5036), ('Stiffness', 'T', 32360, 32358.1199)]
+rounded length ratios from Table 6: cells not reproduced -> [('Mass', 'S', 288, 287.496), ('Mass', 'T', 258214, 258231.468), ('Reynolds', 'S', 16.97, 16.9557), ('Stiffness', 'W', 392, 391.3539), ('Stiffness', 'S', 12558, 12523.3258), ('Stiffness', 'T', 32360, 1047165375.0308)]
+rounded ratios + T exponent 2.5: cells not reproduced -> [('Mass', 'S', 288, 287.496), ('Mass', 'T', 258214, 258231.468), ('Reynolds', 'S', 16.97, 16.9557), ('Stiffness', 'W', 392, 391.3539), ('Stiffness', 'S', 12558, 12523.3258)]
+W {'hub': (36.04, 36.0404, '-0.00%'), 'mass': (1180, 1180.5253, '-0.04%'), 'rpm': (16.2, 16.1722, '+0.17%'), 'f_flap': (1.04, 1.0357, '+0.41%'), 'f_edge': (1.31, 1.3083, '+0.13%')}
+S {'hub': (18.02, 18.0202, '-0.00%'), 'mass': (148, 147.5657, '+0.29%'), 'rpm': (22.9, 22.8709, '+0.13%'), 'f_flap': (1.46, 1.4648, '-0.33%'), 'f_edge': (1.85, 1.8502, '-0.01%')}
+T {'hub': (1.87, 1.8688, '+0.07%'), 'mass': (0.16, 0.1646, '-2.78%'), 'rpm': (71.1, 71.021, '+0.11%'), 'f_flap': (4.52, 4.5485, '-0.63%'), 'f_edge': (5.77, 5.7455, '+0.43%')}
+K ratio = r^-5: f_M/f_P = 7.9799 -> flap 4.549 Hz, edge 5.746 Hz (Table 7: 4.52, 5.77)
+K ratio = 1/32360: f_M/f_P = 1435.4090 -> flap 818.183 Hz, edge 1033.495 Hz (Table 7: 4.52, 5.77)

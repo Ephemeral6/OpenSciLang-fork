@@ -1,0 +1,3 @@
+ks=None: max|dev|=0.205% (row 71), mean dev=-0.009%, rows consistent with R,U rounding: 75/75
+ks=220.0: max|dev|=0.638% (row 65), mean dev=+0.170%, rows consistent with R,U rounding: 37/75
+ks=138.0: max|dev|=0.941% (row 65), mean dev=+0.276%, rows consistent with R,U rounding: 32/75
