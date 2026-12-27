@@ -1,0 +1,61 @@
+[1] SIA equations (PDF p6 = journal p. 2536) and Table 2 (PDF p5)
+  extracted: udeform = | 2A | n + 2 τ n H, | (2) | where the shear stress τ is described as: | τ = −ρgH sin(α) | (3) | The basal sliding velocity estimation requires a basal slid- | ing coefﬁcient C. As a priori determination is challenging, | we tuned the coefﬁcient so that the modeled velocity fall | within the range of the measured velocities. The basal sliding | velocity can be described as: | ubasal = C · τ n | (4)
+  PASS Eq.(2) prefactor is 2A/(n+2) (depth-averaged form)
+  PASS Eq.(3) tau = -rho g H sin(alpha)
+  PASS Table 2: A = 2.2e-16 Pa^-3 yr^-1, C = 3e-14 m Pa^-3 yr^-1
+  PASS reference list: 'Paterson 1994, Fourth edition' with DOI 10.1016/C2009-0-14802-X
+  A(1994) = 2.146e-16, A(2010) = 7.574e-17 Pa^-3 yr^-1, ratio 2.2e-16/A(2010) = 2.90
+  PASS Table 2 A matches the 1994 (3rd ed.) value within 5 %, not the 2010 (4th ed.) value
+  surface/avg prefactor ratio = 1.2500
+  PASS surface deformation velocity is 25 % above the depth-averaged form
+  PASS with Eq.(3) sign and n=3, Eq.(2) gives a negative velocity for alpha>0
+  basal share C/(C+0.4AH): H=40 m 0.895, 60 m 0.850, 80 m 0.810; 87.7 %..81.8 % <-> H = 47.8..75.9 m
+  same share with surface prefactor 0.5A: H=47.8 m -> 0.851, H=75.9 m -> 0.782
+[2] Eq. (D1) (PDF p22 = journal p. 2552)
+  PASS Appendix D quotes 50.4 %, 28.3 %, 0.6 m/yr
+  PASS Appendix D prints '57 %, respectively 0.8 m yr-1'
+  hypot(50.4, 28.3) = 57.802 %, input-rounding box [57.734, 57.870]; hypot(0.6,0.6) = 0.8485
+  PASS 57 % (i.e. [56.5, 57.5)) is outside the box -> printed value is truncated, not rounded
+  first-order speed error: relative max 0.5040 (<= 0.504), absolute range [0.6000, 0.6000]
+  PASS first-order speed error <= max(r) and = 0.6 m/yr for all angles
+  alternative reading: RMS norm of error vector = 0.8484 (= sqrt(2)*0.6)
+  PASS Sect. 4.3.3 prints 'residual variance is 0.15 m'
+[3] Table 5 (PDF p14) and Eq. (D3)
+  rows (t, n, u): [(2.0, 31, 0.25), (1.0, 42, 0.49), (4.0, 42, 0.12), (1.0, 12, 0.14), (1.0, 11, 0.14)]
+  PASS Table 5 has 5 rows totalling 138 points (stake network n=12)
+  Eq.(D3) weighted RMS = 0.3078 m/yr; unweighted mean of 5 rows = 0.2280
+  PASS D3 reproduces 0.31 m/yr (Sect. 4.3.3)
+  PASS Appendix D prints '0.31 cm'
+  PASS Conclusions print '±0.23 m yr-1'
+  PASS 0.23 equals the unweighted mean of the five Table 5 values
+  D2 with integer years: [0.247, 0.495, 0.124, 0.141, 0.141]
+  PASS positive control: D2 with t = 2,1,4,1,1 yr reproduces every Table 5 entry
+  D2 with calendar baselines (Table 1 dates): [0.25, 0.545, 0.13, 0.141, 0.14]
+  D3 with calendar baselines = 0.3357
+  PASS negative control: calendar baselines change row 2 (0.54) and D3 (0.34)
+  Table 4 'Generated points' column: [31, 42, 42, 11, 11, 39] sum 176
+  PASS Table 4 totals 176 incl. 39 margin points (stake network = 11), as in the text
+[4] Table 3 vs PANGAEA seasonal_variation_data.txt
+  intervals (d): [25, 48, 369]
+  PASS intervals are 25 d, 48 d and 369 d (caption says 365 d)
+  PASS Table 3 caption prints '(365 d)'
+  PASS all 35 transcribed Table 3 values occur on PDF p11
+      JA: n=12 max|diff|=0.0109 mean diff=+0.0026
+      AS: n=12 max|diff|=0.0070 mean diff=+0.0004
+   a_1yr: n=11 max|diff|=0.0047 mean diff=+0.0001
+   a_369: n=11 max|diff|=0.0358 mean diff=-0.0266
+  PASS summer columns reproduce with day counts 25 d / 48 d (|diff| < 0.011)
+  PASS annual column = 369-d displacement / 1.0 yr; dividing by 369/365 misses every stake by > 0.015
+  systematic overstatement 369/365 - 1 = 1.0959%
+[5] velocity_map.nc
+  x (projection_x_coordinate): 5192000..5195000; y: 638010..641010; GeoTransform '637985 50 0 5195025 0 -50 '; arrays (61, 61)
+  PASS variable 'x' (projection_x_coordinate) holds Northing, 'y' holds Easting
+  PASS GeoTransform declares descending northing rows, stored northing axis ascends
+  map speed (m/yr): median 0.36, max 4.06
+  displacement vectors: 126
+  ascending (stored): n=126 R_north=+0.852 R_east=+0.883
+  PASS positive control: stored ascending order matches the point velocities
+  GeoTransform rows : n=126 R_north=-0.118 R_east=+0.410
+  PASS GeoTransform row order does not match the point velocities
+
+all checks passed 

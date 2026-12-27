@@ -1,0 +1,67 @@
+[files in code.zip]
+   22 files; 1d_synthetic_experiment present: False
+[Fourier B]
+  model.py:20: def __init__(self,  gaussian_mapping_dim: int=None, coordinate_dim: int=2, gaussian_scale: float=10.) -> None:
+  model.py:53: self.B = torch.randn(self.coord_dim, self.gaussian_mapping_dim, generator=seed) * self.gaussian_scale
+  model_config.yaml:13: gaussian_mapping_dim: 32 # number of fourier features, 256 might be too much, you can see waves in the prediction, for only 1482 64 was good
+  model_config.yaml:14: gaussian_scale: 10.
+  model_config.yaml:21: vel_lowerbound: 0.7
+[input features]
+  model_config.yaml:39: - POINT_LON
+  model_config.yaml:40: - POINT_LAT
+  model_config.yaml:41: - slope
+  model_config.yaml:42: - millan_vx_smoothed
+  model_config.yaml:43: - millan_vy_smoothed
+  model_config.yaml:44: - beta_v
+  model_config.yaml:45: - beta_vx
+  model_config.yaml:46: - beta_vy
+  model_config.yaml:47: - topo
+  model_config.yaml:48: - area
+  model_config.yaml:49: - dis_from_border
+[autograd columns in mass-conservation and smoothing losses]
+  losses_new.py:74: h_x = torch.autograd.grad(model_output[:,self.h_idx], model_input,
+  losses_new.py:76: create_graph=True, retain_graph=True)[0][:,self.x_idx]*target_std[self.h_true_idx]/input_std[self.x_idx]
+  losses_new.py:77: h_y = torch.autograd.grad(model_output[:,self.h_idx], model_input,
+  losses_new.py:79: create_graph=True, retain_graph=True)[0][:,self.y_idx]*target_std[self.h_true_idx]/input_std[self.y_idx]
+  losses_new.py:80: vx_x = torch.autograd.grad(model_output[:,self.dvel_x_idx], model_input,
+  losses_new.py:82: create_graph=True, retain_graph=True)[0][:,self.x_idx]*input_std[self.vel_x_idx]/input_std[self.x_idx]
+  losses_new.py:83: vy_y = torch.autograd.grad(model_output[:,self.dvel_y_idx], model_input,
+  losses_new.py:85: create_graph=True, retain_graph=True)[0][:,self.y_idx]*input_std[self.vel_y_idx]/input_std[self.y_idx]
+  losses_new.py:92: div = h_x*vx +h*vx_x+h_y*vy+h*vy_y
+  losses_new.py:120: h_x = torch.autograd.grad(model_output[:,self.h_idx], model_input,
+  losses_new.py:122: create_graph=True, retain_graph=True)[0][:,self.x_idx]*target_std[self.h_true_idx]/input_std[self.x_idx]
+  losses_new.py:123: h_y = torch.autograd.grad(model_output[:,self.h_idx], model_input,
+  losses_new.py:125: create_graph=True, retain_graph=True)[0][:,self.y_idx]*target_std[self.h_true_idx]/input_std[self.y_idx]
+  losses_new.py:147: vx_x = torch.autograd.grad(model_output[:,self.dvel_x_idx], model_input,
+  losses_new.py:149: create_graph=True, retain_graph=True)[0][:,self.x_idx]*input_std[self.vel_x_idx]/input_std[self.x_idx]
+  losses_new.py:150: vx_y = torch.autograd.grad(model_output[:,self.dvel_x_idx], model_input,
+  losses_new.py:152: create_graph=True, retain_graph=True)[0][:,self.y_idx]*input_std[self.vel_x_idx]/input_std[self.y_idx]
+  losses_new.py:153: vy_x = torch.autograd.grad(model_output[:,self.dvel_y_idx], model_input,
+  losses_new.py:155: create_graph=True, retain_graph=True)[0][:,self.x_idx]*input_std[self.vel_y_idx]/input_std[self.x_idx]
+  losses_new.py:156: vy_y = torch.autograd.grad(model_output[:,self.dvel_y_idx], model_input,
+  losses_new.py:158: create_graph=True, retain_graph=True)[0][:,self.y_idx]*input_std[self.vel_y_idx]/input_std[self.y_idx]
+[velocity_loss sign handling]
+  losses_new.py:285: def velocity_loss(v_surf, v_d, lower_bound, beta):
+  losses_new.py:300: v_surf_sign = torch.sign(v_surf)
+  losses_new.py:301: v_d_sign = torch.sign(v_d)
+  losses_new.py:306: abs_too_high_same_sign = torch.where(abs(v_surf) < abs(v_d), input= v_d - v_surf, other=torch.tensor(0))
+  losses_new.py:313: loss = torch.where((v_surf_sign * v_d_sign) < 0, input=diff_sign, other=abs_too_high_same_sign+too_low_same_sign)
+[zero-net SMB tuning]
+  preprocessing/oggm_adaptions.py:187: def gridded_oggm_mb_v16(gdir, y0=2017, halfsize=1):
+  preprocessing/oggm_adaptions.py:215: check_calib_params=False)
+  preprocessing/oggm_adaptions.py:217: return np.sum(smb)**2
+  preprocessing/oggm_adaptions.py:221: check_calib_params=False)
+  preprocessing/oggm_adaptions.py:222: oggm_mb_on_z = mbmod.get_annual_mb(heights=topo) * cfg.SEC_IN_YEAR #* rho # to have it in m/year (coming from volume/area/year) same unit as velocity
+  preprocessing/oggm_adaptions.py:223: if not np.isclose(np.sum(oggm_mb_on_z), 0, atol=10):
+  preprocessing/oggm_adaptions.py:246: v.units = 'kg/year'
+[create_dataset.ipynb]
+  cell 22: oggm_adaptions.gridded_oggm_mb_v16 # calculates the pointwise mass balance for the glaciers
+  cell 32: df_agg_measurements['apparent_mb2014']= df_agg_measurements['oggm_mb_on_z']-df_agg_measurements['dhdt2014_smoothed']
+  cell 32: df_glacier_grids['apparent_mb2014']= df_glacier_grids['oggm_mb_on_z']-df_glacier_grids['dhdt2014_smoothed']
+  cell 32: df_glacier_grids_allglaciers['apparent_mb2014']= df_glacier_grids_allglaciers['oggm_mb_on_z']-df_glacier_grids_allglaciers['dhdt2014_smoothed']
+  cell 37: beta_v = [np.tanh(-4000*x+1.5)*0.45+0.55 for x in slope_vel_ratio] #the old funciton was np.tanh(-6000*x+4)*0.4+0.5 but this is not fitting the differ
+[GitHub 1d_synthetic_experiment/losses_1d.py]
+  1d/losses_1d.py:80: create_graph=True, retain_graph=True)[0][:,self.x_idx]*target_std[self.h_true_idx]/input_std[self.x_idx]
+  1d/losses_1d.py:84: create_graph=True, retain_graph=True)[0][:,self.x_idx]*input_std[self.vel_x_idx]/input_std[self.x_idx]
+  1d/losses_1d.py:91: div = h_x*vx +h*vx_x
+  1d/losses_1d.py:113: create_graph=True, retain_graph=True)[0][:,self.x_idx]*target_std[self.h_true_idx]/input_std[self.x_idx]

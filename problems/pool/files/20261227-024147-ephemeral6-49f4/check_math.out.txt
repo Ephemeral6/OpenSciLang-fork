@@ -1,0 +1,38 @@
+[1] Eq. (3) bound and Eq. (6) loss, l_lower = 0.7
+  v_s=-100 (negative): Eq.(3) empty for 90/90 beta; beta=0.5 grid: '0 else' hits=0, both-branch hits=149
+  PASS Eq.(3) empty for every beta when v_s<0
+  PASS Eq.(6) zero branch unreachable on grid when v_s<0
+  PASS both branches active on the open interval (-100,-85): 149 grid points
+  v_s=+100 (positive control): Eq.(3) empty for 0/90 beta; beta=0.5 grid: '0 else' hits=151, both-branch hits=0
+  PASS positive control: Eq.(3) non-empty when v_s>0
+  PASS positive control: zero branch hit on [85,100]: 151 grid points
+  witness v_s=-100, beta=0.5 (c=0.85), v_bar=-90: branch1=100, branch2=25
+  PASS witness penalties 100 and 25 (m/yr)^2
+  PASS endpoint penalty ((1-c) v_s)^2 = 225
+  PASS edge: beta=1 makes Eq.(3) empty even for v_s>0 (strict < with <=)
+  PASS code-logic loss is 0 exactly on [-100,-85] and >0 outside (sign-aware)
+  PASS code-logic loss is mirror-symmetric (v_s -> -v_s)
+[2] Fourier matrix variance
+  var(randn*10) = 99.97; control var(randn*sqrt(10)) = 9.997
+  PASS randn * gaussian_scale(10) has variance ~100, not 10
+  PASS control: scaling by sqrt(10) gives variance ~10
+[3] derivative w.r.t. coordinate column only vs total spatial derivative
+  aux-dependent toy net at (500,1000): partial div=0.000, L_smooth=0.000; total div=9.000, L_smooth=0.040
+  PASS partial derivative reports div=0 and L_smooth=0
+  PASS total derivative gives div=+9.0 m/yr (L_mc=81) and |grad H|^2=0.04
+  PASS positive control: net without aux dependence -> partial == total (9.000)
+  1-D witness at x=2500: partial d(vH)/dx=0.000, total=3.200 m/yr
+  PASS 1-D witness: omitted term H*0.8*v_s' = 3.20 m/yr
+[4] zero-net SMB minus dh/dt: floor on mean squared mass-conservation residual
+  mean(a_code) = +0.500000 m/yr; net source = 5.000e+06 m^3/yr
+  PASS mean apparent MB = -mean(dh/dt) = +0.5 m/yr
+  PASS phantom source 5.0e6 m^3/yr over 10 km^2
+  floor (mean a)^2 = 0.2500; best zero-sum div gives 0.2500; min over 200 random = 1.3793
+  PASS every zero-sum divergence has mean L_mc >= 0.25 (attained by projection)
+  control: sum(b) = sum(dh/dt) -> mean(a) = +3.55e-17, residual 6.88e-34
+  PASS control: consistent SMB gives zero floor
+[5] beta_calc = tanh(-4000 x + 1.5)*0.45 + 0.55
+  beta(0+) = 0.9573; beta > 0.9 for x < 1.1507e-04 yr/m; beta(0.001) = 0.1060; inf limit = 0.10
+  PASS beta reaches 0.9573 > 0.9 for x < 1.1507e-4
+
+all checks passed 
