@@ -1,0 +1,63 @@
+$ python hcp_bound.py 17.2222 100
+numeric optimum: g*=0.816381730 c/a=1.632763460 e_HCP~-8.6110704963 a*=0.971273828 d_HCP=0.971182749
+  ideal c/a = 1.632993162; Z6=14.4589667527 Z12=12.1391248420
+small g (0,0.2]: sup R <= 4.7325  (S5<=56.0848, S6<=89.2624)
+large g [3.0,inf): sup R <= 6.8675
+[0.2,3]: 4504 intervals certified, 4505 evaluations, smallest width 6.68e-07
+  max bracket bound R <= 17.222199949 on (0.8170862197875978, 0.8170875549316408)
+all g: sup R <= 17.222199949 < T = 17.2222; => e_HCP >= -8.611099975
+$ python ehcp_smooth.py 20 50 30 70
+e_HCP ~ -8.6110704593714 at c/a = 1.632763306; d_HCP = 0.971182718680
+fixed c/a=1.632763305: e = -8.6110704593714, 2e = -17.222140918743, d0 = 0.971182718441
+window (30,70): e ~ -8.6110704593714
+six-point cell: t* = 1.010769939, e* = -0.952700000478
+  tetra edge t*1.0607 = 1.07208, 3 phi = -1.32518; dimer t*0.9 = 0.90969, phi = -0.20774
+$ python shift.py 0.8163816525 -8.6110704593714
+d_HCP=0.971182719  2e(1)=-17.222140917  (2*e_hcp=-17.222140919)
+sum V'(|x|) (to Rc, no tail) = -15.33656 ; sum |x|V'(|x|) (to Rc) = -3.911e-04
+at d_HCP: optimal c=0.011712  E=-17.308346
+shifted HCP beats 2e_HCP iff d < 0.9770948
+$ python controls.py
+c=0.0: N=17776 S=-17.217437654
+c=0.0117: N=17752 S=-17.303650541
+$ python xcheck.py cfg-0.98.json
+file=cfg-0.98.json d=0.98 points=17314 candidate_pairs=78431
+  min|x|/d = 1.0106087  min pair/d = 1.0000010  spacing_ok=True
+  S in [-17.266600601713, -17.266600601712]  S/2 <= -8.6333003008
+$ python xcheck.py cfg-0.9712.json
+file=cfg-0.9712.json d=0.9712 points=17752 candidate_pairs=67868
+  min|x|/d = 1.0124682  min pair/d = 1.0000010  spacing_ok=True
+  S in [-17.468806976671, -17.468806976670]  S/2 <= -8.7344034883
+$ python xcheck.py cfg-0.98.json --d 0.9801
+file=cfg-0.98.json d=0.9801 points=17314 candidate_pairs=83768
+  min|x|/d = 1.0105056  min pair/d = 0.9998990  spacing_ok=False
+  S in [-17.266600601713, -17.266600601712]  S/2 <= -8.6333003008
+$ python build_cert.py free.json full.json
+free 1110 fixed 398640
+$ python xcheck.py full.json
+file=full.json d=0.9822 points=399750 candidate_pairs=2309910
+  min|x|/d = 1.0114855  min pair/d = 1.0000020  spacing_ok=True
+  S in [-17.223154958487, -17.223154958486]  S/2 <= -8.6115774792
+$ python xcheck.py full.json --d 0.98221
+file=full.json d=0.98221 points=399750 candidate_pairs=2311269
+  min|x|/d = 1.0114752  min pair/d = 0.9999918  spacing_ok=False
+  S in [-17.223154958487, -17.223154958486]  S/2 <= -8.6115774792
+$ python xcheck.py full.json --d 0.9822019
+file=full.json d=0.9822019 points=399750 candidate_pairs=2310342
+  min|x|/d = 1.0114835  min pair/d = 1.0000001  spacing_ok=True
+  S in [-17.223154958487, -17.223154958486]  S/2 <= -8.6115774792
+$ python xcheck.py full.json --d 0.982202
+file=full.json d=0.982202 points=399750 candidate_pairs=2310343
+  min|x|/d = 1.0114834  min pair/d = 1.0000000  spacing_ok=False
+  S in [-17.223154958487, -17.223154958486]  S/2 <= -8.6115774792
+$ python check_step2.py step2.dat
+min |core|^2 = 0.9867936777170871  min core-core^2 = 0.96471685711212530225  exact: 96471685711212530225 /1e20
+core spacing >= 0.9822: True
+outer points: 654672  core max radius: 4.5133351975899645  min outer radius: 4.583892236877418
+min core-outer^2 = 0.9647168595212037880153492  >= 0.9822^2: True
+far outer (ref radius > 7) to core >=  2.3740648724100355
+outer-outer spacing >= a = 0.98220001 (ideal HCP scaled by a, then equal radial shift)
+S/2 = -8.61123791178426022308  (N = 655246 )
+first 171846 neighbours by radius: S/2 = -8.611070458350531515
+first 171847 neighbours by radius: S/2 = -8.6110704596741673683
+done
