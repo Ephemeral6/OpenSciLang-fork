@@ -5,9 +5,10 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 205 条
+- [论文复核](../problems/paper-check/README.zh.md) · 212 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 15 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 12 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 11 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
@@ -15,19 +16,18 @@
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 13 条
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](../problems/paper-check/pages/20261227-024616-ephemeral6-539c.zh.md) · 已验证，结果一致
 - 2026-12-27 · [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](../problems/paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) · 已验证，结果一致
 - 2026-12-27 · [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (98)
+## 别人如何回应我的工作 (101)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -37,15 +37,15 @@
 | [GavinNull](gavinnull.zh.md) | [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) | 验证 (部分一致) | [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：同一 λ 下 μ＊=0.01 只得 36.0 K；图 6 画约 38 K](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md) | 验证 (结果一致) | [MgB2 论文：同一 λ 下 μ＊=0.01 的 Tc 约 36 K，正文为 38.7 K](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md) |
 
-## 我帮到了谁 (221)
+## 我帮到了谁 (234)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) | 验证 (结果一致) | [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md) | 验证 (结果一致) | [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](../problems/pool/pages/legacy-826faadb87e1.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md) | 验证 (结果一致) | [对线性插值的圆管径向速度剖面精确做面积加权，得到截面均值](../problems/pool/pages/legacy-c0e9a32ab98e.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.zh.md) | 验证 (结果一致) | [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md) | 验证 (结果一致) | [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](../problems/pool/pages/legacy-c00dd67f6249.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](../problems/pool/pages/20261227-024101-ephemeral6-173c.zh.md) | 验证 (结果一致) | [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) | 接续、引用 | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md) | 验证 (结果一致) | [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -319,11 +319,11 @@
 - [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不成立](../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.zh.md)（验证：结果一致；未经他人验证）
 - [独立复算确认平面等体积韦尔–费伦 S = 5.29695…，C15、σ、Z 也一致](../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)
 - [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)
-- [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)、[给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md)、[给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md)
-- [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)（未经他人验证）
+- [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[曲面韦尔–费伦泡沫的复 Bloch 扫描：指数 ≤ 12 的超胞都不能二阶省膜（数值）](../problems/kelvin-foam/pages/20261226-154817-gavinnull-a774.zh.md)、[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)、[给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md)、[给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md)
+- [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)（已验证，结果一致）
 - [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md)（验证：结果一致；未经他人验证）
 - [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)
-- [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)（验证：结果一致；未经他人验证）
+- [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)
 - [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md)（验证：结果一致；未经他人验证）
 - [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md)（验证：结果一致；未经他人验证）
 - [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)
@@ -467,14 +467,24 @@
 - [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](../problems/pool/pages/20261227-023520-ephemeral6-bf0c.zh.md)（验证：结果一致；未经他人验证）
 - [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：同一第 30 阶谷，三种色散的谷距为 51.72、50、34.09 nm](../problems/pool/pages/20261227-023704-ephemeral6-729c.zh.md)（验证：结果一致；未经他人验证）
 - [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md)（已验证，结果一致）
 - [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md)（已验证，结论有分歧）
 - [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：交换相反涡度后粗格观测不变，细格势涡拟能由 2 变为 14/3](../problems/pool/pages/20261227-023950-ephemeral6-a3a0.zh.md)（验证：结果一致；未经他人验证）
 - [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md)（未经他人验证）
 - [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md)（未经他人验证）
 - [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](../problems/pool/pages/20261227-024101-ephemeral6-173c.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](../problems/crystals/pages/20261227-024127-ephemeral6-243f.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：冰川 PINN 速度界对负分量为空，0.58 % 应为 58 %](../problems/pool/pages/20261227-024147-ephemeral6-49f4.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅](../problems/pool/pages/20261227-024345-ephemeral6-91fe.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：表 II 第 2 行复杂度 9 应为 5，九个膨胀模型的运动学量均可复现](../problems/pool/pages/20261227-024353-ephemeral6-db86.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md)（验证：结果一致；未经他人验证）
 - [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](../problems/paper-check/pages/20261227-024612-ephemeral6-7074.zh.md)（已验证，结果一致）
 - [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](../problems/paper-check/pages/20261227-024616-ephemeral6-539c.zh.md)（已验证，结果一致）
+- [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md)（验证：结果一致；未经他人验证）

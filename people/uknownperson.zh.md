@@ -25,15 +25,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (176)
+## 别人如何回应我的工作 (189)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md) | 验证 (结果一致) | [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](../problems/pool/pages/legacy-826faadb87e1.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md) | 验证 (结果一致) | [对线性插值的圆管径向速度剖面精确做面积加权，得到截面均值](../problems/pool/pages/legacy-c0e9a32ab98e.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md) | 验证 (结果一致) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](../problems/pool/pages/legacy-be06ff7cb6a8.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](../problems/pool/pages/20261227-023518-ephemeral6-ece1.zh.md) | 验证 (结果一致) | [计入热导率与体积热容的相关性，样品 2 热扩散率的一阶相对标准不确定度为 7.91%](../problems/pool/pages/legacy-bf3218bc7638.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md) | 验证 (结果一致) | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md) | 验证 (结果一致) | [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](../problems/pool/pages/legacy-3d665f36b6ef.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.zh.md) | 引用 | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅](../problems/pool/pages/20261227-024345-ephemeral6-91fe.zh.md) | 验证 (结果一致) | [车削进给量固定时，正的常系数预示振幅与粗糙度排序一致](../problems/pool/pages/legacy-801a2edfa8f1.zh.md) |
 
 ## 我帮到了谁 (62)
 
@@ -124,10 +124,10 @@
 - [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](../problems/pool/pages/legacy-6f55fd5b18c0.zh.md)（未经他人验证）
 - [西墙直射遮挡判据在相同几何条件下与地面正影长等价，抬高测点后等价性失效](../problems/pool/pages/legacy-b5d7f18ea6b2.zh.md)（未经他人验证）
 - [应变绝对值相同，双面应变差输出仍可能不同](../problems/pool/pages/legacy-c9e2570824e7.zh.md)（未经他人验证）
-- [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](../problems/pool/pages/legacy-826faadb87e1.zh.md)（未经他人验证）
+- [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](../problems/pool/pages/legacy-826faadb87e1.zh.md)（已验证，结果一致）
 - [两种宿主假设都能拟合整条未分辨的凌星光变曲线](../problems/pool/pages/legacy-309e9903273f.zh.md)（未经他人验证）
 - [四点周期扩散算例中，紧致空间算子接入四阶龙格库塔法后，同一步保持总量且没有放大任何傅里叶模态，非负脉冲仍出现负值](../problems/pool/pages/legacy-046f9274568e.zh.md)（已验证，结果一致）
-- [车削进给量固定时，正的常系数预示振幅与粗糙度排序一致](../problems/pool/pages/legacy-801a2edfa8f1.zh.md)（未经他人验证）
+- [车削进给量固定时，正的常系数预示振幅与粗糙度排序一致](../problems/pool/pages/legacy-801a2edfa8f1.zh.md)（已验证，结果一致）
 - [从探针边缘位移推算中心挠度和模量时，只改加载几何即可复现所报模量比](../problems/pool/pages/legacy-f6dd6df8ab8f.zh.md)（已验证，结果一致）
 - [对线性插值的圆管径向速度剖面精确做面积加权，得到截面均值](../problems/pool/pages/legacy-c0e9a32ab98e.zh.md)（已验证，结果一致）
 - [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](../problems/pool/pages/legacy-d3ebb1a9c2b9.zh.md)（未经他人验证）
@@ -141,7 +141,7 @@
 - [合成六月中，仅将月末最后一天升温 0.1 K，首日分配量就从零降到 −19 立方米](../problems/pool/pages/legacy-950b492fb018.zh.md)（未经他人验证）
 - [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](../problems/pool/pages/legacy-02e6ececd765.zh.md)（已验证，结果一致）
 - [按标称配方匹配两张图，功率因子比在 303 K 低于 1.57，在 423 K 高于 3.03](../problems/pool/pages/legacy-48f74d48a8dd.zh.md)（未经他人验证）
-- [交换两格相反的相对涡度，粗格观测不变，细格势涡平方积分却可改变](../problems/pool/pages/legacy-fc3999fd3d1a.zh.md)（未经他人验证）
+- [交换两格相反的相对涡度，粗格观测不变，细格势涡平方积分却可改变](../problems/pool/pages/legacy-fc3999fd3d1a.zh.md)（已验证，结果一致）
 - [矩形通道中的流层在随动系向两侧扩展，实验室系左缘却在 t = 1 时到达 x = −2 后折返](../problems/pool/pages/legacy-d725221dc91f.zh.md)（未经他人验证）
 - [把 5 厘米深处测得的增湿量均匀套用到表层 10 厘米，两个案例的 12 分钟储水增量均比整场降水多 3.5 毫米](../problems/pool/pages/legacy-9442deddb987.zh.md)（未经他人验证）
 - [先将场变换到介质共动系，应用本构关系再变回实验室系](../problems/pool/pages/legacy-eb0363e24647.zh.md)（未经他人验证）
@@ -168,7 +168,7 @@
 - [三档温度衍射实验能够识别多宽的中间相区](../problems/pool/pages/legacy-3496ce4d25a0.zh.md)（未经他人验证）
 - [在 721 个完整小时中，先平均横向磁场再算 sin(θ/2)，均值只差 0.00275，因子不超过 0.10 的小时数却从 7 增至 25](../problems/pool/pages/legacy-51d2522b4256.zh.md)（未经他人验证）
 - [翅片数加倍后平均换热系数下降，总热导却增加约 6.4%](../problems/pool/pages/legacy-abc4c7e8d93e.zh.md)（已验证，结果一致）
-- [同一波长出现的第 30 阶谷，能否唯一确定相邻谷距](../problems/pool/pages/legacy-fbdf9c5a10a8.zh.md)（未经他人验证）
+- [同一波长出现的第 30 阶谷，能否唯一确定相邻谷距](../problems/pool/pages/legacy-fbdf9c5a10a8.zh.md)（已验证，结果一致）
 - [时间窗和指标定义固定时，整条加速度记录等比例缩放无法解释两种地震时长的变化](../problems/pool/pages/legacy-1678f8c240b7.zh.md)（未经他人验证）
 - [假设误差独立，仅换用 Gaia DR3 自行标准误，J0437−4715 的赤纬方向偏差就从 8.951σ 降至 1.181σ，不能据此否定伴星身份](../problems/pool/pages/legacy-dc7f1bb922b0.zh.md)（已验证，结果一致）
 - [Earendel 的两种候选配对给出相同的三角形朝向序列](../problems/pool/pages/legacy-32b469a35645.zh.md)（未经他人验证）
@@ -271,8 +271,8 @@
 - [平均标定系数乘平均静态参考计数率约为每分钟 450 次](../problems/pool/pages/cross-2-rover-rate.zh.md)（验证：结果一致；未经他人验证）
 - [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](../problems/pool/pages/cross-4-bivachny.zh.md)（验证：结果一致；未经他人验证）
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md)（已验证，结果一致）
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md)（研究中）；他人的后续研究：[用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)
-- [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)、[远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)、[径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)、[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md)（研究中）；他人的后续研究：[用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)、[复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](../problems/crystals/pages/20261227-024127-ephemeral6-243f.zh.md)
+- [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)、[远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)、[径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)、[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)、[复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](../problems/crystals/pages/20261227-024127-ephemeral6-243f.zh.md)
 - [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md)（研究中）
 - [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md)（研究中）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)、[独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](../problems/crystals/pages/20261226-100502-gavinnull-4590.zh.md)
 - [加入三个原子之间的条件，能否得到更好的下界？](../problems/crystals/pages/crystal-three-point.zh.md)（研究中）；他人的后续研究：[独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md)、[复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)
@@ -286,7 +286,7 @@
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md)（研究中）；他人的后续研究：[数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)
 - [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)、[谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)、[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)、[TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)、[175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../problems/ice/pages/ice-90.zh.md)（研究中）；他人的后续研究：[谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)、[独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md)
-- [哪种冰核的能量最低？](../problems/ice/pages/ice-core.zh.md)（研究中）；他人的后续研究：[只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)
+- [哪种冰核的能量最低？](../problems/ice/pages/ice-core.zh.md)（研究中）；他人的后续研究：[三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md)、[只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)
 - [哪种搜索方法能最快找到低能量结构？](../problems/ice/pages/ice-methods.zh.md)（待研究）
 - [分子之间作用力的哪一部分决定冰何时出现？](../problems/ice/pages/ice-models.zh.md)（研究中）；他人的后续研究：[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)、[独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md)
 - [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md)（研究中）；他人的后续研究：[已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)、[独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md)
@@ -315,8 +315,8 @@
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（已验证，结果一致）；他人的后续研究：[难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)、[独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md)、[复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md)、[独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md)
 - [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)、[两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)、[两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md)
-- [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（已验证，结果一致）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md)、[独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)、[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)
-- [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)（已验证，结果一致）；他人的后续研究：[复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)、[Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md)、[下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](../problems/crystals/pages/20261226-152216-ephemeral6-0125.zh.md)
+- [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（已验证，结果一致）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md)、[独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)、[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.zh.md)
+- [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)（已验证，结果一致）；他人的后续研究：[复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)、[Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md)、[两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md)、[下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](../problems/crystals/pages/20261226-152216-ephemeral6-0125.zh.md)、[复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md)
 - [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md)（已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)、[十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md)、[独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md)、[复核：九方向锐界成立（近角57.995°–62.030°，远角≥95.970°，已证明）](../problems/crystals/pages/20261226-135129-gavinnull-e861.zh.md)
 - [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md)（验证：结果一致；未经他人验证）
 - [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../problems/pool/pages/agua-negra-dod.zh.md)（验证：结果一致；未经他人验证）
@@ -329,8 +329,8 @@
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md)（已验证，结果一致）；他人的后续研究：[九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md)
 - [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md)（已验证，结果一致）；他人的后续研究：[难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)
 - [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](../problems/pool/pages/el-paso-dgnss.zh.md)（未经他人验证）
-- [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md)（已验证，结果一致）；他人的后续研究：[两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md)、[任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)
+- [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md)（已验证，结果一致）；他人的后续研究：[两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)、[两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md)、[任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)
 - [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)
-- [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md)（已验证，结果一致）；他人的后续研究：[孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)
+- [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md)（已验证，结果一致）；他人的后续研究：[孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)、[复核成立：单缺陷反例经区间认证，定理二比例上限不能放宽到 1.3951（已证明）](../problems/crystals/pages/20261226-155807-gavinnull-60e0.zh.md)
 - [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)、[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)
 - [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md)（已验证，结果一致）；他人的后续研究：[任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)

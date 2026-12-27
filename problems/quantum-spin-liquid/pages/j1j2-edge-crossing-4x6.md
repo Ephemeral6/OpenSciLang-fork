@@ -106,8 +106,6 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](20261226-103047-gavinnull-abf5.md)
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](j1j2-edge-crossing.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |

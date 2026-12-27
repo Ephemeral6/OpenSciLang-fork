@@ -128,7 +128,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](20261226-100203-gavinnull-5509.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:02 |
+| [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](20261226-100203-gavinnull-5509.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:02 |
 
 ## Follow-up research
 
@@ -144,6 +144,8 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md)
 - [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](20261226-121853-gavinnull-395a.md)
 - ["The two-point method cannot give a lower bound above −8.941643 (proved)"](20261226-123952-uknownperson-7813.md)
+- ["The two-point LP method cannot give a lower bound above −9.089759 (proved)"](20261226-151906-gavinnull-0b4d.md)
+- [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](20261227-024512-ephemeral6-c502.md)
 
 ## Participate
 

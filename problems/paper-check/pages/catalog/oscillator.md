@@ -18,7 +18,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b)  | `oscillator-0d35531ed3f2` | [1](../../../pool/pages/legacy-b8ab4a9460c8.md) |
 | 2025 | [The Characterization of the Mechanical Harmonic Oscillator Extremum Envelope Shape According to Different Friction Types](https://doi.org/10.3390/axioms14080554)  | `oscillator-6fa9b3885587` | [1](../../../pool/pages/legacy-2d3bcc4930e8.md) |
 | 2025 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5)  | `oscillator-aff24904aa3c` | [1](../../../pool/pages/legacy-3d926482574d.md) |
-| 2022 | [Prediction of Surface Roughness in Turning Applying the Model of Nonlinear Oscillator with Complex Deflection](https://doi.org/10.3390/math10173214)  | `oscillator-2c13941b6df7` | [1](../../../pool/pages/legacy-801a2edfa8f1.md) |
 | 2021 | [Coherent States for Fractional Powers of the Harmonic Oscillator Hamiltonian](https://doi.org/10.3390/universe7110442)  | `oscillator-3de6bf3d3b05` | [1](../../../paper-check/pages/20261226-182520-ephemeral6-fa0d.md) |
 | 2020 | [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011)  | `oscillator-64d64c4a9598` | [1](../../../pool/pages/legacy-133c870bfa49.md) |
 | 2019 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535)  | `oscillator-b71ac9a90770` | [1](../../../pool/pages/legacy-214a55b2adf8.md) |
@@ -154,6 +153,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [H-Theorem in an Isolated Quantum Harmonic Oscillator](https://doi.org/10.3390/e24081163)  | `oscillator-ec5ca100de0d` | [1](../../../pool/pages/legacy-5d0d6f04461e.md) |
 | 2022 | [New Van der Pol–Duffing Jerk Fractional Differential Oscillator of Sequential Type](https://doi.org/10.3390/math10193546)  | `oscillator-459158f17b7b` | — |
 | 2022 | [Periodic Solutions and Stability Analysis for Two-Coupled-Oscillator Structure in Optics of Chiral Molecules](https://doi.org/10.3390/math10111908)  | `oscillator-b2bc0410f834` | — |
+| 2022 | [Prediction of Surface Roughness in Turning Applying the Model of Nonlinear Oscillator with Complex Deflection](https://doi.org/10.3390/math10173214)  | `oscillator-2c13941b6df7` | [1](../../../pool/pages/legacy-801a2edfa8f1.md) |
 | 2022 | [Stochastic Path-Integral Analysis of the Continuously Monitored Quantum Harmonic Oscillator](https://doi.org/10.1103/prxquantum.3.010327)  | `oscillator-0c2e8cec1e15` | — |
 | 2022 | [Studying Heisenberg-like Uncertainty Relation with Weak Values in One-dimensional Harmonic Oscillator](https://doi.org/10.3389/fphy.2021.803494)  | `oscillator-dadc4c6c8f50` | — |
 | 2022 | [Superconducting Sub-Terahertz Oscillator with Continuous Frequency Tuning](https://doi.org/10.3390/app12178904)  | `oscillator-3528ac818394` | — |

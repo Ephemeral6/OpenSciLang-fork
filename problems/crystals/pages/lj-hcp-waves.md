@@ -126,7 +126,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](20261226-132810-gavinnull-0b7f.md)
 - ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](20261226-115921-gavinnull-7203.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Verifications
 

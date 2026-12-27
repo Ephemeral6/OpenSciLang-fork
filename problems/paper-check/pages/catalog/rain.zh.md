@@ -30,7 +30,6 @@
 | 2020 | [High-resolution global atmospheric moisture connections from evaporation to precipitation](https://doi.org/10.5194/essd-12-3177-2020)  | `rain-c85cd9144c5c` | [1](../../../pool/pages/legacy-19e06a14e214.zh.md) |
 | 2020 | [Quality-Based Combination of Multi-Source Precipitation Data](https://doi.org/10.3390/rs12111709)  | `rain-8411702a82e6` | [1](../../../paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) [2](../../../paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) |
 | 2017 | [ENSO Influence on Rainy Season Precipitation over the Yangtze River Basin](https://doi.org/10.3390/w9070469)  | `rain-3199a85b0a98` | [1](../../../pool/pages/legacy-de0b707e0ac0.zh.md) |
-| 2017 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitation at Fine Spatial Resolutions](https://doi.org/10.3390/rs9030255)  | `rain-8ac0af9224e7` | [1](../../../pool/pages/legacy-826faadb87e1.zh.md) |
 
 ## 其他候选论文
 
@@ -245,6 +244,7 @@
 | 2017 | [Characterizing Precipitation Variability and Trends in the World’s Mediterranean-Climate Areas](https://doi.org/10.3390/w9040259)  | `rain-ce244401d718` | — |
 | 2017 | [Evaluating the Applicability of Four Latest Satellite–Gauge Combined Precipitation Estimates for Extreme Precipitation and Streamflow Predictions over the Upper Yellow River Basins in China](https://doi.org/10.3390/rs9111176)  | `rain-bdd4eb7e9ebe` | — |
 | 2017 | [Evaluating the Hydrological Cycle over Land Using the Newly-Corrected Precipitation Climatology from the Global Precipitation Climatology Centre (GPCC)](https://doi.org/10.3390/atmos8030052)  | `rain-02d95c8e7723` | — |
+| 2017 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitation at Fine Spatial Resolutions](https://doi.org/10.3390/rs9030255)  | `rain-8ac0af9224e7` | [1](../../../pool/pages/legacy-826faadb87e1.zh.md) |
 | 2017 | [Hydrologic Evaluation of Six High Resolution Satellite Precipitation Products in Capturing Extreme Precipitation and Streamflow over a Medium-Sized Basin in China](https://doi.org/10.3390/w10010025)  | `rain-f905bee40871` | — |
 | 2017 | [Mapping Fine Spatial Resolution Precipitation from TRMM Precipitation Datasets Using an Ensemble Learning Method and MODIS Optical Products in China](https://doi.org/10.3390/su9101912)  | `rain-1875f3c5c1be` | — |
 | 2017 | [Observed and Projected Precipitation Changes over the Nine US Climate Regions](https://doi.org/10.3390/atmos8110207)  | `rain-9bcd060b9560` | — |

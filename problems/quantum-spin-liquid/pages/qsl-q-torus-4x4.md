@@ -46,8 +46,6 @@ This record is written in Chinese. Original title: 编程题：4×4 环面精确
 - ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](qsl-ed-2x2-4x4-open.md)
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |

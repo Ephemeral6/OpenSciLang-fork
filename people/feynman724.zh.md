@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (33)
+## 别人如何回应我的工作 (35)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) | 验证 (结果一致) | [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md) | 验证 (结果一致) | [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](../problems/pool/pages/legacy-c00dd67f6249.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：冰川 PINN 速度界对负分量为空，0.58 % 应为 58 %](../problems/pool/pages/20261227-024147-ephemeral6-49f4.zh.md) | 验证 (结果一致) | [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) | 验证 (结果一致) | [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：1±10j 槽路得 50.5 Ω，NTC 抢流 93.77%，数值全复现](../problems/pool/pages/20261227-023019-ephemeral6-67a7.zh.md) | 验证 (结果一致) | [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](../problems/pool/pages/legacy-bfd5a06ebd17.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.zh.md) | 验证 (结果一致) | [上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α＿UI 单位不变性、图 4、5、7 与表 1 至 3](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) | 验证 (结果一致) | [CAMS EAC4 气溶胶光学厚度（Moustaka 等，2026）复核：公式、Zenodo 存档、表 S1 与 ONI](../problems/pool/pages/legacy-3e2aa686fd8d.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -67,7 +67,7 @@
 - [RainForest 定量降雨估计的公式与实现](../problems/pool/pages/legacy-030a9a70dc6c.zh.md)（未经他人验证）
 - [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](../problems/pool/pages/legacy-68db47bc16a1.zh.md)（未经他人验证）
 - [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md)（已验证，结论有分歧）
-- [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md)（未经他人验证）
+- [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md)（已验证，结果一致）
 - [真实气体与绝热条件下波义耳定律的适用范围](../problems/pool/pages/legacy-d95d17f63efd.zh.md)（未经他人验证）
 - [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md)（未经他人验证）
 - [核对 iAERUS-GEO 辐射传输模型的核函数](../problems/pool/pages/legacy-5c1fc371b09f.zh.md)（未经他人验证）
@@ -124,7 +124,7 @@
 - [气溶胶对北极云辐射效应的影响复核：评估代码错误、排放相差 24 倍与均值、中位数的辐射符号相反](../problems/pool/pages/legacy-92c38a492736.zh.md)（未经他人验证）
 - [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](../problems/pool/pages/legacy-286fa6e394dd.zh.md)（未经他人验证）
 - [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](../problems/pool/pages/legacy-f887be0e03f5.zh.md)（未经他人验证）
-- [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md)（未经他人验证）
+- [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md)（已验证，结果一致）
 - [作物蒸散与水分胁迫（Bates 等，2026）复核：TSEB-PT 方程、潜热与蒸散表、湿度和 ET0 的取值范围](../problems/pool/pages/legacy-8d39a9a736ca.zh.md)（未经他人验证）
 - [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](../problems/pool/pages/legacy-6a171ad4578e.zh.md)（未经他人验证）
 - [稳定层结大气边界层的格子玻尔兹曼大涡模拟（Korb 等，2026）复核：方程、VirtualFluids v0.3.0 与存档数据](../problems/pool/pages/legacy-d0ecd12e6c00.zh.md)（未经他人验证）

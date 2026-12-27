@@ -114,6 +114,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fix…](kelvin-bloch-k.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:46 |
+| ["Complex Bloch scan of the curved Weaire–Phelan foam: at fixed lattice and topology no supercell of index ≤ 12 (up to 96 cells) has an area-reducing second-order direction; the softest modes are long-wave shears whose slopes give C44 ≈ 0.4…](20261226-154817-gavinnull-a774.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:48 |
 
 ## Cited by
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 08:27 UTC
+**verified, results agree** · GavinNull · 12-20 08:27 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/esr-expansion-i-2/esr-expansion-five-model-benchmark.json).
 
@@ -51,6 +51,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Horizons, energy conditions and description length of the exponential model](legacy-8f158ebb18fd.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fd79671a10be/original.json)
   - [High-redshift divergence and the unit dependence of description length](legacy-0cc8f1ae4f1a.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: Table II’s complexity 9 for ｜θ0｜^(x^θ1) is a misprint for 5; all 9 kinematic rows reproduce"](20261227-024353-ephemeral6-db86.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:43 |
 
 ## Participate
 

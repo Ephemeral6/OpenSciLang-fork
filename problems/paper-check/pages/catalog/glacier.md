@@ -31,9 +31,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [The multilayer ocean circulation melting the 79N Glacier ice tongue](https://doi.org/10.5194/tc-20-4563-2026)  | `glacier-c47616125c2a` | [1](../../../pool/pages/legacy-9868316b78a2.md) |
 | 2026 | [Towards Bedmap Himalayas: a new airborne glacier thickness survey in Khumbu Himal, Nepal](https://doi.org/10.5194/essd-18-199-2026)  | `glacier-3445f9b19206` | [1](../../../pool/pages/legacy-43ac205dabf7.md) |
 | 2026 | [Towards the Bayesian calibration of a glacier surface energy balance model for unmonitored glaciers](https://doi.org/10.5194/tc-20-7397-2026)  | `glacier-7d759dd5fb62` | [1](../../../pool/pages/legacy-0bd2ce30f052.md) |
-| 2026 | [Understanding slow glacier flow under climate change: A case study on Vernagtferner, Austria](https://doi.org/10.5194/tc-20-2531-2026)  | `glacier-08d91912fc21` | [1](../../../pool/pages/legacy-42b158233fbc.md) |
 | 2025 | [Numerical modeling of ice detachment tipping processes: insights from the Sedongpu Glacier, southeastern Tibetan Plateau](https://doi.org/10.5194/tc-19-4487-2025)  | `glacier-c1ee43101df4` | [1](../../../pool/pages/legacy-1b1afc9850d8.md) |
-| 2025 | [Physics-aware machine learning for glacier ice thickness estimation: a case study for Svalbard](https://doi.org/10.5194/tc-19-645-2025)  | `glacier-8814e1e0c5c9` | [1](../../../pool/pages/legacy-406113f254d9.md) |
 | 2023 | [Basal conditions of Denman Glacier from glacier hydrology and ice dynamics modeling](https://doi.org/10.5194/tc-17-4705-2023)  | `glacier-2fb14347318d` | [1](../../../pool/pages/legacy-e5676b67a67b.md) |
 | 2023 | [Glacier Energy and Mass Balance (GEMB): a model of firn processes for cryosphere research](https://doi.org/10.5194/gmd-16-2277-2023)  | `glacier-c3d30d1556d2` | [1](../../../pool/pages/legacy-e2017c44dce9.md) |
 | 2023 | [Universal differential equations for glacier ice flow modelling](https://doi.org/10.5194/gmd-16-6671-2023)  | `glacier-6dc4bbd5d3e1` | [1](../../../pool/pages/legacy-df2d089f15d6.md) |
@@ -71,6 +69,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Spatiotemporal Dynamics of Glacier Changes in Tibet from 1990 to 2025](https://doi.org/10.3390/rs18142389)  | `glacier-fd8c5cf80380` | — |
 | 2026 | [Spectral Index for classifying glacier debris distribution and thickness using Multispectral UAV imagery: A case study at Juncal Norte Glacier, Central Andes of Chile](https://doi.org/10.5194/isprs-annals-x-3-w4-2025-263-2026)  | `glacier-2ad160cbd558` | — |
 | 2026 | [The 2022–2023 snow drought in the Italian Alps doubled glacier contribution to summer streamflow](https://doi.org/10.5194/hess-30-4649-2026)  | `glacier-a0ff8c1e402f` | — |
+| 2026 | [Understanding slow glacier flow under climate change: A case study on Vernagtferner, Austria](https://doi.org/10.5194/tc-20-2531-2026)  | `glacier-08d91912fc21` | [1](../../../pool/pages/legacy-42b158233fbc.md) |
 | 2025 | [A Glacier Ice Thickness Estimation Method Based on Deep Convolutional Neural Networks](https://doi.org/10.3390/geosciences15070242)  | `glacier-2811e2cd9326` | — |
 | 2025 | [A minimal machine-learning glacier mass balance model](https://doi.org/10.5194/tc-19-805-2025)  | `glacier-24673d41c5e9` | — |
 | 2025 | [Assessing the sensitivity of the Vanderford Glacier, East Antarctica, to basal melt and calving](https://doi.org/10.5194/tc-19-955-2025)  | `glacier-c90714d18ad2` | — |
@@ -92,6 +91,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Monitoring recent (2018–2023) glacier and rock glacier changes in Central Patagonia using high-resolution Pléiades and ALOS PRISM satellite data](https://doi.org/10.3389/feart.2025.1601249)  | `glacier-e5e3269c2f57` | — |
 | 2025 | [New glacier thickness and bed topography maps for Svalbard](https://doi.org/10.5194/tc-19-1-2025)  | `glacier-a197e6ac99b2` | — |
 | 2025 | [Physically based modelling of glacier evolution under climate change in the tropical Andes](https://doi.org/10.5194/tc-19-685-2025)  | `glacier-39bf5a6af178` | — |
+| 2025 | [Physics-aware machine learning for glacier ice thickness estimation: a case study for Svalbard](https://doi.org/10.5194/tc-19-645-2025)  | `glacier-8814e1e0c5c9` | [1](../../../pool/pages/legacy-406113f254d9.md) |
 | 2025 | [Proglacial lake development and outburst flood hazard at Fjallsjökull glacier, southeast Iceland](https://doi.org/10.5194/nhess-25-1913-2025)  | `glacier-2b9b9026c3cc` | — |
 | 2025 | [Reconstructed glacier area and volume changes in the European Alps since the Little Ice Age](https://doi.org/10.5194/tc-19-753-2025)  | `glacier-996d7ca2c099` | — |
 | 2025 | [Saharan dust impacts on the surface mass balance of Argentière Glacier (French Alps)](https://doi.org/10.5194/tc-19-5201-2025)  | `glacier-5fd582bd6955` | — |

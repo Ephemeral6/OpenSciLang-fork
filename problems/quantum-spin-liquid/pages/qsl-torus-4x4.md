@@ -256,7 +256,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](20261226-135133-gavinnull-6c5f.md)
 - [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](qsl-torus-sources.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly that have not been verified by others: 1.
 
 ## Verifications
 

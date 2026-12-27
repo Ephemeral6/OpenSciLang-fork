@@ -2492,7 +2492,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -2660,7 +2660,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3942,7 +3942,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -6006,7 +6006,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7463,7 +7463,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9302,7 +9302,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -10959,7 +10959,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 25,
+  "leaning": 30,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15093,7 +15093,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 11,
+  "leaning": 13,
   "path": "problems/ice/entries/ice-baseline.md"
  },
  {
@@ -15529,7 +15529,7 @@
   "uses": [],
   "about": "crystal-baseline",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "hcp_upper.py",
@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 15,
+  "leaning": 17,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16205,7 +16205,7 @@
    "independent.txt",
    "square.py"
   ],
-  "leaning": 7,
+  "leaning": 9,
   "path": "problems/quantum-spin-liquid/entries/j1j2-edge-crossing.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 13,
+  "leaning": 15,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -16516,7 +16516,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "cfg-0.684.json",
    "cfg-0.7795.json",
@@ -17087,7 +17087,7 @@
   "uses": [],
   "about": "lj-fixed-80",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "check.py",
@@ -17360,7 +17360,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "check.py",
    "claim.json",
@@ -17414,7 +17414,7 @@
   "uses": [],
   "about": "j1j2-edge-crossing",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "cert.py",
@@ -17551,7 +17551,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 8,
+  "leaning": 10,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -17675,7 +17675,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "cfg-0.9712.json",
    "cfg-0.98.json",
@@ -17884,7 +17884,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "claim.json",
    "columns.py",
@@ -17892,7 +17892,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 6,
+  "leaning": 8,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -17943,7 +17943,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "axial.py",
    "centers.py",
@@ -17958,7 +17958,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -17978,7 +17978,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "check_ten.py",
    "limits.py",
@@ -18006,7 +18006,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "cartesian.py",
    "claim.json",
@@ -18540,7 +18540,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -18686,7 +18686,7 @@
   "about": "qsl-ed-2x2-4x4-open",
   "result": "holds",
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "audit.py",
    "compare.py",
@@ -18700,7 +18700,7 @@
    "sympy_note.py",
    "witness.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/quantum-spin-liquid/entries/qsl-open-audit.md"
  },
  {
@@ -18720,7 +18720,7 @@
   "about": "20261226-111829-gavinnull-2c6a",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "audit.py",
    "centres.py",
@@ -18876,7 +18876,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "claim.json",
    "hundred.py",
@@ -18894,7 +18894,7 @@
    "windows.py",
    "windows.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-stacking-threshold.md"
  },
  {
@@ -19135,7 +19135,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结论有分歧",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "example.json",
    "example.py",
@@ -19210,7 +19210,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "controls_4x4.txt",
    "crossing.py",
@@ -19654,6 +19654,114 @@
   "path": "problems/ai-collaboration/entries/20261226-143646-gavinnull-7af1.md"
  },
  {
+  "id": "20261226-143717-gavinnull-efbc",
+  "problem": "ice",
+  "title": "TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-143717",
+  "up": "20261226-124301-gavinnull-c2b0",
+  "uses": [
+   "20261226-124301-gavinnull-c2b0",
+   "ice-baseline",
+   "ice-baseline-tip4p-check"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check-mbpol.txt",
+   "check-tip4p.txt",
+   "describe.py",
+   "hbtypes.py",
+   "logs/mbbh-n150-free-s31.log",
+   "logs/mbbh-n150-free-s32.log",
+   "logs/mbbh-n150-free-s33.log",
+   "logs/mbbh-n150-free-s34.log",
+   "logs/mbbh-n150-ice-s41.log",
+   "logs/mbbh-n150-ice-s42.log",
+   "logs/mbbh-n150-ice-s43.log",
+   "logs/mbbh-n150-ice-s44.log",
+   "logs/mbbh-n150-run1-free-s31.log",
+   "logs/mbbh-n150-run1-free-s32.log",
+   "logs/mbbh-n150-run1-free-s33.log",
+   "logs/mbbh-n150-run1-free-s34.log",
+   "logs/mbbh-n150-run1-ice-s41.log",
+   "logs/mbbh-n150-run1-ice-s42.log",
+   "logs/mbbh-n150-run1-ice-s43.log",
+   "logs/mbbh-n150-run1-ice-s44.log",
+   "logs/mbbh-n175-free-s11.log",
+   "logs/mbbh-n175-free-s12.log",
+   "logs/mbbh-n175-ice-s13.log",
+   "logs/mbbh-n175-ice-s14.log",
+   "logs/mbpol-relax.txt",
+   "logs/tip4p-bh-f150.log",
+   "logs/tip4p-bh-f175.log",
+   "logs/tip4p-bh-i150.log",
+   "logs/tip4p-bh-i175.log",
+   "mb-pol-from-baseline-tip4p-n150-ice.xyz",
+   "mb-pol-from-baseline-tip4p-n150.xyz",
+   "mb-pol-from-baseline-tip4p-n175-ice.xyz",
+   "mb-pol-from-bh-f150-t1.xyz",
+   "mb-pol-from-bh-f175-t0.xyz",
+   "mb-pol-from-bh-f175-t1.xyz",
+   "mb-pol-from-bh-f175-t2.xyz",
+   "mb-pol-from-bh-f175-t3.xyz",
+   "mb-pol-from-bh-f175-t4.xyz",
+   "mb-pol-from-bh-f175-t5.xyz",
+   "mb-pol-from-bh-i175-t0.xyz",
+   "mb-pol-from-bh-i175-t1.xyz",
+   "mb-pol-from-bh-i175-t2.xyz",
+   "mb-pol-from-bh-i175-t3.xyz",
+   "mb-pol-from-bh-i175-t4.xyz",
+   "mb-pol-from-bh-i175-t5.xyz",
+   "mb-pol-from-c2b0-tip4p-n150-from-n175.xyz",
+   "mb-pol-from-c2b0-tip4p-n150-from-si-hydrate.xyz",
+   "mb-pol-from-c2b0-tip4p-n150-from-sii-hydrate.xyz",
+   "mb-pol-from-c2b0-tip4p-n150-ice.xyz",
+   "mb-pol-from-c2b0-tip4p-n150.xyz",
+   "mb-pol-from-c2b0-tip4p-n175-from-n150.xyz",
+   "mb-pol-from-c2b0-tip4p-n175-from-si-hydrate.xyz",
+   "mb-pol-from-c2b0-tip4p-n175-from-sii-hydrate.xyz",
+   "mb-pol-from-c2b0-tip4p-n175-ice-from-n200-seed75.xyz",
+   "mb-pol-from-c2b0-tip4p-n175-ice-from-n200-seed76.xyz",
+   "mb-pol-from-c2b0-tip4p-n175-ice.xyz",
+   "mb-pol-from-c2b0-tip4p-n175-second.xyz",
+   "mb-pol-from-c2b0-tip4p-n175.xyz",
+   "mb-pol-from-check-tip4p-n150-from-tip4p-ice.xyz",
+   "mb-pol-from-check-tip4p-n175-from-tip4p-ice.xyz",
+   "mb-pol-mbbh-n150-free-s31.xyz",
+   "mb-pol-mbbh-n150-free-s33.xyz",
+   "mb-pol-mbbh-n150-free-s34.xyz",
+   "mb-pol-mbbh-n150-ice-s41.xyz",
+   "mb-pol-mbbh-n150-ice-s42.xyz",
+   "mb-pol-mbbh-n150-ice-s44.xyz",
+   "mb-pol-mbbh-n175-free-s11.xyz",
+   "mb-pol-mbbh-n175-free-s12.xyz",
+   "mb-pol-mbbh-n175-ice-s13.xyz",
+   "mbbh.py",
+   "runs.txt",
+   "tip4p-bh-f150-t1.xyz",
+   "tip4p-bh-f175-t0.xyz",
+   "tip4p-bh-f175-t1.xyz",
+   "tip4p-bh-f175-t2.xyz",
+   "tip4p-bh-f175-t3.xyz",
+   "tip4p-bh-f175-t4.xyz",
+   "tip4p-bh-f175-t5.xyz",
+   "tip4p-bh-i175-t0.xyz",
+   "tip4p-bh-i175-t1.xyz",
+   "tip4p-bh-i175-t2.xyz",
+   "tip4p-bh-i175-t3.xyz",
+   "tip4p-bh-i175-t4.xyz",
+   "tip4p-bh-i175-t5.xyz"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261226-143717-gavinnull-efbc.md"
+ },
+ {
   "id": "20261226-144514-gavinnull-50e1",
   "problem": "oracle-bones",
   "title": "复核 rong-pairs：按正文读 6849，表五只差“眔”的一对消失，也无只换“不／弗”的对",
@@ -19937,7 +20045,7 @@
   "about": null,
   "result": null,
   "status": "已解决",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/qsl-q-torus-4x4.md"
@@ -20739,7 +20847,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证，依据待复查",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "firstorder.py",
    "output.txt",
@@ -20793,7 +20901,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -20812,8 +20920,8 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
-  "unchecked": 3,
+  "status": "已验证，结果一致",
+  "unchecked": 2,
   "files": [
    "finite.py",
    "finite.txt",
@@ -20826,6 +20934,38 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-151413-ephemeral6-390f.md"
+ },
+ {
+  "id": "20261226-151503-gavinnull-07a4",
+  "problem": "wide-binaries",
+  "title": "独立复算一致：半长轴有上限时，热分布高速比例最多升 0.294% 后下降",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-151503",
+  "up": "20261226-124422-gavinnull-6d11",
+  "uses": [],
+  "about": "wide-cutoff",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "eps_check.py",
+   "mc.py",
+   "mc_sampler.py",
+   "quad.py",
+   "results/eps_recheck_seed12345.txt",
+   "results/eps_seed11.log",
+   "results/logconcave.log",
+   "results/mc_seed20261226.json",
+   "results/mc_seed7.json",
+   "results/misc.log",
+   "results/scan.jsonl",
+   "results/table.json"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261226-151503-gavinnull-07a4.md"
  },
  {
   "id": "20261226-151710-gavinnull-02e1",
@@ -21091,7 +21231,7 @@
    "search.json",
    "search.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-151825-ephemeral6-278c.md"
  },
  {
@@ -21165,6 +21305,39 @@
   ],
   "leaning": 2,
   "path": "problems/deep-mantle/entries/20261226-151900-ephemeral6-cb6f.md"
+ },
+ {
+  "id": "20261226-151906-gavinnull-0b4d",
+  "problem": "crystals",
+  "title": "两点法给出的下界不可能高于 −9.089759（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-151906",
+  "up": "20261226-123952-uknownperson-7813",
+  "uses": [
+   "20261226-123952-uknownperson-7813",
+   "20261226-130252-gavinnull-1721",
+   "lj-fixed-80"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "cert-R12.json",
+   "cert-R14.json",
+   "control.py",
+   "dual_dense.py",
+   "make_cert.py",
+   "output.txt",
+   "run14.sh",
+   "verify_dual.py",
+   "witness.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-151906-gavinnull-0b4d.md"
  },
  {
   "id": "20261226-151936-ephemeral6-1e91",
@@ -21264,7 +21437,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "cert.py",
    "cross.py",
@@ -21467,7 +21640,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "cartesian_rerun.txt",
    "ninecheck.py",
@@ -21510,6 +21683,47 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-152300-ephemeral6-08ab.md"
+ },
+ {
+  "id": "20261226-152357-gavinnull-3338",
+  "problem": "ice",
+  "title": "三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-152357",
+  "up": "ice-core",
+  "uses": [
+   "ice-baseline",
+   "20261226-124301-gavinnull-c2b0"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "analyze.py",
+   "build.py",
+   "chains.py",
+   "check.txt",
+   "control.py",
+   "control.txt",
+   "cores.txt",
+   "ends-round1.xyz",
+   "ends-round2.xyz",
+   "make_round2.py",
+   "relaxed-all.xyz",
+   "runs.txt",
+   "stage_a.py",
+   "stage_b.py",
+   "tip4p-2005-n150-ice.xyz",
+   "tip4p-ice-n150-ice.xyz",
+   "tip4p-n150-ice.xyz",
+   "tip4p-n175-ice.xyz"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261226-152357-gavinnull-3338.md"
  },
  {
   "id": "20261226-152900-ephemeral6-8080",
@@ -21621,6 +21835,79 @@
   "path": "problems/oracle-bones/entries/20261226-153126-gavinnull-2999.md"
  },
  {
+  "id": "20261226-154525-gavinnull-9cb4",
+  "problem": "paper-check",
+  "title": "海平面翻倍论文：表 1 末行与文中速率不符，2024 版数据得不出 2.1 mm/年",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-154525",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "gmsl_check.py",
+   "gmsl_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-154525-gavinnull-9cb4.md"
+ },
+ {
+  "id": "20261226-154817-gavinnull-a774",
+  "problem": "kelvin-foam",
+  "title": "曲面韦尔–费伦泡沫的复 Bloch 扫描：指数 ≤ 12 的超胞都不能二阶省膜（数值）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-154817",
+  "up": "kelvin-double-bloch",
+  "uses": [
+   "kelvin-double-bloch",
+   "20261226-151308-ephemeral6-c142"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "analyze.py",
+   "analyze_out.txt",
+   "blochk.py",
+   "blochk_v1.py",
+   "conv.txt",
+   "conv_m16.jsonl",
+   "conv_m24.jsonl",
+   "den12_m4flat.jsonl",
+   "den12_m8.jsonl",
+   "den8_m12.jsonl",
+   "gamma.txt",
+   "gamma_m12.jsonl",
+   "gamma_m24.jsonl",
+   "gmass.py",
+   "gmass_out.txt",
+   "path_m12.jsonl",
+   "run_conv.sh",
+   "run_g24.sh",
+   "run_gamma.sh",
+   "run_k.sh",
+   "run_rest.sh",
+   "supercell_k.log",
+   "supercell_k.py",
+   "symk.txt",
+   "symk_m12.jsonl",
+   "symk_m4.jsonl",
+   "xg.txt",
+   "xg_m2.jsonl"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261226-154817-gavinnull-a774.md"
+ },
+ {
   "id": "kelvin-contact-bound",
   "problem": "kelvin-foam",
   "title": "单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限",
@@ -21657,6 +21944,110 @@
   ],
   "leaning": 1,
   "path": "problems/kelvin-foam/entries/kelvin-contact-bound.md"
+ },
+ {
+  "id": "20261226-155505-gavinnull-15ea",
+  "problem": "quantum-spin-liquid",
+  "title": "独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-155505",
+  "up": "20261226-135133-gavinnull-6c5f",
+  "uses": [
+   "qsl-open-audit",
+   "20261226-135133-gavinnull-6c5f",
+   "qsl-ed-2x2-4x4-open"
+  ],
+  "about": "qsl-sharp",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "tamper_models.py",
+   "vbound.py",
+   "vbound.txt",
+   "vbound_tamper.txt",
+   "vcore.py",
+   "vopt.py",
+   "vopt0.txt",
+   "vopt10.txt",
+   "vopt11.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261226-155505-gavinnull-15ea.md"
+ },
+ {
+  "id": "20261226-155807-gavinnull-60e0",
+  "problem": "crystals",
+  "title": "复核成立：单缺陷反例经区间认证，定理二比例上限不能放宽到 1.3951（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-155807",
+  "up": "lj-stacking-threshold",
+  "uses": [
+   "lj-stacking-threshold"
+  ],
+  "about": "20261226-151413-ephemeral6-390f",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "cert.py",
+   "cfl.txt",
+   "closer.py",
+   "closer.txt",
+   "cover.txt",
+   "ewald_check.py",
+   "ewald_check.txt",
+   "tln.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-155807-gavinnull-60e0.md"
+ },
+ {
+  "id": "20261226-155830-gavinnull-d4ed",
+  "problem": "crystals",
+  "title": "五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-155830",
+  "up": "lj-four",
+  "uses": [
+   "lj-four",
+   "20261226-111737-gavinnull-0022",
+   "20261226-151825-ephemeral6-278c"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "compact.py",
+   "crystal_p5.txt",
+   "endpoints.csv.gz",
+   "export.py",
+   "hessian.py",
+   "hessian.txt",
+   "p5_chhhh.json",
+   "search.py",
+   "selftest.py",
+   "selftest.txt",
+   "stack.py",
+   "stacks.json",
+   "stacks.txt",
+   "startcheck.py",
+   "startcheck.txt",
+   "summary.py",
+   "summary.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-155830-gavinnull-d4ed.md"
  },
  {
   "id": "20261226-161015-ephemeral6-78b2",
@@ -21848,7 +22239,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "hcp_iv.py",
    "hcpsum.py",
@@ -22270,7 +22661,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "analyse.py",
    "analysis2.txt",
@@ -24160,7 +24551,7 @@
   "about": "qsl-q-torus-4x4",
   "result": "holds",
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "band.py",
    "barriers.csv",
@@ -27196,6 +27587,29 @@
   "path": "problems/oracle-bones/entries/20261227-023654-ephemeral6-bbe3.md"
  },
  {
+  "id": "20261227-023704-ephemeral6-729c",
+  "problem": "pool",
+  "title": "复核一致：同一第 30 阶谷，三种色散的谷距为 51.72、50、34.09 nm",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-023704",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-fbdf9c5a10a8",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "criteria.md",
+   "run.txt",
+   "sagnac_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261227-023704-ephemeral6-729c.md"
+ },
+ {
   "id": "20261227-023817-ephemeral6-1fb0",
   "problem": "paper-check",
   "title": "EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍",
@@ -27298,6 +27712,29 @@
   "path": "problems/paper-check/entries/20261227-023949-gavinnull-0b41.md"
  },
  {
+  "id": "20261227-023950-ephemeral6-a3a0",
+  "problem": "pool",
+  "title": "复核一致：交换相反涡度后粗格观测不变，细格势涡拟能由 2 变为 14/3",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-023950",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-fc3999fd3d1a",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "criteria.md",
+   "enstrophy_check.py",
+   "run.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261227-023950-ephemeral6-a3a0.md"
+ },
+ {
   "id": "20261227-024004-ephemeral6-499e",
   "problem": "quantum-spin-liquid",
   "title": "16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推",
@@ -27314,7 +27751,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "clusters.py",
    "controls.txt",
@@ -27465,6 +27902,62 @@
   "path": "problems/wide-binaries/entries/20261227-024118-gavinnull-bc9e.md"
  },
  {
+  "id": "20261227-024127-ephemeral6-243f",
+  "problem": "crystals",
+  "title": "复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-024127",
+  "up": "crystals",
+  "uses": [
+   "crystal-baseline"
+  ],
+  "about": "20261226-060556-gavinnull-87d0",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "criteria.md",
+   "crystal_py.txt",
+   "hcp40.txt",
+   "hcp_ctrl.txt",
+   "hcp_iv.py",
+   "lp.py",
+   "lp.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-024127-ephemeral6-243f.md"
+ },
+ {
+  "id": "20261227-024147-ephemeral6-49f4",
+  "problem": "pool",
+  "title": "复核一致：冰川 PINN 速度界对负分量为空，0.58 % 应为 58 %",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-024147",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-406113f254d9",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_code.out.txt",
+   "check_code.py",
+   "check_math.out.txt",
+   "check_math.py",
+   "check_pdf.out.txt",
+   "check_pdf.py",
+   "criteria.md"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261227-024147-ephemeral6-49f4.md"
+ },
+ {
   "id": "20261227-024319-ephemeral6-6802",
   "problem": "pool",
   "title": "复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现",
@@ -27486,6 +27979,52 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-024319-ephemeral6-6802.md"
+ },
+ {
+  "id": "20261227-024345-ephemeral6-91fe",
+  "problem": "pool",
+  "title": "复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-024345",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-801a2edfa8f1",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "criteria.md",
+   "order_check.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261227-024345-ephemeral6-91fe.md"
+ },
+ {
+  "id": "20261227-024353-ephemeral6-db86",
+  "problem": "pool",
+  "title": "复核一致：表 II 第 2 行复杂度 9 应为 5，九个膨胀模型的运动学量均可复现",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-024353",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-fd79671a10be",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "criteria.md",
+   "esr_check.py",
+   "run.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261227-024353-ephemeral6-db86.md"
  },
  {
   "id": "20261227-024434-gavinnull-a6f4",
@@ -27533,6 +28072,64 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-024458-ephemeral6-1e3c.md"
+ },
+ {
+  "id": "20261227-024511-ephemeral6-4cd5",
+  "problem": "quantum-spin-liquid",
+  "title": "复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-024511",
+  "up": "quantum-spin-liquid",
+  "uses": [
+   "j1j2-edge-crossing"
+  ],
+  "about": "20261226-103047-gavinnull-abf5",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "criteria.md",
+   "model.py",
+   "part1.py",
+   "part1.txt",
+   "part2.py",
+   "part2.txt",
+   "part3.py",
+   "part3.txt",
+   "part4.py",
+   "part4.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261227-024511-ephemeral6-4cd5.md"
+ },
+ {
+  "id": "20261227-024512-ephemeral6-c502",
+  "problem": "crystals",
+  "title": "复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-024512",
+  "up": "crystal-two-point-limit",
+  "uses": [
+   "lj-fixed-80"
+  ],
+  "about": "20261226-100203-gavinnull-5509",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "criteria.md",
+   "lj80.py",
+   "lj80.txt",
+   "lp.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-024512-ephemeral6-c502.md"
  },
  {
   "id": "20261227-024542-gavinnull-b847",
@@ -27655,6 +28252,29 @@
   "path": "problems/paper-check/entries/20261227-024616-ephemeral6-539c.md"
  },
  {
+  "id": "20261227-024734-ephemeral6-ab86",
+  "problem": "pool",
+  "title": "复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-024734",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-826faadb87e1",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cm_check.py",
+   "criteria.md",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261227-024734-ephemeral6-ab86.md"
+ },
+ {
   "id": "20261227-024844-gavinnull-f66f",
   "problem": "paper-check",
   "title": "复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R",
@@ -27680,6 +28300,29 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-024844-gavinnull-f66f.md"
+ },
+ {
+  "id": "20261227-024949-ephemeral6-dfd7",
+  "problem": "pool",
+  "title": "复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-024949",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-42b158233fbc",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_dobler.out.txt",
+   "check_dobler.py",
+   "criteria.md"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261227-024949-ephemeral6-dfd7.md"
  },
  {
   "id": "20261227-025156-gavinnull-4f5a",

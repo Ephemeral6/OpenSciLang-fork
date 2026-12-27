@@ -123,7 +123,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](20261226-103047-gavinnull-abf5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
+| ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](20261226-103047-gavinnull-abf5.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 
 ## Cited by
 
@@ -131,6 +131,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](j1j2-edge-crossing-4x6.md)
 - ["Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrapping the lengthened direction"](20261226-152006-ephemeral6-4960.md)
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
+- [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](20261227-024511-ephemeral6-4cd5.md)
 
 ## Participate
 

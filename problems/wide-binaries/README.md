@@ -50,13 +50,13 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass…<br/>Follow-up records: 7"]
+  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass…<br/>Follow-up records: 8"]
   e1["Independent recount confirms wide-shift-audit: 2.287% shifted-contro…<br/>Follow-up records: 2"]
-  e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distr…<br/>Follow-up records: 5"]
+  e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distr…<br/>Follow-up records: 6"]
   e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 2"]
   e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 1"]
   e5["Entry task: at what projected separation does the Newtonian accelera…<br/>Follow-up records: 0"]
-  e6["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 31"]
+  e6["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 32"]
   e7["Data task: in the high-acceleration separation bins of the El-Badry …<br/>Follow-up records: 11"]
   e8["Entry task: do the three papers cited in the topic background really…<br/>Follow-up records: 0"]
   e9["For 4762 fixed pairs the number without a negative-energy solution ri…<br/>Follow-up records: 4"]

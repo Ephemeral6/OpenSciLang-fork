@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · UknownPerson · 12-19 20:20 UTC
+**verified, results agree** · UknownPerson · 12-19 20:20 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/crystal-0c4e8ab031da/fringe-spacing.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 同一波长出现的第 30 �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-fbdf9c5a10a8/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: three dispersion curves sharing the order-30 dip at 1500 nm give gaps of 51.72, 50.00 and 34.09 nm"](20261227-023704-ephemeral6-729c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:37 |
 
 ## Participate
 

@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (33)
+## How others responded to my work (35)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-ed…](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) | verification (results agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
 | [Ephemeral6](ephemeral6.md) | ["Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reprodu…](../problems/pool/pages/20261227-024319-ephemeral6-6802.md) | verification (results agree) | [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup incons…](../problems/pool/pages/legacy-c00dd67f6249.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check agrees - Eq. (3) is empty for negative velocity components, the PINN lo…](../problems/pool/pages/20261227-024147-ephemeral6-49f4.md) | verification (results agree) | [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) |
 | [Ephemeral6](ephemeral6.md) | ["Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 r…](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) | verification (results agree) | [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/…](../problems/pool/pages/legacy-fe77fe7af387.md) |
 | [Ephemeral6](ephemeral6.md) | ["Agrees: 1±10j tank gives 50.5 Ω, NTC pair hogs 93.77%, floor fails 67,648 triples; one d…](../problems/pool/pages/20261227-023019-ephemeral6-67a7.md) | verification (results agree) | [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel aud…](../problems/pool/pages/legacy-bfd5a06ebd17.md) |
-| [Ephemeral6](ephemeral6.md) | ["Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.0…](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.md) | verification (results agree) | [Counterexample audit of alpha＿UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez…](../problems/pool/pages/legacy-7e0c56b0e87b.md) |
-| [Ephemeral6](ephemeral6.md) | ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../problems/pool/pages/20261227-022128-ephemeral6-8447.md) | verification (results agree) | [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) |
 
 ## How I helped others (0)
 
@@ -67,7 +67,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) (not verified by others)
 - [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) (not verified by others)
 - [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) (verified, conclusions differ)
-- [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) (not verified by others)
+- [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) (verified, results agree)
 - [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) (not verified by others)
 - [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) (not verified by others)
 - [Checking the kernel functions of the iAERUS-GEO radiative transfer model](../problems/pool/pages/legacy-5c1fc371b09f.md) (not verified by others)
@@ -124,7 +124,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversals](../problems/pool/pages/legacy-92c38a492736.md) (not verified by others)
 - [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regression, correlation, and supplement defects](../problems/pool/pages/legacy-286fa6e394dd.md) (not verified by others)
 - [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](../problems/pool/pages/legacy-f887be0e03f5.md) (not verified by others)
-- [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (not verified by others)
+- [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (verified, results agree)
 - [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (not verified by others)
 - [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (not verified by others)
 - [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.md) (not verified by others)

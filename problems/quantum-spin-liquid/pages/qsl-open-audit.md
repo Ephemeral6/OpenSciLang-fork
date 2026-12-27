@@ -157,8 +157,6 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](j1j2-edge-crossing.md)
 - ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](20261226-103047-gavinnull-abf5.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
@@ -169,6 +167,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 
 - ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](qsl-q-torus-4x4.md)
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](qsl-sharp.md)
+- [Independent check of qsl-sharp holds — own exact-arithmetic code finds the same maximising bond class, extremal values inside the 32-digit intervals and the same 41-face patterns; the sharp global bound and uniqueness were only rerun](20261226-155505-gavinnull-15ea.md)
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
 
 ## Participate

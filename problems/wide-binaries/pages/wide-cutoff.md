@@ -160,6 +160,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent check of wide-cutoff: with a hard upper cutoff on the semi-major axis, the full-thermal high-velocity fraction rises by at most 0.294% and then falls; all checked numbers agree"](20261226-151503-gavinnull-07a4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:15 |
 | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced"](20261226-152233-ephemeral6-1b15.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 | ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](20261226-153043-ephemeral6-e412.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:30 |
 

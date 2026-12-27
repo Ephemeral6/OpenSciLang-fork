@@ -32,7 +32,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 | [Natural convection](convection.md) | 226 | 6 | [4](convection.md#pending) |
 | [Porous media](porous.md) | 286 | 14 | [13](porous.md#pending) |
 | [Fluid dynamics](fluid.md) | 132 | 8 | [6](fluid.md#pending) |
-| [Shallow water](shallow.md) | 88 | 16 | [15](shallow.md#pending) |
+| [Shallow water](shallow.md) | 88 | 16 | [14](shallow.md#pending) |
 
 ## Astrophysics
 
@@ -56,7 +56,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 | [Ferroelectricity](ferro.md) | 181 | 5 | [4](ferro.md#pending) |
 | [Phonons](phonon.md) | 286 | 7 | [5](phonon.md#pending) |
 | [Entanglement entropy](entropy.md) | 141 | 4 | [3](entropy.md#pending) |
-| [Photonic crystals](crystal.md) | 285 | 8 | [7](crystal.md#pending) |
+| [Photonic crystals](crystal.md) | 285 | 8 | [6](crystal.md#pending) |
 | [Magnetic anisotropy](magnetic.md) | 195 | 5 | [3](magnetic.md#pending) |
 
 ## Materials science
@@ -84,9 +84,9 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Sea level](sea.md) | 286 | 19 | [14](sea.md#pending) |
-| [Glaciers](glacier.md) | 286 | 37 | [28](glacier.md#pending) |
+| [Glaciers](glacier.md) | 286 | 37 | [26](glacier.md#pending) |
 | [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
-| [Precipitation](rain.md) | 238 | 18 | [16](rain.md#pending) |
+| [Precipitation](rain.md) | 238 | 18 | [15](rain.md#pending) |
 | [Evapotranspiration](evap.md) | 286 | 24 | [17](evap.md#pending) |
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [19](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
@@ -97,6 +97,6 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Oscillators](oscillator.md) | 191 | 10 | [7](oscillator.md#pending) |
+| [Oscillators](oscillator.md) | 191 | 10 | [6](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
 | [Bifurcations](bifurcation.md) | 270 | 9 | [7](bifurcation.md#pending) |

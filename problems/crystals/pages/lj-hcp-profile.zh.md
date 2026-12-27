@@ -333,8 +333,6 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](20261226-105642-uknownperson-6cd9.zh.md)
 - [径向外移使间距局部下限低于 HCP：d ≤ d_HCP 已证明，d ≤ 0.98 为数值](20261226-111829-gavinnull-2c6a.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
-
 ## 验证记录
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |

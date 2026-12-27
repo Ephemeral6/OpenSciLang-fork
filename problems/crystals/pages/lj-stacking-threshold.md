@@ -433,7 +433,7 @@ Proposed proof goal · 对定义域内任意 i,k,p,q，步窗含编号 p 至 q �
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
 - ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](20261226-115921-gavinnull-7203.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly that have not been verified by others: 1.
 
 ## Verifications
 
@@ -447,7 +447,8 @@ Results cited directly or indirectly that have not been verified by others: 2.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical only)"](20261226-151413-ephemeral6-390f.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:14 |
+| ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical only)"](20261226-151413-ephemeral6-390f.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:14 |
+| ["Independent interval check (proved for the listed cases): the single-defect period with height ratio 1.40, N=4001 shows that the ratio cap 1.1 in Theorem 2 cannot be relaxed to 1.40; at min h/a = 9/16 a certified counterexample already ex…](20261226-155807-gavinnull-60e0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
 
 ## Participate
 

@@ -124,7 +124,7 @@ python3 problems/crystals/tools/crystal.py upper "$d/example.json" --radius 20
 - [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](20261226-132810-gavinnull-0b7f.zh.md)
 - [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](20261226-115921-gavinnull-7203.zh.md)
 
-直接和间接引用的结果中，有 3 条未经他人验证。
+直接和间接引用的结果中，有 2 条未经他人验证。
 
 ## 验证记录
 

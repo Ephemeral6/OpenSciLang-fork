@@ -88,12 +88,13 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md)
 - ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](qsl-ed-2x2-4x4-open.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly that have not been verified by others: 1.
 
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of qsl-sharp holds — own exact-arithmetic code finds the same maximising bond class, extremal values inside the 32-digit intervals and the same 41-face patterns; the sharp global bound and uniqueness were only rerun](20261226-155505-gavinnull-15ea.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:55 |
 | ["Double-precision re-check of qsl-sharp: the six models are feasible; independent SLP finds the same extremal bond class, values within 1e-10 and 41 active faces; every other class stays below its bound"](20261227-022140-ephemeral6-26bf.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:21 |
 
 ## Participate

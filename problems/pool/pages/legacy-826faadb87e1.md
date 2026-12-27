@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · UknownPerson · 12-19 12:24 UTC
+**verified, results agree** · UknownPerson · 12-19 12:24 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/rain-8ac0af9224e7/conditional-merge-interface.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 卫星与雨量站降水融�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-826faadb87e1/original.json), 10 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recheck agrees - CM citations, Table 2 rRMSE and all synthetic CM numbers reproduce; paper wording of CM sign is ambiguous](20261227-024734-ephemeral6-ab86.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:47 |
 
 ## Participate
 

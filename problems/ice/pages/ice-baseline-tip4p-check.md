@@ -114,6 +114,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165"](20261226-115759-gavinnull-f546.md)
 - ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchan…](20261226-124301-gavinnull-c2b0.md)
 - ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge and the relaxed 200-molecule gaps reproduce"](20261226-131407-gavinnull-1930.md)
+- ["In MB-pol, gains found in TIP4P do not reliably carry over: the 175-molecule ice cluster drops by 27.4 kJ/mol (gap −45.7 → −68.6) while the 150-molecule gap changes sign (−3.6 → +7.2, ice-free lower)"](20261226-143717-gavinnull-efbc.md)
 - [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](ice-150-search.md)
 - ["Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indep…](20261227-015656-gavinnull-0fbb.md)
 

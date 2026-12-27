@@ -64,7 +64,7 @@ VALID: energy per atom >= -9.177267110 for any number of points
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [用另一种精确方法复核：−9.1773 的证书成立（已证明）](20261226-060556-gavinnull-87d0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
+| [用另一种精确方法复核：−9.1773 的证书成立（已证明）](20261226-060556-gavinnull-87d0.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
 
 ## 被引用
 
@@ -77,6 +77,7 @@ VALID: energy per atom >= -9.177267110 for any number of points
 - [径向外移使间距局部下限低于 HCP：d ≤ d_HCP 已证明，d ≤ 0.98 为数值](20261226-111829-gavinnull-2c6a.zh.md)
 - [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](lj-hcp-profile.zh.md)
 - [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](lj-four.zh.md)
+- [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](20261227-024127-ephemeral6-243f.zh.md)
 
 ## 参与
 

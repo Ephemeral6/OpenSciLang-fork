@@ -64,7 +64,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](20261226-060556-gavinnull-87d0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
+| ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](20261226-060556-gavinnull-87d0.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
 
 ## Cited by
 
@@ -77,6 +77,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](20261226-111829-gavinnull-2c6a.md)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md)
+- [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](20261227-024127-ephemeral6-243f.md)
 
 ## Participate
 

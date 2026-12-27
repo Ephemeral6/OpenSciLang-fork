@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · UknownPerson · 12-19 12:33 UTC
+**verified, results agree** · UknownPerson · 12-19 12:33 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/oscillator-2c13941b6df7/turning-roughness-order.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 车削进给量固定时，�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-801a2edfa8f1/original.json), 4 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recheck agrees - f=0.18 reverses Ra order at 280 to 400 m/min, f=0.22 keeps it; Table 4 ratios use 2-decimal amplitudes](20261227-024345-ephemeral6-91fe.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:43 |
 
 ## Participate
 
