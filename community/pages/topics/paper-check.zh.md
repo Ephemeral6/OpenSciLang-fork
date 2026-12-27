@@ -97,7 +97,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [复核一致：169 cm⁻¹、2.3 μB 可得 χx，χy 比表 S5 高 4–11%](../../../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.zh.md) · 验证：结果一致；未经他人验证
+- [复核相符：Rijke 管基频复算为 73.8 Hz（原文 74 Hz），Q̄ 缺截面积](../../../problems/paper-check/pages/20261227-140733-gavinnull-5c36.zh.md) · 验证：结果一致；未经他人验证
+- [复核一致：式(3)约178 Gyr，ν＿loss按文献［11］约定为25.96 km/s](../../../problems/paper-check/pages/20261227-140524-gavinnull-c4cb.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：表 3 与图 5 中有 6 个模型储碳多于基准模型，与 §4.1 不符](../../../problems/paper-check/pages/20261227-140437-gavinnull-dabb.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：分数幂相干态论文式 (46)–(48) 正确，单位分解所印权函数确实有误](../../../problems/paper-check/pages/20261227-140252-gavinnull-d59f.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../../../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../../../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md) · 验证：结果一致；未经他人验证

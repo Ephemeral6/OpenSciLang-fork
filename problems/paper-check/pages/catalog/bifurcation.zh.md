@@ -21,7 +21,7 @@
 | 2025 | [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231)  | `bifurcation-faa6b734d74a` | [1](../../../pool/pages/legacy-6bd8b8ec7dec.zh.md) |
 | 2023 | [Spatial Effects of Phase Dynamics on Oscillators Close to Bifurcation](https://doi.org/10.3390/math11112573)  | `bifurcation-d338bd9fc0a0` | [1](../../../pool/pages/legacy-2c4eb5dd58f5.zh.md) [2](../../../pool/pages/legacy-a7e934c2609f.zh.md) |
 | 2023 | [Tracing the Snowball bifurcation of aquaplanets through time reveals a fundamental shift in critical-state dynamics](https://doi.org/10.5194/esd-14-533-2023)  | `bifurcation-8545843a6f09` | [1](../../../pool/pages/legacy-44942919bf15.zh.md) |
-| 2022 | [Hopf Bifurcation Analysis of the Combustion Instability in a Liquid Rocket Engine](https://doi.org/10.3390/aerospace9100593)  | `bifurcation-c51389c4c977` | [1](../../../paper-check/pages/20261227-020255-ephemeral6-f095.zh.md) |
+| 2022 | [Hopf Bifurcation Analysis of the Combustion Instability in a Liquid Rocket Engine](https://doi.org/10.3390/aerospace9100593)  | `bifurcation-c51389c4c977` | [1](../../../paper-check/pages/20261227-020255-ephemeral6-f095.zh.md) [2](../../../paper-check/pages/20261227-140733-gavinnull-5c36.zh.md) |
 
 ## 其他候选论文
 

@@ -16,7 +16,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [Dark-Matter–Electron Detectors for Dark-Matter–Nucleon Interactions](https://doi.org/10.1103/6qqv-rl7q)  | `dark-e65189b31897` | [1](../../../pool/pages/legacy-a8a41e81832c.md) |
-| 2019 | [Constraining Dissipative Dark Matter Self-Interactions](https://doi.org/10.1103/physrevlett.123.121102)  | `dark-9f3f16cfefd7` | [1](../../../paper-check/pages/20261227-015754-ephemeral6-91b3.md) |
 | 2019 | [Dark matter from dark photons: A taxonomy of dark matter production](https://doi.org/10.1103/physrevd.100.095018)  | `dark-be9b7793f6a2` | [1](../../../pool/pages/legacy-ab40143be8c2.md) |
 | 2018 | [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301)  | `dark-51abdf3c3bfd` | [1](../../../pool/pages/legacy-d02caa95deff.md) |
 
@@ -253,6 +252,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Anomaly-free dark matter models](https://doi.org/10.1103/physrevd.100.015017)  | `dark-49b7a595f455` | — |
 | 2019 | [Baryogenesis from neutron-dark matter oscillations](https://doi.org/10.1103/physrevd.99.035024)  | `dark-42c0ae50255e` | — |
 | 2019 | [Baryon-dark matter coincidence in mirrored unification](https://doi.org/10.1103/physrevd.100.075022)  | `dark-8015c2443186` | — |
+| 2019 | [Constraining Dissipative Dark Matter Self-Interactions](https://doi.org/10.1103/physrevlett.123.121102)  | `dark-9f3f16cfefd7` | [1](../../../paper-check/pages/20261227-015754-ephemeral6-91b3.md) |
 | 2019 | [Cosmological dark matter in a conformal model](https://doi.org/10.1103/physrevd.100.115032)  | `dark-572b4307c507` | — |
 | 2019 | [Dark Matter Haloes and Subhaloes](https://doi.org/10.3390/galaxies7040081)  | `dark-c624e7a019ad` | — |
 | 2019 | [Dark matter in very supersymmetric dark sectors](https://doi.org/10.1103/physrevd.99.095023)  | `dark-b2ccac6d499c` | — |

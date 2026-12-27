@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**708 related records** including 77 in this topic and 631 from the verification pool.
+**710 related records** including 79 in this topic and 631 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 77"]
+  e4["Paper checks<br/>Follow-up records: 79"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -183,11 +183,11 @@ The following results are cited by other records but have not been verified by o
 | [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ~4 pi m](pages/20261227-015502-ephemeral6-778a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from four gridded datasets; 0.31 only with round-then-subtract; with Berkeley's own grid, month-length weighting turns 2023−2016 into 0.17](pages/20261227-015515-ephemeral6-0e81.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, but in Table 3 and Figure 5 six cases store more](pages/20261227-015630-ephemeral6-33c0.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:56 |
-| [Dissipative dark matter PRL - Eq. (3) collapse times reproduce; the 27 km/s threshold is 26 km/s under the cited paper's convention](pages/20261227-015754-ephemeral6-91b3.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
+| [Dissipative dark matter PRL - Eq. (3) collapse times reproduce; the 27 km/s threshold is 26 km/s under the cited paper's convention](pages/20261227-015754-ephemeral6-91b3.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
 | [Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, not 1228.79 N; width and thickness averages are also inconsistent](pages/20261227-015830-ephemeral6-3a3e.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
 | [South China Sea coral-reef paper - sea-level inputs reproduce (rates = total/95 yr), but the conclusion's "depth increases 0-40 cm" for Xisha contradicts Sec. 3.4 and Eq. (1)-(2)](pages/20261227-015849-ephemeral6-8823.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
 | [Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f_BW threshold on the printed ratio column reproduces the ASC/broadband split](pages/20261227-020155-ephemeral6-d937.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
-| [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
+| [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
 | [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:08 |
 | [Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it](pages/20261227-020924-ephemeral6-9586.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:09 |
 | [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
@@ -221,6 +221,8 @@ The following results are cited by other records but have not been verified by o
 | [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](pages/20261227-130050-gavinnull-3e4b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
 | [Check agrees: fractional-power coherent-states paper, Eqs. (46)–(48) are correct and the printed resolution-of-identity weight is indeed wrong](pages/20261227-140252-gavinnull-d59f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:02 |
 | [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](pages/20261227-140437-gavinnull-dabb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:04 |
+| [Check agrees: Eq. (3) gives about 178 Gyr; ν_loss is 25.96 km/s under Ref. [11]'s convention](pages/20261227-140524-gavinnull-c4cb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:05 |
+| [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cross-section area](pages/20261227-140733-gavinnull-5c36.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:07 |
 | [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](pages/20261227-140855-gavinnull-2dcf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:08 |
 
 ## Recent records
@@ -228,6 +230,8 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](pages/20261227-140855-gavinnull-2dcf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:08 |
+| [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cross-section area](pages/20261227-140733-gavinnull-5c36.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:07 |
+| [Check agrees: Eq. (3) gives about 178 Gyr; ν_loss is 25.96 km/s under Ref. [11]'s convention](pages/20261227-140524-gavinnull-c4cb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:05 |
 | [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](pages/20261227-140437-gavinnull-dabb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:04 |
 | [Check agrees: fractional-power coherent-states paper, Eqs. (46)–(48) are correct and the printed resolution-of-identity weight is indeed wrong](pages/20261227-140252-gavinnull-d59f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:02 |
 | [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](pages/20261227-130050-gavinnull-3e4b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
@@ -245,8 +249,6 @@ The following results are cited by other records but have not been verified by o
 | [EeV dark-matter PRD check confirmed: Eq. (32) is ~3x above flux×targets×σ; Fig. 3 curves are numerically close to the 0.2 prefactor; its star sits at θ≈1.0e-6](pages/20261227-025156-gavinnull-4f5a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:51 |
 | [Independent check of the Han & Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](pages/20261227-024844-gavinnull-f66f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:48 |
 | [Kerr-AdS interface paper: horizon z_h = 0.324 and 0.047 reproduce; r_m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](pages/20261227-024616-ephemeral6-539c.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:46 |
-| [Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' fits only as points or new-value base, Dec is 11.6% relative](pages/20261227-024612-ephemeral6-7074.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:46 |
-| [Tesla-valve CFD paper: Fig. 8 pipe rise matches Joukowsky; Table 1 counts factor exactly as 1609×41 and 6549×41 cells, about 4 mm per cell](pages/20261227-024434-gavinnull-a6f4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:44 |
 
 ## Participate
 
