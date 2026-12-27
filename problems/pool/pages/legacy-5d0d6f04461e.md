@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · UknownPerson · 12-19 18:55 UTC
+**verified, results agree** · UknownPerson · 12-19 18:55 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/oscillator-ec5ca100de0d/coherent-entropy.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 谐振子第 0 态与第 3 �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-5d0d6f04461e/original.json), 6 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Re-check agrees: for ｜0⟩+｜3⟩ in a pure harmonic trap, momentum entropy depends only on ｜sin 3ωt｜, and a common displacement does not change it](20261227-020740-ephemeral6-ab6e.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:07 |
 
 ## Participate
 

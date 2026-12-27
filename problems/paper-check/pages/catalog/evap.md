@@ -27,7 +27,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025)  | `evap-936c9289335a` | [1](../../../pool/pages/legacy-1936f44365ff.md) |
 | 2024 | [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024)  | `evap-686229882f6c` | [1](../../../pool/pages/legacy-b4c689839523.md) |
 | 2024 | [Satellite-based near-real-time global daily terrestrial evapotranspiration estimates](https://doi.org/10.5194/essd-16-3993-2024)  | `evap-21890994b9a8` | [1](../../../pool/pages/legacy-fa3ccb95e01c.md) |
-| 2022 | [Attribution of global evapotranspiration trends based on the Budyko framework](https://doi.org/10.5194/hess-26-3691-2022)  | `evap-5e6de3645e9a` | [1](../../../pool/pages/legacy-699c1130c17f.md) |
 | 2022 | [Correcting Thornthwaite potential evapotranspiration using a global grid of local coefficients to support temperature-based estimations of reference evapotranspiration and aridity indices](https://doi.org/10.5194/essd-14-163-2022)  | `evap-fbbcf040f820` | [1](../../../pool/pages/legacy-e356d06b5487.md) |
 | 2021 | [Synthesis of global actual evapotranspiration from 1982 to 2019](https://doi.org/10.5194/essd-13-447-2021)  | `evap-2a8a03a54c32` | [1](../../../pool/pages/legacy-7c8cc920e32e.md) |
 | 2020 | [Irrigation Effect on Evapotranspiration (in Absheron)](https://doi.org/10.33619/2414-2948/60/21)  | `evap-590de83f895b` | [1](../../../pool/pages/legacy-bac4b15aad4d.md) |
@@ -165,6 +164,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [A Drought Index: The Standardized Precipitation Evapotranspiration Irrigation Index](https://doi.org/10.3390/w14132133)  | `evap-350abb7fce8d` | — |
 | 2022 | [Advanced Hybrid Metaheuristic Machine Learning Models Application for Reference Crop Evapotranspiration Prediction](https://doi.org/10.3390/agronomy13010098)  | `evap-7b6c80950dff` | — |
 | 2022 | [Atmospheric recycling of agricultural evapotranspiration in the Tarim Basin](https://doi.org/10.3389/feart.2022.950299)  | `evap-d869c60faf11` | — |
+| 2022 | [Attribution of global evapotranspiration trends based on the Budyko framework](https://doi.org/10.5194/hess-26-3691-2022)  | `evap-5e6de3645e9a` | [1](../../../pool/pages/legacy-699c1130c17f.md) |
 | 2022 | [China’s Greening Modulated the Reallocation of the Evapotranspiration Components during 2001–2020](https://doi.org/10.3390/rs14246327)  | `evap-5936f39fe768` | — |
 | 2022 | [Climate Normalized Spatial Patterns of Evapotranspiration Enhance the Calibration of a Hydrological Model](https://doi.org/10.3390/rs14020315)  | `evap-4f7237e75182` | — |
 | 2022 | [Comparison of SWAT and MODIS Evapotranspiration Data for Multiple Timescales](https://doi.org/10.3390/hydrology9060103)  | `evap-305894640eba` | — |

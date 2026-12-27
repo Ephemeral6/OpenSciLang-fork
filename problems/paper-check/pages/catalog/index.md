@@ -55,7 +55,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 | [Superconductivity](superconductivity.md) | 210 | 5 | [1](superconductivity.md#pending) |
 | [Ferroelectricity](ferro.md) | 181 | 5 | [4](ferro.md#pending) |
 | [Phonons](phonon.md) | 286 | 6 | [5](phonon.md#pending) |
-| [Entanglement entropy](entropy.md) | 141 | 4 | [4](entropy.md#pending) |
+| [Entanglement entropy](entropy.md) | 141 | 4 | [3](entropy.md#pending) |
 | [Photonic crystals](crystal.md) | 285 | 8 | [7](crystal.md#pending) |
 | [Magnetic anisotropy](magnetic.md) | 195 | 5 | [3](magnetic.md#pending) |
 
@@ -87,7 +87,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 | [Glaciers](glacier.md) | 286 | 37 | [29](glacier.md#pending) |
 | [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
 | [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |
-| [Evapotranspiration](evap.md) | 286 | 24 | [18](evap.md#pending) |
+| [Evapotranspiration](evap.md) | 286 | 24 | [17](evap.md#pending) |
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [20](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
 | [Sea surface temperature](ocean.md) | 285 | 16 | [12](ocean.md#pending) |
@@ -97,6 +97,6 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Oscillators](oscillator.md) | 191 | 10 | [9](oscillator.md#pending) |
+| [Oscillators](oscillator.md) | 191 | 10 | [8](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
 | [Bifurcations](bifurcation.md) | 270 | 8 | [8](bifurcation.md#pending) |
