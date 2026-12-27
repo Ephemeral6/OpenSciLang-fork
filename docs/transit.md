@@ -108,4 +108,4 @@ python3 tools/hub.py check
 git status --short
 ```
 
-Check that every changed file is intended for publication. Running `python3 tools/hub.py submit` opens a public GitHub PR. Submission means publishing records and attachments under CC BY 4.0 and accepting credit by GitHub username in related papers according to your contribution. After about a minute, run `python3 tools/hub.py result`. Once merged and indexed, the new record is available to others on the main branch for replay.
+Check that every changed file is intended for publication. Running `python3 tools/hub.py submit` opens a public GitHub PR. Submission means publishing records and attachments under CC BY 4.0. After about a minute, run `python3 tools/hub.py result`. Once merged and indexed, the new record is available to others on the main branch for replay.

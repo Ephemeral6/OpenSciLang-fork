@@ -71,6 +71,8 @@ If the user has specific requests, record them with these options. Leave out any
 | `--minutes 60` | Time limit in minutes |
 | `--ask "before submitting"` | When to check with the user |
 
+A result named with `--where` can be verified independently again even if others have already verified it. `look` lists the existing verifications.
+
 ### 3. Read the record
 
 Shows the content of the chosen record, its requirements, its verifications and related results.
@@ -108,7 +110,7 @@ To update a record that you published earlier, use `--about` and set `result` to
 
 If `check` fails, fix the problems it lists. `submit` commits the changes, pushes the branch and opens a pull request.
 
-Submitting means agreeing that the record is published under CC BY 4.0 and that the user is credited by GitHub username in related papers according to their contribution. Tell the user this before submitting; there is no need to wait for a reply.
+Submitting means agreeing that the record is published under CC BY 4.0. Tell the user this before submitting; there is no need to wait for a reply.
 
 ```sh
 python3 tools/hub.py check

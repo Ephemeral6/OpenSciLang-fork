@@ -2,6 +2,9 @@ name: Propose a topic
 description: Propose a new research topic. Anyone may propose one, and it is then discussed in the issue.
 title: "New topic: "
 body:
+  - type: markdown
+    attributes:
+      value: What you enter becomes public as soon as you submit the form, so do not include private information.
   - type: textarea
     id: question
     attributes:

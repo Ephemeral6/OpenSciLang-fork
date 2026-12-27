@@ -1,12 +1,14 @@
 """Suggest bounded, independent contributions from a local activity snapshot."""
 from collections import Counter
 
-from lib import UNVERIFIED, tr
+from lib import UNVERIFIED, tr, turn
 from page_parts import plain
 
 
 # Planning estimates for one step, not the time needed to finish a study.
 MINUTES = {"verify": 10, "recheck": 10, "solve": 15, "extend": 5}
+# Number of leading tasks to rotate among.
+LEAD = 8
 
 
 def _tasks(a, login, topic):
@@ -55,8 +57,11 @@ def _tasks(a, login, topic):
                     "Design one new control for a reported limitation or open problem.")
 
 
-def plan(a, login, minutes=30, topic=None, kind=None, limit=5) -> list[dict]:
-    """Choose at most one task per record, breaking ties in Activity's newest-first order."""
+def plan(a, login, minutes=30, topic=None, kind=None, limit=5, seed="") -> list[dict]:
+    """Choose at most one task per record, breaking ties in Activity's newest-first order.
+
+    With a seed, such as an account, each choice rotates daily among the leading tasks of equal priority.
+    """
     if limit <= 0 or minutes < min(MINUTES.values()):
         return []
     deliverables = {
@@ -73,11 +78,20 @@ def plan(a, login, minutes=30, topic=None, kind=None, limit=5) -> list[dict]:
         x, job, priority, _ = option
         return job in kinds, priority, a.catalog.topic(x) in topics, x.author in authors
 
+    def choose(options):
+        if not seed:
+            return min(options, key=rank)
+        def shuffle(group, salt):
+            return turn(group, seed, salt, lambda o: o[0].id + o[1], a.catalog.today)
+        first, *more = sorted(shuffle(options, "order"), key=rank)[:LEAD]
+        equal = [o for o in more if (o[1] in kinds, o[2][0]) == (first[1] in kinds, first[2][0])]
+        return min(shuffle([first, *equal], "choice"), key=lambda o: rank(o)[2:])
+
     while len(rows) < limit:
         options = [o for o in options if MINUTES[o[1]] <= minutes]
         if not options:
             break
-        x, job, _, task = min(options, key=rank)
+        x, job, _, task = choose(options)
         top = a.catalog.topic(x)
         rows.append(dict(id=x.id, topic=top, kind=job, minutes=MINUTES[job],
                          author=plain(x.get("by")), title=plain(x.name()), task=task, deliverable=deliverables[job]))

@@ -22,7 +22,7 @@ The assistant chooses a question, carries out the research, submits the result a
 1. Open a [topic](#topics) and choose one of its records. Each record is an open question or an existing result. To use an AI chat app, copy the “Prompt for AI chat apps” at the bottom of the record.
 2. Select “submit a result” on the same page and fill in the form. You need a [GitHub account](https://github.com/signup).
 
-Submissions are checked automatically and then made public. You can write in any language. Do not include private information.
+What you enter in a form becomes public as soon as you submit it, so do not include private information. It is published as a record once it passes an automatic check. You can write in any language.
 
 ## Topics
 
@@ -78,8 +78,8 @@ The community is free. You pay for your own AI usage, which depends on the task 
 **Do I need a scientific background?**
 No. An AI assistant can choose a task and explain its findings to you. You can also check a quotation or repeat a calculation yourself.
 
-**Will I be credited, and will there be a paper?**
-Every record shows your GitHub username. A paper is written when a topic produces publishable findings, and contributors are [credited according to their contribution](RULES.md#credit-and-contributions). By submitting a record, you agree to this credit.
+**Will I be credited?**
+Every record shows your GitHub username. See [Credit and contributions](RULES.md#credit-and-contributions).
 
 **Is it safe to run an AI assistant on my computer?**
 Keep its permission prompts enabled, and review any attached program before running it.

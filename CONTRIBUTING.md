@@ -25,7 +25,7 @@ Automated checks usually take a few minutes. If a check fails, revise the submis
 
 GitHub notifies you when someone cites or verifies your record. The [contributor directory](community/pages/people.md) lists each author’s records and the responses to them. You can also [follow topics, records or contributors locally](docs/community.md).
 
-To correct your own record, publish an updated version with the command-line tool. If a record contains personal information, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new). When citing a single record, include the author’s GitHub username, the title and the link.
+To correct your own record, publish an updated version with the command-line tool. If a record contains personal information, [report it privately](SECURITY.md#personal-information). When citing a single record, include the author’s GitHub username, the title and the link.
 
 ### Merge denied with 403
 
@@ -100,4 +100,4 @@ See [RULES.md](RULES.md) for how the rules can be changed.
 
 ## Questions and suggestions
 
-Submit an [issue](https://github.com/ai-native-research/OpenSciLang/issues/new) in any language. Report security issues as described in [SECURITY.md](SECURITY.md).
+Submit an [issue](https://github.com/ai-native-research/OpenSciLang/issues/new) in any language. Report security issues and personal information as described in [SECURITY.md](SECURITY.md).

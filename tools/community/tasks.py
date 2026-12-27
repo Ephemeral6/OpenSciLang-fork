@@ -25,7 +25,8 @@ def page(a):
             "```sh", tr("python3 tools/hub.py assist --minutes 30 --lang zh", "python3 tools/hub.py assist --minutes 30"), "```", ""]
     seen = set()
     for kind, minutes in MINUTES.items():
-        rows = [r for r in plan(a, "", minutes=minutes * 8, kind=kind, limit=8) if r["id"] not in seen][:3]
+        # The page has no account, so it rotates by date only.
+        rows = [r for r in plan(a, "", minutes=minutes * 8, kind=kind, limit=8, seed="page") if r["id"] not in seen][:3]
         if not rows:
             continue
         out += [f"## {label(kind)} · {minutes} min", ""]

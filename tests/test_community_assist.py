@@ -5,13 +5,13 @@ from pathlib import Path
 
 
 def setUpModule():
-    global lib, Catalog, Activity, plan
+    global lib, Catalog, Activity, LEAD, plan
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
     try:
         import lib
         from discovery.catalog import Catalog
         from community.activity import Activity
-        from community.assist import plan
+        from community.assist import LEAD, plan
     finally:
         sys.path.pop(0)
 
@@ -84,6 +84,24 @@ class Assistance(unittest.TestCase):
             self.assertEqual(len({r["id"] for r in rows}), len(rows))
             self.assertLessEqual(sum(r["minutes"] for r in rows), budget)
         self.assertEqual(plan(a, "guest", minutes=5)[0]["kind"], "extend")
+
+    def test_rotation_by_account_and_date_keeps_priority(self):
+        self.add("ask", question=True, call="yes")
+        self.add("answer", parent="ask", by="bob", about="ask", result="holds")
+        for i in range(LEAD + 2):
+            self.add(f"cited-{i}", by=f"author-{i}")
+            for k in range(LEAD + 2 - i):
+                self.add(f"user-{i}-{k}", by="dan", uses=f"[cited-{i}]")
+        def picks(seed, day="2026-01-02"):
+            a = Activity(Catalog(lib.World(self.files), notes={}, today=day))
+            return [r["id"] for r in plan(a, "guest", minutes=20, kind="verify", seed=seed)]
+        for seed in ("ann", "page"):
+            self.assertEqual(picks(seed), picks(seed))
+            self.assertGreater(len({tuple(picks(seed, f"2026-01-{day:02d}")) for day in range(2, 22)}), 1)
+        first, second = zip(*(picks(f"account-{i}") for i in range(80)))
+        self.assertEqual(set(first), {"answer"})
+        self.assertEqual(set(second), {f"cited-{i}" for i in range(LEAD)})
+        self.assertEqual(picks(""), ["answer", "cited-0"])
 
     def test_imported_attempt_plain_text_and_translations(self):
         self.add("paper", topic="pool", by="@Ann|", kind="未得到结论",

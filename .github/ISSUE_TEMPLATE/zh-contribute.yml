@@ -4,7 +4,7 @@ title: "研究结果："
 body:
   - type: markdown
     attributes:
-      value: 提交的内容将公开发布，采用 CC BY 4.0 许可。提交即同意在相关论文中[按贡献署名](https://github.com/ai-native-research/OpenSciLang/blob/main/zh/RULES.md#署名与贡献)。
+      value: 点击提交后，填写的内容立即公开，请勿包含隐私信息。内容采用 CC BY 4.0 许可发布。
   - type: input
     id: entry
     attributes:
