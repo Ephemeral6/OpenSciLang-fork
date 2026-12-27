@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**706 related records** including 75 in this topic and 631 from the verification pool.
+**707 related records** including 76 in this topic and 631 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 75"]
+  e4["Paper checks<br/>Follow-up records: 76"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -179,7 +179,7 @@ The following results are cited by other records but have not been verified by o
 | [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](pages/jmse-sst-2100-horizon.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:59 |
 | [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](pages/20261226-181322-ephemeral6-9821.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:13 |
 | [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](pages/20261226-182520-ephemeral6-fa0d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:25 |
-| [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi_x, but 1.7 muB along y overshoots chi_y by 5-11%](pages/20261226-184028-ephemeral6-7db6.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:40 |
+| [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi_x, but 1.7 muB along y overshoots chi_y by 5-11%](pages/20261226-184028-ephemeral6-7db6.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:40 |
 | [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ~4 pi m](pages/20261227-015502-ephemeral6-778a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from four gridded datasets; 0.31 only with round-then-subtract; with Berkeley's own grid, month-length weighting turns 2023−2016 into 0.17](pages/20261227-015515-ephemeral6-0e81.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, but in Table 3 and Figure 5 six cases store more](pages/20261227-015630-ephemeral6-33c0.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:56 |
@@ -220,11 +220,13 @@ The following results are cited by other records but have not been verified by o
 | [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](pages/20261227-130048-gavinnull-8bc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
 | [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](pages/20261227-130050-gavinnull-3e4b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
 | [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](pages/20261227-140437-gavinnull-dabb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:04 |
+| [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](pages/20261227-140855-gavinnull-2dcf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:08 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](pages/20261227-140855-gavinnull-2dcf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:08 |
 | [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](pages/20261227-140437-gavinnull-dabb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:04 |
 | [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](pages/20261227-130050-gavinnull-3e4b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
 | [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](pages/20261227-130048-gavinnull-8bc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
@@ -244,7 +246,6 @@ The following results are cited by other records but have not been verified by o
 | [Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' fits only as points or new-value base, Dec is 11.6% relative](pages/20261227-024612-ephemeral6-7074.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:46 |
 | [Tesla-valve CFD paper: Fig. 8 pipe rise matches Joukowsky; Table 1 counts factor exactly as 1609×41 and 6549×41 cells, about 4 mm per cell](pages/20261227-024434-gavinnull-a6f4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:44 |
 | [Verification: Figure 5a,b show Xisha reef-slope water depth decreasing under minimum SLR of RCP2.6/4.5, so the Conclusions' 'Xisha +0–40 cm' contradicts the paper's own map](pages/20261227-024029-gavinnull-1d6f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
-| [Independent check holds: in the Ag2Se paper, κel is about 53% of κ at 423 K, so 'over 56% throughout' and 'κlat up to 0.51' cannot both hold](pages/20261227-023949-gavinnull-0b41.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:39 |
 
 ## Participate
 

@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 106 records
+- [Paper checks](../problems/paper-check/README.md) · 107 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 24 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 39 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](../problems/crystals/pages/20261227-132330-gavinnull-b202.md) · Verification: results partly agree; not verified by others
-- 2026-12-27 · [Confirmed: the arithmetic and quotes reproduce (one Lau quote is abbreviated); most Richards entries also match](../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (267)
+## How I helped others (268)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) | verification (results agree) | [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y overshoots …](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contra…](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.md) | verification (results agree) | [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, bu…](../problems/paper-check/pages/20261227-015630-ephemeral6-33c0.md) |
 | [Ephemeral6](ephemeral6.md) | [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubb…](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.md) | verification (results agree) | [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no …](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [Ephemeral6](ephemeral6.md) | [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film a…](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) | verification (results agree) | [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.2969…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) |
 | [UknownPerson](uknownperson.md) | [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an i…](../problems/crystals/pages/20261227-132330-gavinnull-b202.md) | verification (results partly agree) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) |
-| [UknownPerson](uknownperson.md) | [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an i…](../problems/crystals/pages/20261227-132330-gavinnull-b202.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -341,3 +341,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) (Verification: results agree; not verified by others)
 - [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.md) (Verification: results agree; not verified by others)
 - [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.md) (Verification: results agree; not verified by others)
+- [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) (Verification: results agree; not verified by others)
