@@ -1,0 +1,31 @@
+N=16: 326 grid points g in [0.0, 1.5], steps 0.0e+00..0.005; sign changes of Es1-Et in [(0.407701, 0.41), (1.245, 1.25)]; min |Es1-Et| on grid = 0.0006 at g=0.407701
+   Lipschitz L=2N=32: grid intervals without sign change where a hidden pair of zeros is NOT excluded: 28, spanning g in [0.41, 1.315]
+   [(0.41, 0.415), (0.415, 0.42), (1.18, 1.185), (1.185, 1.19), (1.19, 1.195), (1.195, 1.2), (1.2, 1.205), (1.205, 1.21), (1.21, 1.215), (1.215, 1.22), (1.22, 1.225), (1.225, 1.23), (1.23, 1.235), (1.235, 1.24), (1.24, 1.245), (1.25, 1.255), (1.255, 1.26), (1.26, 1.265), (1.265, 1.27), (1.27, 1.275), (1.275, 1.28), (1.28, 1.285), (1.285, 1.29), (1.29, 1.295), (1.295, 1.3), (1.3, 1.305), (1.305, 1.31), (1.31, 1.315)]
+   g=0.0: E0/N=-0.70178020
+   g=0.3: E0/N=-0.58298383
+   g=0.4: E0/N=-0.55114777
+   g=0.5: E0/N=-0.52862021
+   g=0.6: E0/N=-0.52589582
+   g=0.7: E0/N=-0.56385812
+N=18: 179 grid points g in [0.0, 1.5], steps 0.0e+00..0.010; sign changes of Es1-Et in [(0.50063, 0.51)]; min |Es1-Et| on grid = 0.0007 at g=0.50063
+   Lipschitz L=2N=36: grid intervals without sign change where a hidden pair of zeros is NOT excluded: 2, spanning g in [0.51, 0.53]
+   [(0.51, 0.52), (0.52, 0.53)]
+   g=0.0: E0/N=-0.69398598
+   g=0.3: E0/N=-0.57090820
+   g=0.4: E0/N=-0.53540107
+   g=0.5: E0/N=-0.50714247
+   g=0.6: E0/N=-0.49924838
+   g=0.7: E0/N=-0.51681640
+N=20: 81 grid points g in [0.0, 1.0], steps 2.1e-05..0.020; sign changes of Es1-Et in [(0.492244, 0.5)]; min |Es1-Et| on grid = 0.0007 at g=0.492244
+   Lipschitz L=2N=40: grid intervals without sign change where a hidden pair of zeros is NOT excluded: 10, spanning g in [0.5, 1.0]
+   [(0.5, 0.52), (0.52, 0.54), (0.54, 0.56), (0.86, 0.88), (0.88, 0.9), (0.9, 0.92), (0.92, 0.94), (0.94, 0.96), (0.96, 0.98), (0.98, 1.0)]
+   g=0.0: E0/N=-0.69080789
+   g=0.3: E0/N=-0.56854472
+   g=0.4: E0/N=-0.53238119
+   g=0.5: E0/N=-0.50061560
+   g=0.6: E0/N=-0.49181616
+   g=0.7: E0/N=-0.54567662
+total change 16->20 = 0.084543, threshold = 0.042271
+A 1/N: g_inf=1.2442 a=-13.382 pred20=0.5751 err=+0.0827 |err|/thr=1.96
+B 1/N^1.5: g_inf=0.9816 a=-36.724 pred20=0.5710 err=+0.0787 |err|/thr=1.86
+two-point 1/N line through 16,20: g_inf=0.8305

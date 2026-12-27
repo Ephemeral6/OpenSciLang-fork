@@ -1,0 +1,4 @@
+N=16 ROOT g_st = 0.4078012575; f(r-1e-6)=+6.057e-06 f(r+1e-6)=-6.057e-06
+N=16 ROOT g_st = 1.2467552784; f(r-1e-6)=-1.172e-06 f(r+1e-6)=+1.172e-06
+N=20 wrong NNN shift (2,1): bonds NNN=30; E0/N good=-0.500616 bad=-0.637778
+N=20 sector with F=-(-1)^(N/2): lowest S(S+1)=2.000000 (singlet would be 0) -> key() asserts would fail
