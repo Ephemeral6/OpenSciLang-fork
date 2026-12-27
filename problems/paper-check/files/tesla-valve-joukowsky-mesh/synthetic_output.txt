@@ -1,0 +1,5 @@
+synthetic truth: {'max': np.float64(7.1773), 'min': np.float64(3.0125)}
+[synthetic] grid rows [ 36.5 144.5 254.5 361.5 469.5 579.5] cols [ 211.5  474.5  736.5  999.5 1261.5 1524.5]
+[synthetic] bar per pixel 0.0184, s per pixel 0.00381
+[synthetic] orange: n=14072, max=7.206, t_at_max=0.001, min=2.984, t_at_min=0.036, late_median=5.003, early_max=7.206, line_px=4.000, half_width_bar=0.037
+[synthetic] orange: centre-line max=7.169, min=3.021 (half width 0.037 bar)

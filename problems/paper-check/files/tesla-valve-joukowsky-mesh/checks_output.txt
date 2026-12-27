@@ -1,0 +1,28 @@
+== A. Joukowsky pressure rise ==
+figure 8 pipe: rise 2.919 bar, drop 2.975 bar
+rho0= 997.0  a= 1451.3 m/s  dv=0.2  dp= 2.894 bar  within 0.15 of figure rise: True
+rho0= 997.0  a= 1451.3 m/s  dv=0.8  dp=11.576 bar  within 0.15 of figure rise: False
+rho0= 998.2  a= 1450.4 m/s  dv=0.2  dp= 2.896 bar  within 0.15 of figure rise: True
+rho0= 998.2  a= 1450.4 m/s  dv=0.8  dp=11.583 bar  within 0.15 of figure rise: False
+rho0=1000.0  a= 1449.1 m/s  dv=0.2  dp= 2.898 bar  within 0.15 of figure rise: True
+rho0=1000.0  a= 1449.1 m/s  dv=0.8  dp=11.593 bar  within 0.15 of figure rise: False
+-- negative controls (wall elasticity; other bulk modulus) --
+steel D=0.1 m e=5 mm: a= 1318.6 m/s dp=2.632 bar  within 0.15: False
+PVC D=0.1 m e=5 mm: a=  374.5 m/s dp=0.748 bar  within 0.15: False
+B=2.0 GPa: dp=2.826 bar (not separable from 2.1 GPa at this reading accuracy)
+B=2.2 GPa: dp=2.964 bar (not separable from 2.1 GPa at this reading accuracy)
+period check (rigid wall): 4L/a for L=6.5 m: 0.0179 s, L=26.5 m: 0.0731 s
+
+== B. Mesh size units ==
+pipe L=6.5: span w = V/(L h) = 4.000 mm; area 2(Lh+Lw+hw) = 1.3528 m^2 (table 1.35)
+pipe L=26.5: span w = V/(L h) = 4.000 mm; area 2(Lh+Lw+hw) = 5.5128 m^2 (table 5.51)
+TV+pipes: V = 0.0058 + 20*h*w = 0.0138 (table 0.0138); A = 2.98 + 2*(20*h+20*w) = 7.140 (table 7.15)
+target 4 mm, first 0.4 mm (m-reading); L=6.5: layers/side=13, inflation=19.40 mm, ny=41, nx=1625, cells=6.662e+04 (+1.0%), nodes=1.366e+05 (+1.0%)
+target 4 mm, first 0.4 mm (m-reading); L=26.5: layers/side=13, inflation=19.40 mm, ny=41, nx=6625, cells=2.716e+05 (+1.2%), nodes=5.566e+05 (+1.2%)
+same, ANSYS default 5 layers (control); L=6.5: layers/side=5, inflation=2.98 mm, ny=34, nx=1625, cells=5.525e+04 (-16.2%), nodes=1.138e+05 (-15.8%)
+same, ANSYS default 5 layers (control); L=26.5: layers/side=5, inflation=2.98 mm, ny=34, nx=6625, cells=2.252e+05 (-16.1%), nodes=4.638e+05 (-15.7%)
+literal 0.004 mm, first 0.0004 mm; L=6.5: layers/side=13, inflation=0.02 mm, ny=25016, nx=1625000, cells=4.065e+10 (+61621267.6%), nodes=8.131e+10 (+60119169.5%)
+literal 0.004 mm, first 0.0004 mm; L=26.5: layers/side=13, inflation=0.02 mm, ny=25016, nx=6625000, cells=1.657e+11 (+61722598.3%), nodes=3.315e+11 (+60246228.6%)
+-- y+ cross-check (U = 1 m/s, nu = 1.0e-6 m^2/s, eps = 0.1 mm) --
+Dh=0.1 m: Re=100000, f=0.0222, u_tau=0.0526 m/s; y+(0.4 mm)=21.1, y+(0.2 mm, cell centre)=10.5, y+(0.0004 mm)=0.021
+Dh=0.2 m: Re=200000, f=0.0188, u_tau=0.0485 m/s; y+(0.4 mm)=19.4, y+(0.2 mm, cell centre)=9.7, y+(0.0004 mm)=0.019

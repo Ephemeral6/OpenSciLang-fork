@@ -1,0 +1,6 @@
+[figure8] grid rows [ 36.  144.  254.  361.5 469.  579.5] cols [ 211.   474.   736.5  999.  1261.5 1524. ]
+[figure8] bar per pixel 0.0184, s per pixel 0.00381
+[figure8] orange: n=7964, max=7.953, t_at_max=0.003, min=1.967, t_at_min=0.041, late_median=nan, early_max=7.953
+[figure8] blue: n=19516, max=6.443, t_at_max=0.087, min=3.330, t_at_min=0.052, late_median=4.988, early_max=6.443, line_px=5.000, half_width_bar=0.046
+[figure8] orange: centre-line max=7.907, min=2.013 (half width 0.046 bar)
+[figure8] blue: centre-line max=6.397, min=3.376 (half width 0.046 bar)
