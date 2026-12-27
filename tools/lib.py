@@ -272,9 +272,8 @@ class Entry:
         return self.missing_field("redid", self.get("redid"))
 
     def scope_label(self):
-        if self.scope_fallback():
-            return tr("验证范围（非中文原文）", "Scope (Chinese original)")
-        return tr("验证范围", "Scope")
+        name = tr("更新说明", "What changed") if self.get("result") == "replaces" else tr("验证范围", "Scope")
+        return name + tr("（非中文原文）", " (Chinese original)") if self.scope_fallback() else name
 
     def sections(self):
         """当前语言的正文，没有翻译时使用原文。撤回的记录不再显示正文，原文保留在源文件中。"""
@@ -630,7 +629,7 @@ class World:
         每个账号同时征集的问题数量有上限，见 community.json 的 questions。超出的在前面的问题解决后加入，在此之前仍可正常参与。"""
         out, held = {}, {}
         for x in sorted(self.entries.values(), key=lambda e: (e.at, e.id)):
-            if x.get("call") != "yes" or x.gone or not self.listed(x.problem):
+            if x.get("call") != "yes" or x.gone or not self.listed(x.problem) or self.latest(x.id) != x.id:
                 continue
             most, solved = self.limit(x.author, "questions"), self.mark(x.id) == "已解决"
             if solved or most is None or held.get(x.author, 0) < most:
@@ -639,8 +638,8 @@ class World:
         return out
 
     def owner(self, e):
-        """这条记录的进展通知到哪个征集中的问题：被解答的问题，否则是最近的上级。没有则为空。"""
-        return next((u for u in [e.get("about"), *self.chain(e.id)[-2::-1]] if u in self.calls), "")
+        """这条记录的进展通知到哪个征集中的问题：被解答的问题，否则是最近的上级，问题有更新时取最新版本。没有则为空。"""
+        return next((q for u in [e.get("about"), *self.chain(e.id)[-2::-1]] if u and (q := self.latest(u)) in self.calls and q != e.id), "")
 
     def mark(self, xid):
         e = self.entries[xid]

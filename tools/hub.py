@@ -410,7 +410,7 @@ def show_item(w, x):
     if x.gone:
         print(tr("原因：", "Reason: ") + (word(x.hidden) or discovery.preview(x.withdrawn.parts.get("撤回原因", ""))))
     if x.get("about"):
-        print(tr(f"验证对象：{x.get('about')}，结论：{w.result(x)}，{x.scope_label()}：{x.scope()}", f"Verifies: {x.get('about')}. Conclusion: {word(w.result(x))}. {x.scope_label()}: {x.scope()}"))
+        print(tr(f"{'更新自' if x.get('result') == 'replaces' else '验证对象'}：{x.get('about')}，结论：{w.result(x)}，{x.scope_label()}：{x.scope()}", f"{'Updates' if x.get('result') == 'replaces' else 'Verifies'}: {x.get('about')}. Conclusion: {word(w.result(x))}. {x.scope_label()}: {x.scope()}"))
         if x in w.unconfirmed(x.get("about")):
             print(unconfirmed())
     if x.get("sign"):

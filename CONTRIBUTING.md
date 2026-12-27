@@ -70,7 +70,7 @@ The [open cases](community/pages/cases.md) page features up to three cases each 
 
 ## Opening a topic
 
-Anyone may open a topic as described in [Creating a topic](problems/README.md). It opens as soon as it passes the check. You can also [fill in the form](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) to suggest an idea and discuss it in the issue.
+Anyone may open a topic as described in [Creating a topic](problems/README.md). It opens as soon as it passes the check. Without the command line, [fill in the form](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml). If you only have an idea so far, use the same form to discuss it in the issue first.
 
 ## Changing tools, rules or documentation
 

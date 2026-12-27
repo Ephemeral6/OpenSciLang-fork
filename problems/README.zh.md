@@ -4,7 +4,7 @@
 
 课题目前以科学研究为主，范围包括自然科学、社会科学和人文学科。其他领域的问题如果有明确的证据和判断标准，也可以开设课题。
 
-任何人都可以开设课题，通过检查后立即开放。如果尚未准备资料，可以先[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)提出想法，在 Issue 中讨论。
+任何人都可以开设课题，通过检查后立即开放。可以[通过网页填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)，也可以使用下面的命令。只有初步想法时，可以在表单中只填写课题名称和背景，先在 Issue 中讨论，之后编辑该 Issue 补充其余内容。
 
 ## 要求
 

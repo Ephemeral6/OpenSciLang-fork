@@ -180,6 +180,26 @@ class Topics(test_trust.Views):
         self.add(2, about=answer, result="holds")
         self.assertEqual(list(self.w.calls), [*asks[:3], *mine])
 
+    def test_duplicates(self):
+        """与已有记录完全相同的内容不能再次提交，大部分相同时给出提示。只与已有记录比较，不看填写的时间。"""
+        text = "先统计每个城市在三个季节中录到的鸟鸣次数，再按时段分组，计算各组的平均值和标准差，最后比较两个城市的差别。"
+        def record(name, by, body, about="", result="holds", at="20260103-000000"):
+            reply = f"about: {about}\nresult: {result}\nredid: 重复了全部统计\n" if about else ""
+            return {f"problems/topic/entries/{name}.md": f"---\nby: u{by}\nby_id: {by}\nai: 测试\ndecided: ai\nat: {at}\nfrom: topic\nuses: []\n{reply}---\n\n# 鸟鸣的差别\n\n## 研究过程\n{body}\n\n## 依据\n公开录音\n\n## 不确定之处\n样本较少\n"}
+        self.files |= record("first", 1, text)
+        errors, _, warns = self.submit(10, record("again", 10, text.replace("，", " , ")))
+        self.assertEqual(errors, [check.at("problems/topic/entries/again.md", "内容与 first 完全相同，请勿重复提交")])
+        self.assertTrue(self.submit(10, record("again", 10, text, at="20260101-000001"))[0])  # 填写更早的时间也一样
+        both = {**record("one", 10, text + "另外检查了录音的长度和设备的型号，没有发现明显影响。"), **record("two", 10, "另一项研究。" + text)}
+        errors, _, warns = self.submit(10, both)
+        self.assertEqual((errors, sum("内容与已有记录 鸟鸣的差别 [" in m for m in warns)), ([], 2))
+        # 验证与原记录针对的对象不同，作者的更新版本与原记录重合属于正常情况
+        errors, _, warns = self.submit(10, record("check", 10, text, about="first"))
+        self.assertEqual((errors, sum("全部内容与已有记录" in m for m in warns)), ([], 1))
+        self.assertEqual(self.submit(1, record("newer", 1, text, about="first", result="replaces")), ([], [], []))
+        self.files["problems/topic/entries/topic.md"] = self.files["problems/topic/entries/topic.md"].replace("---\n#", "pool: yes\n---\n#")
+        self.assertEqual(self.submit(10, record("again", 10, text))[0], [])
+
     def test_notifications(self):
         """新账号在 24 小时内触发的通知有上限，每条记录按引用和验证的他人记录计数。"""
         x, y, own = self.add(1), self.add(2), self.add(10)

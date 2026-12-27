@@ -1,6 +1,6 @@
 """提交前和提交后使用的检查程序。提交的内容只作为文字读取，不会运行。"""
 import importlib.util, re, subprocess, time, unicodedata
-import claims, methods
+import claims, methods, similar
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
 from lib import account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, TRANSLATION_PATH, STAMPED, Entry, World, attached, hidden_file, hide, language, parse, parse_translation, prose_language, read_files, tr, word
@@ -473,6 +473,13 @@ def entries(files, new, author, system=(), *, author_id=None):
             for m in run_check(problem, name, x):
                 say(m)
         added.append(dict(id=x.id, path=path, problem=x.problem))
+    for topic in dict.fromkeys(a["problem"] for a in added):
+        for xid, (old, share) in similar.find(w, topic, {a["id"] for a in added}).items():
+            x = w.entries[xid]
+            if similar.words(x) == similar.words(old) and all(x.get(k) == old.get(k) for k in ("from", "about", "result")):
+                errors.append(at(x.path, tr(f"内容与 {old.id} 完全相同，请勿重复提交", f"the content is identical to {old.id}; do not submit it twice")))
+            else:
+                warns.append(at(x.path, similar.note(share, f"{old.name()} [{old.id}]")))
     return errors, human, warns, added
 
 
@@ -633,18 +640,22 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         say(tr("ongoing 只能用于问题，值为 yes", "ongoing may only be used for questions, with the value yes"))
     if x.get("until") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", x.get("until")):
         say(tr("until 的日期格式为 2026-12-31", "until must be a date such as 2026-12-31"))
-    if not x.notice and any(o.title == x.title and o.id != x.id for o in w.entries.values()):
+    if not x.notice and any(o.title == x.title and o.id not in (x.id, x.get("about")) for o in w.entries.values()):
         warn(tr("已有标题相同的记录，请确认是否重复", "a record with the same title exists; check whether this is a duplicate"))
+
+
+def topic_id():
+    return tr("课题编号应为 3 至 41 个小写英文字母、数字或连字符，例如 bird-songs", "a topic ID must consist of 3 to 41 lowercase letters, digits or hyphens, for example bird-songs")
 
 
 def check_topic(w, x, say):
     """新课题通过检查后立即开放，先显示在孵化区。"""
     if not CUSTOM_ID.fullmatch(x.id):
-        say(tr("课题编号应为 3 至 41 个小写英文字母、数字或连字符，例如 bird-songs", "a topic ID must consist of 3 to 41 lowercase letters, digits or hyphens, for example bird-songs"))
+        say(topic_id())
     if x.claim or x.get("about"):
         say(tr("课题说明中不能包含研究结果，请在课题中另行提交", "a topic description cannot contain results; submit them as separate records in the topic"))
     if not LINK.search(x.parts.get("资料来源", "")):
         say(tr("“资料来源”需要包含公开资料的链接，以 https:// 开头", "“Sources” must contain a link to public material that starts with https://"))
     limit = w.limit(x.author, "topics")
     if limit is not None and len(w.nursed(x.author)) > limit:
-        say(tr(f"该账号在孵化区的课题已达上限（{limit} 个）。已有课题显示在首页，或用 python3 tools/hub.py withdraw 撤回后，可以再开设新课题", f"This account has reached its limit of {limit} topics in the incubator. It can open another once one of them is listed on the home page or withdrawn with python3 tools/hub.py withdraw"))
+        say(tr(f"该账号在孵化区的课题已达上限（{limit} 个）。已有课题显示在首页或撤回后，可以再开设新课题", f"This account has reached its limit of {limit} topics in the incubator. It can open another once one of them is listed on the home page or withdrawn"))

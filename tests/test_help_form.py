@@ -25,14 +25,13 @@ class HelpForm(unittest.TestCase):
         self.addCleanup(lib.use, lib.tr("zh", "en"))
         for prefix in ("", "zh-"):
             help_label = re.search(r"^      label: (.+)$", template(prefix + "help"), re.M)[1]
-            for name in ("question", "contribute"):
+            for name, fields in webform.FORMS[prefix.rstrip("-") or "en"].items():
                 with self.subTest(template=prefix + name):
                     labels = re.findall(r"^      label: (.+)$", template(prefix + name), re.M)
+                    self.assertEqual(labels, list(fields))
                     body = "\n\n".join(f"### {label}\n\n{label}" for label in labels)
                     form = webform.read_form(body.replace("\n", "\r\n"))
-                    self.assertEqual(form["target"], labels[0])
-                    self.assertIn("title", form)
-                    self.assertEqual("how" in form, name == "contribute")
+                    self.assertEqual(form, dict(zip(fields.values(), labels)))
                     self.assertEqual(webform.read_form(body, "[Help] Example"), {})
                     self.assertEqual(webform.read_form(body, " [help] 示例"), {})
                     for intro in (f"### {help_label}", "Example", "### " + labels[0] + " example"):
@@ -41,7 +40,7 @@ class HelpForm(unittest.TestCase):
     def test_workflow_filter(self):
         workflow = (GITHUB / "workflows/webform.yml").read_text(encoding="utf-8")
         self.assertIn("!startsWith(github.event.issue.title, '[Help]')", workflow)
-        for label in ("Record ID", "相关记录编号"):
+        for label in {next(iter(fields)) for forms in webform.FORMS.values() for fields in forms.values()}:
             self.assertIn(f"startsWith(github.event.issue.body, '### {label}')", workflow)
         self.assertNotIn("contains(github.event.issue.body", workflow)
 

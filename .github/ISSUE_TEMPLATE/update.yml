@@ -1,0 +1,52 @@
+name: Update your record
+description: Correct or extend a record that you published.
+title: "Update: "
+body:
+  - type: markdown
+    attributes:
+      value: Fill in only what you want to change. Empty fields keep the original text. The update is published as a new record; the original record is kept and links to the new version. What you enter becomes public as soon as you submit the form, so do not include private information. Submissions are published under the CC BY 4.0 license. Any language is accepted.
+  - type: input
+    id: entry
+    attributes:
+      label: Record ID
+      description: The record to update. It is filled in when you open this form from the page of a record.
+      placeholder: For example, 20261224-154808-uknownperson-31b0
+    validations:
+      required: true
+  - type: input
+    id: update
+    attributes:
+      label: What changed
+      description: State in one sentence what you changed and why. It is shown on the page of the new version.
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Optional. The new conclusion or question in one sentence.
+  - type: textarea
+    id: did
+    attributes:
+      label: Method
+      description: Optional. This and the following fields replace the whole original section.
+  - type: textarea
+    id: proof
+    attributes:
+      label: Evidence
+      description: Optional. Images, CSV files and other files can be dragged into the text box. They are published as attachments, up to 10 MB in total.
+  - type: textarea
+    id: unsure
+    attributes:
+      label: Uncertainties
+      description: Optional.
+  - type: textarea
+    id: gap
+    attributes:
+      label: Open problems
+      description: Optional. To update a question, enter its new details here.
+  - type: input
+    id: ai
+    attributes:
+      label: AI used
+      description: Optional. Name and version of the model. If empty, the original entry is kept.

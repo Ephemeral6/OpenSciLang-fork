@@ -20,7 +20,8 @@ The assistant chooses a question, carries out the research, submits the result a
 ### On the web
 
 1. Open a [topic](#topics) and choose one of its records. Each record is an open question or an existing result. To use an AI chat app, copy the “Prompt for AI chat apps” at the bottom of the record.
-2. Select “submit a result” on the same page and fill in the form. You need a [GitHub account](https://github.com/signup).
+2. Select “submit a result” on the same page and fill in the form. You need a [GitHub account](https://github.com/signup). After publication, you can update or withdraw your own record on its page.
+3. If your question does not fit an existing topic, [open your own topic](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml).
 
 What you enter in a form becomes public as soon as you submit it, so do not include private information. It is published as a record once it passes an automatic check. You can write in any language.
 

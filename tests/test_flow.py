@@ -403,6 +403,13 @@ class Flow(unittest.TestCase):
         self.assertEqual(run(), {})
         self.assertEqual([i["title"] for i in found], titles)
         self.assertEqual((state("small"), state("long")), ("open", "open"))
+        # 问题更新后沿用原来的 Issue，已通知过的记录不再通知
+        n = number("big")
+        ask("big2", more="call: yes\nabout: big\nresult: replaces\n")
+        self.assertEqual((run(), number("big2"), len(found)), ({}, n, 3))
+        self.assertIn("问题 big2", found[n - 1]["title"])
+        late = claim(12, up="big", by="cat")
+        self.assertEqual(run(), {n: [late]})
 
     def test_warn_redone(self):
         """引用的结果已有验证记录但未提及时，应给出提示。"""
@@ -1080,6 +1087,65 @@ class Publish(unittest.TestCase):
         self.assertIn("**本课题由 bob 开设，未经维护者审核。**目前在[孵化区]", (ROOT / "problems/birds/README.zh.md").read_text(encoding="utf-8"))
         self.assertNotIn("鸟鸣", (ROOT / "zh/README.md").read_text(encoding="utf-8"))
 
+    def test_topic_form(self):
+        """通过网页开设课题。内容不完整时留作讨论，补充后自动开放；不能覆盖已有课题。"""
+        self.addCleanup(shutil.rmtree, ROOT / "problems/city-birds", ignore_errors=True)
+        self.addCleanup(shutil.rmtree, ROOT / "problems/topic-14", ignore_errors=True)
+        idea = {"课题编号": "City Birds", "课题名称": "城市中的鸟鸣", "背景": "记录城市中的鸟鸣。", **dict.fromkeys(("研究目标", "判断标准", "待解决", "资料来源", "研究要求", "使用的 AI"), "_No response_")}
+        self.assertEqual(self.form(12, base=idea)["state"], "open")
+        text = self.said(12)[0]
+        for part in ("课题尚未开放。** 可以先在这里讨论", "“研究目标”未填写", "“资料来源”需要包含公开资料的链接"):
+            self.assertIn(part, text)
+        full = {**idea, "研究目标": "找出规律", "判断标准": "可以重复的测量\n### 说明\n至少两次", "待解决": "比较两个城市", "资料来源": "https://example.org/songs"}
+        self.assertEqual(self.form(12, base=full)["state_reason"], "completed")
+        self.assertIn("课题已开放，先列在[孵化区]", self.said(12)[-1])
+        x = lib.world().entries["city-birds"]
+        self.assertEqual((x.path, x.title, x.author, x.get("from"), x.get("ai"), list(x.parts)),
+                         ("problems/city-birds/entries/city-birds.md", "城市中的鸟鸣", "id:30", "", "未说明", ["背景", "研究目标", "判断标准", "待解决", "资料来源"]))
+        self.assertIn("＃＃＃ 说明", x.parts["判断标准"])
+        self.later = 24 * 3600 + 60
+        self.form(13, "cat", 40, {**full, "课题名称": "改写"})
+        self.assertIn("课题编号 city-birds 已存在", self.said(13)[0])
+        self.assertEqual(lib.world().entries["city-birds"].title, "城市中的鸟鸣")
+        self.form(14, "cat", 40, {**full, "课题编号": "_No response_", "课题名称": "山中的鸟鸣"})
+        self.assertEqual((self.issues[14]["state"], lib.world().entries["topic-14"].by_id), ("closed", 40))
+        self.form(15, "cat", 40, {**full, "课题编号": "../x"})
+        self.assertIn("课题编号应为 3 至 41 个", self.said(15)[0])
+
+    def test_duplicate_form(self):
+        """同一份表单提交两次时只发布一次，内容大部分相同时在回复中说明。"""
+        x = next(iter(self.published(self.form(12))))
+        self.form(13, "cat", 40)
+        self.assertIn(f"内容与 {x} 完全相同，请勿重复提交", self.said(13)[0])
+        self.form(14, "cat", 40, 不确定之处="残片中的用例没有计入，另外有三条卜辞的释文存在争议，需要进一步核对原拓片。")
+        self.assertRegex(self.said(14)[0], rf"约 \d\d% 的内容与已有记录 \[.+\]\(\S+/{x}\.zh\.md\) 相同，请确认是否重复。")
+
+    def test_update_form(self):
+        """作者通过网页更新自己的记录，只需填写要修改的部分。"""
+        x = next(iter(self.published(self.form(12, 待解决="增加用例"))))
+        form = {"相关记录编号": x, "更新说明": "补充 [统计] 的范围", **dict.fromkeys(("标题", "研究过程", "依据", "不确定之处", "待解决", "使用的 AI"), "_No response_")}
+        self.form(13, "cat", 40, {**form, "标题": "改写"})
+        self.assertIn("只能更新自己发布的记录", self.said(13)[0])
+        self.form(14, base=form)
+        self.assertIn("没有填写需要修改的内容", self.said(14)[0])
+        self.later = 24 * 3600 + 60
+        self.assertEqual(self.form(14, base={**form, "研究过程": "统计了全部用例和残片"})["state_reason"], "completed")
+        w = lib.world()
+        old, new = w.entries[x], w.entries[w.latest(x)]
+        self.assertEqual((new.get("result"), new.scope(), new.title, new.get("from"), new.list("uses"), w.status(x)), ("replaces", "补充 统计 的范围", old.title, "way", old.list("uses"), "已有更新版本"))
+        self.assertEqual(new.parts, {**old.parts, "研究过程": "统计了全部用例和残片"})
+        # 再次更新时，填写旧版编号也从最新版本开始
+        self.later = 48 * 3600
+        self.form(15, base={**form, "标题": "[7b9lf] 用法的统计"})
+        w = lib.world()
+        last = w.entries[w.latest(x)]
+        self.assertEqual((last.get("about"), last.title, last.parts), (new.id, "[7b9lf] 用法的统计", new.parts))
+        build.build()
+        page = lambda e: (ROOT / f"problems/oracle-bones/pages/{e.id}.zh.md").read_text(encoding="utf-8")
+        self.assertIn(f"更新自：[{old.title}]({x}.zh.md)。更新说明：补充 统计 的范围", page(new))
+        self.assertIn(f"作者可以[更新]({build.URL}/issues/new?template=zh-update.yml&entry={last.id})", page(last))
+        self.assertNotIn("zh-update.yml", page(new))
+
     def test_withdraw_form(self):
         x = next(iter(self.published(self.form(12))))
         form = {"相关记录编号": x, "撤回原因": "数据有误\n## 依据\n无"}
@@ -1198,12 +1264,13 @@ class Web(unittest.TestCase):
 
     def test_labels(self):
         """表单的栏目名称需要与程序一致。"""
-        for name, form in [("zh-contribute", FORM), ("zh-question", QUESTION), ("contribute", FORM_EN), ("question", QUESTION_EN),
-                           ("zh-withdraw", ["相关记录编号", "撤回原因"]), ("withdraw", ["Record ID", "Reason for withdrawal"])]:
-            text = (SRC / f".github/ISSUE_TEMPLATE/{name}.yml").read_text(encoding="utf-8")
-            self.assertEqual(re.findall(r"^      label: (.+)$", text, re.M), list(form))
-            self.assertLessEqual(set(form), set(webform.LABELS["zh" if name.startswith("zh-") else "en"]))
-            self.assertIn("\n    id: entry\n", text)  # 记录页面上的链接会填写这一项
+        for lang, forms in webform.FORMS.items():
+            for name, fields in forms.items():
+                text = (SRC / f".github/ISSUE_TEMPLATE/{'zh-' * (lang == 'zh')}{name}.yml").read_text(encoding="utf-8")
+                self.assertEqual(re.findall(r"^      label: (.+)$", text, re.M), list(fields))
+                self.assertEqual("\n    id: entry\n" in text, name != "topic")  # 记录页面上的链接会填写这一项
+        for form, fields in [(FORM, "contribute"), (QUESTION, "question")]:
+            self.assertEqual(list(form), list(webform.FORMS["zh"][fields]))
         options = []
         for name in ("zh-contribute", "contribute"):
             text = (SRC / f".github/ISSUE_TEMPLATE/{name}.yml").read_text(encoding="utf-8")

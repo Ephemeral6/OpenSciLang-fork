@@ -37,8 +37,12 @@ def main():
         elif xid not in w.entries and i["state"] == "open":  # 记录已被删除
             say(i["number"], "The record has been removed from the repository, so this issue is closed.\n\n对应的记录已从仓库中删除，关闭此 Issue。")
             api(f"repos/{REPO}/issues/{i['number']}", "PATCH", state="closed")
+    for xid in [k for k in known if k in w.entries]:  # 问题更新后，沿用原来的 Issue
+        new = w.latest(xid)
+        if new != xid and new in w.calls and new not in known:
+            known[new] = known.pop(xid)
     # 提问的账号后来受到数量限制时，已有的 Issue 保留
-    calls = sorted((x for x in w.entries.values() if x.id in w.calls or x.get("call") == "yes" and x.id in known and not x.gone), key=lambda x: (len(w.chain(x.id)), x.at))
+    calls = sorted((x for x in w.entries.values() if x.id in w.calls or x.get("call") == "yes" and x.id in known and not x.gone and w.latest(x.id) == x.id), key=lambda x: (len(w.chain(x.id)), x.at))
     news, held = {}, checker.quiet(w, checker.landed())  # 每条记录只通知一个 Issue：被解答的问题，或最近的上级问题
     for e in sorted(w.entries.values(), key=lambda e: (e.at, e.id)):
         if e.get("call") != "yes" and not (e.gone or e.notice or e.id in held):
@@ -75,7 +79,8 @@ def main():
         # 长期问题保持现状，维护者可以手动关闭。取消撤回或隐藏后重新打开
         state = i["state"] if x.ongoing and i["title"] not in GONE.values() else "closed" if w.mark(x.id) == "已解决" else "open"
         if seen(got).strip() not in (i["body"] or ""):
-            told = {m for c in pages(f"repos/{REPO}/issues/{n}/comments") if c["user"].get("id") == BOT_ID for m in re.findall(r"<!-- 记录 (\S+) -->", c["body"])}
+            same = [k["number"] for o, k in known.items() if o in w.entries and w.latest(o) == x.id]  # 包括各旧版问题的 Issue
+            told = {m for k in same for c in pages(f"repos/{REPO}/issues/{k}/comments") if c["user"].get("id") == BOT_ID for m in re.findall(r"<!-- 记录 (\S+) -->", c["body"])}
             new = [e for e in got if e.id not in told]
         if new:
             say(n, "".join(f"<!-- 记录 {e.id} -->" for e in new[:20]) + "\nNew records / 新增记录：\n\n" + "\n".join(f"- [{safe(e.name(), 240)}]({url(e)}), {safe(e.get('by'), 40)}" for e in new[:20]))

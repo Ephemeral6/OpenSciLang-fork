@@ -5,6 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import check as checker
+import similar
 from discovery.catalog import Catalog
 from page_parts import page, safe
 from lib import language, moderation, tr, turn, use, word, world
@@ -84,6 +85,10 @@ def published(w, xs):
         place = guide + tr("community/pages/incubator.zh.md", "community/pages/incubator.md")
         out += ["", tr(f"课题已开放，先列在[孵化区]({place})，有其他可信账号参与后显示在首页。可以邀请他人参与。",
                        f"The topic is open. It is listed in the [incubator]({place}) first and on the home page once another trusted account takes part. You can invite others to join.")]
+    new = {x.id for x in xs}
+    for topic in dict.fromkeys(x.problem for x in xs):
+        for xid, (old, share) in similar.find(w, topic, new).items():
+            out += ["", f"[{safe(w.entries[xid].name(), 100)}]({url(w.entries[xid])})" + tr("：", ": ") + similar.note(share, f"[{safe(old.name(), 240)}]({url(old)})") + tr("。", ".")]
     c, x = Catalog(w), xs[0]
     if x.problem in c.open:
         asked = [q for q, kind in c.directions(x.problem, x.author) if kind == "question" and q.author != x.author and q.id != x.get("about")]
@@ -108,8 +113,9 @@ def notify(added, number):
         x = w.entries[a["id"]]
         if x.notice or x.id in held:
             continue
+        before = w.entries[x.get("about")].list("uses") if x.get("result") == "replaces" else ()  # 更新版本沿用的引用已通知过
         for u in dict.fromkeys([x.get("about"), *x.list("uses")]):
-            old = w.entries.get(u)
+            old = w.entries.get(u) if u not in before else None
             n = origin(old) if old else None
             if n and n not in told and old.author != x.author and not old.gone and len(told) < 10:
                 told.add(n)
