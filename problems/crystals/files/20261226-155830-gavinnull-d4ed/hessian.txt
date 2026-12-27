@@ -1,0 +1,5 @@
+chhhh (n=5, index 5299, E=-8.610896103726): smallest |eig| 1.1e-13, next eigenvalues 1.5 1.55 1.83, largest 2.84e+03
+ccchh (n=5, index 5181, E=-8.610547959102): smallest |eig| 6.5e-14, next eigenvalues 1.4 1.41 1.81, largest 2.83e+03
+ccccc (n=5, index 5916, E=-8.610200156704): smallest |eig| 2.1e-15, next eigenvalues 7.65 9.55 17.5, largest 534
+hhhhhh (n=6, index 16327, E=-8.611070459371): smallest |eig| 4.1e-15, next eigenvalues 7.84 10.2 16.9, largest 771
+cchhhh (n=6, index 16341, E=-8.610780086704): smallest |eig| 4.8e-14, next eigenvalues 1.01 1.04 1.07, largest 3.52e+03

@@ -1,0 +1,2 @@
+energy per atom = -8.610896104 at scale 1.000000000 (floating point, not a proof)
+energy per atom <= -8.610866160 (rigorous)
