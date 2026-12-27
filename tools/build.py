@@ -259,6 +259,11 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
     by, ai = safe(x.get("by"), 40), safe(word(x.get("ai")), 60)
     if not top:
         out += [f"**{state_of(w, x)}** · " + (by if x.hidden or x.get("moved_by") else tr(f"{by}，使用 {ai}", f"{by}, using {ai}")) + f" · {when(x)} UTC" + (tr(" · 通过网页提交", " · submitted through the web") if x.get("issue") else ""), ""]
+    new = w.unconfirmed(x.id) if not x.hidden else []
+    if new:
+        agree = sum(r.get("result") == "holds" for r in new)
+        out += [tr(f"**新账号验证：** {agree} 条一致，{len(new) - agree} 条有异议。经可信账号确认后计入状态，见[账号等级]({URL}/blob/main/zh/RULES.md#账号等级)。",
+                   f"**Verifications by new accounts:** {agree} agree, {len(new) - agree} disagree or only partly agree. They count toward the status once a trusted account has confirmed them. See [account levels]({URL}/blob/main/RULES.md#account-levels)."), ""]
     if x.get("moved_by") and not x.hidden:
         out += [tr(f"原作者 {by}，由 {safe(x.get('moved_by'), 40)} 代为搬入。[原记录]({x.get('source')})。", f"Original author: {by}. Moved here by {safe(x.get('moved_by'), 40)}. [Original record]({x.get('source')})."), ""]
     out += record_credit(x)

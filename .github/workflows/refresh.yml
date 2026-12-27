@@ -8,7 +8,7 @@ on:
     - cron: "17 1 * * 1"  # Rotate the weekly selection, even without new submissions.
   push:
     branches: [main]
-    paths: ["problems/**", "tools/**", ".github/**", "community.json", "README.md", "zh/README.md"]
+    paths: ["problems/**", "tools/**", ".github/**", "community.json", "moderation.json", "README.md", "zh/README.md"]
 
 permissions: {}
 

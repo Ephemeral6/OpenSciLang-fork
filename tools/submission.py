@@ -1,4 +1,6 @@
 """投稿检查与 hub.py result 共用的提交状态、评论格式。"""
+import re
+from datetime import datetime, timezone
 from lib import tr
 
 
@@ -9,6 +11,30 @@ BOT_ID = 41898282
 CLOSED = "Closed without merging / 已关闭，未合并"
 MERGE_DENIED = "Checks passed, merge denied (403). Maintainer needed / 投稿检查通过，机器人合并权限不足，需维护者处理"
 WORKFLOW_DIFF = "Checks passed, merge denied (403). Workflows differ / 投稿检查通过，合并权限不足，工作流版本不同"
+
+PAUSED = "Publishing is paused, continues automatically / 自动发布已暂停，恢复后自动继续"
+LATE = "Daily limit reached, continues automatically after {} UTC / 已达 24 小时条数上限，届时自动继续"
+
+
+def clock(when):
+    return f"{datetime.fromtimestamp(when, timezone.utc):%Y-%m-%d %H:%M}"
+
+
+def queued(description):
+    """检查已通过、等待自动发布的投稿。返回可以发布的时间，暂停时为空字符串；不在排队时返回 None。"""
+    if description == PAUSED:
+        return ""
+    m = re.fullmatch(re.escape(LATE).replace(r"\{\}", r"(\d{4}-\d{2}-\d{2} \d{2}:\d{2})"), description or "")
+    return m[1] if m else None
+
+
+def delay(until=""):
+    """暂时不能发布的说明。until 为可以发布的时间，空表示自动发布已暂停。"""
+    if until:
+        return tr(f"**检查已通过。** 该账号 24 小时内发布的记录已达上限，将在 {until}（UTC）之后自动发布，无需重新提交。",
+                  f"**The check passed.** This account has reached its limit for 24 hours. The submission is published automatically after {until} UTC. There is no need to submit it again.")
+    return tr("**检查已通过，自动发布目前暂停。** 恢复后会自动发布，无需重新提交。",
+              "**The check passed. Automatic publication is currently paused.** The submission is published automatically once it resumes. There is no need to submit it again.")
 
 
 def merge_guidance(repo, number, sha, description):

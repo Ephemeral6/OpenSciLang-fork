@@ -5,6 +5,8 @@ import sys
 import unittest
 from unittest.mock import patch
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     # Let test_flow load lib from its temporary repository during discovery.
@@ -25,6 +27,7 @@ LANGUAGES = (("en", ".md", ".zh.md"), ("zh", ".zh.md", ".md"))
 
 class ResearchGraph(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         self.addCleanup(lib.use, lib.tr("zh", "en"))
         lib.use("en")
         self.files = {}

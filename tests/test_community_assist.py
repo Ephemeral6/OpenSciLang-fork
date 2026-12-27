@@ -3,6 +3,8 @@ import sys
 import unittest
 from pathlib import Path
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     global lib, Catalog, Activity, LEAD, plan
@@ -18,6 +20,7 @@ def setUpModule():
 
 class Assistance(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         self.addCleanup(lib.use, lib.tr("zh", "en"))
         self.files = {}
 

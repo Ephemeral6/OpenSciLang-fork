@@ -1,12 +1,12 @@
 """检查一个 PR：通过则合并，未通过则评论说明原因。PR 的内容只作为数据读取，不会运行。"""
 import os, subprocess, sys
-from common import REPO, ROOT, api, bullets, notify, reply_language, say
+from common import REPO, ROOT, api, bullets, halted, notify, published, reply_language, say
 import check as checker
 from page_parts import safe
-from lib import tr, use
-from submission import message
+from lib import tr, use, world
+from submission import clock, delay, message
 
-FAILED, HUMAN, STALE, DENIED = 3, 4, 5, 6  # 返回给 scan.py 的结果，其他非零值表示程序出错
+FAILED, HUMAN, STALE, DENIED, PAUSED, LATE = 3, 4, 5, 6, 7, 8  # 返回给 scan.py 的结果，其他非零值表示程序出错
 
 
 def merge_permission_error(error):
@@ -47,6 +47,13 @@ def main(n, sha):
             f"**检查未发现错误。以下改动需要维护者审核后合并：**\n\n{bullets(res['human'])}",
             f"**The check found no errors. The following changes must be reviewed by a maintainer before merging:**\n\n{bullets(res['human'])}")))
         sys.exit(HUMAN)
+    who, late = f"id:{user['id']}", res.get("late", 0)
+    paused = halted(who)
+    if paused or late:
+        if not os.environ.get("QUEUED"):  # 已经说明过，重查时不再评论
+            say(n, message(sha, "pending", delay("" if paused else clock(late))))
+        print(late)
+        sys.exit(PAUSED if paused else LATE)
     # 用普通合并，保留作者原来的提交
     # 带上 sha：检查后如有新的推送，GitHub 会拒绝合并
     try:
@@ -60,9 +67,12 @@ def main(n, sha):
         sys.exit(1)  # 请求未完成，交由扫描器重试
     subprocess.run(["git", "pull", "-q", "--ff-only", "origin", "main"], cwd=ROOT, check=True)
     try:
+        w = world()
+        if res["added"] and not w.trusts(who):
+            say(n, published(w, [w.entries[a["id"]] for a in res["added"]]))
         notify(res["added"], n)
     except (OSError, RuntimeError, ValueError) as e:
-        print(f"::warning::PR #{n} 已合并，发送引用通知时出错：{type(e).__name__}")
+        print(f"::warning::PR #{n} 已合并，发送通知时出错：{type(e).__name__}")
 
 
 if __name__ == "__main__":

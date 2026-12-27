@@ -7,10 +7,12 @@ import io
 import json
 import tempfile
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "problems/paper-check/tools")]
 import build, history_links, lib, paper_pages, papers
+from trusted import trust_everyone
 
 
 def record(xid, name, extra="", text="evidence"):
@@ -23,6 +25,7 @@ def record(xid, name, extra="", text="evidence"):
 
 class History(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         self.addCleanup(lib.use, lib.tr("zh", "en"))
         self.edge = dict(source="two", target="one", kind="citation", file="two.md", match="one.json")
 
@@ -98,6 +101,17 @@ class History(unittest.TestCase):
         self.assertIn("more", text)
         self.assertNotIn("own.md", text)
         self.assertNotIn("hidden.md", text)
+
+    def test_unconfirmed_checks_stay_in_the_queue(self):
+        """新账号的复核经可信账号确认后才计入进度。"""
+        files = dict([record("one", "ann"), record("check", "new", "about: one\nresult: holds\n")])
+        def done(*trusted):
+            with mock.patch.object(lib.World, "trusts", lambda w, who: who in trusted):
+                w = lib.World(files)
+                return [r.id for r in papers.checks_by_target(w, list(w.entries.values()))["one"][1]]
+        self.assertEqual(done("core"), [])
+        files.update([record("again", "core", "about: check\nresult: holds\n")])
+        self.assertEqual(done("core"), ["check"])
 
     def test_queue_uses_latest_version_and_never_counts_replies_as_targets(self):
         files = [record("old", "ann"), record("same", "bob"), record("done", "bob"),

@@ -111,6 +111,7 @@ def pages(a: Activity):
             index.append(f"- [{name}](../../{here})")
         nav = [switch(f"{slug}.md"), jump(here, "people", title), jump(here, "index", tr("研究综述", "Topic guides"))]
         out = [NOTE + f"# {name}", "", " · ".join(nav), ""]
+        out += [f"{a.w.rank(login)}[{tr('规则', 'Rules')}](../{tr('zh/RULES.md#账号等级', 'RULES.md#account-levels')})", ""]
         out += _work(a, here, current[login])
         if current[login]:
             out += _feedback(a.w, here, incoming[login], True)

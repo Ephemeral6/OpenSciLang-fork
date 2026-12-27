@@ -1,0 +1,303 @@
+"""账号等级、验证何时计入状态，以及待核对验证的分配。数据均在内存中构造。"""
+import io, json, re, sys, unittest
+from contextlib import redirect_stdout
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import check, hub, lib  # noqa: E402
+from community import assist, profiles  # noqa: E402
+from community.activity import Activity  # noqa: E402
+from discovery.catalog import Catalog  # noqa: E402
+from page_parts import state_of  # noqa: E402
+
+UNVERIFIED, AGREED = "未经他人验证", "已验证，结果一致"
+LEVELS = {"new": {"per_day": 5}, "contributor": {"confirmed": 1, "per_day": 15}, "trusted": {"confirmed": 3, "confirmers": 2, "per_day": 50}}
+CORE = (1, 2, 3)  # 以下用数字表示账号 ID，1 至 3 为高度可信的账号
+
+
+class Trust(unittest.TestCase):
+    def setUp(self):
+        lib.use("zh")
+        self.files, self.n = {"problems/topic/entries/topic.md": "---\nby: u1\nby_id: 1\nat: 20260101-000000\n---\n# 课题\n## 背景\n背景\n"}, 0
+        config = {**lib.CONFIG, "levels": LEVELS, "per_day_exempt_ids": CORE, "confirm_share": {"base": 0.5, "per_item": 0, "max": 0.5}}
+        for name, value in [("CONFIG", config), ("moderation", lambda: {"paused": "", "blocked": self.blocked})]:
+            patch = mock.patch.object(lib, name, value)
+            patch.start()
+            self.addCleanup(patch.stop)
+        self.blocked = {}
+
+    def add(self, by, about="", result="", uses=(), hidden="", at="", up="topic", question=False):
+        self.n += 1
+        xid, at = f"r{self.n:03d}", at or f"202601{1 + self.n // 1440:02d}-{self.n // 60 % 24:02d}{self.n % 60:02d}00"
+        reply = f"about: {about}\nresult: {result}\nredid: 全部步骤\n" if about else ""
+        gone = f"hidden: {hidden}\nhidden_at: 20260102-000000\n" if hidden else ""
+        body = "## 待解决\n问题\n" if question else "## 研究过程\n过程\n\n## 依据\n依据\n\n## 不确定之处\n无\n"
+        self.files[f"problems/topic/entries/{xid}.md"] = f"---\nby: u{by}\nby_id: {by}\nai: 测试\ndecided: ai\nat: {at}\nfrom: {up}\nuses: [{', '.join(uses)}]\n{reply}{gone}---\n\n# 记录 {xid}\n\n{body}"
+        return xid
+
+    @property
+    def w(self):
+        return lib.World(self.files)
+
+    def confirmed(self, author, *by):
+        """author 的若干条结果，各由一个账号验证一致。"""
+        return [self.add(who, about=self.add(author), result="holds") for who in by]
+
+    def test_new_account_only_shows(self):
+        """新账号的验证公开显示，但不改变原记录和引用它的记录；其他新账号附和也不起作用。"""
+        x = self.add(1)
+        user = self.add(2, uses=[x])
+        bad = self.add(10, about=x, result="fails")
+        for sock in range(11, 16):
+            self.add(sock, about=bad, result="holds")
+            self.add(sock, about=x, result="fails")
+        w = self.w
+        self.assertEqual((w.status(x), w.status(user)), (UNVERIFIED, UNVERIFIED))
+        self.assertEqual(len(w.unconfirmed(x)), 6)
+        self.assertTrue(state_of(w, w.entries[bad]).startswith("新账号验证：结果不一致"))
+        self.assertEqual(w.to_confirm(x), w.unconfirmed(x))
+
+    def test_confirmation_counts(self):
+        x = self.add(1)
+        user = self.add(2, uses=[x])
+        bad = self.add(10, about=x, result="fails")
+        ok = self.add(3, about=bad, result="holds")
+        w = self.w
+        self.assertEqual((w.status(x), w.status(user)), ("已验证，结果不一致", UNVERIFIED + "，依据待复查"))
+        self.assertEqual(w.broken_at(x), w.entries[ok].at)  # 从确认时起计入
+        self.assertEqual((w.unconfirmed(x), w.why_shaken(user)), ([], [x]))
+        self.assertTrue(state_of(w, w.entries[bad]).startswith("验证：结果不一致"))
+
+    def test_refuted_by_trusted_account(self):
+        x = self.add(1)
+        bad = self.add(10, about=x, result="fails")
+        self.add(3, about=bad, result="fails")
+        w = self.w
+        self.assertEqual((w.status(x), w.valid_replies(x), w.to_confirm(x)), (UNVERIFIED, [], []))
+
+    def test_author_cannot_confirm_own_result(self):
+        """原作者不能确认与自己的结果一致的验证，可以承认自己的错误。"""
+        x = self.add(1)
+        good = self.add(10, about=x, result="holds")
+        self.add(1, about=good, result="holds")
+        self.assertEqual(self.w.status(x), UNVERIFIED)
+        self.add(2, about=good, result="holds")
+        self.assertEqual(self.w.status(x), AGREED)
+        y = self.add(1)
+        self.add(1, about=self.add(10, about=y, result="fails"), result="holds")
+        self.assertEqual(self.w.status(y), "已验证，结果不一致")
+
+    def test_author_corrects_own_result(self):
+        x = self.add(10)
+        self.add(10, about=x, result="holds")
+        self.assertEqual(self.w.status(x), UNVERIFIED)
+        self.add(10, about=x, result="fails")
+        self.assertEqual(self.w.status(x), "已验证，结果不一致")
+
+    def test_recheck_by_new_account_keeps_the_flag(self):
+        x = self.add(1)
+        user = self.add(2, uses=[x])
+        self.add(3, about=x, result="fails")
+        again = self.add(10, about=user, result="holds")
+        w = self.w
+        self.assertTrue(w.shaken_at(user))
+        self.assertEqual([r.id for r in w.to_confirm(user)], [again])
+        self.add(3, about=again, result="holds")
+        self.assertFalse(self.w.shaken_at(user))
+
+    def test_question_solved_only_when_confirmed(self):
+        q = self.add(1, question=True)
+        self.assertEqual(self.w.status(q), "待研究")
+        answer = self.add(10, about=q, result="holds")
+        self.add(11, about=answer, result="holds")
+        self.assertEqual((self.w.status(q), [x.id for x in self.w.pending(q)]), ("研究中", [answer]))
+        self.add(2, about=answer, result="holds")
+        self.assertEqual(self.w.status(q), "已解决")
+
+    def test_levels(self):
+        level = lambda who: (self.w.level(f"id:{who}"), self.w.quota(f"id:{who}"))
+        self.assertEqual([level(1), level(10)], [("core", None), ("new", 5)])
+        self.confirmed(10, 1)
+        self.assertEqual(level(10), ("contributor", 15))
+        self.confirmed(10, 1, 1)
+        self.assertEqual(level(10), ("contributor", 15))  # 三条均由同一账号确认
+        self.confirmed(10, 2)
+        self.assertEqual(level(10), ("trusted", 50))
+        self.confirmed(20, 1, 10, 10)  # 新成为可信的账号可以确认他人
+        self.assertEqual(level(20), ("trusted", 50))
+
+    def test_new_accounts_cannot_promote_each_other(self):
+        for a in range(10, 16):
+            self.confirmed(a, *[b for b in range(10, 16) if b != a])
+        self.confirmed(10, 10, 10, 10)
+        self.assertEqual({self.w.level(f"id:{a}") for a in range(10, 16)}, {"new"})
+
+    def test_disagreement_does_not_lower_level(self):
+        """诚实的错误不影响等级，出错的那条也不必扣除。"""
+        self.confirmed(10, 1, 2, 3)
+        x = self.add(10)
+        self.add(1, about=x, result="fails")
+        self.assertEqual(self.w.level("id:10"), "trusted")
+
+    def test_dishonest_records_restart_credit(self):
+        self.confirmed(10, 1, 2, 3)
+        self.add(10, hidden="隐私")
+        self.assertEqual(self.w.level("id:10"), "trusted")
+        self.add(10, hidden="编造的结果")
+        self.assertEqual(self.w.level("id:10"), "new")
+        later = self.add(10, at="20260103-000000")
+        self.add(1, about=later, result="holds", at="20260103-000100")
+        self.assertEqual(self.w.level("id:10"), "contributor")
+
+    def test_blocked_account(self):
+        """停用后，其验证不再计入，只由它确认的账号也不再可信。恢复后状态还原。"""
+        x = self.add(1)
+        self.add(3, about=x, result="fails")
+        self.confirmed(10, 1, 3, 3)
+        self.assertEqual((self.w.status(x), self.w.level("id:10")), ("已验证，结果不一致", "trusted"))
+        self.blocked = {"3": {}}
+        self.assertEqual((self.w.status(x), self.w.level("id:3"), self.w.level("id:10")), (UNVERIFIED, "new", "contributor"))
+        self.blocked = {}
+        self.assertEqual(self.w.status(x), "已验证，结果不一致")
+
+    def test_relations_forming_a_loop(self):
+        """互相验证或互相引用的记录不影响状态计算，也不能提交。"""
+        a, b = "r001", "r002"
+        at = "20260101-000100"
+        self.add(10, about=b, result="holds", at=at)
+        self.add(10, about=a, result="holds", at=at)
+        c, d = "r003", "r004"
+        self.add(10, uses=[d], at=at)
+        self.add(10, uses=[c], at=at)
+        w = self.w
+        self.assertEqual({w.status(x) for x in (a, b, c, d)}, {UNVERIFIED})
+        self.assertEqual((w.unchecked(c), w.leaning(c)), ([d], 0))
+        top = "problems/topic/entries/topic.md"
+        errors = check.entries({top: self.files[top]}, {p: t for p, t in self.files.items() if p != top}, "u10", author_id=10)[0]
+        self.assertEqual(sum("形成了循环" in e for e in errors), 4)
+
+    def test_long_chains(self):
+        """很长的验证链和引用链也能计算。"""
+        x = first = self.add(1)
+        for i in range(2001):  # 逐条否定前一条验证，最后一条有效，因此第一条有效
+            x = self.add(2 + i % 2, about=x, result="fails")
+        self.assertEqual((self.w.status(first), self.w.status(x)), ("已验证，结果不一致", UNVERIFIED))
+        y = first
+        for i in range(2000):
+            y = self.add(1 + i % 2, uses=[y])
+        w = self.w
+        self.assertEqual((w.status(y), len(w.unchecked(y))), (UNVERIFIED + "，依据待复查", 1999))
+
+    def test_waiting_list(self):
+        """需要核对的验证：被引用多的、首次贡献的、等待久的在前，每条原记录一项，不含本人有关的。"""
+        old, cited, plain = self.add(1), self.add(1), self.add(1)
+        for _ in range(3):
+            self.add(2, uses=[cited])
+        first = self.add(10, about=old, result="holds", at="20260101-120000")
+        self.confirmed(12, 1)
+        known = self.add(12, about=plain, result="fails", at="20260105-000000")
+        dispute = self.add(11, about=cited, result="fails", at="20260105-000000")
+        self.add(13, about=cited, result="holds", at="20260105-000100")
+        self.add(14, about=dispute, result="holds", at="20260105-000200")  # 直接核对 dispute 即可，不另列
+        got = lambda who, today="2026-01-05": [(e.id, r.id) for e, r in self.w.awaiting(f"id:{who}", today)]
+        self.assertEqual([x for x, _ in got(2)], [old, cited, plain])
+        self.assertEqual(dict(got(2)), {old: first, cited: dispute, plain: known})
+        self.assertEqual(got(10), [])  # 只向可信账号给出
+        self.assertEqual(dict(got(1)), {cited: dispute, plain: known})  # 原作者不核对与自己一致的验证
+        self.add(2, about=first, result="holds")
+        self.assertNotIn(old, dict(got(3)))
+        self.add(3, about=dispute, result="partly")
+        self.assertEqual(dict(got(3)), {cited: self.w.unconfirmed(cited)[0].id, plain: known})
+        self.blocked = {"12": {}}
+        self.assertEqual([x for x, _ in got(3)], [cited])
+
+    def test_offer_takes_a_share(self):
+        for i in range(10):
+            self.add(10 + i, about=self.add(1), result="holds")
+        w, given = self.w, 0
+        for day in range(1, 29):
+            got = w.offer("id:2", f"2026-02-{day:02d}")
+            self.assertEqual(got, w.offer("id:2", f"2026-02-{day:02d}"))  # 同一天内不变
+            given += bool(got)
+        self.assertTrue(5 < given < 23, given)
+        self.assertIsNone(w.offer("id:30", "2026-02-01"))
+        self.assertIsNone(w.offer("", "2026-02-01"))
+
+
+class Views(Trust):
+    """命令行、个人页面和任务建议中的显示。"""
+
+    # 只使用上一个类的数据，不重复运行其中的测试
+    locals().update({name: None for name in dir(Trust) if name.startswith("test_")})
+
+    def run_hub(self, *args, me="id:2", settings=None):
+        settings = dict(settings or {})
+        with mock.patch.object(sys, "argv", ["hub.py", *args]), redirect_stdout(io.StringIO()) as out, \
+                mock.patch.multiple(hub, world=lambda: self.w, problems=lambda: ["topic"], saved=lambda *a: "zh", current_account=lambda: me,
+                                    get=lambda k: settings.get(k, ""), put=settings.__setitem__, mark_seen=lambda x: None):
+            hub.main()
+        return out.getvalue()
+
+    def test_look_offers_a_check(self):
+        x = self.add(1)
+        r = self.add(10, about=x, result="fails")
+        share = {**lib.CONFIG, "confirm_share": {"base": 1, "per_item": 0, "max": 1}}
+        with mock.patch.object(lib, "CONFIG", share):
+            text = self.run_hub("look")
+            self.assertLess(text.index("优先建议：核对一条新账号的验证"), text.index("完整概览"))
+            self.assertIn(f"python3 tools/hub.py read {r}", text)
+            self.assertNotIn("优先建议", self.run_hub("look", me="id:10"))
+        self.assertIn(f"原记录：记录 {x}；验证结论：结果不一致", self.run_hub("look", "--where", "topic", "--do", "验证"))
+        self.assertNotIn("核对新账号的验证", self.run_hub("look", "--where", "topic", "--do", "验证", me="id:10"))
+
+    def test_read(self):
+        x = self.add(1)
+        r = self.add(10, about=x, result="fails")
+        text = self.run_hub("read", x)
+        self.assertIn("由新账号提交，经可信账号确认后计入原记录的状态", text)
+        self.assertIn(f"write --about {r}（result 为 holds 表示验证成立", self.run_hub("read", r))
+        self.add(3, about=r, result="holds")
+        self.assertNotIn("由新账号提交", self.run_hub("read", x))
+
+    def test_assist(self):
+        x = self.add(1)
+        r = self.add(10, about=x, result="fails")
+        a = Activity(Catalog(self.w, notes={}, today="2026-01-05"))
+        rows = {who: [row["id"] for row in assist.plan(a, f"id:{who}", 60)] for who in (2, 10)}
+        self.assertEqual((rows[2][0], r in rows[10]), (r, False))
+
+    def test_level_on_personal_page(self):
+        self.confirmed(10, 1)
+        a = Activity(Catalog(self.w, notes={}, today="2026-01-05"))
+        page = next(text for path, text in profiles.pages(a) if path.startswith("people/id-10."))
+        self.assertIn("账号等级：有贡献。经可信账号确认的记录：1 条。24 小时内最多自动发布 15 条。[规则](../zh/RULES.md#账号等级)", page)
+        self.assertIn("账号等级：有贡献", self.run_hub("profile", "id:10"))
+        self.assertIn("自动发布的条数不限", self.run_hub("profile", "id:1"))
+
+
+class Config(unittest.TestCase):
+    def test_rules_match_settings(self):
+        """规则中的数值与配置一致。"""
+        levels = json.loads((ROOT / "community.json").read_text(encoding="utf-8"))["levels"]
+        want = [levels["new"]["per_day"], *levels["contributor"].values(), *levels["trusted"].values()]
+        for name, heading in (("RULES.md", "## Account levels"), ("zh/RULES.md", "## 账号等级")):
+            section = (ROOT / name).read_text(encoding="utf-8").split(heading)[1].split("\n## ")[0]
+            rows = [line for line in section.splitlines() if line.startswith("|")][2:]
+            self.assertEqual([int(n) for line in rows for n in re.findall(r"\d+", line)], want)
+
+    def test_repository_settings(self):
+        config = json.loads((ROOT / "community.json").read_text(encoding="utf-8"))
+        levels = config["levels"]
+        self.assertEqual(set(levels) | {"core"}, set(lib.LEVELS))
+        self.assertTrue(0 < levels["new"]["per_day"] <= levels["contributor"]["per_day"] <= levels["trusted"]["per_day"])
+        self.assertGreater(levels["trusted"]["confirmers"], 1)
+        self.assertTrue(config["per_day_exempt_ids"])
+        data = json.loads((ROOT / "moderation.json").read_text(encoding="utf-8"))
+        self.assertIn(data["paused"], ("", "new", "all"))
+        self.assertTrue(all(uid.isdecimal() and x["login"] and x["reason"] for uid, x in data["blocked"].items()))
+
+
+if __name__ == "__main__":
+    unittest.main()

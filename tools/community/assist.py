@@ -25,6 +25,11 @@ def _tasks(a, login, topic):
     attempts = {x.id for x in c.attempts}
     citations = Counter(e.target.id for e in a.edges if "cite" in e.kinds)
 
+    for old, x in w.awaiting(w.resolve_account(login), c.today):
+        if not topic or c.topic(x) == topic:
+            yield x, "verify", (0, -citations[old.id]), tr(
+                "核对新账号的验证：独立重做它涉及的步骤，再与它和原记录比较。",
+                "Check a verification by a new account. Repeat the steps it covers independently, then compare with it and the original record.")
     for x in live:
         if x.id in skip or not x.get("by") or (topic and c.topic(x) != topic):
             continue

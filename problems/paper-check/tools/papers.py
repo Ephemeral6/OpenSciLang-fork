@@ -116,7 +116,7 @@ def checks_by_target(w, records):
         if current.hidden or not current.claim:
             continue
         others = [r for r in w.valid_replies(current.id)
-                  if r.author != current.author and w.latest(r.id) == r.id]
+                  if w.counts(r) and r.author != current.author and w.latest(r.id) == r.id]
         targets[current.id] = current, others
     return targets
 

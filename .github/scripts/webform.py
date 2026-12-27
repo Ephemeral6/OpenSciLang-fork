@@ -2,16 +2,17 @@
 
 表单内容只作为文字处理，不会运行。作者固定为提交表单的 GitHub 账号。
 """
-import json, os, re, subprocess, sys
+import hashlib, json, os, random, re, subprocess, sys, time
 from http.client import HTTPException
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 from urllib.parse import quote, unquote
 from urllib.request import Request, urlopen
-from common import REPO, ROOT, api, bullets, notify, say, url
+from common import REPO, ROOT, api, bullets, halted, notify, pages, published, say, stopped
 import check as checker
 import claims
 from page_parts import safe
-from lib import IMAGES, World, code_lines, read_files, tr, use, word, world
+from lib import IMAGES, World, blocked, code_lines, read_files, tr, use, word, world
+from submission import BOT_ID, clock, delay
 
 # 表单有中文和英文两种，栏目和选项的名称与 .github/ISSUE_TEMPLATE 中的文件一致
 LABELS = {"zh": {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai", "问题": "title", "问题说明": "gap"},
@@ -20,6 +21,8 @@ HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：
        "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved", "Inconclusive attempt": "inconclusive"}
 # 记录已有新版时，在编号后注明“旧版”，表示提交针对旧版
 OLD = re.compile(r"\s*[（(]?\s*(?:旧版|old version)\s*[）)]?$", re.I)
+QUEUED, MAX = "queued", 20  # 等待自动发布的表单使用的标签，以及每轮最多发布的数量
+PUSHES = 6  # 多份表单同时发布时，推送会互相冲突，需要重试
 
 
 def read_form(body, title=""):
@@ -183,9 +186,36 @@ def git(*a):
     return subprocess.run(["git", *a], cwd=ROOT, check=True, capture_output=True, text=True).stdout
 
 
+def digest(issue):
+    return hashlib.sha256(f"{issue['title']}\n{issue.get('body') or ''}".replace("\r\n", "\n").encode()).hexdigest()[:16]
+
+
+def close(n, reason):
+    api(f"repos/{REPO}/issues/{n}", "PATCH", state="closed", state_reason=reason)
+
+
+def enqueue(issue, text):
+    """稍后由 handin.yml 发布。记下内容的摘要，之后只发布同一份内容。"""
+    say(issue["number"], f"<!-- 排队 {digest(issue)} -->\n{text}")
+    api(f"repos/{REPO}/issues/{issue['number']}/labels", "POST", labels=[QUEUED])
+
+
+def unqueue(issue):
+    if any(x["name"] == QUEUED for x in issue.get("labels") or []):
+        api(f"repos/{REPO}/issues/{issue['number']}/labels/{QUEUED}", "DELETE")
+
+
+def waits(who, w, recent):
+    """暂时不能发布的原因，没有则为空。recent 为 24 小时内发布的记录。"""
+    if halted(who, w):
+        return delay()
+    late = checker.quota(w, 1, who, recent)[1]
+    return delay(clock(late)) if late else ""
+
+
 def main():
-    event = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))
-    issue, n = event["issue"], event["issue"]["number"]
+    event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+    issue = event["issue"]
     form = read_form(issue.get("body") or "", issue["title"])
     if "target" not in form or "title" not in form:
         return print("不是研究记录表单，跳过")
@@ -193,10 +223,48 @@ def main():
     if (user["type"] != "User" or type(user.get("id")) is not int or user["id"] <= 0
             or event["sender"].get("id") != user["id"]):
         return print("只处理提交者本人的填写和修改")
-    got = {}
-    for _ in range(3):
+    take(issue)
+
+
+def resume():
+    """发布排队的表单，先提交的先处理。由 handin.yml 定时运行。"""
+    done, now = 0, None
+    for issue in pages(f"repos/{REPO}/issues?state=open&labels={QUEUED}&sort=created&direction=asc"):
+        n, who = issue["number"], f"id:{issue['user'].get('id')}"
+        if issue.get("pull_request"):
+            continue
+        now = now or (World(read_files()), checker.landed())
+        if who not in blocked() and waits(who, *now):
+            continue
+        if done >= MAX:
+            break
+        done += 1
+        try:
+            use("zh" if (issue.get("body") or "").startswith("### 相关记录编号") else "en")
+            marks = [m for c in pages(f"repos/{REPO}/issues/{n}/comments") if c["user"].get("id") == BOT_ID
+                     for m in re.findall(r"<!-- 排队 (\w+) -->", c.get("body") or "")]
+            if marks[-1:] == [digest(issue)]:
+                take(issue, queued=True)
+            elif marks:  # 只发布提交者本人保存过的内容
+                unqueue(issue)
+                say(n, tr("内容在排队期间有改动，未自动发布。请提交者编辑并保存此 Issue，以重新检查。", "The content changed while waiting, so it was not published. The author can edit and save this issue to run the check again."))
+        except (RuntimeError, OSError, subprocess.CalledProcessError) as e:
+            print(f"::warning::表单 #{n} 未能发布：{type(e).__name__}")
+        now = None
+
+
+def take(issue, queued=False):
+    """检查一份表单，通过后写入 main。queued 表示已检查过，正在排队等待发布。"""
+    n, user, got = issue["number"], issue["user"], {}
+    form = read_form(issue.get("body") or "", issue["title"])
+    for attempt in range(PUSHES):
+        time.sleep(random.uniform(0, 3 * attempt))
         git("fetch", "-q", "origin", "main")
         git("reset", "-q", "--hard", "origin/main")
+        if f"id:{user['id']}" in blocked():
+            unqueue(issue)
+            say(n, stopped())
+            return close(n, "not_planned")
         files = read_files()
         w = World(files)
         if any(x.get("issue") == str(n) for x in w.entries.values()):
@@ -207,11 +275,18 @@ def main():
             text, uploads, errors = take_files(path, text, got)
         if not errors:
             errors, human, added = check_form(files, path, text, uploads, user)
+        if errors or human:
+            unqueue(issue)
         if errors:
             say(n, tr(f"**检查未通过。请编辑此 Issue 并修改以下内容，保存后会自动重新检查：**\n\n{bullets(errors)}", f"**The check failed. Edit this issue to fix the following. It is checked again when you save:**\n\n{bullets(errors)}"))
+            if queued:
+                return
             sys.exit(1)
         if human:
             return say(n, tr(f"**检查未发现错误，以下情况需要维护者审核：**\n\n{bullets(human)}", f"**The check found no errors. The following requires review by a maintainer:**\n\n{bullets(human)}"))
+        wait = waits(f"id:{user['id']}", w, checker.landed())
+        if wait:
+            return None if queued else enqueue(issue, wait)
         (ROOT / path).write_text(text, encoding="utf-8")
         for p, data in uploads.items():
             (ROOT / p).parent.mkdir(parents=True, exist_ok=True)
@@ -223,12 +298,15 @@ def main():
         if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=ROOT).returncode == 0:
             break
     else:
-        raise RuntimeError("推送失败，已重试三次")
-    x = world().entries[added[0]["id"]]
-    say(n, tr(f"已发布：[{safe(x.title)}]({url(x)})。页面将在几分钟内生成。该记录被引用或验证时，会在此处通知。", f"Published: [{safe(x.title, 240)}]({url(x)}). The page will be generated within a few minutes. You will be notified here when the record is cited or verified."))
-    api(f"repos/{REPO}/issues/{n}", "PATCH", state="closed", state_reason="completed")
+        return None if queued else enqueue(issue, tr("**检查已通过。** 当前提交较多，稍后自动发布，无需重新提交。", "**The check passed.** Many submissions are arriving at the moment. This one is published automatically soon. There is no need to submit it again."))
+    with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+        f.write("published=true\n")
+    unqueue(issue)
+    w = world()
+    say(n, published(w, [w.entries[added[0]["id"]]]))
+    close(n, "completed")
     notify(added, n)
 
 
 if __name__ == "__main__":
-    main()
+    resume() if "--queued" in sys.argv else main()

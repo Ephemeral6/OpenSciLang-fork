@@ -24,12 +24,15 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
+    outputs:
+      published: ${{ steps.form.outputs.published }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
           ref: main
           fetch-depth: 0
       - name: Check and publish
+        id: form
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
@@ -40,6 +43,7 @@ jobs:
 
   refresh:
     needs: take
+    if: ${{ !cancelled() && needs.take.outputs.published == 'true' }}
     uses: ./.github/workflows/refresh.yml
     permissions:
       contents: write

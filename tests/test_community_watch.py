@@ -8,6 +8,8 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     # test_flow selects its own lib during discovery.
@@ -35,6 +37,7 @@ def activity(*rows):
 
 class CommunityWatch(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name).resolve()

@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     # Let test_flow load lib from its temporary repository during discovery.
@@ -22,6 +24,7 @@ ENTRIES = "problems/optics/entries/"
 
 class DiscoveryPages(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         self.addCleanup(lib.use, lib.tr("zh", "en"))
         lib.use("en")
         self.files = {ENTRIES + "optics.md": "---\nby: ann\ntitle_zh: 光学\n---\n# Optics"}
