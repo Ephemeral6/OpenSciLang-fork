@@ -27232,7 +27232,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -27680,6 +27680,30 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-024844-gavinnull-f66f.md"
+ },
+ {
+  "id": "20261227-025615-gavinnull-fa25",
+  "problem": "paper-check",
+  "title": "热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261227-025615",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-023817-ephemeral6-8cea",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_tigera-output.txt",
+   "verify_tigera.py",
+   "water_props-output.txt",
+   "water_props.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-025615-gavinnull-fa25.md"
  },
  {
   "id": "20261227-030041-gavinnull-8eb1",

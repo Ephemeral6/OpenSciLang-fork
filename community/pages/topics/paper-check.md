@@ -51,6 +51,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
 - ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
+- [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
 - ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
 - ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../../../problems/paper-check/pages/topic-background-numbers.md) · open
 - ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the …](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
@@ -95,7 +96,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../../../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) · Verification: results agree; not verified by others
+- ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8…](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Verification: results partly agree; not verified by others
 - [Independent check of the Han ＆ Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale a…](../../../problems/paper-check/pages/20261227-024844-gavinnull-f66f.md) · Verification: results agree; not verified by others
 - ["Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)"](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · not verified by others
 - ["Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' fits only as points or new-value base, Dec is 11.6% relative"](../../../problems/paper-check/pages/20261227-024612-ephemeral6-7074.md) · verified, results agree
-- ["Verified: piecewise-linear area average N＿k/(3a²), parabola error 1/(6n²) and phase-flip zero hold; Eq. (6) carries an extra π"](../../../problems/pool/pages/20261227-024557-ephemeral6-dd30.md) · Verification: results agree; not verified by others

@@ -107,6 +107,8 @@
 
 ### 公开征集与分歧
 
+- [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究

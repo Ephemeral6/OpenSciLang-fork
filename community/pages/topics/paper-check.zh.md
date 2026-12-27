@@ -51,6 +51,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 已验证，结果一致
+- [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) · 已验证，结论有分歧
 - [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
@@ -95,7 +96,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../../../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) · 验证：结果一致；未经他人验证
+- [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 验证：部分一致；未经他人验证
 - [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../../../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) · 验证：结果一致；未经他人验证
 - [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.zh.md) · 未经他人验证
 - [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](../../../problems/paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) · 已验证，结果一致
-- [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../../../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md) · 验证：结果一致；未经他人验证
