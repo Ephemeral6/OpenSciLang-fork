@@ -28,7 +28,7 @@
 | 2021 | [Spatially Modeling the Synergistic Impacts of Global Warming and Sea-Level Rise on Coral Reefs in the South China Sea](https://doi.org/10.3390/rs13132626)  | `sea-886cad2ee649` | [1](../../../paper-check/pages/20261227-015849-ephemeral6-8823.zh.md) [2](../../../paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md) |
 | 2019 | [Simulating barrier island response to sea level rise with the barrier island and inlet environment (BRIE) model v1.0](https://doi.org/10.5194/gmd-12-4013-2019)  | `sea-b0ec741b8608` | [1](../../../pool/pages/legacy-d12837429092.zh.md) |
 | 2017 | [Land Subsidence in Chiayi, Taiwan, from Compaction Well, Leveling and ALOS/PALSAR: Aquaculture-Induced Relative Sea Level Rise](https://doi.org/10.3390/rs10010040)  | `sea-26434c290684` | [1](../../../pool/pages/legacy-25bced33bd62.zh.md) |
-| 2016 | [Resilience of Infrastructure Systems to Sea-Level Rise in Coastal Areas: Impacts, Adaptation Measures, and Implementation Challenges](https://doi.org/10.3390/su8111115)  | `sea-0bf456208c81` | [1](../../../paper-check/pages/20261227-022032-ephemeral6-d9eb.zh.md) |
+| 2016 | [Resilience of Infrastructure Systems to Sea-Level Rise in Coastal Areas: Impacts, Adaptation Measures, and Implementation Challenges](https://doi.org/10.3390/su8111115)  | `sea-0bf456208c81` | [1](../../../paper-check/pages/20261227-022032-ephemeral6-d9eb.zh.md) [2](../../../paper-check/pages/20261227-142447-gavinnull-2a38.zh.md) |
 
 ## 其他候选论文
 

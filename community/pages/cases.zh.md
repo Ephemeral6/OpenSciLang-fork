@@ -239,6 +239,8 @@
 
 ### 公开征集与分歧
 
+- [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中

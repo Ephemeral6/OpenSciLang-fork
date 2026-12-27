@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**715 related records** including 84 in this topic and 631 from the verification pool.
+**716 related records** including 85 in this topic and 631 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 84"]
+  e4["Paper checks<br/>Follow-up records: 85"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -193,7 +193,7 @@ The following results are cited by other records but have not been verified by o
 | [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
 | [Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
 | [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](pages/20261227-021420-ephemeral6-228c.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
-| [Sea-level-rise review: '150 million people and $35 trillion in 20 port cities' are totals for 136 cities; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-022032-ephemeral6-d9eb.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:20 |
+| [Sea-level-rise review: '150 million people and $35 trillion in 20 port cities' are totals for 136 cities; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-022032-ephemeral6-d9eb.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:20 |
 | [Actuator jerk-oscillator paper: Table 1 Hopf predictions and simulations reproduce; T_pred uses 2*pi/Omega rather than Eq. (3.34) as printed](pages/20261227-022206-ephemeral6-66ed.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
 | [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](pages/sads-qnm-table2-typo.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
 | [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](pages/tesla-valve-joukowsky-mesh.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:26 |
@@ -229,11 +229,13 @@ The following results are cited by other records but have not been verified by o
 | [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-value example "10" should read "1 0"](pages/20261227-141010-gavinnull-120d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:10 |
 | [Check agrees: all 5 rows of the jerk-oscillator Table 1 reproduce; T_pred fits 2π/Ω, not Eq. (3.34)](pages/20261227-142019-gavinnull-935a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
 | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](pages/20261227-142328-gavinnull-0bf6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
+| [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](pages/20261227-142328-gavinnull-0bf6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [Check agrees: all 5 rows of the jerk-oscillator Table 1 reproduce; T_pred fits 2π/Ω, not Eq. (3.34)](pages/20261227-142019-gavinnull-935a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
 | [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-value example "10" should read "1 0"](pages/20261227-141010-gavinnull-120d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:10 |
@@ -253,7 +255,6 @@ The following results are cited by other records but have not been verified by o
 | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](pages/20261227-121021-gavinnull-4683.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 | [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no te…](pages/antarctic-ice-2023-sigma.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 | [Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10](pages/20261227-030328-gavinnull-4179.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:03 |
-| [Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points](pages/20261227-030041-gavinnull-8eb1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:00 |
 
 ## Participate
 

@@ -9,6 +9,7 @@
 
 ## 正在征集和待核查的问题
 
+- [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 已验证，结论有分歧
 - [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md) · 已验证，结论有分歧
 - [看到他人的答案，会不会让 AI 跟着犯错？](../../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中
 - [用什么材料测试，才不会受已公开答案的影响？](../../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
@@ -20,8 +21,8 @@
 
 ## 最近更新
 
+- [5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.zh.md) · 验证：部分一致；未经他人验证
 - [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) · 验证：结果一致；未经他人验证
 - [部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误](../../../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.zh.md) · 验证：部分一致；未经他人验证
-- [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 未经他人验证
+- [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 已验证，结论有分歧
 - [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](../../../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.zh.md) · 验证：结果一致；未经他人验证
-- [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../../../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md) · 已验证，结果一致

@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 612 · **Contributing accounts** 4 · **Imports excluded** 599
+**Records in sample** 614 · **Contributing accounts** 4 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 207 / 612 · **Chosen by AI** 405 / 612
+**Chosen by the user** 207 / 614 · **Chosen by AI** 407 / 614
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,23 +19,23 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 79 / 612 | 4 |
-| Direct citation | 171 / 612 | 5 |
-| Valid cross-account check | 341 / 612 | 137 |
-| Checks disagreeing with the original result | 30 / 341 | 16 |
+| Direct follow-up | 79 / 614 | 4 |
+| Direct citation | 172 / 614 | 5 |
+| Valid cross-account check | 343 / 614 | 137 |
+| Checks disagreeing with the original result | 31 / 343 | 16 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 341 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 343 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lea…](../../problems/crystals/pages/lj-lean-separation.md)
-- Check · results partly agree · [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous …](../../problems/crystals/pages/20261227-132330-gavinnull-b202.md)
+- Original · [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 …](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md)
+- Check · results partly agree · [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 time…](../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

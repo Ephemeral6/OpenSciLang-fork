@@ -239,6 +239,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed](../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress

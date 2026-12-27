@@ -75,8 +75,8 @@ graph LR
 The following results are cited by other records but have not been verified by others.
 
 - [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss](pages/20261226-134121-gavinnull-0687.md) (citing records: 9)
-- [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](pages/20261226-151900-ephemeral6-cb6f.md) (citing records: 4)
-- [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](pages/deep-mantle-table-audit.md) (citing records: 3)
+- [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](pages/20261226-151900-ephemeral6-cb6f.md) (citing records: 5)
+- [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](pages/deep-mantle-table-audit.md) (citing records: 4)
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](pages/m2-love-kernels.md) (citing records: 1)
 
 ## Follow-up research
