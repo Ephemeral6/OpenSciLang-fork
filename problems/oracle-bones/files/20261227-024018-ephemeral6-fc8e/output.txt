@@ -1,0 +1,43 @@
+# python -I -X utf8 units.py corpus.json out.json --inject
+NONE: positive selected=False, negative selected=False
+R0: positive selected=True, negative selected=True
+R1_theta0.1: positive selected=True, negative selected=False
+R1_theta0.2: positive selected=True, negative selected=False
+R1_theta0.3: positive selected=True, negative selected=False
+R2_m1: positive selected=True, negative selected=False
+R2_m2: positive selected=True, negative selected=False
+R3_K30: positive selected=True, negative selected=True
+R3_K60: positive selected=True, negative selected=True
+R4_theta0.2_m1: positive selected=True, negative selected=False
+
+# python -I -X utf8 units.py corpus.json out.json
+[NONE] units 0; X kept 0/11 []; N kept 0/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0122, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 10/60 #14, 乘 4/26 #17, 望 12/30 #3, 沚 12/39 #6, 臣 0/30 #168, 雀 26/98 #8, 畢 29/83 #5, 戉 10/61 #16, 射 8/73 #22, 犬 4/76 #46
+   N dropped: ['師般', '望乘', '沚戓', '沚𪭑', '帚好', '帚妌', '射臿', '犬延', '侯告', '伯戓', '危方', '多尹', '多臣', '多馬', '亞[gs24s]']
+[R0] units 40; X kept 11/11 ['占曰', '用不', '牧用', '帚往', '畢今', '畢先', '雀伐', '視戎', '御羌', '伐𢀛', '一封']; N kept 15/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0138, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 25/60 #5, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #15, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #21, 射 12/73 #20, 犬 5/76 #48
+   N dropped: []
+[R1_theta0.1] units 21; X kept 2/11 ['占曰', '伐𢀛']; N kept 12/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0131, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 25/60 #5, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #14, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #21, 射 12/73 #20, 犬 4/76 #52
+   N dropped: ['犬延', '侯告', '多尹']
+[R1_theta0.2] units 15; X kept 2/11 ['占曰', '伐𢀛']; N kept 9/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0126, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 25/60 #5, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #14, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #20, 射 8/73 #25, 犬 4/76 #50
+   N dropped: ['射臿', '犬延', '侯告', '伯戓', '多尹', '亞[gs24s]']
+[R1_theta0.3] units 12; X kept 1/11 ['占曰']; N kept 8/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0129, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 25/60 #5, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #14, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #19, 射 8/73 #25, 犬 4/76 #49
+   N dropped: ['射臿', '犬延', '侯告', '伯戓', '多尹', '多馬', '亞[gs24s]']
+[R2_m1] units 28; X kept 7/11 ['占曰', '用不', '帚往', '畢先', '雀伐', '御羌', '伐𢀛']; N kept 15/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0138, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 22/60 #6, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #15, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #21, 射 12/73 #20, 犬 5/76 #47
+   N dropped: []
+[R2_m2] units 22; X kept 3/11 ['占曰', '用不', '伐𢀛']; N kept 14/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0126, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 22/60 #6, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #14, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #21, 射 12/73 #20, 犬 5/76 #46
+   N dropped: ['侯告']
+[R3_K30] units 37; X kept 8/11 ['占曰', '牧用', '帚往', '畢先', '雀伐', '視戎', '御羌', '伐𢀛']; N kept 15/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0141, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 25/60 #5, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #15, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #21, 射 12/73 #20, 犬 5/76 #48
+   N dropped: []
+[R3_K60] units 31; X kept 6/11 ['占曰', '帚往', '畢先', '雀伐', '視戎', '伐𢀛']; N kept 15/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0131, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 25/60 #5, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #15, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #21, 射 12/73 #20, 犬 5/76 #46
+   N dropped: []
+[R4_theta0.2_m1] units 14; X kept 2/11 ['占曰', '伐𢀛']; N kept 9/15; chars 334 (top20% = 66); pseudo mean/q975 (0.0133, 0.045454545454545456)
+   [2lep3] 34/66 #1, 般 22/60 #6, 乘 13/26 #2, 望 13/30 #4, 沚 12/39 #8, 臣 6/30 #14, 雀 26/98 #10, 畢 29/83 #7, 戉 10/61 #20, 射 8/73 #25, 犬 4/76 #50
+   N dropped: ['射臿', '犬延', '侯告', '伯戓', '多尹', '亞[gs24s]']

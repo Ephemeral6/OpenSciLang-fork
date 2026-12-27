@@ -1,0 +1,42 @@
+# python -I -X utf8 recount.py --selftest
+selftest ok {'total': 5, 'animal': 3, 'unclear': 2, 'only_box': 1, 'only_id': 1, 'both': 0, 'unclear_noanimal': 1, 'no_animal': 2}
+
+# python -I -X utf8 recount.py corpus.json --exact
+main (token units, gap 1-4): {'total': 139, 'animal': 46, 'unclear': 26, 'only_box': 9, 'only_id': 14, 'both': 3, 'unclear_noanimal': 25, 'no_animal': 93}
+stop at intervening 叀: {'total': 139, 'animal': 46, 'unclear': 26, 'only_box': 9, 'only_id': 14, 'both': 3, 'unclear_noanimal': 25, 'no_animal': 93}
+dedup (piece, middle): 135 45 26
+distinct middles: 112
+char split: {'total': 137, 'animal': 44, 'unclear': 26, 'only_box': 9, 'only_id': 14, 'both': 3, 'unclear_noanimal': 25, 'no_animal': 93}
+lost under char split: [('HD459', '甲寅叀牝一祖乙不用', 1), ('HD459', '叀艱豕祖甲不用', 1)]
+gap 0-3: {'total': 128, 'animal': 39, 'unclear': 24, 'only_box': 9, 'only_id': 12, 'both': 3, 'unclear_noanimal': 23, 'no_animal': 89}
+unclear incl. non-BMP chars: 45
+token occurrences: box 16 id 17 sum 33
+gap distribution: [(1, 28), (2, 75), (3, 22), (4, 14), (5, 7), (6, 2), (7, 2), (8, 4), (9, 3), (10, 1), (12, 2)]
+gap>=5: 21 5-8: 15 >8: 6 5-7: 11 >=8: 10
+added by extended animal set: [('H460', '己亥卜貞叀羌用[ciduv]')]
+animal inside multi-char token: []
+pairs whose only animal is 牛: 13
+quote H8162 □□卜□貞叀牛用 found
+quote H30695 叀[vtg60]用大吉 found
+quote HD198 壬辰卜[yhwcw]𱀵宜叀[7b9lf]□用 found
+controls seed 1 {'frame': 0.331, 'all_windows': 0.031, 'before_yong': (0.135, 629), 'after_hui_no_yong': (0.124, 582)}
+controls seed 2 {'frame': 0.331, 'all_windows': 0.031, 'before_yong': (0.149, 643), 'after_hui_no_yong': (0.123, 562)}
+controls seed 3 {'frame': 0.331, 'all_windows': 0.031, 'before_yong': (0.135, 630), 'after_hui_no_yong': (0.129, 567)}
+control_exact: {'before': (0.142, 2000), 'after': (0.13, 2082)}
+control_exact, line-start windows allowed: {'before': (0.135, 2282), 'after': (0.13, 2082)}
+
+# python -I -X utf8 recount.py corpus.json --inject a
+main (token units, gap 1-4): {'total': 140, 'animal': 45, 'unclear': 26, 'only_box': 9, 'only_id': 14, 'both': 3, 'unclear_noanimal': 25, 'no_animal': 95}
+stop at intervening 叀: {'total': 140, 'animal': 45, 'unclear': 26, 'only_box': 9, 'only_id': 14, 'both': 3, 'unclear_noanimal': 25, 'no_animal': 95}
+
+# python -I -X utf8 recount.py corpus.json --inject b
+main (token units, gap 1-4): {'total': 140, 'animal': 46, 'unclear': 27, 'only_box': 9, 'only_id': 15, 'both': 3, 'unclear_noanimal': 26, 'no_animal': 94}
+stop at intervening 叀: {'total': 140, 'animal': 46, 'unclear': 27, 'only_box': 9, 'only_id': 15, 'both': 3, 'unclear_noanimal': 26, 'no_animal': 94}
+
+# python -I -X utf8 recount.py corpus.json --inject c
+main (token units, gap 1-4): {'total': 139, 'animal': 33, 'unclear': 26, 'only_box': 9, 'only_id': 14, 'both': 3, 'unclear_noanimal': 25, 'no_animal': 106}
+stop at intervening 叀: {'total': 139, 'animal': 33, 'unclear': 26, 'only_box': 9, 'only_id': 14, 'both': 3, 'unclear_noanimal': 25, 'no_animal': 106}
+
+# python -I -X utf8 extra.py corpus.json
+piece+line occurring >1 among pairs: [('HD178', '庚子卜巳[npykx]叀𠯤眔良肇用', 2), ('HD203', '丙卜叀十牛肇丁用', 2)]
+distinct pieces: 103 pieces with animal pair: 37
