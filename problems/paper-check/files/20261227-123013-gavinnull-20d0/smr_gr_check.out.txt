@@ -1,0 +1,45 @@
+Fig.3 R_L0 -> rho = 3.0464e-07 Ohm m, sigma = 3.2825e+06 S/m
+
+Pt/CFO/MgO: rho1/rho0 = 7.400e-04, reported G_r = 20.8e14
+  k=1 (printed Eq.(2), lam/sigma): sigma=2.800e6: G=    5.75e14, sigma=3.000e6: G=    6.17e14, sigma=3.200e6: G=    6.58e14, sigma=3.283e6: G=    6.75e14
+     sigma needed for reported G_r: 10.1204e6 S/m
+  k=2 (Chen, 2*lam/sigma): sigma=2.800e6: G=   20.69e14, sigma=3.000e6: G=   22.17e14, sigma=3.200e6: G=   23.65e14, sigma=3.283e6: G=   24.26e14
+     sigma needed for reported G_r: 2.8143e6 S/m
+
+Pt/CFO/MAO: rho1/rho0 = 7.300e-04, reported G_r = 21.1e14
+  k=1 (printed Eq.(2), lam/sigma): sigma=2.800e6: G=    5.62e14, sigma=3.000e6: G=    6.02e14, sigma=3.200e6: G=    6.43e14, sigma=3.283e6: G=    6.59e14
+     sigma needed for reported G_r: 10.5086e6 S/m
+  k=2 (Chen, 2*lam/sigma): sigma=2.800e6: G=   19.08e14, sigma=3.000e6: G=   20.44e14, sigma=3.200e6: G=   21.80e14, sigma=3.283e6: G=   22.36e14
+     sigma needed for reported G_r: 3.0971e6 S/m
+
+k=1: saturation ratio A/B at sigma=3.0e6 = 1.7650e-03
+
+k=2: saturation ratio A/B at sigma=3.0e6 = 8.8252e-04
+
+Sensitivity, k=2:
+  Pt/CFO/MgO sigma=2.8e6: ratio +-0.0005% -> G in [19.86, 21.59]e14
+  Pt/CFO/MgO sigma=3.2e6: ratio +-0.0005% -> G in [22.69, 24.68]e14
+  Pt/CFO/MAO sigma=2.8e6: ratio +-0.0005% -> G in [18.34, 19.86]e14
+  Pt/CFO/MAO sigma=3.2e6: ratio +-0.0005% -> G in [20.96, 22.69]e14
+
+Rescaling test at sigma=3.0e6, MgO: printed G=6.17e14, Chen G=22.17e14, ratio=3.596 (not a constant 2)
+
+Isasa Table I, t_Pt 6.5-7 nm rows (k=2 and k=1):
+  (001)EX-1(7): k=2 G=2.120e14, k=1 G=1.737e14, table 2.40e14
+      k=2 input-rounding range [2.0602, 2.1805]e14
+      k=2 range with theta, lambda also varied [1.9844, 2.2668]e14
+  (111)EX-1(7): k=2 G=0.169e14, k=1 G=0.167e14, table 0.14e14
+      k=2 input-rounding range [0.1259, 0.2134]e14
+      k=2 range with theta, lambda also varied [0.1220, 0.2204]e14
+  (001)EX-2(7): k=2 G=0.754e14, k=1 G=0.699e14, table 0.74e14
+      k=2 input-rounding range [0.7169, 0.7922]e14
+      k=2 range with theta, lambda also varied [0.6933, 0.8199]e14
+  (111)EX-2(7): k=2 G=0.242e14, k=1 G=0.229e14, table 0.24e14
+      k=2 input-rounding range [0.2269, 0.2572]e14
+      k=2 range with theta, lambda also varied [0.2196, 0.2661]e14
+  (001)IN(7): k=2 G=2.672e14, k=1 G=2.221e14, table 2.40e14
+      k=2 input-rounding range [2.5912, 2.7539]e14
+      k=2 range with theta, lambda also varied [2.5020, 2.8554]e14
+  (111)IN(7): k=2 G=2.031e14, k=1 G=1.795e14, table 1.90e14
+      k=2 input-rounding range [1.9548, 2.1085]e14
+      k=2 range with theta, lambda also varied [1.8910, 2.1819]e14
