@@ -76,6 +76,17 @@ def same_language(text, here, pages):
     return "\n".join(x if code else PAGE_LINK.sub(change, x) for x, code in code_lines(text)[0])
 
 
+# 行内代码，或相对链接
+RELATIVE = re.compile(r"(?<!`)(`+)(?!`).*?(?<!`)\1(?!`)|\]\((?![a-z]+:|[/#<])([^()\s]+)")
+
+
+def full_links(text, here):
+    """将正文中的相对链接改为完整网址，供在仓库之外阅读时使用。代码保持原样。"""
+    def change(m):
+        return m[0] if m[1] else f"]({URL}/blob/main/" + os.path.normpath(os.path.join(os.path.dirname(here), m[2])).replace(os.sep, "/")
+    return "\n".join(x if code else RELATIVE.sub(change, x) for x, code in code_lines(text)[0])
+
+
 def switch(path):
     """指向另一种语言版本的链接。"""
     name = os.path.basename(path)

@@ -1,6 +1,7 @@
 """在临时仓库中测试提交、引用关系、验证状态和各类错误输入。运行：python3 -m unittest discover tests"""
 import json, os, re, shutil, subprocess, sys, tempfile, time, unittest, unittest.mock
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 SRC = Path(__file__).resolve().parent.parent
 TMP = Path(tempfile.mkdtemp())
@@ -334,6 +335,43 @@ class Flow(unittest.TestCase):
             for w in ("@someone", "<img", "](http://evil"):
                 self.assertNotIn(w, shown)
         self.assertIn("\n~~~\n</details>\n~~~\n", shown)  # 未闭合的代码块会自动闭合，其中的内容不生效
+
+    def test_prompt_context(self):
+        """网页版 AI 提示附有课题背景，以及验证对象、上级记录和引用记录的摘录与链接。"""
+        ask(TOP, up="", more="check: evidence.py\n", extra="\n## 背景\n用法见[图](../sightings/7b9lf.jpg)，代码 `[a](../b)` 不变\n")
+        ask("big", extra="\n## 背景\n用例不全\n\n## 研究要求\n只用公开数据\n")
+        old = claim(2, up="big", by="bob", extra="，见[首条结果](way.md)。" + "长" * 300)
+        bad = claim(3, by="bob")
+        f = ROOT / E / f"{bad}.md"
+        f.write_text(lib.hide(f.read_text(encoding="utf-8"), "广告", "20260102-000000"), encoding="utf-8")
+        new = claim(4, up=old, by="cat", about=old, result="holds", uses=f"{self.first}, {bad}, {old}")
+        w, blob = lib.world(), f"{build.URL}/blob/main/problems/{TOP}"
+        x = w.entries[new]
+        text = build.prompt(w, x)
+        self.assertIn(f"课题背景：\n问题 {TOP}\n{blob}/README.zh.md\n\n用法见[图]({blob}/sightings/7b9lf.jpg)，代码 `[a](../b)` 不变", text)
+        self.assertIn(f"# 结果 4\n{blob}/pages/{new}.zh.md\n", text)
+        self.assertIn("  待解决：阅读全部用例\n  背景：用例不全\n  研究要求：只用公开数据\n", text)
+        self.assertEqual(re.findall(r"^- (.+)\n  (.+)", text.split("相关记录（")[1], re.M),
+                         [("验证对象：结果 2（bob，已验证，结果一致）", f"{blob}/pages/{old}.zh.md"),
+                          ("上级记录：问题 big（ann，研究中）", f"{blob}/pages/big.zh.md"),
+                          ("引用的记录：结果 1（ann，未经他人验证）", f"{blob}/pages/{self.first}.zh.md")])
+        excerpt = re.search("研究过程：(统计了全部用例，见.+)", text)[1]
+        self.assertTrue(excerpt.startswith("统计了全部用例，见[首条结果]。长") and excerpt.endswith("长…"), excerpt)
+        self.assertEqual(len(excerpt), 250)
+        lib.use("en")
+        text = build.prompt(w, x)
+        self.assertIn(f"Topic background:\n问题 {TOP}\n{blob}/README.md\n", text)
+        self.assertIn(f"- Record to verify: 结果 2 (by bob; verified, results agree)\n  {blob}/pages/{old}.md\n  Method: ", text)
+
+    def test_discussion_link(self):
+        """公开征集的问题链接到讨论，链接按编号查找 issues.py 创建的 Issue。"""
+        ask("big", more="call: yes\n")
+        build.build()
+        for name, label in (("big.md", "View the discussion"), ("big.zh.md", "查看讨论")):
+            shown = (ROOT / f"problems/{TOP}/pages/{name}").read_text(encoding="utf-8").split("<details>")[0]
+            query = parse_qs(urlsplit(re.search(rf"\[{label}\]\((\S+)\)", shown)[1]).query)["q"][0]
+            self.assertEqual(query, 'is:issue author:app/github-actions in:body "big"')
+            self.assertNotIn(label, (ROOT / f"problems/{TOP}/pages/{name.replace('big', 'way')}").read_text(encoding="utf-8"))
 
     def test_headings_in_code(self):
         """代码块中以 # 或 ## 开头的行不是标题。"""
