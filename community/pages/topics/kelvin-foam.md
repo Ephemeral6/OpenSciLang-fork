@@ -19,8 +19,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up …](../../../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) · not verified by others
 - ["Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalizati…](../../../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.md) · Verification: results agree; not verified by others
 - ["Independent check: the single-cell certificates of flat A15, including all five finite-radius rows up to radius 0.05, rebuilt with my own interval code and all pass; Bl…](../../../problems/kelvin-foam/pages/20261227-024058-gavinnull-8c10.md) · Verification: results agree; not verified by others
 - ["Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key ine…](../../../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.md) · Verification: results agree; not verified by others
 - ["Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was no…](../../../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) · Verification: results agree; not verified by others
-- ["Independent check of kelvin-angle-limit: the constant 5a, the face-moment lemma, the reduction inequalities and the 5702 upper bound agree; the needle bound, the mesh c…](../../../problems/kelvin-foam/pages/20261227-020257-gavinnull-da63.md) · Verification: results agree; not verified by others

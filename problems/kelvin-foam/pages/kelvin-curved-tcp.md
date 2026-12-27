@@ -122,6 +122,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equal-volume power diagram stretched along c (numerical)"](20261226-163706-ephemeral6-154e.md)
 - ["Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): none beats flat σ, and the flat ranking matches the curved catalog ranking (numerical)"](20261226-173006-ephemeral6-3954.md)
+- ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](20261227-032423-gavinnull-1c0f.md)
 
 ## Participate
 

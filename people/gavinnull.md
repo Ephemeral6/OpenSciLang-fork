@@ -6,10 +6,10 @@
 ## Topics
 
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 16 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
 - [Paper checks](../problems/paper-check/README.md) · 97 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 15 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 32 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
@@ -20,10 +20,10 @@
 ## Recent work
 
 - 2026-12-27 · ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
+- 2026-12-27 · ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) · not verified by others
 - 2026-12-27 · ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal"](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
 - 2026-12-27 · [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Agrees: Table II’s complexity 9 for ｜θ0｜^(x^θ1) is a misprint for 5; all 9 kinematic row…](../problems/pool/pages/20261227-024353-ephemeral6-db86.md) | verification (results agree) | [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp…](../problems/crystals/pages/20261227-024127-ephemeral6-243f.md) | verification (results agree) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) |
 
-## How I helped others (182)
+## How I helped others (184)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) | follow-up, citation | ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15…](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) |
+| [Ephemeral6](ephemeral6.md) | ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) | citation | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) |
 | [Ephemeral6](ephemeral6.md) | ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% densit…](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) | citation | ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of…](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) |
 | [dainuofei](dainuofei.md) | ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% densit…](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) | citation | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes fr…](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) | verification (results agree) | ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name un…](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) |
-| [Ephemeral6](ephemeral6.md) | ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) | verification (results agree) | ["Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.1057…](../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) |
-| [Ephemeral6](ephemeral6.md) | ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so Dece…](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) | verification (results agree) | ["Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' f…](../problems/paper-check/pages/20261227-024612-ephemeral6-7074.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -282,4 +282,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) (Verification: results agree; not verified by others)
 - [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) (Verification: results agree; not verified by others)
 - ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal"](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) (not verified by others; evidence needs review)
+- ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) (not verified by others)
 - ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) (not verified by others; evidence needs review)

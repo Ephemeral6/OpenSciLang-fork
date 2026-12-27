@@ -21722,7 +21722,7 @@
    "zphase.py",
    "zphase_out.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/20261226-151253-ephemeral6-a2d5.md"
  },
  {
@@ -22702,7 +22702,7 @@
    "opt_log.txt",
    "probe_log.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/20261226-153004-ephemeral6-4399.md"
  },
  {
@@ -23300,7 +23300,7 @@
    "zstretch_best.json",
    "zstretch_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-163706-ephemeral6-154e.md"
  },
  {
@@ -23716,7 +23716,7 @@
    "topocheck.py",
    "topocheck_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-173006-ephemeral6-3954.md"
  },
  {
@@ -24356,7 +24356,7 @@
    "summarize.py",
    "summary_table.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-181932-ephemeral6-af90.md"
  },
  {
@@ -29705,6 +29705,34 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/20261227-032006-gavinnull-c055.md"
+ },
+ {
+  "id": "20261227-032423-gavinnull-1c0f",
+  "problem": "kelvin-foam",
+  "title": "简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-032423",
+  "up": "20261226-181932-ephemeral6-af90",
+  "uses": [
+   "20261226-181932-ephemeral6-af90",
+   "20261226-163706-ephemeral6-154e",
+   "kelvin-flat-tcp",
+   "kelvin-curved-tcp"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "lift_edges.py",
+   "lift_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261227-032423-gavinnull-1c0f.md"
  },
  {
   "id": "20261227-032529-gavinnull-0e6f",
