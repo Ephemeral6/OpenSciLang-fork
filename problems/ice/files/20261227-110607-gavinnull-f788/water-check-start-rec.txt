@@ -1,0 +1,8 @@
+start/n150-ice-B-s2.xyz: tip4p  n = 150  E = -7406.6114 kJ/mol  per molecule -49.3774  hydrogen bonds 279  Ih 11  Ic 0  largest group 11  ice core: yes
+start/n150-noice-A-s2.xyz: tip4p  n = 150  E = -7423.7498 kJ/mol  per molecule -49.4917  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+rec/tip4p-n150-ice-seed1.xyz: tip4p  n = 150  E = -7410.7673 kJ/mol  per molecule -49.4051  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+rec/tip4p-n150-ice-seed2.xyz: tip4p  n = 150  E = -7410.7673 kJ/mol  per molecule -49.4051  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+rec/tip4p-n150-ice-seed3.xyz: tip4p  n = 150  E = -7409.7449 kJ/mol  per molecule -49.3983  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+rec/tip4p-n150-noice-seed1.xyz: tip4p  n = 150  E = -7423.8908 kJ/mol  per molecule -49.4926  hydrogen bonds 283  Ih 1  Ic 0  largest group 1  ice core: no
+rec/tip4p-n150-noice-seed2.xyz: tip4p  n = 150  E = -7425.9298 kJ/mol  per molecule -49.5062  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+rec/tip4p-n150-noice-seed3.xyz: tip4p  n = 150  E = -7425.7681 kJ/mol  per molecule -49.5051  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
