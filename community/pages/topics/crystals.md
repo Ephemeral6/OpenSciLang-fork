@@ -59,6 +59,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · in progress
 - [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · in progress
+- [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../../../problems/crystals/pages/lj-pd-supremum.md) · not verified by others; evidence needs review
 - [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothes…](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
 - [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
 - [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
@@ -77,8 +78,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../../../problems/crystals/pages/lj-pd-supremum.md) · not verified by others; evidence needs review
 - [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../../../problems/crystals/pages/lj-r36-fft-check.md) · Verification: results agree; not verified by others
 - [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoin…](../../../problems/crystals/pages/20261227-035722-gavinnull-7632.md) · not verified by others
 - [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](../../../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) · verified, results agree
 - [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](../../../problems/crystals/pages/20261227-024512-ephemeral6-c502.md) · Verification: results agree; not verified by others
-- [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](../../../problems/crystals/pages/20261227-024127-ephemeral6-243f.md) · Verification: results agree; not verified by others

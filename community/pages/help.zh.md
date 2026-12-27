@@ -32,7 +32,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · dainuofei
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
-- [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../../problems/pool/pages/legacy-d39ada33bbbb.zh.md) · Feynman724
+- [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · Feynman724
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 
 **可以交回**　差异所在、证据及其对结论的影响。

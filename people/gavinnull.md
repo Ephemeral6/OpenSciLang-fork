@@ -27,15 +27,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (211)
+## How others responded to my work (212)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) | follow-up, citation | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
 | [UknownPerson](uknownperson.md) | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) | verification (results agree) | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 | [UknownPerson](uknownperson.md) | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) | citation | [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root count…](../problems/crystals/pages/20261227-024512-ephemeral6-c502.md) | verification (results agree) | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in …](../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.md) | verification (results agree) | [Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity a…](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) |
-| [Ephemeral6](ephemeral6.md) | [Reproduced: Eq. (11) gives 8 negative disk masses (all q = 1) and diverges as 1/C1; its T…](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.md) | verification (results agree) | [Comparison of six equations for disk mass after binary neutron star mergers](../problems/pool/pages/legacy-87f447e6d0ca.md) |
 
 ## How I helped others (207)
 
@@ -259,7 +259,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](../problems/ice/pages/20261227-015656-gavinnull-0fbb.md) (Verification: results agree; not verified by others)
 - [Independent check of kelvin-angle-limit: the constant 5a, the face-moment lemma, the reduction inequalities and the 5702 upper bound agree; the needle bound, the mesh construction and the 5663 lower bound were not checked](../problems/kelvin-foam/pages/20261227-020257-gavinnull-da63.md) (Verification: results agree; not verified by others)
 - [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its three main theorems use only the standard axioms, and their statements match the topic's conventions (proved)](../problems/crystals/pages/20261227-020310-gavinnull-d28b.md) (Verification: results agree; not verified by others)
-- [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) (not verified by others; evidence needs review)
+- [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) (not verified by others; evidence needs review); follow-up research by others: [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md)
 - [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) (Verification: results agree; not verified by others)
 - [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-point ceiling -8.878496 (proved)](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.md) (not verified by others)
 - [Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md) (Verification: results agree; not verified by others)

@@ -32,7 +32,7 @@ python3 tools/hub.py assist --minutes 30
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · dainuofei
   - Trace one affected citation and test whether the inference survives without it.
-- [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../../problems/pool/pages/legacy-d39ada33bbbb.md) · Feynman724
+- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../problems/pool/pages/legacy-71e3eaaafc0d.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.

@@ -109,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../../problems/crystals/pages/lj-pd-supremum.md) · not verified by others; evidence needs review
 - 2026-12-27 · [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../../problems/crystals/pages/lj-r36-fft-check.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · not verified by others
 - 2026-12-27 · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · not verified by others
 - 2026-12-27 · [Do group color boundaries match individual ones?](../../problems/color-categories/pages/color-speakers.md) · in progress
 - 2026-12-27 · [Do people name colors more precisely when those colors often occur on objects?](../../problems/color-categories/pages/color-need.md) · open
-- 2026-12-27 · [Can other languages predict where a language switches color terms?](../../problems/color-categories/pages/color-boundaries.md) · open

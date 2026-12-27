@@ -16495,7 +16495,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17890,7 +17890,7 @@
    "output.txt",
    "recheck.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-100502-gavinnull-4590.md"
  },
  {
@@ -19686,7 +19686,7 @@
    "output.txt",
    "verify_r6.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
  },
  {
@@ -20385,7 +20385,7 @@
    "map_check_output.txt",
    "proof.md"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-143022-gavinnull-94e5.md"
  },
  {
@@ -27446,7 +27446,7 @@
    "lean/lakefile.toml",
    "lean/lean-toolchain"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261227-021349-gavinnull-1657.md"
  },
  {
@@ -30729,5 +30729,42 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
+ },
+ {
+  "id": "lj-pd-supremum",
+  "problem": "crystals",
+  "title": "去掉连续性不改变两点法最佳下界（Lean 4 已证明）",
+  "titles": {
+   "en": "Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-062952",
+  "up": "20261227-021349-gavinnull-1657",
+  "uses": [
+   "20261227-021349-gavinnull-1657",
+   "20261226-151820-uknownperson-5100"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 3,
+  "files": [
+   "LICENSE-LJStability.txt",
+   "LJLean/Cells.lean",
+   "LJLean/CellsSound.lean",
+   "LJLean/TwoPoint.lean",
+   "LJStability/Raw.lean",
+   "Ramp/Transfer.lean",
+   "TB/Main.lean",
+   "axioms.txt",
+   "lake-manifest.json",
+   "lakefile.toml",
+   "lean-toolchain"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-pd-supremum.md"
  }
 ]
