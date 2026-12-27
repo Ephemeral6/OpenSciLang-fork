@@ -3,8 +3,9 @@
 每条记录是一个文件：problems/课题/entries/编号.md，附件位于 problems/课题/files/编号/。
 记录之间有三种关系：from（后续研究）、uses（引用）、about + result（验证）。
 """
-import json, re, subprocess
+import hashlib, json, re, subprocess
 from collections import OrderedDict
+from datetime import datetime, timezone
 from functools import cached_property
 from pathlib import Path
 
@@ -474,6 +475,12 @@ def topic_order(problem):
     if problem in first:
         return 0, first.index(problem), problem
     return (2, last.index(problem), problem) if problem in last else (1, 0, problem)
+
+
+def turn(items, who, salt, key=lambda x: x.id, day=""):
+    """按账号和日期改变顺序，避免参与者集中选择同一条记录。"""
+    day = day or datetime.now(timezone.utc).date().isoformat()
+    return sorted(items, key=lambda x: hashlib.sha256(f"{who}{day}{salt}{key(x)}".encode()).hexdigest())
 
 
 def problems(root=ROOT):

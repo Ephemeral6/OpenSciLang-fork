@@ -1,5 +1,6 @@
 """Thin local command adapters for the community views."""
 import json
+import secrets
 from collections import Counter
 
 from discovery.catalog import Catalog
@@ -57,7 +58,9 @@ def query(args, a, login):
             return study.snapshot(a, args.topic)
         if args.minutes < 1 or args.limit < 1:
             raise ValueError(tr("时间和数量须为正整数。", "Minutes and limit must be positive."))
-        rows = assist.plan(a, login, args.minutes, args.topic, args.kind, args.limit)
+        # Stable for an account all day. Guests share no account.
+        seed = login.casefold() or secrets.token_hex(8)
+        rows = assist.plan(a, login, args.minutes, args.topic, args.kind, args.limit, seed)
         return dict(budget=args.minutes, planned=sum(r["minutes"] for r in rows), tasks=rows)
     watch = Watch(a)
     if args.cmd == "follow":

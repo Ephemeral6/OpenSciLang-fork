@@ -124,6 +124,38 @@ class Look(unittest.TestCase):
         self.assertIn("review", self.run_look("--ask", "review", "--minutes", "10"))
         self.assertIn("write --new", self.run_look("--do", "new-topic"))
 
+    def test_specified_result_can_be_verified_again(self):
+        self.add("study", claim=True)
+        self.add("check", claim=True, about="study", result="holds", redid="Recounted every sample", by="cat")
+        self.add("doubt", claim=True, about="study", result="partly", redid="Checked half of the table", by="bob")
+        self.add("private", claim=True, about="study", result="fails", redid="Withdrawn", hidden="隐私", by="dan")
+        for request in ("verify", ""):
+            text = self.run_look(settings={"where": "study", "do": request}, login="bob")
+            self.assertIn("1. Verify: repeat the specified result independently\n      study", text)
+            self.assertIn("Existing verifications: 2", text)
+            for shown in ("cat. Conclusion: results agree. Scope: Recounted every sample (check)",
+                          "bob. Conclusion: results partly agree. Scope: Checked half of the table (doubt)", "read study"):
+                self.assertIn(shown, text)
+            self.assertNotIn("No such work", text)
+            self.assertNotIn("Withdrawn", text)
+        self.assertIn("已有 2 条验证，可以再次独立验证", self.run_look(settings={"where": "study", "do": "验证"}, lang="zh"))
+        self.assertIn("does not count", self.run_look(settings={"where": "study", "do": "verify"}, login="ann"))
+        # 其他类型的工作和未指定结果时，推荐不变
+        self.assertNotIn("Existing verifications", self.run_look(settings={"where": "study", "do": "extend"}))
+        self.assertIn("No such work", self.run_look("--do", "verify"))
+
+    def test_specified_result_follows_updates_and_stays_unique(self):
+        self.add("old", claim=True)
+        self.add("new", claim=True, about="old", result="replaces")
+        text = self.run_look(settings={"where": "old", "do": "verify"})
+        self.assertIn("old has an updated version", text)
+        self.assertIn("read new", text)
+        self.assertEqual(self.run_look(settings={"where": "new", "do": "verify"}).count("read new"), 1)
+        self.add("gone", claim=True, hidden="隐私")
+        self.add("late", claim=True, until="2020-01-01")
+        for xid in ("gone", "late"):
+            self.assertIn("No such work", self.run_look(settings={"where": xid, "do": "verify"}))
+
     def test_local_language_does_not_require_setup(self):
         self.add("question", gap="Compare results")
         self.assertIn("未解问题", self.run_look("--lang", "zh"))

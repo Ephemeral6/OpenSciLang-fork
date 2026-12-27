@@ -71,6 +71,8 @@ If the user has specific requests, record them with these options. Leave out any
 | `--minutes 60` | Time limit in minutes |
 | `--ask "before submitting"` | When to check with the user |
 
+A result named with `--where` can be verified independently again even if others have already verified it. `look` lists the existing verifications.
+
 ### 3. Read the record
 
 Shows the content of the chosen record, its requirements, its verifications and related results.

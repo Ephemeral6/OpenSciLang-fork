@@ -28,11 +28,11 @@ def search(c, entries, key, topic=None, query=""):
         yield item
 
 
-def preview(text):
-    """Keep record excerpts on one terminal line. JSON retains the full text."""
+def preview(text, n=440):
+    """Keep record excerpts on one line. JSON retains the full text."""
     line = "".join(ch if ch.isprintable() else " " for ch in text)
     line = " ".join(line.split())
-    return line if len(line) <= 440 else line[:439] + "…"
+    return line if len(line) <= n else line[:n - 1] + "…"
 
 
 def run(w, a):
