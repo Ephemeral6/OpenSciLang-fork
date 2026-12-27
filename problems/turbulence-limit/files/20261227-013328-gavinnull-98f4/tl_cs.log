@@ -1,0 +1,102 @@
+## 1. Peaks (stat_new, column 4 = variance; Re_tau = README table)
+B stat_new/Pipe_profiles_Retau500.dat sha256=96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e Re=495.6 grid=(14.10708,7.419569) quad=(14.48202,7.423427)
+C stat_new/Pipe_profiles_Retau1140.dat sha256=20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c Re=1132.2 grid=(14.25209,7.968773) quad=(14.64373,7.972776)
+D stat_new/Pipe_profiles_Retau2000.dat sha256=c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1 Re=1972.0 grid=(14.25785,8.379402) quad=(14.78409,8.386721)
+E stat_new/Pipe_profiles_Retau3000.dat sha256=25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320 Re=3026.8 grid=(14.55991,8.696569) quad=(14.91551,8.699682)
+F stat_new/Pipe_profiles_Retau6000.dat sha256=4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2 Re=6006.4 grid=(14.46031,9.082636) quad=(15.06256,9.092026)
+G stat_new/Pipe_profiles_Retau12000.dat sha256=959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef Re=12054.5 grid=(14.37175,9.388695) quad=(15.12616,9.404006)
+
+## 2. Zero-parameter predictions (saved before stage 2) vs data
+CS21: Pinf=11.5000 gam=19.3200
+  pred B 7.4053 C 8.1694 D 8.6008 E 8.8953 F 9.3054 G 9.6562
+  obs-pred B +0.0181 C -0.1966 D -0.2141 E -0.1956 F -0.2134 G -0.2522
+  rms B-G 0.1967  rms C-G 0.2153  mean C-G -0.2144  sd C-G 0.0229
+  S1: chi2 B-G 1414.4/6 (p=1.9e-302)  C-G 1405.3/5 (p=9.9e-302)
+  S2: chi2 B-G 392.8/6 (p=1e-81)  C-G 389.4/5 (p=5.7e-82)
+  S2b: chi2 B-G 171.3/6 (p=2.4e-34)  C-G 170.8/5 (p=4.9e-35)
+  S3: chi2 B-G 33.8/6 (p=7.2e-06)  C-G 33.8/5 (p=2.6e-06)
+  Yao obs-pred Y549 +0.0825 Y998 -0.0932 Y2001 -0.0889 Y5197 -0.1095
+CS22pipe: Pinf=11.5000 gam=19.3000
+  pred B 7.4095 C 8.1728 D 8.6038 E 8.8980 F 9.3077 G 9.6581
+  obs-pred B +0.0139 C -0.2000 D -0.2171 E -0.1983 F -0.2157 G -0.2541
+  rms B-G 0.1990  rms C-G 0.2180  mean C-G -0.2170  sd C-G 0.0224
+  S1: chi2 B-G 1450.3/6 (p=3e-310)  C-G 1445.0/5 (p=2.4e-310)
+  S2: chi2 B-G 402.5/6 (p=8.2e-84)  C-G 400.5/5 (p=2.3e-84)
+  S2b: chi2 B-G 175.7/6 (p=2.8e-35)  C-G 175.4/5 (p=5.1e-36)
+  S3: chi2 B-G 34.7/6 (p=5e-06)  C-G 34.6/5 (p=1.8e-06)
+  Yao obs-pred Y549 +0.0784 Y998 -0.0968 Y2001 -0.0919 Y5197 -0.1119
+CS21a49: Pinf=12.2500 gam=20.5800
+  pred B 7.8882 C 8.7022 D 9.1617 E 9.4754 F 9.9123 G 10.2859
+  obs-pred B -0.4648 C -0.7294 D -0.7750 E -0.7757 F -0.8203 G -0.8819
+  rms B-G 0.7529  rms C-G 0.7981  mean C-G -0.7965  sd C-G 0.0576
+  S1: chi2 B-G 25505.4/6 (p=0)  C-G 19545.6/5 (p=0)
+  S2: chi2 B-G 7639.1/6 (p=0)  C-G 5411.9/5 (p=0)
+  S2b: chi2 B-G 2678.4/6 (p=0)  C-G 2379.2/5 (p=0)
+  S3: chi2 B-G 502.5/6 (p=2.4e-105)  C-G 466.7/5 (p=1.2e-98)
+  Yao obs-pred Y549 -0.4072 Y998 -0.6190 Y2001 -0.6505 Y5197 -0.7111
+
+## 3. Local coefficient between adjacent cases: d_loc = (P_j-P_i)/(x_i-x_j), x=Re^-1/4
+  BC: 13.89  (+-1sd S1 0.29, S2 0.52)
+  CD: 18.54  (+-1sd S1 0.63, S2 1.18)
+  DE: 20.53  (+-1sd S1 1.07, S2 2.03)
+  EF: 18.48  (+-1sd S1 0.93, S2 1.81)
+  FG: 17.18  (+-1sd S1 1.56, S2 3.08)
+  Y549-Y998: 13.19  (+-1sd 0.99)
+  Y998-Y2001: 19.47  (+-1sd 1.00)
+  Y2001-Y5197: 18.67  (+-1sd 0.92)
+
+## 4. Hold-out F,G from B-E (unweighted, as in 36cb); predictions read from predictions_holdout.json (stage 1b, B-E only); obs - pred
+  [B-E] zero-param CS21  11.5000, 19.32000    train-rms 0.1754  saved F 9.3054 G 9.6562  obs-pred F -0.2134  G -0.2522  MAE(F,G) 0.2328
+  [B-E] (a1) Pinf free   11.3530, 19.32000    train-rms 0.0956  saved F 9.1584 G 9.5091  obs-pred F -0.0664  G -0.1051  MAE(F,G) 0.0857
+  [B-E] (a2) gam free    11.5000, 20.08767    train-rms 0.1174  saved F 9.2182 G 9.5829  obs-pred F -0.1262  G -0.1789  MAE(F,G) 0.1525
+  [B-E] (b) both free    10.8639, 16.39664    train-rms 0.0441  saved F 9.0014 G 9.2991  obs-pred F +0.0907  G +0.1050  MAE(F,G) 0.0978
+  [B-E] log baseline     3.0280, 0.70634      train-rms 0.0136  saved F 9.1735 G 9.6656  obs-pred F -0.0815  G -0.2616  MAE(F,G) 0.1716
+  post hoc (B excluded after seeing section 2):
+  [C-E] zero-param CS21  11.5000, 19.32000    train-rms 0.2023  saved F 9.3054 G 9.6562  obs-pred F -0.2134  G -0.2522  MAE(F,G) 0.2328
+  [C-E] (a1) Pinf free   11.2979, 19.32000    train-rms 0.0085  saved F 9.1033 G 9.4541  obs-pred F -0.0113  G -0.0501  MAE(F,G) 0.0307
+  [C-E] (a2) gam free    11.5000, 20.63202    train-rms 0.0225  saved F 9.1564 G 9.5310  obs-pred F -0.0643  G -0.1270  MAE(F,G) 0.0957
+  [C-E] (b) both free    11.2929, 19.28680    train-rms 0.0085  saved F 9.1020 G 9.4522  obs-pred F -0.0100  G -0.0482  MAE(F,G) 0.0291
+  [C-E] log baseline     2.7734, 0.73955      train-rms 0.0018  saved F 9.2079 G 9.7231  obs-pred F -0.1159  G -0.3191  MAE(F,G) 0.2175
+
+## 5. Weighted fits: Pinf - gam x, with gam fixed (=19.32) or free
+  BCDEFG S1 : free gam=16.53+-0.11 Pinf=10.903+-0.020 chi2=131.51/4 | gam=19.32: Pinf=11.396+-0.004 chi2=763.45/5 (p=9.3e-163, dchi2 vs free 631.95, p1=1.9e-139) | zero-param chi2=1414.4/6
+  BCDEFG S2 : free gam=16.42+-0.20 Pinf=10.886+-0.037 chi2=37.75/4 | gam=19.32: Pinf=11.413+-0.007 chi2=245.51/5 (p=5.1e-51, dchi2 vs free 207.75, p1=4.2e-47) | zero-param chi2=392.8/6
+  BCDEFG S2b: free gam=16.98+-0.37 Pinf=10.976+-0.060 chi2=13.04/4 | gam=19.32: Pinf=11.351+-0.014 chi2=53.61/5 (p=2.5e-10, dchi2 vs free 40.56, p1=1.9e-10) | zero-param chi2=171.3/6
+  BCDEFG S3 : free gam=17.28+-0.87 Pinf=11.024+-0.135 chi2=2.03/4 | gam=19.32: Pinf=11.330+-0.033 chi2=7.50/5 (p=0.19, dchi2 vs free 5.47, p1=0.019) | zero-param chi2=33.8/6
+  CDEFG  S1 : free gam=18.93+-0.24 Pinf=11.236+-0.036 chi2=3.57/3 | gam=19.32: Pinf=11.293+-0.006 chi2=6.18/4 (p=0.19, dchi2 vs free 2.61, p1=0.11) | zero-param chi2=1405.3/5
+  CDEFG  S2 : free gam=18.94+-0.46 Pinf=11.237+-0.069 chi2=0.95/3 | gam=19.32: Pinf=11.293+-0.010 chi2=1.64/4 (p=0.8, dchi2 vs free 0.68, p1=0.41) | zero-param chi2=389.4/5
+  CDEFG  S2b: free gam=18.87+-0.65 Pinf=11.228+-0.093 chi2=0.52/3 | gam=19.32: Pinf=11.291+-0.016 chi2=1.00/4 (p=0.91, dchi2 vs free 0.47, p1=0.49) | zero-param chi2=170.8/5
+  CDEFG  S3 : free gam=18.77+-1.39 Pinf=11.213+-0.192 chi2=0.12/3 | gam=19.32: Pinf=11.287+-0.037 chi2=0.28/4 (p=0.99, dchi2 vs free 0.16, p1=0.69) | zero-param chi2=33.8/5
+  DEFG   S1 : free gam=18.95+-0.38 Pinf=11.238+-0.052 chi2=3.56/2 | gam=19.32: Pinf=11.288+-0.007 chi2=4.52/3 (p=0.21, dchi2 vs free 0.96, p1=0.33) | zero-param chi2=991.9/4
+  DEFG   S2 : free gam=18.97+-0.74 Pinf=11.241+-0.100 chi2=0.95/2 | gam=19.32: Pinf=11.288+-0.013 chi2=1.18/3 (p=0.76, dchi2 vs free 0.23, p1=0.63) | zero-param chi2=270.8/4
+  DEFG   S2b: free gam=18.81+-0.99 Pinf=11.220+-0.130 chi2=0.52/2 | gam=19.32: Pinf=11.287+-0.019 chi2=0.78/3 (p=0.85, dchi2 vs free 0.27, p1=0.61) | zero-param chi2=130.2/4
+  DEFG   S3 : free gam=18.63+-2.04 Pinf=11.197+-0.259 chi2=0.11/2 | gam=19.32: Pinf=11.283+-0.041 chi2=0.22/3 (p=0.97, dchi2 vs free 0.11, p1=0.74) | zero-param chi2=27.6/4
+  Y998-Y5197 file s: free gam=19.05+-0.46 chi2=0.22/1 | gam=19.32: Pinf=11.403 chi2=0.56/2 (p=0.75)
+  C-G+Y998-Y5197 S1: free gam=18.96+-0.21 chi2=3.83/5 | gam=19.32: Pinf Rome 11.293, Yao 11.403, chi2=6.74/6 (p=0.35)
+  C-G+Y998-Y5197 S2: free gam=18.99+-0.32 chi2=1.20/5 | gam=19.32: Pinf Rome 11.293, Yao 11.403, chi2=2.20/6 (p=0.9)
+  C-G+Y998-Y5197 S2b: free gam=18.99+-0.37 chi2=0.79/5 | gam=19.32: Pinf Rome 11.291, Yao 11.403, chi2=1.56/6 (p=0.96)
+  C-G+Y998-Y5197 S3: free gam=19.02+-0.43 chi2=0.37/5 | gam=19.32: Pinf Rome 11.287, Yao 11.403, chi2=0.84/6 (p=0.99)
+  Y2001-Y5197 only (Y998 dropped): gam=18.67+-0.94
+  C-G+Y2001-Y5197 S1: free gam=18.92+-0.23 chi2=3.64/4
+  C-G+Y2001-Y5197 S2: free gam=18.89+-0.41 chi2=1.02/4
+
+## 5b. Next case with gam fixed at 19.32 and Pinf from the C-G weighted fit (S2)
+  Re=20000: 9.6688 +- 0.0105 (Pinf error only); zero-param 9.8754; increment from G 0.2192
+  Re=24000: 9.7412 +- 0.0105 (Pinf error only); zero-param 9.9478; increment from G 0.2916
+
+## 6. Controls
+  synthetic CS21 data, 2-param fit B-G: Pinf=11.500000000000 gam=19.320000000000
+  synthetic, (a1) B-E: Pinf=11.500000000000
+  Re misdefined with diameter (2 Re_tau): obs-pred B -0.6333 C -0.7265 D -0.6753 E -0.6100 F -0.5626 G -0.5455  rms C-G 0.6277
+  shift of zero-param prediction from 2x Re: 0.2934..0.6515 (= gam (1-2^-1/4) Re^-1/4)
+  peak positions (quad y+): B 14.482 C 14.644 D 14.784 E 14.916 F 15.063 G 15.126
+  alpha = y_p^2/4 from these positions: B 52.4 C 53.6 D 54.6 E 55.6 F 56.7 G 57.2  (CS21 eq. 5.9a; not used in fits)
+
+## 6b. CS21 eq. (5.8) u'u'_p ~ (y_p^2/4) D_w with D_w measured from the same profile
+  D_w: intercept of u'u'+/y+^2 = D + c y+ fitted on y+ <= 0.5 (CS21 sec. 2: u'u'+ = D_w y+^2 + ...)
+  B: D_w=0.15934 (n=5; y+<=1: 0.15688)  channel 1/4-0.42Re^-1/4=0.16098  (5.8) pred=8.355 obs/pred=0.8886  D_w needed to match obs=0.14158  y_p needed with measured D_w=13.651  alpha_eff=P/D_w=46.59
+  C: D_w=0.17601 (n=5; y+<=1: 0.17454)  channel 1/4-0.42Re^-1/4=0.17760  (5.8) pred=9.436 obs/pred=0.8449  D_w needed to match obs=0.14872  y_p needed with measured D_w=13.461  alpha_eff=P/D_w=45.30
+  D: D_w=0.18621 (n=5; y+<=1: 0.18520)  channel 1/4-0.42Re^-1/4=0.18697  (5.8) pred=10.175 obs/pred=0.8243  D_w needed to match obs=0.15348  y_p needed with measured D_w=13.422  alpha_eff=P/D_w=45.04
+  E: D_w=0.19398 (n=5; y+<=1: 0.19324)  channel 1/4-0.42Re^-1/4=0.19338  (5.8) pred=10.789 obs/pred=0.8064  D_w needed to match obs=0.15642  y_p needed with measured D_w=13.394  alpha_eff=P/D_w=44.85
+  F: D_w=0.20281 (n=5; y+<=1: 0.20231)  channel 1/4-0.42Re^-1/4=0.20229  (5.8) pred=11.504 obs/pred=0.7904  D_w needed to match obs=0.16030  y_p needed with measured D_w=13.391  alpha_eff=P/D_w=44.83
+  G: D_w=0.21076 (n=6; y+<=1: 0.21045)  channel 1/4-0.42Re^-1/4=0.20992  (5.8) pred=12.055 obs/pred=0.7801  D_w needed to match obs=0.16441  y_p needed with measured D_w=13.360  alpha_eff=P/D_w=44.62
