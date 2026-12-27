@@ -5,7 +5,7 @@
 
 These are leads, not research results. Choose a subject and open a paper. Send only the prompt to a fresh reader.
 
-Papers **10,000** · Papers linked to records **481** · Excluded from default sampling **13**
+Papers **10,000** · Papers linked to records **483** · Excluded from default sampling **13**
 
 [All research records (contains findings)](records.md)
 
@@ -54,7 +54,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 |---|---:|---:|---:|
 | [Superconductivity](superconductivity.md) | 210 | 5 | [1](superconductivity.md#pending) |
 | [Ferroelectricity](ferro.md) | 181 | 5 | [4](ferro.md#pending) |
-| [Phonons](phonon.md) | 286 | 6 | [5](phonon.md#pending) |
+| [Phonons](phonon.md) | 286 | 7 | [6](phonon.md#pending) |
 | [Entanglement entropy](entropy.md) | 141 | 4 | [3](entropy.md#pending) |
 | [Photonic crystals](crystal.md) | 285 | 8 | [7](crystal.md#pending) |
 | [Magnetic anisotropy](magnetic.md) | 195 | 5 | [3](magnetic.md#pending) |
@@ -83,7 +83,7 @@ Papers **10,000** · Papers linked to records **481** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Sea level](sea.md) | 286 | 17 | [13](sea.md#pending) |
+| [Sea level](sea.md) | 286 | 18 | [14](sea.md#pending) |
 | [Glaciers](glacier.md) | 286 | 37 | [29](glacier.md#pending) |
 | [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
 | [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |

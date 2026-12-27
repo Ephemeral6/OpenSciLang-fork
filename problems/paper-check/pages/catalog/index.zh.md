@@ -5,7 +5,7 @@
 
 以下是研究线索，不计入正式研究成果。选择方向，再按题名打开原文。盲读时只给新会话发送题面。
 
-候选论文 **10,000** · 已有记录关联的论文 **481** · 默认抽样排除 **13**
+候选论文 **10,000** · 已有记录关联的论文 **483** · 默认抽样排除 **13**
 
 [全部研究记录（含结论）](records.zh.md)
 
@@ -54,7 +54,7 @@
 |---|---:|---:|---:|
 | [超导](superconductivity.zh.md) | 210 | 5 | [1](superconductivity.zh.md#pending) |
 | [铁电性](ferro.zh.md) | 181 | 5 | [4](ferro.zh.md#pending) |
-| [声子](phonon.zh.md) | 286 | 6 | [5](phonon.zh.md#pending) |
+| [声子](phonon.zh.md) | 286 | 7 | [6](phonon.zh.md#pending) |
 | [纠缠熵](entropy.zh.md) | 141 | 4 | [3](entropy.zh.md#pending) |
 | [光子晶体](crystal.zh.md) | 285 | 8 | [7](crystal.zh.md#pending) |
 | [磁各向异性](magnetic.zh.md) | 195 | 5 | [3](magnetic.zh.md#pending) |
@@ -83,7 +83,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [海平面变化](sea.zh.md) | 286 | 17 | [13](sea.zh.md#pending) |
+| [海平面变化](sea.zh.md) | 286 | 18 | [14](sea.zh.md#pending) |
 | [冰川](glacier.zh.md) | 286 | 37 | [29](glacier.zh.md#pending) |
 | [土壤水分](moisture.zh.md) | 286 | 15 | [11](moisture.zh.md#pending) |
 | [降水](rain.zh.md) | 238 | 17 | [15](rain.zh.md#pending) |

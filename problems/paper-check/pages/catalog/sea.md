@@ -25,6 +25,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [The acceleration of sea-level rise along the coast of the Netherlands started in the 1960s](https://doi.org/10.5194/os-19-991-2023)  | `sea-3fcb4fc4c165` | [1](../../../pool/pages/legacy-dc649a39965f.md) |
 | 2022 | [A newly reconciled dataset for identifying sea level rise and variability in Dublin Bay](https://doi.org/10.5194/os-18-511-2022)  | `sea-516dfcf328d6` | [1](../../../pool/pages/legacy-daa7d863c683.md) |
 | 2021 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124)  | `sea-05ddfa9d8611` | [1](../../../pool/pages/legacy-fd2316203e34.md) |
+| 2021 | [Spatially Modeling the Synergistic Impacts of Global Warming and Sea-Level Rise on Coral Reefs in the South China Sea](https://doi.org/10.3390/rs13132626)  | `sea-886cad2ee649` | [1](../../../paper-check/pages/20261227-015849-ephemeral6-8823.md) |
 | 2019 | [Simulating barrier island response to sea level rise with the barrier island and inlet environment (BRIE) model v1.0](https://doi.org/10.5194/gmd-12-4013-2019)  | `sea-b0ec741b8608` | [1](../../../pool/pages/legacy-d12837429092.md) |
 | 2019 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019)  | `sea-206035b0cc57` | [1](../../../pool/pages/legacy-024bb96b94fa.md) |
 | 2017 | [Land Subsidence in Chiayi, Taiwan, from Compaction Well, Leveling and ALOS/PALSAR: Aquaculture-Induced Relative Sea Level Rise](https://doi.org/10.3390/rs10010040)  | `sea-26434c290684` | [1](../../../pool/pages/legacy-25bced33bd62.md) |
@@ -229,7 +230,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Sea Level Rise Mitigation by Global Sea Water Desalination Using Renewable-Energy-Powered Plants](https://doi.org/10.3390/su13179552)  | `sea-4edde826d128` | — |
 | 2021 | [Sea-level rise in Venice: historic and future trends (review article)](https://doi.org/10.5194/nhess-21-2643-2021)  | `sea-ddc8ccbf1d69` | — |
 | 2021 | [Shoreline Response to Wave Forcing and Sea Level Rise along a Geomorphological Complex Coastline (Western Sardinia, Mediterranean Sea)](https://doi.org/10.3390/app11094009)  | `sea-e97c43ca22c2` | — |
-| 2021 | [Spatially Modeling the Synergistic Impacts of Global Warming and Sea-Level Rise on Coral Reefs in the South China Sea](https://doi.org/10.3390/rs13132626)  | `sea-886cad2ee649` | — |
 | 2021 | [Status of Mean Sea Level Rise around the USA (2020)](https://doi.org/10.3390/geohazards2020005)  | `sea-c1585fdf32a2` | — |
 | 2021 | [The Comparative Study of Adaptation Measure to Sea Level Rise in Thailand](https://doi.org/10.3390/jmse9060588)  | `sea-a14bfa3b8bad` | — |
 | 2021 | [The Impact of Sea-Level Rise on Urban Properties in Tampa Due to Climate Change](https://doi.org/10.3390/w14010013)  | `sea-f044c324b05e` | — |
