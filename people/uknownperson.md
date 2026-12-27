@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 81. No lim
 
 ## Topics
 
-- [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 1 record
+- [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
@@ -22,11 +22,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 81. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others
 - 2026-12-27 · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) · not verified by others
 - 2026-12-27 · [The four separate minima for name changes around a square of color chips can be incompatible](../problems/color-categories/pages/color-four-chip-cycle.md) · not verified by others
 - 2026-12-27 · [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) · not verified by others; evidence needs review
 - 2026-12-27 · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) · not verified by others; evidence needs review
-- 2026-12-27 · [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -353,3 +353,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) (not verified by others; evidence needs review)
 - [The four separate minima for name changes around a square of color chips can be incompatible](../problems/color-categories/pages/color-four-chip-cycle.md) (not verified by others)
 - [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) (not verified by others)
+- [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) (not verified by others)

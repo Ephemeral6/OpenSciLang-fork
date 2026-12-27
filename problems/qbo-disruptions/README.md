@@ -39,6 +39,7 @@ Record station, version, dates, pressure levels, unit conversions, quality flags
 
 ## Reusable methods
 
+- Is the monthly eastward wind nonnegative after filling single-observation days? · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](pages/qbo-igra-paired-days.md)
 - A one-step test extrapolating the middle-level wind from the three-month change · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md)
 
 ## Progress
@@ -47,7 +48,9 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Why does the regular wind cycle high above the equator sometimes brea…<br/>Follow-up records: 1"]
+  e0["Why does the regular wind cycle high above the equator sometimes brea…<br/>Follow-up records: 2"]
+  e1["In Singapore the 45 hPa wind reversed in 2019-11, two months before t…<br/>Follow-up records: 1"]
+  e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -57,10 +60,15 @@ graph LR
 |---|---|---|---|---|
 | [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:24 |
 
+## Cited by
+
+- [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](pages/qbo-igra-paired-days.md)
+
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](pages/qbo-igra-paired-days.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:39 |
 | [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:24 |
 
 ## Participate

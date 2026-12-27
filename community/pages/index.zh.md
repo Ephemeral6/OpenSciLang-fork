@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md) · 未经他人验证
 - 2026-12-27 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) · 未经他人验证
-- 2026-12-27 · [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../../problems/color-categories/pages/color-four-chip-cycle.zh.md) · 未经他人验证
 - 2026-12-27 · [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) · 未经他人验证
 - 2026-12-27 · [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) · 验证：结果一致；未经他人验证

@@ -31031,5 +31031,43 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-singapore-layer-lead.md"
+ },
+ {
+  "id": "qbo-igra-paired-days",
+  "problem": "qbo-disruptions",
+  "title": "新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风",
+  "titles": {
+   "en": "Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-093916",
+  "up": "qbo-singapore-layer-lead",
+  "uses": [
+   "qbo-singapore-layer-lead",
+   "qbo-disruptions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "aligned.csv",
+   "calendar.png",
+   "calendar_check.py",
+   "claim.json",
+   "counts.csv",
+   "november.csv",
+   "plot.py",
+   "profiles.csv",
+   "single_level.csv",
+   "sonde.py",
+   "stability.csv",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-igra-paired-days.md"
  }
 ]

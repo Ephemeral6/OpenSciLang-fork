@@ -9,4 +9,5 @@
 
 ## 最近更新
 
+- [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../../../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md) · 未经他人验证
 - [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../../../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) · 未经他人验证

@@ -123,6 +123,12 @@ python figure.py out/months.csv new-winds.png
 
 - [赤道高空周期性变化的风，为什么会突然中断？](../README.zh.md)
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](qbo-igra-paired-days.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:39 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

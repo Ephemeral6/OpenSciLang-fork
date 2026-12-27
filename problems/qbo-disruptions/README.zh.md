@@ -39,6 +39,7 @@
 
 ## 可复用的计算方法
 
+- 补齐单时次日后，月均东向风是否非负 · [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](pages/qbo-igra-paired-days.zh.md)
 - 用三个月变化外推中层风速的单步判据 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md)
 
 ## 研究进展
@@ -47,7 +48,9 @@
 
 ```mermaid
 graph LR
-  e0["赤道高空周期性变化的风，为什么会突然中断？<br/>后续记录：1"]
+  e0["赤道高空周期性变化的风，为什么会突然中断？<br/>后续记录：2"]
+  e1["新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月<br/>后续记录：1"]
+  e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -57,10 +60,15 @@ graph LR
 |---|---|---|---|---|
 | [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:24 |
 
+## 被引用
+
+- [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](pages/qbo-igra-paired-days.zh.md)
+
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](pages/qbo-igra-paired-days.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:39 |
 | [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:24 |
 
 ## 参与

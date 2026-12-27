@@ -9,4 +9,5 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../../../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others
 - [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../../../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) · not verified by others
