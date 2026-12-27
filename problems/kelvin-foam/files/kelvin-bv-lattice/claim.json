@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "statement": "在给定的韦尔–费伦参考接触结构中，子格指数 N，包含 s 个正坐标单位向量时，互为面邻居的不同无序标签对有 N(54−9s) 对。",
+  "source": {
+    "url": "https://hexagonmath.org/pdf/2612.02396v2#page=30",
+    "version": "Mingyu Jeong v2，2026-12-21",
+    "locator": "§5.1 pp.30–31 的站点、仿射动作和三个代表面。子格计数公式由 dainuofei 在本记录 counts.md §§1–2 推出。"
+  },
+  "assumptions": [
+    "标记保留站点的提升。两个同类型站点只在相差子格周期时认同。整膜按 Jeong 给出的 54 张面及其周期复制，不引入额外几何接触。",
+    "行 Hermite 基为 (a,b,c),(0,d,e),(0,0,f)。所有输入由整数给出，不舍入。"
+  ],
+  "falsifier": "任一合法子格在显式提升、按相同标记取商后，真实接触的无序标签对数不为此式。",
+  "limitations": [
+    "只检验参考接触组合。不能由这些算例推出曲面存在、有限周长分隔的正则性或面积稳定性。",
+    "用例的预期值来自显式取商的整面标签字典。HNF 枚举复算限于 N≤8。"
+  ],
+  "method": {
+    "name": "韦尔–费伦参考超胞的相邻标签对计数",
+    "description": "由三个坐标单位向量的子格归属算不同无序面邻居标签对的数量，并检验是否至少有 k 对。",
+    "variables": {
+      "a": {
+        "type": "integer",
+        "unit": "1",
+        "description": "第一行第一项"
+      },
+      "b": {
+        "type": "integer",
+        "unit": "1",
+        "description": "第一行第二项"
+      },
+      "c": {
+        "type": "integer",
+        "unit": "1",
+        "description": "第一行第三项"
+      },
+      "d": {
+        "type": "integer",
+        "unit": "1",
+        "description": "第二行第二项"
+      },
+      "e": {
+        "type": "integer",
+        "unit": "1",
+        "description": "第二行第三项"
+      },
+      "f": {
+        "type": "integer",
+        "unit": "1",
+        "description": "第三行第三项"
+      },
+      "k": {
+        "type": "integer",
+        "unit": "1",
+        "description": "不同无序相邻标签对的数量门槛"
+      }
+    },
+    "domain": "a >= 1 and d >= 1 and f >= 1 and 0 <= b < d and 0 <= c < f and 0 <= e < f and k >= 0",
+    "expression": "(54 - (max(0,2-a-b-c) + max(0,2-d-e) + max(0,2-f))*9)*a*d*f >= k",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {"name":"basic-exact","kind":"positive","inputs":{"a":1,"b":0,"c":0,"d":1,"e":0,"f":1,"k":27},"expected":true},
+    {"name":"basic-above","kind":"negative","inputs":{"a":1,"b":0,"c":0,"d":1,"e":0,"f":1,"k":28},"expected":false},
+    {"name":"axis-exact","kind":"positive","inputs":{"a":2,"b":0,"c":0,"d":1,"e":0,"f":1,"k":72},"expected":true},
+    {"name":"axis-above","kind":"negative","inputs":{"a":2,"b":0,"c":0,"d":1,"e":0,"f":1,"k":73},"expected":false},
+    {"name":"xy-exact","kind":"positive","inputs":{"a":1,"b":1,"c":0,"d":2,"e":0,"f":1,"k":90},"expected":true},
+    {"name":"xy-above","kind":"negative","inputs":{"a":1,"b":1,"c":0,"d":2,"e":0,"f":1,"k":91},"expected":false},
+    {"name":"xz-exact","kind":"positive","inputs":{"a":1,"b":0,"c":1,"d":1,"e":0,"f":2,"k":90},"expected":true},
+    {"name":"xz-above","kind":"negative","inputs":{"a":1,"b":0,"c":1,"d":1,"e":0,"f":2,"k":91},"expected":false},
+    {"name":"yz-exact","kind":"positive","inputs":{"a":1,"b":0,"c":0,"d":1,"e":1,"f":2,"k":90},"expected":true},
+    {"name":"yz-above","kind":"negative","inputs":{"a":1,"b":0,"c":0,"d":1,"e":1,"f":2,"k":91},"expected":false},
+    {"name":"parity-exact","kind":"positive","inputs":{"a":1,"b":0,"c":1,"d":1,"e":1,"f":2,"k":108},"expected":true},
+    {"name":"parity-above","kind":"negative","inputs":{"a":1,"b":0,"c":1,"d":1,"e":1,"f":2,"k":109},"expected":false},
+    {"name":"slab-exact","kind":"positive","inputs":{"a":2,"b":0,"c":0,"d":2,"e":0,"f":1,"k":180},"expected":true},
+    {"name":"slab-above","kind":"negative","inputs":{"a":2,"b":0,"c":0,"d":2,"e":0,"f":1,"k":181},"expected":false},
+    {"name":"cube-exact","kind":"positive","inputs":{"a":2,"b":0,"c":0,"d":2,"e":0,"f":2,"k":432},"expected":true},
+    {"name":"cube-above","kind":"negative","inputs":{"a":2,"b":0,"c":0,"d":2,"e":0,"f":2,"k":433},"expected":false},
+    {"name":"no-demand","kind":"boundary","inputs":{"a":1,"b":0,"c":0,"d":1,"e":0,"f":1,"k":0},"expected":true},
+    {"name":"strict-slack","kind":"example","inputs":{"a":1,"b":0,"c":1,"d":1,"e":1,"f":2,"k":100},"expected":true},
+    {"name":"singular","kind":"invalid","inputs":{"a":1,"b":0,"c":0,"d":0,"e":0,"f":1,"k":1}},
+    {"name":"not-reduced","kind":"invalid","inputs":{"a":1,"b":1,"c":0,"d":1,"e":0,"f":1,"k":27}},
+    {"name":"negative-threshold","kind":"invalid","inputs":{"a":2,"b":0,"c":0,"d":2,"e":0,"f":2,"k":-1}}
+  ],
+  "mutations": [
+    {"name":"把每面视作一对","expression":"54*a*d*f >= k"},
+    {"name":"每个复制都只取基本胞的 27 对","expression":"27*a*d*f >= k"},
+    {"name":"忽略非对角格移","expression":"(54 - (max(0,2-a) + max(0,2-d) + max(0,2-f))*9)*a*d*f >= k"}
+  ]
+}
