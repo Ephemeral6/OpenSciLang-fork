@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**670 related records** including 52 in this topic and 618 from the verification pool.
+**672 related records** including 54 in this topic and 618 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 52"]
+  e4["Paper checks<br/>Follow-up records: 54"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -191,11 +191,15 @@ graph LR
 | [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](pages/sads-qnm-table2-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
 | [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](pages/tesla-valve-joukowsky-mesh.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:26 |
 | ["MgB2 strain paper: with lambda = 0.649, the 9.45 K value at mu* = 0.16 implies 36.0 K at mu* = 0.01, not the stated 38.7 K; the Kohn-anomaly 36.4 K checks out"](pages/20261227-023048-ephemeral6-b1e5.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:30 |
+| [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](pages/20261227-023817-ephemeral6-1fb0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:38 |
+| [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](pages/20261227-023817-ephemeral6-8cea.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:38 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](pages/20261227-023817-ephemeral6-8cea.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:38 |
+| [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](pages/20261227-023817-ephemeral6-1fb0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:38 |
 | ["MgB2 strain paper: with lambda = 0.649, the 9.45 K value at mu* = 0.16 implies 36.0 K at mu* = 0.01, not the stated 38.7 K; the Kohn-anomaly 36.4 K checks out"](pages/20261227-023048-ephemeral6-b1e5.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:30 |
 | [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](pages/tesla-valve-joukowsky-mesh.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:26 |
 | [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](pages/sads-qnm-table2-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
@@ -214,8 +218,6 @@ graph LR
 | [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, but in Table 3 and Figure 5 six cases store more](pages/20261227-015630-ephemeral6-33c0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:56 |
 | ["Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from four gridded datasets; 0.31 only with round-then-subtract; with Berkeley's own grid, month-length weighting turns 2023−2016 into 0.17"](pages/20261227-015515-ephemeral6-0e81.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
 | [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ~4 pi m](pages/20261227-015502-ephemeral6-778a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:55 |
-| [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi_x, but 1.7 muB along y overshoots chi_y by 5-11%](pages/20261226-184028-ephemeral6-7db6.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:40 |
-| [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](pages/20261226-182520-ephemeral6-fa0d.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:25 |
 
 ## Participate
 

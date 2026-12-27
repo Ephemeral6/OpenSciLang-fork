@@ -95,7 +95,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](../../../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) · Verification: results agree; not verified by others
+- [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · not verified by others
+- [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · not verified by others
 - ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); phase scaling counterexample holds"](../../../problems/pool/pages/20261227-023518-ephemeral6-ece1.md) · Verification: results agree; not verified by others
 - ["Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 reproduce; 8 of 42 Table 5 cells lie outside the Zenodo band hull"](../../../problems/pool/pages/20261227-023504-ephemeral6-7094.md) · Verification: results agree; not verified by others
-- ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint"](../../../problems/pool/pages/20261227-023500-ephemeral6-0050.md) · Verification: results agree; not verified by others
-- ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes collide at ηΔt = 3/5"](../../../problems/pool/pages/20261227-023250-ephemeral6-249c.md) · Verification: results agree; not verified by others

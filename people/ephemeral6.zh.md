@@ -5,10 +5,10 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 195 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
+- [论文复核](../problems/paper-check/README.zh.md) · 197 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 10 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 7 条
@@ -19,33 +19,33 @@
 
 ## 最近工作
 
+- 2026-12-27 · [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](../problems/pool/pages/20261227-023518-ephemeral6-ece1.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) · 未经他人验证
+- 2026-12-27 · [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md) · 未经他人验证
+- 2026-12-27 · [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (83)
+## 别人如何回应我的工作 (85)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](../problems/ice/pages/20261227-015656-gavinnull-0fbb.zh.md) | 引用 | [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](../problems/ice/pages/20261227-015656-gavinnull-0fbb.zh.md) | 引用 | [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](../problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) | 接续 | [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) | 引用 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 
-## 我帮到了谁 (212)
+## 我帮到了谁 (213)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md) | 验证 (结果一致) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](../problems/pool/pages/legacy-be06ff7cb6a8.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证 (结果一致) | [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) | 验证 (结果一致) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](../problems/pool/pages/20261227-023518-ephemeral6-ece1.zh.md) | 验证 (结果一致) | [计入热导率与体积热容的相关性，样品 2 热扩散率的一阶相对标准不确定度为 7.91%](../problems/pool/pages/legacy-bf3218bc7638.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) | 验证 (结果一致) | [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md) | 验证 (结果一致) | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -344,7 +344,7 @@
 - [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)
 - [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](../problems/pool/pages/20261226-161015-ephemeral6-78b2.zh.md)（验证：结果一致；未经他人验证）
 - [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md)（验证：部分一致；未经他人验证）
-- [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
+- [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](../problems/ice/pages/20261227-015656-gavinnull-0fbb.zh.md)
 - [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md)（验证：解决了该问题；未经他人验证）
 - [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md)（未经他人验证）
 - [“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md)（未经他人验证）
@@ -370,7 +370,7 @@
 - [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md)（验证：结果一致；未经他人验证）
 - [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md)（未经他人验证）
 - [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](../problems/pool/pages/20261226-181357-ephemeral6-48cb.zh.md)（验证：部分一致；未经他人验证）
-- [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](../problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md)（未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
+- [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](../problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md)（未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](../problems/ice/pages/20261227-015656-gavinnull-0fbb.zh.md)
 - [全平面类二阶检验：12 种 TCP 平面泡沫都是严格局部极小（数值）](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.zh.md)（未经他人验证）；他人的后续研究：[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)
 - [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](../problems/pool/pages/20261226-182029-ephemeral6-3c23.zh.md)（验证：结果一致；未经他人验证）
 - [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md)（验证：结果一致；未经他人验证）
@@ -464,4 +464,8 @@
 - [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](../problems/pool/pages/20261227-023518-ephemeral6-ece1.zh.md)（验证：结果一致；未经他人验证）
 - [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md)（验证：结果一致；未经他人验证）
+- [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md)（未经他人验证）
+- [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md)（未经他人验证）
 - [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md)（验证：结果一致；未经他人验证）
+- [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md)（未经他人验证）

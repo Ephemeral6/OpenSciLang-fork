@@ -20,6 +20,7 @@
 | 2025 | [Numerical simulation study of porous media heat exchangers based on the porous media substitution model](https://doi.org/10.1088/1742-6596/3041/1/012020)  | `porous-abbffd43c7f3` | [1](../../../pool/pages/legacy-182150597cbf.zh.md) |
 | 2024 | [Experimental investigation of the interplay between transverse mixing and pH reaction in porous media](https://doi.org/10.5194/hess-28-4755-2024)  | `porous-236c338041ec` | [1](../../../pool/pages/legacy-e463023b61a1.zh.md) |
 | 2024 | [Modeling 2D gravity-driven flow in unsaturated porous media for different infiltration rates](https://doi.org/10.5194/hess-28-4947-2024)  | `porous-ccb457f1afa7` | [1](../../../pool/pages/legacy-f33ab5bd585d.zh.md) |
+| 2023 | [Thermally Enhanced Spreading of Miscible Plumes in Porous Media](https://doi.org/10.3390/hydrology10040098)  | `porous-7cc393437be6` | [1](../../../paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) |
 | 2022 | [Exact Solutions for Gravity-Segregated Flows in Porous Media](https://doi.org/10.3390/math10142455)  | `porous-664d11b70093` | [1](../../../pool/pages/legacy-d725221dc91f.zh.md) |
 | 2021 | [Asymmetric invasion in anisotropic porous media](https://doi.org/10.1103/physreve.104.045103)  | `porous-d41d197acf69` | [1](../../../pool/pages/legacy-e9153f230291.zh.md) |
 | 2021 | [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411)  | `porous-2adf13e29d5e` | [1](../../../pool/pages/legacy-c2f83264f1dd.zh.md) |
@@ -161,7 +162,6 @@
 | 2023 | [Snap-Off during Imbibition in Porous Media: Mechanisms, Influencing Factors, and Impacts](https://doi.org/10.3390/eng4040163)  | `porous-f0d667537204` | — |
 | 2023 | [Status of Foam as a Liquid Blocking Agent in Porous Media: A Review](https://doi.org/10.3390/en16135063)  | `porous-86a015c0158b` | — |
 | 2023 | [Suppressing Viscous Fingering in Porous Media with Wetting Gradient](https://doi.org/10.3390/ma16072601)  | `porous-cc0075751526` | — |
-| 2023 | [Thermally Enhanced Spreading of Miscible Plumes in Porous Media](https://doi.org/10.3390/hydrology10040098)  | `porous-7cc393437be6` | — |
 | 2023 | [Three-Temperature Boundary Element Modeling of Ultrasound Wave Propagation in Anisotropic Viscoelastic Porous Media](https://doi.org/10.3390/axioms12050473)  | `porous-ff3cb576bc9a` | — |
 | 2023 | [Transient Convective Heat Transfer in Porous Media](https://doi.org/10.3390/math11214415)  | `porous-007c4ec3d6de` | — |
 | 2023 | [Transport of Thiophanate Methyl in Porous Media in the Presence of Titanium Dioxide Nanoparticles](https://doi.org/10.3390/w15071415)  | `porous-de93fcd5f2b9` | — |

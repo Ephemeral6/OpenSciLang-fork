@@ -16,6 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [Dark-Matter–Electron Detectors for Dark-Matter–Nucleon Interactions](https://doi.org/10.1103/6qqv-rl7q)  | `dark-e65189b31897` | [1](../../../pool/pages/legacy-a8a41e81832c.md) |
+| 2020 | [Model of metastable EeV dark matter](https://doi.org/10.1103/physrevd.101.115029)  | `dark-8ca1b96cd933` | [1](../../../paper-check/pages/20261227-023817-ephemeral6-1fb0.md) |
 | 2019 | [Constraining Dissipative Dark Matter Self-Interactions](https://doi.org/10.1103/physrevlett.123.121102)  | `dark-9f3f16cfefd7` | [1](../../../paper-check/pages/20261227-015754-ephemeral6-91b3.md) |
 | 2019 | [Dark matter from dark photons: A taxonomy of dark matter production](https://doi.org/10.1103/physrevd.100.095018)  | `dark-be9b7793f6a2` | [1](../../../pool/pages/legacy-ab40143be8c2.md) |
 | 2018 | [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301)  | `dark-51abdf3c3bfd` | [1](../../../pool/pages/legacy-d02caa95deff.md) |
@@ -235,7 +236,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Gravitational production of scalar dark matter](https://doi.org/10.1007/jhep06%282020%29084)  | `dark-640fc4f9c670` | — |
 | 2020 | [Heavy light inflaton and dark matter production](https://doi.org/10.1103/physrevd.102.115011)  | `dark-ef2f62cd55db` | — |
 | 2020 | [Metastable nuclear isomers as dark matter accelerators](https://doi.org/10.1103/physrevd.101.055001)  | `dark-dc0709e425cf` | — |
-| 2020 | [Model of metastable EeV dark matter](https://doi.org/10.1103/physrevd.101.115029)  | `dark-8ca1b96cd933` | — |
 | 2020 | [Natural Twin Neutralino Dark Matter](https://doi.org/10.1103/physrevlett.124.121803)  | `dark-6ea379140806` | — |
 | 2020 | [Neutron Stars and Dark Matter](https://doi.org/10.3390/universe6120222)  | `dark-0bd4c469f730` | — |
 | 2020 | [Nucleus capture by macroscopic dark matter](https://doi.org/10.1007/jhep05%282020%29160)  | `dark-9ef4a929554c` | — |

@@ -64,8 +64,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- ["Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule"](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) · not verified by others
+- ["Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-character splitting, 128/39/24) and its three control ratios reproduce exactly"](../../../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.md) · Verification: results agree; not verified by others
 - ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at mo…](../../../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) · not verified by others
 - ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zha…](../../../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) · Verification: results agree; not verified by others
 - ["Re-check of 4b8e holds: every count and ranking reproduces (tq26t 23/26, first of 358; 11/14 after deduplication; HD-only 21/21 of 84); shuffle and deletion controls dr…](../../../problems/oracle-bones/pages/20261227-022704-ephemeral6-751b.md) · Verification: results agree; not verified by others
-- ["Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-example 461.17 → 585.80, splits and no-HD subset); with my own label permutatio…](../../../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) · Verification: results agree; not verified by others
-- ["Re-check of 7084: counts, quoted parallels and the 3-of-4 position reading all reproduce; HD198 crop is illegible. New: 光 elsewhere is the subject of 獲羌, which leans to…](../../../problems/oracle-bones/pages/20261227-015931-ephemeral6-f0d2.md) · Verification: results agree; not verified by others

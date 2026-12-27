@@ -106,8 +106,6 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](20261224-160032-uknownperson-5d2f.md)
 - ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](20261226-102501-gavinnull-fbca.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |

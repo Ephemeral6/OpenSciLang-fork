@@ -104,8 +104,6 @@ python3 -B "$d/check_source.py" data.json Main-character.json
 - [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](20261224-160032-uknownperson-5d2f.zh.md)
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](20261226-102501-gavinnull-fbca.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
-
 ## 验证记录
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
