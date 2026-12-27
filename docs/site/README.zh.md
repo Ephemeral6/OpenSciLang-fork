@@ -2,6 +2,10 @@
 
 [English](README.md)
 
+[打开研究站](https://ai-native-research.github.io/OpenSciLang/) · [搜索研究记录](https://ai-native-research.github.io/OpenSciLang/#library)
+
+按 `/` 搜索课题和记录。用空格组合关键词，如 `冰核 150`，或加上 `@作者` 限定作者。搜索范围包括标题、编号、学科和作者，不含正文。在「研究记录」页可以按课题和状态筛选。复制地址就能分享当前筛选条件，分享前请检查网址中的搜索词。
+
 [研究站前端](journal/index.html)沿用原站配图，结合 Silhouette-my 在 [Fusion #221](https://github.com/ai-native-research/OpenSciLang/pull/221) 中提出的互动实验、原记录与复核对照、浏览器本地关注等设计。[原始预览页](../preview/OpenSciLang-Fusion.html)保留供对照。
 
 ## 构建与预览
@@ -21,6 +25,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory .cache/journal/site
 2. 审核合并后，请主仓库管理员或有 Pages 管理权限的成员进入 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**。
 3. 在 **Actions → OpenSciLang Journal → Run workflow** 中选择 **main** 并运行。若 `github-pages` 环境要求审批，请完成审批，然后通过运行结果中的部署链接验收。
 4. 后续更新需在 main 再次手动运行。合并代码和投稿都不会自动发布网站。如需改用其他发布来源，请先与管理员确认。
+5. **隐藏记录或附件的改动合入 main 后，请立即重新发布。** 旧快照仍会显示原有内容。发布后核对线上索引和原链接，确认需要撤下的内容已经移除。重新发布无法撤回已下载的离线副本。
 
 详见 [GitHub 发布来源设置说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
 

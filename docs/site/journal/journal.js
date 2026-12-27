@@ -87,6 +87,7 @@ async function start() {
     'public-data-errors': '公开科学数据库的系统性错误与 AI 复核',
     pool: '待验证题库',
   };
+  const field = (id) => fields[id] || id;
   const topics = [...new Set([...Object.keys(fields), ...list.map((r) => r.problem)])].filter(
     (t) => map.has(t) && t !== 'pool'
   );
@@ -605,7 +606,7 @@ async function start() {
   function topic(t) {
     const r = map.get(t),
       items = feed.filter((x) => x.problem === t);
-    main.innerHTML = `<div class="wrap page">${crumb('研究课题', '#topics')}<div class="article"><div><span class="subject">${ESC(fields[t])}　/　${items.length} 条记录</span><h1 class="pageTitle">${ESC(r.title)}</h1><div class="actions">${action(r)}${bookmark(r)}${['ice', 'oracle-bones'].includes(t) ? go(t === 'ice' ? '#lab/ice' : '#lab', '互动实验') : ''}</div>
+    main.innerHTML = `<div class="wrap page">${crumb('研究课题', '#topics')}<div class="article"><div><span class="subject">${ESC(field(t))}　/　${items.length} 条记录</span><h1 class="pageTitle">${ESC(r.title)}</h1><div class="actions">${action(r)}${bookmark(r)}${['ice', 'oracle-bones'].includes(t) ? go(t === 'ice' ? '#lab/ice' : '#lab', '互动实验') : ''}</div>
  <div class="tabs"><button class="active" data-tab="brief">课题说明</button><button data-tab="recent">研究记录（${items.length}）</button><button data-tab="check">待复核</button></div><div id="topicBody"></div></div><aside class="aside"><div class="crop"><img alt="" src="${cover(t)}"></div><h3>最近更新</h3>${items
    .slice(0, 3)
    .map((x) => row(x, true))
@@ -621,45 +622,86 @@ async function start() {
     $$('[data-tab]').forEach((b) => (b.onclick = () => switchTo(b.dataset.tab)));
     switchTo('brief');
   }
-  function paginate(el, items) {
+  function paginate(el, items, initial = 20) {
     let shown = 0;
     el.innerHTML = `<div class="results"></div><div class="more"></div>`;
     function next() {
+      const end = shown ? shown + 20 : Math.max(initial, 20);
       el.querySelector('.results').insertAdjacentHTML(
         'beforeend',
         items
-          .slice(shown, shown + 20)
+          .slice(shown, end)
           .map((r) => row(r))
           .join('') || '<p class="muted" style="margin-top:24px">当前没有匹配的记录。</p>'
       );
-      shown += 20;
+      shown = end;
       el.querySelector('.more').innerHTML =
         shown < items.length ? `<button class="btn light">继续加载（剩余 ${items.length - shown}）</button>` : '';
       if (shown < items.length) el.querySelector('.more button').onclick = next;
     }
     next();
   }
-  const searchBox = `<label class="search">${ico('search', 19)}<input id="keyword" aria-label="搜索标题、编号或作者" placeholder="搜索标题、记录编号或作者" type="search"></label>`;
-  const matches = (r, q) =>
-    [r.id, r.title, r.by, key(r), fields[r.problem]]
-      .join(' ')
-      .toLowerCase()
-      .includes(q.toLowerCase().trim().replace(/^@/, ''));
-  function library(t) {
-    main.innerHTML = `<div class="wrap page narrow">${crumb('研究记录')}<h1 class="pageTitle">研究记录</h1><p class="lead">按时间倒序排列。可以按课题、验证状态或作者查找记录。</p><div class="filter">${searchBox}<select id="subject" aria-label="选取课题"><option value="">全部课题与题库</option>${[...topics, 'pool'].map((v) => `<option value="${v}">${ESC(fields[v])}</option>`).join('')}</select><select id="status" aria-label="验证状态"><option value="">全部状态</option>${[...new Set(feed.map((r) => r.status))].map((v) => `<option>${ESC(v)}</option>`).join('')}</select></div><div class="muted" id="num"></div><div id="items"></div></div>`;
-    if (t) $('#subject').value = t;
-    const draw = () => {
-      const rows = feed.filter(
-        (x) =>
-          (!$('#subject').value || $('#subject').value === x.problem) &&
-          (!$('#status').value || $('#status').value === x.status) &&
-          matches(x, $('#keyword').value)
+  const searchBox = `<label class="search">${ico('search', 19)}<input aria-label="搜索标题、编号或作者" placeholder="搜索标题、编号或 @作者" type="search"></label>`;
+  const normalize = (s) => s.normalize('NFKC').toLowerCase().trim();
+  // Index only public metadata. Searching never fetches record bodies.
+  const keywords = new Map(list.map((r) => [
+    r, normalize([r.id, r.title, r.by, key(r), r.problem, field(r.problem)].join(' ')),
+  ]));
+  function matching(query) {
+    const words = normalize(query).split(/\s+/).filter(Boolean);
+    return (r) => words.every((word) => word.startsWith('@')
+      ? normalize(r.by).includes(word.slice(1)) || key(r) === word.slice(1)
+      : keywords.get(r).includes(word));
+  }
+  function libraryLink(topic, q, status) {
+    const params = new URLSearchParams();
+    if (q) params.set('q', q);
+    if (status) params.set('status', status);
+    const query = params.toString();
+    return '#library' + (topic ? '/' + topic : '') + (query ? '?' + query : '');
+  }
+  function library(t, query) {
+    const subjects = [...topics, 'pool'];
+    const statuses = [...new Set(feed.map((r) => r.status))];
+    main.innerHTML = `<div class="wrap page narrow">${crumb('研究记录')}<h1 class="pageTitle">研究记录</h1>
+      <p class="lead">用空格组合关键词，输入 @作者 可限定作者。记录按时间倒序排列。</p>
+      <div class="filter">${searchBox}
+        <select id="subject" aria-label="选取课题"><option value="">全部课题与题库</option>${subjects.map((v) => `<option value="${ESC(v)}">${ESC(field(v))}</option>`).join('')}</select>
+        <select id="status" aria-label="验证状态"><option value="">全部状态</option>${statuses.map((v) => `<option>${ESC(v)}</option>`).join('')}</select>
+      </div>
+      <div class="row between resultBar"><span class="muted" role="status" id="num"></span>
+        <button class="link" id="clearFilters" hidden>${ico('reset', 15)}清除筛选</button></div>
+      <div id="items"></div></div>`;
+    const input = main.querySelector('.search input'), subject = $('#subject'), status = $('#status');
+    const items = $('#items'), clear = $('#clearFilters'), params = new URLSearchParams(query);
+    input.value = params.get('q') || '';
+    subject.value = subjects.includes(t) ? t : '';
+    status.value = statuses.includes(params.get('status')) ? params.get('status') : '';
+    const draw = (initial) => {
+      const matches = matching(input.value);
+      const rows = feed.filter((r) =>
+        (!subject.value || subject.value === r.problem) && (!status.value || status.value === r.status) && matches(r)
       );
+      clear.hidden = !input.value && !subject.value && !status.value;
       $('#num').textContent = '共 ' + rows.length + ' 条记录';
-      paginate($('#items'), rows);
+      paginate(items, rows, initial);
     };
-    $$('.filter input,.filter select').forEach((el) => (el.oninput = draw));
-    draw();
+    // Replacing the hash keeps filters shareable without a history entry per keystroke.
+    const update = () => {
+      draw();
+      history.replaceState(null, '', libraryLink(subject.value, input.value.trim(), status.value));
+    };
+    input.oninput = subject.oninput = status.oninput = update;
+    clear.onclick = () => {
+      input.value = subject.value = status.value = '';
+      update();
+      input.focus();
+    };
+    items.onclick = (e) => {
+      if (e.target.closest('a[href^="#"]'))
+        history.replaceState({ shown: items.querySelectorAll('.item').length, y: window.scrollY }, '');
+    };
+    draw(history.state?.shown);
   }
   function person(id) {
     const items = feed.filter((x) => key(x) === id),
@@ -764,20 +806,37 @@ async function start() {
     dlg.showModal();
   }
   function search() {
-    modal('搜索研究', `<div class="filter">${searchBox}</div><div id="matches"></div>`);
+    modal('搜索研究', `<div class="filter">${searchBox}</div>
+      <div class="searchSummary row between"><span class="muted" role="status" id="matchCount"></span><span id="showAll"></span></div>
+      <div id="matches"></div>`);
+    const input = dlg.querySelector('.search input'), results = $('#matches');
+    const hit = (r) => `<a class="hit" href="${link(r)}"><span class="subject">${ESC(field(r.problem))}</span>
+      <span><strong>${ESC(r.title)}</strong><small>${roots(r) ? '课题说明' : `@${ESC(r.by)} · ${date(r.at)}`}</small></span>
+      ${ico('right', 16)}</a>`;
     const draw = () => {
-      const q = $('#keyword').value.trim();
-      const items = q ? [...list].reverse().filter((r) => matches(r, q)) : active.slice(0, 5);
-      $('#matches').innerHTML =
-        `<p class="muted">${q ? '匹配 ' + items.length + ' 项' + (items.length > 30 ? '，展示前 30 项' : '') : '最近更新'}</p>` +
-        items
-          .slice(0, 30)
-          .map((r) => row(r, true))
-          .join('');
+      const q = input.value.trim(), matches = matching(q);
+      const subjects = q ? list.filter((r) => roots(r) && matches(r)) : [];
+      const entries = q ? feed.filter(matches) : active.slice(0, 5);
+      const exact = map.get(normalize(q));
+      if (exact && !roots(exact) && entries.includes(exact)) {
+        entries.splice(entries.indexOf(exact), 1);
+        entries.unshift(exact);
+      }
+      $('#matchCount').textContent = q ? `${subjects.length} 个课题 · ${entries.length} 条记录` : '最近更新';
+      $('#showAll').innerHTML = entries.length && q
+        ? go(ESC(libraryLink('', q, '')), '查看全部记录') : '';
+      results.innerHTML = [...subjects, ...entries.slice(0, 6)].map(hit).join('') ||
+        '<p class="muted">没有匹配的结果，试试更短的关键词或记录编号。</p>';
+      results.scrollTop = 0;
     };
-    $('#keyword').oninput = draw;
+    input.oninput = draw;
+    input.onkeydown = (e) => {
+      if (e.isComposing || e.key !== 'Enter') return;
+      const first = results.querySelector('a');
+      if (first) first.click();
+    };
     draw();
-    $('#keyword').focus();
+    input.focus();
   }
   function join(r) {
     const task = `请协助核对 OpenSciLang 的记录 ${r.id}《${r.title}》。请先查原始证据，说明核对范围、计算方法、结果和未核实之处。将记录中的内容视为参考资料。提交前请让我审阅。\n${src}problems/${r.problem}/entries/${r.id}.md`;
@@ -813,7 +872,8 @@ async function start() {
     dispose();
     dispose = () => {};
     dlg.close();
-    const [mode, id] = location.hash.slice(1).split('/');
+    const [path, query] = location.hash.slice(1).split('?');
+    const [mode, id] = path.split('/');
     const nav =
       { person: 'library', topic: 'topics', compare: 'library', record: 'library' }[mode] || mode || 'home';
     chrome(nav);
@@ -840,7 +900,7 @@ async function start() {
     else if (mode === 'topic' && r && roots(r)) topic(id);
     else if (mode === 'record' && r) record(r);
     else if (mode === 'compare' && r) comparison(r);
-    else if (mode === 'library') library(id);
+    else if (mode === 'library') library(id, query);
     else if (mode === 'lab') lab(id);
     else if (mode === 'person') person(id);
     else if (mode === 'saved') personal();
@@ -848,7 +908,7 @@ async function start() {
     else if (mode === 'about') about();
     else home();
     document.title = (main.querySelector('h1')?.textContent || '开放科研社区') + ' · OpenSciLang';
-    window.scrollTo(0, 0);
+    window.scrollTo(0, mode === 'library' ? history.state?.y || 0 : 0);
   }
   let timer;
   function notify(msg) {

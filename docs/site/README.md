@@ -2,6 +2,10 @@
 
 [中文](README.zh.md)
 
+[Open the Journal](https://ai-native-research.github.io/OpenSciLang/) · [Search records](https://ai-native-research.github.io/OpenSciLang/#library)
+
+Press `/` to search topics and records. Combine terms with spaces, for example `冰核 150`, or add `@username` to narrow by author. Search covers titles, IDs, disciplines and authors, excluding record bodies. On the records page, filter by topic and status. Copy the URL to share the current filters. Check the search terms in the URL before sharing.
+
 The [Journal front end](journal/index.html) combines this site's illustrations with the interactive experiments, side-by-side reading and local subscriptions proposed by Silhouette-my in [Fusion #221](https://github.com/ai-native-research/OpenSciLang/pull/221). The [original preview](../preview/OpenSciLang-Fusion.html) remains available for comparison.
 
 ## Build and preview
@@ -21,6 +25,7 @@ Open `http://127.0.0.1:8765/` or double-click `.cache/journal/OpenSciLang-Journa
 2. After approval and merge, a repository administrator or someone with Pages management permission selects **Settings → Pages → Build and deployment → Source → GitHub Actions** in the main repository.
 3. In **Actions → OpenSciLang Journal → Run workflow**, select **main** and run it. Approve the `github-pages` environment if required. Use the deployment URL in the run to check the site.
 4. Re-run on main to publish later snapshots. Merging or submitting a record does not publish a website. For another publishing source, coordinate with the administrator first.
+5. **Republish immediately after a change hiding a record or attachment lands on main.** The old snapshot still displays the previous content. Check the live index and the original links to confirm removal. Republishing cannot recall downloaded offline copies.
 
 See [GitHub's publishing source guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
