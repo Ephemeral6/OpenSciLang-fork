@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "statement": "从中文第 8 档和第 9 档分别等概率无放回取 5 个回答，两档独立抽取时，总变差距离的均值为 4048121289/4813289152。",
+  "source": {
+    "url": "https://github.com/uwdata/color-naming-in-different-languages/blob/b107a8c599019426244711f46cf424339091708b/model/binned_hue_colors/hue_color_names_binned_36_aggregated.json",
+    "version": "b107a8c599019426244711f46cf424339091708b",
+    "locator": "zh.colorNameBinCounts，第 8、9 档从 0 起算。重抽样及公式为本记录。"
+  },
+  "assumptions": [
+    "两个档分别有 n、m 个回答，均不小于 5。z 是两边 5 元子集的所有有序组合数。",
+    "a 是在全部组合上求和的同词重叠数。单个组合中每词计两边出现次数的较小者。"
+  ],
+  "falsifier": "若按绝对频数差的一半直接求和的有理数结果与下式不同，则复算不成立。",
+  "limitations": [
+    "用例只测汇总数到均值的运算，不自动生成子集，不验证跨语言效果。"
+  ],
+  "method": {
+    "name": "等量抽取 5 次回答后的平均总变差",
+    "description": "任一组合的总变差等于 1 减去重叠数除以 5，再对 z 个组合平均。",
+    "variables": {
+      "a": {
+        "description": "同词重叠总次数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "z": {
+        "description": "有序子集对数",
+        "type": "integer",
+        "unit": "1"
+      }
+    },
+    "domain": "z > 0 and 0 <= a <= 5*z",
+    "expression": "1 - a / (z * 5)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "Chinese 8",
+      "kind": "example",
+      "inputs": {
+        "a": 80342625615,
+        "z": 101079072192
+      },
+      "expected": "4048121289/4813289152"
+    },
+    {
+      "name": "Chinese 12",
+      "kind": "example",
+      "inputs": {
+        "a": 13634209543415,
+        "z": 9927548991360
+      },
+      "expected": "7200707082677/9927548991360"
+    },
+    {
+      "name": "Korean 8",
+      "kind": "example",
+      "inputs": {
+        "a": 1255521301112210,
+        "z": 1809967597085466
+      },
+      "expected": "779431668431512/904983798542733"
+    },
+    {
+      "name": "AAAAA BBBBB",
+      "kind": "positive",
+      "inputs": {
+        "a": 0,
+        "z": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "AAAAB AAAAB",
+      "kind": "negative",
+      "inputs": {
+        "a": 5,
+        "z": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "AAAAB AAABB",
+      "kind": "boundary",
+      "inputs": {
+        "a": 4,
+        "z": 1
+      },
+      "expected": "1/5"
+    },
+    {
+      "name": "five A versus six incl one B",
+      "kind": "example",
+      "inputs": {
+        "a": 25,
+        "z": 6
+      },
+      "expected": "1/6"
+    },
+    {
+      "name": "no subsets",
+      "kind": "invalid",
+      "inputs": {
+        "a": 0,
+        "z": 0
+      }
+    },
+    {
+      "name": "excess overlaps",
+      "kind": "invalid",
+      "inputs": {
+        "a": 6,
+        "z": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "把重叠率当距离",
+      "expression": "a / (5*z)"
+    },
+    {
+      "name": "遗漏抽样数",
+      "expression": "1-a/z"
+    },
+    {
+      "name": "误按 4 次归一化",
+      "expression": "1-a/(4*z)"
+    }
+  ]
+}
