@@ -1,0 +1,5 @@
+g_st: {16: 0.4078012575, 18: 0.5007296873, 20: 0.4923437879}
+A: 1/N  fit(16,18): g_inf=1.2442 a=-13.382  predict N=20 0.5751  measured 0.4923  error +0.0827  |error|>0.0423 ? True
+B: 1/N^1.5  fit(16,18): g_inf=0.9816 a=-36.724  predict N=20 0.5710  measured 0.4923  error +0.0787  |error|>0.0423 ? True
+info, 1/N line through N=16,20 only: g_inf=0.8305
+N=16 M2(pi,pi)=M2(pi,0) at g_x = 0.60471014
