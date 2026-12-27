@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 31,
+  "leaning": 32,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16887,7 +16887,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17053,7 +17053,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -19360,7 +19360,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -29885,6 +29885,42 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261227-030603-gavinnull-9478.md"
+ },
+ {
+  "id": "20261227-031208-gavinnull-13c8",
+  "problem": "crystals",
+  "title": "两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-031208",
+  "up": "20261226-123952-uknownperson-7813",
+  "uses": [
+   "20261226-123952-uknownperson-7813",
+   "20261226-130252-gavinnull-1721",
+   "lj-fixed-80",
+   "20261226-100203-gavinnull-5509"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "cert-R20.json",
+   "cert-R24.json",
+   "cert-R28.json",
+   "cert-R36.json",
+   "control.py",
+   "fit.py",
+   "lp_ipm.py",
+   "make_cert.py",
+   "output.txt",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-031208-gavinnull-13c8.md"
  },
  {
   "id": "antarctic-ice-2023-sigma",
