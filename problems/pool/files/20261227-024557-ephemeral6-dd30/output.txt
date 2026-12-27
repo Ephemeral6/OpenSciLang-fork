@@ -1,0 +1,27 @@
+PASS Eqs.(1)+(5): coefficient is 2/(a^2 U_os)
+PASS printed 2*pi/(a^2 U_os) gives pi, not 1 (neg control)
+   printed Eq.(6) LHS would equal pi
+PASS segment: (2/a^2) int r u dr == N_k/(3a^2) symbolically
+PASS neg control: trapezoid of r*u differs from exact
+   exact - trapezoid = (r0 - r1)**2*(u0 - u1)/6
+PASS coefficients sum to 3(r1^2 - r0^2) -> |N_k| <= 3(r1^2-r0^2) max|u|
+PASS positive control: Simpson (exact on each linear*r piece) equals bulk() on 200 random profiles
+PASS a=2, u=(2,2,0): U = 7/6 (expect 7/6)
+PASS sample mean = 4/3 (wrong method)
+PASS trapezoid of r*u normalised by area = 1 (expect 1)
+PASS inserting collinear point (1.5, 1) leaves U unchanged
+PASS neg control: radius mistaken (wall moved to 4) changes U -> 7/8
+PASS parabola: U/u0 = 1/2 - 1/(6 n^2) for all n  (got (3*n**2 - 1)/(6*n**2))
+PASS parabola exact U/u0 = 1/2
+PASS   n=1 numeric check
+PASS   n=2 numeric check
+PASS   n=4 numeric check
+PASS   n=8 numeric check
+PASS   n=16 numeric check
+PASS grid (0,1,2): U = (u0 + 6u1 + 5u2)/12
+PASS (6s, s, 0) -> U = s
+PASS (6s, -s, 0) -> U = 0
+PASS interp at r=0.5: 7s/2 and 5s/2
+PASS flipped case: |FFT_1[U]| = 7.3e-16 -> A(r) in Eq.(17) has zero denominator
+
+SUMMARY: all checks passed
