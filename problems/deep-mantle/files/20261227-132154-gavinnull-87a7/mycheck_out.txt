@@ -1,0 +1,22 @@
+== toy weighted average  w*b + (1-w)*u ==
+w=1/10: layered=-3/25 (-0.1200%), control=-0.2000%
+w=3/4: layered=2/5 (+0.4000%), control=-0.2000%
+sign-change weight w* = 1/4
+  w=0.00: layered=-0.2000%
+  w=0.10: layered=-0.1200%
+  w=0.20: layered=-0.0400%
+  w=0.25: layered=+0.0000%
+  w=0.30: layered=+0.0400%
+  w=0.50: layered=+0.2000%
+  w=0.75: layered=+0.4000%
+  w=1.00: layered=+0.6000%
+w=1/10: bottom needed for zero mean = 9/5 (+1.8000%)
+w=3/4: bottom needed for zero mean = 1/15 (+0.0667%)
+== geometry: 100 km bottom layer share of a column ==
+0-391 km: thickness 0.2558, shell volume 0.2357
+0-891 km: thickness 0.1122, shell volume 0.0904
+== 0.5% over 0-667 km vs 1% over 0-350 km (volume x anomaly proxy) ==
+top=666.667: 0.5% x shell(0-top) = 145785481.4815 (1.4579e+08); 1% x shell(0-350) = 140376950.0000 (1.4038e+08)  [fractional anomaly x km^3, 4pi/3 dropped]
+top=666.667: ratio=0.9629; with ref density 10% higher below 350 km: 1.0105
+top=667.000: 0.5% x shell(0-top) = 145871462.6150 (1.4587e+08); 1% x shell(0-350) = 140376950.0000 (1.4038e+08)  [fractional anomaly x km^3, 4pi/3 dropped]
+top=667.000: ratio=0.9623; with ref density 10% higher below 350 km: 1.0100
