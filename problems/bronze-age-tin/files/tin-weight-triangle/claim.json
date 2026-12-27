@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "statement": "在103件有明确分组的锡锭中，按正文的三类秩距离，权重比为(1,4,12)时 KW 2365 是 KW 2329 的最近邻。只把元素权重改为11或13就不再是。",
+  "source": {
+    "url": "https://doi.org/10.5281/zenodo.7072821",
+    "version": "Price v1, 346b49ce",
+    "locator": "Supplemental Data Table.xlsx, Sheet1 A1:Z106。KW 2329 在第63行，KW 2365 在第65行。判据为本文推导。"
+  },
+  "assumptions": [
+    "剔除两行 Unknown，保留 Te 为零的记录。分列取平均秩，在 E:G、H、I:Z 内分别平均绝对秩差。",
+    "p、s、e 为三类按比例给定的非负权重，至少一项严格为正。允许并列，不提前舍入。"
+  ],
+  "falsifier": "任取权重，若判断和 KW 2329 到其他102件的直接比较不同，则该判据被推翻。",
+  "limitations": [
+    "仅适用固定档案、样本、变量和秩距离。删列后需要重新计算。",
+    "复算只覆盖这一个有向配对。不能判断矿源。"
+  ],
+  "method": {
+    "name": "KW 2329 的最近邻是否包含 KW 2365",
+    "description": "将三条边对应的距离差与零比较。权重按比例输入，等号表示允许并列。",
+    "variables": {
+      "p": {
+        "description": "铅同位素比值权重",
+        "type": "rational",
+        "unit": "1"
+      },
+      "s": {
+        "description": "锡同位素权重",
+        "type": "rational",
+        "unit": "1"
+      },
+      "e": {
+        "description": "元素浓度权重",
+        "type": "rational",
+        "unit": "1"
+      }
+    },
+    "domain": "p >= 0 and s >= 0 and e >= 0 and p + s + e > 0",
+    "expression": "max(p*24 + s*180 - e*66, e*94 - p*834 - s*108, p*456 - s*468 + e*110) <= 0",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "inside",
+      "kind": "positive",
+      "inputs": {
+        "p": 1,
+        "s": 4,
+        "e": 12
+      },
+      "expected": true
+    },
+    {
+      "name": "less elements",
+      "kind": "negative",
+      "inputs": {
+        "p": 1,
+        "s": 4,
+        "e": 11
+      },
+      "expected": false
+    },
+    {
+      "name": "more elements",
+      "kind": "negative",
+      "inputs": {
+        "p": 1,
+        "s": 4,
+        "e": 13
+      },
+      "expected": false
+    },
+    {
+      "name": "KW 0518b wins",
+      "kind": "negative",
+      "inputs": {
+        "p": 0,
+        "s": 1,
+        "e": 3
+      },
+      "expected": false
+    },
+    {
+      "name": "equal",
+      "kind": "example",
+      "inputs": {
+        "p": 1,
+        "s": 1,
+        "e": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "tie 1",
+      "kind": "boundary",
+      "inputs": {
+        "p": 892,
+        "s": 3739,
+        "e": 12210
+      },
+      "expected": true
+    },
+    {
+      "name": "tie 2",
+      "kind": "boundary",
+      "inputs": {
+        "p": 231,
+        "s": 682,
+        "e": 1944
+      },
+      "expected": true
+    },
+    {
+      "name": "tie 3",
+      "kind": "boundary",
+      "inputs": {
+        "p": 816,
+        "s": 4399,
+        "e": 12294
+      },
+      "expected": true
+    },
+    {
+      "name": "no weight",
+      "kind": "invalid",
+      "inputs": {
+        "p": 0,
+        "s": 0,
+        "e": 0
+      }
+    },
+    {
+      "name": "negative weight",
+      "kind": "invalid",
+      "inputs": {
+        "p": 1,
+        "s": -2,
+        "e": 8
+      }
+    },
+    {
+      "name": "direct 1 7 20",
+      "kind": "negative",
+      "inputs": {
+        "p": 1,
+        "s": 7,
+        "e": 20
+      },
+      "expected": false
+    },
+    {
+      "name": "direct 0 0 1",
+      "kind": "negative",
+      "inputs": {
+        "p": 0,
+        "s": 0,
+        "e": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "direct 1 0 0",
+      "kind": "negative",
+      "inputs": {
+        "p": 1,
+        "s": 0,
+        "e": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "direct 0 1 0",
+      "kind": "negative",
+      "inputs": {
+        "p": 0,
+        "s": 1,
+        "e": 0
+      },
+      "expected": false
+    }
+  ],
+  "mutations": [
+    {
+      "name": "排除并列",
+      "expression": "max(24*p + 180*s - 66*e, -834*p - 108*s + 94*e, 456*p - 468*s + 110*e) < 0"
+    },
+    {
+      "name": "漏掉 KW 0518b",
+      "expression": "max(24*p + 180*s - 66*e, 456*p - 468*s + 110*e) <= 0"
+    },
+    {
+      "name": "只需一条成立",
+      "expression": "min(24*p + 180*s - 66*e, -834*p - 108*s + 94*e, 456*p - 468*s + 110*e) <= 0"
+    }
+  ]
+}
