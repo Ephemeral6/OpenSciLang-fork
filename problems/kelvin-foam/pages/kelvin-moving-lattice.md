@@ -153,7 +153,7 @@ On the Plateau cone at a tetrahedral vertex, sample the four arms at equal arc l
 - [Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fixe…](kelvin-bloch-k.md)
 - [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](kelvin-bloch-band.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Verifications
 

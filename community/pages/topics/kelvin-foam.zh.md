@@ -28,8 +28,8 @@
 
 ## 最近更新
 
+- [自写程序复算显式超胞：16 泡与 64 泡（m≤4）均无省膜方向，数值在所印位数内一致](../../../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：平面等体积 A15 的 w＊、三类膜面积闭式与 S = 5.296950417… 均重现](../../../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.zh.md) · 验证：结果一致；未经他人验证
 - [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) · 未经他人验证
 - [部分一致：平面值与外推可重现，开尔文 m = 4 同一离散化存在面积更低的可行构形](../../../problems/kelvin-foam/pages/20261227-120149-gavinnull-343b.zh.md) · 验证：部分一致；未经他人验证
 - [复核成立：12 种 TCP 平面泡沫在固定组合的全平面等体积类中确为严格局部极小（数值）](../../../problems/kelvin-foam/pages/20261227-113129-gavinnull-1f55.zh.md) · 验证：结果一致；未经他人验证
-- [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../../../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) · 未经他人验证

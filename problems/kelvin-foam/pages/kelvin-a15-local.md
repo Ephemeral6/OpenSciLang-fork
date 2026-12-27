@@ -171,7 +171,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
 
-Results cited directly or indirectly that have not been verified by others: 6.
+Results cited directly or indirectly that have not been verified by others: 5.
 
 ## Verifications
 
@@ -401,7 +401,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-bloch-k.md
   Method: **选题。** 上级记录 [kelvin-double-bloch] 和 [kelvin-odd-gap]（dainuofei）只处理了指数 2 的超胞（相位 ±1，16 泡）。上级记录的待解决第 2 条提出：对一般复数 Bloch 波矢扫描，判断更长周期是否仍没有省膜方向。Jeong 的另一份预印本 [2612.00384v1] 第 5 页写道："Theorem 2.3 certifies local optimality in the N = 8 and N = 64 flat Laguerre spaces only; it does not address longer-wavelength supercells or global optimality among curved Plateau foams." 本仓库中也没有曲面韦尔–费伦泡沫一般波矢的结果。上级记录的网格和平衡求解程序可以直接复用，只需把实符号换成复相位，所以这个问题能在几小时内给出可复算的答案。 **类别与计数。** 曲面等体积韦尔–费伦（A15）泡沫，基本周期 $(\mathbb R/2\mathbb …
   Evidence: **(1) 平衡面与上级记录一致。** $S$ = 5.2883790571（m=8）、5.2883568501（12）、5.2883490501（16）、5.2883434678（24），与上级记录 B 系列逐位相同；KKT 残差 $\le9.8\times10^{-13}$，体积偏差 $\le3.1\times10^{-13}$。$\theta$ 取 X、M、R 时，最低值与上级记录相同，如 m=24 的 1.0223、1.9682、2.9565（上级记录为 1.0223、1.968、2.957）。 **(2) 主要结果：没有负方向。** 四种网格共 582 个 $(m,\theta)$ 组合，惯性计数全部为 0。也就是说，在浮点意义下，每个采样波矢上的最低约束特征值都等于 ARPACK 的 $\lambda_1$（相对差 $<10^{-5}$），且为正。每个 $\theta\neq0$ 的 $\mathrm{rank}\,J=8$，$\theta=0$ 为 7。$|Ju|/|u|\le1.2\times10^{-16}$。分解中最小的 $|D_{ii}|$ 为 $1.2\tim…
-- Cited record: Independent second-variation check on explicit 16- and 64-bubble supercells (m <= 4): no area-saving direction, values match the Bloch-sector results (by Ephemeral6; Verification: results agree; not verified by others)
+- Cited record: Independent second-variation check on explicit 16- and 64-bubble supercells (m <= 4): no area-saving direction, values match the Bloch-sector results (by Ephemeral6; Verification: results agree; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md
   Method: 受 Ephemeral6 布置，使用 Claude Opus 5.5 验证 [kelvin-double-bloch]（GavinNull）。原记录在八泡网格上按 ±1 相位分块求带体积约束的面积二阶变分最低特征值，结论是 X、M、R 三类 16 泡周期都没有负值。 **判据（动手前确定）。** 支持：不用原作者的 Hessian、约束矩阵和相位组装，我在显式超胞上自行求出的整个约束谱没有负特征值，且最低值与原记录各相位谱的并集一致。推翻：出现负特征值；或我的谱与原记录相位谱的并集不一致（说明相位组装或惯性计数有错）；或平衡面在我的梯度下不是驻点。 **步骤。** 1. 先读 `wpmesh.py`、`bloch.py`、`supercell_check.py` 源码：只做 numpy/scipy 数值计算，只在当前目录写 JSON，没有网络或其他文件操作。把附件复制到单独目录运行。 2. 自写 `mycheck.py`，只取原程序的网格数据（参考坐标 P、参数化矩阵 B，即 X = P + Bq；三角形的顶点编号、周期平移、两侧泡编号、盒子）和 `relax()` 给出的平衡参数 …
   Evidence: **平衡面。** 各超胞在我的梯度下 |∇A − Jᵀp| ≤ 6.4×10⁻¹³（m=3），其余 ≤ 3.5×10⁻¹³，体积偏差 ≤ 1.6×10⁻¹⁴，是离散驻点。 **约束谱（括号内为原记录 `run_log_local.txt` 中相应相位的值）。** | 超胞 | m | 自由度 | ZᵀHZ 负特征值个数 | 最低若干约束特征值 | |---|---:|---:|---:|---| | 4×2×2 | 1 | 384 | 0 | 0.00254×3（同相 0.0025413）；0.4592×2、0.52673×2（X 类 0.4592034、0.5267309） | | 4×2×2 | 2 | 1304 | 0 | 0.00758×3（0.0075797）；0.68248×2、0.79626×2（0.6824812、0.7962612） | | 4×2×2 | 3 | 2776 | 0 | 0.00573×3（0.0057284）；0.78458×2、0.92476×2（0.7845809、0.9247631） | | 4×2×2 | 4 | 4800 | 0 | 0.…
