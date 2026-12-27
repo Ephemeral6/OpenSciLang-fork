@@ -1,0 +1,36 @@
+Ground-state terms (T -> 0):
+  chi_x: m=2.3 gap=169: 20.512  rounding range [19.572, 21.478]
+  chi_y: m=1.7 gap=427: 4.435  rounding range [4.173, 4.706]
+
+Ratio model/table (two-level pair term, nine-level populations):
+  T     chi_x   /C     /F     chi_y   /C     /F
+    2  20.512  1.047  1.035    4.435  1.106  1.095
+  150  13.550  1.007  1.034    3.591  1.041  1.102
+  260   8.338  0.945  0.963    2.688  0.881  0.899
+
+Moment needed to reproduce the 2 K table value with the stated gap:
+  chi_x C=19.6: m = 2.2483 muB
+  chi_x F=19.81: m = 2.2603 muB
+  chi_y C=4.01: m = 1.6164 muB
+  chi_y F=4.05: m = 1.6245 muB
+
+Control: exact diagonalisation at 9 T, 2 K vs linear term:
+  chi_x: exact 20.3796  linear 20.5125  ratio 0.99352
+  chi_y: exact 4.4328  linear 4.4353  ratio 0.99944
+
+Moment needed if the 2 K table value is M/B at 9 T (exact 2x2 diagonalisation):
+  chi_x C=19.6: m = 2.2553 muB
+  chi_x F=19.81: m = 2.2674 muB
+  chi_y C=4.01: m = 1.6169 muB
+  chi_y F=4.05: m = 1.6249 muB
+
+Gap from chi_x(T)/chi_x(2 K) = tanh(gap/2kT), Table S5:
+  T=150 C: ratio 0.6867 -> gap 175.5 cm-1
+  T=150 F: ratio 0.6613 -> gap 165.8 cm-1
+  T=260 C: ratio 0.4500 -> gap 175.2 cm-1
+  T=260 F: ratio 0.4372 -> gap 169.4 cm-1
+
+Population of |1> (nine levels): {50: 0.0077, 100: 0.0806, 150: 0.1628, 260: 0.2626}
+
+Control: N_A muB^2/k in emu K/mol (expect 0.37515): 0.37515
+Control: Table S5 internal: chi_rh = xx-yy, chi_ax = zz-(xx+yy)/2 (C, 2 K): 15.59 -11.185
