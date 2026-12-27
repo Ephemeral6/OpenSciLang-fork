@@ -1,0 +1,98 @@
+== Positive control: metric functions on synthetic data ==
+  [AGREE] synthetic MSE/R2/BIC 
+== 1. Data and convention ==
+  [AGREE] CSV SHA-256 0c623e197803c2f8...
+  [AGREE] 119 rows, 53 with q=1 (n=119, q=1: 53)
+  [AGREE] Var(Mdisk) population = 0.006950435557
+== Table 1 reproduction (6 dp) for literature baselines ==
+  lund25: MSE=0.002910 MAE=0.036369 R2=0.581383 BIC=-637.580875  vs T1 (0.00291, 0.036369, 0.581383, -637.580875) -> cols [True, True, True, True]
+  [AGREE] lund25 MSE/MAE/R2 match Table 1 
+  kruger20: MSE=0.003665 MAE=0.039238 R2=0.472704 BIC=-595.777606  vs T1 (0.003665, 0.039238, 0.472704, -595.777066) -> cols [True, True, True, False]
+  [AGREE] kruger20 MSE/MAE/R2 match Table 1 
+  radice18: MSE=0.006179 MAE=0.057595 R2=0.111014 BIC=-547.958922  vs T1 (0.006179, 0.057595, 0.111014, -524.063305) -> cols [True, True, True, False]
+  [AGREE] radice18 MSE/MAE/R2 match Table 1 
+  Radice18: printed BIC implies k = 17.000
+== 2. Eq. (11) analytic ==
+  [AGREE] Eq11 zero at 1126/6203 
+  [AGREE] Eq11 zero at 1126/5849 
+  [AGREE] Eq11 cusp min -0.0177 at 1126/6026 
+  [AGREE] Eq11(0.05) = 1.631700 (record 1.6317)
+  [AGREE] Eq11(0.01) = 10.639700 (record 10.6397)
+  [AGREE] Eq11(0.4444) = 0.331550 (record 0.3316)
+  [AGREE] Eq11(0.5) = 0.359700 (record 0.3597)
+  high-C limit 0.6026-0.0177 = 0.5849; 1/C1 divergence: Eq11(1e-4) = 1125.38
+== 3. Eq. (11) negative rows ==
+    G3.132_P34.3_1.000: C1=0.18500 pred=-0.011651
+    G3.687_P34.2_1.000: C1=0.18900 pred=-0.010867
+    LS220_M160160_LK: C1=0.18926 pred=-0.010049
+    G3.252_P34.3_1.000: C1=0.18400 pred=-0.008343
+    G3.568_P34.2_1.000: C1=0.19000 pred=-0.007732
+    G3.370_P34.3_1.000: C1=0.18300 pred=-0.004999
+    G3.446_P34.2_1.000: C1=0.19100 pred=-0.004629
+    SFHo_M146146_LK: C1=0.18202 pred=-0.001687
+  [AGREE] Eq11: 8 negative rows, all q=1 
+  [AGREE] Eq11 negative model list and values 
+== 4. Record Table 3.1 (raw / abs / negatives) ==
+  eq3: MSE=0.002698 MAE=0.035552 R2=0.6119 BIC_k=-660.921 MSE_abs=0.002697 neg=7 (q=1: 7)
+  [AGREE] eq3 matches record row 
+  eq11: MSE=0.003340 MAE=0.038946 R2=0.5194 BIC_k=-640.273 MSE_abs=0.003331 neg=8 (q=1: 8)
+  [AGREE] eq11 matches record row 
+  eq12: MSE=0.002752 MAE=0.035721 R2=0.6040 BIC_k=-658.538 MSE_abs=0.002752 neg=0 (q=1: 0)
+  [AGREE] eq12 matches record row 
+  eq13: MSE=0.003028 MAE=0.036695 R2=0.5643 BIC_k=-651.932 MSE_abs=0.003028 neg=0 (q=1: 0)
+  [AGREE] eq13 matches record row 
+  eq14: MSE=0.002791 MAE=0.037437 R2=0.5985 BIC_k=-637.759 MSE_abs=0.002790 neg=6 (q=1: 6)
+  [AGREE] eq14 matches record row 
+  eq15: MSE=222.069664 MAE=14.901897 R2=-31949.4673 BIC_k=738.538 MSE_abs=215.057098 neg=119 (q=1: 53)
+  [AGREE] eq15 matches record row 
+  lund25: MSE=0.002910 MAE=0.036369 R2=0.5814 BIC_k=-637.581 MSE_abs=0.002910 neg=0 (q=1: 0)
+  [AGREE] lund25 matches record row 
+  kruger20: MSE=0.003665 MAE=0.039238 R2=0.4727 BIC_k=-595.778 MSE_abs=0.003665 neg=0 (q=1: 0)
+  [AGREE] kruger20 matches record row 
+  radice18: MSE=0.006179 MAE=0.057595 R2=0.1110 BIC_k=-547.959 MSE_abs=0.006179 neg=0 (q=1: 0)
+  [AGREE] radice18 matches record row 
+== Table 1 consistency of SR rows (raw vs abs vs printed) ==
+  eq3 raw: 0.002698 0.035552 0.611885 -660.921141 -> T1 cols [False, False, False, False]
+  eq3 abs: 0.002697 0.035435 0.611964 -660.945373 -> T1 cols [True, True, True, True]
+  eq11 raw: 0.003340 0.038946 0.519428 -640.272756 -> T1 cols [True, False, False, False]
+  eq11 abs: 0.003331 0.038633 0.520816 -640.616926 -> T1 cols [False, False, False, False]
+  eq12 raw: 0.002752 0.035721 0.604034 -658.537957 -> T1 cols [False, False, False, False]
+  eq12 abs: 0.002752 0.035721 0.604034 -658.537957 -> T1 cols [False, False, False, False]
+  eq13 raw: 0.003028 0.036695 0.564280 -651.931992 -> T1 cols [False, False, False, False]
+  eq13 abs: 0.003028 0.036695 0.564280 -651.931992 -> T1 cols [False, False, False, False]
+  eq14 raw: 0.002791 0.037437 0.598463 -637.758741 -> T1 cols [False, False, False, False]
+  eq14 abs: 0.002790 0.037320 0.598654 -637.815327 -> T1 cols [False, False, False, False]
+== 5. Internal Table 1 contradiction: MSE interval vs R2-implied interval ==
+  eq11: MSE box [0.003339500,0.003340500]  R2-implied [0.003330409,0.003330416]  BIC_k-implied [0.003330413046,0.003330413074]
+  [AGREE] eq11 MSE and R2 boxes disjoint, gap = 9.084121e-06 (record 9.0840e-06)
+  [AGREE] eq11 BIC box overlaps R2 box, not MSE box 
+  eq14: MSE box [0.002788500,0.002789500]  R2-implied [0.002790527,0.002790534]  BIC_k-implied [0.002790528659,0.002790528682]
+  [AGREE] eq14 MSE and R2 boxes disjoint, gap = 1.026896e-06 (record 1.0269e-06)
+  [AGREE] eq14 BIC box overlaps R2 box, not MSE box 
+  eq3: MSE/R2 boxes overlap
+  eq12: MSE/R2 boxes overlap
+  eq13: MSE/R2 boxes overlap
+  lund25: MSE/R2 boxes overlap
+  eq15: MSE/R2 boxes overlap
+  kruger20: MSE/R2 boxes overlap
+  radice18: MSE/R2 boxes overlap
+== 6. Mixed-evaluation witness for Eq. (11) ==
+  raw MSE=0.003340128 MAE=0.038943948; abs R2=0.520833906 BIC=-640.621426
+  [AGREE] witness reproduces 4/4 Table 1 columns under mixed raw/abs [True, True, True, True]
+  [AGREE] witness coefficients inside 4-dp rounding box 
+== 6b. Record's rounding-box witnesses for Eqs. (12), (13) ==
+  eq12 witness (0.1750239304, 0.0013635, 0.230849): 0.002750508 0.035713830 0.604268191 -658.608259 -> cols [True, True, True, True], inside printed rounding box: True
+  [AGREE] eq12 witness matches 4/4 Table 1 columns and is inside rounding box 
+  eq13 witness (0.176262577, 0.00621525, 0.19202): 0.003029253 0.036696005 0.564163530 -651.900268 -> cols [True, True, True, True], inside printed rounding box: True
+  [AGREE] eq13 witness matches 4/4 Table 1 columns and is inside rounding box 
+== 7. Record Table 3.2, Eq. (11) row ==
+  sizes 56/63, 48/71
+  MSE_56=0.000774 R2_56=0.8555 MSE_63=0.005621 R2_63=-0.0819 ratio=7.26
+  MSE_48=0.000787 MSE_71=0.005066 R2_71=0.0162 ratio=6.44
+  [AGREE] Eq11 Table 3.2 row 
+== Negative controls (error injection) ==
+  heavier star as star 1: Lund25 MSE=0.015422 vs Table 1 0.002910 -> flagged
+  Eq11 with 0.6126: negative rows = 6 -> flagged
+  sample variance (ddof=1): R2-implied MSE for Eq11 = [0.003358633,0.003358640] -> changes; raw R2 with ddof=1 = 0.523466
+  (Kruger20 floor: without the inner max(0,.) the power of a negative base is complex for C1>0.18223; rows affected = 11)
+== Summary: 34/34 agree; negative controls flagged: 3/3 ==
