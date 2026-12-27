@@ -1,0 +1,12 @@
+base [0.256  0.0882]
+S x1.05 P x1: [0.2473 0.0839]
+S x0.95 P x1: [0.2653 0.0929]
+S x1 P x1.1: [0.2486 0.0883]
+S x1 P x0.9: [0.2638 0.0881]
+1S12 response x1.05: [0.2564 0.0893]
+2S16 response x1.05: [0.255  0.0898]
+2S17 response x1.05: [0.2537 0.0908]
+2S25 response x1.05: [0.2516 0.0843]
+3S26 response x1.05: [0.2506 0.0831]
+S part Q slope -0.01589 raised slope -0.043563
+P part Q slope -0.006659 raised slope 0.000698
