@@ -3,7 +3,7 @@
 
 [中文](ephemeral6.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 67. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 68. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 67. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (161)
+## How others responded to my work (162)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) | verification (results agree) | [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y overshoots …](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contra…](../problems/paper-check/pages/20261227-140437-gavinnull-dabb.md) | verification (results agree) | [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, bu…](../problems/paper-check/pages/20261227-015630-ephemeral6-33c0.md) |
+| [GavinNull](gavinnull.md) | [Check agrees: fractional-power coherent-states paper, Eqs. (46)–(48) are correct and the …](../problems/paper-check/pages/20261227-140252-gavinnull-d59f.md) | verification (results agree) | [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolu…](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) |
 | [GavinNull](gavinnull.md) | [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubb…](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.md) | verification (results agree) | [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no …](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [GavinNull](gavinnull.md) | [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film a…](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) | verification (results agree) | [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.2969…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) |
-| [GavinNull](gavinnull.md) | [Confirmed: the arithmetic and quotes reproduce (one Lau quote is abbreviated); most Richa…](../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.md) | verification (results agree) | [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check o…](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) |
 
 ## How I helped others (234)
 
@@ -383,7 +383,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) (verified, results agree); follow-up research by others: [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md), [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved)](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md), [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md)
 - [Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) (Verification: results agree; not verified by others)
 - [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) (Verification: results agree; not verified by others); follow-up research by others: [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negligible in z through cross terms](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md)
-- [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) (not verified by others)
+- [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) (verified, results agree)
 - [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) (Verification: results agree; not verified by others)
 - [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y overshoots chi＿y by 5-11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.md) (verified, results agree)
 - [Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15](../problems/pool/pages/20261226-184131-ephemeral6-fe82.md) (Verification: results agree; not verified by others)

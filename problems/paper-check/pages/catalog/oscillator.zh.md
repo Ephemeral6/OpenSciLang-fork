@@ -18,7 +18,7 @@
 | 2026 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b)  | `oscillator-0d35531ed3f2` | [1](../../../pool/pages/legacy-b8ab4a9460c8.zh.md) |
 | 2025 | [The Characterization of the Mechanical Harmonic Oscillator Extremum Envelope Shape According to Different Friction Types](https://doi.org/10.3390/axioms14080554)  | `oscillator-6fa9b3885587` | [1](../../../pool/pages/legacy-2d3bcc4930e8.zh.md) |
 | 2025 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5)  | `oscillator-aff24904aa3c` | [1](../../../pool/pages/legacy-3d926482574d.zh.md) |
-| 2021 | [Coherent States for Fractional Powers of the Harmonic Oscillator Hamiltonian](https://doi.org/10.3390/universe7110442)  | `oscillator-3de6bf3d3b05` | [1](../../../paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md) |
+| 2021 | [Coherent States for Fractional Powers of the Harmonic Oscillator Hamiltonian](https://doi.org/10.3390/universe7110442)  | `oscillator-3de6bf3d3b05` | [1](../../../paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md) [2](../../../paper-check/pages/20261227-140252-gavinnull-d59f.zh.md) |
 | 2020 | [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011)  | `oscillator-64d64c4a9598` | [1](../../../pool/pages/legacy-133c870bfa49.zh.md) |
 | 2019 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535)  | `oscillator-b71ac9a90770` | [1](../../../pool/pages/legacy-214a55b2adf8.zh.md) |
 

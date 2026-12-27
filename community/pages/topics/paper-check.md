@@ -98,6 +98,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](../../../problems/paper-check/pages/20261227-140855-gavinnull-2dcf.md) · Verification: results agree; not verified by others
 - [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](../../../problems/paper-check/pages/20261227-140437-gavinnull-dabb.md) · Verification: results agree; not verified by others
+- [Check agrees: fractional-power coherent-states paper, Eqs. (46)–(48) are correct and the printed resolution-of-identity weight is indeed wrong](../../../problems/paper-check/pages/20261227-140252-gavinnull-d59f.md) · Verification: results agree; not verified by others
 - [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](../../../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) · Verification: results agree; not verified by others
 - [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](../../../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.md) · Verification: results agree; not verified by others
-- [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../../../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) · Verification: results agree; not verified by others
