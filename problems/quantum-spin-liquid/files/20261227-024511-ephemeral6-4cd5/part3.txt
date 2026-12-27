@@ -1,0 +1,11 @@
+== grid D: 1331 points (g 11 x a 11 x b 11)
+max 3rd-lowest S^z=0 level = -6.779905 (< -6.73 required)
+min 4th-lowest S^z=0 level = -6.681686 (> -6.73 required)
+quantum-number mismatches (A1 singlet / Rx+,Rd- singlet / Rx-,Rd+ triplet): 0
+A1 singlet is ground state everywhere: True
+max dF/dg = -1.5914 (<0)  min dF/da = 0.6232 (>0)  max dF/db = -1.2102 (<0)  max dF/dt|a=b=t = -0.3569 (<0)
+== Phi derivatives on abf5's box, 729 points (9x9x9), in units of H
+d_g Phi in [-2.1186, -1.2386]   abf5 strict bound <= -0.9222
+d_a Phi in [0.5732, 0.9106]   abf5 strict bound >= +0.3180
+d_c Phi in [-2.6309, -2.1175]   abf5 strict bound <= -1.6240
+d_(0,1,1/2) Phi in [-0.4856, -0.3483]   abf5 strict bound <= -0.2293

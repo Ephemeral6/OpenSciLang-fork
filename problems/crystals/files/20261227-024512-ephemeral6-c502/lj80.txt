@@ -1,0 +1,20 @@
+== lower.json: s = 2, deg p = 80
+[lower.json] deg p=80, deg G=87, p(0)=0.00626171, G(0)=0.000244141, lead G=0.000111514
+   Descartes: roots of p in (0,inf)=0 (996 nodes), of G=0 (990 nodes)
+   flint arb: p (pos,undecided,deg)=(0, 0, 80), G=(0, 0, 87)
+   (A) holds  (B) holds  bound=-9.131675566770
+   exact bound -C = -9.131675566769957438059752 ; floor to 9 decimals: -9.131675567
+== lower.json controls
+   p*(1+1e-12): (A) holds, (B) holds
+   p*(1-1e-12): (A) holds, (B) FAILS
+   s=2+1e-9: (A) holds, (B) FAILS
+   p(k)-1e-4: (A) FAILS, (B) FAILS
+== upper.json: d = 80, s = 2, rows = 81 (k: 40, x: 41), all w >= 0
+   M = w.b = -9.13167556676995743708912  delta = 2.9425e-42  delta < 1e-40: True
+   upper bound M/(1+delta) = -9.13167556676995743708912 ; ceil to 21 decimals: -9131675566769957437089 e-21
+   width upper - lower = 9.70632e-19  lower <= upper: True
+   basis identity exact at u = 1/3 and 7/2 for j = 0..80: True
+== controls on the dual certificate
+   largest weight (row 53, x) *(1+1e-9): delta = 305479, bound = -2.98928726858e-5
+   last weight set to 0: delta = 8.94073e+13, bound = -1.02135684125e-13
+   k rows scaled by 1/6: delta = 1.84472e+15, bound = -4.9501817076e-15
