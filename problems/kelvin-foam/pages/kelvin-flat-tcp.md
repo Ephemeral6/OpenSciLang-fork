@@ -103,6 +103,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)"](20261226-181932-ephemeral6-af90.md)
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](kelvin-a15-local.md)
 - ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](20261227-032423-gavinnull-1c0f.md)
+- ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric"](20261227-035100-gavinnull-bc6a.md)
 
 ## Participate
 

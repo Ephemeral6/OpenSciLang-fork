@@ -16628,7 +16628,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -16650,7 +16650,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-search.md"
  },
  {
@@ -16694,7 +16694,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/kelvin-bound.md"
  },
  {
@@ -21569,7 +21569,7 @@
    "indep_cert.py",
    "indep_cert_out.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/20261226-150822-ephemeral6-e57b.md"
  },
  {
@@ -21854,7 +21854,7 @@
    "zphase.py",
    "zphase_out.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/20261226-151253-ephemeral6-a2d5.md"
  },
  {
@@ -21912,7 +21912,7 @@
    "line.py",
    "out.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/20261226-151307-ephemeral6-a731.md"
  },
  {
@@ -21935,7 +21935,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -22834,7 +22834,7 @@
    "opt_log.txt",
    "probe_log.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/20261226-153004-ephemeral6-4399.md"
  },
  {
@@ -23010,7 +23010,7 @@
    "prisms.md",
    "transport.md"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-contact-bound.md"
  },
  {
@@ -23432,7 +23432,7 @@
    "zstretch_best.json",
    "zstretch_out.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/20261226-163706-ephemeral6-154e.md"
  },
  {
@@ -23848,7 +23848,7 @@
    "topocheck.py",
    "topocheck_out.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/20261226-173006-ephemeral6-3954.md"
  },
  {
@@ -24488,7 +24488,7 @@
    "summarize.py",
    "summary_table.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/20261226-181932-ephemeral6-af90.md"
  },
  {
@@ -25357,7 +25357,7 @@
    "supercell.py",
    "waves.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/kelvin-a15-local.md"
  },
  {
@@ -30173,6 +30173,39 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261227-034718-gavinnull-f1b3.md"
+ },
+ {
+  "id": "20261227-035100-gavinnull-bc6a",
+  "problem": "kelvin-foam",
+  "title": "平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-035100",
+  "up": "20261226-181932-ephemeral6-af90",
+  "uses": [
+   "kelvin-a15-local",
+   "20261226-163706-ephemeral6-154e",
+   "20261226-173006-ephemeral6-3954",
+   "kelvin-flat-tcp",
+   "kelvin-curved-tcp"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 11,
+  "files": [
+   "env.txt",
+   "out_controls.jsonl",
+   "out_structures.jsonl",
+   "run.sh",
+   "scaling.py",
+   "time_structures.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261227-035100-gavinnull-bc6a.md"
  },
  {
   "id": "20261227-035722-gavinnull-7632",
