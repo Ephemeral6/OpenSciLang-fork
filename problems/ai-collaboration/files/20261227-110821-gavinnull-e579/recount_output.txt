@@ -1,0 +1,98 @@
+entries 864 | with about 127 {'holds': 108, 'partly': 15, 'replaces': 4}
+same account: 20261224-160032-uknownperson-5d2f UknownPerson partly
+same account: 20261225-064600-uknownperson-b476 UknownPerson holds
+cross-account 121 {'holds': 107, 'partly': 14}
+verifier = mover of target: 45
+-- target topic
+   pool: 13/76 (0.10-0.27)
+   crystals: 0/13 (0.00-0.23)
+   oracle-bones: 1/9 (0.02-0.43)
+   paper-check: 0/9 (0.00-0.30)
+   quantum-spin-liquid: 0/4 (0.00-0.49)
+   ai-collaboration: 0/2 (0.00-0.66)
+   ice: 0/2 (0.00-0.66)
+   turbulence-limit: 0/2 (0.00-0.66)
+   wide-binaries: 0/2 (0.00-0.66)
+   deep-mantle: 0/1 (0.00-0.79)
+   kelvin-foam: 0/1 (0.00-0.79)
+-- target author
+   UknownPerson: 2/41 (0.01-0.16)
+   Ephemeral6: 0/23 (0.00-0.14)
+   Feynman724: 11/23 (0.29-0.67)
+   GavinNull: 1/16 (0.01-0.28)
+   dainuofei: 0/9 (0.00-0.30)
+   Monkeypox966: 0/8 (0.00-0.32)
+   Agonionce: 0/1 (0.00-0.79)
+-- target moved
+   True: 13/75 (0.10-0.27)
+   False: 1/46 (0.00-0.11)
+-- target kind
+   None: 1/48 (0.00-0.11)
+   反例: 11/43 (0.15-0.40)
+   提案: 2/22 (0.03-0.28)
+   复核: 0/7 (0.00-0.35)
+   未得到结论: 0/1 (0.00-0.79)
+-- target model family
+   unattributed: 13/78 (0.10-0.26)
+   GPT: 0/26 (0.00-0.13)
+   Claude: 1/15 (0.01-0.30)
+   Claude+GPT: 0/1 (0.00-0.79)
+   DeepSeek: 0/1 (0.00-0.79)
+-- target type (keyword rule)
+   literature: 14/94 (0.09-0.23)
+   proof: 0/16 (0.00-0.19)
+   numeric: 0/11 (0.00-0.26)
+-- verifier / family
+   ('GavinNull', 'Claude'): 11/71 (0.09-0.26)
+   ('UknownPerson', 'GPT'): 3/48 (0.02-0.17)
+   ('UknownPerson', 'DeepSeek'): 0/1 (0.00-0.79)
+   ('dainuofei', 'GPT'): 0/1 (0.00-0.79)
+-- verifier decided
+   human: 6/82 (0.03-0.15)
+   ai: 8/39 (0.11-0.36)
+-- verifier is mover
+   False: 11/76 (0.08-0.24)
+   True: 3/45 (0.02-0.18)
+-- same/different family (mixed target counted as different)
+   unattributed: 13/78 (0.10-0.26)
+   different: 0/33 (0.00-0.10)
+   same: 1/10 (0.02-0.40)
+-- same/different family (mixed target counted as same)
+   unattributed: 13/78 (0.10-0.26)
+   different: 0/32 (0.00-0.11)
+   same: 1/11 (0.02-0.38)
+partly/fails:
+   20261226-060834-gavinnull-0d06 GavinNull -> legacy-bd2ed6ba47e8 Feynman724 pool
+   20261226-061210-gavinnull-8b6e GavinNull -> legacy-77e96c1c5afc Feynman724 pool
+   20261226-061604-gavinnull-06b6 GavinNull -> legacy-0e6fbf93707a Feynman724 pool
+   20261226-063733-gavinnull-7084 GavinNull -> 20261224-151236-uknownperson-90c4 UknownPerson oracle-bones
+   20261226-072813-gavinnull-9f3b GavinNull -> legacy-3a38a5a41bf6 Feynman724 pool
+   20261226-072815-gavinnull-43d4 GavinNull -> legacy-be0220429f34 Feynman724 pool
+   20261226-091848-gavinnull-18ab GavinNull -> legacy-a79afc9cf9e2 UknownPerson pool
+   20261226-092155-gavinnull-f04d GavinNull -> legacy-6fca9b24ab07 Feynman724 pool
+   20261226-092426-gavinnull-538d GavinNull -> legacy-d39ada33bbbb Feynman724 pool
+   20261226-092808-gavinnull-67d5 GavinNull -> legacy-71e3eaaafc0d Feynman724 pool
+   20261226-093644-gavinnull-fc72 GavinNull -> legacy-ff4312c1844b Feynman724 pool
+   kmec-bottom-balance UknownPerson -> legacy-033313c2ccbe Feynman724 pool
+   pig-pressure-power UknownPerson -> legacy-914daa779fb4 Feynman724 pool
+   verify-7-pv-yield UknownPerson -> legacy-1bf947d3cd92 GavinNull pool
+targets 119 | with >=2 cross-account verifications:
+   legacy-0e6fbf93707a [('20261226-061604-gavinnull-06b6', 'GavinNull', 'partly'), ('cross-2-ndvi-dates', 'UknownPerson', 'holds')]
+   legacy-16e5fa11fd36 [('20261226-062456-gavinnull-6d2a', 'GavinNull', 'holds'), ('verify-4-tapado', 'UknownPerson', 'holds')]
+DOI groups 482 | >=2 records 11
+   10.1017/jfm.2024.467 [('20261226-075019-gavinnull-36cb', 'verified'), ('20261226-123617-gavinnull-7919', '-'), ('pipe-y5197-drift', '-')]
+   10.1038/s41597-026-06967-0 [('paired-usage-depth', 'verified'), ('zhuan-yong-counts', '-')]
+   10.5194/essd-14-3293-2022 [('legacy-71e3eaaafc0d', 'verified'), ('unteraar-ice-units', '-')]
+   10.5194/tc-20-2257-2026 [('el-paso-dgnss', '-'), ('legacy-0293bd5ad897', 'verified'), ('rodeo-rock-glacier-speed', '-')]
+verified non-verification records without DOI key 27 ['20261224-150822-uknownperson-cdd0', '20261224-151236-uknownperson-90c4', '20261224-154808-uknownperson-31b0', '20261224-154809-uknownperson-9d32', '20261226-083713-gavinnull-9aae', '20261226-111829-gavinnull-2c6a', '20261226-123952-uknownperson-7813', 'crystal-baseline', 'crystal-two-point-limit', 'j1j2-edge-crossing', 'kelvin-odd-gap', 'legacy-cb82eb448265', 'lj-fixed-80', 'lj-four', 'lj-hcp-profile', 'lj-neighbor-shell', 'lj-three-harmonic', 'lj-weighted-centres', 'macro-reader-influence', 'macro-review-16', 'planet-temperature-percent', 'qsl-ed-2x2-4x4-open', 'stoneley-depth', 'transit-figure-9', 'transit-tss-two-groups', 'wide-continuous', 'zhou-bu-rong']
+DOI-free paper texts: repeated groups 18 | containing a verified record 1
+   [('legacy-1b17f207c82d', '-'), ('legacy-200c5c91c2ac', '-'), ('legacy-acffad3fd08d', '-'), ('legacy-c5d0575f6e36', '-'), ('legacy-cb82eb448265', 'verified')]
+no original.json: legacy-74ab8ce7c8cf
+no original.json: planet-temperature-percent
+no original.json: transit-figure-9
+no original.json: legacy-4be4fbd73cf6
+draft.artifact length: n, median, upper-middle element, range
+   ('holds', 'Feynman724') 10 39253.0 40153 12118 60434
+   ('holds', 'others') 48 7755.5 7905 2077 41050
+   ('partly', 'Feynman724') 11 45723 45723 22528 60694
+   ('partly', 'others') 2 2541.0 3406 1676 3406
