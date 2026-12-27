@@ -1,0 +1,81 @@
+### python3 mindist.py run certs.json   (construction log; floating LP + exact check of each interval)
+{'mode': 'scaled', 'R': '7071/10000', 'S1_upper': 33.16059051160052, 'a0': 0.5524894294761318, 'depth': 0}
+scaled: S1 <= 33.16059051160052  a0 = 0.5524894294761318
+{'mode': 'main', 'R': '390669/1000000', 'alpha2': '152622267561/500000000000', 'beta': '301243/500000', 'obj_upper': 95.66104357562826, 'V_beta': 395.33948739006934, 'margin': 300.67844381444104, 'depth': 1}
+{'mode': 'main', 'R': '426021/1000000', 'alpha2': '181493892441/500000000000', 'beta': '652481/1000000', 'obj_upper': 75.70774398717506, 'V_beta': 142.03287768790628, 'margin': 67.32513370073121, 'depth': 0}
+exact check failed, shrinking {'mode': 'main', 'R': '461373/1000000', 'alpha2': '212865045129/500000000000', 'beta': '695863/1000000', 'obj_upper': 60.97675884038577, 'V_beta': 59.95860091127431, 'margin': -0.018157929111461604, 'depth': 1}
+{'mode': 'main', 'R': '461373/1000000', 'alpha2': '212865045129/500000000000', 'beta': '21339/31250', 'obj_upper': 60.970390948116936, 'V_beta': 77.57157752203027, 'margin': 17.60118657391333, 'depth': 1}
+exact check failed, shrinking {'mode': 'main', 'R': '241423/500000', 'alpha2': '58285064929/125000000000', 'beta': '140447/200000', 'obj_upper': 53.870407429606, 'V_beta': 52.858440466426714, 'margin': -0.01196696317928831, 'depth': 0}
+{'mode': 'main', 'R': '241423/500000', 'alpha2': '58285064929/125000000000', 'beta': '348209/500000', 'obj_upper': 53.86617912730511, 'V_beta': 59.304049872193495, 'margin': 6.437870744888383, 'depth': 0}
+exact check failed, shrinking {'mode': 'main', 'R': '492441/1000000', 'alpha2': '242498138481/500000000000', 'beta': '22031/31250', 'obj_upper': 51.05652405033345, 'V_beta': 50.05203767355658, 'margin': -0.004486376776863181, 'depth': 0}
+{'mode': 'main', 'R': '492441/1000000', 'alpha2': '242498138481/500000000000', 'beta': '702419/1000000', 'obj_upper': 51.054383370354344, 'V_beta': 52.666369042380374, 'margin': 2.611985672026029, 'depth': 0}
+{'mode': 'main', 'R': '99337/200000', 'alpha2': '9867839569/20000000000', 'beta': '176549/250000', 'obj_upper': 49.8730925171633, 'V_beta': 48.87333489455637, 'margin': 0.00024237739307509374, 'depth': 0}
+{'mode': 'main', 'R': '99871/200000', 'alpha2': '9974216641/20000000000', 'beta': '706951/1000000', 'obj_upper': 49.146216128388104, 'V_beta': 48.14827310774349, 'margin': 0.0020569793553851714, 'depth': 1}
+{'mode': 'main', 'R': '499889/1000000', 'alpha2': '249889012321/500000000000', 'beta': '353551/500000', 'obj_upper': 49.00249991561392, 'V_beta': 48.004544020750615, 'margin': 0.002044105136701468, 'depth': 2}
+{'mode': 'main', 'R': '124999/250000', 'alpha2': '15624750001/31250000000', 'beta': '707131/1000000', 'obj_upper': 48.97378283838318, 'V_beta': 47.976989075032535, 'margin': 0.003206236649353049, 'depth': 2}
+{'mode': 'main', 'R': '500017/1000000', 'alpha2': '250017000289/500000000000', 'beta': '11049/15625', 'obj_upper': 48.96922679835635, 'V_beta': 47.97223980483857, 'margin': 0.0030130064822193, 'depth': 2}
+final beta 0.707136
+
+### python3 mindist.py check certs.json
+{'mode': 'scaled', 'R': '7071/10000', 'S1_upper': '33.160591', 'a0_approx': 0.552489, 'depth': 0}
+{'mode': 'main', 'R': '390669/1000000', 'alpha': '0.552489', 'beta': '301243/500000', 'obj_upper': '95.661044', 'V_beta_plus_1': '396.339487', 'margin': '300.678443', 'depth': 1}
+{'mode': 'main', 'R': '426021/1000000', 'alpha': '0.602484', 'beta': '652481/1000000', 'obj_upper': '75.707744', 'V_beta_plus_1': '143.032877', 'margin': '67.325133', 'depth': 0}
+{'mode': 'main', 'R': '461373/1000000', 'alpha': '0.652479', 'beta': '21339/31250', 'obj_upper': '60.970391', 'V_beta_plus_1': '78.571577', 'margin': '17.601186', 'depth': 1}
+{'mode': 'main', 'R': '241423/500000', 'alpha': '0.682847', 'beta': '348209/500000', 'obj_upper': '53.866180', 'V_beta_plus_1': '60.304049', 'margin': '6.437870', 'depth': 0}
+{'mode': 'main', 'R': '492441/1000000', 'alpha': '0.696416', 'beta': '702419/1000000', 'obj_upper': '51.054384', 'V_beta_plus_1': '53.666369', 'margin': '2.611985', 'depth': 0}
+{'mode': 'main', 'R': '99337/200000', 'alpha': '0.702418', 'beta': '176549/250000', 'obj_upper': '49.873093', 'V_beta_plus_1': '49.873334', 'margin': '0.000242', 'depth': 0}
+{'mode': 'main', 'R': '99871/200000', 'alpha': '0.706194', 'beta': '706951/1000000', 'obj_upper': '49.146217', 'V_beta_plus_1': '49.148273', 'margin': '0.002056', 'depth': 1}
+{'mode': 'main', 'R': '499889/1000000', 'alpha': '0.706949', 'beta': '353551/500000', 'obj_upper': '49.002500', 'V_beta_plus_1': '49.004544', 'margin': '0.002044', 'depth': 2}
+{'mode': 'main', 'R': '124999/250000', 'alpha': '0.707101', 'beta': '707131/1000000', 'obj_upper': '48.973783', 'V_beta_plus_1': '48.976989', 'margin': '0.003206', 'depth': 2}
+{'mode': 'main', 'R': '500017/1000000', 'alpha': '0.707130', 'beta': '11049/15625', 'obj_upper': '48.969227', 'V_beta_plus_1': '48.972239', 'margin': '0.003013', 'depth': 2}
+PROVED: every N-point minimiser has minimal distance > 11049/15625 = 0.707136
+
+### python3 mindist.py checklocal local.json
+d = 171/250  L(d) >= -54.131536  L(d)/2 >= -27.065768  depth 0
+d = 7071/10000  L(d) >= -49.614280  L(d)/2 >= -24.807140  depth 1
+d = 7543/10000  L(d) >= -41.927352  L(d)/2 >= -20.963676  depth 0
+d = 1559/2000  L(d) >= -38.505481  L(d)/2 >= -19.252741  depth 1
+d = 98/125  L(d) >= -37.937281  L(d)/2 >= -18.968641  depth 0
+d = 903/1000  L(d) >= -26.407516  L(d)/2 >= -13.203758  depth 0
+d = 97/100  L(d) >= -22.024212  L(d)/2 >= -11.012106  depth 0
+
+### python3 controls.py certs.json   (negative controls)
+last interval, beta raised to 0.7075 : rejected as expected -> {'mode': 'main', 'R': '500017/1000000', 'alpha': '0.707130', 'beta': '283/400', 'obj_upper': '48.969565', 'V_beta_plus_1': '48.627739', 'margin': '-0.
+last interval, largest psi weight halved : rejected as expected -> ('constraint fails on', 0.920017, 0.939983, -0.01733778516047396)
+last interval, tail constant times 0.99 : rejected as expected -> tail constant
+
+### python3 limit.py search A SEED cfg-A-SEED.json   (heuristic, float; e1 includes V(a) of atom 2)
+a 0.705 seed 0 m 765 e1(float, incl atom2) 11.645415328378569 min pair 1.0000018309284266 min |x| 1.4129703251146386 min |x-x2| 1.0000019643317728
+a 0.705 seed 1 m 553 e1(float, incl atom2) 11.895995744202061 min pair 1.0000018867314515 min |x| 1.4174077719169502 min |x-x2| 1.0000018842428757
+a 0.705 seed 2 m 368 e1(float, incl atom2) 12.45035493246072 min pair 1.0000018861843543 min |x| 1.4171613489201036 min |x-x2| 1.0000019228854635
+a 0.705 seed 3 m 320 e1(float, incl atom2) 12.66694424400199 min pair 1.000001864530751 min |x| 1.4201730394651357 min |x-x2| 1.0000026408170246
+a 0.71 seed 0 m 681 e1(float, incl atom2) 7.885339837411081 min pair 1.0000018736279375 min |x| 1.398215440201386 min |x-x2| 1.0000018770208468
+a 0.71 seed 1 m 553 e1(float, incl atom2) 7.9445254819573705 min pair 1.000001881580108 min |x| 1.3985327682718192 min |x-x2| 1.000001942994933
+a 0.71 seed 2 m 368 e1(float, incl atom2) 8.385498241808207 min pair 1.0000018728460367 min |x| 1.403043421863176 min |x-x2| 1.000001931331084
+a 0.71 seed 3 m 320 e1(float, incl atom2) 8.236289934906068 min pair 1.0000018999262716 min |x| 1.4045361734704758 min |x-x2| 1.0000019266427238
+a 0.715 seed 0 m 681 e1(float, incl atom2) 4.474332468900235 min pair 1.0000018856539536 min |x| 1.379621419950782 min |x-x2| 1.000001902804759
+a 0.715 seed 1 m 553 e1(float, incl atom2) 4.594027835307555 min pair 1.000001866855268 min |x| 1.4028081953720652 min |x-x2| 1.0000019203859503
+a 0.715 seed 2 m 368 e1(float, incl atom2) 4.930981229864001 min pair 1.0000018742224936 min |x| 1.391967883620738 min |x-x2| 1.0000019300081675
+a 0.715 seed 3 m 320 e1(float, incl atom2) 4.671444865302822 min pair 1.0000018947624438 min |x| 1.3937818784919933 min |x-x2| 1.0000019346193996
+a 0.72 seed 0 m 681 e1(float, incl atom2) 1.2437418056438947 min pair 1.0000018856539046 min |x| 1.373511529423561 min |x-x2| 1.000001957682839
+a 0.72 seed 1 m 553 e1(float, incl atom2) 1.1884085019918036 min pair 1.0000018387431364 min |x| 1.3912656436777509 min |x-x2| 1.0000019463906
+a 0.72 seed 2 m 368 e1(float, incl atom2) 1.26992236015675 min pair 1.0000018893937908 min |x| 1.3794370188202703 min |x-x2| 1.0000019162597662
+a 0.72 seed 3 m 320 e1(float, incl atom2) 1.791326038986563 min pair 1.0000018967094972 min |x| 1.3809401846198113 min |x-x2| 1.000001932830664
+a 0.725 seed 1 m 553 e1(float, incl atom2) -1.853212599592963 min pair 1.0000019095541828 min |x| 1.3765183026451255 min |x-x2| 1.0000019649104015
+a 0.725 seed 2 m 368 e1(float, incl atom2) -1.381804220655317 min pair 1.00000186189666 min |x| 1.3675547902398386 min |x-x2| 1.0000019643793567
+a 0.725 seed 3 m 320 e1(float, incl atom2) -1.4244836479578833 min pair 1.0000018858998052 min |x| 1.3749111248425896 min |x-x2| 1.0000018918809737
+a 0.725 seed 5 m 554 e1(float, incl atom2) -2.0427481649031147 min pair 1.0000018573222305 min |x| 1.3726297702825656 min |x-x2| 1.0000019520287207
+a 0.73 seed 1 m 553 e1(float, incl atom2) -4.02472171877559 min pair 1.000001891513002 min |x| 1.3717283121922437 min |x-x2| 1.0000019627149106
+a 0.73 seed 2 m 368 e1(float, incl atom2) -3.9372178213385514 min pair 1.0000018678023188 min |x| 1.3673994854925862 min |x-x2| 1.000001956624961
+a 0.73 seed 3 m 320 e1(float, incl atom2) -4.114225858550592 min pair 1.0000018826692898 min |x| 1.3633172963672695 min |x-x2| 1.0000019085594833
+a 0.735 seed 1 m 553 e1(float, incl atom2) -6.669216425509374 min pair 1.0000018753321187 min |x| 1.3545345480848372 min |x-x2| 1.0000019402601934
+a 0.735 seed 2 m 368 e1(float, incl atom2) -5.827097447420554 min pair 1.0000018937513324 min |x| 1.341395036930817 min |x-x2| 1.0000019299353156
+a 0.735 seed 3 m 320 e1(float, incl atom2) -6.294221269645069 min pair 1.0000018735833942 min |x| 1.3656158934737974 min |x-x2| 1.0000019769763246
+a 0.735 seed 5 m 553 e1(float, incl atom2) -6.720817641356538 min pair 1.0000018915429683 min |x| 1.3531116720981329 min |x-x2| 1.0000019411155754
+a 0.73 seed 5 m 553 e1(float, incl atom2) -4.4806597031211854 min pair 1.000001882300167 min |x| 1.3695583614109599 min |x-x2| 1.0000019115910808
+
+### python3 limit.py check ...   (exact rational)
+cfg-0.725-5.json a = 29/40 = 0.725 points 556 min dist^2/a^2 = 1.0 e1 (exact) = -2.042748161414596  e1 <= -1: True
+cfg-0.725-1.json a = 29/40 = 0.725 points 555 min dist^2/a^2 = 1.0 e1 (exact) = -1.8532126043712307  e1 <= -1: True
+cfg-0.72-1.json a = 18/25 = 0.72 points 555 min dist^2/a^2 = 1.0 e1 (exact) = 1.1884084979874858  e1 <= -1: False
+cfg-0.73-5.json a = 73/100 = 0.73 points 555 min dist^2/a^2 = 1.0 e1 (exact) = -4.48065969988322  e1 <= -1: True
