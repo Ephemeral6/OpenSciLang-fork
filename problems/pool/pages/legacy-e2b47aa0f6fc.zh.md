@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](recheck-swiss-clear-sky.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](recheck-swiss-clear-sky.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:33 |
 
 ## 参与
 

@@ -258,7 +258,7 @@
 | [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../../../pool/pages/recheck-cirrus-counts.zh.md) | UknownPerson | — | 未经他人验证 | `cloud-aa04cdea449e` |
 | [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](../../../pool/pages/recheck-fin-tube-nusselt.zh.md) | UknownPerson | — | 已验证，结果一致 | `convection-2524e206603a` |
 | [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](../../../pool/pages/recheck-pump-power-units.zh.md) | UknownPerson | — | 未经他人验证 | `fluid-d8d2e1e98a38` |
-| [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../../../pool/pages/recheck-swiss-clear-sky.zh.md) | UknownPerson | — | 未经他人验证 | `cloud-bdc8d7ead862` |
+| [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../../../pool/pages/recheck-swiss-clear-sky.zh.md) | UknownPerson | — | 已验证，结果一致 | `cloud-bdc8d7ead862` |
 | [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../../../pool/pages/solarwind-sweeping.zh.md) | UknownPerson | — | 未经他人验证 | `solar-b21780c6e45d` |
 | [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../../../paper-check/pages/verify-0-planet-temperature.zh.md) | UknownPerson | — | 已验证，结果一致 | `exoplanet-9e1ae763050c` |
 | [由图 9 算得的 TSS 为 0.98，正文为 0.97](../../../paper-check/pages/verify-0-transit-tss.zh.md) | UknownPerson | — | 未经他人验证 | `exoplanet-c4f1b6670ac4` |
@@ -266,7 +266,7 @@
 | [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../../../pool/pages/verify-2-expert-tsls.zh.md) | UknownPerson | — | 已验证，结果一致 | `sea-28680c84c76a` |
 | [表 5 的 18 个气候区标签按三套标准分别有 5、4、7 个不符](../../../pool/pages/verify-4-aridity.zh.md) | UknownPerson | — | 未经他人验证 | `evap-c8070c7cd3dc` |
 | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../../../pool/pages/verify-4-tapado.zh.md) | UknownPerson | — | 未经他人验证 | `glacier-000996a703dd` |
-| [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](../../../pool/pages/verify-5-maser-ratios.zh.md) | UknownPerson | — | 未经他人验证 | `blackhole-577c4aad48d7` |
+| [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](../../../pool/pages/verify-5-maser-ratios.zh.md) | UknownPerson | — | 已验证，结果一致 | `blackhole-577c4aad48d7` |
 | [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](../../../pool/pages/verify-5-rotation-limit.zh.md) | UknownPerson | — | 未经他人验证 | `dark-508c6f871c9f` |
 | [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](../../../pool/pages/verify-6-lattice-scale.zh.md) | UknownPerson | — | 未经他人验证 | `crystal-97a908afe78b` |
 | [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../../../pool/pages/verify-6-raman-occupation.zh.md) | UknownPerson | — | 已验证，结果一致 | `phonon-541414ea9561` |

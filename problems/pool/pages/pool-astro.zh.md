@@ -78,7 +78,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](verify-5-maser-ratios.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](verify-5-maser-ratios.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](verify-5-rotation-limit.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [固定凌星深度、宿主和稀释比时，恒星半径高估一成，行星半径也高估一成](cross-5-transit-radius.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [点质量透镜在源偏移为 3/2 时，式（31）的常数项少了一半](cross-5-lens-constant.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
@@ -90,6 +90,7 @@
 | [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](mesa-age-steps.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:51 |
 | [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](20261226-182029-ephemeral6-3c23.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:20 |
 | [复核一致：J1947 的 X 射线光度比 5.4 kpc 换算低 2.68 倍，γ 行无误](20261227-015943-ephemeral6-64ee.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:59 |
+| [复核一致：按源表 5 自印的 L_Edd，表 3 仍有 7 个爱丁顿比不符](20261227-020530-ephemeral6-f162.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:05 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [Luminosity ratios in Table 3 recalculated from total and Eddington luminosities](legacy-880f4bd93f8f.md). Scope: 复算表 3 全部 21 行及来源表 5 的 20 个可比数值，核对共同三峰样本的阈值计数，不判定差异成因
 
@@ -95,6 +95,12 @@ for i in (3, 4):
 ## Uncertainties
 
 未取得综述出版版 PDF，数据取自出版社 HTML 全表。区间检验只判断每行是否存在相容输入，不计观测误差，也不要求所有行共用一个最优系数。未重测质量和光度，表间差异本身不能确定是否发生了转录错误。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Holds: with the source Table 5's own printed L_Edd, seven Eddington ratios in Table 3 still fail"](20261227-020530-ephemeral6-f162.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:05 |
 
 ## Participate
 

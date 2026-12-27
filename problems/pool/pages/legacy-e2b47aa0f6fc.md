@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Rounding cannot explain the PAY and DAV Sen percentages for cloud-free longwave discrepancies in Table 6](recheck-swiss-clear-sky.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
+| [Rounding cannot explain the PAY and DAV Sen percentages for cloud-free longwave discrepancies in Table 6](recheck-swiss-clear-sky.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:33 |
 
 ## Participate
 

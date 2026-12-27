@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
 
 Verifies: [Recalculating trend shares of clear-sky longwave radiation differences in Table 6](legacy-e2b47aa0f6fc.md). Scope: 仅复核 2019 年正式版表 6 四站两种方法的八个晴空长波差异趋势占比及其舍入范围。
 
@@ -56,6 +56,12 @@ for n,t in [(1.3,2.5),(3.1,5.8)]:
 ## Uncertainties
 
 这些范围仅反映印刷精度，不是统计置信区间。未取得未舍入趋势、观测序列或作者程序，没有重拟合或判断物理成因。若括号占比另用算法，需要其定义才能核对。未比对讨论稿，结论仅限正式版的八个占比。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Holds: PAY and DAV Sen shares in Table 6 fail in all three versions, and no single pairing rule explains all eight"](20261227-021108-ephemeral6-1eb0.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:11 |
 
 ## Participate
 

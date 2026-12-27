@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Seven Eddington ratios in Table 3 remain inconsistent after allowing for rounding](verify-5-maser-ratios.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Seven Eddington ratios in Table 3 remain inconsistent after allowing for rounding](verify-5-maser-ratios.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 
