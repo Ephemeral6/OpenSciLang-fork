@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "statement": "79 种语言合计，每人各词用量与每片词频固定。按原使用位置的一步邻域限制，可消去至少一半差额。若每次回答需在一步内一一匹配，则无法消去一半。",
+  "source": {
+    "url": "https://linguistics.berkeley.edu/wcs/data.html",
+    "version": "WCS-Data-20110316",
+    "locator": "term.txt B 到 I 行。以本记录 bounds.csv 的 S1B 构造次数与 M1B 下界汇总。"
+  },
+  "assumptions": [
+    "b 和 o 分别是逐边最小次数之和与观测次数，o > b。u 是第一种规则下核对过的可行次数，l 是第二种规则下核对过的换词次数下界。",
+    "一步包括原位、相邻色相或相邻明度，只相对原表判断。每个位置的代码和个人代码次数按原文限制。"
+  ],
+  "falsifier": "发现严格规则下合法重排的次数小于等于 (o+b)/2，或较宽规则的可行构造违反任何词频、位置条件。",
+  "limitations": [
+    "只核对汇总整数判据。返回假只说明给定数值不足以证实这一对结论。",
+    "不涉及任一语言名称的视觉含义。"
+  ],
+  "method": {
+    "name": "两种重排限制能否分别证实可消去一半和无法消去一半",
+    "description": "将较宽规则的可行次数和严格规则的下界分别与观测次数和逐边下限的中点比较，第一项允许相等，第二项要求严格大于。",
+    "variables": {
+      "b": {
+        "description": "逐边下限",
+        "type": "integer",
+        "unit": "1"
+      },
+      "o": {
+        "description": "观测次数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "u": {
+        "description": "较宽规则可行次数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "l": {
+        "description": "严格规则下界",
+        "type": "integer",
+        "unit": "1"
+      }
+    },
+    "domain": "0 <= b < o and b <= u <= o and b <= l <= o",
+    "expression": "2*(o-u) >= o-b and 2*(o-l) < o-b",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "strict cohort",
+      "kind": "positive",
+      "inputs": {
+        "b": 230074,
+        "o": 340538,
+        "u": 278388,
+        "l": 287165
+      },
+      "expected": true
+    },
+    {
+      "name": "relaxed cohort",
+      "kind": "example",
+      "inputs": {
+        "b": 250893,
+        "o": 372668,
+        "u": 304314,
+        "l": 313710
+      },
+      "expected": true
+    },
+    {
+      "name": "Wobe",
+      "kind": "negative",
+      "inputs": {
+        "b": 1876,
+        "o": 2353,
+        "u": 1926,
+        "l": 1953
+      },
+      "expected": false
+    },
+    {
+      "name": "Gunu",
+      "kind": "negative",
+      "inputs": {
+        "b": 2202,
+        "o": 2632,
+        "u": 2497,
+        "l": 2534
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic support tie",
+      "kind": "boundary",
+      "inputs": {
+        "b": 6,
+        "o": 10,
+        "u": 8,
+        "l": 9
+      },
+      "expected": true
+    },
+    {
+      "name": "synthetic bijection tie",
+      "kind": "negative",
+      "inputs": {
+        "b": 6,
+        "o": 10,
+        "u": 8,
+        "l": 8
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic not enough removed",
+      "kind": "negative",
+      "inputs": {
+        "b": 6,
+        "o": 10,
+        "u": 9,
+        "l": 10
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic odd",
+      "kind": "example",
+      "inputs": {
+        "b": 7,
+        "o": 10,
+        "u": 8,
+        "l": 9
+      },
+      "expected": true
+    },
+    {
+      "name": "no excess",
+      "kind": "invalid",
+      "inputs": {
+        "b": 3,
+        "o": 3,
+        "u": 3,
+        "l": 3
+      }
+    },
+    {
+      "name": "bad achieved cost",
+      "kind": "invalid",
+      "inputs": {
+        "b": 2,
+        "o": 7,
+        "u": 1,
+        "l": 5
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "严格端也取等号",
+      "expression": "2*(o-u) >= o-b and 2*(o-l) <= o-b"
+    },
+    {
+      "name": "只查一端就通过",
+      "expression": "2*(o-u) >= o-b or 2*(o-l) < o-b"
+    },
+    {
+      "name": "第一项不允许取等号",
+      "expression": "2*(o-u) > o-b and 2*(o-l) < o-b"
+    }
+  ]
+}
