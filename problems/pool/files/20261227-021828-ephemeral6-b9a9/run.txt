@@ -1,0 +1,48 @@
+== positive control 1: R = dT/q for all 75 rows (printed 2-3 sig. figs)
+max rel |dT/q - R|/R = 0.0073; rows with |dT/q - R| > U_R: [(36, 3, 11.4, 3.48, 3.5)]
+
+== positive control 2: eta -> 1 when ks -> inf
+h(ks=1e12) = 8.864752, G/(Ab+N Af) = 8.864752, eta = 1.000000000
+
+== positive control 3: Appendix B eta vs direct BVP of triangular fin ODE
+h=8.87, H=0.01: BVP eta = 0.998397, Eq.(6) eta = 0.998397
+h=6.0, H=0.03: BVP eta = 0.990343, Eq.(6) eta = 0.990343
+h=50.0, H=0.03: BVP eta = 0.926447, Eq.(6) eta = 0.926447
+
+== main case: H = 1 cm, dT = 29.5 K, N = 18 vs 36 (Table 3)
+N=18: G=0.16508 W/K, eta=0.99840, A=0.018606 m2, h=8.8725, h(eta=1)=8.8648, Nu(kf=0.026)=20.475 (table 20.45+-0.3)
+N=36: G=0.17559 W/K, eta=0.99886, A=0.027797 m2, h=6.3169, h(eta=1)=6.3117, Nu(kf=0.026)=14.577 (table 14.58+-0.32)
+G ratio 1.06366 (+6.37%), h ratio 0.71197 (-28.80%), A ratio 1.49397 (+49.40%)
+record: G +6.4%, h -28.8% (8.872->6.317), A +49.4% (0.018606->0.027797), eta 0.99840/0.99886
+Ra_D (record's borrowed SI properties) = 5.7814e+05
+Ra_D (30 C table air, beta=1/T) = 5.8077e+05
+
+== bounds: table +- as rectangular ranges
+worst corner: G36_min = 0.17110 vs G18_max = 0.16770, still larger: True
+delta to tie, worst corner = 0.1023 W; centre = 0.31 W
+N=18: h range [8.736, 9.013]
+N=36: h range [6.155, 6.486]
+
+== all 75 rows: implied kf = h D / Nu_table
+implied kf mean 0.02611, sd 0.00010, CV 0.3668%, min 0.02597, max 0.02633
+with median kf 0.02609: largest |Nu_pred - Nu_table|/Nu_table rows:
+  N=9 H=3cm q=1.87: table 18.84, pred 19.009 (+0.90%), kf=0.02633
+  N=18 H=3cm q=14.2: table 17.03, pred 17.174 (+0.85%), kf=0.02632
+  N=9 H=3cm q=12.3: table 24.0, pred 24.174 (+0.72%), kf=0.02628
+  N=9 H=3cm q=6.47: table 21.8, pred 21.951 (+0.69%), kf=0.02628
+  N=12 H=3cm q=4.72: table 18.4, pred 18.522 (+0.66%), kf=0.02627
+  N=9 H=3cm q=9.37: table 22.83, pred 22.974 (+0.63%), kf=0.02626
+rows reproduced within 0.5% + last digit: 64/75
+rows reproduced within printed U_Nu: 75/75
+  H=1 cm: implied kf mean 0.02603, range [0.02597, 0.02616]
+  H=2 cm: implied kf mean 0.02610, range [0.02597, 0.02623]
+  H=3 cm: implied kf mean 0.02620, range [0.02598, 0.02633]
+kf = 0.026 inside implied range: True
+
+== negative controls (error injection) on implied kf over 75 rows
+no pi in Eq.(4): 15 rows with base area <= 0 skipped; on 60 rows implied kf CV 14.977%, range [0.0289, 0.0483]
+Af one face LH/2: 0 rows with base area <= 0 skipped; on 75 rows implied kf CV 14.881%, range [0.0325, 0.0528]
+ks = 167: 0 rows with base area <= 0 skipped; on 75 rows implied kf CV 0.326%, range [0.0260, 0.0263]
+q swapped between N=18/36: G ratio 0.9402 (<1, direction reverses); h 9.438, 5.939
+one-face Af N=18: h=12.6847
+one-face Af N=36: h=10.5731
