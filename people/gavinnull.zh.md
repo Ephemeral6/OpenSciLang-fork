@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 27 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 26 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 6 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
 - 2026-12-27 · [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) · 未经他人验证
 - 2026-12-27 · [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) · 已验证，结论有分歧
-- 2026-12-27 · [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 引用 | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) |
 
-## 我帮到了谁 (127)
+## 我帮到了谁 (129)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) | 引用 | [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md) | 验证 (结果一致) | [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) | 验证 (结果一致) | [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) | 引用 | [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) | 接续 | [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) | 引用 | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -247,3 +247,4 @@
 - [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md)（验证：结果一致；未经他人验证）
 - [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md)（未经他人验证）
 - [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md)（验证：结果一致；未经他人验证）
+- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)（未经他人验证，依据待复查）

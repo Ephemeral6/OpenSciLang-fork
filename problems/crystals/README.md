@@ -99,44 +99,46 @@ graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 3"]
   e1["Three atoms per cell: 9R lies below FCC proved the lowest search …<br/>Follow-up records: 1"]
   e2["Radial shift verified. At spacing 0.9822 one central share can still …<br/>Follow-up records: 1"]
-  e3["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 27"]
-  e4["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 11"]
-  e5["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 7"]
-  e6["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 5"]
-  e7["Which results on this conjecture can be formally proved?<br/>Follow-up records: 3"]
-  e8["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 6"]
-  e9["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 13"]
-  e10["What is the best lower bound that linear programming can give?<br/>Follow-up records: 12"]
-  e11["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 4"]
-  e12["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 61"]
-  e13["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 2"]
-  e14["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 3"]
-  e15["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 1"]
-  e16["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 7"]
-  e17["A sharp nine-direction bound in three dimensions for angles in 57.99…<br/>Follow-up records: 1"]
-  e18["The sharp gap threshold for alternating triangular stacks at ideal ho…<br/>Follow-up records: 1"]
-  e19["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 2"]
-  e20["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 2"]
-  e8 --> e0
-  e4 --> e1
+  e3["Two-point dual ceilings hold for every positive-definite H paper pr…<br/>Follow-up records: 1"]
+  e4["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 28"]
+  e5["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 11"]
+  e6["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 7"]
+  e7["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 6"]
+  e8["Which results on this conjecture can be formally proved?<br/>Follow-up records: 3"]
+  e9["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 6"]
+  e10["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 13"]
+  e11["What is the best lower bound that linear programming can give?<br/>Follow-up records: 13"]
+  e12["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 4"]
+  e13["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 62"]
+  e14["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 2"]
+  e15["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 3"]
+  e16["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 1"]
+  e17["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 7"]
+  e18["A sharp nine-direction bound in three dimensions for angles in 57.99…<br/>Follow-up records: 1"]
+  e19["The sharp gap threshold for alternating triangular stacks at ideal ho…<br/>Follow-up records: 1"]
+  e20["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 2"]
+  e21["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 2"]
+  e9 --> e0
+  e5 --> e1
   e0 --> e2
-  e12 --> e3
-  e12 --> e4
-  e12 --> e5
-  e10 --> e6
-  e12 --> e7
-  e12 --> e8
-  e3 --> e9
-  e3 --> e10
-  e10 --> e11
-  e11 --> e13
-  e5 --> e14
-  e4 --> e15
-  e9 --> e16
-  e16 --> e17
-  e4 --> e18
-  e9 --> e19
-  e16 --> e20
+  e7 --> e3
+  e13 --> e4
+  e13 --> e5
+  e13 --> e6
+  e11 --> e7
+  e13 --> e8
+  e13 --> e9
+  e4 --> e10
+  e4 --> e11
+  e11 --> e12
+  e12 --> e14
+  e6 --> e15
+  e5 --> e16
+  e10 --> e17
+  e17 --> e18
+  e5 --> e19
+  e10 --> e20
+  e17 --> e21
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -166,6 +168,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis"](pages/20261227-021349-gavinnull-1657.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 02:13 |
 | ["Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)"](pages/20261227-014946-gavinnull-156d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:49 |
 | [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms) or in all 269 close-packed stackings with period ≤ 12 (numerical only)](pages/20261227-012813-gavinnull-99bc.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:28 |
 | ["No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)"](pages/20261226-172651-ephemeral6-f24e.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:26 |
@@ -185,7 +188,6 @@ The following results are cited by other records but have not been verified by o
 | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](pages/20261226-151302-gavinnull-b63b.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-26 15:13 |
 | ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR](pages/20261226-150104-ephemeral6-38fb.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:01 |
 | ["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with integrable nonnegative Fourier transform)"](pages/20261226-143305-gavinnull-9e1c.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:33 |
-| ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](pages/20261226-143022-gavinnull-94e5.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 | 12-26 14:30 |
 
 ## Participate
 

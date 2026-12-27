@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
 
 Verifies: [Even allowing for rounding, Table 3’s count statistic Z = 1.90 gives a two-sided normal p-value above 0.0567. The reported 0.048 would change the decision at 5%.](legacy-fe9211986637.md). Scope: 仅核对正式版表 3 Counts 行的 MK Z、双侧标准正态 p 值及舍入范围。
 
@@ -45,6 +45,12 @@ for q in (0.05, 0.048):
 ## Uncertainties
 
 [第 416 页 §2.4.1](https://acp.copernicus.org/articles/26/411/2026/acp-26-411-2026.pdf#page=6) 说明用季节 Mann–Kendall 检验判显著，分块自助法用于斜率置信区间。未见文中明确写出 Counts 的检验是单侧还是双侧，也未见其 p 值的具体算法。这里仅检验所列 Z 在双侧标准正态近似下的换算。未取得原始计数序列或作者计算程序，无法判定差异来自哪一步，也未验证原记录的其他结论。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of 13 rows mismatch"](20261227-022210-ephemeral6-7288.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
 
 ## Participate
 

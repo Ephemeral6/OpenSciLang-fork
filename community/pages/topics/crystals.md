@@ -51,6 +51,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · in progress
 - [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · in progress
+- ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothe…](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
 - ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
 - ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
 - ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
@@ -68,8 +69,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothe…](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
 - ["Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)"](../../../problems/crystals/pages/20261227-014946-gavinnull-156d.md) · not verified by others
 - [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms) or in all 269 close-packed stackings with period ≤ 12 (numerical only)](../../../problems/crystals/pages/20261227-012813-gavinnull-99bc.md) · not verified by others
 - ["No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)"](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.md) · not verified by others
 - [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (proved)](../../../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) · not verified by others
-- [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180723305425144792... at a=0.96, and no numerical counterexample to the threshold w…](../../../problems/crystals/pages/20261226-152300-ephemeral6-08ab.md) · Verification: results agree; not verified by others

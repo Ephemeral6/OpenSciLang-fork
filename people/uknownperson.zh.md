@@ -25,15 +25,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (158)
+## 别人如何回应我的工作 (161)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](../problems/pool/pages/20261227-022210-ephemeral6-7288.zh.md) | 验证 (结果一致) | [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../problems/pool/pages/recheck-cirrus-counts.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) | 验证 (结果一致) | [翅片数加倍后平均换热系数下降，总热导却增加约 6.4%](../problems/pool/pages/legacy-abc4c7e8d93e.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) | 引用 | [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](../problems/pool/pages/20261227-021221-ephemeral6-d33b.zh.md) | 验证 (结果一致) | [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](../problems/pool/pages/legacy-7881d1c4c9aa.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](../problems/pool/pages/20261227-021210-ephemeral6-dae3.zh.md) | 验证 (结果一致) | [两组煤矸石混凝土的抗压强度仅差 0.1 MPa](../problems/pool/pages/legacy-19aafdc4dd24.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：风洞表 3 两项残差 38.7、25.4 可精确复算，归因不唯一](../problems/pool/pages/20261227-021142-ephemeral6-ce3a.zh.md) | 验证 (结果一致) | [风洞试验表 3 的两项残差均可复算](../problems/pool/pages/legacy-71a28fa40767.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.zh.md) | 验证 (结果一致) | [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../problems/pool/pages/recheck-swiss-clear-sky.zh.md) |
 
 ## 我帮到了谁 (62)
 
@@ -234,7 +234,7 @@
 - [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md)（验证：结果一致；已验证，结果一致）
 - [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](../problems/pool/pages/recheck-pump-power-units.zh.md)（验证：结果一致；未经他人验证）
 - [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](../problems/pool/pages/recheck-fin-tube-nusselt.zh.md)（验证：结果一致；已验证，结果一致）
-- [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../problems/pool/pages/recheck-cirrus-counts.zh.md)（验证：结果一致；未经他人验证）
+- [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../problems/pool/pages/recheck-cirrus-counts.zh.md)（验证：结果一致；已验证，结果一致）
 - [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../problems/pool/pages/recheck-swiss-clear-sky.zh.md)（验证：结果一致；已验证，结果一致）
 - [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](../problems/pool/pages/verify-7-rotor-stiffness.zh.md)（验证：结果一致；已验证，结果一致）
 - [表 4 用基准日发电量预测各光伏配置的发电量](../problems/pool/pages/verify-7-pv-yield.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
@@ -329,8 +329,8 @@
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md)（已验证，结果一致）；他人的后续研究：[九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md)
 - [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md)（已验证，结果一致）；他人的后续研究：[难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)
 - [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](../problems/pool/pages/el-paso-dgnss.zh.md)（未经他人验证）
-- [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md)（已验证，结果一致）；他人的后续研究：[两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)
+- [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md)（已验证，结果一致）；他人的后续研究：[两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)
 - [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)
 - [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md)（已验证，结果一致）；他人的后续研究：[孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)
 - [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)、[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)
-- [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md)（未经他人验证）
+- [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md)（未经他人验证）；他人的后续研究：[任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)

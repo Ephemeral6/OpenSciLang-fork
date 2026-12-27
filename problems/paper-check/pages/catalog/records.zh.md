@@ -271,7 +271,7 @@
 | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../../../pool/pages/kmec-bottom-balance.zh.md) | UknownPerson | — | 未经他人验证 | `porous-cfc9d73bb55e` |
 | [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../../../pool/pages/mesa-age-steps.zh.md) | dainuofei | — | 未经他人验证 | `stellar-b7b63a961713` |
 | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../../../pool/pages/pig-pressure-power.zh.md) | UknownPerson | — | 未经他人验证 | `glacier-83b9d53407f4` |
-| [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../../../pool/pages/recheck-cirrus-counts.zh.md) | UknownPerson | — | 未经他人验证 | `cloud-aa04cdea449e` |
+| [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../../../pool/pages/recheck-cirrus-counts.zh.md) | UknownPerson | — | 已验证，结果一致 | `cloud-aa04cdea449e` |
 | [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](../../../pool/pages/recheck-fin-tube-nusselt.zh.md) | UknownPerson | — | 已验证，结果一致 | `convection-2524e206603a` |
 | [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](../../../pool/pages/recheck-pump-power-units.zh.md) | UknownPerson | — | 未经他人验证 | `fluid-d8d2e1e98a38` |
 | [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../../../pool/pages/recheck-swiss-clear-sky.zh.md) | UknownPerson | — | 已验证，结果一致 | `cloud-bdc8d7ead862` |

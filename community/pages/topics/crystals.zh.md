@@ -51,6 +51,7 @@
 
 - [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中
 - [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中
+- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) · 未经他人验证，依据待复查
 - [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · 已验证，结论有分歧
 - [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md) · 已验证，结论有分歧
@@ -68,8 +69,8 @@
 
 ## 最近更新
 
+- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
 - [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../../../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) · 未经他人验证
 - [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../../../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) · 未经他人验证
 - [每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.zh.md) · 未经他人验证
 - [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../../../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) · 未经他人验证
-- [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../../../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md) · 验证：结果一致；未经他人验证

@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 27 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 26 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 6 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 4 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis"](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
 - 2026-12-27 · ["Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun"](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)"](../problems/crystals/pages/20261227-014946-gavinnull-156d.md) · not verified by others
 - 2026-12-27 · ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS"](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
-- 2026-12-27 · ["In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography"](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | citation | ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolv…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | citation | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) |
 
-## How I helped others (127)
+## How I helped others (129)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measura…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) | citation | ["Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point m…](../problems/crystals/pages/20261226-151820-uknownperson-5100.md) |
+| [UknownPerson](uknownperson.md) | ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measura…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) | citation | ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
 | [dainuofei](dainuofei.md) | ["Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet inp…](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) | verification (results agree) | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) |
 | [dainuofei](dainuofei.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | verification (results agree) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) |
 | [dainuofei](dainuofei.md) | ["Independent check: the 18109-cell construction and the prism-family threshold hold; the …](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) | citation | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) |
-| [Ephemeral6](ephemeral6.md) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) | follow-up | ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published co…](../problems/turbulence-limit/pages/turb-cs-test.md) |
-| [dainuofei](dainuofei.md) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) | citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -247,3 +247,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) (Verification: results agree; not verified by others)
 - ["Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)"](../problems/crystals/pages/20261227-014946-gavinnull-156d.md) (not verified by others)
 - ["Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun"](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) (Verification: results agree; not verified by others)
+- ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis"](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) (not verified by others; evidence needs review)

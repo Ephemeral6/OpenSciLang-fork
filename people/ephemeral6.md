@@ -5,10 +5,10 @@
 
 ## Topics
 
+- [Records awaiting independent verification](../problems/pool/README.md) · 53 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 177 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 13 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 52 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of 13 rows mismatch"](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q"](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · not verified by others
 - 2026-12-27 · ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21.22; Table A1 numerical column is off by 6.5e-6"](../problems/pool/pages/20261227-021807-ephemeral6-9493.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and 0.18"](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) · Verification: results partly agree; not verified by others
-- 2026-12-27 · [Reproduced: E+ is a sink for a ＞ a0 and the stable closed curve lies at a ＜ a0; b = 7/2 is a 1:3 resonance; printed L is also wrong](../problems/pool/pages/20261227-021448-ephemeral6-5044.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
 
-## How I helped others (181)
+## How I helped others (182)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of…](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) | verification (results agree) | [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after round…](../problems/pool/pages/recheck-cirrus-counts.md) |
 | [UknownPerson](uknownperson.md) | ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) | verification (results agree) | [Doubling the number of 1 cm fins from 18 to 36 at 29.5 K temperature difference raises es…](../problems/pool/pages/legacy-abc4c7e8d93e.md) |
 | [GavinNull](gavinnull.md) | ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21…](../problems/pool/pages/20261227-021807-ephemeral6-9493.md) | verification (results agree) | [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its period…](../problems/pool/pages/legacy-d6cc05efe486.md) |
 | [GavinNull](gavinnull.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | verification (results partly agree) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) |
 | [GavinNull](gavinnull.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
-| [GavinNull](gavinnull.md) | ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit …](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) | citation | ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolv…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -430,3 +430,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21.22; Table A1 numerical column is off by 6.5e-6"](../problems/pool/pages/20261227-021807-ephemeral6-9493.md) (Verification: results agree; not verified by others)
 - ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) (Verification: results agree; not verified by others)
 - ["Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q"](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) (not verified by others)
+- ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of 13 rows mismatch"](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) (Verification: results agree; not verified by others)
