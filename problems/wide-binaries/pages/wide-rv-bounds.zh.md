@@ -189,7 +189,8 @@ $$
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](wide-rv-epochs.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
+| [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](wide-rv-epochs.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
+| [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](20261227-024118-gavinnull-bc9e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:41 |
 
 ## 参与
 

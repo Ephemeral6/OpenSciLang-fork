@@ -15822,7 +15822,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/wide-binaries/entries/wide-binaries.md"
  },
  {
@@ -17922,7 +17922,7 @@
    "selection.png",
    "sky.csv"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  },
  {
@@ -18809,7 +18809,7 @@
    "sensitivity.png",
    "smooth.csv"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
@@ -19375,7 +19375,7 @@
    "tail.png",
    "thermal.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
@@ -20066,7 +20066,7 @@
   "status": "已解决",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/wide-binaries/entries/wide-calibrate-close.md"
  },
  {
@@ -21375,7 +21375,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -21397,7 +21397,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -21421,7 +21421,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -21591,7 +21591,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -21914,7 +21914,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -22450,7 +22450,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -22906,7 +22906,7 @@
    "variants.csv",
    "versions.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
@@ -23265,7 +23265,7 @@
    "second.py",
    "witnesses.csv"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/wide-binaries/entries/wide-orbit-feasibility.md"
  },
  {
@@ -23319,7 +23319,7 @@
    "three_way.csv",
    "transitions.csv"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/wide-dr4-paired.md"
  },
  {
@@ -23791,7 +23791,7 @@
    "transitions.csv",
    "witnesses.csv"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/wide-dr4-energy.md"
  },
  {
@@ -24098,7 +24098,7 @@
    "widths.csv",
    "witnesses.csv"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/wide-rv-bounds.md"
  },
  {
@@ -24274,7 +24274,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 9,
   "files": [
    "README.md",
@@ -27281,6 +27281,36 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-024101-ephemeral6-173c.md"
+ },
+ {
+  "id": "20261227-024118-gavinnull-bc9e",
+  "problem": "wide-binaries",
+  "title": "从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-024118",
+  "up": "wide-rv-bounds",
+  "uses": [
+   "wide-orbit-feasibility",
+   "wide-rv-bounds"
+  ],
+  "about": "wide-rv-epochs",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 9,
+  "files": [
+   "common.py",
+   "out_12pairs.json",
+   "out_888354.json",
+   "out_sb1.json",
+   "verify.py",
+   "verify12.py",
+   "verify888354.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261227-024118-gavinnull-bc9e.md"
  },
  {
   "id": "20261227-024319-ephemeral6-6802",

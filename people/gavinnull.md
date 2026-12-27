@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records
 - [Paper checks](../problems/paper-check/README.md) · 88 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 11 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 28 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 8 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked"](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Independent check holds: in the Ag2Se paper, κel is about 53% of κ at 423 K, so 'over 56% throughout' and 'κlat up to 0.51' cannot both hold"](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold"](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair"](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived"](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each…](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) | verification (results agree) | [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) |
 | [Ephemeral6](ephemeral6.md) | ["Holds: GNSS+TG regional gap is 0.118, not 0.13; Fig. 5 r is 0.92, and the printed 0.78 l…](../problems/pool/pages/20261227-022948-ephemeral6-f59a.md) | verification (results agree) | [Absolute sea level rate as the sum of GNSS vertical velocity and tide gauge relative rate](../problems/pool/pages/legacy-024bb96b94fa.md) |
 
-## How I helped others (147)
+## How I helped others (150)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 ph…](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) | verification (results agree) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) |
+| [dainuofei](dainuofei.md) | ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 ph…](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
+| [dainuofei](dainuofei.md) | ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 ph…](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) | citation | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent check holds: in the Ag2Se paper, κel is about 53% of κ at 423 K, so 'over 56…](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.md) | verification (results agree) | [Ag2Se thermoelectric paper - at 423 K kappa＿el is only 53% of kappa, contradicting "over …](../problems/paper-check/pages/20261227-021218-ephemeral6-e867.md) |
 | [dainuofei](dainuofei.md) | ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 4…](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) | verification (results agree) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) |
-| [dainuofei](dainuofei.md) | ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 4…](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
-| [dainuofei](dainuofei.md) | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125…](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) | verification (results agree) | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) |
-| [dainuofei](dainuofei.md) | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125…](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -256,3 +256,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) (Verification: results agree; not verified by others)
 - ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold"](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) (Verification: results agree; not verified by others)
 - ["Independent check holds: in the Ag2Se paper, κel is about 53% of κ at 423 K, so 'over 56% throughout' and 'κlat up to 0.51' cannot both hold"](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.md) (Verification: results agree; not verified by others)
+- ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked"](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) (Verification: results agree; not verified by others)

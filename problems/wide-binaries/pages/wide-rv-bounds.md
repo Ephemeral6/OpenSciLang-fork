@@ -191,7 +191,8 @@ Results cited directly or indirectly that have not been verified by others: 9.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](wide-rv-epochs.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
+| [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](wide-rv-epochs.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
+| ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked"](20261227-024118-gavinnull-bc9e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:41 |
 
 ## Participate
 
