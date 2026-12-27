@@ -1,0 +1,127 @@
+== stage A: built crystallites and local relaxation of 8 hydrogen arrangements each
+ih sphere n=150 edges=248 broken=104 degree2=26 degree3=52 degree4=72 layers=10
+ih prism n=150 edges=250 broken=100 degree2=17 degree3=66 degree4=67 layers=10
+ih plate n=150 edges=248 broken=104 degree2=18 degree3=68 degree4=64 layers=6
+ic sphere n=150 edges=250 broken=100 degree2=21 degree3=58 degree4=71 layers=10
+ic prism n=150 edges=250 broken=100 degree2=16 degree3=68 degree4=66 layers=10
+ic plate n=150 edges=249 broken=102 degree2=14 degree3=74 degree4=62 layers=4
+isd sphere n=150 edges=249 broken=102 degree2=24 degree3=54 degree4=72 layers=10
+isd prism n=150 edges=250 broken=100 degree2=16 degree3=68 degree4=66 layers=10
+isd plate n=150 edges=248 broken=104 degree2=17 degree3=70 degree4=63 layers=6
+ih sphere n=175 edges=293 broken=114 degree2=24 degree3=66 degree4=85 layers=12
+ih prism n=175 edges=296 broken=108 degree2=15 degree3=78 degree4=82 layers=10
+ih plate n=175 edges=292 broken=116 degree2=20 degree3=76 degree4=79 layers=6
+ic sphere n=175 edges=293 broken=114 degree2=27 degree3=60 degree4=88 layers=12
+ic prism n=175 edges=295 broken=110 degree2=15 degree3=80 degree4=80 layers=10
+ic plate n=175 edges=292 broken=116 degree2=18 degree3=80 degree4=77 layers=6
+isd sphere n=175 edges=293 broken=114 degree2=23 degree3=68 degree4=84 layers=12
+isd prism n=175 edges=295 broken=110 degree2=17 degree3=76 degree4=82 layers=10
+isd plate n=175 edges=292 broken=116 degree2=20 degree3=76 degree4=79 layers=6
+n=150 ih   sphere  best -7169.7302 median -7131.4857 worst -7099.9304
+n=150 ih   prism   best -7161.6197 median -7080.4682 worst -6963.3703
+n=150 ih   plate   best -7030.5954 median -6983.2019 worst -6938.1670
+n=150 ic   sphere  best -7128.2958 median -7092.6392 worst -7025.8346
+n=150 ic   prism   best -7105.4610 median -7079.0059 worst -6921.9294
+n=150 ic   plate   best -6999.0538 median -6954.3388 worst -6899.1553
+n=150 isd  sphere  best -7154.2404 median -7105.1526 worst -7059.7759
+n=150 isd  prism   best -7095.8352 median -7061.8533 worst -6982.4542
+n=150 isd  plate   best -7006.0207 median -6943.4797 worst -6878.4821
+n=175 ih   sphere  best -8436.3244 median -8386.1966 worst -8356.9756
+n=175 ih   prism   best -8378.2614 median -8323.2093 worst -8269.8481
+n=175 ih   plate   best -8268.7381 median -8225.9539 worst -8166.1461
+n=175 ic   sphere  best -8413.9294 median -8381.6069 worst -8310.4758
+n=175 ic   prism   best -8334.1573 median -8277.6946 worst -8199.1969
+n=175 ic   plate   best -8222.8456 median -8180.4551 worst -8139.3160
+n=175 isd  sphere  best -8362.9704 median -8335.8242 worst -8292.5043
+n=175 isd  prism   best -8348.8665 median -8278.4244 worst -8205.4235
+n=175 isd  plate   best -8249.4781 median -8175.2378 worst -8166.2263
+
+== stage B (round 1): 600 s chains, seeds 11 and 12
+ih-sphere-n150         seed 11 start -7169.7302 -> -7392.8146 core 16 steps 8908
+record-n150            seed 11 start -7392.5433 -> -7392.5433 core 11 steps 7632
+record-n150            seed 12 start -7392.5433 -> -7392.5433 core 11 steps 8351
+ic-prism-n150          seed 11 start -7105.4610 -> -7385.7556 core 13 steps 8672
+ic-prism-n150          seed 12 start -7105.4610 -> -7376.2686 core 16 steps 8792
+ic-sphere-n150         seed 12 start -7128.2958 -> -7374.4606 core 22 steps 8930
+ic-sphere-n150         seed 11 start -7128.2958 -> -7373.4337 core 12 steps 8858
+isd-prism-n150         seed 11 start -7095.8352 -> -7366.0481 core 15 steps 8862
+isd-sphere-n150        seed 11 start -7154.2404 -> -7366.0417 core 10 steps 9033
+ih-prism-n150          seed 12 start -7161.6197 -> -7366.0019 core 10 steps 8912
+ih-prism-n150          seed 11 start -7161.6197 -> -7363.1719 core 10 steps 8561
+ih-plate-n150          seed 11 start -7030.5954 -> -7358.5634 core 12 steps 8571
+ih-sphere-n150         seed 12 start -7169.7302 -> -7350.7466 core 13 steps 8840
+isd-sphere-n150        seed 12 start -7154.2404 -> -7344.1207 core 15 steps 8763
+isd-plate-n150         seed 11 start -7006.0207 -> -7333.3937 core 11 steps 7580
+isd-prism-n150         seed 12 start -7095.8352 -> -7324.9158 core 14 steps 8755
+isd-plate-n150         seed 12 start -7006.0207 -> -7320.4870 core 10 steps 7095
+ic-plate-n150          seed 12 start -6999.0538 -> -7315.3751 core 13 steps 7902
+ic-plate-n150          seed 11 start -6999.0538 -> -7299.3507 core 11 steps 8214
+ih-plate-n150          seed 12 start -7030.5954 -> -7272.2111 core 10 steps 8094
+record-n175            seed 12 start -8718.2839 -> -8718.8011 core 26 steps 6220
+record-n175            seed 11 start -8718.2839 -> -8718.2839 core 26 steps 6062
+ih-sphere-n175         seed 12 start -8436.3244 -> -8661.5536 core 26 steps 6128
+ic-sphere-n175         seed 11 start -8413.9294 -> -8648.4943 core 18 steps 5395
+ic-sphere-n175         seed 12 start -8413.9294 -> -8645.9465 core 12 steps 5626
+isd-prism-n175         seed 12 start -8348.8665 -> -8642.7099 core 29 steps 5816
+ic-prism-n175          seed 12 start -8334.1573 -> -8642.1638 core 18 steps 5924
+isd-prism-n175         seed 11 start -8348.8665 -> -8634.8228 core 20 steps 5131
+isd-sphere-n175        seed 12 start -8362.9704 -> -8626.0364 core 15 steps 5789
+isd-sphere-n175        seed 11 start -8362.9704 -> -8614.4545 core 12 steps 5649
+ic-prism-n175          seed 11 start -8334.1573 -> -8612.5048 core 15 steps 5807
+ih-sphere-n175         seed 11 start -8436.3244 -> -8611.5766 core 17 steps 5710
+ih-prism-n175          seed 12 start -8378.2614 -> -8608.6658 core 12 steps 5674
+ih-prism-n175          seed 11 start -8378.2614 -> -8605.4361 core 12 steps 5383
+ih-plate-n175          seed 11 start -8268.7381 -> -8565.2769 core 11 steps 5295
+ic-plate-n175          seed 12 start -8222.8456 -> -8562.0979 core 10 steps 5224
+isd-plate-n175         seed 12 start -8249.4781 -> -8554.2786 core 10 steps 4920
+isd-plate-n175         seed 11 start -8249.4781 -> -8550.4071 core 10 steps 4772
+ic-plate-n175          seed 11 start -8222.8456 -> -8544.3025 core 10 steps 4885
+ih-plate-n175          seed 12 start -8268.7381 -> -8520.1778 core 11 steps 4898
+
+== round 2a: 900 s continuations, seeds 21 and 22
+cont-isd-n150-s22            bh/isd-prism-n150-s11-t0.xyz       -7366.0481 -> -7403.5016 core 13 steps 11909
+cont-ih-n150-s21             bh/ih-sphere-n150-s11-t0.xyz       -7392.8146 -> -7396.9369 core 14 steps 12273
+cont-isd-n150-s21            bh/isd-prism-n150-s11-t0.xyz       -7366.0481 -> -7394.2873 core 13 steps 9860
+cont-ih-n150-s22             bh/ih-sphere-n150-s11-t0.xyz       -7392.8146 -> -7393.7776 core 16 steps 11667
+cont-record-n150-s21         record/tip4p-n150-ice.xyz          -7392.5433 -> -7392.5433 core 11 steps 12562
+cont-record-n150-s22         record/tip4p-n150-ice.xyz          -7392.5433 -> -7392.5433 core 11 steps 12446
+cont-ic-n150-s21             bh/ic-prism-n150-s11-t0.xyz        -7385.7556 -> -7387.2648 core 11 steps 9935
+cont-ic-n150-s22             bh/ic-prism-n150-s11-t0.xyz        -7385.7556 -> -7386.0928 core 10 steps 11504
+cont-record-n175-s21         bh/record-n175-s12-t0.xyz          -8718.8011 -> -8719.1446 core 26 steps 8825
+cont-record-n175-s22         bh/record-n175-s12-t0.xyz          -8718.8011 -> -8719.1446 core 26 steps 8511
+cont-ih-n175-s22             bh/ih-sphere-n175-s12-t0.xyz       -8661.5536 -> -8679.2041 core 27 steps 9256
+cont-ih-n175-s21             bh/ih-sphere-n175-s12-t0.xyz       -8661.5536 -> -8679.0624 core 28 steps 9453
+cont-ic-n175-s21             bh/ic-sphere-n175-s11-t0.xyz       -8648.4943 -> -8665.3084 core 17 steps 8782
+cont-isd-n175-s22            bh/isd-prism-n175-s12-t0.xyz       -8642.7099 -> -8659.5073 core 29 steps 8814
+cont-ic-n175-s22             bh/ic-sphere-n175-s11-t0.xyz       -8648.4943 -> -8656.4027 core 20 steps 7943
+cont-isd-n175-s21            bh/isd-prism-n175-s12-t0.xyz       -8642.7099 -> -8652.6446 core 27 steps 8532
+
+== round 2b: 600 s chains from the as-built starts, seeds 13 and 14
+ic-sphere-n150-s13           relaxed/ic-sphere-n150-h7-t0.xyz   -7128.2958 -> -7373.3375 core 19 steps 6633
+isd-sphere-n150-s13          relaxed/isd-sphere-n150-h1-t0.xyz  -7154.2404 -> -7369.4280 core 11 steps 6390
+ih-sphere-n150-s13           relaxed/ih-sphere-n150-h0-t0.xyz   -7169.7302 -> -7369.3215 core 16 steps 6590
+ih-prism-n150-s13            relaxed/ih-prism-n150-h0-t0.xyz    -7161.6197 -> -7363.8828 core 13 steps 7197
+ih-sphere-n150-s14           relaxed/ih-sphere-n150-h0-t0.xyz   -7169.7302 -> -7359.3084 core 24 steps 6595
+isd-prism-n150-s14           relaxed/isd-prism-n150-h0-t0.xyz   -7095.8352 -> -7356.3439 core 21 steps 6332
+ic-prism-n150-s13            relaxed/ic-prism-n150-h0-t0.xyz    -7105.4610 -> -7354.7061 core 12 steps 6229
+ic-prism-n150-s14            relaxed/ic-prism-n150-h0-t0.xyz    -7105.4610 -> -7343.5260 core 11 steps 6372
+isd-prism-n150-s13           relaxed/isd-prism-n150-h0-t0.xyz   -7095.8352 -> -7343.3818 core 10 steps 6159
+isd-sphere-n150-s14          relaxed/isd-sphere-n150-h1-t0.xyz  -7154.2404 -> -7339.5459 core 16 steps 6603
+ic-sphere-n150-s14           relaxed/ic-sphere-n150-h7-t0.xyz   -7128.2958 -> -7338.8403 core 18 steps 6685
+ih-prism-n150-s14            relaxed/ih-prism-n150-h0-t0.xyz    -7161.6197 -> -7337.9771 core 17 steps 6417
+ih-prism-n175-s14            relaxed/ih-prism-n175-h3-t0.xyz    -8378.2614 -> -8659.0244 core 25 steps 4616
+ih-sphere-n175-s14           relaxed/ih-sphere-n175-h7-t0.xyz   -8436.3244 -> -8657.0099 core 17 steps 4741
+ic-prism-n175-s14            relaxed/ic-prism-n175-h6-t0.xyz    -8334.1573 -> -8633.2055 core 18 steps 4568
+ic-sphere-n175-s13           relaxed/ic-sphere-n175-h6-t0.xyz   -8413.9294 -> -8626.8977 core 14 steps 4269
+ic-sphere-n175-s14           relaxed/ic-sphere-n175-h6-t0.xyz   -8413.9294 -> -8626.8548 core 26 steps 4453
+isd-prism-n175-s14           relaxed/isd-prism-n175-h6-t0.xyz   -8348.8665 -> -8626.1176 core 19 steps 4210
+isd-sphere-n175-s13          relaxed/isd-sphere-n175-h6-t0.xyz  -8362.9704 -> -8617.2711 core 10 steps 4311
+ih-prism-n175-s13            relaxed/ih-prism-n175-h3-t0.xyz    -8378.2614 -> -8615.7968 core 12 steps 5162
+ic-prism-n175-s13            relaxed/ic-prism-n175-h6-t0.xyz    -8334.1573 -> -8614.1105 core 11 steps 4196
+isd-sphere-n175-s14          relaxed/isd-sphere-n175-h6-t0.xyz  -8362.9704 -> -8611.3953 core 13 steps 4566
+isd-prism-n175-s13           relaxed/isd-prism-n175-h6-t0.xyz   -8348.8665 -> -8602.7339 core 21 steps 4500
+ih-sphere-n175-s13           relaxed/ih-sphere-n175-h7-t0.xyz   -8436.3244 -> -8593.2794 core 20 steps 4790
+
+== cross-model local relaxation of cont-isd-n150-s22 (rivals.cpp --seconds 0 --model M, then --eval)
+cross/tip4p-2005-n150-ice-t0.xyz n=150 E=-8173.533045 maxg=8.494e-06 core=13 valid=1
+cross/tip4p-ice-n150-ice-t0.xyz n=150 E=-8935.787103 maxg=7.035e-06 core=13 valid=1
