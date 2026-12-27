@@ -1,0 +1,32 @@
+tip4p: E_new-E_old -0.5625; O moved >0.5 A: [41, 65, 142]
+  rotation >30 deg, H labels fixed: 23; minimised over H swap: 2 molecules [41, 65] angles [44.3, 57.4]
+  directed H bonds old 280 new 280, lost [(41, 12), (41, 65)] gained [(41, 62), (41, 142)]
+  O-O contacts <3.5 A lost [(12, 41)] gained [(12, 142), (41, 62), (41, 142)]
+    O12-O41: 2.766 -> 3.615 A
+    O12-O142: 3.675 -> 3.356 A
+    O41-O62: 4.156 -> 2.744 A
+    O41-O142: 3.520 -> 2.763 A
+  hybrid (old O, aligned new orientations) minus old: +160.87 kJ/mol
+tip4p-2005: E_new-E_old -0.6196; O moved >0.5 A: [41, 65, 142]
+  rotation >30 deg, H labels fixed: 23; minimised over H swap: 2 molecules [41, 65] angles [44.3, 57.1]
+  directed H bonds old 280 new 280, lost [(41, 12), (41, 65)] gained [(41, 62), (41, 142)]
+  O-O contacts <3.5 A lost [(8, 130), (12, 41), (41, 134)] gained [(12, 142), (41, 62), (41, 142), (84, 113)]
+    O8-O130: 3.467 -> 3.518 A
+    O12-O41: 2.788 -> 3.636 A
+    O12-O142: 3.700 -> 3.380 A
+    O41-O62: 4.186 -> 2.766 A
+    O41-O134: 3.408 -> 3.516 A
+    O41-O142: 3.540 -> 2.784 A
+    O84-O113: 3.506 -> 3.498 A
+  hybrid (old O, aligned new orientations) minus old: +175.19 kJ/mol
+tip4p-ice: E_new-E_old -0.6672; O moved >0.5 A: [41, 65, 142]
+  rotation >30 deg, H labels fixed: 23; minimised over H swap: 2 molecules [41, 65] angles [44.3, 56.9]
+  directed H bonds old 280 new 280, lost [(41, 12), (41, 65)] gained [(41, 62), (41, 142)]
+  O-O contacts <3.5 A lost [(8, 130), (12, 41), (41, 134)] gained [(12, 142), (41, 62), (41, 142)]
+    O8-O130: 3.482 -> 3.534 A
+    O12-O41: 2.803 -> 3.652 A
+    O12-O142: 3.719 -> 3.398 A
+    O41-O62: 4.208 -> 2.782 A
+    O41-O134: 3.426 -> 3.535 A
+    O41-O142: 3.556 -> 2.800 A
+  hybrid (old O, aligned new orientations) minus old: +189.82 kJ/mol

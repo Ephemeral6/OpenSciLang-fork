@@ -1,0 +1,12 @@
+problems/ice/files/ice-150-search/tip4p-2005-n150-flip-u.xyz tip4p-2005 lower -8215.627433330996094077 upper -8215.627433330996094077 width 1.17e-22
+problems/ice/files/ice-150-search/tip4p-2005-n150-i.xyz tip4p-2005 lower -8218.589296064478532628 upper -8218.589296064478532628 width 1.16e-22
+problems/ice/files/ice-150-search/tip4p-2005-n150-u.xyz tip4p-2005 lower -8215.026020171719628636 upper -8215.026020171719628636 width 1.17e-22
+problems/ice/files/ice-150-search/tip4p-n150-flip-u.xyz tip4p lower -7437.685132537901738363 upper -7437.685132537901738363 width 1.06e-22
+problems/ice/files/ice-150-search/tip4p-ice-n150-flip-u.xyz tip4p-ice lower -8984.370328182963513503 upper -8984.370328182963513503 width 1.32e-22
+problems/ice/files/ice-150-search/tip4p-ice-n150-i.xyz tip4p-ice lower -8984.834965330585287183 upper -8984.834965330585287183 width 1.31e-22
+problems/ice/files/ice-150-search/tip4p-ice-n150-u.xyz tip4p-ice lower -8983.699766297200563093 upper -8983.699766297200563093 width 1.33e-22
+problems/ice/files/ice-150-search/tip4p-n150-i.xyz tip4p lower -7444.72014558423277627 upper -7444.72014558423277627 width 1.06e-22
+problems/ice/files/ice-150-search/tip4p-n150-u.xyz tip4p lower -7437.161567157717226895 upper -7437.161567157717226895 width 1.06e-22
+new150-tip4p-2005.xyz tip4p-2005 lower -8219.208925114546519719 upper -8219.208925114546519719 width 1.15e-22
+new150-tip4p-ice.xyz tip4p-ice lower -8985.502123900708609053 upper -8985.502123900708609053 width 1.31e-22
+new150-tip4p.xyz tip4p lower -7445.28267686261738147 upper -7445.28267686261738147 width 1.06e-22

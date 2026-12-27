@@ -1,0 +1,36 @@
+gradient self-test: analytic 2.64011930 finite-diff 2.64010159
+{"file": "tip4p-n150-i.xyz", "E_file": -7444.7201455842, "E": -7444.720145584084, "dE_stated": 1.1550582712516189e-10, "proj": 1.0063061495202419e-12, "gmax": 7.527706529231182e-07, "Ih": 23, "Ic": 0, "core": 21, "core_strict": 14, "dist_margin": 0.0004830537445426053, "corr_margin": 0.0005845357855465694, "hbonds": 280, "E_relaxed": -7444.72014558455, "dE_relax": -4.656612873077393e-10, "gmax_relaxed": 2.041252123774484e-06, "maxOshift": 1.3205607274358044e-08, "core_relaxed": 21, "same_members": true}
+{"file": "tip4p-n150-u.xyz", "E_file": -7437.1615671577, "E": -7437.1615671576, "dE_stated": 1.000444171950221e-10, "proj": 1.0249578963339445e-12, "gmax": 8.788430712058926e-07, "Ih": 0, "Ic": 0, "core": 0, "core_strict": 0, "dist_margin": 0.002181829850319339, "corr_margin": 0.0011164193932425293, "hbonds": 283, "E_relaxed": -7437.161567158066, "dE_relax": -4.656612873077393e-10, "gmax_relaxed": 8.031502360950071e-07, "maxOshift": 9.546209156496843e-09, "core_relaxed": 0, "same_members": true}
+{"file": "tip4p-n150-flip-u.xyz", "E_file": -7437.6851325379, "E": -7437.6851325379685, "dE_stated": -6.821210263296962e-11, "proj": 9.64783808399261e-13, "gmax": 7.229317344759068e-07, "Ih": 0, "Ic": 0, "core": 0, "core_strict": 0, "dist_margin": 0.0009356003640901278, "corr_margin": 7.789845959771391e-05, "hbonds": 283, "E_relaxed": -7437.685132538201, "dE_relax": -2.3283064365386963e-10, "gmax_relaxed": 6.510549468430327e-07, "maxOshift": 5.368360866953026e-09, "core_relaxed": 0, "same_members": true}
+{"file": "tip4p-2005-n150-i.xyz", "E_file": -8218.5892960645, "E": -8218.58929657517, "dE_stated": -5.106703611090779e-07, "proj": 1.0373923942097463e-12, "gmax": 5.307971875367912e-07, "Ih": 23, "Ic": 0, "core": 21, "core_strict": 15, "dist_margin": 0.0026520988698406356, "corr_margin": 0.00030681987927302923, "hbonds": 280, "E_relaxed": -8218.589296575636, "dE_relax": -4.656612873077393e-10, "gmax_relaxed": 3.4078791344427373e-07, "maxOshift": 5.993350704613931e-09, "core_relaxed": 21, "same_members": true}
+{"file": "tip4p-2005-n150-u.xyz", "E_file": -8215.0260201717, "E": -8215.026020666584, "dE_stated": -4.94885171065107e-07, "proj": 9.192646643896296e-13, "gmax": 6.166446366862033e-07, "Ih": 0, "Ic": 0, "core": 0, "core_strict": 0, "dist_margin": 0.003422707598871977, "corr_margin": 0.0005176038153972828, "hbonds": 283, "E_relaxed": -8215.026020666584, "dE_relax": 0.0, "gmax_relaxed": 6.166099142390635e-07, "maxOshift": 3.170796958329447e-13, "core_relaxed": 0, "same_members": true}
+{"file": "tip4p-2005-n150-flip-u.xyz", "E_file": -8215.627433331, "E": -8215.627433824353, "dE_stated": -4.933535819873214e-07, "proj": 9.667822098435863e-13, "gmax": 9.845486381721003e-07, "Ih": 0, "Ic": 0, "core": 0, "core_strict": 0, "dist_margin": 8.621849135614923e-05, "corr_margin": 0.00013258169301072487, "hbonds": 283, "E_relaxed": -8215.627433824353, "dE_relax": 0.0, "gmax_relaxed": 1.3169535550972e-06, "maxOshift": 1.0398655714283223e-08, "core_relaxed": 0, "same_members": true}
+{"file": "tip4p-ice-n150-i.xyz", "E_file": -8984.8349653306, "E": -8984.8349658777, "dE_stated": -5.471010808832943e-07, "proj": 9.610090501155355e-13, "gmax": 9.54068134717545e-07, "Ih": 23, "Ic": 0, "core": 21, "core_strict": 15, "dist_margin": 0.014548531095954331, "corr_margin": 0.001118368583381213, "hbonds": 280, "E_relaxed": -8984.834965878632, "dE_relax": -9.313225746154785e-10, "gmax_relaxed": 1.6066112351609263e-06, "maxOshift": 2.831768597388873e-09, "core_relaxed": 21, "same_members": true}
+{"file": "tip4p-ice-n150-u.xyz", "E_file": -8983.6997662972, "E": -8983.699766825885, "dE_stated": -5.286838131723925e-07, "proj": 1.0362821711851211e-12, "gmax": 8.447244752574079e-07, "Ih": 0, "Ic": 0, "core": 0, "core_strict": 0, "dist_margin": 0.0009061807343675454, "corr_margin": 0.00024863472004754694, "hbonds": 283, "E_relaxed": -8983.699766826816, "dE_relax": -9.313225746154785e-10, "gmax_relaxed": 9.553779918292093e-07, "maxOshift": 1.3625393258109852e-08, "core_relaxed": 0, "same_members": true}
+{"file": "tip4p-ice-n150-flip-u.xyz", "E_file": -8984.370328183, "E": -8984.37032871088, "dE_stated": -5.278798198560253e-07, "proj": 9.658940314238862e-13, "gmax": 6.831738019741351e-07, "Ih": 0, "Ic": 0, "core": 0, "core_strict": 0, "dist_margin": 0.0009707794682936033, "corr_margin": 0.0005685996634356982, "hbonds": 283, "E_relaxed": -8984.370328711346, "dE_relax": -4.656612873077393e-10, "gmax_relaxed": 2.697992545819261e-06, "maxOshift": 5.264057634235542e-09, "core_relaxed": 0, "same_members": true}
+
+G = E(i) - E(u) in each model (own evaluator, file coordinates)
+tip4p       first table G = -7.558578   updated (flip-u) G = -7.035013
+tip4p-2005  first table G = -3.563276   updated (flip-u) G = -2.961863
+tip4p-ice   first table G = -1.135199   updated (flip-u) G = -0.464637
+
+negative controls
+tip4p perturb 0.01 A/rad: min rise 10.0146  (all positive: True)
+tip4p perturb 0.03 A/rad: min rise 90.3483  (all positive: True)
+tip4p-2005 perturb 0.01 A/rad: min rise 10.6890  (all positive: True)
+tip4p-2005 perturb 0.03 A/rad: min rise 96.3885  (all positive: True)
+tip4p-ice perturb 0.01 A/rad: min rise 11.5506  (all positive: True)
+tip4p-ice perturb 0.03 A/rad: min rise 102.5127  (all positive: True)
+tip4p i with k=1389.35457: -7444.7335298000835
+tip4p-n150-i.xyz evaluated (unrelaxed) as tip4p: -7444.7201
+tip4p-n150-i.xyz evaluated (unrelaxed) as tip4p-2005: -8205.5011
+tip4p-n150-i.xyz evaluated (unrelaxed) as tip4p-ice: -8940.9759
+tip4p i core vs cutoff [(3.3, 21), (3.4, 21), (3.6, 21)]
+tip4p u core vs cutoff [(3.3, 0), (3.4, 0), (3.6, 0)]
+tip4p flip-u core vs cutoff [(3.3, 0), (3.4, 0), (3.6, 0)]
+tip4p-2005 i core vs cutoff [(3.3, 21), (3.4, 21), (3.6, 21)]
+tip4p-2005 u core vs cutoff [(3.3, 0), (3.4, 0), (3.6, 0)]
+tip4p-2005 flip-u core vs cutoff [(3.3, 0), (3.4, 0), (3.6, 0)]
+tip4p-ice i core vs cutoff [(3.3, 21), (3.4, 21), (3.6, 21)]
+tip4p-ice u core vs cutoff [(3.3, 0), (3.4, 0), (3.6, 0)]
+tip4p-ice flip-u core vs cutoff [(3.3, 0), (3.4, 0), (3.6, 0)]
