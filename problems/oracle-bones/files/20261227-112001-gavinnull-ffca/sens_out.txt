@@ -1,0 +1,16 @@
+NAME pieces>=3: 925 chars, 2lep3 rank 7; above: [kzmit] 3/3, 旨 2/3, 𫪮 3/5, 𩎴 2/4, 封 2/4, [auprt] 2/4
+NAME pieces>=5: 709 chars, 2lep3 rank 2; above: 𫪮 3/5
+NAME pieces>=8: 563 chars, 2lep3 rank 1; above:
+NAME pieces>=10: 498 chars, 2lep3 rank 1; above:
+NAME pieces>=15: 388 chars, 2lep3 rank 1; above:
+NAME pieces>=20: 334 chars, 2lep3 rank 1; above:
+NAME pieces>=30: 259 chars, 2lep3 rank 1; above:
+NAME pieces>=40: 220 chars, 2lep3 rank 1; above:
+NARROW pieces>=3: 925 chars, 2lep3 rank 7; above: 旨 2/3, 𩎴 2/4, 𤴨 5/11, 㦰 4/9, 𣎳 3/7, 𫪮 2/5
+NARROW pieces>=5: 709 chars, 2lep3 rank 5; above: 𤴨 5/11, 㦰 4/9, 𣎳 3/7, 𫪮 2/5
+NARROW pieces>=8: 563 chars, 2lep3 rank 3; above: 𤴨 5/11, 㦰 4/9
+NARROW pieces>=10: 498 chars, 2lep3 rank 2; above: 𤴨 5/11
+NARROW pieces>=15: 388 chars, 2lep3 rank 1; above:
+NARROW pieces>=20: 334 chars, 2lep3 rank 1; above:
+NARROW pieces>=30: 259 chars, 2lep3 rank 1; above:
+NARROW pieces>=40: 220 chars, 2lep3 rank 1; above:
