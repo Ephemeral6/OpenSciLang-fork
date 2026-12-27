@@ -1,0 +1,44 @@
+## Report: Han & Bester, Phys. Rev. B 106, 245404 (2022), DOI 10.1103/physrevb.106.245404
+
+**I could not get the published edition.** link.aps.org returned HTTP 403, and auto mode blocked a direct download of the APS PDF. Crossref lists the article as CC-BY 4.0, so this was an access problem, not a paywall.
+
+**What I read instead:** arXiv:2311.01218v1 (2 Nov 2023, 11 pp.), https://arxiv.org/abs/2311.01218. Its comment field says "Corrected version of Physical Review B 106, 245404 (2022)", and the journal-ref lists Erratum Phys. Rev. B 108, 199902 (2023). I did not find what the erratum changed, so the published edition may differ from what I checked. All page, equation and figure numbers below refer to the arXiv PDF. I did not look at community records or other reviews.
+
+### Claim chosen
+The abstract (p.1) and Sec. IV (p.6) say the Si₄₆₅H₂₂₈ nanocluster shows a "significant anti-Stokes peak starting at 140 K". Sec. VII(iii) (p.9) says "starting at around 140K". The same page also says that "at room temperature, the intensity of the anti-Stokes and Stokes peaks are comparable".
+
+### Inputs taken from the paper
+- Coherent-acoustic (breathing) mode of Si₄₆₅H₂₂₈: ħω = 14.0 meV (p.5). Optical-like mode: about 60 meV (p.5).
+- Method: Eqs. (7), (11) and (12). Each mode is a displaced harmonic oscillator, the excited-state vibrons follow a Boltzmann distribution, and each line gets a Lorentzian of half-width γ.
+- Broadening: γ = 2 meV in Fig. 5a and 5 meV in Fig. 5b.
+- The paper does not give Huang-Rhys factors (Sᵢ, the electron-phonon coupling strength of each mode). I estimated S_CA ≈ 1/8.26 ≈ 0.12 from Fig. 3d, where the zero-phonon line is 8.26 times the strongest satellite; at T = 0 that ratio is about 1/S. Because this is approximate, I also ran S = 0.06 and S = 0.25.
+- Constant: k_B = 0.08617 meV/K.
+
+### Checks (scripts in the scratchpad: chk.py and ls.py)
+1. **Eq. (7) is correct.** It matches a direct numerical overlap of displaced harmonic-oscillator wavefunctions (S = 0.7, nₑ ≤ 3, n_g ≤ 5) to within 4×10⁻¹⁴. It also holds for anti-Stokes terms (n_g < nₑ) through the Laguerre identity.
+2. **Control: the Fig. 2 toy count is correct.** Solving n₁ + 2n₂ + 3n₃ = 6 gives exactly 7 configurations, split into 3 of class 1, 3 of class 2 (including the omitted |4,1,0⟩) and 1 of class 3. This matches the text. There is a typo on p.3: "∆E = 6ℏω₁ = 3ℏω₂ = 2ℏω₁" should end in 2ℏω₃, as the figure has it.
+3. **Anti-Stokes/Stokes weight ratio, exp(−ħω/kT), for ħω = 14 meV:**
+
+   | T (K) | 40 | 70 | 100 | 140 | 150 | 200 | 300 |
+   |---|---|---|---|---|---|---|---|
+   | ratio | 0.017 | 0.098 | 0.197 | 0.313 | 0.339 | 0.444 | 0.582 |
+
+   - For the 60 meV optical mode the ratio is only 0.007 at 140 K and 0.10 at 300 K, so the anti-Stokes feature comes almost entirely from the 14 meV mode.
+   - "Comparable" at 300 K corresponds to about 0.58. That is consistent with Fig. 5a, where the anti-Stokes peak is roughly half the Stokes peak.
+4. **When a separate anti-Stokes maximum appears (single-mode Eq. 12 lineshape, ZPL tails included):**
+   - With γ = 2 meV (the Fig. 5a setting): for S = 0.12 or 0.25 a distinct maximum already appears at 70 K. For S = 0.06 it appears at 100 K.
+   - With γ = 5 meV (the Fig. 5b setting): S = 0.12 gives no separate maximum anywhere from 40 to 300 K, only a shoulder. S = 0.25 gives one from 200 K.
+
+### Conclusion
+- **The thermal population trend is reproduced.** The anti-Stokes weight grows smoothly with temperature, and the 300 K "comparable" statement checks out.
+- **"Starting at 140 K" is not a physical onset.** In this model nothing sharp happens at 140 K. Where a peak becomes visible depends on the broadening chosen and on which temperatures were plotted.
+- **The 140 K figure tracks the sampled temperatures.** Fig. 5b uses the experimental temperatures 2, 40, 70, 140 and 300 K (from Pevere et al., Ref. 19), so the first panel with a visible peak after 70 K is 140 K. Fig. 5a, with 2 meV broadening, says "especially at T higher than 150 K".
+- **Reading:** I take "starting at 140 K" as a visibility statement, not a threshold. A supportable phrasing would be "becomes clearly visible somewhere between 70 and 150 K, depending on broadening". I don't consider this an error in the paper. It is a wording issue: the number should not be quoted as an onset temperature.
+
+### Limitations and checks not done
+- My model has one mode. The paper sums over all 3N−6 modes, and nearby low-frequency modes could change how visible the peak is.
+- S_CA is inferred, not reported. Han & Bester, PRB 99, 100302(R) (2019), Ref. 27, may list the Huang-Rhys factors; I did not trace it.
+- I did not check the experimental ZPL temperature shift taken from Pevere et al. (Ref. 19) or the paper's bulk phonon references. Its Si LO value of 63 meV is below the experimental Raman value of about 64.5 meV (520 cm⁻¹); it may be an LDA result, and the paper does not say which. Its CdSe LO value of 26.4 meV matches about 213 cm⁻¹.
+- I could not compare against the published 2022 text or the 2023 erratum.
+
+Nothing was claimed on GitHub, committed or submitted, and no project files were changed. The rendered pages, extracted text and scripts are in the scratchpad (arxiv.txt, chk.py, ls.py, page6.png). [已删除本机路径]

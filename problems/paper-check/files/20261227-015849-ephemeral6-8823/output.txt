@@ -1,0 +1,79 @@
+PASS C0 AR5 RCP2.6 | paper (26, 55) cm, SPM (26, 55) cm
+PASS C0 AR5 RCP4.5 | paper (32, 63) cm, SPM (32, 63) cm
+PASS C0 AR5 RCP8.5 | paper (45, 82) cm, SPM (45, 82) cm
+PASS C1 total RCP2.6 min | 26+-0.2=25.8 vs 25.8
+PASS C1 total RCP2.6 max | 55+2.1=57.1 vs 57.1
+PASS C1 total RCP4.5 min | 32+0.6=32.6 vs 32.6
+PASS C1 total RCP4.5 max | 63+2.6=65.6 vs 65.6
+PASS C1 total RCP8.5 min | 45+-0.3=44.7 vs 44.7
+PASS C1 total RCP8.5 max | 82+2.5=84.5 vs 84.5
+PASS C2 rate=total/95 | 2.716/2.72; 6.011/6.01; 3.432/3.43; 6.905/6.91; 4.705/4.7; 8.895/8.89
+INFO alt divisor N=86: all match=False (3.000/2.72; 6.640/6.01; 3.791/3.43; 7.628/6.91; 5.198/4.7; 9.826/8.89)
+INFO alt divisor N=100: all match=False (2.580/2.72; 5.710/6.01; 3.260/3.43; 6.560/6.91; 4.470/4.7; 8.450/8.89)
+INFO alt divisor N=105: all match=False (2.457/2.72; 5.438/6.01; 3.105/3.43; 6.248/6.91; 4.257/4.7; 8.048/8.89)
+INFO implied years RCP2.6 0: 94.85
+INFO implied years RCP2.6 1: 95.01
+INFO implied years RCP4.5 0: 95.04
+INFO implied years RCP4.5 1: 94.93
+INFO implied years RCP8.5 0: 95.11
+INFO implied years RCP8.5 1: 95.05
+PASS C3a min RCP2.6 > all sparse | 2.72 vs [0.89, 1.82, 0.5]
+PASS C3b max RCP2.6 below only Xisha+Dongsha slope | zones faster than 6.01: ['Dongsha slope', 'Xisha slope']; margin Xisha 0.05 mm/yr vs sd 2.81
+PASS C3c max RCP8.5 > all zones | 8.89 vs max 7.01
+PASS C4a all slopes > min RCP2.6 and min RCP4.5 | {'Xisha': 6.06, 'Dongsha': 7.01, 'Nansha': 3.62} vs 2.72, 3.43
+PASS C4b Xisha slope < max RCP4.5 and max RCP8.5 | 6.06 vs 6.91, 8.89
+PASS C4c keep-up-first: Xisha slope > max RCP2.6, Dongsha slope > max RCP4.5 | 6.06>6.01, 7.01>6.91
+PASS C4d 16.2 cm / 30 yr = 5.4 mm/yr | 5.400 (29 intervals: 5.586)
+INFO Eq.(1)-(2) no bleaching, H = SLR - 86*rate/10 (cm); reading T: SLR = printed total; reading R: SLR = rate*86/10
+INFO   RCP2.6 min T Xisha   SLR= 25.8 Ga= 52.1 H= -26.3
+INFO   RCP2.6 min T Dongsha SLR= 25.8 Ga= 60.3 H= -34.5
+INFO   RCP2.6 min T Nansha  SLR= 25.8 Ga= 31.1 H=  -5.3
+INFO   RCP2.6 min R Xisha   SLR= 23.4 Ga= 52.1 H= -28.7
+INFO   RCP2.6 min R Dongsha SLR= 23.4 Ga= 60.3 H= -36.9
+INFO   RCP2.6 min R Nansha  SLR= 23.4 Ga= 31.1 H=  -7.7
+INFO   RCP2.6 max T Xisha   SLR= 57.1 Ga= 52.1 H=  +5.0
+INFO   RCP2.6 max T Dongsha SLR= 57.1 Ga= 60.3 H=  -3.2
+INFO   RCP2.6 max T Nansha  SLR= 57.1 Ga= 31.1 H= +26.0
+INFO   RCP2.6 max R Xisha   SLR= 51.7 Ga= 52.1 H=  -0.4
+INFO   RCP2.6 max R Dongsha SLR= 51.7 Ga= 60.3 H=  -8.6
+INFO   RCP2.6 max R Nansha  SLR= 51.7 Ga= 31.1 H= +20.6
+INFO   RCP4.5 min T Xisha   SLR= 32.6 Ga= 52.1 H= -19.5
+INFO   RCP4.5 min T Dongsha SLR= 32.6 Ga= 60.3 H= -27.7
+INFO   RCP4.5 min T Nansha  SLR= 32.6 Ga= 31.1 H=  +1.5
+INFO   RCP4.5 min R Xisha   SLR= 29.5 Ga= 52.1 H= -22.6
+INFO   RCP4.5 min R Dongsha SLR= 29.5 Ga= 60.3 H= -30.8
+INFO   RCP4.5 min R Nansha  SLR= 29.5 Ga= 31.1 H=  -1.6
+INFO   RCP4.5 max T Xisha   SLR= 65.6 Ga= 52.1 H= +13.5
+INFO   RCP4.5 max T Dongsha SLR= 65.6 Ga= 60.3 H=  +5.3
+INFO   RCP4.5 max T Nansha  SLR= 65.6 Ga= 31.1 H= +34.5
+INFO   RCP4.5 max R Xisha   SLR= 59.4 Ga= 52.1 H=  +7.3
+INFO   RCP4.5 max R Dongsha SLR= 59.4 Ga= 60.3 H=  -0.9
+INFO   RCP4.5 max R Nansha  SLR= 59.4 Ga= 31.1 H= +28.3
+INFO   RCP8.5 min T Xisha   SLR= 44.7 Ga= 52.1 H=  -7.4
+INFO   RCP8.5 min T Dongsha SLR= 44.7 Ga= 60.3 H= -15.6
+INFO   RCP8.5 min T Nansha  SLR= 44.7 Ga= 31.1 H= +13.6
+INFO   RCP8.5 min R Xisha   SLR= 40.4 Ga= 52.1 H= -11.7
+INFO   RCP8.5 min R Dongsha SLR= 40.4 Ga= 60.3 H= -19.9
+INFO   RCP8.5 min R Nansha  SLR= 40.4 Ga= 31.1 H=  +9.3
+INFO   RCP8.5 max T Xisha   SLR= 84.5 Ga= 52.1 H= +32.4
+INFO   RCP8.5 max T Dongsha SLR= 84.5 Ga= 60.3 H= +24.2
+INFO   RCP8.5 max T Nansha  SLR= 84.5 Ga= 31.1 H= +53.4
+INFO   RCP8.5 max R Xisha   SLR= 76.5 Ga= 52.1 H= +24.3
+INFO   RCP8.5 max R Dongsha SLR= 76.5 Ga= 60.3 H= +16.2
+INFO   RCP8.5 max R Nansha  SLR= 76.5 Ga= 31.1 H= +45.3
+PASS C5a Sec3.4 'decrease 0-40 cm' Xisha/Dongsha min RCP2.6/4.5 [T] | RCP2.6 Xisha -26.3, RCP2.6 Dongsha -34.5, RCP4.5 Xisha -19.5, RCP4.5 Dongsha -27.7
+FAIL C5b Sec5 'increase 0-40 cm' Xisha/Nansha min RCP2.6/4.5, no bleaching [T] | RCP2.6 Xisha -26.3, RCP2.6 Nansha -5.3, RCP4.5 Xisha -19.5, RCP4.5 Nansha +1.5
+PASS C5a Sec3.4 'decrease 0-40 cm' Xisha/Dongsha min RCP2.6/4.5 [R] | RCP2.6 Xisha -28.7, RCP2.6 Dongsha -36.9, RCP4.5 Xisha -22.6, RCP4.5 Dongsha -30.8
+FAIL C5b Sec5 'increase 0-40 cm' Xisha/Nansha min RCP2.6/4.5, no bleaching [R] | RCP2.6 Xisha -28.7, RCP2.6 Nansha -7.7, RCP4.5 Xisha -22.6, RCP4.5 Nansha -1.6
+INFO C6 slopes min RCP2.6/4.5 increase 0-40 (Sec5): stated upper 40 cm, model bound H<=SLR<=32.6 cm -> NOT attainable (bin label?)
+INFO C6 Nansha sparse min SLR 0-60 (p.10): stated upper 60 cm, model bound H<=SLR<=44.7 cm -> NOT attainable (bin label?)
+INFO C6 Nansha sparse max SLR 20-100 (p.10): stated upper 100 cm, model bound H<=SLR<=84.5 cm -> NOT attainable (bin label?)
+INFO C6 SE Nansha slope max RCP8.5 60-80 (p.9): stated upper 80 cm, model bound H<=SLR<=84.5 cm -> attainable
+INFO C6 Nansha dense max RCP8.5 60-80 (p.10): stated upper 80 cm, model bound H<=SLR<=84.5 cm -> attainable
+INFO C7 [T] Xisha: no decrease requires annual bleaching year <= 2087.8
+INFO C7 [T] Dongsha: no decrease requires annual bleaching year <= 2077.8
+INFO C7 [T] Nansha: no decrease requires annual bleaching year <= 2137.5
+INFO C7 [R] Xisha: no decrease requires annual bleaching year <= 2080.7
+INFO C7 [R] Dongsha: no decrease requires annual bleaching year <= 2071.7
+INFO C7 [R] Nansha: no decrease requires annual bleaching year <= 2125.7
+FAILING CHECKS: ["C5b Sec5 'increase 0-40 cm' Xisha/Nansha min RCP2.6/4.5, no bleaching [T]", "C5b Sec5 'increase 0-40 cm' Xisha/Nansha min RCP2.6/4.5, no bleaching [R]"]

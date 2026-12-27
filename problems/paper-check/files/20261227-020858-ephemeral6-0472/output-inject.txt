@@ -1,0 +1,6 @@
+INJECT Eq.(7) variant 'swapped': DETECTED/AS EXPECTED (max |diff| = 4.989e+04)
+INJECT Eq.(7) variant 'noexp': DETECTED/AS EXPECTED (max |diff| = 1.729e+00)
+INJECT toy with w3 = 4 w1: DETECTED/AS EXPECTED (6 states, classes {2: 4, 1: 2})
+INJECT Boltzmann sum truncated at ne<=1: DETECTED/AS EXPECTED (ratio 0.287 vs 0.582)
+INJECT ideal 1/R data passes Lamb test (negative of injection): DETECTED/AS EXPECTED (constructed w = 165.1/R)
+INJECT summary: 5/5 behave as expected
