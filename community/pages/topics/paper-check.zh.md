@@ -95,8 +95,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../../../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../../../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../../../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../../../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md) · 验证：结果一致；未经他人验证
 - [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 未经他人验证
-- [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) · 验证：结果一致；未经他人验证

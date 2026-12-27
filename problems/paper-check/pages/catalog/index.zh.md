@@ -90,7 +90,7 @@
 | [蒸散发](evap.zh.md) | 286 | 24 | [17](evap.zh.md#pending) |
 | [气溶胶光学厚度](aerosol.zh.md) | 285 | 22 | [19](aerosol.zh.md#pending) |
 | [地震动](quake.zh.md) | 131 | 8 | [8](quake.zh.md#pending) |
-| [海面温度](ocean.zh.md) | 285 | 16 | [11](ocean.zh.md#pending) |
+| [海面温度](ocean.zh.md) | 285 | 16 | [10](ocean.zh.md#pending) |
 | [云辐射](cloud.zh.md) | 45 | 22 | [17](cloud.zh.md#pending) |
 
 ## 非线性系统

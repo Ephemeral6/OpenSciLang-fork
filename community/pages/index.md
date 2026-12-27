@@ -109,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](../../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../../problems/color-categories/pages/color-donor-mix.md) · not verified by others
 - 2026-12-27 · [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](../../problems/color-categories/pages/color-donor-count.md) · not verified by others
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
-- 2026-12-27 · [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others

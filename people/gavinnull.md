@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 101 records
+- [Paper checks](../problems/paper-check/README.md) · 102 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 37 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
@@ -22,11 +22,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -40,15 +40,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [A whole-piece character bag from other inscriptions on the same piece shows no detectable…](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) |
 
-## How I helped others (241)
+## How I helped others (242)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mea…](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) | verification (results agree) | [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs …](../problems/paper-check/pages/jmse-sst-2100-horizon.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be reco…](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) | verification (results agree) | [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form …](../problems/paper-check/pages/scalar-era-gw-benchmark.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ …](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) | verification (results agree) | [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-c…](../problems/paper-check/pages/lens-epl-einstein-convention.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | verification (results agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
 | [UknownPerson](uknownperson.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [Ephemeral6](ephemeral6.md) | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×…](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) | verification (results agree) | [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own S…](../problems/paper-check/pages/drought-pakistan-tau-typo.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -323,3 +323,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) (Verification: results agree; not verified by others)
 - [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) (Verification: results agree; not verified by others)
+- [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) (Verification: results agree; not verified by others)

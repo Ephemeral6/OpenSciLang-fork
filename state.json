@@ -24160,7 +24160,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -32369,5 +32369,31 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-donor-mix.md"
+ },
+ {
+  "id": "20261227-130050-gavinnull-3e4b",
+  "problem": "paper-check",
+  "title": "复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50",
+  "titles": {
+   "en": "Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-130050",
+  "up": "paper-check",
+  "uses": [],
+  "about": "jmse-sst-2100-horizon",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "strip.py",
+   "table3_check.out",
+   "table3_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-130050-gavinnull-3e4b.md"
  }
 ]

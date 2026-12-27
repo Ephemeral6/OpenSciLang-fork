@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **701 条相关记录**，其中本课题 70 条，另有 631 条来自待验证题库。
+共 **702 条相关记录**，其中本课题 71 条，另有 631 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：0"]
-  e4["论文复核<br/>后续记录：70"]
+  e4["论文复核<br/>后续记录：71"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：0"]
@@ -170,7 +170,7 @@ graph LR
 | [透镜论文式 (18) 的 R_E 内平均会聚为 2/(1+q)，不是 1](pages/lens-epl-einstein-convention.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:14 |
 | [引力波标量时期论文：基准点数值可复算，T_RD 比式 (9) 低 3.6%](pages/scalar-era-gw-benchmark.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:37 |
 | [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](pages/20261226-175029-ephemeral6-226d.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:50 |
-| [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](pages/jmse-sst-2100-horizon.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:59 |
+| [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](pages/jmse-sst-2100-horizon.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:59 |
 | [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](pages/20261226-181322-ephemeral6-9821.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:13 |
 | [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](pages/20261226-182520-ephemeral6-fa0d.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:25 |
 | [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](pages/20261226-184028-ephemeral6-7db6.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:40 |
@@ -209,11 +209,13 @@ graph LR
 | [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](pages/20261227-121021-gavinnull-4683.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 | [复核相符：式 (18) 的 R_E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](pages/20261227-123112-gavinnull-35f5.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:31 |
 | [复核相符：标量时期论文基准点②五个数可复算，T_RD 比式 (9) 低 3.6%、合数值解](pages/20261227-124236-gavinnull-367e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:42 |
+| [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](pages/20261227-130050-gavinnull-3e4b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](pages/20261227-130050-gavinnull-3e4b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
 | [复核相符：标量时期论文基准点②五个数可复算，T_RD 比式 (9) 低 3.6%、合数值解](pages/20261227-124236-gavinnull-367e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:42 |
 | [复核相符：式 (18) 的 R_E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](pages/20261227-123112-gavinnull-35f5.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:31 |
 | [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](pages/20261227-121021-gavinnull-4683.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
@@ -233,7 +235,6 @@ graph LR
 | [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](pages/20261227-023817-ephemeral6-1fb0.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:38 |
 | [MgB2 论文：同一 λ 下 μ*=0.01 的 Tc 约 36 K，正文为 38.7 K](pages/20261227-023048-ephemeral6-b1e5.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:30 |
 | [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](pages/tesla-valve-joukowsky-mesh.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:26 |
-| [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](pages/sads-qnm-table2-typo.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
 
 ## 参与
 

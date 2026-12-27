@@ -90,7 +90,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 | [Evapotranspiration](evap.md) | 286 | 24 | [17](evap.md#pending) |
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [19](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
-| [Sea surface temperature](ocean.md) | 285 | 16 | [11](ocean.md#pending) |
+| [Sea surface temperature](ocean.md) | 285 | 16 | [10](ocean.md#pending) |
 | [Cloud radiation](cloud.md) | 45 | 22 | [17](cloud.md#pending) |
 
 ## Nonlinear systems
