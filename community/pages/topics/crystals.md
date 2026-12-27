@@ -80,7 +80,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 ## Recent records
 
 - [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](../../../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) · Verification: results agree; not verified by others; evidence needs review
+- [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](../../../problems/crystals/pages/20261227-151210-gavinnull-441a.md) · Verification: results agree; not verified by others
 - [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](../../../problems/crystals/pages/20261227-132330-gavinnull-b202.md) · Verification: results partly agree; not verified by others
 - [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](../../../problems/crystals/pages/20261227-130456-gavinnull-d923.md) · Verification: results agree; not verified by others
 - [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../../../problems/crystals/pages/20261227-122223-gavinnull-d988.md) · Verification: results agree; not verified by others
-- [Examples and lemmas of the nine-direction bound reproduce under exact computation; the ten-point exclusion still has no independent proof; the search is numerical only (…](../../../problems/crystals/pages/20261227-120518-gavinnull-b122.md) · Verification: results agree; not verified by others

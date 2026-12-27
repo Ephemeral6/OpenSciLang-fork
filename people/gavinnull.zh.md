@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 41 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
 - [论文复核](../problems/paper-check/README.zh.md) · 117 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 15 条
@@ -24,10 +24,10 @@
 ## 最近工作
 
 - 2026-12-27 · [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) · 验证：结果一致；未经他人验证，依据待复查
+- 2026-12-27 · [复核 278c 一致：区间运算独立证明 9R 低于 FCC，320 个终点能量全部重现](../problems/crystals/pages/20261227-151210-gavinnull-441a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-27 · [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (290)
+## 我帮到了谁 (291)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) | 验证 (结果一致) | [两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) | 引用 | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核 278c 一致：区间运算独立证明 9R 低于 FCC，320 个终点能量全部重现](../problems/crystals/pages/20261227-151210-gavinnull-441a.zh.md) | 验证 (结果一致) | [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) | 验证 (部分一致) | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) | 验证 (结果一致) | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -359,4 +359,5 @@
 - [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md)（验证：结果一致；未经他人验证）
 - [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md)（验证：部分一致；未经他人验证）
+- [复核 278c 一致：区间运算独立证明 9R 低于 FCC，320 个终点能量全部重现](../problems/crystals/pages/20261227-151210-gavinnull-441a.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md)（验证：结果一致；未经他人验证，依据待复查）
