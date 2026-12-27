@@ -1,0 +1,23 @@
+concavity: max second difference of partial sums of kept levels: -8.47e-06 at (2, 2, 1, 1, 0.995)
+max residual |K v - E v| over all kept levels: 2.09e-14
+ground state: S=0, k=(0,0), nondegenerate at all 200 grid points u<1
+ground-state reflection parities: ['S=0 k=(0,0) [+++]']
+
+lowest excitation (all spins):
+  from u=0.000 (g=0.00000): S=1 k=(pi,pi) [+++]
+  from u=0.290 (g=0.40845): S=0 k=(0,0) [-++]
+  from u=0.555 (g=1.24719): S=1 k=(0,pi) [++] | S=1 k=(pi,0) [++]
+
+lowest triplet:
+  from u=0.000 (g=0.00000): S=1 k=(pi,pi) [+++]
+  from u=0.360 (g=0.56250): S=1 k=(0,pi) [++] | S=1 k=(pi,0) [++]
+
+lowest excited singlet:
+  from u=0.000 (g=0.00000): S=0 k=(0,0) [-++] | S=0 k=(0,pi) [+-] | S=0 k=(pi,0) [-+]
+  from u=0.005 (g=0.00503): S=0 k=(0,0) [-++]
+
+min over grid of [lower bound on lowest S>=2 level] - [lowest excitation]: 0.1318 at u=0.385
+grid points where the lowest S>=2 level itself is kept (bound exact): 152 of 200
+singlet window on grid: u=0.290..0.550 (53 points); [lowest triplet] - [lowest excited singlet]:
+  at window ends 0.002793 (u=0.290), 0.012963 (u=0.550)
+min over grid of delta = E1 - E0 (units of K): u=0.400 g=0.66667 delta=0.041839
