@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "statement": "典型色邻片上每种语言只取参与人数最多的词，未达到预设的单侧上界标准。探索性地纳入所有合格词并按入组词表整体重配后，中心化的差值达到该标准。",
+  "source": {
+    "url": "https://linguistics.berkeley.edu/wcs/data/20041016/WCS-Data-20110316.zip",
+    "version": "20110316",
+    "locator": "foci、foci-exp 与 term，本文 simulation.csv 和 joint_summary.csv 的 sum_gap 与 sum_variance。"
+  },
+  "assumptions": [
+    "各语言独立进行条件重配。g 是按语言求和的实测差值减去重配均值，v 是相应条件方差之和。",
+    "标准为正向且 Cantelli 单侧上界严格小于 1/20。实测输入保留十位小数。"
+  ],
+  "falsifier": "按相同的筛选和重配规则重新计算，如主检验通过或所有合格词的探索性检验未通过，汇总判定不成立。",
+  "limitations": [
+    "只检查给定汇总数的门槛，不重新配对。各检查共享同一档案，未做多重性调整。"
+  ],
+  "method": {
+    "name": "中心化差值的单侧上界",
+    "description": "检验 g 为正且 g 的平方严格大于 19 倍的方差和 v。",
+    "variables": {
+      "g": {
+        "description": "中心化差值之和",
+        "type": "rational",
+        "unit": "1"
+      },
+      "v": {
+        "description": "条件方差之和",
+        "type": "rational",
+        "unit": "1"
+      }
+    },
+    "domain": "v >= 0",
+    "expression": "max(0, g)**2 > v*19",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "primary",
+      "kind": "negative",
+      "inputs": {
+        "g": "0.8184156080",
+        "v": "0.2387189146"
+      },
+      "expected": false
+    },
+    {
+      "name": "all joint",
+      "kind": "positive",
+      "inputs": {
+        "g": "1.4062258001",
+        "v": "0.0917695289"
+      },
+      "expected": true
+    },
+    {
+      "name": "first joint",
+      "kind": "example",
+      "inputs": {
+        "g": "0.3044139274",
+        "v": "0.1922084963"
+      },
+      "expected": false
+    },
+    {
+      "name": "others joint",
+      "kind": "example",
+      "inputs": {
+        "g": "1.8453916201",
+        "v": "0.1212161849"
+      },
+      "expected": true
+    },
+    {
+      "name": "equal",
+      "kind": "boundary",
+      "inputs": {
+        "g": 19,
+        "v": 19
+      },
+      "expected": false
+    },
+    {
+      "name": "just above",
+      "kind": "positive",
+      "inputs": {
+        "g": "19.01",
+        "v": 19
+      },
+      "expected": true
+    },
+    {
+      "name": "negative tail",
+      "kind": "negative",
+      "inputs": {
+        "g": -20,
+        "v": 19
+      },
+      "expected": false
+    },
+    {
+      "name": "zero",
+      "kind": "boundary",
+      "inputs": {
+        "g": 0,
+        "v": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "positive fixed",
+      "kind": "boundary",
+      "inputs": {
+        "g": 1,
+        "v": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "impossible",
+      "kind": "invalid",
+      "inputs": {
+        "g": 1,
+        "v": -1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略方向",
+      "expression": "g*g > 19*v"
+    },
+    {
+      "name": "放宽相等情形",
+      "expression": "g > 0 and g*g >= 19*v"
+    },
+    {
+      "name": "漏掉平方",
+      "expression": "g > 0 and g > 19*v"
+    }
+  ]
+}
