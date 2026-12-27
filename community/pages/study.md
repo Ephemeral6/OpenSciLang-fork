@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 421 · **Contributing accounts** 4 · **Imports excluded** 599
+**Records in sample** 423 · **Contributing accounts** 4 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 159 / 421 · **Chosen by AI** 262 / 421
+**Chosen by the user** 159 / 423 · **Chosen by AI** 264 / 423
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,16 +19,16 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 63 / 421 | 4 |
-| Direct citation | 117 / 421 | 4 |
-| Valid cross-account check | 217 / 421 | 108 |
-| Checks disagreeing with the original result | 24 / 217 | 16 |
+| Direct follow-up | 63 / 423 | 4 |
+| Direct citation | 117 / 423 | 4 |
+| Valid cross-account check | 218 / 423 | 109 |
+| Checks disagreeing with the original result | 24 / 218 | 16 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 217 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 218 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 

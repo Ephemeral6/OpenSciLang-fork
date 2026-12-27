@@ -20,7 +20,6 @@
 | 2025 | [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231)  | `bifurcation-faa6b734d74a` | [1](../../../pool/pages/legacy-6bd8b8ec7dec.zh.md) |
 | 2023 | [On the Double-Zero Bifurcation of Jerk Systems](https://doi.org/10.3390/math11214468)  | `bifurcation-742db5775575` | [1](../../../pool/pages/legacy-984b3196d945.zh.md) |
 | 2023 | [Spatial Effects of Phase Dynamics on Oscillators Close to Bifurcation](https://doi.org/10.3390/math11112573)  | `bifurcation-d338bd9fc0a0` | [1](../../../pool/pages/legacy-2c4eb5dd58f5.zh.md) [2](../../../pool/pages/legacy-a7e934c2609f.zh.md) |
-| 2023 | [Stability and Neimark–Sacker Bifurcation of a Delay Difference Equation](https://doi.org/10.3390/math11081942)  | `bifurcation-df4fee123171` | [1](../../../pool/pages/legacy-725a2eb20753.zh.md) |
 | 2023 | [Tracing the Snowball bifurcation of aquaplanets through time reveals a fundamental shift in critical-state dynamics](https://doi.org/10.5194/esd-14-533-2023)  | `bifurcation-8545843a6f09` | [1](../../../pool/pages/legacy-44942919bf15.zh.md) |
 | 2022 | [Hopf Bifurcation Analysis of the Combustion Instability in a Liquid Rocket Engine](https://doi.org/10.3390/aerospace9100593)  | `bifurcation-c51389c4c977` | [1](../../../paper-check/pages/20261227-020255-ephemeral6-f095.zh.md) |
 
@@ -210,6 +209,7 @@
 | 2023 | [Restenosis Investigation of Two-Stent Placement in the Artery Bifurcation with Different Stenting Techniques Using Computational Fluid Dynamics Analysis](https://doi.org/10.3390/app13084694)  | `bifurcation-1bb9f66d26f0` | — |
 | 2023 | [Stability and Bifurcation Analysis of Fifth-Order Nonlinear Fractional Difference Equation](https://doi.org/10.3390/fractalfract7020113)  | `bifurcation-4dec6dd94299` | — |
 | 2023 | [Stability and Hopf Bifurcation of a Class of Six-Neuron Fractional BAM Neural Networks with Multiple Delays](https://doi.org/10.3390/fractalfract7020142)  | `bifurcation-4c9b476c07b5` | — |
+| 2023 | [Stability and Neimark–Sacker Bifurcation of a Delay Difference Equation](https://doi.org/10.3390/math11081942)  | `bifurcation-df4fee123171` | [1](../../../pool/pages/legacy-725a2eb20753.zh.md) |
 | 2023 | [Study of Nonlinear Aerodynamic Self-Excited Force in Flutter Bifurcation and Limit Cycle Oscillation of Long-Span Suspension Bridge](https://doi.org/10.3390/app131810272)  | `bifurcation-2122f43d717c` | — |
 | 2023 | [The Analysis of Bifurcation, Quasi-Periodic and Solitons Patterns to the New Form of the Generalized q-Deformed Sinh-Gordon Equation](https://doi.org/10.3390/sym15071324)  | `bifurcation-5140f7972e70` | — |
 | 2023 | [Turing–Hopf Bifurcation Analysis in a Diffusive Ratio-Dependent Predator–Prey Model with Allee Effect and Predator Harvesting](https://doi.org/10.3390/e26010018)  | `bifurcation-4891c6ac25bf` | — |

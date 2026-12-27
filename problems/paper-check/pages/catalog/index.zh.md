@@ -99,4 +99,4 @@
 |---|---:|---:|---:|
 | [振子](oscillator.zh.md) | 191 | 10 | [8](oscillator.zh.md#pending) |
 | [混沌动力学](chaos.zh.md) | 85 | 4 | [4](chaos.zh.md#pending) |
-| [分岔](bifurcation.zh.md) | 270 | 8 | [8](bifurcation.zh.md#pending) |
+| [分岔](bifurcation.zh.md) | 270 | 8 | [7](bifurcation.zh.md#pending) |

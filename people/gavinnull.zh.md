@@ -27,7 +27,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (194)
+## 别人如何回应我的工作 (195)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -104,7 +104,7 @@
 - [复核 GW190425 源参考系中的啁啾质量](../problems/pool/pages/legacy-f29af32afa5e.zh.md)（已验证，结果一致）
 - [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md)（未经他人验证）
 - [由总光度和爱丁顿光度复算表 3 的光度比](../problems/pool/pages/legacy-880f4bd93f8f.zh.md)（已验证，结果一致）
-- [正不动点稳定区间与吸引闭曲线的出现条件是否相容](../problems/pool/pages/legacy-725a2eb20753.zh.md)（未经他人验证）
+- [正不动点稳定区间与吸引闭曲线的出现条件是否相容](../problems/pool/pages/legacy-725a2eb20753.zh.md)（已验证，结果一致）
 - [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md)（已验证，结果一致）
 - [表 4 各光伏配置与基准日发电量的回归方向](../problems/pool/pages/legacy-1bf947d3cd92.zh.md)（已验证，结论有分歧）
 - [由修正 McMillan 方程复算 μ＊ 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md)（已验证，结果一致）

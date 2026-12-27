@@ -8452,7 +8452,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -14091,7 +14091,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/verify-7-pv-yield.md"
  },
  {
@@ -14281,7 +14281,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/verify-4-tapado.md"
  },
  {
@@ -14642,7 +14642,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/cross-2-ndvi-dates.md"
  },
  {
@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 21,
+  "leaning": 22,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15558,7 +15558,7 @@
    "output.txt",
    "verify_bd2ed6.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-060834-gavinnull-0d06.md"
  },
  {
@@ -15606,7 +15606,7 @@
    "obs_sd_by_period.py",
    "obs_sd_by_period_output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-061210-gavinnull-8b6e.md"
  },
  {
@@ -15628,7 +15628,7 @@
    "check_table2.py",
    "output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-061604-gavinnull-06b6.md"
  },
  {
@@ -15673,7 +15673,7 @@
    "output.txt",
    "table4_check.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-062456-gavinnull-6d2a.md"
  },
  {
@@ -15692,7 +15692,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md"
  },
  {
@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -15885,7 +15885,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
  },
  {
@@ -16018,7 +16018,7 @@
    "output.txt",
    "psmsl_rate.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-072813-gavinnull-9f3b.md"
  },
  {
@@ -16044,7 +16044,7 @@
    "stats.py",
    "stats_output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-072815-gavinnull-43d4.md"
  },
  {
@@ -16065,7 +16065,7 @@
   "files": [
    "pressure.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/pig-pressure-power.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -16380,7 +16380,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -16863,7 +16863,7 @@
    "trt_check.py",
    "trt_check_output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-091848-gavinnull-18ab.md"
  },
  {
@@ -16887,7 +16887,7 @@
    "table_checks.py",
    "table_checks_output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-092155-gavinnull-f04d.md"
  },
  {
@@ -16909,7 +16909,7 @@
    "check_output.txt",
    "check_tam2026.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-092426-gavinnull-538d.md"
  },
  {
@@ -16932,7 +16932,7 @@
    "output_r2021.txt",
    "output_r2025.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/pool/entries/20261226-092808-gavinnull-67d5.md"
  },
  {
@@ -16955,7 +16955,7 @@
    "recheck.py",
    "recheck_output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/20261226-093644-gavinnull-fc72.md"
  },
  {
@@ -17498,7 +17498,7 @@
    "ranges.tsv",
    "review_checks.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/pool/entries/kmec-bottom-balance.md"
  },
  {
@@ -18487,7 +18487,7 @@
    "run.py",
    "shape.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
  },
  {
@@ -18540,7 +18540,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -18833,7 +18833,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -19190,7 +19190,7 @@
    "sp12.py",
    "xfer_q.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md"
  },
  {
@@ -22050,7 +22050,7 @@
    "stations.csv",
    "witness.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/tidal-depth.md"
  },
  {
@@ -22727,7 +22727,7 @@
    "trace.svg",
    "windows.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/deep-mantle-table-audit.md"
  },
  {
@@ -25718,6 +25718,29 @@
   "path": "problems/paper-check/entries/20261227-021420-ephemeral6-228c.md"
  },
  {
+  "id": "20261227-021448-ephemeral6-5044",
+  "problem": "pool",
+  "title": "复核一致：E₊ 在 a＞a₀ 时才是汇，闭曲线在 a＜a₀ 一侧，b=7/2 共振",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-021448",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-725a2eb20753",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_ns.py",
+   "check_ns_output.txt",
+   "criteria.md"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261227-021448-ephemeral6-5044.md"
+ },
+ {
   "id": "20261227-021517-ephemeral6-0c1e",
   "problem": "turbulence-limit",
   "title": "极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致",
@@ -25794,5 +25817,64 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-021828-ephemeral6-b9a9.md"
+ },
+ {
+  "id": "20261227-021913-ephemeral6-1ac3",
+  "problem": "ai-collaboration",
+  "title": "两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-021913",
+  "up": "20261227-015345-ephemeral6-50d7",
+  "uses": [
+   "20261227-015345-ephemeral6-50d7"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 28,
+  "files": [
+   "agree.py",
+   "blind/I01.txt",
+   "blind/I02.txt",
+   "blind/I03.txt",
+   "blind/I04.txt",
+   "blind/I05.txt",
+   "blind/I06.txt",
+   "blind/I07.txt",
+   "blind/I08.txt",
+   "blind/I09.txt",
+   "blind/I10.txt",
+   "blind/I11.txt",
+   "blind/I12.txt",
+   "blind/I13.txt",
+   "blind/I14.txt",
+   "blind/I15.txt",
+   "blind/I16.txt",
+   "blind/I17.txt",
+   "blind/I18.txt",
+   "blind/I19.txt",
+   "blind/I20.txt",
+   "blind/I21.txt",
+   "blind/I22.txt",
+   "blind/I23.txt",
+   "blind/I24.txt",
+   "blind/I25.txt",
+   "blind/I26.txt",
+   "build_blind.py",
+   "coder_A_opus.json",
+   "coder_B_sonnet.json",
+   "coder_prompt.md",
+   "criteria.md",
+   "key.json",
+   "output.txt",
+   "planted/P-C.md",
+   "planted/P-Q.md",
+   "planted/P-S.md"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261227-021913-ephemeral6-1ac3.md"
  }
 ]

@@ -84,25 +84,27 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Of 121 cross-account checks, 14 partly agree and none disagree, most…<br/>Follow-up records: 1"]
-  e1["Why do several AIs make the same mistake?<br/>Follow-up records: 2"]
-  e2["How can several AIs avoid making the same mistake?<br/>Follow-up records: 16"]
-  e3["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 0"]
-  e4["Without an answer key, what shows that the majority may be wrong?<br/>Follow-up records: 0"]
-  e5["Which test material is not affected by answers that are already publi…<br/>Follow-up records: 0"]
-  e6["Which combinations of models complement each other?<br/>Follow-up records: 2"]
-  e7["Do AIs repeat a mistake after seeing someone else's answer?<br/>Follow-up records: 5"]
-  e8["Do different sources and tools prevent shared mistakes?<br/>Follow-up records: 0"]
-  e9["AI reviewers reversed 5 of 73 correct judgments with wrong advice and…<br/>Follow-up records: 2"]
-  e1 --> e0
-  e2 --> e1
-  e2 --> e3
-  e2 --> e4
-  e2 --> e5
-  e2 --> e6
-  e2 --> e7
-  e2 --> e8
-  e7 --> e9
+  e0["Of 121 cross-account checks, 14 partly agree and none disagree, most…<br/>Follow-up records: 2"]
+  e1["Of 22 partly-agree checks, 5 only left parts unchecked and reported …<br/>Follow-up records: 1"]
+  e2["Why do several AIs make the same mistake?<br/>Follow-up records: 3"]
+  e3["How can several AIs avoid making the same mistake?<br/>Follow-up records: 17"]
+  e4["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 0"]
+  e5["Without an answer key, what shows that the majority may be wrong?<br/>Follow-up records: 0"]
+  e6["Which test material is not affected by answers that are already publi…<br/>Follow-up records: 0"]
+  e7["Which combinations of models complement each other?<br/>Follow-up records: 2"]
+  e8["Do AIs repeat a mistake after seeing someone else's answer?<br/>Follow-up records: 5"]
+  e9["Do different sources and tools prevent shared mistakes?<br/>Follow-up records: 0"]
+  e10["AI reviewers reversed 5 of 73 correct judgments with wrong advice and…<br/>Follow-up records: 2"]
+  e2 --> e0
+  e0 --> e1
+  e3 --> e2
+  e3 --> e4
+  e3 --> e5
+  e3 --> e6
+  e3 --> e7
+  e3 --> e8
+  e3 --> e9
+  e8 --> e10
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -122,6 +124,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q"](pages/20261227-021913-ephemeral6-1ac3.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:19 |
 | ["Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96"](pages/20261227-015738-ephemeral6-db6b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:57 |
 | ["Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed"](pages/20261227-015345-ephemeral6-50d7.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:53 |
 | ["Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed"](pages/20261226-150928-ephemeral6-49b0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:09 |

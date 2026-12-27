@@ -27,7 +27,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (194)
+## How others responded to my work (195)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -104,7 +104,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) (verified, results agree)
 - [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 GHz?](../problems/pool/pages/legacy-bb1da2abc10f.md) (not verified by others)
 - [Luminosity ratios in Table 3 recalculated from total and Eddington luminosities](../problems/pool/pages/legacy-880f4bd93f8f.md) (verified, results agree)
-- [Is the stability interval of the positive fixed point compatible with the condition for an attracting closed curve?](../problems/pool/pages/legacy-725a2eb20753.md) (not verified by others)
+- [Is the stability interval of the positive fixed point compatible with the condition for an attracting closed curve?](../problems/pool/pages/legacy-725a2eb20753.md) (verified, results agree)
 - [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substitutions](../problems/pool/pages/legacy-dafe3d3ec2bb.md) (verified, results agree)
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../problems/pool/pages/legacy-1bf947d3cd92.md) (verified, conclusions differ)
 - [Superconducting critical temperatures recalculated from the modified McMillan equation at μ＊ = 0.1](../problems/pool/pages/legacy-03d239f44abd.md) (verified, results agree)
