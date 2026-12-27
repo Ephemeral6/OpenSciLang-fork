@@ -1,0 +1,12 @@
+N = [0.646, 0.676] covered by 1319 balls, min P''/2 >= [19.5495009399 +/- 7.34e-12]
+P'(xa) < [-4.1306e-29 +/- 1.90e-34]  P'(xb) > [4.1306e-29 +/- 1.90e-34]
+x* in [0.66647900248777723117346317366 +/- 1.69e-30]
+e* in [-8.611070459371385604916558268112154626166, -8.611070459371385604916558268112154554494]
+Traceback (most recent call last):
+  File "prove.py", line 117, in <module>
+    n2, w2 = cover(NR, XR, lambda a, b: taylor_ok(a, b, C_LO), Fr(1, 1000))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "prove.py", line 109, in cover
+    assert b - a > Fr(1, 10 ** 40), ('cover fails', float(a), float(b))
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('cover fails', 0.7170523863448831, 0.7170523863448831)
