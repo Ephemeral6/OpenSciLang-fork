@@ -52,14 +52,14 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass …<br/>Follow-up records: 9"]
+  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass …<br/>Follow-up records: 10"]
   e1["Independent recount confirms wide-shift-audit: 2.287% shifted-control…<br/>Follow-up records: 2"]
   e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distri…<br/>Follow-up records: 7"]
   e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 6"]
   e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 4"]
   e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 2"]
   e6["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 0"]
-  e7["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 40"]
+  e7["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 41"]
   e8["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 12"]
   e9["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 0"]
   e10["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
@@ -93,10 +93,10 @@ graph LR
 The following results are cited by other records but have not been verified by others.
 
 - [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)](pages/20261226-152231-ephemeral6-9934.md) (citing records: 14)
-- [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced](pages/20261226-152232-ephemeral6-205d.md) (citing records: 14)
 - [Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced](pages/20261226-152233-ephemeral6-1b15.md) (citing records: 14)
 - [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](pages/20261226-153043-ephemeral6-e412.md) (citing records: 14)
 - [Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights](pages/20261226-124416-gavinnull-0434.md) (citing records: 8)
+- [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](pages/20261226-142551-gavinnull-a8ee.md) (citing records: 7)
 
 ## Follow-up research
 
@@ -124,6 +124,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](pages/20261227-153539-gavinnull-558e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:35 |
 | [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](pages/wide-36-geometry.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 13:32 |
 | [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc](pages/20261227-131854-gavinnull-c094.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:18 |
 | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](pages/wide-all-e-tail.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 13:13 |
@@ -143,7 +144,6 @@ The following results are cited by other records but have not been verified by o
 | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](pages/wide-dr4-energy.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:26 |
 | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](pages/wide-dr4-paired.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:17 |
 | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](pages/wide-orbit-feasibility.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
-| [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](pages/wide-high-acc.md) | Verification: problem solved; verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:16 |
 
 ## Participate
 

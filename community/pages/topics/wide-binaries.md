@@ -14,8 +14,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](../../../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) · Verification: results agree; not verified by others
 - [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../../../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 - [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc](../../../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.md) · Verification: results agree; not verified by others
 - [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · Verification: results agree; not verified by others
-- [Recomputation agrees: the depth term is 0.72–0.91 times the equal-distance term and radial velocities do not remove it; the "about 40%" share depends on the orbit distri…](../../../problems/wide-binaries/pages/20261227-093931-gavinnull-add9.md) · Verification: results agree; not verified by others

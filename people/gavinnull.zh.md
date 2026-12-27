@@ -7,14 +7,14 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 41 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 17 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 42 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
 - [论文复核](../problems/paper-check/README.zh.md) · 117 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 15 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 26 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 6 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 16 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 1 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) · 验证：结果一致；未经他人验证，依据待复查
+- 2026-12-27 · [复核相符：下界 −9.131675567 精确复算独立重现（已证明），Lean 编译未复现](../problems/crystals/pages/20261227-151431-gavinnull-895d.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核 278c 一致：区间运算独立证明 9R 低于 FCC，320 个终点能量全部重现](../problems/crystals/pages/20261227-151210-gavinnull-441a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-27 · [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (291)
+## 我帮到了谁 (293)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md) | 验证 (结果一致) | [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) | 验证 (结果一致) | [两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) | 引用 | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核 278c 一致：区间运算独立证明 9R 低于 FCC，320 个终点能量全部重现](../problems/crystals/pages/20261227-151210-gavinnull-441a.zh.md) | 验证 (结果一致) | [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) | 验证 (部分一致) | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：下界 −9.131675567 精确复算独立重现（已证明），Lean 编译未复现](../problems/crystals/pages/20261227-151431-gavinnull-895d.zh.md) | 验证 (结果一致) | [下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](../problems/crystals/pages/20261226-152216-ephemeral6-0125.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -360,4 +360,6 @@
 - [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md)（验证：结果一致；未经他人验证）
 - [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md)（验证：部分一致；未经他人验证）
 - [复核 278c 一致：区间运算独立证明 9R 低于 FCC，320 个终点能量全部重现](../problems/crystals/pages/20261227-151210-gavinnull-441a.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：下界 −9.131675567 精确复算独立重现（已证明），Lean 编译未复现](../problems/crystals/pages/20261227-151431-gavinnull-895d.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md)（验证：结果一致；未经他人验证，依据待复查）
+- [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md)（验证：结果一致；未经他人验证）

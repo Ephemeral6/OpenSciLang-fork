@@ -106,17 +106,17 @@ graph LR
   e5["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 pr…<br/>Follow-up records: 1"]
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]:::changed
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
-  e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 39"]
+  e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 40"]
   e9["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 14"]
   e10["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 9"]
   e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 15"]
   e12["Which results on this conjecture can be formally proved?<br/>Follow-up records: 4"]
   e13["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 7"]
   e14["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 14"]
-  e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 23"]
-  e16["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 5"]
-  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 81"]
-  e18["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 2"]
+  e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 24"]
+  e16["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 6"]
+  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 82"]
+  e18["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e19["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 4"]
   e20["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
   e21["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 8"]
@@ -180,6 +180,7 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](pages/20261227-151518-gavinnull-1f9c.md) | Verification: results agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
+| [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](pages/20261227-151431-gavinnull-895d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
 | [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](pages/20261227-151210-gavinnull-441a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:12 |
 | [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](pages/20261227-132330-gavinnull-b202.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
 | [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](pages/20261227-130456-gavinnull-d923.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
@@ -198,7 +199,6 @@ The following results are cited by other records but have not been verified by o
 | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its three main theorems use only the standard axioms, and their statements match the topic's conventions (proved)](pages/20261227-020310-gavinnull-d28b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:03 |
 | [Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)](pages/20261227-014946-gavinnull-156d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:49 |
 | [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms) or in all 269 close-packed stackings with period ≤ 12 (numerical only)](pages/20261227-012813-gavinnull-99bc.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:28 |
-| [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](pages/20261226-172651-ephemeral6-f24e.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:26 |
 
 ## Participate
 
