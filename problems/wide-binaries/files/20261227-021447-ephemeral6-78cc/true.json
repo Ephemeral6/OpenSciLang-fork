@@ -1,0 +1,25 @@
+{
+ "mode": "trueanom",
+ "seed": 1227004,
+ "n_all": 20000000,
+ "n_trunc": 19959948,
+ "thresholds": [
+  1.0,
+  1.2
+ ],
+ "count_all": [
+  5142677,
+  1555202
+ ],
+ "count_trunc": [
+  5120888,
+  1541792
+ ],
+ "kepler_maxres": 0.0,
+ "umax": 1.414136051886326,
+ "above_sqrt2": 0,
+ "median_bin": [
+  0.784,
+  0.785
+ ]
+}
