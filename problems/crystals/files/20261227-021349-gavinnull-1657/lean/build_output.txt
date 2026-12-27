@@ -1,0 +1,19 @@
+# Output of `lake build TB` (TB modules rebuilt from scratch; Mathlib, LJStability and LJLean replayed from earlier builds).
+# Filtered: removed 'trace:' lines, 'Replayed' lines, module-system import warnings and LJStability info lines.
+warning: LJLean/CellsSound.lean:498:76: exponent 639 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+info: LJLean/DualMain.lean:59:0: 'LJ.two_point_method_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9074/9078] Built TB.Interp (6.0s)
+ℹ [9075/9078] Built TB.Main (12s)
+info: TB/Main.lean:220:0: 'TB.interp_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TB/Main.lean:221:0: 'TB.two_point_limit_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TB/Main.lean:222:0: 'TB.two_point_method_limit_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9076/9078] Built TB.Check (5.1s)
+info: TB/Check.lean:16:0: 'TB.shift_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TB/Check.lean:17:0: 'TB.I_pd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TB/Check.lean:18:0: 'TB.G_pd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TB/Check.lean:19:0: 'TB.G_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TB/Check.lean:20:0: 'TB.G_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TB/Check.lean:21:0: 'TB.G_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9077/9078] Built TB (5.8s)
+Build completed successfully (9078 jobs).
+exit=0
