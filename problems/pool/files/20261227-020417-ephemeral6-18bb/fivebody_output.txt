@@ -1,0 +1,15 @@
+years=1800.0 rtol=1e-12 nfev=102137 |dE/E0|=5.68e-12
+Jupiter     -881.38 ppm
+Saturn     -1499.89 ppm
+Uranus     -1378.71 ppm
+Neptune    -1376.16 ppm
+years=1800.0 rtol=1e-10 nfev=62102 |dE/E0|=6.35e-10
+Jupiter     -881.38 ppm
+Saturn     -1499.89 ppm
+Uranus     -1378.71 ppm
+Neptune    -1376.16 ppm
+years=200.0 rtol=1e-10 nfev=6938 |dE/E0|=7.08e-11
+Jupiter     -874.34 ppm
+Saturn     -1519.97 ppm
+Uranus     -1373.60 ppm
+Neptune    -1254.63 ppm

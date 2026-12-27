@@ -1,0 +1,4 @@
+Jupiter  ring5   -881.23  2body   -916.14
+Saturn   ring5  -1492.49  2body   -248.04
+Uranus   ring5  -1358.46  2body     -5.89
+Neptune  ring5  -1363.86  2body    -13.74
