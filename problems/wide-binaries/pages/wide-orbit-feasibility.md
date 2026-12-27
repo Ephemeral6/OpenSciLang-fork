@@ -120,7 +120,8 @@ Results cited directly or indirectly that have not been verified by others: 9.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](wide-dr4-paired.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:17 |
+| [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](wide-dr4-paired.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:17 |
+| ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](20261227-022517-gavinnull-12c9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 
 ## Cited by
 

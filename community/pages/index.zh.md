@@ -79,7 +79,7 @@
 
 - 2026-12-27 · [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) · 未经他人验证
+- 2026-12-27 · [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](../../problems/paper-check/pages/sads-qnm-table2-typo.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 未经他人验证
-- 2026-12-27 · [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) · 验证：结果一致；未经他人验证

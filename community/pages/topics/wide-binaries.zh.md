@@ -16,8 +16,8 @@
 
 ## 最近更新
 
+- [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../../../problems/wide-binaries/pages/wide-rv-epochs.zh.md) · 未经他人验证
 - [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../../../problems/wide-binaries/pages/wide-rv-bounds.zh.md) · 未经他人验证
 - [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../../../problems/wide-binaries/pages/wide-dr4-energy.zh.md) · 未经他人验证
-- [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../../../problems/wide-binaries/pages/wide-dr4-paired.zh.md) · 未经他人验证
-- [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../../../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) · 未经他人验证
+- [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../../../problems/wide-binaries/pages/wide-dr4-paired.zh.md) · 已验证，结果一致

@@ -79,7 +79,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 - 2026-12-27 · ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked"](../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) · not verified by others
+- 2026-12-27 · ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](../../problems/paper-check/pages/sads-qnm-table2-typo.md) · not verified by others
 - 2026-12-27 · ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../../problems/pool/pages/20261227-022128-ephemeral6-8447.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q"](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · not verified by others
-- 2026-12-27 · ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) · Verification: results agree; not verified by others

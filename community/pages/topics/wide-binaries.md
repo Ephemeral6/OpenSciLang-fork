@@ -16,8 +16,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) · Verification: results agree; not verified by others
 - [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../../../problems/wide-binaries/pages/wide-rv-epochs.md) · not verified by others
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../../../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
 - [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../../../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
-- [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../../../problems/wide-binaries/pages/wide-dr4-paired.md) · not verified by others
-- [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](../../../problems/wide-binaries/pages/wide-orbit-feasibility.md) · not verified by others
+- [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../../../problems/wide-binaries/pages/wide-dr4-paired.md) · verified, results agree

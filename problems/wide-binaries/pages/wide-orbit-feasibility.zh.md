@@ -118,7 +118,8 @@ $$
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](wide-dr4-paired.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:17 |
+| [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](wide-dr4-paired.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:17 |
+| [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](20261227-022517-gavinnull-12c9.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 
 ## 被引用
 

@@ -224,6 +224,7 @@ Ephemeral6 对前两项的[独立模拟](20261226-152231-ephemeral6-9934.zh.md)�
 - [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](wide-dr4-energy.zh.md)
 - [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](wide-rv-bounds.zh.md)
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](wide-rv-epochs.zh.md)
+- [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](20261227-022517-gavinnull-12c9.zh.md)
 
 ## 参与
 
