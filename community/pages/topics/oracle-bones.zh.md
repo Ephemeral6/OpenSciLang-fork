@@ -64,8 +64,8 @@
 
 ## 最近更新
 
+- [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../../../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) · 未经他人验证
 - [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../../../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) · 验证：结果一致；未经他人验证
 - [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) · 未经他人验证
 - [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../../../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) · 验证：结果一致；未经他人验证
 - [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../../../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) · 已验证，结果一致
-- [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../../../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) · 未经他人验证

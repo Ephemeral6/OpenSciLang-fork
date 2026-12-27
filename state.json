@@ -10298,7 +10298,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/oracle-bones/entries/20261224-154808-uknownperson-31b0.md"
  },
  {
@@ -10344,7 +10344,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/oracle-bones/entries/20261224-154809-uknownperson-9d32.md"
  },
  {
@@ -13988,7 +13988,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/oracle-bones/entries/20261225-064600-uknownperson-b476.md"
  },
  {
@@ -15682,7 +15682,7 @@
    "compare.py",
    "results.json"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/oracle-bones/entries/usage-by-frequency.md"
  },
  {
@@ -26755,7 +26755,7 @@
    "criteria.md",
    "output.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261227-020145-ephemeral6-24dc.md"
  },
  {
@@ -30035,6 +30035,37 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261227-032529-gavinnull-0e6f.md"
+ },
+ {
+  "id": "20261227-033022-gavinnull-f90b",
+  "problem": "oracle-bones",
+  "title": "按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-033022",
+  "up": "20261227-022948-gavinnull-305a",
+  "uses": [
+   "20261227-022948-gavinnull-305a",
+   "20261226-153126-gavinnull-2999",
+   "usage-by-frequency"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "criteria.md",
+   "output.json",
+   "piece.py",
+   "recheck.json",
+   "recheck.py",
+   "reliability-runs.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261227-033022-gavinnull-f90b.md"
  },
  {
   "id": "20261227-034211-gavinnull-7b3d",
