@@ -16628,7 +16628,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -16672,7 +16672,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/kelvin-double.md"
  },
  {
@@ -18513,7 +18513,7 @@
    "supercell_check.py",
    "wpmesh.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/kelvin-double-bloch.md"
  },
  {
@@ -19130,7 +19130,7 @@
    "fullspace_check.py",
    "fullspace_runs.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md"
  },
  {
@@ -20674,7 +20674,7 @@
    "scan_m24.jsonl",
    "scan_m8.jsonl"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-k.md"
  },
  {
@@ -21948,7 +21948,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -26072,7 +26072,7 @@
    "topo_check.out",
    "topo_check.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/20261227-015236-gavinnull-f59c.md"
  },
  {
@@ -27723,7 +27723,7 @@
    "verify.py",
    "verify.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/20261227-022016-gavinnull-e94d.md"
  },
  {
@@ -31397,6 +31397,51 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-personal-totals.md"
+ },
+ {
+  "id": "kelvin-bv-lattice",
+  "problem": "kelvin-foam",
+  "title": "允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界",
+  "titles": {
+   "en": "A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency"
+  },
+  "by": "dainuofei",
+  "by_id": 42833661,
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261227-105624",
+  "up": "kelvin-moving-lattice",
+  "uses": [
+   "kelvin-foam",
+   "kelvin-double",
+   "kelvin-bloch-band",
+   "kelvin-moving-lattice",
+   "20261227-022016-gavinnull-e94d",
+   "20261227-015236-gavinnull-f59c"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "check.py",
+   "check.txt",
+   "claim.json",
+   "counts.md",
+   "labels.md",
+   "lifts.md",
+   "profiles.md",
+   "profiles.png",
+   "profiles.py",
+   "recovery.md",
+   "repair.md",
+   "selection.md",
+   "sharp.md",
+   "transfer.md",
+   "tube.md"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-bv-lattice.md"
  },
  {
   "id": "color-one-step",

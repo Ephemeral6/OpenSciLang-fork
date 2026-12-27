@@ -27,8 +27,8 @@
 
 ## 最近更新
 
+- [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../../../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) · 未经他人验证
 - [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证
 - [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../../../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](../../../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.zh.md) · 验证：结果一致；未经他人验证
 - [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../../../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md) · 未经他人验证
-- [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../../../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) · 未经他人验证

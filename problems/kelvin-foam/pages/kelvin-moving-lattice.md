@@ -161,6 +161,12 @@ Results cited directly or indirectly that have not been verified by others: 3.
 |---|---|---|---|---|
 | [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](20261227-022016-gavinnull-e94d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](kelvin-bv-lattice.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-27 10:56 |
+
 ## Cited by
 
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](kelvin-x-split.md)

@@ -315,6 +315,7 @@ Results cited directly or indirectly that have not been verified by others: 3.
 ## Cited by
 
 - [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](kelvin-m-triplet.md)
+- [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](kelvin-bv-lattice.md)
 
 ## Participate
 
