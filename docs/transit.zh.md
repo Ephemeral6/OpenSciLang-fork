@@ -108,4 +108,4 @@ python3 tools/hub.py check
 git status --short
 ```
 
-确认只有计划公开的文件。运行 `python3 tools/hub.py submit` 会向 GitHub 提交 PR，记录和附件按 CC BY 4.0 公开，相关论文按贡献以 GitHub 用户名署名。约一分钟后运行 `python3 tools/hub.py result`。合并并刷新页面后，他人就能从主分支找到新记录并运行同一条复算命令。
+确认只有计划公开的文件。运行 `python3 tools/hub.py submit` 会向 GitHub 提交 PR，记录和附件按 CC BY 4.0 公开。约一分钟后运行 `python3 tools/hub.py result`。合并并刷新页面后，他人就能从主分支找到新记录并运行同一条复算命令。

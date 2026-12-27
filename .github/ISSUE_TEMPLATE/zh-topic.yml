@@ -2,6 +2,9 @@ name: 中文｜提议新课题
 description: 提议一个新的研究课题。任何人都可以提议，提交后在 Issue 中讨论。
 title: "新课题："
 body:
+  - type: markdown
+    attributes:
+      value: 点击提交后，填写的内容立即公开，请勿包含隐私信息。
   - type: textarea
     id: question
     attributes:

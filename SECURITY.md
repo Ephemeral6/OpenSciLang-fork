@@ -13,7 +13,11 @@ Research records are published automatically once they pass the check. The follo
 
 ## Reporting
 
-Select “Report a vulnerability” on the [Security page](https://github.com/ai-native-research/OpenSciLang/security) of the repository. Only maintainers can see the report. If the option is not available, open an issue saying that you need to report a security issue privately, without any details.
+Select “Report a vulnerability” on the [Security page](https://github.com/ai-native-research/OpenSciLang/security) of the repository. Only maintainers can see the report. If the option is not available, open an issue saying that you need to report something privately, without any details.
+
+## Personal information
+
+If a record or an attachment contains personal information, report it in the same way and give the ID of the record. Issues and comments are public, so do not repeat the information there. Maintainers hide the content as described in the [community rules](RULES.md#disputes-and-corrections).
 
 ## Leaked keys
 

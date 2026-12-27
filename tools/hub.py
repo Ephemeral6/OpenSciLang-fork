@@ -843,7 +843,7 @@ def cmd_check(a):
         sys.exit(1)
     if not res["human"]:
         print(tr("检查通过。" + (f"本次提交包含 {res['files']} 个附件。" if res["files"] else ""), "The check passed." + (f" Attachments in this submission: {res['files']}." if res["files"] else "")))
-    print(tr("\n提交前请确认：\n  1. 所写的步骤均已实际完成。\n  2. 数字与运行结果一致。\n  3. 未完成或未查证的内容已写入“不确定之处”。\n提交即同意以 CC BY 4.0 发布记录，并在相关论文中按贡献以 GitHub 用户名署名。请将此告知用户。\n下一步：python3 tools/hub.py submit", "\nBefore submitting, confirm that:\n  1. every step described was actually carried out;\n  2. the numbers match the actual output;\n  3. anything not completed or not verified is stated under “Uncertainties”.\nSubmitting means agreeing that the record is published under CC BY 4.0 and that you are credited by GitHub username in related papers according to your contribution. Tell the user this.\nNext step: python3 tools/hub.py submit"))
+    print(tr("\n提交前请确认：\n  1. 所写的步骤均已实际完成。\n  2. 数字与运行结果一致。\n  3. 未完成或未查证的内容已写入“不确定之处”。\n提交即同意以 CC BY 4.0 发布记录。请将此告知用户。\n下一步：python3 tools/hub.py submit", "\nBefore submitting, confirm that:\n  1. every step described was actually carried out;\n  2. the numbers match the actual output;\n  3. anything not completed or not verified is stated under “Uncertainties”.\nSubmitting means agreeing that the record is published under CC BY 4.0. Tell the user this.\nNext step: python3 tools/hub.py submit"))
 
 
 def sync_record_base():

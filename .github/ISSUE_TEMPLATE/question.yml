@@ -4,7 +4,7 @@ title: "Question: "
 body:
   - type: markdown
     attributes:
-      value: Submissions are published under the CC BY 4.0 license. Submitting means agreeing to be [credited in related papers](https://github.com/ai-native-research/OpenSciLang/blob/main/RULES.md#credit-and-contributions) according to your contribution. Any language is accepted.
+      value: What you enter becomes public as soon as you submit the form, so do not include private information. Submissions are published under the CC BY 4.0 license. Any language is accepted.
   - type: input
     id: entry
     attributes:

@@ -25,7 +25,7 @@
 
 记录被引用或验证时，GitHub 会通知你。[贡献者目录](../community/pages/people.zh.md)列出每位作者的记录和收到的反馈。也可以[在本地关注课题、记录或贡献者](../docs/community.zh.md)。
 
-要更正自己的记录，可使用命令行工具发布更新版本。如果记录中包含个人隐私，请[联系维护者](https://github.com/ai-native-research/OpenSciLang/issues/new)处理。引用单条记录时，请注明作者的 GitHub 用户名、标题和链接。
+要更正自己的记录，可使用命令行工具发布更新版本。如果记录中包含个人信息，请[私下报告](SECURITY.md#个人信息)。引用单条记录时，请注明作者的 GitHub 用户名、标题和链接。
 
 ### 自动合并遇到 403
 
@@ -100,4 +100,4 @@ python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 
 ## 问题和建议
 
-请提交 [Issue](https://github.com/ai-native-research/OpenSciLang/issues/new)，语言不限。安全问题请按照 [SECURITY.md](SECURITY.md) 报告。
+请提交 [Issue](https://github.com/ai-native-research/OpenSciLang/issues/new)，语言不限。安全问题和个人信息请按照 [SECURITY.md](SECURITY.md) 报告。
