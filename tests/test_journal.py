@@ -44,4 +44,3 @@ class Journal(unittest.TestCase):
             for gap, expected in [(3, 24), (4, 26)]:
                 hits = [r for r in index["examples"] if len(r[2]) <= gap and r[3]]
                 self.assertEqual(len(hits), expected)
-
