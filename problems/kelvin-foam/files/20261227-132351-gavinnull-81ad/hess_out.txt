@@ -1,0 +1,62 @@
+S0 np.float64(5.296950417263704) rel vol res 6.661338147750936e-16
+max |gradient| (central diff, h=2e-3): 1.0602718703012215e-07
+row 0 done
+row 1 done
+row 2 done
+row 3 done
+row 4 done
+row 5 done
+row 6 done
+row 7 done
+row 8 done
+row 9 done
+row 10 done
+row 11 done
+row 12 done
+row 13 done
+row 14 done
+row 15 done
+row 16 done
+row 17 done
+row 18 done
+row 19 done
+row 20 done
+row 21 done
+row 22 done
+row 23 done
+row 24 done
+row 25 done
+Hessian eigenvalues (26 dof: 21 site coords, 5 lattice shears/strains):
+[0.013689 0.015553 0.019236 0.049202 0.051224 0.058828 0.078629 0.111432 0.117395 0.131553 0.154192 0.167849 0.178165
+ 0.204014 0.20524  0.217698 0.224655 0.22953  0.229868 0.230283 0.235772 0.247348 0.273074 0.341205 0.386937 0.407991]
+random feasible directions (|d|=1 in 27-dim param space, steps 0.01, 0.04):
+dir  0: dS(0.01)=7.645e-06 dS(0.04)=1.223e-04 ratio=15.99 relres=1.1e-14
+dir  1: dS(0.01)=6.873e-06 dS(0.04)=1.099e-04 ratio=15.99 relres=8.9e-16
+dir  2: dS(0.01)=9.209e-06 dS(0.04)=1.476e-04 ratio=16.03 relres=1.4e-14
+dir  3: dS(0.01)=9.132e-06 dS(0.04)=1.462e-04 ratio=16.01 relres=1.4e-15
+dir  4: dS(0.01)=6.874e-06 dS(0.04)=1.098e-04 ratio=15.97 relres=4.9e-15
+dir  5: dS(0.01)=9.725e-06 dS(0.04)=1.555e-04 ratio=15.99 relres=5.0e-14
+dir  6: dS(0.01)=8.372e-06 dS(0.04)=1.341e-04 ratio=16.01 relres=5.4e-15
+dir  7: dS(0.01)=9.470e-06 dS(0.04)=1.517e-04 ratio=16.02 relres=5.3e-14
+dir  8: dS(0.01)=9.519e-06 dS(0.04)=1.523e-04 ratio=16.00 relres=7.8e-16
+dir  9: dS(0.01)=6.880e-06 dS(0.04)=1.103e-04 ratio=16.04 relres=1.7e-14
+dir 10: dS(0.01)=7.843e-06 dS(0.04)=1.253e-04 ratio=15.98 relres=5.7e-15
+dir 11: dS(0.01)=1.112e-05 dS(0.04)=1.784e-04 ratio=16.04 relres=7.2e-15
+dir 12: dS(0.01)=1.052e-05 dS(0.04)=1.683e-04 ratio=15.99 relres=3.3e-15
+dir 13: dS(0.01)=8.793e-06 dS(0.04)=1.410e-04 ratio=16.03 relres=4.2e-14
+dir 14: dS(0.01)=8.254e-06 dS(0.04)=1.323e-04 ratio=16.03 relres=9.2e-15
+dir 15: dS(0.01)=8.545e-06 dS(0.04)=1.368e-04 ratio=16.00 relres=2.8e-15
+dir 16: dS(0.01)=1.093e-05 dS(0.04)=1.747e-04 ratio=15.98 relres=1.3e-15
+dir 17: dS(0.01)=6.318e-06 dS(0.04)=1.011e-04 ratio=16.00 relres=3.3e-15
+dir 18: dS(0.01)=8.448e-06 dS(0.04)=1.352e-04 ratio=16.01 relres=1.6e-14
+dir 19: dS(0.01)=5.800e-06 dS(0.04)=9.283e-05 ratio=16.00 relres=3.6e-15
+dir 20: dS(0.01)=8.572e-06 dS(0.04)=1.370e-04 ratio=15.99 relres=1.2e-14
+dir 21: dS(0.01)=7.956e-06 dS(0.04)=1.272e-04 ratio=15.99 relres=5.6e-15
+dir 22: dS(0.01)=7.652e-06 dS(0.04)=1.225e-04 ratio=16.01 relres=2.1e-14
+dir 23: dS(0.01)=9.812e-06 dS(0.04)=1.569e-04 ratio=15.99 relres=3.7e-14
+dir 24: dS(0.01)=1.140e-05 dS(0.04)=1.826e-04 ratio=16.01 relres=1.4e-14
+dir 25: dS(0.01)=1.119e-05 dS(0.04)=1.792e-04 ratio=16.02 relres=4.4e-15
+dir 26: dS(0.01)=9.353e-06 dS(0.04)=1.498e-04 ratio=16.01 relres=1.0e-14
+dir 27: dS(0.01)=8.800e-06 dS(0.04)=1.406e-04 ratio=15.98 relres=8.7e-15
+dir 28: dS(0.01)=9.501e-06 dS(0.04)=1.518e-04 ratio=15.97 relres=5.8e-15
+dir 29: dS(0.01)=7.541e-06 dS(0.04)=1.206e-04 ratio=16.00 relres=3.7e-15

@@ -1,0 +1,4 @@
+cell-vertex incidences: 184
+distinct vertices modulo the period: 46  cells per vertex (counts): {4: 46}
+active bisectors per vertex, relative to each cell (counts over incidences): {3: 184}
+min distance from a vertex to a non-incident bisector plane: 0.27721929293991515
