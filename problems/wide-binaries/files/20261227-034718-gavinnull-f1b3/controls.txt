@@ -1,0 +1,12 @@
+e 19 Lfloat=0.415607 witness True | cost*1.01 accepted: False | lambda=0.99L accepted: False | exclusion claimed: False
+e 445339 Lfloat=109.070331 exclude at 0.99*Lmin: (True, 2741) | at 1.01*Lmin: (False, ('limit', 20001))
+e 923494 Lfloat=0.825422 witness True | cost*1.01 accepted: False | lambda=0.99L accepted: False | exclusion claimed: False
+e 1023834 Lfloat=1.101092 exclude at 0.99*Lmin: (True, 253) | at 1.01*Lmin: (False, ('tiny', 2.565074064186774, 0.9850442409515381, 1.2774622837161078))
+e 1560981 Lfloat=1.839109 exclude at 0.99*Lmin: (True, 361) | at 1.01*Lmin: (False, ('tiny', 2.736666388809681, 2.513825169298798, 2.8707746297937793))
+e 1765948 Lfloat=0.037126 witness True | cost*1.01 accepted: False | lambda=0.99L accepted: False | exclusion claimed: False
+a 19 Lfloat=0.447374 witness True | cost*1.01 accepted: False | lambda=0.99L accepted: False | exclusion claimed: False
+a 445339 Lfloat=0.215006 witness True | cost*1.01 accepted: False | lambda=0.99L accepted: False | exclusion claimed: False
+a 923494 Lfloat=1.100619 exclude at 0.99*Lmin: (True, 2207) | at 1.01*Lmin: (False, ('limit', 20001))
+a 1023834 Lfloat=1.047015 witness True | cost*1.01 accepted: False | lambda=0.99L accepted: False | exclusion claimed: False
+a 1560981 Lfloat=1.877644 exclude at 0.99*Lmin: (True, 293) | at 1.01*Lmin: (False, ('tiny', 2.95604654122144, 3.991548139601946, 2.899013974832767))
+a 1765948 Lfloat=0.629089 witness True | cost*1.01 accepted: False | lambda=0.99L accepted: False | exclusion claimed: False
