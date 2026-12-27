@@ -16,7 +16,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679)  | `thermoelectric-f1edbd913ed1` | [1](../../../pool/pages/legacy-7231c955a716.md) |
-| 2025 | [Pack Cementation Route to Ag2Se: Correlating Structure, Phase Formation, and Thermoelectric Performance](https://doi.org/10.3390/nano15211676)  | `thermoelectric-30b8c6f0b30a` | [1](../../../paper-check/pages/20261227-021218-ephemeral6-e867.md) |
 | 2024 | [Thermoelectric-Powered Remote Sensor for Frost Detection](https://doi.org/10.3390/electronics13142683)  | `thermoelectric-24b4bc46c59c` | [1](../../../pool/pages/legacy-93d4b05339f7.md) |
 | 2023 | [Effect of Composition Adjustment on the Thermoelectric Properties of Mg3Bi2-Based Thermoelectric Materials](https://doi.org/10.3390/mi14101844)  | `thermoelectric-a0567850c201` | [1](../../../pool/pages/legacy-48f74d48a8dd.md) |
 | 2022 | [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer Thermoelectric Devices](https://doi.org/10.3390/mi13020233)  | `thermoelectric-f2ef13f4dfca` | [1](../../../pool/pages/legacy-49fde05b6cc1.md) |
@@ -89,6 +88,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Optimization of Thermoelectric Module Configuration and Cooling Performance in Thermoelectric-Based Battery Thermal Management System](https://doi.org/10.3390/wevj16070344)  | `thermoelectric-7e283cbad9a2` | — |
 | 2025 | [Optimization of Ultrasonic Dispersion of Single-Walled SWCNT Inks for Improvement of Thermoelectric Performance in SWCNT Films Using Heat Source-Free Water-Floating SWCNT Thermoelectric Generators](https://doi.org/10.3390/ma18143339)  | `thermoelectric-4bf7dbf68af7` | — |
 | 2025 | [Oxygen Vacancy in Magnéli Phases and Its Effect on Thermoelectric Performances](https://doi.org/10.3390/nano15090684)  | `thermoelectric-8b9087919f77` | — |
+| 2025 | [Pack Cementation Route to Ag2Se: Correlating Structure, Phase Formation, and Thermoelectric Performance](https://doi.org/10.3390/nano15211676)  | `thermoelectric-30b8c6f0b30a` | [1](../../../paper-check/pages/20261227-021218-ephemeral6-e867.md) |
 | 2025 | [Performance Analysis of Model-Based Control for Thermoelectric Window Frames](https://doi.org/10.3390/buildings15081364)  | `thermoelectric-b9a44114161f` | — |
 | 2025 | [Performance Study of Wearable Thermoelectric Cooler with Phase-Change Composite Heat Sink](https://doi.org/10.3390/ma18071576)  | `thermoelectric-ded41b3fd3e2` | — |
 | 2025 | [Preparation and Thermoelectric Performance of Non-Stoichiometric Skinnerite](https://doi.org/10.3390/ma18102372)  | `thermoelectric-59c649aa9983` | — |

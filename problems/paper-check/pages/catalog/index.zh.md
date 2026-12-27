@@ -73,7 +73,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [钙钛矿光伏](perovskite.zh.md) | 286 | 4 | [2](perovskite.zh.md#pending) |
-| [热电输运](thermoelectric.zh.md) | 286 | 8 | [8](thermoelectric.zh.md#pending) |
+| [热电输运](thermoelectric.zh.md) | 286 | 8 | [7](thermoelectric.zh.md#pending) |
 | [风力机](turbine.zh.md) | 285 | 19 | [16](turbine.zh.md#pending) |
 | [光伏系统](photovoltaic.zh.md) | 285 | 6 | [4](photovoltaic.zh.md#pending) |
 | [锂离子电池](battery.zh.md) | 268 | 4 | [3](battery.zh.md#pending) |

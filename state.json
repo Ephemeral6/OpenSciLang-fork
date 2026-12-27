@@ -25708,7 +25708,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -27135,6 +27135,35 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-023920-ephemeral6-24fc.md"
+ },
+ {
+  "id": "20261227-023949-gavinnull-0b41",
+  "problem": "paper-check",
+  "title": "复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261227-023949",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-021218-ephemeral6-e867",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "dig7b.out.txt",
+   "dig7b.py",
+   "dig7d.out.txt",
+   "dig7d.py",
+   "dig_ce.out.txt",
+   "dig_ce.py",
+   "extract_figs.py",
+   "wf_share.out.txt",
+   "wf_share.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-023949-gavinnull-0b41.md"
  },
  {
   "id": "20261227-024004-ephemeral6-499e",
