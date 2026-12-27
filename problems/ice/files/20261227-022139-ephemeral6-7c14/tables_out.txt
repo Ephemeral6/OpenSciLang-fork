@@ -1,0 +1,38 @@
+== convention core4
+140 noice -6907.2875 (r2 D) | ice -6903.9781 (r2 B, core4 11 strict 9) | diff +3.31 | r2 AC +22.67 BD +3.31
+150 noice -7423.7498 (r2 A) | ice -7406.6114 (r2 B, core4 11 strict 4) | diff +17.14 | r2 AC +24.59 BD -2.12
+155 noice -7672.5661 (r1 -) | ice -7675.7305 (r2 D, core4 10 strict 12) | diff -3.16 | r2 AC +15.52 BD -27.77
+160 noice -7937.6459 (r1 -) | ice -7936.1618 (r1 -, core4 13 strict 5) | diff +1.48 | r2 AC -3.86 BD -9.80
+165 noice -8162.4485 (r1 -) | ice -8170.2230 (r1 -, core4 11 strict 4) | diff -7.77 | r2 AC n/a BD n/a
+170 noice -8417.2059 (r1 -) | ice -8439.0416 (r1 -, core4 15 strict 5) | diff -21.84 | r2 AC n/a BD n/a
+== convention strict
+140 noice -6907.2875 (r2 D) | ice -6889.8142 (r2 D, core4 10 strict 10) | diff +17.47 | r2 AC n/a BD +17.47
+150 noice -7423.7498 (r2 A) | ice -7397.7252 (r2 A, core4 13 strict 10) | diff +26.02 | r2 AC +26.02 BD n/a
+155 noice -7672.5661 (r1 -) | ice -7675.7305 (r2 D, core4 10 strict 12) | diff -3.16 | r2 AC n/a BD -27.77
+160 noice -7937.6459 (r1 -) | ice -7911.7577 (r2 C, core4 10 strict 10) | diff +25.89 | r2 AC -3.86 BD -8.98
+165 noice -8170.2230 (r1 -) | ice none  | r2 AC n/a BD n/a
+170 noice -8439.0416 (r1 -) | ice -8438.8769 (r1 -, core4 24 strict 19) | diff +0.16 | r2 AC n/a BD n/a
+== r2 spread (max-min) per search kind
+140 ['noice 43.5 (4 chains)', 'ice 51.2 (4 chains)']
+150 ['noice 55.7 (4 chains)', 'ice 12.9 (4 chains)']
+155 ['noice 42.0 (3 chains)', 'ice 28.4 (3 chains)']
+160 ['noice 18.3 (4 chains)', 'ice 9.7 (4 chains)']
+165 ['noice n/a', 'ice n/a']
+170 ['noice n/a', 'ice n/a']
+== r2 same chain letter: ice search - noice search
+140 A +11.0 B -27.0 C +22.7 D +17.5
+150 A +26.0 B -2.1 C +9.6 D -25.6
+155 B -13.5 C +15.5 D -54.9
+160 A +0.1 B -9.8 C -17.7 D -12.5
+165 
+170 
+== other models: ice - noice
+tip4p-2005 140:+6.3 150:+24.5 155:+29.7 160:+7.3 165:-5.4 170:-17.8
+tip4p-ice 140:+7.1 150:+29.4 155:+35.1 160:+11.4 165:-4.2 170:-15.7
+max |F| over 45 TIP4P structures: 1.3e-05 ; max torque 1.0e-05
+max |F| over 24 other-model structures: 9.4e-04
+max geometry deviation: OH 1.4e-08 A, angle 1.2e-06 deg
+r2/n140-ice-B-s2.xyz -6903.978145
+r2/n140-ice-C-s2.xyz -6859.782056
+r2/n160-noice-B-s2.xyz -7901.250556
+['-8166.335349']
