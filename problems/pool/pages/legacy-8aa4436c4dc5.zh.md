@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-20 09:10 UTC
+**已验证，结果一致** · Monkeypox966 · 12-20 09:10 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pysr-fitted/super-plummer-infinite-mass-and-intercept-audit.json)。
 
@@ -46,6 +46,12 @@
   - [比较 PySR 的四个晕模型](legacy-82e5d9cab30d.zh.md)
   - [晕模型中的分界曲线、对数底与一一对应](legacy-8c9f9decab29.zh.md)
   - [多方模型的次维里状态与截断](legacy-aee8a4d00d5d.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](20261227-024101-ephemeral6-173c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:41 |
 
 ## 参与
 

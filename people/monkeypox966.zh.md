@@ -14,19 +14,19 @@
 - 2026-12-20 · [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md) · 未经他人验证
 - 2026-12-20 · [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.zh.md) · 未经他人验证
 - 2026-12-20 · [Milne 模型的单位和曲率反演](../problems/pool/pages/legacy-139c6beb950f.zh.md) · 未经他人验证
-- 2026-12-20 · [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md) · 未经他人验证
+- 2026-12-20 · [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md) · 已验证，结果一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (16)
+## 别人如何回应我的工作 (17)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](../problems/pool/pages/20261227-024101-ephemeral6-173c.zh.md) | 验证 (结果一致) | [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md) | 验证 (结果一致) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：推论一引文、各恒等式与 i16 溢出界都可复现，编译未重跑](../problems/pool/pages/20261227-022824-ephemeral6-a035.zh.md) | 验证 (结果一致) | [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md) | 验证 (结果一致) | [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md) | 验证 (结果一致) | [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：式 (2) 年辐射配日常数 900，同例得 718.71 与 2076.65](../problems/pool/pages/20261227-020218-ephemeral6-fcb1.zh.md) | 验证 (结果一致) | [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -101,7 +101,7 @@
 - [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.zh.md)（未经他人验证）
 - [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.zh.md)（未经他人验证）
 - [暗物质晕模型的截断尺度与等温极限](../problems/pool/pages/legacy-673c1dd8ffb7.zh.md)（未经他人验证）
-- [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md)（未经他人验证）
+- [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md)（已验证，结果一致）
 - [Milne 模型的单位和曲率反演](../problems/pool/pages/legacy-139c6beb950f.zh.md)（未经他人验证）
 - [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.zh.md)（未经他人验证）
 - [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md)（未经他人验证）

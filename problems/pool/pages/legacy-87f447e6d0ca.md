@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 07:38 UTC
+**verified, results agree** · GavinNull · 12-20 07:38 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bns-disk-eq-11/bns-six-equation-benchmark.json).
 
@@ -43,6 +43,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-87f447e6d0ca/original.json)
   - [Periodicity, negative values and data splits in a disk mass model](legacy-27edd2d2ba7e.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: Eq. (11) gives 8 negative disk masses (all q = 1) and diverges as 1/C1; its Table 1 MSE and R^2 are mutually inconsistent](20261227-024458-ephemeral6-1e3c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:44 |
 
 ## Participate
 

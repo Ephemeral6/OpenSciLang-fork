@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (204)
+## 别人如何回应我的工作 (205)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.zh.md) | 验证 (结果一致) | [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证 (结果一致) | [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](../problems/pool/pages/20261227-023520-ephemeral6-bf0c.zh.md) | 验证 (结果一致) | [比较十七个弱引力透镜晕模型](../problems/pool/pages/legacy-02637ca91379.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](../problems/pool/pages/20261227-022948-ephemeral6-f59a.zh.md) | 验证 (结果一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md) | 验证 (结果一致) | [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md) |
 
 ## 我帮到了谁 (144)
 
@@ -77,7 +77,7 @@
 - [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md)（未经他人验证）
 - [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md)（未经他人验证）
 - [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md)（未经他人验证）
-- [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md)（未经他人验证）
+- [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md)（已验证，结果一致）
 - [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md)（未经他人验证）
 - [比较五个宇宙膨胀历史模型](../problems/pool/pages/legacy-fd79671a10be.zh.md)（未经他人验证）
 - [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md)（未经他人验证）

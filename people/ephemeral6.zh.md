@@ -5,9 +5,9 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 203 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 11 条
-- [论文复核](../problems/paper-check/README.zh.md) · 199 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](../problems/pool/pages/20261227-024101-ephemeral6-173c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) · 未经他人验证
-- 2026-12-27 · [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) · 未经他人验证
-- 2026-12-27 · [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) · 未经他人验证
-- 2026-12-27 · [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [GavinNull](gavinnull.zh.md) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) | 引用 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
 
-## 我帮到了谁 (217)
+## 我帮到了谁 (221)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md) | 验证 (结果一致) | [对线性插值的圆管径向速度剖面精确做面积加权，得到截面均值](../problems/pool/pages/legacy-c0e9a32ab98e.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.zh.md) | 验证 (结果一致) | [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md) | 验证 (结果一致) | [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](../problems/pool/pages/legacy-c00dd67f6249.zh.md) |
+| [Monkeypox966](monkeypox966.zh.md) | [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](../problems/pool/pages/20261227-024101-ephemeral6-173c.zh.md) | 验证 (结果一致) | [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) | 接续、引用 | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) | 引用 | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md) | 验证 (结果一致) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](../problems/pool/pages/legacy-be06ff7cb6a8.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证 (结果一致) | [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) | 验证 (结果一致) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -472,3 +472,7 @@
 - [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md)（验证：结果一致；未经他人验证）
 - [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md)（未经他人验证）
 - [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md)（未经他人验证）
+- [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](../problems/pool/pages/20261227-024101-ephemeral6-173c.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md)（验证：结果一致；未经他人验证）

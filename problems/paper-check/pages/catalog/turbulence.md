@@ -23,7 +23,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [On dissipation timescales of the basic second-order moments: the effect on the energy and flux budget (EFB) turbulence closure for stably stratified turbulence](https://doi.org/10.5194/npg-31-395-2024)  | `turbulence-2b1e26a3e404` | [1](../../../pool/pages/legacy-4833bde3204d.md) |
 | 2022 | [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822)  | `turbulence-b47234a77831` | [1](../../../pool/pages/legacy-e3c8b6d8c140.md) |
 | 2021 | [On turbulence models and lidar measurements for wind turbine control](https://doi.org/10.5194/wes-6-1491-2021)  | `turbulence-da033816af5d` | [1](../../../pool/pages/legacy-3292398fa71a.md) |
-| 2021 | [Simplified Transition and Turbulence Modeling for Oscillatory Pipe Flows](https://doi.org/10.3390/en14051410)  | `turbulence-22e2e951a389` | [1](../../../pool/pages/legacy-c0e9a32ab98e.md) |
 | 2020 | [Turbulence modulation in particle-laden stationary homogeneous isotropic turbulence using one-dimensional turbulence](https://doi.org/10.1103/physrevfluids.5.044308)  | `turbulence-bf66a1f72d6d` | [1](../../../pool/pages/legacy-87cb5e4e1a4a.md) |
 
 ## Other candidates
@@ -172,6 +171,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Non-Classic Atmospheric Optical Turbulence: Review](https://doi.org/10.3390/app11188487)  | `turbulence-f182888d7ffc` | — |
 | 2021 | [PIV Study on Grid-Generated Turbulence in a Free Surface Flow](https://doi.org/10.3390/w13070909)  | `turbulence-e6045434e840` | — |
 | 2021 | [Several Cases for the Validation of Turbulence Models Implementation](https://doi.org/10.3390/app11083377)  | `turbulence-41610d6bd48b` | — |
+| 2021 | [Simplified Transition and Turbulence Modeling for Oscillatory Pipe Flows](https://doi.org/10.3390/en14051410)  | `turbulence-22e2e951a389` | [1](../../../pool/pages/legacy-c0e9a32ab98e.md) |
 | 2021 | [Small-scale averaging coarse-grains passive scalar turbulence](https://doi.org/10.1103/physrevfluids.6.064503)  | `turbulence-f0fc03dcbd09` | — |
 | 2021 | [The Spatial Structure of Passively Simulated Atmospheric Boundary Layer Turbulence](https://doi.org/10.3390/app112411934)  | `turbulence-6defee3283df` | — |
 | 2021 | [Triple Decomposition of Velocity Gradient Tensor in Compressible Turbulence](https://doi.org/10.3390/fluids6030098)  | `turbulence-c7bb8ff4633b` | — |

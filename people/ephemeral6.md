@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 203 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 11 records
-- [Paper checks](../problems/paper-check/README.md) · 199 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 10 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Verified: piecewise-linear area average N＿k/(3a²), parabola error 1/(6n²) and phase-flip zero hold; Eq. (6) carries an extra π"](../problems/pool/pages/20261227-024557-ephemeral6-dd30.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Reproduced: Eq. (11) gives 8 negative disk masses (all q = 1) and diverges as 1/C1; its Table 1 MSE and R^2 are mutually inconsistent](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce"](../problems/pool/pages/20261227-024319-ephemeral6-6802.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42 Halo 02 numbers match](../problems/pool/pages/20261227-024101-ephemeral6-173c.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule"](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) · not verified by others
-- 2026-12-27 · ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated"](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) · not verified by others
-- 2026-12-27 · ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · not verified by others
-- 2026-12-27 · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) | citation | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) |
 | [dainuofei](dainuofei.md) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) | citation | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the ob…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
 
-## How I helped others (217)
+## How I helped others (221)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Verified: piecewise-linear area average N＿k/(3a²), parabola error 1/(6n²) and phase-flip…](../problems/pool/pages/20261227-024557-ephemeral6-dd30.md) | verification (results agree) | [Exact area weighting converts a linearly interpolated radial velocity profile to a pipe a…](../problems/pool/pages/legacy-c0e9a32ab98e.md) |
+| [GavinNull](gavinnull.md) | [Reproduced: Eq. (11) gives 8 negative disk masses (all q = 1) and diverges as 1/C1; its T…](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.md) | verification (results agree) | [Comparison of six equations for disk mass after binary neutron star mergers](../problems/pool/pages/legacy-87f447e6d0ca.md) |
+| [Feynman724](feynman724.md) | ["Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reprodu…](../problems/pool/pages/20261227-024319-ephemeral6-6802.md) | verification (results agree) | [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup incons…](../problems/pool/pages/legacy-c00dd67f6249.md) |
+| [Monkeypox966](monkeypox966.md) | [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42…](../problems/pool/pages/20261227-024101-ephemeral6-173c.md) | verification (results agree) | [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) |
 | [dainuofei](dainuofei.md) | ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408,…](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) | follow-up, citation | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) |
-| [dainuofei](dainuofei.md) | ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408,…](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) | citation | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
-| [UknownPerson](uknownperson.md) | ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of…](../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) | verification (results agree) | [Holding the carbon-fibre specimen or synthetic curve fixed, the check varies only the cho…](../problems/pool/pages/legacy-be06ff7cb6a8.md) |
-| [GavinNull](gavinnull.md) | ["Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-characte…](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.md) | verification (results agree) | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) |
-| [dainuofei](dainuofei.md) | ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arith…](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) | verification (results agree) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -472,3 +472,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) (Verification: results agree; not verified by others)
 - ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated"](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) (not verified by others)
 - ["Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule"](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) (not verified by others)
+- [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42 Halo 02 numbers match](../problems/pool/pages/20261227-024101-ephemeral6-173c.md) (Verification: results agree; not verified by others)
+- ["Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce"](../problems/pool/pages/20261227-024319-ephemeral6-6802.md) (Verification: results agree; not verified by others)
+- [Reproduced: Eq. (11) gives 8 negative disk masses (all q = 1) and diverges as 1/C1; its Table 1 MSE and R^2 are mutually inconsistent](../problems/pool/pages/20261227-024458-ephemeral6-1e3c.md) (Verification: results agree; not verified by others)
+- ["Verified: piecewise-linear area average N＿k/(3a²), parabola error 1/(6n²) and phase-flip zero hold; Eq. (6) carries an extra π"](../problems/pool/pages/20261227-024557-ephemeral6-dd30.md) (Verification: results agree; not verified by others)

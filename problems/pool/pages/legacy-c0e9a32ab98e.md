@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · UknownPerson · 12-19 13:01 UTC
+**verified, results agree** · UknownPerson · 12-19 13:01 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbulence-22e2e951a389/annular-average-reference.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 对线性插值的圆管径�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c0e9a32ab98e/original.json), 10 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Verified: piecewise-linear area average N_k/(3a²), parabola error 1/(6n²) and phase-flip zero hold; Eq. (6) carries an extra π"](20261227-024557-ephemeral6-dd30.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:45 |
 
 ## Participate
 

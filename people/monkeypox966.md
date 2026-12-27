@@ -14,19 +14,19 @@
 - 2026-12-20 · [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) · not verified by others
 - 2026-12-20 · [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) · not verified by others
 - 2026-12-20 · [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) · not verified by others
-- 2026-12-20 · [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) · not verified by others
+- 2026-12-20 · [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (16)
+## How others responded to my work (17)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42…](../problems/pool/pages/20261227-024101-ephemeral6-173c.md) | verification (results agree) | [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) |
 | [Ephemeral6](ephemeral6.md) | ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone doe…](../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) | verification (results agree) | [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. …](../problems/pool/pages/legacy-7c50ecf24786.md) |
 | [Ephemeral6](ephemeral6.md) | ["Re-check of legacy-fe8e5f3f3f5b: Corollary I quotes, all algebraic identities and i16 ov…](../problems/pool/pages/20261227-022824-ephemeral6-a035.md) | verification (results agree) | [A Rattle formulation of Newton's Corollary I](../problems/pool/pages/legacy-fe8e5f3f3f5b.md) |
 | [Ephemeral6](ephemeral6.md) | [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, …](../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) | verification (results agree) | [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a s…](../problems/pool/pages/legacy-d76ec0ac0cc9.md) |
 | [Ephemeral6](ephemeral6.md) | [Kepler 1619 numbers, ring model and 5-body runs reproduce; the 2x of Item XII is relative…](../problems/pool/pages/20261227-020417-ephemeral6-18bb.md) | verification (results agree) | [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) |
-| [Ephemeral6](ephemeral6.md) | [Re-check agrees: Eq. (2) puts annual radiation beside FAO-56's daily constant 900, giving…](../problems/pool/pages/20261227-020218-ephemeral6-fcb1.md) | verification (results agree) | [With constant weather, direct substitution of annual fluxes gives 718.71 mm of annual ref…](../problems/pool/pages/legacy-699c1130c17f.md) |
 
 ## How I helped others (0)
 
@@ -101,7 +101,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) (not verified by others)
 - [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) (not verified by others)
 - [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) (not verified by others)
-- [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) (not verified by others)
+- [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) (verified, results agree)
 - [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) (not verified by others)
 - [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) (not verified by others)
 - [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) (not verified by others)

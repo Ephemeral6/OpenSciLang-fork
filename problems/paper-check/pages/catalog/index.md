@@ -28,11 +28,11 @@ Papers **10,000** · Papers linked to records **492** · Excluded from default s
 |---|---:|---:|---:|
 | [Navier–Stokes equations](ns.md) | 57 | 5 | [4](ns.md#pending) |
 | [Lattice Boltzmann](boltzmann.md) | 286 | 9 | [8](boltzmann.md#pending) |
-| [Turbulence](turbulence.md) | 201 | 11 | [10](turbulence.md#pending) |
+| [Turbulence](turbulence.md) | 201 | 11 | [9](turbulence.md#pending) |
 | [Natural convection](convection.md) | 226 | 6 | [4](convection.md#pending) |
 | [Porous media](porous.md) | 286 | 14 | [13](porous.md#pending) |
 | [Fluid dynamics](fluid.md) | 132 | 8 | [6](fluid.md#pending) |
-| [Shallow water](shallow.md) | 88 | 16 | [16](shallow.md#pending) |
+| [Shallow water](shallow.md) | 88 | 16 | [15](shallow.md#pending) |
 
 ## Astrophysics
 

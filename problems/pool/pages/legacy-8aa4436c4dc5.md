@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-20 09:10 UTC
+**verified, results agree** · Monkeypox966 · 12-20 09:10 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pysr-fitted/super-plummer-infinite-mass-and-intercept-audit.json).
 
@@ -48,6 +48,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Comparison of four PySR halo models](legacy-82e5d9cab30d.md)
   - [Boundary curves, logarithm base and one-to-one correspondence in halo models](legacy-8c9f9decab29.md)
   - [Subvirial states and truncation of polytropic models](legacy-aee8a4d00d5d.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42 Halo 02 numbers match](20261227-024101-ephemeral6-173c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:41 |
 
 ## Participate
 

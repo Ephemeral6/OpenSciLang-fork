@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · ["Verified: piecewise-linear area average N＿k/(3a²), parabola error 1/(6n²) and phase-flip zero hold; Eq. (6) carries an extra π"](../../problems/pool/pages/20261227-024557-ephemeral6-dd30.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Reproduced: Eq. (11) gives 8 negative disk masses (all q = 1) and diverges as 1/C1; its Table 1 MSE and R^2 are mutually inconsistent](../../problems/pool/pages/20261227-024458-ephemeral6-1e3c.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce"](../../problems/pool/pages/20261227-024319-ephemeral6-6802.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42 Halo 02 numbers match](../../problems/pool/pages/20261227-024101-ephemeral6-173c.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule"](../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) · not verified by others
 - 2026-12-27 · ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated"](../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) · not verified by others
-- 2026-12-27 · ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](../../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · not verified by others
-- 2026-12-27 · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · not verified by others
-- 2026-12-27 · ["Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-character splitting, 128/39/24) and its three control ratios reproduce exactly"](../../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.md) · Verification: results agree; not verified by others

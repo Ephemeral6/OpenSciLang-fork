@@ -57,15 +57,19 @@
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 44 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 24 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 22 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 58 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 56 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 123 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 121 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](pages/20261227-024557-ephemeral6-dd30.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:45 |
+| [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](pages/20261227-024458-ephemeral6-1e3c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:44 |
+| [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](pages/20261227-024319-ephemeral6-6802.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:43 |
+| [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](pages/20261227-024101-ephemeral6-173c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:41 |
 | [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](pages/20261227-023920-ephemeral6-24fc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:39 |
 | [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](pages/20261227-023520-ephemeral6-bf0c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 | [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](pages/20261227-023518-ephemeral6-ece1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
@@ -82,10 +86,6 @@
 | [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](pages/20261227-022848-ephemeral6-9ff9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
 | [复核一致：推论一引文、各恒等式与 i16 溢出界都可复现，编译未重跑](pages/20261227-022824-ephemeral6-a035.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:28 |
 | [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](pages/20261227-022735-ephemeral6-c7f4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
-| [复核一致：四点 CCD 配 RK4 一步守恒不放大，对面节点仍得 −0.0370](pages/20261227-022618-ephemeral6-5c7c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:26 |
-| [复核一致：c = −1、d = 2 时 μ₂ = 0 为退化 Hopf 线，两侧无周期解](pages/20261227-022321-ephemeral6-3308.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:23 |
-| [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](pages/20261227-022210-ephemeral6-7288.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:22 |
-| [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](pages/20261227-022128-ephemeral6-8447.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:21 |
 
 ## 参与
 

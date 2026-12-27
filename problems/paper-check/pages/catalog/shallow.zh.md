@@ -29,7 +29,6 @@
 | 2021 | [Shallow Water Equations in Hydraulics: Modeling, Numerics and Applications](https://doi.org/10.3390/w13243598) 社论 | `shallow-c83f79a2fad4` | [1](../../../pool/pages/legacy-017d7c5b42e0.zh.md) |
 | 2020 | [Extending square conservation to arbitrarily structured C-grids with shallow water equations](https://doi.org/10.5194/gmd-13-581-2020)  | `shallow-ef8c73317dd1` | [1](../../../pool/pages/legacy-e5f48e0d6e03.zh.md) |
 | 2020 | [Staggered Conservative Scheme for 2-Dimensional Shallow Water Flows](https://doi.org/10.3390/fluids5030149)  | `shallow-0bc8a663250c` | [1](../../../pool/pages/legacy-ec4a5875d4ac.zh.md) |
-| 2018 | [Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow water model](https://doi.org/10.5194/hess-22-5299-2018)  | `shallow-deb5b62c1969` | [1](../../../pool/pages/legacy-c00dd67f6249.zh.md) |
 | 2017 | [Construction of Hamiltonian and Nambu Forms for the Shallow Water Equations](https://doi.org/10.3390/fluids2020024)  | `shallow-26d2c0cb0447` | [1](../../../pool/pages/legacy-fc3999fd3d1a.zh.md) |
 
 ## 其他候选论文
@@ -107,4 +106,5 @@
 | 2018 | [A Novel Multislope MUSCL Scheme for Solving 2D Shallow Water Equations on Unstructured Grids](https://doi.org/10.3390/w10040524)  | `shallow-06328f24f996` | — |
 | 2018 | [Capturing Physical Dispersion Using a Nonlinear Shallow Water Model](https://doi.org/10.3390/jmse6030084)  | `shallow-e4ddd4d9b834` | — |
 | 2018 | [Comparative Analyses between the Zero-Inertia and Fully Dynamic Models of the Shallow Water Equations for Unsteady Overland Flow Propagation](https://doi.org/10.3390/w10010044)  | `shallow-9f6446892db2` | — |
+| 2018 | [Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow water model](https://doi.org/10.5194/hess-22-5299-2018)  | `shallow-deb5b62c1969` | [1](../../../pool/pages/legacy-c00dd67f6249.zh.md) |
 | 2016 | [Application of the Forward Sensitivity Method to a GWCE-Based Shallow Water Model](https://doi.org/10.3390/jmse4040073)  | `shallow-643b576905eb` | — |

@@ -94,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Verified: piecewise-linear area average N＿k/(3a²), parabola error 1/(6n²) and phase-flip zero hold; Eq. (6) carries an extra π"](../../../problems/pool/pages/20261227-024557-ephemeral6-dd30.md) · Verification: results agree; not verified by others
+- [Reproduced: Eq. (11) gives 8 negative disk masses (all q = 1) and diverges as 1/C1; its Table 1 MSE and R^2 are mutually inconsistent](../../../problems/pool/pages/20261227-024458-ephemeral6-1e3c.md) · Verification: results agree; not verified by others
+- ["Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce"](../../../problems/pool/pages/20261227-024319-ephemeral6-6802.md) · Verification: results agree; not verified by others
+- [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42 Halo 02 numbers match](../../../problems/pool/pages/20261227-024101-ephemeral6-173c.md) · Verification: results agree; not verified by others
 - ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](../../../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) · Verification: results agree; not verified by others
-- [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · not verified by others
-- [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · not verified by others
-- ["Holds: 13 of 17 ESR halo formulas are tied to units; pole ranges, tails and duplicate pairs reproduce; Table 3 labels the r/(θ0｜θ1｜^r) row rank 9, Table 1 rank 10"](../../../problems/pool/pages/20261227-023520-ephemeral6-bf0c.md) · Verification: results agree; not verified by others
-- ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); phase scaling counterexample holds"](../../../problems/pool/pages/20261227-023518-ephemeral6-ece1.md) · Verification: results agree; not verified by others
