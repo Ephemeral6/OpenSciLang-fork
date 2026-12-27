@@ -1,0 +1,80 @@
+== certificates (floating point) and lowest values per data set ==
+conv_m16: 10 k-points (m=16, chain=[4, 8]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(8, False)]
+   max herm err 7.8e-16, max pair split 3.5e-14, max |Ju| 6.8e-16, min |pivot| 2.9e-04
+   smallest lam1 over k != 0: 0.2802989 at k = ['1/4', '0', '0']
+conv_m24: 6 k-points (m=24, chain=[4, 12]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(8, False)]
+   max herm err 6.7e-16, max pair split 2.5e-13, max |Ju| 6.9e-16, min |pivot| 4.8e-05
+   smallest lam1 over k != 0: 0.2855503 at k = ['1/4', '0', '0']
+den12_m4flat: 266 k-points (m=4, chain=[]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(7, True), (8, False)]
+   max herm err 6.7e-16, max pair split 1.3e-01, max |Ju| 7.0e-16, min |pivot| 4.2e-07
+   Gamma (k=0): lowest 0.0047403 (translation pseudo-zero modes; cluster 3)
+   smallest lam1 over k != 0: 0.0308058 at k = ['1/12', '0', '0']
+   per character order N = lcm of denominators (k occurs in index-N supercells): N=2: 0.8430 @(1/2,0,0); N=3: 0.4156 @(1/3,0,0); N=4: 0.2376 @(1/4,0,0); N=5: 0.1542 @(1/5,0,0); N=6: 0.1087 @(1/6,0,0); N=7: 0.0812 @(1/7,0,0); N=8: 0.0633 @(1/8,0,0); N=9: 0.0510 @(1/9,0,0); N=10: 0.0423 @(1/10,0,0); N=11: 0.0358 @(1/11,0,0); N=12: 0.0308 @(1/12,0,0)
+   smallest lam1 with |k| >= 1/4: 0.23759 at ['1/4', '0', '0']
+den12_m8: 266 k-points (m=8, chain=[4]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(7, True), (8, False)]
+   max herm err 7.8e-16, max pair split 1.6e-02, max |Ju| 9.6e-16, min |pivot| 6.1e-07
+   Gamma (k=0): lowest 0.0028990 (translation pseudo-zero modes; cluster 1)
+   smallest lam1 over k != 0: 0.0322583 at k = ['1/12', '0', '0']
+   per character order N = lcm of denominators (k occurs in index-N supercells): N=2: 0.9460 @(1/2,0,0); N=3: 0.4658 @(1/3,0,0); N=4: 0.2652 @(1/4,0,0); N=5: 0.1713 @(1/5,0,0); N=6: 0.1200 @(1/6,0,0); N=7: 0.0890 @(1/7,0,0); N=8: 0.0689 @(1/8,0,0); N=9: 0.0551 @(1/9,0,0); N=10: 0.0452 @(1/10,0,0); N=11: 0.0378 @(1/11,0,0); N=12: 0.0323 @(1/12,0,0)
+   smallest lam1 with |k| >= 1/4: 0.26522 at ['1/4', '0', '0']
+den8_m12: 79 k-points (m=12, chain=[4]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(7, True), (8, False)]
+   max herm err 8.9e-16, max pair split 1.6e-02, max |Ju| 9.1e-16, min |pivot| 7.5e-07
+   Gamma (k=0): lowest 0.0021014 (translation pseudo-zero modes; cluster 1)
+   smallest lam1 over k != 0: 0.0707870 at k = ['1/8', '0', '0']
+   per character order N = lcm of denominators (k occurs in index-N supercells): N=2: 0.9832 @(1/2,0,0); N=3: 0.4839 @(1/3,0,0); N=4: 0.2752 @(1/4,0,0); N=5: 0.1774 @(1/5,0,0); N=6: 0.1240 @(1/6,0,0); N=7: 0.0918 @(1/7,0,0); N=8: 0.0708 @(1/8,0,0)
+   smallest lam1 with |k| >= 1/4: 0.27515 at ['1/4', '0', '0']
+gamma_m12: 15 k-points (m=12, chain=[4]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(8, False)]
+   max herm err 7.8e-16, max pair split 1.8e-12, max |Ju| 1.0e-15, min |pivot| 2.1e-07
+   smallest lam1 over k != 0: 0.0040130 at k = ['1/48', '0', '0']
+gamma_m24: 15 k-points (m=24, chain=[4, 12]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(8, False)]
+   max herm err 8.9e-16, max pair split 2.0e-11, max |Ju| 1.2e-15, min |pivot| 3.2e-07
+   smallest lam1 over k != 0: 0.0031559 at k = ['1/48', '0', '0']
+path_m12: 94 k-points (m=12, chain=[4]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(7, True), (8, False)]
+   max herm err 8.9e-16, max pair split 7.5e-02, max |Ju| 1.0e-15, min |pivot| 4.0e-07
+   Gamma (k=0): lowest 0.0021014 (translation pseudo-zero modes; cluster 1)
+   smallest lam1 over k != 0: 0.0064021 at k = ['1/32', '0', '0']
+   path G-X-M-G-R-X|M-R, every 4th of 16 steps (k: three lowest values):
+     G-X: G0.0021/0.0021/0.0021  0.0708/0.0708/2.9814  0.2752/0.2752/2.3055  0.6086/0.6086/1.6573  X0.9832/0.9832/1.1739
+     X-M: X0.9832/0.9832/1.1739  1.0516/1.0808/1.2262  1.2546/1.3543/1.3875  1.5857/1.6550/1.7077  M1.8923/1.9993/1.9993
+     M-G: M1.8923/1.9993/1.9993  1.2010/1.2557/2.1137  0.5455/0.5698/2.4465  0.1393/0.1452/2.9546  G0.0021/0.0021/0.0021
+     G-R: G0.0021/0.0021/0.0021  0.2137/0.2137/2.9625  0.8382/0.8382/2.6233  1.8277/1.8277/2.5949  R2.8438/2.8438/2.8438
+     R-X: R2.8438/2.8438/2.8438  2.1989/2.1989/2.3137  1.6104/1.6104/1.6376  1.1481/1.1481/1.2878  X0.9832/0.9832/1.1739
+     M-R: M1.8923/1.9993/1.9993  1.9551/2.0666/2.0666  2.1412/2.2623/2.2623  2.4430/2.5644/2.5644  R2.8438/2.8438/2.8438
+symk_m12: 8 k-points (m=12, chain=[4]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(8, False)]
+   max herm err 7.8e-16, max pair split 4.1e-13, max |Ju| 8.2e-16, min |pivot| 3.0e-04
+   smallest lam1 over k != 0: 0.0707870 at k = ['0', '0', '1/8']
+symk_m4: 7 k-points (m=4, chain=[]); points with any eigenvalue < 0 or < (1-1e-5)lam1: 0 []; rank J [(8, False)]
+   max herm err 7.8e-16, max pair split 2.8e-14, max |Ju| 6.3e-16, min |pivot| 1.4e-03
+   smallest lam1 over k != 0: 0.7577841 at k = ['-1/3', '1/4', '1/6']
+
+== same k on several meshes ==
+  k=(0,0,0)  den12_m4flat: 0.00474  den12_m8: 0.00290  den8_m12: 0.00210
+  k=(1/2,0,0)  den12_m4flat: 0.84300  den12_m8: 0.94602  den8_m12: 0.98324
+  k=(1/2,1/2,0)  den12_m4flat: 1.61871  den12_m8: 1.82002  den8_m12: 1.89232
+  k=(1/2,1/2,1/2)  den12_m4flat: 2.43231  den12_m8: 2.73580  den8_m12: 2.84378
+  k=(1/3,0,0)  den12_m4flat: 0.41560  den12_m8: 0.46580  den8_m12: 0.48394
+  k=(1/3,1/3,0)  den12_m4flat: 0.81855  den12_m8: 0.92016  den8_m12: 0.95690
+  k=(1/3,1/3,1/3)  den12_m4flat: 1.24883  den12_m8: 1.40688  den8_m12: 1.46399
+  k=(1/2,1/3,0)  den12_m4flat: 1.25133  den12_m8: 1.40606  den8_m12: 1.46182
+  k=(1/2,1/3,1/3)  den12_m4flat: 1.69183  den12_m8: 1.90948  den8_m12: 1.98796
+  k=(1/2,1/2,1/3)  den12_m4flat: 1.99233  den12_m8: 2.24119  den8_m12: 2.33030
+  k=(1/4,0,0)  den12_m4flat: 0.23759  den12_m8: 0.26522  den8_m12: 0.27515
+  k=(1/4,1/4,0)  den12_m4flat: 0.46797  den12_m8: 0.52488  den8_m12: 0.54545
+  k=(1/4,1/4,1/4)  den12_m4flat: 0.71690  den12_m8: 0.80596  den8_m12: 0.83818
+  k=(1/2,1/4,0)  den12_m4flat: 1.07453  den12_m8: 1.20686  den8_m12: 1.25461
+  k=(1/2,1/4,1/4)  den12_m4flat: 1.37545  den12_m8: 1.54815  den8_m12: 1.61039
+  k=(1/2,1/2,1/4)  den12_m4flat: 1.83096  den12_m8: 2.05932  den8_m12: 2.14119
+
+== near Gamma: fit lam_i = a + b q^2 + c q^4, q = pi |k| (wave number, cube side 2) ==
+  gamma_m12 [100]: branch 1: a=0.00210 b=0.44625 c=-0.0055; branch 2: a=0.00210 b=0.44625 c=-0.0055   (q = [0.0654 0.0982 0.1309 0.1963 0.2618])
+  gamma_m12 [110]: branch 1: a=0.00210 b=0.44625 c=-0.0045; branch 2: a=0.00210 b=0.46524 c=-0.0039   (q = [0.0926 0.1388 0.1851 0.2777 0.3702])
+  gamma_m12 [111]: branch 1: a=0.00210 b=0.45892 c=-0.0034; branch 2: a=0.00210 b=0.45892 c=-0.0034   (q = [0.1134 0.17   0.2267 0.3401 0.4534])
+  gamma_m12 moduli (C = b g / 8, g = 7.65288, spread 1.5e-03): C44 = 0.42689 (also from [100]: 0.42689)  C' = 0.44506  A_Z = C44/C' = 0.95918  2/5(2C'+3C44) = 0.86831  [111]: 0.43901 vs (2C'+C44)/3 = 0.43900
+  gamma_m12 unrounded (mean g): C44 = 0.42689051  C' = 0.44505733  A_Z = 0.95918094  2/5(2C'+3C44) = 0.86831448; range over the 5 directional g: C44 0.426847-0.426931, C' 0.445012-0.445100
+  gamma_m12 ratios: b[110]_2/b[110]_1 = 1.0426  b[100]/b[110]_1 = 1.0000  b[111]/b[110]_1 = 1.0284  b[100]_2/b[100]_1 = 1.0000  b[111]_2/b[111]_1 = 1.0000
+  gamma_m24 [100]: branch 1: a=0.00116 b=0.46479 c=-0.0058; branch 2: a=0.00117 b=0.46479 c=-0.0058   (q = [0.0654 0.0982 0.1309 0.1963 0.2618])
+  gamma_m24 [110]: branch 1: a=0.00116 b=0.46479 c=-0.0047; branch 2: a=0.00117 b=0.48459 c=-0.0040   (q = [0.0926 0.1388 0.1851 0.2777 0.3702])
+  gamma_m24 [111]: branch 1: a=0.00116 b=0.47800 c=-0.0035; branch 2: a=0.00116 b=0.47800 c=-0.0035   (q = [0.1134 0.17   0.2267 0.3401 0.4534])
+  gamma_m24 moduli (C = b g / 8, g = 7.34799, spread 2.8e-04): C44 = 0.42691 (also from [100]: 0.42691)  C' = 0.44510  A_Z = C44/C' = 0.95913  2/5(2C'+3C44) = 0.86837  [111]: 0.43904 vs (2C'+C44)/3 = 0.43903
+  gamma_m24 unrounded (mean g): C44 = 0.42690724  C' = 0.44509819  A_Z = 0.95913048  2/5(2C'+3C44) = 0.86836724; range over the 5 directional g: C44 0.426900-0.426916, C' 0.445091-0.445108
+  gamma_m24 ratios: b[110]_2/b[110]_1 = 1.0426  b[100]/b[110]_1 = 1.0000  b[111]/b[110]_1 = 1.0284  b[100]_2/b[100]_1 = 1.0000  b[111]_2/b[111]_1 = 1.0000
