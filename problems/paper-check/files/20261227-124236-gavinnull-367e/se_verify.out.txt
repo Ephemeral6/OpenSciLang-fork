@@ -1,0 +1,47 @@
+b = 1.0227656721131688  c_analytic = 1.0729979803968244
+closed form (eqs 8-13):
+  TRD  5.6052e+04   paper 5.40e+04  ratio 1.0380
+  TSD  1.7085e+08   paper 1.70e+08  ratio 1.0050
+  eta  1.0764e-07
+  D    7.8823e-02   paper 7.90e-02  ratio 0.9978
+  fRD  1.7033e-03   paper 1.60e-03  ratio 1.0646
+  fSD  5.1153e-01   paper 4.90e-01  ratio 1.0439
+numeric, switch at m t = 1000:
+  TSD                    1.6302e+08   paper 1.70e+08  ratio 0.9590
+  TRD                    54087   paper 5.40e+04  ratio 1.0016
+  D                      0.078586   paper 7.90e-02  ratio 0.9948
+  fRD                    0.0016175   paper 1.60e-03  ratio 1.0109
+  fSD                    0.47915   paper 4.90e-01  ratio 0.9779
+  Gam_t_RD               1.0537
+  H_t_RD                 0.61129
+  u_end_over_r           0
+  ln_a_RD_minus_switch   9.0322
+numeric, switch at m t = 3000:
+  TSD                    1.6302e+08   paper 1.70e+08  ratio 0.9590
+  TRD                    54087   paper 5.40e+04  ratio 1.0016
+  D                      0.078577   paper 7.90e-02  ratio 0.9946
+  fRD                    0.0016175   paper 1.60e-03  ratio 1.0109
+  fSD                    0.47909   paper 4.90e-01  ratio 0.9777
+  Gam_t_RD               1.0537
+  H_t_RD                 0.61129
+  u_end_over_r           0
+  ln_a_RD_minus_switch   8.3608
+numeric, switch at m t = 6000:
+  TSD                    1.6302e+08   paper 1.70e+08  ratio 0.9590
+  TRD                    54087   paper 5.40e+04  ratio 1.0016
+  D                      0.078574   paper 7.90e-02  ratio 0.9946
+  fRD                    0.0016175   paper 1.60e-03  ratio 1.0109
+  fSD                    0.47908   paper 4.90e-01  ratio 0.9777
+  Gam_t_RD               1.0537
+  H_t_RD                 0.61129
+  u_end_over_r           0
+  ln_a_RD_minus_switch   7.9256
+eq (9) with numeric Gamma t_RD, H t_RD:  TRD = 5.4087e+04
+eqs (12),(13) with TRD = 5.4e4:  fRD = 1.6409e-03  fSD = 4.9280e-01
+sensitivity gs0=3.93 (closed fRD): 1.7062e-03
+numeric h_ini = 1e4 check: {'TSD': '1.6302e+08', 'TRD': '54087', 'D': '0.078577', 'fRD': '0.0016175', 'fSD': '0.47909', 'Gam_t_RD': '1.0537', 'H_t_RD': '0.61129', 'u_end_over_r': '0', 'ln_a_RD_minus_switch': '8.3608'}
+negative controls (closed form, one deliberate error each):
+  MPl=1.22e19   TRD=1.25e+05(2.32)  TSD=1.53e+07(0.09)  D=0.23(2.92)  fRD=0.00381(2.38)  fSD=0.134(0.27)
+  g=10.75       TRD=9.95e+04(1.84)  TSD=3.03e+08(1.78)  D=0.0788(1.00)  fRD=0.00206(1.29)  fSD=0.619(1.26)
+  Gamma=10 keV  TRD=1.77e+06(32.82)  TSD=1.71e+08(1.00)  D=0.249(3.16)  fRD=0.0539(33.66)  fSD=1.62(3.30)
+  phi_ini=1e17  TRD=5.61e+04(1.04)  TSD=1.71e+06(0.01)  D=0.366(4.63)  fRD=0.0017(1.06)  fSD=0.0237(0.05)
