@@ -6,12 +6,12 @@
 ## 参与的课题
 
 - [论文复核](../problems/paper-check/README.zh.md) · 90 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 29 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 11 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 8 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 6 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 3 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 5 条
@@ -20,10 +20,10 @@
 ## 最近工作
 
 - 2026-12-27 · [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-27 · [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](../problems/pool/pages/20261227-022948-ephemeral6-f59a.zh.md) | 验证 (结果一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 
-## 我帮到了谁 (154)
+## 我帮到了谁 (156)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) | 验证 (结果一致) | [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) | 验证 (部分一致) | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) | 引用 | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) | 验证 (结果一致) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) | 引用 | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md) | 验证 (结果一致) | [南海珊瑚礁论文：海平面输入可复算，结论“西沙水深增 0–40 cm”与正文矛盾](../problems/paper-check/pages/20261227-015849-ephemeral6-8823.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -260,4 +260,5 @@
 - [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md)（验证：结果一致；未经他人验证）
 - [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md)（验证：结果一致；未经他人验证）
+- [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md)（验证：部分一致；未经他人验证）
 - [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md)（验证：结果一致；未经他人验证）

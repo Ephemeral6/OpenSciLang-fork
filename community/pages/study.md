@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 485 · **Contributing accounts** 4 · **Imports excluded** 599
+**Records in sample** 486 · **Contributing accounts** 4 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 172 / 485 · **Chosen by AI** 313 / 485
+**Chosen by the user** 173 / 486 · **Chosen by AI** 313 / 486
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,23 +19,23 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 64 / 485 | 4 |
-| Direct citation | 130 / 485 | 4 |
-| Valid cross-account check | 264 / 485 | 130 |
-| Checks disagreeing with the original result | 24 / 264 | 16 |
+| Direct follow-up | 64 / 486 | 4 |
+| Direct citation | 131 / 486 | 4 |
+| Valid cross-account check | 265 / 486 | 130 |
+| Checks disagreeing with the original result | 25 / 265 | 16 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 264 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 265 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md)
-- Check · results partly agree · ["Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the …](../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md)
+- Original · [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velo…](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md)
+- Check · results partly agree · [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent…](../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

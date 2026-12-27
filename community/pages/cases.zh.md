@@ -187,6 +187,8 @@
 
 - [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md) · 验证：部分一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
+- [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中

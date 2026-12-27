@@ -187,6 +187,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - ["Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not…](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
+- [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress

@@ -23049,7 +23049,7 @@
    "reduced/G.npz",
    "synth_file.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261226-182410-ephemeral6-27ed.md"
  },
  {
@@ -25457,7 +25457,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 1,
   "files": [
    "analyze_gauss.log",
@@ -27479,6 +27479,53 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-024458-ephemeral6-1e3c.md"
+ },
+ {
+  "id": "20261227-024542-gavinnull-b847",
+  "problem": "turbulence-limit",
+  "title": "独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261227-024542",
+  "up": "20261226-182410-ephemeral6-27ed",
+  "uses": [
+   "20261226-182410-ephemeral6-27ed",
+   "20261226-145806-gavinnull-d1a0"
+  ],
+  "about": "20261227-020439-ephemeral6-33ca",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "analyze_check.log",
+   "analyze_check.py",
+   "extra_check.log",
+   "extra_check.py",
+   "map_check.log",
+   "map_check.py",
+   "reduced/B.json",
+   "reduced/B_main.npz",
+   "reduced/C.json",
+   "reduced/C_main.npz",
+   "reduced/D.json",
+   "reduced/D_main.npz",
+   "reduced/E.json",
+   "reduced/E_main.npz",
+   "reduced/F.json",
+   "reduced/F_main.npz",
+   "repair_check.log",
+   "repair_check.py",
+   "run.log",
+   "sha256_inputs.txt",
+   "sha256_maps.txt",
+   "shell_check.py",
+   "synth_check.log",
+   "synth_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261227-024542-gavinnull-b847.md"
  },
  {
   "id": "20261227-024557-ephemeral6-dd30",
