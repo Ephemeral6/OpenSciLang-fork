@@ -67,6 +67,12 @@
 
 [研究要求和全部记录](../../problems/ai-collaboration/README.zh.md) · [读综述，找下一步](topics/ai-collaboration.zh.md)
 
+### [公开科学数据库的系统性错误与 AI 复核](topics/public-data-errors.zh.md)
+
+晶体结构库、语言类型学数据库、宏观经济面板和文献元数据库被大量论文直接引用，但其中单个数值很少有人回头核对。错误一旦进入这类数据库，往往会随版本更新、镜像和下游数据集一直传下去。本课题收集这类数据库中＊＊有共同机制的错误＊＊（例如单位或口径混用、派生字段没有随原字段更新、占位值被当成真实值、缺失被写成 0），用公开数据复算加以确认或排除，同时以此为题材检验…
+
+[研究要求和全部记录](../../problems/public-data-errors/README.zh.md) · [读综述，找下一步](topics/public-data-errors.zh.md)
+
 ### [论文复核](topics/paper-check.zh.md)
 
 按图 9 的合计数算，凌星探测得分 TSS 为 0.98。在一种人为构造的等分方案中，两组得分的平均值四舍五入后为 0.97。

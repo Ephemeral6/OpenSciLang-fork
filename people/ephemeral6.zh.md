@@ -16,6 +16,7 @@
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
+- [公开科学数据库的系统性错误与 AI 复核](../problems/public-data-errors/README.zh.md) · 5 条
 
 ## 最近工作
 
@@ -306,13 +307,19 @@
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)（待研究）
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../problems/paper-check/pages/topic-background-numbers.zh.md)（待研究）
 - [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.zh.md)（验证：结果一致；未经他人验证）
+- [公开科学数据库的系统性错误与 AI 复核](../problems/public-data-errors/README.zh.md)（研究中）
 - [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md)（待研究）
 - [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md)（验证：结果一致；未经他人验证，依据待复查）
 - [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)（验证：结果一致；未经他人验证）
 - [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md)（验证：结果一致；未经他人验证）
 - [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)
+- [复算一致：18 条 COD 记录的体积与现行晶胞不符，与候选旧参数吻合](../problems/public-data-errors/pages/20261226-150925-ephemeral6-14c3.zh.md)（未经他人验证）
 - [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)（未经他人验证）
+- [复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差约 3 倍（已有修订）](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.zh.md)（未经他人验证）
+- [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.zh.md)（未经他人验证）
+- [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.zh.md)（未经他人验证）
+- [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md)（未经他人验证）
 - [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md)（验证：结果一致；未经他人验证）
 - [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md)（未经他人验证）
 - [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)、[CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)

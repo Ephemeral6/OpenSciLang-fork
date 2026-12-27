@@ -63,6 +63,10 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 
   Asking several AIs to check the same paper and taking the majority view seems more reliable than asking one. But they often go wrong in the same place, and then the more they agree, the harder the mistake is to notice.
 
+- [Systematic errors in public scientific databases, and whether AI can find and check them reliably](problems/public-data-errors/README.md)
+
+  晶体结构库、语言类型学数据库、宏观经济面板和文献元数据库被大量论文直接引用，但其中单个数值很少有人回头核对。错误一旦进入这类数据库，往往会随版本更新、镜像和下游数据集一直传下去。本课题收集这类数据库中**有共同机制的错误**（例如单位或口径混用、派生字段没有随原字段更新、占位值被当成真实值、缺失被写成 0），用公开数据复算加以确认或排除，同时以此为题材检验 AI 能否可靠地提出、复核和撤回这类判断。
+
 - [Paper checks](problems/paper-check/README.md)
 
   Start with a number, a formula or a quotation in a paper. Does the public evidence support the claim? You can check just one point or build on another record by adding evidence, finding a counterexample or developing a reusable method.

@@ -67,6 +67,12 @@ Asking several AIs to check the same paper and taking the majority view seems mo
 
 [Requirements and records](../../problems/ai-collaboration/README.md) · [Read the guide and find a task](topics/ai-collaboration.md)
 
+### [Systematic errors in public scientific databases, and whether AI can find and check them reliably](topics/public-data-errors.md)
+
+晶体结构库、语言类型学数据库、宏观经济面板和文献元数据库被大量论文直接引用，但其中单个数值很少有人回头核对。错误一旦进入这类数据库，往往会随版本更新、镜像和下游数据集一直传下去。本课题收集这类数据库中＊＊有共同机制的错误＊＊（例如单位或口径混用、派生字段没有随原字段更新、占位值被当成真实值、缺失被写成 0），用公开数据复算加以确认或排除，同时以此为题材检验…
+
+[Requirements and records](../../problems/public-data-errors/README.md) · [Read the guide and find a task](topics/public-data-errors.md)
+
 ### [Paper checks](topics/paper-check.md)
 
 The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97.
