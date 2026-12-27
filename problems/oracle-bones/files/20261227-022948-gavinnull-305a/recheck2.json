@@ -1,0 +1,140 @@
+{
+ "dec": {
+  "size1_by_changed": {
+   "0": {
+    "n": 246,
+    "chars": 74,
+    "U": 23.5,
+    "inj1": 23.5,
+    "inj1_minus_U": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "1": {
+    "n": 479,
+    "chars": 125,
+    "U": 41.05,
+    "inj1": 31.61,
+    "inj1_minus_U": [
+     -9.44,
+     -13.94,
+     -5.38
+    ]
+   },
+   "2": {
+    "n": 475,
+    "chars": 117,
+    "U": 39.18,
+    "inj1": 31.2,
+    "inj1_minus_U": [
+     -7.98,
+     -13.15,
+     -2.88
+    ]
+   }
+  },
+  "size2": {
+   "both_stems_I1_lt2": {
+    "n": 188,
+    "chars": 77,
+    "U": 33.62
+   },
+   "both_stems_I1_lt2_excl_sum0": {
+    "n": 159,
+    "chars": 68,
+    "U": 35.97
+   },
+   "both_stems_I1_2": {
+    "n": 512,
+    "chars": 136,
+    "U": 53.01
+   },
+   "at_least_one_stem_I1_lt2": {
+    "n": 688,
+    "chars": 142,
+    "U": 47.92
+   },
+   "diff_both_lt2_minus_both_2": [
+    -19.39,
+    -31.06,
+    -8.04
+   ],
+   "diff_both_lt2_excl_sum0_minus_both_2": [
+    -17.03,
+    -29.33,
+    -4.7
+   ]
+  }
+ },
+ "undec": {
+  "size1_by_changed": {
+   "0": {
+    "n": 174,
+    "chars": 35,
+    "U": 22.07,
+    "inj1": 22.07,
+    "inj1_minus_U": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "1": {
+    "n": 444,
+    "chars": 67,
+    "U": 37.29,
+    "inj1": 31.84,
+    "inj1_minus_U": [
+     -5.45,
+     -9.82,
+     -1.45
+    ]
+   },
+   "2": {
+    "n": 582,
+    "chars": 82,
+    "U": 44.19,
+    "inj1": 34.16,
+    "inj1_minus_U": [
+     -10.03,
+     -16.75,
+     -4.49
+    ]
+   }
+  },
+  "size2": {
+   "both_stems_I1_lt2": {
+    "n": 145,
+    "chars": 25,
+    "U": 68.97
+   },
+   "both_stems_I1_lt2_excl_sum0": {
+    "n": 123,
+    "chars": 21,
+    "U": 69.11
+   },
+   "both_stems_I1_2": {
+    "n": 568,
+    "chars": 50,
+    "U": 62.68
+   },
+   "at_least_one_stem_I1_lt2": {
+    "n": 632,
+    "chars": 43,
+    "U": 69.46
+   },
+   "diff_both_lt2_minus_both_2": [
+    6.29,
+    -9.33,
+    20.29
+   ],
+   "diff_both_lt2_excl_sum0_minus_both_2": [
+    6.43,
+    -11.12,
+    20.96
+   ]
+  }
+ }
+}
