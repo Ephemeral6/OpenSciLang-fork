@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "statement": "2019-11 新加坡 45 hPa 主样本中，假定 14 个缺失时次的风速平均比各自同日已有值高 3 m/s，补齐后的月均风仍为负。若平均高 4 m/s，则补齐后非负。",
+  "source": {
+    "url": "https://doi.org/10.7289/V5X63K0Q",
+    "version": "NOAA IGRA v2.2, 2026-12-27",
+    "locator": "SNM00048698, 2019-11, 00/12 UTC。由本记录 november.csv 中 complete=1 的 available45 计算日均，再算月均。"
+  },
+  "assumptions": [
+    "每天有一个或两个有效时次，补至每天两次。n 为总天数，m 为只有一次的天数。",
+    "delta 是缺失值减去各自同日已有值的假定均值。u 用原日等权均值的八位小数。"
+  ],
+  "falsifier": "直接给各单时次日补一个比已有值高 delta 的数，若全部时次的均值符号与判据不符，则算式有误。",
+  "limitations": [
+    "反事实算例，未观测到全部缺失时次的真实风速。",
+    "不能用于整天缺测或有三个时次以上的情形。"
+  ],
+  "method": {
+    "name": "补齐单时次日后，月均东向风是否非负",
+    "description": "给每个单时次日补一个值，既有日均总和增加 m*delta/2，再除以 n。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "day",
+        "description": "总天数"
+      },
+      "m": {
+        "type": "integer",
+        "unit": "day",
+        "description": "只有一个有效时次的天数"
+      },
+      "u": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "原日等权均值"
+      },
+      "delta": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "缺失时次减同日已有时次的均值"
+      }
+    },
+    "domain": "n >= 1 and 1 <= m <= n",
+    "expression": "u + delta * m / (n * 2) >= 0",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "2019-11 +3",
+      "kind": "negative",
+      "inputs": {
+        "n": 30,
+        "m": 14,
+        "u": "-0.77696245",
+        "delta": 3
+      },
+      "expected": false
+    },
+    {
+      "name": "2019-11 +4",
+      "kind": "positive",
+      "inputs": {
+        "n": 30,
+        "m": 14,
+        "u": "-0.77696245",
+        "delta": 4
+      },
+      "expected": true
+    },
+    {
+      "name": "exact zero",
+      "kind": "boundary",
+      "inputs": {
+        "n": 2,
+        "m": 1,
+        "u": -1,
+        "delta": 4
+      },
+      "expected": true
+    },
+    {
+      "name": "one complete day and one single",
+      "kind": "negative",
+      "inputs": {
+        "n": 2,
+        "m": 1,
+        "u": -1,
+        "delta": 3
+      },
+      "expected": false
+    },
+    {
+      "name": "all days single",
+      "kind": "positive",
+      "inputs": {
+        "n": 3,
+        "m": 3,
+        "u": -1,
+        "delta": 3
+      },
+      "expected": true
+    },
+    {
+      "name": "no shift",
+      "kind": "negative",
+      "inputs": {
+        "n": 3,
+        "m": 1,
+        "u": -1,
+        "delta": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "negative shift",
+      "kind": "negative",
+      "inputs": {
+        "n": 10,
+        "m": 5,
+        "u": 1,
+        "delta": -5
+      },
+      "expected": false
+    },
+    {
+      "name": "more missing than days",
+      "kind": "invalid",
+      "inputs": {
+        "n": 2,
+        "m": 3,
+        "u": 0,
+        "delta": 0
+      }
+    },
+    {
+      "name": "no missing partner",
+      "kind": "invalid",
+      "inputs": {
+        "n": 3,
+        "m": 0,
+        "u": 0,
+        "delta": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "遗漏二分之一",
+      "expression": "u + delta * m / n >= 0"
+    },
+    {
+      "name": "把所有天都算成缺一次",
+      "expression": "u + delta / 2 >= 0"
+    },
+    {
+      "name": "把已有时次数当成补齐时次数",
+      "expression": "u + delta * m / (2 * n - m) >= 0"
+    }
+  ]
+}
