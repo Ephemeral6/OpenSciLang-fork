@@ -1,0 +1,35 @@
+pi - 3.14159265358979 enclosure endpoints (decimal display approximate): ['0.323846264338e-14', '0.323846264338e-14']
+== A. Gauss-Bonnet total over one 8-cell period
+  sum int K over the cell in ['-0.4527925984', '-0.4527925983']
+  centre pressure difference (approx.) 0.166202005893
+  I = 24 p^2 A1* - 2(108 pi - 276 omega) in ['1.1959672726', '1.1959687849']
+  contained in the record's [1.195967272, 1.195968785]: yes
+  24 mu1 + 24 mu2 + 6 mu3 from the record's per-type table brackets I: yes
+  negative controls (276->270 corners; sign of the K term) leave the interval: yes
+== B. Character classification
+  characters of cubic boxes 3<=m<=30 (incl. origin): 216216
+  every 3<=m<=30: exactly 6 axial, 12 face-diagonal, 8 body-diagonal classes with l<=3
+  L=10Z^3+Z(5,5,5): index 500 allowed phases 500 shortest |t|^2 = 2/25; none of the 6 shortest axial phases |t|=1/5; 12 longer axial phases with |t|^2 = 4/25 or 16/25
+  oblique family, 3<=h<=9, 6<=mh<=40: 48 cases; shortest exactly +-(1,1,1); next |j|^2 >= 6 (h=3), >= 11 (h>=4)
+  64-bubble box: 7 nonzero real phases, 3 X, 3 M, 1 R
+== C. Scalar chain from the record's stated finite bounds
+  C1 3/8|t|^2 chain: bands + near-origin rows cover all t != 0
+  C2 cubic m=9..1000: two axial branches < .593 k1^2 < .602 k1^2 <= all other spectrum
+  C2 tail: for m >= 13 the l=1,2,3 rows apply uniformly, l>=4 is m-free; all m >= 9
+  C3 3<=m<=8: U_m < L_m, .602 k1^2 <= L_m, l>=4 bands > L_m; min of the bound ratio L_m/U_m 1.01309 at m = 8 (= 929/917; the true gap minimiser is not determined)
+     multiplicity 12 needs, in addition, the reflection/swap symmetry argument of proof.md 8.8 item 3 (not checked here)
+  C4 64 bubbles: X upper 1.73 < M, R lower bounds and < 5th X value 2.33, so the lowest value sits in X blocks;
+     '6 or 12' additionally needs the even-multiplicity symmetry of proof.md 8.5 (not checked here)
+  C5 L=10Z^3+Z(5,5,5): no shortest axial phase -> >= .602 (pi/10)^2 > .0593; the axial phases |t|^2 >= 4/25 alone already give > .0593
+  C6 oblique h>=4, mh>=22: every non-shortest phase > .817 k_r^2
+  C7 screening |t| < 1.7 r (r <= 1/8) and ratio bound 1.6512 < 1.29^2 = 1.6641
+== D. Negative controls (each perturbed input must break part C)
+  band .30 lowered .050 -> .049 (m=11 body diagonal): fails as required (('body', 11))
+  band .36 lowered .083 -> .0825 (transfer to .47): fails as required (('band', Fraction(9, 25)))
+  drop axis/face extension .494 -> .49 (m=9 face diagonal): fails as required (('face', 9))
+  axial upper .593 -> .603: fails as required (9)
+  drop m=10 body-diagonal point check: fails as required (('body', 10))
+  L_8 .0929 -> .0928: fails as required (8)
+  oblique threshold n >= 21: fails as required (('oblique', 21, 0.09977324263038549))
+  eta_d upper .646 -> .70: fails as required ()
+PASS: independent exact checks

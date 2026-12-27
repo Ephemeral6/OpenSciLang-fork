@@ -1,0 +1,61 @@
+Rerun of the reviewed record's own programs (not independent code).
+Remote Linux server, Intel Xeon Gold 6530, one thread; Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, python-flint 0.9.0, mpmath 1.3.0.
+Inputs: four upstream JSON files at commit 6cf9bf96, SHA-256 checked by fetch.py against the pins.
+
+exit codes:
+fetch 0
+check_limits 0
+check_moments 0
+verify_band 0
+audit_symbol 0
+sensitivity 0
+done
+
+== check_limits (selected lines)
+Negative control for the same polynomial at K=.36 -3077.54230714806
+PASS: secondary scalar inequalities, conditional on the stated inputs
+real	0m0.221s
+
+== check_moments (selected lines)
+PASS: 980 intervals, 140 costs. Both negative controls fail on all 140 rows
+real	0m12.312s
+
+== verify_band (selected lines)
+PASS: bundled arc segments imply the integral table for the assumed tail bound
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+  negative control, phase and integer Rayleigh quotient (0, 0, 0) -12076348885558846124638328640 / 2080674422758369220585192423424
+  boxes, attempted, passed, used, phases, grid, covered 810 2379 2206 2206 1604 128 354059
+  boxes, attempted, passed, used, phases, grid, covered 426 1205 1120 1120 836 64 45119
+  boxes, attempted, passed, used, phases, grid, covered 207 620 579 579 446 64 44653
+  boxes, attempted, passed, used, phases, grid, covered 124 434 407 407 322 64 43319
+  boxes, attempted, passed, used, phases, grid, covered 140 439 413 413 310 64 39344
+  boxes, attempted, passed, used, phases, grid, covered 60 239 224 224 171 64 27073
+  boxes, attempted, passed, used, phases, grid, covered 17 71 67 67 62 64 5016
+Group sums: boxes, tried, passed, used, phases, covered 1784 5387 5016 5016 3751 558583
+  negative control, phase and integer Rayleigh quotient (1, 0, 0) -7897580161446703217873529242 / 1098526963115118927539135840256
+PASS: conditional bound 3/8 times squared reduced wave number
+real	5m6.646s
+
+== audit_symbol (selected lines)
+independent negative (1, 0, 0) -0.007189235765217293
+independent negative (0, 0, 0) -0.0058040436790005034
+cover r2 0.0729 required 354059 not covered 0 accepted [(4, 13), (8, 29), (16, 41), (32, 53), (64, 154), (128, 543)] tried/pass/used/unique pass 2431 2254 2254  ...
+cover r2 0.09 required 45119 not covered 0 accepted [(4, 13), (8, 28), (16, 41), (32, 67), (64, 277)] tried/pass/used/unique pass 1205 1120 1120 836 worst 1.430 ...
+cover r2 0.1296 required 44653 not covered 0 accepted [(4, 13), (8, 26), (16, 43), (32, 125)] tried/pass/used/unique pass 620 579 579 446 worst 1.43308425322175 ...
+cover r2 0.2209 required 43319 not covered 0 accepted [(4, 10), (8, 39), (16, 69), (32, 21)] tried/pass/used/unique pass 468 438 438 350 worst 1.435258309356868 ...
+cover r2 0.4225 required 39344 not covered 0 accepted [(4, 8), (8, 41), (16, 91)] tried/pass/used/unique pass 439 413 413 310 worst 1.4362245565280318e-05 loss  ...
+cover r2 0.8649 required 27073 not covered 0 accepted [(4, 4), (8, 53), (16, 8)] tried/pass/used/unique pass 246 230 230 178 worst 1.4366698451340199e-05 loss 0 ...
+cover r2 1.7161 required 5016 not covered 0 accepted [(4, 2), (8, 15)] tried/pass/used/unique pass 71 67 67 62 worst 1.4455668861046433e-05 loss 0.8167931088428 ...
+Laurent arrays compared entrywise 26 integer coefficients 1919840
+PASS: alternative assembly, Gamma, points and continuous cover
+real	4m2.859s
+
+== sensitivity (selected lines)
+PASS: bundled arc segments imply the integral table for the assumed tail bound
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+  negative dimension >= 8 scaled dominance 0.05428944637235823
+  negative dimension >= 8 scaled dominance 0.04858983883843927
+PASS: the discarded reduction depends on the F1 input in these four tests
+real	0m19.071s
+
+verify_band selected lines above: each of the 13 lines from "PASS: bundled arc" to "PASS: conditional bound" occurs verbatim in the record's run.txt (303 non-empty lines). No full-log comparison is claimed; the remote output was not kept.

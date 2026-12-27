@@ -1,0 +1,8 @@
+faces per period 54 by type {('F1', 5): 24, ('F2', 5): 24, ('F3', 6): 6}
+face corners 276  vertices 46  edges 92
+distinct cycle voltages 16  gcd of 3x3 minors 1
+m=2: twisted cell-graph rank 7 at origin, 8 at the other 7 phases; supercell rank 63
+m=3: twisted cell-graph rank 7 at origin, 8 at the other 26 phases; supercell rank 215
+m=4: twisted cell-graph rank 7 at origin, 8 at the other 63 phases; supercell rank 511
+negative controls: offsets dropped -> rank 7 at t=(0,0,1); z-free voltages -> minor gcd 0
+PASS: topology and flux rank
