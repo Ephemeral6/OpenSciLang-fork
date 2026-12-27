@@ -65,7 +65,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 
 磁矩像微小的磁针，极冷时通常排成固定图案。方格上相邻和斜对角的磁矩若都倾向于反向，就无法同时满足。调节两种作用的强弱，磁矩会直接换一种有序排列，还是经过没有固定图案的量子自旋液体？
 
-研究对象是零温、零外场的自旋 ½ 正方晶格海森堡模型。每条边的相互作用为 $J_1\,\mathbf S_i\cdot\mathbf S_j$，每条小方格对角线为 $J_2\,\mathbf S_i\cdot\mathbf S_j$，每对只计一次。取 $J_1=1$ 为能量单位，令 $g=J_2/J_1\ge 0$。
+研究对象是零温、零外场的自旋 ½ 正方晶格海森堡模型。每条边的相互作用为 $J_1\mathbf S_i\cdot\mathbf S_j$，每条小方格对角线为 $J_2\mathbf S_i\cdot\mathbf S_j$，每对只计一次。取 $J_1=1$ 为能量单位，令 $g=J_2/J_1\ge 0$。
 
 [Liu 等](https://arxiv.org/abs/2009.01821)报告了无能隙自旋液体区间。[Qian 和 Qin](https://arxiv.org/abs/2309.13630)根据能级交叉的尺寸变化，提出 Néel 反铁磁序在 $g=0.535(3)$ 附近直接转为价键固体。[Zhang 等的预印本（2026）](https://arxiv.org/abs/2611.09881)认为 $g\ge0.49$ 时 Néel 序已消失，$g=0.5$ 附近像是无能隙态，但中间区域仍有多种解释。
 
