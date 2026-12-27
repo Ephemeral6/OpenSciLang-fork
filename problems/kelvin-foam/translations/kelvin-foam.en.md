@@ -36,7 +36,7 @@ In 1887 Kelvin proposed repeating one type of fourteen-faced cell with slightly 
 | Direction | A first independent contribution |
 |---|---|
 | [Search for a better foam](../pages/kelvin-search.md) | Weaire–Phelan remains the best of [131 tetrahedrally close-packed structures](https://doi.org/10.5281/zenodo.24111160) computed so far (numerical, 2026). Try other patterns of neighbours at equal volumes. Give a reproducible construction and an upper bound on area. |
-| [Double the period from eight cells to sixteen](../pages/kelvin-double.md) | Under stated geometric conditions, [small deformations at any period cannot save area](../pages/kelvin-moving-lattice.md) (community result, partly verified). Estimate how small they must be, or test deformations that change which cells meet. |
+| [Double the period from eight cells to sixteen](../pages/kelvin-double.md) | The three kinds of sixteen-cell period [show no deformation direction that saves area](../pages/kelvin-double-bloch.md) (community numerical result, verified by others). For the [proof covering every period](../pages/kelvin-moving-lattice.md), only the algebra has been checked independently. Check its continuum estimates, or test deformations that change which cells meet. |
 | [Raise the lower bound](../pages/kelvin-bound.md) | A single sphere gives S ≥ 4.836. A [December 2026 preprint](https://github.com/nathanorlandogowda/kelvin-lower-bound) raises the bound for all equal-volume partitions to 5.11 and awaits specialist review. Its author does not expect the method to exceed 5.12. Going further requires using how neighbouring cells fit together. |
 
 ## Sources

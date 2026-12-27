@@ -47,7 +47,7 @@ ongoing: yes
 | 研究方向 | 可以独立完成的一步 |
 |---|---|
 | [寻找更省膜的结构](../pages/kelvin-search.md) | 在已计算的 [131 种四面体密堆积结构](https://doi.org/10.5281/zenodo.24111160)中，韦尔–费伦泡沫仍最省膜（2026 年数值结果）。在其他邻接关系中寻找，保持各泡等体积，给出可重复的构造与面积上界。 |
-| [把周期从八泡加倍到十六泡](../pages/kelvin-double.md) | 在给定的几何条件下，[任意周期的小幅变形都不能省膜](../pages/kelvin-moving-lattice.md)（社区结果，已部分复核）。估计“小幅”的范围，或检验改变邻接关系的变形。 |
+| [把周期从八泡加倍到十六泡](../pages/kelvin-double.md) | 三类十六泡周期[都没有省膜的变形方向](../pages/kelvin-double-bloch.md)（社区数值结果，已由他人验证）。[推广到任意周期](../pages/kelvin-moving-lattice.md)的证明只复核了代数部分。检查其中的连续估计，或检验改变邻接关系的变形。 |
 | [提高面积下界](../pages/kelvin-bound.md) | 单个球给出 S ≥ 4.836。[2026 年 12 月的预印本](https://github.com/nathanorlandogowda/kelvin-lower-bound)把全部等体积分隔的下界提高到 5.11，尚待专家审查。作者估计这一方法难以超过 5.12，再提高须利用相邻泡如何拼合。 |
 
 ## 资料来源
