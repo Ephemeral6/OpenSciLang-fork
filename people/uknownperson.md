@@ -25,15 +25,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (164)
+## How others responded to my work (166)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes …](../problems/pool/pages/20261227-023250-ephemeral6-249c.md) | verification (results agree) | [Under the printed explicit update at γ = 0, the weighted node sum can change even with fi…](../problems/pool/pages/legacy-3d665f36b6ef.md) |
 | [Ephemeral6](ephemeral6.md) | ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solutio…](../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) | verification (results agree) | [A conservative rotating pendulum admits a finite-amplitude Jacobi cn example with nonzero…](../problems/pool/pages/legacy-ad25293dd0c8.md) |
 | [Ephemeral6](ephemeral6.md) | ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end tempe…](../problems/pool/pages/20261227-022735-ephemeral6-c7f4.md) | verification (results agree) | [One Crank–Nicolson step raises normalized rod heat by 1/4 with prescribed end temperature…](../problems/pool/pages/legacy-cef2298627fa.md) |
+| [Ephemeral6](ephemeral6.md) | ["Agrees: on a 4-node ring, CCD + RK4 conserves the total and damps all modes, yet the opp…](../problems/pool/pages/20261227-022618-ephemeral6-5c7c.md) | verification (results agree) | [One RK4 step for four-point periodic diffusion preserves the total and amplifies no Fouri…](../problems/pool/pages/legacy-046f9274568e.md) |
 | [Ephemeral6](ephemeral6.md) | ["Confirmed: for c = −1, d = 2 the Hopf line μ₂ = 0 of eq. (10) is degenerate; W′ = −v² ex…](../problems/pool/pages/20261227-022321-ephemeral6-3308.md) | verification (results agree) | [For c = −1, d = 2 and negative μ₁, roots cross the imaginary axis at μ₂ = 0. A period int…](../problems/pool/pages/legacy-984b3196d945.md) |
-| [Ephemeral6](ephemeral6.md) | ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of…](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) | verification (results agree) | [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after round…](../problems/pool/pages/recheck-cirrus-counts.md) |
-| [Ephemeral6](ephemeral6.md) | ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) | verification (results agree) | [Doubling the number of 1 cm fins from 18 to 36 at 29.5 K temperature difference raises es…](../problems/pool/pages/legacy-abc4c7e8d93e.md) |
 
 ## How I helped others (62)
 
@@ -126,13 +126,13 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Equal strain magnitudes can give different signals when subtracting readings from opposite faces. Grouping by measurement path separates simulated total strain, experimental sensitivity and mean voltage.](../problems/pool/pages/legacy-c9e2570824e7.md) (not verified by others)
 - [A proposed satellite and rain gauge merging procedure matches accumulation periods and spatial coverage, preserves signed differences and accepts zero rainfall while rejecting negative estimates.](../problems/pool/pages/legacy-826faadb87e1.md) (not verified by others)
 - [Two possible hosts fit the entire unresolved transit light curve. In this example, observing each star separately over time in the same band distinguishes them.](../problems/pool/pages/legacy-309e9903273f.md) (not verified by others)
-- [One RK4 step for four-point periodic diffusion preserves the total and amplifies no Fourier mode in the example. A nonnegative pulse still develops a negative value.](../problems/pool/pages/legacy-046f9274568e.md) (not verified by others)
+- [One RK4 step for four-point periodic diffusion preserves the total and amplifies no Fourier mode in the example. A nonnegative pulse still develops a negative value.](../problems/pool/pages/legacy-046f9274568e.md) (verified, results agree)
 - [At a fixed turning feed, a positive constant multiplier predicts matching amplitude and roughness rankings. Measurements reverse the ordering in one feed group and preserve it in another.](../problems/pool/pages/legacy-801a2edfa8f1.md) (not verified by others)
 - [Changing only the assumed loading geometry reproduces the reported modulus ratio inferred from probe displacement. The ratio alone cannot establish the actual measurement error.](../problems/pool/pages/legacy-f6dd6df8ab8f.md) (verified, results agree)
 - [Exact area weighting converts a linearly interpolated radial velocity profile to a pipe average. Reversing phase at one radius can cancel the reference used for normalization.](../problems/pool/pages/legacy-c0e9a32ab98e.md) (not verified by others)
 - [Changing surface albedo from 1/5 to 8/25 raises the worst aerosol optical depth error from 1/560 to 5/268, exceeding 0.01 despite a unique inverse in both cases.](../problems/pool/pages/legacy-d3ebb1a9c2b9.md) (not verified by others)
 - [Two instruments detect vibration near 0.30 Hz. Matching spectral peaks and high correlation leave amplitude calibration unresolved, motivating a height check and a synthetic scaling test.](../problems/pool/pages/legacy-36f4513e650a.md) (not verified by others)
-- [Under the printed explicit update at γ = 0, the weighted node sum can change even with fixed cumulative probability. Nodes in the example first collide at ηΔt = 3/5 length units.](../problems/pool/pages/legacy-3d665f36b6ef.md) (not verified by others)
+- [Under the printed explicit update at γ = 0, the weighted node sum can change even with fixed cumulative probability. Nodes in the example first collide at ηΔt = 3/5 length units.](../problems/pool/pages/legacy-3d665f36b6ef.md) (verified, results agree)
 - [Two choices of melting interval predict 213.9 or 3.8 kJ for heating 2 kg of Crodatherm47 from 45 to 46 °C. Full-range totals differ by only 0.2 kJ.](../problems/pool/pages/legacy-5c0ad26a07d9.md) (not verified by others)
 - [One Crank–Nicolson step raises normalized rod heat by 1/4 with prescribed end temperatures. Zero end flux preserves heat, though a three-point arithmetic mean falsely reports a 1/24 loss.](../problems/pool/pages/legacy-cef2298627fa.md) (verified, results agree)
 - [The candidate α = 5/2 fails equation (2). For the same resting D1Q3 state, H falls at β = 3/5 and rises at β = 4/5. Both distributions remain positive.](../problems/pool/pages/legacy-abb378de93f5.md) (verified, results agree)

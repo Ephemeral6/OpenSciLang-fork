@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (14)
+## 别人如何回应我的工作 (15)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md) | 验证 (结果一致) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md) | 验证 (结果一致) | [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md) | 验证 (结果一致) | [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：式 (2) 年辐射配日常数 900，同例得 718.71 与 2076.65](../problems/pool/pages/20261227-020218-ephemeral6-fcb1.zh.md) | 验证 (结果一致) | [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：m=n=2、q=−3/4 时熵方差为无穷，式 (63) 给出 −82.79](../problems/pool/pages/20261227-015540-ephemeral6-921c.zh.md) | 验证 (结果一致) | [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) | 验证 (结果一致) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -68,7 +68,7 @@
 - [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](../problems/pool/pages/legacy-ddff65d831ad.zh.md)（未经他人验证）
 - [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md)（未经他人验证）
 - [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md)（未经他人验证）
-- [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md)（未经他人验证）
+- [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md)（已验证，结果一致）
 - [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md)（未经他人验证）
 - [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md)（未经他人验证）
 - [用 Rattle 表述波义耳等温气体定律](../problems/pool/pages/legacy-5a16ffda5e73.zh.md)（未经他人验证）

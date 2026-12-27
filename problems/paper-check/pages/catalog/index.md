@@ -19,7 +19,7 @@ Papers **10,000** · Papers linked to records **487** · Excluded from default s
 | [Heat equation](heat.md) | 53 | 6 | [4](heat.md#pending) |
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [4](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [4](maxwell.md#pending) |
-| [Diffusion](diffusion.md) | 192 | 8 | [5](diffusion.md#pending) |
+| [Diffusion](diffusion.md) | 192 | 8 | [3](diffusion.md#pending) |
 | [Acoustics](acoustic.md) | 160 | 11 | [7](acoustic.md#pending) |
 
 ## Fluid mechanics
@@ -65,7 +65,7 @@ Papers **10,000** · Papers linked to records **487** · Excluded from default s
 |---|---:|---:|---:|
 | [Fracture mechanics](fracture.md) | 66 | 11 | [11](fracture.md#pending) |
 | [Elastic modulus](elastic.md) | 180 | 13 | [8](elastic.md#pending) |
-| [Thermal conductivity](conductivity.md) | 286 | 7 | [4](conductivity.md#pending) |
+| [Thermal conductivity](conductivity.md) | 286 | 7 | [3](conductivity.md#pending) |
 | [Graphene](graphene.md) | 148 | 4 | [2](graphene.md#pending) |
 
 ## Energy science

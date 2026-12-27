@@ -17,9 +17,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2023 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034)  | `diffusion-613d92747a35` | [1](../../../pool/pages/legacy-1d46be014109.md) |
 | 2023 | [The Secular Dressed Diffusion Equation](https://doi.org/10.3390/universe9020068)  | `diffusion-e5246c84eded` | [1](../../../pool/pages/legacy-b807995432ec.md) |
-| 2021 | [Sixth-Order Combined Compact Finite Difference Scheme for the Numerical Solution of One-Dimensional Advection-Diffusion Equation with Variable Parameters](https://doi.org/10.3390/math9091027)  | `diffusion-68954c70efe8` | [1](../../../pool/pages/legacy-046f9274568e.md) |
 | 2019 | [Homotopy Perturbation ρ-Laplace Transform Method and Its Application to the Fractional Diffusion Equation and the Fractional Diffusion-Reaction Equation](https://doi.org/10.3390/fractalfract3020014)  | `diffusion-757d6be3f8de` | [1](../../../pool/pages/legacy-b85e435c9f43.md) |
-| 2019 | [Numerical Simulation of Feller’s Diffusion Equation](https://doi.org/10.3390/math7111067)  | `diffusion-d100adae32a7` | [1](../../../pool/pages/legacy-3d665f36b6ef.md) |
 
 ## Other candidates
 
@@ -175,6 +173,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Modeling NO Biotransport in Brain Using a Space-Fractional Reaction-Diffusion Equation](https://doi.org/10.3389/fphys.2021.644149)  | `diffusion-e98886c287e8` | — |
 | 2021 | [Numerical Solution of Nonlinear Fractional Diffusion Equation in Framework of the Yang–Abdel–Cattani Derivative Operator](https://doi.org/10.3390/fractalfract5030064)  | `diffusion-2d6ee5d8f3d4` | — |
 | 2021 | [Reduced-Order Modelling Applied to the Multigroup Neutron Diffusion Equation Using a Nonlinear Interpolation Method for Control-Rod Movement](https://doi.org/10.3390/en14051350)  | `diffusion-d305319de57b` | — |
+| 2021 | [Sixth-Order Combined Compact Finite Difference Scheme for the Numerical Solution of One-Dimensional Advection-Diffusion Equation with Variable Parameters](https://doi.org/10.3390/math9091027)  | `diffusion-68954c70efe8` | [1](../../../pool/pages/legacy-046f9274568e.md) |
 | 2021 | [Slices of the Anomalous Phase Cube Depict Regions of Sub- and Super-Diffusion in the Fractional Diffusion Equation](https://doi.org/10.3390/math9131481)  | `diffusion-2d0627338ce4` | — |
 | 2021 | [Solving a Higher-Dimensional Time-Fractional Diffusion Equation via the Fractional Reduced Differential Transform Method](https://doi.org/10.3390/fractalfract5040168)  | `diffusion-21836a3a866c` | — |
 | 2021 | [Stable, Explicit, Leapfrog-Hopscotch Algorithms for the Diffusion Equation](https://doi.org/10.3390/computation9080092)  | `diffusion-90ae07ec5f52` | — |
@@ -200,6 +199,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Diffusion Equation-Assisted Markov Chain Monte Carlo Methods for the Inverse Radiative Transfer Equation](https://doi.org/10.3390/e21030291)  | `diffusion-7e514baf5527` | — |
 | 2019 | [Fractional Prabhakar Derivative in Diffusion Equation with Non-Static Stochastic Resetting](https://doi.org/10.3390/physics1010005)  | `diffusion-a4a42f1fef46` | — |
 | 2019 | [Lattice-Boltzmann Simulations of the Convection-Diffusion Equation with Different Reactive Boundary Conditions](https://doi.org/10.3390/math8010013)  | `diffusion-d5aec70fbd00` | — |
+| 2019 | [Numerical Simulation of Feller’s Diffusion Equation](https://doi.org/10.3390/math7111067)  | `diffusion-d100adae32a7` | [1](../../../pool/pages/legacy-3d665f36b6ef.md) |
 | 2018 | [Disjoining Pressure Derived from the Lennard–Jones Potential, Diffusion Equation, and Diffusion Coefficient for Submonolayer Liquid Film](https://doi.org/10.3390/surfaces1010010)  | `diffusion-01e65e391212` | — |
 | 2018 | [Numerical Solution of Stochastic Generalized Fractional Diffusion Equation by Finite Difference Method](https://doi.org/10.3390/mca23040053)  | `diffusion-625644af411f` | — |
 | 2017 | [Intermittent Motion, Nonlinear Diffusion Equation and Tsallis Formalism](https://doi.org/10.3390/e19010042)  | `diffusion-ea38abca04dd` | — |

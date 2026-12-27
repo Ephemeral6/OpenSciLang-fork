@@ -15,7 +15,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2025 | [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744)  | `conductivity-a1f5d35a2c88` | [1](../../../pool/pages/legacy-7c50ecf24786.md) |
 | 2024 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Thermoreflectance](https://doi.org/10.1021/acsaelm.4c00691)  | `conductivity-bf6779cee717` | [1](../../../pool/pages/legacy-bf3218bc7638.md) |
 | 2021 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286)  | `conductivity-adae9d56b16b` | [1](../../../pool/pages/legacy-09c6683c66eb.md) |
 | 2019 | [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101)  | `conductivity-10fd672745ca` | [1](../../../pool/pages/legacy-282f4b716f1b.md) |
@@ -83,6 +82,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Manufacturing and Application of Low-Cost Potting Adhesive with High Thermal Conductivity](https://doi.org/10.3390/ma18215011)  | `conductivity-cfdb931536e8` | — |
 | 2025 | [Multi-dimensional fillers collaborative optimization of thermal conductivity of PVDF-based composites](https://doi.org/10.1063/5.0304427)  | `conductivity-19308e924cd8` | — |
 | 2025 | [Nanofluids for Sustainable Heat Transfer Enhancement: Beyond Thermal Conductivity](https://doi.org/10.3390/su17178006)  | `conductivity-e04a9cf979ff` | — |
+| 2025 | [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744)  | `conductivity-a1f5d35a2c88` | [1](../../../pool/pages/legacy-7c50ecf24786.md) |
 | 2025 | [Periodic hot-wire method for continuous thermal conductivity measurement](https://doi.org/10.1088/2631-8695/ae2bc5)  | `conductivity-d2eb349e6294` | — |
 | 2025 | [Phonon-confinement theory of thermal conductivity in ultrathin silicon films](https://doi.org/10.1063/5.0304896)  | `conductivity-9c1ca2c9cb1c` | — |
 | 2025 | [Possibilities of regression analysis in processing thermal conductivity measurement data](https://doi.org/10.12913/22998624/200381)  | `conductivity-2807b241973d` | — |

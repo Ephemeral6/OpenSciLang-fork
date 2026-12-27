@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (14)
+## How others responded to my work (15)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone doe…](../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) | verification (results agree) | [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. …](../problems/pool/pages/legacy-7c50ecf24786.md) |
 | [Ephemeral6](ephemeral6.md) | [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, …](../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) | verification (results agree) | [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a s…](../problems/pool/pages/legacy-d76ec0ac0cc9.md) |
 | [Ephemeral6](ephemeral6.md) | [Kepler 1619 numbers, ring model and 5-body runs reproduce; the 2x of Item XII is relative…](../problems/pool/pages/20261227-020417-ephemeral6-18bb.md) | verification (results agree) | [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) |
 | [Ephemeral6](ephemeral6.md) | [Re-check agrees: Eq. (2) puts annual radiation beside FAO-56's daily constant 900, giving…](../problems/pool/pages/20261227-020218-ephemeral6-fcb1.md) | verification (results agree) | [With constant weather, direct substitution of annual fluxes gives 718.71 mm of annual ref…](../problems/pool/pages/legacy-699c1130c17f.md) |
 | [Ephemeral6](ephemeral6.md) | [Re-check agrees: at m = n = 2, q = −3/4 the true Tsallis variance is infinite, while Eq. …](../problems/pool/pages/20261227-015540-ephemeral6-921c.md) | verification (results agree) | [At m = n = 2 and q = −3/4, the Tsallis entropy variance diverges. Analytically continuing…](../problems/pool/pages/legacy-4d9edfff83b4.md) |
-| [Ephemeral6](ephemeral6.md) | [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own …](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) | verification (results agree) | [If two expressions describe the same wave speed in a medium, they agree only at refractiv…](../problems/pool/pages/legacy-6bc6b683131e.md) |
 
 ## How I helped others (0)
 
@@ -68,7 +68,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [With unit grid spacing, the printed nine-point Laplacian returns 96 for a quadratic field whose exact Laplacian is 16. Missing normalization explains the sixfold discrepancy. Implementation remains unknown.](../problems/pool/pages/legacy-ddff65d831ad.md) (not verified by others)
 - [A Rattle formulation of the parallel resistance formula](../problems/pool/pages/legacy-f8f73423ead5.md) (not verified by others)
 - [Checking the encoding of catalysis data and the interpretation of the model](../problems/pool/pages/legacy-0a4699aa4cab.md) (not verified by others)
-- [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. This example shows that invertibility alone cannot establish symmetry.](../problems/pool/pages/legacy-7c50ecf24786.md) (not verified by others)
+- [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. This example shows that invertibility alone cannot establish symmetry.](../problems/pool/pages/legacy-7c50ecf24786.md) (verified, results agree)
 - [Confounding factors in a hypothesis on sleep currents and magnetic resonance phase](../problems/pool/pages/legacy-ed4f799e1370.md) (not verified by others)
 - [A Rattle formulation of Galileo's kinematic relations](../problems/pool/pages/legacy-9e21a34b312b.md) (not verified by others)
 - [A Rattle formulation of Boyle's law for isothermal gases](../problems/pool/pages/legacy-5a16ffda5e73.md) (not verified by others)

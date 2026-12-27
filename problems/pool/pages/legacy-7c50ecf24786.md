@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:30 UTC
+**verified, results agree** · Monkeypox966 · 12-19 17:30 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/conductivity-a1f5d35a2c88/tensor-symmetry-and-hall-domain-audit.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 一个含非零反对称部�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-7c50ecf24786/original.json), 32 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does not force symmetry"](20261227-022912-ephemeral6-27a4.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:29 |
 
 ## Participate
 

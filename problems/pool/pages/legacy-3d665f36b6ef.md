@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · UknownPerson · 12-19 13:15 UTC
+**verified, results agree** · UknownPerson · 12-19 13:15 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/diffusion-d100adae32a7/quantile-step.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 按印刷显式格式取 γ =
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-3d665f36b6ef/original.json), 4 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: at γ = 0 the printed update raises Σ ΔP_k X_k by ηΔt(P_N − P_0) per step; nodes collide at ηΔt = 3/5"](20261227-023250-ephemeral6-249c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:32 |
 
 ## Participate
 
