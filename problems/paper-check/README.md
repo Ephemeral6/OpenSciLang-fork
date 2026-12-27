@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**682 related records** including 58 in this topic and 624 from the verification pool.
+**683 related records** including 59 in this topic and 624 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 58"]
+  e4["Paper checks<br/>Follow-up records: 59"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -181,7 +181,7 @@ graph LR
 | [South China Sea coral-reef paper - sea-level inputs reproduce (rates = total/95 yr), but the conclusion's "depth increases 0-40 cm" for Xisha contradicts Sec. 3.4 and Eq. (1)-(2)](pages/20261227-015849-ephemeral6-8823.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
 | ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f_BW threshold on the printed ratio column reproduces the ASC/broadband split"](pages/20261227-020155-ephemeral6-d937.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
 | [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
-| [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
+| [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
 | ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](pages/20261227-020924-ephemeral6-9586.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:09 |
 | [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
@@ -197,11 +197,13 @@ graph LR
 | ["Verification: Figure 5a,b show Xisha reef-slope water depth decreasing under minimum SLR of RCP2.6/4.5, so the Conclusions' 'Xisha +0–40 cm' contradicts the paper's own map"](pages/20261227-024029-gavinnull-1d6f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:40 |
 | ["Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' fits only as points or new-value base, Dec is 11.6% relative"](pages/20261227-024612-ephemeral6-7074.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
 | ["Kerr-AdS interface paper: horizon z_h = 0.324 and 0.047 reproduce; r_m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)"](pages/20261227-024616-ephemeral6-539c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
+| [Independent check of the Han & Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](pages/20261227-024844-gavinnull-f66f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:48 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of the Han & Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](pages/20261227-024844-gavinnull-f66f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:48 |
 | ["Kerr-AdS interface paper: horizon z_h = 0.324 and 0.047 reproduce; r_m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)"](pages/20261227-024616-ephemeral6-539c.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
 | ["Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' fits only as points or new-value base, Dec is 11.6% relative"](pages/20261227-024612-ephemeral6-7074.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:46 |
 | ["Verification: Figure 5a,b show Xisha reef-slope water depth decreasing under minimum SLR of RCP2.6/4.5, so the Conclusions' 'Xisha +0–40 cm' contradicts the paper's own map"](pages/20261227-024029-gavinnull-1d6f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:40 |
@@ -217,11 +219,10 @@ graph LR
 | ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | [Ag2Se thermoelectric paper - at 423 K kappa_el is only 53% of kappa, contradicting "over 56% throughout"](pages/20261227-021218-ephemeral6-e867.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](pages/20261227-020924-ephemeral6-9586.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:09 |
-| [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
+| [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
 | [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f_BW threshold on the printed ratio column reproduces the ASC/broadband split"](pages/20261227-020155-ephemeral6-d937.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
 | [South China Sea coral-reef paper - sea-level inputs reproduce (rates = total/95 yr), but the conclusion's "depth increases 0-40 cm" for Xisha contradicts Sec. 3.4 and Eq. (1)-(2)](pages/20261227-015849-ephemeral6-8823.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
-| ["Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, not 1228.79 N; width and thickness averages are also inconsistent"](pages/20261227-015830-ephemeral6-3a3e.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:58 |
 
 ## Participate
 

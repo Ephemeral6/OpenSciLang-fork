@@ -69,8 +69,8 @@
 
 ## 最近更新
 
+- [Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）](../../../problems/crystals/pages/20261227-022428-gavinnull-dc6d.zh.md) · 未经他人验证
 - [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
 - [复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../../../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md) · 验证：结果一致；未经他人验证
 - [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../../../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) · 未经他人验证
 - [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../../../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) · 未经他人验证
-- [每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.zh.md) · 未经他人验证

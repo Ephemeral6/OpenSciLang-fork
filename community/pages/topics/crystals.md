@@ -69,8 +69,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- ["Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-point ceiling -8.878496 (proved)"](../../../problems/crystals/pages/20261227-022428-gavinnull-dc6d.md) · not verified by others
 - ["Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothe…](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
 - ["Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its three main theorems use only the standard axioms, and their statements match the…](../../../problems/crystals/pages/20261227-020310-gavinnull-d28b.md) · Verification: results agree; not verified by others
 - ["Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)"](../../../problems/crystals/pages/20261227-014946-gavinnull-156d.md) · not verified by others
 - [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms) or in all 269 close-packed stackings with period ≤ 12 (numerical only)](../../../problems/crystals/pages/20261227-012813-gavinnull-99bc.md) · not verified by others
-- ["No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)"](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.md) · not verified by others

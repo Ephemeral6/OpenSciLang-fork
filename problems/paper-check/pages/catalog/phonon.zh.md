@@ -18,7 +18,6 @@
 | 2026 | [Ultrabroadband phonon laser frequency comb](https://doi.org/10.1117/1.ap.8.2.026004)  | `phonon-ec2896383a03` | [1](../../../pool/pages/legacy-7252d5ca454e.zh.md) |
 | 2024 | [Competition between Electron–Phonon and Spin–Phonon Interaction on the Band Gap and Phonon Spectrum in Magnetic Semiconductors](https://doi.org/10.3390/app14051686)  | `phonon-c25cbada5385` | [1](../../../pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | 2024 | [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002)  | `phonon-77c345125c1a` | [1](../../../pool/pages/legacy-bb1da2abc10f.zh.md) |
-| 2022 | [Determination of the phonon sidebands in the photoluminescence spectrum of semiconductor nanoclusters from ab initio calculations](https://doi.org/10.1103/physrevb.106.245404)  | `phonon-61979fedbae5` | [1](../../../paper-check/pages/20261227-020858-ephemeral6-0472.zh.md) |
 | 2022 | [Molecular overtones and two-phonon combination bands in the near-infrared spectra of talc, brucite and lizardite](https://doi.org/10.5194/ejm-34-627-2022)  | `phonon-81e38ba225b3` | [1](../../../pool/pages/legacy-71f9e587a4ec.zh.md) |
 | 2020 | [Measuring the Electron–Phonon Interaction in Two-Dimensional Superconductors with He-Atom Scattering](https://doi.org/10.3390/condmat5040079)  | `phonon-191545d1da3f` | [1](../../../pool/pages/legacy-4f4d7ce6f985.zh.md) |
 
@@ -215,6 +214,7 @@
 | 2022 | [A Qualitative Study of the Disorder Effect on the Phonon Transport in a Two-Dimensional Graphene/h-BN Heterostructure](https://doi.org/10.3389/fmats.2022.913764)  | `phonon-4ce5cd581231` | — |
 | 2022 | [Coupling Electronic and Phonon Thermal Transport in Poly(3,4-ethylenedioxythiophene)-poly(styrenesulfonate) Nanofibers](https://doi.org/10.3390/nano12081282)  | `phonon-d2ad21f370c5` | — |
 | 2022 | [Determination of the acoustic phonon deformation potentials in diamond](https://doi.org/10.1103/physrevb.106.045205)  | `phonon-d2a98f5a9b3c` | — |
+| 2022 | [Determination of the phonon sidebands in the photoluminescence spectrum of semiconductor nanoclusters from ab initio calculations](https://doi.org/10.1103/physrevb.106.245404)  | `phonon-61979fedbae5` | [1](../../../paper-check/pages/20261227-020858-ephemeral6-0472.zh.md) |
 | 2022 | [Dynamic electron-phonon and spin-phonon interactions due to inertia](https://doi.org/10.1103/physrevresearch.4.l012004)  | `phonon-ec372e9caa42` | — |
 | 2022 | [Effect of Atomic-Temperature Dependence of the Electron–Phonon Coupling in Two-Temperature Model](https://doi.org/10.3390/ma15155193)  | `phonon-31f2ce860102` | — |
 | 2022 | [Electron and Hole Mobility of SnO2 from Full-Band Electron–Phonon and Ionized Impurity Scattering Computations](https://doi.org/10.3390/cryst12111591)  | `phonon-bca00751327c` | — |

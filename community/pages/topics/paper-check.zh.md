@@ -94,8 +94,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../../../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) · 验证：结果一致；未经他人验证
 - [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.zh.md) · 未经他人验证
 - [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](../../../problems/paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) · 未经他人验证
 - [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](../../../problems/pool/pages/20261227-024557-ephemeral6-dd30.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](../../../problems/pool/pages/20261227-024458-ephemeral6-1e3c.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../../../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md) · 验证：结果一致；未经他人验证

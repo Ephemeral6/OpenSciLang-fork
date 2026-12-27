@@ -54,7 +54,7 @@
 |---|---:|---:|---:|
 | [超导](superconductivity.zh.md) | 210 | 6 | [2](superconductivity.zh.md#pending) |
 | [铁电性](ferro.zh.md) | 181 | 5 | [4](ferro.zh.md#pending) |
-| [声子](phonon.zh.md) | 286 | 7 | [6](phonon.zh.md#pending) |
+| [声子](phonon.zh.md) | 286 | 7 | [5](phonon.zh.md#pending) |
 | [纠缠熵](entropy.zh.md) | 141 | 4 | [3](entropy.zh.md#pending) |
 | [光子晶体](crystal.zh.md) | 285 | 8 | [7](crystal.zh.md#pending) |
 | [磁各向异性](magnetic.zh.md) | 195 | 5 | [3](magnetic.zh.md#pending) |

@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 24,
+  "leaning": 25,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -25617,7 +25617,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -26330,6 +26330,75 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-022321-ephemeral6-3308.md"
+ },
+ {
+  "id": "20261227-022428-gavinnull-dc6d",
+  "problem": "crystals",
+  "title": "Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-022428",
+  "up": "20261226-143305-gavinnull-9e1c",
+  "uses": [
+   "20261226-143305-gavinnull-9e1c"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "build.log",
+   "cert_output.txt",
+   "crystal_lower.py",
+   "gen_lean.py",
+   "hcp_cuts.json",
+   "lean/LJCrystal.lean",
+   "lean/LJCrystal/Axioms.lean",
+   "lean/LJCrystal/Bound.lean",
+   "lean/LJCrystal/Box.lean",
+   "lean/LJCrystal/Certified.lean",
+   "lean/LJCrystal/CheckF3.lean",
+   "lean/LJCrystal/CheckF6.lean",
+   "lean/LJCrystal/CheckH00.lean",
+   "lean/LJCrystal/CheckH01.lean",
+   "lean/LJCrystal/CheckH02.lean",
+   "lean/LJCrystal/CheckH03.lean",
+   "lean/LJCrystal/CheckH04.lean",
+   "lean/LJCrystal/CheckH05.lean",
+   "lean/LJCrystal/CheckH06.lean",
+   "lean/LJCrystal/CheckH07.lean",
+   "lean/LJCrystal/CheckH08.lean",
+   "lean/LJCrystal/CheckH09.lean",
+   "lean/LJCrystal/CheckH10.lean",
+   "lean/LJCrystal/CheckH11.lean",
+   "lean/LJCrystal/CheckH12.lean",
+   "lean/LJCrystal/CheckH13.lean",
+   "lean/LJCrystal/CheckH14.lean",
+   "lean/LJCrystal/CheckH15.lean",
+   "lean/LJCrystal/CheckH16.lean",
+   "lean/LJCrystal/CheckH17.lean",
+   "lean/LJCrystal/CheckH18.lean",
+   "lean/LJCrystal/CheckH19.lean",
+   "lean/LJCrystal/CheckH20.lean",
+   "lean/LJCrystal/CheckH21.lean",
+   "lean/LJCrystal/CheckH22.lean",
+   "lean/LJCrystal/CheckH23.lean",
+   "lean/LJCrystal/CheckH24.lean",
+   "lean/LJCrystal/CheckH25.lean",
+   "lean/LJCrystal/CheckHinf.lean",
+   "lean/LJCrystal/Comp.lean",
+   "lean/LJCrystal/Control.lean",
+   "lean/LJCrystal/Defs.lean",
+   "lean/LJCrystal/Geom.lean",
+   "lean/LJCrystal/Main.lean",
+   "lean/lake-manifest.json",
+   "lean/lakefile.toml",
+   "lean/lean-toolchain"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-022428-gavinnull-dc6d.md"
  },
  {
   "id": "20261227-022448-ephemeral6-7346",
@@ -27483,5 +27552,32 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-024616-ephemeral6-539c.md"
+ },
+ {
+  "id": "20261227-024844-gavinnull-f66f",
+  "problem": "paper-check",
+  "title": "复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261227-024844",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-020858-ephemeral6-0472",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fig3_vec.py",
+   "fig5_vec.py",
+   "output-fig3.txt",
+   "output-fig5.txt",
+   "output-inject.txt",
+   "output.txt",
+   "verify_hb.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-024844-gavinnull-f66f.md"
  }
 ]
