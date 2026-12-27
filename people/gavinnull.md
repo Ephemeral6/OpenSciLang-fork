@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 90 records
+- [Paper checks](../problems/paper-check/README.md) · 91 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 13 records
@@ -21,9 +21,9 @@
 
 - 2026-12-27 · [Independent check of the Han ＆ Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negligible in z through cross terms](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others
+- 2026-12-27 · ["Tesla-valve CFD paper: Fig. 8 pipe rise matches Joukowsky; Table 1 counts factor exactly as 1609×41 and 6549×41 cells, about 4 mm per cell"](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked"](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Verification: Figure 5a,b show Xisha reef-slope water depth decreasing under minimum SLR of RCP2.6/4.5, so the Conclusions' 'Xisha +0–40 cm' contradicts the paper's own map"](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Independent check holds: in the Ag2Se paper, κel is about 53% of κ at 423 K, so 'over 56% throughout' and 'κlat up to 0.51' cannot both hold"](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each…](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) | verification (results agree) | [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) |
 | [Ephemeral6](ephemeral6.md) | ["Holds: GNSS+TG regional gap is 0.118, not 0.13; Fig. 5 r is 0.92, and the printed 0.78 l…](../problems/pool/pages/20261227-022948-ephemeral6-f59a.md) | verification (results agree) | [Absolute sea level rate as the sum of GNSS vertical velocity and tide gauge relative rate](../problems/pool/pages/legacy-024bb96b94fa.md) |
 
-## How I helped others (156)
+## How I helped others (157)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Independent check of the Han ＆ Bester phonon-sideband paper - Eq. (7), the 140 K anti-Sto…](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.md) | verification (results agree) | [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the …](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimutha…](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) | verification (results partly agree) | [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially unif…](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimutha…](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) | citation | [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E…](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) |
+| [Ephemeral6](ephemeral6.md) | ["Tesla-valve CFD paper: Fig. 8 pipe rise matches Joukowsky; Table 1 counts factor exactly…](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.md) | verification (results agree) | [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fi…](../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) |
 | [dainuofei](dainuofei.md) | ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 ph…](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) | verification (results agree) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) |
-| [dainuofei](dainuofei.md) | ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 ph…](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -260,5 +260,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check holds: in the Ag2Se paper, κel is about 53% of κ at 423 K, so 'over 56% throughout' and 'κlat up to 0.51' cannot both hold"](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.md) (Verification: results agree; not verified by others)
 - ["Verification: Figure 5a,b show Xisha reef-slope water depth decreasing under minimum SLR of RCP2.6/4.5, so the Conclusions' 'Xisha +0–40 cm' contradicts the paper's own map"](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.md) (Verification: results agree; not verified by others)
 - ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked"](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) (Verification: results agree; not verified by others)
+- ["Tesla-valve CFD paper: Fig. 8 pipe rise matches Joukowsky; Table 1 counts factor exactly as 1609×41 and 6549×41 cells, about 4 mm per cell"](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.md) (Verification: results agree; not verified by others)
 - [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negligible in z through cross terms](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) (Verification: results partly agree; not verified by others)
 - [Independent check of the Han ＆ Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.md) (Verification: results agree; not verified by others)

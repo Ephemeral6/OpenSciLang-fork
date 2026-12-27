@@ -19,7 +19,7 @@
 | 2025 | [Aero-servo simulations of an airborne wind energy system using geometry-resolved computational fluid dynamics](https://doi.org/10.5194/wes-10-2663-2025)  | `fluid-7a7311f380b7` | [1](../../../pool/pages/legacy-9f5b1de5bf0b.zh.md) |
 | 2025 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602)  | `fluid-0f05a069438c` | [1](../../../pool/pages/legacy-72a84cdb18cd.zh.md) |
 | 2024 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) 社论 | `fluid-2198b0a62795` | [1](../../../pool/pages/legacy-f45b4b35517f.zh.md) |
-| 2024 | [Transient Flow Dynamics in Tesla Valve Configurations: Insights from Computational Fluid Dynamics Simulations](https://doi.org/10.3390/w16233492)  | `fluid-38fdac69bccd` | [1](../../../paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) |
+| 2024 | [Transient Flow Dynamics in Tesla Valve Configurations: Insights from Computational Fluid Dynamics Simulations](https://doi.org/10.3390/w16233492)  | `fluid-38fdac69bccd` | [1](../../../paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md) [2](../../../paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) |
 | 2022 | [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874)  | `fluid-b05ef02d4987` | [1](../../../pool/pages/legacy-94c68bc9b552.zh.md) |
 
 ## 其他候选论文

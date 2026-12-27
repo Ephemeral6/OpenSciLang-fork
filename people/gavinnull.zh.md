@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 90 条
+- [论文复核](../problems/paper-check/README.zh.md) · 91 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 13 条
@@ -21,9 +21,9 @@
 
 - 2026-12-27 · [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-27 · [特斯拉阀CFD论文复核：两项结论成立，表1直管计数可分解为41行结构网格、单元约4 mm](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](../problems/pool/pages/20261227-022948-ephemeral6-f59a.zh.md) | 验证 (结果一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 
-## 我帮到了谁 (156)
+## 我帮到了谁 (157)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md) | 验证 (结果一致) | [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) | 验证 (部分一致) | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) | 引用 | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [特斯拉阀CFD论文复核：两项结论成立，表1直管计数可分解为41行结构网格、单元约4 mm](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md) | 验证 (结果一致) | [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](../problems/paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) | 验证 (结果一致) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -260,5 +260,6 @@
 - [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md)（验证：结果一致；未经他人验证）
 - [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md)（验证：结果一致；未经他人验证）
+- [特斯拉阀CFD论文复核：两项结论成立，表1直管计数可分解为41行结构网格、单元约4 mm](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md)（验证：部分一致；未经他人验证）
 - [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md)（验证：结果一致；未经他人验证）
