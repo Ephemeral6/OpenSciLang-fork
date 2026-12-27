@@ -10,7 +10,7 @@
 ## 最近更新
 
 - [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../../../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md) · 验证：结果一致；未经他人验证
+- [复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合，另有 3 条同类](../../../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../../../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../../../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md) · 验证：结果一致；未经他人验证
-- [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md) · 未经他人验证

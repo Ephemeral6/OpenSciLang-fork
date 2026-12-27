@@ -10,7 +10,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - [Paper checks](../problems/paper-check/README.md) · 100 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 37 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
-- [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
+- [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 21 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 4 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
@@ -40,7 +40,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [A whole-piece character bag from other inscriptions on the same piece shows no detectable…](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) |
 
-## How I helped others (239)
+## How I helped others (240)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -315,6 +315,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](../problems/crystals/pages/20261227-114014-gavinnull-680f.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: the extremely low export shares of three countries reproduce in the official PWT files; Iraq 1993–98 is already flagged as an outlier](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) (Verification: results agree; not verified by others)
+- [Recomputation agrees: 18 COD volumes do not fit the current cells but fit the old values in COD's comments; 3 more of the same kind](../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.md) (Verification: results agree; not verified by others)
 - [Examples and lemmas of the nine-direction bound reproduce under exact computation; the ten-point exclusion still has no independent proof; the search is numerical only (agrees)](../problems/crystals/pages/20261227-120518-gavinnull-b122.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) (Verification: results agree; not verified by others)

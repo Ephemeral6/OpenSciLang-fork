@@ -21591,7 +21591,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "cod_volume_check.csv",
@@ -31865,6 +31865,41 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-foreground-transfer.md"
+ },
+ {
+  "id": "20261227-115813-gavinnull-261e",
+  "problem": "public-data-errors",
+  "title": "复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合，另有 3 条同类",
+  "titles": {
+   "en": "Recomputation agrees: 18 COD volumes do not fit the current cells but fit the old values in COD's comments; 3 more of the same kind"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-115813",
+  "up": "public-data-errors",
+  "uses": [],
+  "about": "20261226-150925-ephemeral6-14c3",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "classify.py",
+   "classify_out.csv",
+   "cmpmain.py",
+   "codscan.py",
+   "main_vs_mirror.txt",
+   "oldparams.py",
+   "oldparams_out.txt",
+   "scan_flagged.csv",
+   "scan_stats.json",
+   "vcheck.py",
+   "vcheck_extra_out.txt",
+   "vcheck_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261227-115813-gavinnull-261e.md"
  },
  {
   "id": "20261227-120518-gavinnull-b122",
