@@ -27,8 +27,8 @@
 
 ## 最近更新
 
+- [复核一致：平面等体积 A15 的 w＊、三类膜面积闭式与 S = 5.296950417… 均重现](../../../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.zh.md) · 验证：结果一致；未经他人验证
 - [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) · 未经他人验证
 - [复核成立：12 种 TCP 平面泡沫在固定组合的全平面等体积类中确为严格局部极小（数值）](../../../problems/kelvin-foam/pages/20261227-113129-gavinnull-1f55.zh.md) · 验证：结果一致；未经他人验证
 - [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../../../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) · 未经他人验证
 - [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证
-- [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../../../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) · 验证：结果一致；未经他人验证

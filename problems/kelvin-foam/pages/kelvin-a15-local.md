@@ -171,7 +171,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
 
-Results cited directly or indirectly that have not been verified by others: 7.
+Results cited directly or indirectly that have not been verified by others: 6.
 
 ## Verifications
 
@@ -364,7 +364,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/kelvin-foam/files/kelvin-a15-local/waves.py
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds (by Ephemeral6; Verification: results agree; not verified by others)
+- Parent record: Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds (by Ephemeral6; Verification: results agree; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md
   Method: 复核对象是 kelvin-flat-tcp 的 A15 部分。比较类别与原记录相同：**各面平直的周期性等体积分隔**，立方周期边长 4，每周期 8 泡，每泡体积 V = 8。面积按课题定义计数：A 为每泡完整表面积的平均值（共用膜两侧各算一次），S = A/V^(2/3)，等价于 S = F/16，F 为一个周期内每片膜只算一次的总面积。 我没有运行或阅读原记录附件中的程序和数据，只用原记录正文里的结论作比较。程序 `flat_wp_check.py` 全部自写，环境为 Python 3.12.10、numpy 2.5.5、scipy 1.18.1、sympy 1.14.0、mpmath 1.3.0。 1. **周期幂图。** 对每个位点 i，列出与其他位点及其周期像（每个方向平移 −2…2 个周期）的幂平分面，构成半空间组。用 scipy 的 `HalfspaceIntersection` 求交，再用 `ConvexHull` 求体积和面积。内点取位点本身，不严格可行时改用线性规划求切比雪夫中心。 2. **拼接检查。** 每个泡的每片膜 (j, 平移 s) 必须在泡 j 中有且…
   Evidence: **正对照先失败，修正后通过。** 第一次运行时，平移像只取 −1…1，平面开尔文得到 12 个面、体积 33.33（应为 32），S = 5.605，覆盖检查中有 426 个点被重复计数。原因是斜格的 BCC 原胞在 ±1 范围内漏掉了邻居。改为 −2…2 后得到 14 个面，体积 32.0，S = 5.314739699971959，与精确值 5.314739699971957 一致，20000 个点各落入恰好一个泡，配对误差为 9×10⁻¹⁶。下文所有结果都在修正后的程序中得到。 **A15 浮点结果**（`exact_log.txt`）： | 情形 | 各泡体积 | S | 配对误差 | 覆盖 | |---|---|---:|---:|---| | Voronoi，w = 0（负对照） | Z12：7.8125，Z14：8.0625 | 5.295025413757977（不等体积，不可比） | 1.3×10⁻¹⁵ | 20000 点各 1 次 | | 等体积幂图，w = 0.039684199579492756 | 全为 8.0，相对差 6.7×10⁻¹⁶ | 5.2969…

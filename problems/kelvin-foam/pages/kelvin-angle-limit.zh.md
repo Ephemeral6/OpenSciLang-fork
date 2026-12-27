@@ -296,7 +296,7 @@ python3 -E -B -S problems/kelvin-foam/files/kelvin-angle-limit/corners.py
 - [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立](20261226-151307-ephemeral6-a731.zh.md)
 - [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](kelvin-contact-bound.zh.md)
 
-直接和间接引用的结果中，有 4 条未经他人验证。
+直接和间接引用的结果中，有 3 条未经他人验证。
 
 ## 验证记录
 

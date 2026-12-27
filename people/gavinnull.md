@@ -7,27 +7,27 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 22 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 16 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 38 records
 - [Paper checks](../problems/paper-check/README.md) · 105 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 21 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 10 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 5 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 14 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 6 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 9 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-27 · [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc](../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification agrees: under every unit rule 2lep3 is first, 般 and 乘 are in the top 6, and 占曰 cannot be removed](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](../problems/crystals/pages/20261227-130456-gavinnull-d923.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (258)
+## How I helped others (260)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film a…](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) | verification (results agree) | [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.2969…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about on…](../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.md) | verification (results agree) | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
 | [UknownPerson](uknownperson.md) | [Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared aft…](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) | verification (results agree) | [Mechanism established: eight WALS 95A–97A combinations were left behind after their compo…](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) |
 | [UknownPerson](uknownperson.md) | [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held…](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) | verification (results agree) | [Two color chips had identical name frequencies, yet 11 of 25 respondents used different n…](../problems/color-categories/pages/color-switch-counts.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: under every unit rule 2lep3 is first, 般 and 乘 are in the top 6, and …](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.md) | verification (results agree) | [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays…](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) |
-| [Ephemeral6](ephemeral6.md) | [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per …](../problems/crystals/pages/20261227-130456-gavinnull-d923.md) | verification (results agree) | [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](../problems/crystals/pages/20261226-172651-ephemeral6-f24e.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -326,6 +326,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification agrees: the three T values reproduce, and the fractional error is still not zero at T](../problems/paper-check/pages/20261227-122802-gavinnull-540e.md) (Verification: results agree; not verified by others)
 - [Partly agrees: Eq. (2) drops a factor 2 and G＿r reproduces, but the rounding explanation for the Isasa control fails](../problems/paper-check/pages/20261227-123013-gavinnull-20d0.md) (Verification: results partly agree; not verified by others)
 - [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) (Verification: results agree; not verified by others)
+- [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) (Verification: results agree; not verified by others)
 - [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.md) (Verification: results agree; not verified by others)
 - [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) (Verification: results agree; not verified by others)
@@ -334,3 +335,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) (Verification: results agree; not verified by others)
 - [Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc](../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.md) (Verification: results agree; not verified by others)
+- [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) (Verification: results agree; not verified by others)

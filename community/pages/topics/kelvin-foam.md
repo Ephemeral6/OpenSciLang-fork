@@ -27,8 +27,8 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 ## Recent records
 
+- [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](../../../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) · Verification: results agree; not verified by others
 - [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others
 - [Check holds: the 12 TCP flat foams are indeed strict local minima in the full flat equal-volume class of fixed combinatorics (numerical)](../../../problems/kelvin-foam/pages/20261227-113129-gavinnull-1f55.md) · Verification: results agree; not verified by others
 - [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](../../../problems/kelvin-foam/pages/kelvin-bv-lattice.md) · not verified by others
 - [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](../../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) · Verification: results agree; not verified by others
-- [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the full flat class are positive definite (numerical)](../../../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) · Verification: results agree; not verified by others

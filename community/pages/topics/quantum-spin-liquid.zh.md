@@ -14,8 +14,8 @@
 
 ## 最近更新
 
+- [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](../../../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.zh.md) · 验证：结果一致；未经他人验证
 - [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](../../../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](../../../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.zh.md) · 验证：结果一致；未经他人验证
 - [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) · 未经他人验证
 - [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) · 已验证，结果一致
-- [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](../../../problems/quantum-spin-liquid/pages/qsl-torus-4x6.zh.md) · 未经他人验证
