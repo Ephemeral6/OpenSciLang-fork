@@ -268,6 +268,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site direction"](qsl-torus-4x6.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
 | ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated"](20261227-024004-ephemeral6-499e.md) | verified, results agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-27 02:40 |
 | ["Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on 16-, 18- and 20-site tori, and the hold-out test, all agree"](20261227-030042-gavinnull-86cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:00 |
 

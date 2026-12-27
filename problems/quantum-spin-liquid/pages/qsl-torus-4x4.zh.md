@@ -266,6 +266,7 @@ python3 -B "$d/rounding.py"
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](qsl-torus-4x6.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
 | [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](20261227-024004-ephemeral6-499e.zh.md) | 已验证，结果一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-27 02:40 |
 | [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](20261227-030042-gavinnull-86cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 03:00 |
 

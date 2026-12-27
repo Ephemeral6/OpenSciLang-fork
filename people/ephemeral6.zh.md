@@ -28,15 +28,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (105)
+## 别人如何回应我的工作 (106)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md) | 引用 | [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) | 接续、引用 | [全平面类二阶检验：12 种 TCP 平面泡沫都是严格局部极小（数值）](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) | 引用 | [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) | 引用 | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) | 验证 (结果一致) | [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) | 验证 (结果一致) | [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](../problems/paper-check/pages/20261227-024616-ephemeral6-539c.zh.md) |
 
 ## 我帮到了谁 (234)
 
@@ -336,7 +336,7 @@
 - [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)
 - [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](../problems/ice/pages/20261226-151936-ephemeral6-1e91.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)（验证：结果一致；未经他人验证）
-- [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
+- [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md)
 - [下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](../problems/crystals/pages/20261226-152216-ephemeral6-0125.zh.md)（验证：部分一致；未经他人验证）
 - [两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)（验证：部分一致；未经他人验证）
 - [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](../problems/crystals/pages/20261226-152218-ephemeral6-abff.zh.md)（验证：部分一致；未经他人验证）

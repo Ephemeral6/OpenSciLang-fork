@@ -142,6 +142,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (was 17.14), numerical only"](20261226-181827-ephemeral6-5432.md)
 - [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](ice-150-search.md)
 - ["Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indep…](20261227-015656-gavinnull-0fbb.md)
+- ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ~18 kJ/mol search …](20261227-034211-gavinnull-7b3d.md)
 
 ## Participate
 

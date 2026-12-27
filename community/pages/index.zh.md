@@ -83,9 +83,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md) · 未经他人验证
 - 2026-12-27 · [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
 - 2026-12-27 · [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) · 未经他人验证
 - 2026-12-27 · [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
 - 2026-12-27 · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 未经他人验证
 - 2026-12-27 · [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) · 验证：结果一致；未经他人验证

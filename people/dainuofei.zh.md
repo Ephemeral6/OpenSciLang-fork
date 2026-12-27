@@ -25,7 +25,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (69)
+## 别人如何回应我的工作 (70)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -86,6 +86,6 @@
 - [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)（已验证，结果一致）
 - [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md)（已验证，结果一致）；他人的后续研究：[从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md)
 - [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)（验证：解决了该问题；已验证，结果一致）；他人的后续研究：[16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md)
-- [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)（验证：解决了该问题；已验证，结果一致）；他人的后续研究：[16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md)、[自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.zh.md)
+- [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)（验证：解决了该问题；已验证，结果一致）；他人的后续研究：[4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.zh.md)、[16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md)、[自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.zh.md)
 - [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md)（已验证，结果一致）
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md)（已验证，结果一致）

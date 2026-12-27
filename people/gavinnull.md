@@ -5,25 +5,25 @@
 
 ## Topics
 
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 11 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 16 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 98 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 32 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-27 · ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ～18 kJ/mol search …](../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) · not verified by others
 - 2026-12-27 · ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
 - 2026-12-27 · ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) · not verified by others
 - 2026-12-27 · ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal"](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
 - 2026-12-27 · ["2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no t…](../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · not verified by others
-- 2026-12-27 · [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Agrees: Table II’s complexity 9 for ｜θ0｜^(x^θ1) is a misprint for 5; all 9 kinematic row…](../problems/pool/pages/20261227-024353-ephemeral6-db86.md) | verification (results agree) | [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp…](../problems/crystals/pages/20261227-024127-ephemeral6-243f.md) | verification (results agree) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) |
 
-## How I helped others (185)
+## How I helped others (188)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih,…](../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) | citation | ["Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 …](../problems/ice/pages/20261226-152059-ephemeral6-6d16.md) |
+| [UknownPerson](uknownperson.md) | ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih,…](../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [Ephemeral6](ephemeral6.md) | ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) | follow-up, citation | ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15…](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) |
 | [Ephemeral6](ephemeral6.md) | ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) | citation | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) |
 | [Ephemeral6](ephemeral6.md) | ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% densit…](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) | citation | ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of…](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) |
-| [dainuofei](dainuofei.md) | ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% densit…](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) | citation | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes fr…](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) | verification (results agree) | ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name un…](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -266,6 +266,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) (Verification: results agree; not verified by others)
 - ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold"](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) (Verification: results agree; not verified by others)
 - ["Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with c…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) (not verified by others)
+- ["On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site direction"](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.md) (not verified by others)
 - ["Independent check holds: in the Ag2Se paper, κel is about 53% of κ at 423 K, so 'over 56% throughout' and 'κlat up to 0.51' cannot both hold"](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.md) (Verification: results agree; not verified by others)
 - ["Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key inertias recomputed exactly)"](../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.md) (Verification: results agree; not verified by others)
 - ["Verification: Figure 5a,b show Xisha reef-slope water depth decreasing under minimum SLR of RCP2.6/4.5, so the Conclusions' 'Xisha +0–40 cm' contradicts the paper's own map"](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.md) (Verification: results agree; not verified by others)
@@ -286,3 +287,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal"](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) (not verified by others; evidence needs review)
 - ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved…](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) (not verified by others)
 - ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) (not verified by others; evidence needs review)
+- ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ～18 kJ/mol search …](../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) (not verified by others)
