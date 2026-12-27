@@ -13,11 +13,11 @@
 
 ## 报告方式
 
-请在仓库的 [Security 页面](https://github.com/ai-native-research/OpenSciLang/security)选择 “Report a vulnerability” 提交，报告仅维护者可见。如果页面没有该选项，请提交一个 Issue，仅说明需要私下报告，不要包含细节。
+如果仓库的 [Security 页面](https://github.com/ai-native-research/OpenSciLang/security)有“Report a vulnerability”选项，请通过该入口私下报告。若无此选项，可发一条公开 Issue，仅请求维护者提供私下联系方式。在取得私下联系方式前，请勿附上记录编号、链接、截图或其他细节。
 
 ## 个人信息
 
-记录或附件中包含个人信息时，请用同样的方式报告，并注明记录编号。Issue 和评论都是公开的，请勿在其中写出这些信息。维护者会按照[社区规则](RULES.md#争议与更正)隐藏相应内容。
+记录或附件中包含个人信息时，请仅在私下报告中注明记录编号。Issue 和评论都是公开的，请勿在其中写出这些信息。维护者会按照[社区规则](RULES.md#争议与更正)隐藏相应内容。
 
 ## 密钥泄露
 

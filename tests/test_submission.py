@@ -55,6 +55,16 @@ class Replies(unittest.TestCase):
                 handin.main(1, A)
             run.assert_not_called()
 
+    def test_manual_reviewer_permission_and_id(self):
+        with mock.patch.object(handin, "api") as api:
+            api.return_value = {"user": {"id": 32}, "permission": "write"}
+            self.assertTrue(handin.can_review("editor", 32))
+            self.assertFalse(handin.can_review("editor", 33))
+            api.return_value["permission"] = "read"
+            self.assertFalse(handin.can_review("editor", 32))
+            api.side_effect = RuntimeError("not available")
+            self.assertFalse(handin.can_review("editor", 32))
+
     def test_bot_id_is_required(self):
         fake = {"login": submission.BOT, "id": 123}
         self.assertFalse(submission.checks([dict(creator=fake, context=submission.NAME)]))
@@ -72,7 +82,7 @@ class Replies(unittest.TestCase):
             with self.assertRaises(SystemExit) as human:
                 handin.main(1, A)
             self.assertEqual(human.exception.code, handin.HUMAN)
-            run.assert_called_once_with("HEAD", A, "ann", author_id=23)
+            run.assert_called_once_with("HEAD", A, "ann", author_id=23, can_review=None)
             self.assertEqual(api.call_count, 2)  # 只读取 PR，不合并
             comment = {"user": {"login": submission.BOT, "id": submission.BOT_ID}, "body": say.call_args.args[1]}
             self.assertIn("需要维护者审核", submission.latest_message([comment], A, "pending"))

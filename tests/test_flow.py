@@ -100,6 +100,13 @@ class Flow(unittest.TestCase):
         for w in ("疑似密钥", "路径"):
             self.assertIn(w, errs)
 
+    def test_path_boundaries(self):
+        pattern = check.SECRETS[1][0]
+        for text in (r"Topic background:\n", r"confirm that:\n", r"Notes:\test"):
+            self.assertNotRegex(text, pattern)
+        for text in (r"C:\Users\example\data.csv", r"文件在d:\notes", r"output=D:\data", "/home/example/test"):
+            self.assertRegex(text, pattern)
+
     def test_mail_is_allowed(self):
         """不检查邮箱，由提交者自行决定。"""
         claim(2, by="bob", extra="，联系邮箱 a@b.com")
@@ -120,6 +127,25 @@ class Flow(unittest.TestCase):
         errs = "\n".join(check.run("main", "pr", "bob")["errors"])
         self.assertIn("添加后又删除", errs)
         self.assertIn("其他账号", errs)
+
+    def test_maintainer_edit_still_requires_review(self):
+        git("checkout", "-q", "-b", "pr")
+        ask("follow", by="bob")
+        put("guide.md", "Draft")
+        git("add", "-A")
+        git("commit", "-q", "-m", "draft")
+        put("guide.md", "Revision")
+        git("-c", "user.email=42+editor@users.noreply.github.com", "commit", "-qam", "edit")
+        git("checkout", "-q", "main")
+        allow = lambda who, uid: (who, uid) == ("editor", 42)
+        result = check.run("main", "pr", "bob", can_review=allow)
+        self.assertEqual(result["errors"], [])
+        self.assertIn("维护者署名", "".join(result["human"]))
+        for permission in (None, lambda who, uid: False):
+            self.assertIn("其他账号", "".join(check.run("main", "pr", "bob", can_review=permission)["errors"]))
+        # No pre-existing reason for manual review means the same identity mismatch still fails.
+        errors = check.history("main", "pr", {"guide.md", f"{E}/follow.md"}, "bob", {}, None, [], allow)
+        self.assertIn("其他账号", "".join(errors))
 
     def test_template_left(self):
         claim(2, by="bob", title="【一句话】")
