@@ -135,7 +135,8 @@ $$
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](wide-dr4-energy.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:26 |
+| [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](wide-dr4-energy.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:26 |
+| [独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](20261227-034718-gavinnull-f1b3.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:47 |
 
 ## 被引用
 

@@ -179,7 +179,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](20261226-174321-ephemeral6-b4e4.md)
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](20261226-162953-ephemeral6-ce24.md)
 
-Results cited directly or indirectly that have not been verified by others: 9.
+Results cited directly or indirectly that have not been verified by others: 8.
 
 ## Verifications
 
@@ -374,7 +374,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/wide-binaries/files/wide-rv-bounds/witnesses.csv
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS (by dainuofei; not verified by others)
+- Parent record: For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS (by dainuofei; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/wide-dr4-energy.md
   Method: **先定比较。** 接续 dainuofei 的[《Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对》]第一项待解决问题，沿用同一作者在[《让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚》]中的判据。已知旧判定、两版投影速度及视差差统计。核对完匹配、字段、标准误变化方向和星等范围，首次求解新版能量前，在本地写下[比较方案]，[摘要]无外部时间戳。拆开视差均值与差值、固定质量、忽略相关项、改变误差尺度与星间相关的分析为事后探索。 **固定成员。** 取 dainuofei 的[《Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期》]中的样本 P。[El-Badry、Rix 和 Heintz 的目录]来自 [Zenodo 4435257 v1]。原主表 1817594 行。将两星 EDR3 视差按所报方差的倒数加权，取共同距离乘目录角距，三箱共 566872 行。依次要求 ID 有效且不同、角距至少 2″、距离不超过 200 pc、视差信噪比大于 50、$0<\mathrm{RUWE}…
   Evidence: **固定配对转移。** 各箱左闭右开。“新进”从有解变无解，“退出”相反。[逐对结果]与[分组表]保留所有分母。 | 原间距 au | 配对 | EDR3 无解 | 两版无解 | 退出 | 新进 | DR4 无解 | |---|---:|---:|---:|---:|---:|---:| | 250–500 | 1297 | 2 | 2 | 0 | 6 | 8 | | 500–1000 | 2308 | 20 | 11 | 9 | 16 | 27 | | 1000–1500 | 1157 | 13 | 10 | 3 | 5 | 15 | | 合计 | 4762 | 35 | 23 | 12 | 27 | 50 | **高速和视差差都不能代替这一步。** 固定旧距离、间距和质量，令 $u$ 为短弧平行移动后的投影速度与圆速度之比。在上篇已有的两版 $u>\sqrt2$ 组内，三维无解者从 34 增至 39 对。其余配对中的无解者从 1 增至 11 对。[交叉表]另按 $d_0$ 分组，$d_0$ 是两星观测视差之差除以两个标准误平方和的平方根。新版 $|d_0|>5$ 的 13 对里有…

@@ -15,8 +15,8 @@
 
 ## 最近更新
 
+- [独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](../../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.zh.md) · 验证：结果一致；未经他人验证
 - [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../../../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) · 验证：结果一致；未经他人验证
 - [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../../../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md) · 验证：结果一致；未经他人验证
 - [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
 - [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../../../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md) · 验证：结果一致；未经他人验证
-- [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892%，三箱判定与混合比例下界相同](../../../problems/wide-binaries/pages/20261227-021447-ephemeral6-78cc.zh.md) · 验证：结果一致；未经他人验证

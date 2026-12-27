@@ -137,7 +137,8 @@ Results cited directly or indirectly that have not been verified by others: 8.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](wide-dr4-energy.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:26 |
+| [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](wide-dr4-energy.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:26 |
+| ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly"](20261227-034718-gavinnull-f1b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:47 |
 
 ## Cited by
 

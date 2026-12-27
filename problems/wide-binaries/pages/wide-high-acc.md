@@ -234,6 +234,7 @@ Results cited directly or indirectly that have not been verified by others: 8.
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](wide-rv-bounds.md)
 - [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](wide-rv-epochs.md)
 - ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](20261227-022517-gavinnull-12c9.md)
+- ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly"](20261227-034718-gavinnull-f1b3.md)
 
 ## Participate
 

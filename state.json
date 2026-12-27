@@ -18724,7 +18724,7 @@
    "selection.png",
    "sky.csv"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  },
  {
@@ -19637,7 +19637,7 @@
    "sensitivity.png",
    "smooth.csv"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
@@ -20222,7 +20222,7 @@
    "tail.png",
    "thermal.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
@@ -22603,7 +22603,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -22626,7 +22626,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -22651,7 +22651,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -22869,7 +22869,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -23383,7 +23383,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -23933,7 +23933,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -24401,7 +24401,7 @@
    "variants.csv",
    "versions.json"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
@@ -25267,7 +25267,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 8,
   "files": [
    "README.md",
@@ -25571,7 +25571,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 9,
+  "unchecked": 8,
   "files": [
    "README.md",
    "agis_rv.csv",
@@ -25795,7 +25795,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 9,
+  "unchecked": 8,
   "files": [
    "README.md",
    "amplitude.png",
@@ -29208,7 +29208,7 @@
   "about": "wide-rv-epochs",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 9,
+  "unchecked": 8,
   "files": [
    "common.py",
    "out_12pairs.json",
@@ -30140,5 +30140,38 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261227-034211-gavinnull-7b3d.md"
+ },
+ {
+  "id": "20261227-034718-gavinnull-f1b3",
+  "problem": "wide-binaries",
+  "title": "独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-034718",
+  "up": "wide-dr4-paired",
+  "uses": [
+   "wide-high-acc"
+  ],
+  "about": "wide-dr4-energy",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "claimed.py",
+   "compare.py",
+   "controls.txt",
+   "counts.csv",
+   "decisions.csv",
+   "fetch.py",
+   "prep.py",
+   "solve.py",
+   "upper.py",
+   "upper.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261227-034718-gavinnull-f1b3.md"
  }
 ]
