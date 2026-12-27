@@ -1,0 +1,45 @@
+neighbourhood rows 9725 official unique matches 9377 of 9524
+positional matches 9524 max match distance mas 8.544 nearest other candidate mas 393.5 dups 0
+official & positional agree 9377 official-only 0 positional-only 147 disagree 0
+positional ids numerically changed 32
+motion sources per pair {('gaia_source', 'gaia_source'): 4489, ('gaia_source', 'nss'): 136, ('nss', 'gaia_source'): 129, ('nss', 'nss'): 8}
+NSS fill detail {('nss_acceleration_astro', 'JerkColour'): 258, ('nss_two_body_orbit', 'OrbitalPoorlyConstrained'): 23}
+max |vc - vc_ref| km/s 6.37e-12
+max |u_old(own, EDR3 pm) - u_ref| 6.13e-09
+all-EDR3      u_old    250-500   thr=1.2   n=1297 old= 27 new= 27 keep= 27 down= 0 up= 0 med 0.52339->0.52339 p2=1
+all-EDR3      u_old    500-1000  thr=1.2   n=2308 old= 84 new= 84 keep= 84 down= 0 up= 0 med 0.55763->0.55763 p2=1
+all-EDR3      u_old    1000-1500 thr=1.2   n=1157 old= 36 new= 36 keep= 36 down= 0 up= 0 med 0.54154->0.54154 p2=1
+all-EDR3      u_old    all       thr=1.2   n=4762 old=147 new=147 keep=147 down= 0 up= 0 med 0.54416->0.54416 p2=1
+all-EDR3      u_old    all       thr=sqrt2 n=4762 old= 62 new= 62 keep= 62 down= 0 up= 0 med 0.54416->0.54416 p2=1
+direct        u_new    250-500   thr=1.2   n=1213 old= 18 new= 13 keep= 12 down= 6 up= 1 med 0.51677->0.52037 p2=0.125
+direct        u_new    500-1000  thr=1.2   n=2172 old= 53 new= 44 keep= 40 down=13 up= 4 med 0.54808->0.54633 p2=0.04904
+direct        u_new    1000-1500 thr=1.2   n=1104 old= 27 new= 25 keep= 21 down= 6 up= 4 med 0.53466->0.53095 p2=0.7539
+direct        u_new    all       thr=1.2   n=4489 old= 98 new= 82 keep= 73 down=25 up= 9 med 0.53600->0.53574 p2=0.009041
+direct        u_new    all       thr=sqrt2 n=4489 old= 33 new= 24 keep= 23 down=10 up= 1 med 0.53600->0.53574 p2=0.01172
+full          u_new    250-500   thr=1.2   n=1297 old= 27 new= 22 keep= 18 down= 9 up= 4 med 0.52339->0.52322 p2=0.2668
+full          u_new    500-1000  thr=1.2   n=2308 old= 84 new= 68 keep= 64 down=20 up= 4 med 0.55763->0.55390 p2=0.001544
+full          u_new    1000-1500 thr=1.2   n=1157 old= 36 new= 35 keep= 29 down= 7 up= 6 med 0.54154->0.53897 p2=1
+full          u_new    all       thr=1.2   n=4762 old=147 new=125 keep=111 down=36 up=14 med 0.54416->0.54206 p2=0.002602
+full          u_new    all       thr=sqrt2 n=4762 old= 62 new= 49 keep= 44 down=18 up= 5 med 0.54416->0.54206 p2=0.01062
+full-agis     u_agis   250-500   thr=1.2   n=1297 old= 27 new= 23 keep= 19 down= 8 up= 4 med 0.52339->0.52322 p2=0.3877
+full-agis     u_agis   500-1000  thr=1.2   n=2308 old= 84 new= 69 keep= 64 down=20 up= 5 med 0.55763->0.55412 p2=0.004077
+full-agis     u_agis   1000-1500 thr=1.2   n=1157 old= 36 new= 37 keep= 30 down= 6 up= 7 med 0.54154->0.54058 p2=1
+full-agis     u_agis   all       thr=1.2   n=4762 old=147 new=129 keep=113 down=34 up=16 med 0.54416->0.54284 p2=0.01535
+full-agis     u_agis   all       thr=sqrt2 n=4762 old= 62 new= 52 keep= 45 down=17 up= 7 med 0.54416->0.54284 p2=0.06391
+full-reliable u_new    250-500   thr=1.2   n=1199 old= 15 new= 12 keep= 11 down= 4 up= 1 med 0.51631->0.51822 p2=0.375
+full-reliable u_new    500-1000  thr=1.2   n=2144 old= 48 new= 42 keep= 38 down=10 up= 4 med 0.54800->0.54585 p2=0.1796
+full-reliable u_new    1000-1500 thr=1.2   n=1090 old= 23 new= 23 keep= 19 down= 4 up= 4 med 0.53167->0.52843 p2=1
+full-reliable u_new    all       thr=1.2   n=4433 old= 86 new= 77 keep= 68 down=18 up= 9 med 0.53523->0.53484 p2=0.1221
+full-reliable u_new    all       thr=sqrt2 n=4433 old= 25 new= 21 keep= 20 down= 5 up= 1 med 0.53523->0.53484 p2=0.2188
+threshold scan direct: new-old over all t in [1,2]: min -27 max -2 (1485 test points)
+threshold scan full: new-old over all t in [1,2]: min -31 max -5 (1769 test points)
+sector bootstrap direct: diff -0.356 pp, 95% [-0.617, -0.112]
+sector bootstrap full: diff -0.462 pp, 95% [-0.763, -0.189]
+control: u_old>1.2 recomputed 147 (record 147)
+control: mismatched star 2 -> u>1.2 count 4757 of 4762
+control: star-1 pmra +0.5 mas/yr -> full-sample u>1.2 count 355
+vs author: max |u_new diff| 6.24e-09 over 4762 pairs; stage(direct) disagreements 0
+author pairs.csv counts: u_old>1.2 147, u_new>1.2 125, direct 4489 (old 98 new 82)
+full down transitions 36: |du|/sigma_u(EDR3) median 3.98, <2: 9, >5: 15
+full up transitions 14: |du|/sigma_u(EDR3) median 2.45, <2: 6, >5: 5
+all pairs |du|/sigma_u(EDR3): median 0.93, fraction >3: 0.093
