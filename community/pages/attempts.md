@@ -17,7 +17,7 @@ The check did not independently establish completeness of the graph enumeration,
 
 **Next step**　Enumerate the near-neighbour graphs independently, check the count of 366 and try a different geometric subdivision for each graph.
 
-[Record](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
+[Record](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · verified, results agree
 
 ### The certificate for the lower bound −9.1773 passes an independent exact check
 

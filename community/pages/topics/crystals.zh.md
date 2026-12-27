@@ -13,7 +13,7 @@
 
 **可以继续做**　先独立枚举近邻图，核对计数 366，再用另一种几何细分方法逐图排除。
 
-[原记录](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 未经他人验证
+[原记录](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 已验证，结果一致
 
 ### [对哪些周期排列可以证明猜想？](../../../problems/crystals/pages/crystal-cells.zh.md)
 
@@ -73,13 +73,13 @@
 
 ## 失败与受阻的尝试
 
-- [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 未经他人验证
+- [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 已验证，结果一致
 - [下界 −9.1773 的证书通过独立的精确检查](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致
 
 ## 最近更新
 
 - [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../../../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) · 验证：结果一致；未经他人验证
+- [九方向锐界的例子与引理经精确计算重现，十点排除仍无独立证明，搜索仅为数值结果（一致）](../../../problems/crystals/pages/20261227-120518-gavinnull-b122.zh.md) · 验证：结果一致；未经他人验证
 - [去掉连续性不改变两点法上确界：独立纸面证明和自写 Lean 形式化都与原结论一致（证明）](../../../problems/crystals/pages/20261227-114014-gavinnull-680f.zh.md) · 验证：结果一致；未经他人验证
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
 - [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../../../problems/crystals/pages/lj-pd-supremum.zh.md) · 已验证，结果一致
-- [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../../../problems/crystals/pages/lj-r36-fft-check.zh.md) · 验证：结果一致；未经他人验证

@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 36 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 37 条
 - [论文复核](../problems/paper-check/README.zh.md) · 99 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 4 条
@@ -26,7 +26,7 @@
 - 2026-12-27 · [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [九方向锐界的例子与引理经精确计算重现，十点排除仍无独立证明，搜索仅为数值结果（一致）](../problems/crystals/pages/20261227-120518-gavinnull-b122.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -40,7 +40,7 @@
 | [dainuofei](dainuofei.zh.md) | [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) | 引用 | [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 接续、引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 
-## 我帮到了谁 (237)
+## 我帮到了谁 (238)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -315,6 +315,7 @@
 - [去掉连续性不改变两点法上确界：独立纸面证明和自写 Lean 形式化都与原结论一致（证明）](../problems/crystals/pages/20261227-114014-gavinnull-680f.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md)（验证：结果一致；未经他人验证）
+- [九方向锐界的例子与引理经精确计算重现，十点排除仍无独立证明，搜索仅为数值结果（一致）](../problems/crystals/pages/20261227-120518-gavinnull-b122.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md)（验证：结果一致；未经他人验证）

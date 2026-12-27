@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 36 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 37 records
 - [Paper checks](../problems/paper-check/README.md) · 99 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
@@ -26,7 +26,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - 2026-12-27 · [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Recomputation agrees: the extremely low export shares of three countries reproduce in the official PWT files; Iraq 1993–98 is already flagged as an outlier](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Examples and lemmas of the nine-direction bound reproduce under exact computation; the ten-point exclusion still has no independent proof; the search is numerical only (agrees)](../problems/crystals/pages/20261227-120518-gavinnull-b122.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -40,7 +40,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with varia…](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) | citation | [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet inpu…](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) |
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | follow-up, citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 
-## How I helped others (237)
+## How I helped others (238)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -315,6 +315,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](../problems/crystals/pages/20261227-114014-gavinnull-680f.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: the extremely low export shares of three countries reproduce in the official PWT files; Iraq 1993–98 is already flagged as an outlier](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) (Verification: results agree; not verified by others)
+- [Examples and lemmas of the nine-direction bound reproduce under exact computation; the ten-point exclusion still has no independent proof; the search is numerical only (agrees)](../problems/crystals/pages/20261227-120518-gavinnull-b122.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) (Verification: results agree; not verified by others)
 - [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) (Verification: results agree; not verified by others)

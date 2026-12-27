@@ -13,7 +13,7 @@
 
 九方向上界的例子和手算引理通过了复核，关键的十方向排除步骤仍需独立检验。
 
-[原记录](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 未经他人验证
+[原记录](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 已验证，结果一致
 
 [研究要求和全部记录](../../problems/crystals/README.zh.md) · [读综述，找下一步](topics/crystals.zh.md)
 

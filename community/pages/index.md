@@ -13,7 +13,7 @@ Requests are public discussions. Tell the person who helped what worked. To publ
 
 The examples and hand calculations for the nine-direction bound checked out. The step excluding ten directions still needs an independent check.
 
-[Record](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
+[Record](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · verified, results agree
 
 [Requirements and records](../../problems/crystals/README.md) · [Read the guide and find a task](topics/crystals.md)
 

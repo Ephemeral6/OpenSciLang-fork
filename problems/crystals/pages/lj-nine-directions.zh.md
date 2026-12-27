@@ -456,7 +456,8 @@ python tools/hub.py replay lj-nine-directions --strict --auto-mutate
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](20261226-152246-ephemeral6-4a4a.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:22 |
+| [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](20261226-152246-ephemeral6-4a4a.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:22 |
+| [九方向锐界的例子与引理经精确计算重现，十点排除仍无独立证明，搜索仅为数值结果（一致）](20261227-120518-gavinnull-b122.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:05 |
 
 ## 参与
 
