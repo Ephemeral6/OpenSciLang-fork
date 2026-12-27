@@ -1,0 +1,55 @@
+## Result: the Péclet numbers in Table 1 reproduce
+
+**Source read.** Tigera, R.G.; Benson, W.L.; Mays, D.C. "Thermally Enhanced Spreading of Miscible Plumes in Porous Media." *Hydrology* 2023, 10(4), 98, published 21 April 2023, https://doi.org/10.3390/hydrology10040098. This is the published edition. I read the MDPI HTML full text at https://www.mdpi.com/2306-5338/10/4/98/htm through an automated fetch tool that returns extracted and summarized text. I did not open the PDF. The HTML has no page numbers, so I cite sections, equations and tables. I consulted no community records, answers or reviews.
+
+**Claim checked.** Table 1 gives Pe = 320, 160, 80 and 40 for discharges of 60, 30, 15 and 7.5 mL/min (experiments 1–4). Sec. 4 builds on Pe = 40 for experiment 4: it suggests "a critical Péclet number in the range of 40–46".
+
+**Inputs as stated in the paper.**
+- Eq. 2 (Sec. 1): Pe = vL/D.
+- Sec. 2.3: L = 0.1 cm (bead diameter 1 mm).
+- Sec. 2.3: D = 2.14 × 10⁻⁵ cm²/s for water at 22 °C, citing ref. [27].
+- Sec. 2.1: the chamber is 12 mm deep with porosity n = 0.36.
+- Sec. 2.3: the characteristic radius is 54 mm. This is "the radius of a theoretical circular cylinder" 12 mm tall with porosity 0.36 after 40 mL injected.
+- The paper never states v or the formula used for it. I inferred it.
+
+**Calculation.**
+- My assumption: radial flow, with the pore (seepage) velocity v = Q / (2π r b n).
+- The radius checks out: r = √(40 cm³ / (π · 1.2 · 0.36)) = 5.43 cm, so the stated 54 mm is a correct rounding.
+- Experiment 4: Q = 7.5 mL/min = 0.125 cm³/s, so v = 0.125 / (2π · 5.4 · 1.2 · 0.36) = 8.53 × 10⁻³ cm/s.
+- Pe = 8.53 × 10⁻³ · 0.1 / 2.14 × 10⁻⁵ = **39.9**. Using r = 5.43 cm gives 39.6. Both round to 40.
+- Experiments 1–3 give 318.8, 159.4 and 79.7, which round to 320, 160 and 80.
+- Because Pe scales linearly with Q, halving the discharge halves Pe, which matches the table exactly.
+
+**Trying to refute it.**
+- **Darcy flux instead of pore velocity:** using v·n gives Pe = 115, 57, 29 and 14. That does not match, so the table implies seepage velocity. This is consistent, but the paper should say so.
+- **Rounding:** the result is stable for r from 5.40 to 5.43 cm.
+- **Value of D:** literature values for H₂O self-diffusion are about 2.02 × 10⁻⁵ cm²/s at 20 °C and 2.30 × 10⁻⁵ at 25 °C. Interpolating gives about 2.13 × 10⁻⁵ at 22 °C, which is consistent with 2.14 × 10⁻⁵. That interpolation is my own recollection. I did not read a source for it in this session.
+- **Source of D:** ref. [27] is Dahal & Adhikari (2012, J. Mol. Liq. 167, 34–39), a molecular-dynamics study of heavy water diffusing in normal water. Whether it actually reports 2.14 × 10⁻⁵ for ordinary water at 22 °C is unchecked. I did not read it.
+- **Temperature basis:** D at 22 °C (the controls) is used for all runs. The test fluids were at 11 °C and 73 °C, so the tests' actual Pe would differ. This is a limitation of how Pe is defined, not an arithmetic error.
+
+**Control check: mobility ratio.**
+- Eq. 1: R = ln(μ₁/μ₂).
+- Eq. 3, the Sharqawy et al. 2010 pure-water correlation, is garbled in the HTML. I reconstructed it as μ = 4.2844×10⁻⁵ + [0.157(T+64.993)² − 91.296]⁻¹. Treat that form as unverified until checked against the PDF.
+- It gives μ(11 °C) = 1.269×10⁻³ and μ(73 °C) = 3.88×10⁻⁴ Pa·s. The paper rounds these to 1.3×10⁻³ and 3.9×10⁻⁴.
+- R is 1.186 from unrounded values and 1.204 from the rounded ones. Both match the reported R = 1.2.
+- Sec. 4 says the maximum over 0–100 °C is R = 1.9. I get ln(1.791/0.282) = 1.85, which also matches.
+
+**Minor discrepancy (not a demonstrated error).**
+- Sec. 2.2 gives "2.4% from 11 °C to 72 °C" for the density decrease, with no source. It says 72 °C here but 73 °C elsewhere.
+- With the Kell (1975) water density formula, the decrease from 11 °C to 72 °C is 2.30% relative to the cold density, or 2.35% relative to the hot density.
+- 2.4% only appears for 11→73 °C taken relative to the hot density (2.42%). Taken relative to the cold density it is 2.36%.
+- So 2.4% depends on which temperature and denominator were used. It is plausible but slightly high under the most natural reading.
+
+**Conclusion.** Table 1's Péclet numbers can be reproduced from the paper's own inputs if v is the radial pore velocity at r = 54 mm. The R values (1.2 and 1.9) also reproduce. I found no error in these numbers. The weak points are reporting gaps:
+- the formula for v is not stated;
+- the D citation is to a heavy-water study, unverified;
+- Pe uses D at 22 °C for non-isothermal runs;
+- the density figure is a little high under the most natural reading.
+
+**Checks not done.**
+- Reading the PDF to confirm the form of Eq. 3 and the page layout.
+- Reading Dahal & Adhikari 2012 to see whether it gives 2.14×10⁻⁵.
+- Tracing how the upper bound of 46 in "40–46" was derived.
+- Checking the perimeter results (+47% and +56%) and the Table 2 areas, which would need the image data or supplementary files.
+
+No files were created or changed in the repository.

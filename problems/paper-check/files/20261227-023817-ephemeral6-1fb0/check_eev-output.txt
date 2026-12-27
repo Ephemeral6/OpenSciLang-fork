@@ -1,0 +1,51 @@
+== A. Eq.(17) prefactor ==
+tau(alpha=1e-2, theta=1e-5, m=1e9 GeV) = 5.463e+28 s   (paper 5.5e28)
+  with M_P = 2.435e18: 5.624e+28 s
+  neg. control 64 pi^3 instead of 192 pi^3: 1.821e+28 s
+  neg. control non-reduced M_P = 1.22e19: 1.412e+30 s
+  neg. control hbar omitted (GeV^-1 read as s): 8.300e+52
+theta for tau=1e29 s, alpha=0.5, m=1e9 GeV: 1.478e-07  (paper benchmark alpha=5e-2: 1.5e-6)
+theta for tau=1e29 s, alpha=0.05, m=1e9 GeV: 1.478e-06  (paper benchmark alpha=5e-2: 1.5e-6)
+theta for tau=1e29 s, alpha=0.005, m=1e9 GeV: 1.478e-05  (paper benchmark alpha=5e-2: 1.5e-6)
+  if Z channel (equal width, m1<<m2) were added: theta = 1.045e-06
+Eq.(12) coefficient sqrt2*m2/v = 2.874e-13 (paper 2.9e-13)
+footnote 2: 4e17 s = 6.08e+41 GeV^-1 (paper ~6.5e41); 13.8 Gyr = 4.355e+17 s = 6.62e+41 GeV^-1; 1e29 s = 1.52e+53 GeV^-1 (paper ~1e53)
+
+== B. Eq.(1) ==
+(M_P/m_nu)^2 / (1 GeV) = 1.517e+33 s  (paper ~1e33 s)
+  Eq.(1) at m = 1e+04 GeV: 1.52e+29 s ;  Eq.(17) (alpha=1e-2, theta=1e-5) at same m: 5.46e+43 s
+  Eq.(1) at m = 1e+06 GeV: 1.52e+27 s ;  Eq.(17) (alpha=1e-2, theta=1e-5) at same m: 5.46e+37 s
+  Eq.(1) at m = 1e+09 GeV: 1.52e+24 s ;  Eq.(17) (alpha=1e-2, theta=1e-5) at same m: 5.46e+28 s
+  mass at which Eq.(1) equals 1e29 s: 1.517e+04 GeV
+
+== C. Eq.(29) all-sky flux ==
+R_sun=8.0: D = 2.033e+23 GeV cm^-2;  total flux D/(4pi m tau) = 1.618e-16 cm^-2 s^-1;  per-sr sky average D/(16pi^2 m tau) = 1.287e-17 cm^-2 s^-1 sr^-1;  neg. control (4pi dropped) D/(m tau) = 2.033e-15
+R_sun=8.33: D = 2.103e+23 GeV cm^-2;  total flux D/(4pi m tau) = 1.674e-16 cm^-2 s^-1;  per-sr sky average D/(16pi^2 m tau) = 1.332e-17 cm^-2 s^-1 sr^-1;  neg. control (4pi dropped) D/(m tau) = 2.103e-15
+R_sun=8.5: D = 2.139e+23 GeV cm^-2;  total flux D/(4pi m tau) = 1.702e-16 cm^-2 s^-1;  per-sr sky average D/(16pi^2 m tau) = 1.355e-17 cm^-2 s^-1 sr^-1;  neg. control (4pi dropped) D/(m tau) = 2.139e-15
+  [isotropic decays: dPhi/dOmega = (1/4pi) int rho dl/(m tau); total flux integrates this over 4pi sr]
+  positive control: uniform rho=0.3 GeV/cm3 to 10 kpc gives D = 4pi*0.3*10kpc = 1.163e+23
+
+== D. Eq.(31) as printed, and Connolly et al. 2011 ==
+E=1e+16 eV: printed-CC 3.095e-37, printed-NC 6.252e-34 cm2
+E=5e+17 eV: printed-CC 1.820e-37, printed-NC 2.632e-33 cm2
+E=1e+18 eV: printed-CC 1.578e-37, printed-NC 3.296e-33 cm2
+E=5e+18 eV: printed-CC 1.080e-37, printed-NC 5.408e-33 cm2
+CTW Table III (C0,C1,C3 shared by CC and NC) positive control vs CTW Table I:
+  E=1e+08 GeV: CC 4.852e-33 (table 4.80e-33), NC 1.921e-33 (table 1.90e-33)
+  E=6e+08 GeV: CC 9.066e-33 (table 9.10e-33), NC 3.646e-33 (table 3.60e-33)
+  E=1e+09 GeV: CC 1.075e-32 (table 1.10e-32), NC 4.338e-33 (table 4.30e-33)
+  E=1e+10 GeV: CC 2.227e-32 (table 2.20e-32), NC 9.131e-33 (table 9.00e-33)
+CTW at m_a/2 = 5e8 GeV: CC 8.525e-33, NC 3.423e-33, CC+NC 1.195e-32
+CTW Table I log-log interpolated at 5e8: CC 8.538e-33, NC 3.391e-33
+
+== E. Eq.(32) prefactor 0.2 ==
+targets = 5.540e+38, T = 2.7151e+08 s
+N with sigma=2.6e-33, Phi=1.6e-16 (Eq.29 as total flux): 0.0626  (paper 0.2); ratio 0.2/N = 3.196
+  sigma = CTW CC(5e8): 0.2052;  CTW CC+NC: 0.2876;  CTW NC: 0.0824
+  Phi taken per sr and multiplied by 4 pi: 0.7864;  by 2 pi (one hemisphere): 0.3932;  by pi: 0.1966
+  per H2O molecule (N_A/18 per g): 0.00348;  2 neutrinos per decay: 0.1252
+  neg. control: Eq.(30) literally without flux = 3.911e+14 (dimension cm^2 s, not a count)
+
+== Numerical controls run separately (same functions, see record) ==
+D_factor(R_sun=8.0): default grid 2.0331e23; doubled grid 2.0338e23; rmax=400 kpc 2.0406e23 GeV cm^-2
+uniform density positive control (rho=0.3 to 10 kpc, observer at centre): numeric 1.16328e23, analytic 1.16328e23
