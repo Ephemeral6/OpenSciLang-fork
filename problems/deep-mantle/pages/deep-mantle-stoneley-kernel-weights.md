@@ -140,6 +140,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](20261226-165712-ephemeral6-2a0b.md)
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md)
 - [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](stoneley-woodhouse.md)
+- ["In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography"](20261227-013009-gavinnull-9748.md)
 
 ## Participate
 

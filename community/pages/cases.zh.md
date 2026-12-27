@@ -11,7 +11,7 @@
 
 - 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
 - 管壁附近的湍流强度有没有上限？ · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md)
-- 地球深处那两片大陆大小的岩石，比周围轻还是重？ · [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md)
+- 地球深处那两片大陆大小的岩石，比周围轻还是重？ · [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
@@ -197,6 +197,8 @@
 ### 公开征集与分歧
 
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。

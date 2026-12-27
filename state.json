@@ -18487,7 +18487,7 @@
    "run.py",
    "shape.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
  },
  {
@@ -24312,6 +24312,47 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-rv-epochs.md"
+ },
+ {
+  "id": "20261227-013009-gavinnull-9748",
+  "problem": "deep-mantle",
+  "title": "九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-013009",
+  "up": "20261226-134121-gavinnull-0687",
+  "uses": [
+   "20261226-134121-gavinnull-0687",
+   "stoneley-depth",
+   "deep-mantle-stoneley-kernel-weights"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 1,
+  "files": [
+   "README.md",
+   "bound.py",
+   "bound_out.txt",
+   "extra.py",
+   "extra_out.txt",
+   "kern.py",
+   "kernels/kern_1S11.json",
+   "kernels/kern_1S12.json",
+   "kernels/kern_1S13.json",
+   "kernels/kern_1S14.json",
+   "kernels/kern_2S15.json",
+   "kernels/kern_2S16.json",
+   "kernels/kern_2S17.json",
+   "kernels/kern_2S25.json",
+   "kernels/kern_3S26.json",
+   "trade.py",
+   "trade_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261227-013009-gavinnull-9748.md"
  },
  {
   "id": "20261227-013328-gavinnull-98f4",

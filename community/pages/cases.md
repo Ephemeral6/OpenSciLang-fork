@@ -11,7 +11,7 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
 - Is there a limit to the intensity of turbulence near a pipe wall? · ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md)
-- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md)
+- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -197,6 +197,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ### Open calls and disagreements
 
 - ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: problem solved; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- ["In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a th…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: problem solved; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?

@@ -46,23 +46,25 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 17"]
-  e1["Programming task: with an independent formulation Woodhouse/Dahlen-…<br/>Follow-up records: 1"]
-  e2["Starter reading: which figure or table in Lau et al. 2017 supports '…<br/>Follow-up records: 0"]:::changed
-  e3["Three papers infer different density quantities in a toy two-layer …<br/>Follow-up records: 14"]
-  e4["Starter check: in Richards et al. 2023 Table S3, how many of the 15 …<br/>Follow-up records: 0"]:::changed
-  e5["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of …<br/>Follow-up records: 5"]
-  e6["Programming task: what fraction of the M2 body-tide density sensitiv…<br/>Follow-up records: 2"]:::changed
-  e7["Programming task: as the velocity background moves from SP12RTS towa…<br/>Follow-up records: 1"]
-  e8["Raising the layer top reduces the predictive benefit of basal densifi…<br/>Follow-up records: 2"]:::changed
-  e5 --> e1
-  e3 --> e2
-  e0 --> e3
-  e3 --> e4
-  e3 --> e5
-  e5 --> e6
-  e8 --> e7
-  e3 --> e8
+  e0["Independent recomputation holds: under SP12RTS, raising the layer to…<br/>Follow-up records: 1"]
+  e1["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 18"]
+  e2["Programming task: with an independent formulation Woodhouse/Dahlen-…<br/>Follow-up records: 1"]
+  e3["Starter reading: which figure or table in Lau et al. 2017 supports '…<br/>Follow-up records: 0"]:::changed
+  e4["Three papers infer different density quantities in a toy two-layer …<br/>Follow-up records: 15"]
+  e5["Starter check: in Richards et al. 2023 Table S3, how many of the 15 …<br/>Follow-up records: 0"]:::changed
+  e6["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of …<br/>Follow-up records: 5"]
+  e7["Programming task: what fraction of the M2 body-tide density sensitiv…<br/>Follow-up records: 2"]:::changed
+  e8["Programming task: as the velocity background moves from SP12RTS towa…<br/>Follow-up records: 1"]
+  e9["Raising the layer top reduces the predictive benefit of basal densifi…<br/>Follow-up records: 2"]:::changed
+  e4 --> e0
+  e6 --> e2
+  e4 --> e3
+  e1 --> e4
+  e4 --> e5
+  e4 --> e6
+  e6 --> e7
+  e9 --> e8
+  e4 --> e9
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -94,6 +96,7 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM"](pages/20261227-015429-ephemeral6-b2ec.md) | Verification: problem solved; not verified by others; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:54 |
+| ["In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography"](pages/20261227-013009-gavinnull-9748.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
 | [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](pages/stoneley-woodhouse.md) | Verification: problem solved; not verified by others; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
 | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](pages/deep-mantle-table-audit.md) | Verification: results partly agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](pages/m2-love-kernels.md) | Verification: results agree; not verified by others; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
