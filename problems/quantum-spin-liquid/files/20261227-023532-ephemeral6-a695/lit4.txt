@@ -1,0 +1,13 @@
+source g printed per-site(own) own printed-own in last printed digit
+W16 TabI  0.45              -0.5383 own=-0.53829980387619 per-site=-0.5382998038762 diff=-0.0020 last-digit units
+W16 TabI  0.48            -0.532034 own=-0.53203429206861 per-site=-0.5320342920686 diff=+0.2921 last-digit units
+W16 TabI  0.50             -0.52862 own=-0.52862020946218 per-site=-0.5286202094622 diff=+0.0209 last-digit units
+W16 TabI  0.52            -0.525938 own=-0.52593819544170 per-site=-0.5259381954417 diff=+0.1954 last-digit units
+W16 TabI  0.55            -0.523595 own=-0.52359456763958 per-site=-0.5235945676396 diff=-0.4324 last-digit units
+W16 TabI  0.60            -0.525896 own=-0.52589582201501 per-site=-0.5258958220150 diff=-0.1780 last-digit units
+VB ED     0.00          -44.9139328 own=-44.91393283371549 per-site=-0.7017802005268 diff=+0.3372 last-digit units
+VB ED     0.40          -35.2734575 own=-35.27345745284230 per-site=-0.5511477727007 diff=-0.4716 last-digit units
+VB ED     0.50   -33.83169340557936 own=-33.83169340557939 per-site=-0.5286202094622 diff=+3.2000 last-digit units
+VB ED     0.60          -33.6573326 own=-33.65733260896077 per-site=-0.5258958220150 diff=+0.0896 last-digit units
+VB DMRG   0.50   -33.83169340557946 own=-33.83169340557937 per-site=-0.5286202094622 diff=-8.8000 last-digit units
+Wei text  0.50        -8.4579233514 own=-8.45792335139485 per-site=-0.5286202094622 diff=-0.0515 last-digit units

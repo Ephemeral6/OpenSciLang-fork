@@ -1,0 +1,5 @@
+NN bonds differ in one bit: True
+NN set preserved: True
+diagonal bonds mapped outside the diagonal set: 16 of 32
+is a space-group element: False
+||[P,H1]|| = 0.0  ||[P,H2]|| = 8.0
