@@ -1,0 +1,40 @@
+Remote Linux server, Intel Xeon Gold 6530, Python 3 venv, python-flint 0.9.0, 16 worker processes.
+Input: p1.json from problems/crystals/files/lj-lean-separation/ (data only; no program of that record was run).
+
+$ python -I dual_check.py p1.json 684 16
+all b_j >= 0; first nonzero block j = 18 interval 9/32 19/64
+cost exact rational: num digits 1672
+cost = -9.11589737769114
+-9.115897378 < cost: True ; cost <= -9.115897377: True
+geo - cost >= 0.000314467: True
+geo - cost = 0.000314467691143386
+F(0)=M0 = 0.0981696149683557
+M2 = 0.916028277085616
+global |F''| bound = 2939023.26505646
+TV = 400944.189117432
+high-frequency bound: F(k) > 0 for all k >= 684 (each subtracted term decreases in k)
+chunks covering [0, 684]: 684 steps: 7868840
+min certified lower bound of F at check points: 7.123773e-05 at k=45.149141
+ALL F(k) > 0 on [0, K]: True
+
+$ python -I lean_data_cmp.py Data.lean p1.json      (Data.lean = lj-lean-separation/Ramp/Data.lean, read as text)
+S: [(76520226013, 201326592)]  P,Nn lengths: 366 366
+dBall 3043742161980 matches p1.json: True
+sShell 76520226013 matches p1.json: True
+pairs valid (equal weights, nonneg, ordered): True
+all 384 heights equal 64*256*b_j/q: True
+sP == sum of pair weights: True
+
+$ python min_probe.py      (needs dual_check.py in the same directory)
+near k=45.149: min over grid at k=45.149143, F = [7.123773411e-5 +/- 2.60e-15]
+unshrunk control F_s = [-3.762548084e-6 +/- 2.96e-16]  (negative => control rejected)
+
+Negative controls (same program, environment variables; excerpts):
+$ CONTROL_D=2 python -I dual_check.py p1.json 684 2      (ball density doubled; stopped manually after the first failures)
+-9.115897378 < cost: False ; cost <= -9.115897377: True
+F(0)=M0 = -204098.71847717
+FAILURE ('FAIL', 0.0, '[-204098.71847716957563534379005432128906 +/- 2.50e-33]')
+$ CONTROL_B=40000/39997 python -I dual_check.py p1.json 684 14      (ramp heights only x 40000/39997)
+F(0)=M0 = 15.4056591236535
+FAILURE ('FAIL', 1.0, '[-1.26862492478882225766187481445540 +/- 7.46e-33]')
+ALL F(k) > 0 on [0, K]: False
