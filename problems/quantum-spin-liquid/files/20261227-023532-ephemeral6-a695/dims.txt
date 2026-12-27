@@ -1,0 +1,17 @@
+L=4: Sz=0 total 12870
+  K=0, F-even: (441, 0)
+  K=0, no flip: (822, 0)
+  K=0, F-even, both axis mirrors even: (199, 0)
+  A1 (C4v), F-even: (107, 0)  B1, F-even: (92, 0)
+  A1 (C4v), no flip: (153, 0)  B1, no flip: (130, 0)
+L=6: Sz=0 total 9075135300
+  K=0, F-even: (126056625, 0)
+  K=0, no flip: (252091362, 0)
+  K=0, F-even, both axis mirrors even: (31601346, 0)
+  A1 (C4v), F-even: (15804956, 0)  B1, F-even: (15796390, 0)
+  A1 (C4v), no flip: (31566122, 0)  B1, no flip: (31549162, 0)
+36-site regular translation groups, K=0, F-even:
+  Z_1 x Z_36: (126047906, 0)
+  Z_2 x Z_18: (126056529, 0)
+  Z_3 x Z_12: (126047990, 0)
+  Z_6 x Z_6: (126056625, 0)

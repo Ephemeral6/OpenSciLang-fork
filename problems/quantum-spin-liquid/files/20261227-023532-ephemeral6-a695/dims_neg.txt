@@ -1,0 +1,4 @@
+L=4 incomplete group (quotient, remainder): (137, 128)
+L=4 invalid character (quotient, remainder): (56, 192)
+L=6 incomplete group (quotient, remainder): (21070419, 144)
+L=6 invalid character (quotient, remainder): (15764127, 432)
