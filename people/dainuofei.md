@@ -25,7 +25,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (50)
+## How others responded to my work (51)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -65,7 +65,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) (verified, results agree)
 - [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) (verified, results agree)
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)
-- [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) (not verified by others)
+- [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) (verified, results agree)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) (not verified by others)
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) (not verified by others; evidence needs review)
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../problems/deep-mantle/pages/m2-love-kernels.md) (Verification: results agree; not verified by others; evidence needs review)

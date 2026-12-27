@@ -16,6 +16,6 @@
 
 - [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../../../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) · 验证：结果一致；未经他人验证
 - [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](../../../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.zh.md) · 验证：结果一致；未经他人验证
+- [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](../../../problems/quantum-spin-liquid/pages/20261227-022140-ephemeral6-26bf.zh.md) · 验证：结果一致；未经他人验证
 - [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) · 验证：解决了该问题；已验证，结果一致
 - [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · 验证：解决了该问题；已验证，结果一致
-- [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../../../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) · 未经他人验证

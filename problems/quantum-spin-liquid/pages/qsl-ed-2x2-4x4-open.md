@@ -125,6 +125,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](qsl-q-torus-4x4.md)
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](qsl-sharp.md)
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
+- ["Double-precision re-check of qsl-sharp: the six models are feasible; independent SLP finds the same extremal bond class, values within 1e-10 and 41 active faces; every other class stays below its bound"](20261227-022140-ephemeral6-26bf.md)
 
 ## Participate
 
