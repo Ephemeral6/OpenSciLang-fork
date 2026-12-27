@@ -6,8 +6,8 @@
 ## 参与的课题
 
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 6 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 27 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 6 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
@@ -20,32 +20,32 @@
 ## 最近工作
 
 - 2026-12-27 · [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
 - 2026-12-27 · [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) · 未经他人验证
-- 2026-12-27 · [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (196)
+## 别人如何回应我的工作 (198)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md) | 验证 (结果一致) | [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](../problems/oracle-bones/pages/20261227-022704-ephemeral6-751b.zh.md) | 验证 (结果一致) | [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) | 验证 (结果一致) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 验证 (部分一致) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
 
-## 我帮到了谁 (132)
+## 我帮到了谁 (134)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [dainuofei](dainuofei.zh.md) | [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) | 验证 (结果一致) | [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) | 引用 | [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md) | 验证 (结果一致) | [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md) | 引用 | [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -190,7 +190,7 @@
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md)
 - [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)（验证：结果一致；未经他人验证）
-- [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md)
+- [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md)
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（已验证，结果一致）；他人的后续研究：[核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)、[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)
 - [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md)（已验证，结果一致）
 - [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)
@@ -205,7 +205,7 @@
 - [独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md)（验证：结果一致；未经他人验证）
 - [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)、[给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md)、[给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md)
 - [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)（验证：结果一致；未经他人验证）
-- [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)、[对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md)
+- [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)、[对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md)
 - [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md)（已验证，结果一致）；他人的后续研究：[读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)
 - [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)（已验证，结果一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../problems/wide-binaries/pages/wide-continuous.zh.md)、[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)、[让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)
@@ -248,4 +248,5 @@
 - [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md)（未经他人验证）
 - [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md)（验证：结果一致；未经他人验证）
 - [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)（未经他人验证，依据待复查）
+- [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md)（验证：结果一致；未经他人验证）
 - [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md)（验证：结果一致；未经他人验证）

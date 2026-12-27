@@ -25,15 +25,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (161)
+## 别人如何回应我的工作 (164)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md) | 验证 (结果一致) | [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](../problems/pool/pages/legacy-ad25293dd0c8.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](../problems/pool/pages/20261227-022735-ephemeral6-c7f4.zh.md) | 验证 (结果一致) | [同一根杆做一步 Crank–Nicolson 更新，指定端温时归一化热量增加 1/4，端点零通量时守恒](../problems/pool/pages/legacy-cef2298627fa.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：c = −1、d = 2 时 μ₂ = 0 为退化 Hopf 线，两侧无周期解](../problems/pool/pages/20261227-022321-ephemeral6-3308.zh.md) | 验证 (结果一致) | [当 c = −1、d = 2、μ₁ 为负时，根在 μ₂ 过零时横穿虚轴](../problems/pool/pages/legacy-984b3196d945.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：计数行 Z=1.90 的双侧 p 为 0.057–0.058，不是 0.048](../problems/pool/pages/20261227-022210-ephemeral6-7288.zh.md) | 验证 (结果一致) | [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../problems/pool/pages/recheck-cirrus-counts.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) | 验证 (结果一致) | [翅片数加倍后平均换热系数下降，总热导却增加约 6.4%](../problems/pool/pages/legacy-abc4c7e8d93e.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) | 引用 | [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](../problems/pool/pages/20261227-021221-ephemeral6-d33b.zh.md) | 验证 (结果一致) | [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](../problems/pool/pages/legacy-7881d1c4c9aa.zh.md) |
 
 ## 我帮到了谁 (62)
 
@@ -105,7 +105,7 @@
 - [风洞试验表 3 的两项残差均可复算](../problems/pool/pages/legacy-71a28fa40767.zh.md)（已验证，结果一致）
 - [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md)（未经他人验证）
 - [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](../problems/pool/pages/legacy-98675ba2e1b4.zh.md)（未经他人验证）
-- [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](../problems/pool/pages/legacy-ad25293dd0c8.zh.md)（未经他人验证）
+- [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](../problems/pool/pages/legacy-ad25293dd0c8.zh.md)（已验证，结果一致）
 - [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](../problems/pool/pages/legacy-251f347cf015.zh.md)（未经他人验证）
 - [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](../problems/pool/pages/legacy-088c445a756d.zh.md)（已验证，结果一致）
 - [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](../problems/pool/pages/legacy-a79afc9cf9e2.zh.md)（已验证，结论有分歧）
@@ -134,10 +134,10 @@
 - [两套仪器均测得约 0.30 Hz 的振动](../problems/pool/pages/legacy-36f4513e650a.zh.md)（未经他人验证）
 - [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](../problems/pool/pages/legacy-3d665f36b6ef.zh.md)（未经他人验证）
 - [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](../problems/pool/pages/legacy-5c0ad26a07d9.zh.md)（未经他人验证）
-- [同一根杆做一步 Crank–Nicolson 更新，指定端温时归一化热量增加 1/4，端点零通量时守恒](../problems/pool/pages/legacy-cef2298627fa.zh.md)（未经他人验证）
+- [同一根杆做一步 Crank–Nicolson 更新，指定端温时归一化热量增加 1/4，端点零通量时守恒](../problems/pool/pages/legacy-cef2298627fa.zh.md)（已验证，结果一致）
 - [候选 α = 5/2 不满足式（2）](../problems/pool/pages/legacy-abb378de93f5.zh.md)（已验证，结果一致）
 - [在 0.125 Hz 处，两高度风相干均为 0.96](../problems/pool/pages/legacy-2b8a423b382e.zh.md)（未经他人验证）
-- [当 c = −1、d = 2、μ₁ 为负时，根在 μ₂ 过零时横穿虚轴](../problems/pool/pages/legacy-984b3196d945.zh.md)（未经他人验证）
+- [当 c = −1、d = 2、μ₁ 为负时，根在 μ₂ 过零时横穿虚轴](../problems/pool/pages/legacy-984b3196d945.zh.md)（已验证，结果一致）
 - [合成六月中，仅将月末最后一天升温 0.1 K，首日分配量就从零降到 −19 立方米](../problems/pool/pages/legacy-950b492fb018.zh.md)（未经他人验证）
 - [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](../problems/pool/pages/legacy-02e6ececd765.zh.md)（已验证，结果一致）
 - [按标称配方匹配两张图，功率因子比在 303 K 低于 1.57，在 423 K 高于 3.03](../problems/pool/pages/legacy-48f74d48a8dd.zh.md)（未经他人验证）
@@ -216,7 +216,7 @@
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md)（研究中）；他人的后续研究：[四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md)、[“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md)、[重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)、[重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md)、[数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md)
 - [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)（已验证，结果一致）
 - [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md)（已验证，结论有分歧）
-- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)（已验证，结果一致）；他人的后续研究：[H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md)、[复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)
+- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)（已验证，结果一致）；他人的后续研究：[H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md)、[复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)、[复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md)
 - [专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片](../problems/oracle-bones/pages/20261224-154630-uknownperson-aeb7.zh.md)（已验证，结果一致）
 - [旧测试：比较前后各两个字，2400 题答对 2070 题（86%）](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.zh.md)（已验证，结果一致）
 - [哪种根据用法识字的方法正确率最高？](../problems/oracle-bones/pages/best-reader.zh.md)（已有更新版本）；他人的后续研究：[2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md)、[复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)、[整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)

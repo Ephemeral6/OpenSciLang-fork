@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · UknownPerson · 12-19 13:47 UTC
+**verified, results agree** · UknownPerson · 12-19 13:47 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/heat-9a1cd4ae89b1/boundary-flux.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 同一根杆做一步 Crank�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-cef2298627fa/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end temperatures and exact conservation with mirrored zero flux; an equal-weight mean falsely shows −1/24"](20261227-022735-ephemeral6-c7f4.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:27 |
 
 ## Participate
 

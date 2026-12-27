@@ -160,7 +160,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive"](20261226-120839-gavinnull-66f3.md)
 - ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results"](20261226-151308-ephemeral6-c142.md)
 
-Results cited directly or indirectly that have not been verified by others: 5.
+Results cited directly or indirectly that have not been verified by others: 4.
 
 ## Participate
 

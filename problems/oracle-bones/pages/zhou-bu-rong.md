@@ -83,11 +83,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](20261226-122413-gavinnull-7de1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
+| ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](20261226-122413-gavinnull-7de1.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
 
 ## Cited by
 
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](rong-pairs.md)
+- ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated"](20261227-022801-ephemeral6-d28d.md)
 
 ## Participate
 

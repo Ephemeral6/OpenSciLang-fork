@@ -16,7 +16,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [波动方程](wave.zh.md) | 180 | 6 | [3](wave.zh.md#pending) |
-| [热方程](heat.zh.md) | 53 | 6 | [5](heat.zh.md#pending) |
+| [热方程](heat.zh.md) | 53 | 6 | [4](heat.zh.md#pending) |
 | [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [4](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [4](maxwell.zh.md#pending) |
 | [扩散方程](diffusion.zh.md) | 192 | 8 | [5](diffusion.zh.md#pending) |
@@ -97,6 +97,6 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [振子](oscillator.zh.md) | 191 | 10 | [8](oscillator.zh.md#pending) |
+| [振子](oscillator.zh.md) | 191 | 10 | [7](oscillator.zh.md#pending) |
 | [混沌动力学](chaos.zh.md) | 85 | 4 | [4](chaos.zh.md#pending) |
-| [分岔](bifurcation.zh.md) | 270 | 8 | [7](bifurcation.zh.md#pending) |
+| [分岔](bifurcation.zh.md) | 270 | 8 | [6](bifurcation.zh.md#pending) |

@@ -307,8 +307,9 @@ Results cited directly or indirectly that have not been verified by others: 3.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](kelvin-moving-lattice.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:03 |
+| [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](kelvin-moving-lattice.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:03 |
 | [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](kelvin-x-split.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 21:45 |
+| ["Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived"](20261227-022016-gavinnull-e94d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
 
 ## Cited by
 

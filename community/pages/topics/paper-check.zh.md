@@ -94,8 +94,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../../../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md) · 验证：结果一致；未经他人验证
+- [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](../../../problems/pool/pages/20261227-022735-ephemeral6-c7f4.zh.md) · 验证：结果一致；未经他人验证
 - [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](../../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) · 未经他人验证
+- [复核一致：c = −1、d = 2 时 μ₂ = 0 为退化 Hopf 线，两侧无周期解](../../../problems/pool/pages/20261227-022321-ephemeral6-3308.zh.md) · 验证：结果一致；未经他人验证
 - [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](../../../problems/paper-check/pages/sads-qnm-table2-typo.zh.md) · 未经他人验证
-- [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../../../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../../../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../../../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) · 验证：结果一致；未经他人验证

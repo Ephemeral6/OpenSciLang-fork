@@ -18,7 +18,6 @@
 | 2026 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b)  | `oscillator-0d35531ed3f2` | [1](../../../pool/pages/legacy-b8ab4a9460c8.zh.md) |
 | 2025 | [The Characterization of the Mechanical Harmonic Oscillator Extremum Envelope Shape According to Different Friction Types](https://doi.org/10.3390/axioms14080554)  | `oscillator-6fa9b3885587` | [1](../../../pool/pages/legacy-2d3bcc4930e8.zh.md) |
 | 2025 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5)  | `oscillator-aff24904aa3c` | [1](../../../pool/pages/legacy-3d926482574d.zh.md) |
-| 2022 | [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000)  | `oscillator-bcfed489d60c` | [1](../../../pool/pages/legacy-ad25293dd0c8.zh.md) |
 | 2022 | [Prediction of Surface Roughness in Turning Applying the Model of Nonlinear Oscillator with Complex Deflection](https://doi.org/10.3390/math10173214)  | `oscillator-2c13941b6df7` | [1](../../../pool/pages/legacy-801a2edfa8f1.zh.md) |
 | 2021 | [Coherent States for Fractional Powers of the Harmonic Oscillator Hamiltonian](https://doi.org/10.3390/universe7110442)  | `oscillator-3de6bf3d3b05` | [1](../../../paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md) |
 | 2020 | [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011)  | `oscillator-64d64c4a9598` | [1](../../../pool/pages/legacy-133c870bfa49.zh.md) |
@@ -147,6 +146,7 @@
 | 2022 | [A Valid Quantization of a Half-Harmonic Oscillator Field Theory](https://doi.org/10.3390/axioms11080360)  | `oscillator-81f756b772ee` | — |
 | 2022 | [Adiabatic Amplification of the Harmonic Oscillator Energy When the Frequency Passes through Zero](https://doi.org/10.3390/e25010002)  | `oscillator-59bb19de8c1e` | — |
 | 2022 | [Chaotic and Hyperchaotic Dynamics of a Clapp Oscillator](https://doi.org/10.3390/math10111868)  | `oscillator-a1d4bef212b5` | — |
+| 2022 | [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000)  | `oscillator-bcfed489d60c` | [1](../../../pool/pages/legacy-ad25293dd0c8.zh.md) |
 | 2022 | [Connecting Scrambling and Work Statistics for Short-Range Interactions in the Harmonic Oscillator](https://doi.org/10.1103/physrevlett.128.070605)  | `oscillator-3c4642b85617` | — |
 | 2022 | [Coupled Harmonic Oscillator in a System of Free Particles](https://doi.org/10.3390/math10030294)  | `oscillator-3fbf93ba6df3` | — |
 | 2022 | [Entanglement in interacting quenched two-body coupled oscillator system](https://doi.org/10.1103/physrevd.106.025002)  | `oscillator-30fe5b358627` | — |

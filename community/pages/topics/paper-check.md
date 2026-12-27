@@ -94,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../../../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) · Verification: results agree; not verified by others
+- ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end temperatures and exact conservation with mirrored zero flux; an equal-weight mean fal…](../../../problems/pool/pages/20261227-022735-ephemeral6-c7f4.md) · Verification: results agree; not verified by others
 - [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](../../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) · not verified by others
+- ["Confirmed: for c = −1, d = 2 the Hopf line μ₂ = 0 of eq. (10) is degenerate; W′ = −v² excludes cycles for μ₂ ≠ 0, while d = 3 gives isolated cycles"](../../../problems/pool/pages/20261227-022321-ephemeral6-3308.md) · Verification: results agree; not verified by others
 - [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](../../../problems/paper-check/pages/sads-qnm-table2-typo.md) · not verified by others
-- ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../../../problems/pool/pages/20261227-022128-ephemeral6-8447.md) · Verification: results agree; not verified by others
-- ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../../../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) · Verification: results agree; not verified by others
-- ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21.22; Table A1 numerical column is off by 6.5e-6"](../../../problems/pool/pages/20261227-021807-ephemeral6-9493.md) · Verification: results agree; not verified by others

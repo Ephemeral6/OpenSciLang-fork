@@ -81,11 +81,12 @@ python3 problems/oracle-bones/files/zhou-bu-rong/compare.py
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](20261226-122413-gavinnull-7de1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
+| [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](20261226-122413-gavinnull-7de1.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
 
 ## 被引用
 
 - [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](rong-pairs.zh.md)
+- [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](20261227-022801-ephemeral6-d28d.zh.md)
 
 ## 参与
 

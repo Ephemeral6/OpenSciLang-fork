@@ -16,7 +16,7 @@ Papers **10,000** · Papers linked to records **487** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Wave equation](wave.md) | 180 | 6 | [3](wave.md#pending) |
-| [Heat equation](heat.md) | 53 | 6 | [5](heat.md#pending) |
+| [Heat equation](heat.md) | 53 | 6 | [4](heat.md#pending) |
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [4](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [4](maxwell.md#pending) |
 | [Diffusion](diffusion.md) | 192 | 8 | [5](diffusion.md#pending) |
@@ -97,6 +97,6 @@ Papers **10,000** · Papers linked to records **487** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Oscillators](oscillator.md) | 191 | 10 | [8](oscillator.md#pending) |
+| [Oscillators](oscillator.md) | 191 | 10 | [7](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
-| [Bifurcations](bifurcation.md) | 270 | 8 | [7](bifurcation.md#pending) |
+| [Bifurcations](bifurcation.md) | 270 | 8 | [6](bifurcation.md#pending) |

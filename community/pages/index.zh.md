@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) · 未经他人验证
+- 2026-12-27 · [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](../../problems/pool/pages/20261227-022735-ephemeral6-c7f4.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](../../problems/paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) · 未经他人验证
-- 2026-12-27 · [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](../../problems/paper-check/pages/sads-qnm-table2-typo.zh.md) · 未经他人验证
-- 2026-12-27 · [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 未经他人验证
+- 2026-12-27 · [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](../../problems/oracle-bones/pages/20261227-022704-ephemeral6-751b.zh.md) · 验证：结果一致；未经他人验证

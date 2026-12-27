@@ -19,7 +19,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Asymptotic Behavior for the Discrete in Time Heat Equation](https://doi.org/10.3390/math10173128)  | `heat-9615528a9196` | [1](../../../pool/pages/legacy-c2f48679db86.md) |
 | 2022 | [Tychonoff Solutions of the Time-Fractional Heat Equation](https://doi.org/10.3390/fractalfract6060292)  | `heat-a4fd9e5fb755` | [1](../../../pool/pages/legacy-fa2c55c522bc.md) |
 | 2021 | [Boundary Stabilization of Heat Equation with Multi-Point Heat Source](https://doi.org/10.3390/math9080834)  | `heat-f22f227bf6b9` | [1](../../../pool/pages/legacy-02908cb50b6c.md) |
-| 2020 | [Discrete Symmetry Group Approach for Numerical Solution of the Heat Equation](https://doi.org/10.3390/sym12030359)  | `heat-9a1cd4ae89b1` | [1](../../../pool/pages/legacy-cef2298627fa.md) |
 
 ## Other candidates
 
@@ -67,6 +66,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Two Stage Implicit Method on Hexagonal Grids for Approximating the First Derivatives of the Solution to the Heat Equation](https://doi.org/10.3390/fractalfract5010019)  | `heat-02178f9c25d3` | — |
 | 2020 | [A Collocation Approach for Solving Time-Fractional Stochastic Heat Equation Driven by an Additive Noise](https://doi.org/10.3390/sym12060904)  | `heat-68723f56d917` | — |
 | 2020 | [A Discrete Grönwall Inequality and Energy Estimates in the Analysis of a Discrete Model for a Nonlinear Time-Fractional Heat Equation](https://doi.org/10.3390/math8091539)  | `heat-485c32363623` | — |
+| 2020 | [Discrete Symmetry Group Approach for Numerical Solution of the Heat Equation](https://doi.org/10.3390/sym12030359)  | `heat-9a1cd4ae89b1` | [1](../../../pool/pages/legacy-cef2298627fa.md) |
 | 2020 | [Dynamic conceptual blending analysis to model student reasoning processes while integrating mathematics and physics: A case study in the context of the heat equation](https://doi.org/10.1103/physrevphyseducres.16.010114)  | `heat-dc3a30ccb7c2` | — |
 | 2020 | [Functionally Graded Piezoelectric Medium Exposed to a Movable Heat Flow Based on a Heat Equation with a Memory-Dependent Derivative](https://doi.org/10.3390/ma13183953)  | `heat-bf6dbc724d3d` | — |
 | 2020 | [On the Analytical and Numerical Study of a Two-Dimensional Nonlinear Heat Equation with a Source Term](https://doi.org/10.3390/sym12060921)  | `heat-7fcdf5810115` | — |

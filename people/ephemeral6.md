@@ -5,11 +5,11 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 184 records
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
-- [Paper checks](../problems/paper-check/README.md) · 181 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 53 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 5 records
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 6 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at most)"](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) · not verified by others
+- 2026-12-27 · ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated"](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end temperatures and exact conservation with mirrored zero flux; an equal-weight mean falsely shows −1/24"](../problems/pool/pages/20261227-022735-ephemeral6-c7f4.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked"](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) · not verified by others
-- 2026-12-27 · [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](../problems/paper-check/pages/sads-qnm-table2-typo.md) · not verified by others
-- 2026-12-27 · ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of 13 rows mismatch"](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../problems/pool/pages/20261227-022128-ephemeral6-8447.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
 
-## How I helped others (186)
+## How I helped others (192)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solutio…](../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) | verification (results agree) | [A conservative rotating pendulum admits a finite-amplitude Jacobi cn example with nonzero…](../problems/pool/pages/legacy-ad25293dd0c8.md) |
+| [GavinNull](gavinnull.md) | ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the or…](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) | verification (results agree) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) |
+| [dainuofei](dainuofei.md) | ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the or…](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) | citation | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
+| [UknownPerson](uknownperson.md) | ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end tempe…](../problems/pool/pages/20261227-022735-ephemeral6-c7f4.md) | verification (results agree) | [One Crank–Nicolson step raises normalized rod heat by 1/4 with prescribed end temperature…](../problems/pool/pages/legacy-cef2298627fa.md) |
 | [dainuofei](dainuofei.md) | ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for …](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) | verification (results agree) | [Near-wall variance peaks in three pipe experiments do not reliably separate two growth la…](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) |
-| [GavinNull](gavinnull.md) | ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for …](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
-| [UknownPerson](uknownperson.md) | ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of…](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) | verification (results agree) | [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after round…](../problems/pool/pages/recheck-cirrus-counts.md) |
-| [Feynman724](feynman724.md) | ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../problems/pool/pages/20261227-022128-ephemeral6-8447.md) | verification (results agree) | [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) |
-| [UknownPerson](uknownperson.md) | ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) | verification (results agree) | [Doubling the number of 1 cm fins from 18 to 36 at 29.5 K temperature difference raises es…](../problems/pool/pages/legacy-abc4c7e8d93e.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -434,5 +434,11 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch"](../problems/pool/pages/20261227-022128-ephemeral6-8447.md) (Verification: results agree; not verified by others)
 - ["Holds: Table 3 Counts row Z = 1.90 gives a two-sided p of 0.0568–0.0581, not 0.048; 6 of 13 rows mismatch"](../problems/pool/pages/20261227-022210-ephemeral6-7288.md) (Verification: results agree; not verified by others)
 - [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independent solver give -150.0479i](../problems/paper-check/pages/sads-qnm-table2-typo.md) (not verified by others)
+- ["Confirmed: for c = −1, d = 2 the Hopf line μ₂ = 0 of eq. (10) is degenerate; W′ = −v² excludes cycles for μ₂ ≠ 0, while d = 3 gives isolated cycles"](../problems/pool/pages/20261227-022321-ephemeral6-3308.md) (Verification: results agree; not verified by others)
 - [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mesh sizes fit Table 1 only in metres, not mm](../problems/paper-check/pages/tesla-valve-joukowsky-mesh.md) (not verified by others)
+- ["Re-check of 4b8e holds: every count and ranking reproduces (tq26t 23/26, first of 358; 11/14 after deduplication; HD-only 21/21 of 84); shuffle and deletion controls drop it far from first"](../problems/oracle-bones/pages/20261227-022704-ephemeral6-751b.md) (Verification: results agree; not verified by others)
 - ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked"](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) (Verification: results agree; not verified by others)
+- ["Confirmed: one Crank–Nicolson step gives +1/4 trapezoidal heat with prescribed end temperatures and exact conservation with mirrored zero flux; an equal-weight mean falsely shows −1/24"](../problems/pool/pages/20261227-022735-ephemeral6-c7f4.md) (Verification: results agree; not verified by others)
+- ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated"](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) (Verification: results agree; not verified by others)
+- ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at most)"](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) (not verified by others)
+- ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) (Verification: results agree; not verified by others)
