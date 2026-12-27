@@ -1,0 +1,12 @@
+﻿B first, sec.5.3: bound 1.123452715  claimed > 22469/20000  OK
+X fifth, sec.5.2: bound 3.628281682  claimed > 90707/25000  OK
+A first, sec.6: bound 1.003605852  claimed > 200721/200000  OK
+B first, sec.6: bound 1.210480971  claimed > 15131/12500  OK
+X 1st, sec.7.4: bound 0.911651372  claimed > 18233/20000  OK
+X 3rd, sec.7.4: bound 1.116537174  claimed > 111653/100000  OK
+A sec.6 with k'=.000550: 1.0036054839187822 > 1.003605: True
+B sec.6 with k'=.000550: 1.2104804569181884 > 1.210480: True
+ratio 1.1014496973579329 True
+projection mass > 0.9635441131786294
+projection mass > 0.9565901092333743
+PASS

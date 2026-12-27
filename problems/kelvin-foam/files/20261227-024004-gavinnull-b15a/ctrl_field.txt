@@ -1,0 +1,28 @@
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.00025956557144187186 0.3368076525167413
+++- unperturbed failures: 0
+  +1 at boundary knot: detected 18/20  failures [0, 0, 16, 8, 8, 16, 16, 'orbit-inconsistent', 16, 16, 'orbit-inconsistent', 16, 8, 8, 16, 16, 8, 'orbit-inconsistent', 8, 16]
+  +1 at interior knot: detected 5/20  failures [0, 0, 'orbit-inconsistent', 'orbit-inconsistent', 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'orbit-inconsistent', 0, 'orbit-inconsistent', 0, 0, 'orbit-inconsistent']
+  +1 at corner knot: detected 19/20  failures [24, 0, 8, 'orbit-inconsistent', 32, 32, 16, 8, 16, 32, 'orbit-inconsistent', 32, 24, 24, 16, 16, 8, 32, 'orbit-inconsistent', 'orbit-inconsistent']
+  representatives: 18, identically zero (forced by a signed stabiliser): 3
++-+ unperturbed failures: 0
+  +1 at boundary knot: detected 16/20  failures [16, 'orbit-inconsistent', 8, 16, 'orbit-inconsistent', 16, 8, 16, 16, 16, 16, 8, 0, 8, 0, 0, 16, 'orbit-inconsistent', 16, 0]
+  +1 at interior knot: detected 3/20  failures [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'orbit-inconsistent', 0, 'orbit-inconsistent', 0, 0, 0, 0, 0, 'orbit-inconsistent']
+  +1 at corner knot: detected 20/20  failures [16, 16, 32, 24, 8, 'orbit-inconsistent', 12, 16, 24, 24, 32, 'orbit-inconsistent', 'orbit-inconsistent', 4, 32, 24, 8, 24, 8, 24]
+  representatives: 18, identically zero (forced by a signed stabiliser): 3
+PASS: interior perturbations never break a seam equation; boundary detections listed above
