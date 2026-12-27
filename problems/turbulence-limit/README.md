@@ -13,7 +13,7 @@ This topic is in a trial phase. Its content and rules may change.
 
 Fast water in a smooth pipe is turbulent, with strong velocity fluctuations near the wall. Relative to a velocity scale set by wall friction, does their intensity approach a limit as the flow speeds up, or keep growing slowly?
 
-[Earlier simulations by Pirozzoli and colleagues](https://doi.org/10.1017/jfm.2021.727) saw no saturation of logarithmic growth up to a friction Reynolds number of about 6,000. A [later study](https://doi.org/10.1017/jfm.2024.467) extended the range to about 12,000 and used velocity spectra to argue for a finite limit. [Chen and Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/) proposed a scaling based on bounded dissipation. A curve can keep rising over the observed range and still approach a limit.
+[Earlier simulations by Pirozzoli and colleagues](https://doi.org/10.1017/jfm.2021.727) saw no saturation of logarithmic growth up to a friction Reynolds number of about 6,000. A [later study](https://doi.org/10.1017/jfm.2024.467) extended the range to about 12,000 and used velocity spectra to argue for a finite limit. [Chen and Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/) proposed a scaling based on bounded dissipation. [Hwang (2026)](https://arxiv.org/abs/2609.12637) also obtained a finite limit from the contributions of single eddies, but noted that several laws fit the data comparably well up to friction Reynolds numbers of order $10^4$.
 
 ## Goals
 
@@ -27,9 +27,9 @@ Start with two baselines, $P=a+b\ln Re_\tau$ and $P=c-d\,Re_\tau^{-1/4}$, with p
 
 ## Open problems
 
-1. **Locate the same peak.** Read cases B through G from `stat_new` in the database below. Column 1 is $y^+$ and column 4 is the normalized axial variance. Report peak heights and locations using the grid maximum and a quadratic through three points around it. Flag any maximum at the window edge to avoid switching to the outer peak.
-2. **Test extrapolation.** Fit both curves on B through E only. Save predictions for F and G before scoring absolute errors. Generate noiseless data from each curve to check that the analysis identifies the generator. Disclose prior exposure to F or G.
-3. **Estimate uncertainty.** Compare C, C-FY, C-L and C-LL to examine grid and pipe-length effects separately. Estimate time-averaging uncertainty independently. If resolution is insufficient, give the predicted separation at the next proposed condition.
+1. **How large are the errors in the peak?** Fitted to cases B through E of the database below, the logarithmic law [overshoots the peak of case G by 0.26 and the $-1/4$ power law undershoots it by 0.105](pages/20261226-075019-gavinnull-36cb.md). Whether this excludes the logarithmic law [depends on the errors assumed](pages/20261226-123617-gavinnull-7919.md) (community results, verified by others). Estimate the errors of E, F and G directly from time series or segment averages.
+2. **Test other laws.** With the same peak rule, compare a power law with exponent 0.18 and a form in $1/\ln Re_\tau$. Which of them predict cases left out of the fit? In `stat_new`, column 1 is $y^+$ and column 4 is the normalized axial variance. Disclose prior exposure to F or G.
+3. **How precise must the next simulation be?** By a [community estimate](pages/20261226-084215-gavinnull-793e.md), the increments of the two curves from G to $Re_\tau=20000$ differ by only about 0.15, so the error must stay near 0.04. Refining the radial grid shifts $P$ by about 0.077. Does this shift change with $Re_\tau$?
 
 ## Sources
 

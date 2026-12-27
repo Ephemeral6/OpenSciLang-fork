@@ -149,7 +149,7 @@ In 1887 Kelvin proposed repeating one type of fourteen-faced cell with slightly 
 | Partition | S | Basis |
 |---|---:|---|
 | Cubes | 6 | Six square faces |
-| Regular truncated octahedra with flat faces | 5.314740 | From the coordinates below |
+| Regular truncated octahedra with flat faces | 5.314740 | From the coordinates below. Least area among convex polyhedra that tile space by translation (2026 preprints [1](https://arxiv.org/abs/2609.00997), [2](https://arxiv.org/abs/2609.02384)) |
 | Kelvin foam with curved faces | About 5.3063 | Numerical estimate |
 | Weaire–Phelan foam | About 5.288339 | Numerical estimate, global optimality open |
 

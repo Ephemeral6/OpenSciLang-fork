@@ -181,7 +181,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/README.
 
 *左：90 个分子，目前找到的最低能量结构，其中没有冰。右：293 个分子，蓝色部分为冰核。*
 
-[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。这些搜索时间较短，结果仍可能改变。
+[第一条记录](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md)用同一批结构比较了四种水模型。在所有模型中，123 个分子以内都是无冰的团簇能量更低，175 个分子起都是有冰的更低。改用 MB-pol 并没有使变化移到 90 个分子。后来社区用 TIP4P 进行的搜索表明，140 到 170 个分子之间，哪一种能量更低仍然[取决于搜索过程、起始结构和冰的标准](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)。
 
 **本课题使用的水模型**
 

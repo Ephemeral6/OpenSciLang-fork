@@ -9,7 +9,7 @@
 
 More than 3,000 years ago, a ship carrying copper and tin sank off Uluburun in present-day Türkiye. Some of its tin may have come from Central Asia, thousands of kilometres away. Can trace elements and isotopes narrow the search to a particular mine?
 
-[Powell and colleagues (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885/) studied 105 tin ingot samples and attributed about a third to Central Asia. [Berger and colleagues (2023)](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full) challenged the evidence linking some samples to Mushiston in Tajikistan. Deposits in different regions can have similar geological ages. Even a little lead introduced during smelting could affect the measurements.
+[Powell and colleagues (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885/) studied 105 tin ingot samples and attributed about a third to Central Asia. [Berger and colleagues (2023)](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full) challenged the evidence linking some samples to Mushiston in Tajikistan. [Williams and colleagues (2025)](https://doi.org/10.15184/aqy.2025.41) found that key trace elements and tin isotopes in these ingots also fall within the range of ores from south-west England, while added lead makes their lead isotopes a poor guide to the source. Deposits in different regions can also have similar geological ages.
 
 ## Goals
 

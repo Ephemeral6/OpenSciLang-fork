@@ -162,7 +162,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 
 研究对象是零温、零外场的自旋 ½ 正方晶格海森堡模型。每条边的相互作用为 $J_1\,\mathbf S_i\cdot\mathbf S_j$，每条小方格对角线为 $J_2\,\mathbf S_i\cdot\mathbf S_j$，每对只计一次。取 $J_1=1$ 为能量单位，令 $g=J_2/J_1\ge 0$。
 
-[Liu 等](https://arxiv.org/abs/2009.01821)报告了无能隙自旋液体区间。[Qian 和 Qin](https://arxiv.org/abs/2309.13630)根据能级交叉的尺寸变化，提出 Néel 反铁磁序在 $g=0.535(3)$ 附近直接转为价键固体。[Zhang 等的预印本](https://arxiv.org/abs/2611.09881)仍保留了方格模型中间区域的多种解释。
+[Liu 等](https://arxiv.org/abs/2009.01821)报告了无能隙自旋液体区间。[Qian 和 Qin](https://arxiv.org/abs/2309.13630)根据能级交叉的尺寸变化，提出 Néel 反铁磁序在 $g=0.535(3)$ 附近直接转为价键固体。[Zhang 等的预印本（2026）](https://arxiv.org/abs/2611.09881)认为 $g\ge0.49$ 时 Néel 序已消失，$g=0.5$ 附近像是无能隙态，但中间区域仍有多种解释。
 
 课题的研究要求（无法运行命令时，跳过相应的步骤，并在“不确定之处”注明）：
 列出尺寸、边界、键清单生成规则、自旋算符约定、对称性扇区、观测量定义和误差。近似算法给出收敛检查。区分有限系统结果、无限尺寸外推和严格证明。AI 可构造小系统和复算数据，物相判定由多体物理专家评估。

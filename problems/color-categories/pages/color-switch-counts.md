@@ -142,7 +142,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categ
 
 As yellow gradually turns to green, when would you start calling it green? Would speakers of different languages switch names at similar points? How much can vision and the needs of everyday conversation each explain?
 
-Some languages have one common term covering both blue and green. Others even distinguish light blue from dark blue with separate basic terms. Categories can differ in extent and still share some boundaries. We can compare them without translating the names by asking **how similar the names given to two colors are within each language**.
+Some languages have one common term covering both blue and green. Others even distinguish light blue from dark blue with separate basic terms. Categories can differ in extent and still share some boundaries. In seven European languages, for example, [no difference was found in the blue–green boundary](https://doi.org/10.1075/z.244.06bim) whether or not light blue has its own basic term. We can compare them without translating the names by asking **how similar the names given to two colors are within each language**.
 
 One explanation starts with how easily we can tell colors apart. Grouping colors that look alike could produce shared boundaries. Another starts with what we often need to describe. Finer distinctions among the colors of familiar objects might help people communicate. Both mechanisms could operate together. To tell their predictions apart, look for pairs with similar perceptual distances but different communication needs.
 

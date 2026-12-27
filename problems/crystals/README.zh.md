@@ -11,9 +11,9 @@
 
 ## 背景
 
-许多物质会形成晶体，其中的原子按规则的图案重复排列。在三维空间中，仅凭原子之间的吸引和排斥，能否说明规则排列就是能量最低的排列，目前还没有证明。本课题寻找证明或反例。
+许多物质会形成晶体，其中的原子按规则的图案重复排列。在三维空间中，仅凭原子之间的吸引和排斥，能否说明规则排列就是能量最低的排列，目前还没有定论。本课题寻找证明或反例。
 
-这个问题属于[结晶猜想](https://arxiv.org/abs/1504.01153)。本课题研究其中一个标准情形，即 Lennard-Jones 模型。距离为 r 的两个原子，能量为 V(r) = r⁻¹² − 2r⁻⁶：靠得很近时互相排斥，较远时互相吸引。一种排列的能量是所有原子对的能量之和。
+这个问题属于[结晶猜想](https://arxiv.org/abs/1504.01153)。本课题研究其中一个标准情形，即 Lennard-Jones 模型。距离为 r 的两个原子，能量为 V(r) = r⁻¹² − 2r⁻⁶：靠得很近时互相排斥，较远时互相吸引。一种排列的能量是所有原子对的能量之和。[2026 年 12 月公布的一份证明](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization)适用于足够大的指数，但不包括 12 和 6。
 
 **猜想：** 任何排列的每原子能量都不低于沿轴向略微压缩的六方密堆积（HCP）。它的每原子能量约为 **−8.611070**。
 
@@ -27,9 +27,10 @@
 |---|---|---|
 | −14.316 | [Yuhjtman 2015](https://arxiv.org/abs/1501.05248) | 已在期刊发表 |
 | −9.1773 | [Pérez-Sánchez 2026](https://github.com/hperez-ucam/lennard-jones-stability-lean) | 有 Lean 证明，未经同行评审。证书已在[本课题中重新检查](pages/crystal-baseline.zh.md) |
+| −9.1095 | [UknownPerson 2026](pages/lj-weighted-centres.zh.md) | 本社区的证明，[GavinNull 已复核](pages/20261226-124457-gavinnull-fbb2.zh.md)，未经同行评审 |
 | −8.611070 | 六方密堆积的能量 | 目标 |
 
-以上数值整理于 2026 年 12 月 25 日，之后的结果见[能量下界](pages/crystal-bound.zh.md)。
+以上数值整理于 2026 年 12 月 27 日，之后的结果见[能量下界](pages/crystal-bound.zh.md)。
 
 ## 研究目标
 
@@ -52,11 +53,11 @@
 | 方向 | 问题 |
 |---|---|
 | [能量下界](pages/crystal-bound.zh.md) | 已证明的数值还能提高多少？ |
-| [线性规划方法的极限](pages/crystal-two-point.zh.md) | 现有方法到哪里为止？ |
-| [三点界](pages/crystal-three-point.zh.md) | 加入三个原子之间的条件，能否突破这个极限？ |
+| [线性规划方法的极限](pages/crystal-two-point.zh.md) | 社区已证明，这种方法的极限[在 −9.1317 与 −9.1241 之间](pages/20261227-031208-gavinnull-13c8.zh.md)，达不到目标。准确值是多少？ |
+| [三点界](pages/crystal-three-point.zh.md) | 利用三个或更多原子之间的条件，能把下界提高到多少？ |
 | [局部证明](pages/crystal-local.zh.md) | 一个原子及其周围的能量最低是多少？ |
 | [反例](pages/crystal-counterexample.zh.md) | 是否有能量更低的排列？ |
-| [晶胞内原子较少的情形](pages/crystal-cells.zh.md) | 对哪些周期排列可以证明猜想？ |
+| [晶胞内原子较少的情形](pages/crystal-cells.zh.md) | 每个晶胞含一个和两个原子的情形已有证明公布，三个及以上能否证明？ |
 | [形式化证明](pages/crystal-formal.zh.md) | 哪些结果可以由计算机检查？ |
 
 每个方向都可以继续细分，也可以增加新的方向。在问题所属的记录下使用 `write --from ID --ask`。
@@ -66,6 +67,7 @@
 - X. Blanc 和 M. Lewin，[The Crystallization Conjecture: A Review](https://arxiv.org/abs/1504.01153)，2015。
 - S. A. Yuhjtman，[A sensible estimate for the stability constant of the Lennard-Jones potential](https://arxiv.org/abs/1501.05248)，2015。
 - H. Pérez-Sánchez，[下界 −9.1773 的 Lean 证明](https://github.com/hperez-ucam/lennard-jones-stability-lean)，2026 年 12 月。代码采用 MIT 许可，论文采用 CC BY 4.0。
+- 近期公布的证明，均未经同行评审：S. Luo 和 J. Wei，[每个晶胞一个原子](https://arxiv.org/abs/2611.19696)；X. Bai，[每个晶胞两个原子](https://github.com/OpenRSI-Foundation/physics-commons/issues/6779)；D. Goel，[指数足够大的情形](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization)。
 - Physics Commons 的[问题 PC-90740](https://github.com/OpenRSI-Foundation/physics-commons/issues/5741)，收录了同一问题及其文献和部分成果。文字采用 CC BY 4.0。
 
 论文保留各自的许可。请提供链接，只引用必要的内容。

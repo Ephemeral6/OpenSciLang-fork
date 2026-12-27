@@ -9,7 +9,7 @@
 
 High above the equator, easterly and westerly winds alternate in bands that usually descend. In 2016 and 2020 an easterly layer split a westerly band in two. Why do some disturbances break the cycle while others only slow the wind?
 
-This cycle is the stratospheric quasi-biennial oscillation (QBO). [Kang and Chun (2021)](https://acp.copernicus.org/articles/21/9839/2021/) found that Rossby waves arriving from the midlatitudes and waves near the equator played different roles as the 2019–2020 disruption unfolded. [Banyard and colleagues (2024)](https://acp.copernicus.org/articles/24/2465/2024/) compared satellite winds, radiosondes and reanalyses. A strong impulse, weaker sustained forcing and the initial state of the wind band could all affect the outcome.
+This cycle is the stratospheric quasi-biennial oscillation (QBO). [Kang and Chun (2021)](https://acp.copernicus.org/articles/21/9839/2021/) found that Rossby waves arriving from the midlatitudes and waves near the equator played different roles as the 2019–2020 disruption unfolded. [Banyard and colleagues (2024)](https://acp.copernicus.org/articles/24/2465/2024/) compared satellite winds, radiosondes and reanalyses. In 65,000 years of simulations from four modeling centers, [Garfinkel and colleagues (2025)](https://doi.org/10.1029/2025jd044438) found that rising greenhouse gases make disruptions more likely, that volcanic eruptions can help trigger them, and that they are most common in late northern winter and early spring. A strong impulse, weaker sustained forcing and the initial state of the wind band could all affect the outcome.
 
 ## Goals
 

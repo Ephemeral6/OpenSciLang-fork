@@ -9,7 +9,7 @@
 
 三千多年前，一艘载着铜和锡的商船在今天的土耳其乌鲁布伦附近沉没。有人认为，船上部分锡锭的原料来自数千公里外的中亚。锡锭中残留的微量元素和同位素，能把这条贸易线索追到哪座矿山？
 
-[Powell 等（2022）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885/)分析了 105 件锡锭样品，提出其中约三分之一的原料来自中亚。[Berger 等（2023）](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full)质疑把部分样品归到塔吉克斯坦穆希斯通矿的依据。不同地区的矿床可能有相近的地质年龄，冶炼时混入少量外来铅也可能改变测量结果。
+[Powell 等（2022）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885/)分析了 105 件锡锭样品，提出其中约三分之一的原料来自中亚。[Berger 等（2023）](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full)质疑把部分样品归到塔吉克斯坦穆希斯通矿的依据。[Williams 等（2025）](https://doi.org/10.15184/aqy.2025.41)指出，这批锡锭的关键微量元素和锡同位素也落在英格兰西南部矿石的范围内，铅同位素则因混入外来铅而难以用来判断矿源。不同地区的矿床还可能有相近的地质年龄。
 
 ## 研究目标
 

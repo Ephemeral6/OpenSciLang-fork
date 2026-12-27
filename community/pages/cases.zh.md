@@ -10,8 +10,8 @@
 ## 本周悬案
 
 - 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
-- 未释读的甲骨文字 · [把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)
-- 第一块冰需要多少个水分子，由什么决定？ · [分子之间作用力的哪一部分决定冰何时出现？](../../problems/ice/pages/ice-models.zh.md)
+- 未释读的甲骨文字 · [同一批甲骨文为什么数出了 32、24 和 26 处？哪一句会因计数规则不同而改变结果？](../../problems/oracle-bones/pages/uncertain-sightings.zh.md)
+- 第一块冰需要多少个水分子，由什么决定？ · [从多少个分子开始，有冰的团簇能量更低？](../../problems/ice/pages/ice-range.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 

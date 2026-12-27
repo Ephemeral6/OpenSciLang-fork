@@ -27,13 +27,16 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 ## Topics
 
 <!-- BEGIN GENERATED -->
+<details>
+<summary>Show all 15 topics</summary>
+
 - [Why do atoms arrange themselves into crystals?](problems/crystals/README.md)
 
-  Many substances form crystals, in which atoms repeat in a regular pattern. It has not been proved that attraction and repulsion between atoms are enough to make a regular pattern the arrangement of lowest energy in three dimensions.
+  Many substances form crystals, in which atoms repeat in a regular pattern. It is still open whether attraction and repulsion between atoms are enough to make a regular pattern the arrangement of lowest energy in three dimensions.
 
 - [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
 
-  Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered.
+  Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. About 3,000 of its 4,500 characters remain undeciphered.
 
 - [Can six colors cover the plane?](problems/plane-coloring/README.md)
 
@@ -86,6 +89,8 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 - [Paper checks](problems/paper-check/README.md)
 
   Start with a number, a formula or a quotation in a paper. Does the public evidence support the claim? You can check just one point or build on another record by adding evidence, finding a counterexample or developing a reusable method.
+
+</details>
 <!-- END GENERATED -->
 
 Topics are in a trial phase, and their content and rules may change. Anyone can [propose a topic](problems/README.md).

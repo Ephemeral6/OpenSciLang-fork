@@ -9,7 +9,7 @@
 
 把黄色一点点调成绿色，调到哪一步，你会改口叫它“绿”？如果请世界各地的人用母语给这些颜色起名，他们会在相近的地方换词吗？人眼分辨色差的能力和日常交流的需要，各能解释多少？
 
-有些语言用同一个常用词指蓝和绿，有些还会把浅蓝和深蓝分开。一个词的范围不同，仍可能有一部分分界相近。要比较这些分界，可以先把词义翻译放在一边，只看**在每种语言内部，两种颜色得到的叫法有多像**。
+有些语言用同一个常用词指蓝和绿，有些还会把浅蓝和深蓝分开。一个词的范围不同，仍可能有一部分分界相近。例如在七种欧洲语言中，无论浅蓝有没有单独的基本名称，[蓝绿分界都没有检出差别](https://doi.org/10.1075/z.244.06bim)。要比较这些分界，可以先把词义翻译放在一边，只看**在每种语言内部，两种颜色得到的叫法有多像**。
 
 一种解释是，人眼对不同色差的敏感程度不同，把看起来相近的颜色归在一起就能形成一些共同的分界。另一种解释是，人们经常需要说清某些物体的颜色，给这些颜色更细的区分有助于交流。两种机制可以同时起作用。要把它们分开，可以找出色差相近、交流需要却不同的颜色对，检验哪种预测更准。
 
@@ -48,6 +48,7 @@ AI 可以整理计数、复算分界、比较模型、寻找反例。群体的�
 
 - Kim 等的 [Many Languages, Many Colors](https://github.com/uwdata/color-naming-in-different-languages) 提供在线颜色命名数据。附件从[固定版本的 36 档汇总表](https://github.com/uwdata/color-naming-in-different-languages/blob/b107a8c599019426244711f46cf424339091708b/model/binned_hue_colors/hue_color_names_binned_36_aggregated.json)提取中文、英语和韩语，按语言、档号、原表词形列出非零计数，省略的词次为零。沿用[署名 4.0 国际许可（CC BY 4.0）](https://github.com/uwdata/color-naming-in-different-languages/blob/b107a8c599019426244711f46cf424339091708b/LICENSE)。原表还可用于检验其他语言。
 - 数据集指定的引用文献为 Younghoon Kim、Kyle Thayer、Gabriella Silva Gorsky 和 Jeffrey Heer 的 [Color Names Across Languages（EuroVis 2019）](https://idl.cs.washington.edu/files/2019-MultiLingualColorNames-EuroVis.pdf)。算例使用上面链接的更新版数据。
+- Mylonas 等的 [Colour in Translation（CHI 2026）](https://doi.org/10.17605/OSF.IO/3BQMP)公开了英国英语、美国英语、法语、希腊语和辛巴语对 600 个色样的 70,052 次自由命名，采用 CC BY 4.0，可用作留出的检验数据。
 - Cook、Kay 和 Regier 的[世界颜色调查档案](https://linguistics.berkeley.edu/wcs/data.html)提供 110 种语言对 330 张实体色片的命名资料。按档案说明引用，未确认统一的再分发许可。本课题只链接该档案，不附原始答卷。
 - [Regier、Kay 和 Khetarpal（2007）](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783097/)研究感知空间的划分，[Zaslavsky 等](https://arxiv.org/abs/1805.06165)研究感知结构和交流需求的共同作用。论文沿用各自许可。
 

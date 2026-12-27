@@ -11,7 +11,7 @@ This topic is in a trial phase and is used to test the participation process. Th
 
 ## Background
 
-Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered. This topic uses published transcriptions and rubbings to analyze how these characters are used and written, in order to provide leads for decipherment.
+Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. About 3,000 of its 4,500 characters remain undeciphered. This topic uses published transcriptions and rubbings to analyze how these characters are used and written, in order to provide leads for decipherment.
 
 ![The same character on nine pieces](sightings/7b9lf.jpg)
 
@@ -34,8 +34,8 @@ A program checks that the pieces and quotations cited exist. Conclusions about u
 
 The data contains 528 undeciphered characters, 300 of which occur only once. Research can start from either of the following:
 
-- Choose a character and describe features of its usage or shape, or rule out a possible interpretation.
-- Study [how much reliable evidence usage alone can give](pages/usage-clues.md), especially for characters that occur only once or twice.
+- Choose a character and describe features of its usage or shape, or rule out a possible interpretation. Shape alone rarely gives the answer: the AI system [AlphaOracle](https://arxiv.org/abs/2607.17849), published in 2026, ranked the correct reading first for 23.1% of 88 characters withheld from training.
+- Study [how much reliable evidence usage alone can give](pages/usage-clues.md), especially for characters that occur only once or twice. In a five-way choice with one example per group, usage alone is correct [about 38% of the time](pages/usage-by-frequency.md), and [about 49% with the period division of the *Heji* catalogue added](pages/20261226-153126-gavinnull-2999.md). Chance is 20% (community results, verified by others).
 
 ## Examples
 
@@ -56,7 +56,7 @@ The absence of a modern equivalent in the data does not mean that scholars have 
 
 ## Sources
 
-The data comes from [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD) by Bang Li, Donghao Luo, Yujie Liang and others ([paper](https://arxiv.org/abs/2407.03900)), licensed under CC BY 4.0. See [Data sources](SOURCE.md) for what is used, the changes made and points to note.
+The data comes from [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD) by Bang Li, Donghao Luo, Yujie Liang and others ([paper](https://doi.org/10.1038/s41597-026-06967-0)), licensed under CC BY 4.0. See [Data sources](SOURCE.md) for what is used, the changes made and points to note. The character counts in the background are from the AlphaOracle paper.
 
 ## Requirements
 

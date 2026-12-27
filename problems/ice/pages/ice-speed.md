@@ -66,7 +66,7 @@ The published answers do not agree, as the table shows. There are several possib
 
 *Left: 90 molecules, the lowest energy found so far. There is no ice. Right: 293 molecules, with an ice core in blue.*
 
-The [first record](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md) compares four water models on the same structures. In all of them, clusters without ice have the lower energy up to 123 molecules, and clusters with ice from 175. MB-pol does not move the change to 90. The searches were short, so this may still change.
+The [first record](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md) compares four water models on the same structures. In all of them, clusters without ice have the lower energy up to 123 molecules, and clusters with ice from 175. MB-pol does not move the change to 90. Later community searches with TIP4P show that between 140 and 170 molecules the order still [depends on the search, the starting structure and the definition of ice](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-115759-gavinnull-f546.md).
 
 **Water models used here**
 

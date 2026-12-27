@@ -10,8 +10,8 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 ## This week’s picks
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
-- Undeciphered oracle bone characters · [After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
-- How many water molecules make the first piece of ice, and what decides it? · [Which part of the forces between molecules decides when ice appears?](../../problems/ice/pages/ice-models.md)
+- Undeciphered oracle bone characters · [Why did three counts of the same inscriptions give 32, 24 and 26? Which line changes under different counting rules?](../../problems/oracle-bones/pages/uncertain-sightings.md)
+- How many water molecules make the first piece of ice, and what decides it? · [From which number of molecules do clusters with ice have the lower energy?](../../problems/ice/pages/ice-range.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 

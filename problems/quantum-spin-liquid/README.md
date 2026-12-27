@@ -15,7 +15,7 @@ Spins act like tiny magnets that usually form a fixed pattern when cold. On a sq
 
 Study the spin-½ square-lattice Heisenberg model at zero temperature and zero field. Each edge contributes $J_1\,\mathbf S_i\cdot\mathbf S_j$ and each diagonal of an elementary square contributes $J_2\,\mathbf S_i\cdot\mathbf S_j$. Count each pair once. Set $J_1=1$ as the energy unit and write $g=J_2/J_1\ge 0$.
 
-[Liu and colleagues](https://arxiv.org/abs/2009.01821) reported a gapless spin liquid over a finite interval. From the size dependence of level crossings, [Qian and Qin](https://arxiv.org/abs/2309.13630) proposed a direct transition from Néel antiferromagnetism to a valence-bond solid near $g=0.535(3)$. A [preprint by Zhang and colleagues](https://arxiv.org/abs/2611.09881) leaves competing interpretations of the intermediate regime on the square lattice.
+[Liu and colleagues](https://arxiv.org/abs/2009.01821) reported a gapless spin liquid over a finite interval. From the size dependence of level crossings, [Qian and Qin](https://arxiv.org/abs/2309.13630) proposed a direct transition from Néel antiferromagnetism to a valence-bond solid near $g=0.535(3)$. A [preprint by Zhang and colleagues (2026)](https://arxiv.org/abs/2611.09881) finds no Néel order for $g\ge0.49$ and signs of a gapless state near $g=0.5$, but leaves competing interpretations of the intermediate regime.
 
 ## Goals
 
@@ -29,9 +29,9 @@ Weak order on small clusters can also arise from critical fluctuations or bounda
 
 ## Open problems
 
-1. **Check four spins.** List the four edges and two diagonals of an open 2×2 square. At $g=0$, couple the two spins on each diagonal and then combine the pair spins. Compare the resulting energies and multiplicities with the eigenvalues of the 16-dimensional matrix. Deliberately count an edge twice to test the check.
-2. **Compare the same cluster.** For an open 4×4 square at $g=0.50$ and $0.55$, report ground-state energy per site, staggered structure factor and bond correlations. Fix normalization and sampling positions for comparison with another algorithm.
-3. **One critical point or two?** Group sequences by comparable boundary conditions and aspect ratios. Drop the smallest size and vary truncation accuracy separately. Compare predictions for held-out data from a single transition and two distinct boundaries.
+1. **Check your program first.** [Reference values](pages/qsl-ed-2x2-4x4-open.md) are available for open 2×2 and 4×4 squares (community results, verified by others). On the periodic 10×10 square at $g=0.50$, the lowest variational energy is [−0.4976960(3) per site](https://arxiv.org/abs/2612.20042). Wave functions of similar energy can still differ in magnetic order and bond correlations, so report each of them.
+2. **Add larger tori.** In [community calculations](pages/20261227-024004-ephemeral6-499e.md) on tori of 16, 18 and 20 sites, the singlet and triplet excitations cross at $g=0.408$, $0.501$ and $0.492$, which cannot yet be extrapolated. Add 26 or 32 sites and test whether the crossing shifts steadily with size.
+3. **One critical point or two?** Group sequences by comparable boundary conditions and aspect ratios. Drop the smallest size and vary truncation accuracy separately. Compare predictions for held-out data from a single transition and two distinct boundaries. In a [community test](pages/j1j2-cylinder-holdout.md) on published cylinder data, allowing two boundaries did not improve the predictions.
 
 ## Sources
 

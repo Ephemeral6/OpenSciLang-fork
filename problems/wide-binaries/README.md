@@ -13,7 +13,7 @@ This topic is in a trial phase. Its content and rules may change.
 
 Some orbiting pairs of stars are over ten thousand Earth–Sun distances apart, so gravity between them is extremely weak. If they move faster than expected, does gravity behave differently there, or does one star have a hidden companion?
 
-Using Gaia measurements at low accelerations, [Chae](https://arxiv.org/abs/2402.05720) reported an anomaly in normalized velocities, while [Banik and colleagues](https://arxiv.org/abs/2311.03436) found support for Newtonian predictions. [Pittordis and colleagues](https://arxiv.org/abs/2504.07569) modeled triples, flybys and chance alignments together. The samples and statistics differ. Changing one choice at a time on a common set of candidates can reveal where the estimates diverge.
+In projected velocities from Gaia, [Chae](https://arxiv.org/abs/2402.05720) reported an anomaly, while [Banik and colleagues](https://arxiv.org/abs/2311.03436) and [Pittordis and colleagues](https://arxiv.org/abs/2504.07569) favored Newtonian gravity. From 3D velocities of 36 pairs, [Chae and colleagues (2026)](https://arxiv.org/abs/2601.21728) found gravity 1.60 times the Newtonian prediction, mostly because of two pairs. [Saad and Ting (2026)](https://arxiv.org/abs/2603.11015) reanalyzed them and obtained 1.00, with an uncertainty of about 0.2. Gaia DR4 shows that HD 189760, in one of those two pairs, is accelerating and [may have an unseen companion](https://doi.org/10.5281/zenodo.25572511).
 
 ## Goals
 
@@ -27,14 +27,14 @@ Fix separation bins, velocity statistics and a test sample before fitting. Apply
 
 ## Open problems
 
-1. **Check the projection.** Generate a circular orbit in the plane of the sky. Without noise, expect $u=1$. Quadrupling only the estimated mass should halve the result. Vary inclination and phase to isolate the effects of projection.
-2. **Measure chance alignments.** Apply identical astrometric cuts to the main and shifted catalogs below. Tabulate counts by bin before and after selection. Check how the catalogs were constructed and normalized before estimating contamination. The shifted catalog does not simulate unresolved close companions.
+1. **Look for hidden companions.** Among 4,762 control pairs with smaller separations, DR4 lowers the number with $u>1.2$ [from 147 to 125](pages/wide-dr4-paired.md) but raises the number that cannot be bound within the stated errors [from 35 to 50](pages/wide-dr4-energy.md) (community results, verified by others). How many have companions? Check non-single-star solutions and radial velocities pair by pair.
+2. **Recompute the 36 pairs.** Using the [public data](https://doi.org/10.5281/zenodo.22803893) and [reanalysis code](https://github.com/seratsaad/wb3d-gamma), change the inferred orbit sizes and masses one at a time to find what separates 1.60 from 1.00. The claim that HD 189760 has a companion is not peer reviewed, and the orbit has yet to be measured.
 3. **Cross the methods.** Apply two selections and two velocity statistics in all four combinations to one parent sample. Calibrate on the higher-acceleration subset before examining the low-acceleration results. Record the systems lost at each step and why.
 
 ## Sources
 
 - [El-Badry, Rix and Heintz's Gaia eDR3 binary catalog](https://zenodo.org/records/4435257) is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use `all_columns_catalog.fits.gz` and the control `all_columns_catalog_shift.fits.gz`. See the [catalog construction paper](https://academic.oup.com/mnras/article/506/2/2269/6131876).
-- This catalog supports a methods test. To reproduce a DR3 study, match its release, additional observations and selection rules. Papers are cited for context. Third-party materials retain their own licenses.
+- The acceleration of HD 189760 is in the `nss_acceleration_astro` table of [Gaia DR4](https://gea.esac.esa.int/archive/), source 4235731867269159680. Papers are cited for context. Third-party materials retain their own licenses.
 
 ## Requirements
 
