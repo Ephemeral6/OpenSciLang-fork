@@ -1,0 +1,102 @@
+PASS posctrl sine mode N=8 k=1 amplification  [maxdev=1.11e-16]
+PASS posctrl sine mode N=8 k=3 amplification  [maxdev=1.11e-16]
+PASS posctrl sine mode N=16 k=1 amplification  [maxdev=1.11e-16]
+PASS posctrl sine mode N=16 k=3 amplification  [maxdev=1.94e-16]
+PASS C1 exact first step
+PASS C1 ties-up row 0,1,1,1,0 sum 3 sq 3  [[0, 1, 1, 1, 0]]
+PASS C1 ties-up row is fixed
+PASS C1 floor and half-even give zeros
+PASS C1 sums grow by 50% (2->3)
+PASS C1 half-tick and local min/max respected
+PASS C1 exact row max is 1/2
+PASS C2 j(N-j) fixed under ties-up for even N 4..510
+PASS C2 count of even grids is 254  [254]
+FAIL C2 peak N^2/4 and N=510 peak  [65025]
+PASS C2 N=512 peak 65536 exceeds u16
+INFO odd N 3..511 also fixed under ties-up: True; largest N with peak <= 65535: 511 (peak 65280)
+INFO max kernel numerator+bias on N=510 parabola: 260100
+INFO N=4: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/16  max-node deficit (h+1)/2-max = 1/16
+INFO N=6: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/64  max-node deficit (h+1)/2-max = 1/64
+INFO N=8: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/256  max-node deficit (h+1)/2-max = 1/256
+INFO N=10: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1024  max-node deficit (h+1)/2-max = 1/1024
+INFO N=12: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4096  max-node deficit (h+1)/2-max = 1/4096
+INFO N=14: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/16384  max-node deficit (h+1)/2-max = 1/16384
+INFO N=16: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/65536  max-node deficit (h+1)/2-max = 1/65536
+INFO N=18: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/262144  max-node deficit (h+1)/2-max = 1/262144
+INFO N=20: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1048576  max-node deficit (h+1)/2-max = 1/1048576
+INFO N=22: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4194304  max-node deficit (h+1)/2-max = 1/4194304
+INFO N=24: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/16777216  max-node deficit (h+1)/2-max = 1/16777216
+INFO N=26: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/67108864  max-node deficit (h+1)/2-max = 1/67108864
+INFO N=28: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/268435456  max-node deficit (h+1)/2-max = 1/268435456
+INFO N=30: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1073741824  max-node deficit (h+1)/2-max = 1/1073741824
+INFO N=32: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4294967296  max-node deficit (h+1)/2-max = 1/4294967296
+INFO N=34: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/17179869184  max-node deficit (h+1)/2-max = 1/17179869184
+INFO N=36: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/68719476736  max-node deficit (h+1)/2-max = 1/68719476736
+INFO N=38: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/274877906944  max-node deficit (h+1)/2-max = 1/274877906944
+INFO N=40: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1099511627776  max-node deficit (h+1)/2-max = 1/1099511627776
+INFO N=42: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4398046511104  max-node deficit (h+1)/2-max = 1/4398046511104
+INFO N=44: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/17592186044416  max-node deficit (h+1)/2-max = 1/17592186044416
+INFO N=46: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/70368744177664  max-node deficit (h+1)/2-max = 1/70368744177664
+INFO N=48: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/281474976710656  max-node deficit (h+1)/2-max = 1/281474976710656
+INFO N=50: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1125899906842624  max-node deficit (h+1)/2-max = 1/1125899906842624
+INFO N=52: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4503599627370496  max-node deficit (h+1)/2-max = 1/4503599627370496
+INFO N=54: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/18014398509481984  max-node deficit (h+1)/2-max = 1/18014398509481984
+INFO N=56: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/72057594037927936  max-node deficit (h+1)/2-max = 1/72057594037927936
+INFO N=58: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/288230376151711744  max-node deficit (h+1)/2-max = 1/288230376151711744
+INFO N=60: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1152921504606846976  max-node deficit (h+1)/2-max = 1/1152921504606846976
+INFO N=62: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4611686018427387904  max-node deficit (h+1)/2-max = 1/4611686018427387904
+INFO N=64: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/18446744073709551616  max-node deficit (h+1)/2-max = 1/18446744073709551616
+INFO N=66: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/73786976294838206464  max-node deficit (h+1)/2-max = 1/73786976294838206464
+INFO N=68: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/295147905179352825856  max-node deficit (h+1)/2-max = 1/295147905179352825856
+INFO N=70: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1180591620717411303424  max-node deficit (h+1)/2-max = 1/1180591620717411303424
+INFO N=72: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4722366482869645213696  max-node deficit (h+1)/2-max = 1/4722366482869645213696
+INFO N=74: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/18889465931478580854784  max-node deficit (h+1)/2-max = 1/18889465931478580854784
+INFO N=76: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/75557863725914323419136  max-node deficit (h+1)/2-max = 1/75557863725914323419136
+INFO N=78: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/302231454903657293676544  max-node deficit (h+1)/2-max = 1/302231454903657293676544
+INFO N=80: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1208925819614629174706176  max-node deficit (h+1)/2-max = 1/1208925819614629174706176
+INFO N=82: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4835703278458516698824704  max-node deficit (h+1)/2-max = 1/4835703278458516698824704
+INFO N=84: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/19342813113834066795298816  max-node deficit (h+1)/2-max = 1/19342813113834066795298816
+INFO N=86: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/77371252455336267181195264  max-node deficit (h+1)/2-max = 1/77371252455336267181195264
+INFO N=88: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/309485009821345068724781056  max-node deficit (h+1)/2-max = 1/309485009821345068724781056
+INFO N=90: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1237940039285380274899124224  max-node deficit (h+1)/2-max = 1/1237940039285380274899124224
+INFO N=92: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/4951760157141521099596496896  max-node deficit (h+1)/2-max = 1/4951760157141521099596496896
+INFO N=94: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/19807040628566084398385987584  max-node deficit (h+1)/2-max = 1/19807040628566084398385987584
+INFO N=96: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/79228162514264337593543950336  max-node deficit (h+1)/2-max = 1/79228162514264337593543950336
+INFO N=98: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/316912650057057350374175801344  max-node deficit (h+1)/2-max = 1/316912650057057350374175801344
+INFO N=100: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1267650600228229401496703205376  max-node deficit (h+1)/2-max = 4^-h
+INFO N=102: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/5070602400912917605986812821504  max-node deficit (h+1)/2-max = 4^-h
+INFO N=104: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/20282409603651670423947251286016  max-node deficit (h+1)/2-max = 4^-h
+INFO N=106: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/81129638414606681695789005144064  max-node deficit (h+1)/2-max = 4^-h
+INFO N=108: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/324518553658426726783156020576256  max-node deficit (h+1)/2-max = 4^-h
+INFO N=110: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1298074214633706907132624082305024  max-node deficit (h+1)/2-max = 4^-h
+INFO N=112: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/5192296858534827628530496329220096  max-node deficit (h+1)/2-max = 4^-h
+INFO N=114: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/20769187434139310514121985316880384  max-node deficit (h+1)/2-max = 4^-h
+INFO N=116: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/83076749736557242056487941267521536  max-node deficit (h+1)/2-max = 4^-h
+INFO N=118: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/332306998946228968225951765070086144  max-node deficit (h+1)/2-max = 4^-h
+INFO N=120: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/1329227995784915872903807060280344576  max-node deficit (h+1)/2-max = 4^-h
+INFO N=122: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/5316911983139663491615228241121378304  max-node deficit (h+1)/2-max = 4^-h
+INFO N=124: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/21267647932558653966460912964485513216  max-node deficit (h+1)/2-max = 4^-h
+INFO N=126: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/85070591730234615865843651857942052864  max-node deficit (h+1)/2-max = 4^-h
+INFO N=128: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/340282366920938463463374607431768211456  max-node deficit (h+1)/2-max = 4^-h
+INFO N=510: k<=h errors k/2 (mid=max): True; k=h+1 mid error = (h+1)/2 - 1/3351951982485649274893506249551461531869841455148098344430890360930441007518386744200468574541725856922507964546621512713438470702986642486608412251521024  max-node deficit (h+1)/2-max = 4^-h
+FAIL C3 midpoint error k/2 for k<=h and (h+1)/2-4^-h at k=h+1 (even N 4..128 and 510)
+PASS C3 N=64 error 16 at step 32
+PASS C3 N=510 error 127.5 at step 255
+PASS C3 stencil weights nonnegative (contraction)
+PASS C4 N=8 initial sum 84 peak 16
+INFO N=8 ties-up: first fixed step 0, final sum 84, max local error 1/2, final [0, 7, 12, 15, 16, 15, 12, 7, 0], first sums [84]
+INFO N=8 floor: first fixed step 22, final sum 0, max local error 3/4, final [0, 0, 0, 0, 0, 0, 0, 0, 0], first sums [84, 77, 70]
+INFO N=8 half-even: first fixed step 7, final sum 68, max local error 1/2, final [0, 6, 10, 12, 12, 12, 10, 6, 0], first sums [84, 80, 77]
+PASS C4 ties-up (0, 84, 1/2)
+FAIL C4 floor (22, 0, 3/4)
+PASS C4 half-even (7, 68, 1/2)
+PASS C4 half-even first step sum 80
+PASS C4 half-even fixed profile
+PASS C4 floor exceeds half tick
+PASS C5 odd N: all parabola entries even
+PASS C5 odd N 3..511: half-even leaves parabola fixed
+PASS C5 N=5 profile
+PASS C6 kernel source has the stencil lines used here
+PASS C6 alpha=dt=1, dx=2 gives (s+2)//4
+FAIL C6 kernel comment: max numerator + bias = 4,261,445,887 < 2^32  [0]
+SUMMARY: 4 FAIL: C2 peak N^2/4 and N=510 peak; C3 midpoint error k/2 for k<=h and (h+1)/2-4^-h at k=h+1 (even N 4..128 and 510); C4 floor (22, 0, 3/4); C6 kernel comment: max numerator + bias = 4,261,445,887 < 2^32
