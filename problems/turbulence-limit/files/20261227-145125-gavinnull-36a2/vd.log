@@ -1,0 +1,71 @@
+== SHA-256 of inputs ==
+20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c  Pipe_profiles_Retau1140.dat
+959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef  Pipe_profiles_Retau12000.dat
+c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1  Pipe_profiles_Retau2000.dat
+25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320  Pipe_profiles_Retau3000.dat
+96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e  Pipe_profiles_Retau500.dat
+4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2  Pipe_profiles_Retau6000.dat
+789f2bc3ab002c14e39062dca655f2b9c41987d10c3782f725f447ce9fa4a2d0  PIPE_Re1K_RMS.dat
+83684a37ea16813f0bb3d4caab27326357a05addfca7e199a6131bd51b16f46d  PIPE_Re1K_RMS_stdev.dat
+96507aee28acf78aa22a33967e08d7304e6e07a0f30d41d9595eea9683f4f212  PIPE_Re2K_RMS.dat
+986ac92defe311ef6f1d84f7874f2be21f15c8772b5906e0a84478d775fefa21  PIPE_Re2K_RMS_stdev.dat
+31861fba9a0f56a6b8934140a40bfc80fc520f512616e6e4f11590b4ca4a3c1e  PIPE_Re550_RMS.dat
+4132a4feecca0f42bdfcda4e7b2b535d1efc891b4aa62db86ba58a1cb952a4ab  PIPE_Re550_RMS_stdev.dat
+31457019a25e3aed95582749463bfe17c3ec41774f24ad5e5ca16a95c7e44f91  PIPE_Re5K_RMS.dat
+92d02e037fef9f5c835694bbc59517e85d2c5c12a024022c239d5ec6350855ae  PIPE_Re5K_RMS_stdev.dat
+
+Y549 rows 256 Re from y+/(1-r): 549.0411
+Y998 rows 384 Re from y+/(1-r): 997.4686325009336
+Y2001 rows 768 Re from y+/(1-r): 2001.8408540130831
+Y5197 rows 1024 Re from y+/(1-r): 5193.306201850817
+
+== peaks (three-point) and grid-row s ==
+B      y+grid=14.107 grid=7.41957 P3=7.42343 s=0.04452
+C      y+grid=14.252 grid=7.96877 P3=7.97278 s=0.04781
+D      y+grid=14.258 grid=8.37940 P3=8.38672 s=0.05028
+E      y+grid=14.560 grid=8.69657 P3=8.69968 s=0.05218
+F      y+grid=14.460 grid=9.08264 P3=9.09203 s=0.05450
+G      y+grid=14.372 grid=9.38869 P3=9.40401 s=0.05633
+Y549   y+grid=15.104 grid=7.58689 P3=7.59121 s=0.02168
+Y998   y+grid=15.023 grid=7.96887 P3=7.96943 s=0.01841
+Y2001  y+grid=15.032 grid=8.52203 P3=8.52247 s=0.02162
+Y5197  y+grid=15.495 grid=9.11494 P3=9.11501 s=0.01969
+
+== B-E equal-weight fits ==
+I_Y obs = 1.08731
+log: a=3.02800 b=0.70634 Y5197pred=9.07131 abs.err=0.04370 Ipred=1.14244 eY=-0.05514 eF=-0.08152 eG=-0.26159 D=-0.20645 Y5197_offset=9.17015
+pow: a=10.86388 b=16.39664 Y5197pred=8.93273 abs.err=0.18228 Ipred=0.98757 eY=+0.09974 eF=+0.09067 eG=+0.10496 D=+0.00522 Y5197_offset=9.01527
+
+== q=1 intervals ==
+B      [7.3750520, 7.4766651] candidates=2 gaps=0
+C      [7.9209604, 8.0302321] candidates=2 gaps=0
+D      [8.3291667, 8.4485709] candidates=2 gaps=0
+E      [8.6443896, 8.7620151] candidates=2 gaps=0
+F      [9.0283221, 9.1597610] candidates=2 gaps=0
+G      [9.3344011, 9.4753399] candidates=2 gaps=0
+Y549   [7.5652031, 7.6182285] candidates=3 gaps=0
+Y998   [7.9504584, 7.9912461] candidates=3 gaps=0
+Y2001  [8.5004125, 8.5489573] candidates=4 gaps=0
+Y5197  [9.0952537, 9.1388804] candidates=5 gaps=0
+
+== min K and min q ==
+B-G,Y549-Y5197 | q=1: 0.04527 / 0.05022 | q=2: 0.00000 / 0.01809 | minq: 1.8544 / 2.5614
+C-G,Y998-Y5197 | q=1: 0.04527 / 0.00000 | q=2: 0.00000 / 0.00000 | minq: 1.8544 / 0.3270
+D-G,Y2001-Y5197 | q=1: 0.00000 / 0.00000 | q=2: 0.00000 / 0.00000 | minq: 0.7909 / 0.2364
+per-doubling Y998->Y2001 min 0.50734, E->G max 0.41679, half diff 0.04527
+
+== extrapolation C-G, Y998-Y5197, q=2 ==
+Re=20000 K=0.0: log 9.85474-9.89684  pow 9.49457-9.77937  gap +0.07536
+Re=20000 K=0.01: log 9.80026-9.91145  pow 9.46554-9.79117  gap +0.00909
+Re=24000 K=0.0: log 9.97664-10.02282  pow 9.56073-9.85610  gap +0.12055
+Re=24000 K=0.01: log 9.91690-10.04269  pow 9.52759-9.87201  gap +0.04489
+
+== friction-only (q=0, K=0), C-G, Y998-Y5197 ==
+log: min eta = 0.3803 %
+pow: min eta = 0.0808 %
+
+== |urut|/sqrt(urur utut) in window ==
+Y549: npts=31 ratio 0.000-0.001
+Y998: npts=34 ratio 1.496-5.056
+Y2001: npts=46 ratio 0.000-0.000
+Y5197: npts=52 ratio 0.000-0.001
