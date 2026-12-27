@@ -1,0 +1,7 @@
+N 300000 neg 149773 pos 150227
+accuracy % 99.02066666666667
+TSS (transit positive) 0.9804335873672144
+TSS (no-transit positive) 0.9804335873672144
+TSS transposed matrix 0.9805702005460993
+round2 0.98 TSS>=0.975 True
+max errors keeping TSS>=0.975 if all in smaller row: 3744
