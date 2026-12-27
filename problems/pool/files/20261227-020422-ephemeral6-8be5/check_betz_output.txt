@@ -1,0 +1,36 @@
+=== 1. Eq.(13) -> Eq.(14)
+  beta(13) - 1 - rhs(14) simplifies to 0  -> AGREE
+  negative control (denominator (1-a<g>)^2): difference = True (nonzero -> detected)
+
+=== 2. Eq.(14) with a = C'/(4+C') vs printed Eq.(15)
+  substituted: -4*C_T**2*(g1**2 - g2)/(2*C_T*g1 - C_T - 4)**2
+  equals 4C^2(<g^2>-<g>^2)/(4+C(1-2<g>))^2 : True
+  equals printed 4C^2(<g^2>-<g>^2)/(4+C(1-<g>))^2 : False
+  printed/correct = (2*C_T*g1 - C_T - 4)**2/(C_T*g1 - C_T - 4)**2
+  g=[0, 1] w=[1, 1] C'=2.0: u=[1.0, 0.3333] (min u>0: True); beta-1 by definition 0.250000; correct(15) 0.250000; printed(15) 0.160000
+  g=[0.2, 0.9, 0.5] w=[1, 2, 3] C'=1.33: u=[0.9002, 0.5508, 0.7505] (min u>0: True); beta-1 by definition 0.030427; correct(15) 0.030427; printed(15) 0.020943
+  g=[0, 1] w=[3, 1] C'=4.0: u=[1.0, 0.0] (min u>0: False); beta-1 by definition 0.333333; correct(15) 0.333333; printed(15) 0.244898
+  exact fractions for g in {0,1}, equal weights, C'=2: definition 1/4, correct 1/4, printed 4/25
+  range of the bracket for 0<=g<=1:  (1-<g>) in [0,1]; (1-2<g>) in [-1,1]  (Eq.16 text says 'between -1 and +1')
+
+=== 3. Eq.(10) terms i, ii on an ideal 1-D streamtube (rho=U=A_T=1)
+  a=1/3, u_disk=2/3, u_wake=1/3, A_a=2/3, A_b=2; classical C_T = C'(1-a)^2 = 8/9 = 4a(1-a) = 8/9
+  term i with rho (correct momentum flux): 8/9  -> equals C_T: True
+  term i as printed with (1/2)rho:          4/9  -> equals C_T: False
+  term ii change under P -> P + c (end caps only, [.]^xa_xb): -8*c/3  (c=1: -8/3)
+  lateral-surface pressure force for uniform c: c*(A_b - A_a)/(1/2) = 8*c/3 -> cancels the shift
+  energy analogue Eq.(7) term ii, [A<u P>] under shift: c*(A_a*U - A_b*u_w)/(1/2) = 0 (mass conservation -> gauge invariant)
+  general a: term i with rho = -4*a_*(a_ - 1) (=4a(1-a)); with (1/2)rho = -2*a_*(a_ - 1) (= C_T/2)
+  general a: end-cap term ii shift per unit c = -4*a_*(a_ - 1)/(2*a_ - 1) (nonzero for 0<a<1/2)
+  positive control, Table 2 (C'=1.33): Betz C_T = 0.7491 (printed 0.75), C_P = 0.5621 (printed 0.56)
+
+=== 4. Lower bounds beta>=1, alpha>=1 (u_x>=0)
+  100000 random positive-weight samples, u>=0: min beta = 1.000000, min alpha = 1.000000, min(alpha - beta^1.5) = 1.62e-09 (Hoelder: alpha >= beta^1.5)
+  constructed reverse-flow case u=[1.1,-5.0], weights [0.99,0.01]: beta = 1.3412, alpha = 0.0604 (alpha<1 possible only with u_x<0; beta stays >=1)
+  Sec. 5.1 upstream beta range [0.991,1.003]: lower end < 1 -> incompatible with Eq.(8) for any positive area weights
+
+=== 5. Sec. 5.1 'C_P modified by at most 3.5%' with factor alpha^2/beta
+  alpha^2/beta corners: [[0.97705, 0.96536], [1.02733, 1.01504]]; min 0.96536 (-3.46%), max 1.02733 (+2.73%)
+  max |deviation| = 3.46% -> 'at most 3.5%': True
+  if beta forced >= 1: min -3.46%, max +1.81%
+  if also alpha>=beta^1.5>=1 (u_x>=0): alpha^2/beta >= beta^2 >= 1, max = 1.009^2/1 = 1.01808 -> range +0.00% to +1.81%
