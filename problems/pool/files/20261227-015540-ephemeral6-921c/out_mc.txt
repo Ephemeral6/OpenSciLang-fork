@@ -1,0 +1,8 @@
+q=-0.75 N=   10000: mean=7.543428 samplevar=2643.6101 maxT=4445.52
+q=-0.75 N=  100000: mean=7.922662 samplevar=6283.2005 maxT=14647.30
+q=-0.75 N= 1000000: mean=7.979196 samplevar=12237.1602 maxT=79085.56
+q=-0.75 N=10000000: mean=8.149493 samplevar=147241.8740 maxT=1072232.48
+q=-0.3 N=   10000: mean=1.798517 samplevar=0.7499 maxT=15.49
+q=-0.3 N=  100000: mean=1.802121 samplevar=0.9154 maxT=107.31
+q=-0.3 N= 1000000: mean=1.799923 samplevar=0.8119 maxT=72.55
+q=-0.3 N=10000000: mean=1.801463 samplevar=0.8342 maxT=168.09

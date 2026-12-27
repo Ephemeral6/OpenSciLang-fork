@@ -1,0 +1,11 @@
+=========== pet_extra ===========
+direct    : dPET/dT1|VPD = 0 at Rn = 24.42 MJ m-2 yr-1 (negative below)
+annualised: dPET/dT1|VPD = 0 at Rn = 8912.87 MJ m-2 yr-1 (negative below)
+direct    : dPET/dVPD at T1=15, u=2 = 1.876 mm/yr/kPa
+annualised: dPET/dVPD at T1=15, u=2 = 684.869 mm/yr/kPa
+bilinear toy: E_CTL = 24  E_sim = ['10', '24', '24', '10', '24']  C = ['13', '-1', '-1', '13', '-1']  sum C = 23
+               E_CTL - E_sim_i = ['14', '0', '0', '14', '0']
+Table 2 GLEAM3.0a        : row sum = 100.01 %, P(+)+P(-) = 55.41 %
+Table 2 EartH2Observe-En : row sum = 99.99 %, P(+)+P(-) = 62.64 %
+Table 2 GLDAS2.0-Noah    : row sum = 100.00 %, P(+)+P(-) = 54.94 %
+Table 2 MERRA-Land       : row sum = 100.00 %, P(+)+P(-) = 57.20 %
