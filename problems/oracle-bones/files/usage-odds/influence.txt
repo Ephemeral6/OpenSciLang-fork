@@ -1,0 +1,46 @@
+set 1
+cell targets delta_pp equal_target_pp worst_drop1_pp first_nonpositive
+D1 184 -2.333333 -2.490942 -3.020134 0
+D2 175 +3.166667 +3.571429 +2.847571 10
+D4 147 +7.666667 +7.551020 +7.214765 32
+D8 98 +5.500000 +5.539359 +4.882155 18
+U1 112 +3.666667 +3.392857 +2.693603 5
+U2 54 +6.500000 +6.481481 +5.432937 10
+U4 19 +7.833333 +7.804542 +6.338028 9
+U8 10 +1.833333 +1.833333 -0.740741 1
+equal targets overall +3.399429
+equal cells, equal targets within cells +4.210385
+drop k, worst delta in pp, exact unscaled fraction, counts in table order
+0 +4.229167 203/4800 0 0 0 0 0 0 0 0
+1 +3.907407 211/5400 0 0 0 0 0 0 0 1
+5 +3.245365 132629/4086720 0 0 0 0 0 0 4 1
+10 +2.146420 1463/68160 0 0 0 0 0 0 1 9
+32 +0.041935 56007995/133558894656 2 0 0 1 4 10 6 9
+33 -0.023934 -194543/812839104 1 0 0 1 6 10 6 9
+per-cell cap 1/20 dropped 35 worst pp +2.181670
+per-cell cap 1/10 dropped 76 worst pp +0.128645
+per-cell cap 19/184 dropped 80 worst pp +0.010428
+per-cell cap 2/19 dropped 81 worst pp -0.153334
+set 2
+cell targets delta_pp equal_target_pp worst_drop1_pp first_nonpositive
+D1 184 -0.166667 -0.634058 -0.671141 0
+D2 175 +5.166667 +5.047619 +4.530201 14
+D4 147 +5.666667 +5.680272 +5.201342 22
+D8 98 +5.500000 +5.539359 +4.882155 20
+U1 112 +2.833333 +2.946429 +2.184874 5
+U2 54 +5.500000 +5.569585 +4.923599 13
+U4 19 +7.500000 +7.449066 +5.633803 6
+U8 10 +1.500000 +1.500000 +0.185185 2
+equal targets overall +3.669354
+equal cells, equal targets within cells +4.137284
+drop k, worst delta in pp, exact unscaled fraction, counts in table order
+0 +4.187500 67/1600 0 0 0 0 0 0 0 0
+1 +3.954225 1123/28400 0 0 0 0 0 0 1 0
+5 +3.323492 679109/20433600 0 0 0 0 0 0 4 1
+10 +2.516725 2859/113600 0 0 0 0 0 0 1 9
+40 +0.007960 27821814857/349521451963200 0 1 0 1 9 2 18 9
+41 -0.055099 -24072988823/43690181495400 1 1 0 1 9 2 18 9
+per-cell cap 1/20 dropped 35 worst pp +2.160943
+per-cell cap 1/10 dropped 76 worst pp +0.179558
+per-cell cap 19/184 dropped 80 worst pp +0.060997
+per-cell cap 2/19 dropped 81 worst pp -0.130168
