@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18341,7 +18341,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18693,7 +18693,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -23327,7 +23327,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "hcp_iv.py",
@@ -32039,5 +32039,36 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-focus-neighbors.md"
+ },
+ {
+  "id": "20261227-122223-gavinnull-d988",
+  "problem": "crystals",
+  "title": "复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）",
+  "titles": {
+   "en": "Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-122223",
+  "up": "lj-hcp-profile",
+  "uses": [
+   "lj-hcp-profile"
+  ],
+  "about": "20261226-162313-ephemeral6-696b",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check2.py",
+   "check2_output.txt",
+   "ewald.py",
+   "prove.py",
+   "prove_neg_output.txt",
+   "prove_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-122223-gavinnull-d988.md"
  }
 ]

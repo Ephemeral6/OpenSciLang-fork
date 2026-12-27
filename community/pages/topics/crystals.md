@@ -78,8 +78,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../../../problems/crystals/pages/20261227-122223-gavinnull-d988.md) · Verification: results agree; not verified by others
 - [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](../../../problems/crystals/pages/20261227-114014-gavinnull-680f.md) · Verification: results agree; not verified by others
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../../../problems/crystals/pages/lj-lean-separation.md) · not verified by others; evidence needs review
 - [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../../../problems/crystals/pages/lj-pd-supremum.md) · verified, results agree
 - [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../../../problems/crystals/pages/lj-r36-fft-check.md) · Verification: results agree; not verified by others
-- [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoin…](../../../problems/crystals/pages/20261227-035722-gavinnull-7632.md) · not verified by others

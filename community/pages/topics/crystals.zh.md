@@ -78,8 +78,8 @@
 
 ## 最近更新
 
+- [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../../../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) · 验证：结果一致；未经他人验证
 - [去掉连续性不改变两点法上确界：独立纸面证明和自写 Lean 形式化都与原结论一致（证明）](../../../problems/crystals/pages/20261227-114014-gavinnull-680f.zh.md) · 验证：结果一致；未经他人验证
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
 - [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../../../problems/crystals/pages/lj-pd-supremum.zh.md) · 已验证，结果一致
 - [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../../../problems/crystals/pages/lj-r36-fft-check.zh.md) · 验证：结果一致；未经他人验证
-- [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../../../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) · 未经他人验证

@@ -7,10 +7,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 36 records
 - [Paper checks](../problems/paper-check/README.md) · 99 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 35 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 21 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 4 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
@@ -22,11 +22,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: the extremely low export shares of three countries reproduce in the official PWT files; Iraq 1993–98 is already flagged as an outlier](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -40,15 +40,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with varia…](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) | citation | [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet inpu…](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) |
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | follow-up, citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 
-## How I helped others (235)
+## How I helped others (237)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | verification (results agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
+| [UknownPerson](uknownperson.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×…](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) | verification (results agree) | [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own S…](../problems/paper-check/pages/drought-pakistan-tau-typo.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: the two signs share no piece and come from two batches, and the clu…](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) | verification (results agree) | [yo5h3 and tq26t never share a piece and come from different collections, but both sit in …](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration…](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) | verification (results agree) | [Recomputed: 611 Crossref DOIs have publication years exactly ten years after registration](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputation agrees: the extremely low export shares of three countries reproduce in the…](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) | verification (results agree) | [Recomputed: PWT export shares are three to four orders of magnitude lower in some years f…](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matchin…](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) | verification (results agree) | [Recomputed: Sudan's 2017 cgdpe differs threefold between two PWT archives after a documen…](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -318,3 +318,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) (Verification: results agree; not verified by others)
 - [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) (Verification: results agree; not verified by others)
+- [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) (Verification: results agree; not verified by others)

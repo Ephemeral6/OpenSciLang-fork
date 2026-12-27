@@ -109,9 +109,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](../../problems/color-categories/pages/color-focus-neighbors.zh.md) · 未经他人验证
 - 2026-12-27 · [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) · 未经他人验证
 - 2026-12-27 · [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../../problems/color-categories/pages/color-foreground-transfer.zh.md) · 未经他人验证
 - 2026-12-27 · [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) · 未经他人验证
