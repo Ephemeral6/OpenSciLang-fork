@@ -1,8 +1,8 @@
 """为公开征集的问题创建 Issue，关联到上级问题，并在任意一层有新记录时更新。解答经他人验证或记录删除后关闭 Issue，长期问题不自动关闭。可以重复运行。"""
 import hashlib, re
 from urllib.parse import quote
-import check as checker
 from common import REPO, api, pages, safe, say, url
+import check as checker
 from lib import use, world
 from submission import BOT, BOT_ID
 

@@ -1,5 +1,5 @@
 """Bot 的语言、提交版本和页面更新，不访问 GitHub。"""
-import io, subprocess, sys, unittest
+import io, os, subprocess, sys, unittest
 from contextlib import redirect_stdout
 from pathlib import Path
 from types import SimpleNamespace
@@ -10,6 +10,17 @@ sys.path.insert(0, str(ROOT / ".github/scripts"))
 import common, handin, hub, lib, refresh, submission  # noqa: E402
 
 A, B = "a" * 40, "b" * 40
+
+
+class Scripts(unittest.TestCase):
+    def test_each_script_starts_on_its_own(self):
+        """GitHub 逐个运行这些脚本，导入不能依赖其他脚本或测试已经设置的路径。"""
+        folder = ROOT / ".github/scripts"
+        env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+        for path in sorted(folder.glob("*.py")):
+            with self.subTest(script=path.name):
+                r = subprocess.run([sys.executable, "-c", f"import sys; sys.path[0] = {str(folder)!r}; import {path.stem}"], cwd=ROOT, env=env, capture_output=True, text=True)
+                self.assertEqual(r.returncode, 0, r.stderr)
 
 
 class Replies(unittest.TestCase):
