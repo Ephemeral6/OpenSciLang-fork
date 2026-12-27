@@ -1,0 +1,5 @@
+# 文件一致性核对（自写 rebuild.py；GitHub contents API 查询原仓库 dea53ea7）
+tools/parallel_model_boundaries.py bytes 35097 expected 35097 blob 84cd33be3ecf70d0c7d70159668f211d7a716367 expected 84cd33be3ecf70d0c7d70159668f211d7a716367 OK
+tests/test_parallel_model_boundaries.py bytes 22040 expected 22040 blob 82753588e22d5ee4cfc9b97ccccd6cdc4c5cb685 expected 82753588e22d5ee4cfc9b97ccccd6cdc4c5cb685 OK
+GitHub API tools/parallel_model_boundaries.py sha: 84cd33be3ecf70d0c7d70159668f211d7a716367
+GitHub API tests/test_parallel_model_boundaries.py sha: 82753588e22d5ee4cfc9b97ccccd6cdc4c5cb685

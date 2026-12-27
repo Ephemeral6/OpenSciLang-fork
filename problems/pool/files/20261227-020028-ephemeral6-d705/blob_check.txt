@@ -1,0 +1,5 @@
+# 文件一致性核对（自写 rebuild.py；GitHub contents API 查询原仓库 dea53ea7）
+tools/spring_compose_boundaries.py bytes 38704 expected 38704 blob 4c1b65cf3f6069c986100b101e0c21782fa9d005 expected 4c1b65cf3f6069c986100b101e0c21782fa9d005 OK
+tests/test_spring_compose_boundaries.py bytes 21906 expected 21906 blob 4bc2b025b58f4c81ae16de71ab75dd766f89d08d expected 4bc2b025b58f4c81ae16de71ab75dd766f89d08d OK
+GitHub API tools/spring_compose_boundaries.py sha: 4c1b65cf3f6069c986100b101e0c21782fa9d005
+GitHub API tests/test_spring_compose_boundaries.py sha: 4bc2b025b58f4c81ae16de71ab75dd766f89d08d
