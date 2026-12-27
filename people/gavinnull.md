@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 94 records
+- [Paper checks](../problems/paper-check/README.md) · 95 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 12 records
@@ -21,9 +21,9 @@
 
 - 2026-12-27 · ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workbook's Eq. (3) constant reads 91.926"](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Verification: results partly agree; not verified by others
+- 2026-12-27 · ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["EeV dark-matter PRD check confirmed: Eq. (32) is ～3x above flux×targets×σ; Fig. 3 curves are numerically close to the 0.2 prefactor; its star sits at θ≈1.0e-6"](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Independent check of the Han ＆ Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negligible in z through cross terms](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each…](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) | verification (results agree) | [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) |
 | [Ephemeral6](ephemeral6.md) | ["Holds: GNSS+TG regional gap is 0.118, not 0.13; Fig. 5 r is 0.92, and the printed 0.78 l…](../problems/pool/pages/20261227-022948-ephemeral6-f59a.md) | verification (results agree) | [Absolute sea level rate as the sum of GNSS vertical velocity and tide gauge relative rate](../problems/pool/pages/legacy-024bb96b94fa.md) |
 
-## How I helped others (162)
+## How I helped others (163)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so Dece…](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) | verification (results agree) | ["Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased by 4-9%' f…](../problems/paper-check/pages/20261227-024612-ephemeral6-7074.md) |
 | [Ephemeral6](ephemeral6.md) | ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conv…](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) | verification (results partly agree) | [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reprod…](../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) |
+| [Ephemeral6](ephemeral6.md) | ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.md) | verification (results agree) | ["MgB2 strain paper: with lambda = 0.649, the 9.45 K value at mu＊ = 0.16 implies 36.0 K at…](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.md) |
 | [Ephemeral6](ephemeral6.md) | ["EeV dark-matter PRD check confirmed: Eq. (32) is ～3x above flux×targets×σ; Fig. 3 curves…](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.md) | verification (results agree) | [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the …](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of the Han ＆ Bester phonon-sideband paper - Eq. (7), the 140 K anti-Sto…](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.md) | verification (results agree) | [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the …](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimutha…](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) | verification (results partly agree) | [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially unif…](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -265,5 +265,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negligible in z through cross terms](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) (Verification: results partly agree; not verified by others)
 - [Independent check of the Han ＆ Bester phonon-sideband paper - Eq. (7), the 140 K anti-Stokes peak and the 8 K argument hold; Si coherent-acoustic energies do not scale as 1/R (agrees with the record)](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.md) (Verification: results agree; not verified by others)
 - ["EeV dark-matter PRD check confirmed: Eq. (32) is ～3x above flux×targets×σ; Fig. 3 curves are numerically close to the 0.2 prefactor; its star sits at θ≈1.0e-6"](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.md) (Verification: results agree; not verified by others)
+- ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.md) (Verification: results agree; not verified by others)
 - ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workbook's Eq. (3) constant reads 91.926"](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) (Verification: results partly agree; not verified by others)
 - ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) (Verification: results agree; not verified by others)

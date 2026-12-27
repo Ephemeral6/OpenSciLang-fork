@@ -26911,7 +26911,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -27704,6 +27704,31 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-025156-gavinnull-4f5a.md"
+ },
+ {
+  "id": "20261227-025542-gavinnull-3c1f",
+  "problem": "paper-check",
+  "title": "复核一致：同一 λ 下 μ*=0.01 只得 36.0 K；图 6 画约 38 K",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261227-025542",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-023048-ephemeral6-b1e5",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "all_pressures.py",
+   "fig6_blue.py",
+   "fig6_line.py",
+   "mad_check.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-025542-gavinnull-3c1f.md"
  },
  {
   "id": "20261227-025615-gavinnull-fa25",

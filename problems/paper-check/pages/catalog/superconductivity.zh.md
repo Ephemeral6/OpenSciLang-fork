@@ -16,7 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2024 | [Multiband Superconductivity, Polarons, Jahn-Teller Polarons, Heterogeneity, and High-Temperature Superconductivity](https://doi.org/10.3390/condmat9040056)  | `superconductivity-10cd8e6dbfc2` | [1](../../../pool/pages/legacy-c21aa80b48ac.zh.md) |
-| 2022 | [The effect of strain and pressure on the electron-phonon coupling and superconductivity in MgB2—Benchmark of theoretical methodologies and outlook for nanostructure design](https://doi.org/10.1063/5.0078765)  | `superconductivity-3b73ec818211` | [1](../../../paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md) |
+| 2022 | [The effect of strain and pressure on the electron-phonon coupling and superconductivity in MgB2—Benchmark of theoretical methodologies and outlook for nanostructure design](https://doi.org/10.1063/5.0078765)  | `superconductivity-3b73ec818211` | [1](../../../paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md) [2](../../../paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md) |
 
 ## 其他候选论文
 
