@@ -1,0 +1,4 @@
+eta=0.3 sig=0.0229 keep=0.9956 dkZ=-0.23%
+eta=0.4 sig=0.0171 keep=0.9936 dkZ=-0.56%
+eta=0.5 sig=0.0137 keep=0.9908 dkZ=-0.92%
+eta=0.55 sig=0.0125 keep=0.9886 dkZ=-1.22%

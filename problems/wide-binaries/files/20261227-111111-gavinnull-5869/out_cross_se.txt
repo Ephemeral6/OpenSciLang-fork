@@ -1,0 +1,21 @@
+== (1) own distance + subtract exact equal-distance term: excess P(u>1) over "none", no cut and n=3 cut
+d=25 retained=355764 PN=0.0462 | 0.01: nocut 0.0024 cut3 0.0032 | 0.02: nocut 0.0091 cut3 0.0095 | 0.05: nocut 0.0516 cut3 0.0496 | 0.1: nocut 0.1599 cut3 0.1541
+d=50 retained=355837 PN=0.0459 | 0.01: nocut 0.0091 cut3 0.0090 | 0.02: nocut 0.0348 cut3 0.0334 | 0.05: nocut 0.1600 cut3 0.1567 | 0.1: nocut 0.3508 cut3 0.3486
+d=100 retained=355681 PN=0.0455 | 0.01: nocut 0.0353 cut3 0.0342 | 0.02: nocut 0.1150 cut3 0.1128 | 0.05: nocut 0.3531 cut3 0.3514 | 0.1: nocut 0.5631 cut3 0.5620
+d=200 retained=356470 PN=0.0460 | 0.01: nocut 0.1155 cut3 0.1140 | 0.02: nocut 0.2828 cut3 0.2813 | 0.05: nocut 0.5626 cut3 0.5615 | 0.1: nocut 0.7268 cut3 0.7262
+== (2) eta collapse, n=3: sigma chosen so eta matches across distances (s=20 kau)
+eta=0.69: d=25 sig=0.1590 keep=0.983 dkZ=-2.1% dPnone=+1.4% ; d=50 sig=0.0397 keep=0.982 dkZ=-2.1% dPnone=+1.4% ; d=100 sig=0.0099 keep=0.982 dkZ=-2.1% dPnone=+1.3% ; d=200 sig=0.0025 keep=0.982 dkZ=-2.1% dPnone=+1.4%
+eta=1.37: d=25 sig=0.0801 keep=0.930 dkZ=-9.1% dPnone=+6.6% ; d=50 sig=0.0200 keep=0.930 dkZ=-9.2% dPnone=+6.8% ; d=100 sig=0.0050 keep=0.930 dkZ=-9.0% dPnone=+6.6%
+eta=2.74: d=25 sig=0.0400 keep=0.782 dkZ=-26.7% dPnone=+22.9% ; d=50 sig=0.0100 keep=0.782 dkZ=-26.7% dPnone=+23.4% ; d=100 sig=0.0025 keep=0.782 dkZ=-26.6% dPnone=+23.2%
+eta=5.49: d=25 sig=0.0200 keep=0.537 dkZ=-51.7% dPnone=+49.3% ; d=50 sig=0.0050 keep=0.538 dkZ=-51.5% dPnone=+50.3%
+== (3) mechanism (no cut, all distances pooled): P(u_none>1), median u_none, by |z|/s bin
+|z|/s in [0,0.1): frac=0.1171 P(u>1)=0.0810 med_u=0.5912
+|z|/s in [0.1,0.25): frac=0.1669 P(u>1)=0.0773 med_u=0.5890
+|z|/s in [0.25,0.5): frac=0.2328 P(u>1)=0.0629 med_u=0.5725
+|z|/s in [0.5,1): frac=0.2705 P(u>1)=0.0316 med_u=0.5328
+|z|/s in [1,2): frac=0.1595 P(u>1)=0.0021 med_u=0.4519
+|z|/s in [2,inf): frac=0.0532 P(u>1)=0.0000 med_u=0.3248
+d=25 sig=0.01 N=355764 up=2401 down=1554 excess=0.00238 se_paired=0.000177 se_naive=0.000082
+d=25 sig=0.02 N=355764 up=5810 down=2583 excess=0.00907 se_paired=0.000257 se_naive=0.000159
+d=25 sig=0.05 N=355764 up=22343 down=3996 excess=0.05157 se_paired=0.000448 se_naive=0.000371
+d=25 sig=0.1 N=355764 up=61510 down=4624 excess=0.15990 se_paired=0.000671 se_naive=0.000614
