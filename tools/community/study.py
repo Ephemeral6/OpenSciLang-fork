@@ -14,7 +14,7 @@ def snapshot(a: Activity, topic=None):
     """Filter by the new work's catalog topic. Imported work can only be a target."""
     items = [x for x in a.items if topic is None or a.catalog.topic(x) == topic]
     records = {x.id: x for x in items if not x.get("moved_by")}
-    accounts = {x.get("by").casefold() for x in records.values() if x.get("by")}
+    accounts = {x.author for x in records.values() if x.get("by")}
     edges = []
     for e in a.edges:
         if e.source.id not in records:
@@ -31,7 +31,7 @@ def snapshot(a: Activity, topic=None):
     groups = {k: [e for e in edges if k in e["kinds"]] for k in ("follow", "cite", "verify")}
     groups["disagree"] = [e for e in groups["verify"] if e["result"] in ("partly", "fails")]
     groups["by_importer"] = [e for e in groups["verify"] if e["target_moved"] and
-                             records[e["source"]].get("by").casefold() == a.w.entries[e["target"]].get("moved_by").casefold()]
+                             records[e["source"]].author == a.w.entries[e["target"]].mover]
     for k, matches in groups.items():
         # Each check has a single 'about' target, even if it cites other work.
         denominator = len(groups["verify"]) if k in ("disagree", "by_importer") else n

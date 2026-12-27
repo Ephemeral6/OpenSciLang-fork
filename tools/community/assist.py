@@ -71,7 +71,7 @@ def plan(a, login, minutes=30, topic=None, kind=None, limit=5) -> list[dict]:
 
     def rank(option):
         x, job, priority, _ = option
-        return job in kinds, priority, a.catalog.topic(x) in topics, x.get("by").casefold() in authors
+        return job in kinds, priority, a.catalog.topic(x) in topics, x.author in authors
 
     while len(rows) < limit:
         options = [o for o in options if MINUTES[o[1]] <= minutes]
@@ -84,6 +84,6 @@ def plan(a, login, minutes=30, topic=None, kind=None, limit=5) -> list[dict]:
         minutes -= MINUTES[job]
         kinds.add(job)
         topics.add(top)
-        authors.add(x.get("by").casefold())
+        authors.add(x.author)
         options = [o for o in options if o[0] != x]
     return rows

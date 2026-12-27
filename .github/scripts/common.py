@@ -68,7 +68,7 @@ def notify(added, number):
         for u in dict.fromkeys([x.get("about"), *x.list("uses")]):
             old = w.entries.get(u)
             n = origin(old) if old else None
-            if n and n not in told and old.get("by") != x.get("by") and len(told) < 10:
+            if n and n not in told and old.author != x.author and len(told) < 10:
                 told.add(n)
                 use(reply_language(old.title))  # 通知使用原记录的语言
                 said = u == x.get("about")

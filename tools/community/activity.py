@@ -32,7 +32,8 @@ class Activity:
         self.edges = list(self._edges())
 
     def authored(self, login):
-        return [x for x in self.items if x.get("by").casefold() == login.casefold()]
+        key = self.w.resolve_account(login)
+        return [x for x in self.items if x.author == key]
 
     def _edges(self):
         current = {x.id: x for x in self.items}
@@ -48,5 +49,5 @@ class Activity:
                 targets.setdefault(ref, []).append("cite")
             for xid, kinds in targets.items():
                 old = current.get(xid)
-                if old and old.get("by") and x.get("by") and old.get("by").casefold() != x.get("by").casefold():
+                if old and old.get("by") and x.get("by") and old.author != x.author:
                     yield Edge(x, old, tuple(kinds))

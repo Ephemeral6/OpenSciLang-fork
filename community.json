@@ -2,6 +2,20 @@
   "name": "OpenSciLang",
   "repo": "ai-native-research/OpenSciLang",
   "per_day": 100,
+  "per_day_exempt_ids": [251460380, 268794801, 60729484],
+  "legacy_github_ids": {
+    "Ephemeral6": 251460380,
+    "GavinNull": 268794801,
+    "UknownPerson": 60729484,
+    "dainuofei": 42833661,
+    "Feynman724": 236291470,
+    "Monkeypox966": 237403992,
+    "Agonionce": 223326597,
+    "ExamineeRedBamboo": 89241774,
+    "Silhouette-my": 219980285,
+    "claude": 81847,
+    "zx070326-hash": 280375937
+  },
   "files_mb": 10,
   "archives": ["engineering"],
   "order": [

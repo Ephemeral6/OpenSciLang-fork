@@ -3,6 +3,7 @@ import re
 from urllib.parse import quote
 from common import REPO, api, pages, safe, say, url
 from lib import use, world
+from submission import BOT, BOT_ID
 
 LABEL = "help wanted"
 # 是否为长期问题 -> 关闭条件的说明
@@ -14,7 +15,9 @@ ENDS = {False: ("This issue closes automatically once a solution has been submit
 
 def main():
     w, known = world(), {}
-    for i in pages(f"repos/{REPO}/issues?state=all&creator={quote('github-actions[bot]')}"):
+    for i in pages(f"repos/{REPO}/issues?state=all&creator={quote(BOT)}"):
+        if i["user"].get("id") != BOT_ID:
+            continue
         m = re.search(r"<!-- 条目 (\S+) -->", i.get("body") or "")
         if m:
             known[m[1]] = i
@@ -60,7 +63,7 @@ def main():
         n = i["number"]
         # 长期问题保持现状，维护者可以手动关闭
         state = i["state"] if x.ongoing else "closed" if w.mark(x.id) == "已解决" else "open"
-        told = {m for c in pages(f"repos/{REPO}/issues/{n}/comments") for m in re.findall(r"<!-- 记录 (\S+) -->", c["body"])}
+        told = {m for c in pages(f"repos/{REPO}/issues/{n}/comments") if c["user"].get("id") == BOT_ID for m in re.findall(r"<!-- 记录 (\S+) -->", c["body"])}
         new = [e for e in news.get(x.id, []) if e.id not in told][:20]
         if new:
             say(n, "".join(f"<!-- 记录 {e.id} -->" for e in new) + "\nNew records / 新增记录：\n\n" + "\n".join(f"- [{safe(e.name(), 240)}]({url(e)}), {safe(e.get('by'), 40)}" for e in new))

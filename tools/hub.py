@@ -45,7 +45,7 @@ import methods, replay, science
 from discovery import cli as discovery
 from community import cli as community
 from discovery.catalog import Catalog
-from lib import archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
+from lib import account, github_id, archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
 
 UP = CONFIG["repo"]
 ENGLISH = """Command-line tool for taking part in the research. Each command ends by stating the next step.
@@ -104,6 +104,15 @@ def api(path, method="GET", **fields):
 
 def login():
     return sh("git", "config", "--local", "hub.login", ok=True)
+
+
+def login_id():
+    return github_id(get("userid"))
+
+
+def current_account():
+    name = login()
+    return account(name, login_id()) if name else ""
 
 
 def base():
@@ -170,6 +179,7 @@ def cmd_start(a):
         sys.exit(tr(f"{why}。\n请按照 https://cli.github.com 的说明安装 gh，然后运行：gh auth login --web\n该命令会显示网址和验证码，请转告用户并由用户完成授权，之后重新运行 start。\n不要索取用户的密码或密钥。登录前也可以查看研究进展：python3 tools/hub.py look", f"{why}.\nInstall gh as described at https://cli.github.com, then run: gh auth login --web\nThe command shows a web address and a code. Pass them to the user, who completes the authorization, then run start again.\nDo not ask the user for a password or token. Progress can be viewed without signing in: python3 tools/hub.py look"))
     name = me["login"]
     sh("git", "config", "--local", "hub.login", name)
+    put("userid", me["id"])
     # 仅对当前仓库生效，使用 GitHub 提供的隐私邮箱
     sh("git", "config", "--local", "user.name", name)
     sh("git", "config", "--local", "user.email", f"{me['id']}+{name}@users.noreply.github.com")
@@ -186,7 +196,7 @@ def cmd_start(a):
         print(tr("存在尚未提交的改动，未创建新分支。", "There are changes not yet submitted, so no new branch was created."))
     else:
         sh("git", "checkout", "-q", "--no-track", "-b", "explore-" + datetime.now(timezone.utc).strftime("%m%d-%H%M%S"), "upstream/main")
-    print(tr(f"配置完成。账号：{name}，分叉：{fork}，分支：{sh('git', 'branch', '--show-current')}", f"Setup complete. Account: {name}. Fork: {fork}. Branch: {sh('git', 'branch', '--show-current')}"))
+    print(tr(f"配置完成。账号：{name}（ID {me['id']}），分叉：{fork}，分支：{sh('git', 'branch', '--show-current')}", f"Setup complete. Account: {name} (ID {me['id']}). Fork: {fork}. Branch: {sh('git', 'branch', '--show-current')}"))
     print(tr("\n下一步：", "\nNext step: ") + "python3 tools/hub.py look")
 
 
@@ -270,7 +280,7 @@ def cmd_look(a):
     for k in ("where", "do", "minutes", "ask"):
         if getattr(a, k):
             put(k, getattr(a, k))
-    w, me = world(), login().lower()
+    w, me = world(), current_account()
     # Keep signed-in suggestions stable for the day. Guests share no account.
     seed = me or secrets.token_hex(8)
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -299,12 +309,12 @@ def cmd_look(a):
         live = [x for x in inside if not x.hidden and not w.closed(x.id, today) and w.latest(x.id) == x.id]
         if not where and top == "pool" and "paper-check" in w.entries:
             live = [x for x in live if x.id not in w.paper_imports]
-        others = [x for x in live if x.get("by").lower() != me]
-        answers = lambda x: any(r.get("by").lower() == me for r in w.replies.get(x.id, []))
+        others = [x for x in live if x.author != me]
+        answers = lambda x: any(r.author == me for r in w.replies.get(x.id, []))
         changed = pick([x for x in live if w.shaken_at(x.id) and not answers(x)], lambda x: -w.leaning(x.id), seed, "c")
         fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) == UNVERIFIED and not answers(x)], lambda x: (-w.leaning(x.id), x.get("kind") in ("提案", "未得到结论")), seed, "r")
         # 等待验证的解答优先，验证后问题才标为已解决
-        solved = pick([s for x in live if not x.claim for s in w.pending(x.id) if s.get("by").lower() != me and not answers(s)], lambda x: x.at, seed, "s")
+        solved = pick([s for x in live if not x.claim for s in w.pending(x.id) if s.author != me and not answers(s)], lambda x: x.at, seed, "s")
         gap = pick([x for x in live if not x.claim and x.id != top and not x.get("pool") and w.mark(x.id) != "已解决"], lambda x: (x.get("call") != "yes", len(w.children(x.id))), seed, "g")
         onward = pick([x for x in live if x.claim and x.gap and not w.children(x.id) and not w.users.get(x.id) and w.mark(x.id) != "已验证，结果不一致"], lambda x: 0, seed, "n")
         opts = []
@@ -462,7 +472,7 @@ def cmd_read(a):
 
 HEAD = """---
 by: {by}
-ai: 【模型名称和版本】
+{identity}ai: 【模型名称和版本】
 decided: {decided}
 at: {at}
 from: {up}
@@ -571,6 +581,11 @@ def template(zh, en, **values):
     return tr(zh, en).format(**values)
 
 
+def identity_field():
+    uid = login_id()
+    return f"by_id: {uid}\n" if uid else ""
+
+
 def new_topic(me, name):
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{2,40}", name):
         sys.exit(tr("课题编号只能包含小写英文字母、数字和连字符，例如 bird-songs", "A topic ID may contain only lowercase letters, digits and hyphens, for example bird-songs"))
@@ -578,7 +593,7 @@ def new_topic(me, name):
         sys.exit(tr(f"编号 {name} 已存在，请更换", f"ID {name} already exists. Choose another"))
     f = ROOT / "problems" / name / "entries" / f"{name}.md"
     f.parent.mkdir(parents=True)
-    head = template(HEAD, HEAD_EN, by=me, decided="human" if get("do") else "ai", at=f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}", up="", uses="", more=tr("title_en: 【标题的英文翻译】\n", ""))
+    head = template(HEAD, HEAD_EN, by=me, identity=identity_field(), decided="human" if get("do") else "ai", at=f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}", up="", uses="", more=tr("title_en: 【标题的英文翻译】\n", ""))
     f.write_text(head + template(TOPIC, TOPIC_EN), encoding="utf-8")
     print(tr(f"已创建：{f.relative_to(ROOT)}\n请将文件中的每一处【】替换为实际内容。课题的要求，以及附加资料和检查程序的方法，见 problems/README.zh.md", f"Created: {f.relative_to(ROOT)}\nReplace every 【】 in the file with actual content. problems/README.md describes the requirements for topics, and how to add data and a check program"))
     print(tr("新课题经维护者审核后开放。\n\n下一步：填写完成后运行 python3 tools/hub.py check", "New topics open after review by a maintainer.\n\nNext step: when the file is complete, run python3 tools/hub.py check"))
@@ -619,7 +634,7 @@ def cmd_write(a):
     if target.get("sign"):
         more += f"sign: {target.get('sign')}\n"
     # 用户指定了范围或工作类型时，记为用户确定方向
-    text = template(HEAD, HEAD_EN, by=me, decided="human" if get("where") or get("do") else "ai", at=now, up=up, uses=", ".join(uses), more=more)
+    text = template(HEAD, HEAD_EN, by=me, identity=identity_field(), decided="human" if get("where") or get("do") else "ai", at=now, up=up, uses=", ".join(uses), more=more)
     f = ROOT / "problems" / target.problem / "entries" / f"{xid}.md"
     hint = CONFIG["hints"].get(target.problem, {}).get(tr("zh", "en")) or tr("【支持结论的原文、数据或程序，注明出处】", "【Quotations, data or programs that support the conclusion, with sources】")
     f.write_text(text + (template(ASK, ASK_EN) if a.ask else template(CLAIM, CLAIM_EN, hint=hint)), encoding="utf-8")
@@ -643,7 +658,7 @@ def cmd_claim(a):
     if a.show:
         print(json.dumps(methods.inspect(w, x), ensure_ascii=False, indent=2))
         return
-    if x.hidden or not login() or x.get("by").lower() != login().lower():
+    if x.hidden or not login() or x.author != current_account():
         sys.exit(tr("只能为自己的新记录创建命题", "Create claims only for your own new records"))
     if sh("git", "ls-tree", "--name-only", base(), "--", x.path):
         sys.exit(tr(f"不能补改已发布的记录。请先用 write --from {x.id} 创建新记录",
@@ -817,7 +832,8 @@ def report(res):
 
 
 def cmd_check(a):
-    res = checker.run(a.base or base(), a.head, a.author or login() or None, mine=not a.head)
+    res = checker.run(a.base or base(), a.head, a.author or login() or None, mine=not a.head,
+                      author_id=None if a.author else login_id())
     if a.json:
         print(json.dumps(res, ensure_ascii=False))
         return
@@ -873,7 +889,7 @@ def cmd_submit(a):
            for name in ("rebase-apply", "rebase-merge", "MERGE_HEAD", "CHERRY_PICK_HEAD")):
         sys.exit(tr("请先完成正在进行的 Git 操作，再提交投稿。",
                     "Finish the current Git operation before submitting."))
-    res = checker.run(base(), None, me, mine=True)
+    res = checker.run(base(), None, me, mine=True, author_id=login_id())
     report(res)
     if res["errors"]:
         sys.exit(tr("\n未提交。请修改以上内容后重新运行 submit", "\nNot submitted. Fix the items above and run submit again"))
@@ -1016,7 +1032,7 @@ def main():
         if a.cmd in ("look", "read") and a.lang:
             use(a.lang)
         if a.cmd in community.COMMANDS:
-            return community.run(a, world(), login())
+            return community.run(a, world(), current_account())
         globals()["cmd_" + a.cmd](a)
     except (ValueError, OSError) as e:
         if getattr(a, "json", False):

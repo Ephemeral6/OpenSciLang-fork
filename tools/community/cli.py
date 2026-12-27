@@ -40,7 +40,8 @@ def profile(a, login):
     def edge(e):
         return dict(source=e.source.id, target=e.target.id, kinds=e.kinds,
                     by=e.source.get("by"), to=e.target.get("by"), result=e.source.get("result"))
-    return dict(login=login, topics=dict(Counter(a.catalog.topic(x) for x in own)),
+    return dict(login=own[0].get("by") if own and login.startswith("id:") else login,
+                by_id=own[0].by_id if own else None, topics=dict(Counter(a.catalog.topic(x) for x in own)),
                 records=[dict(id=x.id, title=x.name(), status=word(a.w.status(x.id)), page=page(x)) for x in own],
                 incoming=[edge(e) for e in a.edges if e.target.id in ids],
                 outgoing=[edge(e) for e in a.edges if e.source.id in ids])

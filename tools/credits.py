@@ -3,7 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from lib import tr
+from lib import account, tr
 
 SOURCE = "https://github.com/Ephemeral6/OpenSciLang"
 CREDITS = json.loads(Path(__file__).with_name("legacy_credits.json").read_text(encoding="utf-8"))
@@ -12,7 +12,7 @@ CREDITS = json.loads(Path(__file__).with_name("legacy_credits.json").read_text(e
 def provenance(x):
     """Match the source as well as the ID. Never expose hidden records."""
     item = CREDITS["records"].get(x.id)
-    if not item or x.hidden or x.get("by") != item["author"]:
+    if not item or x.hidden or account(x.get("by"), x.get("by_id") or None) != account(item["author"]):
         return {}
     digest = hashlib.sha256(x.get("source").encode()).hexdigest()[:16]
     return item if digest == item["source"] else {}
@@ -46,7 +46,7 @@ def record_credit(x):
 def profile_credit(w, login, here, link, local):
     if "engineering" not in w.entries or w.entries["engineering"].hidden:
         return []
-    name = next((u for u in CREDITS["people"] if u.lower() == login), None)
+    name = next((u for u in CREDITS["people"] if account(u) == login), None)
     if not name:
         return []
     stats = CREDITS["people"][name]
@@ -82,11 +82,11 @@ def profile_credit(w, login, here, link, local):
         if refs:
             out += [f"## {heading} ({len(refs)})", "", *refs, ""]
     packets = [x for x in w.entries.values() if x.problem == "engineering" and x.id != x.problem
-               and x.get("by") == name and not x.hidden]
+               and x.author == login and not x.hidden]
     if packets:
         out += [tr("## 工程档案", "## Engineering archive"), ""]
         out += ["- " + link(x, here) for x in sorted(packets, key=lambda x: x.id)] + [""]
     if any(not x.hidden and x.problem != "engineering" and not x.get("pool")
-           and x.get("by") == name for x in w.entries.values()):
+           and x.author == login for x in w.entries.values()):
         out += [tr("## 署名记录", "## Authored records"), ""]
     return out

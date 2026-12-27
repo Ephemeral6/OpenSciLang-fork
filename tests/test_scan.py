@@ -17,7 +17,7 @@ def pr(n, sha, draft=False):
 
 
 def status(state, name=scan.NAME, description=""):
-    return {"creator": {"login": submission.BOT}, "context": name, "state": state, "description": description}
+    return {"creator": {"login": submission.BOT, "id": submission.BOT_ID}, "context": name, "state": state, "description": description}
 
 
 class Scan(unittest.TestCase):

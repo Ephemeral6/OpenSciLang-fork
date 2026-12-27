@@ -74,7 +74,7 @@ def to_entry(form, issue, w):
     login = issue["user"]["login"]
     at = re.sub(r"[-:]", "", issue["created_at"])[:15].replace("T", "-")
     xid = f"{at}-{login.lower()}-{issue['number'] % 65536:04x}"
-    head = [("by", login), ("ai", one(form.get("ai", "")) or tr("未说明", "not stated")), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
+    head = [("by", login), ("by_id", issue["user"]["id"]), ("ai", one(form.get("ai", "")) or tr("未说明", "not stated")), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
     if inconclusive:
         head.append(("kind", "未得到结论"))
     if how:
@@ -161,10 +161,10 @@ def take_files(path, text, got, fetch=download):
     return head + UPLOADED.sub(swap, text), files, []
 
 
-def check_form(files, path, text, uploads, login):
+def check_form(files, path, text, uploads, user):
     """记录和附件使用同一份表单内容，共同收集需要人工审核的事项。"""
     records = {path: text}
-    errors, human, _, added = checker.entries(files, records, login, ("issue",))
+    errors, human, _, added = checker.entries(files, records, user["login"], ("issue",), author_id=user["id"])
     errors += checker.attachments({p: len(d) for p, d in uploads.items()}, uploads.get, records, human=human)[0]
     errors = [e.replace(checker.at(path, ""), "") for e in errors]
     human = [e.replace(checker.at(path, ""), "") for e in human]
@@ -181,7 +181,9 @@ def main():
     form = read_form(issue.get("body") or "", issue["title"])
     if "target" not in form or "title" not in form:
         return print("不是研究记录表单，跳过")
-    if event["sender"]["login"] != issue["user"]["login"] or issue["user"]["type"] != "User":
+    user = issue["user"]
+    if (user["type"] != "User" or type(user.get("id")) is not int or user["id"] <= 0
+            or event["sender"].get("id") != user["id"]):
         return print("只处理提交者本人的填写和修改")
     got = {}
     for _ in range(3):
@@ -196,7 +198,7 @@ def main():
         if not errors:
             text, uploads, errors = take_files(path, text, got)
         if not errors:
-            errors, human, added = check_form(files, path, text, uploads, issue["user"]["login"])
+            errors, human, added = check_form(files, path, text, uploads, user)
         if errors:
             say(n, tr(f"**检查未通过。请编辑此 Issue 并修改以下内容，保存后会自动重新检查：**\n\n{bullets(errors)}", f"**The check failed. Edit this issue to fix the following. It is checked again when you save:**\n\n{bullets(errors)}"))
             sys.exit(1)

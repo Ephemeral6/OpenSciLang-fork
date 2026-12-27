@@ -12,7 +12,7 @@ from page_parts import plain
 
 
 _ID = re.compile(r"[a-z0-9][a-z0-9-]{1,90}")
-_LOGIN = re.compile(r"@[a-z0-9][a-z0-9-]*")
+_LOGIN = re.compile(r"@(?:[a-z0-9][a-z0-9-]*|id:[1-9][0-9]{0,18})")
 _KINDS = ("publish", "follow", "cite", "verify", "solve", "replace", "status", "invalidated")
 
 
@@ -104,7 +104,14 @@ class Watch:
         self.path = Path(path).absolute() if path is not None else lib.ROOT / ".cache/community/following.json"
         self.current = {x.id for x in a.items}
 
+    def _saved(self, target):
+        # Old snapshots were stored as @login before IDs were introduced.
+        if target.startswith("@") and target[1:] in lib.LEGACY_IDS:
+            return "@" + lib.account(target[1:])
+        return target
+
     def _subjects(self, target):
+        target = self._saved(target)
         if target.startswith("@"):
             return {x.id for x in self.a.authored(target[1:])}
         if target in self.a.catalog.topics:
@@ -116,21 +123,28 @@ class Watch:
                 return {target, latest}
         return set()
 
-    def follow(self, target):
+    def _account_target(self, target):
         target = _target(target)
+        return "@" + self.w.resolve_account(target[1:]) if target.startswith("@") else target
+
+    def follow(self, target):
+        target = self._account_target(target)
         before = _load(self.path)
         subjects = self._subjects(target)
         if not subjects:
             raise ValueError(tr("找不到可关注的公开记录、课题或账号。", "No public record, topic or account found."))
-        if target not in before:
+        changed = not any(self._saved(t) == target for t in before)
+        if changed:
             _save(self.path, before, {**before, target: self._snapshot(target, subjects)})
-        return dict(target=target, changed=target not in before)
+        return dict(target=target, changed=changed)
 
     def unfollow(self, target):
-        target = _target(target)
         before = _load(self.path)
-        _save(self.path, before, {t: s for t, s in before.items() if t != target})
-        return dict(target=target, changed=target in before)
+        raw = _target(target)
+        target = self._saved(raw) if raw in before else self._account_target(raw)
+        after = {t: s for t, s in before.items() if self._saved(t) != target}
+        _save(self.path, before, after)
+        return dict(target=target, changed=before != after)
 
     def following(self):
         rows = []

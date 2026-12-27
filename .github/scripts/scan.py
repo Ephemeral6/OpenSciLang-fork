@@ -62,7 +62,7 @@ def look(pr):
         return None
     if fetched.stdout.strip() != sha:
         return STALE
-    env = {**os.environ, "PR": str(n), "HEAD_SHA": sha, "AUTHOR": pr["user"]["login"]}
+    env = {**os.environ, "PR": str(n), "HEAD_SHA": sha}
     code = subprocess.run([sys.executable, ".github/scripts/handin.py"], cwd=ROOT, env=env, timeout=300).returncode
     return {0: PASSED, 3: FAILED, 4: HUMAN, 5: STALE, 6: DENIED}.get(code)
 
