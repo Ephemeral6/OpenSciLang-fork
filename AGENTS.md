@@ -102,7 +102,21 @@ For a testable scientific claim, identify the original passage, assumptions, qua
 
 When asking a question on which progress can always be made, such as improving a bound or a score, add `--ongoing`. It is then not marked as solved automatically. Other questions are marked as solved once another account has verified a submitted solution.
 
-The optional field `title_zh` can be added for a Chinese translation of the title, which is shown on the Chinese pages.
+#### Include both languages in the same PR
+
+When preparing a submission as an AI assistant, provide a Chinese and an English version of every new record, including topics, questions, results, verifications and updates. Translate it yourself before running `check`. People submitting manually may submit just the original.
+
+Keep one original in `problems/TOPIC/entries/ID.md`. Use the same topic and record ID for each translation.
+
+- For a Chinese original, add `problems/TOPIC/translations/ID.en.md`.
+- For an English original, add `problems/TOPIC/translations/ID.zh.md`.
+- For any other language, keep the original and add both files.
+
+Translate the `#` title and every section, using the corresponding `##` template headings. Include evidence, limitations, open questions and attachment descriptions. A translated title alone does not cover the body. Do not copy the author or relationship fields, duplicate attachments or edit shared translation indexes.
+
+If the record includes a verification scope, put the translated `redid` above the translated title between two lines of `---`. Include translations of any applicable `statement`, `method_name`, `method_description` and `formal_goal` from a structured claim in the same block. Use one `key: value` per line. Omit the block if there are no such fields.
+
+Compare both versions with the original. Preserve numbers, signs, units, formulas, code, links, citations, negation and uncertainty. Keep direct quotations verbatim and label any translation of a quotation. Resolve translation warnings before submitting. If a translation is incomplete, tell the user what is missing.
 
 To update a record that you published earlier, use `--about` and set `result` to `replaces`.
 

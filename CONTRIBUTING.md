@@ -96,6 +96,8 @@ Documentation, forms and tool messages are available in English and Chinese. Upd
 
 Records keep the author's language. If the title and text use different languages, you can set `lang: en` or `lang: zh` for the body. Otherwise the tools infer it from the prose. Add a translated title in `title_en` or `title_zh`. Quote titles containing a hash sign, as in `title_en: "Check of PR #286"`.
 
+When you submit manually, the original alone is enough. If an AI assistant prepares the submission, have it include a translated title and full text in the same PR following [the instructions for AI assistants](AGENTS.md). Each new record has its own translation files. Leave shared title and field indexes for maintainers.
+
 Keep translations of published records in `problems/TOPIC/translations/`. Use `titles.en.json` for titles and `RECORD-ID.en.md` for full text. In `fields.en.json`, map each record ID to translated display fields. The supported keys are `redid`, `method_name`, `method_description`, `statement` and `formal_goal`. Use `.zh` instead of `.en` for Chinese. Keep formulas and original claims in their source files. The methods command returns localized labels under `display` in JSON and preserves the original `method`.
 
 Run `python3 tools/hub.py translations --lang en` to list possible gaps. Use `--lang zh` for Chinese, `--topic ID` for one topic or `--json` for structured results. The report uses language heuristics. Check the original before translating. Missing translations do not block research submissions.

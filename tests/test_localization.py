@@ -145,6 +145,57 @@ class Localization(unittest.TestCase):
                     if "redid" in fields:
                         self.assertTrue(x.get("redid"))
 
+    def test_new_translation_content_checks(self):
+        path = "problems/sample/translations/verify.en.md"
+        record = {"problems/sample/entries/verify.md": (self.entries / "verify.md").read_text(encoding="utf-8")}
+        body = "# Check\n## Method\nAll samples.\n## Attachment notes\nData."
+        for bad in ("# Title only", "## Method\nNo title", body + "\n## Requirements\nExtra",
+                    body + "\n【placeholder】", body + "\nghp_" + "x" * 30, body + "\n/home/example/data",
+                    "---\nby: someone\n---\n" + body, "---\nredid: A\nredid: B\n---\n" + body):
+            with self.subTest(invalid=bad[:15]):
+                errors = []
+                hub.checker.check_translations(record, {path: bad}, {}, errors, [])
+                self.assertTrue(errors)
+        errors, warnings = [], []
+        hub.checker.check_translations(record, {path: body}, {}, errors, warnings)
+        self.assertFalse(errors)
+        self.assertIn("redid", " ".join(warnings))
+
+    def test_per_record_fields_and_third_language(self):
+        self.put("other", "Résultat", "Une mesure.", "from: sample")
+        for lang, title, body, statement in [("en", "Result", "A measurement.", "Value: [1, 2] #4"),
+                                               ("zh", "结果", "一次测量。", "数值：[1, 2] #4")]:
+            text = f"---\nstatement: {statement}\n---\n# {title}\n## Method\n{body}"
+            (self.trans / f"other.{lang}.md").write_text(text, encoding="utf-8")
+        x = lib.world(self.root).entries["other"]
+        self.assertEqual(x.field("statement", "original"), "Value: [1, 2] #4")
+        self.assertEqual(x.sections()["研究过程"], "A measurement.")
+        lib.use("zh")
+        self.assertEqual(x.field("statement", "original"), "数值：[1, 2] #4")
+        self.assertEqual(x.name(), "结果")
+        self.assertEqual(x.parts["研究过程"], "Une mesure.")
+
+    def test_bilingual_submission_guidance(self):
+        for lang, optional in (("zh", "手动投稿可只交原文"), ("en", "Manual submissions may use the original alone")):
+            w = lib.world(self.root)
+            for topic, xid, args in (("sample", f"new-{lang}", ["--from", "result", "--name", f"new-{lang}"]),
+                                     (f"topic-{lang}", f"topic-{lang}", ["--new", f"topic-{lang}"])):
+                with patch.object(hub, "ROOT", self.root), patch.object(hub, "world", return_value=w), \
+                        patch.object(hub, "login", return_value="author"), patch.object(hub, "login_id", return_value=None), \
+                        patch.object(hub, "get", return_value=""), patch.object(hub, "saved", return_value=lang), \
+                        patch.object(hub, "seen", return_value={"result"}), patch.object(sys, "argv", ["hub.py", "write", *args]), \
+                        patch("sys.stdout", new_callable=io.StringIO) as output:
+                    hub.main()
+                text = output.getvalue()
+                self.assertIn(optional, text)
+                for suffix in ("en", "zh"):
+                    self.assertIn(f"problems/{topic}/translations/{xid}.{suffix}.md", text)
+                source = self.root / f"problems/{topic}/entries/{xid}.md"
+                template = source.read_text(encoding="utf-8")
+                self.assertNotIn("title_en:", template)
+                self.assertNotIn("title_zh:", template)
+                self.assertIn("未使用" if lang == "zh" else "none", template)
+
     def test_summary_and_hidden_record(self):
         self.fields({"verify": {"redid": "Never disclose"}})
         w = lib.world(self.root)
