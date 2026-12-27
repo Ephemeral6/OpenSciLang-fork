@@ -1,0 +1,13 @@
+=== sigma_flat.json  n=30 films=202
+  S=5.301326413492  stored S=5.301326413492206
+  vol rel spread=8.01e-16  sum/det-1=-2.22e-16  planarity=1.16e-15
+  Euclidean lift: relres=1.708e-04  max film-vertex dist/scale=1.096e-03  orient min cos=1.000  rank=119 rank[aug]=120 cols=120 rows=1032
+  Q-metric lift: smallest sv/sv_max=['1.15e-03', '1.11e-03', '6.88e-04', '3.55e-15']
+    Q (max eig = 1) =
+[[ 9.934715744485e-01  1.755589801779e-15  1.630190530224e-15]
+ [ 1.755589801779e-15  9.934715744485e-01 -2.758783974225e-15]
+ [ 1.630190530224e-15 -2.758783974225e-15  1.000000000000e+00]]
+    eig(Q)=[0.993471574448 0.993471574448 1.            ]  max dist/scale=4.861e-14  orient min cos=1.000
+flat optimum S = 5.301326413492  faces per cell [12, 12, 15, 15, 15, 15, 14, 14, 14, 14, 14, 14, 14, 14, 12, 12, 12, 12, 12, 12, 12, 12, 14, 14, 14, 14, 14, 14, 14, 14]
+exact un-stretched PD: S_start=5.301335827419 S_min=5.301334373276 |grad|=8.04e-08 nit=14 msg=Desired error not necessarily achieved due to precision loss. t=674s
+best S over power diagrams = 5.301334373276;  minus flat optimum = 7.960e-06

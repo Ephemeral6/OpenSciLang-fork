@@ -1,0 +1,58 @@
+=== c36  n=24 films=160
+  S=5.327901084903  stored S=5.327901084902582
+  vol rel spread=1.55e-15  sum/det-1=-1.11e-16  planarity=1.20e-15
+  Euclidean lift: relres=8.547e-06  max film-vertex dist/scale=8.766e-05  orient min cos=1.000  rank=95 rank[aug]=96 cols=96 rows=816
+  Q-metric lift: smallest sv/sv_max=['8.65e-04', '7.09e-04', '5.22e-04', '8.06e-17']
+    Q (max eig = 1) =
+[[ 9.995954189283e-01  6.493461821966e-15 -8.978613877286e-15]
+ [ 6.493461821966e-15  9.995954189283e-01 -6.413295626633e-16]
+ [-8.978613877286e-15 -6.413295626633e-16  1.000000000000e+00]]
+    eig(Q)=[0.999595418928 0.999595418928 1.            ]  max dist/scale=6.581e-14  orient min cos=1.000
+c36: un-stretch factor (ab-plane, c fixed) = 0.9997976890; rebuilt PD vs data: vertex counts equal=True, max vertex mismatch/scale=5.04e-14
+   un-stretched complex S=5.327901123310  rebuilt PD S=5.327901123310  |S_pd-S2|=1.78e-15  max|V_pd-V_data|/V=1.06e-13  faces/cell match=True  faces/cell (data)=[12, 16]
+=== n56  n=76 films=512
+  S=5.302356100176  stored S=5.302356100175703
+  vol rel spread=1.10e-14  sum/det-1=-2.22e-16  planarity=9.32e-15
+  Euclidean lift: relres=5.895e-15  max film-vertex dist/scale=7.115e-13  orient min cos=1.000  rank=303 rank[aug]=303 cols=304 rows=2616
+  Q-metric lift: smallest sv/sv_max=['1.29e-05', '8.71e-06', '5.75e-06', '9.04e-17']
+    Q (max eig = 1) =
+[[ 9.999999999999e-01 -3.098993526018e-13  1.728063304471e-14]
+ [-3.098993526018e-13  9.999999999992e-01 -4.723373032221e-14]
+ [ 1.728063304471e-14 -4.723373032221e-14  9.999999999992e-01]]
+    eig(Q)=[0.999999999999 0.999999999999 1.            ]  max dist/scale=2.007e-12  orient min cos=1.000
+=== z  n=7 films=47
+  S=5.312246703393  stored S=5.312246703392949
+  vol rel spread=2.24e-16  sum/det-1=-2.22e-16  planarity=2.30e-16
+  Euclidean lift: relres=1.863e-03  max film-vertex dist/scale=2.762e-03  orient min cos=0.999  rank=27 rank[aug]=28 cols=28 rows=240
+  Q-metric lift: smallest sv/sv_max=['2.49e-02', '2.10e-02', '1.67e-02', '1.38e-15']
+    Q (max eig = 1) =
+[[ 9.843133654282e-01  3.248712105950e-16 -4.674881284653e-16]
+ [ 3.248712105950e-16  9.843133654282e-01  4.169238371227e-17]
+ [-4.674881284653e-16  4.169238371227e-17  1.000000000000e+00]]
+    eig(Q)=[0.984313365428 0.984313365428 1.            ]  max dist/scale=3.613e-15  orient min cos=0.999
+z: un-stretch factor (ab-plane, c fixed) = 0.9921256803; rebuilt PD vs data: vertex counts equal=True, max vertex mismatch/scale=8.06e-15
+   un-stretched complex S=5.312302099685  rebuilt PD S=5.312302099685  |S_pd-S2|=1.78e-15  max|V_pd-V_data|/V=1.61e-14  faces/cell match=True  faces/cell (data)=[12, 14, 15]
+=== sigma  n=30 films=202
+  S=5.301326413492  stored S=5.301326413492206
+  vol rel spread=8.01e-16  sum/det-1=-2.22e-16  planarity=1.16e-15
+  Euclidean lift: relres=1.708e-04  max film-vertex dist/scale=1.096e-03  orient min cos=1.000  rank=119 rank[aug]=120 cols=120 rows=1032
+  Q-metric lift: smallest sv/sv_max=['1.15e-03', '1.11e-03', '6.88e-04', '3.55e-15']
+    Q (max eig = 1) =
+[[ 9.934715744485e-01  1.755589801779e-15  1.630190530224e-15]
+ [ 1.755589801779e-15  9.934715744485e-01 -2.758783974225e-15]
+ [ 1.630190530224e-15 -2.758783974225e-15  1.000000000000e+00]]
+    eig(Q)=[0.993471574448 0.993471574448 1.            ]  max dist/scale=4.861e-14  orient min cos=1.000
+sigma: un-stretch factor (ab-plane, c fixed) = 0.9967304422; rebuilt PD vs data: vertex counts equal=True, max vertex mismatch/scale=3.98e-14
+   un-stretched complex S=5.301335827419  rebuilt PD S=5.301335827419  |S_pd-S2|=9.77e-15  max|V_pd-V_data|/V=8.70e-14  faces/cell match=True  faces/cell (data)=[12, 14, 15]
+=== c14  n=12 films=80
+  S=5.327898614796  stored S=5.3278986147959495
+  vol rel spread=8.88e-16  sum/det-1=0.00e+00  planarity=6.27e-16
+  Euclidean lift: relres=3.498e-05  max film-vertex dist/scale=1.610e-04  orient min cos=1.000  rank=47 rank[aug]=48 cols=48 rows=408
+  Q-metric lift: smallest sv/sv_max=['4.93e-03', '3.86e-03', '3.78e-03', '3.55e-15']
+    Q (max eig = 1) =
+[[ 9.992378328136e-01 -2.955701348755e-16 -4.433552023132e-16]
+ [-2.955701348755e-16  9.992378328136e-01 -8.867104046264e-16]
+ [-4.433552023132e-16 -8.867104046264e-16  1.000000000000e+00]]
+    eig(Q)=[0.999237832814 0.999237832814 1.            ]  max dist/scale=8.925e-15  orient min cos=1.000
+c14: un-stretch factor (ab-plane, c fixed) = 0.9996188438; rebuilt PD vs data: vertex counts equal=True, max vertex mismatch/scale=2.03e-14
+   un-stretched complex S=5.327898751153  rebuilt PD S=5.327898751153  |S_pd-S2|=3.55e-15  max|V_pd-V_data|/V=6.36e-14  faces/cell match=True  faces/cell (data)=[12, 16]
