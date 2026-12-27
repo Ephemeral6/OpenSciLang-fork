@@ -1,0 +1,26 @@
+== python epl_cc.py
+controls
+  q=0.8 g=2.1: div(alpha)/2 = 0.59005509  kappa = 0.59005509  curl = -1.05e-10
+  q=0.6 g=1.8: div(alpha)/2 = 0.77061928  kappa = 0.77061928  curl = -6.66e-11
+  SIE q=0.8: numeric r_eq/RE = 0.993808  analytic 2sqrt(q)/(1+q) = 0.993808
+  SIE q=0.5: numeric r_eq/RE = 0.942809  analytic 2sqrt(q)/(1+q) = 0.942809
+mean kappa inside R<RE ellipse
+  q=0.8 g=2.1: numeric 1.11111111  2/(1+q) = 1.11111111
+  q=0.77 g=1.9: numeric 1.12994350  2/(1+q) = 1.12994350
+  q=0.75 g=2.0: numeric 1.14285714  2/(1+q) = 1.14285714
+  q=0.5 g=2.0: numeric 1.33333333  2/(1+q) = 1.33333333
+Table 3 mocks (RE [arcsec], q, gamma); also q=0.5 cases
+  M1: r_eq = 1.18045  r_eq/RE-1 = -1.629%  mean kappa inside CC = 1.00065  intermediate-axis mean-kappa=1 radius = 1.18120 (-1.567%)
+  M2: r_eq = 1.00656  r_eq/RE-1 = +0.656%  mean kappa inside CC = 0.99858  intermediate-axis mean-kappa=1 radius = 1.00507 (+0.507%)
+  M3: r_eq = 1.08872  r_eq/RE-1 = -1.026%  mean kappa inside CC = 1.00000  intermediate-axis mean-kappa=1 radius = 1.08872 (-1.026%)
+  q0.5,g2.0: r_eq = 0.94281  r_eq/RE-1 = -5.719%  mean kappa inside CC = 1.00000  intermediate-axis mean-kappa=1 radius = 0.94281 (-5.719%)
+  q0.5,g2.1: r_eq = 0.91307  r_eq/RE-1 = -8.693%  mean kappa inside CC = 1.00608  intermediate-axis mean-kappa=1 radius = 0.91847 (-8.153%)
+  q0.5,g1.9: r_eq = 0.98304  r_eq/RE-1 = -1.696%  mean kappa inside CC = 0.99069  intermediate-axis mean-kappa=1 radius = 0.97343 (-2.657%)
+  q0.5,g2.2: r_eq = 0.89044  r_eq/RE-1 = -10.956%  mean kappa inside CC = 1.00957  intermediate-axis mean-kappa=1 radius = 0.89867 (-10.133%)
+== python code_vs_eq18.py
+RE=1.2 q=0.8 g=2.1: max |alpha_code - alpha_Eq18| / |alpha| = 3.60e-11
+RE=1.0 q=0.77 g=1.9: max |alpha_code - alpha_Eq18| / |alpha| = 3.38e-13
+RE=1.1 q=0.75 g=2.0: max |alpha_code - alpha_Eq18| / |alpha| = 1.36e-14
+RE=1.0 q=0.5 g=2.2: max |alpha_code - alpha_Eq18| / |alpha| = 5.78e-10
+RE=1.0 q=0.5 g=1.8: max |alpha_code - alpha_Eq18| / |alpha| = 9.47e-14
+RE=1.0 q=0.3 g=2.0: max |alpha_code - alpha_Eq18| / |alpha| = 1.35e-13
