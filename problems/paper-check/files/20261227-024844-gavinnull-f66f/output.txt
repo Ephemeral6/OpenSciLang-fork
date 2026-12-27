@@ -1,0 +1,41 @@
+A. Eq.(7) vs displacement-operator overlaps (ne=0..4, ng=0..8, both ne<=ng and ne>ng)
+   max |Eq7 - numeric| = 8.33e-16
+B. toy model, w1:w2:w3 = 1:2:3 -> 7 final states: [(0, 0, 2), (0, 3, 0), (1, 1, 1), (2, 2, 0), (3, 0, 1), (4, 1, 0), (6, 0, 0)]
+   literal text 'dE = 2 hbar w1' (w3 = 3 w1 would be required by 6w1=2w3): with w3 = w1 the model is ill-defined; with w3=4w1 -> 6 states
+C1. single-mode Eq.(12) weights, hw = 13.92 meV, S = 0.12
+   T= 50 K  sum W=1.000000000  W(-1)/W(+1)=0.0395  exp(-hw/kT)=0.0395
+   T=100 K  sum W=1.000000000  W(-1)/W(+1)=0.1988  exp(-hw/kT)=0.1988
+   T=140 K  sum W=1.000000000  W(-1)/W(+1)=0.3154  exp(-hw/kT)=0.3154
+   T=150 K  sum W=1.000000000  W(-1)/W(+1)=0.3407  exp(-hw/kT)=0.3407
+   T=200 K  sum W=1.000000000  W(-1)/W(+1)=0.4459  exp(-hw/kT)=0.4459
+   T=250 K  sum W=1.000000000  W(-1)/W(+1)=0.5241  exp(-hw/kT)=0.5241
+   T=300 K  sum W=1.000000000  W(-1)/W(+1)=0.5837  exp(-hw/kT)=0.5837
+C2. Fig.5(a) anti-Stokes/Stokes height ratio (ZPL tail 0.078 pt subtracted) vs exp(-hw/kT)
+   T=300 K  figure 0.580   Eq.(12) 0.584   ratio 0.993
+   T=250 K  figure 0.519   Eq.(12) 0.524   ratio 0.991
+   T=200 K  figure 0.441   Eq.(12) 0.446   ratio 0.990
+   T=150 K  figure 0.335   Eq.(12) 0.341   ratio 0.984
+   T=100 K  figure 0.198   Eq.(12) 0.199   ratio 0.997
+C3. onset of a separate anti-Stokes maximum, single mode hw=13.92, Lorentz FWHM 5 meV (gamma=2.5 in Eq.12)
+    S from Fig.5(a) T=0 K Stokes/ZPL heights = 0.122; also S = 0.08 and 0.16 as bracket
+   S=0.080: first T (2 K grid) with a separate anti-Stokes maximum = 108 K
+   S=0.122: first T (2 K grid) with a separate anti-Stokes maximum = 88 K
+   S=0.160: first T (2 K grid) with a separate anti-Stokes maximum = 78 K
+   S=0.122, T=70 K: no separate maximum, height/ZPL at +hw 0.046
+   S=0.122, T=140 K: max at +13.65 meV, height/ZPL 0.089, contrast 0.0146
+   S=0.122, T=300 K: max at +13.84 meV, height/ZPL 0.199, contrast 0.0912
+    Fig.5(b) vector curves (fig5_vec.py): 70 K none (0.045); 140 K max +13.68, 0.084, contrast 0.013; 300 K max +13.92, 0.148, contrast 0.055
+C4. CdSe peak A (hw = 4.5 meV): W(-1)/W(+1) = exp(-hw/kT)
+   T= 8 K  0.0015
+   T=20 K  0.0735
+   T=30 K  0.1754
+D. Lamb l=0, Si Hill average: vL=8950 m/s vT=5345 m/s xi=2.5070  (hbar*w*R = 147.7 meV*A)
+   R(Fig.3) text   wR = [165.1 144.  173.7 208.6] meV*A, spread  44.9%; best A/(R+d): d= 10.17 A, max |resid| 1.79 meV; power-law exponent 0.47
+   R(Fig.3) figure wR = [165.1 145.2 168.5 207.3] meV*A, spread  42.8%; best A/(R+d): d=  8.63 A, max |resid| 1.64 meV; power-law exponent 0.50
+   R(Fig.3) Lamb l=0 prediction: [17.2 15.4 12.4  9.9] meV
+   R_eq     text   wR = [143.3 133.4 161.1 182.7] meV*A, spread  37.0%; best A/(R+d): d=  7.67 A, max |resid| 1.61 meV; power-law exponent 0.51
+   R_eq     figure wR = [143.3 134.4 156.2 181.5] meV*A, spread  35.0%; best A/(R+d): d=  6.51 A, max |resid| 1.43 meV; power-law exponent 0.54
+   R_eq     Lamb l=0 prediction: [19.8 16.6 13.4 11.3] meV
+   R_eq = [ 7.46  8.89 11.03 13.05] A
+   local exponents d ln w / d ln R (text values, Fig.3 R): [2.24 0.13 0.19]
+   CdSe (data only, no Lamb claim in this paper): wR = [145.9 123.8 106.7]  exponent 1.79
