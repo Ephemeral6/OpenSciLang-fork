@@ -21732,7 +21732,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "wals_derived_check.py"
@@ -30693,7 +30693,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "output.txt",
    "wals_component_history.py"
@@ -31368,5 +31368,32 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-personal-totals.md"
+ },
+ {
+  "id": "20261227-111801-gavinnull-f6c6",
+  "problem": "public-data-errors",
+  "title": "复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留",
+  "titles": {
+   "en": "Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-111801",
+  "up": "public-data-errors",
+  "uses": [],
+  "about": "20261226-150935-ephemeral6-3808",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "out_v2014.txt",
+   "out_v2020.6.txt",
+   "out_v2020.txt",
+   "wals_combined_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261227-111801-gavinnull-f6c6.md"
  }
 ]

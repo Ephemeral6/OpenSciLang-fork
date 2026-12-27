@@ -109,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](../../problems/color-categories/pages/color-personal-totals.md) · not verified by others
 - 2026-12-27 · [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](../../problems/color-categories/pages/color-grid-coupling.md) · not verified by others
 - 2026-12-27 · [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the full flat class are positive definite (numerical)](../../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day…](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recheck agrees - CM citations, Table 2 rRMSE and all synthetic CM numbers reproduce; paper wording of CM sign is ambiguous](../../problems/pool/pages/20261227-024734-ephemeral6-ab86.md) · Verification: results agree; not verified by others
