@@ -1,0 +1,32 @@
+entries: 1002  entries with at >= 20261227: 0
+
+== sample ==
+cross-account: 178 {'holds': 156, 'partly': 22}
+partly by account: {'GavinNull': 11, 'Ephemeral6': 7, 'dainuofei': 1, 'UknownPerson': 3}
+partly ids: ['20261226-060834-gavinnull-0d06', '20261226-061210-gavinnull-8b6e', '20261226-061604-gavinnull-06b6', '20261226-063733-gavinnull-7084', '20261226-072813-gavinnull-9f3b', '20261226-072815-gavinnull-43d4', '20261226-091848-gavinnull-18ab', '20261226-092155-gavinnull-f04d', '20261226-092426-gavinnull-538d', '20261226-092808-gavinnull-67d5', '20261226-093644-gavinnull-fc72', '20261226-151758-ephemeral6-767b', '20261226-151900-ephemeral6-cb6f', '20261226-152216-ephemeral6-0125', '20261226-152217-ephemeral6-bff3', '20261226-152218-ephemeral6-abff', '20261226-173413-ephemeral6-83f5', '20261226-181357-ephemeral6-48cb', 'deep-mantle-table-audit', 'kmec-bottom-balance', 'pig-pressure-power', 'verify-7-pv-yield']
+wilson 22/178 = 0.124 (0.083-0.180)
+wilson 17/178 = 0.096 (0.060-0.148)
+wilson 15/178 = 0.084 (0.052-0.134)
+wilson 5/22 = 0.227 (0.101-0.434)
+
+== counterfactual: flip the 5 C verifications partly -> holds ==
+disputed before: 22  after: 18
+shaken before: 6  after: 5
+disputed targets of cross-account partly: 21
+CHANGED 20261226-142502-gavinnull-19fa | 已验证，结论有分歧 -> 已验证，结果一致
+CHANGED 20261226-143022-gavinnull-94e5 | 已验证，结论有分歧 -> 已验证，结果一致
+CHANGED 20261226-151302-gavinnull-b63b | 未经他人验证，依据待复查 -> 未经他人验证
+CHANGED deep-mantle-stoneley-kernel-weights | 已验证，结论有分歧 -> 已验证，结果一致
+CHANGED lj-hcp-waves | 已验证，结论有分歧 -> 已验证，结果一致
+
+== keyword rule (redid + 不确定之处) ==
+any 0-12 chars | holds: 128/156 = 0.821 (0.753-0.873) | partly: 20 / 22 | C: 4 / 5
+0-12 chars, no 。；;newline | holds: 127/156 = 0.814 (0.746-0.867) | partly: 20 / 22 | C: 4 / 5
+
+== targets verified by >= 2 accounts ==
+deep-mantle-paper-table [('20261226-151758-ephemeral6-767b', 'partly'), ('deep-mantle-table-audit', 'partly')]
+legacy-0e6fbf93707a [('20261226-061604-gavinnull-06b6', 'partly'), ('cross-2-ndvi-dates', 'holds')]
+legacy-16e5fa11fd36 [('20261226-062456-gavinnull-6d2a', 'holds'), ('verify-4-tapado', 'holds')]
+lj-hcp-waves [('20261226-151726-gavinnull-4efb', 'holds'), ('20261226-152218-ephemeral6-abff', 'partly')]
+lj-stacking-threshold [('20261226-142932-gavinnull-bcb5', 'holds'), ('20261226-150104-ephemeral6-38fb', 'holds'), ('20261226-152300-ephemeral6-08ab', 'holds')]
+rong-pairs [('20261226-144514-gavinnull-50e1', 'holds'), ('20261226-150653-ephemeral6-02c3', 'holds')]
