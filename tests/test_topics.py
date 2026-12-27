@@ -185,8 +185,9 @@ class Topics(test_trust.Views):
         x, y, own = self.add(1), self.add(2), self.add(10)
         many = [self.add(10, uses=[x, y, own]), self.add(10, about=x, result="fails"), self.add(10, uses=[x])]
         trusted = [self.add(3, uses=[x, y]) for _ in range(4)]
-        recent = {f"problems/topic/entries/{xid}.md": i for i, xid in enumerate([*many, *trusted])}
-        self.assertEqual(check.quiet(self.w, recent), {many[2]})
+        for step in (1, 0):  # 0 表示都在同一秒发布
+            recent = {f"problems/topic/entries/{xid}.md": i * step for i, xid in reversed([*enumerate([*many, *trusted])])}
+            self.assertEqual(check.quiet(self.w, recent), {many[2]})
 
 
 if __name__ == "__main__":

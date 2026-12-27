@@ -63,8 +63,9 @@ def landed(ref="HEAD", now=None):
 
 
 def latest_by(w, who, recent):
-    """who 最近 24 小时发布的记录，从早到晚：[(时间, 记录)]。recent 为 landed 的结果。代为搬入的记录由维护者审核，不计入。"""
-    got = [(when, w.entries.get(ENTRY_PATH.fullmatch(path)[2])) for path, when in recent.items()]
+    """who 最近 24 小时发布的记录，从早到晚：[(时间, 记录)]。recent 为 landed 的结果，新的在前，因此反向读取，使同一秒发布的记录保持先后。
+    代为搬入的记录由维护者审核，不计入。"""
+    got = [(when, w.entries.get(ENTRY_PATH.fullmatch(path)[2])) for path, when in reversed(recent.items())]
     return sorted(((when, x) for when, x in got if x and x.author == who and not x.get("moved_by")), key=lambda p: p[0])
 
 
