@@ -109,9 +109,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../../problems/color-categories/pages/color-heldout-hue.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复算一致：66 片中 32 片、334 字中第一；严格窄框架下 22 片，与另一字并列第一](../../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](../../problems/color-categories/pages/color-one-step.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md) · 验证：结果一致；未经他人验证

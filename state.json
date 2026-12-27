@@ -21616,7 +21616,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "pwt_sudan_check.py"
@@ -31655,5 +31655,32 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-heldout-hue.md"
+ },
+ {
+  "id": "20261227-114125-gavinnull-1d2c",
+  "problem": "public-data-errors",
+  "title": "复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符",
+  "titles": {
+   "en": "Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-114125",
+  "up": "public-data-errors",
+  "uses": [],
+  "about": "20261226-150928-ephemeral6-0683",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "pwt_sdn_recheck.py",
+   "pwt_sdn_recheck_output.txt",
+   "sources_recheck.py",
+   "sources_recheck_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261227-114125-gavinnull-1d2c.md"
  }
 ]
