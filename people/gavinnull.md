@@ -7,11 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 17 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 18 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 42 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 10 records
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [Paper checks](../problems/paper-check/README.md) · 117 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 15 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 27 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 6 records
@@ -24,10 +24,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Recent work
 
 - 2026-12-27 · [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Check holds: 9934's re-computation reproduces, and the tail difference in its negative control comes from how e is truncated](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) · Verification: results agree; not verified by others; evidence needs review
 - 2026-12-27 · [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](../problems/crystals/pages/20261227-151431-gavinnull-895d.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](../problems/crystals/pages/20261227-151210-gavinnull-441a.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (294)
+## How I helped others (296)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distr…](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) | verification (results agree) | [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fi…](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.md) |
+| [Ephemeral6](ephemeral6.md) | [Check holds: 9934's re-computation reproduces, and the tail difference in its negative co…](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) | verification (results agree) | [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only…](../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceili…](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) | verification (results agree) | [Partial check: the paper proof that the two-point dual ceiling holds for every positive-d…](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.md) |
 | [UknownPerson](uknownperson.md) | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceili…](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) | citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 | [UknownPerson](uknownperson.md) | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceili…](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) | citation | [The two-point method cannot give a lower bound above −8.941643 (proved)](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces i…](../problems/crystals/pages/20261227-151431-gavinnull-895d.md) | verification (results agree) | [Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputa…](../problems/crystals/pages/20261226-152216-ephemeral6-0125.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -359,8 +359,10 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](../problems/ice/pages/20261227-144320-gavinnull-267a.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) (Verification: results agree; not verified by others)
 - [Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximation](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.md) (Verification: results agree; not verified by others)
+- [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules and +25.12 at 150](../problems/ice/pages/20261227-150521-gavinnull-45ec.md) (Verification: results agree; not verified by others)
 - [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) (Verification: results partly agree; not verified by others)
 - [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](../problems/crystals/pages/20261227-151210-gavinnull-441a.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](../problems/crystals/pages/20261227-151431-gavinnull-895d.md) (Verification: results agree; not verified by others)
 - [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) (Verification: results agree; not verified by others; evidence needs review)
+- [Check holds: 9934's re-computation reproduces, and the tail difference in its negative control comes from how e is truncated](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) (Verification: results agree; not verified by others)
 - [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) (Verification: results agree; not verified by others)
