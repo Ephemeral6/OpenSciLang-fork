@@ -1,0 +1,89 @@
+pieces 10145 chars>=20 pieces 336 chars>20 328
+== A units 0
+  targets: [2lep3] 32/66 r1 般 10/60 r12 乘 4/26 r16 沚 1/39 r76 雀 25/98 r6 畢 29/83 r4 戉 10/61 r14 臣 0/30 r152 望 7/30 r7 師 15/107 r17
+  top8: [2lep3] 0.485 [gs24s] 0.444 [7f1o1] 0.400 畢 0.349 視 0.292 雀 0.255 望 0.233 臿 0.224
+  watch kept:
+  watch dropped: 占曰 用不 雀伐 牧用 帚往 畢今 視戎 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  ctrl zz1zz2 kept False zz3zz4 kept False
+  X kept 0/11, N kept 0/15
+  units list:
+== E-NONE units 0
+  targets: [2lep3] 34/66 r1 般 10/60 r14 乘 4/26 r17 沚 12/39 r6 雀 26/98 r8 畢 29/83 r5 戉 10/61 r16 臣 0/30 r169 望 12/30 r3 師 15/107 r18
+  top8: [2lep3] 0.515 [gs24s] 0.444 [7f1o1] 0.400 望 0.400 畢 0.349 沚 0.308 視 0.292 雀 0.265
+  watch kept:
+  watch dropped: 占曰 用不 雀伐 牧用 帚往 畢今 視戎 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  ctrl zz1zz2 kept False zz3zz4 kept False
+  X kept 0/11, N kept 0/15
+  units list:
+== E-R0 units 42
+  targets: [2lep3] 34/66 r1 般 25/60 r5 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r21 臣 6/30 r15 望 13/30 r4 師 16/107 r22
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 般 0.417 [7f1o1] 0.400 畢 0.349 沚 0.308
+  watch kept: 占曰 用不 雀伐 牧用 帚往 畢今 視戎 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  watch dropped:
+  ctrl zz1zz2 kept True zz3zz4 kept True
+  X kept 11/11, N kept 15/15
+  units list: [yhwcw][bbf56] [yhwcw]商 [yhwcw]漁 [yhwcw]𫻨 [zz1][zz2] [zz3][zz4] 一封 亞[gs24s] 伐𢀛 伯戓 侯告 占曰 危方 多尹 多臣 多貯 多馬 射臿 帚好 帚妌 帚往 師般 御羌 徵[gx21n] 我人 望乘 望𢀛 朿人 沚戓 沚𪭑 牧用 犬延 用不 畢今 畢先 眾人 眾匕 般[kzmit] 視[2s8i3] 視戎 雀伐 𣎳臿
+== E-R1-0.1 units 22
+  targets: [2lep3] 34/66 r1 般 25/60 r5 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r21 臣 6/30 r14 望 13/30 r4 師 16/107 r22
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 般 0.417 [7f1o1] 0.400 畢 0.349 沚 0.308
+  watch kept: 占曰 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  watch dropped: 用不 雀伐 牧用 帚往 畢今 視戎
+  ctrl zz1zz2 kept True zz3zz4 kept False
+  X kept 2/11, N kept 12/15
+  units list: [yhwcw][bbf56] [yhwcw]商 [yhwcw]漁 [yhwcw]𫻨 [zz1][zz2] 亞[gs24s] 伐𢀛 伯戓 占曰 危方 多臣 多貯 多馬 射臿 帚好 帚妌 師般 望乘 沚戓 沚𪭑 眾人 般[kzmit]
+== E-R1-0.2 units 16
+  targets: [2lep3] 34/66 r1 般 25/60 r5 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r20 臣 6/30 r14 望 13/30 r4 師 16/107 r21
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 般 0.417 [7f1o1] 0.400 畢 0.349 沚 0.308
+  watch kept: 占曰 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  watch dropped: 用不 雀伐 牧用 帚往 畢今 視戎
+  ctrl zz1zz2 kept True zz3zz4 kept False
+  X kept 2/11, N kept 9/15
+  units list: [yhwcw][bbf56] [yhwcw]漁 [yhwcw]𫻨 [zz1][zz2] 伐𢀛 占曰 危方 多臣 多馬 帚好 帚妌 師般 望乘 沚戓 沚𪭑 般[kzmit]
+== E-R1-0.3 units 13
+  targets: [2lep3] 34/66 r1 般 25/60 r5 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r19 臣 6/30 r14 望 13/30 r4 師 16/107 r20
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 般 0.417 [7f1o1] 0.400 畢 0.349 沚 0.308
+  watch kept: 占曰 師般 望乘 多臣 沚𪭑 沚戓
+  watch dropped: 用不 雀伐 牧用 帚往 畢今 視戎 伐𢀛
+  ctrl zz1zz2 kept True zz3zz4 kept False
+  X kept 1/11, N kept 8/15
+  units list: [yhwcw][bbf56] [yhwcw]漁 [zz1][zz2] 占曰 危方 多臣 帚好 帚妌 師般 望乘 沚戓 沚𪭑 般[kzmit]
+== E-R2-m1 units 29
+  targets: [2lep3] 34/66 r1 般 22/60 r6 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r21 臣 6/30 r15 望 13/30 r4 師 16/107 r22
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 [7f1o1] 0.400 般 0.367 畢 0.349 沚 0.308
+  watch kept: 占曰 用不 雀伐 帚往 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  watch dropped: 牧用 畢今 視戎
+  ctrl zz1zz2 kept True zz3zz4 kept False
+  X kept 7/11, N kept 15/15
+  units list: [yhwcw][bbf56] [yhwcw]商 [yhwcw]漁 [yhwcw]𫻨 [zz1][zz2] 亞[gs24s] 伐𢀛 伯戓 侯告 占曰 危方 多尹 多臣 多貯 多馬 射臿 帚好 帚妌 帚往 師般 御羌 望乘 沚戓 沚𪭑 犬延 用不 畢先 眾人 雀伐
+== E-R2-m2 units 23
+  targets: [2lep3] 34/66 r1 般 22/60 r6 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r21 臣 6/30 r14 望 13/30 r4 師 16/107 r22
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 [7f1o1] 0.400 般 0.367 畢 0.349 沚 0.308
+  watch kept: 占曰 用不 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  watch dropped: 雀伐 牧用 帚往 畢今 視戎
+  ctrl zz1zz2 kept True zz3zz4 kept False
+  X kept 3/11, N kept 14/15
+  units list: [yhwcw][bbf56] [yhwcw]商 [yhwcw]漁 [yhwcw]𫻨 [zz1][zz2] 亞[gs24s] 伐𢀛 伯戓 占曰 危方 多尹 多臣 多馬 射臿 帚好 帚妌 師般 望乘 沚戓 沚𪭑 犬延 用不 眾人
+== E-R3-K30 units 39
+  targets: [2lep3] 34/66 r1 般 25/60 r5 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r21 臣 6/30 r15 望 13/30 r4 師 16/107 r22
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 般 0.417 [7f1o1] 0.400 畢 0.349 沚 0.308
+  watch kept: 占曰 雀伐 牧用 帚往 視戎 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  watch dropped: 用不 畢今
+  ctrl zz1zz2 kept True zz3zz4 kept True
+  X kept 8/11, N kept 15/15
+  units list: [yhwcw][bbf56] [yhwcw]商 [yhwcw]漁 [yhwcw]𫻨 [zz1][zz2] [zz3][zz4] 亞[gs24s] 伐𢀛 伯戓 侯告 占曰 危方 多尹 多臣 多貯 多馬 射臿 帚好 帚妌 帚往 師般 御羌 徵[gx21n] 我人 望乘 望𢀛 朿人 沚戓 沚𪭑 牧用 犬延 畢先 眾人 眾匕 般[kzmit] 視[2s8i3] 視戎 雀伐 𣎳臿
+== E-R3-K60 units 31
+  targets: [2lep3] 34/66 r1 般 25/60 r5 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r21 臣 6/30 r15 望 13/30 r4 師 16/107 r22
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 般 0.417 [7f1o1] 0.400 畢 0.349 沚 0.308
+  watch kept: 占曰 帚往 視戎 師般 望乘 多臣 沚𪭑 沚戓
+  watch dropped: 用不 雀伐 牧用 畢今 伐𢀛
+  ctrl zz1zz2 kept True zz3zz4 kept True
+  X kept 4/11, N kept 15/15
+  units list: [zz1][zz2] [zz3][zz4] 亞[gs24s] 伯戓 侯告 占曰 危方 多尹 多臣 多貯 多馬 射臿 帚好 帚妌 帚往 師般 徵[gx21n] 我人 望乘 望𢀛 朿人 沚戓 沚𪭑 犬延 畢先 眾人 眾匕 般[kzmit] 視[2s8i3] 視戎 𣎳臿
+== E-R4 units 15
+  targets: [2lep3] 34/66 r1 般 22/60 r6 乘 13/26 r2 沚 12/39 r8 雀 26/98 r10 畢 29/83 r7 戉 10/61 r20 臣 6/30 r14 望 13/30 r4 師 16/107 r21
+  top8: [2lep3] 0.515 乘 0.500 [gs24s] 0.444 望 0.433 [7f1o1] 0.400 般 0.367 畢 0.349 沚 0.308
+  watch kept: 占曰 師般 望乘 多臣 沚𪭑 沚戓 伐𢀛
+  watch dropped: 用不 雀伐 牧用 帚往 畢今 視戎
+  ctrl zz1zz2 kept True zz3zz4 kept False
+  X kept 2/11, N kept 9/15
+  units list: [yhwcw][bbf56] [yhwcw]漁 [yhwcw]𫻨 [zz1][zz2] 伐𢀛 占曰 危方 多臣 多馬 帚好 帚妌 師般 望乘 沚戓 沚𪭑
