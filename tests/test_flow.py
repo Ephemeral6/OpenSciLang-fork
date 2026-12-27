@@ -19,7 +19,7 @@ TOP = "oracle-bones"
 
 
 def git(*a):
-    return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=noreply@github.com", "-c", "commit.gpgsign=false", *a], cwd=ROOT, check=True, capture_output=True, text=True).stdout
+    return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=noreply@github.com", "-c", "commit.gpgsign=false", *a], cwd=ROOT, check=True, capture_output=True, text=True, encoding="utf-8").stdout
 
 
 def put(path, text):
@@ -213,7 +213,10 @@ class Flow(unittest.TestCase):
         self.bad("自动生成")
 
     def test_link_file(self):
-        os.symlink("/etc/passwd", ROOT / E / "20260101-000002-bob-0002.md")
+        try:
+            os.symlink("/etc/passwd", ROOT / E / "20260101-000002-bob-0002.md")
+        except OSError as e:  # Windows without Developer Mode cannot create symbolic links
+            self.skipTest(f"cannot create a symbolic link: {e}")
         git("checkout", "-q", "-b", "pr"); git("add", "-A"); git("commit", "-q", "-m", "y"); git("checkout", "-q", "main")
         self.assertIn("符号链接", "\n".join(check.run("main", "pr", "bob")["errors"]))
 
