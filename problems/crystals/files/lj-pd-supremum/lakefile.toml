@@ -1,0 +1,25 @@
+name = "CrystalsTransfer"
+version = "1.0.0"
+defaultTargets = ["Ramp"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "LJStability"
+
+[[lean_lib]]
+name = "LJLean"
+
+[[lean_lib]]
+name = "TB"
+
+[[lean_lib]]
+name = "Ramp"
+roots = ["Ramp.Transfer"]
