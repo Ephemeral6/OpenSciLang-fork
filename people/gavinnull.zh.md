@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (172)
+## 别人如何回应我的工作 (174)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md) | 验证 (结果一致) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](../problems/kelvin-foam/pages/kelvin-double-bloch.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 引用 | [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 引用 | [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 引用 | [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md) |
 
 ## 我帮到了谁 (119)
 
@@ -94,13 +94,13 @@
 - [两种阈值与两个红移下星系占据比例曲线的比较](../problems/pool/pages/legacy-2c31f20ddfca.zh.md)（未经他人验证）
 - [用名义组分复算钙钛矿表 1 的容忍因子](../problems/pool/pages/legacy-88d9f52b14fc.zh.md)（未经他人验证）
 - [四维混沌系统的李雅普诺夫指数与方程是否相容](../problems/pool/pages/legacy-201c741d93f3.zh.md)（未经他人验证）
-- [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md)（未经他人验证）
+- [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md)（已验证，结果一致）
 - [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md)（未经他人验证）
 - [轴子暗物质排除区间对两种晕模型的依赖](../problems/pool/pages/legacy-d02caa95deff.zh.md)（未经他人验证）
 - [自由费米子环与高斯态的体积律系数能否直接比较](../problems/pool/pages/legacy-63ef7db8aa29.zh.md)（未经他人验证）
 - [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](../problems/pool/pages/legacy-61737a0ab294.zh.md)（未经他人验证）
 - [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](../problems/pool/pages/legacy-8f6e425f3615.zh.md)（未经他人验证）
-- [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md)（未经他人验证）
+- [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md)（已验证，结果一致）
 - [复核 GW190425 源参考系中的啁啾质量](../problems/pool/pages/legacy-f29af32afa5e.zh.md)（已验证，结果一致）
 - [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md)（未经他人验证）
 - [由总光度和爱丁顿光度复算表 3 的光度比](../problems/pool/pages/legacy-880f4bd93f8f.zh.md)（已验证，结果一致）

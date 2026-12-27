@@ -45,7 +45,7 @@
 | [Carbon sequestration along a gradient of tidal marsh degradation in response to sea level rise](https://doi.org/10.5194/bg-23-851-2026) | [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](legacy-2091fb45ea1e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Cloud-radiative impact on the dynamics and predictability of an idealized extratropical cyclone](https://doi.org/10.5194/wcd-4-115-2023) | [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](legacy-45b9865f9cab.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Combining geodetic data and summer MODIS albedo anomalies for annual glacier mass balance estimation](https://doi.org/10.5194/tc-20-6839-2026) | [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](legacy-2599d685d6da.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](legacy-4508aae3f680.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](legacy-4508aae3f680.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Compounding sub-seasonal variations in Greenland outlet glacier dynamics revealed by high-resolution observations](https://doi.org/10.5194/tc-20-3875-2026) | [格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ_d、AVA v0 与帕米尔对照](legacy-a641b11f7eb5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Constraining the projections of tropical extreme precipitation with radiation–precipitation relationship](https://doi.org/10.1088/1748-9326/ae4117) | [五天累计同为 30 mm 的合成算例中，降水由三天均摊改为一天集中时，饱和响应下的 γ 从 3/40 降至 3/80，线性响应下则不变](legacy-c979727c2344.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Constraining uncertainty in projected precipitation over land with causal discovery](https://doi.org/10.5194/esd-16-607-2025) | [陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷](legacy-f0a483106e3d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -74,7 +74,7 @@
 | [Field investigations of coastal sea surface temperature drop after typhoon passages](https://doi.org/10.5194/essd-11-323-2019) | [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](legacy-772512430d46.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [First ice thickness measurements in Tierra del Fuego at Schiaparelli Glacier, Chile](https://doi.org/10.5194/essd-13-231-2021) | [Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例](legacy-3f377687a2b2.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124) | [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](legacy-fd2316203e34.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
-| [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](legacy-12847fbf4f37.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](legacy-12847fbf4f37.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [GPTCast: a weather language model for precipitation nowcasting](https://doi.org/10.5194/gmd-18-5351-2025) | [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](legacy-5c21eb17cee7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitati…](https://doi.org/10.3390/rs9030255) | [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](legacy-826faadb87e1.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [GlaUnTI: a hybrid physics–machine learning model enables transferable glacier surface mass balance estimation](https://doi.org/10.5194/tc-20-6045-2026) | [GlaUnTI 验证损失、检查点选择与降水不确定性核查](legacy-89778815aa59.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -230,6 +230,8 @@
 | [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](20261226-093644-gavinnull-fc72.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
 | [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](agua-negra-dod.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
 | [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](bowdoin-timing.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
+| [复核一致：BODC 数据可复现表 1 全部 48 个数，正午偏暖只来自 15 号站](20261226-184131-ephemeral6-fe82.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
+| [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](20261227-015052-ephemeral6-0d8c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
 
 ## 参与
 

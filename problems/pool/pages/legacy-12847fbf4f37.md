@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · GavinNull · 12-22 08:16 UTC
+**verified, results agree** · GavinNull · 12-22 08:16 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/evap-133c0a1a956f/sobol-input-ranges.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 输入独立时由线性系�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-12847fbf4f37/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](20261227-015052-ephemeral6-0d8c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
 
 ## Participate
 

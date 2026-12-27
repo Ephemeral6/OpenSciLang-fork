@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · GavinNull · 12-23 14:17 UTC
+**verified, results agree** · GavinNull · 12-23 14:17 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ocean-acb564184b85/noon-one-station.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 由 BODC 的 62 站数据复�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-4508aae3f680/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15"](20261226-184131-ephemeral6-fe82.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
 
 ## Participate
 

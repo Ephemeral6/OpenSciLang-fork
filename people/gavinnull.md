@@ -27,15 +27,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (172)
+## How others responded to my work (174)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's …](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) | verification (results agree) | [Sobol indices of the GAIA model recalculated from linear coefficients and variances under…](../problems/pool/pages/legacy-12847fbf4f37.md) |
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | [Independent triangulated-surface computation finds no area-reducing direction in any 16-b…](../problems/kelvin-foam/pages/kelvin-double-bloch.md) |
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation o…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) |
-| [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41…](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) |
 
 ## How I helped others (119)
 
@@ -94,13 +94,13 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Comparison of galaxy occupation fraction curves for two thresholds at two redshifts](../problems/pool/pages/legacy-2c31f20ddfca.md) (not verified by others)
 - [Tolerance factors in Table 1 for perovskites recalculated from nominal compositions](../problems/pool/pages/legacy-88d9f52b14fc.md) (not verified by others)
 - [Are the Lyapunov exponents of a four-dimensional chaotic system consistent with its equations?](../problems/pool/pages/legacy-201c741d93f3.md) (not verified by others)
-- [Sobol indices of the GAIA model recalculated from linear coefficients and variances under independent inputs](../problems/pool/pages/legacy-12847fbf4f37.md) (not verified by others)
+- [Sobol indices of the GAIA model recalculated from linear coefficients and variances under independent inputs](../problems/pool/pages/legacy-12847fbf4f37.md) (verified, results agree)
 - [Effect of increasing voltage on the exponential term in a ferroelectric switching time formula](../problems/pool/pages/legacy-b224ee15004c.md) (not verified by others)
 - [Dependence of axion dark matter exclusion ranges on two halo models](../problems/pool/pages/legacy-d02caa95deff.md) (not verified by others)
 - [Can volume-law coefficients of free-fermion rings and Gaussian states be compared directly?](../problems/pool/pages/legacy-63ef7db8aa29.md) (not verified by others)
 - [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal the CA efficiency?](../problems/pool/pages/legacy-61737a0ab294.md) (not verified by others)
 - [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) (not verified by others)
-- [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) (not verified by others)
+- [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) (verified, results agree)
 - [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) (verified, results agree)
 - [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 GHz?](../problems/pool/pages/legacy-bb1da2abc10f.md) (not verified by others)
 - [Luminosity ratios in Table 3 recalculated from total and Eddington luminosities](../problems/pool/pages/legacy-880f4bd93f8f.md) (verified, results agree)

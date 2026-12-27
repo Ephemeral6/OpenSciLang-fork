@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 143 records
+- [Paper checks](../problems/paper-check/README.md) · 145 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 10 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 6 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15"](../problems/pool/pages/20261226-184131-ephemeral6-fe82.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y overshoots chi＿y by 5-11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.md) · not verified by others
 - 2026-12-26 · [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) · not verified by others
-- 2026-12-26 · [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) | proposed answer | ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 m…](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) |
 | [dainuofei](dainuofei.md) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) | citation | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the ob…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
 
-## How I helped others (134)
+## How I helped others (136)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's …](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) | verification (results agree) | [Sobol indices of the GAIA model recalculated from linear coefficients and variances under…](../problems/pool/pages/legacy-12847fbf4f37.md) |
+| [GavinNull](gavinnull.md) | ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias…](../problems/pool/pages/20261226-184131-ephemeral6-fe82.md) | verification (results agree) | [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) |
 | [UknownPerson](uknownperson.md) | [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly s…](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) | verification (results agree) | [Can four sets of capacitor cycling data satisfy the slope, standard deviation and coeffic…](../problems/pool/pages/legacy-95602faa389d.md) |
 | [GavinNull](gavinnull.md) | [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E…](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) | verification (results agree) | ["Public near-wall snapshots: a single instant deviates from the long-time variance by abo…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
 | [GavinNull](gavinnull.md) | [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E…](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) | citation | ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolv…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
-| [GavinNull](gavinnull.md) | ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) | verification (results agree) | [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) |
-| [GavinNull](gavinnull.md) | ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15…](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -377,3 +377,5 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) (not verified by others)
 - [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) (Verification: results agree; not verified by others)
 - [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y overshoots chi＿y by 5-11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.md) (not verified by others)
+- ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15"](../problems/pool/pages/20261226-184131-ephemeral6-fe82.md) (Verification: results agree; not verified by others)
+- ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) (Verification: results agree; not verified by others)

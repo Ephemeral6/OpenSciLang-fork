@@ -93,8 +93,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](../../../problems/pool/pages/20261227-015052-ephemeral6-0d8c.md) · Verification: results agree; not verified by others
+- ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15"](../../../problems/pool/pages/20261226-184131-ephemeral6-fe82.md) · Verification: results agree; not verified by others
 - [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y overshoots chi＿y by 5-11%](../../../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.md) · not verified by others
 - [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](../../../problems/pool/pages/20261226-182855-ephemeral6-4959.md) · Verification: results agree; not verified by others
 - [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../../../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) · not verified by others
-- ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../../../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) · Verification: results agree; not verified by others
-- [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../../../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) · Verification: results partly agree; not verified by others

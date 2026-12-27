@@ -23,7 +23,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [The bulk parameterizations of turbulent air–sea fluxes in NEMO4: the origin of sea surface temperature differences in a global model study](https://doi.org/10.5194/gmd-15-6873-2022)  | `ocean-a57f7363aa72` | [1](../../../pool/pages/legacy-f5ce607196e0.md) |
 | 2021 | [A new global gridded sea surface temperature data product based on multisource data](https://doi.org/10.5194/essd-13-2111-2021)  | `ocean-0328b862d50d` | [1](../../../pool/pages/legacy-058b8b1951b5.md) |
 | 2021 | [CMIP5-Based Projection of Decadal and Seasonal Sea Surface Temperature Variations in East China Shelf Seas](https://doi.org/10.3390/jmse9040367)  | `ocean-480923cb88ad` | [1](../../../paper-check/pages/jmse-sst-2100-horizon.md) |
-| 2021 | [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841)  | `ocean-acb564184b85` | [1](../../../pool/pages/legacy-4508aae3f680.md) |
 | 2021 | [Sea Surface Temperature: From Observation to Applications](https://doi.org/10.3390/jmse9111284)  | `ocean-788785281568` | [1](../../../paper-check/pages/jmse-sst-2100-horizon.md) |
 | 2020 | [DINCAE 1.0: a convolutional neural network with error estimates to reconstruct sea surface temperature satellite observations](https://doi.org/10.5194/gmd-13-1609-2020)  | `ocean-53e7ecb0da3b` | [1](../../../pool/pages/legacy-495b0761e3ad.md) |
 | 2019 | [Field investigations of coastal sea surface temperature drop after typhoon passages](https://doi.org/10.5194/essd-11-323-2019)  | `ocean-d63f18cdb8d1` | [1](../../../pool/pages/legacy-772512430d46.md) |
@@ -234,6 +233,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [A Study of Wave-Induced Effects on Sea Surface Temperature Simulations during Typhoon Events](https://doi.org/10.3390/jmse9060622)  | `ocean-bb47d95e2c7c` | — |
 | 2021 | [Assessment of Global FY-3C/VIRR Sea Surface Temperature](https://doi.org/10.3390/rs13163249)  | `ocean-49c000e01609` | — |
 | 2021 | [Can the Structure Similarity of Training Patches Affect the Sea Surface Temperature Deep Learning Super-Resolution?](https://doi.org/10.3390/rs13183568)  | `ocean-04d59cfcd9e8` | — |
+| 2021 | [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841)  | `ocean-acb564184b85` | [1](../../../pool/pages/legacy-4508aae3f680.md) |
 | 2021 | [Deep Learning of Sea Surface Temperature Patterns to Identify Ocean Extremes](https://doi.org/10.3390/rs13040744)  | `ocean-c1554d14e5fa` | — |
 | 2021 | [Distinct Evolution of Sea Surface Temperature over the Cold Tongue Region in South China Sea during Various El Niño Events](https://doi.org/10.3390/atmos12121689)  | `ocean-301e3c9afa45` | — |
 | 2021 | [High-Resolution Ocean Currents from Sea Surface Temperature Observations: The Catalan Sea (Western Mediterranean)](https://doi.org/10.3390/rs13183635)  | `ocean-ea52e9cefad6` | — |

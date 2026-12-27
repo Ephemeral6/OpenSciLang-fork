@@ -26,7 +26,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Validation of SWAT+ Hydrological Model Using Remote Sensing-Based Evapotranspiration Data](https://doi.org/10.5194/agile-giss-7-37-2026)  | `evap-847804f9a8c3` | [1](../../../pool/pages/legacy-60d90f19e830.md) |
 | 2025 | [Assessing evapotranspiration dynamics across central Europe in the context of land–atmosphere drivers](https://doi.org/10.5194/bg-22-3721-2025)  | `evap-1e4eb8293096` | [1](../../../pool/pages/legacy-77155c1aa0e9.md) |
 | 2025 | [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025)  | `evap-936c9289335a` | [1](../../../pool/pages/legacy-1936f44365ff.md) |
-| 2024 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465)  | `evap-133c0a1a956f` | [1](../../../pool/pages/legacy-12847fbf4f37.md) |
 | 2024 | [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024)  | `evap-686229882f6c` | [1](../../../pool/pages/legacy-b4c689839523.md) |
 | 2024 | [Satellite-based near-real-time global daily terrestrial evapotranspiration estimates](https://doi.org/10.5194/essd-16-3993-2024)  | `evap-21890994b9a8` | [1](../../../pool/pages/legacy-fa3ccb95e01c.md) |
 | 2022 | [Attribution of global evapotranspiration trends based on the Budyko framework](https://doi.org/10.5194/hess-26-3691-2022)  | `evap-5e6de3645e9a` | [1](../../../pool/pages/legacy-699c1130c17f.md) |
@@ -110,6 +109,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Evaluation and Drivers of Four Evapotranspiration Products in the Yellow River Basin](https://doi.org/10.3390/rs16111829)  | `evap-7bbb5f2789de` | — |
 | 2024 | [Evapotranspiration Analysis in Central Italy: A Combined Trend and Clustering Approach](https://doi.org/10.3390/cli12050064)  | `evap-0e972122cbd0` | — |
 | 2024 | [Evapotranspiration Estimation with the Budyko Framework for Canadian Watersheds](https://doi.org/10.3390/hydrology11110191)  | `evap-33973b0618f4` | — |
+| 2024 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465)  | `evap-133c0a1a956f` | [1](../../../pool/pages/legacy-12847fbf4f37.md) |
 | 2024 | [General dry trends according to the standardized precipitation evapotranspiration index in mainland Chile](https://doi.org/10.3389/feart.2024.1355443)  | `evap-7a8ae49a49d2` | — |
 | 2024 | [Investigation of Temperature, Precipitation, Evapotranspiration, and New Thornthwaite Climate Classification in Thailand](https://doi.org/10.3390/atmos15030379)  | `evap-70578613fb50` | — |
 | 2024 | [Machine Learning-Based Estimation of Daily Cropland Evapotranspiration in Diverse Climate Zones](https://doi.org/10.3390/rs16050730)  | `evap-25cdf964df22` | — |

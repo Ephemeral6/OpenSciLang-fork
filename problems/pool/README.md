@@ -54,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 45 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 144 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 142 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 27 |
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Confirmed: the stated input ranges give S1 ≈ (0.22, 0.52, 0.25) for GAIA, not Table 3's (0.147, 0.715, 0.138), even when run through SALib"](pages/20261227-015052-ephemeral6-0d8c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 01:50 |
+| ["Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15"](pages/20261226-184131-ephemeral6-fe82.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:41 |
 | [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](pages/20261226-182855-ephemeral6-4959.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:28 |
 | ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](pages/20261226-182029-ephemeral6-3c23.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:20 |
 | [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](pages/20261226-181357-ephemeral6-48cb.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](pages/20261226-095119-gavinnull-ffa1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
 | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](pages/agua-negra-dod.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
 | ["Recheck of the KG-NLNN audit (Wang et al., HESS 2026): equation bound, Table 2, Table C1, 100x van Genuchten units, Fig. 9 RMSE ＜ MAE at 1.00 m and Zenodo code reproduced; test extrema exceed the training range at 7/20 stations, but chang…](pages/20261226-093644-gavinnull-fc72.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
-| ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ~9.5x does not"](pages/20261226-092808-gavinnull-67d5.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
-| ["Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 arithmetic and code gaps hold; for the Sect. 3.1.3 inconsistency the figures point to the opposite diagnosis"](pages/20261226-092426-gavinnull-538d.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:24 |
 
 ## Participate
 
