@@ -1,0 +1,83 @@
+# run date (UTC): Sun 27 Dec 11:45:52 UTC 2026
+
+## future_window.py  (filter from-pub-date:2028-01-01)
+total-results 2278 harvested 2278 unique 2278
+offset distribution (top 12): [(10, 611), (2, 577), (3, 265), (90, 95), (100, 71), (4, 61), (26, 58), (89, 43), (5, 37), (7, 32), (24, 28), (99, 27)]
+offset 1: n=0 sameMD=0 janeway=0
+offset 2: n=577 sameMD=1 janeway=0
+offset 3: n=265 sameMD=10 janeway=0
+offset 9: n=16 sameMD=0 janeway=0
+offset 10: n=611 sameMD=588 janeway=593
+offset 11: n=7 sameMD=0 janeway=0
+offset 90: n=95 sameMD=24 janeway=0
+offset 100: n=71 sameMD=34 janeway=0
+offset10 deposited==created (date): 564
+offset10 janeway members: 28
+offset10 created>=2022-07: 597 of which janeway 593
+offset10 by created year: [(2018, 2), (2019, 9), (2020, 1), (2021, 2), (2022, 30), (2023, 88), (2024, 106), (2025, 150), (2026, 223)]
+offset10 2026 by month: [(1, 4), (2, 4), (3, 11), (4, 4), (5, 9), (6, 7), (7, 15), (8, 25), (9, 27), (10, 29), (11, 42), (12, 46)]
+janeway top publishers: [('University of Michigan Library', 178), ('Iowa State University', 100), ('Open Library of the Humanities', 98), ('The Ohio State University Libraries', 53), ('University of Wales Press/Gwasg Prifysgol Cymru', 25)]
+
+## offset_counts.py --counts 1,5,8,9,10,11,12,20  (offset, total, per created year)
+1 5290739 {2002: 19728, 2003: 63777, 2004: 83852, 2005: 108841, 2006: 133756, 2007: 129515, 2008: 160069, 2009: 164150, 2010: 180324, 2011: 193991, 2012: 225626, 2013: 206329, 2014: 224508, 2015: 254518, 2016: 250410, 2017: 271105, 2018: 281947, 2019: 292430, 2020: 327311, 2021: 309038, 2022: 272890, 2023: 284953, 2024: 312919, 2025: 333773, 2026: 204979}
+5 15502 {2002: 20, 2003: 51, 2004: 12, 2005: 31, 2006: 868, 2007: 139, 2008: 51, 2009: 388, 2010: 64, 2011: 2239, 2012: 1285, 2013: 1847, 2014: 598, 2015: 364, 2016: 2309, 2017: 940, 2018: 712, 2019: 1268, 2020: 1282, 2021: 994, 2022: 3, 2023: 1, 2024: 2, 2025: 33, 2026: 1}
+8 13641 {2003: 321, 2004: 7, 2005: 50, 2006: 46, 2007: 9, 2008: 5, 2009: 724, 2010: 240, 2011: 138, 2012: 295, 2013: 767, 2014: 163, 2015: 87, 2016: 400, 2017: 9303, 2018: 1073, 2019: 4, 2020: 3, 2022: 2, 2025: 2, 2026: 2}
+9 6209 {2002: 671, 2003: 5, 2004: 2, 2005: 63, 2006: 2, 2007: 1, 2008: 4, 2009: 105, 2010: 58, 2011: 390, 2012: 201, 2013: 181, 2014: 37, 2015: 115, 2016: 3286, 2017: 1057, 2018: 15, 2020: 2, 2021: 8, 2022: 1, 2023: 1, 2025: 2, 2026: 2}
+10 11135 {2002: 2, 2003: 1, 2004: 58, 2005: 36, 2007: 29, 2008: 2, 2009: 28, 2010: 85, 2011: 280, 2012: 13, 2013: 36, 2014: 125, 2015: 9663, 2016: 165, 2017: 1, 2018: 2, 2019: 9, 2020: 1, 2021: 2, 2022: 30, 2023: 88, 2024: 106, 2025: 150, 2026: 223}
+11 69297 {2003: 831, 2004: 6, 2005: 4, 2006: 3, 2007: 3, 2008: 543, 2009: 88, 2010: 163, 2011: 80, 2012: 16, 2013: 76, 2014: 67395, 2015: 82, 2018: 1, 2019: 1, 2022: 1, 2023: 1, 2025: 1, 2026: 2}
+12 817 {2003: 1, 2004: 5, 2006: 1, 2007: 9, 2008: 23, 2009: 146, 2010: 31, 2011: 66, 2012: 295, 2013: 68, 2014: 166, 2019: 2, 2022: 1, 2025: 1, 2026: 2}
+20 7 {2004: 4, 2020: 1, 2025: 2}
+
+## offset_counts.py --harvest 10 (all created years): harvested count
+harvested 11135
+
+## oai_sample.py 30
+{"doi": "10.16995/wwe.16561", "crossref_published": [2035, 7, 10], "created": [2025, 7, 10], "oai": "https://ijwwe.uwp.co.uk/api/oai/", "dc_date": ["2025-12-15T20:05:00Z"], "dc_identifier_doi": ["https://doi.org/10.16922/ijwwe.12.2"], "oai_error": []}
+{"doi": "10.16995/glossa.10776", "crossref_published": [2034, 9, 5], "created": [2024, 9, 5], "oai": "https://www.glossa-journal.org/api/oai/", "dc_date": ["2024-10-07T20:16:00Z"], "dc_identifier_doi": ["https://doi.org/10.16995/glossa.10776"], "oai_error": []}
+{"doi": "10.3998/gs.8319", "crossref_published": [2035, 9, 23], "created": [2025, 9, 23], "oai": "https://journals.publishing.umich.edu/gs/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.16995/traj.17587", "crossref_published": [2035, 6, 24], "created": [2025, 6, 24], "oai": "https://traj.openlibhums.org/api/oai/", "dc_date": ["2025-09-03T21:43:00Z"], "dc_identifier_doi": ["https://doi.org/10.16995/traj.17587"], "oai_error": []}
+{"doi": "10.21825/ewopinpractice.94703", "crossref_published": [2035, 5, 18], "created": [2025, 5, 18], "oai": "https://openjournals.ugent.be/ewopinpractice/api/oai/", "dc_date": ["2025-05-19T06:00:00Z"], "dc_identifier_doi": ["https://doi.org/10.21825/ewopinpractice.94703"], "oai_error": []}
+{"doi": "10.31274/air.26507", "crossref_published": [2036, 9, 14], "created": [2026, 9, 14], "oai": "https://www.iastatedigitalpress.com/air/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.3998/mij.11135", "crossref_published": [2036, 10, 2], "created": [2026, 10, 2], "oai": "https://journals.publishing.umich.edu/mij/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.22175/mmb.20112", "crossref_published": [2035, 10, 10], "created": [2025, 10, 10], "oai": "https://www.iastatedigitalpress.com/mmb/api/oai/", "dc_date": ["2025-11-06T13:00:00Z"], "dc_identifier_doi": ["https://doi.org/10.22175/mmb.20112"], "oai_error": []}
+{"doi": "10.16995/glossa.9982", "crossref_published": [2033, 8, 29], "created": [2023, 8, 29], "oai": "https://www.glossa-journal.org/api/oai/", "dc_date": ["2023-09-27T21:45:00Z"], "dc_identifier_doi": ["https://doi.org/10.16995/glossa.9982"], "oai_error": []}
+{"doi": "10.22175/mmb.17006", "crossref_published": [2033, 11, 16], "created": [2023, 11, 16], "oai": "https://www.iastatedigitalpress.com/mmb/api/oai/", "dc_date": ["2024-02-17T02:05:00Z"], "dc_identifier_doi": ["https://doi.org/10.22175/mmb.17006"], "oai_error": []}
+{"doi": "10.31274/jlsc.22312", "crossref_published": [2036, 12, 1], "created": [2026, 12, 1], "oai": "https://www.iastatedigitalpress.com/jlsc/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.3998/jmmh.9321", "crossref_published": [2036, 5, 20], "created": [2026, 5, 20], "oai": "https://journals.publishing.umich.edu/jmmh/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.21825/renm.89672", "crossref_published": [2033, 10, 24], "created": [2023, 10, 24], "oai": "https://openjournals.ugent.be/renm/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.5920/bjpharm.1407", "crossref_published": [2033, 8, 28], "created": [2023, 8, 28], "oai": "https://www.bjpharm.org.uk/api/oai/", "dc_date": ["2023-12-31T01:00:00Z"], "dc_identifier_doi": ["https://doi.org/10.5920/bjpharm.1407"], "oai_error": []}
+{"doi": "10.3998/jep.5759", "crossref_published": [2034, 3, 5], "created": [2024, 3, 5], "oai": "https://journals.publishing.umich.edu/jep/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.16995/rhetm.17465", "crossref_published": [2034, 12, 2], "created": [2024, 12, 2], "oai": "https://rhetm.org/api/oai/", "dc_date": ["2024-12-27T12:05:00Z"], "dc_identifier_doi": ["https://doi.org/10.16995/RHETM.17465"], "oai_error": []}
+{"doi": "10.22175/mmb.25955", "crossref_published": [2036, 10, 6], "created": [2026, 10, 6], "oai": "https://www.iastatedigitalpress.com/mmb/api/oai/", "dc_date": ["2026-12-03T09:00:00Z"], "dc_identifier_doi": ["https://doi.org/10.22175/mmb.25955"], "oai_error": []}
+{"doi": "10.18061/juros.6862", "crossref_published": [2035, 10, 14], "created": [2025, 10, 14], "oai": "https://juros.osu.edu/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.3998/mij.11228", "crossref_published": [2036, 10, 2], "created": [2026, 10, 2], "oai": "https://journals.publishing.umich.edu/mij/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.31274/jtmae.20237", "crossref_published": [2036, 11, 22], "created": [2026, 11, 22], "oai": "https://www.iastatedigitalpress.com/jtmae/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.3998/phimp.10963", "crossref_published": [2036, 12, 17], "created": [2026, 12, 17], "oai": "https://journals.publishing.umich.edu/phimp/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.3998/phimp.3954", "crossref_published": [2034, 2, 6], "created": [2024, 2, 6], "oai": "https://journals.publishing.umich.edu/phimp/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.18061/bssb.5823", "crossref_published": [2036, 3, 12], "created": [2026, 3, 12], "oai": "https://ssbbulletin.org/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.16995/glossa.10071", "crossref_published": [2033, 11, 23], "created": [2023, 11, 23], "oai": "https://www.glossa-journal.org/api/oai/", "dc_date": ["2024-02-14T15:55:00Z"], "dc_identifier_doi": ["https://doi.org/10.16995/glossa.10071"], "oai_error": []}
+{"doi": "10.3998/tia.9614", "crossref_published": [2036, 11, 18], "created": [2026, 11, 18], "oai": "https://journals.publishing.umich.edu/tia/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.3998/weaveux.9160", "crossref_published": [2036, 5, 4], "created": [2026, 5, 4], "oai": "https://journals.publishing.umich.edu/weaveux/api/oai/", "dc_date": ["2026-10-27T09:00:00Z"], "dc_identifier_doi": ["https://doi.org/10.3998/weaveux.9160"], "oai_error": []}
+{"doi": "10.16995/jer.9613", "crossref_published": [2033, 6, 2], "created": [2023, 6, 2], "oai": "https://jer.openlibhums.org/api/oai/", "dc_date": ["2023-07-09T10:00:00Z"], "dc_identifier_doi": ["https://doi.org/10.16995/jer.9613"], "oai_error": []}
+{"doi": "10.3998/tia.9383", "crossref_published": [2036, 7, 27], "created": [2026, 7, 27], "oai": "https://journals.publishing.umich.edu/tia/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+{"doi": "10.38139/ts.92091", "crossref_published": [2034, 11, 22], "created": [2024, 11, 22], "oai": "https://openjournals.ugent.be/ts/api/oai/", "dc_date": ["2024-12-11T19:51:00Z"], "dc_identifier_doi": ["https://doi.org/10.38139/ts.92091"], "oai_error": []}
+{"doi": "10.3998/wsfh.7065", "crossref_published": [2035, 9, 19], "created": [2025, 9, 19], "oai": "https://journals.publishing.umich.edu/wsfh/api/oai/", "dc_date": [], "dc_identifier_doi": [], "oai_error": ["idDoesNotExist"]}
+sample 30 with dc:date 14
+dc year == crossref year - 10: 12
+dc full date == crossref date with year-10: 0
+dc year == crossref year: 0
+dc year <= 2026: 14
+
+## rerun 2026-12-27 12:20 UTC: offset_counts.py --harvest 10 offset10_all.jsonl -> harvested 11135
+## supplementary.py offset10_all.jsonl
+records 11135 unique DOIs 11135
+top prefixes: [('10.13051', 9399), ('10.3998', 178), ('10.16995', 98), ('10.1126', 94), ('10.1007', 89), ('10.11600', 66)]
+10.13051: n=9399 publisher=[('Bodleian Libraries, University of Oxford', 9399)] type=[('dataset', 9399)]
+10.13051 created year-month (top 3): [('2015-02', 9397), ('2016-02', 2)]
+10.13051 published year: [(2025, 9397), (2026, 2)]
+10.13051 resource host (top 2): [('www.e-enlightenment.com', 9399)]
+same month-day: total 589
+  same month-day, published < 2028: 10.1126/science.caredit.a1100046 American Association for the Advancement of Science (AAAS) [2011, 5, 26] [2021, 5, 26]
+Janeway-style: n=593, published year >= 2028: 593
+Janeway-style type: [('journal-article', 593)]
+Janeway-style with published-online: 593, with published-print: 0
