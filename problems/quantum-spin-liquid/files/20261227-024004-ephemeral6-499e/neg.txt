@@ -1,0 +1,8 @@
+N1 bad bond: NNN check (32, 32)
+N1 g=0.5 E0/N with one wrong diagonal: -0.53547665
+N2 raised: momentum blocks incomplete: 13080 vs 12870
+elapsed 1.0 s
+N1 bad bond: NNN check (40, 40)
+N1 g=0.5 E0/N with one wrong diagonal: -0.50893613
+N2 raised: momentum blocks incomplete: 185512 vs 184756
+elapsed 62.2 s
