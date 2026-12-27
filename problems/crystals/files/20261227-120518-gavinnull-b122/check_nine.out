@@ -1,0 +1,19 @@
+arccos B, A, C (deg): 57.9945451722 62.0305960668 95.9695553502
+nine: N=9 positive_dots=13 negative_dots=23 in_rational_near=13 in_rational_far=23 outside_rational_window=0 not_certified_in_[58,62]U[96,180]=0 minnear=58.077474024 maxnear=58.797650243 minfar=96.427722752
+A10: N=10 positive_dots=21 negative_dots=24 in_rational_near=1 in_rational_far=24 outside_rational_window=20 not_certified_in_[58,62]U[96,180]=20 minnear=57.212627413 maxnear=62.920262928 minfar=111.26126625
+B10: N=10 positive_dots=21 negative_dots=24 in_rational_near=10 in_rational_far=24 outside_rational_window=11 not_certified_in_[58,62]U[96,180]=11 minnear=60.052410384 maxnear=62.975491765 minfar=108.34143134
+C10: N=10 positive_dots=19 negative_dots=26 in_rational_near=6 in_rational_far=26 outside_rational_window=13 not_certified_in_[58,62]U[96,180]=13 minnear=57.878700324 maxnear=61.999951325 minfar=96.000048764
+D10: N=10 positive_dots=19 negative_dots=26 in_rational_near=12 in_rational_far=26 outside_rational_window=7 not_certified_in_[58,62]U[96,180]=7 minnear=58.0000495 maxnear=62.536197514 minfar=96.000043788
+E10: N=10 positive_dots=19 negative_dots=26 in_rational_near=19 in_rational_far=25 outside_rational_window=1 not_certified_in_[58,62]U[96,180]=1 minnear=58.00004245 maxnear=61.999954005 minfar=95.246665772
+azimuth near in [66.5801373, 74.8363454], far >= 114.539083
+random near azimuth sample range 66.6135 74.7384
+F(B) = 278.60175  F(1) = 891  sum lower bound = 15766.666666666666  d<=2 upper = 14482.035
+implied minimum near edges E >= 13
+chordless C4: 2(1+C) = 1.792 < 4A = 1.876
+a range [0.235126, 0.424939]
+a=0.235 Z=0.16366131  (table 0.164) Z^2 table 0.026896  sqrt(1-a^2-P)=0.95800574 (Q table 0.958)
+a=0.425 Z=0.54643574  (table 0.547) Z^2 table 0.299209  sqrt(1-a^2-P)=0.72067677 (Q table 0.72)
+endpoint values -642383/6250000 77653/2000000 -0.10278128 > C
+min over grid of P(a)-Z(a)^2 = 0.000214976
+min over grid of sqrt(1-a^2-P)-Q = 5.74111e-6
+done
