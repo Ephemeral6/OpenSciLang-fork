@@ -1,0 +1,28 @@
+[stderr, path removed] scipy/integrate/_quadpack_py.py:1286: IntegrationWarning: The occurrence of roundoff error is detected, which prevents
+  the requested tolerance from being achieved.  The error may be
+  underestimated.
+  quad_r = quad(f, low, high, args=args, full_output=self.full_output,
+convergence of method 1 (Duffy+GL) at g=0 and g=0.3779:
+  g=0.0 n=  20  m=0.303398035157
+  g=0.0 n=  40  m=0.303398035157
+  g=0.0 n=  80  m=0.303398035157
+  g=0.0 n= 160  m=0.303398035157
+  g=0.0 n= 320  m=0.303398035157
+  g=0.3779 n=  20  m=0.000055483405
+  g=0.3779 n=  40  m=0.000055483405
+  g=0.3779 n=  80  m=0.000055483405
+  g=0.3779 n= 160  m=0.000055483405
+  g=0.3779 n= 320  m=0.000055483405
+m(g) table, three methods:
+  g=0.000  GL=0.3033980352  grid=0.3033980352  dblquad=0.3033980352
+  g=0.100  GL=0.2687270690  grid=0.2687270690  dblquad=0.2687270690
+  g=0.200  GL=0.2171392266  grid=0.2171392266  dblquad=0.2171392266
+  g=0.300  GL=0.1301694983  grid=0.1301694985  dblquad=0.1301694983
+  g=0.350  GL=0.0576658480  grid=0.0576658483  dblquad=0.0576658480
+  g=0.370  GL=0.0181218180  grid=0.0181218184  dblquad=0.0181218180
+  g=0.380  GL=-0.0050241952  grid=-0.0050241947  dblquad=-0.0050241952
+  g=0.400  GL=-0.0605299810  grid=-0.0605299803  dblquad=-0.0605299810
+g_c (Duffy+GL n=320) = 0.3779232137
+g_c (grid extrap)    = 0.3779232139
+g_c (dblquad)        = 0.3779232137
+dm/dg at g_c = -2.3904285017417592
