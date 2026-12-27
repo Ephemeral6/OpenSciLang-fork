@@ -1,0 +1,50 @@
+== C1/C2 control: totals = AR5 end + dynamic end; rate = total/95 yr
+RCP2.6 min: sum  25.8 printed  25.8 | total/95 = 2.716 printed 2.72
+RCP2.6 max: sum  57.1 printed  57.1 | total/95 = 6.011 printed 6.01
+RCP4.5 min: sum  32.6 printed  32.6 | total/95 = 3.432 printed 3.43
+RCP4.5 max: sum  65.6 printed  65.6 | total/95 = 6.905 printed 6.91
+RCP8.5 min: sum  44.7 printed  44.7 | total/95 = 4.705 printed 4.7
+RCP8.5 max: sum  84.5 printed  84.5 | total/95 = 8.895 printed 8.89
+
+== H range for reef slopes; Y from EARLIEST (Fig.3) to 2100 (no bleaching)
+   T: SLR = printed total; R: SLR = rate x 86 yr
+Fig 5a RCP2.6 min Xisha   fig(-40, -20):  T: no-bleach  -26.3 [in], range  -26.3..  -3.3 [overlap]  R: no-bleach  -28.7 [in], range  -28.7..  -5.7 [overlap]
+Fig 5a RCP2.6 min Dongsha fig(-40, -20):  T: no-bleach  -34.5 [in], range  -34.5..  -7.8 [overlap]  R: no-bleach  -36.9 [in], range  -36.9.. -10.3 [overlap]
+Fig 5b RCP4.5 min Xisha   fig(-20, 0):  T: no-bleach  -19.5 [in], range  -19.5..   2.9 [overlap]  R: no-bleach  -22.6 [OUT], range  -22.6..  -0.2 [overlap]
+Fig 5b RCP4.5 min Dongsha fig(-40, -20):  T: no-bleach  -27.7 [in], range  -27.7..  -1.7 [overlap]  R: no-bleach  -30.8 [in], range  -30.8..  -4.9 [overlap]
+Fig 5c RCP8.5 min Xisha   fig(0, 20):  T: no-bleach   -7.4 [OUT], range   -7.4..  19.2 [overlap]  R: no-bleach  -11.7 [OUT], range  -11.7..  15.0 [overlap]
+Fig 5c RCP8.5 min Dongsha fig(0, 20):  T: no-bleach  -15.6 [OUT], range  -15.6..  15.3 [overlap]  R: no-bleach  -19.9 [OUT], range  -19.9..  11.0 [overlap]
+Fig 5j RCP2.6 max Xisha   fig(0, 20):  T: no-bleach    5.0 [in], range    5.0..  28.0 [overlap]  R: no-bleach   -0.4 [OUT], range   -0.4..  22.6 [overlap]
+Fig 5j RCP2.6 max Dongsha fig(-20, 0):  T: no-bleach   -3.2 [in], range   -3.2..  23.5 [overlap]  R: no-bleach   -8.6 [in], range   -8.6..  18.0 [overlap]
+Fig 5k RCP4.5 max Xisha   fig(0, 20):  T: no-bleach   13.5 [in], range   13.5..  35.9 [overlap]  R: no-bleach    7.3 [in], range    7.3..  29.7 [overlap]
+Fig 5k RCP4.5 max Dongsha fig(0, 20):  T: no-bleach    5.3 [in], range    5.3..  31.3 [overlap]  R: no-bleach   -0.9 [OUT], range   -0.9..  25.1 [overlap]
+Fig 5l RCP8.5 max Xisha   fig(0, 40):  T: no-bleach   32.4 [in], range   32.4..  59.0 [overlap]  R: no-bleach   24.3 [in], range   24.3..  51.0 [overlap]
+Fig 5l RCP8.5 max Dongsha fig(0, 20):  T: no-bleach   24.2 [OUT], range   24.2..  55.1 [NO]  R: no-bleach   16.2 [in], range   16.2..  47.0 [overlap]
+no-bleaching H inside Fig.5 bin: T 9/12, R 7/12
+
+== Sec.5 claim: Xisha reef slope depth increase (0,40] in min SLR RCP2.6/4.5
+RCP2.6 T: H in [ -26.3,   -3.3] (bleach year >= 2062); H>0 needs bleaching before  2056.6; Fig.5 bin (-40, -20)
+RCP2.6 R: H in [ -28.7,   -5.7] (bleach year >= 2062); H>0 needs bleaching before  2052.6; Fig.5 bin (-40, -20)
+RCP4.5 T: H in [ -19.5,    2.9] (bleach year >= 2063); H>0 needs bleaching before  2067.8; Fig.5 bin (-20, 0)
+RCP4.5 R: H in [ -22.6,   -0.2] (bleach year >= 2063); H>0 needs bleaching before  2062.7; Fig.5 bin (-20, 0)
+
+== C7: RCP8.5 min SLR, H>0 needs bleaching before 2014 + SLR/(Ga*0.1)
+Xisha  : T  2087.8  R  2080.7  (Fig.3c: >= 2056)
+Dongsha: T  2077.8  R  2071.7  (Fig.3c: >= 2056)
+
+== Pair test, same RCP and cell: H(max) - H(min) = SLRmax - SLRmin,
+   independent of bleaching year and accretion rate; must fit Fig.5 bins
+RCP2.6 Xisha   5a(-40, -20) 5j(0, 20): allowed (20, 60)  T  31.3 [ok]  R  28.3 [ok]
+RCP2.6 Dongsha 5a(-40, -20) 5j(-20, 0): allowed (0, 40)  T  31.3 [ok]  R  28.3 [ok]
+RCP4.5 Xisha   5b(-20, 0) 5k(0, 20): allowed (0, 40)  T  33.0 [ok]  R  29.9 [ok]
+RCP4.5 Dongsha 5b(-40, -20) 5k(0, 20): allowed (20, 60)  T  33.0 [ok]  R  29.9 [ok]
+RCP8.5 Xisha   5c(0, 20) 5l(0, 20): allowed (-20, 20)  T  39.8 [FAIL]  R  36.0 [FAIL]
+RCP8.5 Dongsha 5c(0, 20) 5l(0, 20): allowed (-20, 20)  T  39.8 [FAIL]  R  36.0 [FAIL]
+
+== Sensitivity: Xisha rate mean +/- 1 sd, no bleaching, printed totals
+RCP2.6 min: rate 3.25 -> H   -2.1, rate 6.06 -> H  -26.3, rate 8.87 -> H  -50.5
+RCP4.5 min: rate 3.25 -> H    4.7, rate 6.06 -> H  -19.5, rate 8.87 -> H  -43.7
+
+== Nansha reef slope, no bleaching (Fig.5a,b show (-20,0) and (0,20]/(20,40])
+RCP2.6 min: T  -5.3  R  -7.7
+RCP4.5 min: T   1.5  R  -1.6
