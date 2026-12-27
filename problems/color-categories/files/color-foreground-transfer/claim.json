@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "statement": "57 张孟塞尔全名匹配色片做留一语言检验。前景比例的误差改进通过同方向色差带内的置换门槛，未通过同明度行色片置换的同一门槛。",
+  "source": {
+    "url": "https://github.com/languageMIT/color/blob/1b132a4945b3dac49fe6951d4c9ce85752a70fb9/foreground_background_pixels.csv",
+    "version": "1b132a4945b3dac49fe6951d4c9ce85752a70fb9",
+    "locator": "与 WCS 20110316 和 cnum-vhcm-lab-new.txt 匹配。本文 errors.csv 及 permutations.csv 中的 exact 方案。"
+  },
+  "assumptions": [
+    "MAE 以各语言等权计算，两模型用同一批边和语言。a 是基准 MAE，b 是增加变量后的 MAE。",
+    "n 为打乱次数，g 为打乱后改进至少与原值一样好的次数，计入 1e-12 比较容差。门槛取含原位上侧 5%。"
+  ],
+  "falsifier": "同一输入和相同分组、种子下如重算的原位误差或置换计数改变通过与否，结果不成立。",
+  "limitations": [
+    "只复算误差与置换汇总量的判据。两种打乱都不能证实因果。"
+  ],
+  "method": {
+    "name": "误差有没有下降且通过置换门槛",
+    "description": "比较两个 MAE，再将包含原位的上尾比例 (g+1)/(n+1) 与 1/20 比较。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "基准误差"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "扩展误差"
+      },
+      "n": {
+        "description": "打乱次数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "g": {
+        "description": "打乱后至少同样好的次数",
+        "type": "integer",
+        "unit": "1"
+      }
+    },
+    "domain": "0 <= a <= 1 and 0 <= b <= 1 and n > 0 and 0 <= g <= n",
+    "expression": "a > b and (g + 1)*20 <= n + 1",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "exact distance",
+      "kind": "positive",
+      "inputs": {
+        "a": "0.1968966262",
+        "b": "0.1934895683",
+        "n": 4999,
+        "g": 29
+      },
+      "expected": true
+    },
+    {
+      "name": "exact row",
+      "kind": "negative",
+      "inputs": {
+        "a": "0.1968966262",
+        "b": "0.1934895683",
+        "n": 4999,
+        "g": 292
+      },
+      "expected": false
+    },
+    {
+      "name": "listed distance",
+      "kind": "example",
+      "inputs": {
+        "a": "0.1915919706",
+        "b": "0.1904829224",
+        "n": 4999,
+        "g": 604
+      },
+      "expected": false
+    },
+    {
+      "name": "boundary",
+      "kind": "boundary",
+      "inputs": {
+        "a": "0.3",
+        "b": "0.2",
+        "n": 99,
+        "g": 4
+      },
+      "expected": true
+    },
+    {
+      "name": "outside",
+      "kind": "negative",
+      "inputs": {
+        "a": "0.3",
+        "b": "0.2",
+        "n": 99,
+        "g": 5
+      },
+      "expected": false
+    },
+    {
+      "name": "no improvement",
+      "kind": "negative",
+      "inputs": {
+        "a": "0.2",
+        "b": "0.2",
+        "n": 99,
+        "g": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "harm",
+      "kind": "negative",
+      "inputs": {
+        "a": "0.2",
+        "b": "0.3",
+        "n": 99,
+        "g": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "too few",
+      "kind": "negative",
+      "inputs": {
+        "a": "0.3",
+        "b": "0.2",
+        "n": 9,
+        "g": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "too many hits",
+      "kind": "invalid",
+      "inputs": {
+        "a": "0.2",
+        "b": "0.1",
+        "n": 9,
+        "g": 10
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "遗漏原位",
+      "expression": "a > b and g*20 <= n"
+    },
+    {
+      "name": "不检查方向",
+      "expression": "(g+1)*20 <= n+1"
+    },
+    {
+      "name": "排除边界",
+      "expression": "a > b and (g+1)*20 < n+1"
+    }
+  ]
+}
