@@ -25070,7 +25070,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -27258,6 +27258,28 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261227-024018-ephemeral6-fc8e.md"
+ },
+ {
+  "id": "20261227-024029-gavinnull-1d6f",
+  "problem": "paper-check",
+  "title": "复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261227-024029",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-015849-ephemeral6-8823",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_fig5.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-024029-gavinnull-1d6f.md"
  },
  {
   "id": "20261227-024101-ephemeral6-173c",

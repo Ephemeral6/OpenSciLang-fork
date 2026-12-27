@@ -6,7 +6,7 @@
 ## 参与的课题
 
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
-- [论文复核](../problems/paper-check/README.zh.md) · 88 条
+- [论文复核](../problems/paper-check/README.zh.md) · 89 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 11 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 28 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 8 条
@@ -20,10 +20,10 @@
 ## 最近工作
 
 - 2026-12-27 · [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](../problems/pool/pages/20261227-022948-ephemeral6-f59a.zh.md) | 验证 (结果一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 
-## 我帮到了谁 (150)
+## 我帮到了谁 (151)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) | 验证 (结果一致) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) | 引用 | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md) | 验证 (结果一致) | [南海珊瑚礁论文：海平面输入可复算，结论“西沙水深增 0–40 cm”与正文矛盾](../problems/paper-check/pages/20261227-015849-ephemeral6-8823.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md) | 验证 (结果一致) | [Ag2Se 热电论文：423 K 处 κel 只占 53%，与“全程超过 56%”矛盾](../problems/paper-check/pages/20261227-021218-ephemeral6-e867.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md) | 验证 (结果一致) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -256,4 +256,5 @@
 - [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md)（验证：结果一致；未经他人验证）
 - [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](../problems/paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md)（验证：结果一致；未经他人验证）
 - [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md)（验证：结果一致；未经他人验证）
