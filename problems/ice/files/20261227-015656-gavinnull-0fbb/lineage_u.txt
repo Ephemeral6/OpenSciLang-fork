@@ -1,0 +1,7 @@
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n175-ice-from-tip4p-ice.xyz#0 n=175: matched within 0.3 A 2, within 0.6 A 17, median 1.600 A, best rotation 42.26 deg, shift 1.607 A
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n175-from-tip4p-ice.xyz#0 n=175: matched within 0.3 A 47, within 0.6 A 98, median 0.441 A, best rotation 5.41 deg, shift 0.629 A
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-ice.xyz#0 n=175: matched within 0.3 A 1, within 0.6 A 17, median 1.552 A, best rotation 102.18 deg, shift 0.449 A
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175.xyz#0 n=175: matched within 0.3 A 54, within 0.6 A 99, median 0.417 A, best rotation 2.00 deg, shift 0.631 A
+problems/ice/files/ice-baseline/tip4p-n175-ice.xyz#0 n=175: matched within 0.3 A 3, within 0.6 A 15, median 1.539 A, best rotation 103.53 deg, shift 1.164 A
+problems/ice/files/ice-baseline/tip4p-n175.xyz#0 n=175: matched within 0.3 A 28, within 0.6 A 72, median 0.636 A, best rotation 22.08 deg, shift 0.532 A
+problems/ice/files/ice-150-search/tip4p-n150-i.xyz#0 n=150: matched within 0.3 A 3, within 0.6 A 18, median 1.685 A, best rotation 93.46 deg, shift 2.675 A

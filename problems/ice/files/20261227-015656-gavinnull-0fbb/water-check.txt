@@ -1,0 +1,12 @@
+problems/ice/files/ice-150-search/tip4p-n150-i.xyz: tip4p  n = 150  E = -7444.7201 kJ/mol  per molecule -49.6315  hydrogen bonds 280  Ih 23  Ic 0  largest group 21  ice core: yes
+problems/ice/files/ice-150-search/tip4p-n150-u.xyz: tip4p  n = 150  E = -7437.1616 kJ/mol  per molecule -49.5811  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-150-search/tip4p-n150-flip-u.xyz: tip4p  n = 150  E = -7437.6851 kJ/mol  per molecule -49.5846  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-150-search/tip4p-2005-n150-i.xyz: tip4p-2005  n = 150  E = -8218.5893 kJ/mol  per molecule -54.7906  hydrogen bonds 280  Ih 23  Ic 0  largest group 21  ice core: yes
+problems/ice/files/ice-150-search/tip4p-2005-n150-u.xyz: tip4p-2005  n = 150  E = -8215.0260 kJ/mol  per molecule -54.7668  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-150-search/tip4p-2005-n150-flip-u.xyz: tip4p-2005  n = 150  E = -8215.6274 kJ/mol  per molecule -54.7708  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-150-search/tip4p-ice-n150-i.xyz: tip4p-ice  n = 150  E = -8984.8350 kJ/mol  per molecule -59.8989  hydrogen bonds 280  Ih 23  Ic 0  largest group 21  ice core: yes
+problems/ice/files/ice-150-search/tip4p-ice-n150-u.xyz: tip4p-ice  n = 150  E = -8983.6998 kJ/mol  per molecule -59.8913  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-150-search/tip4p-ice-n150-flip-u.xyz: tip4p-ice  n = 150  E = -8984.3703 kJ/mol  per molecule -59.8958  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+new150-tip4p.xyz: tip4p  n = 150  E = -7445.2827 kJ/mol  per molecule -49.6352  hydrogen bonds 280  Ih 16  Ic 0  largest group 15  ice core: yes
+new150-tip4p-2005.xyz: tip4p-2005  n = 150  E = -8219.2089 kJ/mol  per molecule -54.7947  hydrogen bonds 280  Ih 16  Ic 0  largest group 15  ice core: yes
+new150-tip4p-ice.xyz: tip4p-ice  n = 150  E = -8985.5021 kJ/mol  per molecule -59.9033  hydrogen bonds 280  Ih 16  Ic 0  largest group 15  ice core: yes

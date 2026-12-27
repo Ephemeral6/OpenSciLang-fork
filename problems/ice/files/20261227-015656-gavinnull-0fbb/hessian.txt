@@ -1,0 +1,9 @@
+tip4p-2005-n150-flip-u.xyz tip4p-2005 E=-8215.6274383 gmax=9.98e-07 asym=3.26e-07 six smallest |ev| max=2.95e-08 ev7=2.3538 ev_min=-2.53e-08 ev_max=995.8
+tip4p-2005-n150-i.xyz tip4p-2005 E=-8218.5893012 gmax=6.43e-07 asym=3.20e-07 six smallest |ev| max=2.00e-08 ev7=2.7207 ev_min=-2.00e-08 ev_max=956.9
+tip4p-2005-n150-u.xyz tip4p-2005 E=-8215.0260251 gmax=8.02e-07 asym=3.47e-07 six smallest |ev| max=2.53e-08 ev7=2.2935 ev_min=-2.30e-08 ev_max=962.4
+tip4p-n150-flip-u.xyz tip4p E=-7437.6851325 gmax=6.51e-07 asym=3.18e-07 six smallest |ev| max=2.60e-08 ev7=2.2073 ev_min=-1.69e-08 ev_max=913.2
+tip4p-ice-n150-flip-u.xyz tip4p-ice E=-8984.3703335 gmax=6.32e-07 asym=3.88e-07 six smallest |ev| max=3.12e-08 ev7=2.5195 ev_min=-1.93e-08 ev_max=1078.4
+tip4p-ice-n150-i.xyz tip4p-ice E=-8984.8349708 gmax=1.36e-06 asym=4.15e-07 six smallest |ev| max=3.53e-08 ev7=2.9119 ev_min=-2.28e-08 ev_max=1034.5
+tip4p-ice-n150-u.xyz tip4p-ice E=-8983.6997716 gmax=9.35e-07 asym=5.19e-07 six smallest |ev| max=4.23e-08 ev7=2.4683 ev_min=-1.39e-08 ev_max=1041.0
+tip4p-n150-i.xyz tip4p E=-7444.7201456 gmax=2.04e-06 asym=3.07e-07 six smallest |ev| max=2.58e-08 ev7=2.5530 ev_min=-2.38e-08 ev_max=880.7
+tip4p-n150-u.xyz tip4p E=-7437.1615672 gmax=8.03e-07 asym=2.99e-07 six smallest |ev| max=2.51e-08 ev7=2.1526 ev_min=-2.51e-08 ev_max=882.9
