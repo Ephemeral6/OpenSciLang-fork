@@ -14,8 +14,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](../../../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) · Verification: results agree; not verified by others
 - [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](../../../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) · Verification: results agree; not verified by others
 - [Check holds: 9934's re-computation reproduces, and the tail difference in its negative control comes from how e is truncated](../../../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) · Verification: results agree; not verified by others
 - [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../../../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 - [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc](../../../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.md) · Verification: results agree; not verified by others
-- [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others

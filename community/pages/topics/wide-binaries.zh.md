@@ -14,8 +14,8 @@
 
 ## 最近更新
 
+- [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](../../../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../../../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：9934 的复算可重现，其阴性对照尾部差异来自 e 的截断方式](../../../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.zh.md) · 验证：结果一致；未经他人验证
 - [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - [复算一致：透视速度差/轨道速度 ∝ s^1.5/d，20 kau、100 pc 时约一成](../../../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.zh.md) · 验证：结果一致；未经他人验证
-- [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
