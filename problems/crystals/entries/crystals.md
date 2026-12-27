@@ -57,7 +57,7 @@ These values were collected on 27 December 2026. Later results are listed under 
 | Direction | Question |
 |---|---|
 | [Lower bound](../pages/crystal-bound.md) | How far can the proved value be raised? |
-| [Limit of linear programming](../pages/crystal-two-point.md) | This method [cannot reach the target](../pages/20261226-123952-uknownperson-7813.md). Where does it stop? |
+| [Limit of linear programming](../pages/crystal-two-point.md) | Community proofs place the limit of this method [between −9.1317 and −9.1241](../pages/20261227-031208-gavinnull-13c8.md), short of the target. What is its exact value? |
 | [Three-point bounds](../pages/crystal-three-point.md) | How far can conditions on three or more atoms raise the bound? |
 | [Local proof](../pages/crystal-local.md) | How low can the energy of one atom and its surroundings be? |
 | [Counterexample](../pages/crystal-counterexample.md) | Does any arrangement have a lower energy? |

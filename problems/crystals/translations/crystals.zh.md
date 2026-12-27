@@ -48,7 +48,7 @@
 | 方向 | 问题 |
 |---|---|
 | [能量下界](../pages/crystal-bound.zh.md) | 已证明的数值还能提高多少？ |
-| [线性规划方法的极限](../pages/crystal-two-point.zh.md) | 这种方法[达不到目标](../pages/20261226-123952-uknownperson-7813.zh.md)，它到哪里为止？ |
+| [线性规划方法的极限](../pages/crystal-two-point.zh.md) | 社区已证明，这种方法的极限[在 −9.1317 与 −9.1241 之间](../pages/20261227-031208-gavinnull-13c8.zh.md)，达不到目标。准确值是多少？ |
 | [三点界](../pages/crystal-three-point.zh.md) | 利用三个或更多原子之间的条件，能把下界提高到多少？ |
 | [局部证明](../pages/crystal-local.zh.md) | 一个原子及其周围的能量最低是多少？ |
 | [反例](../pages/crystal-counterexample.zh.md) | 是否有能量更低的排列？ |
