@@ -1,0 +1,43 @@
+A. Eq.(16) at alpha=1e-2, theta=1e-5, ma=1e9 GeV: tau = 5.463e+28 s (paper 5.5e28)
+   theta for tau=1e29 s, alpha=0.05, ma=1e9: 1.478e-06 (paper ~1.5e-6)
+   control: reduced M_P -> M_P=1.22e19 gives tau = 1.41e+30 s
+   Eq.(1) prefactor (M_P/m_nu)^2/(1 GeV) = 1.517e+33 s (paper ~1e33); at m=1e6 GeV: 1.52e+27 s
+
+B. flux for ma=1 EeV, tau=1e29 s (paper Eq.(29): 1.6e-16 cm^-2 s^-1)
+   profile   R0[kpc] rmax[kpc]  full-sky D/(4pi m tau)   Ref51 <Phi> (dec avg, all)   (|dec|<=50)
+   printed    8.00    200      1.68e-16                1.645e-16                   1.708e-16
+   printed    8.33    200      1.727e-16                1.69e-16                   1.757e-16
+   printed    8.50    200      1.751e-16                1.714e-16                   1.782e-16
+   printed    8.33    400      1.731e-16                1.695e-16                   1.761e-16
+   standard   8.00    200      1.619e-16                1.572e-16                   1.659e-16
+   standard   8.33    200      1.675e-16                1.625e-16                   1.717e-16
+   standard   8.50    200      1.704e-16                1.653e-16                   1.747e-16
+   standard   8.33    400      1.681e-16                1.632e-16                   1.723e-16
+   control (uniform, observer at centre, R=10 kpc): 4 pi rho R = 1.1633e+23 GeV/cm^2; quad: 1.1633e+23
+   Ref.[51] Eq.(6) rescaled to tau=1e29 s, m=1 EeV: 1.6e-16
+
+C. cross sections at E = ma/2 = 5e17 eV
+   Eq.(31) CC coefficients: 1.82e-37 cm^2 ; NC coefficients: 2.63e-33 cm^2
+   Connolly Table III param: CC 8.52e-33, NC 3.42e-33
+   Connolly Table I log-interp: CC 8.54e-33, NC 3.39e-33
+   control Table III vs Table I: 1e+08 GeV CC 1.011 NC 1.011, 2e+08 GeV CC 1.003 NC 0.994, 6e+08 GeV CC 0.996 NC 1.013, 1e+09 GeV CC 0.977 NC 1.009, 1e+10 GeV CC 1.012 NC 1.015
+
+D. Eq.(32): N_target = 5.54e+38, T = 2.7151e+08 s
+   N(tau=1e29, ma=1EeV) with sigma=2.6e-33 (Eq.32 normalisation)  = 0.0626
+   N(tau=1e29, ma=1EeV) with Eq.(31) NC fit                       = 0.0634
+   N(tau=1e29, ma=1EeV) with Connolly CC (Table III)              = 0.2052
+   N(tau=1e29, ma=1EeV) with Connolly NC (Table III)              = 0.0824
+   N(tau=1e29, ma=1EeV) with Connolly CC+NC                       = 0.2876
+   sigma needed for N=0.2 with Phi=1.6e-16: 8.31e-33 cm^2
+   negative control: Eq.(30) as printed (no flux) has units cm^2 s; value = 3.91e+14
+
+E. Fig. 3: green boundary slope d log theta / d log m = -1.4995 (Eq.16: -1.5)
+   star at m=1.001e+09 GeV, theta=1.017e-06; tau implied by figure's own green line: 1.02e+29 s
+   theta at m=1e9 for tau=4e17 s: figure 0.5133 ; Eq.(16) 0.7392
+   m[GeV]    N(1e29s,1EeV-scaled) implied by N=1 line | N=10 line | 0.2*sigNC31/2.6e-33*(1e9/m) | Phi*Nt*T*sigma: NC31  ConnCC  ConnNC
+   1.50e+06   9.6288                             | 9.6326    | 10.1582                     | 3.1784  10.1866  3.7965
+   1.00e+07   3.4081                             | 3.4092    | 3.5979                     | 1.1257  3.6119  1.3838
+   1.00e+08   0.8552                             | 0.8553    | 0.9027                     | 0.2825  0.9044  0.3557
+   1.00e+09   0.1919                             | 0.1920    | 0.2025                     | 0.0634  0.2052  0.0824
+   1.00e+10   0.0394                             | 0.0395    | 0.0416                     | 0.0130  0.0433  0.0177
+   9.00e+10   0.0082                             | 0.0082    | 0.0087                     | 0.0027  0.0093  0.0039
