@@ -1,0 +1,74 @@
+=== Part A: diffusion constants and Table 5 sphere/hemisphere (ZFBC, EBC, RBC sphere)
+[paper inputs] Sigma_t=0.326400 D=1.021241830 cm B=0.357553286 1/cm x11=4.4934094579
+  D (text 1.021241834)                   got=1.0212418 ref=1.0212418 diff=-3.93e-09 tol=1.1e-08 -> AGREE
+  B (text 0.357553294)                   got=0.3575533 ref=0.3575533 diff=-8.46e-09 tol=1e-08 -> AGREE
+  ZFBC sphere pi/B (T5 8.7864)           got=8.7863621 ref=8.7864000 diff=-3.79e-05 tol=0.0002 -> AGREE
+  ZFBC hemisphere x11/B (T5 12.5674)     got=12.5671044 ref=12.5674000 diff=-2.96e-04 tol=0.0002 -> DISAGREE
+  EBC sphere pi/B-2D (T5 6.9138)         got=6.7438785 ref=6.9138000 diff=-1.70e-01 tol=0.0002 -> DISAGREE
+  EBC hemisphere x11/B-2D (T5 10.5249)   got=10.5246207 ref=10.5249000 diff=-2.79e-04 tol=0.0002 -> DISAGREE
+  RBC sphere (T5 6.5021, T7 6.50206)     got=6.5020652 ref=6.5020600 diff=+5.21e-06 tol=0.0001 -> AGREE
+  extrapolation distance implied by T5 EBC sphere: pi/B-6.9138 = 1.87256 cm = 1.8336 D
+  extrapolation distance implied by T5 EBC hemi  : x11/B-10.5249 = 2.04220 cm = 1.9997 D
+  alt rule pi/B - 0.7104*lambda_tr = 6.60989
+  alt rule pi/B - D                = 7.76512
+  alt rule pi/B - 2/3 lambda_tr    = 6.74388
+  %Error column (relative to RBC values in T5):
+    ZFBC sph  (v-ref)/ref =  35.13%  printed 35.1  -> AGREE
+    EBC sph   (v-ref)/ref =   6.33%  printed 6.3  -> AGREE
+    ZFBC hemi (v-ref)/ref =  38.17%  printed 38.2  -> AGREE
+    EBC hemi  (v-ref)/ref =  15.71%  printed 15.7  -> AGREE
+    EBC sphere with 2D rule: 6.7439 -> %Error 3.72%
+
+=== Negative controls (error injection) for Part A
+[nu=3.24 (Pu-239 a)] Sigma_t=0.326400 D=1.021241830 cm B=0.399756726 1/cm x11=4.4934094579
+  D (text 1.021241834)                   got=1.0212418 ref=1.0212418 diff=-3.93e-09 tol=1.1e-08 -> AGREE
+  B (text 0.357553294)                   got=0.3997567 ref=0.3575533 diff=+4.22e-02 tol=1e-08 -> DISAGREE
+  ZFBC sphere pi/B (T5 8.7864)           got=7.8587612 ref=8.7864000 diff=-9.28e-01 tol=0.0002 -> DISAGREE
+  ZFBC hemisphere x11/B (T5 12.5674)     got=11.2403599 ref=12.5674000 diff=-1.33e+00 tol=0.0002 -> DISAGREE
+  EBC sphere pi/B-2D (T5 6.9138)         got=5.8162776 ref=6.9138000 diff=-1.10e+00 tol=0.0002 -> DISAGREE
+  EBC hemisphere x11/B-2D (T5 10.5249)   got=9.1978762 ref=10.5249000 diff=-1.33e+00 tol=0.0002 -> DISAGREE
+  RBC sphere (T5 6.5021, T7 6.50206)     got=5.5810442 ref=6.5020600 diff=-9.21e-01 tol=0.0001 -> DISAGREE
+[D=1/Sigma_t (missing 3)] Sigma_t=0.326400 D=3.063725490 cm B=0.206433486 1/cm x11=4.4934094579
+  D (text 1.021241834)                   got=3.0637255 ref=1.0212418 diff=+2.04e+00 tol=1.1e-08 -> DISAGREE
+  B (text 0.357553294)                   got=0.2064335 ref=0.3575533 diff=-1.51e-01 tol=1e-08 -> DISAGREE
+  ZFBC sphere pi/B (T5 8.7864)           got=15.2184257 ref=8.7864000 diff=+6.43e+00 tol=0.0002 -> DISAGREE
+  ZFBC hemisphere x11/B (T5 12.5674)     got=21.7668633 ref=12.5674000 diff=+9.20e+00 tol=0.0002 -> DISAGREE
+  EBC sphere pi/B-2D (T5 6.9138)         got=9.0909747 ref=6.9138000 diff=+2.18e+00 tol=0.0002 -> DISAGREE
+  EBC hemisphere x11/B-2D (T5 10.5249)   got=15.6394123 ref=10.5249000 diff=+5.11e+00 tol=0.0002 -> DISAGREE
+  RBC sphere (T5 6.5021, T7 6.50206)     got=8.7306106 ref=6.5020600 diff=+2.23e+00 tol=0.0001 -> DISAGREE
+  detector flags nu error: True; flags D error: True
+
+=== Part B: Rayleigh-Ritz (independent of the paper's series/determinant method)
+  positive control: full sphere with Robin 1/(2D) must reproduce 1-D RBC sphere radius
+    sphere P= 6: a_c = 6.5020653  (1-D root 6.5020652)
+    sphere P=10: a_c = 6.5020652  (1-D root 6.5020652)
+    sphere P=14: a_c = 6.5020652  (1-D root 6.5020652)
+    hemisphere (Robin curved+flat) P= 6: a_c = 9.0956095
+    hemisphere (Robin curved+flat) P= 8: a_c = 9.0955644
+    hemisphere (Robin curved+flat) P=10: a_c = 9.0955642
+    hemisphere (Robin curved+flat) P=12: a_c = 9.0955641
+    hemisphere (Robin curved+flat) P=14: a_c = 9.0955641
+    hemisphere (Robin curved+flat) P=16: a_c = 9.0955640
+  RBC hemisphere Ritz P=16 (T6/T7 9.0955651) got=9.0955640 ref=9.0955651 diff=-1.06e-06 tol=0.001 -> AGREE
+  negative control: drop flat-face Robin term (flat face becomes reflecting) -> should equal sphere RBC
+  hemisphere w/ reflecting flat face vs 9.0955651 got=6.5020652 ref=9.0955651 diff=-2.59e+00 tol=0.001 -> DISAGREE
+  hemisphere w/ reflecting flat face vs sphere RBC got=6.5020652 ref=6.5020652 diff=+3.84e-12 tol=0.0001 -> AGREE
+  check vacuum-limit: large Robin coefficient -> ZFBC hemisphere x11/B
+    kappa=1e3, P=14: 12.56532  (x11/B=12.56710; Ritz converges slowly here)
+
+=== Part C: one-speed isotropic transport (Peierls/E1 kernel, piecewise-linear Nystrom)
+  slab c=1.50 half-thickness (Sood T6 0.605055): N=100,200,400 -> 0.60508257, 0.60506343, 0.60505835; order 1.91; extrapolated 0.60505651
+  slab c=1.50 half-thickness (Sood T6 0. got=0.6050565 ref=0.6050550 diff=+1.51e-06 tol=1e-05 -> AGREE
+  slab c=1.40 half-thickness (Sood T7 0.73660355): N=100,200,400 -> 0.73664064, 0.73661337, 0.73660614; order 1.92; extrapolated 0.73660354
+  slab c=1.40 half-thickness (Sood T7 0. got=0.7366035 ref=0.7366035 diff=-1.47e-08 tol=1e-05 -> AGREE
+  sphere c=1.40 radius = odd slab mode (Sood T7 1.9853434324): N=100,200,400 -> 1.98573032, 1.98544427, 1.98536965; order 1.94; extrapolated 1.98534332
+  sphere c=1.40 radius = odd slab mode ( got=1.9853433 ref=1.9853434 diff=-1.09e-07 tol=1e-05 -> AGREE
+  sphere c=1.40 in cm: 6.082547 (Sood 6.082547)
+  negative control: sphere with c=1.50 must NOT give 1.98534 mfp
+  sphere c=1.50 vs 1.9853434324          got=1.6902071 ref=1.9853434 diff=-2.95e-01 tol=1e-05 -> DISAGREE
+    (c=1.50 sphere radius 1.690207 mfp = 5.17833 cm)
+  diffusion radii vs transport sphere 6.082547 cm:
+    ZFBC         8.7864 cm  +44.45%
+    EBC 2D rule  6.7439 cm  +10.87%
+    EBC printed  6.9138 cm  +13.67%
+    RBC          6.5021 cm  +6.90%

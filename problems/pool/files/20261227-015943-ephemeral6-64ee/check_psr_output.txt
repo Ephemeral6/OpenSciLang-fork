@@ -1,0 +1,38 @@
+=== 1. luminosities, d = 5.4 kpc
+  control: 4*pi*(1 kpc)^2 = 1.1965e+44 cm^2
+  gamma    F=3.40e-12 -> L(5.4kpc)=1.1863e+34  printed 1.20e+34  ratio 0.989  -> AGREE; compatible d = 5.278-5.584 kpc
+  Swift    F=1.00e-13 -> L(5.4kpc)=3.4890e+32  printed 1.30e+32  ratio 2.684  -> DISAGREE; compatible d = 3.154-3.446 kpc
+  XMM      F=4.00e-14 -> L(5.4kpc)=1.3956e+32  printed 5.20e+31  ratio 2.684  -> DISAGREE; compatible d = 3.260-3.333 kpc
+=== 2. common distance for both X-ray rows: 3.260-3.333 kpc (empty=False)
+    d=5.40 kpc inside common X-ray range: False; inside gamma range 5.28-5.58: True
+    d=5.36 kpc inside common X-ray range: False; inside gamma range 5.28-5.58: True
+    d=5.70 kpc inside common X-ray range: False; inside gamma range 5.28-5.58: False
+    d=3.10 kpc inside common X-ray range: False; inside gamma range 5.28-5.58: False
+    d=1.90 kpc inside common X-ray range: False; inside gamma range 5.28-5.58: False
+  ratio L(5.4)/printed: Swift 2.684, XMM 2.684; (5.4/d)^2 = that ratio at d = 3.296 kpc
+
+=== negative controls (error injection) on the gamma row
+  gamma2pi F=3.40e-12 -> L(5.4kpc)=5.9313e+33  printed 1.20e+34  ratio 0.494  -> DISAGREE; compatible d = 7.464-7.898 kpc
+  gammapc  F=3.40e-12 -> L(5.4kpc)=1.1863e+28  printed 1.20e+34  ratio 0.000  -> DISAGREE; compatible d = 5.278-5.584 kpc
+
+=== 3. mass function f(M1) = P K2^3 / (2 pi G)
+  K2= 79.7 km/s -> f = 0.5385 Msun
+  K2= 80.0 km/s -> f = 0.5446 Msun
+  K2= 80.3 km/s -> f = 0.5507 Msun
+  printed 0.543 +- 0.007; K2 last-digit interval [79.95,80.05] -> f in [0.54355,0.54559]; printed 0.543 -> [0.5425,0.5435)
+  K2 that gives exactly 0.5430: 79.923 km/s
+
+=== 4. mass ratio q = K1/K2, K1 = 2 pi a1 sin i / P
+  K1 = 14.5166 km/s; q = 0.18146 +- 0.00069 (1 sigma from K2, a sin i)
+  q range from last-digit rounding of K2, a sin i: 0.18133-0.18158; printed 0.182(1) i.e. [0.1815,0.1825)
+  rounding-compatible with 0.182: True; within printed 1-sigma (0.181-0.183): True
+  negative control (a sin i used as cm, c dropped): q = 6.053e-12 -> DISAGREE
+
+=== 5. J1417 / J1947 X-ray luminosity ratio
+  printed Table 2: 10.0/0.52 = 19.2; with XMM recomputed at 5.4 kpc: 10.0/1.396 = 7.2
+
+=== 6. J1417 column of Table 2 (flux from Swihart et al. 2018, arXiv:1808.07101 Table 1: 8.75 +- 0.44 e-13, 1-10 keV unabsorbed; LC distance 3.1 kpc)
+  J1417a   F=8.75e-13 -> L(3.1kpc)=1.0061e+33  printed 1.00e+33  ratio 1.006  -> AGREE; compatible d = 3.011-3.168 kpc
+  J1417b   F=8.75e-13 -> L(3.1kpc)=1.0061e+33  printed 1.00e+33  ratio 1.006  -> DISAGREE; compatible d = 3.082-3.099 kpc
+  (printed Table 2 J1417 L_X = 10.0e32 at the J1417 LC distance 3.1 kpc)
+  ratio J1417/J1947 with both at their own LC distance: 7.2
