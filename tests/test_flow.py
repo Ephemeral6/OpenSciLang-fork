@@ -11,7 +11,7 @@ ROOT = TMP / "repo"
 shutil.copytree(SRC, ROOT, ignore=shutil.ignore_patterns(".git", ".cache", "__pycache__", "entries", "pages", "people", "translations", "files"), symlinks=True)
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / ".github/scripts"))
-import build, check, common, handin, issues, lib, moderate, scan, submission, webform  # noqa: E402
+import build, check, common, handin, issues, lib, moderate, scan, submission, webform, working  # noqa: E402
 from trusted import trust_everyone  # noqa: E402
 
 E = "problems/oracle-bones/entries"
@@ -342,7 +342,7 @@ class Flow(unittest.TestCase):
 
     def test_issues(self):
         """各层的新结果通知到最近的征集问题，每条只通知一次；解答经他人验证后关闭，被推翻后重新打开。"""
-        found, said, read = [], {}, []
+        found, said, read, talk = [], {}, [], []
 
         def api(path, method="GET", **body):
             path = path.split("/", 3)[3]
@@ -355,8 +355,9 @@ class Flow(unittest.TestCase):
         def pages(path):
             if "/comments" not in path:
                 return found
-            read.append(path)
-            return [dict(body=t, user={"id": issues.BOT_ID}) for t in said.get(int(path.split("/")[4]), [])]
+            n = int(path.split("/")[4])
+            read.append(n)
+            return [dict(id=0, body=t, user={"id": issues.BOT_ID}) for t in said.get(n, [])] + [c for c in talk if c["issue"] == n]
 
         def run():
             before = {n: len(v) for n, v in said.items()}
@@ -372,8 +373,9 @@ class Flow(unittest.TestCase):
         number = lambda xid: next(i["number"] for i in found if f"<!-- 条目 {xid} -->" in i["body"])
         got = run()
         self.assertEqual(got, {number("big"): [a, b, c], number("small"): [d, e]})
-        self.assertEqual(len(read), 2)  # 只读取有新记录的 Issue
-        self.assertEqual((run(), len(read)), ({}, 2))
+        self.assertEqual(set(read), {number("big"), number("small")})  # 只读取有新记录的 Issue
+        read.clear()
+        self.assertEqual((run(), read), ({}, []))
         state = lambda xid: found[number(xid) - 1]["state"]
         done, far = claim(7, up="small", about="small", result="holds"), claim(8, up="long", about="long", result="holds")
         self.assertEqual(run(), {number("small"): [done], number("long"): [far]})
@@ -410,6 +412,26 @@ class Flow(unittest.TestCase):
         self.assertIn("问题 big2", found[n - 1]["title"])
         late = claim(12, up="big", by="cat")
         self.assertEqual(run(), {n: [late]})
+        # 说明正在研究后列入名单，更新 Issue 时保留，发布结果后去掉
+        def say(uid, text):
+            talk.append(dict(issue=n, id=len(talk) + 1, body=text, created_at=working.clock(), user=dict(id=uid, login=f"u{uid}", type="User")))
+            seen = []
+            fake = lambda path, method="GET", **body: seen.append((path.split("/", 3)[3], body)) if "/comments/" in path else api(path, method, **body) if method != "GET" else found[n - 1]
+            with unittest.mock.patch.multiple(issues, api=fake, pages=pages, REPO="o/r"):
+                issues.comment(n, str(len(talk)))
+            lib.use("zh")
+            self.assertEqual(seen, [(f"issues/comments/{len(talk)}/reactions", dict(content="eyes"))] if text.startswith("/") else [])
+        plans = lambda: {r["by"]: r["plan"] for r in working.read(found[n - 1]["body"])}
+        for uid, text in ((7, "/working 核对释文"), (8, "/正在做 统计用例"), (9, "只是讨论")):
+            say(uid, text)
+        self.assertEqual(plans(), {"u7": "核对释文", "u8": "统计用例"})
+        read.clear()
+        self.assertEqual((run(), read, plans()), ({}, [], {"u7": "核对释文", "u8": "统计用例"}))
+        at = working.clock(days=1).translate({ord(c): None for c in "-:Z"}).replace("T", "-")
+        put(f"{E}/{at}-u7-0001.md", (ROOT / f"{E}/{late}.md").read_text(encoding="utf-8").replace("by: cat", "by: u7\nby_id: 7").replace(late[:15], at))
+        self.assertEqual((run(), plans()), ({n: [f"{at}-u7-0001"]}, {"u8": "统计用例"}))
+        say(8, "/停止")
+        self.assertEqual((plans(), "正在进行**" in found[n - 1]["body"]), ({}, False))
 
     def test_warn_redone(self):
         """引用的结果已有验证记录但未提及时，应给出提示。"""

@@ -9,6 +9,7 @@
   },
   "incubator": {"participants": 1},
   "similar": 0.5,
+  "working_days": 3,
   "confirm_share": {"base": 0.25, "per_item": 0.05, "max": 0.75},
   "legacy_github_ids": {
     "Ephemeral6": 251460380,

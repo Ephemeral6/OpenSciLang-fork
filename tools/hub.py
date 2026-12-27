@@ -18,6 +18,7 @@
       --ask "每一步"      需要向用户确认的时机
       --clear            清除以上要求
   python3 tools/hub.py read 编号                 查看一条记录、研究要求和验证情况
+  python3 tools/hub.py working 编号 --plan 计划    在讨论区说明正在研究某个问题，--stop 结束
   python3 tools/hub.py papers [关键词]           论文复核：筛选候选论文或导入书目
   python3 tools/hub.py blind start [编号]        论文复核：生成独立题面，保存首答后对照
   python3 tools/hub.py write --about 编号        提交验证结果，或解决某个问题
@@ -41,9 +42,10 @@
 """
 import argparse, hashlib, json, os, re, secrets, subprocess, sys, time
 from datetime import datetime, timezone
+from urllib.parse import quote
 import submission
 import check as checker
-import hiding, methods, replay, science
+import hiding, methods, replay, science, working
 from discovery import cli as discovery
 from community import cli as community
 from discovery.catalog import Catalog
@@ -70,6 +72,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
       --ask "each step"  when to check with the user
       --clear            clear the requests above
   python3 tools/hub.py read ID                   show a record, its requirements and its verifications
+  python3 tools/hub.py working ID --plan TEXT    say in the discussion that you are working on a question; --stop ends it
   python3 tools/hub.py papers [QUERY]            paper checks: filter the catalogue or import a list
   python3 tools/hub.py blind start [ID]          paper checks: save first answers before comparison
   python3 tools/hub.py write --about ID          submit a verification, or the solution to a problem
@@ -238,7 +241,30 @@ def cmd_discover(a):
     discovery.run(world(), a)
 
 
-def starting_points(c, me, seed, limit=5):
+def discussions():
+    """公开征集的问题的 Issue：{记录编号: Issue}。未登录或无法访问 GitHub 时为空，不影响其他功能。"""
+    out, n = {}, 1
+    try:
+        while login_id():
+            r = subprocess.run(["gh", "api", f"repos/{UP}/issues?state=open&creator={quote(submission.BOT)}&per_page=100&page={n}"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=10)
+            got, n = [] if r.returncode else json.loads(r.stdout), n + 1
+            for i in got:
+                m = working.ENTRY.search(i.get("body") or "")
+                if m and i["user"].get("id") == submission.BOT_ID:
+                    out[m[1]] = i
+            if len(got) < 100:
+                break
+    except (OSError, ValueError, subprocess.SubprocessError):
+        pass
+    return out
+
+
+def at_work(issue, me):
+    """其他正在研究该问题的人。"""
+    return [r for r in working.left(working.read(issue["body"])) if r["id"] != me]
+
+
+def starting_points(c, me, seed, limit=5, busy=()):
     """Sample topics first so a large collection cannot crowd out a small one."""
     roots = [c.w.entries[t] for t in c.topics if c.active(c.w.entries[t])]
     for top in turn(roots, seed, "topics")[:limit]:
@@ -251,12 +277,14 @@ def starting_points(c, me, seed, limit=5):
             yield top, top, "topic"
             continue
         kind = turn(groups, seed, top.id, key=str)[0]
+        # Questions that others are working on come last. Nothing is reserved.
+        free = [x for x in groups[kind] if x.id not in busy] or groups[kind]
         # Choose an account before a record, so that a prolific one does not crowd out the others.
-        author = turn({x.author for x in groups[kind]}, seed, top.id, key=str)[0]
-        yield top, turn([x for x in groups[kind] if x.author == author], seed, top.id)[0], kind
+        author = turn({x.author for x in free}, seed, top.id, key=str)[0]
+        yield top, turn([x for x in free if x.author == author], seed, top.id)[0], kind
 
 
-def show_starts(w, me, seed):
+def show_starts(w, me, seed, busy=()):
     c = Catalog(w)
     labels = {
         "question": tr("未解问题", "Open question"),
@@ -276,8 +304,8 @@ def show_starts(w, me, seed):
         print("  " + tr("原记录：", "Original record: ") + f"{discovery.preview(x.name())} [{x.id}]")
         print("  " + tr("验证结论：", "Conclusion: ") + f"{word(w.result(r))} · {discovery.preview(r.name())}")
         print(f"  python3 tools/hub.py read {r.id}\n")
-    for top, x, kind in starting_points(c, me, seed):
-        print(f"{discovery.preview(top.name())} · {labels[kind]}")
+    for top, x, kind in starting_points(c, me, seed, busy=busy):
+        print(f"{discovery.preview(top.name())} · {labels[kind]}" + (tr("（有人正在研究）", " (someone is working on it)") if x.id in busy else ""))
         if x != top:
             print("  " + discovery.preview(c.text(x, "case")))
         if kind in ("question", "dispute", "extend", "topic"):
@@ -310,8 +338,9 @@ def cmd_look(a):
     seed = me or secrets.token_hex(8)
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     where, do = get("where"), get("do")
+    busy = {xid for xid, i in discussions().items() if at_work(i, me)}
     if not (where or do or a.all):
-        return show_starts(w, me, seed)
+        return show_starts(w, me, seed, busy)
     if where and archived(need(w, where).problem):
         put("where", "")
         print(tr("该资料已归档。请查看 archive/README.zh.md。", "Archived material. See archive/README.md."))
@@ -345,7 +374,7 @@ def cmd_look(a):
         fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) == UNVERIFIED and not answers(x) and x is not given], lambda x: (-w.leaning(x.id), x.get("kind") in ("提案", "未得到结论")), seed, "r")
         # 等待验证的解答优先，验证后问题才标为已解决
         solved = pick([s for x in live if not x.claim for s in w.pending(x.id) if s.author != me and not answers(s)], lambda x: x.at, seed, "s")
-        gap = pick([x for x in live if not x.claim and x.id != top and not x.get("pool") and w.mark(x.id) != "已解决"], lambda x: (x.get("call") != "yes", len(w.children(x.id))), seed, "g")
+        gap = pick([x for x in live if not x.claim and x.id != top and not x.get("pool") and w.mark(x.id) != "已解决"], lambda x: (x.id in busy, x.get("call") != "yes", len(w.children(x.id))), seed, "g")
         onward = pick([x for x in live if x.claim and x.gap and not w.children(x.id) and not w.users.get(x.id) and w.mark(x.id) != "已验证，结果不一致"], lambda x: 0, seed, "n")
         opts = []
         if changed:
@@ -505,6 +534,11 @@ def cmd_read(a):
             for e in items[-15:]:
                 print("  - " + brief(w, e))
             print()
+    issue = discussions().get(x.id) if x.id in w.calls else None
+    rows = at_work(issue, current_account()) if issue else []
+    if rows:
+        print(tr("## 正在进行\n以下参与者正在研究这个问题。可以同时研究，也可以选择其他问题。", "## In progress\nThe following participants are working on this question. You can work on it at the same time or choose another one."))
+        print("\n".join(tr(f"- {r['by']}，至 {r['until'][:10]}", f"- {r['by']}, until {r['until'][:10]}") + (tr("：", ": ") + r["plan"] if r["plan"] else "") for r in rows) + "\n")
     print(tr("【参与者撰写的内容结束】\n", "[End of content written by participants]\n"))
     told()
     cmd = f"python3 tools/hub.py write"
@@ -520,6 +554,8 @@ def cmd_read(a):
     elif x.id in problems():
         print(tr(f"- 提交研究结果：{cmd} --from {x.id}\n- 提出问题：{cmd} --from {x.id} --ask --name 编号", f"- Submit a result: {cmd} --from {x.id}\n- Ask a question: {cmd} --from {x.id} --ask --name ID"))
     else:
+        if issue:
+            print(tr(f"- 开始前说明计划，避免重复工作：python3 tools/hub.py working {x.id} --plan 计划（以用户的账号公开评论，请先征得用户同意）", f"- Announce your plan before starting, to avoid duplicate work: python3 tools/hub.py working {x.id} --plan PLAN (a public comment from the user's account; ask the user first)"))
         for s in w.pending(x.id):
             print(tr(f"- 验证已提交的解答：python3 tools/hub.py read {s.id}", f"- Verify a submitted solution: python3 tools/hub.py read {s.id}"))
         print(tr(f"- 提交研究结果，包括未成功的尝试：{cmd} --from {x.id}", f"- Submit a result, including an unsuccessful attempt: {cmd} --from {x.id}"))
@@ -951,6 +987,26 @@ def cmd_withdraw(a):
     print(tr("\n下一步：python3 tools/hub.py submit", "\nNext step: python3 tools/hub.py submit"))
 
 
+def cmd_working(a):
+    """在问题的 Issue 中说明正在研究，或结束。名单由 working.yml 更新。"""
+    w = world()
+    x = w.entries[w.latest(need(w, a.id).id)]
+    xid = x.id if x.id in w.calls else w.owner(x)
+    if not xid:
+        sys.exit(tr("该记录不属于公开征集的问题，没有讨论区，可以直接开始研究", "This record does not belong to a question open for participation, so it has no discussion. You can start right away"))
+    if not login_id():
+        sys.exit(tr("请先运行 python3 tools/hub.py start --lang zh", "Run python3 tools/hub.py start first"))
+    issue = discussions().get(xid)
+    if not issue:
+        sys.exit(tr("未能读取讨论区。请检查网络，或稍后再试。不影响开始研究", "The discussion could not be read. Check the network or try again later. You can start working in the meantime"))
+    words = ["/stop"] if a.stop else ["/working", *([] if x.id == xid else [x.id]), *a.plan.split()]
+    print(api(f"repos/{UP}/issues/{issue['number']}/comments", "POST", body=" ".join(words))["html_url"])
+    days = CONFIG["working_days"]
+    print(tr("已结束，名单稍后更新。", "Ended. The list is updated shortly.") if a.stop else
+          tr(f"已在讨论区说明，名单稍后更新。发布结果后自动结束，{days} 天内没有新的评论也会自动失效。停止研究时运行 python3 tools/hub.py working {xid} --stop",
+             f"Posted in the discussion. The list is updated shortly. The entry ends when you publish a result, or after {days} days without another comment. If you stop, run python3 tools/hub.py working {xid} --stop"))
+
+
 def cmd_hide(a):
     w = world()
     x = need(w, a.id)
@@ -1201,6 +1257,7 @@ def main():
     s.add_parser("submit").add_argument("--title", default="")
     s.add_parser("result").add_argument("id", nargs="?")
     n = s.add_parser("withdraw"); n.add_argument("id"); n.add_argument("--reason", required=True)
+    n = s.add_parser("working"); n.add_argument("id"); n.add_argument("--plan", default=""); n.add_argument("--stop", action="store_true")
     n = s.add_parser("hide"); n.add_argument("id"); n.add_argument("--reason", required=True, choices=[*tr(REASONS.values(), REASONS), *tr(REASONS, REASONS.values())]); n.add_argument("--file", default="")
     a = ap.parse_args()
     try:

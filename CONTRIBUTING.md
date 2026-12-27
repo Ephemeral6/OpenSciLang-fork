@@ -25,7 +25,7 @@ Automated checks usually take a few minutes. Submissions that pass are published
 
 GitHub notifies you when someone cites or verifies your record. The [contributor directory](community/pages/people.md) lists each author’s records and the responses to them. You can also [follow topics, records or contributors locally](docs/community.md).
 
-To correct your own record, publish an updated version with the command-line tool. If a record contains personal information, [report it privately](SECURITY.md#personal-information). When citing a single record, include the author’s GitHub username, the title and the link.
+To correct your own record, select “update” on its page or publish an updated version with the command-line tool. To withdraw it, select “withdraw” on its page or run `python3 tools/hub.py withdraw ID --reason TEXT`. If a record contains personal information, [report it privately](SECURITY.md#personal-information). When citing a single record, include the author’s GitHub username, the title and the link.
 
 ### Merge denied with 403
 
