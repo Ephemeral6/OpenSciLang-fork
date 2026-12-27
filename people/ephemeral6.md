@@ -6,7 +6,7 @@
 ## Topics
 
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
-- [Paper checks](../problems/paper-check/README.md) · 197 records
+- [Paper checks](../problems/paper-check/README.md) · 199 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 10 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks…](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) | citation | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) |
 | [dainuofei](dainuofei.md) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) | citation | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the ob…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
 
-## How I helped others (213)
+## How I helped others (215)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of…](../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) | verification (results agree) | [Holding the carbon-fibre specimen or synthetic curve fixed, the check varies only the cho…](../problems/pool/pages/legacy-be06ff7cb6a8.md) |
 | [GavinNull](gavinnull.md) | ["Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-characte…](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.md) | verification (results agree) | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) |
 | [dainuofei](dainuofei.md) | ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arith…](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) | verification (results agree) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
+| [GavinNull](gavinnull.md) | ["Holds: 13 of 17 ESR halo formulas are tied to units; pole ranges, tails and duplicate pa…](../problems/pool/pages/20261227-023520-ephemeral6-bf0c.md) | verification (results agree) | [Comparison of seventeen weak-lensing halo models](../problems/pool/pages/legacy-02637ca91379.md) |
 | [UknownPerson](uknownperson.md) | ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); ph…](../problems/pool/pages/20261227-023518-ephemeral6-ece1.md) | verification (results agree) | [Accounting for correlation between conductivity and volumetric heat capacity gives 7.91% …](../problems/pool/pages/legacy-bf3218bc7638.md) |
-| [Feynman724](feynman724.md) | ["Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 r…](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) | verification (results agree) | [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/…](../problems/pool/pages/legacy-fe77fe7af387.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -453,6 +453,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Recheck agrees: Table 4 maps the reference yield x to each configuration's y; all 18 rows and the four scaling errors reproduce"](../problems/pool/pages/20261227-022855-ephemeral6-fd4f.md) (Verification: results agree; not verified by others)
 - ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does not force symmetry"](../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) (Verification: results agree; not verified by others)
 - ["Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice"](../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.md) (Verification: results agree; not verified by others)
+- ["Holds: GNSS+TG regional gap is 0.118, not 0.13; Fig. 5 r is 0.92, and the printed 0.78 likely is the slope of the plotted fit line"](../problems/pool/pages/20261227-022948-ephemeral6-f59a.md) (Verification: results agree; not verified by others)
 - ["Agrees: 1±10j tank gives 50.5 Ω, NTC pair hogs 93.77%, floor fails 67,648 triples; one digest wording slip"](../problems/pool/pages/20261227-023019-ephemeral6-67a7.md) (Verification: results agree; not verified by others)
 - ["MgB2 strain paper: with lambda = 0.649, the 9.45 K value at mu＊ = 0.16 implies 36.0 K at mu＊ = 0.01, not the stated 38.7 K; the Kohn-anomaly 36.4 K checks out"](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.md) (not verified by others)
 - ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at most)"](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) (not verified by others)
@@ -463,6 +464,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Recheck agrees: Table 4 volume rates equal h times end-date clean-ice area in all six rows; 1956–2020 implies 1235–1533 kg/m³"](../problems/pool/pages/20261227-023500-ephemeral6-140b.md) (Verification: results agree; not verified by others)
 - ["Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 reproduce; 8 of 42 Table 5 cells lie outside the Zenodo band hull"](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) (Verification: results agree; not verified by others)
 - ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); phase scaling counterexample holds"](../problems/pool/pages/20261227-023518-ephemeral6-ece1.md) (Verification: results agree; not verified by others)
+- ["Holds: 13 of 17 ESR halo formulas are tied to units; pole ranges, tails and duplicate pairs reproduce; Table 3 labels the r/(θ0｜θ1｜^r) row rank 9, Table 1 rank 10"](../problems/pool/pages/20261227-023520-ephemeral6-bf0c.md) (Verification: results agree; not verified by others)
 - ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold"](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) (Verification: results agree; not verified by others)
 - ["Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-character splitting, 128/39/24) and its three control ratios reproduce exactly"](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.md) (Verification: results agree; not verified by others)
 - [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) (not verified by others)

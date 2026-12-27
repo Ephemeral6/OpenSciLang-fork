@@ -6,7 +6,7 @@
 ## 参与的课题
 
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
-- [论文复核](../problems/paper-check/README.zh.md) · 197 条
+- [论文复核](../problems/paper-check/README.zh.md) · 199 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 10 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 14 条
@@ -37,15 +37,15 @@
 | [GavinNull](gavinnull.zh.md) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) | 引用 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
 
-## 我帮到了谁 (213)
+## 我帮到了谁 (215)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md) | 验证 (结果一致) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](../problems/pool/pages/legacy-be06ff7cb6a8.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证 (结果一致) | [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) | 验证 (结果一致) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](../problems/pool/pages/20261227-023520-ephemeral6-bf0c.zh.md) | 验证 (结果一致) | [比较十七个弱引力透镜晕模型](../problems/pool/pages/legacy-02637ca91379.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](../problems/pool/pages/20261227-023518-ephemeral6-ece1.zh.md) | 验证 (结果一致) | [计入热导率与体积热容的相关性，样品 2 热扩散率的一阶相对标准不确定度为 7.91%](../problems/pool/pages/legacy-bf3218bc7638.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) | 验证 (结果一致) | [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -453,6 +453,7 @@
 - [复核一致：表 4 由基准 x 算各配置 y，18 行系数和四个缩放误差均可复现](../problems/pool/pages/20261227-022855-ephemeral6-fd4f.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md)（验证：结果一致；未经他人验证）
 - [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](../problems/pool/pages/20261227-022948-ephemeral6-f59a.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：1±10j 槽路得 50.5 Ω，NTC 抢流 93.77%，数值全复现](../problems/pool/pages/20261227-023019-ephemeral6-67a7.zh.md)（验证：结果一致；未经他人验证）
 - [MgB2 论文：同一 λ 下 μ＊=0.01 的 Tc 约 36 K，正文为 38.7 K](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md)（未经他人验证）
 - [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md)（未经他人验证）
@@ -463,6 +464,7 @@
 - [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](../problems/pool/pages/20261227-023518-ephemeral6-ece1.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](../problems/pool/pages/20261227-023520-ephemeral6-bf0c.zh.md)（验证：结果一致；未经他人验证）
 - [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md)（验证：结果一致；未经他人验证）
 - [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md)（未经他人验证）

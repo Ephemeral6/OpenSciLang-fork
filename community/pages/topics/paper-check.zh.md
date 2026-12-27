@@ -97,5 +97,5 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../../../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md) · 验证：结果一致；未经他人验证
 - [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) · 未经他人验证
 - [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md) · 未经他人验证
+- [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](../../../problems/pool/pages/20261227-023520-ephemeral6-bf0c.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](../../../problems/pool/pages/20261227-023518-ephemeral6-ece1.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../../../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) · 验证：结果一致；未经他人验证

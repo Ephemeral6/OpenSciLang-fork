@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · GavinNull · 12-24 01:40 UTC
+**verified, results agree** · GavinNull · 12-24 01:40 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sea-206035b0cc57/land-motion-epoch.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 海平面绝对速率等于 G
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-024bb96b94fa/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Holds: GNSS+TG regional gap is 0.118, not 0.13; Fig. 5 r is 0.92, and the printed 0.78 likely is the slope of the plotted fit line"](20261227-022948-ephemeral6-f59a.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:29 |
 
 ## Participate
 

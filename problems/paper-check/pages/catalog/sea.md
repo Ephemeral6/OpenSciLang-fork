@@ -27,7 +27,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124)  | `sea-05ddfa9d8611` | [1](../../../pool/pages/legacy-fd2316203e34.md) |
 | 2021 | [Spatially Modeling the Synergistic Impacts of Global Warming and Sea-Level Rise on Coral Reefs in the South China Sea](https://doi.org/10.3390/rs13132626)  | `sea-886cad2ee649` | [1](../../../paper-check/pages/20261227-015849-ephemeral6-8823.md) |
 | 2019 | [Simulating barrier island response to sea level rise with the barrier island and inlet environment (BRIE) model v1.0](https://doi.org/10.5194/gmd-12-4013-2019)  | `sea-b0ec741b8608` | [1](../../../pool/pages/legacy-d12837429092.md) |
-| 2019 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019)  | `sea-206035b0cc57` | [1](../../../pool/pages/legacy-024bb96b94fa.md) |
 | 2017 | [Land Subsidence in Chiayi, Taiwan, from Compaction Well, Leveling and ALOS/PALSAR: Aquaculture-Induced Relative Sea Level Rise](https://doi.org/10.3390/rs10010040)  | `sea-26434c290684` | [1](../../../pool/pages/legacy-25bced33bd62.md) |
 | 2016 | [Resilience of Infrastructure Systems to Sea-Level Rise in Coastal Areas: Impacts, Adaptation Measures, and Implementation Challenges](https://doi.org/10.3390/su8111115)  | `sea-0bf456208c81` | [1](../../../paper-check/pages/20261227-022032-ephemeral6-d9eb.md) |
 
@@ -281,6 +280,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Removal of Positive Elevation Bias of Digital Elevation Models for Sea-Level Rise Planning](https://doi.org/10.3390/data4010046)  | `sea-0ef08a7544fc` | — |
 | 2019 | [Sea Level Rise and the Dynamics of the Marsh-Upland Boundary](https://doi.org/10.3389/fenvs.2019.00025)  | `sea-5c1f9e9d7f88` | — |
 | 2019 | [The impact of sea-level rise on tidal characteristics around Australia](https://doi.org/10.5194/os-15-147-2019)  | `sea-de5617cc03ae` | — |
+| 2019 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019)  | `sea-206035b0cc57` | [1](../../../pool/pages/legacy-024bb96b94fa.md) |
 | 2019 | [Treading Water: Tools to Help US Coastal Communities Plan for Sea Level Rise Impacts](https://doi.org/10.3389/fmars.2019.00300)  | `sea-86fd8267758a` | — |
 | 2019 | [Variations in Persistence and Regenerative Zones in Coastal Forests Triggered by Sea Level Rise and Storms](https://doi.org/10.3390/rs11172019)  | `sea-1045f1a62a3c` | — |
 | 2018 | [Analysis of Flood Risk Due to Sea Level Rise in the Menor Sea (Murcia, Spain)](https://doi.org/10.3390/su10030780)  | `sea-d543f8c0e06c` | — |
