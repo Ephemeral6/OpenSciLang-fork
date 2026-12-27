@@ -122,6 +122,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](kelvin-a15-local.md)
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](kelvin-x-split.md)
 - [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](kelvin-m-triplet.md)
+- ["Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolat…](20261227-024252-gavinnull-6b66.md)
 
 ## Participate
 

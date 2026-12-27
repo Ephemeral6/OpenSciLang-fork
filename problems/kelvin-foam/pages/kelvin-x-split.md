@@ -149,7 +149,8 @@ Results cited directly or indirectly that have not been verified by others: 3.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](kelvin-m-triplet.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:17 |
+| [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](kelvin-m-triplet.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:17 |
+| ["Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolat…](20261227-024252-gavinnull-6b66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
 
 ## Participate
 

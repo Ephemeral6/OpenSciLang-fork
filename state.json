@@ -24610,7 +24610,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 3,
   "files": [
    "README.md",
@@ -27956,6 +27956,42 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-024147-ephemeral6-49f4.md"
+ },
+ {
+  "id": "20261227-024252-gavinnull-6b66",
+  "problem": "kelvin-foam",
+  "title": "M 点三重/六重结构经群论和独立数值复核一致，严格证书只重跑了原程序",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-024252",
+  "up": "kelvin-x-split",
+  "uses": [
+   "kelvin-double-bloch"
+  ],
+  "about": "kelvin-m-triplet",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "extrap.py",
+   "extrap.txt",
+   "group_m.py",
+   "group_m.txt",
+   "msect.py",
+   "msect_chain.log",
+   "msect_m12_ref4.json",
+   "msect_m16_ref4-8.json",
+   "msect_m20_ref4-10.json",
+   "msect_m24_ref4-12.json",
+   "msect_m32_ref4-8.json",
+   "msect_plain.log",
+   "nc_make.py",
+   "rerun.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261227-024252-gavinnull-6b66.md"
  },
  {
   "id": "20261227-024319-ephemeral6-6802",
