@@ -1,0 +1,29 @@
+PASS posctrl symbolic centre load L^3/48  [L**3/48]
+PASS posctrl symbolic full uniform 5L^3/384  [5*L**3/384]
+PASS B1 Eq.(2)/(3) midspan coefficient l(3L^2-4l^2)/48  [-l*(-3*L**2 + 4*l**2)/48]
+PASS B2 Eq.(8) wl/w0 = (12lL-16l^2)/(3L^2-4l^2)  [4*l*(-3*L + 4*l)/(-3*L**2 + 4*l**2)]
+PASS B3 Eq.(9) L^3/48
+PASS B3 Eq.(10) (8L^3-4(L-2l)^2 L+(L-2l)^3)/384  [-(L + 2*l)*(-5*L**2 + 4*l**2)/384]
+PASS FD vs paper formula C3 at L=8.8, l=3.55  [FD=14.19733378 formula=14.19733333 rel=3.1e-08]
+PASS FD vs paper formula C4 at L=8.8, l=3.55  [FD=13.45376056 formula=13.45376042 rel=1.1e-08]
+PASS FD vs paper formula CD at L=8.8, l=3.55  [FD=13.94521114 formula=13.94521094 rel=1.4e-08]
+PASS FD vs paper formula Cedge at L=8.8, l=3.55  [FD=12.81254160 formula=12.81254167 rel=5.3e-09]
+FAIL B4 l = 2.7 mm  [71/20]
+FAIL B4 wl/w0 = 1404/1693  [17324/18191]
+FAIL B4 C3/C4 = 170368/137133  [1362944/1291561 = 1.055269]
+FAIL B4 CD/C4 = 635521/548532  [5354961/5166244 = 1.036529]
+FAIL B4 ratios round to paper's 1.24 and 1.16
+PASS B4 using wl for w0 scales every E by 1693/1404, ratios unchanged
+INFO I about axis parallel to a,b: h**3*(a**2 + 4*a*b + b**2)/(36*(a + b))
+INFO I about symmetry axis: h*(a + b)*(a**2 + b**2)/48
+PASS E1 Eq.(5) equals the symmetry-axis moment
+PASS E1 Eq.(4) as printed differs from the true moment by the factor (a+b)
+INFO Eq.(4) as printed scales as length^5 (a second moment must scale as length^4)
+INFO Al2O3 #1: phi=10.09 deg  Iy=3.2951e+08  Iv(Eq.6)=3.7435e+08 um^4  Iv/Iy=1.1361  Iv/Ieff(lateral free)=1.1076  Iv with literal Eq.(4) / Iv = 55.5
+INFO Al2O3 #2: phi=10.92 deg  Iy=3.7696e+08  Iv(Eq.6)=4.2980e+08 um^4  Iv/Iy=1.1402  Iv/Ieff(lateral free)=1.1076  Iv with literal Eq.(4) / Iv = 60.6
+INFO Al2O3 #3: phi=9.87 deg  Iy=2.1418e+08  Iv(Eq.6)=2.5136e+08 um^4  Iv/Iy=1.1736  Iv/Ieff(lateral free)=1.1441  Iv with literal Eq.(4) / Iv = 55.5
+INFO Al2O3 #4: phi=7.97 deg  Iy=3.0159e+08  Iv(Eq.6)=3.3107e+08 um^4  Iv/Iy=1.0977  Iv/Ieff(lateral free)=1.0801  Iv with literal Eq.(4) / Iv = 40.3
+INFO AlN #5: phi=4.74 deg  Iy=3.4013e+08  Iv(Eq.6)=3.5175e+08 um^4  Iv/Iy=1.0341  Iv/Ieff(lateral free)=1.0283  Iv with literal Eq.(4) / Iv = 16.7
+INFO AlN #6: phi=7.46 deg  Iy=2.0784e+08  Iv(Eq.6)=2.3135e+08 um^4  Iv/Iy=1.1131  Iv/Ieff(lateral free)=1.0968  Iv with literal Eq.(4) / Iv = 38.8
+INFO AlN #7: phi=8.75 deg  Iy=2.3160e+08  Iv(Eq.6)=2.6342e+08 um^4  Iv/Iy=1.1374  Iv/Ieff(lateral free)=1.1148  Iv with literal Eq.(4) / Iv = 47.7
+SUMMARY: 5 FAIL: B4 l = 2.7 mm; B4 wl/w0 = 1404/1693; B4 C3/C4 = 170368/137133; B4 CD/C4 = 635521/548532; B4 ratios round to paper's 1.24 and 1.16

@@ -1,0 +1,218 @@
+{
+  "spontaneous_growth": {
+    "u0": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "u1": [
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "frozen": true,
+    "max_u1": 1,
+    "max_step_error": "1/2",
+    "sum_before": 2,
+    "sum_after": 3,
+    "l2_sq_before": 2,
+    "l2_sq_after": 3,
+    "exact_sum_after": "3/2",
+    "exact_l2_sq_after": "3/4"
+  },
+  "parabolic_family": {
+    "even_grid_count": 254,
+    "min_n": 4,
+    "max_n": 510,
+    "max_u16_peak": 65025,
+    "overflow_n": 512,
+    "overflow_peak": 65536
+  },
+  "multistep_tightness": {
+    "4": {
+      "exact_tight_steps": 2,
+      "peak_exact_ulp": "1",
+      "post_arrival_ulp": "23/16"
+    },
+    "8": {
+      "exact_tight_steps": 4,
+      "peak_exact_ulp": "2",
+      "post_arrival_ulp": "639/256"
+    },
+    "16": {
+      "exact_tight_steps": 8,
+      "peak_exact_ulp": "4",
+      "post_arrival_ulp": "294911/65536"
+    },
+    "32": {
+      "exact_tight_steps": 16,
+      "peak_exact_ulp": "8",
+      "post_arrival_ulp": "36507222015/4294967296"
+    },
+    "64": {
+      "exact_tight_steps": 32,
+      "peak_exact_ulp": "16",
+      "post_arrival_ulp": "304371277216207601663/18446744073709551616"
+    }
+  },
+  "quantization_comparison": {
+    "sawtooth_5": {
+      "ties-up": {
+        "step1": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "freeze_step": 1,
+        "final_state": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "final_sum": 3,
+        "final_l2_sq": 3,
+        "max_step_error": "1/2",
+        "within_half_ulp": true
+      },
+      "floor": {
+        "step1": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "freeze_step": 1,
+        "final_state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "final_sum": 0,
+        "final_l2_sq": 0,
+        "max_step_error": "1/2",
+        "within_half_ulp": true
+      },
+      "half-to-even": {
+        "step1": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "freeze_step": 1,
+        "final_state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "final_sum": 0,
+        "final_l2_sq": 0,
+        "max_step_error": "1/2",
+        "within_half_ulp": true
+      }
+    },
+    "parabolic_N8": {
+      "ties-up": {
+        "step1": [
+          0,
+          7,
+          12,
+          15,
+          16,
+          15,
+          12,
+          7,
+          0
+        ],
+        "freeze_step": 0,
+        "final_state": [
+          0,
+          7,
+          12,
+          15,
+          16,
+          15,
+          12,
+          7,
+          0
+        ],
+        "final_sum": 84,
+        "final_l2_sq": 1092,
+        "max_step_error": "1/2",
+        "within_half_ulp": true
+      },
+      "floor": {
+        "step1": [
+          0,
+          6,
+          11,
+          14,
+          15,
+          14,
+          11,
+          6,
+          0
+        ],
+        "freeze_step": 22,
+        "final_state": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "final_sum": 0,
+        "final_l2_sq": 0,
+        "max_step_error": "3/4",
+        "within_half_ulp": false
+      },
+      "half-to-even": {
+        "step1": [
+          0,
+          6,
+          12,
+          14,
+          16,
+          14,
+          12,
+          6,
+          0
+        ],
+        "freeze_step": 7,
+        "final_state": [
+          0,
+          6,
+          10,
+          12,
+          12,
+          12,
+          10,
+          6,
+          0
+        ],
+        "final_sum": 68,
+        "final_l2_sq": 704,
+        "max_step_error": "1/2",
+        "within_half_ulp": true
+      }
+    }
+  }
+}

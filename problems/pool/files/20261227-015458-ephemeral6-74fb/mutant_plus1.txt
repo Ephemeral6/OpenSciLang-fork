@@ -1,0 +1,38 @@
+PASS posctrl sine mode N=8 k=1 amplification  [maxdev=1.11e-16]
+PASS posctrl sine mode N=8 k=3 amplification  [maxdev=1.11e-16]
+PASS posctrl sine mode N=16 k=1 amplification  [maxdev=1.11e-16]
+PASS posctrl sine mode N=16 k=3 amplification  [maxdev=1.94e-16]
+PASS C1 exact first step
+FAIL C1 ties-up row 0,1,1,1,0 sum 3 sq 3  [[0, 0, 0, 0, 0]]
+PASS C1 ties-up row is fixed
+PASS C1 floor and half-even give zeros
+FAIL C1 sums grow by 50% (2->3)
+PASS C1 half-tick and local min/max respected
+PASS C1 exact row max is 1/2
+FAIL C2 j(N-j) fixed under ties-up for even N 4..510
+PASS C2 count of even grids is 254  [254]
+PASS C2 peak N^2/4 and N=510 peak  [65025]
+PASS C2 N=512 peak 65536 exceeds u16
+INFO odd N 3..511 also fixed under ties-up: False; largest N with peak <= 65535: 511 (peak 65280)
+INFO max kernel numerator+bias on N=510 parabola: 260100
+FAIL C3 midpoint error k/2 for k<=h and (h+1)/2-4^-h at k=h+1 (even N 4..128 and 510)
+FAIL C3 N=64 error 16 at step 32
+FAIL C3 N=510 error 127.5 at step 255
+PASS C3 stencil weights nonnegative (contraction)
+PASS C4 N=8 initial sum 84 peak 16
+INFO N=8 ties-up: first fixed step 16, final sum 34, max local error 1/2, final [0, 3, 5, 6, 6, 6, 5, 3, 0], first sums [84, 77, 72]
+INFO N=8 floor: first fixed step 22, final sum 0, max local error 3/4, final [0, 0, 0, 0, 0, 0, 0, 0, 0], first sums [84, 77, 70]
+INFO N=8 half-even: first fixed step 7, final sum 68, max local error 1/2, final [0, 6, 10, 12, 12, 12, 10, 6, 0], first sums [84, 80, 77]
+FAIL C4 ties-up (0, 84, 1/2)
+PASS C4 floor (22, 0, 3/4)
+PASS C4 half-even (7, 68, 1/2)
+PASS C4 half-even first step sum 80
+PASS C4 half-even fixed profile
+PASS C4 floor exceeds half tick
+PASS C5 odd N: all parabola entries even
+PASS C5 odd N 3..511: half-even leaves parabola fixed
+PASS C5 N=5 profile
+PASS C6 kernel source has the stencil lines used here
+PASS C6 alpha=dt=1, dx=2 gives (s+2)//4
+PASS C6 kernel comment: max numerator + bias = 4,261,445,887 < 2^32  [4261445887]
+SUMMARY: 7 FAIL: C1 ties-up row 0,1,1,1,0 sum 3 sq 3; C1 sums grow by 50% (2->3); C2 j(N-j) fixed under ties-up for even N 4..510; C3 midpoint error k/2 for k<=h and (h+1)/2-4^-h at k=h+1 (even N 4..128 and 510); C3 N=64 error 16 at step 32; C3 N=510 error 127.5 at step 255; C4 ties-up (0, 84, 1/2)
