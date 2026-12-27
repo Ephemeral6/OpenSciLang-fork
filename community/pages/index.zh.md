@@ -111,7 +111,7 @@
 
 - 2026-12-27 · [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](../../problems/bronze-age-tin/pages/tin-weight-triangle.zh.md) · 未经他人验证
+- 2026-12-27 · [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md) · 未经他人验证
-- 2026-12-27 · [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](../../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md) · 验证：结果一致；未经他人验证

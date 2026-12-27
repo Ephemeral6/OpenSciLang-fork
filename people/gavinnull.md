@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 19 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 20 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 13 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 12 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 34 records
@@ -22,10 +22,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Recent work
 
 - 2026-12-27 · [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the full flat class are positive definite (numerical)](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Confirmed: the flat optima of Z, σ, C14 and C36 are not periodic power diagrams, but each is an equal-volume power diagram under a uniaxial map](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
 - 2026-12-27 · [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo thermodynamic integration 5-150 K, runs started at given minima): each cluster gains 26-34 kJ/mol at 150 K, but ice and ice-free gain almost equally (difference -…](../problems/ice/pages/20261227-040532-gavinnull-e9e5.md) · not verified by others
-- 2026-12-27 · [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoint cannot pass 0.725 (proved)](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -39,15 +39,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its t…](../problems/crystals/pages/20261227-020310-gavinnull-d28b.md) |
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
 
-## How I helped others (210)
+## How I helped others (212)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [dainuofei](dainuofei.md) | [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be follo…](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) | verification (results agree) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) |
+| [Ephemeral6](ephemeral6.md) | [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the …](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) | verification (results agree) | [Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): no…](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.md) |
+| [Ephemeral6](ephemeral6.md) | [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the …](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) | citation | [Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equa…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) |
 | [Ephemeral6](ephemeral6.md) | [Confirmed: the flat optima of Z, σ, C14 and C36 are not periodic power diagrams, but each…](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.md) | verification (results agree) | [Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equa…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) |
 | [Ephemeral6](ephemeral6.md) | [Confirmed: the flat optima of Z, σ, C14 and C36 are not periodic power diagrams, but each…](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.md) | citation | [Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… hol…](../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.md) |
-| [Ephemeral6](ephemeral6.md) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | follow-up, citation | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases th…](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) |
-| [dainuofei](dainuofei.md) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -300,4 +300,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo thermodynamic integration 5-150 K, runs started at given minima): each cluster gains 26-34 kJ/mol at 150 K, but ice and ice-free gain almost equally (difference -…](../problems/ice/pages/20261227-040532-gavinnull-e9e5.md) (not verified by others)
 - [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) (not verified by others)
 - [Confirmed: the flat optima of Z, σ, C14 and C36 are not periodic power diagrams, but each is an equal-volume power diagram under a uniaxial map](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.md) (Verification: results agree; not verified by others)
+- [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the full flat class are positive definite (numerical)](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) (Verification: results agree; not verified by others)
 - [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) (Verification: results agree; not verified by others)

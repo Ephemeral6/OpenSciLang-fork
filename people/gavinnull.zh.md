@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 19 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 20 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 12 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 34 条
@@ -22,10 +22,10 @@
 ## 最近工作
 
 - 2026-12-27 · [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) · 未经他人验证
 - 2026-12-27 · [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md) · 未经他人验证
-- 2026-12-27 · [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -39,15 +39,15 @@
 | [UknownPerson](uknownperson.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) |
 
-## 我帮到了谁 (210)
+## 我帮到了谁 (212)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [dainuofei](dainuofei.zh.md) | [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) | 验证 (结果一致) | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) | 验证 (结果一致) | [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) | 引用 | [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.zh.md) | 验证 (结果一致) | [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.zh.md) | 引用 | [独立复算确认平面等体积韦尔–费伦 S = 5.29695…，C15、σ、Z 也一致](../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) | 接续、引用 | [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -300,4 +300,5 @@
 - [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md)（未经他人验证）
 - [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md)（未经他人验证）
 - [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.zh.md)（验证：结果一致；未经他人验证）
+- [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md)（验证：结果一致；未经他人验证）

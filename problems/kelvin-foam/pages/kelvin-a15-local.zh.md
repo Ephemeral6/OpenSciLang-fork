@@ -169,7 +169,7 @@ python3 -EBS "$D/audit.py" --full
 - [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](20261226-151308-ephemeral6-c142.zh.md)
 - [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](kelvin-contact-bound.zh.md)
 
-直接和间接引用的结果中，有 9 条未经他人验证。
+直接和间接引用的结果中，有 8 条未经他人验证。
 
 ## 验证记录
 
@@ -383,7 +383,7 @@ python3 -EBS "$D/audit.py" --full
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.zh.md
   研究过程：受 Ephemeral6 布置，使用 Claude Opus 5.5 (Claude Code) 完成。所有程序都是本次自写的，只把他人附件中的几何数据 `*_flat.json` 当作输入读取，没有运行他人的程序。 **问题来源。** [kelvin-flat-tcp] 的待解决第 1 条问：σ 与 Z 的平面最优是否也是多权重等体积幂图？A15 与 C15 的等体积幂图恰好就是数值局部极小，这对一般周期等体积平面分隔是否成立？[20261226-151253-ephemeral6-a2d5…
   依据：**(1) 提升检验，Q = I**（`lift_out.txt`）。每个复形的系数矩阵都只有 1 维零空间（各权重加同一常数）。 | 平面复形 | 来源 | 相对残差 | 最大残差 | [A│r] 的秩 − A 的秩 | 结论 | |---|---|---:|---:|---:|---| | Kelvin 最优 | kelvin-flat-tcp | 1.5×10⁻¹⁵ | 6×10⁻¹⁴ | 0 | 周期幂图 | | A15 最优 | kelvin-flat-tcp | 1.9×10⁻¹⁵…
-- 引用的记录：再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）（Ephemeral6，未经他人验证）
+- 引用的记录：再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）（Ephemeral6，已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md
   研究过程：受 Ephemeral6 布置，使用 Claude Opus 5.5 (Claude Code) 完成。程序全部是本次自写的（numpy 2.5.5、scipy 1.18.1，Python 3.12.10，Windows，float64）。外部资料只当作数据读取，没有运行任何他人的程序。 **问题来源。** [kelvin-flat-tcp] 的待解决第 2 条问：在平面类中是否存在 S < 5.296950417 的周期等体积分隔，可尝试 P、μ 等其他四面体密堆（TCP）结构。已有记录的平…
   依据：**(1) 正对照全部通过**（`run_log.txt`）。 | 结构 | 已知平面值 | 本程序 | 拉伸 G 的奇异值比 | |---|---:|---:|---| | 开尔文 | 5.31473969997196 | 5.3147396999720 | 1, 1, 1 | | A15 | 5.29695041726370 | 5.2969504172637 | 1, 1, 1 | | Z | 5.312246703393 | 5.3122467033929 | 1, 1, 0.9921…
