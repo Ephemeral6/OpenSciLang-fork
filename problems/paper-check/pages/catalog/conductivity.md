@@ -15,7 +15,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2024 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Thermoreflectance](https://doi.org/10.1021/acsaelm.4c00691)  | `conductivity-bf6779cee717` | [1](../../../pool/pages/legacy-bf3218bc7638.md) |
 | 2021 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286)  | `conductivity-adae9d56b16b` | [1](../../../pool/pages/legacy-09c6683c66eb.md) |
 | 2019 | [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101)  | `conductivity-10fd672745ca` | [1](../../../pool/pages/legacy-282f4b716f1b.md) |
 
@@ -124,6 +123,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Reference Materials for Thermal Conductivity Measurements: European Situation](https://doi.org/10.3390/buildings14092795)  | `conductivity-2a14c7e14cb0` | — |
 | 2024 | [Research Progress on Thermal Conductivity of High-Pressure Die-Cast Aluminum Alloys](https://doi.org/10.3390/met14040370)  | `conductivity-a42fd95e86a8` | — |
 | 2024 | [Room Temperature Lattice Thermal Conductivity of GeSn Alloys](https://doi.org/10.1021/acsaem.4c00275)  | `conductivity-42fa4ff18529` | — |
+| 2024 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Thermoreflectance](https://doi.org/10.1021/acsaelm.4c00691)  | `conductivity-bf6779cee717` | [1](../../../pool/pages/legacy-bf3218bc7638.md) |
 | 2024 | [Spatiotemporal Distribution of Soil Thermal Conductivity in Chinese Loess Plateau](https://doi.org/10.3390/agriculture14122190)  | `conductivity-3ff53a9da3da` | — |
 | 2024 | [Structural effects on thermal conductivity of micro-thick Li4Ti5O12-based anode](https://doi.org/10.1063/5.0189753)  | `conductivity-88aea031a0d0` | — |
 | 2024 | [Structured illumination with infrared imaging for measuring thermal conductivity](https://doi.org/10.1088/1742-6596/2766/1/012010)  | `conductivity-c4b131c7f5f9` | — |

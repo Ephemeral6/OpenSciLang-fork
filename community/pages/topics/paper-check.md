@@ -94,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](../../../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) · Verification: results agree; not verified by others
+- ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); phase scaling counterexample holds"](../../../problems/pool/pages/20261227-023518-ephemeral6-ece1.md) · Verification: results agree; not verified by others
 - ["Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 reproduce; 8 of 42 Table 5 cells lie outside the Zenodo band hull"](../../../problems/pool/pages/20261227-023504-ephemeral6-7094.md) · Verification: results agree; not verified by others
 - ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint"](../../../problems/pool/pages/20261227-023500-ephemeral6-0050.md) · Verification: results agree; not verified by others
 - ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes collide at ηΔt = 3/5"](../../../problems/pool/pages/20261227-023250-ephemeral6-249c.md) · Verification: results agree; not verified by others
-- ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../../../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) · Verification: results agree; not verified by others
-- ["MgB2 strain paper: with lambda = 0.649, the 9.45 K value at mu＊ = 0.16 implies 36.0 K at mu＊ = 0.01, not the stated 38.7 K; the Kohn-anomaly 36.4 K checks out"](../../../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.md) · not verified by others

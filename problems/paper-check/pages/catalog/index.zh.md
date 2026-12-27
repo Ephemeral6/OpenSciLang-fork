@@ -64,8 +64,8 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [断裂力学](fracture.zh.md) | 66 | 11 | [11](fracture.zh.md#pending) |
-| [弹性模量](elastic.zh.md) | 180 | 13 | [8](elastic.zh.md#pending) |
-| [热导率](conductivity.zh.md) | 286 | 7 | [3](conductivity.zh.md#pending) |
+| [弹性模量](elastic.zh.md) | 180 | 13 | [7](elastic.zh.md#pending) |
+| [热导率](conductivity.zh.md) | 286 | 7 | [2](conductivity.zh.md#pending) |
 | [石墨烯](graphene.zh.md) | 148 | 4 | [2](graphene.zh.md#pending) |
 
 ## 能源科学

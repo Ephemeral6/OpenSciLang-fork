@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [材料科学](pool-materials.zh.md)
 
-**未经他人验证** · UknownPerson · 12-19 19:11 UTC
+**已验证，结果一致** · UknownPerson · 12-19 19:11 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/conductivity-bf6779cee717/thermal-identifiability.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-bf3218bc7638/original.json)，8 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](20261227-023518-ephemeral6-ece1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 
 ## 参与
 

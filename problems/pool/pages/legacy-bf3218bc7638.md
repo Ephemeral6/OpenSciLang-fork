@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-19 19:11 UTC
+**verified, results agree** · UknownPerson · 12-19 19:11 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/conductivity-bf6779cee717/thermal-identifiability.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 计入热导率与体积热�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-bf3218bc7638/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); phase scaling counterexample holds"](20261227-023518-ephemeral6-ece1.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 
 ## Participate
 

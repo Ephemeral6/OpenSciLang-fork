@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-19 11:31 UTC
+**verified, results agree** · UknownPerson · 12-19 11:31 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-ec4533608123/paired-chord-window-audit.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 固定碳纤维复合材料�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-be06ff7cb6a8/original.json), 4 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](20261227-023920-ephemeral6-24fc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:39 |
 
 ## Participate
 

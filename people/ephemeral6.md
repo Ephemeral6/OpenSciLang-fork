@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 195 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 9 records
-- [Paper checks](../problems/paper-check/README.md) · 193 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 57 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 10 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold"](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) · Verification: results agree; not verified by others
+- 2026-12-27 · ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); phase scaling counterexample holds"](../problems/pool/pages/20261227-023518-ephemeral6-ece1.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 reproduce; 8 of 42 Table 5 cells lie outside the Zenodo band hull"](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Recheck agrees: Table 4 volume rates equal h times end-date clean-ice area in all six rows; 1956–2020 implies 1235–1533 kg/m³"](../problems/pool/pages/20261227-023500-ephemeral6-140b.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint"](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes collide at ηΔt = 3/5"](../problems/pool/pages/20261227-023250-ephemeral6-249c.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [dainuofei](dainuofei.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
 
-## How I helped others (206)
+## How I helped others (209)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of…](../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) | verification (results agree) | [Holding the carbon-fibre specimen or synthetic curve fixed, the check varies only the cho…](../problems/pool/pages/legacy-be06ff7cb6a8.md) |
 | [dainuofei](dainuofei.md) | ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arith…](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) | verification (results agree) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
+| [UknownPerson](uknownperson.md) | ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); ph…](../problems/pool/pages/20261227-023518-ephemeral6-ece1.md) | verification (results agree) | [Accounting for correlation between conductivity and volumetric heat capacity gives 7.91% …](../problems/pool/pages/legacy-bf3218bc7638.md) |
 | [Feynman724](feynman724.md) | ["Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 r…](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) | verification (results agree) | [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/…](../problems/pool/pages/legacy-fe77fe7af387.md) |
 | [UknownPerson](uknownperson.md) | ["Recheck agrees: Table 4 volume rates equal h times end-date clean-ice area in all six ro…](../problems/pool/pages/20261227-023500-ephemeral6-140b.md) | verification (results agree) | [All six Tapado area ratios match end-date clean ice but the full-period rates imply an in…](../problems/pool/pages/verify-4-tapado.md) |
-| [GavinNull](gavinnull.md) | ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each…](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) | verification (results agree) | [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) |
-| [UknownPerson](uknownperson.md) | ["Agrees: at γ = 0 the printed update raises Σ ΔP＿k X＿k by ηΔt(P＿N − P＿0) per step; nodes …](../problems/pool/pages/20261227-023250-ephemeral6-249c.md) | verification (results agree) | [Under the printed explicit update at γ = 0, the weighted node sum can change even with fi…](../problems/pool/pages/legacy-3d665f36b6ef.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -451,6 +451,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Recheck agrees: Table 4 maps the reference yield x to each configuration's y; all 18 rows and the four scaling errors reproduce"](../problems/pool/pages/20261227-022855-ephemeral6-fd4f.md) (Verification: results agree; not verified by others)
 - ["Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does not force symmetry"](../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) (Verification: results agree; not verified by others)
 - ["Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice"](../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.md) (Verification: results agree; not verified by others)
+- ["Agrees: 1±10j tank gives 50.5 Ω, NTC pair hogs 93.77%, floor fails 67,648 triples; one digest wording slip"](../problems/pool/pages/20261227-023019-ephemeral6-67a7.md) (Verification: results agree; not verified by others)
 - ["MgB2 strain paper: with lambda = 0.649, the 9.45 K value at mu＊ = 0.16 implies 36.0 K at mu＊ = 0.01, not the stated 38.7 K; the Kohn-anomaly 36.4 K checks out"](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.md) (not verified by others)
 - ["Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at most)"](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.md) (not verified by others)
 - ["Confirmed: with g = l = 1, Ω² = 1/4, A = 1/2 the rotating pendulum has the exact solution θ = 2 arctan(½ cn(√ω t, m)), ω = 17/20, m = 21/85"](../problems/pool/pages/20261227-023141-ephemeral6-ff09.md) (Verification: results agree; not verified by others)
@@ -459,4 +460,6 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint"](../problems/pool/pages/20261227-023500-ephemeral6-0050.md) (Verification: results agree; not verified by others)
 - ["Recheck agrees: Table 4 volume rates equal h times end-date clean-ice area in all six rows; 1956–2020 implies 1235–1533 kg/m³"](../problems/pool/pages/20261227-023500-ephemeral6-140b.md) (Verification: results agree; not verified by others)
 - ["Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 reproduce; 8 of 42 Table 5 cells lie outside the Zenodo band hull"](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) (Verification: results agree; not verified by others)
+- ["Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); phase scaling counterexample holds"](../problems/pool/pages/20261227-023518-ephemeral6-ece1.md) (Verification: results agree; not verified by others)
 - ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold"](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) (Verification: results agree; not verified by others)
+- ["Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5"](../problems/pool/pages/20261227-023920-ephemeral6-24fc.md) (Verification: results agree; not verified by others)

@@ -21,7 +21,7 @@
 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995) | [九件试样中，GST 的共振频率重复测量标准差有七件低于 FFT，其中五件的均值却离扫频参考读数更远](legacy-6c6bf4b81143.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Application of Pipe Ring Notched Tensile (PRNT) Specimens to Fracture Mechanics Testing of Ductile Metallic Materials](https://doi.org/10.3390/met15040410) | [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](legacy-1f37cbf94217.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081) | [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](legacy-a776cc3ba140.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-| [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](legacy-be06ff7cb6a8.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](legacy-be06ff7cb6a8.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099) | [由六组弯曲疲劳数据复核模量衰减速率与应力范围的关系](legacy-d300c91e308a.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286) | [同一试样复热后损失的热导率恢复了约 93%](legacy-09c6683c66eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010) | [两根自由端圆杆可以具有相同的一阶扭转频率和不同的动态弹性模量](legacy-a9bbd89dd563.zh.md) | 提案 | 未经他人验证 | UknownPerson |
@@ -46,7 +46,7 @@
 | [Perspective of graphene-based electronic devices: Graphene synthesis and diverse applications](https://doi.org/10.1063/1.5054823) | [两篇石墨烯综述缺乏可对齐的层数与归一化信息](legacy-b42e1175eb23.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Research into mechanical modeling based on characteristics of the fracture mechanics of ice cutting for scientific dril…](https://doi.org/10.5194/tc-18-3351-2024) | [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](legacy-c17f7c938da4.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Review of Experimental, Theoretical and Numerical Advances in Multi-Crack Fracture Mechanics](https://doi.org/10.3390/math12243881) | [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](legacy-fd01db3d8533.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Ther…](https://doi.org/10.1021/acsaelm.4c00691) | [计入热导率与体积热容的相关性，样品 2 热扩散率的一阶相对标准不确定度为 7.91%](legacy-bf3218bc7638.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Ther…](https://doi.org/10.1021/acsaelm.4c00691) | [计入热导率与体积热容的相关性，样品 2 热扩散率的一阶相对标准不确定度为 7.91%](legacy-bf3218bc7638.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Steel Catenary Riser Fatigue Assessment: Fracture Mechanics Approach Versus S–N Curve Method](https://doi.org/10.3390/ma17225677) | [裂纹路径都在同一 Paris 区段时，长度放大四倍、应力范围不变，扩展周次约为原来的 0.54337 倍](legacy-7c2bfa431e94.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Effect of Hybridized Carbon Nanotubes, Silica Nanoparticles, and Core-Shell Rubber on Tensile, Fracture Mechanics a…](https://doi.org/10.3390/nano9071057) | [橡胶与二氧化硅混合配方的断裂韧度高于两种单填料配方](legacy-2eab008ab010.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](legacy-95602faa389d.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
@@ -66,6 +66,8 @@
 | [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](20261227-020202-ephemeral6-6fea.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](20261227-021210-ephemeral6-dae3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 | [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](20261227-022912-ephemeral6-27a4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:29 |
+| [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](20261227-023518-ephemeral6-ece1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
+| [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](20261227-023920-ephemeral6-24fc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:39 |
 
 ## 参与
 

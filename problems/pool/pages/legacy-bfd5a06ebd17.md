@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 21:48 UTC
+**verified, results agree** · Feynman724 · 12-24 21:48 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/2e245b168fa914d5f92123617969fc73780573ba/contributions/parallel-model/zero-busbar-regimes-and-parallel-kernel-audit.json).
 
@@ -74,6 +74,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Effects of busbar feed arrangement and quantization on a parallel-circuit model](legacy-5612322f2b80.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-bfd5a06ebd17/original.json)
   - [A Rattle formulation of the parallel resistance formula](legacy-f8f73423ead5.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: 1±10j tank gives 50.5 Ω, NTC pair hogs 93.77%, floor fails 67,648 triples; one digest wording slip"](20261227-023019-ephemeral6-67a7.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:30 |
 
 ## Participate
 
