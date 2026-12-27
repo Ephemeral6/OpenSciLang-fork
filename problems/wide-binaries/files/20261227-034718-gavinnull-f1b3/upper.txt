@@ -1,0 +1,10 @@
+e 445339 Lfloat=109.070331 lambda=0.99*Lmin witness accepted: False cost=24.999999997 L=109.070331 MG=9.70,10.25
+e 445339 Lfloat=109.070331 lambda=1.01*Lmin witness accepted: True cost=24.999999997 L=109.070331 MG=9.70,10.25
+e 1023834 Lfloat=1.101092 lambda=0.99*Lmin witness accepted: False cost=24.999999976 L=1.101092 MG=9.03,9.17
+e 1023834 Lfloat=1.101092 lambda=1.01*Lmin witness accepted: True cost=24.999999976 L=1.101092 MG=9.03,9.17
+e 1560981 Lfloat=1.839109 lambda=0.99*Lmin witness accepted: False cost=24.999999978 L=1.839109 MG=7.96,10.18
+e 1560981 Lfloat=1.839109 lambda=1.01*Lmin witness accepted: True cost=24.999999978 L=1.839109 MG=7.96,10.18
+a 923494 Lfloat=1.100619 lambda=0.99*Lmin witness accepted: False cost=24.999999976 L=1.100619 MG=7.20,10.29
+a 923494 Lfloat=1.100619 lambda=1.01*Lmin witness accepted: True cost=24.999999976 L=1.100619 MG=7.20,10.29
+a 1560981 Lfloat=1.877644 lambda=0.99*Lmin witness accepted: False cost=24.999999986 L=1.877644 MG=7.95,10.17
+a 1560981 Lfloat=1.877644 lambda=1.01*Lmin witness accepted: True cost=24.999999986 L=1.877644 MG=7.95,10.17
