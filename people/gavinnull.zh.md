@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 9 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
 - [论文复核](../problems/paper-check/README.zh.md) · 117 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 15 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
@@ -23,15 +23,15 @@
 
 ## 最近工作
 
+- 2026-12-27 · [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-27 · [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现](../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (227)
+## 别人如何回应我的工作 (226)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (286)
+## 我帮到了谁 (287)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) | 验证 (部分一致) | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) | 验证 (结果一致) | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md) | 验证 (结果一致) | [由图 9 算得的 TSS 为 0.98，正文为 0.97](../problems/paper-check/pages/verify-0-transit-tss.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md) | 验证 (结果一致) | [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md) | 验证 (结果一致) | [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -240,7 +240,7 @@
 - [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](../problems/ice/pages/20261226-143717-gavinnull-efbc.zh.md)（未经他人验证）
 - [复核 rong-pairs：按正文读 6849，表五只差“眔”的一对消失，也无只换“不／弗”的对](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.zh.md)（验证：结果一致；未经他人验证）
 - [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md)（未经他人验证）；他人的后续研究：[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)
-- [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md)（已验证，结果一致）；他人的后续研究：[方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md)
+- [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md)（未经他人验证）；他人的后续研究：[方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md)
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)（未经他人验证，依据待复查）
 - [独立复算一致：半长轴有上限时，热分布高速比例最多升 0.294% 后下降](../problems/wide-binaries/pages/20261226-151503-gavinnull-07a4.zh.md)（验证：结果一致；未经他人验证）
 - [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md)（已验证，结果一致）
@@ -279,7 +279,7 @@
 - [M 点三重/六重结构经群论和独立数值复核一致，严格证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.zh.md)（验证：结果一致；未经他人验证）
 - [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md)（未经他人验证）
 - [特斯拉阀CFD论文复核：两项结论成立，表1直管计数可分解为41行结构网格、单元约4 mm](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md)（验证：结果一致；未经他人验证）
-- [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md)（验证：部分一致；未经他人验证）
+- [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md)（验证：部分一致；未经他人验证，依据待复查）
 - [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：同一 λ 下 μ＊=0.01 只得 36.0 K；图 6 画约 38 K](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md)（验证：结果一致；未经他人验证）
@@ -358,3 +358,4 @@
 - [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md)（验证：结果一致；未经他人验证）
+- [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md)（验证：部分一致；未经他人验证）

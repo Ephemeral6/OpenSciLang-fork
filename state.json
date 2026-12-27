@@ -20735,7 +20735,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "cross_stream.py",
@@ -24544,7 +24544,7 @@
   ],
   "about": "20261226-145806-gavinnull-d1a0",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "analyze.log",
@@ -27032,7 +27032,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "已验证，结论有分歧",
+  "status": "已验证，结论有分歧，依据待复查",
   "unchecked": 1,
   "files": [
    "analyze_gauss.log",
@@ -29572,7 +29572,7 @@
   ],
   "about": "20261227-020439-ephemeral6-33ca",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "未经他人验证，依据待复查",
   "unchecked": 1,
   "files": [
    "analyze_check.log",
@@ -33406,5 +33406,38 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261227-145125-gavinnull-36a2.md"
+ },
+ {
+  "id": "20261227-151124-gavinnull-9410",
+  "problem": "turbulence-limit",
+  "title": "27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立",
+  "titles": {
+   "en": "27ed's numbers and three main conclusions reproduce, but \"σ1 > S2 under every estimator\" fails for G"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-151124",
+  "up": "20261226-084215-gavinnull-793e",
+  "uses": [
+   "20261226-084215-gavinnull-793e"
+  ],
+  "about": "20261226-182410-ephemeral6-27ed",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "analyze.log",
+   "analyze.py",
+   "pooled.log",
+   "pooled.py",
+   "reduce.py",
+   "run.sh",
+   "stream_summary.txt",
+   "synth.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261227-151124-gavinnull-9410.md"
  }
 ]

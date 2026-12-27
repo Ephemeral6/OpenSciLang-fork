@@ -202,11 +202,15 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
+- [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negli…](../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not …](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
+- [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
+- [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: results agree; verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress
 - [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress

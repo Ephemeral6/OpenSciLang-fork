@@ -10,9 +10,11 @@
 ## 正在征集和待核查的问题
 
 - [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
+- [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md) · 验证：部分一致；未经他人验证，依据待复查
-- [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) · 已验证，结论有分歧
+- [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) · 已验证，结论有分歧，依据待复查
 - [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) · 已验证，结论有分歧
+- [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) · 验证：结果一致；已验证，结论有分歧
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 研究中
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中
@@ -20,8 +22,8 @@
 
 ## 最近更新
 
+- [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证
 - [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) · 验证：结果一致；未经他人验证
 - [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
-- [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证
+- [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](../../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.zh.md) · 验证：结果一致；未经他人验证
-- [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) · 验证：部分一致；未经他人验证

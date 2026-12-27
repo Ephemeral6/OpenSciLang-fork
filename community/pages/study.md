@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 619 · **Contributing accounts** 4 · **Imports excluded** 599
+**Records in sample** 620 · **Contributing accounts** 4 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 207 / 619 · **Chosen by AI** 412 / 619
+**Chosen by the user** 207 / 620 · **Chosen by AI** 413 / 620
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,10 +19,10 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 79 / 619 | 4 |
-| Direct citation | 173 / 619 | 5 |
-| Valid cross-account check | 348 / 619 | 137 |
-| Checks disagreeing with the original result | 31 / 348 | 16 |
+| Direct follow-up | 79 / 620 | 4 |
+| Direct citation | 173 / 620 | 5 |
+| Valid cross-account check | 348 / 620 | 137 |
+| Checks disagreeing with the original result | 32 / 348 | 16 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
@@ -34,8 +34,8 @@ We compare the new author's account with the original author's. Checks cover res
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 …](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md)
-- Check · results partly agree · [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 time…](../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md)
+- Original · [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not b…](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md)
+- Check · results partly agree · [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

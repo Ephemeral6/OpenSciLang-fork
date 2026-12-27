@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) · Verification: results partly agree; not verified by others
 - 2026-12-27 · [Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximati…](../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 - 2026-12-27 · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
