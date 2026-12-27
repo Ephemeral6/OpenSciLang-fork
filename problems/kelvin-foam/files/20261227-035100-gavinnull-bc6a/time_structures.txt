@@ -1,0 +1,8 @@
+/usr/bin/time -v python scaling.py kelvin_flat.json a15_flat.json c15_flat.json z_flat.json sigma_flat.json c14_flat.json c36_flat.json n56_flat.json
+(interpreter path removed)
+User time (seconds): 2.19
+System time (seconds): 0.05
+Percent of CPU this job got: 100%
+Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.25
+Maximum resident set size (kbytes): 54660
+Exit status: 0
