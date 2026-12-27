@@ -68,6 +68,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - Minimum number of name changes on a four-chip cycle · [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md)
 - Does the lower certificate establish optimality of the synthetic chart? · [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md)
+- Can the two rules certify removal of half and impossibility of half respectively? · [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](pages/color-one-step.md)
 - Does the reassignment remove at least 80% of the excess? · [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md)
 - Estimating name changes from paired frequency counts · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
 
@@ -78,18 +79,20 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 0"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 7"]
-  e2["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 2"]
-  e3["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 1"]
+  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 8"]
+  e2["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 3"]
+  e3["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 2"]
   e4["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 0"]
-  e5["Do group color boundaries match individual ones?<br/>Follow-up records: 4"]
-  e6["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 3"]
+  e5["Keeping each person's total usage of each term fixed still allows 80.…<br/>Follow-up records: 1"]
+  e6["Do group color boundaries match individual ones?<br/>Follow-up records: 5"]
+  e7["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 4"]
   e1 --> e0
-  e6 --> e2
+  e7 --> e2
   e2 --> e3
   e1 --> e4
-  e1 --> e5
-  e5 --> e6
+  e3 --> e5
+  e1 --> e6
+  e6 --> e7
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -107,11 +110,13 @@ graph LR
 - [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md)
 - [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md)
 - [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md)
+- [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](pages/color-one-step.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](pages/color-one-step.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 11:05 |
 | [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:42 |
 | [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:06 |
 | [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |

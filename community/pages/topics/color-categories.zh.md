@@ -15,8 +15,8 @@
 
 ## 最近更新
 
+- [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](../../../problems/color-categories/pages/color-one-step.zh.md) · 未经他人验证
 - [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](../../../problems/color-categories/pages/color-personal-totals.zh.md) · 未经他人验证
 - [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](../../../problems/color-categories/pages/color-grid-coupling.zh.md) · 未经他人验证
 - [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../../../problems/color-categories/pages/color-four-chip-cycle.zh.md) · 未经他人验证
 - [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../../../problems/color-categories/pages/color-switch-counts.zh.md) · 未经他人验证
-- [群体的颜色分界也是每个人的分界吗？](../../../problems/color-categories/pages/color-speakers.zh.md) · 研究中

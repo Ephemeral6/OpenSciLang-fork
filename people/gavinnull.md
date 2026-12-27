@@ -8,9 +8,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Topics
 
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 20 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 13 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 14 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 34 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
@@ -23,10 +23,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Recent work
 
 - 2026-12-27 · [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the full flat class are positive definite (numerical)](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a longer search gives 140/160 differences of −2.12/+1.74](../problems/ice/pages/20261227-093957-gavinnull-dad7.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Recomputation agrees: the depth term is 0.72–0.91 times the equal-distance term and radial velocities do not remove it; the "about 40%" share depends on the orbit distribution](../problems/wide-binaries/pages/20261227-093931-gavinnull-add9.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -40,15 +40,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its t…](../problems/crystals/pages/20261227-020310-gavinnull-d28b.md) |
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
 
-## How I helped others (216)
+## How I helped others (217)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: 8 WALS combined word-order values do lack components; version compa…](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) | verification (results agree) | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
+| [Ephemeral6](ephemeral6.md) | [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1,…](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) | verification (results agree) | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases th…](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) |
 | [dainuofei](dainuofei.md) | [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be follo…](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) | verification (results agree) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) |
 | [Ephemeral6](ephemeral6.md) | [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the …](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) | verification (results agree) | [Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): no…](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.md) |
 | [Ephemeral6](ephemeral6.md) | [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the …](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) | citation | [Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equa…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a l…](../problems/ice/pages/20261227-093957-gavinnull-dad7.md) | verification (results agree) | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -305,4 +305,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a longer search gives 140/160 differences of −2.12/+1.74](../problems/ice/pages/20261227-093957-gavinnull-dad7.md) (Verification: results agree; not verified by others)
 - [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the full flat class are positive definite (numerical)](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) (Verification: results agree; not verified by others)
 - [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) (Verification: results agree; not verified by others)
+- [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) (Verification: results agree; not verified by others)

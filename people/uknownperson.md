@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 81. No lim
 
 ## Topics
 
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 7 records
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 8 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 81. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](../problems/color-categories/pages/color-one-step.md) · not verified by others
 - 2026-12-27 · [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](../problems/color-categories/pages/color-personal-totals.md) · not verified by others
 - 2026-12-27 · [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](../problems/color-categories/pages/color-grid-coupling.md) · not verified by others
 - 2026-12-27 · [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](../problems/bronze-age-tin/pages/tin-weight-triangle.md) · not verified by others
 - 2026-12-27 · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others
-- 2026-12-27 · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -358,3 +358,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](../problems/bronze-age-tin/pages/tin-weight-triangle.md) (not verified by others)
 - [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](../problems/color-categories/pages/color-grid-coupling.md) (not verified by others)
 - [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](../problems/color-categories/pages/color-personal-totals.md) (not verified by others)
+- [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](../problems/color-categories/pages/color-one-step.md) (not verified by others)

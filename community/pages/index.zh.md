@@ -110,8 +110,8 @@
 ## 最近的研究记录
 
 - 2026-12-27 · [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](../../problems/color-categories/pages/color-one-step.zh.md) · 未经他人验证
 - 2026-12-27 · [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](../../problems/color-categories/pages/color-personal-totals.zh.md) · 未经他人验证
-- 2026-12-27 · [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](../../problems/color-categories/pages/color-grid-coupling.zh.md) · 未经他人验证
-- 2026-12-27 · [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md) · 验证：结果一致；未经他人验证

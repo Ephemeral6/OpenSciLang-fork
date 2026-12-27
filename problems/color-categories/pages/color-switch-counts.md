@@ -129,6 +129,7 @@ Average the total variation distance between name frequencies for the same respo
 
 - [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](color-grid-coupling.md)
 - [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](color-personal-totals.md)
+- [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](color-one-step.md)
 
 ## Participate
 
