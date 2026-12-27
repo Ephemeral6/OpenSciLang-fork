@@ -1,0 +1,2 @@
+draws,seed,observed,exact_sd,mean,sd,at_least,upper_plus_one,sum_gap,sum_variance
+200000,73,0.0112111727,0.0066929958,-0.0000088554,0.0066899517,9206,0.0460347698,0.8184156080,0.2387189146
