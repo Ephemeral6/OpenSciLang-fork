@@ -10,7 +10,7 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 ## This week’s picks
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
-- Is there a limit to the intensity of turbulence near a pipe wall? · ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md)
+- Is there a limit to the intensity of turbulence near a pipe wall? · ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../problems/turbulence-limit/pages/turb-cs-formula.md)
 - Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
@@ -186,8 +186,12 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- ["Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not…](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- ["Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress
-- ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../problems/turbulence-limit/pages/turb-cs-formula.md) · open
+- ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress
 - ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../../problems/turbulence-limit/pages/turb-exp-peaks.md) · in progress
 - ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress
 - ["Entry-level task: check that the three papers cited in the topic background say what the background claims"](../../problems/turbulence-limit/pages/turb-cite-check.md) · open

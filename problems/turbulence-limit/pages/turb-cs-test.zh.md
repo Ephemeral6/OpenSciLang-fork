@@ -47,7 +47,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](20261227-013328-gavinnull-98f4.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 01:33 |
+| [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](20261227-013328-gavinnull-98f4.zh.md) | 已验证，结论有分歧 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 01:33 |
+| [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](20261227-021517-ephemeral6-0c1e.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:15 |
 
 ## 参与
 

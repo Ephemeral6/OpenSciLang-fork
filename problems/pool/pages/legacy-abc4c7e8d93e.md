@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · UknownPerson · 12-19 20:17 UTC
+**verified, results agree** · UknownPerson · 12-19 20:17 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/convection-76f608fe1509/effective-area.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 翅片数加倍后平均换�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-abc4c7e8d93e/original.json), 6 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](20261227-021828-ephemeral6-b9a9.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:18 |
 
 ## Participate
 

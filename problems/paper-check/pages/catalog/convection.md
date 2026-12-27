@@ -19,7 +19,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Simulating the effect of natural convection in a tundra snow cover](https://doi.org/10.5194/tc-20-2439-2026)  | `convection-91e1b15b68db` | [1](../../../pool/pages/legacy-af5679a86b2d.md) |
 | 2020 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334)  | `convection-e948904b0d56` | [1](../../../pool/pages/legacy-98675ba2e1b4.md) |
 | 2020 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242)  | `convection-9e7ad310b03a` | [1](../../../pool/pages/legacy-a8e20d975bf8.md) |
-| 2018 | [Experimental Study on Horizontal Cylinders with Triangular Fins under Natural Convection](https://doi.org/10.3390/en11040836)  | `convection-76f608fe1509` | [1](../../../pool/pages/legacy-abc4c7e8d93e.md) |
 
 ## Other candidates
 
@@ -228,6 +227,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2018 | [A Gas-Kinetic BGK Scheme for Natural Convection in a Rotating Annulus](https://doi.org/10.3390/app8050733)  | `convection-9ee8cc9f8fdd` | — |
 | 2018 | [Effects of Non-Homogeneous Nanofluid Model on Natural Convection in a Square Cavity in the Presence of Conducting Solid Block and Corner Heater](https://doi.org/10.3390/en11102507)  | `convection-cadc677818f4` | — |
 | 2018 | [Entropy Generation Analysis and Natural Convection in a Nanofluid-Filled Square Cavity with a Concentric Solid Insert and Different Temperature Distributions](https://doi.org/10.3390/e20050336)  | `convection-41d15b3fd2f2` | — |
+| 2018 | [Experimental Study on Horizontal Cylinders with Triangular Fins under Natural Convection](https://doi.org/10.3390/en11040836)  | `convection-76f608fe1509` | [1](../../../pool/pages/legacy-abc4c7e8d93e.md) |
 | 2018 | [Magnetic Field Effect on the Double Diffusive Natural Convection in Three-Dimensional Cavity Filled with Micropolar Nanofluid](https://doi.org/10.3390/app8122342)  | `convection-23a34242a0d2` | — |
 | 2018 | [Magnetohydrodynamic Nanofluid Natural Convection in a Cavity under Thermal Radiation and Shape Factor of Nanoparticles Impacts: A Numerical Study Using CVFEM](https://doi.org/10.3390/app8122396)  | `convection-e82af3101d42` | — |
 | 2018 | [Study on Bifurcation and Dual Solutions in Natural Convection in a Horizontal Annulus with Rotating Inner Cylinder Using Thermal Immersed Boundary-Lattice Boltzmann Method](https://doi.org/10.3390/e20100733)  | `convection-d3c5f64ca629` | — |

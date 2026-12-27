@@ -5,12 +5,12 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 175 条
+- [论文复核](../problems/paper-check/README.zh.md) · 176 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 13 条
 - [待验证题库](../problems/pool/README.zh.md) · 52 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 6 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 11 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-27 · [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.zh.md) · 未经他人验证
-- 2026-12-27 · [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](../problems/pool/pages/20261227-021221-ephemeral6-d33b.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [Ag2Se 热电论文：423 K 处 κel 只占 53%，与“全程超过 56%”矛盾](../problems/paper-check/pages/20261227-021218-ephemeral6-e867.zh.md) · 未经他人验证
+- 2026-12-27 · [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 
-## 我帮到了谁 (173)
+## 我帮到了谁 (180)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) | 验证 (结果一致) | [翅片数加倍后平均换热系数下降，总热导却增加约 6.4%](../problems/pool/pages/legacy-abc4c7e8d93e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md) | 验证 (结果一致) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) | 验证 (结果一致) | [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](../problems/pool/pages/20261227-021221-ephemeral6-d33b.zh.md) | 验证 (结果一致) | [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](../problems/pool/pages/legacy-7881d1c4c9aa.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](../problems/pool/pages/20261227-021210-ephemeral6-dae3.zh.md) | 验证 (结果一致) | [两组煤矸石混凝土的抗压强度仅差 0.1 MPa](../problems/pool/pages/legacy-19aafdc4dd24.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：风洞表 3 两项残差 38.7、25.4 可精确复算，归因不唯一](../problems/pool/pages/20261227-021142-ephemeral6-ce3a.zh.md) | 验证 (结果一致) | [风洞试验表 3 的两项残差均可复算](../problems/pool/pages/legacy-71a28fa40767.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 验证 (部分一致) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) | 引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -291,7 +291,7 @@
 - [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../problems/wide-binaries/pages/wide-perspective.zh.md)（研究中）
 - [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../problems/turbulence-limit/pages/turb-exp-peaks.zh.md)（研究中）；他人的后续研究：[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)
 - [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)（研究中）；他人的后续研究：[让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)、[Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md)、[换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)、[给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md)、[从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md)
-- [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)（待研究）
+- [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)（研究中）
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)（研究中）；他人的后续研究：[CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)
 - [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md)（验证：结果一致；未经他人验证）
 - [数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md)（验证：结果一致；未经他人验证）
@@ -409,6 +409,7 @@
 - [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](../problems/paper-check/pages/20261227-020255-ephemeral6-f095.zh.md)（未经他人验证）
 - [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md)（验证：结果一致；未经他人验证）
+- [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md)（未经他人验证）
 - [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](../problems/pool/pages/20261227-020456-ephemeral6-39bc.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](../problems/pool/pages/20261227-020513-ephemeral6-2d04.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：按源表 5 自印的 L＿Edd，表 3 仍有 7 个爱丁顿比不符](../problems/pool/pages/20261227-020530-ephemeral6-f162.zh.md)（验证：结果一致；未经他人验证）
@@ -422,5 +423,8 @@
 - [Ag2Se 热电论文：423 K 处 κel 只占 53%，与“全程超过 56%”矛盾](../problems/paper-check/pages/20261227-021218-ephemeral6-e867.zh.md)（未经他人验证）
 - [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](../problems/pool/pages/20261227-021221-ephemeral6-d33b.zh.md)（验证：结果一致；未经他人验证）
 - [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md)（验证：结果一致；未经他人验证）
+- [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md)（验证：部分一致；未经他人验证，依据待复查）
 - [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.zh.md)（未经他人验证）
+- [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md)（验证：部分一致；未经他人验证）
 - [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](../problems/pool/pages/20261227-021807-ephemeral6-9493.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md)（验证：结果一致；未经他人验证）

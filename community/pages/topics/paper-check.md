@@ -94,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Agrees: going from 18 to 36 fins raises total conductance 6.4% while mean h falls 28.8%"](../../../problems/pool/pages/20261227-021828-ephemeral6-b9a9.md) · Verification: results agree; not verified by others
 - ["Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21.22; Table A1 numerical column is off by 6.5e-6"](../../../problems/pool/pages/20261227-021807-ephemeral6-9493.md) · Verification: results agree; not verified by others
 - [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example should read "1 0"](../../../problems/paper-check/pages/20261227-021420-ephemeral6-228c.md) · not verified by others
 - ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](../../../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.md) · Verification: results agree; not verified by others
 - ["Re-check of legacy-7881d1c4c9aa: trained on three rows, the equivalent-path model predicts 4.52 us and the fixed 0.4 m model 1.67 us for the 5.2 us held-out gap"](../../../problems/pool/pages/20261227-021221-ephemeral6-d33b.md) · Verification: results agree; not verified by others
-- [Ag2Se thermoelectric paper - at 423 K kappa＿el is only 53% of kappa, contradicting "over 56% throughout"](../../../problems/paper-check/pages/20261227-021218-ephemeral6-e867.md) · not verified by others

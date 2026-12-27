@@ -29,7 +29,7 @@ Papers **10,000** · Papers linked to records **485** · Excluded from default s
 | [Navier–Stokes equations](ns.md) | 57 | 5 | [4](ns.md#pending) |
 | [Lattice Boltzmann](boltzmann.md) | 286 | 9 | [8](boltzmann.md#pending) |
 | [Turbulence](turbulence.md) | 201 | 11 | [10](turbulence.md#pending) |
-| [Natural convection](convection.md) | 226 | 6 | [5](convection.md#pending) |
+| [Natural convection](convection.md) | 226 | 6 | [4](convection.md#pending) |
 | [Porous media](porous.md) | 286 | 13 | [12](porous.md#pending) |
 | [Fluid dynamics](fluid.md) | 132 | 7 | [5](fluid.md#pending) |
 | [Shallow water](shallow.md) | 88 | 16 | [16](shallow.md#pending) |
