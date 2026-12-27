@@ -1,0 +1,41 @@
+== recomputed t with MA 2.17, EA 2.74, K 1.64, Pb 1.19, I 2.20, Br 1.96 A ==
+x=0.0  printed 0.912  recomputed 0.91152  diff -0.00048
+x=0.1  printed 0.919  recomputed 0.91939  diff +0.00039
+x=0.2  printed 0.933  recomputed 0.93297  diff -0.00003
+x=0.3  printed 0.947  recomputed 0.94675  diff -0.00025
+x=0.4  printed 0.961  recomputed 0.96073  diff -0.00027
+x=0.5  printed 0.975  recomputed 0.97492  diff -0.00008
+all six within half a last digit: True
+positive control, hand MAPbI3 t = 0.911521; program 0.911521
+positive control, synthetic table [0.912, 0.92, 0.933, 0.947, 0.961, 0.975] feasible: True and generating set fits: True
+
+== exact feasible ranges (vertex enumeration, MA/EA/K free in 0-5 A) ==
+MA: [2.16990, 2.17469]
+EA: [2.73446, 2.76103]
+K: [1.44100, 1.66367]
+x=0 row alone, MA window: [2.1699, 2.17469]
+MA=2.17 fixed -> EA [2.73456, 2.75634]  K [1.53016, 1.66174]
+MA=2.17, EA=2.74 fixed -> K [1.61824, 1.65087]
+MA=2.17, K=1.64 fixed -> EA [2.73728, 2.74536]
+K=1.38 fixed, MA/EA free -> feasible: False
+(2.174, 2.74, 1.58) fits: True
+
+== negative controls (each should fail to reproduce the column) ==
+(a) Br fraction 3x: fits=False  t=[0.9115, 0.9225, 0.9397, 0.9576, 0.9723, 0.9851]; any MA/EA/K feasible: False
+(b) K = 1.38 (CN6): fits=False  t=[0.9115, 0.9167, 0.9302, 0.944, 0.9579, 0.9721]
+(c) Pb = 1.03 (Travis iodide): fits=False  t=[0.9567, 0.9653, 0.9799, 0.9947, 1.0098, 1.0251]; any MA/EA/K feasible: True -> MA [1.9636, 1.9682], EA [2.4973, 2.5221], K [1.2737, 1.4831]
+(d) MA = 2.16 (Travis): fits=False  t=[0.9094, 0.9176, 0.9314, 0.9454, 0.9596, 0.9739]
+(e) no K, A=(1-x)MA+xEA: fits=False  t=[0.9115, 0.925, 0.9386, 0.9524, 0.9664, 0.9807]; any MA/EA/K feasible: False
+
+== monotonic t, efficiency ordering ==
+t non-decreasing: True
+max eta at x=0.3 (12.88%), min eta at x=0.5 (4.77%)
+closest to t=1: 0.5
+
+== eta vs Jsc*Voc*FF / 100 mW cm-2 ==
+x=0.0 product 9.323  interval [9.288, 9.358]  printed 9.33  compatible True
+x=0.1 product 8.613  interval [8.576, 8.650]  printed 8.63  compatible True
+x=0.2 product 11.204  interval [11.160, 11.248]  printed 11.22  compatible True
+x=0.3 product 12.839  interval [12.791, 12.886]  printed 12.88  compatible True
+x=0.4 product 7.403  interval [7.368, 7.437]  printed 7.38  compatible True
+x=0.5 product 4.763  interval [4.738, 4.788]  printed 4.77  compatible True

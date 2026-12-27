@@ -1,0 +1,36 @@
+V_exp = sqrt(3)/2 a^2 c = 173.090 A^3 (text: 173); relaxed 179 A^3
+1 meV/A^3 = 160.2177 MJ/m^3;  1 mu_B/A^3 = 9.274 MA/m
+
+== Table 2 against the stated volume of each row ==
+Fe2Hf K1 (-0.57 meV)               printed -0.54  at V=173.09: -0.5276  V-window [166.10, 172.20]  FAILS
+Fe2Hf Ms (13.48 muB)               printed +0.72  at V=173.09: +0.7222  V-window [172.37, 174.91]  fits
+alloy unrelaxed K1 (0.88 meV)      printed +0.82  at V=173.09: +0.8146  V-window [169.93, 173.98]  fits
+alloy unrelaxed Ms (10.48 muB)     printed +0.55  at V=173.09: +0.5615  V-window [175.04, 178.42]  FAILS
+alloy relaxed K1 (1.37 meV)        printed +1.27  at V=179.00: +1.2262  V-window [171.53, 174.15]  FAILS
+alloy relaxed Ms (10.93 muB)       printed +0.57  at V=179.00: +0.5663  V-window [176.21, 179.49]  fits
+relaxed row: one volume reproducing both K1 and Ms exists: False
+relaxed K1 if divided by 179: 1.2262 MJ/m^3; by V_exp: 1.2681
+relaxed Ms if divided by V_exp: 0.5856 MA/m
+MAE needed for 1.27 MJ/m^3 at 179 A^3: 1.4133-1.4245 meV (printed 1.37)
+
+== anisotropy field ==
+same volume              mu0 H_A = 4.3309 T  H_A = 3.4464 MA/m
+K1@V_exp, Ms@179         mu0 H_A = 4.4787 T  H_A = 3.5641 MA/m
+from Table 2 1.27/0.57   mu0 H_A = 4.4561 T  H_A = 3.5461 MA/m
+4.5 T / mu0 = 3.5810 MA/m (printed 3.58)
+same-volume mu0 H_A over the rounding box: [4.3131, 4.3486] T -> 4.5 T reachable: False
+
+== further printed numbers ==
+mu0 * 0.57 MA/m = 0.7163 T (text: 0.72 T); mu0*[0.565,0.575] = [0.7100, 0.7226]
+Sec. 3, 0.13 meV (Sb-p SOC off) at V=173.09: 0.1203 MJ/m^3
+Sec. 3, 0.13 meV (Sb-p SOC off) at V=179.00: 0.1164 MJ/m^3
+  window for 0.12: [160.2, 188.1]
+
+== controls ==
+synthetic K1 @179                  printed +1.23  at V=179.00: +1.2262  V-window [177.08, 179.84]  fits
+synthetic Ms @179                  printed +0.57  at V=179.00: +0.5663  V-window [176.21, 179.49]  fits
+inject (a) K1 printed 1.23         printed +1.23  at V=179.00: +1.2262  V-window [177.08, 179.84]  fits
+inject (b) mu_B x10                printed +0.57  at V=179.00: +5.6628  V-window [1762.06, 1794.89]  FAILS
+inject (c) K1 @179 swapped         printed +1.27  at V=179.00: +1.2262  V-window [171.53, 174.15]  FAILS
+inject (c) Ms @V_exp swapped       printed +0.57  at V=173.09: +0.5856  V-window [176.21, 179.49]  FAILS
+controls passed
