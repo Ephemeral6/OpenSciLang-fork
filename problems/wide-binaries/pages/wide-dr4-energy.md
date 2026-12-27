@@ -163,7 +163,8 @@ Results cited directly or indirectly that have not been verified by others: 8.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](wide-rv-bounds.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:39 |
+| [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](wide-rv-bounds.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:39 |
+| ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold"](20261227-022550-gavinnull-00f2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 
 ## Participate
 

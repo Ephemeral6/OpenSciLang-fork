@@ -78,8 +78,8 @@
 ## 最近的研究记录
 
 - 2026-12-27 · [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) · 未经他人验证
+- 2026-12-27 · [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](../../problems/pool/pages/20261227-023920-ephemeral6-24fc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) · 未经他人验证
 - 2026-12-27 · [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) · 验证：结果一致；未经他人验证

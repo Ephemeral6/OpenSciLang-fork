@@ -174,6 +174,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
+- ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated"](20261227-024004-ephemeral6-499e.md)
 
 ## Participate
 

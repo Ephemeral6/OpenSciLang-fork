@@ -14,8 +14,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated"](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) · not verified by others
 - ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold"](../../../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) · Verification: results agree; not verified by others
 - ["Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice"](../../../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.md) · Verification: results agree; not verified by others
 - ["Double-precision re-check of qsl-sharp: the six models are feasible; independent SLP finds the same extremal bond class, values within 1e-10 and 41 active faces; every …](../../../problems/quantum-spin-liquid/pages/20261227-022140-ephemeral6-26bf.md) · Verification: results agree; not verified by others
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · Verification: problem solved; verified, results agree
-- [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../../../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · Verification: problem solved; verified, results agree

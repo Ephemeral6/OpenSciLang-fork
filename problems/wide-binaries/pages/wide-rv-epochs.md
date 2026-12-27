@@ -189,7 +189,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](wide-calibrate-close.md)
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 10.
+Results cited directly or indirectly that have not been verified by others: 9.
 
 ## Participate
 

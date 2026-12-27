@@ -15,8 +15,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold"](../../../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md) · Verification: results agree; not verified by others
 - ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](../../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) · Verification: results agree; not verified by others
 - ["Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair"](../../../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md) · Verification: results agree; not verified by others
 - [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](../../../problems/wide-binaries/pages/20261227-021447-ephemeral6-78cc.md) · Verification: results agree; not verified by others
 - [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · not verified by others
-- [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../../../problems/wide-binaries/pages/wide-rv-epochs.md) · not verified by others
