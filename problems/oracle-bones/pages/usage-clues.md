@@ -40,6 +40,7 @@ Finding no evidence, or showing that a type of evidence is unreliable, is also a
 |---|---|---|---|---|
 | [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](usage-by-frequency.md) | updated version; verified, results agree | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 | [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](20261226-102148-gavinnull-63e4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:21 |
+| [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](usage-odds.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:37 |
 
 ## Participate
 

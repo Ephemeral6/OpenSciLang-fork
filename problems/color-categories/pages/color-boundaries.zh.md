@@ -29,6 +29,10 @@
 |---|---|---|---|---|
 | [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](color-heldout-hue.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 11:35 |
 
+## 被引用
+
+- [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](color-region-holdout.zh.md)
+
 ## 参与
 
 [查看讨论](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+author%3Aapp%2Fgithub-actions+in%3Abody+%22color-boundaries%22)：开始前，可以了解其他参与者的计划，并说明自己的计划，避免重复工作。

@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 11 条
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 12 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 23 条
@@ -23,23 +23,23 @@
 
 ## 最近工作
 
+- 2026-12-27 · [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](../problems/color-categories/pages/color-region-holdout.zh.md) · 未经他人验证
 - 2026-12-27 · [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](../problems/color-categories/pages/color-focus-neighbors.zh.md) · 未经他人验证
 - 2026-12-27 · [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../problems/color-categories/pages/color-foreground-transfer.zh.md) · 未经他人验证
 - 2026-12-27 · [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../problems/color-categories/pages/color-heldout-hue.zh.md) · 未经他人验证
 - 2026-12-27 · [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](../problems/color-categories/pages/color-one-step.zh.md) · 未经他人验证
-- 2026-12-27 · [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](../problems/color-categories/pages/color-personal-totals.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (198)
+## 别人如何回应我的工作 (201)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 接续、引用 | [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [去掉连续性不改变两点法上确界：独立纸面证明和自写 Lean 形式化都与原结论一致（证明）](../problems/crystals/pages/20261227-114014-gavinnull-680f.zh.md) | 验证 (结果一致) | [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) | 引用 | [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.74](../problems/ice/pages/20261227-093957-gavinnull-dad7.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 
 ## 我帮到了谁 (71)
 
@@ -225,16 +225,16 @@
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)（已验证，结果一致）；他人的后续研究：[H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md)、[复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)、[复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md)
 - [专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片](../problems/oracle-bones/pages/20261224-154630-uknownperson-aeb7.zh.md)（已验证，结果一致）
 - [旧测试：比较前后各两个字，2400 题答对 2070 题（86%）](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.zh.md)（已验证，结果一致）
-- [哪种根据用法识字的方法正确率最高？](../problems/oracle-bones/pages/best-reader.zh.md)（已有更新版本）；他人的后续研究：[2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md)、[复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)、[整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)
+- [哪种根据用法识字的方法正确率最高？](../problems/oracle-bones/pages/best-reader.zh.md)（已有更新版本）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md)、[复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)、[整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)
 - [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.zh.md)（已验证，结果一致）；他人的后续研究：[复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)
-- [旧测试：结合两种方法，2400 题答对 2148 题（89.5%）](../problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.zh.md)（已有更新版本）；他人的后续研究：[复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)、[重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)
+- [旧测试：结合两种方法，2400 题答对 2148 题（89.5%）](../problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.zh.md)（已有更新版本）；他人的后续研究：[复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)、[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)
 - [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](../problems/oracle-bones/pages/20261224-154956-uknownperson-000f.zh.md)（已验证，结果一致）
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md)（已验证，结论有分歧）；他人的后续研究：[“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md)、[从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md)、[原记录数出的 24 处能重现，它和 32 的差别来自“隔几项”和“按条还是按字位数”](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.zh.md)
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../problems/oracle-bones/pages/uncertain-sightings.zh.md)（已验证，结果一致）；他人的后续研究：[“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md)、[从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md)
 - [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md)（验证：部分一致；已验证，结果一致）；他人的后续研究：[“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md)
 - [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md)（已验证，结果一致）
 - [论文复核](../problems/paper-check/README.zh.md)（研究中）；他人的后续研究：[凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)、[行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)、[复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md)、[复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md)、[复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md)
-- [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；已验证，结果一致）
+- [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
 - [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md)（已验证，结果一致）；他人的后续研究：[复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md)
 - [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../problems/pool/pages/verify-2-brewer-airmass.zh.md)（验证：结果一致；已验证，结果一致）
 - [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md)（验证：结果一致；已验证，结果一致）
@@ -289,7 +289,7 @@
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md)（研究中）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md)、[独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md)
 - [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.zh.md)（已验证，结果一致）
 - [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md)（已验证，结果一致）；他人的后续研究：[按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md)、[重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)、[独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)、[用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md)、[字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md)
-- [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md)（研究中）；他人的后续研究：[数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)
+- [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md)（研究中）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)
 - [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)、[谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)、[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)、[TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)、[175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../problems/ice/pages/ice-90.zh.md)（研究中）；他人的后续研究：[谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)、[独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md)
 - [哪种冰核的能量最低？](../problems/ice/pages/ice-core.zh.md)（研究中）；他人的后续研究：[三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md)、[只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)、[只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.74](../problems/ice/pages/20261227-093957-gavinnull-dad7.zh.md)
@@ -362,3 +362,4 @@
 - [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../problems/color-categories/pages/color-heldout-hue.zh.md)（未经他人验证）
 - [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../problems/color-categories/pages/color-foreground-transfer.zh.md)（未经他人验证）
 - [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](../problems/color-categories/pages/color-focus-neighbors.zh.md)（未经他人验证）
+- [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](../problems/color-categories/pages/color-region-holdout.zh.md)（未经他人验证）

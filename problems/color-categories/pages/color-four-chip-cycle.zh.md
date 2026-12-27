@@ -157,6 +157,7 @@ python -B -X utf8 verify.py WCS-Data-20110316.zip new-rectangles.csv --lp
 ## 被引用
 
 - [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](color-focus-neighbors.zh.md)
+- [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](color-region-holdout.zh.md)
 
 ## 参与
 

@@ -157,6 +157,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 ## Cited by
 
 - [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](color-focus-neighbors.md)
+- [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](color-region-holdout.md)
 
 ## Participate
 

@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 4 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 11 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 5 条
@@ -14,16 +15,15 @@
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 2 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
 - [论文复核](../problems/paper-check/README.zh.md) · 3 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 3 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 2 条
 
 ## 最近工作
 
+- 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
 - 2026-12-27 · [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) · 未经他人验证
 - 2026-12-27 · [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) · 未经他人验证
 - 2026-12-26 · [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) · 已验证，结果一致
 - 2026-12-26 · [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) · 已验证，结果一致
-- 2026-12-26 · [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) · 验证：解决了该问题；已验证，结果一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [GavinNull](gavinnull.zh.md) | [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
 
-## 我帮到了谁 (152)
+## 我帮到了谁 (161)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [GavinNull](gavinnull.zh.md) | [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) | 引用 | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) | 引用 | [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) | 引用 | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) | 引用 | [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) | 引用 | [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 接续、引用 | [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -93,3 +93,4 @@
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md)（已验证，结果一致）
 - [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md)（未经他人验证）
 - [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)（未经他人验证）
+- [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)（未经他人验证）

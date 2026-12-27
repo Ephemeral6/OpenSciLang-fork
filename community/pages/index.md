@@ -109,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
+- 2026-12-27 · [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](../../problems/color-categories/pages/color-region-holdout.md) · not verified by others
 - 2026-12-27 · [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../../problems/crystals/pages/20261227-122223-gavinnull-d988.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](../../problems/color-categories/pages/color-focus-neighbors.md) · not verified by others
 - 2026-12-27 · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others
 - 2026-12-27 · [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](../../problems/color-categories/pages/color-foreground-transfer.md) · not verified by others
-- 2026-12-27 · [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](../../problems/kelvin-foam/pages/kelvin-bv-lattice.md) · not verified by others

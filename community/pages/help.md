@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) · GavinNull
+- [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method …](../../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.
@@ -43,7 +43,7 @@ python3 tools/hub.py assist --minutes 30
   - Test a proposed approach or seek a counterexample for one case of the open call.
 - [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../problems/paper-check/pages/tree-co2-22kg-source.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Can MB-pol be made faster without losing accuracy?](../../problems/ice/pages/ice-speed.md) · UknownPerson
+- [Do different sources and tools prevent shared mistakes?](../../problems/ai-collaboration/pages/ai-sources.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 
 **What to share**　The case, reasoning and remaining questions.

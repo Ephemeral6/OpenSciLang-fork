@@ -10298,7 +10298,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/oracle-bones/entries/20261224-154808-uknownperson-31b0.md"
  },
  {
@@ -10321,7 +10321,7 @@
   "status": "已有更新版本",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/best-reader.md"
  },
  {
@@ -10344,7 +10344,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/oracle-bones/entries/20261224-154809-uknownperson-9d32.md"
  },
  {
@@ -10370,7 +10370,7 @@
   "status": "已有更新版本",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261224-154938-uknownperson-5bd7.md"
  },
  {
@@ -13988,7 +13988,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/oracle-bones/entries/20261225-064600-uknownperson-b476.md"
  },
  {
@@ -15682,7 +15682,7 @@
    "compare.py",
    "results.json"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/oracle-bones/entries/usage-by-frequency.md"
  },
  {
@@ -15704,7 +15704,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/usage-clues.md"
  },
  {
@@ -17767,7 +17767,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261226-093845-gavinnull-4f70.md"
  },
  {
@@ -18043,7 +18043,7 @@
    "output.txt",
    "recheck.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261226-102148-gavinnull-63e4.md"
  },
  {
@@ -19952,7 +19952,7 @@
    "output.json",
    "period.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261226-133417-gavinnull-443b.md"
  },
  {
@@ -22909,7 +22909,7 @@
    "combo.py",
    "output.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261226-153126-gavinnull-2999.md"
  },
  {
@@ -26768,7 +26768,7 @@
    "criteria.md",
    "output.json"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/oracle-bones/entries/20261227-020145-ephemeral6-24dc.md"
  },
  {
@@ -28496,7 +28496,7 @@
    "recheck2.json",
    "recheck2.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261227-022948-gavinnull-305a.md"
  },
  {
@@ -30122,7 +30122,7 @@
    "recheck.py",
    "reliability-runs.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261227-033022-gavinnull-f90b.md"
  },
  {
@@ -32097,5 +32097,105 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261227-122223-gavinnull-d988.md"
+ },
+ {
+  "id": "color-region-holdout",
+  "problem": "color-categories",
+  "title": "加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准",
+  "titles": {
+   "en": "Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-122951",
+  "up": "color-heldout-hue",
+  "uses": [
+   "color-heldout-hue",
+   "color-boundaries",
+   "color-switch-counts",
+   "color-foreground-transfer",
+   "color-four-chip-cycle",
+   "color-categories"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "alternative_routes.csv",
+   "alternatives.csv",
+   "alternatives.py",
+   "claim.json",
+   "dataset.py",
+   "deletions.csv",
+   "edges.csv",
+   "evaluate.py",
+   "languages.csv",
+   "models.py",
+   "plot.py",
+   "regions.csv",
+   "rotations.csv",
+   "routes.csv",
+   "sectors.csv",
+   "transport.png",
+   "validate.py",
+   "variants.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-region-holdout.md"
+ },
+ {
+  "id": "usage-odds",
+  "problem": "oracle-bones",
+  "title": "只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%",
+  "titles": {
+   "en": "A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline"
+  },
+  "by": "dainuofei",
+  "by_id": 42833661,
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261227-123701",
+  "up": "usage-clues",
+  "uses": [
+   "best-reader",
+   "usage-clues",
+   "usage-by-frequency",
+   "20261226-102148-gavinnull-63e4",
+   "20261224-154938-uknownperson-5bd7",
+   "20261225-064600-uknownperson-b476",
+   "20261226-093845-gavinnull-4f70",
+   "20261226-153126-gavinnull-2999",
+   "20261227-020145-ephemeral6-24dc",
+   "20261227-022948-gavinnull-305a",
+   "20261227-033022-gavinnull-f90b"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "checks.py",
+   "evaluate.py",
+   "even.json",
+   "frozen.json",
+   "gains.png",
+   "gains.py",
+   "influence.py",
+   "influence.txt",
+   "measure.py",
+   "model.json",
+   "odd.json",
+   "panel.py",
+   "protocol.md",
+   "reader.py",
+   "results.json",
+   "summarize.py",
+   "train.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/usage-odds.md"
  }
 ]

@@ -15,8 +15,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](../../../problems/color-categories/pages/color-region-holdout.md) · not verified by others
 - [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](../../../problems/color-categories/pages/color-focus-neighbors.md) · not verified by others
 - [Photograph foreground frequency slightly improves predictions across languages, with unstable results on held-out hue sectors](../../../problems/color-categories/pages/color-foreground-transfer.md) · not verified by others
 - [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](../../../problems/color-categories/pages/color-heldout-hue.md) · not verified by others
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](../../../problems/color-categories/pages/color-one-step.md) · not verified by others
-- [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](../../../problems/color-categories/pages/color-personal-totals.md) · not verified by others

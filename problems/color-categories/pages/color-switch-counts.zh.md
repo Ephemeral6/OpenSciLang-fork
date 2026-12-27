@@ -130,6 +130,7 @@ $$
 - [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](color-one-step.zh.md)
 - [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](color-foreground-transfer.zh.md)
 - [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](color-focus-neighbors.zh.md)
+- [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](color-region-holdout.zh.md)
 
 ## 参与
 

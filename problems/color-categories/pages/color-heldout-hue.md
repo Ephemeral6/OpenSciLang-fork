@@ -105,6 +105,12 @@ Uniformly and independently sampling 5 responses without replacement from each o
 - [Can other languages predict where a language switches color terms?](color-boundaries.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](color-region-holdout.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:29 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

@@ -15,8 +15,8 @@
 
 ## 最近更新
 
+- [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](../../../problems/color-categories/pages/color-region-holdout.zh.md) · 未经他人验证
 - [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](../../../problems/color-categories/pages/color-focus-neighbors.zh.md) · 未经他人验证
 - [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../../../problems/color-categories/pages/color-foreground-transfer.zh.md) · 未经他人验证
 - [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../../../problems/color-categories/pages/color-heldout-hue.zh.md) · 未经他人验证
 - [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](../../../problems/color-categories/pages/color-one-step.zh.md) · 未经他人验证
-- [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](../../../problems/color-categories/pages/color-personal-totals.zh.md) · 未经他人验证

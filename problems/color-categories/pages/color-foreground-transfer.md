@@ -113,6 +113,10 @@ On 57 chips matched by full Munsell notation, the leave-one-language-out error g
 
 Results cited directly or indirectly that have not been verified by others: 3.
 
+## Cited by
+
+- [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](color-region-holdout.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

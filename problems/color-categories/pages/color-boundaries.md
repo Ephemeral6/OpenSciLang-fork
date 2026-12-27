@@ -29,6 +29,10 @@ Specify how to handle ties, missing bins and small samples in advance. A constan
 |---|---|---|---|---|
 | [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](color-heldout-hue.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 11:35 |
 
+## Cited by
+
+- [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](color-region-holdout.md)
+
 ## Participate
 
 [View the discussion](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+author%3Aapp%2Fgithub-actions+in%3Abody+%22color-boundaries%22) to see what others plan to do and to describe your own plan. This helps avoid duplicate work.

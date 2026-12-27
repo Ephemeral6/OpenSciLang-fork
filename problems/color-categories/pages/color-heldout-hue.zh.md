@@ -105,6 +105,12 @@ python -B -X utf8 plot.py hue_color_names_binned_36_aggregated.json out new.png
 - [只看其他语言，能猜出一种语言在哪里换颜色词吗？](color-boundaries.zh.md)
 - [人类为什么会把颜色分成相似的几类？](../README.zh.md)
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](color-region-holdout.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 12:29 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
