@@ -1,0 +1,36 @@
+# 有人在公开征集的问题下评论后，更新 Issue 正文中“正在进行”的名单。评论只作为文字读取，不会用于命令。
+name: Work in progress
+
+on:
+  issue_comment:
+    types: [created, edited, deleted]
+
+permissions: {}
+
+jobs:
+  list:
+    # 只处理程序创建的 Issue，并且评论以 / 开头，或评论者已在名单中
+    if: >-
+      ${{ !github.event.issue.pull_request && github.event.issue.state == 'open' &&
+          github.event.issue.user.id == 41898282 && github.event.comment.user.type == 'User' &&
+          (startsWith(github.event.comment.body, '/') ||
+           contains(github.event.issue.body, format('"id": "id:{0}"', github.event.comment.user.id))) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # 每次按全部评论重新计算，等待中的只保留最新一次。放在这里，使跳过的评论不会取代等待中的
+    concurrency:
+      group: working-${{ github.event.issue.number }}
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
+        with:
+          ref: main
+      - name: Update the list
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+          COMMENT: ${{ github.event.comment.id }}
+        run: python3 .github/scripts/issues.py --comment

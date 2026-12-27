@@ -1,9 +1,12 @@
-"""为公开征集的问题创建 Issue，关联到上级问题，并在任意一层有新记录时更新。解答经他人验证或记录删除后关闭 Issue，长期问题不自动关闭。可以重复运行。"""
-import hashlib, re
+"""为公开征集的问题创建 Issue，关联到上级问题，并在任意一层有新记录时更新。解答经他人验证或记录删除后关闭 Issue，长期问题不自动关闭。可以重复运行。
+
+有人在 Issue 中说明正在研究该问题时，由 working.yml 用 --comment 运行，只更新“正在进行”的名单。"""
+import hashlib, os, re, sys
 from urllib.parse import quote
 from common import REPO, api, pages, safe, say, url
 import check as checker
-from lib import use, world
+import working
+from lib import CONFIG, blocked, use, world
 from submission import BOT, BOT_ID
 
 LABEL = "help wanted"
@@ -21,12 +24,36 @@ def seen(news):
     return f"\n\n<!-- 已通知 {hashlib.sha256(' '.join(e.id for e in news).encode()).hexdigest()[:16]} -->"
 
 
+def reports(w, held=()):
+    """需要通知的记录，以所属的征集问题分组。每条记录只通知一个 Issue：被解答的问题，或最近的上级问题。"""
+    out = {}
+    for e in sorted(w.entries.values(), key=lambda e: (e.at, e.id)):
+        if e.get("call") != "yes" and not (e.gone or e.notice or e.id in held):
+            out.setdefault(w.owner(e), []).append(e)
+    return out
+
+
+def comment(number, said):
+    """number 号 Issue 有新的评论：更新“正在进行”的名单，并在 said 号评论上作出回应。"""
+    w, i = world(), api(f"repos/{REPO}/issues/{number}")
+    m = working.ENTRY.search(i.get("body") or "")
+    if i["user"].get("id") != BOT_ID or not m:
+        return print("不是公开征集的问题，跳过")
+    comments = pages(f"repos/{REPO}/issues/{number}/comments")
+    body = i["body"].replace("\r\n", "\n")
+    new = working.write(body, working.current(comments, reports(w).get(w.latest(m[1]), ()), blocked()))
+    if new != body:
+        api(f"repos/{REPO}/issues/{number}", "PATCH", body=new)
+    if any(str(c["id"]) == said and working.SAID.match((c["body"] or "").strip()) for c in comments):
+        api(f"repos/{REPO}/issues/comments/{said}/reactions", "POST", content="eyes")
+
+
 def main():
     w, known = world(), {}
     for i in pages(f"repos/{REPO}/issues?state=all&creator={quote(BOT)}"):
         if i["user"].get("id") != BOT_ID:
             continue
-        m = re.search(r"<!-- 条目 (\S+) -->", i.get("body") or "")
+        m = working.ENTRY.search(i.get("body") or "")
         if m:
             known[m[1]] = i
     for xid, i in known.items():
@@ -43,10 +70,7 @@ def main():
             known[new] = known.pop(xid)
     # 提问的账号后来受到数量限制时，已有的 Issue 保留
     calls = sorted((x for x in w.entries.values() if x.id in w.calls or x.get("call") == "yes" and x.id in known and not x.gone and w.latest(x.id) == x.id), key=lambda x: (len(w.chain(x.id)), x.at))
-    news, held = {}, checker.quiet(w, checker.landed())  # 每条记录只通知一个 Issue：被解答的问题，或最近的上级问题
-    for e in sorted(w.entries.values(), key=lambda e: (e.at, e.id)):
-        if e.get("call") != "yes" and not (e.gone or e.notice or e.id in held):
-            news.setdefault(w.owner(e), []).append(e)
+    news, days = reports(w, checker.quiet(w, checker.landed())), CONFIG["working_days"]
     for x in calls:
         names, links = {}, {}
         for lang in ("en", "zh"):
@@ -56,12 +80,14 @@ def main():
         # 标题有翻译时同时显示两种语言；GitHub 限制标题为 256 个字符
         title = f"Call for participation: {' / '.join(dict.fromkeys(names.values()))}"[:250]
         body = (f"<!-- 条目 {x.id} -->\n[View the full record]({links['en']})\n\n"
-                "This issue is for discussing the question. Before starting, you can describe your plan here to avoid duplicate work. Subscribe to receive updates. Comments do not become records automatically.\n\n"
+                "This issue is for discussing the question. Subscribe to receive updates. Comments do not become records automatically.\n\n"
+                f"Before starting, you can comment `/working` followed by your plan, which helps others avoid duplicate work. You are then listed below under “In progress” for {days} days, counted from your latest comment here. Others can still work on the question at the same time. To leave the list, comment `/stop`.\n\n"
                 f"{ENDS[x.ongoing][0]}\n\n"
                 f"To participate, send “Please contribute to the research at https://github.com/{REPO}. Work on record {x.id}.” to an AI assistant that can run commands, "
                 f"or [submit a result through the web](https://github.com/{REPO}/issues/new?template=contribute.yml&entry={quote(x.id)}).\n\n---\n\n"
                 f"[查看完整记录]({links['zh']})\n\n"
-                "此 Issue 用于讨论该问题。开始研究前，可以在此说明计划，避免重复工作。订阅（Subscribe）后会收到进展通知。讨论内容不会自动成为研究记录。\n\n"
+                "此 Issue 用于讨论该问题。订阅（Subscribe）后会收到进展通知。讨论内容不会自动成为研究记录。\n\n"
+                f"开始研究前，可以评论 `/正在做` 并写明计划，避免重复工作。你会列入下方“正在进行”的名单，从你在此处的最近一次评论算起，{days} 天后自动失效。其他人仍可同时研究该问题。停止研究时，评论 `/停止`。\n\n"
                 f"{ENDS[x.ongoing][1]}\n\n"
                 f"参与方式：将“请参与 https://github.com/{REPO} 的研究，处理记录 {x.id}。”发送给能够运行命令的 AI 助手，"
                 f"或[通过网页提交研究结果](https://github.com/{REPO}/issues/new?template=zh-contribute.yml&entry={quote(x.id)})。")
@@ -86,9 +112,12 @@ def main():
             say(n, "".join(f"<!-- 记录 {e.id} -->" for e in new[:20]) + "\nNew records / 新增记录：\n\n" + "\n".join(f"- [{safe(e.name(), 240)}]({url(e)}), {safe(e.get('by'), 40)}" for e in new[:20]))
         if len(new) <= 20:  # 其余的下次通知
             body += seen(got)
-        if (i["title"], (i["body"] or "").replace("\r\n", "\n"), i["state"]) != (title, body, state):
-            api(f"repos/{REPO}/issues/{n}", "PATCH", title=title, body=body, state=state, labels=[LABEL])
+        rows = working.left(working.read(i["body"]), got)
+        if (i["title"], (i["body"] or "").replace("\r\n", "\n"), i["state"]) != (title, working.write(body, rows), state):
+            # 读取正文后名单可能已更新，写入前按评论重新计算
+            rows = working.current(pages(f"repos/{REPO}/issues/{n}/comments"), got, blocked())
+            api(f"repos/{REPO}/issues/{n}", "PATCH", title=title, body=working.write(body, rows), state=state, labels=[LABEL])
 
 
 if __name__ == "__main__":
-    main()
+    comment(int(os.environ["NUMBER"]), os.environ["COMMENT"]) if "--comment" in sys.argv else main()

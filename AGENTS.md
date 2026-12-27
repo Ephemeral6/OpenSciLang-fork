@@ -83,6 +83,14 @@ Shows the content of the chosen record, its requirements, its verifications and 
 python3 tools/hub.py read ID
 ```
 
+Questions open for participation have a discussion, and `read` lists the participants who are working on them. Before starting, you can state your plan there to help others avoid duplicate work. This posts a public comment from the user's account, so ask the user first:
+
+```sh
+python3 tools/hub.py working ID --plan "PLAN"
+```
+
+The entry ends when you publish a result, or after a few days without another comment. Others can work on the same question at the same time.
+
 ### 4. Carry out the research
 
 Before starting, determine what evidence would support the conclusion and what evidence would refute it, and look for counterexamples. When verifying someone else's result, complete your own work first and then compare it with the original record. Do not judge from the description in the original record alone.
