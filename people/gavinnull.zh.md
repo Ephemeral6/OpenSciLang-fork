@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 16 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 1 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 15 条
@@ -17,16 +18,15 @@
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
 - [论文复核](../problems/paper-check/README.zh.md) · 98 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 9 条
-- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 3 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
 
 ## 最近工作
 
+- 2026-12-27 · [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复算一致：66 片中 32 片、334 字中第一；严格窄框架下 22 片，与另一字并列第一](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -40,15 +40,15 @@
 | [UknownPerson](uknownperson.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) |
 
-## 我帮到了谁 (218)
+## 我帮到了谁 (225)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [复算一致：66 片中 32 片、334 字中第一；严格窄框架下 22 片，与另一字并列第一](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.zh.md) | 验证 (结果一致) | [“张开手的人”多用在受王命、协王事的人名位置，66 片中 32 片，334 字中第一](../problems/oracle-bones/pages/20261227-015712-ephemeral6-e772.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md) | 验证 (结果一致) | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md) | 验证 (结果一致) | [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) | 验证 (结果一致) | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) | 验证 (结果一致) | [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) | 验证 (结果一致) | [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) | 引用 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) | 引用 | [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) | 引用 | [下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](../problems/crystals/pages/20261226-152216-ephemeral6-0125.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) | 引用 | [两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -308,3 +308,4 @@
 - [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：66 片中 32 片、334 字中第一；严格窄框架下 22 片，与另一字并列第一](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)（验证：结果一致；未经他人验证）

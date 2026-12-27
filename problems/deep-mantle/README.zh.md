@@ -75,10 +75,10 @@ graph LR
 以下结果已被其他记录引用，但未经他人验证。
 
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](pages/20261226-134121-gavinnull-0687.zh.md)：被 9 条记录引用
-- [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md)：被 5 条记录引用
-- [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](pages/20261226-151900-ephemeral6-cb6f.zh.md)：被 3 条记录引用
-- [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](pages/tidal-depth.zh.md)：被 3 条记录引用
-- [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](pages/deep-mantle-table-audit.zh.md)：被 2 条记录引用
+- [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md)：被 6 条记录引用
+- [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](pages/20261226-151900-ephemeral6-cb6f.zh.md)：被 4 条记录引用
+- [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](pages/tidal-depth.zh.md)：被 4 条记录引用
+- [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](pages/deep-mantle-table-audit.zh.md)：被 3 条记录引用
 
 ## 后续研究
 

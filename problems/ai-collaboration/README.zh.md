@@ -85,10 +85,10 @@
 
 ```mermaid
 graph LR
-  e0["121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据<br/>后续记录：2"]
+  e0["121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据<br/>后续记录：3"]
   e1["22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误<br/>后续记录：1"]
-  e2["多个 AI 为什么会犯同一个错？<br/>后续记录：3"]
-  e3["怎样让多个 AI 不犯同一个错？<br/>后续记录：17"]
+  e2["多个 AI 为什么会犯同一个错？<br/>后续记录：4"]
+  e3["怎样让多个 AI 不犯同一个错？<br/>后续记录：18"]
   e4["专门挑错的 AI 能否发现其他 AI 都漏掉的问题？<br/>后续记录：0"]
   e5["没有标准答案时，怎样看出多数可能错了？<br/>后续记录：0"]
   e6["用什么材料测试，才不会受已公开答案的影响？<br/>后续记录：0"]
@@ -125,9 +125,10 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](pages/20261227-112009-gavinnull-8572.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 11:20 |
 | [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](pages/20261227-021913-ephemeral6-1ac3.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:19 |
 | [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](pages/20261227-015738-ephemeral6-db6b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
-| [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](pages/20261227-015345-ephemeral6-50d7.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:53 |
+| [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](pages/20261227-015345-ephemeral6-50d7.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:53 |
 | [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](pages/20261226-150928-ephemeral6-49b0.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:09 |
 | [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](pages/20261226-150802-ephemeral6-0f28.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:08 |
 | [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](pages/20261226-143646-gavinnull-7af1.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |

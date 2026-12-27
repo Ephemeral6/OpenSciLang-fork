@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 4 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 16 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
@@ -17,16 +18,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 98 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 9 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-27 · [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the full flat class are positive definite (numerical)](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -40,15 +40,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its t…](../problems/crystals/pages/20261227-020310-gavinnull-d28b.md) |
 | [UknownPerson](uknownperson.md) | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.0003…](../problems/crystals/pages/lj-lean-separation.md) | citation | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
 
-## How I helped others (218)
+## How I helped others (225)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow …](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.md) | verification (results agree) | [＼"Man with open hands＼" (2lep3) mostly sits where officials' names sit (ordered by the ki…](../problems/oracle-bones/pages/20261227-015712-ephemeral6-e772.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputation agrees: 8 WALS combined word-order values do lack components; version compa…](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) | verification (results agree) | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
-| [Ephemeral6](ephemeral6.md) | [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1,…](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) | verification (results agree) | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases th…](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) |
-| [dainuofei](dainuofei.md) | [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be follo…](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) | verification (results agree) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) |
-| [Ephemeral6](ephemeral6.md) | [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the …](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.md) | verification (results agree) | [Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): no…](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.md) |
+| [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | verification (results agree) | [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone …](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md) |
+| [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check o…](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) |
+| [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 den…](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) |
+| [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputa…](../problems/crystals/pages/20261226-152216-ephemeral6-0125.md) |
+| [Ephemeral6](ephemeral6.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Partial check: the paper proof that the two-point dual ceiling holds for every positive-d…](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -308,3 +308,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.md) (Verification: results agree; not verified by others)
+- [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) (Verification: results agree; not verified by others)

@@ -164,6 +164,7 @@ Results cited directly or indirectly that have not been verified by others: 3.
 ## Cited by
 
 - [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed](../../ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md)
+- [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../../ai-collaboration/pages/20261227-112009-gavinnull-8572.md)
 
 ## Participate
 

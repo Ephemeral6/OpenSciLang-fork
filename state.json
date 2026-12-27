@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 32,
+  "leaning": 33,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16606,7 +16606,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
  },
  {
@@ -16887,7 +16887,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17053,7 +17053,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -19305,7 +19305,7 @@
    "run.py",
    "shape.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
  },
  {
@@ -19360,7 +19360,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -21238,7 +21238,7 @@
   "status": "待研究，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/deep-mantle-lau-fulltext.md"
  },
  {
@@ -21308,7 +21308,7 @@
   "status": "已解决，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/deep-mantle-tide-weights.md"
  },
  {
@@ -22148,7 +22148,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md"
  },
  {
@@ -22362,7 +22362,7 @@
    "fe.py",
    "run.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/deep-mantle/entries/20261226-151900-ephemeral6-cb6f.md"
  },
  {
@@ -22539,7 +22539,7 @@
    "check80-output.txt",
    "check80.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-152216-ephemeral6-0125.md"
  },
  {
@@ -22566,7 +22566,7 @@
    "dual_check-output.txt",
    "dual_check.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-152217-ephemeral6-bff3.md"
  },
  {
@@ -22593,7 +22593,7 @@
    "hcp_zero-output.txt",
    "hcp_zero.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-152218-ephemeral6-abff.md"
  },
  {
@@ -23535,7 +23535,7 @@
    "stations.csv",
    "witness.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/deep-mantle/entries/tidal-depth.md"
  },
  {
@@ -24231,7 +24231,7 @@
    "trace.svg",
    "windows.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/deep-mantle-table-audit.md"
  },
  {
@@ -26132,7 +26132,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 25,
   "files": [
    "codes.json",
@@ -27657,7 +27657,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 26,
+  "unchecked": 25,
   "files": [
    "agree.py",
    "blind/I01.txt",
@@ -31501,5 +31501,42 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261227-112001-gavinnull-ffca.md"
+ },
+ {
+  "id": "20261227-112009-gavinnull-8572",
+  "problem": "ai-collaboration",
+  "title": "复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同",
+  "titles": {
+   "en": "Results agree: the 5 \"only incomplete\" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-112009",
+  "up": "20261226-150928-ephemeral6-49b0",
+  "uses": [
+   "20261226-151758-ephemeral6-767b",
+   "20261226-151900-ephemeral6-cb6f",
+   "20261226-152216-ephemeral6-0125",
+   "20261226-152217-ephemeral6-bff3",
+   "20261226-152218-ephemeral6-abff",
+   "20261226-072815-gavinnull-43d4",
+   "20261226-063733-gavinnull-7084",
+   "deep-mantle-table-audit"
+  ],
+  "about": "20261227-015345-ephemeral6-50d7",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 9,
+  "files": [
+   "output.txt",
+   "prompt.md",
+   "recheck.py",
+   "response-A.md",
+   "response-B.md"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261227-112009-gavinnull-8572.md"
  }
 ]
