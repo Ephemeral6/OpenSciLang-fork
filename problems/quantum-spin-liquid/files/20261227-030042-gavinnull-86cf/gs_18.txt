@@ -1,0 +1,1 @@
+N=18 ground-state C4 label crossing g_gs = 0.9029793243 (f(a)=-1.821e-02, f(b)=+1.433e-02)
