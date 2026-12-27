@@ -140,7 +140,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Verified: for periodic equal-volume convex foams with every cell S_i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound re-derived and re-certified independently](20261226-150822-ephemeral6-e57b.md)
 - [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates](20261227-014526-gavinnull-ded2.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Participate
 

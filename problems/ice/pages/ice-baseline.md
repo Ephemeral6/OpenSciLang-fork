@@ -145,6 +145,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ~18 kJ/mol search t…](20261227-034211-gavinnull-7b3d.md)
 - [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo thermodynamic integration 5-150 K, runs started at given minima): each cluster gains 26-34 kJ/mol at 150 K, but ice and ice-free gain almost equally (difference -…](20261227-040532-gavinnull-e9e5.md)
 - [Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a longer search gives 140/160 differences of −2.12/+1.74](20261227-093957-gavinnull-dad7.md)
+- [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](20261227-144320-gavinnull-267a.md)
 
 ## Participate
 

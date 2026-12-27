@@ -8,8 +8,9 @@
 ## 参与的课题
 
 - [论文复核](../problems/paper-check/README.zh.md) · 117 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 15 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 25 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 26 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 6 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 39 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 16 条
@@ -17,17 +18,16 @@
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 1 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 10 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 14 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 8 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
 
 ## 最近工作
 
 - 2026-12-27 · [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现](../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](../problems/paper-check/pages/20261227-142447-gavinnull-2a38.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (282)
+## 我帮到了谁 (285)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md) | 验证 (结果一致) | [由图 9 算得的 TSS 为 0.98，正文为 0.97](../problems/paper-check/pages/verify-0-transit-tss.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md) | 验证 (结果一致) | [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md) | 验证 (结果一致) | [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.zh.md) | 验证 (结果一致) | [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](../problems/paper-check/pages/20261227-142447-gavinnull-2a38.zh.md) | 验证 (结果一致) | [海平面综述称“20 个港口城市 1.5 亿人、35 万亿美元”，出处是 136 城合计](../problems/paper-check/pages/20261227-022032-ephemeral6-d9eb.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证 (结果一致) | [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](../problems/paper-check/pages/sads-qnm-table2-typo.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现](../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.zh.md) | 验证 (结果一致) | [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -353,5 +353,7 @@
 - [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](../problems/paper-check/pages/20261227-142447-gavinnull-2a38.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立重现](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现](../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md)（验证：结果一致；未经他人验证）
+- [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md)（验证：结果一致；未经他人验证）

@@ -28,8 +28,8 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 ## Recent records
 
+- [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce independently](../../../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.md) · Verification: results agree; not verified by others
 - [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduce independently](../../../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) · Verification: results agree; not verified by others
 - [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](../../../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.md) · Verification: results agree; not verified by others
 - [Results agree: flat equal-volume A15 has w＊ = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](../../../problems/kelvin-foam/pages/20261227-132351-gavinnull-81ad.md) · Verification: results agree; not verified by others
 - [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others
-- [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](../../../problems/kelvin-foam/pages/20261227-120149-gavinnull-343b.md) · Verification: results partly agree; not verified by others

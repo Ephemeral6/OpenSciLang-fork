@@ -123,6 +123,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [In MB-pol, gains found in TIP4P do not reliably carry over: the 175-molecule ice cluster drops by 27.4 kJ/mol (gap −45.7 → −68.6) while the 150-molecule gap changes sign (−3.6 → +7.2, ice-free lower)](20261226-143717-gavinnull-efbc.md)
 - [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](ice-150-search.md)
 - [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](20261227-015656-gavinnull-0fbb.md)
+- [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](20261227-144320-gavinnull-267a.md)
 
 ## Participate
 

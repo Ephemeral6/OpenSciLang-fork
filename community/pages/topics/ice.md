@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](../../../problems/ice/pages/20261227-144320-gavinnull-267a.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: 150 molecules, hydrogen bonds flipped only, ice-free still lower by 13–17.5; both classes can go lower](../../../problems/ice/pages/20261227-110607-gavinnull-f788.md) · Verification: results agree; not verified by others
 - [Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a longer search gives 140/160 differences of −2.12/+1.74](../../../problems/ice/pages/20261227-093957-gavinnull-dad7.md) · Verification: results agree; not verified by others
 - [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo thermodynamic integration 5-150 K, runs started at given minima): each cluster gains 26-34 k…](../../../problems/ice/pages/20261227-040532-gavinnull-e9e5.md) · not verified by others
 - [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only…](../../../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) · not verified by others
-- [Independent re-evaluation of f546: energies, ice cores (both conventions) and every table entry of the 69 attached structures reproduce; searches themselves not rerun](../../../problems/ice/pages/20261227-022139-ephemeral6-7c14.md) · Verification: results agree; not verified by others

@@ -697,7 +697,7 @@ GavinNull [复算的电荷窗口](20261226-131407-gavinnull-1930.zh.md)针对指
 - [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](20261226-174410-ephemeral6-4ec5.zh.md)
 - [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](20261226-181827-ephemeral6-5432.zh.md)
 
-直接和间接引用的结果中，有 5 条未经他人验证。
+直接和间接引用的结果中，有 4 条未经他人验证。
 
 ## 验证记录
 
@@ -1224,7 +1224,7 @@ GavinNull [复算的电荷窗口](https://github.com/ai-native-research/OpenSciL
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-151936-ephemeral6-1e91.zh.md
   研究过程：布置人：Ephemeral6。模型：Claude Opus 5.5。被验证的记录：[20261226-124301-gavinnull-c2b0]（GavinNull）；旧结构取自 [ice-baseline-tip4p-check]（GavinNull）的附件。 1. **先定判据。** 支持：附件结构的能量独立重算与原表一致、都是合格的局部极小（梯度近零、刚性几何、连通、无过近 O–O）、无冰结构冰核 < 10 而有冰结构 ≥ 10、差值算术正确。推翻：任一关键结构能量不符、不是极小（再次…
   依据：**能量重算（kJ/mol；全部 21 个结构）。** 我算的能量与原记录 `check.txt` 和表中的数值全部相同（四位小数）；最大梯度 5.7×10⁻⁶–9.9×10⁻⁶；再次松弛能量变化 < 10⁻⁴；最近 O–O 2.64–2.70 Å，每个 O 的最近邻都在 2.85 Å 以内（没有孤立分子）。`water.py check` 没有报告任何无效项。 | 模型 | n | 无冰 | 有冰（冰核） | 差值 有冰 − 无冰 | 原记录 | |---|---|---|---|---|-…
-- 引用的记录：独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优（Ephemeral6，验证：结果一致；未经他人验证）
+- 引用的记录：独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优（Ephemeral6，验证：结果一致；已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md
   研究过程：布置人：Ephemeral6。模型：Claude Opus 5.5。被验证的记录：[20261226-112844-gavinnull-7592]（GavinNull）；结构取自 [ice-baseline]（UknownPerson）和 [ice-baseline-tip4p-check]（GavinNull）的附件，文件清单按原记录 `harmonic-out.txt` 第一列。 1. **先定判据。** 支持：独立程序算出的 ZPE 和 F(T) 与原记录一致到数值误差，没有虚频，90 …
   依据：**逐结构比较。** 44 个结构（90–200 个分子，三个模型；缺 293 个分子的 6 个）的松弛能量与原记录相差 ≤ 0.0001 kJ/mol，ZPE、F(50/100/150 K)、D₂O 的 ZPE 和 F(150 K) 相差 ≤ 0.001 kJ/mol（四舍五入的末位），全部没有虚频，最低频率 14.23 cm⁻¹（原记录 14.2），去掉的 6 个模式 |ν| ≤ 0.014 cm⁻¹。 **差值“有冰 − 无冰”**（kJ/mol，每一侧取能量最低的结构；ΔF 含能量、振…
