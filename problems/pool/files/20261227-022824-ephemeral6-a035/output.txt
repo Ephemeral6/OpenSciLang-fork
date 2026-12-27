@@ -1,0 +1,65 @@
+== C1 source text
+sha256 motte1729_p65 cada8f8051f96b64b46db0b3cc629d476f129408591629c9c9b0b0d0b59d8e33
+sha256 latin1687_p17 262f14fb2a824f9233361e8360a21e6879b0145801b1dbef3c213725b6a52e00
+sha256 motte1846_p90 7c22ee350fc404675979ebf940f619764242685eb52f5c5a3f01710c4731f640
+PASS Motte 1729 djvu/65 running head carries printed page 21
+PASS Motte 1729 cites Pl. I. Fig. I.
+PASS Motte 1729 contains: A body by two forces conjoined will describe the diagonal of
+PASS Motte 1729 contains: complete the parallelogram ABCD
+PASS Motte 1729 contains: AC, parallel to BD
+PASS Motte 1729 contains: by both forces acting together, it will in the same time be 
+PASS Motte 1729 contains: But it will move in a right line from A to D, by Law I.
+PASS(neg) Motte 1729 does not say 'parallelogram ABDC'
+PASS(neg) altered quote 'diagonal from A to C' absent
+PASS Latin 1687 says 'compleatur parallelogrammum ABDC'
+PASS(neg) Latin 1687 does not say 'parallelogrammum ABCD'
+PASS Latin 1687: AC parallel to BD
+PASS Latin 1687 Corollary I has no closing appeal to Law I (sentence present in Motte 1729)
+PASS Motte/Chittenden 1846 also prints 'parallelogram ABCD'
+PASS D=B+C-A gives AC || BD (as both texts state)
+PASS D=B+C-A gives AB || CD
+PASS(neg) cyclic-ABCD reading D'=A+C-B would not make AC || BD
+== C2 symbolic identities
+PASS law of cosines |v+w|^2 = |v|^2+|w|^2+2 v.w
+PASS difference expansion |v-w|^2 = |v|^2+|w|^2-2 v.w
+PASS parallelogram law
+PASS Lagrange identity |v|^2|w|^2 = (v.w)^2+(v x w)^2
+PASS vertex shift D-A = (B-A)+(C-A)
+PASS drift gap side+side = joint + t*u
+PASS(neg) mutant drop_cross_term equals spec symbolically
+PASS(neg) mutant wrong_dot_sign equals spec symbolically
+PASS(neg) mutant scalar_sum_conflation equals spec symbolically
+PASS(neg) mutant drop_y_component(norm_sq) equals spec symbolically
+PASS(neg) drift without t*u term
+PASS (3,0)+(0,4): spec 25, scalar-sum mutant 49
+PASS (3,0)+(2,2): |v+w|^2=29, |v|^2+|w|^2=17
+PASS (3,0)+(-3,0): 0 < 36
+== C3 exhaustive inequalities
+PASS Pythagoras <=> orthogonal on [-6,6]^4
+PASS Cauchy-Schwarz, strict when cross != 0, on [-6,6]^4
+PASS scalar-magnitude sum strictly exceeds |v+w| when non-collinear (1089 integer-norm cases)
+PASS collinear nonzero pairs attain equality (976 cases): strictness needs non-collinearity
+PASS(neg) strict CS without the non-collinear premise
+PASS for t != 0: parallelogram sum equals joint displacement <=> u = 0
+PASS t = 0 is excluded for a reason: equality holds with u = 2
+== C4 overflow bounds over the full i16 box
+PASS resultant_x/y range (-65536, 65534), fits i32
+PASS norm_sq max 2147483648 = i32::MAX + 1
+PASS dot range (-2147418112, 2147483648) needs i64
+PASS resultant_norm_sq max 8589934592 fits i64
+PASS all intermediate sums in resultant_norm_sq fit i64
+PASS cross range (-2147450880, 2147450880) already fits i32 (margin 32767); i64 is safe but not required
+PASS each i16 square fits i32
+PASS(neg) i32 sum of two squares at (-32768,-32768) fits
+PASS overflow excess is exactly 1
+PASS 200000 random i16 points stay inside corner bounds
+== C5 implementation vs spec; mutants must disagree somewhere
+PASS positive resultant_norm_sq == spec on 200016 points
+PASS drop_cross_term differs from spec, e.g. at (-6187, -23744, -12346, 27623): 1517510350 vs 358518730
+PASS wrong_dot_sign differs from spec, e.g. at (-6187, -23744, -12346, 27623): 2676501970 vs 358518730
+PASS scalar_sum_conflation differs from spec, e.g. at (-6187, -23744, -12346, 27623): 1761990196 vs 358518730
+PASS scalar_sum_conflation gives 49 at (3,0)+(0,4)
+PASS drop_y_component: norm_sq(0,1)=1 but mutant gives 0
+PASS i32_overflow_narrow: true value at (-32768,-32768) exceeds i32
+
+RESULT: ALL CHECKS PASSED

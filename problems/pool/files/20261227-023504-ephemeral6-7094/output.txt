@@ -1,0 +1,74 @@
+sha256 paper.xml 1d67f51327a1b044fa6c5e2ad27b81b61cdcbca2d4052e145d5d4089a92d0a9f
+sha256 atc2.txt 2a083a62f9c3022562079e37e9d92d48796dceb97567828551cf6164e02522b5
+== Zenodo tables
+PASS parsed 4 weighted tables and 3 D=0 rows (QF0, QF1), six bands each
+PASS Land glint SH QF0 bands -0.2163 -0.0685 -0.1185
+== CE1 Table 5 vs Zenodo convex hull
+PASS Table 5 parsed: 4 modes x 3 regions
+PASS CE5: Table 5 Ocean glint NH WnC QF0 printed as '0067'
+PASS 42 directly testable WC/DiffC cells
+   outside: Land glint            SH        WC0    printed +0.180 hull [-0.2163, -0.0685] excess +0.2485
+   outside: Land glint            NH and SH WC0    printed +0.007 hull [-0.2250, -0.0685] excess +0.0755
+   outside: Land glint            SH        WC1    printed +0.290 hull [+0.6914, +0.7472] excess -0.4014
+   outside: Land glint            NH and SH WC1    printed +0.430 hull [+0.4849, +0.7472] excess -0.0549
+   outside: Land nadir and glint  SH        WC0    printed -0.085 hull [-0.4542, -0.1229] excess +0.0379
+   outside: Land nadir and glint  SH        WC1    printed +0.470 hull [+0.6219, +0.9625] excess -0.1519
+   outside: Land glint            SH        DiffC0 printed +0.270 hull [-0.4292, +0.0362] excess +0.2338
+   outside: Land glint            SH        DiffC1 printed +1.540 hull [+1.9254, +2.2526] excess -0.3854
+PASS 8 of 42 cells outside the hull (record: 8)
+PASS same 8 cells and same excesses as the record (within 1e-4)
+PASS excess range 0.0379-0.4014 ppm
+PASS(neg) adding 1 ppm to one Land glint SH band leaves the violation count unchanged
+PASS a cell set to the band mean (-0.1344) would lie inside its hull
+   nC outside: Ocean glint           SH        WnC0    printed +0.200 hull [+0.2001, +0.3820] excess -0.0001
+   nC outside: Land nadir            SH        WnC1    printed +0.410 hull [+0.4919, +1.2441] excess -0.0819
+   nC outside: Land glint            SH        WnC1    printed +0.850 hull [+0.6914, +0.7472] excess +0.1028
+   nC outside: Land glint            NH and SH WnC1    printed +0.780 hull [+0.4849, +0.7472] excess +0.0328
+   beyond half-ULP: C columns 8, nC columns 3
+PASS C: 8 cells beyond rounding; nC: 3 cells beyond rounding (neither set fits Zenodo fully)
+PASS Land glint SH QF1 is outside the hull in both C (0.29) and nC (0.85) columns
+PASS Appendix B: Figs. 16-18 (the Zenodo Fig. 17/18 data) are temporally corrected
+PASS all 32 'NH and SH' cells within 0.0100 of (NH+SH)/2
+PASS CE5: 0067 read as 0.067 fits NH+SH=0.14, as 67 does not
+== CE2 Appendix B sign
+   published: adding the correction term Tlat(Ylat,D-Ylatave) for each bin D. The - sign is applied, since Tlat is positive, with posi
+PASS published XML: term begins with Tlat, no leading minus
+PASS next sentence refers to the applied minus sign
+   ATC2     : adding the correction term – Tlat (Ylat,D – Ylat ave) for each bin D. The – sign
+PASS ATC2 track-changes PDF has '- Tlat'
+PASS printed term: -3.75 ppm (2015), +3.75 ppm (2018)
+PASS printed sign doubles the 7.5 ppm spread to 15; minus sign removes it
+PASS(neg) control: printed sign removes the trend
+== CE3 confidence limits
+PASS Sect. 7 text: N=2.38e6, 181 909, sigma 0.39 ppm, limits 0.0006 and 0.0017
+   z=2.00 CL1 0.0005056 [0.0004986, 0.0005126]  CL20 0.0018288 [0.0018054, 0.0018523]
+PASS(neg) z=2.00: some admissible sigma, N1 rounds to 0.0006
+PASS(neg) z=2.00: some admissible sigma rounds CL20 to 0.0017
+   z=1.96 CL1 0.0004955 [0.0004886, 0.0005024]  CL20 0.0017922 [0.0017693, 0.0018152]
+PASS(neg) z=1.96: some admissible sigma, N1 rounds to 0.0006
+PASS(neg) z=1.96: some admissible sigma rounds CL20 to 0.0017
+   sqrt(N1/N20) 3.6171 [3.6133, 3.6209]; printed ratio interval [2.5385, 3.1818]
+PASS printed pair cannot share one sigma and z (gap 0.4315)
+PASS control: (0.0005, 0.0017) would be ratio-compatible
+== CE4 Table 4
+PASS caption cites Fig. 17, Sect. 6 cites Fig. 15
+PASS NH panel label printed as '0 to 50 N'
+   max violations: [('Land nadir QF0', 0.58, 0.57, 0.49)]
+PASS only Land nadir QF0 max 0.58 > max(0.57, 0.49); all minima consistent
+   |avg - (5S+6N)/11| max 0.0064 ; |avg - (S+N)/2| max 0.0600
+PASS averages fit 5:6 weighting better than 1:1
+== CE5 Table 2 and text details
+       589/   5162 = 11.410% printed 11.0 round 11.0 floor 11.0
+      4320/   6004 = 71.952% printed 71.0 round 72.0 floor 71.0
+     58477/ 602939 = 9.699% printed 9.6 round 9.7 floor 9.6
+     77366/ 636240 = 12.160% printed 12.0 round 12.0 floor 12.0
+    276944/ 547808 = 50.555% printed 50.0 round 51.0 floor 50.0
+PASS 3 of 5 retrieved percentages are truncated, not rounded
+PASS QF0+QF1 = 99 in 4 of 5 columns: [100.0, 99.0, 99.0, 99.0, 99.0]
+PASS 8/589 = 1.358% printed 1.3%
+PASS Sect. 3.2 0.008 vs Fig. 3 caption 0.0008
+PASS Sect. 3.2 0.70 vs Fig. 3 caption 0.75
+PASS Sect. 4 prints 160622 twice for 12 June 2016; Table 2 has 160612
+PASS Sect. 5 cites Fig. 11 (nearest-cloud distance) for land nadir dP
+
+RESULT: ALL CHECKS PASSED
