@@ -1,0 +1,23 @@
+﻿A. text values
+  T=310: kel=0.9060 klat=0.3340 kel/k=0.7307
+  T=423: kel=0.5710 klat=0.5090 kel/k=0.5287
+  423 K rounding box: kel/k in [0.5260, 0.5316]
+  56% at 423 K needs sigma >= 794.3 S/cm, or kappa <= 1.0197, or L >= 1.9064e-08
+  control, L(S) of Kim et al.: L=1.9052e-08, kel/k=0.5596
+  negative control, L0=2.44e-8 at 310 K: kel=1.2282 vs kappa 1.24
+B. figures (own digitization)
+     T   kappa  inset_kel  LsigT(7b)  kel+klat-k  kel/kappa  klat
+   308.4 1.2433  0.9022    0.9017    +0.0010    0.7256   0.3421
+   332.5 1.2895  0.9617    0.9635    -0.0005    0.7458   0.3273
+   352.0 1.3605  1.0193    1.0204    +0.0009    0.7492   0.3421
+   375.2 1.4506  1.0989    1.0969    +0.0030    0.7575   0.3547
+   423.1 1.0801  0.5728    0.5712    +0.0015    0.5303   0.5088
+   447.2 1.0411  0.6094    0.6090    +0.0011    0.5853   0.4328
+   470.7 1.0958  0.6460    0.6459    +0.0010    0.5895   0.4508
+   494.8 1.0954  0.6899    0.6880    +0.0020    0.6298   0.4075
+   518.8 1.1412* 0.7411    0.7418       n/a     0.6494   0.4001
+   542.9 1.1588  0.7997    0.8012    -0.0001    0.6901   0.3590
+  * 519 K kappa taken as inset kel + klat
+  all 10 points: min share 0.530 at 423.1 K, max share 0.758 at 375.2 K, klat range 0.327-0.509
+  without 423 K: min share 0.585 at 447.2 K, max share 0.758 at 375.2 K, klat range 0.327-0.451
+  without 375 and 423 K: min share 0.585 at 447.2 K, max share 0.749 at 352.0 K, klat range 0.327-0.451
