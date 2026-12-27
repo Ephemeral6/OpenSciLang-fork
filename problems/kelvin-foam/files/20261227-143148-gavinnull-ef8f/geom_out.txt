@@ -1,0 +1,45 @@
+== kelvin_flat.json
+  cells 2, films 14, faces/cell {14: 2}
+  S = 5.314739699971959   (2F/n / V^(2/3), F = 53.569219381653, V = 32.000000000000)
+  volume spread (max-min)/V = 2.22e-16, sum(vol)-|det| = 1.42e-14
+  closed 2-manifolds, chi=2, orientable: True; max convexity violation 2.22e-16; max film non-planarity 5.55e-16
+  Monte Carlo (4000 pts) cover-count histogram: {1: 4000}
+  groups by face-area multiset signature (9 dp; not a congruence test): [(14, 2)]
+  power-diagram test: rank 7 of 8 unknowns, max residual 1.78e-14, min cos(site step, film normal) 1.000000
+  normals-only test (sites with site steps parallel to film normals): max residual 8.88e-16 (rank 3 of 6)
+== a15_flat.json
+  cells 8, films 54, faces/cell {12: 2, 14: 6}
+  S = 5.296950417263704   (2F/n / V^(2/3), F = 84.751206676219, V = 8.000000000000)
+  volume spread (max-min)/V = 6.66e-16, sum(vol)-|det| = 2.13e-14
+  closed 2-manifolds, chi=2, orientable: True; max convexity violation 8.88e-16; max film non-planarity 1.26e-15
+  Monte Carlo (4000 pts) cover-count histogram: {1: 4000}
+  groups by face-area multiset signature (9 dp; not a congruence test): [(12, 2), (14, 6)]
+  power-diagram test: rank 31 of 32 unknowns, max residual 3.11e-14, min cos(site step, film normal) 1.000000
+  normals-only test (sites with site steps parallel to film normals): max residual 4.66e-15 (rank 21 of 24)
+== c15_flat.json
+  cells 24, films 160, faces/cell {12: 16, 16: 8}
+  S = 5.327903886321880   (2F/n / V^(2/3), F = 491.786693803961, V = 21.333333333333)
+  volume spread (max-min)/V = 8.33e-16, sum(vol)-|det| = 5.12e-13
+  closed 2-manifolds, chi=2, orientable: True; max convexity violation 2.66e-15; max film non-planarity 2.72e-15
+  Monte Carlo (4000 pts) cover-count histogram: {1: 4000}
+  groups by face-area multiset signature (9 dp; not a congruence test): [(12, 16), (16, 8)]
+  power-diagram test: rank 95 of 96 unknowns, max residual 7.53e-13, min cos(site step, film normal) 1.000000
+  normals-only test (sites with site steps parallel to film normals): max residual 6.64e-14 (rank 69 of 72)
+== z_flat.json
+  cells 7, films 47, faces/cell {12: 3, 14: 2, 15: 2}
+  S = 5.312246703392948   (2F/n / V^(2/3), F = 73.862044340816, V = 7.917946548886)
+  volume spread (max-min)/V = 5.61e-16, sum(vol)-|det| = -1.42e-14
+  closed 2-manifolds, chi=2, orientable: True; max convexity violation 8.88e-16; max film non-planarity 8.88e-16
+  Monte Carlo (4000 pts) cover-count histogram: {1: 4000}
+  groups by face-area multiset signature (9 dp; not a congruence test): [(12, 3), (14, 2), (15, 2)]
+  power-diagram test: rank 27 of 28 unknowns, max residual 2.56e-02, min cos(site step, film normal) 0.999973
+  normals-only test (sites with site steps parallel to film normals): max residual 1.57e-02 (rank 18 of 21)
+== sigma_flat.json
+  cells 30, films 202, faces/cell {12: 10, 14: 16, 15: 4}
+  S = 5.301326413492206   (2F/n / V^(2/3), F = 340.860888019449, V = 8.874666666667)
+  volume spread (max-min)/V = 8.01e-16, sum(vol)-|det| = -5.68e-14
+  closed 2-manifolds, chi=2, orientable: True; max convexity violation 2.66e-15; max film non-planarity 9.55e-15
+  Monte Carlo (4000 pts) cover-count histogram: {1: 4000}
+  groups by face-area multiset signature (9 dp; not a congruence test): [(12, 2), (12, 8), (14, 8), (14, 8), (15, 4)]
+  power-diagram test: rank 119 of 120 unknowns, max residual 1.13e-02, min cos(site step, film normal) 0.999994
+  normals-only test (sites with site steps parallel to film normals): max residual 6.59e-03 (rank 87 of 90)

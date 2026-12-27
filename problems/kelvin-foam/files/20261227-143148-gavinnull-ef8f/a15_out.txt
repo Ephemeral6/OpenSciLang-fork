@@ -1,0 +1,13 @@
+== a15: n=8, box det=64, target V=8
+Voronoi volumes: [(Fraction(125, 16), 2), (Fraction(129, 16), 6)]
+Voronoi face counts per cell type: [((12, ((5, 12),)), 2), ((14, ((5, 12), (6, 2))), 6)]
+V_weighted(w) = w**3/16 + 15*w**2/16 + 75*w/16 + 125/16   factor(V - V0): (w**3 + 15*w**2 + 75*w - 3)/16
+real roots of V_weighted(w) = V0: [CRootOf(x**3 + 15*x**2 + 75*x - 3, 0)] [0.039684199579492659069]
+w* = CRootOf(x**3 + 15*x**2 + 75*x - 3, 0) = 0.03968419957949265906884242911291340228101
+distinct face classes (count over all cell sides, squared area polynomial):
+   48 sides  A^2(w)=5*w**4/1024 + 25*w**3/256 + 375*w**2/512 + 625*w/256 + 3125/1024  A(w*)=1.7747683298777851788
+   12 sides  A^2(w)=w**4/256 + 5*w**3/64 + 11*w**2/128 - 195*w/64 + 1521/256  A(w*)=2.4125989480318005252
+   48 sides  A^2(w)=w**4/384 + 5*w**3/96 + 9*w**2/64 - 115*w/96 + 529/384  A(w*)=1.1533822112900676780
+S (closed form, 45 digits) = 5.29695041726370448224105348429027756768700748
+kelvin-flat-tcp closed form          = 5.29695041726370448224105348429027756768700748
+w* - (4*2^(1/3)-5) = -0.e-166
