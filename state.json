@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 30,
+  "leaning": 31,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -30173,5 +30173,35 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261227-034718-gavinnull-f1b3.md"
+ },
+ {
+  "id": "20261227-035722-gavinnull-7632",
+  "problem": "crystals",
+  "title": "最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-035722",
+  "up": "20261226-083713-gavinnull-9aae",
+  "uses": [
+   "20261226-083713-gavinnull-9aae"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "certs.json",
+   "cfg-0.725-5.json",
+   "controls.py",
+   "limit.py",
+   "local.json",
+   "mindist.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
  }
 ]
