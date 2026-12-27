@@ -20,8 +20,8 @@
 
 ## 最近更新
 
+- [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) · 验证：结果一致；未经他人验证
 - [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
 - [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证
 - [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](../../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.zh.md) · 验证：结果一致；未经他人验证
 - [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) · 验证：部分一致；未经他人验证
-- [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md) · 验证：部分一致；未经他人验证，依据待复查

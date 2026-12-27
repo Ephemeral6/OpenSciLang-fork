@@ -21806,7 +21806,7 @@
   "uses": [],
   "about": "pipe-y5197-drift",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "drift.py",
@@ -25490,7 +25490,7 @@
   "about": "turb-exp-peaks",
   "result": "holds",
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "README.md",
    "analyse.py",
@@ -25939,7 +25939,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结论有分歧",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "predictions_CS.json",
    "predictions_holdout.json",
@@ -27409,7 +27409,7 @@
   "about": "turb-cs-formula",
   "result": "partly",
   "status": "未经他人验证，依据待复查",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "sources.txt"
   ],
@@ -27579,7 +27579,7 @@
   "about": "20261227-013328-gavinnull-98f4",
   "result": "partly",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "criteria.md",
    "cs_test.log",
@@ -30084,7 +30084,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证，依据待复查",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "peaks_chan_pipe.json",
    "predictions_chan.json",
@@ -33381,5 +33381,30 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-144443-gavinnull-4526.md"
+ },
+ {
+  "id": "20261227-145125-gavinnull-36a2",
+  "problem": "turbulence-limit",
+  "title": "复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似",
+  "titles": {
+   "en": "Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximation"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-145125",
+  "up": "20261226-084215-gavinnull-793e",
+  "uses": [],
+  "about": "20261226-151209-ephemeral6-e743",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "vd.log",
+   "vd.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261227-145125-gavinnull-36a2.md"
  }
 ]

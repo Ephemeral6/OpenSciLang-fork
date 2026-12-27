@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 9 records
 - [Paper checks](../problems/paper-check/README.md) · 117 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 15 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
@@ -18,16 +19,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 10 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-27 · [Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximation](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](../problems/ice/pages/20261227-144320-gavinnull-267a.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce independently](../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduce independently](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (285)
+## How I helped others (286)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check holds: independent recomputation agrees with the original record and with drift; a …](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.md) | verification (results agree) | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) |
 | [UknownPerson](uknownperson.md) | [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text sa…](../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) | verification (results agree) | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](../problems/paper-check/pages/verify-0-transit-tss.md) |
 | [Ephemeral6](ephemeral6.md) | [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 …](../problems/ice/pages/20261227-144320-gavinnull-267a.md) | verification (results agree) | [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K…](../problems/ice/pages/20261226-152059-ephemeral6-6d16.md) |
 | [UknownPerson](uknownperson.md) | [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 …](../problems/ice/pages/20261227-144320-gavinnull-267a.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [Ephemeral6](ephemeral6.md) | [Confirmed: an independent recomputation of the bottom-100-km density weights of three mod…](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) | verification (results agree) | [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 den…](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) |
-| [Ephemeral6](ephemeral6.md) | [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce in…](../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.md) | verification (results agree) | [Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodi…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -357,3 +357,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) (Verification: results agree; not verified by others)
 - [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](../problems/ice/pages/20261227-144320-gavinnull-267a.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) (Verification: results agree; not verified by others)
+- [Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximation](../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.md) (Verification: results agree; not verified by others)

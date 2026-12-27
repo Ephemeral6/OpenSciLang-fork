@@ -20,8 +20,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximati…](../../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.md) · Verification: results agree; not verified by others
 - [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
 - [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negli…](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others
 - [Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked](../../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) · Verification: results agree; not verified by others
 - [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and …](../../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) · Verification: results partly agree; not verified by others
-- [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not …](../../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; not verified by others; evidence needs review

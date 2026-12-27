@@ -146,7 +146,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can be told apart depends on the lowest cases (notably Y998) and on the friction-velocity calibration](20261226-151209-ephemeral6-e743.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
+| [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can be told apart depends on the lowest cases (notably Y998) and on the friction-velocity calibration](20261226-151209-ephemeral6-e743.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
 
 ## Follow-up research
 
