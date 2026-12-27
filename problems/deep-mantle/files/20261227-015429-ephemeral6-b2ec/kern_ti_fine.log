@@ -1,0 +1,5 @@
+1S12 2555.056 frac 0.6 s0 quad {'vs': 1884.003, 'vp': 371.275} fd {'vs': np.float64(1874.314), 'vp': np.float64(370.676)} 46 s
+2S16 3443.464 frac 0.709 s0 quad {'vs': 2408.643, 'vp': 617.847} fd {'vs': np.float64(2328.208), 'vp': np.float64(600.351)} 42 s
+2S17 3657.428 frac 0.77 s0 quad {'vs': 2526.946, 'vp': 671.169} fd {'vs': np.float64(2493.55), 'vp': np.float64(662.591)} 47 s
+2S25 5398.239 frac 0.789 s0 quad {'vs': 3711.621, 'vp': 1058.806} fd {'vs': np.float64(3563.434), 'vp': np.float64(994.663)} 45 s
+3S26 5620.51 frac 0.886 s0 quad {'vs': 3759.159, 'vp': 1143.255} fd {'vs': np.float64(3708.341), 'vp': np.float64(1120.525)} 59 s

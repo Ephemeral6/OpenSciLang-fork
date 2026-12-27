@@ -1,0 +1,53 @@
+degree-2 L (fraction): [ 0.003769  0.000452 -0.000198 -0.003666  0.001453]
+TX2011 global mean dlnVs at 2850 km (%): 0.0161
+1S12 f 2555.056 delta(alpha=1, P/S=0.5) [ 2.1818 -0.3067  0.317  -2.6527  1.4512] | S part [ 0.6549 -0.307   0.092  -0.9728  0.6041]
+2S16 f 3443.464 delta(alpha=1, P/S=0.5) [ 5.3564  0.0535  0.5974 -5.2813  3.8748] | S part [ 2.7937  0.1101  0.2653 -2.5854  2.5804]
+2S17 f 3657.428 delta(alpha=1, P/S=0.5) [ 6.2295  0.5078  1.1287 -6.8287  5.1976] | S part [ 3.3006  0.5762  0.7193 -3.682   3.6984]
+2S25 f 5398.239 delta(alpha=1, P/S=0.5) [ 16.9057   1.0371   2.5527 -16.6668  11.0352] | S part [ 12.243    1.2727   1.9737 -12.0046   8.8735]
+3S26 f 5620.51 delta(alpha=1, P/S=0.5) [ 20.0242   1.9832   3.5831 -20.941   13.4014] | S part [ 14.7928   2.251    2.8511 -15.3867  10.8972]
+d/u 100/391: R_LL shift default->heavy 0.1526; dDelta/dalpha -0.001222; c^2|Pb|^2 term 0.000066
+d/u 100/491: R_LL shift default->heavy 0.1125; dDelta/dalpha -0.003503; c^2|Pb|^2 term 0.000110
+d/u 191/391: R_LL shift default->heavy 0.7038; dDelta/dalpha -0.020557; c^2|Pb|^2 term 0.003141
+d/u 191/582: R_LL shift default->heavy 0.3890; dDelta/dalpha -0.041318; c^2|Pb|^2 term 0.004696
+d/u 200/391: R_LL shift default->heavy 0.8153; dDelta/dalpha -0.023630; c^2|Pb|^2 term 0.003700
+d/u 200/591: R_LL shift default->heavy 0.4356; dDelta/dalpha -0.046986; c^2|Pb|^2 term 0.005614
+random baseline 0 Delta(0,.25,.5)= [-0.046065 -0.051972 -0.057879] second difference -5.551115123125783e-16 slope -0.02362957351908923
+random baseline 1 Delta(0,.25,.5)= [-0.038295 -0.044202 -0.050109] second difference -3.191891195797325e-16 slope -0.023629573519088926
+
+slopes: fixed -0.023630, raised -0.046986, Q -0.023356   (stoneley-depth README: Q slope -0.02336651)
+[stoneley-depth] Q(0)=0.005772: Q=0 at alpha=0.2471 (orig 0.24700); raised Delta=0 at 0.0805 (orig 0.08041); fixed Delta=0 at -0.0843
+   alpha=0.30: Q=-0.001235 (orig -0.001238), Delta_fixed=-0.009080 (orig -0.009086), Delta_raised=-0.010315 (orig -0.010325); P/S ratio for Q=0: 0.3291 (orig 0.32806); Q(0.3, ratio 0.25)=0.000572 (orig +0.000562)
+   alpha  Delta_fixed  Delta_raised  Q
+   0.00  -0.001991  +0.003781  +0.005772
+   0.05  -0.003172  +0.001432  +0.004604
+   0.10  -0.004354  -0.000918  +0.003436
+   0.15  -0.005535  -0.003267  +0.002269
+   0.20  -0.006717  -0.005616  +0.001101
+   0.25  -0.007898  -0.007965  -0.000067
+   0.30  -0.009080  -0.010315  -0.001235
+   0.35  -0.010261  -0.012664  -0.002403
+   0.40  -0.011443  -0.015013  -0.003571
+   0.45  -0.012624  -0.017363  -0.004738
+   0.50  -0.013806  -0.019712  -0.005906
+[gavinnull-0687] Q(0)=0.005764: Q=0 at alpha=0.2468 (orig 0.24700); raised Delta=0 at 0.0792 (orig 0.08041); fixed Delta=0 at -0.0865
+   alpha=0.30: Q=-0.001243 (orig -0.001238), Delta_fixed=-0.009134 (orig -0.009086), Delta_raised=-0.010377 (orig -0.010325); P/S ratio for Q=0: 0.3280 (orig 0.32806); Q(0.3, ratio 0.25)=0.000564 (orig +0.000562)
+   alpha  Delta_fixed  Delta_raised  Q
+   0.00  -0.002045  +0.003719  +0.005764
+   0.05  -0.003226  +0.001370  +0.004596
+   0.10  -0.004408  -0.000980  +0.003428
+   0.15  -0.005589  -0.003329  +0.002261
+   0.20  -0.006771  -0.005678  +0.001093
+   0.25  -0.007952  -0.008027  -0.000075
+   0.30  -0.009134  -0.010377  -0.001243
+   0.35  -0.010315  -0.012726  -0.002411
+   0.40  -0.011497  -0.015075  -0.003579
+   0.45  -0.012678  -0.017425  -0.004746
+   0.50  -0.013860  -0.019774  -0.005914
+NEG velocity coefficients conjugated: Q slope -0.018007 -> Q=0 at alpha 0.3205
+NEG TX2011 depth axis reversed: Q slope 0.015329 -> Q=0 at alpha -0.3765
+NEG S and P kernels swapped: Q slope -0.027105 -> Q=0 at alpha 0.2130
+NEG demeaned-before-threshold mask: R_LL shift 200/391 = 0.8153 (orig table 0.815); 200/591 = 0.4356 ; Q slope -0.030704
+depth 0-1000 km: Q slope part -0.000122
+depth 1000-2000 km: Q slope part 0.000083
+depth 2000-2600 km: Q slope part 0.002308
+depth 2600-2891 km: Q slope part -0.025626
