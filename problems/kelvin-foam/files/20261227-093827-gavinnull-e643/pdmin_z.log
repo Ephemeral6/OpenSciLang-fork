@@ -1,0 +1,15 @@
+=== z_flat.json  n=7 films=47
+  S=5.312246703393  stored S=5.312246703392949
+  vol rel spread=2.24e-16  sum/det-1=-2.22e-16  planarity=2.30e-16
+  Euclidean lift: relres=1.863e-03  max film-vertex dist/scale=2.762e-03  orient min cos=0.999  rank=27 rank[aug]=28 cols=28 rows=240
+  Q-metric lift: smallest sv/sv_max=['2.49e-02', '2.10e-02', '1.67e-02', '1.38e-15']
+    Q (max eig = 1) =
+[[ 9.843133654282e-01  3.248712105950e-16 -4.674881284653e-16]
+ [ 3.248712105950e-16  9.843133654282e-01  4.169238371227e-17]
+ [-4.674881284653e-16  4.169238371227e-17  1.000000000000e+00]]
+    eig(Q)=[0.984313365428 0.984313365428 1.            ]  max dist/scale=3.613e-15  orient min cos=0.999
+flat optimum S = 5.312246703393  faces per cell [12, 12, 12, 15, 15, 14, 14]
+exact un-stretched PD: S_start=5.312302099685 S_min=5.312292978450 |grad|=4.05e-08 nit=12 msg=Desired error not necessarily achieved due to precision loss. t=45s
+perturbed #1 (sd 0.01 frac): S_start=5.313320627228 S_min=5.312292978450 |grad|=3.82e-08 nit=26 msg=Desired error not necessarily achieved due to precision loss. t=53s
+perturbed #2 (sd 0.01 frac): S_start=5.316190398383 S_min=5.312292978450 |grad|=3.41e-08 nit=25 msg=Desired error not necessarily achieved due to precision loss. t=42s
+best S over power diagrams = 5.312292978450;  minus flat optimum = 4.628e-05

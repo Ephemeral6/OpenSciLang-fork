@@ -1,0 +1,118 @@
+=== kelvin  n=2 films=14
+  S=5.314739699972  stored S=5.314739699971958
+  vol rel spread=2.22e-16  sum/det-1=2.22e-16  planarity=1.16e-16
+  Euclidean lift: relres=1.827e-15  max film-vertex dist/scale=2.442e-15  orient min cos=1.000  rank=7 rank[aug]=7 cols=8 rows=72
+  Q-metric lift: smallest sv/sv_max=['8.69e-02', '7.50e-02', '7.50e-02', '4.85e-17']
+    Q (max eig = 1) =
+[[ 1.000000000000e+00  9.074430961595e-16  1.011122871309e-16]
+ [ 9.074430961595e-16  1.000000000000e+00 -4.376876067075e-16]
+ [ 1.011122871309e-16 -4.376876067075e-16  1.000000000000e+00]]
+    eig(Q)=[1. 1. 1.]  max dist/scale=6.105e-16  orient min cos=1.000
+=== a15  n=8 films=54
+  S=5.296950417264  stored S=5.296950417263705
+  vol rel spread=7.77e-16  sum/det-1=4.44e-16  planarity=4.10e-16
+  Euclidean lift: relres=2.642e-15  max film-vertex dist/scale=7.944e-15  orient min cos=1.000  rank=31 rank[aug]=31 cols=32 rows=276
+  Q-metric lift: smallest sv/sv_max=['2.20e-02', '1.47e-02', '1.47e-02', '7.38e-17']
+    Q (max eig = 1) =
+[[ 1.000000000000e+00 -7.153766968458e-15  3.576883484229e-15]
+ [-7.153766968458e-15  1.000000000000e+00  5.961472473715e-15]
+ [ 3.576883484229e-15  5.961472473715e-15  1.000000000000e+00]]
+    eig(Q)=[1. 1. 1.]  max dist/scale=2.224e-14  orient min cos=1.000
+=== c15  n=24 films=160
+  S=5.327903886322  stored S=5.327903886321882
+  vol rel spread=8.33e-16  sum/det-1=1.11e-15  planarity=7.28e-16
+  Euclidean lift: relres=1.941e-15  max film-vertex dist/scale=1.916e-14  orient min cos=1.000  rank=95 rank[aug]=95 cols=96 rows=816
+  Q-metric lift: smallest sv/sv_max=['2.10e-03', '1.49e-03', '1.49e-03', '2.47e-15']
+    Q (max eig = 1) =
+[[ 1.000000000000e+00 -2.197665145829e-15  1.690511650638e-15]
+ [-2.197665145829e-15  1.000000000000e+00 -1.690511650638e-16]
+ [ 1.690511650638e-15 -1.690511650638e-16  1.000000000000e+00]]
+    eig(Q)=[1. 1. 1.]  max dist/scale=1.655e-14  orient min cos=1.000
+=== z  n=7 films=47
+  S=5.312246703393  stored S=5.312246703392949
+  vol rel spread=2.24e-16  sum/det-1=-2.22e-16  planarity=2.30e-16
+  Euclidean lift: relres=1.863e-03  max film-vertex dist/scale=2.762e-03  orient min cos=0.999  rank=27 rank[aug]=28 cols=28 rows=240
+  Q-metric lift: smallest sv/sv_max=['2.49e-02', '2.10e-02', '1.67e-02', '1.38e-15']
+    Q (max eig = 1) =
+[[ 9.843133654282e-01  3.248712105950e-16 -4.674881284653e-16]
+ [ 3.248712105950e-16  9.843133654282e-01  4.169238371227e-17]
+ [-4.674881284653e-16  4.169238371227e-17  1.000000000000e+00]]
+    eig(Q)=[0.984313365428 0.984313365428 1.            ]  max dist/scale=3.613e-15  orient min cos=0.999
+=== sigma  n=30 films=202
+  S=5.301326413492  stored S=5.301326413492206
+  vol rel spread=8.01e-16  sum/det-1=-2.22e-16  planarity=1.16e-15
+  Euclidean lift: relres=1.708e-04  max film-vertex dist/scale=1.096e-03  orient min cos=1.000  rank=119 rank[aug]=120 cols=120 rows=1032
+  Q-metric lift: smallest sv/sv_max=['1.15e-03', '1.11e-03', '6.88e-04', '3.55e-15']
+    Q (max eig = 1) =
+[[ 9.934715744485e-01  1.755589801779e-15  1.630190530224e-15]
+ [ 1.755589801779e-15  9.934715744485e-01 -2.758783974225e-15]
+ [ 1.630190530224e-15 -2.758783974225e-15  1.000000000000e+00]]
+    eig(Q)=[0.993471574448 0.993471574448 1.            ]  max dist/scale=4.861e-14  orient min cos=1.000
+=== c14  n=12 films=80
+  S=5.327898614796  stored S=5.3278986147959495
+  vol rel spread=8.88e-16  sum/det-1=0.00e+00  planarity=6.27e-16
+  Euclidean lift: relres=3.498e-05  max film-vertex dist/scale=1.610e-04  orient min cos=1.000  rank=47 rank[aug]=48 cols=48 rows=408
+  Q-metric lift: smallest sv/sv_max=['4.93e-03', '3.86e-03', '3.78e-03', '3.55e-15']
+    Q (max eig = 1) =
+[[ 9.992378328136e-01 -2.955701348755e-16 -4.433552023132e-16]
+ [-2.955701348755e-16  9.992378328136e-01 -8.867104046264e-16]
+ [-4.433552023132e-16 -8.867104046264e-16  1.000000000000e+00]]
+    eig(Q)=[0.999237832814 0.999237832814 1.            ]  max dist/scale=8.925e-15  orient min cos=1.000
+
+##### controls: linear maps of A15 / Kelvin flat optima
+=== a15 stretched z x1.1  n=8 films=54
+  S=5.304786318204  stored S=5.296950417263705
+  vol rel spread=6.06e-16  sum/det-1=6.66e-16  planarity=3.91e-16
+  Euclidean lift: relres=1.783e-02  max film-vertex dist/scale=3.179e-02  orient min cos=1.000  rank=31 rank[aug]=32 cols=32 rows=276
+  Q-metric lift: smallest sv/sv_max=['2.11e-02', '1.44e-02', '1.39e-02', '7.55e-17']
+    Q (max eig = 1) =
+[[ 1.000000000000e+00 -4.341164425448e-15  4.481201987559e-15]
+ [-4.341164425448e-15  1.000000000000e+00  2.240600993780e-15]
+ [ 4.481201987559e-15  2.240600993780e-15  8.264462809917e-01]]
+    eig(Q)=[0.826446280992 1.             1.            ]  max dist/scale=1.102e-14  orient min cos=0.996
+=== a15 sheared  n=8 films=54
+  S=5.298799304567  stored S=5.296950417263705
+  vol rel spread=7.77e-16  sum/det-1=4.44e-16  planarity=3.16e-16
+  Euclidean lift: relres=9.600e-03  max film-vertex dist/scale=2.268e-02  orient min cos=1.000  rank=31 rank[aug]=32 cols=32 rows=276
+  Q-metric lift: smallest sv/sv_max=['2.12e-02', '1.43e-02', '1.41e-02', '6.99e-17']
+    Q (max eig = 1) =
+[[ 9.512343774406e-01 -4.756171887204e-02  6.771120945131e-15]
+ [-4.756171887204e-02  9.536124633842e-01  4.866743179313e-15]
+ [ 6.771120945131e-15  4.866743179313e-15  9.512343774406e-01]]
+    eig(Q)=[0.904846840825 0.951234377441 1.            ]  max dist/scale=1.725e-14  orient min cos=0.999
+=== kelvin stretched z x0.9  n=2 films=14
+  S=5.326637484142  stored S=5.314739699971958
+  vol rel spread=1.23e-16  sum/det-1=-1.11e-16  planarity=1.40e-16
+  Euclidean lift: relres=3.892e-02  max film-vertex dist/scale=3.698e-02  orient min cos=1.000  rank=7 rank[aug]=8 cols=8 rows=72
+  Q-metric lift: smallest sv/sv_max=['8.56e-02', '7.73e-02', '7.22e-02', '3.74e-17']
+    Q (max eig = 1) =
+[[ 8.100000000000e-01  2.976962359648e-16 -5.190802384614e-16]
+ [ 2.976962359648e-16  8.100000000000e-01 -5.617817006003e-17]
+ [-5.190802384614e-16 -5.617817006003e-17  1.000000000000e+00]]
+    eig(Q)=[0.81 0.81 1.  ]  max dist/scale=5.840e-16  orient min cos=0.995
+
+##### un-stretch: y = x @ A, A = Q^(1/2), then Euclidean lift + rebuild from sites/weights
+kelvin: eig(A)=[1. 1. 1.]  stretch ratio s = sqrt(Q_zz/Q_xx) = 1.000000000000
+   un-stretched complex: S=5.314739699972  vol spread=3.33e-16  Euclid relres=1.56e-15 dist=1.83e-15 orient=1.000
+   rebuilt power diagram: S=5.314739699972  |S_pd-S2|=2.66e-15  vol spread=2.44e-15  max|V_pd-V_data|/V=1.22e-15  faces/cell match=True
+   original flat optimum S=5.314739699972
+a15: eig(A)=[1. 1. 1.]  stretch ratio s = sqrt(Q_zz/Q_xx) = 1.000000000000
+   un-stretched complex: S=5.296950417264  vol spread=6.66e-16  Euclid relres=3.35e-15 dist=9.53e-15 orient=1.000
+   rebuilt power diagram: S=5.296950417264  |S_pd-S2|=0.00e+00  vol spread=1.43e-14  max|V_pd-V_data|/V=7.99e-15  faces/cell match=True
+   original flat optimum S=5.296950417264
+c15: eig(A)=[1. 1. 1.]  stretch ratio s = sqrt(Q_zz/Q_xx) = 1.000000000000
+   un-stretched complex: S=5.327903886322  vol spread=6.66e-16  Euclid relres=2.16e-15 dist=1.99e-14 orient=1.000
+   rebuilt power diagram: S=5.327903886322  |S_pd-S2|=9.77e-15  vol spread=1.01e-13  max|V_pd-V_data|/V=6.74e-14  faces/cell match=True
+   original flat optimum S=5.327903886322
+z: eig(A)=[0.992125680258 0.992125680258 1.            ]  stretch ratio s = sqrt(Q_zz/Q_xx) = 1.007936816775
+   un-stretched complex: S=5.312302099685  vol spread=7.98e-16  Euclid relres=3.01e-15 dist=7.13e-15 orient=0.999
+   rebuilt power diagram: S=5.312302099685  |S_pd-S2|=1.78e-15  vol spread=2.86e-14  max|V_pd-V_data|/V=1.61e-14  faces/cell match=True
+   original flat optimum S=5.312246703393
+sigma: eig(A)=[0.99673044222 0.99673044222 1.           ]  stretch ratio s = sqrt(Q_zz/Q_xx) = 1.003280282854
+   un-stretched complex: S=5.301335827419  vol spread=8.06e-16  Euclid relres=3.21e-15 dist=3.42e-14 orient=1.000
+   rebuilt power diagram: S=5.301335827419  |S_pd-S2|=9.77e-15  vol spread=1.64e-13  max|V_pd-V_data|/V=8.70e-14  faces/cell match=True
+   original flat optimum S=5.301326413492
+c14: eig(A)=[0.999618843767 0.999618843767 1.            ]  stretch ratio s = sqrt(Q_zz/Q_xx) = 1.000381301569
+   un-stretched complex: S=5.327898751153  vol spread=1.11e-15  Euclid relres=3.14e-15 dist=2.08e-14 orient=1.000
+   rebuilt power diagram: S=5.327898751153  |S_pd-S2|=3.55e-15  vol spread=9.42e-14  max|V_pd-V_data|/V=6.36e-14  faces/cell match=True
+   original flat optimum S=5.327898614796

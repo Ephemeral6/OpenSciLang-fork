@@ -1,0 +1,14 @@
+=== c14_flat.json  n=12 films=80
+  S=5.327898614796  stored S=5.3278986147959495
+  vol rel spread=8.88e-16  sum/det-1=0.00e+00  planarity=6.27e-16
+  Euclidean lift: relres=3.498e-05  max film-vertex dist/scale=1.610e-04  orient min cos=1.000  rank=47 rank[aug]=48 cols=48 rows=408
+  Q-metric lift: smallest sv/sv_max=['4.93e-03', '3.86e-03', '3.78e-03', '3.55e-15']
+    Q (max eig = 1) =
+[[ 9.992378328136e-01 -2.955701348755e-16 -4.433552023132e-16]
+ [-2.955701348755e-16  9.992378328136e-01 -8.867104046264e-16]
+ [-4.433552023132e-16 -8.867104046264e-16  1.000000000000e+00]]
+    eig(Q)=[0.999237832814 0.999237832814 1.            ]  max dist/scale=8.925e-15  orient min cos=1.000
+flat optimum S = 5.327898614796  faces per cell [16, 16, 16, 16, 12, 12, 12, 12, 12, 12, 12, 12]
+exact un-stretched PD: S_start=5.327898751153 S_min=5.327898738370 |grad|=8.63e-08 nit=22 msg=Desired error not necessarily achieved due to precision loss. t=124s
+perturbed #1 (sd 0.01 frac): S_start=5.331170676701 S_min=5.327898738370 |grad|=3.79e-08 nit=36 msg=Desired error not necessarily achieved due to precision loss. t=307s
+[run stopped manually after 2 of 3 starts to respect the core limit]
