@@ -9,8 +9,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Recomputation agrees: the extremely low export shares of three countries reproduce in the official PWT files; Iraq 1993–98 is already flagged as an outlier](../../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates](../../../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../../../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) · Verification: results agree; not verified by others
 - [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · not verified by others
 - [Recomputed: eight WALS word-order combinations lack inputs, possibly after language splits in two cases](../../../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) · verified, results agree
-- [Recomputed: 611 Crossref DOIs have publication years exactly ten years after registration](../../../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.md) · not verified by others

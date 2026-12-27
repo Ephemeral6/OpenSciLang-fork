@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Recomputation agrees: the extremely low export shares of three countries reproduce in the official PWT files; Iraq 1993–98 is already flagged as an outlier](../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matching the ratio of two exchange rates](../../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](../../problems/crystals/pages/20261227-114014-gavinnull-680f.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](../../problems/color-categories/pages/color-heldout-hue.md) · not verified by others
 - 2026-12-27 · [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](../../problems/color-categories/pages/color-one-step.md) · not verified by others
 - 2026-12-27 · [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day…](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) · Verification: results agree; not verified by others
