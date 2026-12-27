@@ -19545,7 +19545,7 @@
   ],
   "about": "20261226-111829-gavinnull-2c6a",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "audit.py",
@@ -21892,7 +21892,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证，依据待复查",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "firstorder.py",
    "output.txt",
@@ -33591,6 +33591,39 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261227-151518-gavinnull-1f9c.md"
+ },
+ {
+  "id": "20261227-151535-gavinnull-15c6",
+  "problem": "crystals",
+  "title": "复核相符：间距 0.9822 时单中心份额可低于 HCP（已证明），另以自建构型独立重现",
+  "titles": {
+   "en": "Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-151535",
+  "up": "20261226-083713-gavinnull-9aae",
+  "uses": [],
+  "about": "20261226-124538-uknownperson-4080",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "build_cert.py",
+   "check_step2.py",
+   "controls.py",
+   "ehcp_smooth.py",
+   "free.json",
+   "hcp_bound.py",
+   "output.txt",
+   "relax.py",
+   "shift.py",
+   "xcheck.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-151535-gavinnull-15c6.md"
  },
  {
   "id": "20261227-153048-gavinnull-c8df",

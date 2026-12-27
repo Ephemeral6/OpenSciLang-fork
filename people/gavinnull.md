@@ -9,7 +9,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 11 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 18 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 42 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 43 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 10 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [Paper checks](../problems/paper-check/README.md) · 117 records
@@ -26,8 +26,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - 2026-12-27 · [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232137, reproduced with three integration methods](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check holds: 9934's re-computation reproduces, and the tail difference in its negative control comes from how e is truncated](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](../problems/crystals/pages/20261227-151535-gavinnull-15c6.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) · Verification: results agree; not verified by others; evidence needs review
-- 2026-12-27 · [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](../problems/crystals/pages/20261227-151431-gavinnull-895d.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (297)
+## How I helped others (298)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232…](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) | verification (results agree) | [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0…](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distr…](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) | verification (results agree) | [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fi…](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: 9934's re-computation reproduces, and the tail difference in its negative co…](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) | verification (results agree) | [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only…](../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.md) |
+| [UknownPerson](uknownperson.md) | [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), indepe…](../problems/crystals/pages/20261227-151535-gavinnull-15c6.md) | verification (results agree) | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceili…](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) | verification (results agree) | [Partial check: the paper proof that the two-point dual ceiling holds for every positive-d…](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.md) |
-| [UknownPerson](uknownperson.md) | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceili…](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) | citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -364,6 +364,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](../problems/crystals/pages/20261227-151210-gavinnull-441a.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](../problems/crystals/pages/20261227-151431-gavinnull-895d.md) (Verification: results agree; not verified by others)
 - [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) (Verification: results agree; not verified by others; evidence needs review)
+- [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](../problems/crystals/pages/20261227-151535-gavinnull-15c6.md) (Verification: results agree; not verified by others)
 - [Check holds: 9934's re-computation reproduces, and the tail difference in its negative control comes from how e is truncated](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) (Verification: results agree; not verified by others)
 - [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) (Verification: results agree; not verified by others)
 - [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232137, reproduced with three integration methods](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) (Verification: results agree; not verified by others)

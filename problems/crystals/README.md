@@ -98,7 +98,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-o…<br/>Follow-up records: 4"]
+  e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-o…<br/>Follow-up records: 5"]
   e1["Three atoms per cell: 9R lies below FCC proved the lowest search r…<br/>Follow-up records: 1"]
   e2["The two-point method cannot give a lower bound above −8.941643 prove…<br/>Follow-up records: 5"]
   e3["Radial shift verified. At spacing 0.9822 one central share can still …<br/>Follow-up records: 1"]
@@ -111,11 +111,11 @@ graph LR
   e10["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 9"]
   e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 15"]
   e12["Which results on this conjecture can be formally proved?<br/>Follow-up records: 4"]
-  e13["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 7"]
+  e13["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 8"]
   e14["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 14"]
   e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 24"]
   e16["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 6"]
-  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 82"]
+  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 83"]
   e18["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e19["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 4"]
   e20["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -179,6 +179,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](pages/20261227-151535-gavinnull-15c6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:15 |
 | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](pages/20261227-151518-gavinnull-1f9c.md) | Verification: results agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
 | [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](pages/20261227-151431-gavinnull-895d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
 | [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](pages/20261227-151210-gavinnull-441a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:12 |
@@ -198,7 +199,6 @@ The following results are cited by other records but have not been verified by o
 | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis](pages/20261227-021349-gavinnull-1657.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 02:13 |
 | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its three main theorems use only the standard axioms, and their statements match the topic's conventions (proved)](pages/20261227-020310-gavinnull-d28b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:03 |
 | [Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)](pages/20261227-014946-gavinnull-156d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:49 |
-| [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms) or in all 269 close-packed stackings with period ≤ 12 (numerical only)](pages/20261227-012813-gavinnull-99bc.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:28 |
 
 ## Participate
 
