@@ -1,0 +1,32 @@
+kappa (circles):
+  T=308.4 K  kappa=1.245
+  T=332.6 K  kappa=1.291
+  T=352.0 K  kappa=1.362
+  T=375.2 K  kappa=1.451
+  T=422.9 K  kappa=1.082
+  T=447.3 K  kappa=1.043
+  T=470.5 K  kappa=1.098
+  T=494.6 K  kappa=1.097
+  T=542.7 K  kappa=1.160
+kappa_el (inset):
+  T=308.1 K  kel=0.900
+  T=332.6 K  kel=0.960
+  T=351.9 K  kel=1.017
+  T=374.9 K  kel=1.097
+  T=423.2 K  kel=0.569
+  T=447.7 K  kel=0.606
+  T=471.5 K  kel=0.643
+  T=495.1 K  kel=0.687
+  T=519.0 K  kel=0.739
+  T=542.8 K  kel=0.797
+kappa_lat (hollow squares):
+  T=308.4 K  klat=0.342  (px 256)
+  T=332.4 K  klat=0.328  (px 256)
+  T=352.1 K  klat=0.342  (px 272)
+  T=375.0 K  klat=0.355  (px 336)
+  T=423.0 K  klat=0.509  (px 336)
+  T=447.0 K  klat=0.433  (px 336)
+  T=470.6 K  klat=0.451  (px 336)
+  T=494.6 K  klat=0.408  (px 256)
+  T=518.6 K  klat=0.401  (px 320)
+  T=542.7 K  klat=0.359  (px 256)

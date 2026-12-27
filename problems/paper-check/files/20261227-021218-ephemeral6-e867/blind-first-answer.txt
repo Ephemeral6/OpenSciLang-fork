@@ -1,0 +1,43 @@
+## Report: DOI 10.3390/nano15211676. I recomputed the thermal-conductivity split, and the text contradicts itself at 423 K
+
+**Bottom line:** The "over 56% throughout" claim cannot be true at 423 K using the paper's own numbers and its own method. The same numbers also produce the paper's "0.51" upper limit for lattice conductivity, so both statements cannot hold. I did not find any problem with the peak ZT (0.63) or the band-gap estimate (about 0.086 eV).
+
+**Version read:** The published MDPI HTML: Teknetzi et al., "Pack Cementation Route to Ag2Se: Correlating Structure, Phase Formation, and Thermoelectric Performance", *Nanomaterials* 2025, 15(21), 1676, published 4 Nov 2025. URL: https://www.mdpi.com/2079-4991/15/21/1676/htm. The HTML has no page numbers, so I give section, figure and equation locators. I did not read the PDF. I read no community records or reviews before this answer.
+
+**Claim checked (Sec. 3.2, the Fig. 7d discussion), quoted from the text:** "the electronic part was estimated according to the Wiedemann-Franz law, κel = LσΤ, where L … (L ≈ 1.8 × 10⁻⁸ V² K⁻² for Ag2Se) [13] … The κel indeed accounts for over 56% of the total thermal conductivity throughout the temperature range, with a maximum of 76% at 375 K … [lattice values] ranging from 0.33 to 0.51 W m⁻¹ K⁻¹."
+
+**Inputs, all from the same section:**
+- σ = 1623.7 S cm⁻¹ at 310 K.
+- σ is "about 1624" S cm⁻¹ at 375 K and 750 S cm⁻¹ at 423 K.
+- κ = 1.24 W m⁻¹ K⁻¹ at 310 K and 1.08 W m⁻¹ K⁻¹ at 423 K.
+- L = 1.8e-8 V² K⁻², held constant.
+- Units: σ converted from S cm⁻¹ to S m⁻¹ (×100).
+
+**Steps and results:**
+- **310 K:** κel = 1.8e-8 × 1.6237e5 × 310 = 0.906 W m⁻¹ K⁻¹. That is 73.1% of κ, leaving κlat = 0.334. This matches the stated lower limit of 0.33.
+- **423 K:** κel = 1.8e-8 × 7.5e4 × 423 = 0.571 W m⁻¹ K⁻¹. That is **52.9%** of κ, leaving κlat = 0.509. This matches the stated upper limit of 0.51 but breaks "over 56% throughout".
+  - For 56% at 423 K, σ would need to be at least 794 S cm⁻¹, not 750, or κ at most 1.02, not 1.08. Rounding "750" does not close a gap of about 6%.
+- **375 K:** For the stated 76%, κ would be about 1.44 W m⁻¹ K⁻¹. The paper does not state κ at 375 K, so this is only an implied value.
+
+**Matching cross-checks (these come out right):**
+- **κ at 352 K:** ZT = 0.63 and PF = 24.5 μW cm⁻¹ K⁻² imply κ = 2.45e-3 × 352 / 0.63 = 1.37 W m⁻¹ K⁻¹. With σ ≈ PF/S² ≈ 1627 S cm⁻¹, that gives κel ≈ 1.03 and κlat ≈ 0.34. This fits the text's "negligible variation" of κlat at low temperature.
+- **Band gap:** Eg = 2e·Smax·Tmax = 2 × 122.7e-6 × 352 = 0.0864 eV, matching the "approximately 0.086 eV" given after the Eg = 2e·Smax·Tmax equation.
+- **Carrier concentration:** n = 1/(e|RH|) with RH = −0.12 cm³ C⁻¹ gives 5.20e19 cm⁻³, matching "≈5 × 10¹⁹".
+
+**Trying to refute my own reading:**
+1. **"Throughout the temperature range" may exclude 423 K.** Fig. 7's caption says data in the gray band 375–423 K "are omitted", and 423 K sits on that edge. But the text quotes κ and σ at 423 K as measured values, and κlat = 0.51 only comes out at that point. So the two statements still conflict unless the 0.51 maximum comes from a different temperature. The κ data behind Fig. 7d are not published ("datasets are not publicly available"), so I could not check this.
+2. **A temperature-dependent L.** Using the Kim et al. estimate L = 1.5 + exp(−|S|/116) (×1e-8) with S = 104.8 μV K⁻¹ gives L ≈ 1.91e-8 and a share of 55.96%. That is still just under 56%, and it is not the method the authors stated.
+3. **Measurement uncertainty.** The stated ±5% on σ and κ could cover the gap, but the claim is about the reported values.
+
+**Other findings, not fully resolved:**
+- **Hall mobility of 203 cm² V⁻¹ s⁻¹ at 300 K.** Using |RH|σ(310 K) gives 194.8. Using σ(310 K)/(n e) with n rounded to 5e19 gives 202.7. So 203 may have been computed from the rounded n and σ at a different temperature, but this is speculation. σ at 300 K is not reported.
+- **Band-gap method validity.** Eg/kBT is only about 2.8, and the sample is degenerate (n ≈ 5e19). The Goldsmid–Sharp relation is not considered reliable in this regime (Gibbs et al. 2015), so 0.086 eV should be treated as a rough figure, which the paper partly concedes ("roughly estimated").
+- **Citation for that relation.** It cites [52], Ding et al., Nat. Commun. 2019, rather than the original Goldsmid & Sharp 1999 paper. That is a secondary citation, and I did not trace it to the primary source.
+
+**Checks not done:**
+- I did not read ref. [13] (Jood, Chetty and Ohta, J. Mater. Chem. A 2020, 8, 13024) to confirm it gives L ≈ 1.8e-8 for Ag2Se. It is paywalled.
+- I matched reference numbers to entries by parsing the HTML with a script, and the names agree with the in-text mentions of Jood [13] and Day [20]. It should still be checked against the PDF.
+- I did not digitise Fig. 7d, so the temperature at which the minimum κel share occurs is unknown.
+- I did not check the 64.4° zone-axis angle myself; it was only checked by the fetch tool's summary model.
+
+Nothing was posted or submitted to GitHub, and no repository files were written. My scratch copies are [已删除本机路径].

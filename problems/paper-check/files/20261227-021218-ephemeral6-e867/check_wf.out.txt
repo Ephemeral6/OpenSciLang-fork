@@ -1,0 +1,32 @@
+== 1. 正文数值的维德曼-弗兰兹拆分 ==
+T=310 K sigma=1623.7 S/cm kappa=1.24: kel=0.9060  kel/kappa=73.07%  klat=0.3340   [正对照：应给出下限 0.33]
+T=423 K sigma=750.0 S/cm kappa=1.08: kel=0.5710  kel/kappa=52.87%  klat=0.5090   [待检点：原文称 kel>56%、klat 上限 0.51]
+T=375 K sigma=1624: kel=1.0962; 若占比 76% 则 kappa=1.442
+423 K 达到 56% 所需: sigma >= 794.3 S/cm 或 kappa <= 1.0197 W/mK
+
+== 2. 图 7d 数字化值（T, kappa, kel(插图), klat） ==
+T=308: kel+klat=1.242 vs kappa=1.245 (闭合差 -0.003);  kel/kappa=72.3%
+T=332: kel+klat=1.288 vs kappa=1.291 (闭合差 -0.003);  kel/kappa=74.4%
+T=352: kel+klat=1.359 vs kappa=1.362 (闭合差 -0.003);  kel/kappa=74.7%
+T=375: kel+klat=1.452 vs kappa=1.451 (闭合差 +0.001);  kel/kappa=75.6%
+T=423: kel+klat=1.078 vs kappa=1.082 (闭合差 -0.004);  kel/kappa=52.6%
+T=447: kel+klat=1.039 vs kappa=1.043 (闭合差 -0.004);  kel/kappa=58.1%
+T=471: kel+klat=1.094 vs kappa=1.098 (闭合差 -0.004);  kel/kappa=58.6%
+T=495: kel+klat=1.095 vs kappa=1.097 (闭合差 -0.002);  kel/kappa=62.6%
+T=519: 圆点被方块遮挡，取 kel+klat=1.140; kel 占比 64.8%
+T=543: kel+klat=1.156 vs kappa=1.160 (闭合差 -0.004);  kel/kappa=68.7%
+替代解释：Kim 等经验式 L=1.5+exp(-|S|/116)，S=104.8 uV/K 时 L=1.905e-08，423 K 占比 55.96%
+
+== 3. 负对照（错误注入） ==
+漏掉 S/cm->S/m 换算: 310 K kel = 0.00906 W/mK（占比 0.73%，明显不符图 7d）
+用 L0=2.44e-8 代替 1.8e-8: 310 K kel/kappa = 99.0%（>100% 则 klat<0）
+423 K 若把 sigma 误读为 1624: kel/kappa = 114.5%
+
+== 4. 其他数值 ==
+Eg = 2 e Smax Tmax = 0.0864 eV（原文约 0.086）
+RH=0.12 cm3/C: n=1/(e RH)=5.201e+19 cm-3; mu=sigma(310K)*RH=194.8 cm2/Vs
+RH=0.125 cm3/C: n=1/(e RH)=4.993e+19 cm-3; mu=sigma(310K)*RH=203.0 cm2/Vs
+RH=0.1248 cm3/C: n=1/(e RH)=5.001e+19 cm-3; mu=sigma(310K)*RH=202.6 cm2/Vs
+n=5e19: mu = sigma/(n e) = 202.7 cm2/Vs（原文 203，300 K）
+352 K: sigma=PF/S^2=1627 S/cm; kappa=PF T/ZT=1.369; kel=1.031 (75.3%), klat=0.338; 图 7d 352 K kappa 数字化 1.362
+310 K: PF=23.97 uW/cmK2, ZT=0.599（图 7e 首点约 0.62）
