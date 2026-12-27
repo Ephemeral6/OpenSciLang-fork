@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
 - [Paper checks](../problems/paper-check/README.md) · 97 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 15 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 32 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
 - 2026-12-27 · [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workbook's Eq. (3) constant reads 91.926"](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Verification: results partly agree; not verified by others
-- 2026-12-27 · ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -281,3 +281,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) (Verification: results agree; not verified by others)
 - ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) (Verification: results agree; not verified by others)
 - [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) (Verification: results agree; not verified by others)
+- ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) (not verified by others; evidence needs review)

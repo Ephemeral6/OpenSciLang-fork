@@ -18269,7 +18269,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -20773,7 +20773,7 @@
    "hold.py",
    "verify_drift.log"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/turbulence-limit/entries/20261226-151209-ephemeral6-e743.md"
  },
  {
@@ -28535,5 +28535,32 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261227-030603-gavinnull-9478.md"
+ },
+ {
+  "id": "20261227-032529-gavinnull-0e6f",
+  "problem": "turbulence-limit",
+  "title": "通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-032529",
+  "up": "20261227-013328-gavinnull-98f4",
+  "uses": [
+   "20261227-013328-gavinnull-98f4",
+   "20261226-075019-gavinnull-36cb"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 1,
+  "files": [
+   "peaks_chan_pipe.json",
+   "predictions_chan.json",
+   "tl_chan.log",
+   "tl_chan.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261227-032529-gavinnull-0e6f.md"
  }
 ]
