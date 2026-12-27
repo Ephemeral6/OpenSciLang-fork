@@ -1,0 +1,16 @@
+== roots (Brent, float) and exact Temple endpoint signs, SIGMA = -6.73
+开边界 g: root=0.5223038910873 inside=True  F(lo) in [+1.2897e-11,+1.2897e-11] sign +  F(hi) in [-2.2591e-11,-2.2591e-11] sign -  expected +- -> OK  max eps^2=3.2e-21
+a=0,b=0.02 的 g: root=0.5086373171118 inside=True  F(lo) in [+2.1553e-11,+2.1553e-11] sign +  F(hi) in [-1.5158e-11,-1.5158e-11] sign -  expected +- -> OK  max eps^2=3.5e-21
+a=0.02,b=0 的 g: root=0.5310790124499 inside=True  F(lo) in [+1.7674e-11,+1.7674e-11] sign +  F(hi) in [-1.7963e-11,-1.7963e-11] sign -  expected +- -> OK  max eps^2=3.2e-21
+g=0.50,a=0 的 b0: root=0.0330178223768 inside=True  F(lo) in [+8.2878e-12,+8.2878e-12] sign +  F(hi) in [-1.6290e-11,-1.6290e-11] sign -  expected +- -> OK  max eps^2=3.3e-21
+g=0.55,b=0 的 a0: root=0.0637583509365 inside=True  F(lo) in [-5.0184e-12,-5.0184e-12] sign -  F(hi) in [+1.0299e-11,+1.0299e-11] sign +  expected -+ -> OK  max eps^2=3.3e-21
+g=0.50,a=b 的 t0: root=0.0981347222597 inside=True  F(lo) in [+4.1753e-12,+4.1753e-12] sign +  F(hi) in [-4.4190e-12,-4.4190e-12] sign -  expected +- -> OK  max eps^2=4.1e-21
+== negative control: interval shifted right by its width (both ends should share a sign)
+开边界 g: shifted signs -- -> detected
+a=0,b=0.02 的 g: shifted signs -- -> detected
+a=0.02,b=0 的 g: shifted signs -- -> detected
+g=0.50,a=0 的 b0: shifted signs -- -> detected
+g=0.55,b=0 的 a0: shifted signs ++ -> detected
+g=0.50,a=b 的 t0: shifted signs -- -> detected
+== negative control: 10% random symmetric admixture in eigenvectors (Temple should fail to decide)
+开边界 g at lower end with spoiled vectors: sign ?, interval [-1.620e-01,+1.829e-01], eps^2=2.93e-02 -> detected

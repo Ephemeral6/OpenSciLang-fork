@@ -1,0 +1,5 @@
+$ python problems/crystals/tools/crystal.py bound problems/crystals/files/crystal-baseline/lower-bound-9.1773.json
+(A) proved on 29 intervals, (B) proved on 34 intervals
+VALID: energy per atom >= -9.177267110 for any number of points
+$ python problems/crystals/tools/crystal.py upper problems/crystals/files/crystal-baseline/hcp.json --radius 40
+energy per atom <= -8.610969458 (rigorous)

@@ -1,0 +1,8 @@
+R=20 scale=1 L=6000000000 nmax=[27, 27, 14] ordered pairs=103608 distinct r^2=19800
+min distance=0.971182599 density=1.543658079
+truncated energy per atom in [-8.6102634055551886798, -8.6102634055551886798] (interval width 7.31e-57)
+rigorous: e <= e_R <= -8610263405e-9 = -8.610263405
+R=40 scale=101/100 L=600000000000 nmax=[50, 50, 27] ordered pairs=803376 distinct r^2=152154
+min distance=0.980894425 density=1.498259323
+truncated energy per atom in [-8.5820502733368065679, -8.5820502733368065679] (interval width 2.83e-56)
+rigorous: e <= e_R <= -8582050273e-9 = -8.582050273

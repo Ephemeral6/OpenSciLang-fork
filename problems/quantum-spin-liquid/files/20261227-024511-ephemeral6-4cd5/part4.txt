@@ -1,0 +1,25 @@
+dropped-bond model counts: {'nn': 24, 'nnn': 18, 'a': 8, 'c': 13}
+== 少计跨边对角键 (0,15)
+   开边界 g: root=0.5223038910873 inside (0.52230389108,0.52230389110)
+   a=0,b=0.02 的 g: root=0.5099725591271 OUTSIDE (0.50863731710,0.50863731712)
+   a=0.02,b=0 的 g: root=0.5310790124499 inside (0.53107901244,0.53107901246)
+   g=0.50,a=0 的 b0: root=0.0366775707641 OUTSIDE (0.03301782237,0.03301782239)
+   g=0.55,b=0 的 a0: root=0.0637583509365 inside (0.06375835093,0.06375835095)
+   g=0.50,a=b 的 t0: no sign change on bracket (F=+4.0520e-02,+1.2016e-02) -> outside interval
+   -> detected (3 of 6 roots moved out)
+== 跨边对角系数写成 b 而非 g·b
+   开边界 g: root=0.5223038910873 inside (0.52230389108,0.52230389110)
+   a=0,b=0.02 的 g: no sign change on bracket (F=-8.5810e-03,-9.2254e-02) -> outside interval
+   a=0.02,b=0 的 g: root=0.5310790124499 inside (0.53107901244,0.53107901246)
+   g=0.50,a=0 的 b0: root=0.0165089111884 OUTSIDE (0.03301782237,0.03301782239)
+   g=0.55,b=0 的 a0: root=0.0637583509365 inside (0.06375835093,0.06375835095)
+   g=0.50,a=b 的 t0: root=0.0246312936764 OUTSIDE (0.09813472225,0.09813472227)
+   -> detected (3 of 6 roots moved out)
+== 交换 a、b 的角色
+   开边界 g: root=0.5223038910873 inside (0.52230389108,0.52230389110)
+   a=0,b=0.02 的 g: root=0.5310790124499 OUTSIDE (0.50863731710,0.50863731712)
+   a=0.02,b=0 的 g: root=0.5086373171118 OUTSIDE (0.53107901244,0.53107901246)
+   g=0.50,a=0 的 b0: no sign change on bracket (F=+4.0520e-02,+1.2742e-01) -> outside interval
+   g=0.55,b=0 的 a0: no sign change on bracket (F=-4.7353e-02,-1.7016e-01) -> outside interval
+   g=0.50,a=b 的 t0: root=0.0981347222597 inside (0.09813472225,0.09813472227)
+   -> detected (4 of 6 roots moved out)

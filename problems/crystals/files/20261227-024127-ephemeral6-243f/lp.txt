@@ -1,0 +1,26 @@
+== positive control for the root counters
+   (Y-2)(Y-3): Descartes 2, flint (pos,undecided,deg) (2, 0, 2)
+   (Y-2)^2+1e-9: Descartes 0, flint (pos,undecided,deg) (0, 0, 2)
+   (Y-2)^2: Descartes 1, flint (pos,undecided,deg) (2, 0, 2)
+== closed form vs mpmath quadrature of H/(4pi)
+   r=0.5: closed=5.00984830473089718 quad=5.00984830473089718 |diff|=1.98e-23; G/(Y^6(1+Y)^T) - (V(1.1r)-H) = 2.36e-35
+   r=1.0: closed=-0.97669300506919022 quad=-0.97669300506919022 |diff|=9.26e-24; G/(Y^6(1+Y)^T) - (V(1.1r)-H) = 5.02e-37
+   r=2.8675: closed=-0.00202971931656887475 quad=-0.00202971931656887475 |diff|=2.25e-25; G/(Y^6(1+Y)^T) - (V(1.1r)-H) = 2.62e-42
+   r=5.0: closed=-0.0000724142401722929991 quad=-0.0000724142401722929991 |diff|=4.52e-25; G/(Y^6(1+Y)^T) - (V(1.1r)-H) = 3.29e-45
+== the certificate
+[certificate] deg p=22, deg G=29, p(0)=0.125337, G(0)=0.318631, lead G=0.130283
+   Descartes: roots of p in (0,inf)=0 (72 nodes), of G=0 (62 nodes)
+   flint arb: p (pos,undecided,deg)=(0, 0, 22), G=(0, 0, 29)
+   (A) holds  (B) holds  bound=-9.177267109817
+   exact bound = -4588633554908706219926269761027/500000000000000000000000000000
+   equals 87d0's fraction: True ; decimal: -9.17726710981741243985254
+== grid margins (floating point, information only)
+   min p(k), k in [0,80] step 0.01: 0.0001854906 at k=9.26
+   min (V(1.1r)-H/4pi)/|V(1.1r)|, r in (0,10] step 0.0025: 7.36798e-6 at r=2.8675
+== changed certificates (negative controls)
+   s=1.11: (A) holds, (B) FAILS, bound if valid = -9.1773
+   s=1.09: (A) holds, (B) FAILS, bound if valid = -9.1773
+   p*0.99: (A) holds, (B) FAILS, bound if valid = -9.0855
+   a0-1e-4: (A) holds, (B) FAILS, bound if valid = -9.1761
+   a22/2: (A) FAILS, (B) FAILS, bound if valid = 28090.3039
+   p*1.01: (A) holds, (B) holds, bound if valid = -9.2690
