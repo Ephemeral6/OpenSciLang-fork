@@ -1,0 +1,2 @@
+file model n E_file E_relaxed resid n_imag nu_min nu_max removed_max zpe F50 F100 F150 zpe_D FD150
+tip4p-n90-ice-mc170.xyz tip4p 90 -4344.6861 -4344.6861 8.8e-05 0 22.82 980.5 0.01 1314.444 1295.343 1236.876 1141.657 1012.030 825.642
