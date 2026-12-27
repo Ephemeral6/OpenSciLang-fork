@@ -1,0 +1,46 @@
+**Result: the paper's own Table 3 contradicts its Section 4.1 claim that "The Base Case (BC) model predicts the largest mass of CO2 stored in the reservoir."** BC is at 3.04×10^6 t. C7 ties it, and six curves store more.
+
+**Source read:** Moodie, Ampomah, Jia and McPherson, "Relative Permeability: A Critical Parameter in Numerical Simulations of Multiphase Flow in Porous Media", Energies 2021, 14(9), 2370, doi:10.3390/en14092370. I read the published MDPI HTML at https://www.mdpi.com/1996-1073/14/9/2370/htm (published 22 Apr 2021). I did not compare it with the PDF. I did not consult any community records or reviews.
+
+**Claim checked:** Section 4.1, verbatim: "The Base Case (BC) model predicts the largest mass of CO2 stored in the reservoir and the phase distribution matches the models … intermediate fluid mobility." This is checked against Table 3, which gives end-of-simulation CO2 by phase and in total, in tons.
+
+**Inputs and method:** I took all 17 rows of Table 3 and all 17 rows of Table 4 straight from the HTML text, not by retyping. Script: t34.py (local scratch), input p.txt (local scratch).
+
+**Control: the tables add up.**
+- In every row of Table 3, supercritical + oil + water equals the listed Total within 0.3%.
+- The listed percentages match my recomputation to within rounding. BC's 30/62/9 sums to 101, which is just rounding.
+- The Table 4 deltas match each case minus BC to within the rounding of 3-significant-figure values (at most 0.1×10^6 STB). The deltas were evidently computed from unrounded values.
+- So the problem is not in the table arithmetic.
+
+**Finding (contradiction):**
+- Table 3 totals ×10^6 t: BC 3.04, C7 3.04 (tie), C8 3.08, C9 3.10, C10 3.11, C12 3.15, C13 3.08, C15 3.19.
+- Six curves therefore exceed BC. C15 is the highest, about 4.9% above BC. The full range is 2.80 (C1) to 3.19 (C15).
+- BC is also not the largest in any single phase:
+  - supercritical 0.898 vs C2 1.37
+  - in oil 1.88 vs C15 2.43
+  - in water 0.261 vs C2 0.324
+- I found no reading of the sentence (total or per phase) that the table supports. Section 4.2 places BC "in the middle" of the range for oil production. That fits a mid-range BC, not a maximum.
+
+**Explanations I tried to rule out:**
+- **Figure 5 may differ from Table 3.** Its caption says "CO2 Total" includes CH4. I could not check the figure numerically, so this stays open.
+- **The sentence may be left over from an earlier draft.** I can't verify this.
+
+**Secondary checks:**
+1. **Water-phase share.** The text says it varies "only 2% … from 8% to 10%". Table 3 gives C2 at 11.0% (0.324/2.94), and the recomputed range is 7.6–11.0%, a spread of about 3.4 percentage points. This is a minor understatement.
+2. **Section 4.3 versus Table 3.** Section 4.3 says C15/C16 have "less CO2 present in the reservoir" and C1/C2 "more". By total that is backwards: C15 3.19 vs C1 2.80. By supercritical (free-phase) CO2 it holds: C15 0.508 and C16 0.577 vs C1 1.28 and C2 1.37. So this one has a plausible charitable reading and is only ambiguous wording.
+3. **Discussion trend.** "The more non-linear the curve, the more CO2 … stored" holds only roughly when cases are grouped by λ. Total ranges: λ_oil 1 → 2.80–2.94; 1.875 → 2.99–3.04; 2.75 → 3.08–3.11; 3.625 → 3.01–3.15; 4.5 → 2.85–3.19. The trend breaks down at high λ.
+4. **Oil relative permeability 0.23–0.35 at So 0.40–0.60 (Section 4.2).** I could not reproduce this from Eq. 4 using the Table 1–2 parameters, treating the oil/water pair as two-phase with Sl = 1 − So:
+   - C11: 0.017–0.257
+   - C12: 0.020–0.300
+   - C14: 0.003–0.220
+   - C1: 0.185–0.592
+
+   This is not a refutation. The paper does not say which curve the range refers to. It also uses Eclipse three-phase combination with gas present and linear-interpolated lookup tables. The statement is underspecified rather than wrong. The water value "never above 0.1" is consistent with Eq. 3.
+
+**Limitations and checks not done:**
+- No simulation rerun is possible. The geomodel, well schedule, fluid model and the BC (UNOCAL, refs 21–22) curve are not published.
+- I did not read Figures 5 and 6 numerically, did not check the PDF or any erratum, and did not trace refs 21–22.
+- The R² = 0.94 history match is reported without data.
+- This is a text-versus-table inconsistency. It does not touch the paper's main conclusion that the choice of curve materially changes forecasts; Tables 3 and 4 support that.
+
+I posted no claim, wrote no contribution file, and opened no PR.
