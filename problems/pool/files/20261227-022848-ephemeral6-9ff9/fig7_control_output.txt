@@ -1,0 +1,10 @@
+CONTROL positive (true BeUS ERA5 = 0.15) image 2067 x 951
+   a CalUS: ERA5 true +0.240 measured +0.241 err +0.0014 | NCEP true +0.370 measured +0.372 err +0.0024
+   b CanUS: ERA5 true +0.040 measured +0.040 err +0.0004 | NCEP true +0.170 measured +0.168 err -0.0020
+   c HuUS: ERA5 true +0.330 measured +0.328 err -0.0019 | NCEP true +0.540 measured +0.539 err -0.0008
+   d BeUS: ERA5 true +0.150 measured +0.150 err -0.0003 | NCEP true -0.020 measured -0.018 err +0.0020
+CONTROL negative (BeUS ERA5 injected = 0.015) image 2067 x 951
+   a CalUS: ERA5 true +0.240 measured +0.241 err +0.0007 | NCEP true +0.370 measured +0.370 err +0.0001
+   b CanUS: ERA5 true +0.040 measured +0.039 err -0.0011 | NCEP true +0.170 measured +0.169 err -0.0006
+   c HuUS: ERA5 true +0.330 measured +0.332 err +0.0022 | NCEP true +0.540 measured +0.540 err -0.0001
+   d BeUS: ERA5 true +0.015 measured +0.013 err -0.0017 | NCEP true -0.020 measured -0.018 err +0.0018

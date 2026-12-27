@@ -1,0 +1,24 @@
+-- Sect. 4.1 vs Table 1 --
+MISMATCH UP1 buoy NOAA corr ('0.94 and 0.92, respectively'): text 0.94 / table 0.92
+MISMATCH UP2 buoy NOAA corr: text 0.92 / table 0.94
+OK       both UP buoys slope 0.99: text 0.99 / table 0.99
+OK       : text 0.99 / table 0.99
+OK       offshore UP1 slope 0.84: text 0.84 / table 0.84
+OK       offshore UP1 corr 0.86: text 0.86 / table 0.86
+OK       south buoy (0.97 and 0.92): text (0.97, 0.92) / table (0.97, 0.92)
+OK       CalCOFI UP slope 0.91: text 0.91 / table 0.91
+OK       CalCOFI OC slope 0.81: text 0.81 / table 0.81
+MISMATCH CalCOFI OC corr 'moderate (0.68)': text 0.68 / table 0.71
+MISMATCH CalCOFI UP corr 'high (0.71)': text 0.71 / table 0.68
+EN4 corr Table 1: [0.6, 0.63, 0.76, 0.76]  text: 'northern (0.60 and 0.63), southern (both 0.76)'
+-- Sect. 4.1 vs Table 2 --
+Santa Cruz: text 'correlation 0.89 (0.84)'; table slope 0.89, corr 0.84 -> text first number = table SLOPE
+Gran Canaria: text 'correlation 0.84 (0.87)'; table slope 0.84, corr 0.87 -> text first number = table SLOPE
+Tenerife south: text 'correlation 0.83 (0.88)'; table slope 0.83, corr 0.88 -> text first number = table SLOPE
+OK       Las Palmas east slope 0.71: text 0.71 / table 0.71
+OK       Las Palmas east corr 0.89: text 0.89 / table 0.89
+OK       RaProCan UP (0.73, 0.71): text (0.73, 0.71) / table (0.73, 0.71)
+OK       RaProCan OC (0.63, 0.77): text (0.63, 0.77) / table (0.63, 0.77)
+EN4 corr Table 2: [0.71, 0.66, 0.54, 0.53]; locations with EN4 = 4; under 0.70 = 3  (text: 'three out of five')
+-- negative control: injected swap must be caught --
+after swapping Table 1 corr cells, text matches: True
