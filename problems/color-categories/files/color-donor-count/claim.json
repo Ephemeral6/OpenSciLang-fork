@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "statement": "在同一来源地区等概率无放回选语言，以各色片对的平均命名差异作预测，整体期望绝对误差首次低于线性视觉基准需要 2 种语言，低于指定高斯核基准需要 4 种。",
+  "source": {
+    "url": "https://linguistics.berkeley.edu/wcs/data/20041016/WCS-Data-20110316.zip",
+    "version": "20110316",
+    "locator": "本文 curves.csv 的 all 行。基准和相邻样本量期望误差取十二位小数。"
+  },
+  "assumptions": [
+    "固定同一组来源和目标，均匀选择 k 种不同语言。期望误差随 k 不增。",
+    "p 为上一个样本量的期望误差，q 为当前值，b 为基准。改善超过 1e-12 才越过门槛，等于容差算平。"
+  ],
+  "falsifier": "在同样权重、色片和入组条件下，较小样本的期望误差已低于对应门槛，或当前样本没有低于门槛。",
+  "limitations": [
+    "只判断给定期望值是否跨过基准。没有复算抽样组合，不保证某一次选取会获胜。"
+  ],
+  "method": {
+    "name": "期望误差首次低于基准",
+    "description": "在期望误差不增的条件下，当前误差加 1e-12 小于基准，上一个误差加 1e-12 至少等于基准。",
+    "variables": {
+      "p": {
+        "description": "上一个样本量的期望误差",
+        "type": "rational",
+        "unit": "1"
+      },
+      "q": {
+        "description": "当前样本量的期望误差",
+        "type": "rational",
+        "unit": "1"
+      },
+      "b": {
+        "description": "基准误差",
+        "type": "rational",
+        "unit": "1"
+      }
+    },
+    "domain": "0 <= q <= p <= 1 and 0 <= b <= 1",
+    "expression": "q + 0.000000000001 < b and p + 0.000000000001 >= b",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "linear two",
+      "kind": "positive",
+      "inputs": {
+        "p": "0.155565025557",
+        "q": "0.137647380306",
+        "b": "0.140911516070"
+      },
+      "expected": true
+    },
+    {
+      "name": "kernel three",
+      "kind": "negative",
+      "inputs": {
+        "p": "0.137647380306",
+        "q": "0.130955684629",
+        "b": "0.130752492213"
+      },
+      "expected": false
+    },
+    {
+      "name": "kernel four",
+      "kind": "positive",
+      "inputs": {
+        "p": "0.130955684629",
+        "q": "0.127434192264",
+        "b": "0.130752492213"
+      },
+      "expected": true
+    },
+    {
+      "name": "linear past",
+      "kind": "example",
+      "inputs": {
+        "p": "0.137647380306",
+        "q": "0.130955684629",
+        "b": "0.140911516070"
+      },
+      "expected": false
+    },
+    {
+      "name": "previous equality",
+      "kind": "boundary",
+      "inputs": {
+        "p": "0.199999999999",
+        "q": "0.1",
+        "b": "0.2"
+      },
+      "expected": true
+    },
+    {
+      "name": "same",
+      "kind": "negative",
+      "inputs": {
+        "p": "0.2",
+        "q": "0.2",
+        "b": "0.2"
+      },
+      "expected": false
+    },
+    {
+      "name": "current equality",
+      "kind": "boundary",
+      "inputs": {
+        "p": "0.3",
+        "q": "0.199999999999",
+        "b": "0.2"
+      },
+      "expected": false
+    },
+    {
+      "name": "zero",
+      "kind": "boundary",
+      "inputs": {
+        "p": 0,
+        "q": 0,
+        "b": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "rising",
+      "kind": "invalid",
+      "inputs": {
+        "p": "0.1",
+        "q": "0.2",
+        "b": "0.2"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "遗漏首次要求",
+      "expression": "q + 0.000000000001 < b"
+    },
+    {
+      "name": "遗漏容差",
+      "expression": "q < b and p >= b"
+    }
+  ]
+}
