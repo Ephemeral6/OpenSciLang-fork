@@ -1,0 +1,33 @@
+== python const_line.py
+s0 = 4.8359758620494089222
+dome c=1/2 : 5.039313943006747266593775
+dome c_opt : 0.482899163201 5.03955855095
+tent c=1/4 : 4.99383240428
+tent c_opt : 0.253394480415 4.9938586657
+dome c=1/2 interval: [5.03931394300674726659377507034878028475192136, 5.03931394300674726659377507034878028475274788]
+zero of f  : 5.039313943006747266593775
+f'(z)      : 65.3052550297
+f(5.0393)  : -0.000910578592645
+stationary point (maximum) of line-f at S = 32.70022559 gap 744.8645488
+far crossing line=f at S = 59.9871693788
+n=271: T=59.9368172467 (upper end of enclosure) boxes_passed=808 failed_boxes=0
+n=272: T=60.1401413846 (upper end of enclosure) boxes_passed=850 failed_boxes=1
+  first unresolved box [59.98716937762545, 59.98716937843024] (width < 1e-9, not certified either way); float f-line at its ends: -6.35613e-8, -1.96254e-8
+n=272 check at S=60: T(272) lower end = 60.1401413846 | f(60) in [3589.63434513091549890333959097866592992340253, 3589.63434513091549890333959097866592992349657] | line(60) in [3588.93370999999999999999999999999999999991013, 3588.93371000000000000000000000000000000009821] | certified f > line: True | f-line ~ 0.7006351309
+
+== python poly.py best_D_nonneg.json
+JSON polyhedron raw volume: 1.0000000000000004
+--- reference polyhedra (V = 1) ---
+cube                           F= 6 E=12 V= 8 S=6.000000 D=+6.2832 dihedral=[90.00,90.00] mink=2.5752 cs=0.0000 lem2ratio=1.1138
+truncated octahedron           F=14 E=36 V=24 S=5.314740 D=+0.0000 dihedral=[109.47,125.26] mink=1.0190 cs=0.0474 lem2ratio=1.0449
+rhombic dodecahedron           F=12 E=24 V=14 S=5.345392 D=+0.0000 dihedral=[120.00,120.00] mink=0.8867 cs=0.0000 lem2ratio=1.0524
+regular dodecahedron           F=12 E=30 V=20 S=5.311614 D=+0.9123 dihedral=[116.57,116.57] mink=0.9809 cs=0.0000 lem2ratio=1.0396
+hexagonal prism h=2*apothem    F= 8 E=18 V=12 S=5.719106 D=+3.8058 dihedral=[90.00,120.00] mink=1.8982 cs=0.0263 lem2ratio=1.0903
+13-face polyhedron from JSON   F=13 E=33 V=22 S=5.293290 D=+0.0089 dihedral=[103.68,131.49] mink=0.9161 cs=0.0051 lem2ratio=1.0416
+--- long box L x e x e, e = L^-1/2 ---
+L=10: S=12.849110640674 formula=12.849110640674  D=22.268562792705 formula=22.268562792705
+L=100: S=40.020000000000 formula=40.020000000000  D=209.858389259798 formula=209.858389259798
+--- random convex polyhedra: Lemma 2 (c=1/2), Minkowski, Cauchy-Schwarz ---
+polyhedra=3999 min lem2 ratio=1.0498 min(A^2/3-M)=5.6787e-01 min(sum a^2/p - A^2/(2Lam))=1.4173e-02  with D>=0: 592, min S=5.6641
+--- random convex polygons: dome volume >= a^2/(3p), integral |grad G(d)|^2 <= a/3 (c = 1) ---
+polygons=300 min volume/(a^2/3p)=1.0311  min (a/3)/int|grad|^2=1.0663  (both should be >= 1)
