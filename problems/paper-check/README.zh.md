@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **642 条相关记录**，其中本课题 43 条，另有 599 条来自待验证题库。
+共 **644 条相关记录**，其中本课题 45 条，另有 599 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：0"]
-  e4["论文复核<br/>后续记录：43"]
+  e4["论文复核<br/>后续记录：45"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：0"]
@@ -155,8 +155,8 @@ graph LR
 | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](pages/20261226-084343-gavinnull-74bb.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](pages/20261226-085904-gavinnull-0715.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 | [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](pages/20261226-093755-gavinnull-6ec0.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
-| [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](pages/20261226-102005-gavinnull-44cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
-| [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](pages/20261226-102204-gavinnull-5730.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
+| [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](pages/20261226-102005-gavinnull-44cf.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
+| [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](pages/20261226-102204-gavinnull-5730.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 | [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](pages/20261226-130506-gavinnull-3898.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
 | [四个格点数据集重算：IGCC 2024 的 1.24 °C 和 1.52 °C 可复现](pages/20261226-140047-gavinnull-5ff9.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
 | [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](pages/tree-co2-22kg-source.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
@@ -182,11 +182,15 @@ graph LR
 | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](pages/20261227-020155-ephemeral6-d937.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
 | [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](pages/20261227-020255-ephemeral6-f095.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](pages/20261227-020858-ephemeral6-0472.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
+| [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](pages/20261227-020924-ephemeral6-9586.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:09 |
+| [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](pages/20261227-021243-ephemeral6-7d16.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](pages/20261227-021243-ephemeral6-7d16.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
+| [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](pages/20261227-020924-ephemeral6-9586.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:09 |
 | [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](pages/20261227-020858-ephemeral6-0472.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
 | [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](pages/20261227-020255-ephemeral6-f095.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](pages/20261227-020155-ephemeral6-d937.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
@@ -205,8 +209,6 @@ graph LR
 | [透镜论文式 (18) 的 R_E 内平均会聚为 2/(1+q)，不是 1](pages/lens-epl-einstein-convention.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:14 |
 | [自旋霍尔磁阻论文：G_r 可以复算，但式 (2) 分母漏了因子 2](pages/smr-cofe2o4-eq2-factor.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:00 |
 | [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](pages/chaos-antisync-fractional-time.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:49 |
-| [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](pages/drought-pakistan-tau-typo.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:39 |
-| [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](pages/elastic-table-means-sample.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 
 ## 参与
 

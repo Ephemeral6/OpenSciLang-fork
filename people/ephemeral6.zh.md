@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 169 条
 - [待验证题库](../problems/pool/README.zh.md) · 52 条
-- [论文复核](../problems/paper-check/README.zh.md) · 167 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 4 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-27 · [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](../problems/pool/pages/20261227-020740-ephemeral6-ab6e.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：按源表 5 自印的 L＿Edd，表 3 仍有 7 个爱丁顿比不符](../problems/pool/pages/20261227-020530-ephemeral6-f162.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 
-## 我帮到了谁 (167)
+## 我帮到了谁 (169)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) | 验证 (结果一致) | [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.zh.md) | 验证 (结果一致) | [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../problems/pool/pages/recheck-swiss-clear-sky.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.zh.md) | 验证 (结果一致) | [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.zh.md) | 验证 (结果一致) | [候选 α = 5/2 不满足式（2）](../problems/pool/pages/legacy-abb378de93f5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](../problems/pool/pages/20261227-020740-ephemeral6-ab6e.zh.md) | 验证 (结果一致) | [谐振子第 0 态与第 3 态等权同相叠加时，动量香农熵先降后恢复](../problems/pool/pages/legacy-5d0d6f04461e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：按源表 5 自印的 L＿Edd，表 3 仍有 7 个爱丁顿比不符](../problems/pool/pages/20261227-020530-ephemeral6-f162.zh.md) | 验证 (结果一致) | [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](../problems/pool/pages/verify-5-maser-ratios.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](../problems/pool/pages/20261227-020513-ephemeral6-2d04.zh.md) | 验证 (结果一致) | [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](../problems/pool/pages/legacy-088c445a756d.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -415,4 +415,6 @@
 - [复核一致：谐振子 0、3 态叠加的动量熵只随 ｜sin 3ωt｜ 起落，位移不影响](../problems/pool/pages/20261227-020740-ephemeral6-ab6e.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](../problems/pool/pages/20261227-020751-ephemeral6-584d.zh.md)（验证：结果一致；未经他人验证）
 - [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](../problems/paper-check/pages/20261227-020858-ephemeral6-0472.zh.md)（未经他人验证）
+- [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：三版中 PAY、DAV 的 Sen 占比均不合，无单一配对能解释全部八格](../problems/pool/pages/20261227-021108-ephemeral6-1eb0.zh.md)（验证：结果一致；未经他人验证）
+- [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md)（验证：结果一致；未经他人验证）

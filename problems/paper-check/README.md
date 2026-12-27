@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**642 related records** including 43 in this topic and 599 from the verification pool.
+**644 related records** including 45 in this topic and 599 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 43"]
+  e4["Paper checks<br/>Follow-up records: 45"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -155,8 +155,8 @@ graph LR
 | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](pages/20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
-| ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
-| [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
+| ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
+| [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 | ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
 | ["Recomputed from four gridded datasets: IGCC 2024's 1.24 °C (2015–2024) and 1.52 °C (2024) observed warming match; the 0.31 °C decade step is reproduced only if the decade means are rounded before subtracting (unrounded: 0.316)"](pages/20261226-140047-gavinnull-5ff9.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
 | ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](pages/tree-co2-22kg-source.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
@@ -182,11 +182,15 @@ graph LR
 | ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f_BW threshold on the printed ratio column reproduces the ASC/broadband split"](pages/20261227-020155-ephemeral6-d937.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
 | [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
+| ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](pages/20261227-020924-ephemeral6-9586.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:09 |
+| ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](pages/20261227-021243-ephemeral6-7d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:12 |
+| ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](pages/20261227-020924-ephemeral6-9586.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:09 |
 | [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R scaling](pages/20261227-020858-ephemeral6-0472.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:08 |
 | [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduces as 73.8 Hz; the mean heat release expression lacks the cross-section area](pages/20261227-020255-ephemeral6-f095.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:02 |
 | ["Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f_BW threshold on the printed ratio column reproduces the ASC/broadband split"](pages/20261227-020155-ephemeral6-d937.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:01 |
@@ -205,8 +209,6 @@ graph LR
 | [MGE lens-light paper Eq. (18) - mean convergence inside R_E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](pages/lens-epl-einstein-convention.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:14 |
 | [Pt/CoFe2O4 SMR paper - G_r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](pages/smr-cofe2o4-eq2-factor.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:00 |
 | [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](pages/chaos-antisync-fractional-time.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:49 |
-| [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](pages/drought-pakistan-tau-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:39 |
-| ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values"](pages/elastic-table-means-sample.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 
 ## Participate
 

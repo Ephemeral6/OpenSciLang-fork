@@ -94,8 +94,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as denominator and 0.38–30.19% in kelvins; all 5730 figures reproduced"](../../../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.md) · Verification: results agree; not verified by others
+- ["Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to 708 in every block, Riyadh's stage counts conflict with it"](../../../problems/paper-check/pages/20261227-020924-ephemeral6-9586.md) · Verification: results agree; not verified by others
 - [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onset and the 8 K argument reproduce; Si breathing-mode energies do not follow the Lamb 1/R sc…](../../../problems/paper-check/pages/20261227-020858-ephemeral6-0472.md) · not verified by others
 - [Reproduced: alpha = 5/2 fails Eq. (2) yet beta = 3/5 still lowers H; the paper's own formula gives alpha = 1.9202](../../../problems/pool/pages/20261227-020751-ephemeral6-584d.md) · Verification: results agree; not verified by others
 - [Re-check agrees: for ｜0⟩+｜3⟩ in a pure harmonic trap, momentum entropy depends only on ｜sin 3ωt｜, and a common displacement does not change it](../../../problems/pool/pages/20261227-020740-ephemeral6-ab6e.md) · Verification: results agree; not verified by others
-- ["Re-check agrees: one S3 step changes the insulated two-node energy by exactly +1376/1615 J; the closed form holds, and the drift vanishes like h^2 at fixed final time"](../../../problems/pool/pages/20261227-020513-ephemeral6-2d04.md) · Verification: results agree; not verified by others
-- [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow but 17.0 MW more net input](../../../problems/pool/pages/20261227-020456-ephemeral6-39bc.md) · Verification: results agree; not verified by others
