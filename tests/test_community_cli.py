@@ -8,6 +8,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     global hub, lib
@@ -17,6 +19,7 @@ def setUpModule():
 
 class CommunityCLI(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         self.addCleanup(lib.use, lib.tr("zh", "en"))
         temp = TemporaryDirectory()
         self.addCleanup(temp.cleanup)

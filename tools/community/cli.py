@@ -42,7 +42,7 @@ def profile(a, login):
         return dict(source=e.source.id, target=e.target.id, kinds=e.kinds,
                     by=e.source.get("by"), to=e.target.get("by"), result=e.source.get("result"))
     return dict(login=own[0].get("by") if own and login.startswith("id:") else login,
-                by_id=own[0].by_id if own else None, topics=dict(Counter(a.catalog.topic(x) for x in own)),
+                by_id=own[0].by_id if own else None, level=a.w.level(a.w.resolve_account(login)), rank=a.w.rank(a.w.resolve_account(login)), topics=dict(Counter(a.catalog.topic(x) for x in own)),
                 records=[dict(id=x.id, title=x.name(), status=word(a.w.status(x.id)), page=page(x)) for x in own],
                 incoming=[edge(e) for e in a.edges if e.target.id in ids],
                 outgoing=[edge(e) for e in a.edges if e.source.id in ids])
@@ -92,6 +92,7 @@ def display(cmd, data):
             print(tr("本地数据暂无新动态。", "No new updates in this checkout."))
     elif cmd == "profile":
         print(preview(data["login"]), tr("当前记录", "Current records"), len(data["records"]))
+        print(data["rank"])
         for topic, count in data["topics"].items():
             print(f"  {topic} · {count}")
         for row in data["records"][:5]:

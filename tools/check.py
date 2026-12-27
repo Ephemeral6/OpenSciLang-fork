@@ -1,12 +1,12 @@
 """提交前和提交后使用的检查程序。提交的内容只作为文字读取，不会运行。"""
-import importlib.util, re, subprocess, unicodedata
+import importlib.util, re, subprocess, time, unicodedata
 import claims, methods
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
 from lib import account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, TRANSLATION_PATH, STAMPED, Entry, World, hidden_file, hide, language, parse, parse_translation, prose_language, read_files, tr, word
 
 MAX_FILES, MAX_BYTES = 40, 100_000
-PER_DAY_EXEMPT = set(CONFIG["per_day_exempt_ids"])
+DAY = 24 * 3600
 NOREPLY = re.compile(r"(?:(\d+)\+)?([^@+]+)@users\.noreply\.github\.com", re.I)
 MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
 GENERATED = re.compile(r"state\.json|people/.+|(?:archive|community)/pages/.+|problems/[a-z0-9-]+/README(\.zh)?\.md|problems/[a-z0-9-]+/pages/.+")
@@ -45,6 +45,48 @@ def changes(base, head=None):
         # 以 / 结尾的是目录中的另一个 Git 仓库
         out += [("链接" if p.endswith("/") else "A", p) for p in git("ls-files", "--others", "--exclude-standard", "-z").split("\0") if p]
     return mb, out
+
+
+def landed(ref="HEAD", now=None):
+    """最近 24 小时发布的记录：{路径: 发布时间}。时间取自主仓库的合并提交，由 GitHub 写入，与记录中填写的 at 无关。"""
+    since, out, when = int(now or time.time()) - DAY, {}, 0
+    log = git("log", "--first-parent", "-m", "--min-parents=1", "--no-renames", "--diff-filter=A", "--name-only", "--format=%x00%ct",
+              f"--since={datetime.fromtimestamp(since, timezone.utc):%Y-%m-%dT%H:%M:%SZ}", ref, "--", "problems/*/entries/*.md")
+    for line in log.split("\n"):
+        if line.startswith("\0"):
+            when = int(line[1:])
+        elif when >= since and ENTRY_PATH.fullmatch(line):
+            out.setdefault(line, when)
+    return out
+
+
+def quota(w, count, who, recent):
+    """who 再提交 count 条记录时，返回 (24 小时内的条数上限, 可以发布的时间)。上限为 None 表示不限，时间为 0 表示现在就可以。
+    recent 为 landed 的结果。代为搬入的记录由维护者审核，不计入。"""
+    limit, mine = w.quota(who), []
+    if limit is None:
+        return None, 0
+    for path, when in recent.items():
+        x = w.entries.get(ENTRY_PATH.fullmatch(path)[2])
+        if x and x.author == who and not x.get("moved_by"):
+            mine.append(when)
+    over = len(mine) + count - limit
+    if over <= 0:
+        return limit, 0
+    return limit, (sorted(mine)[min(over, len(mine)) - 1] if mine else int(time.time())) + DAY
+
+
+def loops(w, xid, links):
+    """从 xid 出发能否回到自身。引用和验证的对象不能晚于本记录，因此只有时间相同的记录可能形成循环。"""
+    todo, seen = [*links(w.entries[xid])], set()
+    while todo:
+        u = todo.pop()
+        if u == xid:
+            return True
+        if u in w.entries and u not in seen and w.entries[u].at == w.entries[xid].at:
+            seen.add(u)
+            todo += links(w.entries[u])
+    return False
 
 
 def wrong_account(match, author, author_id):
@@ -293,11 +335,11 @@ def check_translations(new, translations, attachments, errors, warns):
 
 def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=None):
     """mine：提交前在本地检查，不检查中间的提交。
-    返回 errors（必须修改）、human（需要维护者审核）、warns（建议）、added（新增记录）、files（附件数量）。"""
+    返回 errors（必须修改）、human（需要维护者审核）、late（超过每日条数时，可以发布的时间）、warns（建议）、added（新增记录）、files（附件数量）。"""
     errors, human, warns = [], [], []
     mb, diff = changes(base, head)
     if not diff:
-        return dict(errors=[tr("没有检测到改动", "No changes were found")], human=[], warns=[], added=[], files=0)
+        return dict(errors=[tr("没有检测到改动", "No changes were found")], human=[], late=0, warns=[], added=[], files=0)
     paths = {p for _, p in diff}
     done, says = hidden_attachments(mb, head, diff)
     human += says
@@ -366,11 +408,17 @@ def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=
             if path and "__pycache__" not in path:
                 errors.append(at(path, tr("此文件被 Git 的忽略规则排除，不会提交。请改名或删除", "this file is excluded by Git ignore rules and would not be submitted; rename or delete it")))
     check_translations(new, translations, sizes, errors, warns)
-    e, h, w, added = entries(read_files(), new, author, author_id=author_id)
+    old = read_files()
+    e, h, w, added = entries(old, new, author, author_id=author_id)
     human += h
+    count, late = len(new) - sum(map(len, moved.values())), 0
+    if author and count > 0:
+        limit, late = quota(World({p: t for p, t in old.items() if p not in new}), count, account(author, author_id), landed(base))
+        if limit is not None and count > limit:
+            errors.append(tr(f"该账号 24 小时内最多自动发布 {limit} 条记录，本次包含 {count} 条，请分批提交", f"This account can publish at most {limit} records in 24 hours; this submission has {count}. Split it into several submissions"))
     if not mine:
         errors += history(mb, head or "HEAD", paths, author, moved, author_id, human, can_review)
-    return dict(errors=errors + e, human=human, warns=warned + warns + w, added=added, files=len(sizes))
+    return dict(errors=errors + e, human=human, late=late, warns=warned + warns + w, added=added, files=len(sizes))
 
 
 def entries(files, new, author, system=(), *, author_id=None):
@@ -451,11 +499,6 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         say(tr("at 是由工具填写的创建时间。请使用 python3 tools/hub.py write 创建文件", "at is the creation time filled in by the tool; create the file with python3 tools/hub.py write"))
     elif x.at > f"{datetime.now(timezone.utc) + timedelta(minutes=10):%Y%m%d-%H%M%S}":
         say(tr("at 不能晚于当前时间", "at may not be later than the current time"))
-    exempt = (author_id in PER_DAY_EXEMPT and x.by_id == author_id and not x.get("moved_by")
-              and author and by.lower() == author.lower())
-    if not exempt and sum(e.at[:8] == x.at[:8] and e.author == x.author
-                          for e in w.entries.values()) > CONFIG["per_day"]:
-        human(tr(f"该账号当天提交超过 {CONFIG['per_day']} 条，需要维护者审核", f"this account has submitted more than {CONFIG['per_day']} records today; review by a maintainer is required"))
     if not x.get("ai"):
         say(tr("ai 应填写所用模型的名称和版本；未使用 AI 时填写“未使用”", "ai must be the name and version of the model used, or “none” if no AI was used"))
     if x.get("decided") not in DECIDED:
@@ -512,6 +555,8 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
             for r in w.replies.get(u, []):
                 if r.at < x.at and r.id not in cited:
                     warn(tr(f"引用的 {u} 已有验证记录：“{r.title}”。请先阅读（python3 tools/hub.py read {r.id}），如有引用请加入 uses", f"the cited record {u} has a verification: “{r.name()}”. Read it first (python3 tools/hub.py read {r.id}), and add it to uses if you cite it"))
+    if loops(w, x.id, lambda e: e.list("uses")):
+        say(tr("uses 形成了循环", "uses forms a loop"))
     # 验证
     a, res = x.get("about"), x.get("result")
     if bool(a) != bool(res):
@@ -521,6 +566,8 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
             say(tr("about 应填写被验证记录的编号", "about must be the ID of the record being verified"))
         elif w.entries[a].at > x.at:
             say(tr("about 指定的记录晚于本记录", "the record given in about is later than this record"))
+        elif loops(w, x.id, lambda e: e.list("about")):
+            say(tr("about 形成了循环", "about forms a loop"))
         elif res not in RESULTS:
             say(tr("result 只能是 holds（一致）、fails（不一致）、partly（部分一致）或 replaces（作者更新）", "result must be holds (agrees), fails (disagrees), partly (partly agrees) or replaces (updated by the author)"))
         elif res == "replaces" and not w.may_replace(a, x.author):

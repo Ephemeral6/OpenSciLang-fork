@@ -1,0 +1,56 @@
+# 维护者暂停或恢复自动发布、停用或恢复账号的投稿。只有拥有写入权限的人可以运行。
+name: Moderation
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "暂停新账号 / 全部暂停 / 恢复发布 / 停用账号 / 恢复账号"
+        required: true
+        type: choice
+        options: [pause-new, pause-all, resume, block, unblock]
+      account:
+        description: "GitHub 用户名或数字 ID（block、unblock） / GitHub login or numeric ID"
+        required: false
+        type: string
+      reason:
+        description: "停用原因，公开显示 / Reason for blocking, shown publicly"
+        required: false
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: moderate
+  cancel-in-progress: false
+
+jobs:
+  change:
+    if: ${{ !github.event.repository.fork }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
+        with:
+          ref: main
+      - name: Update moderation.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          ACTION: ${{ inputs.action }}
+          ACCOUNT: ${{ inputs.account }}
+          REASON: ${{ inputs.reason }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 .github/scripts/moderate.py
+
+  # 停用账号会影响其验证是否计入状态
+  refresh:
+    needs: change
+    uses: ./.github/workflows/refresh.yml
+    permissions:
+      contents: write
+      issues: write

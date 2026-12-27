@@ -4,8 +4,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
+from discovery.catalog import Catalog
 from page_parts import page, safe
-from lib import language, tr, use, word, world
+from lib import language, moderation, tr, turn, use, word, world
 
 REPO = os.environ.get("REPO", "")
 
@@ -52,6 +53,36 @@ def url(x):
     return f"https://github.com/{REPO}/blob/main/{page(x)}"
 
 
+def halted(who, w=None):
+    """自动发布目前是否对这个账号暂停。只暂停新账号时，可信账号照常发布。"""
+    how = moderation()["paused"]
+    return how == "all" or how == "new" and not (w or world()).trusts(who)
+
+
+def stopped():
+    """账号被停用时的说明。"""
+    guide = f"https://github.com/{REPO}/blob/main/" + tr("zh/RULES.md#运行规则", "RULES.md#operation")
+    return tr(f"维护者已停用该账号的投稿，因此关闭此页面。如有异议，请提交 Issue 说明。[规则]({guide})",
+              f"A maintainer has stopped submissions from this account, so this page is closed. To object, open an issue. [Rules]({guide})")
+
+
+def published(w, xs):
+    """发布后的回复：记录的链接、验证何时计入状态，以及同一课题中可以继续的问题。"""
+    links = [f"[{safe(x.name(), 240)}]({url(x)})" for x in xs]
+    later = tr("页面将在几分钟内生成。记录被引用或验证时，会在此处通知。", "The page will be generated within a few minutes. You will be notified here when the record is cited or verified.")
+    out = [tr("已发布：", "Published: ") + links[0] + tr("。", ". ") + later] if len(xs) == 1 else [tr("已发布：", "Published:"), "", *[f"- {s}" for s in links], "", later]
+    if any(x in w.unconfirmed(x.get("about")) for x in xs):
+        guide = f"https://github.com/{REPO}/blob/main/" + tr("zh/RULES.md#账号等级", "RULES.md#account-levels")
+        out += ["", tr(f"验证会显示在原记录的页面上，经可信账号确认后计入状态（[说明]({guide})）。",
+                       f"The verification is shown on the page of the original record. It counts toward the status once a trusted account has confirmed it ([details]({guide})).")]
+    c, x = Catalog(w), xs[0]
+    if x.problem in c.topics:
+        asked = [q for q, kind in c.directions(x.problem, x.author) if kind == "question" and q.author != x.author and q.id != x.get("about")]
+        if asked:
+            out += ["", tr("可以继续的问题：", "Questions to continue with:"), "", *[f"- [{safe(q.name(), 240)}]({url(q)})" for q in turn(asked, x.author, "next")[:2]]]
+    return "\n".join(out)
+
+
 def origin(x):
     """记录来自哪个 PR 或 Issue：优先使用 pr 或 issue 字段，否则取提交标题末尾的编号。"""
     if x.get("pr") or x.get("issue"):
@@ -74,5 +105,8 @@ def notify(added, number):
                 said = u == x.get("about")
                 zh = f"有新的验证记录，结论为“{w.result(x)}”" if said else "被新的记录引用"
                 en = f"has been verified, with the conclusion “{word(w.result(x))}”" if said else "has been cited by a new record"
+                if x in w.unconfirmed(u):
+                    zh += "（由新账号提交，经可信账号确认后计入状态）"
+                    en += " (by a new account; it counts toward the status once a trusted account has confirmed it)"
                 say(n, tr(f"记录「{safe(old.name())}」{zh}：[{safe(x.name())}]({url(x)})（#{number}）。\n\n当前状态：{w.status(u)}。",
                           f"The record “{safe(old.name(), 240)}” {en}: [{safe(x.name(), 240)}]({url(x)}) (#{number}).\n\nCurrent status: {word(w.status(u))}."))

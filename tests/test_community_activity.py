@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     # Let test_flow load lib from its temporary repository during discovery.
@@ -18,6 +20,7 @@ def setUpModule():
 
 class CommunityActivity(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         self.files = {}
         self.add("optics", "owner")
 

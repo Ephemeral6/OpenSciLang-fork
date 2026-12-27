@@ -1,10 +1,13 @@
 """检查开放的 PR，把每次结果绑定到实际检查的提交。只在主仓库运行。"""
-import os, re, subprocess, sys
-from common import REPO, ROOT, api, pages, reply_language, say
-from lib import tr, use
-from submission import CLOSED, MERGE_DENIED, WORKFLOW_DIFF, NAME, checks, for_pr, merge_guidance, message
+import os, re, subprocess, sys, time
+from collections import Counter
+from functools import lru_cache
+from common import REPO, ROOT, api, halted, pages, reply_language, say, stopped
+from lib import blocked, tr, use, world
+from submission import CLOSED, LATE, MERGE_DENIED, PAUSED, WORKFLOW_DIFF, NAME, checks, clock, for_pr, merge_guidance, message, queued
 
 MAX, ATTEMPTS = 30, 3
+EACH = 50  # 每个账号同时处理的 PR 数量，其余的等前面的处理完
 RETRY_PR = os.environ.get("RETRY_PR", "")
 COMMENT_AT = os.environ.get("COMMENT_AT", "")
 PASSED = ("success", "Passed and merged / 检查通过，已合并")
@@ -98,9 +101,32 @@ def look(pr):
         return None
     if fetched.stdout.strip() != sha:
         return STALE
-    env = {**os.environ, "PR": str(n), "HEAD_SHA": sha}
-    code = subprocess.run([sys.executable, ".github/scripts/handin.py"], cwd=ROOT, env=env, timeout=300).returncode
-    return {0: PASSED, 3: FAILED, 4: HUMAN, 5: STALE, 6: DENIED}.get(code)
+    env = {**os.environ, "PR": str(n), "HEAD_SHA": sha, "QUEUED": "1" if pr.get("queued") else ""}
+    r = subprocess.run([sys.executable, ".github/scripts/handin.py"], cwd=ROOT, env=env, timeout=300, stdout=subprocess.PIPE, encoding="utf-8")
+    print(r.stdout, end="", flush=True)
+    if r.returncode == 8:  # 最后一行是可以发布的时间
+        return "pending", LATE.format(clock(int(r.stdout.split()[-1])))
+    return {0: PASSED, 3: FAILED, 4: HUMAN, 5: STALE, 6: DENIED, 7: ("pending", PAUSED)}.get(r.returncode)
+
+
+@lru_cache(maxsize=1)
+def records():
+    """本轮开始时的记录，用来判断排队的投稿是否值得重查。能否发布由 handin.py 按最新记录决定。"""
+    return world()
+
+
+def ready(pr, until):
+    """排队的投稿现在是否可以重查。until 为可以发布的时间，暂停时为空。"""
+    return until <= clock(time.time()) if until else not halted(f"id:{pr['user'].get('id')}", records())
+
+
+def turn_away(pr, told):
+    """关闭已停用账号的投稿。同一账号每轮只说明一次。"""
+    if pr["user"]["id"] not in told:
+        told.add(pr["user"]["id"])
+        use(reply_language(pr["title"]))
+        say(pr["number"], stopped())
+    api(f"repos/{REPO}/pulls/{pr['number']}", "PATCH", state="closed")
 
 
 def merge_denied(n, sha):
@@ -193,7 +219,8 @@ def scan(pr):
     requested = str(n) == RETRY_PR
     if COMMENT_AT and prior and COMMENT_AT <= prior[0].get("created_at", ""):
         requested = False
-    count = retry_count(prior, requested)
+    until = queued(prior[0].get("description")) if prior else None
+    count = retry_count(prior, requested) if until is None else 0 if ready(pr, until) else None
     if count is None:
         # 权限不足已经转给维护者。只回应新的重查留言，不重复检查或变更状态。
         if (requested and COMMENT_AT and prior[0]["state"] == "pending"
@@ -210,7 +237,7 @@ def scan(pr):
             say(n, f"**`{sha[:10]}`** {text}")
         return False
     try:
-        got = look(pr)
+        got = look(dict(pr, queued=until is not None))
     except (subprocess.TimeoutExpired, OSError):
         got = None
     if got == DENIED:
@@ -235,13 +262,25 @@ def main():
         return
     RESULTS.update(latest())
     prs = pages(f"repos/{REPO}/pulls?state=open&base=main&sort=created&direction=asc")
-    prs.sort(key=lambda p: str(p["number"]) != RETRY_PR)
-    done, broken = 0, []
+    # 各账号轮流处理，一个账号的大量投稿不会挤占其他人的检查
+    turns, order = Counter(), []
     for pr in prs:
+        turns[pr["user"]["login"]] += 1
+        order.append((str(pr["number"]) != RETRY_PR, turns[pr["user"]["login"]], len(order)))
+    records.cache_clear()
+    done, broken, told = 0, [], set()
+    for asked, k, i in sorted(order):
         if done >= MAX:
             break
+        pr = prs[i]
         n = pr["number"]
+        if asked and k > EACH:
+            continue
         try:
+            if f"id:{pr['user'].get('id')}" in blocked():
+                turn_away(pr, told)
+                done += 1
+                continue
             done += scan(pr)
         except (RuntimeError, OSError, ValueError, subprocess.TimeoutExpired) as e:
             print(f"::error::PR #{n} 未能完成检查或写入结果：{type(e).__name__}")

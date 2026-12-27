@@ -133,7 +133,10 @@ def when(x):
 
 def state_of(w, x):
     s = w.status(x.id)
-    return tr(f"验证：{w.result(x)}；{s}", f"Verification: {word(w.result(x))}; {word(s)}") if x.get("about") else word(s)
+    if not x.get("about"):
+        return word(s)
+    kind = tr("新账号验证", "Verification by a new account") if x in w.unconfirmed(x.get("about")) else tr("验证", "Verification")
+    return tr(f"{kind}：{w.result(x)}；{s}", f"{kind}: {word(w.result(x))}; {word(s)}")
 
 
 def table(w, items, here):

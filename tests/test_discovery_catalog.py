@@ -4,6 +4,8 @@ import sys
 import unittest
 import unittest.mock
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     # Let test_flow import lib from its temporary repository during discovery.
@@ -29,6 +31,9 @@ def world(*records):
 
 
 class DiscoveryCatalog(unittest.TestCase):
+    def setUp(self):
+        trust_everyone(self, lib)
+
     def test_weekly_picks_are_stable_and_rotate(self):
         w = world(record("first", question=True, call="yes"), record("second", question=True, call="yes"))
         def pick(day):

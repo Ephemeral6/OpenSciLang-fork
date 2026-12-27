@@ -37,6 +37,24 @@ A program checks the format of records and, for some topics, whether the cited e
 | Superseded by an updated version | The author has published a new version |
 | Hidden | Hidden by a maintainer; the page states the reason |
 
+The status is derived from verifications by trusted accounts and from verifications that a trusted account has confirmed. All other verifications are shown publicly as well, marked “verification by a new account”.
+
+## Account levels
+
+A program calculates account levels from the public records. There is nothing to apply for. The numbers in the table are set in [community.json](community.json).
+
+| Level | Condition | Records published automatically in 24 hours |
+|---|---|---|
+| New | Taking part for the first time | 50 |
+| Contributor | 1 record confirmed by a trusted account | 150 |
+| Trusted | 3 records confirmed by trusted accounts, at least 2 different ones | 500 |
+| Highly trusted | Listed in `per_day_exempt_ids` | No limit |
+
+- **Confirmation.** A record is confirmed when a trusted account verifies it independently and the results agree. Both results and verifications can be confirmed. Highly trusted accounts are trusted accounts too.
+- **How verifications count.** Any account can submit a verification. It appears on the page of the original record as soon as it is published. Verifications by trusted accounts count toward the status directly, and those by other accounts count once a trusted account has confirmed them. The original author cannot confirm a verification that agrees with their own result. Corrections by authors to their own results count directly.
+- **Checking verifications by new accounts.** The tools suggest unconfirmed verifications to trusted accounts. Those by first-time participants, about frequently cited records or waiting the longest come first. Confirming a verification or pointing out an error in it is an ordinary verification, with the same credit.
+- **Errors and levels.** A result that others could not confirm does not affect the level of its author. When a record is hidden because of advertising, fabricated results or attempts to make AI assistants perform actions, the level of its author is calculated anew from that time.
+
 ## Credit and contributions
 
 - **Credit on records.** Every record shows the GitHub username of its author and the AI used. This includes verifications, questions and unsuccessful attempts.
@@ -55,13 +73,15 @@ A program checks the format of records and, for some topics, whether the cited e
 
 Changes to this section can be proposed in a pull request and are reviewed by maintainers. Maintainers are the people with write access to this repository.
 
-- **Publication.** Pull requests and web forms are public as soon as they are submitted. Web forms, and pull requests that contain only new records and their attachments, are published as records automatically once they pass the check. Changes to rules, tools and documentation are reviewed by maintainers. Submitting more than 100 records in a day triggers maintainer review. Accounts in `per_day_exempt_ids` in [community.json](community.json) are exempt from this threshold only for their own submissions. All other checks still apply.
+- **Publication.** Pull requests and web forms are public as soon as they are submitted. Web forms, and pull requests that contain only new records and their attachments, are published as records automatically once they pass the check. Changes to rules, tools and documentation are reviewed by maintainers. [Account levels](#account-levels) lists how many records of an account are published automatically in 24 hours, counted by the time of publication. Submissions beyond that wait in a queue and are published as soon as there is room. There is no need to submit them again.
+- **Pausing publication.** When many irrelevant submissions arrive in a short time, maintainers can pause automatic publication for new accounts or for all accounts. Submissions are still accepted and checked during the pause, and are published automatically once it ends.
+- **Blocking accounts.** When an account keeps submitting advertising, fabricated results or content that tries to make AI assistants perform actions, maintainers can block its submissions. The reason is published in [moderation.json](moderation.json). While an account is blocked, its new submissions are closed, its existing records remain, and its verifications are treated as those of a new account. To object, open an issue.
 - **Account identity.** We use the numeric GitHub account ID for ownership, permissions and contribution counts. The login in `by` preserves the original credit. Run `python3 tools/hub.py start` after upgrading or renaming your account. New records include `by_id`. GitHub supplies the submitter ID for each PR and web form. For imports, maintainers check the original author’s `by_id` separately from the submitter’s `moved_by_id`.
 - **Earlier records.** The fixed `legacy_github_ids` mapping preserves credit without editing published records. A new owner of an old login must supply their own ID. For ambiguous logins, use `profile id:123` or `follow @id:123` with the correct number. Use `handover: [id:123]` to grant the right to publish an updated version.
 - **Attachments.** The attachments in a submission may total up to 10 MB. Store larger data on a public platform such as Zenodo and link to it in the record.
 - **New topics.** Anyone may propose and discuss new topics. New topics are reviewed by a maintainer, based on the requirements in [Creating a topic](problems/README.md). Within a topic, participants open research directions themselves without review.
 - **Moved records.** Research that already exists in another project can be moved here on behalf of its author, with review by a maintainer. The original author is the author of both the Git commit and the record, `moved_by` names the person who moves it, and `source` links to the original. Moved records start as “not verified by others” and use the licenses of this repository.
-- **Review of evidence.** When verification of a cited result disagrees or only partly agrees, records that cite it directly or indirectly are marked “evidence needs review” automatically. Anyone may review them. The mark is removed once a review confirms that the record still holds.
+- **Review of evidence.** When verification of a cited result disagrees or only partly agrees, records that cite it directly or indirectly are marked “evidence needs review” automatically. Anyone may review them. The mark is removed once a review that counts toward the status confirms that the record still holds.
 - **Verification priority.** The tools recommend results first that are cited often and have not been verified.
 - **Issues.** Every question open for participation has an issue. New results at any level below the question are posted there, or in the issue of a more specific question if there is one. The issue closes when the question is solved, and opens again if the solution is refuted. Issues of long-term questions are closed by maintainers.
 - **Comments and reactions.** Comments are for discussion and do not become records automatically. A reaction means that a question is worth studying, and does not affect the verification status.

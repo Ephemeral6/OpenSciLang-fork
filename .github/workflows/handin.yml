@@ -39,7 +39,7 @@ jobs:
       issues: write
       statuses: write
     outputs:
-      merged: ${{ steps.scan.outputs.merged }}
+      merged: ${{ steps.scan.outputs.merged || steps.forms.outputs.published }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
@@ -54,6 +54,17 @@ jobs:
           COMMENT_AT: ${{ github.event.comment.created_at }}
           ARRIVAL: ${{ github.event.workflow_run.display_title }}
         run: python3 .github/scripts/scan.py
+      # 发布因暂停或条数上限而排队的网页表单。内容只作为文字读取。
+      - name: Publish queued web forms
+        id: forms
+        if: ${{ !cancelled() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 .github/scripts/webform.py --queued
 
   refresh:
     needs: check

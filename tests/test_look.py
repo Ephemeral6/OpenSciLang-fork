@@ -6,6 +6,8 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
+from trusted import trust_everyone
+
 
 def setUpModule():
     global hub, lib
@@ -16,6 +18,7 @@ def setUpModule():
 
 class Look(unittest.TestCase):
     def setUp(self):
+        trust_everyone(self, lib)
         self.addCleanup(lib.use, lib.tr("zh", "en"))
         self.files = {}
         self.add("sky")

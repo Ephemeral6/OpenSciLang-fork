@@ -1,15 +1,18 @@
 """在临时仓库中测试提交、引用关系、验证状态和各类错误输入。运行：python3 -m unittest discover tests"""
-import json, os, re, shutil, subprocess, sys, tempfile, time, unittest, unittest.mock
+import atexit, io, json, os, re, shutil, subprocess, sys, tempfile, time, unittest, unittest.mock
+from contextlib import redirect_stdout
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 SRC = Path(__file__).resolve().parent.parent
 TMP = Path(tempfile.mkdtemp())
+atexit.register(shutil.rmtree, TMP, ignore_errors=True)
 ROOT = TMP / "repo"
 shutil.copytree(SRC, ROOT, ignore=shutil.ignore_patterns(".git", ".cache", "__pycache__", "entries", "pages", "people", "translations", "files"), symlinks=True)
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / ".github/scripts"))
-import build, check, issues, lib, webform  # noqa: E402
+import build, check, common, handin, issues, lib, moderate, scan, submission, webform  # noqa: E402
+from trusted import trust_everyone  # noqa: E402
 
 E = "problems/oracle-bones/entries"
 TOP = "oracle-bones"
@@ -39,18 +42,26 @@ def claim(n, up="way", by="ann", uses="", about="", result="", proof=GOOD, title
     return xid
 
 
+def fresh():
+    """重建临时仓库，返回其中唯一一条研究结果的编号。"""
+    lib.use("zh")
+    shutil.rmtree(ROOT / ".git", ignore_errors=True)
+    shutil.rmtree(ROOT / E, ignore_errors=True)
+    shutil.rmtree(ROOT / "problems/oracle-bones/files", ignore_errors=True)
+    put("moderation.json", '{"paused": "", "blocked": {}}')
+    git("init", "-q", "-b", "main")
+    ask(TOP, up="", more="check: evidence.py\n")
+    ask("way")
+    first = claim(1)
+    git("add", "-A")
+    git("commit", "-q", "-m", "x")
+    return first
+
+
 class Flow(unittest.TestCase):
     def setUp(self):
-        lib.use("zh")
-        shutil.rmtree(ROOT / ".git", ignore_errors=True)
-        shutil.rmtree(ROOT / E, ignore_errors=True)
-        shutil.rmtree(ROOT / "problems/oracle-bones/files", ignore_errors=True)
-        git("init", "-q", "-b", "main")
-        ask(TOP, up="", more="check: evidence.py\n")
-        ask("way")
-        self.first = claim(1)
-        git("add", "-A")
-        git("commit", "-q", "-m", "x")
+        trust_everyone(self, lib)
+        self.first = fresh()
 
     def check(self, by="bob"):
         """本地检查和 PR 检查的结果应当相同。"""
@@ -661,69 +672,98 @@ class Flow(unittest.TestCase):
         self.assertEqual((r["errors"], len(r["human"])), ([], 1))
 
 
-class DailyLimit(unittest.TestCase):
+class Identity(unittest.TestCase):
+    """GitHub 提供的数字 ID 决定记录的归属。"""
+
     def setUp(self):
         lib.use("zh")
 
-    def submit(self, by, author, previous=100, extra="", uid=None):
+    def submit(self, by, author, extra="", uid=None):
         folder = "problems/sample/entries"
-        text = f"---\nby: {by}\nai: 测试\ndecided: ai\nat: 20260101-000000\nfrom: sample\nuses: []\n"
-        body = "---\n\n# 问题\n\n## 待解决\n需要更多数据\n"
-        files = {f"{folder}/sample.md": "---\nby: ann\n---\n# 课题\n"}
-        files.update({f"{folder}/old-{i}.md": text + body for i in range(previous)})
-        new = {f"{folder}/new.md": text + extra + body}
-        return check.entries(files, new, author, author_id=uid)[:2]
+        new = f"---\nby: {by}\nai: 测试\ndecided: ai\nat: 20260101-000000\nfrom: sample\nuses: []\n{extra}---\n\n# 问题\n\n## 待解决\n需要更多数据\n"
+        return check.entries({f"{folder}/sample.md": "---\nby: ann\n---\n# 课题\n"}, {f"{folder}/new.md": new}, author, author_id=uid)[:2]
 
-    def test_verified_id_required_for_exemption(self):
-        # A login, a local header or a Git email alone must not grant a privilege.
-        for uid in (None, 20):
-            errors, human = self.submit("GavinNull", "GavinNull", extra="by_id: 268794801\n", uid=uid)
-            self.assertEqual(bool(errors), uid is not None)
-            self.assertIn("当天提交超过 100 条", human[0])
-        self.assertEqual(self.submit("Renamed", "Renamed", extra="by_id: 268794801\n", uid=268794801), ([], []))
+    def test_account_id_must_match(self):
+        # 用户名和本地填写的 ID 都不能证明身份
+        self.assertTrue(self.submit("GavinNull", "GavinNull", "by_id: 268794801\n", 20)[0])
+        self.assertEqual(self.submit("Renamed", "Renamed", "by_id: 268794801\n", 268794801), ([], []))
         for bad in ("0", "01", "-2", "[20]", "20.0"):
-            errors, _ = self.submit("bob", "bob", extra=f"by_id: {bad}\n", uid=20)
-            self.assertTrue(errors)
+            self.assertTrue(self.submit("bob", "bob", f"by_id: {bad}\n", 20)[0])
         self.assertIn("by_id: 20", self.submit("bob", "bob", uid=20)[0][0])
-        self.assertIn("handover", self.submit("bob", "bob", extra="by_id: 20\nhandover: [ann]\n", uid=20)[0][0])
+        self.assertIn("handover", self.submit("bob", "bob", "by_id: 20\nhandover: [ann]\n", 20)[0][0])
+        self.assertIn("两者必须一致", self.submit("Ephemeral6", "bob")[0][0])
 
     def test_mover_id_does_not_replace_author_or_skip_review(self):
         extra = "by_id: 950\nmoved_by: UknownPerson\nmoved_by_id: 60729484\nsource: https://example.org/old\n"
-        errors, human = self.submit("Original", "UknownPerson", 0, extra, 60729484)
+        errors, human = self.submit("Original", "UknownPerson", extra, 60729484)
         self.assertEqual(errors, [])
         self.assertIn("代为搬入", human[0])
-        errors, _ = self.submit("Original", "UknownPerson", 0, extra, 950)
+        errors, _ = self.submit("Original", "UknownPerson", extra, 950)
         self.assertIn("moved_by_id", errors[0])
 
-    def test_count_across_names_and_hide(self):
-        old = "---\nby: first\nby_id: 53\nai: test\ndecided: ai\nat: 20260101-000000\nfrom: sample\n---\n# Old\n## 待解决\n需要更多数据"
-        folder = "problems/sample/entries"
-        files = {f"{folder}/sample.md": "---\nby: ann\n---\n# Topic"}
-        files.update({f"{folder}/old-{i}.md": old for i in range(100)})
-        path = f"{folder}/next.md"
-        new = old.replace("first", "second")
-        self.assertIn("当天提交超过 100 条", check.entries(files, {path: new}, "second", author_id=53)[1][0])
-        reused = old.replace("by_id: 53", "by_id: 54")
-        self.assertEqual(check.entries(files, {path: reused}, "first", author_id=54)[:2], ([], []))
-        self.assertEqual(lib.Entry(path, lib.hide(new, "隐私", "20260201-000000")).by_id, 53)
-
-    def test_threshold(self):
-        self.assertEqual(self.submit("bob", "Bob", 99), ([], []))
-        errors, human = self.submit("bob", "Bob")
-        self.assertEqual(errors, [])
-        self.assertIn("当天提交超过 100 条", human[0])
-
-    def test_exempt_only_for_own_records(self):
-        for login in ("Ephemeral6", "GavinNull", "UknownPerson", "dainuofei", "zx070326-hash"):
-            with self.subTest(login=login):
-                self.assertEqual(self.submit(login, login.swapcase(), uid=lib.LEGACY_IDS[login.lower()]), ([], []))
-        errors, human = self.submit("Ephemeral6", "bob")
-        self.assertIn("两者必须一致", errors[0])
-        self.assertIn("当天提交超过 100 条", human[0])
-        errors, human = self.submit("GavinNull", "GavinNull", extra="pool: yes\n", uid=268794801)
-        self.assertEqual(errors, [])
-        self.assertEqual(len(human), 1)
+    def test_pool_group_needs_review(self):
+        errors, human = self.submit("GavinNull", "GavinNull", "by_id: 268794801\npool: yes\n", 268794801)
+        self.assertEqual((errors, len(human)), ([], 1))
         self.assertIn("题库的分组", human[0])
+
+
+class DailyLimit(unittest.TestCase):
+    """每日条数按主仓库的合并时间计算。"""
+
+    def setUp(self):
+        fresh()
+        config = {**lib.CONFIG, "levels": {**lib.CONFIG["levels"], "new": {"per_day": 3}}}
+        patch = unittest.mock.patch.object(lib, "CONFIG", config)
+        patch.start()
+        self.addCleanup(patch.stop)
+
+    def land(self, hours, *records, uid=20, more=""):
+        """records 在 hours 小时前合并到 main。填写的时间均为 2026-01-01。"""
+        for n in records:
+            claim(n, by="bob", more=f"by_id: {uid}\n{more}")
+        when = f"{int(time.time()) - int(hours * 3600)} +0000"
+        with unittest.mock.patch.dict(os.environ, GIT_COMMITTER_DATE=when, GIT_AUTHOR_DATE=when):
+            git("add", "-A")
+            git("commit", "-q", "-m", "z")
+
+    def quota(self, count=1, who="id:20"):
+        limit, when = check.quota(lib.world(), count, who, check.landed())
+        return limit, when and round((when - time.time()) / 3600, 1)
+
+    def test_uses_landing_time(self):
+        self.land(30, 2, 3, 4, 5)
+        self.assertEqual(self.quota(), (3, 0))  # 24 小时以前的不计入
+        self.land(20, 6)
+        self.land(5, 7)
+        self.assertEqual(self.quota(), (3, 0))
+        self.assertEqual(self.quota(2), (3, 4.0))  # 最早的一条满 24 小时后
+        self.assertEqual(self.quota(3), (3, 19.0))
+        self.assertEqual(len(check.landed()), 2)
+
+    def test_other_accounts_and_moved_records(self):
+        self.land(5, 2, 3, 4, uid=21)
+        self.land(4, 5, 6, 7, more="moved_by: ann\nmoved_by_id: 30\nsource: https://example.org/old\n")
+        self.assertEqual(self.quota(), (3, 0))
+        self.assertEqual(self.quota(who="id:21")[1], 19.0)
+
+    def test_highly_trusted_accounts_have_no_limit(self):
+        self.land(1, *range(2, 12), uid=60729484)
+        self.assertEqual(self.quota(1000, "id:60729484"), (None, 0))
+
+    def test_pull_request(self):
+        """一次超过上限时需要分批；未超过但当天条数已满时排队，其他检查照常。"""
+        self.land(2, 2, 3)
+        def run(*records):
+            for n in records:
+                claim(n, by="bob", more="by_id: 20\n")
+            got = check.run("main", None, "bob", author_id=20)
+            git("clean", "-qfd")
+            return got
+        self.assertEqual((run(4)["errors"], run(4)["late"]), ([], 0))
+        got = run(4, 5)
+        self.assertEqual((got["errors"], got["human"]), ([], []))
+        self.assertAlmostEqual(got["late"], time.time() + 22 * 3600, delta=60)
+        self.assertIn("请分批提交", "".join(run(4, 5, 6, 7)["errors"]))
 
 
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
@@ -731,6 +771,232 @@ QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞"
 
 FORM_EN = {"Record ID": "way", "Type of submission": "Result of follow-up research", "Conclusion": "Usage of [7b9lf]", "Method": "Counted every example", "Evidence": GOOD, "Uncertainties": "_No response_", "Open problems": "_No response_", "AI used": "_No response_"}
 QUESTION_EN = {"Record ID": "way", "Question": "How can duplicates be excluded?", "Details": "List them"}
+
+
+BOT = dict(login=submission.BOT, id=submission.BOT_ID)
+
+
+class Publish(unittest.TestCase):
+    """从检查到发布的完整流程。Git 操作在临时仓库中进行，GitHub 接口由内存中的数据代替。"""
+
+    def setUp(self):
+        self.first = fresh()
+        for args in (["config", "user.name", "t"], ["config", "user.email", "noreply@github.com"], ["config", "commit.gpgsign", "false"]):
+            git(*args)
+        origin = Path(tempfile.mkdtemp(dir=TMP)) / "origin"
+        git("init", "-q", "--bare", "-b", "main", str(origin))
+        git("remote", "add", "origin", str(origin))
+        git("push", "-q", "-u", "origin", "main")
+        self.issues, self.comments, self.statuses, self.later = {}, {}, {}, 0
+        self.out = TMP / "output"
+        self.out.write_text("", encoding="utf-8")
+        config = {**lib.CONFIG, "per_day_exempt_ids": [1], "levels": {**lib.CONFIG["levels"], "new": {"per_day": 2}}}
+        real, now = subprocess.run, time.time
+        def run(args, **kw):  # handin.py 改在本进程中运行，不访问网络
+            if args[-1] != ".github/scripts/handin.py":
+                return real(args, **kw)
+            with unittest.mock.patch.dict(os.environ, kw["env"], clear=True), redirect_stdout(io.StringIO()) as out:
+                try:
+                    code = handin.main(int(kw["env"]["PR"]), kw["env"]["HEAD_SHA"]) or 0
+                except SystemExit as e:
+                    code = e.code
+            return subprocess.CompletedProcess(args, code, out.getvalue())
+        patches = [unittest.mock.patch.object(m, "api", self.api) for m in (common, handin, scan, webform)]
+        patches += [unittest.mock.patch.object(m, "pages", self.api) for m in (scan, webform)]
+        patches += [unittest.mock.patch.object(lib, "CONFIG", config), unittest.mock.patch("subprocess.run", run), unittest.mock.patch("time.sleep"),
+                    unittest.mock.patch("time.time", lambda: now() + self.later), unittest.mock.patch.dict(os.environ, GITHUB_OUTPUT=str(self.out), GITHUB_ACTOR="ann"),
+                    unittest.mock.patch.object(scan, "print", create=True), unittest.mock.patch.object(moderate, "print", create=True)]
+        for p in patches:
+            p.start()
+            self.addCleanup(p.stop)
+
+    def api(self, path, method="GET", **body):
+        path = path.split(f"repos/{common.REPO}/")[1]
+        kind, _, rest = path.partition("/")
+        number = int(rest.split("/")[0]) if rest.split("/")[0].isdecimal() else 0
+        if kind == "statuses":
+            url = body["target_url"]
+            self.statuses.setdefault(rest, []).insert(0, dict(body, creator=BOT, target_url=url, created_at="2026-01-01T00:00:00Z"))
+        elif kind == "commits":
+            return self.statuses.get(rest.split("/")[0], [])
+        elif path.endswith("/comments"):
+            if method == "GET":
+                return self.comments.get(number, [])
+            self.comments.setdefault(number, []).append(dict(user=BOT, body=body["body"]))
+        elif path.endswith("/merge"):
+            git("checkout", "-q", "-B", "merging", "origin/main")
+            git("merge", "-q", "--no-ff", "-m", body["commit_title"], body["sha"])
+            git("push", "-q", "origin", "HEAD:main")
+            git("checkout", "-q", "main")
+            self.issues[number].update(state="closed", merged=True)
+            return dict(merged=True)
+        elif "/labels" in path:
+            labels = self.issues[number]["labels"]
+            labels[:] = [dict(name=x) for x in body["labels"]] if method == "POST" else []
+        elif method == "PATCH":
+            self.issues[number].update(body)
+        elif number:
+            return self.issues[number]
+        else:
+            return [x for x in self.issues.values() if x["state"] == "open" and ("head" in x) == path.startswith("pulls") and ("labels=" not in path or x["labels"])]
+
+    def said(self, n):
+        return [x["body"] for x in self.comments.get(n, [])]
+
+    def pull(self, n, by="bob", uid=20, **kw):
+        """新增一条记录并提交 PR。"""
+        git("checkout", "-q", "-b", f"pr-{n}", "main")
+        xid = claim(n, by=by, more=f"by_id: {uid}\n", **kw)
+        git("add", "-A")
+        git("commit", "-q", "-m", "y")
+        git("push", "-q", "origin", f"HEAD:refs/pull/{n}/head")
+        sha = git("rev-parse", "HEAD").strip()
+        git("checkout", "-q", "main")
+        self.issues[n] = dict(number=n, state="open", draft=False, title="新的结果", user=dict(login=by, id=uid), base=dict(ref="main"), head=dict(sha=sha), labels=[],
+                              html_url=f"https://github.com/{common.REPO}/pull/{n}", created_at="2026-01-01T00:00:00Z")
+        return xid
+
+    def scan(self):
+        with unittest.mock.patch.object(scan, "RETRY_PR", ""):
+            scan.main()
+        return {n: x["state"] for n, x in self.issues.items()}
+
+    def moderate(self, action, account="", reason=""):
+        with unittest.mock.patch.dict(os.environ, ACTION=action, ACCOUNT=account, REASON=reason), \
+                unittest.mock.patch.object(moderate, "api", lambda path: dict(id=20, login="bob")):
+            moderate.main()
+        git("pull", "-q", "--ff-only", "origin", "main")
+
+    def form(self, n, by="eve", uid=30, **change):
+        body = "\n\n".join(f"### {k}\n\n{v}" for k, v in {**FORM, **change}.items())
+        self.issues[n] = dict(number=n, state="open", title="结果", body=body, created_at=f"2026-01-02T00:00:{n:02d}Z", user=dict(login=by, id=uid, type="User"), labels=[])
+        return self.save(n)
+
+    def save(self, n):
+        event = TMP / "event.json"
+        event.write_text(json.dumps(dict(issue=self.issues[n], sender=self.issues[n]["user"])), encoding="utf-8")
+        with unittest.mock.patch.dict(os.environ, GITHUB_EVENT_PATH=str(event)):
+            webform.main()
+        return self.issues[n]
+
+    def test_new_account_is_published_at_once(self):
+        """新账号的验证立即发布并公开显示，经可信账号确认后才改变原记录的状态。"""
+        x = self.pull(2, about=self.first, result="fails")
+        self.assertEqual(self.scan(), {2: "closed"})
+        self.assertIn("merged=true", self.out.read_text(encoding="utf-8"))
+        w = lib.world()
+        self.assertEqual((w.status(self.first), [r.id for r in w.unconfirmed(self.first)]), ("未经他人验证", [x]))
+        text = "\n".join(self.said(2))
+        for part in ("已发布", f"pages/{x}.zh.md", "经可信账号确认后计入状态", "可以继续的问题", "问题 way"):
+            self.assertIn(part, text)
+        self.assertNotIn("审核", text)
+        build.build()
+        page = (ROOT / f"problems/{TOP}/pages/{self.first}.zh.md").read_text(encoding="utf-8")
+        self.assertIn("**新账号验证：** 0 条一致，1 条有异议", page)
+        self.assertIn("新账号验证：结果不一致", page)
+        git("reset", "-q", "--hard"); git("clean", "-qfd")
+        self.pull(3, "root", 1, about=x, result="holds")
+        self.scan()
+        self.assertEqual(lib.world().status(self.first), "已验证，结果不一致")
+        self.assertEqual(self.said(3), [])  # 可信账号不需要这项说明
+
+    def test_pause_and_resume(self):
+        self.moderate("pause-new")
+        self.pull(2)
+        self.pull(3, "root", 1)
+        self.assertEqual(self.scan(), {2: "open", 3: "closed"})
+        self.assertIn("自动发布目前暂停", self.said(2)[0])
+        self.assertEqual(submission.queued(self.statuses[self.issues[2]["head"]["sha"]][0]["description"]), "")
+        with unittest.mock.patch.object(scan, "look") as look:
+            self.scan()
+            look.assert_not_called()  # 暂停期间不反复检查
+        self.moderate("resume")
+        self.assertEqual(self.scan()[2], "closed")
+        self.assertEqual(sum("暂停" in x for x in self.said(2)), 1)
+        self.moderate("pause-all")
+        self.pull(4, "root", 1)
+        self.assertEqual(self.scan()[4], "open")
+
+    def test_errors_are_reported_while_paused(self):
+        self.moderate("pause-all")
+        self.pull(2, proof=GOOD + "\n- H99999「王」：不存在")
+        self.scan()
+        self.assertIn("资料中没有 H99999", self.said(2)[0])
+
+    def test_daily_limit_continues_by_itself(self):
+        for n in (2, 3, 4):
+            self.pull(n)
+        self.assertEqual(self.scan(), {2: "closed", 3: "closed", 4: "open"})
+        self.assertIn("自动发布，无需重新提交", self.said(4)[0])
+        self.assertRegex(submission.queued(self.statuses[self.issues[4]["head"]["sha"]][0]["description"]), r"^\d{4}-\d\d-\d\d \d\d:\d\d$")
+        with unittest.mock.patch.object(scan, "look") as look:
+            self.scan()
+            look.assert_not_called()
+        self.later = 24 * 3600 + 60
+        self.assertEqual(self.scan()[4], "closed")
+
+    def test_blocked_account(self):
+        self.pull(2)
+        self.pull(3)
+        self.pull(4, "cat", 40)
+        self.moderate("block", "bob", "重复提交无关内容")
+        self.assertEqual(self.scan(), {2: "closed", 3: "closed", 4: "closed"})
+        self.assertEqual([bool(self.issues[n].get("merged")) for n in (2, 3, 4)], [False, False, True])
+        self.assertEqual([len(self.said(n)) for n in (2, 3)], [1, 0])  # 只说明一次
+        self.assertEqual(self.form(5, "Renamed", 20)["state_reason"], "not_planned")
+        self.moderate("unblock", "20")
+        self.pull(6)
+        self.assertEqual(self.scan()[6], "closed")
+        self.assertTrue(self.issues[6]["merged"])
+
+    def test_form(self):
+        got = self.form(12)
+        self.assertEqual((got["state"], got["state_reason"], len(self.said(12))), ("closed", "completed", 1))
+        self.assertIn("已发布", self.said(12)[0])
+        self.assertIn("published=true", self.out.read_text(encoding="utf-8"))
+        self.save(12)
+        self.assertEqual(len(self.said(12)), 1)  # 已发布的表单不再处理
+
+    def test_form_waits_and_continues(self):
+        self.moderate("pause-new")
+        self.assertEqual((self.form(12)["state"], self.issues[12]["labels"]), ("open", [dict(name="queued")]))
+        self.assertIn("自动发布目前暂停", self.said(12)[0])
+        webform.resume()
+        self.assertEqual((self.issues[12]["state"], len(self.said(12))), ("open", 1))
+        self.assertEqual(self.out.read_text(encoding="utf-8"), "")
+        self.moderate("resume")
+        webform.resume()
+        self.assertEqual((self.issues[12]["state_reason"], self.issues[12]["labels"]), ("completed", []))
+        self.assertIn("published=true", self.out.read_text(encoding="utf-8"))
+
+    def test_waiting_form_changed_by_others(self):
+        """排队期间内容被他人改动时，不以提交者的名义发布。"""
+        self.moderate("pause-all")
+        self.form(12)
+        self.issues[12]["body"] = self.issues[12]["body"].replace("的用法统计", "的其他结论")
+        self.moderate("resume")
+        webform.resume()
+        self.assertEqual((self.issues[12]["state"], self.issues[12]["labels"]), ("open", []))
+        self.assertIn("内容在排队期间有改动", self.said(12)[-1])
+        self.assertEqual(self.save(12)["state_reason"], "completed")  # 提交者本人保存后发布
+
+    def test_form_when_busy(self):
+        """推送一直冲突时转入排队，不需要提交者处理。"""
+        run = subprocess.run
+        with unittest.mock.patch("subprocess.run", lambda args, **kw: subprocess.CompletedProcess(args, 1) if args[:2] == ["git", "push"] else run(args, **kw)):
+            self.form(12)
+        self.assertIn("稍后自动发布", self.said(12)[0])
+        webform.resume()
+        self.assertEqual(self.issues[12]["state_reason"], "completed")
+
+    def test_form_daily_limit(self):
+        for n in (12, 13, 14):
+            self.form(n, 结论=f"[7b9lf] 的第 {n} 项统计")
+        self.assertEqual([self.issues[n]["state"] for n in (12, 13, 14)], ["closed", "closed", "open"])
+        self.assertIn("已达上限", self.said(14)[0])
+        self.later = 24 * 3600 + 60
+        webform.resume()
+        self.assertEqual(self.issues[14]["state"], "closed")
 
 
 class Web(unittest.TestCase):

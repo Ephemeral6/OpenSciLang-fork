@@ -21,7 +21,7 @@
 
 请注明引用了哪些记录。如使用了 AI，请写明模型名称。可以记录未成功的尝试，也可以在记录页面选择“提出相关问题”，只提交问题。
 
-自动检查通常需要几分钟。未通过时，可根据反馈修改后重新提交。发布后，结论仍需他人独立验证，有些问题还需要专业人员判断。各种验证状态的含义见[社区规则](RULES.md#验证状态)。
+自动检查通常需要几分钟，通过后立即发布，新账号也是如此。未通过时，可根据反馈修改后重新提交。新账号对他人结果的验证会立即显示在原记录的页面上，经可信账号确认后计入状态，见[账号等级](RULES.md#账号等级)。发布后，结论仍需他人独立验证，有些问题还需要专业人员判断。各种验证状态的含义见[社区规则](RULES.md#验证状态)。
 
 记录被引用或验证时，GitHub 会通知你。[贡献者目录](../community/pages/people.zh.md)列出每位作者的记录和收到的反馈。也可以[在本地关注课题、记录或贡献者](../docs/community.zh.md)。
 
@@ -85,6 +85,18 @@ python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 也可以使用常规的 Git 流程从分叉提交 PR。创建 PR 或推送更新会自动触发检查。普通评论不会触发重查。若半小时后仍无结果或自动重试已停止，可以在尚未关闭的 PR 中单独发送 `/retry` 请求重查。重查不会跳过维护者审核。
 
 维护者隐藏记录时，运行 `python3 tools/hub.py hide 编号 --reason 广告`，再运行 `submit --title "隐藏记录"`。记录的附件会一并隐藏；加上 `--file 文件名` 时，只隐藏一个附件。可以使用的原因见 `hide --help`，适用范围见[五条底线](RULES.md#五条底线)。
+
+出现大量无关投稿时，维护者可以打开 [Moderation](https://github.com/ai-native-research/OpenSciLang/actions/workflows/moderate.yml) 工作流，点击 **Run workflow** 并选择一项操作。结果保存在 [moderation.json](../moderation.json) 中，从下一次检查起生效。
+
+| 操作 | 作用 |
+|---|---|
+| `pause-new` | 暂停自动发布，可信账号除外 |
+| `pause-all` | 暂停全部自动发布 |
+| `resume` | 恢复自动发布。排队的投稿由每 15 分钟一次的检查依次发布 |
+| `block` | 停用一个账号的投稿，需要填写用户名或数字 ID，以及公开显示的原因 |
+| `unblock` | 恢复该账号的投稿 |
+
+如果 Issue 或评论区出现大量垃圾内容，仓库管理员还可以使用 GitHub 的[互动限制](https://docs.github.com/communities/moderating-comments-and-conversations/limiting-interactions-in-your-repository)。
 
 课题说明（`problems/课题编号/entries/课题编号.md`）的修改会被自动检查标记为未通过，由维护者审核后手动合并。
 

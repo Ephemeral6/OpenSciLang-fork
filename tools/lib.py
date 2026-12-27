@@ -5,7 +5,7 @@
 """
 import hashlib, json, re, subprocess
 from collections import OrderedDict
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from functools import cached_property
 from pathlib import Path
 
@@ -80,6 +80,10 @@ def language(text):
 KINDS = ("复核", "反例", "提案", "未得到结论")
 # 维护者可以隐藏记录的原因，与 RULES.md 的底线第 1 条一致。hide 命令可以使用英文代号
 REASONS = {"privacy": "隐私", "illegal": "违法内容", "advertising": "广告", "fabricated": "编造的结果", "ai-instructions": "诱导 AI 执行操作"}
+# 账号因这些原因被隐藏过记录时，信用从隐藏之后重新计算
+DISHONEST = {"广告", "编造的结果", "诱导 AI 执行操作"}
+# 账号等级，条件和每日条数见 community.json 的 levels
+LEVELS = {"new": ("新账号", "new"), "contributor": ("有贡献", "contributor"), "trusted": ("可信", "trusted"), "core": ("高度可信", "highly trusted")}
 # 代码块的起始行，可以位于列表或引用中
 FENCE = re.compile(r"((?:\s|>|[-*+]\s|\d+[.)]\s)*)(`{3,}(?=[^`]*$)|~{3,})")
 
@@ -174,6 +178,21 @@ def account(login, uid=None):
     """Stable comparison key. Unmapped offline records retain a lowercase login."""
     number = account_id(login, uid)
     return f"id:{number}" if number else login.lower()
+
+
+def core():
+    """高度可信的账号，由 community.json 的 per_day_exempt_ids 指定。"""
+    return {f"id:{n}" for n in CONFIG["per_day_exempt_ids"]}
+
+
+def moderation(root=ROOT):
+    """维护者设定的暂停状态和停用名单。每次重新读取，使流程运行期间的改动立即生效。"""
+    f = root / "moderation.json"
+    return {"paused": "", "blocked": {}, **(json.loads(f.read_text(encoding="utf-8")) if f.exists() else {})}
+
+
+def blocked():
+    return {f"id:{n}" for n in moderation()["blocked"]}
 
 
 def hide(text, reason, at):
@@ -329,11 +348,11 @@ class World:
     # ---- 后续研究 ----
     def chain(self, xid):
         """从课题到这条记录的路径。"""
-        out = []
+        out = {}
         while xid in self.entries and xid not in out:
-            out.append(xid)
+            out[xid] = True
             xid = self.entries[xid].get("from")
-        return out[::-1]
+        return list(out)[::-1]
 
     def children(self, xid):
         return self.kids.get(xid, [])
@@ -370,13 +389,13 @@ class World:
 
     def under(self, xid):
         """这条记录和它的全部后续记录。"""
-        out, todo = [], [xid]
+        out, todo = {}, [xid]
         while todo:
             x = todo.pop()
             if x in self.entries and x not in out:
-                out.append(x)
+                out[x] = True
                 todo += [k.id for k in self.children(x)]
-        return out
+        return list(out)
 
     def skipped(self, xid):
         return {s for u in self.chain(xid) for s in self.entries[u].list("skips")}
@@ -395,6 +414,49 @@ class World:
     def checks(self, xid):
         """各级记录指定的检查程序。"""
         return list(dict.fromkeys((self.entries[u].problem, self.entries[u].get("check")) for u in self.chain(xid) if self.entries[u].get("check")))
+
+    # ---- 账号等级 ----
+    @cached_property
+    def standing(self):
+        """返回 (可信账号, {账号: {经可信账号独立验证一致的记录: 验证者}})。
+
+        从高度可信的账号开始，逐步加入达到条件的账号，直到不再增加。只有可信账号的验证计入，因此新账号之间互相验证不起作用。
+        只看是否有可信账号得到一致的结果，不因后来的分歧扣减：诚实的错误不影响等级，可信账号的认定也不依赖验证是否有效，两者不会循环。"""
+        out, again = blocked(), {}
+        for e in self.entries.values():
+            if e.hidden in DISHONEST:
+                again[e.author] = max(again.get(e.author, ""), e.get("hidden_at"))
+        pairs = [(e, r.author) for e in self.entries.values() if e.claim and not e.hidden and (e.author not in again or e.at > again[e.author])
+                 for r in self.replies.get(e.id, []) if r.get("result") == "holds" and not r.hidden and r.author != e.author]
+        trusted, need = core() - out, CONFIG["levels"]["trusted"]
+        while True:
+            got = {}
+            for e, who in pairs:
+                if who in trusted:
+                    got.setdefault(e.author, {}).setdefault(e.id, set()).add(who)
+            more = {who for who, xs in got.items() if len(xs) >= need["confirmed"] and len(set().union(*xs.values())) >= need["confirmers"]} - trusted - out
+            if not more:
+                return trusted, got
+            trusted |= more
+
+    def trusts(self, who):
+        return who in self.standing[0]
+
+    def level(self, who):
+        """账号等级，见 LEVELS。"""
+        if self.trusts(who):
+            return "core" if who in core() else "trusted"
+        return "contributor" if len(self.standing[1].get(who, ())) >= CONFIG["levels"]["contributor"]["confirmed"] and who not in blocked() else "new"
+
+    def quota(self, who):
+        """24 小时内可以自动发布的条数，None 表示不限。"""
+        return CONFIG["levels"].get(self.level(who), {}).get("per_day")
+
+    def rank(self, who):
+        """账号等级的说明，用于个人页面和 profile 命令。"""
+        name, n, limit = LEVELS[self.level(who)], len(self.standing[1].get(who, ())), self.quota(who)
+        return tr(f"账号等级：{name[0]}。经可信账号确认的记录：{n} 条。" + (f"24 小时内最多自动发布 {limit} 条。" if limit else "自动发布的条数不限。"),
+                  f"Account level: {name[1]}. Records confirmed by trusted accounts: {n}. " + (f"Up to {limit} records are published automatically in 24 hours." if limit else "No limit on automatic publication."))
 
     # ---- 验证 ----
     def may_replace(self, xid, author):
@@ -415,19 +477,90 @@ class World:
             xid = new[-1].id
         return xid
 
-    def valid_replies(self, xid):
-        """有效的验证：验证本身没有被推翻。作者验证自己的结果为一致时不计入；作者更正自己的结果、解决自己提出的问题时计入。"""
+    @cached_property
+    def settled(self):
+        """返回 (推翻时间, 计入时间)，以记录编号为键。推翻时间为空表示没有被推翻。
+
+        可信账号的验证、作者对自己结果的更正直接计入；其他验证从可信账号确认其成立时起计入。原作者不能确认与自己的结果一致的验证。
+        验证的验证先于它的对象计算，不使用递归，因此很长的验证链也能处理。互为验证对象的记录不会出现在结果中，视为无效。"""
+        broken, counted = {}, {}
+        order = [e.id for e in self.entries.values() if e.get("about") not in self.entries]
+        for xid in order:
+            order += [r.id for r in self.replies.get(xid, [])]
+        for xid in reversed(order):
+            e = self.entries[xid]
+            said = [r for r in self._replies(xid, broken) if r.id in counted]
+            old = self.entries.get(e.get("about"))
+            if self.trusts(e.author) or old and old.author == e.author and e.get("result") != "holds":
+                counted[xid] = e.at
+            elif confirmed := [counted[r.id] for r in said if r.get("result") == "holds" and self.may_confirm(e, r.author)]:
+                counted[xid] = min(confirmed)
+            broken[xid] = e.get("hidden_at") if e.hidden else max((counted[r.id] for r in said if r.get("result") != "holds"), default="") if e.claim else ""
+        return broken, counted
+
+    def may_confirm(self, e, who):
+        """who 能否确认验证记录 e：不能确认自己的验证，也不能确认与自己的结果一致的验证。"""
+        old = self.entries.get(e.get("about"))
+        return who != e.author and not (old and old.claim and old.author == who and e.get("result") == "holds")
+
+    def _replies(self, xid, broken):
         e = self.entries.get(xid)
-        return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.hidden
-                and (r.author != (e.author if e else "") or r.get("result") != "holds" or e and not e.claim) and not self.broken_at(r.id)]
+        return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.hidden and broken.get(r.id, "-") == ""
+                and (r.author != (e.author if e else "") or r.get("result") != "holds" or e and not e.claim)]
+
+    def valid_replies(self, xid):
+        """有效的验证：验证本身没有被推翻。作者验证自己的结果为一致时不计入；作者更正自己的结果、解决自己提出的问题时计入。
+        其中新账号的验证公开显示，经可信账号确认后才影响状态，见 counts。"""
+        return self._replies(xid, self.settled[0])
+
+    def counts(self, r):
+        """这条验证是否影响被验证记录的状态。"""
+        return r.id in self.settled[1]
+
+    def unconfirmed(self, xid):
+        """对研究结果的有效验证中，尚未计入状态的。"""
+        e = self.entries.get(xid)
+        return [r for r in self.valid_replies(xid) if not self.counts(r)] if e and e.claim else []
+
+    def to_confirm(self, xid):
+        """尚未计入的验证中，一经确认就会改变状态的。这些需要可信账号核对。"""
+        if self.entries[xid].hidden or self.latest(xid) != xid:
+            return []
+        got, when = self.verdicts(xid), self.shaken_at(xid)
+        return [r for r in self.unconfirmed(xid) if self.conclude(got | {r.get("result")}) != self.conclude(got) or when and r.at > when]
+
+    def awaiting(self, who, today):
+        """可信账号 who 可以核对的验证：[(被验证的记录, 验证)]，每条被验证的记录列一次。
+        被引用多的、提交者首次贡献的、等待久的在前。引用数和天数设上限，使任何一项都不会一直排在后面。"""
+        if not self.trusts(who):
+            return []
+        stopped = blocked()
+        past = [f"{date.fromisoformat(today) - timedelta(days=k):%Y%m%d}" for k in range(1, 8)]
+        def weight(e, r):
+            return min(self.leaning(e.id), 5) + 2 * (self.level(r.author) == "new") + sum(r.at[:8] <= day for day in past)
+        out = []
+        for xid in self.replies:
+            e = self.entries.get(xid)
+            # 对待确认验证的验证不单独列出，直接核对前者即可
+            if e and not archived(e.problem) and not self.closed(xid, today) and e not in self.unconfirmed(e.get("about")):
+                rs = [r for r in self.to_confirm(xid) if r.author not in stopped and self.may_confirm(r, who) and all(k.author != who for k in self.replies.get(r.id, []))]
+                if rs:
+                    out.append(max(((e, r) for r in rs), key=lambda p: weight(*p)))
+        return sorted(out, key=lambda p: (-weight(*p), p[1].at))
+
+    def offer(self, who, today):
+        """这次建议 who 核对的验证 (被验证的记录, 验证)，没有则为 None。只占一部分建议，积压越多比例越高，见 community.json 的 confirm_share。"""
+        waiting, c = self.awaiting(who, today), CONFIG["confirm_share"]
+        # 结果在提交新记录或日期改变之前保持不变
+        salt = f"confirm {sum(e.author == who for e in self.entries.values())}"
+        dice = int(hashlib.sha256(f"{who} {salt} {today}".encode()).hexdigest()[:8], 16) / 2 ** 32
+        if not waiting or dice >= min(c["max"], c["base"] + c["per_item"] * len(waiting)):
+            return None
+        return turn(waiting[:5], who, salt, lambda p: p[1].id, today)[0]
 
     def broken_at(self, xid):
         """最近一次被验证为不一致的时间；已隐藏的记录为隐藏的时间。没有则为空。"""
-        if xid in self.entries and self.entries[xid].hidden:
-            return self.entries[xid].get("hidden_at")
-        if xid not in self.entries or not self.entries[xid].claim:
-            return ""
-        return max([r.at for r in self.valid_replies(xid) if r.get("result") in ("fails", "partly")], default="")
+        return self.settled[0].get(xid, "")
 
     def solutions(self, xid):
         """对问题提交的解答，取最新版本。已隐藏的和验证后不成立的不计入。"""
@@ -450,12 +583,19 @@ class World:
         e = self.entries[xid]
         if e.hidden:
             return "已隐藏"
-        got = {r.get("result") for r in self.valid_replies(xid)}
         if not e.claim:
             # 解答需经他人验证，结果一致
             if not e.ongoing and any(self.mark(s.id) == "已验证，结果一致" for s in self.solutions(xid)):
                 return "已解决"
-            return "研究中" if self.children(xid) or got else "待研究"
+            return "研究中" if self.children(xid) or self.valid_replies(xid) else "待研究"
+        return self.conclude(self.verdicts(xid))
+
+    def verdicts(self, xid):
+        """计入状态的各种验证结果。"""
+        return {r.get("result") for r in self.valid_replies(xid) if self.counts(r)}
+
+    @staticmethod
+    def conclude(got):
         if not got:
             return UNVERIFIED
         if got == {"holds"}:
@@ -468,27 +608,44 @@ class World:
         # 被验证的记录是讨论对象，不算依据
         return [u for u in e.list("uses") if u != e.get("about")] if e else []
 
-    def shaken_at(self, xid, seen=()):
+    @cached_property
+    def shaken(self):
+        """{记录编号: {直接或间接引用的、已被推翻的记录: 时间}}，不含此后复查过的。
+
+        被引用的记录先计算，不使用递归，用时与引用关系的数量成正比。互相引用的记录不参与计算。"""
+        broken, out = self.settled[0], {}
+        left = {xid: sum(u in self.entries for u in self.deps(xid)) for xid in self.entries}
+        order = [xid for xid, n in left.items() if not n]
+        for xid in order:
+            found = {}
+            for u in self.deps(xid):
+                if broken.get(u):
+                    found[u] = broken[u]
+                found.update(out.get(u, {}))
+            found.pop(self.entries[xid].get("about"), None)  # 这条记录验证的对象不影响它自己
+            looked = max((r.at for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.hidden
+                          and self.counts(r) and not broken.get(r.id)), default="")
+            out[xid] = {u: t for u, t in found.items() if t >= looked}
+            for e in self.users.get(xid, []):
+                left[e.id] -= 1
+                if not left[e.id]:
+                    order.append(e.id)
+        return out
+
+    def shaken_at(self, xid):
         """引用的记录被验证为不一致，且此后尚未复查时，返回发生的时间。"""
-        if xid in seen:
-            return ""
-        # 这条记录验证的对象不影响它自己
-        seen = (*seen, xid, self.entries[xid].get("about") if xid in self.entries else "")
-        when = max([t for u in self.deps(xid) if u not in seen for t in (self.broken_at(u), self.shaken_at(u, seen)) if t], default="")
-        looked = [r for r in self.replies.get(xid, []) if r.at > when and r.get("result") in ("holds", "fails", "partly") and not r.hidden and not self.broken_at(r.id)]
-        return "" if looked else when
+        return max(self.shaken.get(xid, {}).values(), default="")
 
     def why_shaken(self, xid):
-        seen = (xid, self.entries[xid].get("about"))
-        return [u for u in self.deps(xid) if self.broken_at(u) or self.shaken_at(u, seen)]
+        about = self.entries[xid].get("about")
+        return [u for u in self.deps(xid) if self.broken_at(u) or self.shaken.get(u, {}).keys() - {about}]
 
     def unchecked(self, xid):
         """直接和间接引用的结果中，未经他人验证的有哪些。"""
-        out, todo = [], self.deps(xid)
-        while todo:
-            u = todo.pop(0)
+        out, todo = {}, self.deps(xid)
+        for u in todo:
             if u in self.entries and u not in out and u != xid:
-                out.append(u)
+                out[u] = True
                 todo += self.deps(u)
         return [u for u in out if self.entries[u].claim and self.mark(u) == UNVERIFIED]
 
