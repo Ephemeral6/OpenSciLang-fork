@@ -1,0 +1,56 @@
+"""记录内容的限制：编号、控制字符和很长的行。不访问网络。"""
+import sys, time, unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import build, check, lib  # noqa: E402
+
+
+class Records(unittest.TestCase):
+    TOP = {"problems/topic/entries/topic.md": "---\nby: u1\nby_id: 1\nat: 20260101-000000\n---\n# 课题\n## 背景\n背景\n"}
+
+    def setUp(self):
+        self.addCleanup(lib.use, "zh")
+        lib.use("zh")
+
+    def record(self, xid="record", ai="测试", proof="依据的内容"):
+        return {f"problems/topic/entries/{xid}.md": f"---\nby: u9\nby_id: 9\nai: {ai}\ndecided: ai\nat: 20260102-000000\nfrom: topic\nuses: []\n---\n\n# 一条记录\n\n"
+                f"## 研究过程\n研究的过程\n\n## 依据\n{proof}\n\n## 不确定之处\n没有查证的内容\n"}
+
+    def test_ids(self):
+        """编号同时是文件名和目录名，需要在各种系统上都能保存。"""
+        for xid, ok in (("con", False), ("aux", False), ("com1", False), ("console", True), ("com10", True)):
+            errors = check.entries(self.TOP, self.record(xid), "u9", author_id=9)[0]
+            self.assertEqual([e for e in errors if "Windows" in e] == [], ok, (xid, errors))
+
+    def test_control_characters(self):
+        for proof, ok in (("依\x00据的内容", False), ("依据\u202e的内容", False), ("制表符\t和\n换行", True)):
+            errors = check.entries(self.TOP, self.record(proof=proof), "u9", author_id=9)[0]
+            self.assertEqual(errors == [], ok, errors)
+
+    def test_long_lines(self):
+        """很长的行不影响读取、检查和生成页面的速度，文字不丢失。"""
+        n, start = 80_000, time.monotonic()
+        for ai, proof in ((f"a{' ' * n}b # 说明", "依据的内容"), ("测试", "](a.md" * (n // 6)), ("测试", "](" * (n // 2)), ("测试", "".join("`" * i + " " for i in range(1, 400)))):
+            new = self.record(ai=ai, proof=proof)
+            self.assertEqual(check.entries(self.TOP, new, "u9", author_id=9)[0], [])
+            w = lib.World({**self.TOP, **new})
+            x = w.entries["record"]
+            self.assertEqual((x.get("ai")[-1], x.parts["依据"]), ("b" if ai != "测试" else "试", proof.strip()))
+            for lang in lib.LANGS:
+                lib.use(lang)
+                self.assertIn(proof[:300], build.entry_page(w, x)[1])
+            lib.use("zh")
+        self.assertLess(time.monotonic() - start, 30)
+
+    def test_many_commits(self):
+        """提交过多时提示合并为一个提交，不再逐个检查。"""
+        with mock.patch.object(check, "git", return_value="a\n" * (check.MAX_COMMITS + 1)) as git:
+            errors = check.history("a", "b", {}, "u9", {}, 9, [], None)
+        self.assertEqual((len(errors), git.call_count), (1, 1))
+        self.assertIn("hub.py submit", errors[0])
+
+
+if __name__ == "__main__":
+    unittest.main()

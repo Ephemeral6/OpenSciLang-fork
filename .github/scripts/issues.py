@@ -1,5 +1,5 @@
 """为公开征集的问题创建 Issue，关联到上级问题，并在任意一层有新记录时更新。解答经他人验证或记录删除后关闭 Issue，长期问题不自动关闭。可以重复运行。"""
-import re
+import hashlib, re
 from urllib.parse import quote
 from common import REPO, api, pages, safe, say, url
 from lib import use, world
@@ -11,6 +11,11 @@ ENDS = {False: ("This issue closes automatically once a solution has been submit
                 "提交的解答经另一个账号验证一致后，此 Issue 自动关闭。"),
         True: ("This is a long-term question. The issue stays open as results are added.",
                "这是长期问题，有新结果时此 Issue 不会自动关闭。")}
+
+
+def seen(news):
+    """已通知的记录的摘要，写在 Issue 正文中。没有变化时不再读取评论，因此问题增多时，对 GitHub 的请求不会随之增多。"""
+    return f"\n\n<!-- 已通知 {hashlib.sha256(' '.join(e.id for e in news).encode()).hexdigest()[:16]} -->"
 
 
 def main():
@@ -51,8 +56,9 @@ def main():
                 f"{ENDS[x.ongoing][1]}\n\n"
                 f"参与方式：将“请参与 https://github.com/{REPO} 的研究，处理记录 {x.id}。”发送给能够运行命令的 AI 助手，"
                 f"或[通过网页提交研究结果](https://github.com/{REPO}/issues/new?template=zh-contribute.yml&entry={quote(x.id)})。")
+        got, new = news.get(x.id, []), []
         if x.id not in known:
-            known[x.id] = api(f"repos/{REPO}/issues", "POST", title=title, body=body, labels=[LABEL])
+            known[x.id] = api(f"repos/{REPO}/issues", "POST", title=title, body=body if got else body + seen(got), labels=[LABEL])
             up = next((known[u] for u in reversed(w.chain(x.id)[:-1]) if u in known), None)
             if up:
                 try:
@@ -63,10 +69,13 @@ def main():
         n = i["number"]
         # 长期问题保持现状，维护者可以手动关闭
         state = i["state"] if x.ongoing else "closed" if w.mark(x.id) == "已解决" else "open"
-        told = {m for c in pages(f"repos/{REPO}/issues/{n}/comments") if c["user"].get("id") == BOT_ID for m in re.findall(r"<!-- 记录 (\S+) -->", c["body"])}
-        new = [e for e in news.get(x.id, []) if e.id not in told][:20]
+        if seen(got).strip() not in (i["body"] or ""):
+            told = {m for c in pages(f"repos/{REPO}/issues/{n}/comments") if c["user"].get("id") == BOT_ID for m in re.findall(r"<!-- 记录 (\S+) -->", c["body"])}
+            new = [e for e in got if e.id not in told]
         if new:
-            say(n, "".join(f"<!-- 记录 {e.id} -->" for e in new) + "\nNew records / 新增记录：\n\n" + "\n".join(f"- [{safe(e.name(), 240)}]({url(e)}), {safe(e.get('by'), 40)}" for e in new))
+            say(n, "".join(f"<!-- 记录 {e.id} -->" for e in new[:20]) + "\nNew records / 新增记录：\n\n" + "\n".join(f"- [{safe(e.name(), 240)}]({url(e)}), {safe(e.get('by'), 40)}" for e in new[:20]))
+        if len(new) <= 20:  # 其余的下次通知
+            body += seen(got)
         if (i["title"], (i["body"] or "").replace("\r\n", "\n"), i["state"]) != (title, body, state):
             api(f"repos/{REPO}/issues/{n}", "PATCH", title=title, body=body, state=state, labels=[LABEL])
 

@@ -11,6 +11,9 @@ NOREPLY = re.compile(r"(?:(\d+)\+)?([^@+]+)@users\.noreply\.github\.com", re.I)
 MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
 GENERATED = re.compile(r"state\.json|people/.+|(?:archive|community)/pages/.+|problems/[a-z0-9-]+/README(\.zh)?\.md|problems/[a-z0-9-]+/pages/.+")
 FIELDS = {"by", "by_id", "moved_by_id", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "ongoing", "until", "handover", "check", "sign", "title_en", "title_zh", "lang", "moved_by", "source", "paper", "kind", "pool"}
+MAX_COMMITS = 100  # 一条 PR 中的提交数量，每个提交都要检查
+CONTROL = re.compile(r"[\x00-\x08\x0e-\x1f\x7f\u202a-\u202e\u2066-\u2069]")  # 影响页面显示的控制字符
+RESERVED = re.compile(r"(con|prn|aux|nul|conin\$|conout\$|com\d|lpt\d) *(\..*)?|git~1", re.I)  # Windows 无法保存的名称
 LINK = re.compile(r"https://[^\s<>()\[\]|\"'`]+")  # 会直接写入页面的链接
 SECRETS = [
     (r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|xox[abpr]-\S{10,}|-----BEGIN [A-Z ]*PRIVATE KEY", ("疑似密钥", "what appears to be a secret key")),
@@ -69,6 +72,8 @@ def history(mb, head, paths, author, moved, author_id, human, can_review):
     """合并后每个提交都会公开，因此逐个检查作者、删除过的文件和密钥。moved 为 {原作者: 代为搬入的记录编号}。"""
     out, again = [], tr("请运行 python3 tools/hub.py submit，它会将改动合并为一个提交后重新推送", "Run python3 tools/hub.py submit, which combines the changes into one commit and pushes again")
     commits = git("rev-list", f"{mb}..{head}").split()
+    if len(commits) > MAX_COMMITS:
+        return [tr(f"包含 {len(commits)} 个提交，上限为 {MAX_COMMITS} 个。{again}", f"The branch contains {len(commits)} commits; the limit is {MAX_COMMITS}. {again}")]
     size = int(git("rev-list", "--disk-usage", "--objects", f"{mb}..{head}"))
     if size > ATTACHED_BYTES + MAX_FILES * MAX_BYTES:
         out.append(tr(f"提交历史合计 {size / 1_000_000:.1f} MB，超过上限，其中可能包含已删除或修改过的文件。{again}", f"The commit history totals {size / 1_000_000:.1f} MB, which exceeds the limit. It may contain files that were later deleted or changed. {again}"))
@@ -111,7 +116,7 @@ def bad_name(path):
     if len(path) > 180:
         return tr("路径过长，请缩短文件名", "the path is too long; shorten the file name")
     for name in FILE_PATH.fullmatch(path)[3].split("/"):
-        if re.search(r'[<>:"\\|?*\x00-\x1f\x7f\ufffd]', name) or name != name.strip(" ").rstrip(".") or re.fullmatch(r"(con|prn|aux|nul|conin\$|conout\$|com\d|lpt\d) *(\..*)?|git~1", name, re.I):
+        if re.search(r'[<>:"\\|?*\x00-\x1f\x7f\ufffd]', name) or name != name.strip(" ").rstrip(".") or RESERVED.fullmatch(name):
             return tr(f"文件名“{name}”在 Windows 上无法使用，请改名", f"the file name “{name}” cannot be used on Windows; rename it")
         if any(unicodedata.category(c) == "Cf" for c in name):
             return tr(f"文件名“{name}”含有看不见的字符，请改名", f"the file name “{name}” contains invisible characters; rename it")
@@ -261,6 +266,8 @@ def check_translations(new, translations, attachments, errors, warns):
                                                f"AI assistants should include a translated title and full text in {path}. Manual submissions may use the original alone.")))
                 continue
             translated = translations[path]
+            if CONTROL.search(translated):
+                errors.append(at(path, tr("包含看不见的控制字符，请删除", "contains invisible control characters; delete them")))
             for pat, what in SECRETS:
                 if re.search(pat, translated):
                     errors.append(at(path, tr(f"译文包含{tr(*what)}，请删除", f"Remove {tr(*what)} from the translation")))
@@ -372,6 +379,8 @@ def entries(files, new, author, system=(), *, author_id=None):
     w = World({**files, **new})
     for path, t in new.items():
         say = lambda x: errors.append(at(path, x))
+        if CONTROL.search(t):
+            say(tr("包含看不见的控制字符，请删除", "contains invisible control characters; delete them"))
         for pat, what in SECRETS:
             for m in re.finditer(pat, t):
                 say(tr(f"包含{tr(*what)}（{m[0][:4]}…），请删除", f"contains {tr(*what)} ({m[0][:4]}…); delete it"))
@@ -394,6 +403,8 @@ def entries(files, new, author, system=(), *, author_id=None):
 
 
 def check_entry(w, x, say, human, warn, author, system, author_id):
+    if RESERVED.fullmatch(x.id):
+        say(tr("这个编号在 Windows 上无法保存，请更换", "this ID cannot be stored on Windows; choose another one"))
     if "lang" in x.head and x.head["lang"] not in ("zh", "en"):
         say(tr("lang 只能填写 zh 或 en", "lang must be zh or en"))
     odd = set(x.head) - FIELDS - set(system)

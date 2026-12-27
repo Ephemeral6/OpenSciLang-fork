@@ -29,7 +29,7 @@ def errors(rec):
     out, good, on_sign = [], 0, 0
     sign = sign_of(rec)
     text = rec.parts.get("依据", "")
-    for piece, quote in re.findall(r"\b((?:HD|H)\d+)\s*[「“\"]([^」”\"\n]+)[」”\"]", text):
+    for piece, quote in re.findall(r"\b((?:HD|H)\d+)\s*[「“\"]([^」”\"\n]{1,500})[」”\"]", text):
         if piece not in pieces():
             out.append(tr(f"资料中没有 {piece} 片", f"Piece {piece} is not in the data"))
         elif not any(quote.replace(" ", "") in l for l in pieces()[piece]):
