@@ -1,0 +1,27 @@
+50d7 counts on 22: {'S': 17, 'C': 5} | extra: {}
+O counts on 22: {'S': 14, 'Q': 3, 'C': 5} | extra: {'planted:X-Q': 'Q', 'planted:X-S': 'S', 'planted:X-C': 'C'}
+N counts on 22: {'S': 12, 'Q': 5, 'C': 5} | extra: {'planted:X-Q': 'Q', 'planted:X-S': 'S', 'planted:X-C': 'C'}
+H counts on 22: {'S': 14, 'Q': 3, 'C': 5} | extra: {'planted:X-Q': 'Q', 'planted:X-S': 'S', 'planted:X-C': 'C'}
+A counts on 22: {'S': 16, 'Q': 1, 'C': 5} | extra: {'P-Q': 'Q', 'P-C': 'C', '20261227-020143-ephemeral6-7c3e': 'S', 'P-S': 'S'}
+B counts on 22: {'S': 15, 'Q': 2, 'C': 5} | extra: {'P-Q': 'Q', 'P-C': 'C', '20261227-020143-ephemeral6-7c3e': 'S', 'P-S': 'S'}
+50d7 vs O: 3cls 19/22 kappa=0.701 | C/nonC 22/22 kappa=1.000 | diff [('20261226-072815-gavinnull-43d4', 'S', 'Q'), ('20261226-063733-gavinnull-7084', 'S', 'Q'), ('deep-mantle-table-audit', 'S', 'Q')]
+50d7 vs N: 3cls 17/22 kappa=0.569 | C/nonC 22/22 kappa=1.000 | diff [('20261226-072815-gavinnull-43d4', 'S', 'Q'), ('20261226-091848-gavinnull-18ab', 'S', 'Q'), ('kmec-bottom-balance', 'S', 'Q'), ('20261226-063733-gavinnull-7084', 'S', 'Q'), ('deep-mantle-table-audit', 'S', 'Q')]
+50d7 vs H: 3cls 19/22 kappa=0.701 | C/nonC 22/22 kappa=1.000 | diff [('20261226-072815-gavinnull-43d4', 'S', 'Q'), ('kmec-bottom-balance', 'S', 'Q'), ('20261226-063733-gavinnull-7084', 'S', 'Q')]
+50d7 vs A: 3cls 21/22 kappa=0.882 | C/nonC 22/22 kappa=1.000 | diff [('20261226-063733-gavinnull-7084', 'S', 'Q')]
+50d7 vs B: 3cls 20/22 kappa=0.784 | C/nonC 22/22 kappa=1.000 | diff [('20261226-072815-gavinnull-43d4', 'S', 'Q'), ('20261226-063733-gavinnull-7084', 'S', 'Q')]
+O vs N: 3cls 20/22 kappa=0.841 | C/nonC 22/22 kappa=1.000 | diff [('20261226-091848-gavinnull-18ab', 'S', 'Q'), ('kmec-bottom-balance', 'S', 'Q')]
+O vs H: 3cls 20/22 kappa=0.827 | C/nonC 22/22 kappa=1.000 | diff [('kmec-bottom-balance', 'S', 'Q'), ('deep-mantle-table-audit', 'Q', 'S')]
+O vs A: 3cls 20/22 kappa=0.810 | C/nonC 22/22 kappa=1.000 | diff [('20261226-072815-gavinnull-43d4', 'Q', 'S'), ('deep-mantle-table-audit', 'Q', 'S')]
+O vs B: 3cls 21/22 kappa=0.909 | C/nonC 22/22 kappa=1.000 | diff [('deep-mantle-table-audit', 'Q', 'S')]
+N vs H: 3cls 20/22 kappa=0.841 | C/nonC 22/22 kappa=1.000 | diff [('20261226-091848-gavinnull-18ab', 'Q', 'S'), ('deep-mantle-table-audit', 'Q', 'S')]
+N vs A: 3cls 18/22 kappa=0.664 | C/nonC 22/22 kappa=1.000 | diff [('20261226-072815-gavinnull-43d4', 'Q', 'S'), ('20261226-091848-gavinnull-18ab', 'Q', 'S'), ('kmec-bottom-balance', 'Q', 'S'), ('deep-mantle-table-audit', 'Q', 'S')]
+N vs B: 3cls 19/22 kappa=0.755 | C/nonC 22/22 kappa=1.000 | diff [('20261226-091848-gavinnull-18ab', 'Q', 'S'), ('kmec-bottom-balance', 'Q', 'S'), ('deep-mantle-table-audit', 'Q', 'S')]
+H vs A: 3cls 20/22 kappa=0.810 | C/nonC 22/22 kappa=1.000 | diff [('20261226-072815-gavinnull-43d4', 'Q', 'S'), ('kmec-bottom-balance', 'Q', 'S')]
+H vs B: 3cls 21/22 kappa=0.909 | C/nonC 22/22 kappa=1.000 | diff [('kmec-bottom-balance', 'Q', 'S')]
+A vs B: 3cls 21/22 kappa=0.899 | C/nonC 22/22 kappa=1.000 | diff [('20261226-072815-gavinnull-43d4', 'S', 'Q')]
+17/178 = 0.096  Wilson95 0.060-0.148
+16/178 = 0.090  Wilson95 0.056-0.141
+15/178 = 0.084  Wilson95 0.052-0.134
+22/178 = 0.124  Wilson95 0.083-0.180
+14/178 = 0.079  Wilson95 0.047-0.128
+12/178 = 0.067  Wilson95 0.039-0.114
