@@ -1,0 +1,25 @@
+== analytic: beta=1 median |x| = 0.5773502691896258  q90 = 2.064741604835056
+   sampled (no cap): median 0.5769 q90 2.0621
+== controls (s=20 kau, d=100 pc)
+   V=0 -> max|T| = 0.0
+   V radial 40 km/s: |E| = [0.03878505 0.03878505 0.03878505]  expect (s/d)*40 = 0.038785094488781
+== first-order check Z vs (|z|/d)|V_t|, and dc modes (beta=1, model a, d=100 pc, s=20 kau)
+   dc=star1 median Z=1.652e-02  median Z1=1.651e-02  median|Z-Z1|/Z1=8.92e-04  medZ/medE=0.852
+   dc=mean  median Z=1.652e-02  median Z1=1.651e-02  median|Z-Z1|/Z1=5.13e-04  medZ/medE=0.852
+   dc=own   median Z=8.590e-06  median Z1=1.651e-02  median|Z-Z1|/Z1=9.99e-01  medZ/medE=0.000
+== grid: ratio of medians Z/E, q90 Z/E, d threshold where median |T| = 0.05 vc (s=20 kau, 1 Msun)
+   vc(20 kau, 1 Msun) = 0.21061 km/s; 5% = 0.01053
+   beta=1.0 model=a: medZ/medE=0.855  q90Z/q90E=1.804  medT/medE=1.586  d_thr(T)=291.8 pc  d_thr(E only)=184.0 pc
+   beta=1.0 model=g: medZ/medE=0.905  q90Z/q90E=1.620  medT/medE=1.679  d_thr(T)=259.8 pc  d_thr(E only)=154.7 pc
+   beta=1.6 model=a: medZ/medE=0.719  q90Z/q90E=1.396  medT/medE=1.481  d_thr(T)=272.5 pc  d_thr(E only)=184.0 pc
+   beta=1.6 model=g: medZ/medE=0.758  q90Z/q90E=1.265  medT/medE=1.548  d_thr(T)=239.5 pc  d_thr(E only)=154.7 pc
+== cap sensitivity (beta=1, model a, d=100 pc): medZ/medE vs r cap
+   cap=0.2 pc: medZ/medE=0.712 q90Z/q90E=1.161
+   cap=0.5 pc: medZ/medE=0.831 q90Z/q90E=1.680
+   cap=1.0 pc: medZ/medE=0.849 q90Z/q90E=1.800
+   cap=5.0 pc: medZ/medE=0.855 q90Z/q90E=1.844
+== u>1 test at d=50 pc: self-consistent Kepler orbits, M=1 Msun, a Opik in [1,100] kau, keep 18<s_obs<22 kau
+   circ    model=a N=255978: f0=0.0000  f(obs)=0.2030  f(obs-E)=0.1500  f(true+E)=0.0383  excess 0.2030 -> 0.1500  (reduced by 26.1%)
+   circ    model=g N=255978: f0=0.0000  f(obs)=0.1933  f(obs-E)=0.1409  f(true+E)=0.0568  excess 0.1933 -> 0.1409  (reduced by 27.1%)
+   thermal model=a N=252797: f0=0.0640  f(obs)=0.1659  f(obs-E)=0.1341  f(true+E)=0.0943  excess 0.1020 -> 0.0701  (reduced by 31.2%)
+   thermal model=g N=252797: f0=0.0640  f(obs)=0.1708  f(obs-E)=0.1365  f(true+E)=0.0985  excess 0.1068 -> 0.0725  (reduced by 32.1%)

@@ -1,0 +1,20 @@
+== k values (k = ratio*d*sqrt(M)/(s/10kau)^1.5), s=20 kau, d=100 pc, cap 1 pc
+  model=a beta=1.0: kE med 3.260 q90 5.862 | kZ med 2.780 q90 10.572 | kT med 5.155 q90 11.374 | P(Z>E)=0.497
+  model=a beta=1.6: kE med 3.260 q90 5.862 | kZ med 2.336 q90 8.179 | kT med 4.816 q90 9.264 | P(Z>E)=0.450
+  model=g beta=1.0: kE med 2.747 q90 6.697 | kZ med 2.470 q90 10.818 | kT med 4.592 q90 12.299 | P(Z>E)=0.497
+  model=g beta=1.6: kE med 2.747 q90 6.697 | kZ med 2.068 q90 8.447 | kT med 4.233 q90 10.477 | P(Z>E)=0.450
+== tight cap 0.15 pc, gauss 25, s=20 kau, d=100 pc
+  beta=1.0: kZ med 1.703  medZ/medE 0.619
+  beta=1.6: kZ med 1.601  medZ/medE 0.582
+== u test, columns: none / common distance / minus exact E
+  sep=obs pow1.6 a[2000,100000] d= 50 model=g N=255080: med u 0.527/0.611/0.586  P(u>1) 0.0460/0.1315/0.0972  P(u>sqrt2) 0.00000/0.01653/0.01058  excess-reduction 40.1%
+  sep=obs pow1.6 a[2000,100000] d= 50 model=a N=255080: med u 0.527/0.610/0.587  P(u>1) 0.0460/0.1232/0.0922  P(u>sqrt2) 0.00000/0.00892/0.00632  excess-reduction 40.2%
+  sep=obs pow1.6 a[2000,100000] d=100 model=g N=255094: med u 0.527/0.557/0.550  P(u>1) 0.0460/0.0662/0.0570  P(u>sqrt2) 0.00000/0.00103/0.00070  excess-reduction 45.5%
+  sep=obs pow1.6 a[2000,100000] d=100 model=a N=255094: med u 0.527/0.556/0.550  P(u>1) 0.0460/0.0616/0.0541  P(u>sqrt2) 0.00000/0.00018/0.00012  excess-reduction 47.8%
+  sep=obs pow1.6 a[2000,100000] d=200 model=g N=255125: med u 0.527/0.537/0.535  P(u>1) 0.0460/0.0499/0.0478  P(u>sqrt2) 0.00000/0.00001/0.00000  excess-reduction 54.5%
+  sep=obs pow1.6 a[2000,100000] d=200 model=a N=255125: med u 0.527/0.536/0.535  P(u>1) 0.0460/0.0491/0.0473  P(u>sqrt2) 0.00000/0.00000/0.00000  excess-reduction 58.1%
+  sep=obs opik a[2000,100000] d= 50 model=g N=396950: med u 0.551/0.655/0.630  P(u>1) 0.0648/0.1729/0.1386  P(u>sqrt2) 0.00000/0.02742/0.01912  excess-reduction 31.8%
+  sep=obs opik a[2000,100000] d= 50 model=a N=396950: med u 0.551/0.657/0.634  P(u>1) 0.0648/0.1678/0.1356  P(u>sqrt2) 0.00000/0.01715/0.01280  excess-reduction 31.3%
+== same, but selecting and normalising on true projected separation s (first-round convention)
+  sep=true pow1.6 a[2000,100000] d= 50 model=g N=255110: med u 0.527/0.612/0.586  P(u>1) 0.0460/0.1305/0.0959  P(u>sqrt2) 0.00000/0.01598/0.01026  excess-reduction 41.0%
+  sep=true pow1.6 a[2000,100000] d= 50 model=a N=255110: med u 0.527/0.611/0.587  P(u>1) 0.0460/0.1226/0.0919  P(u>sqrt2) 0.00000/0.00902/0.00636  excess-reduction 40.1%

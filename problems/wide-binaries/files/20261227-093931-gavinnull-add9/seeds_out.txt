@@ -1,0 +1,43 @@
+== python seeds.py 50 g
+  seed=5001 d= 50 model=g N=254830: P(u>1) 0.0461/0.1310/0.0965  excess 0.08490 -> 0.05042  reduction 40.6%
+  seed=5002 d= 50 model=g N=254127: P(u>1) 0.0457/0.1305/0.0955  excess 0.08473 -> 0.04972  reduction 41.3%
+  seed=5003 d= 50 model=g N=255524: P(u>1) 0.0465/0.1318/0.0964  excess 0.08537 -> 0.04995  reduction 41.5%
+  seed=5004 d= 50 model=g N=255523: P(u>1) 0.0457/0.1303/0.0960  excess 0.08465 -> 0.05032  reduction 40.6%
+  seed=5005 d= 50 model=g N=255044: P(u>1) 0.0463/0.1307/0.0967  excess 0.08439 -> 0.05046  reduction 40.2%
+  seed=5006 d= 50 model=g N=255006: P(u>1) 0.0460/0.1312/0.0971  excess 0.08520 -> 0.05110  reduction 40.0%
+  seed=5007 d= 50 model=g N=254506: P(u>1) 0.0453/0.1330/0.0971  excess 0.08763 -> 0.05172  reduction 41.0%
+  seed=5008 d= 50 model=g N=255924: P(u>1) 0.0452/0.1301/0.0955  excess 0.08499 -> 0.05039  reduction 40.7%
+d=50 model=g: reduction mean 40.7%  sd 0.5% (ddof=1)  range 40.0-41.5%
+== python seeds.py 50 a
+  seed=5001 d= 50 model=a N=254830: P(u>1) 0.0461/0.1240/0.0929  excess 0.07795 -> 0.04687  reduction 39.9%
+  seed=5002 d= 50 model=a N=254127: P(u>1) 0.0457/0.1234/0.0914  excess 0.07771 -> 0.04563  reduction 41.3%
+  seed=5003 d= 50 model=a N=255524: P(u>1) 0.0465/0.1248/0.0925  excess 0.07836 -> 0.04603  reduction 41.3%
+  seed=5004 d= 50 model=a N=255523: P(u>1) 0.0457/0.1224/0.0920  excess 0.07672 -> 0.04633  reduction 39.6%
+  seed=5005 d= 50 model=a N=255044: P(u>1) 0.0463/0.1229/0.0920  excess 0.07663 -> 0.04568  reduction 40.4%
+  seed=5006 d= 50 model=a N=255006: P(u>1) 0.0460/0.1244/0.0923  excess 0.07839 -> 0.04632  reduction 40.9%
+  seed=5007 d= 50 model=a N=254506: P(u>1) 0.0453/0.1250/0.0928  excess 0.07971 -> 0.04745  reduction 40.5%
+  seed=5008 d= 50 model=a N=255924: P(u>1) 0.0452/0.1232/0.0918  excess 0.07802 -> 0.04667  reduction 40.2%
+d=50 model=a: reduction mean 40.5%  sd 0.6% (ddof=1)  range 39.6-41.3%
+== python seeds.py 200 g
+  seed=5001 d=200 model=g N=254772: P(u>1) 0.0461/0.0501/0.0478  excess 0.00405 -> 0.00172  reduction 57.6%
+  seed=5002 d=200 model=g N=254173: P(u>1) 0.0457/0.0492/0.0472  excess 0.00351 -> 0.00148  reduction 57.8%
+  seed=5003 d=200 model=g N=255567: P(u>1) 0.0464/0.0504/0.0482  excess 0.00395 -> 0.00176  reduction 55.5%
+  seed=5004 d=200 model=g N=255532: P(u>1) 0.0456/0.0494/0.0473  excess 0.00377 -> 0.00169  reduction 55.2%
+  seed=5005 d=200 model=g N=255057: P(u>1) 0.0463/0.0500/0.0479  excess 0.00367 -> 0.00160  reduction 56.4%
+  seed=5006 d=200 model=g N=254969: P(u>1) 0.0460/0.0502/0.0479  excess 0.00419 -> 0.00189  reduction 54.8%
+  seed=5007 d=200 model=g N=254483: P(u>1) 0.0454/0.0493/0.0471  excess 0.00394 -> 0.00173  reduction 56.1%
+  seed=5008 d=200 model=g N=255873: P(u>1) 0.0451/0.0491/0.0470  excess 0.00397 -> 0.00186  reduction 53.3%
+d=200 model=g: reduction mean 55.9%  sd 1.5% (ddof=1)  range 53.3-57.8%
+== python seeds.py 200 a
+  seed=5001 d=200 model=a N=254772: P(u>1) 0.0461/0.0494/0.0473  excess 0.00333 -> 0.00121  reduction 63.6%
+  seed=5002 d=200 model=a N=254173: P(u>1) 0.0457/0.0486/0.0468  excess 0.00284 -> 0.00104  reduction 63.3%
+  seed=5003 d=200 model=a N=255567: P(u>1) 0.0464/0.0494/0.0477  excess 0.00302 -> 0.00126  reduction 58.1%
+  seed=5004 d=200 model=a N=255532: P(u>1) 0.0456/0.0487/0.0468  excess 0.00306 -> 0.00122  reduction 60.2%
+  seed=5005 d=200 model=a N=255057: P(u>1) 0.0463/0.0491/0.0474  excess 0.00274 -> 0.00108  reduction 60.6%
+  seed=5006 d=200 model=a N=254969: P(u>1) 0.0460/0.0492/0.0473  excess 0.00317 -> 0.00126  reduction 60.3%
+  seed=5007 d=200 model=a N=254483: P(u>1) 0.0454/0.0486/0.0465  excess 0.00322 -> 0.00117  reduction 63.5%
+  seed=5008 d=200 model=a N=255873: P(u>1) 0.0451/0.0484/0.0466  excess 0.00325 -> 0.00151  reduction 53.6%
+d=200 model=a: reduction mean 60.4%  sd 3.4% (ddof=1)  range 53.6-63.6%
+== python seeds.py circ
+  circ model=a N=255978: count(u0>1)=0  max u0=0.9999938386  P(u>1) none 0.000000
+  circ model=g N=255978: count(u0>1)=0  max u0=0.9999938386  P(u>1) none 0.000000
