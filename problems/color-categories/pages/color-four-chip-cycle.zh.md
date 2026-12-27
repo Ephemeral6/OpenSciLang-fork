@@ -148,6 +148,12 @@ python -B -X utf8 verify.py WCS-Data-20110316.zip new-rectangles.csv --lp
 
 直接和间接引用的结果中，有 1 条未经他人验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](color-grid-coupling.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 10:06 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

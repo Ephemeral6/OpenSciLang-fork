@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 6 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 23 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 1 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 1 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](../problems/color-categories/pages/color-grid-coupling.zh.md) · 未经他人验证
 - 2026-12-27 · [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](../problems/bronze-age-tin/pages/tin-weight-triangle.zh.md) · 未经他人验证
 - 2026-12-27 · [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md) · 未经他人验证
 - 2026-12-27 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) · 未经他人验证
 - 2026-12-27 · [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../problems/color-categories/pages/color-four-chip-cycle.zh.md) · 未经他人验证
-- 2026-12-27 · [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -356,3 +356,4 @@
 - [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md)（未经他人验证）
 - [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md)（未经他人验证）
 - [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](../problems/bronze-age-tin/pages/tin-weight-triangle.zh.md)（未经他人验证）
+- [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](../problems/color-categories/pages/color-grid-coupling.zh.md)（未经他人验证）

@@ -31213,5 +31213,54 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261227-095203-gavinnull-3582.md"
+ },
+ {
+  "id": "color-grid-coupling",
+  "problem": "color-categories",
+  "title": "320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%",
+  "titles": {
+   "en": "Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-100659",
+  "up": "color-four-chip-cycle",
+  "uses": [
+   "color-four-chip-cycle",
+   "color-switch-counts",
+   "color-speakers",
+   "color-categories"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "audit.py",
+   "bounds.csv",
+   "claim.json",
+   "cohorts.csv",
+   "controls.py",
+   "grid.png",
+   "grid.py",
+   "lower.py",
+   "paths.jsonl",
+   "plot.py",
+   "price.py",
+   "prices.txt",
+   "projection.py",
+   "refine.py",
+   "relaxed.csv",
+   "stats.py",
+   "swaps.cpp",
+   "tables.py",
+   "trials.csv",
+   "triangles.py",
+   "upper.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-grid-coupling.md"
  }
 ]

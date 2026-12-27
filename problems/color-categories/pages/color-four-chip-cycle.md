@@ -148,6 +148,12 @@ The same m respondents each give one answer at each of four chips on a cycle. Gi
 
 Results cited directly or indirectly that have not been verified by others: 1.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](color-grid-coupling.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:06 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

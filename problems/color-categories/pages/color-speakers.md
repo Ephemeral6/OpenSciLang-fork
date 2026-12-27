@@ -32,6 +32,7 @@ Check the method on both examples above. Document pair selection, matched sample
 ## Cited by
 
 - [The four separate minima for name changes around a square of color chips can be incompatible](color-four-chip-cycle.md)
+- [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](color-grid-coupling.md)
 
 ## Participate
 
