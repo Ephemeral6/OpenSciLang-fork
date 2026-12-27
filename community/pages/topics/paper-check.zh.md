@@ -52,6 +52,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 已验证，结果一致
 - [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.zh.md) · 已验证，结论有分歧
+- [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 已验证，结论有分歧
 - [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
@@ -99,4 +100,4 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../../../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../../../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../../../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零](../../../problems/paper-check/pages/20261227-122802-gavinnull-540e.zh.md) · 验证：结果一致；未经他人验证
+- [部分一致：式 (2) 漏因子 2、G＿r 可复算成立，Isasa 对照的舍入解释不成立](../../../problems/paper-check/pages/20261227-123013-gavinnull-20d0.zh.md) · 验证：部分一致；未经他人验证

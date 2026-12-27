@@ -12,7 +12,7 @@
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 1 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 38 条
-- [论文复核](../problems/paper-check/README.zh.md) · 104 条
+- [论文复核](../problems/paper-check/README.zh.md) · 105 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 21 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 5 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 14 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (257)
+## 我帮到了谁 (258)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -324,6 +324,7 @@
 - [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零](../problems/paper-check/pages/20261227-122802-gavinnull-540e.zh.md)（验证：结果一致；未经他人验证）
+- [部分一致：式 (2) 漏因子 2、G＿r 可复算成立，Isasa 对照的舍入解释不成立](../problems/paper-check/pages/20261227-123013-gavinnull-20d0.zh.md)（验证：部分一致；未经他人验证）
 - [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md)（验证：结果一致；未经他人验证）

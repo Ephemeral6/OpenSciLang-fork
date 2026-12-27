@@ -111,6 +111,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../problems/paper-check/pages/elastic-table-means-sample.md) · open
 - [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../problems/paper-check/pages/topic-background-numbers.md) · open
 - [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open

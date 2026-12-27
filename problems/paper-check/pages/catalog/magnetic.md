@@ -17,7 +17,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2025 | [Determination of Magnetic Anisotropy Tensors in Actinide Complexes Using Torque Magnetometry: A U(IV) Case Study](https://doi.org/10.1021/jacs.5c16992)  | `magnetic-d84a3d99d24b` | [1](../../../paper-check/pages/20261226-184028-ephemeral6-7db6.md) |
 | 2018 | [Magnetic Anisotropy in Single Crystals: A Review](https://doi.org/10.3390/geosciences8080302)  | `magnetic-6b1ee5c456cc` | [1](../../../pool/pages/legacy-9a403026a657.md) |
-| 2017 | [Spin Hall magnetoresistance at the interface between platinum and cobalt ferrite thin films with large magnetic anisotropy](https://doi.org/10.1063/1.4978582)  | `magnetic-24446d1451ee` | [1](../../../paper-check/pages/smr-cofe2o4-eq2-factor.md) |
+| 2017 | [Spin Hall magnetoresistance at the interface between platinum and cobalt ferrite thin films with large magnetic anisotropy](https://doi.org/10.1063/1.4978582)  | `magnetic-24446d1451ee` | [1](../../../paper-check/pages/20261227-123013-gavinnull-20d0.md) [2](../../../paper-check/pages/smr-cofe2o4-eq2-factor.md) |
 
 ## Other candidates
 

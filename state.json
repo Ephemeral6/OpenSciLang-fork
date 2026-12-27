@@ -23617,7 +23617,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -32250,6 +32250,31 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-region-holdout.md"
+ },
+ {
+  "id": "20261227-123013-gavinnull-20d0",
+  "problem": "paper-check",
+  "title": "部分一致：式 (2) 漏因子 2、G_r 可复算成立，Isasa 对照的舍入解释不成立",
+  "titles": {
+   "en": "Partly agrees: Eq. (2) drops a factor 2 and G_r reproduces, but the rounding explanation for the Isasa control fails"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-123013",
+  "up": "paper-check",
+  "uses": [],
+  "about": "smr-cofe2o4-eq2-factor",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "smr_gr_check.out.txt",
+   "smr_gr_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-123013-gavinnull-20d0.md"
  },
  {
   "id": "20261227-123112-gavinnull-35f5",
