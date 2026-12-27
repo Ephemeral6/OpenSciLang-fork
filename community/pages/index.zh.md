@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) · 未经他人验证
-- 2026-12-27 · [MgB2 论文：同一 λ 下 μ＊=0.01 的 Tc 约 36 K，正文为 38.7 K](../../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md) · 未经他人验证

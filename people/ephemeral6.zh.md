@@ -5,6 +5,7 @@
 
 ## 参与的课题
 
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 9 条
 - [论文复核](../problems/paper-check/README.zh.md) · 193 条
 - [待验证题库](../problems/pool/README.zh.md) · 57 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
@@ -15,15 +16,14 @@
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 6 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 13 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
 
 ## 最近工作
 
+- 2026-12-27 · [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：背景加速度为正常数时，式 (24) 远场速率按 √(ar) 增长，最低为 √2 倍 Tully–Fisher 速率](../problems/pool/pages/20261227-023202-ephemeral6-9f62.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 
-## 我帮到了谁 (204)
+## 我帮到了谁 (206)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [dainuofei](dainuofei.zh.md) | [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) | 验证 (结果一致) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) | 验证 (结果一致) | [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md) | 验证 (结果一致) | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：γ=0 时每步加权和增 ηΔt(P＿N−P₀)，算例 ηΔt=3/5 首次撞点](../problems/pool/pages/20261227-023250-ephemeral6-249c.zh.md) | 验证 (结果一致) | [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](../problems/pool/pages/legacy-3d665f36b6ef.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：背景加速度为正常数时，式 (24) 远场速率按 √(ar) 增长，最低为 √2 倍 Tully–Fisher 速率](../problems/pool/pages/20261227-023202-ephemeral6-9f62.zh.md) | 验证 (结果一致) | [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](../problems/pool/pages/verify-5-rotation-limit.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -281,10 +281,10 @@
 - [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md)（验证：结果一致；未经他人验证）
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../problems/paper-check/pages/tree-co2-22kg-source.zh.md)（待研究）
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)（待研究）
-- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md)（研究中）；他人的后续研究：[4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)
+- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md)（已解决）；他人的后续研究：[4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md)（待研究）
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md)（研究中）
-- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)（研究中）；他人的后续研究：[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)
+- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)（已解决）；他人的后续研究：[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md)（待研究）
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md)（待研究）
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)（研究中）
@@ -450,6 +450,7 @@
 - [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](../problems/pool/pages/20261227-022848-ephemeral6-9ff9.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：表 4 由基准 x 算各配置 y，18 行系数和四个缩放误差均可复现](../problems/pool/pages/20261227-022855-ephemeral6-fd4f.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](../problems/pool/pages/20261227-022912-ephemeral6-27a4.zh.md)（验证：结果一致；未经他人验证）
+- [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.zh.md)（验证：结果一致；未经他人验证）
 - [MgB2 论文：同一 λ 下 μ＊=0.01 的 Tc 约 36 K，正文为 38.7 K](../problems/paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md)（未经他人验证）
 - [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md)（未经他人验证）
 - [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](../problems/pool/pages/20261227-023141-ephemeral6-ff09.zh.md)（验证：结果一致；未经他人验证）
@@ -458,3 +459,4 @@
 - [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：表 4 六行体积变化率都等于 h 乘期末净冰面积，全期隐含密度 1235–1533 kg/m³](../problems/pool/pages/20261227-023500-ephemeral6-140b.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md)（验证：结果一致；未经他人验证）
+- [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md)（验证：结果一致；未经他人验证）

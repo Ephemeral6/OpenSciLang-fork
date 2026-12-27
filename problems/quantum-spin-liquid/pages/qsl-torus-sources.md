@@ -5,7 +5,7 @@
 
 Part of: [At absolute zero, can spins on a square grid stay disordered like a liquid?](../README.md) → ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements"](qsl-q-benchmark-table.md)
 
-**Verification: problem solved; not verified by others** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 22:49 UTC
+**Verification: problem solved; verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 22:49 UTC
 
 Verifies: ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements"](qsl-q-benchmark-table.md). Scope: 摘录并核对两种尺寸的公开能量、单位、转引与冲突，复算扇区维数和数值差异，未重做对角化
 
@@ -164,6 +164,12 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited records
 
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../README.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold"](20261227-023532-ephemeral6-a695.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:35 |
 
 ## Cited by
 

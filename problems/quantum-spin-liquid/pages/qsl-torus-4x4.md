@@ -5,7 +5,7 @@
 
 Part of: [At absolute zero, can spins on a square grid stay disordered like a liquid?](../README.md) → ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](qsl-q-torus-4x4.md)
 
-**Verification: problem solved; not verified by others** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 23:10 UTC
+**Verification: problem solved; verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 23:10 UTC
 
 Verifies: ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](qsl-q-torus-4x4.md). Scope: 完成全部五项。独立计算环面和开放 4×4 在 g=0、0.50、0.55 的前 12 个不同能量、自旋、空间标签和基态关联，检验隐藏简并与重边。另对全部非负耦合比证明环面基态唯一、两次单态与三重态换序及归一化隙的全局最小值。
 
@@ -256,7 +256,13 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](20261226-135133-gavinnull-6c5f.md)
 - [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](qsl-torus-sources.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice"](20261227-022943-ephemeral6-785a.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:29 |
 
 ## Participate
 

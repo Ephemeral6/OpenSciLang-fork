@@ -19,21 +19,21 @@
 
 - 2026-12-26 · [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../problems/wide-binaries/pages/wide-rv-epochs.md) · not verified by others
 - 2026-12-26 · [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../problems/kelvin-foam/pages/kelvin-m-triplet.md) · not verified by others
-- 2026-12-26 · [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · Verification: problem solved; not verified by others
-- 2026-12-26 · [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · Verification: problem solved; not verified by others
+- 2026-12-26 · [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · Verification: problem solved; verified, results agree
+- 2026-12-26 · [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · Verification: problem solved; verified, results agree
 - 2026-12-26 · [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (47)
+## How others responded to my work (49)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arith…](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) | verification (results agree) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
+| [Ephemeral6](ephemeral6.md) | ["Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and sing…](../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.md) | verification (results agree) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) |
 | [Ephemeral6](ephemeral6.md) | ["Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the or…](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md) | citation | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 | [Ephemeral6](ephemeral6.md) | ["Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for …](../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) | verification (results agree) | [Near-wall variance peaks in three pipe experiments do not reliably separate two growth la…](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) |
 | [GavinNull](gavinnull.md) | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125…](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) | verification (results agree) | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) |
-| [GavinNull](gavinnull.md) | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125…](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
-| [GavinNull](gavinnull.md) | ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125…](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
 
 ## How I helped others (146)
 
@@ -85,7 +85,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) (Verification: problem solved; verified, results agree)
 - [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) (verified, results agree)
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) (not verified by others)
-- [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) (Verification: problem solved; not verified by others)
-- [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) (Verification: problem solved; not verified by others)
+- [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) (Verification: problem solved; verified, results agree)
+- [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) (Verification: problem solved; verified, results agree)
 - [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../problems/kelvin-foam/pages/kelvin-m-triplet.md) (not verified by others)
 - [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../problems/wide-binaries/pages/wide-rv-epochs.md) (not verified by others)
