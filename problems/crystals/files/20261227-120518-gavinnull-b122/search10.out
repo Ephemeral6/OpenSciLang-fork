@@ -1,0 +1,35 @@
+# WIN=0.469,0.530,-0.104 4096 3000 1 9
+window dots [0.469,0.53] U [-1,-0.104] npts=9 starts=4096 iters=3000 seed=1
+min total penalty 0.000e+00, min max-violation 0.000e+00
+starts with max-violation < 1e-9: 10  < 1e-4: 10  < 1e-3: 10
+best config: positive dots 13, angle extremes near [58.0194, 60.4969], min far 95.9839
+
+# WIN=0.4540,0.5446,-0.1045 8192 3000 11 10
+window dots [0.454,0.5446] U [-1,-0.1045] npts=10 starts=8192 iters=3000 seed=11
+min total penalty 0.000e+00, min max-violation 0.000e+00
+starts with max-violation < 1e-9: 3  < 1e-4: 3  < 1e-3: 3
+best config: positive dots 18, angle extremes near [57.0839, 62.8696], min far 96.0748
+
+# WIN=0.469,0.530,-0.104 16384 3000 21 10
+window dots [0.469,0.53] U [-1,-0.104] npts=10 starts=16384 iters=3000 seed=21
+min total penalty 1.035e-04, min max-violation 3.722e-03
+starts with max-violation < 1e-9: 0  < 1e-4: 0  < 1e-3: 0
+best config: positive dots 18, angle extremes near [57.7427, 62.2552], min far 95.7552
+
+# WIN=0.469,0.530,-0.104 16384 3000 22 10
+window dots [0.469,0.53] U [-1,-0.104] npts=10 starts=16384 iters=3000 seed=22
+min total penalty 1.994e-04, min max-violation 4.682e-03
+starts with max-violation < 1e-9: 0  < 1e-4: 0  < 1e-3: 0
+best config: positive dots 17, angle extremes near [57.7516, 62.3339], min far 95.7631
+
+# WIN=0.469,0.530,-0.104 16384 3000 23 10
+window dots [0.469,0.53] U [-1,-0.104] npts=10 starts=16384 iters=3000 seed=23
+min total penalty 1.035e-04, min max-violation 3.722e-03
+starts with max-violation < 1e-9: 0  < 1e-4: 0  < 1e-3: 0
+best config: positive dots 18, angle extremes near [57.7427, 62.2552], min far 95.7552
+
+# WIN=0.469,0.530,-0.104 16384 3000 24 10
+window dots [0.469,0.53] U [-1,-0.104] npts=10 starts=16384 iters=3000 seed=24
+min total penalty 1.035e-04, min max-violation 3.722e-03
+starts with max-violation < 1e-9: 0  < 1e-4: 0  < 1e-3: 0
+best config: positive dots 18, angle extremes near [57.7427, 62.2552], min far 95.7552
