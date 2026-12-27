@@ -1,0 +1,235 @@
+⚠ [9047/9130] Replayed LJStability.Radial
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Constructions.HaarToSphere` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Function.JacobianOneDim` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.Analysis.InnerProductSpace.Projection.Reflection` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9048/9130] Replayed LJStability.Poly
+warning: LJStability/Poly.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Poly.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9050/9130] Replayed LJStability.Cert
+info: LJStability/Cert.lean:43:0: 'LJ.Q_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9051/9130] Replayed LJStability.Moments
+warning: LJStability/Moments.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Moments.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9052/9130] Replayed LJStability.Stability
+info: LJStability/Stability.lean:234:0: 'LJ.lennardJones_energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9053/9130] Replayed LJStability.Audit
+info: LJStability/Audit.lean:22:0: 'lennard_jones_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9077/9130] Built LJCrystal.Comp (632ms)
+✔ [9078/9130] Built LJCrystal.CheckHinf (25s)
+✔ [9079/9130] Built LJCrystal.CheckH25 (157s)
+✔ [9080/9130] Built LJCrystal.CheckH10 (158s)
+✔ [9081/9130] Built LJCrystal.CheckH13 (159s)
+✔ [9082/9130] Built LJCrystal.CheckH15 (160s)
+✔ [9083/9130] Built LJCrystal.CheckH19 (161s)
+✔ [9085/9130] Built LJCrystal.CheckH11 (162s)
+⚠ [9086/9130] Replayed LJCeiling.BallSound
+warning: LJCeiling/BallSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9087/9130] Replayed LJCeiling.Defs
+warning: LJCeiling/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9088/9130] Built LJCrystal.CheckH09 (162s)
+⚠ [9091/9130] Replayed LJCeiling.Sound
+warning: LJCeiling/Sound.lean:172:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCeiling/Sound.lean:183:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9093/9130] Replayed LJCeiling.Main1
+warning: LJCeiling/Main1.lean:103:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: LJCeiling/Main1.lean:117:0: 'LJC.Fhat_ge_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9094/9130] Replayed LJCeiling.Scale
+warning: LJCeiling/Scale.lean:19:36: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9096/9130] Replayed LJCeiling.AnalyticB
+warning: LJCeiling/AnalyticB.lean:55:31: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [indicator]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LJCeiling/AnalyticB.lean:84:30: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [F, indicator, h, hiff.2 h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LJCeiling/AnalyticB.lean:86:30: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [F, indicator, h, h']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LJCeiling/AnalyticB.lean:89:10: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LJCeiling/AnalyticB.lean:113:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LJCeiling/AnalyticB.lean:131:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LJCeiling/AnalyticB.lean:138:31: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [indicator, hφ, not_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9097/9130] Replayed LJCeiling.AnalyticC
+warning: LJCeiling/AnalyticC.lean:48:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: LJCeiling/AnalyticC.lean:116:31: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [indicator]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [9098/9130] Replayed LJCeiling.Analytic
+info: LJCeiling/Analytic.lean:108:0: 'LJC.weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9099/9130] Built LJCrystal.CheckH06 (160s)
+ℹ [9100/9130] Replayed LJCeiling.Main
+info: LJCeiling/Main.lean:82:0: 'LJC.Fhat_ge_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCeiling/Main.lean:83:0: 'LJC.weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCeiling/Main.lean:84:0: 'LJC.two_point_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9101/9130] Built LJCrystal.CheckH16 (163s)
+✔ [9102/9130] Built LJCrystal.CheckH20 (163s)
+✔ [9103/9130] Built LJCrystal.CheckH08 (163s)
+✔ [9104/9130] Built LJCrystal.CheckH05 (161s)
+✔ [9105/9130] Built LJCrystal.CheckH14 (164s)
+✔ [9106/9130] Built LJCrystal.CheckH21 (164s)
+✔ [9107/9130] Built LJCrystal.CheckH23 (164s)
+✔ [9108/9130] Built LJCrystal.CheckH17 (164s)
+✔ [9109/9130] Built LJCrystal.CheckF6 (164s)
+✔ [9110/9130] Built LJCrystal.CheckH07 (166s)
+✔ [9111/9130] Built LJCrystal.CheckH22 (166s)
+✔ [9112/9130] Built LJCrystal.CheckH24 (166s)
+✔ [9113/9130] Built LJCrystal.CheckH12 (168s)
+✔ [9114/9130] Built LJCrystal.CheckF3 (169s)
+✔ [9115/9130] Built LJCrystal.CheckH04 (150s)
+✔ [9116/9130] Built LJCrystal.CheckH00 (55s)
+✔ [9117/9130] Built LJCrystal.CheckH03 (105s)
+✔ [9118/9130] Built LJCrystal.CheckH02 (106s)
+✔ [9119/9130] Built LJCrystal.CheckH18 (105s)
+✔ [9120/9130] Built LJCrystal.CheckH01 (107s)
+⚠ [9121/9130] Built LJCrystal.Defs (690s)
+warning: LJCrystal/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9122/9130] Built LJCrystal.Box (692s)
+warning: LJCrystal/Box.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJCrystal/Box.lean:30:60: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9123/9130] Built LJCrystal.Geom (51s)
+warning: LJCrystal/Geom.lean:325:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCrystal/Geom.lean:326:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCrystal/Geom.lean:329:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCrystal/Geom.lean:330:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9124/9130] Built LJCrystal.Bound (64s)
+warning: LJCrystal/Bound.lean:96:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LJCrystal/Bound.lean:202:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCrystal/Bound.lean:229:2: Unused tactic linter: `push_cast at hS hC` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LJCrystal/Bound.lean:357:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LJCrystal/Bound.lean:364:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCrystal/Bound.lean:475:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LJCrystal/Bound.lean:481:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCrystal/Bound.lean:514:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9125/9130] Built LJCrystal.Certified (8.5s)
+✔ [9126/9130] Built LJCrystal.Control (6.8s)
+⚠ [9127/9130] Built LJCrystal.Main (8.9s)
+warning: LJCrystal/Main.lean:55:23: This simp argument is unused:
+  norm_sq_fcc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Ff, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LJCrystal/Main.lean:99:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCrystal/Main.lean:115:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCrystal/Main.lean:83:25: This simp argument is unused:
+  norm_sq_hcp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fs, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [9128/9130] Built LJCrystal.Axioms (7.0s)
+info: LJCrystal/Axioms.lean:4:0: 'LJX.tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCrystal/Axioms.lean:5:0: 'LJX.fcc_energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCrystal/Axioms.lean:6:0: 'LJX.hcp_energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCrystal/Axioms.lean:7:0: 'LJX.fcc_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCrystal/Axioms.lean:8:0: 'LJX.hcp_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCrystal/Axioms.lean:9:0: 'LJX.crystals_above_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCrystal/Axioms.lean:10:0: 'LJX.two_point_below_crystals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCrystal/Axioms.lean:11:0: 'LJX.fcc_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCrystal/Axioms.lean:12:0: 'LJX.kernel_control' does not depend on any axioms
+✔ [9129/9130] Built LJCrystal (6.3s)
+Build completed successfully (9130 jobs).
+EXIT 0  wall 1009 s
