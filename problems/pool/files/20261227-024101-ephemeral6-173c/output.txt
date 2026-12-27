@@ -1,0 +1,65 @@
+== Positive controls: analytic Lane-Emden ==
+  n=1 max|Psi-sin x/x| = 1.11e-12;  n=5 max|Psi-Plummer| = 1.41e-12; m(1e6) = 1.732051 vs sqrt3 = 1.732051
+== Claim 1: mu=0 polytrope with n = nu + 3/2 ==
+  n: 6.632  (record 6.632, rel diff 0.00e+00) -> AGREE
+  damping (n-5)/(n-1): 0.289773  (record 0.28977, rel diff 9.41e-06) -> AGREE
+  lambda: 0.355114  (record 0.35511, rel diff 1.02e-05) -> AGREE
+  gamma_out = 2n/(n-1): 2.35511  (record 2.35511, rel diff 1.54e-06) -> AGREE
+  mass exponent 3-gamma_out: 0.644886  (record 0.64489, rel diff 5.64e-06) -> AGREE
+  Eq.(19) numerical rho-hat(0.37) = 0.02163764358; polytrope rho0*Psi^n = 0.02163764358
+== Claim 2: Halo 02 integration (q=11.95, r_s=27.1 kpc, R200m=427 kpc) ==
+  rho-hat(0): 15.8087  (record 15.8087, rel diff 6.73e-08) -> AGREE
+  sigma_r(0) = (nu+5/2)^-1/2: 0.361977  (record 0.361977, rel diff 3.62e-07) -> AGREE
+  sigma_r^2(0.5) via Eq.(24) quadrature vs Psi/(nu+5/2): 0.0655136  (record 0.0655136, rel diff 1.48e-15) -> AGREE
+  convergence (x0 1e-4 vs 1e-5, rtol 1e-11 vs 1e-12): dM_vir=1.7e-12, dM_end/M=3.9e-12
+  sqrt(k) = 4.077266; truncated=False; min Psi on [1e-4,1e7] = 2.510e-03
+  gamma(R200m): 1.63766  (record 1.6377, abs diff 3.86e-05) -> AGREE
+  M-hat_vir: 0.606914  (record 0.6069, rel diff 2.31e-05) -> AGREE
+  M-hat(x=1e7): 2035.15  (record 2035.15, rel diff 7.37e-07) -> AGREE
+  r at x=1e7 [Mpc]: 66466.1  (record 66466.1, rel diff 1.16e-07) -> AGREE
+  M(1e7)/M_vir: 3353.28  (record 3353.3, rel diff 6.49e-06) -> AGREE
+  local mass exponent over last decade = 0.5887 (asymptote 1-lambda = 0.6449); slope at 1e7 = 2.19285 (record 2.19285)
+  nu-0.019:
+    gamma(R200m) nu-0.019: 1.63719  (record 1.6372, abs diff 6.16e-06) -> AGREE
+    M-hat_vir nu-0.019: 0.603376  (record 0.6034, rel diff 4.01e-05) -> AGREE
+    M-hat(1e7) nu-0.019: 1992.72  (record 1992.7, rel diff 1.25e-05) -> AGREE
+  nu+0.019:
+    gamma(R200m) nu+0.019: 1.63818  (record 1.6382, abs diff 2.06e-05) -> AGREE
+    M-hat_vir nu+0.019: 0.610438  (record 0.6104, rel diff 6.30e-05) -> AGREE
+    M-hat(1e7) nu+0.019: 2078.12  (record 2078.1, rel diff 8.76e-06) -> AGREE
+== Claim 3: fixed-C vs free-C power law fitted to Table 3 Form 1 on 400-pt grid ==
+  nu (C fixed 0.391): 5.11753  (record 5.1175, abs diff 2.96e-05) -> AGREE
+  proxy MSLE (C fixed): 0.529161  (record 0.5292, abs diff 3.94e-05) -> AGREE
+  C_free: 0.13334  (record 0.13334, rel diff 1.89e-06) -> AGREE
+  nu_free: 4.4345  (record 4.4345, abs diff 2.60e-06) -> AGREE
+  proxy MSLE (free): 0.434866  (record 0.4349, abs diff 3.45e-05) -> AGREE
+  n_free = nu_free + 3/2: 5.9345  (record 5.9345, abs diff 2.60e-06) -> AGREE
+  free-C gamma(R200m): 2.19036  (record 2.1904, abs diff 3.54e-05) -> AGREE
+  free-C M-hat_vir: 0.726986  (record 0.727, rel diff 1.89e-05) -> AGREE
+  free-C M-hat(1e7): 1472.79  (record 1472.8, rel diff 4.17e-06) -> AGREE
+  exponent shift attributed to fixed intercept: 0.6830 (record +0.68)
+== Claim 4: singular cusp integrator; positive control = Table 4 Form 1 ==
+  Form 1 (x0=1e-06): gamma_in=0.9172 (Table 4 0.917), gamma(R200m)=3.2227 (Table 4 3.22), M_vir=1.8903
+  Form 1 (x0=1e-08): gamma_in=0.9172 (Table 4 0.917), gamma(R200m)=3.2227 (Table 4 3.22), M_vir=1.8903
+  Form 1 gamma_in (Table 4): 0.917163  (record 0.917, abs diff 1.63e-04) -> AGREE
+  Form 1 gamma(R200m) (Table 4): 3.22265  (record 3.22, abs diff 2.65e-03) -> AGREE
+  Form 2 gamma_in (Table 4): 0.841251  (record 0.841, abs diff 2.51e-04) -> AGREE
+  Form 2 gamma(R200m) (Table 4): 3.14362  (record 3.14, abs diff 3.62e-03) -> AGREE
+  pysr-ratio (nu=mu=ln10, C=1.920e-3): M_vir=1.8890 (x0=1e-6: 1.8890), gamma(R200m)=3.2930
+  pysr-ratio M-hat_vir: 1.88895  (record 1.889, rel diff 2.53e-05) -> AGREE
+  M_vir ratio fitted/ratio: 0.321297  (record 0.321, abs diff 2.97e-04) -> AGREE
+  pysr-power (nu=ln10, mu=0, C=0.391): n=3.8026, first zero x1=12.2629, r_trunc=52.42 kpc = 0.1228 R200m
+  pysr-power r_trunc [kpc]: 52.415  (record 52.4, rel diff 2.87e-04) -> AGREE
+  pysr-power r_trunc/R200m: 0.122752  (record 0.123, abs diff 2.48e-04) -> AGREE
+== Claim 5: Eq.(18) score ==
+  exp(0.849*2): 5.46301  (record 5.463, rel diff 1.91e-06) -> AGREE
+  2.658/0.483: 5.50311  (record 5.503, rel diff 1.92e-05) -> AGREE
+== Negative controls (error injection): each must be flagged DIFFER ==
+  q=4*pi instead of 11.95: rho-hat(0)=17.0474 -> flagged
+  C=1.910e-3 instead of 0.391: M-hat_vir=3.9610 -> flagged
+  n=4.5 (<5): truncated at x=31.8365 -> flagged (finite radius)
+  grid [0.03,0.999]: nu_fix=5.1058 -> flagged
+  Form 1 nu=2.5: nu_fix=5.2309 -> flagged
+  Form 1 with C doubled: gamma(R200m)=3.3324 -> flagged
+== Summary ==
+  42/42 checks agree; negative controls flagged 6/6
