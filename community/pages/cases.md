@@ -10,8 +10,8 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 ## This week’s picks
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
-- Is there a limit to the intensity of turbulence near a pipe wall? · ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../../problems/turbulence-limit/pages/turb-flowprop-gap.md)
-- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · ["At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number …](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md)
+- Undeciphered oracle bone characters · [After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
+- How many water molecules make the first piece of ice, and what decides it? · [Which part of the forces between molecules decides when ice appears?](../../problems/ice/pages/ice-models.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -159,6 +159,14 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Which search method finds low energies fastest?](../../problems/ice/pages/ice-methods.md) · open
 - [Which ice core gives the lowest energy?](../../problems/ice/pages/ice-core.md) · in progress
 - [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../../problems/ice/pages/ice-90.md) · in progress
+
+## [Why do people group colors in similar ways across languages?](topics/color-categories.md)
+
+### Open calls and disagreements
+
+- [Do group color boundaries match individual ones?](../../problems/color-categories/pages/color-speakers.md) · open
+- [Do people name colors more precisely when those colors often occur on objects?](../../problems/color-categories/pages/color-need.md) · open
+- [Can other languages predict where a language switches color terms?](../../problems/color-categories/pages/color-boundaries.md) · open
 
 ## [What kind of foam uses the least material?](topics/kelvin-foam.md)
 

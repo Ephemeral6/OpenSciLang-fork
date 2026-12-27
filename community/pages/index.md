@@ -37,6 +37,12 @@ A small cluster of water molecules is not ice, however cold it is. Almost all of
 
 [Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
 
+### [Why do people group colors in similar ways across languages?](topics/color-categories.md)
+
+As yellow gradually turns to green, when would you start calling it green? Would speakers of different languages switch names at similar points? How much can vision and the needs …
+
+[Requirements and records](../../problems/color-categories/README.md) · [Read the guide and find a task](topics/color-categories.md)
+
 ### [What kind of foam uses the least material?](topics/kelvin-foam.md)
 
 Regular hexagons divide the plane into equal areas with the least average perimeter. In a three-dimensional foam, how can we divide space into bubbles of equal volume with the lea…
@@ -101,9 +107,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Do group color boundaries match individual ones?](../../problems/color-categories/pages/color-speakers.md) · open
+- 2026-12-27 · [Do people name colors more precisely when those colors often occur on objects?](../../problems/color-categories/pages/color-need.md) · open
+- 2026-12-27 · [Can other languages predict where a language switches color terms?](../../problems/color-categories/pages/color-boundaries.md) · open
 - 2026-12-27 · ["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoi…](../../problems/crystals/pages/20261227-035722-gavinnull-7632.md) · not verified by others
 - 2026-12-27 · ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram che…](../../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) · not verified by others
 - 2026-12-27 · ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly"](../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) · Verification: results agree; not verified by others
-- 2026-12-27 · ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap onl…](../../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) · not verified by others
-- 2026-12-27 · ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, s…](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
-- 2026-12-27 · ["Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up …](../../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) · not verified by others

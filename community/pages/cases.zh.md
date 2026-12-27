@@ -10,8 +10,8 @@
 ## 本周悬案
 
 - 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
-- 管壁附近的湍流强度有没有上限？ · [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)
-- 地球深处那两片大陆大小的岩石，比周围轻还是重？ · [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md)
+- 未释读的甲骨文字 · [把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)
+- 第一块冰需要多少个水分子，由什么决定？ · [分子之间作用力的哪一部分决定冰何时出现？](../../problems/ice/pages/ice-models.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
@@ -159,6 +159,14 @@
 - [哪种搜索方法能最快找到低能量结构？](../../problems/ice/pages/ice-methods.zh.md) · 待研究
 - [哪种冰核的能量最低？](../../problems/ice/pages/ice-core.zh.md) · 研究中
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../../problems/ice/pages/ice-90.zh.md) · 研究中
+
+## [人类为什么会把颜色分成相似的几类？](topics/color-categories.zh.md)
+
+### 公开征集与分歧
+
+- [群体的颜色分界也是每个人的分界吗？](../../problems/color-categories/pages/color-speakers.zh.md) · 待研究
+- [经常出现在物体上的颜色，人们会分得更细吗？](../../problems/color-categories/pages/color-need.zh.md) · 待研究
+- [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../../problems/color-categories/pages/color-boundaries.zh.md) · 待研究
 
 ## [什么样的泡沫最省材料？](topics/kelvin-foam.zh.md)
 

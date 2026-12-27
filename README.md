@@ -43,6 +43,10 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 
   A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cluster, a core of ice appears.
 
+- [Why do people group colors in similar ways across languages?](problems/color-categories/README.md)
+
+  As yellow gradually turns to green, when would you start calling it green? Would speakers of different languages switch names at similar points? How much can vision and the needs of everyday conversation each explain?
+
 - [What kind of foam uses the least material?](problems/kelvin-foam/README.md)
 
   Regular hexagons divide the plane into equal areas with the least average perimeter. In a three-dimensional foam, how can we divide space into bubbles of equal volume with the least film per bubble? The optimum is still unknown.

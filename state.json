@@ -30274,6 +30274,30 @@
   "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
  },
  {
+  "id": "color-categories",
+  "problem": "color-categories",
+  "title": "人类为什么会把颜色分成相似的几类？",
+  "titles": {
+   "en": "Why do people group colors in similar ways across languages?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-041454",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "研究中",
+  "unchecked": 0,
+  "files": [
+   "hue-counts.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-categories.md"
+ },
+ {
   "id": "bronze-age-tin",
   "problem": "bronze-age-tin",
   "title": "三千多年前沉船里的锡，来自哪里？",
@@ -30338,5 +30362,71 @@
   "files": [],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-disruptions.md"
+ },
+ {
+  "id": "color-boundaries",
+  "problem": "color-categories",
+  "title": "只看其他语言，能猜出一种语言在哪里换颜色词吗？",
+  "titles": {
+   "en": "Can other languages predict where a language switches color terms?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-042130",
+  "up": "color-categories",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-boundaries.md"
+ },
+ {
+  "id": "color-need",
+  "problem": "color-categories",
+  "title": "经常出现在物体上的颜色，人们会分得更细吗？",
+  "titles": {
+   "en": "Do people name colors more precisely when those colors often occur on objects?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-042132",
+  "up": "color-categories",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-need.md"
+ },
+ {
+  "id": "color-speakers",
+  "problem": "color-categories",
+  "title": "群体的颜色分界也是每个人的分界吗？",
+  "titles": {
+   "en": "Do group color boundaries match individual ones?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261227-042134",
+  "up": "color-categories",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-speakers.md"
  }
 ]
