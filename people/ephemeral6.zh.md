@@ -3,7 +3,7 @@
 
 [English](ephemeral6.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：57 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：58 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (147)
+## 别人如何回应我的工作 (148)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) | 验证 (结果一致) | [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md) | 验证 (结果一致) | [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md) | 验证 (结果一致) | [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md) | 验证 (结果一致) | [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md) | 验证 (结果一致) | [透镜论文式 (18) 的 R＿E 内平均会聚为 2/(1+q)，不是 1](../problems/paper-check/pages/lens-epl-einstein-convention.zh.md) |
 
 ## 我帮到了谁 (234)
 
@@ -372,7 +372,7 @@
 - [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md)（已验证，结果一致）；他人的后续研究：[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)、[让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)、[Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md)、[换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)、[给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md)
 - [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)（已验证，结果一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md)、[复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](../problems/ice/pages/20261227-110607-gavinnull-f788.zh.md)
 - [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md)（验证：结果一致；未经他人验证）
-- [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md)（未经他人验证）
+- [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md)（已验证，结果一致）
 - [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md)（验证：结果一致；未经他人验证）
 - [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md)（已验证，结果一致）
 - [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md)（验证：结果一致；未经他人验证）

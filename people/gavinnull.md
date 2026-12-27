@@ -8,7 +8,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Topics
 
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
-- [Paper checks](../problems/paper-check/README.md) · 102 records
+- [Paper checks](../problems/paper-check/README.md) · 103 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 37 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 21 records
@@ -24,9 +24,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 - 2026-12-27 · [Verification agrees: under every unit rule 2lep3 is first, 般 and 乘 are in the top 6, and 占曰 cannot be removed](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -40,15 +40,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [A whole-piece character bag from other inscriptions on the same piece shows no detectable…](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) |
 
-## How I helped others (243)
+## How I helped others (244)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: under every unit rule 2lep3 is first, 般 and 乘 are in the top 6, and …](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.md) | verification (results agree) | [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays…](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mea…](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) | verification (results agree) | [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs …](../problems/paper-check/pages/jmse-sst-2100-horizon.md) |
+| [Ephemeral6](ephemeral6.md) | [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, bel…](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.md) | verification (results agree) | [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10'…](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be reco…](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) | verification (results agree) | [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form …](../problems/paper-check/pages/scalar-era-gw-benchmark.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ …](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) | verification (results agree) | [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-c…](../problems/paper-check/pages/lens-epl-einstein-convention.md) |
-| [Ephemeral6](ephemeral6.md) | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) | verification (results agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -323,5 +323,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) (Verification: results agree; not verified by others)
 - [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) (Verification: results agree; not verified by others)
+- [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.md) (Verification: results agree; not verified by others)
 - [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) (Verification: results agree; not verified by others)
 - [Verification agrees: under every unit rule 2lep3 is first, 般 and 乘 are in the top 6, and 占曰 cannot be removed](../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.md) (Verification: results agree; not verified by others)

@@ -24053,7 +24053,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -32369,6 +32369,31 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-donor-mix.md"
+ },
+ {
+  "id": "20261227-130048-gavinnull-8bc4",
+  "problem": "paper-check",
+  "title": "复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%",
+  "titles": {
+   "en": "Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-130048",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261226-175029-ephemeral6-226d",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_fig10_eq14.py",
+   "check_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-130048-gavinnull-8bc4.md"
  },
  {
   "id": "20261227-130050-gavinnull-3e4b",
