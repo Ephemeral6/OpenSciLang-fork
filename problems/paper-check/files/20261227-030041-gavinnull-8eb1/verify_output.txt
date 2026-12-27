@@ -1,0 +1,35 @@
+== text values, claim as printed
+CC   rel_old  2018-12:  11.59 [ 10.07, 13.14]  2019-04:   8.33 [  7.10,  9.58]  2019-07:   4.94 [  3.68,  6.21]  claim 4-9: lax=False strict=False
+CC   rel_new  2018-12:  10.39 [  9.15, 11.61]  2019-04:   7.69 [  6.63,  8.74]  2019-07:   4.71 [  3.55,  5.85]  claim 4-9: lax=True strict=True
+CC   points   2018-12:   8.00 [  7.00,  9.00]  2019-04:   7.00 [  6.00,  8.00]  2019-07:   4.00 [  3.00,  5.00]  claim 4-9: lax=True strict=True
+CC   rel_1mCC 2018-12:  25.81 [ 22.95, 28.57]  2019-04:  43.75 [ 38.71, 48.48]  2019-07:  21.05 [ 16.22, 25.64]  claim 4-9: lax=False strict=False
+RRSE rel_old  2018-12:  19.59 [ 18.65, 20.51]  2019-04:  40.85 [ 39.72, 41.96]  2019-07:  14.52 [ 13.01, 16.00]  claim 15-40: lax=True strict=True
+RRSE rel_new  2018-12:  24.36 [ 22.93, 25.81]  2019-04:  69.05 [ 65.88, 72.29]  2019-07:  16.98 [ 14.95, 19.05]  claim 15-40: lax=False strict=False
+RRSE points   2018-12:  19.00 [ 18.00, 20.00]  2019-04:  29.00 [ 28.00, 30.00]  2019-07:   9.00 [  8.00, 10.00]  claim 15-40: lax=False strict=False
+
+== control A: Dec CC_adj set to 0.75 (rel_old 8.7%) -> CC rel_old should pass
+CC   rel_old  2018-12:   8.70 [  7.19, 10.22]  2019-04:   8.33 [  7.10,  9.58]  2019-07:   4.94 [  3.68,  6.21]  claim 4-9: lax=True strict=True
+CC   rel_new  2018-12:   8.00 [  6.71,  9.27]  2019-04:   7.69 [  6.63,  8.74]  2019-07:   4.71 [  3.55,  5.85]  claim 4-9: lax=True strict=True
+CC   points   2018-12:   6.00 [  5.00,  7.00]  2019-04:   7.00 [  6.00,  8.00]  2019-07:   4.00 [  3.00,  5.00]  claim 4-9: lax=True strict=False
+CC   rel_1mCC 2018-12:  19.35 [ 16.39, 22.22]  2019-04:  43.75 [ 38.71, 48.48]  2019-07:  21.05 [ 16.22, 25.64]  claim 4-9: lax=False strict=False
+RRSE rel_old  2018-12:  19.59 [ 18.65, 20.51]  2019-04:  40.85 [ 39.72, 41.96]  2019-07:  14.52 [ 13.01, 16.00]  claim 15-40: lax=True strict=True
+RRSE rel_new  2018-12:  24.36 [ 22.93, 25.81]  2019-04:  69.05 [ 65.88, 72.29]  2019-07:  16.98 [ 14.95, 19.05]  claim 15-40: lax=False strict=False
+RRSE points   2018-12:  19.00 [ 18.00, 20.00]  2019-04:  29.00 [ 28.00, 30.00]  2019-07:   9.00 [  8.00, 10.00]  claim 15-40: lax=False strict=False
+
+== control B: Apr RRSE_adj set to 0.30 (57.7%) -> RRSE rel_old should fail
+CC   rel_old  2018-12:  11.59 [ 10.07, 13.14]  2019-04:   8.33 [  7.10,  9.58]  2019-07:   4.94 [  3.68,  6.21]  claim 4-9: lax=False strict=False
+CC   rel_new  2018-12:  10.39 [  9.15, 11.61]  2019-04:   7.69 [  6.63,  8.74]  2019-07:   4.71 [  3.55,  5.85]  claim 4-9: lax=True strict=True
+CC   points   2018-12:   8.00 [  7.00,  9.00]  2019-04:   7.00 [  6.00,  8.00]  2019-07:   4.00 [  3.00,  5.00]  claim 4-9: lax=True strict=True
+CC   rel_1mCC 2018-12:  25.81 [ 22.95, 28.57]  2019-04:  43.75 [ 38.71, 48.48]  2019-07:  21.05 [ 16.22, 25.64]  claim 4-9: lax=False strict=False
+RRSE rel_old  2018-12:  19.59 [ 18.65, 20.51]  2019-04:  57.75 [ 56.74, 58.74]  2019-07:  14.52 [ 13.01, 16.00]  claim 15-40: lax=False strict=False
+RRSE rel_new  2018-12:  24.36 [ 22.93, 25.81]  2019-04: 136.67 [131.15,142.37]  2019-07:  16.98 [ 14.95, 19.05]  claim 15-40: lax=False strict=False
+RRSE points   2018-12:  19.00 [ 18.00, 20.00]  2019-04:  41.00 [ 40.00, 42.00]  2019-07:   9.00 [  8.00, 10.00]  claim 15-40: lax=False strict=False
+
+== control C: claim CC 5-12% -> CC rel_old should pass strictly
+CC   rel_old  2018-12:  11.59 [ 10.07, 13.14]  2019-04:   8.33 [  7.10,  9.58]  2019-07:   4.94 [  3.68,  6.21]  claim 5-12: lax=True strict=True
+CC   rel_new  2018-12:  10.39 [  9.15, 11.61]  2019-04:   7.69 [  6.63,  8.74]  2019-07:   4.71 [  3.55,  5.85]  claim 5-12: lax=True strict=True
+CC   points   2018-12:   8.00 [  7.00,  9.00]  2019-04:   7.00 [  6.00,  8.00]  2019-07:   4.00 [  3.00,  5.00]  claim 5-12: lax=True strict=False
+CC   rel_1mCC 2018-12:  25.81 [ 22.95, 28.57]  2019-04:  43.75 [ 38.71, 48.48]  2019-07:  21.05 [ 16.22, 25.64]  claim 5-12: lax=False strict=False
+RRSE rel_old  2018-12:  19.59 [ 18.65, 20.51]  2019-04:  40.85 [ 39.72, 41.96]  2019-07:  14.52 [ 13.01, 16.00]  claim 15-41: lax=True strict=True
+RRSE rel_new  2018-12:  24.36 [ 22.93, 25.81]  2019-04:  69.05 [ 65.88, 72.29]  2019-07:  16.98 [ 14.95, 19.05]  claim 15-41: lax=False strict=False
+RRSE points   2018-12:  19.00 [ 18.00, 20.00]  2019-04:  29.00 [ 28.00, 30.00]  2019-07:   9.00 [  8.00, 10.00]  claim 15-41: lax=False strict=False
