@@ -17,6 +17,6 @@
 
 - [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) · 未经他人验证
 - [独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](../../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.zh.md) · 验证：结果一致；未经他人验证
+- [真实星表里视差筛选的 η 普遍很小，仅 100 pc 内大间距小箱的牛顿基准变化超过 5%](../../../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.zh.md) · 未经他人验证
 - [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../../../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md) · 验证：结果一致；未经他人验证
 - [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../../../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md) · 验证：结果一致；未经他人验证
-- [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../../../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md) · 验证：结果一致；未经他人验证
