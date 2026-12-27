@@ -1,0 +1,67 @@
+=== 5910153  svn-date 2018-01-14 04:08:55 +0100 (Sun 14 de Jan de 2018) rev 205199
+  cell a=4.86 b=4.86 c=2.77 al=90.0 be=90.0 ga=90.0  sys=tetragonal sg=None
+  V_rep=56.661 V_calc=65.426 ratio=0.86603  V_orig=None  Vorig/Vcalc=-
+  _cod_depositor_comments: Correcting the _cell_length_c value by changing it from '120' to '90' after consulting the original publication. [COD editor] 2018-01-14
+=== 9007797  svn-date 2025-08-23 02:11:47 +0200 (Sat 23 de Aug de 2025) rev 301881
+  cell a=5.145 b=5.145 c=16.527 al=90.0 be=90.0 ga=90.0  sys=None sg=None
+  V_rep=378.875 V_calc=437.487 ratio=0.86603  V_orig=None  Vorig/Vcalc=-
+  changelog#1 2018-01-28: Correcting the _cell_angle_gamma data item values by changing it from '120' to '90'.
+=== 6000773  svn-date 2017-11-26 02:35:01 +0100 (Sun 26 de Nov de 2017) rev 203577
+  cell a=17.356 b=3.528 c=11.285 al=90.0 be=93.23 ga=90.0  sys=monoclinic sg=None
+  V_rep=1912.6 V_calc=689.905 ratio=2.77227  V_orig=None  Vorig/Vcalc=-
+  best angle-reset candidate: angles->90,90,90 V=691.003 reldiff=6.39e-01
+  _cod_depositor_comments: Correcting the _cell_length_c data item value by changing it from '31.285' to '11.285(1)' after consulting the original publication. [COD editor] 2017-11-26
+=== 2310990  svn-date 2016-04-08 11:10:56 +0200 (Fri 08 de Apr de 2016) rev 181984
+  cell a=3.927 b=3.927 c=6.789 al=90.0 be=90.0 ga=120.0  sys=None sg=None
+  V_rep=97.293 V_calc=90.669 ratio=1.07306  V_orig=97.29321  Vorig/Vcalc=1.07306
+  _cod_original_cell_volume 97.29321
+  best angle-reset candidate: angles->90,90,90 V=104.695 reldiff=7.61e-02
+  _cod_depositor_comments: The cell length constants given in the CIF do not match the ones reported in the original publication. In the orginal publication the cell lengths were given in kX units (a = b = 3.919(3), c = 6.755(1)), but even after the conversion to Angtroems with factor 1.00202 the values did not match the ones provided in the CIF. The old cell length values (a = b = 4.038, c = 6.89) values were replaced with the newly calculated values (a = b = 3.927, c = 6.789). [COD editor] 2016-04-05
+=== 1100032  svn-date 2016-12-27 14:50:20 +0100 (Tue 27 de Dec de 2016) rev 189445
+  cell a=2.9809 b=2.9809 c=21.6642 al=90.0 be=90.0 ga=120.0  sys=trigonal sg=None
+  V_rep=170.5 V_calc=166.712 ratio=1.02272  V_orig=None  Vorig/Vcalc=-
+  best angle-reset candidate: angles->90,90,90 V=192.503 reldiff=1.29e-01
+=== 1101047  svn-date 2016-03-30 04:16:04 +0200 (Wed 30 de Mar de 2016) rev 180595
+  cell a=2.9795 b=2.9795 c=28.96492 al=90.0 be=90.0 ga=120.0  sys=trigonal sg=None
+  V_rep=227.8 V_calc=222.684 ratio=1.02297  V_orig=None  Vorig/Vcalc=-
+  best angle-reset candidate: angles->90,90,90 V=257.134 reldiff=1.29e-01
+=== 4317621  svn-date 2016-03-23 02:40:25 +0100 (Wed 23 de Mar de 2016) rev 179256
+  cell a=17.9325 b=11.3102 c=18.2829 al=90.0 be=90.0 ga=90.0  sys=orthorhombic sg=None
+  V_rep=429.6 V_calc=3708.141 ratio=0.11585  V_orig=3708.1  Vorig/Vcalc=0.99999
+  _cell_measurement_temperature 293(2)
+  _cod_original_cell_volume 3708.1(7)
+  _cod_depositor_comments: The following automatic conversions were performed: '_symmetry_cell_setting' value 'Orthorhombic' changed to 'orthorhombic' according to the built-in table from CIF Core dictionary named 'cif_core.dic' version 2.4.1 from 2010-06-29. Automatic conversion script Id: cif_fix_values 1646 2011-03-28 12:23:43Z [COD editor]
+=== 1000147  svn-date 2015-01-27 20:58:39 +0100 (Tue 27 de Jan de 2015) rev 130149
+  cell a=11.882 b=6.983 c=6.942 al=90.0 be=125.59 ga=90.0  sys=monoclinic sg=None
+  V_rep=670.8 V_calc=468.398 ratio=1.43212  V_orig=None  Vorig/Vcalc=-
+  best angle-reset candidate: angles->90,90,90 V=575.992 reldiff=1.41e-01
+=== 7051048  svn-date 2025-08-21 22:04:39 +0200 (Thu 21 de Aug de 2025) rev 301851
+  cell a=10.259 b=14.7368 c=5.1617 al=93.601 be=111.643 ga=85.992  sys=triclinic sg=None
+  V_rep=772.88 V_calc=723.003 ratio=1.06899  V_orig=None  Vorig/Vcalc=-
+  _cell_measurement_temperature 298
+  best angle-reset candidate: angles->93.601,90,85.992 V=776.918 reldiff=5.22e-03
+  _cod_depositor_comments: Updating space group information and adding the symmetry operation list. [COD editor] 2018-06-14
+=== 7104873  svn-date 2018-10-05 14:19:55 +0200 (Fri 05 de Oct de 2018) rev 211332
+  cell a=34.272 b=14.094 c=24.568 al=90.0 be=125.51 ga=90.0  sys=monoclinic sg=None
+  V_rep=961.0 V_calc=9659.963 ratio=0.09948  V_orig=None  Vorig/Vcalc=-
+  _cell_measurement_temperature 210
+  best angle-reset candidate: angles->90,90,90 V=11867.070 reldiff=1.13e+01
+  _cod_depositor_comments: The following automatic conversions were performed: '_symmetry_cell_setting' value 'Monoclinic ' changed to 'monoclinic' according to '/home/[COD editor]/struct/CIF-dictionaries/cif_core.dic' dictionary named 'cif_core.dic' version 2.4.1 from 2010-06-29. Automatic conversion script Id: cif_fix_enum 1527 2010-12-29 10:47:43Z [COD editor] The following automatic conversions were performed: '_atom_sites_solution_primary' value 'Direct_Methods' was changed to 'direct'. '_atom_sites_solution_hydrogens' value 'Geometric' was changed to 'geom'. Automatic conversion script Id: cif_fix_values 6452 2018-10-05 10:23:21Z [COD editor]
+=== 7150321  svn-date 2019-03-05 09:52:05 +0100 (Tue 05 de Mar de 2019) rev 213973
+  cell a=9.947 b=11.658 c=12.796 al=67.062 be=82.79 ga=70.76  sys=triclinic sg=None
+  V_rep=1306.7 V_calc=1290.187 ratio=1.01280  V_orig=1290.2  Vorig/Vcalc=1.00001
+  _cell_measurement_temperature 296(2)
+  _cod_original_cell_volume 1290.2(3)
+  best angle-reset candidate: angles->67.062,90,70.76 V=1276.043 reldiff=2.35e-02
+=== 4021251  svn-date 2017-10-13 13:42:48 +0200 (Fri 13 de Oct de 2017) rev 201982
+  cell a=7.3818 b=17.5152 c=12.1987 al=90.0 be=120.0 ga=90.0  sys=monoclinic sg=None
+  V_rep=1407.07 V_calc=1365.908 ratio=1.03014  V_orig=None  Vorig/Vcalc=-
+  _cell_measurement_temperature 298
+  best angle-reset candidate: angles->90,90,90 V=1577.215 reldiff=1.21e-01
+  _cod_depositor_comments: The following automatic conversions were performed: '_symmetry_cell_setting' value 'Monoclinic' changed to 'monoclinic' according to '/home/[COD editor]/struct/CIF-dictionaries/cif_core.dic' dictionary named 'cif_core.dic' version 2.4.1 from 2010-06-29. Automatic conversion script Id: cif_fix_enum 1527 2010-12-29 10:47:43Z [COD editor]
+=== 4022366  svn-date 2025-08-19 22:06:29 +0200 (Tue 19 de Aug de 2025) rev 301812
+  cell a=10.4907 b=10.9269 c=14.5995 al=90.0 be=120.0 ga=90.0  sys=monoclinic sg=None
+  V_rep=1431.8 V_calc=1449.339 ratio=0.98790  V_orig=None  Vorig/Vcalc=-
+  _cell_measurement_temperature 298
+  best angle-reset candidate: angles->90,90,90 V=1673.553 reldiff=1.69e-01
+  _cod_depositor_comments: The following automatic conversions were performed: '_symmetry_cell_setting' value 'Monoclinic' changed to 'monoclinic' according to '/home/[COD editor]/struct/CIF-dictionaries/cif_core.dic' dictionary named 'cif_core.dic' version 2.4.1 from 2010-06-29. Automatic conversion script Id: cif_fix_enum 1527 2010-12-29 10:47:43Z [COD editor]

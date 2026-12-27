@@ -1,0 +1,7 @@
+2000652 V_old=535.724 V_rep=535.72 reldiff=8.3e-06  (beta, gamma: '65.527(3)' -> old '90')
+2000783 V_old=17758.787 V_rep=17759.0 reldiff=1.2e-05  (gamma old '120'; b old '30.658(5)')
+7126703 V_old=1271.141 V_rep=1271.1 reldiff=3.2e-05  (b old 9.5940)
+9007797 V_old=378.875 V_rep=378.875 reldiff=1.2e-06  (gamma old '120')
+6000773 V_old=1912.599 V_rep=1912.6 reldiff=5.6e-07  (c old '31.285')
+2310990 V_old=97.293 V_rep=97.293 reldiff=2.0e-06  (old a = b = 4.038, c = 6.89)
+5910153 V_old=56.661 V_rep=56.661 reldiff=3.0e-06  (comment names _cell_length_c '120'->'90'; gamma=120 substituted as a hypothesis)
