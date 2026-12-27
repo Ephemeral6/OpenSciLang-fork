@@ -1,0 +1,5 @@
+[(100000, true), (300000, true), (600000, true), (800000, true), (900000, true), (950000, true), (980000, true)]
+'LJ.Dual.ctl_cell_pass' depends on axioms: [propext]
+'LJ.Dual.ctl_cell_rejectD' depends on axioms: [propext]
+'LJ.Dual.ctl_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0 WALL 7s

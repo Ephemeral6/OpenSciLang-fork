@@ -1,0 +1,13 @@
+shells 67 json 67
+radii identical; max |A - lam*w*q/n| = 0.49795802453907506
+D = 21372115694  lam*D0 = 21372115693.385357  diff 0.614642
+relative weight deviation from lam*w: min -1.236e-09 max 1.103e-09
+value(c) / 2 = -8.941643688035914  <= -8.941643 : True  <= -8.941644 : False
+value(6400/6397) / 2 = -8.94164368803617826  <= -8.941643688036 : True  <= -8.941643688037 : False
+optimal-c value -A6^2/(2 A12) = -8.94164368803618  c_opt = 1.00046897131
+7813 value -lam A6^2/(2A12) = -8.94164368803624
+F(0+) = 0.001353934139
+local min near k=59.0091310401: F=9.3432419e-7
+local min near k=63.4553088124: F=0.00087358229
+local min near k=48.837164756: F=0.0012823671
+local min near k=49.6962602597: F=0.0013197197
