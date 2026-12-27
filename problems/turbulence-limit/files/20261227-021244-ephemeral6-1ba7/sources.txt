@@ -1,0 +1,24 @@
+Sources read for this record (downloaded 2026-12-27; full texts are NOT redistributed here).
+SHA-256 of the files as downloaded:
+
+1e417075e04443ed568db7237d6c38981647ea035583dd1ec96ee9444b57898f  PMC12054831 HTML
+  Chen & Sreenivasan (2025) PNAS (issue date 2025-04-29), "Bounded dissipation law and profiles of turbulent velocity moments in wall flows"
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/   (CC BY-NC-ND 4.0)
+4860dc7f86d7233f3c29f5811f071129e26069af5f3d65c3cbdde76ed4a813aa  JFM 976 A21 PDF
+  Chen & Sreenivasan (2023) J. Fluid Mech. 976, A21, "Reynolds number asymptotics of wall-turbulence fluctuations"
+  https://doi.org/10.1017/jfm.2023.928   (CC BY 4.0)
+7c4a23dc66b0dcb93d0df642cc4c2dee8c7999e820564a007ea783d63c81b97d  JFM 989 A5 PDF
+  Pirozzoli (2024) J. Fluid Mech. 989, A5, "On the streamwise velocity variance in the near-wall region of turbulent flows"
+  https://doi.org/10.1017/jfm.2024.467   (CC BY 4.0)
+0c022631eedc9f6278a50a02c8113925ca5b424bbdb1169f65c9519f7122855c  arXiv:2611.20578v1 PDF
+  Chen & Sreenivasan (2026) "The 1/4-power law for bounded variation of wall turbulence from the Karman-Howarth equation"
+74110d6b1443374b7234c63ffd53820bb475fb9a9883015af536b55ef4b92707  Rome database preprint (paper/main_arxiv.pdf)
+  Pirozzoli et al., "One-point statistics for turbulent pipe flow up to Re_tau ~ 6000" (preprint of JFM 2021, doi 10.1017/jfm.2021.727)
+  https://newton.dma.uniroma1.it/pipe/paper/main_arxiv.pdf
+1e03158324c271b4607beeb636898d20df05b1b59e755ccc8246ade4260e2d89  Cambridge abstract page of JFM 908 R3
+  Chen & Sreenivasan (2021) J. Fluid Mech. 908, R3, doi 10.1017/jfm.2020.991
+  Only the abstract page is accessible ("Get access"); OpenAlex (queried 2026-12-27): oa_status "closed",
+  any_repository_has_fulltext false. The full text was NOT read.
+
+Not found in open form: J. Fluid Mech. 908, R3 (2021) and 933, A20 (2022) (Crossref licence: Cambridge terms).
+arXiv API searches for these two titles/authors returned no preprint.

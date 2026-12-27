@@ -1,0 +1,38 @@
+A=11.5 fixed, c fitted on B-E (equal weights): c=20.087673
+pred F 9.218208
+pred G 9.582911
+
+training residuals (B-E): +0.1809 -0.0643 -0.0989 -0.0921  rms 0.1174
+
+peaks (quadratic y+, P | grid y+, P):
+ B Re=495.6  14.48202 7.423427 | 14.10708 7.419569
+ C Re=1132.2  14.64373 7.972776 | 14.25209 7.968773
+ D Re=1972.0  14.78409 8.386721 | 14.25785 8.379402
+ E Re=3026.8  14.91551 8.699682 | 14.55991 8.696569
+ F Re=6006.4  15.06256 9.092026 | 14.46031 9.082636
+ G Re=12054.5  15.12616 9.404006 | 14.37175 9.388695
+
+coefficients: log a=3.028004 b=0.706337 ; -1/4 c=10.863882 d=-16.396643 (P=c+d*x^-1/4, so A=10.8639, c_cs=16.3966)
+
+model           train rms   e(F)=P-pred   e(G)     two-point MAE
+CS1 (A=11.5)      0.1174     -0.1262    -0.1789   0.1525
+log               0.0136     -0.0815    -0.2616   0.1716
+-1/4 (2 free)     0.0441     +0.0907    +0.1050   0.0978
+error scenarios (793e sigma_P): F S1 0.015 S2 0.030 ; G S1 0.024 S2 0.047 ; C radial-grid sensitivity 0.077
+S2-weighted one-parameter fit: c=19.6365  e(F)=-0.1774 e(G)=-0.2220
+ A=11.0: c=17.1865  train rms 0.0499  e(F)=+0.0443  e(G)=+0.0442
+ A=11.3: c=18.9272  train rms 0.0866  e(F)=-0.0580  e(G)=-0.0897
+ A=11.5: c=20.0877  train rms 0.1174  e(F)=-0.1262  e(G)=-0.1789
+ A=12.1: c=23.5691  train rms 0.2159  e(F)=-0.3307  e(G)=-0.4466
+ A=12.5: c=25.8901  train rms 0.2832  e(F)=-0.4671  e(G)=-0.6251
+two-parameter fit implies A = 10.8639
+
+controls:
+ synthetic (A=11.5, c=20): recovered c = 20.000000000000 (rel err 0.0e+00)
+ synthetic log-law data fitted with CS1: c=20.0885 train rms 0.1123
+ Re_tau x2 (diameter misuse): c=23.8884  pred F 9.2182 (was 9.2182)  shift +0.00e+00
+ Re_tau x2 (diameter misuse): c=23.8884  pred G 9.5829 (was 9.5829)  shift +0.00e+00
+ (one-parameter fit: rescaling Re_tau by 2 only rescales c by 2^(1/4) = 1.1892; c ratio 1.1892)
+ external-constant case: if (A, c) were defined with the radius but applied with Re based on the diameter,
+   prediction shift at F = c (1 - 2^-1/4) Re^-1/4 = 0.3630  (c = 20.0877)
+   prediction shift at G = c (1 - 2^-1/4) Re^-1/4 = 0.3050  (c = 20.0877)
