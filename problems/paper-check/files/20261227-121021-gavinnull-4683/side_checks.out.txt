@@ -1,0 +1,24 @@
+  November 1999 - May 2001        dur=19 sev/dur=-1.101 I=-1.10 OK
+    August 1920 - May 1921        dur=11 sev/dur=-1.362 I=-1.36 ['months incl.=10']
+      July 1940 - October 1941    dur=16 sev/dur=-0.994 I=-0.99 OK
+      July 1920 - June 1921       dur=12 sev/dur=-1.463 I=-1.46 OK
+   January 1952 - December 1952   dur=12 sev/dur=-1.056 I=-1.06 OK
+  December 1945 - September 1946  dur=10 sev/dur=-1.037 I=-1.04 OK
+   January 1918 - October 1918    dur=10 sev/dur=-1.071 I=-1.07 OK
+     April 1968 - May 1969        dur=14 sev/dur=-1.076 I=-1.08 OK
+  December 1970 - November 1971   dur=12 sev/dur=-1.289 I=-1.29 OK
+    August 1987 - June 1988       dur=11 sev/dur=-1.025 I=-1.02 OK
+  December 1999 - September 2000  dur=10 sev/dur=-0.975 I=-0.97 ['sev/dur=-0.975']
+  February 2004 - November 2004   dur=10 sev/dur=-1.227 I=-1.23 OK
+     April 1968 - January 1970    dur=22 sev/dur=-1.051 I=-1.05 OK
+ September 2001 - November 2002   dur=15 sev/dur=-1.053 I=-1.05 OK
+  February 2000 - March 2001      dur=14 sev/dur=-1.027 I=-1.03 OK
+      July 1920 - June 1921       dur=12 sev/dur=-1.135 I=-1.13 ['sev/dur=-1.135']
+      July 1987 - June 1988       dur=12 sev/dur=-1.237 I=-1.24 OK
+Severity Sen/tau: {1: 0.0324, 2: 0.0328, 3: 0.0377, 4: 0.0471, 5: 227.5556}
+QUOTE: me, whereas zones 4 and 5 display a drying trend as signified by their respective Sen’s slope value. The trend analysis did not capture any trend in drought duration in any zone.
+QUOTE: and ended in mid-2001. It lasted 19 months with a mean intensity of −1.10. The other long-duration drought occurred for a total 11 months from August 1920 and lasted till June 1921.
+QUOTE: 6 . Observing the drought characteristics in zone 3, an extreme drought can be seen in the late 1910s. The minimum SPEI dropped below −2 and, therefore, can be said to be the worst drought in this zone’s history in terms of duration, severity, and peak.
+QUOTE: niversity In cooperation with Shiraz University and Yasouj University, Tabriz, Iran, 14 August 2019. [ Google Scholar ] Hamed, K.H.; Rao, A.R. A modified Mann-Kendall trend test for autocorrelated data. J. Clin.
+QUOTE: , Figure 11 , Figure 12 , Figure 13 and Figure 14 display the 3-month SPEI of each region from 1902–2015 along with the least squares regression line.
+QUOTE: f droughts in Pakistan over the years, we have evaluated spatio-temporal trends of droughts in Pakistan over the period 1902–2015 using Standardized Precipitation Evapotranspiration Index (SPEI).
