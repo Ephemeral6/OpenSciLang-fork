@@ -224,8 +224,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
 - [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
 - [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review

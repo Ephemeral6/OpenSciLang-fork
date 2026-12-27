@@ -11,7 +11,6 @@
 
 > **依据待复查。** 以下被引用的记录经验证为不一致或部分一致，或已隐藏，或其依据待复查：
 > - [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](deep-mantle-tide-weights.zh.md)
-> - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](tidal-depth.zh.md)
 > - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](stoneley-depth.zh.md)
 > - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](deep-mantle-paper-table.zh.md)
 > - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](deep-mantle-stoneley-kernel-weights.zh.md)
@@ -174,7 +173,7 @@ GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中
 - [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](20261226-151758-ephemeral6-767b.zh.md)
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md)
 
-直接和间接引用的结果中，有 4 条未经他人验证。
+直接和间接引用的结果中，有 3 条未经他人验证。
 
 ## 被引用
 
@@ -360,7 +359,7 @@ GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-paper-table.zh.md
   研究过程：本记录部分完成课题“待解决”第 1 项（Lau 2017 和 Robson 2022 只读了摘要，参考模型、掩膜、误差和图表号未能从原文核实），完成第 2 项，第 3 项只列出缺项。 1. **原文获取。** - Koelemeijer 等 2017：从 PMC（PMC5440685，CC BY 4.0）下载全文 XML 并通读正文、Methods 和表 1。补充材料未读。 - Richards 等 2023：读的是作者主页提供的期刊版 PDF（EPSL 602, 117964，共 13 页）…
   依据：### 表 1 观测量（数据层面，不含反演） | 论文 | 观测量 | 数据规模和误差 | 出处 | |---|---|---|---| | Koelemeijer 2017 | 9 个核幔边界斯通利模态的分裂函数系数 c_st（KDR13），以 s = 2 为主 | 原文：“uncertainties σst have been estimated using the maximum spread in observed coefficients in cross-validation ru…
-- 引用的记录：同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍（dainuofei，未经他人验证，依据待复查）
+- 引用的记录：同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍（dainuofei，已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/tidal-depth.zh.md
   研究过程：只改变地幔中 9 km 厚一层的密度，为什么先要检查液核？因为这层物质改变的引力会传到核内。若算式暗中用到了液体在界面上的切向位移，表面读数可能很稳定，内部解却越来越大。 UknownPerson 的[《地球深处那两片大陆大小的岩石，比周围轻还是重？》]要求区分不同深度的密度贡献。GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》]用两层算例说明权重如何改变判断。我从其中提到的固体潮入手，在分层弹性球上计算 M₂ 半日潮的垂向响应，把固体的引力…
   依据：### 先看表面检查会漏掉什么 以核幔边界为高度零点，向上为正。参考体按 Dziewonski 与 Anderson 的 [Preliminary reference Earth model](https://doi.org/10.1016/0031-9201(81)90046-7) 表 I 取 1 s 等效各向同性多项式，用上地壳替代海水，保留惯性和自引力，忽略旋转与耗散。半径按 6371 km、密度按 5515 kg/m³ 归一。相对密度异常等于密度差除以同半径参考密度。 在高度 191–…

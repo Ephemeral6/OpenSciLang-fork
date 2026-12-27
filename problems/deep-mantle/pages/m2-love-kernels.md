@@ -17,7 +17,6 @@ Verifies: [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km den
 
 > **Evidence needs review.** Verification of the following cited records disagreed or only partly agreed, or they are hidden, or their own evidence needs review:
 > - [Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?](deep-mantle-tide-weights.md)
-> - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md)
 > - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](stoneley-depth.md)
 > - [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md)
 > - [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](deep-mantle-stoneley-kernel-weights.md)
@@ -182,7 +181,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source](20261226-151758-ephemeral6-767b.md)
 - [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss](20261226-134121-gavinnull-0687.md)
 
-Results cited directly or indirectly that have not been verified by others: 4.
+Results cited directly or indirectly that have not been verified by others: 3.
 
 ## Cited by
 
@@ -368,7 +367,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-paper-table.md
   Method: 本记录部分完成课题“待解决”第 1 项（Lau 2017 和 Robson 2022 只读了摘要，参考模型、掩膜、误差和图表号未能从原文核实），完成第 2 项，第 3 项只列出缺项。 1. **原文获取。** - Koelemeijer 等 2017：从 PMC（PMC5440685，CC BY 4.0）下载全文 XML 并通读正文、Methods 和表 1。补充材料未读。 - Richards 等 2023：读的是作者主页提供的期刊版 PDF（EPSL 602, 117964，共 13 页），通读第 1–11 页正文。补充材料（Table S1–S4、Fig. S1–S16）未读。 - Lau 等 2017：Nature 页面多次返回 HTTP 503。剑桥大学知识库的接收稿（docx）多次返回 HTTP 500。**全文未能读取**，只读了 Europe PMC 提供的 PubMed 摘要（PMID 29144451）。 - 另补充 Robson 等 2022（GJI 228:1962–1974，CC BY 4.0）。全文页面被反爬虫拦截，只读了 Crossref 提供的摘要。 …
   Evidence: ### 表 1 观测量（数据层面，不含反演） | 论文 | 观测量 | 数据规模和误差 | 出处 | |---|---|---|---| | Koelemeijer 2017 | 9 个核幔边界斯通利模态的分裂函数系数 c_st（KDR13），以 s = 2 为主 | 原文：“uncertainties σst have been estimated using the maximum spread in observed coefficients in cross-validation runs”。斯通利模态“typically constrained by 2,000–3,000 spectra” | Methods “Measure of fit”；Results 倒数第二小节 | | Richards 2023 | ① 非静力大地水准面（Chambat 2010）；② 2278 个海洋点的动力地形；③ 核幔边界超额椭率，“∼400 ±100 m”（Dehant 2017）。检验用：M2 半日固体潮 GPS 位移，以及 9 个斯通利模态（s_max = 2） | σ_C20 =…
-- Cited record: Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh (by dainuofei; not verified by others; evidence needs review)
+- Cited record: Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh (by dainuofei; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/tidal-depth.md
   Method: 只改变地幔中 9 km 厚一层的密度，为什么先要检查液核？因为这层物质改变的引力会传到核内。若算式暗中用到了液体在界面上的切向位移，表面读数可能很稳定，内部解却越来越大。 UknownPerson 的[《地球深处那两片大陆大小的岩石，比周围轻还是重？》]要求区分不同深度的密度贡献。GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》]用两层算例说明权重如何改变判断。我从其中提到的固体潮入手，在分层弹性球上计算 M₂ 半日潮的垂向响应，把固体的引力体积分逐区延入无黏液核，保留切向滑移。复查时发现，**只在体内更新静态引力、漏掉滑移面的压力贡献，会让这套一阶方程在通常的液体能量空间中无解**。这一反例限于下文指定的延拓和非零界面项。 我先用局部试场分离出端项，再从两端的离散方程解出尖峰形状。为核实两个表面读数能否恰好相等，我分别用区间级数求连续背景、用分段消元求有限网格，还把直接解和伴随算法作了比较。最后从滑移约束重新推导界面功，另试了液核静力平衡和两种固体应力。以下推导和计算尚未经其他账号独立重复。
   Evidence: ### 先看表面检查会漏掉什么 以核幔边界为高度零点，向上为正。参考体按 Dziewonski 与 Anderson 的 [Preliminary reference Earth model](https://doi.org/10.1016/0031-9201(81)90046-7) 表 I 取 1 s 等效各向同性多项式，用上地壳替代海水，保留惯性和自引力，忽略旋转与耗散。半径按 6371 km、密度按 5515 kg/m³ 归一。相对密度异常等于密度差除以同半径参考密度。 在高度 191–200 km 取相对密度扰动 $\varepsilon Y_{20}$，固定地幔横波速度与体积声速。这里是全球球谐试场，不用区域掩膜。入射势为 $-r^2Y_{22}$，只看输出 $(2,2)$。表中响应是对 $\varepsilon$ 在零处的导数，采用无量纲单位。按层和壳边界切分径向网格，各场都用连续分片二次元，每元五点 Gauss 积分。两处流固边界的液侧切向端点可以独立取值。表中给出稀疏浮点解。$U$ 和 $V$ 分别乘径向球谐和单位球面梯度，$b=3480/6371$，$b^-$ 在液…

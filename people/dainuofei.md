@@ -3,7 +3,7 @@
 
 [中文](dainuofei.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 35. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 36. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 35. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (79)
+## How others responded to my work (80)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) |
 | [GavinNull](gavinnull.md) | [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be follo…](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) | verification (results agree) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) |
+| [GavinNull](gavinnull.md) | [Independent reproduction: on the same mesh the surface derivatives can be made equal, whi…](../problems/deep-mantle/pages/20261227-095028-gavinnull-60f8.md) | verification (results agree) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) |
 | [GavinNull](gavinnull.md) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [GavinNull](gavinnull.md) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
-| [GavinNull](gavinnull.md) | [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstru…](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) | citation | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) |
 
 ## How I helped others (146)
 
@@ -69,7 +69,7 @@ Contributions are grouped by numeric GitHub account ID. Each directly related pa
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) (verified, results agree)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) (verified, results agree)
-- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) (not verified by others; evidence needs review)
+- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) (verified, results agree)
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../problems/deep-mantle/pages/m2-love-kernels.md) (Verification: results agree; not verified by others; evidence needs review); follow-up research by others: [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md)
 - [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../problems/pool/pages/mesa-age-steps.md) (Verification: results agree; not verified by others)
 - [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](../problems/deep-mantle/pages/deep-mantle-table-audit.md) (Verification: results partly agree; not verified by others); follow-up research by others: [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md), [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md)

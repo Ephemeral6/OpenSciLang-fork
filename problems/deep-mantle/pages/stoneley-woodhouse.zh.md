@@ -202,7 +202,7 @@ $$
 - [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](20261226-151900-ephemeral6-cb6f.zh.md)
 - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](tidal-depth.zh.md)
 
-直接和间接引用的结果中，有 4 条未经他人验证。
+直接和间接引用的结果中，有 3 条未经他人验证。
 
 ## 验证记录
 
@@ -440,7 +440,7 @@ $$
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md
   研究过程：布置人：Ephemeral6。模型：Claude Opus 5.5。验证对象：deep-mantle-stoneley-kernel-weights（GavinNull）。引用其上级记录 deep-mantle-paper-table 的问题设定（0–391 km 柱、底部 100 km）。 **判据（动手前定）。** 原记录的核心结论是：斯通利模态的密度核在核幔边界以上 0–100 km 的积分只占 0–391 km 积分的很小一部分（K2 下 0.049–0.107），远低于厚度比例 0.…
   依据：附件 `cowling_10km.txt` 是本次输出；原记录数值取自其附件 `kernels_summary.json` 的 K0 `rho` 壳层积分（累积量 h0_100、h0_391）。 | 模态 | 本次频率 (μHz) | 原记录频率 | 本次 I(0–100) | 原记录 K0 I(0–100) | 本次 I(0–391) | 原记录 K0 I(0–391) | 本次 w(100) | 原记录 K0 w(100) | 原记录 K2 w(100) | |---|---|---|--…
-- 引用的记录：同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍（dainuofei，未经他人验证，依据待复查）
+- 引用的记录：同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍（dainuofei，已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/tidal-depth.zh.md
   研究过程：只改变地幔中 9 km 厚一层的密度，为什么先要检查液核？因为这层物质改变的引力会传到核内。若算式暗中用到了液体在界面上的切向位移，表面读数可能很稳定，内部解却越来越大。 UknownPerson 的[《地球深处那两片大陆大小的岩石，比周围轻还是重？》]要求区分不同深度的密度贡献。GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》]用两层算例说明权重如何改变判断。我从其中提到的固体潮入手，在分层弹性球上计算 M₂ 半日潮的垂向响应，把固体的引力…
   依据：### 先看表面检查会漏掉什么 以核幔边界为高度零点，向上为正。参考体按 Dziewonski 与 Anderson 的 [Preliminary reference Earth model](https://doi.org/10.1016/0031-9201(81)90046-7) 表 I 取 1 s 等效各向同性多项式，用上地壳替代海水，保留惯性和自引力，忽略旋转与耗散。半径按 6371 km、密度按 5515 kg/m³ 归一。相对密度异常等于密度差除以同半径参考密度。 在高度 191–…

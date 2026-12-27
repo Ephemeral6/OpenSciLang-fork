@@ -12,10 +12,10 @@
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 1 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 15 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 20 条
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 6 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 34 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 8 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
 - [论文复核](../problems/paper-check/README.zh.md) · 98 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 9 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
@@ -40,7 +40,7 @@
 | [UknownPerson](uknownperson.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) |
 
-## 我帮到了谁 (225)
+## 我帮到了谁 (226)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -304,6 +304,7 @@
 - [复算一致：深度项为等距项的 0.72–0.91 倍，视向速度扣不掉；“约四成”依赖轨道分布](../problems/wide-binaries/pages/20261227-093931-gavinnull-add9.zh.md)（验证：结果一致；未经他人验证）
 - [只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.74](../problems/ice/pages/20261227-093957-gavinnull-dad7.zh.md)（验证：结果一致；未经他人验证）
 - [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md)（验证：结果一致；未经他人验证）
+- [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](../problems/deep-mantle/pages/20261227-095028-gavinnull-60f8.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md)（验证：结果一致；未经他人验证）
 - [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md)（验证：结果一致；未经他人验证）

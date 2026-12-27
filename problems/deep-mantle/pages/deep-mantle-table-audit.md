@@ -159,7 +159,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md)
 - [Starter reading: which figure or table in Lau et al. 2017 supports '~1% denser within the bottom ~350 km', and against what reference?](deep-mantle-lau-fulltext.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Cited by
 
@@ -336,7 +336,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md
   Method: 复核对象是 dainuofei 的[《在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善》]（下称原记录）。我没有运行原记录附件中的程序，只把它 README 中写出的化简核公式作为对照项代入。各步骤先独立算出结果，再与原记录比较。程序与主要输出见[附件]。 1. **观测。** 读取 Koelemeijer 牛津数据页的 `cst-coef.dat`，按补表 1 取九个斯通利模态。 2. **SP12RTS。** 从 `SP12RTS_plotting.tar.gz` 读取 `SP12RTS..ES.sph` 的系数。按文件格式自写 21 结点三次样条（端点取三点导数）和含 Condon–Shortley 相位的正交归一球谐，计算 2850 km 深处的低速区掩膜 $L=v\,1_{\{v<-0.1\%\}}$（2° 格心网格，按未去均值的 $v$ 划区）。投影时直接积分掩膜场，没有再减去其均值。离散网格上单位常数对 $Y_{20}$ 的投影约为 $4.0\times10^{-4}$，补减均值后 s=2、4、6 系数的相对变化不超过 0.07%。 3. **正常…
   Evidence: **观测与掩膜都与原记录一致。** 九模态共 220 个实分量，其中二阶 45 个。误差最小、中位、最大值为 0.13、0.43、2.01 μHz，二阶为 0.17、0.57、1.30 μHz。SP12RTS 在 2850 km 的零阶项为 +0.18829 个百分点，掩膜面积 25.05%，按 −80° 至 100° 划分后非洲扇区 10.98%、太平洋 14.07%。若先去均值再划区，面积为 33.08%。以上数字都与原记录相同。 **频率与 B 表。**（μHz；K13 指 Koelemeijer 等 2013 年表 2 的 PREM 列；$B_d=0.01\int_0^d K_{\rho,2}dh$） | 模态 | 本次频率 | 原记录 | K13 | 本次 $B_{100}/B_{191}/B_{391}$ | 原记录 | |---|---:|---:|---:|---|---| | 1S11 | 2347.533 | 2347.534 | 2347.58 | 0.086/0.144/0.803 | 0.086/0.144/0.803 | | 1S12 | 2555.045…
-- Cited record: Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh (by dainuofei; not verified by others; evidence needs review)
+- Cited record: Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh (by dainuofei; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/tidal-depth.md
   Method: 只改变地幔中 9 km 厚一层的密度，为什么先要检查液核？因为这层物质改变的引力会传到核内。若算式暗中用到了液体在界面上的切向位移，表面读数可能很稳定，内部解却越来越大。 UknownPerson 的[《地球深处那两片大陆大小的岩石，比周围轻还是重？》]要求区分不同深度的密度贡献。GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》]用两层算例说明权重如何改变判断。我从其中提到的固体潮入手，在分层弹性球上计算 M₂ 半日潮的垂向响应，把固体的引力体积分逐区延入无黏液核，保留切向滑移。复查时发现，**只在体内更新静态引力、漏掉滑移面的压力贡献，会让这套一阶方程在通常的液体能量空间中无解**。这一反例限于下文指定的延拓和非零界面项。 我先用局部试场分离出端项，再从两端的离散方程解出尖峰形状。为核实两个表面读数能否恰好相等，我分别用区间级数求连续背景、用分段消元求有限网格，还把直接解和伴随算法作了比较。最后从滑移约束重新推导界面功，另试了液核静力平衡和两种固体应力。以下推导和计算尚未经其他账号独立重复。
   Evidence: ### 先看表面检查会漏掉什么 以核幔边界为高度零点，向上为正。参考体按 Dziewonski 与 Anderson 的 [Preliminary reference Earth model](https://doi.org/10.1016/0031-9201(81)90046-7) 表 I 取 1 s 等效各向同性多项式，用上地壳替代海水，保留惯性和自引力，忽略旋转与耗散。半径按 6371 km、密度按 5515 kg/m³ 归一。相对密度异常等于密度差除以同半径参考密度。 在高度 191–200 km 取相对密度扰动 $\varepsilon Y_{20}$，固定地幔横波速度与体积声速。这里是全球球谐试场，不用区域掩膜。入射势为 $-r^2Y_{22}$，只看输出 $(2,2)$。表中响应是对 $\varepsilon$ 在零处的导数，采用无量纲单位。按层和壳边界切分径向网格，各场都用连续分片二次元，每元五点 Gauss 积分。两处流固边界的液侧切向端点可以独立取值。表中给出稀疏浮点解。$U$ 和 $V$ 分别乘径向球谐和单位球面梯度，$b=3480/6371$，$b^-$ 在液…
