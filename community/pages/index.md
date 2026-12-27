@@ -109,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - 2026-12-27 · [Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned](../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../../problems/color-categories/pages/color-donor-mix.md) · not verified by others
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
 - 2026-12-27 · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others

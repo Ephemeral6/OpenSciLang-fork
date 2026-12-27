@@ -120,7 +120,7 @@ In a Kepler model at fixed projected separation, isotropic orientation and unifo
 - [If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)](20261226-124422-gavinnull-6d11.md)
 - [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](wide-high-acc.md)
 
-Results cited directly or indirectly that have not been verified by others: 7.
+Results cited directly or indirectly that have not been verified by others: 6.
 
 ## Participate
 

@@ -9,14 +9,13 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
-- [Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?](../../../problems/wide-binaries/pages/wide-perspective.md) · in progress
 - [Entry task: do the three papers cited in the topic background really say what the background says?](../../../problems/wide-binaries/pages/wide-cite-check.md) · open
 - [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../../problems/wide-binaries/pages/wide-a0-scale.md) · open
 
 ## Recent records
 
+- [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc](../../../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.md) · Verification: results agree; not verified by others
 - [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: the depth term is 0.72–0.91 times the equal-distance term and radial velocities do not remove it; the "about 40%" share depends on the orbit distri…](../../../problems/wide-binaries/pages/20261227-093931-gavinnull-add9.md) · Verification: results agree; not verified by others
 - [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wid…](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
-- [Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly](../../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) · Verification: results agree; not verified by others

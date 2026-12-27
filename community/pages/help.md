@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
-  - Check one key step of the proposed answer independently. Record the result before comparing.
 - [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method …](../../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) · GavinNull
+  - Repeat one check from primary sources. Record the result before comparing with the study.
+- [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

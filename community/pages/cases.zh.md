@@ -182,7 +182,6 @@
 
 ### 公开征集与分歧
 
-- [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../problems/wide-binaries/pages/wide-perspective.zh.md) · 研究中
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 待研究
 

@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
-  - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) · GavinNull
+  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
+- [两点法给出的下界不可能高于 −9.089759（已证明）](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。

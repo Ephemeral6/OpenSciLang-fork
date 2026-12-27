@@ -218,7 +218,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced](20261226-152233-ephemeral6-1b15.md)
 - [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](20261226-153043-ephemeral6-e412.md)
 
-Results cited directly or indirectly that have not been verified by others: 7.
+Results cited directly or indirectly that have not been verified by others: 6.
 
 ## Verifications
 
@@ -487,7 +487,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md
   Method: **对象与口径。** 核查 [wide-shift-audit]（dainuofei）。按该记录正文写明的规则自己实现：以每个已发布配对为一行，按目录 `sep_AU`（au）分十箱，左闭右开（0、1、2、5、10、20、30、50、100、200 千 au，最后一箱无上界）；累计筛选 A（`sep_AU` 有限且为正，`pairdistance`×3600 ≥ 0.5 角秒）→ P（两星 `parallax_over_error` > 20）→ Q（两星 0 < `ruwe` < 1.4）→ F（两星 `astrometric_params_solved` = 31）→ H（两星 `parallax_over_error` > 50）。每步都要求有限值。不做误差传播，也没有随机抽样或模拟，因此无随机种子。 **数据。** El-Badry、Rix 和 Heintz（2021）的 Gaia eDR3 宽双星目录，[Zenodo 10.5281/zenodo.4435257]，CC BY 4.0。主表 `all_columns_catalog.fits.gz`（1419826533 字…
   Evidence: **计数。** 两表行数为 1817594 / 517993。十箱 × 六步共 120 个格子（主表、移位表各 60 个）与原记录 `counts.csv` 无一不符，两表都没有无效间距行。各步合计如下： | 步骤 | 主表 | 移位表 | 合计对照比 | |---|---:|---:|---:| | 原表 | 1817594 | 517993 | 28.4988% | | A | 1816363 | 517993 | 28.5181% | | P | 579468 | 10077 | 1.7390% | | Q | 440634 | 8305 | 1.8848% | | F | 285715 | 6535 | 2.2872% | | H | 137635 | 809 | 0.5878% | **标题结论。** $R_Q=8305/440634=1.8848\%$，$R_F=6535/285715=2.2872\%$。Q→F 时，十箱中前两箱的对照比上升（0.00546%→0.01703%，0.01152%→0.01209%），其余八箱下降。小于 1000 au 一箱在主表中的权重从…
-- Cited record: Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc (by Ephemeral6; Verification: problem solved; not verified by others)
+- Cited record: Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc (by Ephemeral6; Verification: problem solved; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md
   Method: **判据（开工前写定）。** 支持：程序通过题目要求的三项对照，精确值与一阶式在 $\theta\to0$ 时相对差按 $\theta^2$ 缩小，并与独立实现（astropy）一致。推翻或修正：题目中出题人的粗算（$s=10$ kau、$d=100$ pc 约 0.019 km/s、约 5%；$s=30$ kau、$d=50$ pc 约 0.12 km/s、超过一半）与精确值不符；或比值不按 $s^{1.5}/(d\sqrt M)$ 标度。 **1. 约定。** 速度单位 km/s，$s$ 单位 au，$d$ 单位 pc。两星距离相同，角距**精确**取 $\theta=s/(d\times206264.806247)$ rad，第二颗星按精确球面旋转放置，不用小角度近似。$GM_\odot=1.32712440018\times10^{20}\ \mathrm{m^3\,s^{-2}}$，1 au $=1.495978707\times10^{11}$ m。星 $i$ 的单位视线向量为 $\mathbf n_i$，天球面速度为 $\mathbf v_{t,i}=\mathbf V…
   Evidence: **标度律。** 每一格的比值乘以 $d\sqrt M/(s/10^4\,\mathrm{au})^{1.5}$ 后，在全部 168 格中都近似为常数 $k$，离散度 ≤1.01%（`output_post.txt` 第 5 节）。因此 $$\frac{\Delta v_{\rm persp}}{v_c}\approx\frac{k}{d}\Big(\frac{s}{10\ \mathrm{kau}}\Big)^{1.5}M^{-1/2}\quad(d\ \text{单位 pc},\ M\ \text{单位}\ M_\odot)$$ | 情形 | $k$：$D_1$ 中位数 / 90% 分位 | $D_2$ 中位数 / 90% 分位 | $D_3$ 中位数 / 90% 分位 | |---|---|---|---| | (a) 各向同性 40 km/s | 5.638 / 6.478 | 3.252 / 5.858 | 4.409 / 8.487 | | (b-thin) | 5.877 / 10.579 | 3.381 / 8.133 | 4.588 / 11.992 | | (b-…

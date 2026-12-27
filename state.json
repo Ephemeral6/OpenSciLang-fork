@@ -20996,7 +20996,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "研究中",
+  "status": "已解决",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -23384,7 +23384,7 @@
   "uses": [],
   "about": "wide-perspective",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "elbadry_compare.py",
@@ -23934,7 +23934,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "cap_check.py",
    "criteria.txt",
@@ -24361,7 +24361,7 @@
   "about": "wide-calibrate-close",
   "result": "holds",
   "status": "已验证，结果一致",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "README.md",
    "R_rejected.csv",
@@ -24762,7 +24762,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "README.md",
    "box.md",
@@ -24808,7 +24808,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "README.md",
    "audit.py",
@@ -25281,7 +25281,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "README.md",
    "cases.py",
@@ -25584,7 +25584,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "README.md",
    "agis_rv.csv",
@@ -25808,7 +25808,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "README.md",
    "amplitude.png",
@@ -26401,7 +26401,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "criteria.md",
    "output.txt",
@@ -28062,7 +28062,7 @@
   "about": "wide-orbit-feasibility",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "decisions.csv",
    "extract_mine.py",
@@ -28095,7 +28095,7 @@
   "about": "wide-dr4-paired",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "analyze.py",
    "fetch.py",
@@ -28124,7 +28124,7 @@
   "about": "wide-rv-bounds",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "fetch.py",
    "mc.py",
@@ -29221,7 +29221,7 @@
   "about": "wide-rv-epochs",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "common.py",
    "out_12pairs.json",
@@ -30144,7 +30144,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "apply.py",
    "criteria.md",
@@ -30325,7 +30325,7 @@
   "about": "wide-dr4-energy",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "claimed.py",
    "compare.py",
@@ -30467,7 +30467,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "check_dvarpi.py",
    "dvarpi.json",
@@ -32546,7 +32546,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "certificate.csv",
    "claim.json",
@@ -32560,5 +32560,35 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-all-e-tail.md"
+ },
+ {
+  "id": "20261227-131854-gavinnull-c094",
+  "problem": "wide-binaries",
+  "title": "复算一致：透视速度差/轨道速度 ∝ s^1.5/d，20 kau、100 pc 时约一成",
+  "titles": {
+   "en": "Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-131854",
+  "up": "wide-perspective",
+  "uses": [],
+  "about": "20261226-162953-ephemeral6-ce24",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "blind_criteria.txt",
+   "compare_sweep.py",
+   "out_compare.txt",
+   "out_models.txt",
+   "out_sweep.txt",
+   "perspective_check.py",
+   "perspective_check2.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261227-131854-gavinnull-c094.md"
  }
 ]

@@ -9,14 +9,13 @@
 
 ## 正在征集和待核查的问题
 
-- [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../../problems/wide-binaries/pages/wide-perspective.zh.md) · 研究中
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 待研究
 
 ## 最近更新
 
+- [复算一致：透视速度差/轨道速度 ∝ s^1.5/d，20 kau、100 pc 时约一成](../../../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.zh.md) · 验证：结果一致；未经他人验证
 - [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](../../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：深度项为等距项的 0.72–0.91 倍，视向速度扣不掉；“约四成”依赖轨道分布](../../../problems/wide-binaries/pages/20261227-093931-gavinnull-add9.zh.md) · 验证：结果一致；未经他人验证
 - [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) · 未经他人验证
-- [独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](../../../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.zh.md) · 验证：结果一致；未经他人验证
