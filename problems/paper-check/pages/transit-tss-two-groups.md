@@ -90,8 +90,6 @@ Method from [The counts in Figure 9 of a transit-detection paper give a TSS of 0
 - [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](transit-figure-9.md)
 - [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](verify-0-transit-tss.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
@@ -221,7 +219,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/transit-figure-9.md
   Method: （搬入说明：以下摘自原记录“先核对原文”和“尝试推翻判断”两节。标题为搬入时所加，省略了课堂材料、离线工具的用法和后续的数学推广，全文见附件 [original.md]。） 图 9 的行为真实标签，列为预测标签。两次 AI 辅助独立读图得到以下计数。 | 模拟测试光变曲线 | 预测无凌日 | 预测有凌日 | 合计 | | --- | ---: | ---: | ---: | | 实际无凌日 | 149,310 | 463 | 149,773 | | 实际有凌日 | 2,475 | 147,752 | 150,227 | - 准确率为 100 × (149310 + 147752) / 300000 = 99.020666…%，与原文一致。 - 按式（12），TSS 为命中率减误报率，即 147752/150227 − 463/149773 ≈ 0.9804335874。四舍五入和直接截断到两位小数均为 0.98。同时互换真实标签和预测标签的正负定义，结果不变。 如果图中漏报和误报分配有误呢？即使允许两个中点，准确率 99.02% 对应的范围也只有 [99.015%, 99.025%]…
   Evidence: - 论文：[Axioms 12 (2023) 348]，出版社 v4 版第 10–12 页，图 9。 - 图下报告准确率 99.02%，式（12）后报告真技能统计量 TSS 为 0.97。
-- Cited record: Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97 (by UknownPerson; Verification: results agree; not verified by others)
+- Cited record: Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97 (by UknownPerson; Verification: results agree; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/verify-0-transit-tss.md
   Method: 协调助手给出中性定向题面，指定 DOI、图 9 和 TSS，未给出计数或预期判断。我先读出版社全文和原图，独立计算并保存答案，再读 Ephemeral6 的 [transit-figure-9] 比较。未使用其附件、程序或中间结果。判据是同一张表能否按论文精度同时给出两项指标。 图 9 纵轴为真实标签（Real label），横轴为预测标签（Predicted label），均按 False、True 排列。有凌星为正类。单位为条模拟测试光变曲线。 | 真实类别 | 预测无凌星 | 预测有凌星 | 合计 | | --- | ---: | ---: | ---: | | 无凌星 | 149310（TN） | 463（FP） | 149773 | | 有凌星 | 2475（FN） | 147752（TP） | 150227 | 对角线合计 297062，除以 300000 得 99.020666…%，与正文的 99.02% 相符。式（12）用命中率减误报率，分母分别取真实正类和负类总数。 `TSS = 147752/150227 − 463/149773 ≈ 0.9835249323 −…
   Evidence: Iglesias Álvarez 等，[One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets]，Axioms 12(4), 348（2023）。[出版社 PDF v4] 第 10 页说明标签，第 11 页 §3 [图 9 原图] 下报准确率，第 12 页式（12）后报 TSS 为 0.97。 下列片段已用 Python 3.12.3 执行，无第三方依赖。三行依次输出准确率百分数及两种正类定义的 TSS、转置结果及下界、容许错误数的两端。 ```python tn, fp, fn, tp = 149310, 463, 2475, 147752 n, p = tn+fp, tp+fn print((tn+tp)/(n+p)*100, tp/p-fp/n, tn/n-fn/p) print(tp/(tp+fp)-fn/(tn+fn), 1-2955/min(n,p)) print((100000-99025)*(n+p)//100000, (100000-99015)*(n+p)/…

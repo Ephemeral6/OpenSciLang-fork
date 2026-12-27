@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](transit-figure-9.md).
 
@@ -55,6 +55,12 @@ print((100000-99025)*(n+p)//100000, (100000-99015)*(n+p)//100000)
 ## Uncertainties
 
 结论限于图示计数、式（12）及最终舍入。没有重训模型或取得逐条预测，无法判断正文是否另用阈值、分组平均或中间舍入，也未验证损失值和真实观测表现。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](20261227-144443-gavinnull-4526.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 
 ## Cited by
 

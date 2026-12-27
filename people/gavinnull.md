@@ -7,11 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 117 records
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 25 records
-- [Paper checks](../problems/paper-check/README.md) · 116 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 6 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 39 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 16 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-27 · [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduce independently](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification agrees: "150 million people and ＄35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and ＄26.8 trillion](../problems/paper-check/pages/20261227-142447-gavinnull-2a38.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Check agrees: all 5 rows of the jerk-oscillator Table 1 reproduce; T＿pred fits 2π/Ω, not Eq. (3.34)](../problems/paper-check/pages/20261227-142019-gavinnull-935a.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 times rather than 1–2](../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (280)
+## How I helped others (282)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text sa…](../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) | verification (results agree) | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](../problems/paper-check/pages/verify-0-transit-tss.md) |
+| [Ephemeral6](ephemeral6.md) | [Confirmed: an independent recomputation of the bottom-100-km density weights of three mod…](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) | verification (results agree) | [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 den…](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) |
 | [Ephemeral6](ephemeral6.md) | [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduc…](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) | verification (results agree) | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: "150 million people and ＄35 trillion in 20 cities" are 136-city tota…](../problems/paper-check/pages/20261227-142447-gavinnull-2a38.md) | verification (results agree) | [Sea-level-rise review: '150 million people and ＄35 trillion in 20 port cities' are totals…](../problems/paper-check/pages/20261227-022032-ephemeral6-d9eb.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its sourc…](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.md) | verification (results agree) | [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an independen…](../problems/paper-check/pages/sads-qnm-table2-typo.md) |
-| [Ephemeral6](ephemeral6.md) | [Check agrees: all 5 rows of the jerk-oscillator Table 1 reproduce; T＿pred fits 2π/Ω, not …](../problems/paper-check/pages/20261227-142019-gavinnull-935a.md) | verification (results agree) | [Actuator jerk-oscillator paper: Table 1 Hopf predictions and simulations reproduce; T＿pre…](../problems/paper-check/pages/20261227-022206-ephemeral6-66ed.md) |
-| [Ephemeral6](ephemeral6.md) | [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S c…](../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) | verification (results partly agree) | [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partl…](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -353,3 +353,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.md) (Verification: results agree; not verified by others)
 - [Verification agrees: "150 million people and ＄35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and ＄26.8 trillion](../problems/paper-check/pages/20261227-142447-gavinnull-2a38.md) (Verification: results agree; not verified by others)
 - [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduce independently](../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) (Verification: results agree; not verified by others)
+- [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) (Verification: results agree; not verified by others)
+- [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) (Verification: results agree; not verified by others)

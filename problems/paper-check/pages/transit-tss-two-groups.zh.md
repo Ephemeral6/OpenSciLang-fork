@@ -88,8 +88,6 @@ python tools/hub.py replay transit-tss-two-groups --strict --auto-mutate --json 
 - [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](transit-figure-9.zh.md)
 - [由图 9 算得的 TSS 为 0.98，正文为 0.97](verify-0-transit-tss.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
-
 ## 验证记录
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
@@ -219,7 +217,7 @@ python tools/hub.py replay transit-tss-two-groups --strict --auto-mutate --json 
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/transit-figure-9.zh.md
   研究过程：（搬入说明：以下摘自原记录“先核对原文”和“尝试推翻判断”两节。标题为搬入时所加，省略了课堂材料、离线工具的用法和后续的数学推广，全文见附件 [original.md]。） 图 9 的行为真实标签，列为预测标签。两次 AI 辅助独立读图得到以下计数。 | 模拟测试光变曲线 | 预测无凌日 | 预测有凌日 | 合计 | | --- | ---: | ---: | ---: | | 实际无凌日 | 149,310 | 463 | 149,773 | | 实际有凌日 | 2,475 | 147,75…
   依据：- 论文：[Axioms 12 (2023) 348]，出版社 v4 版第 10–12 页，图 9。 - 图下报告准确率 99.02%，式（12）后报告真技能统计量 TSS 为 0.97。
-- 引用的记录：由图 9 算得的 TSS 为 0.98，正文为 0.97（UknownPerson，验证：结果一致；未经他人验证）
+- 引用的记录：由图 9 算得的 TSS 为 0.98，正文为 0.97（UknownPerson，验证：结果一致；已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/verify-0-transit-tss.zh.md
   研究过程：协调助手给出中性定向题面，指定 DOI、图 9 和 TSS，未给出计数或预期判断。我先读出版社全文和原图，独立计算并保存答案，再读 Ephemeral6 的 [transit-figure-9] 比较。未使用其附件、程序或中间结果。判据是同一张表能否按论文精度同时给出两项指标。 图 9 纵轴为真实标签（Real label），横轴为预测标签（Predicted label），均按 False、True 排列。有凌星为正类。单位为条模拟测试光变曲线。 | 真实类别 | 预测无凌星 | 预测有凌星…
   依据：Iglesias Álvarez 等，[One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets]，Axioms 12(4), 348（2023）。[出版社 PDF v4] 第 10 页说明标签，第 11 页 §3 [图 9 原图] 下报准确率，第 12 页式（12）后报 TSS 为 0.97。 下列片段已用 Python 3.12.3 执行，无第三方依赖。三行依次输出准确率百分数及两种正…

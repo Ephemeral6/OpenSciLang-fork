@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **716 条相关记录**，其中本课题 85 条，另有 631 条来自待验证题库。
+共 **717 条相关记录**，其中本课题 86 条，另有 631 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：0"]
-  e4["论文复核<br/>后续记录：85"]
+  e4["论文复核<br/>后续记录：86"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：0"]
@@ -140,12 +140,6 @@ graph LR
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
-## 优先验证
-
-以下结果已被其他记录引用，但未经他人验证。
-
-- [由图 9 算得的 TSS 为 0.98，正文为 0.97](pages/verify-0-transit-tss.zh.md)：被 1 条记录引用
-
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
@@ -156,7 +150,7 @@ graph LR
 | [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](pages/glacier-length-units.zh.md) | 已验证，结果一致 | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 | [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](pages/planet-temperature-percent.zh.md) | 已验证，结果一致 | GavinNull | 原记录未注明型号 | 12-24 02:04 |
 | [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](pages/breast-cancer-deaths-1308.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
-| [由图 9 算得的 TSS 为 0.98，正文为 0.97](pages/verify-0-transit-tss.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [由图 9 算得的 TSS 为 0.98，正文为 0.97](pages/verify-0-transit-tss.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](pages/verify-0-planet-temperature.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](pages/20261226-084343-gavinnull-74bb.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](pages/20261226-085904-gavinnull-0715.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
@@ -230,11 +224,13 @@ graph LR
 | [复核相符：jerk 振子表 1 可复算，T_pred 合 2π/Ω 而非式 (3.34)](pages/20261227-142019-gavinnull-935a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
 | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](pages/20261227-142447-gavinnull-2a38.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
+| [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 | [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](pages/20261227-142447-gavinnull-2a38.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [复核相符：jerk 振子表 1 可复算，T_pred 合 2π/Ω 而非式 (3.34)](pages/20261227-142019-gavinnull-935a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
@@ -254,7 +250,6 @@ graph LR
 | [复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零](pages/20261227-122802-gavinnull-540e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 12:28 |
 | [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](pages/20261227-121021-gavinnull-4683.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 | [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](pages/antarctic-ice-2023-sigma.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
-| [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](pages/20261227-030328-gavinnull-4179.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:03 |
 
 ## 参与
 

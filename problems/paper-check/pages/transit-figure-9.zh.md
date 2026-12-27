@@ -79,7 +79,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [由图 9 算得的 TSS 为 0.98，正文为 0.97](verify-0-transit-tss.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [由图 9 算得的 TSS 为 0.98，正文为 0.97](verify-0-transit-tss.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## 后续研究
 

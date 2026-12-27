@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**716 related records** including 85 in this topic and 631 from the verification pool.
+**717 related records** including 86 in this topic and 631 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 85"]
+  e4["Paper checks<br/>Follow-up records: 86"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -140,12 +140,6 @@ graph LR
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
-## Verification needed most
-
-The following results are cited by other records but have not been verified by others.
-
-- [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) (citing records: 1)
-
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
@@ -156,7 +150,7 @@ The following results are cited by other records but have not been verified by o
 | [Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres](pages/glacier-length-units.md) | verified, results agree | UknownPerson | model unspecified in the original record | 12-20 07:35 |
 | [A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | model unspecified in the original record | 12-24 02:04 |
 | [“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died](pages/breast-cancer-deaths-1308.md) | verified, results agree | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
-| [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values](pages/20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
@@ -230,11 +224,13 @@ The following results are cited by other records but have not been verified by o
 | [Check agrees: all 5 rows of the jerk-oscillator Table 1 reproduce; T_pred fits 2π/Ω, not Eq. (3.34)](pages/20261227-142019-gavinnull-935a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
 | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](pages/20261227-142328-gavinnull-0bf6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
+| [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](pages/20261227-144443-gavinnull-4526.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](pages/20261227-144443-gavinnull-4526.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 | [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](pages/20261227-142328-gavinnull-0bf6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [Check agrees: all 5 rows of the jerk-oscillator Table 1 reproduce; T_pred fits 2π/Ω, not Eq. (3.34)](pages/20261227-142019-gavinnull-935a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
@@ -254,7 +250,6 @@ The following results are cited by other records but have not been verified by o
 | [Verification agrees: the three T values reproduce, and the fractional error is still not zero at T](pages/20261227-122802-gavinnull-540e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 12:28 |
 | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](pages/20261227-121021-gavinnull-4683.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 | [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no te…](pages/antarctic-ice-2023-sigma.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
-| [Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10](pages/20261227-030328-gavinnull-4179.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:03 |
 
 ## Participate
 

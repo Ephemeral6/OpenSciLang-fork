@@ -81,7 +81,7 @@ Records reusing this method
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](verify-0-transit-tss.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Follow-up research
 

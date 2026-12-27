@@ -103,14 +103,14 @@ When a database stores a missing value as zero, papers can repeat that mistake. 
 
 The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97.
 
-[Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
+[Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; verified, results agree
 
 [Requirements and records](../../problems/paper-check/README.md) · [Read the guide and find a task](topics/paper-check.md)
 
 ## Recently posted
 
-- 2026-12-27 · [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduce independently](../../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Verification agrees: "150 million people and ＄35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and ＄26.8 trillion](../../problems/paper-check/pages/20261227-142447-gavinnull-2a38.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](../../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 - 2026-12-27 · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

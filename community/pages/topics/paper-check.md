@@ -13,7 +13,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 **Try next**　Look for the paper’s scoring code and check whether it pools counts before computing TSS or averages TSS values computed separately for each group.
 
-[Record](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
+[Record](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; verified, results agree
 
 ### [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../../../problems/paper-check/pages/verify-0-planet-temperature.md)
 
@@ -96,8 +96,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../../../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) · Verification: results agree; not verified by others
 - [Verification agrees: "150 million people and ＄35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and ＄26.8 trillion](../../../problems/paper-check/pages/20261227-142447-gavinnull-2a38.md) · Verification: results agree; not verified by others
 - [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](../../../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.md) · Verification: results agree; not verified by others
 - [Check agrees: all 5 rows of the jerk-oscillator Table 1 reproduce; T＿pred fits 2π/Ω, not Eq. (3.34)](../../../problems/paper-check/pages/20261227-142019-gavinnull-935a.md) · Verification: results agree; not verified by others
 - [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-value example "10" should read "1 0"](../../../problems/paper-check/pages/20261227-141010-gavinnull-120d.md) · Verification: results agree; not verified by others
-- [Verification: complementary-equation Eqs. (48), (49) reproduce independently; the record's erf closed form matches mine](../../../problems/paper-check/pages/20261227-140919-gavinnull-c61a.md) · Verification: results agree; not verified by others

@@ -13,7 +13,7 @@
 
 **可以继续做**　查找论文配套的评分代码，核对它是先合并计数再算 TSS，还是先算各组 TSS 再取平均。
 
-[原记录](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
+[原记录](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；已验证，结果一致
 
 ### [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../../../problems/paper-check/pages/verify-0-planet-temperature.zh.md)
 
@@ -96,8 +96,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../../../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](../../../problems/paper-check/pages/20261227-142447-gavinnull-2a38.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](../../../problems/paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：jerk 振子表 1 可复算，T＿pred 合 2π/Ω 而非式 (3.34)](../../../problems/paper-check/pages/20261227-142019-gavinnull-935a.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](../../../problems/paper-check/pages/20261227-141010-gavinnull-120d.zh.md) · 验证：结果一致；未经他人验证
-- [验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致](../../../problems/paper-check/pages/20261227-140919-gavinnull-c61a.zh.md) · 验证：结果一致；未经他人验证
