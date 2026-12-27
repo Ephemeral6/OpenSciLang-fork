@@ -1,0 +1,83 @@
+== A/B: positive controls in the convergent region (m = 2) ==
+m=2 n=2 q=   2.0: norm=1.0 V_paper=0.0171428571429 V_int=0.0171428571429 rel=2.52e-30
+m=2 n=2 q=   0.5: norm=1.0 V_paper=0.0345618371311 V_int=0.0345618371311 rel=2.43e-29
+m=2 n=2 q=  -0.3: norm=1.0 V_paper=0.846918507872 V_int=0.846918507872 rel=1.51e-13
+m=2 n=2 q= -0.45: norm=1.0 V_paper=16.1988237529 V_int=16.1889310879 rel=0.000611
+m=2 n=3 q=  -0.6: norm=1.0 V_paper=1.51358267558 V_int=1.51358267558 rel=4.76e-27
+m=2 n=3 q=  -0.3: norm=1.0 V_paper=0.087802762033 V_int=0.087802762033 rel=4.49e-30
+m=2 n=3 q=   0.5: norm=1.0 V_paper=0.0176368085108 V_int=0.0176368085108 rel=7.55e-29
+m=2 n=4 q=  -0.9: norm=1.0 V_paper=2.6403801473 V_int=2.6403801473 rel=0.0
+Eq.(61) m=n=2 q=2: 0.0171428571428571 ; via (62)/(63): 0.0171428571428571
+
+== B: positive control m = n = 3 (2-D integral, dps 15) ==
+m=n=3 q=0.5: norm=1.0 V_paper=0.02751251673 V_int=0.02751251673 rel=1.82e-15
+m=n=3 q=-0.299999999999999988897769753748: norm=1.0 V_paper=2.120058434 V_int=2.120057803 rel=2.98e-7
+Eq.(61) m=n=3 q=2: 0.00969696969697 ; via (64)/(65): 0.00969696969697
+
+== Target point m = n = 2, q = -3/4: formal values of the printed formulas ==
+E_g[L]   (62) = 6.57141795865
+E_g[L^2] (63) = -3.17597257668 ; Gamma(1/4)^2/2 - (11/2)sqrt(pi) = -3.17597257668
+E_f[T] = 8.26666666667  E_f[T^2] formal = -14.4549023662  V_f formal = -82.792680144
+Beta continuation: norm=1.0 E_f[T]=8.26666666667 E_f[T^2]=-14.4549023662 V=-82.792680144
+Direct integral of E_f[T] (converges): 8.266666636
+
+== Beta continuation equals paper formula as a function of q (m=2) ==
+n=2 q=-0.949999999999999955591079014994: V_paper - V_beta = 4.04e-28
+n=2 q=-0.75: V_paper - V_beta = 0.0
+n=2 q=-0.599999999999999977795539507497: V_paper - V_beta = 1.26e-29
+n=2 q=0.299999999999999988897769753748: V_paper - V_beta = 4.24e-30
+n=2 q=1.69999999999999995559107901499: V_paper - V_beta = 1.84e-30
+n=3 q=-0.949999999999999955591079014994: V_paper - V_beta = -1.26e-29
+n=3 q=-0.75: V_paper - V_beta = 3.16e-30
+n=3 q=-0.599999999999999977795539507497: V_paper - V_beta = 3.16e-30
+n=3 q=0.299999999999999988897769753748: V_paper - V_beta = -1.28e-29
+n=3 q=1.69999999999999995559107901499: V_paper - V_beta = -2.59e-31
+n=5 q=-0.949999999999999955591079014994: V_paper - V_beta = 2.21e-29
+n=5 q=-0.75: V_paper - V_beta = -4.73e-30
+n=5 q=-0.599999999999999977795539507497: V_paper - V_beta = -5.52e-30
+n=5 q=0.299999999999999988897769753748: V_paper - V_beta = 5.32e-30
+n=5 q=1.69999999999999995559107901499: V_paper - V_beta = -1.9e-30
+
+== D: truncation scan  E_f[T^2 ; eps < x < 1-eps]  ==
+n=2 q=-0.75 [target: n-m+2q+1 = -1/2]
+   eps= 0.001  E2=109.9498089
+   eps=0.0001  E2=377.5385383
+   eps=1.0e-5  E2=1224.691213
+   eps=1.0e-6  E2=3903.928118
+   eps=1.0e-7  E2=12376.51558
+   eps=1.0e-8  E2=39169.22013
+   local log-slope d ln E2 / d ln eps: -0.5358, -0.5111, -0.5035, -0.5011, -0.5003
+n=2 q=-0.6 [n-m+2q+1 = -0.2]
+   eps= 0.001  E2=28.22557994
+   eps=0.0001  E2=55.47359242
+   eps=1.0e-5  E2=98.71456163
+   eps=1.0e-6  E2=167.2557467
+   eps=1.0e-7  E2=275.8876106
+   eps=1.0e-8  E2=448.0577351
+   local log-slope d ln E2 / d ln eps: -0.2934, -0.2503, -0.229, -0.2174, -0.2106
+n=2 q=-0.45 [control q>-1/2: should converge]
+   eps= 0.001  E2=8.903731526
+   eps=0.0001  E2=11.84062509
+   eps=1.0e-5  E2=14.17687567
+   eps=1.0e-6  E2=16.03289656
+   eps=1.0e-7  E2=17.50720793
+   eps=1.0e-8  E2=18.67829679
+   local log-slope d ln E2 / d ln eps: -0.1238, -0.07821, -0.05343, -0.0382, -0.02812
+n=3 q=-0.75 [control m=2,n=3 (n-m+2q+1 = +1/2): converges]
+   eps= 0.001  E2=12.88427423
+   eps=0.0001  E2=13.72953847
+   eps=1.0e-5  E2=13.99740233
+   eps=1.0e-6  E2=14.08212631
+   eps=1.0e-7  E2=14.10891895
+   eps=1.0e-8  E2=14.11739155
+   local log-slope d ln E2 / d ln eps: -0.0276, -0.008392, -0.002621, -0.0008255, -0.0002607
+
+== m = n = 3, q = -3/4: formal values of (64),(65) ==
+E_g[L]=9.20919079227 E_g[L^2]=-0.00715634664852 E_f[T]=24.7588935203 E_f[T^2]=-28.6727593278 V_f=-641.675567676
+Gamma(mn)/Gamma(mn+2q)*E_g[L^2] = -0.154198120466
+E_f[(sum lam^q)^2] formal = -0.154198120466
+
+== E: error injection ==
+injected (63) coefficient +1, n=2 q=0.5: V_bad=2.034561837 V_int=0.03456183713 rel=57.9  -> detected=True
+injected (63) coefficient +1, n=3 q=-0.299999999999999988897769753748: V_bad=1.500417297 V_int=0.08780276203 rel=16.1  -> detected=True
+wrong criterion 'finite iff q>-1' predicts finite at (2,2,-0.75); scan above shows log-slope ~ -1/2 -> rejected

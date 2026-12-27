@@ -1,0 +1,30 @@
+grid N=8192, L=40.0, NMAX=160
+ground state: norm in k = 1.000000000000, S_p = 1.072364942925, 0.5 ln(pi e) = 1.072364942925
+
+== superposition |0>+|3>, common displacement xbar(0) = 0.0 (alpha = 0.0000); expansion norm residual 0.00e+00
+S_p(0)=1.6610799458  S_p(pi/6)=1.3612649935  S_p(pi/3)=1.6610799458
+strictly decreasing on [0,pi/6]: True; strictly increasing on [pi/6,pi/3]: True
+max |S_p(theta) - H(-sin 3theta)| = 8.12e-05  (H even, so sign convention not testable here)
+max |S_p(theta) - S_p(pi/3 - theta)| = 6.66e-16
+equal-weight mixture: S_p range over theta = 6.66e-16, value 1.6610799458
+
+== superposition |0>+|3>, common displacement xbar(0) = 3.0 (alpha = 2.1213); expansion norm residual -2.22e-16
+S_p(0)=1.6610799458  S_p(pi/6)=1.3613560438  S_p(pi/3)=1.6610800090
+strictly decreasing on [0,pi/6]: True; strictly increasing on [pi/6,pi/3]: True
+max |S_p(theta) - H(-sin 3theta)| = 4.22e-04  (H even, so sign convention not testable here)
+max |S_p(theta) - S_p(pi/3 - theta)| = 7.76e-04
+equal-weight mixture: S_p range over theta = 6.43e-08, value 1.6610799458
+max |S_p(alpha) - S_p(alpha=0)| = 4.20e-04
+theta=pi/6 density vs model [Eq.(19) i^n: lambda=-sin3theta=-1]: max abs diff = 6.28e-01
+theta=pi/6 density vs model [(-i)^n: lambda=+1]: max abs diff = 2.78e-16
+
+H(lambda): even max|H(l)-H(-l)| = 6.66e-16; strictly decreasing on [0,1]: True; H(0)=1.6610799779, H(1)=1.3613245953
+von Neumann pure: -0.000000000000  (ln 2 = 0.693147180560)
+von Neumann mixture: 0.693147180560  (ln 2 = 0.693147180560)
+witness e=0: 32 p/phi0^2 at u=+-sqrt3/2 = (49.000000000000, 1.000000000000); record (49-24e, 1+24e) = (49, 1)
+witness e=1: 32 p/phi0^2 at u=+-sqrt3/2 = (25.000000000000, 25.000000000000); record (49-24e, 1+24e) = (25, 25)
+witness e=2: 32 p/phi0^2 at u=+-sqrt3/2 = (1.000000000000, 49.000000000000); record (49-24e, 1+24e) = (1, 49)
+
+== negative controls ==
+anharmonic phases (m+1)^2/2: dec on [0,pi/6]=False, inc on [pi/6,pi/3]=False, max|S - H(-sin3theta)|=3.00e-01
+|0>+|2>: S(0)-S(pi/3) = -6.126e-01, S(0)-S(pi/2) = -4.736e-01, S(0)-S(pi) = 0.000e+00

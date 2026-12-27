@@ -1,0 +1,37 @@
+== CE1: Eq. (2) with annual fluxes ==
+gamma (FAO-56 Eq. 8, P=101.3 kPa) = 0.067364 kPa/degC ; Delta(25 C) = 0.188682
+gamma=0.067364: direct=714.8928 mm/yr  annualised=2083.0940 mm/yr  rad=711.1341  aero(direct)=3.7588  aero ratio=365.000000
+gamma=0.066500: direct=718.7093 mm/yr  annualised=2076.6540 mm/yr  rad=714.9786  aero(direct)=3.7306  aero ratio=365.000000
+gamma=0.066000: direct=720.9354 mm/yr  annualised=2072.8974 mm/yr  rad=717.2213  aero(direct)=3.7142  aero ratio=365.000000
+gamma=0.067000: direct=716.4969 mm/yr  annualised=2080.3872 mm/yr  rad=712.7500  aero(direct)=3.7470  aero ratio=365.000000
+gamma reproducing 718.71: 0.066500  (pressure 100.00 kPa)
+gamma reproducing 2076.65: 0.066499  (pressure 100.00 kPa)
+
+== CE1: temperature derivatives (VPD fixed) ==
+gamma=0.067364 direct    : dPET/dT1 analytic=+15.3507  central diff=+15.3507 mm/yr/degC
+gamma=0.067364 annualised: dPET/dT1 analytic=-30.5288  central diff=-30.5288 mm/yr/degC
+gamma=0.066500 direct    : dPET/dT1 analytic=+15.3181  central diff=+15.3181 mm/yr/degC
+gamma=0.066500 annualised: dPET/dT1 analytic=-30.4390  central diff=-30.4390 mm/yr/degC
+== CE1: fixed relative humidity (RH from T=25 C, VPD=2 kPa) ==
+e0(25)=3.167778 kPa, RH=0.368643
+gamma=0.067364 direct    : dPET/dT (fixed RH) = +15.5746 mm/yr/degC
+gamma=0.067364 annualised: dPET/dT (fixed RH) = +51.1925 mm/yr/degC
+gamma=0.066500 direct    : dPET/dT (fixed RH) = +15.5403 mm/yr/degC
+gamma=0.066500 annualised: dPET/dT (fixed RH) = +50.6696 mm/yr/degC
+FAO-56 Example 18 positive control: Delta=0.1221 (printed 0.122), rad=2.806 (printed 2.81), aero=1.073 (printed 1.07), ET0=3.880 mm/day (printed 3.88)
+
+== CE2: Fu equation (1) ==
+P=PET=1000, omega=1: ET=0.0
+P=PET=1000, omega=0.5: ET=-2000.0
+P=PET=1000, omega=-1: ET=1500.0
+0<ET<min(P,PET) on x in [1e-3,1e3]: w=-5:n, w=-1:n, w=-0.3:n, w=0.2:n, w=0.5:n, w=0.9:n, w=1.0:n, w=1.0001:Y, w=1.1:Y, w=1.5:Y, w=2.6:Y, w=5:Y, w=20:Y
+[inject exponent w instead of 1/w] : w=-5:n, w=-1:n, w=-0.3:n, w=0.2:n, w=0.5:n, w=0.9:n, w=1.0:n, w=1.0001:n, w=1.1:n, w=1.5:n, w=2.6:n, w=5:n, w=20:n
+
+== CE3: Eq. (4) contributions ==
+k=1: simplify(C_k - (sum C - E_CTL)) = 0 ; injected (n-1): E2/4 + E3/4 + E4/4 + E5/4
+k=2: simplify(C_k - (sum C - E_CTL)) = 0 ; injected (n-1): E1/4 + E3/4 + E4/4 + E5/4
+k=3: simplify(C_k - (sum C - E_CTL)) = 0 ; injected (n-1): E1/4 + E2/4 + E4/4 + E5/4
+k=4: simplify(C_k - (sum C - E_CTL)) = 0 ; injected (n-1): E1/4 + E2/4 + E3/4 + E5/4
+k=5: simplify(C_k - (sum C - E_CTL)) = 0 ; injected (n-1): E1/4 + E2/4 + E3/4 + E4/4
+numeric example (factor 3 constant, E_sim_3=E_CTL=1.234, others [-1.057, -2.095, 0.906, -2.565]): C=['0.1627', '1.2008', '-2.1282', '-1.8003', '1.6707'], C_3=-2.1282, sum C - E_CTL = -2.1282
+sum_i C_i = sum_i E_sim_i/(n-1) check: -0.894250 vs -0.894250

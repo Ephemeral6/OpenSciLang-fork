@@ -1,0 +1,4 @@
+m=2 n=2 q=-0.45 smooth-map norm=1.0 V_int=16.1961880393846 V_paper=16.1988237529415 rel=0.000163
+m=2 n=2 q=-0.49 smooth-map norm=1.0 V_int=108.569847732727 V_paper=120.678511910379 rel=0.1
+m=3 n=3 q=-0.3 smooth-map norm=1.0 V_int=2.1200584341573 V_paper=2.1200584342574 rel=4.72e-11
+m=3 n=4 q=-0.75 smooth-map norm=1.0 V_int=40.200878070657 V_paper=40.200878070659 rel=5.51e-14
