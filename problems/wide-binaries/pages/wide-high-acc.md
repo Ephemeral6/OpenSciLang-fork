@@ -235,6 +235,7 @@ Results cited directly or indirectly that have not been verified by others: 8.
 - [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](wide-rv-epochs.md)
 - ["Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)"](20261227-022517-gavinnull-12c9.md)
 - ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly"](20261227-034718-gavinnull-f1b3.md)
+- ["The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc"](20261227-041144-gavinnull-432f.md)
 
 ## Participate
 

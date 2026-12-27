@@ -16540,7 +16540,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/wide-binaries/entries/wide-binaries.md"
  },
  {
@@ -18724,7 +18724,7 @@
    "selection.png",
    "sky.csv"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  },
  {
@@ -19637,7 +19637,7 @@
    "sensitivity.png",
    "smooth.csv"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
@@ -20222,7 +20222,7 @@
    "tail.png",
    "thermal.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
@@ -21046,7 +21046,7 @@
   "status": "已解决",
   "unchecked": 0,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/wide-binaries/entries/wide-calibrate-close.md"
  },
  {
@@ -22603,7 +22603,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -22626,7 +22626,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -22651,7 +22651,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -22869,7 +22869,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -23383,7 +23383,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -23933,7 +23933,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -24401,7 +24401,7 @@
    "variants.csv",
    "versions.json"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
@@ -24770,7 +24770,7 @@
    "second.py",
    "witnesses.csv"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/wide-binaries/entries/wide-orbit-feasibility.md"
  },
  {
@@ -26396,7 +26396,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261227-015556-ephemeral6-a3a9.md"
  },
  {
@@ -30272,6 +30272,43 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
+ },
+ {
+  "id": "20261227-041144-gavinnull-432f",
+  "problem": "wide-binaries",
+  "title": "星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-041144",
+  "up": "20261227-015556-ephemeral6-a3a9",
+  "uses": [
+   "20261227-015556-ephemeral6-a3a9",
+   "20261226-124422-gavinnull-6d11",
+   "wide-high-acc",
+   "wide-orbit-feasibility"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 9,
+  "files": [
+   "check_dvarpi.py",
+   "dvarpi.json",
+   "eta.json",
+   "eta_catalog.py",
+   "make_table.py",
+   "model.json",
+   "model.sha256",
+   "model_summary.txt",
+   "plxsel_model.py",
+   "summarize_model.py",
+   "table.tsv"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261227-041144-gavinnull-432f.md"
  },
  {
   "id": "color-categories",

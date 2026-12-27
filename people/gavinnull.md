@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 12 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 34 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 17 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 11 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 11 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-27 · ["The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc"](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · not verified by others
 - 2026-12-27 · ["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoint cannot pass 0.725 (proved)"](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) · not verified by others
 - 2026-12-27 · ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric"](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) · not verified by others
 - 2026-12-27 · ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly"](../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) · Verification: results agree; not verified by others
 - 2026-12-27 · ["Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ～18 kJ/mol search …](../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) · not verified by others
-- 2026-12-27 · ["Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometr…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Agrees: Table II’s complexity 9 for ｜θ0｜^(x^θ1) is a misprint for 5; all 9 kinematic row…](../problems/pool/pages/20261227-024353-ephemeral6-db86.md) | verification (results agree) | [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp…](../problems/crystals/pages/20261227-024127-ephemeral6-243f.md) | verification (results agree) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) |
 
-## How I helped others (196)
+## How I helped others (199)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth all…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | follow-up, citation | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases th…](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) |
+| [dainuofei](dainuofei.md) | ["The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth all…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
+| [dainuofei](dainuofei.md) | ["The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth all…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
 | [Ephemeral6](ephemeral6.md) | ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstr…](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) | follow-up | ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15…](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) |
 | [dainuofei](dainuofei.md) | ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstr…](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) | citation | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) |
-| [Ephemeral6](ephemeral6.md) | ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstr…](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) | citation | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) |
-| [Ephemeral6](ephemeral6.md) | ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstr…](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) | citation | ["Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): n…](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.md) |
-| [dainuofei](dainuofei.md) | ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test exc…](../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) | verification (results agree) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -292,3 +292,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly"](../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md) (Verification: results agree; not verified by others)
 - ["Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric"](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) (not verified by others)
 - ["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoint cannot pass 0.725 (proved)"](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) (not verified by others)
+- ["The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc"](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) (not verified by others)
