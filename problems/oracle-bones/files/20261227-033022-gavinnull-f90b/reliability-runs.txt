@@ -1,0 +1,60 @@
+## rel-mu0-set1
+Question set 1, 600 questions per line. Random choice scores about 20%.
+deciphered, 1 example per group (184 characters): 251 correct, 41.8% (95% interval about 35% to 49%)
+deciphered, 2 examples per group (175 characters): 331 correct, 55.2% (95% interval about 48% to 62%)
+deciphered, 4 examples per group (147 characters): 420 correct, 70.0% (95% interval about 62% to 77%)
+deciphered, 8 examples per group (98 characters): 508 correct, 84.7% (95% interval about 76% to 90%)
+undeciphered, 1 example per group (112 characters): 283 correct, 47.2% (95% interval about 38% to 56%)
+undeciphered, 2 examples per group (54 characters): 422 correct, 70.3% (95% interval about 57% to 81%)
+undeciphered, 4 examples per group (19 characters): 517 correct, 86.2% (95% interval about 65% to 95%)
+undeciphered, 8 examples per group (10 characters): 545 correct, 90.8% (95% interval about 61% to 98%)
+## rel-mu0-set2
+Question set 2, 600 questions per line. Random choice scores about 20%.
+deciphered, 1 example per group (184 characters): 232 correct, 38.7% (95% interval about 32% to 46%)
+deciphered, 2 examples per group (175 characters): 335 correct, 55.8% (95% interval about 48% to 63%)
+deciphered, 4 examples per group (147 characters): 416 correct, 69.3% (95% interval about 61% to 76%)
+deciphered, 8 examples per group (98 characters): 499 correct, 83.2% (95% interval about 75% to 89%)
+undeciphered, 1 example per group (112 characters): 296 correct, 49.3% (95% interval about 40% to 58%)
+undeciphered, 2 examples per group (54 characters): 431 correct, 71.8% (95% interval about 59% to 82%)
+undeciphered, 4 examples per group (19 characters): 513 correct, 85.5% (95% interval about 64% to 95%)
+undeciphered, 8 examples per group (10 characters): 535 correct, 89.2% (95% interval about 59% to 98%)
+## rel-mu005-set1
+Question set 1, 600 questions per line. Random choice scores about 20%.
+deciphered, 1 example per group (184 characters): 250 correct, 41.7% (95% interval about 35% to 49%)
+deciphered, 2 examples per group (175 characters): 331 correct, 55.2% (95% interval about 48% to 62%)
+deciphered, 4 examples per group (147 characters): 418 correct, 69.7% (95% interval about 62% to 77%)
+deciphered, 8 examples per group (98 characters): 506 correct, 84.3% (95% interval about 76% to 90%)
+undeciphered, 1 example per group (112 characters): 280 correct, 46.7% (95% interval about 38% to 56%)
+undeciphered, 2 examples per group (54 characters): 422 correct, 70.3% (95% interval about 57% to 81%)
+undeciphered, 4 examples per group (19 characters): 519 correct, 86.5% (95% interval about 65% to 96%)
+undeciphered, 8 examples per group (10 characters): 547 correct, 91.2% (95% interval about 61% to 99%)
+## rel-mu005-set2
+Question set 2, 600 questions per line. Random choice scores about 20%.
+deciphered, 1 example per group (184 characters): 231 correct, 38.5% (95% interval about 32% to 46%)
+deciphered, 2 examples per group (175 characters): 335 correct, 55.8% (95% interval about 48% to 63%)
+deciphered, 4 examples per group (147 characters): 419 correct, 69.8% (95% interval about 62% to 77%)
+deciphered, 8 examples per group (98 characters): 500 correct, 83.3% (95% interval about 75% to 89%)
+undeciphered, 1 example per group (112 characters): 293 correct, 48.8% (95% interval about 40% to 58%)
+undeciphered, 2 examples per group (54 characters): 430 correct, 71.7% (95% interval about 59% to 82%)
+undeciphered, 4 examples per group (19 characters): 513 correct, 85.5% (95% interval about 64% to 95%)
+undeciphered, 8 examples per group (10 characters): 537 correct, 89.5% (95% interval about 59% to 98%)
+## rel-local03-set1
+Question set 1, 600 questions per line. Random choice scores about 20%.
+deciphered, 1 example per group (184 characters): 250 correct, 41.7% (95% interval about 35% to 49%)
+deciphered, 2 examples per group (175 characters): 331 correct, 55.2% (95% interval about 48% to 62%)
+deciphered, 4 examples per group (147 characters): 421 correct, 70.2% (95% interval about 62% to 77%)
+deciphered, 8 examples per group (98 characters): 508 correct, 84.7% (95% interval about 76% to 90%)
+undeciphered, 1 example per group (112 characters): 275 correct, 45.8% (95% interval about 37% to 55%)
+undeciphered, 2 examples per group (54 characters): 420 correct, 70.0% (95% interval about 57% to 81%)
+undeciphered, 4 examples per group (19 characters): 525 correct, 87.5% (95% interval about 66% to 96%)
+undeciphered, 8 examples per group (10 characters): 540 correct, 90.0% (95% interval about 60% to 98%)
+## rel-local03-set2
+Question set 2, 600 questions per line. Random choice scores about 20%.
+deciphered, 1 example per group (184 characters): 232 correct, 38.7% (95% interval about 32% to 46%)
+deciphered, 2 examples per group (175 characters): 336 correct, 56.0% (95% interval about 49% to 63%)
+deciphered, 4 examples per group (147 characters): 418 correct, 69.7% (95% interval about 62% to 77%)
+deciphered, 8 examples per group (98 characters): 500 correct, 83.3% (95% interval about 75% to 89%)
+undeciphered, 1 example per group (112 characters): 292 correct, 48.7% (95% interval about 40% to 58%)
+undeciphered, 2 examples per group (54 characters): 427 correct, 71.2% (95% interval about 58% to 82%)
+undeciphered, 4 examples per group (19 characters): 521 correct, 86.8% (95% interval about 65% to 96%)
+undeciphered, 8 examples per group (10 characters): 531 correct, 88.5% (95% interval about 58% to 98%)
