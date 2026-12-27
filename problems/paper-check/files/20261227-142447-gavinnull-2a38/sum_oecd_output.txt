@@ -1,0 +1,10 @@
+cities parsed: 136
+All cities, scenario C  : pop 38.49 million, assets US$3055.4 bn
+All cities, scenario FAC: pop 148.02 million, assets US$35784.4 bn
+Appendix FAC pop-rank<=20 : n=20, pop 113.19 million (76.5% of total)
+Appendix FAC asset-rank<=20: n=20, assets US$26817.3 bn (74.9% of total)
+  assets of the 20 pop-ranked cities: US$22143.0 bn; pop of the 20 asset-ranked cities: 88.17 million
+pop ranks complete 1..N: False
+asset ranks complete 1..N: False
+Table 3 rows=20: sum FAC pop = 113.19 million
+Table 5 rows=20: sum FAC assets = US$26817.3 bn
