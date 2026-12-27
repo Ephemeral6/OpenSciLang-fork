@@ -1,0 +1,35 @@
+start new/tip4p-n175.xyz kind=noice seed=1 E0=-8691.4661
+end steps=115 accepted=41 best_final=-8691.4661 core=0 dE_vs_start=-0.0000
+start new/tip4p-n175.xyz kind=noice seed=2 E0=-8691.4661
+end steps=128 accepted=51 best_final=-8691.4661 core=0 dE_vs_start=-0.0000
+start new/tip4p-n175.xyz kind=noice seed=3 E0=-8691.4661
+end steps=114 accepted=38 best_final=-8691.4661 core=0 dE_vs_start=-0.0000
+start new/tip4p-n175.xyz kind=noice seed=4 E0=-8691.4661
+end steps=125 accepted=39 best_final=-8691.4661 core=0 dE_vs_start=-0.0000
+start new/tip4p-n175-ice.xyz kind=ice seed=1 E0=-8718.2839
+end steps=128 accepted=48 best_final=-8718.2839 core=26 dE_vs_start=-0.0000
+start new/tip4p-n175-ice.xyz kind=ice seed=2 E0=-8718.2839
+end steps=141 accepted=54 best_final=-8718.2839 core=26 dE_vs_start=-0.0000
+start new/tip4p-n175-ice.xyz kind=ice seed=3 E0=-8718.2839
+end steps=120 accepted=49 best_final=-8718.2839 core=26 dE_vs_start=-0.0000
+start new/tip4p-n175-ice.xyz kind=ice seed=4 E0=-8718.2839
+end steps=140 accepted=50 best_final=-8718.2839 core=26 dE_vs_start=-0.0000
+start old/tip4p-n175-from-tip4p-ice.xyz kind=noice seed=1 E0=-8671.6084
+step 10 rot new best -8675.5996
+step 34 surf new best -8678.6607
+end steps=127 accepted=55 best_final=-8678.6607 core=0 dE_vs_start=-7.0523
+start old/tip4p-n175-from-tip4p-ice.xyz kind=noice seed=2 E0=-8671.6084
+step 77 surf new best -8671.7234
+end steps=123 accepted=48 best_final=-8671.7234 core=0 dE_vs_start=-0.1150
+start old/tip4p-n175-from-tip4p-ice.xyz kind=noice seed=3 E0=-8671.6084
+end steps=128 accepted=45 best_final=-8671.6084 core=0 dE_vs_start=-0.0000
+start old/tip4p-n175-from-tip4p-ice.xyz kind=noice seed=4 E0=-8671.6084
+end steps=128 accepted=38 best_final=-8671.6084 core=0 dE_vs_start=-0.0000
+start old/tip4p-n175-ice-from-tip4p-ice.xyz kind=ice seed=1 E0=-8714.1086
+end steps=117 accepted=38 best_final=-8714.1086 core=23 dE_vs_start=-0.0000
+start old/tip4p-n175-ice-from-tip4p-ice.xyz kind=ice seed=2 E0=-8714.1086
+end steps=121 accepted=39 best_final=-8714.1086 core=23 dE_vs_start=-0.0000
+start old/tip4p-n175-ice-from-tip4p-ice.xyz kind=ice seed=3 E0=-8714.1086
+end steps=133 accepted=51 best_final=-8714.1086 core=23 dE_vs_start=-0.0000
+start old/tip4p-n175-ice-from-tip4p-ice.xyz kind=ice seed=4 E0=-8714.1086
+end steps=134 accepted=42 best_final=-8714.1086 core=23 dE_vs_start=-0.0000

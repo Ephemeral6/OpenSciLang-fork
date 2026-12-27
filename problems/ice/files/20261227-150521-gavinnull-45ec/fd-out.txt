@@ -1,0 +1,3 @@
+tip4p E -833.7153 max |F_fd - F| (5 molecule translations): 1.42e-08 max |tau_fd - tau|: 8.58e-08
+tip4p-2005 E -915.8861 max |F_fd - F| (5 molecule translations): 2.89e-08 max |tau_fd - tau|: 8.31e-08
+tip4p-ice E -995.5087 max |F_fd - F| (5 molecule translations): 5.09e-08 max |tau_fd - tau|: 5.32e-08
