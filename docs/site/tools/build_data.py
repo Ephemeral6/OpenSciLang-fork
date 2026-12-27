@@ -61,7 +61,7 @@ def slim(r):
     t = r.get("titles") or {}
     zh = t.get("zh") or r["title"]
     en = t.get("en") or (r["title"] if t.get("zh") else "")
-    keep = {k: r.get(k) for k in ("id", "problem", "by", "ai", "decided", "at", "up", "uses", "about", "result", "status")}
+    keep = {k: r.get(k) for k in ("id", "problem", "by", "by_id", "ai", "decided", "at", "up", "uses", "about", "result", "status")}
     keep.update(zh=zh, en=en, nf=len(r.get("files") or []))
     return keep
 
@@ -105,7 +105,11 @@ def people(rs):
     """参与人物：按记录数排序。只用仓库里公开的用户名和记录。"""
     out = {}
     for r in rs:
-        p = out.setdefault(r["by"], {"name": r["by"], "records": 0, "checks": 0, "topics": {}, "latest": ""})
+        key = r.get("by_id") or r["by"].lower()
+        p = out.setdefault(key, {"name": r["by"], "by_id": r.get("by_id"), "records": 0,
+                                 "checks": 0, "topics": {}, "latest": ""})
+        if r["at"] >= p["latest"]:
+            p["name"] = r["by"]
         p["records"] += 1
         if r.get("about"):
             p["checks"] += 1

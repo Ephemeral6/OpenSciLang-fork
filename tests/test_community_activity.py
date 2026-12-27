@@ -74,6 +74,32 @@ class CommunityActivity(unittest.TestCase):
         self.assertEqual(a.authored("curator"), [a.w.entries["reader"]])
         self.assertEdges(a, ("reader", "paper", "cite"))
 
+    def test_rename_and_reused_login_are_distinct(self):
+        from community import profiles, study
+        self.add("original", "Ephemeral6")
+        self.add("alias", "Renamed", by_id=251460380, about="original", result="holds")
+        self.add("another", "Ephemeral6", by_id=900, about="original", result="holds")
+        a = self.activity()
+        self.assertEqual(a.authored("Renamed"), a.authored("id:251460380"))
+        self.assertEqual({x.id for x in a.authored("Renamed")}, {"alias", "original"})
+        with self.assertRaises(ValueError):
+            a.authored("Ephemeral6")
+        self.assertEqual([x.id for x in a.w.valid_replies("original")], ["another"])
+        self.assertEdges(a, ("another", "original", "verify"))
+        self.assertEqual(study.snapshot(a)["accounts"], 2)
+        pages = dict(profiles.pages(a))
+        self.assertIn("Renamed", pages["people/ephemeral6.md"])
+        self.assertIn("ID 900", pages["people/id-900.md"])
+
+    def test_renamed_owner_and_delegates_can_replace(self):
+        self.add("original", "GavinNull", handover="[id:25]")
+        self.add("replacement", "NewName", by_id=268794801, about="original", result="replaces")
+        self.add("impostor", "GavinNull", by_id=900, about="original", result="replaces")
+        w = self.activity().w
+        self.assertEqual(w.latest("original"), "replacement")
+        self.assertTrue(w.may_replace("original", "id:25"))
+        self.assertFalse(w.may_replace("original", "id:900"))
+
     def test_login_case_does_not_split_authorship_or_create_self_help(self):
         self.add("study", "Ann")
         self.add("extension", "ANN", parent="study", uses="[study]")

@@ -294,9 +294,10 @@
   const PA = ['#1d3f6e', '#6b4310', '#0f4c5c', '#7a2a24', '#24402c', '#4d3a6e', '#3d3d3a'];
   const hue = s => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) % PC.length;
   const avatar = (name, size) => `<span class="avatar" style="--pa:${PA[hue(name)]}${size ? `;width:${size}px;height:${size}px;font-size:${size * .4}px;box-shadow:none` : ''}">${esc(name[0].toUpperCase())}</span>`;
+  const authorKey = r => r.by_id ? 'id:' + r.by_id : (r.by || r.name).toLowerCase();
   function peopleShelf() {
     const el = document.getElementById('people-track'); if (!el || !S || !S.people) return;
-    el.innerHTML = S.people.map(p => `<a class="pane person" href="updates.html?by=${encodeURIComponent(p.name)}">
+    el.innerHTML = S.people.map(p => `<a class="pane person" href="updates.html?by=${encodeURIComponent(authorKey(p))}">
         <div class="cover" style="--pc:${PC[hue(p.name)]}">${avatar(p.name)}</div>
         <div class="pb"><div class="wt">@${esc(p.name)}</div>
           <div class="wa">${p.records} 条记录${p.checks ? ` · ${p.checks} 次验证` : ''} · 最近 ${day(p.latest)}</div>
@@ -393,8 +394,13 @@
       }));
     };
     const index = Rd => {
-      const people = {};
-      Rd.records.forEach(r => { const p = people[r.by] || (people[r.by] = { name: r.by, n: 0 }); p.n++; });
+      const people = Object.create(null);
+      Rd.records.forEach(r => {
+        const key = authorKey(r);
+        const p = people[key] || (people[key] = { name: r.by, by_id: r.by_id, n: 0, latest: '' });
+        if (r.at >= p.latest) { p.name = r.by; p.latest = r.at; }
+        p.n++;
+      });
       return {
         records: Rd.records.map(r => ({ r, hay: `${r.zh} ${r.en || ''} ${r.id} ${r.by} ${TNAME[r.problem] || ''}`.toLowerCase() })),
         people: Object.values(people).sort((a, b) => b.n - a.n),
@@ -416,7 +422,7 @@
       const recs = qs.length ? data.records.filter(x => hit(x.hay)) : data.records.slice().sort((a, b) => b.r.at.localeCompare(a.r.at)).slice(0, 5);
       let html = '';
       if (topics.length) html += `<div class="s-group">课题</div>` + topics.map(([t, n]) => item(`topic.html?t=${t}`, tIcon(t), hl(n, qs), t === 'pool' ? '题库' : '课题')).join('');
-      if (people.length) html += `<div class="s-group">参与人物</div>` + people.map(p => item(`updates.html?by=${encodeURIComponent(p.name)}`, avatar(p.name, 34), '@' + hl(p.name, qs), `${p.n} 条记录`)).join('');
+      if (people.length) html += `<div class="s-group">参与人物</div>` + people.map(p => item(`updates.html?by=${encodeURIComponent(authorKey(p))}`, avatar(p.name, 34), '@' + hl(p.name, qs), `${p.n} 条记录`)).join('');
       if (recs.length) {
         html += `<div class="s-group"><span>${qs.length ? '记录' : '最近更新'}</span>${qs.length ? `<span>${recs.length} 条</span>` : ''}</div>` +
           recs.slice(0, 8).map(({ r }) => item(`record.html?r=${encodeURIComponent(r.id)}`, tIcon(r.problem), hl(r.zh, qs), `${esc(TS[r.problem] || r.problem)} · ${esc(r.status)} · @${esc(r.by)} · ${day(r.at)}`)).join('');
@@ -674,7 +680,12 @@
   /* ---------- 动态：合并了课题列表；左侧课题带插画，筛选条件写进地址 ---------- */
   function updates() {
     let cur = TNAME[q.get('t')] ? q.get('t') : '', shown = 60;
-    let by = q.get('by') || '';
+    let by = (q.get('by') || '').toLowerCase();
+    if (by && !by.startsWith('id:')) {
+      const matches = new Set(R.records.filter(r => r.by.toLowerCase() === by).map(authorKey));
+      if (matches.size === 1) by = [...matches][0];
+    }
+    const author = R.records.filter(r => authorKey(r) === by).sort((a, b) => b.at.localeCompare(a.at))[0];
     const statuses = [...new Set(R.records.map(r => r.status))];
     const count = t => R.records.filter(r => !t || r.problem === t).length;
     const thumb = t => t ? (ART[t] ? `<span class="tn">${artImg(t)}</span>` : `<span class="tn" style="background:${TC[t]}">${esc(TS[t][0])}</span>`)
@@ -701,7 +712,7 @@
     }
     /* 选中课题时显示课题卡；选“全部”时显示全部课题一排横滑（原课题列表页） */
     function drawHead() {
-      const chip = by ? `<p class="chip-row"><span class="chip">作者：@${esc(by)}<button type="button" id="by-x" aria-label="取消作者筛选">×</button></span></p>` : '';
+      const chip = by ? `<p class="chip-row"><span class="chip">作者：@${esc(author ? author.by : by)}<button type="button" id="by-x" aria-label="取消作者筛选">×</button></span></p>` : '';
       if (cur) {
         const rs = R.records.filter(r => r.problem === cur);
         const open = rs.filter(r => /待研究|研究中/.test(r.status)).length, ok = rs.filter(r => dotClass(r.status) === 'ok').length;
@@ -719,7 +730,7 @@
     }
     function draw() {
       const k = kw.value.trim(), s = st.value;
-      const xs = R.records.filter(r => (!cur || r.problem === cur) && (!by || r.by === by) && (!s || r.status === s) && (!k || r.zh.includes(k) || (r.en || '').toLowerCase().includes(k.toLowerCase()) || r.id.includes(k))).sort((a, b) => b.at.localeCompare(a.at));
+      const xs = R.records.filter(r => (!cur || r.problem === cur) && (!by || authorKey(r) === by) && (!s || r.status === s) && (!k || r.zh.includes(k) || (r.en || '').toLowerCase().includes(k.toLowerCase()) || r.id.includes(k))).sort((a, b) => b.at.localeCompare(a.at));
       document.getElementById('count').textContent = `${xs.length} 条`;
       document.getElementById('rows').innerHTML = xs.length ? xs.slice(0, shown).map(r => `<a class="row" href="record.html?r=${encodeURIComponent(r.id)}">
           <span class="meta">${day(r.at)}</span><span><span class="t">${esc(r.zh)}</span><br><span class="meta">${esc(TNAME[r.problem] || r.problem)} · @${esc(r.by)}</span></span><span class="s">${status(r.status)}</span></a>`).join('')

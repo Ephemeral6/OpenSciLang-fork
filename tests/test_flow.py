@@ -273,13 +273,13 @@ class Flow(unittest.TestCase):
         def api(path, method="GET", **body):
             path = path.split("/", 3)[3]
             if path == "issues":
-                found.append(dict(number=len(found) + 1, id=len(found) + 100, state="open", title=body["title"], body=body["body"]))
+                found.append(dict(user={"id": issues.BOT_ID}, number=len(found) + 1, id=len(found) + 100, state="open", title=body["title"], body=body["body"]))
                 return found[-1]
             if method == "PATCH":
                 found[int(path.split("/")[1]) - 1].update({k: v for k, v in body.items() if k in ("title", "body", "state")})
 
         def pages(path):
-            return [dict(body=t) for t in said.get(int(path.split("/")[4]), [])] if "/comments" in path else found
+            return [dict(body=t, user={"id": issues.BOT_ID}) for t in said.get(int(path.split("/")[4]), [])] if "/comments" in path else found
 
         def run():
             before = {n: len(v) for n, v in said.items()}
@@ -555,6 +555,71 @@ class Flow(unittest.TestCase):
         self.assertEqual((r["errors"], len(r["human"])), ([], 1))
 
 
+class DailyLimit(unittest.TestCase):
+    def setUp(self):
+        lib.use("zh")
+
+    def submit(self, by, author, previous=100, extra="", uid=None):
+        folder = "problems/sample/entries"
+        text = f"---\nby: {by}\nai: 测试\ndecided: ai\nat: 20260101-000000\nfrom: sample\nuses: []\n"
+        body = "---\n\n# 问题\n\n## 待解决\n需要更多数据\n"
+        files = {f"{folder}/sample.md": "---\nby: ann\n---\n# 课题\n"}
+        files.update({f"{folder}/old-{i}.md": text + body for i in range(previous)})
+        new = {f"{folder}/new.md": text + extra + body}
+        return check.entries(files, new, author, author_id=uid)[:2]
+
+    def test_verified_id_required_for_exemption(self):
+        # A login, a local header or a Git email alone must not grant a privilege.
+        for uid in (None, 20):
+            errors, human = self.submit("GavinNull", "GavinNull", extra="by_id: 268794801\n", uid=uid)
+            self.assertEqual(bool(errors), uid is not None)
+            self.assertIn("当天提交超过 100 条", human[0])
+        self.assertEqual(self.submit("Renamed", "Renamed", extra="by_id: 268794801\n", uid=268794801), ([], []))
+        for bad in ("0", "01", "-2", "[20]", "20.0"):
+            errors, _ = self.submit("bob", "bob", extra=f"by_id: {bad}\n", uid=20)
+            self.assertTrue(errors)
+        self.assertIn("by_id: 20", self.submit("bob", "bob", uid=20)[0][0])
+        self.assertIn("handover", self.submit("bob", "bob", extra="by_id: 20\nhandover: [ann]\n", uid=20)[0][0])
+
+    def test_mover_id_does_not_replace_author_or_skip_review(self):
+        extra = "by_id: 950\nmoved_by: UknownPerson\nmoved_by_id: 60729484\nsource: https://example.org/old\n"
+        errors, human = self.submit("Original", "UknownPerson", 0, extra, 60729484)
+        self.assertEqual(errors, [])
+        self.assertIn("代为搬入", human[0])
+        errors, _ = self.submit("Original", "UknownPerson", 0, extra, 950)
+        self.assertIn("moved_by_id", errors[0])
+
+    def test_count_across_names_and_hide(self):
+        old = "---\nby: first\nby_id: 53\nai: test\ndecided: ai\nat: 20260101-000000\nfrom: sample\n---\n# Old\n## 待解决\n需要更多数据"
+        folder = "problems/sample/entries"
+        files = {f"{folder}/sample.md": "---\nby: ann\n---\n# Topic"}
+        files.update({f"{folder}/old-{i}.md": old for i in range(100)})
+        path = f"{folder}/next.md"
+        new = old.replace("first", "second")
+        self.assertIn("当天提交超过 100 条", check.entries(files, {path: new}, "second", author_id=53)[1][0])
+        reused = old.replace("by_id: 53", "by_id: 54")
+        self.assertEqual(check.entries(files, {path: reused}, "first", author_id=54)[:2], ([], []))
+        self.assertEqual(lib.Entry(path, lib.hide(new, "隐私", "20260201-000000")).by_id, 53)
+
+    def test_threshold(self):
+        self.assertEqual(self.submit("bob", "Bob", 99), ([], []))
+        errors, human = self.submit("bob", "Bob")
+        self.assertEqual(errors, [])
+        self.assertIn("当天提交超过 100 条", human[0])
+
+    def test_exempt_only_for_own_records(self):
+        for login in ("Ephemeral6", "GavinNull", "UknownPerson"):
+            with self.subTest(login=login):
+                self.assertEqual(self.submit(login, login.swapcase(), uid=lib.LEGACY_IDS[login.lower()]), ([], []))
+        errors, human = self.submit("Ephemeral6", "bob")
+        self.assertIn("两者必须一致", errors[0])
+        self.assertIn("当天提交超过 100 条", human[0])
+        errors, human = self.submit("GavinNull", "GavinNull", extra="pool: yes\n", uid=268794801)
+        self.assertEqual(errors, [])
+        self.assertEqual(len(human), 1)
+        self.assertIn("题库的分组", human[0])
+
+
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
 QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞", "问题说明": "列出重复的卜辞，并说明判断方法"}
 
@@ -572,11 +637,12 @@ class Web(unittest.TestCase):
         path, text, errors = webform.to_entry(webform.read_form(body), issue, w)
         if errors:
             return None, errors
-        errors, human, _, _ = check.entries(lib.read_files(), {path: text}, "Eve", ("issue",))
+        errors, human, _ = webform.check_form(lib.read_files(), path, text, {}, issue["user"])
         return lib.Entry(path, text), errors + human
 
     def test_form(self):
         x, errors = self.form()
+        self.assertEqual(x.by_id, 9)
         self.assertEqual((errors, x.get("by"), x.get("from"), x.get("decided")), ([], "Eve", "way", "human"))
         x, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果不一致")
         self.assertEqual((errors, x.get("about"), x.get("result"), x.get("from")), ([], self.first, "fails", "way"))

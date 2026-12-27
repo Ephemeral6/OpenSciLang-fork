@@ -32,7 +32,7 @@ class ScienceWeb(unittest.TestCase):
         store = {url: (data, "application/json"), csv: (b"x\n0\n", "text/csv")}
         form = dict(target="first", how=how, title="Double zero", proof="Input zero",
                     did=f"uses: [body]\n[{name}]({url})\n{csv}")
-        issue = dict(number=12, created_at="2025-01-01T00:00:00Z", user=dict(login="Eve"))
+        issue = dict(number=12, created_at="2025-01-01T00:00:00Z", user=dict(login="Eve", id=9))
         path, text, errors = webform.to_entry(form, issue, lib.World(RECORDS))
         self.assertEqual(errors, [])
         text, files, errors = webform.take_files(path, text, {}, store.__getitem__)
@@ -44,7 +44,7 @@ class ScienceWeb(unittest.TestCase):
                                                f"[data.csv](../files/{entry.id}/data.csv)")
         with patch.object(check, "read_files", return_value=RECORDS), \
              patch.object(methods, "document", return_value=({"method": METHOD}, "stored/claim.json")):
-            errors, human, _ = webform.check_form(RECORDS, path, text, files, issue["user"]["login"])
+            errors, human, _ = webform.check_form(RECORDS, path, text, files, issue["user"])
         return entry, errors, human
 
     def test_follow_up(self):

@@ -98,7 +98,7 @@ def catalog(w, root=ROOT):
         except ValueError as exc:
             errors[xid] = str(exc)
             continue
-        items[xid] = dict(id=xid, problem=x.problem, author=x.get("by"), title=x.name(),
+        items[xid] = dict(id=xid, problem=x.problem, author=x.get("by"), by_id=x.by_id, title=x.name(),
                           path=path, example=path == example(x), source=doc["source"],
                           statement=doc["statement"], method=doc.get("method"),
                           cases=len(doc.get("cases", [])), mutations=len(doc.get("mutations", [])),

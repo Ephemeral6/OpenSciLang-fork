@@ -5,6 +5,7 @@ from lib import tr
 NAME = "Submission check"
 NAMES = {NAME, "自动检查"}
 BOT = "github-actions[bot]"
+BOT_ID = 41898282
 CLOSED = "Closed without merging / 已关闭，未合并"
 MERGE_DENIED = "Checks passed, merge denied (403). Maintainer needed / 投稿检查通过，机器人合并权限不足，需维护者处理"
 WORKFLOW_DIFF = "Checks passed, merge denied (403). Workflows differ / 投稿检查通过，合并权限不足，工作流版本不同"
@@ -41,7 +42,7 @@ def merge_guidance(repo, number, sha, description):
 
 def checks(statuses):
     """GitHub 按从新到旧的顺序返回状态。只认本项目 Bot 写入的检查。"""
-    return [s for s in statuses if s["context"] in NAMES and (s.get("creator") or {}).get("login") == BOT]
+    return [s for s in statuses if s["context"] in NAMES and (s.get("creator") or {}).get("id") == BOT_ID]
 
 
 def for_pr(statuses, pr):
@@ -62,6 +63,6 @@ def latest_message(comments, sha, state):
     """没有标明版本的旧评论无法判断归属，不能用来指导用户修改新提交。"""
     marker = f"<!-- 自动检查 {sha} {state} -->"
     for c in reversed(comments):
-        if c["user"]["login"] == BOT and (c.get("body") or "").startswith(marker):
+        if c["user"].get("id") == BOT_ID and (c.get("body") or "").startswith(marker):
             return c["body"][len(marker):].strip()
     return ""

@@ -10,6 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "community.json").read_text(encoding="utf-8"))
+# Frozen attribution for records published before by_id. Never refresh from current logins.
+LEGACY_IDS = {name.lower(): uid for name, uid in CONFIG["legacy_github_ids"].items()}
 RESULTS = {"holds": "结果一致", "fails": "结果不一致", "partly": "部分一致", "replaces": "更新版本"}
 DECIDED = {"human", "ai"}
 UNVERIFIED = "未经他人验证"
@@ -137,11 +139,26 @@ def parse(text):
     return head, title, OrderedDict((k, "\n".join(v).strip()) for k, v in parts.items())
 
 
+def github_id(value):
+    """Canonical GitHub database ID, never a login or a GraphQL node ID."""
+    return int(value) if re.fullmatch(r"[1-9][0-9]{0,18}", str(value)) else None
+
+
+def account_id(login, uid=None):
+    return LEGACY_IDS.get(login.lower()) if uid is None else github_id(uid)
+
+
+def account(login, uid=None):
+    """Stable comparison key. Unmapped offline records retain a lowercase login."""
+    number = account_id(login, uid)
+    return f"id:{number}" if number else login.lower()
+
+
 def hide(text, reason, at):
     """返回隐藏后的记录：保留作者、时间和记录之间的关系，去掉标题、正文和其他文字。"""
     head, _, _ = parse(text)
     show = lambda v: f"[{', '.join(v)}]" if isinstance(v, list) else v
-    keep = [f"{k}: {show(v)}".rstrip() for k, v in head.items() if k in ("by", "decided", "at", "from", "uses", "about", "result", "pr", "issue")]
+    keep = [f"{k}: {show(v)}".rstrip() for k, v in head.items() if k in ("by", "by_id", "decided", "at", "from", "uses", "about", "result", "pr", "issue")]
     return "\n".join(["---", *keep, f"hidden: {reason}", f"hidden_at: {at}", "---", "", "# 已隐藏的记录", ""])
 
 
@@ -159,6 +176,9 @@ class Entry:
         s = STAMPED.fullmatch(self.id)
         self.login = s[2] if s else ""  # 编号中包含的账号；自定义编号没有
         self.at = s[1] if s else self.get("at")
+        self.by_id = account_id(self.get("by"), self.head.get("by_id"))
+        self.author = account(self.get("by"), self.head.get("by_id"))
+        self.mover = account(self.get("moved_by"), self.head.get("moved_by_id"))
         self.other = {}  # 语言 -> (标题, 小节)，来自课题的翻译文件
 
     def name(self):
@@ -224,6 +244,24 @@ class World:
                 self.replies.setdefault(e.get("about"), []).append(e)
             for u in self.deps(e.id):
                 self.users.setdefault(u, []).append(e)
+
+    @cached_property
+    def aliases(self):
+        names = {}
+        for e in self.entries.values():
+            names.setdefault(e.get("by").lower(), set()).add(e.author)
+        for name, uid in LEGACY_IDS.items():
+            names.setdefault(name, set()).add(account(name, uid))
+        return names
+
+    def resolve_account(self, query):
+        """Resolve a public profile query, never grant permissions by an alias."""
+        name = query.lower()
+        matches = self.aliases.get(name, set())
+        if len(matches) > 1:
+            raise ValueError(tr("这个用户名对应多个账号，请指定 id:数字。",
+                                "Several accounts used this login. Specify id:NUMBER."))
+        return next(iter(matches), name)
 
     # ---- 后续研究 ----
     def chain(self, xid):
@@ -296,16 +334,19 @@ class World:
         return list(dict.fromkeys((self.entries[u].problem, self.entries[u].get("check")) for u in self.chain(xid) if self.entries[u].get("check")))
 
     # ---- 验证 ----
-    def may_replace(self, xid, login):
+    def may_replace(self, xid, author):
+        """Compare the incoming record’s author key, never a mutable profile alias."""
         e = self.entries.get(xid)
-        return bool(e) and login.lower() in [x.lower() for x in [e.get("by"), *e.list("handover")]]
+        if not e or not author:
+            return False
+        return author == e.author or any(author == account(name) for name in e.list("handover"))
 
     def latest(self, xid):
         """返回原作者更新后的最新版本。"""
         seen = set()
         while xid not in seen:
             seen.add(xid)
-            new = [r for r in self.replies.get(xid, []) if r.get("result") == "replaces" and not r.hidden and self.may_replace(xid, r.get("by"))]
+            new = [r for r in self.replies.get(xid, []) if r.get("result") == "replaces" and not r.hidden and self.may_replace(xid, r.author)]
             if not new:
                 break
             xid = new[-1].id
@@ -315,7 +356,7 @@ class World:
         """有效的验证：验证本身没有被推翻。作者验证自己的结果为一致时不计入；作者更正自己的结果、解决自己提出的问题时计入。"""
         e = self.entries.get(xid)
         return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.hidden
-                and (r.get("by").lower() != (e.get("by").lower() if e else "") or r.get("result") != "holds" or e and not e.claim) and not self.broken_at(r.id)]
+                and (r.author != (e.author if e else "") or r.get("result") != "holds" or e and not e.claim) and not self.broken_at(r.id)]
 
     def broken_at(self, xid):
         """最近一次被验证为不一致的时间；已隐藏的记录为隐藏的时间。没有则为空。"""
@@ -396,7 +437,7 @@ class World:
                 if e.id not in out and e.id != xid:
                     out.add(e.id)
                     todo.append(e.id)
-        return len([x for x in out if self.entries[x].get("by") != self.entries[xid].get("by")])
+        return len([x for x in out if self.entries[x].author != self.entries[xid].author])
 
     def status(self, xid):
         if self.entries[xid].hidden:

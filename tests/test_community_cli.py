@@ -30,7 +30,7 @@ class CommunityCLI(unittest.TestCase):
 
     def call(self, *args, fail=False):
         with patch.object(sys, "argv", ["hub.py", *args, "--json"]), redirect_stdout(io.StringIO()) as out, \
-                patch.object(hub, "world", return_value=lib.World(self.files)), patch.object(hub, "login", return_value="bob"), \
+                patch.object(hub, "world", return_value=lib.World(self.files)), patch.object(hub, "login", return_value="bob"), patch.object(hub, "login_id", return_value=None), \
                 patch.object(hub, "saved", return_value="en"), patch.object(hub, "api", side_effect=AssertionError):
             if fail:
                 with self.assertRaises(SystemExit):

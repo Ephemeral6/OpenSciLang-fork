@@ -385,7 +385,7 @@ def build():
             out.update(paper_pages.pages(w, NOTE))
         finally:
             sys.path.pop(0)
-    out["state.json"] = json.dumps([dict(id=x.id, problem=x.problem, title=x.title, titles={} if x.hidden else {k: v[0] for k, v in x.other.items()}, by=x.get("by"), ai=x.get("ai"), decided=x.get("decided"), at=x.at, up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None, result=x.get("result") or None,
+    out["state.json"] = json.dumps([dict(id=x.id, problem=x.problem, title=x.title, titles={} if x.hidden else {k: v[0] for k, v in x.other.items()}, by=x.get("by"), by_id=x.by_id, ai=x.get("ai"), decided=x.get("decided"), at=x.at, up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None, result=x.get("result") or None,
                                          status=w.status(x.id), unchecked=len(w.unchecked(x.id)), files=[name for name, _ in attached(x) if not name.endswith(".hidden")], leaning=w.leaning(x.id), path=x.path) for x in sorted(w.entries.values(), key=lambda x: (x.at, x.id)) if not archived(x.problem)], ensure_ascii=False, indent=1)
     for d in [ROOT / "people", ROOT / "archive/pages", ROOT / discovery.DIRECTORY, *(ROOT / "problems").glob("*/pages")]:
         shutil.rmtree(d, ignore_errors=True)

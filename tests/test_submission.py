@@ -14,13 +14,13 @@ A, B = "a" * 40, "b" * 40
 
 class Replies(unittest.TestCase):
     def test_only_conclusive_permission_errors_during_merge_are_pending(self):
-        pr = dict(state="open", draft=False, base={"ref": "main"}, head={"sha": A}, title="Audit")
+        pr = dict(state="open", draft=False, user={"login": "ann", "id": 23}, base={"ref": "main"}, head={"sha": A}, title="Audit")
         denied = RuntimeError("gh: Resource not accessible by integration (HTTP 403)")
         with mock.patch.object(handin, "api") as api, mock.patch.object(handin, "say") as say, \
                 mock.patch.object(handin.checker, "run", return_value={"errors": [], "human": [], "added": []}):
             api.side_effect = [pr, denied]
             with self.assertRaises(SystemExit) as result:
-                handin.main(109, A, "ann")
+                handin.main(109, A)
             self.assertEqual(result.exception.code, handin.DENIED)
             self.assertEqual(api.call_args.args, (f"repos/{handin.REPO}/pulls/109/merge", "PUT"))
             self.assertEqual(api.call_args.kwargs["sha"], A)
@@ -29,7 +29,7 @@ class Replies(unittest.TestCase):
                              [pr, RuntimeError("gh: Server Error (HTTP 503)")]):
                 api.side_effect = failures
                 with self.assertRaises(RuntimeError):
-                    handin.main(109, A, "ann")
+                    handin.main(109, A)
 
     def test_submit_opens_or_updates_without_commenting(self):
         result = dict(errors=[], human=[], warns=[], added=[{"id": "example"}])
@@ -48,20 +48,33 @@ class Replies(unittest.TestCase):
                     api.assert_called_once_with(f"repos/{hub.UP}/pulls", "POST", title="Example",
                                                 head="test:test", base="main", body="- `example`")
 
+    def test_no_pr_identity_cannot_reach_checker(self):
+        pr = dict(state="open", draft=False, user={"login": "ann"}, base={"ref": "main"}, head={"sha": A}, title="Test")
+        with mock.patch.object(handin, "api", return_value=pr), mock.patch.object(handin.checker, "run") as run:
+            with self.assertRaises(ValueError):
+                handin.main(1, A)
+            run.assert_not_called()
+
+    def test_bot_id_is_required(self):
+        fake = {"login": submission.BOT, "id": 123}
+        self.assertFalse(submission.checks([dict(creator=fake, context=submission.NAME)]))
+        comments = [dict(user=fake, body=submission.message(A, "success", "fake"))]
+        self.assertFalse(submission.latest_message(comments, A, "success"))
+
     def test_review_comment_roundtrip(self):
-        pr = dict(state="open", draft=False, base={"ref": "main"}, head={"sha": A}, title="Update GitHub Actions 配置")
+        pr = dict(state="open", draft=False, user={"login": "ann", "id": 23}, base={"ref": "main"}, head={"sha": A}, title="Update GitHub Actions 配置")
         with mock.patch.object(handin, "api", return_value=pr) as api, mock.patch.object(handin, "say") as say, \
                 mock.patch.object(handin.checker, "run", return_value={"errors": [], "human": ["review"]}) as run:
             with self.assertRaises(SystemExit) as stale:
-                handin.main(1, B, "ann")
+                handin.main(1, B)
             self.assertEqual(stale.exception.code, handin.STALE)
             run.assert_not_called()
             with self.assertRaises(SystemExit) as human:
-                handin.main(1, A, "ann")
+                handin.main(1, A)
             self.assertEqual(human.exception.code, handin.HUMAN)
-            run.assert_called_once_with("HEAD", A, "ann")
+            run.assert_called_once_with("HEAD", A, "ann", author_id=23)
             self.assertEqual(api.call_count, 2)  # 只读取 PR，不合并
-            comment = {"user": {"login": submission.BOT}, "body": say.call_args.args[1]}
+            comment = {"user": {"login": submission.BOT, "id": submission.BOT_ID}, "body": say.call_args.args[1]}
             self.assertIn("需要维护者审核", submission.latest_message([comment], A, "pending"))
             self.assertFalse(submission.latest_message([comment], B, "pending"))
 
@@ -75,7 +88,7 @@ class Replies(unittest.TestCase):
         self.assertEqual(lib.language("配置 GitHub Actions"), "en")  # 记录和页面的原规则不变
 
     def result(self, state, comments, description=""):
-        status = dict(creator=dict(login=submission.BOT), state=state, context=submission.NAME, description=description)
+        status = dict(creator=dict(login=submission.BOT, id=submission.BOT_ID), state=state, context=submission.NAME, description=description)
         def api(path):
             if path.endswith("/pulls/1"):
                 return {"state": "open", "head": {"sha": B}}
@@ -111,7 +124,7 @@ class Replies(unittest.TestCase):
 
     def test_result_uses_only_current_version(self):
         def comment(sha, text, account=submission.BOT, state="pending"):
-            return {"user": {"login": account}, "body": submission.message(sha, state, text)}
+            return {"user": {"login": account, "id": submission.BOT_ID if account == submission.BOT else 1}, "body": submission.message(sha, state, text)}
         old = comment(A, "previous")
         self.assertNotIn("previous", self.result(None, [old]))
         self.assertNotIn("previous", self.result("pending", [old]))

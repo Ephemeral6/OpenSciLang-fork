@@ -18,13 +18,16 @@ def merge_permission_error(error):
                  or "without `workflows` permission" in text))
 
 
-def main(n, sha, author):
+def main(n, sha):
     pr = api(f"repos/{REPO}/pulls/{n}")
     if pr["state"] != "open" or pr["draft"] or pr["base"]["ref"] != "main" or pr["head"]["sha"] != sha:
         sys.exit(STALE)  # 扫描后已更新，不能对这个版本继续操作
     title = pr["title"]
     use(reply_language(title))
-    res = checker.run("HEAD", sha, author)
+    user = pr["user"]
+    if type(user.get("id")) is not int or user["id"] <= 0:
+        raise ValueError("Missing GitHub user ID")
+    res = checker.run("HEAD", sha, user["login"], author_id=user["id"])
     if res["errors"]:
         say(n, message(sha, "failure", tr(
             f"**检查未通过，请修改以下内容后重新推送到同一分支：**\n\n{bullets(res['errors'])}\n\n在本地运行 `python3 tools/hub.py check` 可以得到相同的结果。",
@@ -54,4 +57,4 @@ def main(n, sha, author):
 
 
 if __name__ == "__main__":
-    main(int(os.environ["PR"]), os.environ["HEAD_SHA"], os.environ["AUTHOR"])
+    main(int(os.environ["PR"]), os.environ["HEAD_SHA"])

@@ -84,6 +84,7 @@ class Catalog:
         from lib import UNVERIFIED
 
         w = self.w
+        login = w.resolve_account(login)
         live = [x for x in self.records(topic) if self.active(x)]
         answers = {q.id: w.pending(q.id) for q in live if not q.claim}
         pending = {s.id for group in answers.values() for s in group}
@@ -94,11 +95,11 @@ class Catalog:
             elif w.shaken_at(x.id) or w.broken_at(x.id):
                 yield x, "dispute"
             elif x.id in pending:
-                if x.get("by").lower() != login:
+                if x.author != login:
                     yield x, "solution"
             elif "case" in self.notes.get(x.id, {}) or (x.gap and not w.children(x.id)):
                 yield x, "extend"
-            elif (not x.get("about") and x.get("by").lower() != login
+            elif (not x.get("about") and x.author != login
                   and w.mark(x.id) == UNVERIFIED):
                 cited = any(self.current(u.id) and not w.closed(u.id, self.today) for u in w.users.get(x.id, []))
                 yield x, "dependency" if cited else "verify"

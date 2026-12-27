@@ -45,6 +45,15 @@ class CommunityWatch(unittest.TestCase):
     def watch(self, *rows):
         return Watch(activity(*rows), self.path)
 
+    def test_follow_survives_rename_without_following_reused_login(self):
+        old = record("old", by="GavinNull")
+        w = self.watch(old)
+        self.assertEqual(w.follow("@GavinNull")["target"], "@id:268794801")
+        after = self.watch(old, record("new", by="Other", by_id=268794801),
+                           record("reused", by="GavinNull", by_id=91))
+        self.assertEqual([row["id"] for row in after.updates()], ["new"])
+        self.assertTrue(after.unfollow("@Other")["changed"])
+
     def test_default_location_is_per_checkout_and_reads_create_nothing(self):
         a = activity(record("study"))
         with patch.object(lib, "ROOT", self.root):

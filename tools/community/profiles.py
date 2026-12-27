@@ -5,13 +5,18 @@ from collections import Counter, defaultdict
 from community.activity import Activity, relation
 from credits import profile_credit
 from discovery.pages import heading, jump, path, status
-from lib import archived, tr, word
+from lib import LEGACY_IDS, archived, tr, word
 from page_parts import NOTE, link, local, plain, switch
 
 
-def _login(x):
-    # 与旧个人页使用相同的文件名，显示时保留原署名的大小写。
-    return re.sub(r"[^a-z0-9-]", "", x.get("by").lower())
+# Preserve published URLs for the original accounts. New URLs never depend on a login.
+_LEGACY_PATH = {uid: name for name, uid in LEGACY_IDS.items()}
+
+
+def _slug(x):
+    if x.by_id:
+        return _LEGACY_PATH.get(x.by_id, f"id-{x.by_id}")
+    return re.sub(r"[^a-z0-9-]", "", x.author)
 
 
 def _record(x, here, limit=240):
@@ -46,7 +51,7 @@ def _feedback(w, here, edges, incoming):
             "|---|---|---|---|"]
     for e in edges[:5]:
         other = e.source if incoming else e.target
-        login, name = _login(other), plain(other.get("by"), 40)
+        login, name = _slug(other), plain(other.get("by"), 40)
         author = f"[{name}]({local(login + '.md')})" if login else name
         kinds = tr("、", ", ").join(relation(k) for k in e.kinds)
         if "verify" in e.kinds:
@@ -68,7 +73,7 @@ def _history(a, login, here, items):
             out.append("- " + tr("已隐藏的记录", "Hidden record"))
             continue
         used = {u.id: u for u in w.users.get(x.id, []) + w.children(x.id)
-                if not u.hidden and _login(u) != login}
+                if not u.hidden and u.author != login}
         state = status(a.catalog, x)
         line = f"- {_record(x, here)}" + tr(f"（{state}）", f" ({state})")
         if used:
@@ -82,31 +87,36 @@ def pages(a: Activity):
     history, current = defaultdict(list), defaultdict(list)
     incoming, outgoing = defaultdict(list), defaultdict(list)
     for x in sorted(a.w.entries.values(), key=lambda x: x.at):
-        if not x.get("pool") and (login := _login(x)):
-            history[login].append(x)
+        if not x.get("pool") and _slug(x):
+            history[x.author].append(x)
     for x in a.items:
-        current[_login(x)].append(x)
+        current[x.author].append(x)
     for e in a.edges:
-        incoming[_login(e.target)].append(e)
-        outgoing[_login(e.source)].append(e)
+        incoming[e.target.author].append(e)
+        outgoing[e.source.author].append(e)
 
     title = tr("作者导航", "Author directory")
     index = heading(path("people"), title)
     index += [tr("按 GitHub 账号字母顺序排列。打开个人页查看研究、反馈和历史署名。",
                  "Browse by GitHub username for research, feedback and historical credits."), ""]
-    for login, items in sorted(history.items()):
-        name = plain(items[0].get("by"), 40)
-        here = local(f"people/{login}.md")
+    def display(items):
+        return plain((items[-1] if items[0].by_id else items[0]).get("by"), 40)
+
+    for login, items in sorted(history.items(), key=lambda pair: display(pair[1]).lower()):
+        name, slug = display(items), _slug(items[0])
+        if items[0].by_id:
+            name += f" (ID {items[0].by_id})"
+        here = local(f"people/{slug}.md")
         if any(not x.hidden for x in items):
             index.append(f"- [{name}](../../{here})")
-        nav = [switch(f"{login}.md"), jump(here, "people", title), jump(here, "index", tr("研究综述", "Topic guides"))]
+        nav = [switch(f"{slug}.md"), jump(here, "people", title), jump(here, "index", tr("研究综述", "Topic guides"))]
         out = [NOTE + f"# {name}", "", " · ".join(nav), ""]
         out += _work(a, here, current[login])
         if current[login]:
             out += _feedback(a.w, here, incoming[login], True)
             out += _feedback(a.w, here, outgoing[login], False)
-            out += [tr("以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。",
-                       "Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement."), ""]
+            out += [tr("按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。",
+                       "Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement."), ""]
         out += _history(a, login, here, items)
         yield here, "\n".join(out)
     yield path("people"), "\n".join(index)

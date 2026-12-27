@@ -116,7 +116,7 @@ def checks_by_target(w, records):
         if current.hidden or not current.claim:
             continue
         others = [r for r in w.valid_replies(current.id)
-                  if r.get("by").lower() != current.get("by").lower() and w.latest(r.id) == r.id]
+                  if r.author != current.author and w.latest(r.id) == r.id]
         targets[current.id] = current, others
     return targets
 
@@ -129,7 +129,7 @@ def pending(w, a):
     records = (w.entries[k] for k in w.topic_records("paper-check") if k != "paper-check")
     rows = []
     for xid, (x, replies) in sorted(checks_by_target(w, records).items()):
-        if replies or (a.reviewer and x.get("by").lower() == a.reviewer.lower()):
+        if replies or (a.reviewer and x.author == w.resolve_account(a.reviewer)):
             continue
         # Multiple records can address one source. Keep all IDs and source keys.
         keys = list(dict.fromkeys(record_keys(x)))
@@ -156,7 +156,7 @@ def related(w):
 
 
 def summary(w, x):
-    return dict(id=x.id, title=x.name(), by=x.get("by"), status=word(w.status(x.id)),
+    return dict(id=x.id, title=x.name(), by=x.get("by"), by_id=x.by_id, status=word(w.status(x.id)),
                 url=f"https://github.com/{CONFIG['repo']}/blob/main/{x.path}")
 
 
