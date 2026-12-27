@@ -37,21 +37,31 @@ Specify event definitions, how to group successive months, lead time and a basel
 
 Record station, version, dates, pressure levels, unit conversions, quality flags and treatment of missing data. Disclose which anomalous years you have already seen. Retain all eligible periods. AI can prepare time series and recompute metrics. Atmospheric scientists should assess wave separation, momentum budgets and whether one station represents the equatorial belt.
 
+## Reusable methods
+
+- A one-step test extrapolating the middle-level wind from the three-month change · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md)
+
 ## Progress
 
 Arrows point to follow-up research. An orange border means that the evidence needs review.
 
 ```mermaid
 graph LR
-  e0["Why does the regular wind cycle high above the equator sometimes brea…<br/>Follow-up records: 0"]
+  e0["Why does the regular wind cycle high above the equator sometimes brea…<br/>Follow-up records: 1"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:24 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-
+| [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:24 |
 
 ## Participate
 

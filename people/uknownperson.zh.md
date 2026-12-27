@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 1 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 23 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 1 条
@@ -21,11 +22,11 @@
 
 ## 最近工作
 
+- 2026-12-27 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) · 未经他人验证
 - 2026-12-27 · [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../problems/color-categories/pages/color-four-chip-cycle.zh.md) · 未经他人验证
 - 2026-12-27 · [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
 - 2026-12-27 · [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md) · 未经他人验证，依据待复查
 - 2026-12-27 · [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -341,7 +342,7 @@
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md)（研究中）
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md)（待研究）
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md)（待研究）
-- [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md)（待研究）
+- [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md)（研究中）
 - [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../problems/color-categories/pages/color-boundaries.zh.md)（待研究）
 - [经常出现在物体上的颜色，人们会分得更细吗？](../problems/color-categories/pages/color-need.zh.md)（待研究）
 - [群体的颜色分界也是每个人的分界吗？](../problems/color-categories/pages/color-speakers.zh.md)（研究中）
@@ -351,3 +352,4 @@
 - [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md)（未经他人验证，依据待复查）
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)（未经他人验证，依据待复查）
 - [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../problems/color-categories/pages/color-four-chip-cycle.zh.md)（未经他人验证）
+- [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md)（未经他人验证）

@@ -6,3 +6,7 @@
 [课题背景、研究要求与全部记录](../../../problems/qbo-disruptions/README.zh.md)
 
 以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。
+
+## 最近更新
+
+- [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../../../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) · 未经他人验证

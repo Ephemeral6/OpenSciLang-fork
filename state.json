@@ -30568,7 +30568,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -30994,5 +30994,42 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-four-chip-cycle.md"
+ },
+ {
+  "id": "qbo-singapore-layer-lead",
+  "problem": "qbo-disruptions",
+  "title": "新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月",
+  "titles": {
+   "en": "In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-092409",
+  "up": "qbo-disruptions",
+  "uses": [
+   "qbo-disruptions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "claim.json",
+   "controls.csv",
+   "cycles.csv",
+   "earlier.csv",
+   "figure.py",
+   "folds.csv",
+   "levels.csv",
+   "months.csv",
+   "qbo.py",
+   "scores.csv",
+   "verify_nc.py",
+   "winds.png"
+  ],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-singapore-layer-lead.md"
  }
 ]

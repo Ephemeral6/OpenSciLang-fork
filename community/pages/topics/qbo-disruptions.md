@@ -6,3 +6,7 @@
 [Background, requirements and records](../../../problems/qbo-disruptions/README.md)
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+
+## Recent records
+
+- [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../../../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) · not verified by others
