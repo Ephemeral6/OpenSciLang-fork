@@ -1,0 +1,33 @@
+20g=11: reference gap in M=0 = 0.496277
+  class (0, 1) (size 8) s=+1: chord vertex 5.7145363820066e-05  interior (8, 12)  max(|C-chat|)-eps=2.3e-16  max other |dev|=5.675e-05
+  class (0, 1) (size 8) s=-1: chord vertex 5.7144805882037e-05  interior (8, 12)  max(|C-chat|)-eps=3.7e-16  max other |dev|=5.675e-05
+  class (0, 5) (size 4) s=+1: chord vertex 2.8363825142375e-05  interior (8, 13)  max(|C-chat|)-eps=2.7e-16  max other |dev|=5.680e-05
+  class (0, 5) (size 4) s=-1: chord vertex 2.8363279672705e-05  interior (2, 7)  max(|C-chat|)-eps=3.3e-16  max other |dev|=5.680e-05
+  class (1, 2) (size 4) s=+1: chord vertex 4.7263100039219e-05  interior (5, 9)  max(|C-chat|)-eps=2.3e-16  max other |dev|=4.952e-05
+  class (1, 2) (size 4) s=-1: chord vertex 4.7262982415863e-05  interior (5, 9)  max(|C-chat|)-eps=2.7e-16  max other |dev|=4.952e-05
+  class (1, 4) (size 4) s=+1: chord vertex 2.9339828624853e-05  interior (9, 12)  max(|C-chat|)-eps=4.0e-16  max other |dev|=5.672e-05
+  class (1, 4) (size 4) s=-1: chord vertex 2.9339145407703e-05  interior (3, 6)  max(|C-chat|)-eps=2.2e-16  max other |dev|=5.672e-05
+  class (1, 5) (size 8) s=+1: chord vertex 4.1902580683928e-05  interior (8, 9)  max(|C-chat|)-eps=4.0e-16  max other |dev|=5.673e-05
+  class (1, 5) (size 8) s=-1: chord vertex 4.1901934001998e-05  interior (8, 9)  max(|C-chat|)-eps=2.7e-16  max other |dev|=5.673e-05
+  class (1, 6) (size 8) s=+1: chord vertex 1.8474656771073e-05  interior (5, 8)  max(|C-chat|)-eps=3.8e-16  max other |dev|=5.282e-05
+  class (1, 6) (size 8) s=-1: chord vertex 1.8474651526046e-05  interior (5, 8)  max(|C-chat|)-eps=7.7e-16  max other |dev|=5.282e-05
+  class (5, 6) (size 4) s=+1: chord vertex 2.1069603833634e-05  interior (4, 9)  max(|C-chat|)-eps=2.7e-16  max other |dev|=4.970e-05
+  class (5, 6) (size 4) s=-1: chord vertex 2.1069632527015e-05  interior (7, 10)  max(|C-chat|)-eps=1.0e-15  max other |dev|=4.970e-05
+  class (5, 10) (size 2) s=+1: chord vertex 1.5035316738299e-06  interior (4, 9)  max(|C-chat|)-eps=4.4e-16  max other |dev|=4.251e-06
+  class (5, 10) (size 2) s=-1: chord vertex 1.5035142831854e-06  interior (9, 14)  max(|C-chat|)-eps=2.2e-16  max other |dev|=4.252e-06
+  largest: (0, 1) sign 1
+    round 0: value 5.714536382006585e-05 interior (8, 12) min lambda 8.314e-04 at (3, 7)
+  KKT (0, 1) s=+1: min lambda=8.3135e-04 max lambda=4.7445e+02 mu=2.950e-02 resid=5.0e-14 cond=4.5e+04
+    faces (bond order) ------------+-------+-++++-0++++++++++++++  interior (8, 12)
+    margin=0e+00: value=57145363849575698239677943726283e-36  max|F|=6.1e-34  eta<=6.2e-43  gap>=0.2646  ||a-J||_1=0.000887
+    margin=1e-30: value=57145363849575698239672229169352e-36  max|F|=7.2e-34  eta<=6.2e-43  gap>=0.2646  ||a-J||_1=0.000887
+    exact feasibility (all 42 within eps incl. eta): True; eps - max(|C-chat|+eta) = 9.9928e-31; interior slack at (8, 12) = 8.9937e-09; rigorous lower bound 5714536384957569823967222916e-32
+    lead of target over every other bond: 3.9701e-07
+    negative control (+1e-20 on target, -1e-20 on interior bond): max|C-chat| - eps >= 6.2144e-21 (exact) -> infeasible True
+    round 0: value 5.714480588203674e-05 interior (8, 12) min lambda -8.310e-04 at (3, 7)
+    round 1: value 5.714481321816844e-05 interior (3, 7) min lambda 7.698e-04 at (8, 12)
+  KKT (0, 1) s=-1: min lambda=7.6978e-04 max lambda=4.7444e+02 mu=-2.950e-02 resid=5.7e-14 cond=4.5e+04
+    faces (bond order) ++++++++++++0+++++++-+----+---------------  interior (3, 7)
+    margin=0e+00: value=57144812923733542993166774252050e-36  max|F|=3.8e-34  eta<=6.2e-43  gap>=0.2646  ||a-J||_1=0.000913
+    margin=1e-30: value=57144812923733542993161059790646e-36  max|F|=2.4e-33  eta<=6.2e-43  gap>=0.2646  ||a-J||_1=0.000913
+    exact feasibility (all 42 within eps incl. eta): True; eps - max(|C-chat|+eta) = 9.9762e-31; interior slack at (3, 7) = 9.0063e-09; rigorous lower bound 5714481292373354299316105979e-32
