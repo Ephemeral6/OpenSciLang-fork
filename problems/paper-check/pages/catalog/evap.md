@@ -30,7 +30,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Correcting Thornthwaite potential evapotranspiration using a global grid of local coefficients to support temperature-based estimations of reference evapotranspiration and aridity indices](https://doi.org/10.5194/essd-14-163-2022)  | `evap-fbbcf040f820` | [1](../../../pool/pages/legacy-e356d06b5487.md) |
 | 2021 | [Synthesis of global actual evapotranspiration from 1982 to 2019](https://doi.org/10.5194/essd-13-447-2021)  | `evap-2a8a03a54c32` | [1](../../../pool/pages/legacy-7c8cc920e32e.md) |
 | 2020 | [Irrigation Effect on Evapotranspiration (in Absheron)](https://doi.org/10.33619/2414-2948/60/21)  | `evap-590de83f895b` | [1](../../../pool/pages/legacy-bac4b15aad4d.md) |
-| 2019 | [Spatio-Temporal Variability of Drought in Pakistan Using Standardized Precipitation Evapotranspiration Index](https://doi.org/10.3390/app9214588)  | `evap-cd854a462209` | [1](../../../paper-check/pages/drought-pakistan-tau-typo.md) |
+| 2019 | [Spatio-Temporal Variability of Drought in Pakistan Using Standardized Precipitation Evapotranspiration Index](https://doi.org/10.3390/app9214588)  | `evap-cd854a462209` | [1](../../../paper-check/pages/20261227-121021-gavinnull-4683.md) [2](../../../paper-check/pages/drought-pakistan-tau-typo.md) |
 | 2018 | [Historical gridded reconstruction of potential evapotranspiration for the UK](https://doi.org/10.5194/essd-10-951-2018)  | `evap-5c95afc0f025` | [1](../../../pool/pages/legacy-98ef89078314.md) |
 
 ## Other candidates

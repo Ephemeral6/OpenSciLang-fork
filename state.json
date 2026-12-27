@@ -23462,7 +23462,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -31857,5 +31857,34 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261227-120713-gavinnull-cb92.md"
+ },
+ {
+  "id": "20261227-121021-gavinnull-4683",
+  "problem": "paper-check",
+  "title": "复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变",
+  "titles": {
+   "en": "Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-121021",
+  "up": "paper-check",
+  "uses": [],
+  "about": "drought-pakistan-tau-typo",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fig_trendline.py",
+   "joint_mc.py",
+   "outputs.txt",
+   "side_checks.out.txt",
+   "side_checks.py",
+   "verify_table1.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-121021-gavinnull-4683.md"
  }
 ]

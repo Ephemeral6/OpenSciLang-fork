@@ -95,8 +95,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../../../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md) · 验证：结果一致；未经他人验证
 - [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 未经他人验证
 - [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](../../../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) · 验证：结果一致；未经他人验证
 - [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 验证：部分一致；未经他人验证
-- [复核一致：同一 λ 下 μ＊=0.01 只得 36.0 K；图 6 画约 38 K](../../../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md) · 验证：结果一致；未经他人验证

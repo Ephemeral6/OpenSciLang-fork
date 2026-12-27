@@ -109,9 +109,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](../../problems/paper-check/pages/20261227-121021-gavinnull-4683.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](../../problems/color-categories/pages/color-foreground-transfer.zh.md) · 未经他人验证
-- 2026-12-27 · [复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](../../problems/color-categories/pages/color-heldout-hue.zh.md) · 未经他人验证
 - 2026-12-27 · [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) · 未经他人验证
 - 2026-12-27 · [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) · 验证：结果一致；未经他人验证
