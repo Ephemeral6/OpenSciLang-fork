@@ -1,0 +1,73 @@
+== 1. Eq. (5) ==
+Eq.(5) A==U+R fails: [] | quadrature error mismatches (>0.005): [('BTGU', 2.7439, 2.73)]
+
+== 2. means quoted in the text (page 604) ==
+seven-station mean R: 3.8143 -> 381/100 printed 3.81 OK
+seven-station mean A: 3.6143 -> 361/100 printed 3.61 OK
+seven-station mean S: 3.5986 -> 18/5 printed 3.60 OK
+seven-station mean U: -0.2000 -> -1/5 printed -0.21 DIFF
+U    NW   0.5800 EDGE  -0.5120 EDGE-NW  -1.0920
+R    NW   2.9500 EDGE   4.1600 EDGE-NW   1.2100
+A    NW   3.5300 EDGE   3.6480 EDGE-NW   0.1180
+S    NW   3.1700 EDGE   3.7700 EDGE-NW   0.6000
+S-R  NW   0.2200 EDGE  -0.3900 EDGE-NW  -0.6100
+A NW: 3.5300 -> 353/100 printed 3.53 OK
+R NW: 2.9500 -> 59/20 printed 2.95 OK
+A EDGE: 3.6480 -> 73/20 printed 3.65 OK
+R EDGE: 4.1600 -> 104/25 printed 4.16 OK
+R gap: 1.2100 -> 121/100 printed 1.21 OK
+A gap: 0.1180 -> 3/25 printed 0.13 DIFF
+gap of rounded regional A means: 3/25 (3.65-3.53)
+share of R gap explained by GNSS U gap: 0.9025 | by altimetry S-R gap: 0.5041
+
+== 3. independent-error SE of regional gaps ==
+SE gap sR: 1.443
+SE gap sA: 1.892
+SE gap sS: 1.809
+SE gap sU: 1.226
+
+== 4. Fig. 5 ==
+  BXCS |U|=1.28 |A-S|=1.50
+  BLHT |U|=0.14 |A-S|=0.04
+  BBYQ |U|=1.78 |A-S|=4.97
+  BHLD |U|=0.15 |A-S|=0.59
+  BQHD |U|=1.01 |A-S|=0.13
+  BTGU |U|=11.47 |A-S|=9.21
+  BLKO |U|=0.70 |A-S|=1.34
+  BZFD |U|=0.08 |A-S|=0.30
+  BCST |U|=0.52 |A-S|=0.11
+text station differences reproduced (9.21, 4.97, 1.50, 1.34; others < 0.6)
+Pearson r(|U|,|A-S|) 9 pts = 0.9192; r^2 = 0.8448; without BTGU = 0.7973; Spearman = 0.7667
+Pearson r(U, A-S) signed 9 pts = 0.9048
+OLS |A-S| = 0.7863*|U| + 0.5245  (9 pts); without BTGU slope 2.1502
+OLS through origin slope = 0.8513
+red line in Fig. 5: y = 0.7803 x + 0.5810 (x from 0.00 to 12.00)
+  figure star ( 0.07, 0.31)  table ( 0.08, 0.30)  diff (-0.01,+0.01)
+  figure star ( 0.13, 0.41)  table ( 0.14, 0.04)  diff (-0.01,+0.37)
+  figure star ( 0.14, 0.60)  table ( 0.15, 0.59)  diff (-0.01,+0.01)
+  figure star ( 0.51, 0.12)  table ( 0.52, 0.11)  diff (-0.01,+0.01)
+  figure star ( 0.69, 1.35)  table ( 0.70, 1.34)  diff (-0.01,+0.01)
+  figure star ( 1.00, 0.15)  table ( 1.01, 0.13)  diff (-0.01,+0.02)
+  figure star ( 1.27, 1.51)  table ( 1.28, 1.50)  diff (-0.01,+0.01)
+  figure star ( 1.77, 4.99)  table ( 1.78, 4.97)  diff (-0.01,+0.02)
+  figure star (11.46, 9.22)  table (11.47, 9.21)  diff (-0.01,+0.01)
+OLS on digitised stars: slope 0.7799 intercept 0.5953; r 0.9197
+
+== 5. Table 1 spans vs R period 1993-2012 ==
+  BXCS: GNSS 2009.12-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+  BLHT: GNSS 2009.8-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+  BBYQ: GNSS 2009.12-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+  BHLD: GNSS 2009.8-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+  BQHD: GNSS 2013.2-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+  BTGU: GNSS 2009.4-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+  BLKO: GNSS 2013.4-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+  BZFD: GNSS 2009.5-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+  BCST: GNSS 2010.1-2017.12  (TG R: 1993-2012, Liu et al. 2015)
+stations whose GNSS span starts by 2012: ['BXCS', 'BLHT', 'BBYQ', 'BHLD', 'BTGU', 'BZFD', 'BCST']
+
+== negative controls (error injection) ==
+R(BLHT)+0.1 -> Eq.(5) check flags BLHT: OK
+move BLKO to NW -> R gap -0.0917 (was 1.2100): OK
+shuffled |A-S|: median r -0.134, 95th pct 0.860, max 0.924
+sA(BTGU) set to 2.74 -> quadrature mismatch disappears: OK
+  sigma_R needed for printed 2.73 with sigma_U 1.33: 2.3841 ; sigma_U needed with sigma_R 2.4: 1.3011

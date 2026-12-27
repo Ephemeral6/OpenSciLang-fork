@@ -1,0 +1,76 @@
+analytic maps (len x0.7, rho x2), max rel diff: {'6': '6.7e-16', '7': '1.0e-15', '10': '4.4e-16', '32': '4.4e-16'}
+== 1. unit absorption: max relative misfit after refitting the same formula ==
+ row   identity   len x0.7     rho x2  rho x0.49   length / density
+   1    0.0e+00    7.6e-01    0.0e+00    3.8e-16   TIED / absorbed
+   2    0.0e+00    1.0e+00    0.0e+00    3.0e-16   TIED / absorbed
+   3    0.0e+00    4.0e-01    3.7e-01    5.6e-01   TIED / TIED
+   4    0.0e+00    1.0e+00    0.0e+00    3.9e-16   TIED / absorbed
+   5    0.0e+00    4.0e-01    0.0e+00    2.2e-16   TIED / absorbed
+   6    0.0e+00    6.2e-16    0.0e+00    4.2e-16   absorbed / absorbed
+   7    0.0e+00    1.2e-15    0.0e+00    2.3e-16   absorbed / absorbed
+   8    0.0e+00    2.6e-01    3.7e-01    5.6e-01   TIED / TIED
+   9    0.0e+00    1.1e-01    3.7e-01    5.6e-01   TIED / TIED
+  10    0.0e+00    5.5e-16    0.0e+00    3.9e-16   absorbed / absorbed
+  21    0.0e+00    2.1e-01    3.1e-01    5.8e-01   TIED / TIED
+  22    0.0e+00    2.5e-01    0.0e+00    2.8e-16   TIED / absorbed
+  32    0.0e+00    4.2e-16    0.0e+00    2.2e-16   absorbed / absorbed
+  38    0.0e+00    2.0e-16    1.4e-02    3.7e-02   absorbed / TIED
+  49    0.0e+00    4.7e-16    1.3e-01    2.3e-02   absorbed / TIED
+  50    0.0e+00    3.7e-16    9.2e-02    4.1e-01   absorbed / TIED
+  53    0.0e+00    2.9e-16    9.4e-02    4.2e-01   absorbed / TIED
+rows tied to a unit: 13 ['1', '2', '3', '4', '5', '8', '9', '21', '22', '38', '49', '50', '53'] | absorb both: ['6', '7', '10', '32']
+
+== 2. large-r behaviour (mpmath, r = 50, 200, 1000) ==
+row   1: all cells agree
+row   2: all cells agree
+row   3: all cells agree
+row   4: all cells agree
+row   5: all cells agree
+row   6: all cells agree
+row   7: all cells agree
+row   8: all cells agree
+row   9: all cells agree
+row  10: all cells agree
+row  21: all cells agree
+row  22: all cells agree
+row  32: all cells agree
+row  38: all cells agree
+row  49: all cells agree
+row  50: all cells agree
+row  53: all cells agree
+cells compared 243, mismatches 0
+
+== 3. poles ==
+rank 2: q range with a pole inside [0.4286,4.2857] Mpc: [0.295744, 1.248844], min at r=0.4286, max at r=1.559134; g(HI)=1.002850
+        (3/7)^((7/3)^(3/7)) = 0.295744
+        global max over 0<r<=60 (grid): 1.248844 at r=1.5592; g -> 0 as r -> 0, g -> 1 as r -> inf
+        q=0.29   denominator changes sign in window: False
+        q=0.296  denominator changes sign in window: True
+        q=0.5    denominator changes sign in window: True
+        q=1.0    denominator changes sign in window: True
+        q=1.2    denominator changes sign in window: True
+        q=1.248  denominator changes sign in window: True
+        q=1.25   denominator changes sign in window: False
+        q=1.5    denominator changes sign in window: False
+rank 22: poles r=(1¡Àsqrt(1-4 t1))/2 inside window for -14.081633 <= t1 <= 0.25; -690/49 = -14.081633
+        t1=-14.2  r^2-r+t1 has a root in window: False
+        t1=-14.0  r^2-r+t1 has a root in window: True
+        t1=0.0    r^2-r+t1 has a root in window: True
+        t1=0.25   r^2-r+t1 has a root in window: True
+        t1=0.26   r^2-r+t1 has a root in window: False
+        sensitivity, window 0.3-3 instead: rank 2 q in [0.17768, 1.24884], rank 22 t1 >= -6.0000
+rank 32, t0=0.5: minimum at r=1.0000, (2 t0)^(1/3)=1.0000; t0=-0.5: sign change at r=0.793701, |t0|^(1/3)=0.793701
+rank 32, t0=2.0: minimum at r=1.5874, (2 t0)^(1/3)=1.5874; t0=-2.0: sign change at r=1.259921, |t0|^(1/3)=1.259921
+rank 32, t0=7.0: minimum at r=2.4101, (2 t0)^(1/3)=2.4101; t0=-7.0: sign change at r=1.912931, |t0|^(1/3)=1.912931
+rho(1e-9) for ranks 3 and 9 at (t0,t1)=(0.7,1.4),(2.5,0.3): [1.0, 1.0, 1.0, 1.0]
+rank 22 printed residual 399.38; next lowest among the 17 rows: 601.3 -> gap 201.92
+
+== 4. duplicates ==
+rank 7 (t0,t1) == rank 10 (t1,t0): max rel diff 1.1e-15; residuals 623.3 vs 623.76
+rank 50 (t0,t1) == rank 53 (t0,1/t1): max rel diff 3.3e-14; residual gap 3.08
+
+== negative controls (error injection) ==
+rank 6 map with q'=q (wrong): max rel diff 0.692  -> detected: True
+rank 22 bound with window top 3.0: -6.0000 vs -14.0816 -> changed: True
+rank 50 with q^(-2r): diff vs rank 53(1/q) 0.199 -> detected: True
+rank 6 refit to target x (1+0.1 r): misfit 8.75e-03 -> TIED
