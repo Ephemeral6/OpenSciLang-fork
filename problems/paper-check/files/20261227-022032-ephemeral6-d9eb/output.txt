@@ -1,0 +1,8 @@
+Unit conversion: 0.5 m = 1.6404 ft
+as transcribed                     pop20=  113.19 M (76.5%)  assets20=  26.82 tn (76.6%)  top14: 65.1%/65.6%  source-statement control passes: True
+gap to claimed 150 M: 36808 thousand (24.5%); gap to claimed 35 tn: 8182.7 bn (23.4%)
+-- error injection --
+(i) rank-1 value missing a digit   pop20=  100.58 M (68.0%)  assets20=  23.66 tn (67.6%)  top14: 56.5%/56.6%  source-statement control passes: False
+(ii) current column used           pop20=   24.10 M (16.3%)  assets20=   2.20 tn (6.3%)  top14: 13.4%/5.2%  source-statement control passes: False
+(iii) rank-20 city omitted         pop20=  110.94 M (75.0%)  assets20=  26.25 tn (75.0%)  top14: 65.1%/65.6%  source-statement control passes: True
+(iv) if 150 M / 35 tn were Top-20 sums, Top-20 share of the 136-city total would be 101% / 100%, i.e. the other 116 cities would hold -2000 thousand people and 0 bn: incompatible with p. 96 ("total ... 148 million"; "US $35,000 billion" across the 136 cities)

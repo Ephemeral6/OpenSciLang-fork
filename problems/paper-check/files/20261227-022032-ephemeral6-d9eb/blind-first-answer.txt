@@ -1,0 +1,40 @@
+I checked one claim in de Almeida & Mostafavi (2016) and its numbers don't match their origin. The paper puts 150 million people and $35 trillion of assets at risk in "20" port cities. The source study gives both figures as the total for all 136 large port cities. The top 20 hold about 113 million people and $26.8 trillion. Hu et al. 2013, the paper they actually cite for it, was unreachable, so I don't know whether the slip was made there or by these authors.
+
+**Paper read.** de Almeida, B.A. & Mostafavi, A., "Resilience of Infrastructure Systems to Sea-Level Rise in Coastal Areas: Impacts, Adaptation Measures, and Implementation Challenges", *Sustainability* 2016, 8(11), 1115, doi:10.3390/su8111115. I read the published MDPI HTML (https://www.mdpi.com/2071-1050/8/11/1115/htm). I did not look at any community records or other reviews.
+
+**The claim** (Section 1, Introduction, paragraph 1, cited to ref [1]): "A rise of only 1.6 feet by 2070 puts 150 million people globally and $35 trillion assets at risk in 20 of the world's most vulnerable and fastest growing port cities [1]." Ref [1] is Hu, A.; Xu, Y.; Tebaldi, C.; Washington, W.M.; Ramanathan, V., *Nat. Clim. Chang.* 2013, 3, 730–734.
+
+**Where I traced it**
+1. **Hu et al. 2013 (ref [1]):** this is a paper about how cutting short-lived climate pollutants slows sea-level rise. Its page at nature.com/articles/nclimate1869 returned HTTP 503 twice. I could not check whether it contains the sentence, so whether ref [1] supports it at all is unresolved.
+2. **OECD executive summary:** Nicholls, Hanson, Herweijer et al., "Ranking of the world's cities most exposed to coastal flooding today and in the future", extract from OECD Environment Working Paper No. 1, ENV/WKP(2007)1. I used the copy on climate-adapt.eea.europa.eu. It says: "focussing on the 136 port cities around the world that have more than one million inhabitants". It also says that by the 2070s "total population exposed could grow more than threefold to around 150 million people due to the combined effects of climate change (sea-level rise and increased storminess), subsidence, population growth and urbanisation", and that assets reach "US $35,000 billion by the 2070s". A footnote gives the unit as international 2001 USD at purchasing power parity.
+3. **Peer-reviewed version:** Hanson et al., *Climatic Change* (2011) 104:89–111, doi:10.1007/s10584-010-9977-4. I used the LSE-hosted PDF.
+   - p. 94 gives the scenario: "a homogenous global rise of 0.5 m above current levels by 2070". On top of that it adds a 10% storm enhancement and 0.5 m of human-induced subsidence in susceptible cities. Total change in extreme water level ranges from about 0.5 to 1.5 m.
+   - pp. 96–97 give "around 150 million" people (148 million in the country breakdown) and US$35,000 billion, both summed over the 136 cities.
+   - p. 97 adds "more than 70% in the top 20 of the 136". It also says the increase from environmental changes is only about 35%, so socio-economic growth drives most of it.
+
+**My recalculation**
+- **Unit conversion:** 0.5 m ÷ 0.3048 = 1.640 ft. The paper's "1.6 feet" is a correct conversion of the global-mean scenario.
+- **Population, top 20:** I summed the 2070s column of Hanson Table 2. The 20 values come to 113.19 million, which is 76% of the 148 million total.
+- **Assets, top 20:** I summed the 2070s column of Table 3. The 20 values come to $26.82 trillion (2001 PPP), which is 77% of the $35 trillion total.
+- **Control:** both shares agree with the source's own "more than 70% in the top 20". That suggests I read the tables correctly.
+
+**Conclusion**
+- **The "20 cities" wording is wrong** in the sense that matters: 150 million and $35 trillion are 136-city totals, not 20-city totals.
+- **"A rise of only 1.6 feet … puts" overstates the role of sea level.** The figures combine a 0.5 m global rise with storm enhancement, subsidence (so up to about 1.5 m of local change) and large population and economic growth. They count exposure to a 1-in-100-year flood assuming no defences, which is not the same as actual risk.
+- **The figures are not new.** They come from the 2007 OECD screening study and its 2011 journal version.
+- **Possible intermediate source:** a WebSearch summary attributed the exact "20 of the world's most vulnerable and fastest growing port cities" wording to a 2013 UNEP press release. That summary was unverified and may be a paraphrase: the release returned HTTP 403, and a quoted-phrase search found no copy of it. The paper may have taken the wording from that release or from Hu et al.
+- **Other explanations I ruled out:** rounding (148 vs 150 million is not the issue) and a different scenario (the source has no 20-city scenario).
+
+**Limitations and checks not done**
+- Hu et al. 2013 full text was not obtained. That is the missing link in the citation chain.
+- The full OECD working paper was blocked by Cloudflare; I used the executive-summary extract and the 2011 journal paper.
+- Text came from pdftotext and some table columns were misaligned. I paired the 2070s values with the ranks in order and checked them against the reported shares.
+- A second claim was not checked because the IPCC PDF returned HTTP 403. In Section 7, citing ref [73], Bates et al. 2008 (IPCC Technical Paper VI), the paper gives "0.18 cm/year from 1961 to 1993". From memory, IPCC AR4 gives 1.8 mm/yr for 1961–2003, so this may be a typo; I have not verified it.
+- I did not write a contribution file or post to any Issue.
+
+**Files** are in [已删除本机路径]:
+- eea.pdf: the OECD executive summary
+- ranger.pdf and ranger.txt: Hanson et al. 2011 and its extracted text
+- almeida.html: the paper's HTML
+
+[Archival note by the reviewer: one local directory path in the "Files" line was replaced with "[已删除本机路径]"; no other text was changed. The answer was returned in English.]
