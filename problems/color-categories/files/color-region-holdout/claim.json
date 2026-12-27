@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "statement": "按记录地区留出并排除共享测试色片的拟合对后，另一地区的同位命名差异在四个目标组中都降低平均绝对误差。整体改进高于全部 39 次非零循环错位。",
+  "source": {
+    "url": "https://linguistics.berkeley.edu/wcs/data/20041016/WCS-Data-20110316.zip",
+    "version": "20110316",
+    "locator": "本文 regions.csv 各组 gain 的最小值及 rotations.csv 原位 gain 和非零位移最大 gain。"
+  },
+  "assumptions": [
+    "对完全相同的测试对象，基准 MAE 减扩展 MAE 为改进。语言内颜色对和来源地区等权，再按语言等权。",
+    "原位与错位比较用 1e-12 容差。相同分数不支持原位更好。"
+  ],
+  "falsifier": "有任一地区不改善，或者存在一个错位的整体改进至少与原位一样大（容差内），就未达到判据。",
+  "limitations": [
+    "只重演汇总门槛。所有比较共享同一色卡，未排除色样间距和任务流程带来的关联。"
+  ],
+  "method": {
+    "name": "跨地区改进与循环错位的共同判据",
+    "description": "最小地区改进为正，且整体改进比最佳非零错位高出超过 1e-12。",
+    "variables": {
+      "m": {
+        "description": "最小地区改进",
+        "type": "rational",
+        "unit": "1"
+      },
+      "g": {
+        "description": "原位整体改进",
+        "type": "rational",
+        "unit": "1"
+      },
+      "s": {
+        "description": "最佳非零错位的整体改进",
+        "type": "rational",
+        "unit": "1"
+      }
+    },
+    "domain": "-1 <= m <= g <= 1 and -1 <= s <= 1",
+    "expression": "m > 0 and g > s + 0.000000000001",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "main",
+      "kind": "positive",
+      "inputs": {
+        "m": "0.015416424358",
+        "g": "0.022008616544",
+        "s": "0.011673936967"
+      },
+      "expected": true
+    },
+    {
+      "name": "constant",
+      "kind": "negative",
+      "inputs": {
+        "m": 0,
+        "g": 0,
+        "s": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "one group flat",
+      "kind": "boundary",
+      "inputs": {
+        "m": 0,
+        "g": "0.1",
+        "s": "0.01"
+      },
+      "expected": false
+    },
+    {
+      "name": "one negative",
+      "kind": "negative",
+      "inputs": {
+        "m": "-0.01",
+        "g": "0.1",
+        "s": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "shift better",
+      "kind": "negative",
+      "inputs": {
+        "m": "0.1",
+        "g": "0.2",
+        "s": "0.21"
+      },
+      "expected": false
+    },
+    {
+      "name": "tie",
+      "kind": "negative",
+      "inputs": {
+        "m": "0.1",
+        "g": "0.2",
+        "s": "0.2"
+      },
+      "expected": false
+    },
+    {
+      "name": "tolerance",
+      "kind": "boundary",
+      "inputs": {
+        "m": "0.1",
+        "g": "0.2",
+        "s": "0.199999999999"
+      },
+      "expected": false
+    },
+    {
+      "name": "beyond",
+      "kind": "example",
+      "inputs": {
+        "m": "0.1",
+        "g": "0.2",
+        "s": "0.199999999998"
+      },
+      "expected": true
+    },
+    {
+      "name": "sign",
+      "kind": "example",
+      "inputs": {
+        "m": "0.01",
+        "g": "0.01",
+        "s": "-0.01"
+      },
+      "expected": true
+    },
+    {
+      "name": "wrong minimum",
+      "kind": "invalid",
+      "inputs": {
+        "m": "0.3",
+        "g": "0.2",
+        "s": "0.1"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "不查各地区",
+      "expression": "g > s + 0.000000000001"
+    },
+    {
+      "name": "不查错位",
+      "expression": "m > 0"
+    },
+    {
+      "name": "漏掉容差",
+      "expression": "m > 0 and g > s"
+    }
+  ]
+}
