@@ -31291,5 +31291,43 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-grid-coupling.md"
+ },
+ {
+  "id": "color-personal-totals",
+  "problem": "color-categories",
+  "title": "每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%",
+  "titles": {
+   "en": "Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-104224",
+  "up": "color-grid-coupling",
+  "uses": [
+   "color-grid-coupling",
+   "color-switch-counts",
+   "color-speakers",
+   "color-categories"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "balance.cpp",
+   "claim.json",
+   "collect.py",
+   "controls.py",
+   "quota.py",
+   "sensitivity.csv",
+   "summary.csv",
+   "support.py",
+   "trials.csv",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-personal-totals.md"
  }
 ]

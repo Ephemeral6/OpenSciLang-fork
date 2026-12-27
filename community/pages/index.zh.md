@@ -109,9 +109,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](../../problems/color-categories/pages/color-personal-totals.zh.md) · 未经他人验证
 - 2026-12-27 · [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](../../problems/color-categories/pages/color-grid-coupling.zh.md) · 未经他人验证
 - 2026-12-27 · [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](../../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](../../problems/bronze-age-tin/pages/tin-weight-triangle.zh.md) · 未经他人验证
 - 2026-12-27 · [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](../../problems/kelvin-foam/pages/20261227-094539-gavinnull-d8d6.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md) · 验证：结果一致；未经他人验证

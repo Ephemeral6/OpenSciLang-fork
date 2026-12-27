@@ -33,6 +33,7 @@
 
 - [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](color-four-chip-cycle.zh.md)
 - [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](color-grid-coupling.zh.md)
+- [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](color-personal-totals.zh.md)
 
 ## 参与
 

@@ -140,6 +140,12 @@ python -B -X utf8 tables.py WCS-Data-20110316.zip first relaxed dual result --la
 
 直接和间接引用的结果中，有 2 条未经他人验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](color-personal-totals.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 10:42 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
