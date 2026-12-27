@@ -147,6 +147,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](20261226-172651-ephemeral6-f24e.md)
+- [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](20261227-130456-gavinnull-d923.md)
 
 ## Participate
 

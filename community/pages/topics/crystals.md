@@ -78,8 +78,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](../../../problems/crystals/pages/20261227-130456-gavinnull-d923.md) · Verification: results agree; not verified by others
 - [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../../../problems/crystals/pages/20261227-122223-gavinnull-d988.md) · Verification: results agree; not verified by others
 - [Examples and lemmas of the nine-direction bound reproduce under exact computation; the ten-point exclusion still has no independent proof; the search is numerical only (…](../../../problems/crystals/pages/20261227-120518-gavinnull-b122.md) · Verification: results agree; not verified by others
 - [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](../../../problems/crystals/pages/20261227-114014-gavinnull-680f.md) · Verification: results agree; not verified by others
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../../../problems/crystals/pages/lj-lean-separation.md) · not verified by others; evidence needs review
-- [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../../../problems/crystals/pages/lj-pd-supremum.md) · verified, results agree

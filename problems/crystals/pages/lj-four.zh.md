@@ -145,6 +145,7 @@ python3 problems/crystals/tools/crystal.py upper "$d/hcp.json" --radius 40
 ## 被引用
 
 - [每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](20261226-172651-ephemeral6-f24e.zh.md)
+- [复核一致：独立搜索 2.8 万次，每晶胞 5、6 原子均不低于 HCP（仅为数值结果）](20261227-130456-gavinnull-d923.zh.md)
 
 ## 参与
 

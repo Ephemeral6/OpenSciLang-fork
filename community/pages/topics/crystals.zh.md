@@ -78,8 +78,8 @@
 
 ## 最近更新
 
+- [复核一致：独立搜索 2.8 万次，每晶胞 5、6 原子均不低于 HCP（仅为数值结果）](../../../problems/crystals/pages/20261227-130456-gavinnull-d923.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](../../../problems/crystals/pages/20261227-122223-gavinnull-d988.zh.md) · 验证：结果一致；未经他人验证
 - [九方向锐界的例子与引理经精确计算重现，十点排除仍无独立证明，搜索仅为数值结果（一致）](../../../problems/crystals/pages/20261227-120518-gavinnull-b122.zh.md) · 验证：结果一致；未经他人验证
 - [去掉连续性不改变两点法上确界：独立纸面证明和自写 Lean 形式化都与原结论一致（证明）](../../../problems/crystals/pages/20261227-114014-gavinnull-680f.zh.md) · 验证：结果一致；未经他人验证
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../../problems/crystals/pages/lj-lean-separation.zh.md) · 未经他人验证，依据待复查
-- [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../../../problems/crystals/pages/lj-pd-supremum.zh.md) · 已验证，结果一致

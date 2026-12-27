@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 34,
+  "leaning": 35,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18341,7 +18341,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18693,7 +18693,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18761,7 +18761,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -23761,7 +23761,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "analyse.py",
@@ -32490,6 +32490,42 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-130050-gavinnull-3e4b.md"
+ },
+ {
+  "id": "20261227-130456-gavinnull-d923",
+  "problem": "crystals",
+  "title": "复核一致：独立搜索 2.8 万次，每晶胞 5、6 原子均不低于 HCP（仅为数值结果）",
+  "titles": {
+   "en": "Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-130456",
+  "up": "crystal-counterexample",
+  "uses": [
+   "lj-four"
+  ],
+  "about": "20261226-172651-ephemeral6-f24e",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "conv.py",
+   "final.py",
+   "ljsearch.py",
+   "my5_0.json",
+   "my6_1.json",
+   "outputs.txt",
+   "polish.py",
+   "rescore.py",
+   "stack.py",
+   "stackpolish.py",
+   "summ.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-130456-gavinnull-d923.md"
  },
  {
   "id": "20261227-130459-gavinnull-822b",
