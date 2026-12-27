@@ -1,0 +1,185 @@
+### python foamcheck.py flat <8 *_flat.json>
+kelvin   n=  2 films=  14 S_flat=5.3147397000 max|V/V0-1|=1.6e-15 faces:{np.int64(14): 2}
+a15      n=  8 films=  54 S_flat=5.2969504173 max|V/V0-1|=6.7e-16 faces:{np.int64(12): 2, np.int64(14): 6}
+sigma    n= 30 films= 202 S_flat=5.3013264135 max|V/V0-1|=8.9e-16 faces:{np.int64(12): 10, np.int64(14): 16, np.int64(15): 4}
+z        n=  7 films=  47 S_flat=5.3122467034 max|V/V0-1|=8.9e-16 faces:{np.int64(12): 3, np.int64(14): 2, np.int64(15): 2}
+c15      n= 24 films= 160 S_flat=5.3279038863 max|V/V0-1|=1.8e-15 faces:{np.int64(12): 16, np.int64(16): 8}
+c14      n= 12 films=  80 S_flat=5.3278986148 max|V/V0-1|=6.7e-16 faces:{np.int64(12): 8, np.int64(16): 4}
+c36      n= 24 films= 160 S_flat=5.3279010849 max|V/V0-1|=1.1e-15 faces:{np.int64(12): 16, np.int64(16): 8}
+n56      n= 76 films= 512 S_flat=5.3023561002 max|V/V0-1|=8.4e-15 faces:{np.int64(12): 24, np.int64(14): 44, np.int64(15): 8}
+
+### python extrap.py curved_runs.jsonl   (attachment of kelvin-curved-tcp)
+a15      m=[2, 4, 8, 16] S(m)=[5.288950257, 5.288498127, 5.288379823, 5.288349504] Sinf3=5.2883393 h2=5.2883394 diff=6.6e-08
+c14      m=[2, 4, 8, 16] S(m)=[5.324460446, 5.324270501, 5.324220594, 5.324207849] Sinf3=5.3242036 h2=5.3242036 diff=2.4e-08
+c15      m=[2, 4, 8] S(m)=[5.324460493, 5.324270582, 5.324220694] Sinf3=5.3242039 h2=5.3242041 diff=2.1e-07
+c36      m=[2, 4, 8] S(m)=[5.324460471, 5.324270541, 5.324220644] Sinf3=5.3242038 h2=5.3242040 diff=2.1e-07
+kelvin   m=[2, 4, 8, 16] S(m)=[5.308742959, 5.306926078, 5.3064425, 5.306318328] Sinf3=5.3062766 h2=5.3062769 diff=2.9e-07
+n56      m=[2, 4, 8] S(m)=[5.294556299, 5.29414538, 5.294037438] Sinf3=5.2940010 h2=5.2940015 diff=4.6e-07
+sigma    m=[2, 4, 8] S(m)=[5.294728832, 5.29433213, 5.294228313] Sinf3=5.2941933 h2=5.2941937 diff=4.1e-07
+z        m=[2, 4, 8] S(m)=[5.307150011, 5.306811881, 5.306722948] Sinf3=5.3066929 h2=5.3066933 diff=3.9e-07
+
+### python foamcheck.py curved kelvin_flat.json 2
+kelvin m=2 nodes=122 triangles=288 unknowns=369
+it 0 S=5.308752353238 grad=2.31e-02 vol=3.09e-03 mu=1e-02
+it 1 S=5.308741360019 grad=2.71e-04 vol=6.37e-05 mu=1e-03
+it 2 S=5.308741191067 grad=1.82e-05 vol=4.94e-06 mu=1e-04
+it 3 S=5.308741190855 grad=3.35e-08 vol=7.93e-09 mu=1e-05
+it 4 S=5.308741190855 grad=8.21e-12 vol=1.31e-13 mu=1e-06
+it 5 S=5.308741190855 grad=1.03e-14 vol=4.62e-14 mu=1e-07
+RESULT {"name": "kelvin", "m": 2, "nodes": 122, "triangles": 288, "converged": true, "S": 5.308741190855131, "vol_rel_spread": 1.110223024625157e-15, "min_cos_normal_vs_flat": 0.9980859246002685, "min_tri_area": 0.12500003731075277, "lattice": [[4.0, 0.0, 0.0], [-5.780979648150974e-16, 4.000000000000001, 0.0], [2.171723630953044e-15, 2.4288959588301623e-15, 3.999999999999997]], "seconds": 0.1}
+
+### python second.py kelvin_flat.json 2 40   (reduced Hessian at the Kelvin m=2 Newton-KKT point; added in the revision)
+newton point: S=5.308741190855 conv=True |g_r|=9.4e-15 eig_min=[-1.38890583e-15 -1.19398580e-15 -1.10665499e-15 -1.07438811e-15] n_neg=0 min_tri=1.250e-01
+it 0: no decrease; stop
+FINAL kelvin m=2 S=5.308741190855 |g_r|=9.4e-15 eig_min=-1.39e-15 min_cos_normal_vs_flat=0.9981 min_tri=1.250e-01
+
+### python foamcheck.py curved kelvin_flat.json 4
+kelvin m=4 nodes=530 triangles=1152 unknowns=1593
+it 0 S=5.306972354025 grad=7.57e-02 vol=1.28e-03 mu=1e-01
+it 1 S=5.306904236469 grad=7.87e-04 vol=6.83e-06 mu=1e-02
+it 2 S=5.306900663076 grad=5.74e-04 vol=2.32e-06 mu=1e-03
+it 3 S=5.306900128251 grad=1.15e-04 vol=2.41e-06 mu=1e-04
+it 4 S=5.306900125109 grad=1.68e-06 vol=8.04e-08 mu=1e-05
+it 5 S=5.306900125106 grad=3.38e-08 vol=8.52e-10 mu=1e-06
+it 6 S=5.306900125106 grad=1.59e-08 vol=3.26e-11 mu=1e-07
+it 7 S=5.306900125106 grad=1.95e-10 vol=6.04e-14 mu=1e-08
+it 8 S=5.306900125106 grad=2.47e-14 vol=3.91e-14 mu=1e-09
+RESULT {"name": "kelvin", "m": 4, "nodes": 530, "triangles": 1152, "converged": true, "S": 5.3069001251064565, "vol_rel_spread": 1.7763568394002513e-15, "min_cos_normal_vs_flat": 0.9943004282776703, "min_tri_area": 0.02796120680764765, "lattice": [[4.000000000000004, 0.0, 0.0], [-1.0381793634136985e-15, 4.000000000000012, 0.0], [1.039566817622569e-15, -4.840029152608458e-16, 3.9999999999999836]], "seconds": 0.7}
+
+### python second.py kelvin_flat.json 4 40   (Newton-KKT point, reduced Hessian, descent)
+newton point: S=5.306900125106 conv=True |g_r|=2.3e-14 eig_min=[-0.00040396 -0.00038378 -0.00038373 -0.00038369] n_neg=77 min_tri=2.796e-02
+it 0 S=5.306900107083 |g_r|=1.4e-05 eig_min=-4.03e-04 n_neg=82 min_tri=2.785e-02 vol_spread=8.9e-16
+it 1 S=5.306899963020 |g_r|=4.6e-05 eig_min=-4.00e-04 n_neg=82 min_tri=2.764e-02 vol_spread=2.0e-15
+it 2 S=5.306899244459 |g_r|=1.4e-04 eig_min=-3.83e-04 n_neg=82 min_tri=2.725e-02 vol_spread=2.2e-16
+it 3 S=5.306896098809 |g_r|=5.0e-04 eig_min=-3.00e-04 n_neg=77 min_tri=2.662e-02 vol_spread=6.7e-16
+it 4 S=5.306883908312 |g_r|=3.0e-03 eig_min=-5.42e-06 n_neg=16 min_tri=2.571e-02 vol_spread=2.0e-15
+it 5 S=5.306876646548 |g_r|=1.2e-02 eig_min=-3.59e-06 n_neg=19 min_tri=2.495e-02 vol_spread=5.6e-16
+it 6 S=5.306870171716 |g_r|=1.3e-03 eig_min=-6.38e-06 n_neg=16 min_tri=2.517e-02 vol_spread=1.7e-15
+it 7 S=5.306869952271 |g_r|=9.8e-05 eig_min=-5.70e-06 n_neg=16 min_tri=2.537e-02 vol_spread=1.3e-15
+it 8 S=5.306869950138 |g_r|=4.2e-06 eig_min=-5.61e-06 n_neg=16 min_tri=2.538e-02 vol_spread=1.4e-15
+it 9 S=5.306869949643 |g_r|=4.5e-06 eig_min=-5.52e-06 n_neg=16 min_tri=2.538e-02 vol_spread=3.3e-15
+it 10 S=5.306869949135 |g_r|=4.5e-06 eig_min=-5.45e-06 n_neg=16 min_tri=2.538e-02 vol_spread=4.4e-16
+it 11 S=5.306869948558 |g_r|=4.7e-06 eig_min=-5.35e-06 n_neg=16 min_tri=2.538e-02 vol_spread=8.9e-16
+it 12 S=5.306869947899 |g_r|=4.3e-06 eig_min=-5.25e-06 n_neg=16 min_tri=2.538e-02 vol_spread=2.2e-16
+it 13 S=5.306869947170 |g_r|=5.9e-06 eig_min=-5.14e-06 n_neg=16 min_tri=2.538e-02 vol_spread=1.9e-15
+it 14 S=5.306869946363 |g_r|=5.4e-06 eig_min=-4.97e-06 n_neg=16 min_tri=2.538e-02 vol_spread=1.0e-15
+it 15 S=5.306869945487 |g_r|=4.0e-06 eig_min=-4.82e-06 n_neg=16 min_tri=2.537e-02 vol_spread=1.6e-15
+it 16 S=5.306869944540 |g_r|=4.6e-06 eig_min=-4.66e-06 n_neg=16 min_tri=2.537e-02 vol_spread=2.0e-15
+it 17 S=5.306869943532 |g_r|=4.6e-06 eig_min=-4.47e-06 n_neg=16 min_tri=2.538e-02 vol_spread=6.7e-16
+it 18 S=5.306869942470 |g_r|=5.3e-06 eig_min=-4.27e-06 n_neg=16 min_tri=2.538e-02 vol_spread=2.6e-15
+it 19 S=5.306869941373 |g_r|=5.2e-06 eig_min=-4.03e-06 n_neg=16 min_tri=2.538e-02 vol_spread=4.4e-16
+it 20 S=5.306869940271 |g_r|=5.1e-06 eig_min=-3.80e-06 n_neg=8 min_tri=2.538e-02 vol_spread=3.3e-16
+it 21 S=5.306869939175 |g_r|=4.7e-06 eig_min=-3.54e-06 n_neg=8 min_tri=2.538e-02 vol_spread=2.2e-16
+it 22 S=5.306869938097 |g_r|=5.0e-06 eig_min=-3.32e-06 n_neg=8 min_tri=2.538e-02 vol_spread=2.2e-16
+it 23 S=5.306869937061 |g_r|=6.5e-06 eig_min=-2.99e-06 n_neg=8 min_tri=2.538e-02 vol_spread=1.1e-15
+it 24 S=5.306869936115 |g_r|=4.9e-06 eig_min=-2.73e-06 n_neg=8 min_tri=2.538e-02 vol_spread=1.8e-15
+it 25 S=5.306869935254 |g_r|=5.1e-06 eig_min=-2.47e-06 n_neg=8 min_tri=2.539e-02 vol_spread=1.8e-15
+it 26 S=5.306869934469 |g_r|=5.9e-06 eig_min=-2.19e-06 n_neg=8 min_tri=2.539e-02 vol_spread=0.0e+00
+it 27 S=5.306869933794 |g_r|=5.7e-06 eig_min=-1.90e-06 n_neg=8 min_tri=2.538e-02 vol_spread=1.4e-15
+it 28 S=5.306869933234 |g_r|=4.9e-06 eig_min=-1.65e-06 n_neg=8 min_tri=2.539e-02 vol_spread=3.0e-15
+it 29 S=5.306869932774 |g_r|=4.6e-06 eig_min=-1.42e-06 n_neg=8 min_tri=2.538e-02 vol_spread=6.7e-16
+it 30 S=5.306869932390 |g_r|=4.8e-06 eig_min=-1.25e-06 n_neg=8 min_tri=2.538e-02 vol_spread=5.6e-16
+it 31 S=5.306869932071 |g_r|=6.5e-06 eig_min=-9.75e-07 n_neg=8 min_tri=2.538e-02 vol_spread=1.1e-16
+it 32 S=5.306869931849 |g_r|=5.0e-06 eig_min=-7.95e-07 n_neg=8 min_tri=2.538e-02 vol_spread=1.7e-15
+it 33 S=5.306869931679 |g_r|=4.4e-06 eig_min=-6.33e-07 n_neg=8 min_tri=2.538e-02 vol_spread=0.0e+00
+it 34 S=5.306869931552 |g_r|=4.1e-06 eig_min=-5.44e-07 n_neg=8 min_tri=2.538e-02 vol_spread=7.8e-16
+it 35 S=5.306869931436 |g_r|=5.9e-06 eig_min=-3.41e-07 n_neg=7 min_tri=2.538e-02 vol_spread=1.0e-15
+it 36 S=5.306869931377 |g_r|=5.0e-06 eig_min=-2.06e-07 n_neg=6 min_tri=2.538e-02 vol_spread=2.3e-15
+it 37 S=5.306869931340 |g_r|=3.3e-06 eig_min=-1.25e-07 n_neg=4 min_tri=2.538e-02 vol_spread=2.1e-15
+it 38 S=5.306869931299 |g_r|=4.6e-06 eig_min=-5.39e-08 n_neg=1 min_tri=2.538e-02 vol_spread=1.8e-15
+it 39 S=5.306869931274 |g_r|=4.3e-06 eig_min=-1.15e-14 n_neg=0 min_tri=2.538e-02 vol_spread=1.1e-16
+FINAL kelvin m=4 S=5.306869931274 |g_r|=4.3e-06 eig_min=-1.15e-14 min_cos_normal_vs_flat=0.9931 min_tri=2.538e-02
+
+### python second.py kelvin_flat.json 4 400 out/q_kelvin_4_it40.npy   (continued descent, rerun in the third revision; excerpt: every 25th iteration plus the last two; full log 234 lines, max vol_spread over all iterations 5.9e-15)
+### (the rerun of the 40-step section above printed the same lines except vol_spread (<= 4e-15) and the numerically zero eig_min of it 39 / FINAL (-1.13e-14 instead of -1.15e-14);
+###  the earlier continued run of the second revision stopped at it 249 with the same S=5.306869931252 and |g_r|=1.6e-09; the state checked below is this rerun's final state, attached as q_kelvin_4_final.npy)
+newton point: S=5.306869931274 conv=loaded out/q_kelvin_4_it40.npy |g_r|=4.3e-06 eig_min=[-1.13039001e-14 -7.72461521e-15 -6.45025831e-15 -5.86780718e-15] n_neg=0 min_tri=2.538e-02
+it 24 S=5.306869931254 |g_r|=3.8e-09 eig_min=-1.01e-14 n_neg=0 min_tri=2.538e-02 vol_spread=6.7e-16
+it 49 S=5.306869931254 |g_r|=3.3e-09 eig_min=-7.38e-15 n_neg=0 min_tri=2.538e-02 vol_spread=3.2e-15
+it 74 S=5.306869931253 |g_r|=3.0e-09 eig_min=-5.23e-15 n_neg=0 min_tri=2.538e-02 vol_spread=4.4e-16
+it 99 S=5.306869931253 |g_r|=2.7e-09 eig_min=-3.81e-15 n_neg=0 min_tri=2.538e-02 vol_spread=1.1e-15
+it 124 S=5.306869931253 |g_r|=2.5e-09 eig_min=-2.93e-15 n_neg=0 min_tri=2.538e-02 vol_spread=1.2e-15
+it 149 S=5.306869931252 |g_r|=2.3e-09 eig_min=-2.24e-15 n_neg=0 min_tri=2.538e-02 vol_spread=1.9e-15
+it 174 S=5.306869931252 |g_r|=2.1e-09 eig_min=-2.22e-15 n_neg=0 min_tri=2.538e-02 vol_spread=3.3e-16
+it 199 S=5.306869931252 |g_r|=1.9e-09 eig_min=-2.15e-15 n_neg=0 min_tri=2.538e-02 vol_spread=6.7e-16
+it 224 S=5.306869931252 |g_r|=1.7e-09 eig_min=-2.24e-15 n_neg=0 min_tri=2.538e-02 vol_spread=0.0e+00
+it 229 S=5.306869931252 |g_r|=1.7e-09 eig_min=-2.24e-15 n_neg=0 min_tri=2.538e-02 vol_spread=3.0e-15
+it 230 S=5.306869931252 |g_r|=1.7e-09 eig_min=-2.27e-15 n_neg=0 min_tri=2.538e-02 vol_spread=3.0e-15
+it 231: no decrease; stop
+FINAL kelvin m=4 S=5.306869931252 |g_r|=1.7e-09 eig_min=-2.27e-15 min_cos_normal_vs_flat=0.9931 min_tri=2.538e-02
+
+### python foamcheck.py curved kelvin_flat.json 8   (Newton-KKT, stopped: step failed)
+it 35 S=5.306430329459 grad=1.94e-05 vol=2.49e-14 mu=1e+00
+step failed
+RESULT {"name": "kelvin", "m": 8, "nodes": 2210, "triangles": 4608, "converged": false, "S": 5.30643032945946, "vol_rel_spread": 5.551115123125785e-16, "min_cos_normal_vs_flat": 0.9911309255610554, "min_tri_area": 0.005667301298581949, "lattice": [[3.9999999491514875, 0.0, 0.0], [4.810566209191281e-07, 3.999999916784644, 0.0], [-1.1902501623219923e-07, -1.7042675221943595e-07, 4.000000134063872]], "seconds": 28.9}
+
+### python foamcheck.py curved a15_flat.json 2   (Newton-KKT, stopped: step failed, near-degenerate triangle)
+it 182 S=5.288842884413 grad=8.87e-05 vol=8.88e-15 mu=1e+03
+step failed
+RESULT {"name": "a15", "m": 2, "nodes": 468, "triangles": 1104, "converged": false, "S": 5.288842884412897, "vol_rel_spread": 1.2212453270876726e-15, "min_cos_normal_vs_flat": 0.9936532933426521, "min_tri_area": 1.3778008858512893e-09, "lattice": [[4.000008612866441, 0.0, 0.0], [-2.4752101343795865e-07, 3.999976880545866, 0.0], [-5.207716463317074e-08, -5.212502096382511e-05, 4.000014506690082]], "seconds": 21.3}
+
+### python foamcheck.py curved sigma_flat.json 2   (Newton-KKT, interrupted, not converged; last lines)
+it 145 S=5.294639541412 grad=2.35e-04 vol=5.33e-14 mu=1e+03
+step failed
+RESULT {"name": "sigma", "m": 2, "nodes": 1750, "triangles": 4128, "converged": false, "S": 5.294639541412013, "vol_rel_spread": 8.406736845118374e-15, "min_cos_normal_vs_flat": 0.9928807511054281, "min_tri_area": 2.211584308320796e-09, "lattice": [[7.984077095096376, 0.0, 0.0], [-0.00029752730653104383, 7.984098439567766, 0.0], [7.015456995729155e-05, 6.710347716579151e-05, 4.17659822708372]], "seconds": 483.4}
+
+### python derivtest.py   (finite-difference check of the analytic derivatives; random triangles, then Kelvin m=2 at a random perturbed state)
+area_derivs grad err 2.697153611563863e-10 hess err 2.8219521164274397e-10
+det_derivs grad err 9.190070926479166e-11 hess err 4.4675507737679254e-10
+dF -10.708093029165866 -10.70809303514918
+dV 1.321408937826618e-08
+dHL 7.088939213417689e-09 28.80572434331085
+### python second.py kelvin_flat.json 4 300 flat   (descent from flat start, stopped by me; first and last lines)
+newton point: S=5.314739699972 conv=flat start |g_r|=5.0e-01 eig_min=[-0.01781913 -0.01727559 -0.01697223 -0.0166062 ] n_neg=450 min_tri=3.125e-02
+it 0 S=5.309757137491 |g_r|=3.7e-01 eig_min=-8.94e-03 n_neg=209 min_tri=1.009e-02 vol_spread=1.0e-15
+it 41 S=5.306929986865 |g_r|=6.4e-02 eig_min=-7.41e-03 n_neg=91 min_tri=5.325e-10 vol_spread=2.9e-15
+it 42 S=5.306929986825 |g_r|=6.4e-02 eig_min=-7.38e-03 n_neg=90 min_tri=9.392e-11 vol_spread=4.4e-16
+
+### python second.py a15_flat.json 2 300 flat   (descent from flat start, stopped by me; first and last lines)
+newton point: S=5.296950417264 conv=flat start |g_r|=6.5e-01 eig_min=[-0.01661421 -0.0165952  -0.01657703 -0.01656607] n_neg=581 min_tri=4.430e-02
+it 0 S=5.293993362554 |g_r|=5.2e-01 eig_min=-1.17e-02 n_neg=274 min_tri=2.308e-02 vol_spread=2.2e-15
+it 50 S=5.289408753870 |g_r|=2.0e-01 eig_min=-2.55e-02 n_neg=129 min_tri=1.733e-08 vol_spread=2.2e-15
+it 51 S=5.289408749250 |g_r|=2.0e-01 eig_min=-2.55e-02 n_neg=129 min_tri=2.506e-08 vol_spread=2.4e-15
+
+### geometric check (redone in the third revision with the corrected geomcheck.py: periodic neighbour search now uses -kL, matching the image j+kL that is tested; each unordered pair counted once; closed segment-triangle test with tolerance, so touching and coplanar overlap of pairs without a common vertex are flagged and roundoff signs on exactly coplanar flat pairs no longer give false hits)
+### qfinal = final Kelvin m=4 state of the rerun above (= q_kelvin_4_final.npy); qflat = unrelaxed flat mesh; qsq2 = square-film node pushed 2 (stays inside the adjacent convex cell: must not intersect); qhexc45 / qhexo45 = hexagon-film centre / off-centre node pushed 4.5 (pierces the opposite hexagon of the adjacent cell: must intersect)
+### python controls.py kelvin_flat.json 4
+qsq2: node 13 at [-2.0, 0.0, -0.25] pushed 2.0 along [-1.0, 0.0, 0.0], 6 incident triangles, S=5.466549386965
+qhexc45: node 123 at [-1.0, -1.0, -1.0] pushed 4.5 along [-0.5774, -0.5774, -0.5774], 6 incident triangles, S=5.757153039311
+qhexo45: node 124 at [-1.25, -0.75, -1.0] pushed 4.5 along [-0.5774, -0.5774, -0.5774], 6 incident triangles, S=5.757153039311
+### python geomcheck.py kelvin_flat.json 4 qfinal.npy 20000
+S=5.306869931252 vol_rel_spread=3.0e-15 max|V/V0-1|=2.4e-15 min_tri=2.538e-02
+closure: unmatched directed edges = 0
+intersections: candidate pairs=21720 (share edge 1872 of which across a periodic boundary 168, share vertex 6276, disjoint 13572); crossing pairs = 0 (with a periodic image 0)
+folds: min opening angle between edge-sharing triangles = 115.55 deg
+coverage: points=22304 (random 20000, off-film 2304 at delta=0.001); max|w-round(w)|=7.1e-15; max|sum w - 1|=4.9e-15; points in 0 cells=0, in >1 cells=0
+### python geomcheck.py kelvin_flat.json 4 qflat.npy 20000
+S=5.314739699972 vol_rel_spread=1.6e-14 max|V/V0-1|=1.5e-14 min_tri=3.125e-02
+closure: unmatched directed edges = 0
+intersections: candidate pairs=8940 (share edge 1872 of which across a periodic boundary 168, share vertex 6276, disjoint 792); crossing pairs = 0 (with a periodic image 0)
+folds: min opening angle between edge-sharing triangles = 109.47 deg
+coverage: points=22304 (random 20000, off-film 2304 at delta=0.001); max|w-round(w)|=5.2e-14; max|sum w - 1|=4.9e-14; points in 0 cells=0, in >1 cells=0
+### python geomcheck.py kelvin_flat.json 4 qsq2.npy 20000
+S=5.466549386965 vol_rel_spread=1.6e-14 max|V/V0-1|=1.5e-14 min_tri=3.125e-02
+closure: unmatched directed edges = 0
+intersections: candidate pairs=798538 (share edge 1872 of which across a periodic boundary 168, share vertex 6276, disjoint 790390); crossing pairs = 0 (with a periodic image 0)
+folds: min opening angle between edge-sharing triangles = 90.44 deg
+coverage: points=22304 (random 20000, off-film 2304 at delta=0.001); max|w-round(w)|=5.2e-14; max|sum w - 1|=4.9e-14; points in 0 cells=0, in >1 cells=0
+### python geomcheck.py kelvin_flat.json 4 qhexc45.npy 20000
+S=5.757153039311 vol_rel_spread=3.0e-02 max|V/V0-1|=1.5e-02 min_tri=3.125e-02
+closure: unmatched directed edges = 0
+intersections: candidate pairs=8443596 (share edge 1872 of which across a periodic boundary 168, share vertex 6276, disjoint 8435448); crossing pairs = 18 (with a periodic image 18)
+  crossing: tri 192 x tri 912 + [-1, -1, -1] L, shared vertices 0
+  crossing: tri 192 x tri 928 + [-1, -1, -1] L, shared vertices 0
+  crossing: tri 192 x tri 944 + [-1, -1, -1] L, shared vertices 0
+folds: min opening angle between edge-sharing triangles = 93.89 deg
+coverage: points=22304 (random 20000, off-film 2304 at delta=0.001); max|w-round(w)|=6.7e-14; max|sum w - 1|=1.2e-13; points in 0 cells=0, in >1 cells=3
+### python geomcheck.py kelvin_flat.json 4 qhexo45.npy 20000
+S=5.757153039311 vol_rel_spread=3.0e-02 max|V/V0-1|=1.5e-02 min_tri=3.125e-02
+closure: unmatched directed edges = 0
+intersections: candidate pairs=8443685 (share edge 1872 of which across a periodic boundary 168, share vertex 6276, disjoint 8435537); crossing pairs = 18 (with a periodic image 18)
+  crossing: tri 192 x tri 928 + [-1, -1, -1] L, shared vertices 0
+  crossing: tri 192 x tri 929 + [-1, -1, -1] L, shared vertices 0
+  crossing: tri 192 x tri 944 + [-1, -1, -1] L, shared vertices 0
+folds: min opening angle between edge-sharing triangles = 93.89 deg
+coverage: points=22304 (random 20000, off-film 2304 at delta=0.001); max|w-round(w)|=1.2e-12; max|sum w - 1|=6.0e-13; points in 0 cells=0, in >1 cells=3
