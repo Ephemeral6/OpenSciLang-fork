@@ -1,0 +1,34 @@
+Kelvin control with R=1 (insufficient): faces 12 V [33.33333333] S np.float64(5.454766178939512)  area/32^(2/3) = np.float64(5.6052542554792115)
+Kelvin control: faces 14 V [32.] S np.float64(5.314739699971956) expected 5.314739699971957 diff -8.881784197001252e-16
+A15 Voronoi (w=0): volumes [7.8125 7.8125 8.0625 8.0625 8.0625 8.0625 8.0625 8.0625] S(mean-V) 5.295025413757976
+w = -1/10 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 117649/16000  V14 exact = 394351/48000  sum V = 64
+w = -2/25 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 1860867/250000  V14 exact = 6139133/750000  sum V = 64
+w = -3/50 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 15069223/2000000  V14 exact = 16310259/2000000  sum V = 64
+w = -1/25 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 119164/15625  V14 exact = 380836/46875  sum V = 64
+w = -1/50 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 15438249/2000000  V14 exact = 48561751/6000000  sum V = 64
+w = 0 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 125/16  V14 exact = 129/16  sum V = 64
+w = 1/50 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 15813251/2000000  V14 exact = 48186749/6000000  sum V = 64
+w = 1/25 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 250047/31250  V14 exact = 749953/93750  sum V = 64
+w = 41/1000 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 128100283921/16000000000  V14 exact = 383899716079/48000000000  sum V = 64
+w = 3/50 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 16194277/2000000  V14 exact = 15935241/2000000  sum V = 64
+w = 2/25 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 2048383/250000  V14 exact = 5951617/750000  sum V = 64
+w = 1/10 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 132651/16000  V14 exact = 379349/48000  sum V = 64
+w = 3/25 same full combinatorics (face cycles of active-plane sets) as w=-1/10: True  V12 exact = 131072/15625  V14 exact = 122976/15625  sum V = 64
+V12(w) cubic fit from 4 points: (w**3 + 15*w**2 + 75*w - 3)/16  verified at 9 further points: True
+claimed ((w+5)^3-128)/16 equal: True
+w* = 4*2^(1/3)-5 = 0.0396841995794926590688424291129  V12(w*) = 8
+unique faces per period: 54
+face pairing (exact area^2 and vertex count equal on both sides, all w): True
+class 2a-6c 5-gon x24: area^2 = 5*c/2  area = 1.77476832987779
+class 6c-6c 5-gon x24: area^2 = -4*c**2 + 4*c/3 + 6  area = 1.15338221129007
+class 6c-6c 6-gon x6: area^2 = -8*c**2 + 2*c + 16  area = 2.4125989480318
+S exact-form evaluation (50 dps): 5.296950417263704482241053484290277567687
+claimed hex -8*c**2 + 2*c + 16 found among classes: True
+claimed p1 5*c/2 found among classes: True
+claimed p2 -4*c**2 + 4*c/3 + 6 found among classes: True
+claimed closed form S = 5.296950417263704482241053484290277567687  diff = 0.0
+same at w* with periodic images up to +-2: np.float64(5.296950417263705)
+float power diagram at w*: volumes [8. 8. 8. 8. 8. 8. 8. 8.] max rel dev 8.881784197001252e-16 S np.float64(5.296950417263705)
+faces per cell [12, 12, 14, 14, 14, 14, 14, 14] polygon sizes per cell [[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6]]
+coverage: points in exactly one cell: 20000 of 20000  zero: 0  >1: 0
+negative control w*+0.01 volumes: [8.047717 8.047717 7.984094 7.984094 7.984094 7.984094 7.984094 7.984094]
