@@ -1,0 +1,53 @@
+collinear g=0.51: m(S=1/2) = -0.0292862513
+collinear g=0.5127051442: m(S=1/2) = +0.0000000002
+collinear g=0.6: m(S=1/2) = +0.2035596585
+collinear g=1.0: m(S=1/2) = +0.2816733197
+E/N, S=1/2:
+  Neel g=0: -0.6579474210
+  coll g=0.505: m = -0.118707270  E/N = -0.4296697243
+  coll g=0.51: m = -0.029286251  E/N = -0.4295066418
+  coll g=0.52: m = +0.052820352  E/N = -0.4308061232
+  coll g=0.53: m = +0.096644827  E/N = -0.4332229729
+  coll g=0.55: m = +0.146601406  E/N = -0.4398394919
+  coll g=0.6: m = +0.203559659  E/N = -0.4614832026
+  coll g=0.7: m = +0.246540835  E/N = -0.5137905164
+  coll g=0.8: m = +0.264992947  E/N = -0.5711976640
+  coll g=1.0: m = +0.281673320  E/N = -0.6924480894
+  coll g=2.0: m = +0.298664122  E/N = -1.3323844205
+  coll g=5.0: m = +0.302666144  E/N = -3.2962573487
+zeros m = S - Delta for several S:
+  S=0.5: Neel g = 0.3779232137, collinear g = 0.5127051442, window = 0.1347819
+  S=1.0: Neel g = 0.4682233988, collinear g = 0.5003556012, window = 0.0321322
+  S=1.5: Neel g = 0.4880930591, collinear g = 0.5000142282, window = 0.0119212
+  S=2.0: Neel g = 0.4947377536, collinear g = 0.5000006053, window = 0.0052629
+collinear divergence, L = ln(1/eps):
+  L=  5.76  dDelta/dL = 0.13732432  (1/2)d2Delta/dL2 = 4.85e-03
+  L=  6.91  dDelta/dL = 0.14629450  (1/2)d2Delta/dL2 = 2.94e-03
+  L=  8.06  dDelta/dL = 0.15169332  (1/2)d2Delta/dL2 = 1.74e-03
+  L=  9.21  dDelta/dL = 0.15487083  (1/2)d2Delta/dL2 = 1.02e-03
+  L= 10.36  dDelta/dL = 0.15671277  (1/2)d2Delta/dL2 = 5.84e-04
+  L= 11.51  dDelta/dL = 0.15776947  (1/2)d2Delta/dL2 = 3.34e-04
+  L= 12.66  dDelta/dL = 0.15837145  (1/2)d2Delta/dL2 = 1.89e-04
+  L= 13.82  dDelta/dL = 0.15871279  (1/2)d2Delta/dL2 = 1.07e-04
+  L= 14.97  dDelta/dL = 0.15890576  (1/2)d2Delta/dL2 = 6.05e-05
+  L= 16.12  dDelta/dL = 0.15901462  (1/2)d2Delta/dL2 = 3.41e-05
+  L= 17.27  dDelta/dL = 0.15907597  (1/2)d2Delta/dL2 = 1.92e-05
+  L= 18.42  dDelta/dL = 0.15911051  (1/2)d2Delta/dL2 = 1.08e-05
+  L= 19.57  dDelta/dL = 0.15912995  (1/2)d2Delta/dL2 = 6.08e-06
+  L= 20.72  dDelta/dL = 0.15914089  (1/2)d2Delta/dL2 = 3.42e-06
+  L= 21.87  dDelta/dL = 0.15914704  (1/2)d2Delta/dL2 = 1.92e-06
+  L= 23.03  dDelta/dL = 0.15915050  (1/2)d2Delta/dL2 = 1.08e-06
+  L= 24.18  dDelta/dL = 0.15915244  (1/2)d2Delta/dL2 = 6.08e-07
+  L= 25.33  dDelta/dL = 0.15915354  (1/2)d2Delta/dL2 = 3.42e-07
+  L= 26.48  dDelta/dL = 0.15915415  (1/2)d2Delta/dL2 = 1.92e-07
+  L= 27.63  dDelta/dL = 0.15915450  (1/2)d2Delta/dL2 = 1.08e-07
+  L= 28.78  dDelta/dL = 0.15915469  (1/2)d2Delta/dL2 = 6.08e-08
+  1/(2pi) = 0.1591549431
+residuals of closed-form guesses (record's conjecture, checked here):
+  eps=1e-02: Neel resid = +3.197e-02 (+0.151 eps L^2)   coll resid = +7.572e-02 (+0.757 sqrt(eps))
+  eps=1e-04: Neel resid = +1.045e-03 (+0.123 eps L^2)   coll resid = +8.267e-03 (+0.827 sqrt(eps))
+  eps=1e-06: Neel resid = +2.202e-05 (+0.115 eps L^2)   coll resid = +8.398e-04 (+0.840 sqrt(eps))
+  eps=1e-08: Neel resid = +3.789e-07 (+0.112 eps L^2)   coll resid = +8.418e-05 (+0.842 sqrt(eps))
+  eps=1e-10: Neel resid = +5.806e-09 (+0.110 eps L^2)   coll resid = +8.420e-06 (+0.842 sqrt(eps))
+  eps=1e-12: Neel resid = +8.252e-11 (+0.108 eps L^2)   coll resid = +8.420e-07 (+0.842 sqrt(eps))
+2 ln2/pi^2 = 0.1404610; 2 ln^2 2/pi^2 - 1/4 = -0.1526399

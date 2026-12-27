@@ -1,0 +1,4 @@
+quadratic fit on eps in [1e-6,1e-2]: [ 0.05137459  0.12461995 -0.06727154]
+its extrapolation to eps=1e-12 minus computed 42.4064512253: 0.19278320510768054
+S=0.5: zeros from closed-form asymptotics: Neel 0.4146807, collinear 0.507469771
+S=2.0: zeros from closed-form asymptotics: Neel 0.4948975, collinear 0.500000603
