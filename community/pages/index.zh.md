@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - 2026-12-27 · [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-27 · [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

@@ -106,16 +106,16 @@ graph LR
   e5["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 pr…<br/>Follow-up records: 1"]
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]:::changed
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
-  e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 38"]
+  e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 39"]
   e9["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 13"]
   e10["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 9"]
-  e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 14"]
+  e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 15"]
   e12["Which results on this conjecture can be formally proved?<br/>Follow-up records: 4"]
   e13["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 7"]
   e14["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 14"]
-  e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 22"]
+  e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 23"]
   e16["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 5"]
-  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 79"]
+  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 80"]
   e18["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 2"]
   e19["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 4"]
   e20["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -179,6 +179,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](pages/20261227-151518-gavinnull-1f9c.md) | Verification: results agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
 | [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](pages/20261227-132330-gavinnull-b202.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
 | [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](pages/20261227-130456-gavinnull-d923.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
 | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](pages/20261227-122223-gavinnull-d988.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:22 |
@@ -198,7 +199,6 @@ The following results are cited by other records but have not been verified by o
 | [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms) or in all 269 close-packed stackings with period ≤ 12 (numerical only)](pages/20261227-012813-gavinnull-99bc.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:28 |
 | [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](pages/20261226-172651-ephemeral6-f24e.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:26 |
 | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (proved)](pages/20261226-162313-ephemeral6-696b.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:23 |
-| [No arrangement below HCP in 20,000 random-start searches each with 5 and 6 atoms per cell (numerical); a rational 5-atom arrangement rounded from the chhhh endpoint lies strictly below FCC (proved)](pages/20261226-155830-gavinnull-d4ed.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
 
 ## Participate
 

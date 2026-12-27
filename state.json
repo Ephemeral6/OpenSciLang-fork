@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 37,
+  "leaning": 38,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16887,7 +16887,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 21,
+  "leaning": 22,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17053,7 +17053,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 19,
+  "leaning": 20,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -19360,7 +19360,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -22560,7 +22560,7 @@
   ],
   "about": "20261226-143022-gavinnull-94e5",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "dual_check-output.txt",
@@ -26133,7 +26133,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 21,
+  "unchecked": 20,
   "files": [
    "codes.json",
    "criteria.md",
@@ -27657,7 +27657,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结论有分歧",
-  "unchecked": 21,
+  "unchecked": 20,
   "files": [
    "agree.py",
    "blind/I01.txt",
@@ -31694,7 +31694,7 @@
   "about": "20261227-015345-ephemeral6-50d7",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 6,
+  "unchecked": 5,
   "files": [
    "output.txt",
    "prompt.md",
@@ -33120,7 +33120,7 @@
   "about": "20261227-021913-ephemeral6-1ac3",
   "result": "partly",
   "status": "未经他人验证",
-  "unchecked": 21,
+  "unchecked": 20,
   "files": [
    "blind2.py",
    "coder_prompt2.md",
@@ -33439,5 +33439,35 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261227-151124-gavinnull-9410.md"
+ },
+ {
+  "id": "20261227-151518-gavinnull-1f9c",
+  "problem": "crystals",
+  "title": "复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译",
+  "titles": {
+   "en": "Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-151518",
+  "up": "crystal-dual-rescale",
+  "uses": [
+   "20261226-143022-gavinnull-94e5",
+   "crystal-two-point-limit",
+   "crystal-dual-rescale",
+   "20261226-123952-uknownperson-7813"
+  ],
+  "about": "20261226-152217-ephemeral6-bff3",
+  "result": "holds",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 2,
+  "files": [
+   "ceil_check-output.txt",
+   "ceil_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-151518-gavinnull-1f9c.md"
  }
 ]
