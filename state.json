@@ -15779,7 +15779,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/ice/entries/ice-baseline.md"
  },
  {
@@ -22479,7 +22479,7 @@
    "out-tip4p-ice.txt",
    "out-tip4p.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/ice/entries/20261226-152059-ephemeral6-6d16.md"
  },
  {
@@ -24011,7 +24011,7 @@
    "tip4p-n90-ice.xyz",
    "water-check.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/ice/entries/20261226-174410-ephemeral6-4ec5.md"
  },
  {
@@ -30403,6 +30403,49 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
+ },
+ {
+  "id": "20261227-040532-gavinnull-e9e5",
+  "problem": "ice",
+  "title": "90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol",
+  "titles": {},
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-040532",
+  "up": "20261226-112844-gavinnull-7592",
+  "uses": [
+   "20261226-112844-gavinnull-7592",
+   "20261226-152059-ephemeral6-6d16",
+   "ice-baseline",
+   "20261226-174410-ephemeral6-4ec5"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "analysis-out.txt",
+   "analyze.py",
+   "harmonic-4ec5.txt",
+   "harmonic-mc170.txt",
+   "mc-raw.tar.gz",
+   "mc.c",
+   "qsummary.py",
+   "quench-all.sh",
+   "quench-summary.txt",
+   "quench.py",
+   "regen-check.txt",
+   "regen.sh",
+   "runall.sh",
+   "tip4p-ice-n90-mc120-core8.xyz",
+   "tip4p-n90-ice-mc170.xyz",
+   "water-check-tip4p-ice.txt",
+   "water-check.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261227-040532-gavinnull-e9e5.md"
  },
  {
   "id": "20261227-041144-gavinnull-432f",

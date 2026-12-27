@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (193)
+## 别人如何回应我的工作 (194)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) | 引用 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) | 接续、引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md) | 验证 (结果一致) | [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](../problems/pool/pages/legacy-826faadb87e1.zh.md) |
 
 ## 我帮到了谁 (63)
 
