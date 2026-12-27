@@ -1,0 +1,17 @@
+== positive control (synthetic) ==
+date_mismatch PASS
+below0 PASS
+missing PASS
+turn id PASS
+pairs n PASS
+pairs dH PASS
+length PASS
+lag H = +40 PASS
+lag e = 0 PASS
+lag z = 0 PASS
+no-shift control lag H = 0 PASS
+== negative controls (error injection on real data) ==
+inject wrong date -> detected PASS
+inject +50 m thickness -> new max detected PASS
+delete one row -> one more missing ID and date chain breaks PASS
+ALL CONTROLS PASS
