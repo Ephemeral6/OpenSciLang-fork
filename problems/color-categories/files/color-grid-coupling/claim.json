@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "statement": "主样本 Ampeeli 的 14 人整图至少换词 2595 次，且有达到该值的合成答卷。",
+  "source": {
+    "url": "https://linguistics.berkeley.edu/wcs/data.html",
+    "version": "WCS-Data-20110316",
+    "locator": "term.txt 语言 6，B 至 I 行，色相 1 至 40。由本研究 paths.jsonl 和 bounds.csv 的证书、构造得到汇总量。"
+  },
+  "assumptions": [
+    "单词频与边配对约束按正文，w 非负。每个三角形均已取遍可能的代码组合，使用整数系数。",
+    "u 是能实现的整图次数，且下界不超过 u。有效证书总分为 p+m*(w+d)，分母为 2*s。"
+  ],
+  "falsifier": "存在相同词频、少于 2595 次的合成表，或证书约束、上界构造核查失败。",
+  "limitations": [
+    "仅检验有效证书与已验证构造的最后一步算术。输入还含其他语言和合成对照。",
+    "不能由用例推出所有语言的最小值。"
+  ],
+  "method": {
+    "name": "下界证书能否证明合成表已最优",
+    "description": "整图次数为整数。检验修正后的下界是否严格大于 u-1，等于 u-1 仍不能排除更好的解。",
+    "variables": {
+      "p": {
+        "type": "integer",
+        "unit": "1",
+        "description": "三角形单点系数乘各列词频之和"
+      },
+      "m": {
+        "type": "integer",
+        "unit": "1",
+        "description": "完整答卷人数"
+      },
+      "w": {
+        "type": "integer",
+        "unit": "1",
+        "description": "补路径的非负系数之和"
+      },
+      "d": {
+        "type": "integer",
+        "unit": "1",
+        "description": "逐三角形最小余量之和"
+      },
+      "s": {
+        "type": "integer",
+        "unit": "1",
+        "description": "正整数尺度"
+      },
+      "u": {
+        "type": "integer",
+        "unit": "1",
+        "description": "已构造的换词总次数"
+      }
+    },
+    "domain": "s >= 1 and m >= 1 and w >= 0 and u >= 0 and 0 <= p + m*(w+d) <= u*2*s",
+    "expression": "p + (w+d)*m > (u-1)*2*s",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "Ampeeli",
+      "kind": "positive",
+      "inputs": {
+        "p": 61692,
+        "m": 14,
+        "w": 42,
+        "d": 0,
+        "s": 12,
+        "u": 2595
+      },
+      "expected": true
+    },
+    {
+      "name": "Amuzgo half step",
+      "kind": "example",
+      "inputs": {
+        "p": 9105,
+        "m": 15,
+        "w": 3,
+        "d": 0,
+        "s": 2,
+        "u": 2288
+      },
+      "expected": true
+    },
+    {
+      "name": "Abidji",
+      "kind": "example",
+      "inputs": {
+        "p": 7546,
+        "m": 25,
+        "w": 0,
+        "d": 0,
+        "s": 1,
+        "u": 3773
+      },
+      "expected": true
+    },
+    {
+      "name": "one step above",
+      "kind": "negative",
+      "inputs": {
+        "p": 61692,
+        "m": 14,
+        "w": 42,
+        "d": 0,
+        "s": 12,
+        "u": 2596
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic correction",
+      "kind": "negative",
+      "inputs": {
+        "p": 20,
+        "m": 2,
+        "w": 1,
+        "d": -2,
+        "s": 1,
+        "u": 10
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic positive residual",
+      "kind": "positive",
+      "inputs": {
+        "p": 16,
+        "m": 2,
+        "w": 1,
+        "d": 1,
+        "s": 1,
+        "u": 10
+      },
+      "expected": true
+    },
+    {
+      "name": "synthetic tie at lower neighbor",
+      "kind": "boundary",
+      "inputs": {
+        "p": 18,
+        "m": 2,
+        "w": 0,
+        "d": 0,
+        "s": 1,
+        "u": 10
+      },
+      "expected": false
+    },
+    {
+      "name": "synthetic zero",
+      "kind": "boundary",
+      "inputs": {
+        "p": 0,
+        "m": 2,
+        "w": 0,
+        "d": 0,
+        "s": 1,
+        "u": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "invalid scale",
+      "kind": "invalid",
+      "inputs": {
+        "p": 0,
+        "m": 2,
+        "w": 1,
+        "d": 0,
+        "s": 0,
+        "u": 10
+      }
+    },
+    {
+      "name": "invalid path price",
+      "kind": "invalid",
+      "inputs": {
+        "p": 12,
+        "m": 2,
+        "w": -1,
+        "d": 0,
+        "s": 1,
+        "u": 10
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏掉余量",
+      "expression": "p + m*w > (u-1)*2*s"
+    },
+    {
+      "name": "允许等于相邻整数",
+      "expression": "p + m*(w+d) >= (u-1)*2*s"
+    },
+    {
+      "name": "漏掉补路径",
+      "expression": "p + m*d > (u-1)*2*s"
+    }
+  ]
+}
