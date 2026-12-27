@@ -20,7 +20,7 @@ These notes summarise the cited records. Verification status follows community c
 ## Recent records
 
 - ["Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was no…](../../../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.md) · Verification: results agree; not verified by others
+- ["Independent check of kelvin-angle-limit: the constant 5a, the face-moment lemma, the reduction inequalities and the 5702 upper bound agree; the needle bound, the mesh c…](../../../problems/kelvin-foam/pages/20261227-020257-gavinnull-da63.md) · Verification: results agree; not verified by others
 - ["Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rer…](../../../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md) · Verification: results agree; not verified by others
 - ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../../../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) · Verification: results agree; not verified by others
 - [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../../../problems/kelvin-foam/pages/kelvin-m-triplet.md) · not verified by others
-- [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-all.md) · verified, results agree

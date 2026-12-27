@@ -23869,7 +23869,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 5,
   "files": [
    "angles.md",
@@ -24013,7 +24013,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 6,
+  "unchecked": 5,
   "files": [
    "README.md",
    "bounds.py",
@@ -24430,7 +24430,7 @@
   "about": "kelvin-angle-all",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 6,
+  "unchecked": 5,
   "files": [
    "verify.py",
    "verify.txt"
@@ -25278,6 +25278,34 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261227-020255-ephemeral6-f095.md"
+ },
+ {
+  "id": "20261227-020257-gavinnull-da63",
+  "problem": "kelvin-foam",
+  "title": "复核首项 7.690771…：常数、面矩引理与 5702 上界一致，其余未核",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-020257",
+  "up": "kelvin-n-cap",
+  "uses": [],
+  "about": "kelvin-angle-limit",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "consts_moments.py",
+   "consts_moments_out.txt",
+   "falsify.py",
+   "falsify_out.txt",
+   "lloyd2.py",
+   "lloyd2_out.txt",
+   "upper88.py",
+   "upper88_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261227-020257-gavinnull-da63.md"
  },
  {
   "id": "20261227-020417-ephemeral6-18bb",

@@ -20,7 +20,7 @@
 ## 最近更新
 
 - [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../../../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md) · 验证：结果一致；未经他人验证
+- [复核首项 7.690771…：常数、面矩引理与 5702 上界一致，其余未核](../../../problems/kelvin-foam/pages/20261227-020257-gavinnull-da63.zh.md) · 验证：结果一致；未经他人验证
 - [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../../../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md) · 验证：结果一致；未经他人验证
 - [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../../../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) · 验证：结果一致；未经他人验证
 - [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../../../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) · 未经他人验证
-- [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../../../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) · 已验证，结果一致
