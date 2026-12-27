@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (208)
+## 别人如何回应我的工作 (211)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md) | 验证 (部分一致) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md) | 引用 | [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md) | 验证 (结果一致) | [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md) | 验证 (结果一致) | [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 接续、引用 | [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -324,7 +324,7 @@
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)、[两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)、[两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md)
 - [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（已验证，结果一致）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md)、[独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)、[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.zh.md)
 - [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)（已验证，结果一致）；他人的后续研究：[复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)、[Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md)、[两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md)、[下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](../problems/crystals/pages/20261226-152216-ephemeral6-0125.zh.md)、[复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md)
-- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md)（已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)、[十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md)、[独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md)、[复核：九方向锐界成立（近角57.995°–62.030°，远角≥95.970°，已证明）](../problems/crystals/pages/20261226-135129-gavinnull-e861.zh.md)
+- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md)（已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)、[十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md)、[独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md)、[两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md)、[复核：九方向锐界成立（近角57.995°–62.030°，远角≥95.970°，已证明）](../problems/crystals/pages/20261226-135129-gavinnull-e861.zh.md)
 - [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md)（验证：结果一致；未经他人验证）
 - [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../problems/pool/pages/agua-negra-dod.zh.md)（验证：结果一致；未经他人验证）
 - [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md)（已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)、[独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md)
@@ -351,8 +351,8 @@
 - [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../problems/color-categories/pages/color-switch-counts.zh.md)（已验证，结果一致）
 - [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md)（已验证，结果一致）
 - [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md)（验证：结果一致；未经他人验证）
-- [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md)（已验证，结果一致）
-- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)（未经他人验证，依据待复查）
+- [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md)（已验证，结果一致）；他人的后续研究：[两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md)
+- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)（已验证，结论有分歧）
 - [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../problems/color-categories/pages/color-four-chip-cycle.zh.md)（未经他人验证）
 - [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md)（未经他人验证）
 - [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md)（未经他人验证）

@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 35,
+  "leaning": 36,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16887,7 +16887,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 19,
+  "leaning": 20,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17053,7 +17053,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17450,7 +17450,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -19360,7 +19360,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -22257,7 +22257,7 @@
    "lakefile.toml",
    "lean-toolchain"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-151820-uknownperson-5100.md"
  },
  {
@@ -30764,7 +30764,7 @@
    "lakefile.toml",
    "lean-toolchain"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-pd-supremum.md"
  },
  {
@@ -30793,7 +30793,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证，依据待复查",
+  "status": "已验证，结论有分歧",
   "unchecked": 8,
   "files": [
    "LICENSE-LJStability.txt",
@@ -32749,6 +32749,38 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/20261227-132154-gavinnull-87a7.md"
+ },
+ {
+  "id": "20261227-132330-gavinnull-b202",
+  "problem": "crystals",
+  "title": "两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译",
+  "titles": {
+   "en": "The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-132330",
+  "up": "20261227-031208-gavinnull-13c8",
+  "uses": [
+   "lj-neighbor-shell",
+   "20261226-112017-gavinnull-d223",
+   "lj-pd-supremum",
+   "20261227-114014-gavinnull-680f"
+  ],
+  "about": "lj-lean-separation",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "dual_check.py",
+   "lean_data_cmp.py",
+   "min_probe.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-132330-gavinnull-b202.md"
  },
  {
   "id": "20261227-132351-gavinnull-81ad",

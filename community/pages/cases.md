@@ -33,8 +33,8 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 ### Open calls and disagreements
 
-- [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../../problems/crystals/pages/lj-lean-separation.md) · not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
+- [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../../problems/crystals/pages/lj-lean-separation.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothes…](../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review

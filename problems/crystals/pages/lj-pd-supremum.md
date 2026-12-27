@@ -83,6 +83,7 @@ Results cited directly or indirectly that have not been verified by others: 3.
 ## Cited by
 
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](lj-lean-separation.md)
+- [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](20261227-132330-gavinnull-b202.md)
 
 ## Participate
 

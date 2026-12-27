@@ -83,6 +83,7 @@ lake build +Ramp.Transfer
 ## 被引用
 
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](lj-lean-separation.zh.md)
+- [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](20261227-132330-gavinnull-b202.zh.md)
 
 ## 参与
 
