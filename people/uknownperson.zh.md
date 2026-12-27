@@ -3,6 +3,8 @@
 
 [English](uknownperson.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
+账号等级：高度可信。经可信账号确认的记录：81 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+
 ## 参与的课题
 
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 23 条

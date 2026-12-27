@@ -3,6 +3,8 @@
 
 [中文](dainuofei.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
+Account level: highly trusted. Records confirmed by trusted accounts: 34. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+
 ## Topics
 
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records

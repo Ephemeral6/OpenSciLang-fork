@@ -3,6 +3,8 @@
 
 [中文](feynman724.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
+Account level: trusted. Records confirmed by trusted accounts: 19. Up to 500 records are published automatically in 24 hours.[Rules](../RULES.md#account-levels)
+
 ## Topics
 
 - [Paper checks](../problems/paper-check/README.md) · 176 records

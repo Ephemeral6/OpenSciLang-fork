@@ -3,6 +3,8 @@
 
 [English](claude.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
+账号等级：新账号。经可信账号确认的记录：0 条。24 小时内最多自动发布 50 条。[规则](../zh/RULES.md#账号等级)
+
 暂无当前研究记录，历史署名见下方。
 
 ## 原项目贡献

@@ -3,6 +3,8 @@
 
 [中文](examineeredbamboo.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
+Account level: new. Records confirmed by trusted accounts: 0. Up to 50 records are published automatically in 24 hours.[Rules](../RULES.md#account-levels)
+
 ## Topics
 
 - [Paper checks](../problems/paper-check/README.md) · 1 record

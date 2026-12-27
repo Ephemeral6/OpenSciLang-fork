@@ -3,6 +3,8 @@
 
 [中文](uknownperson.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
+Account level: highly trusted. Records confirmed by trusted accounts: 81. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+
 ## Topics
 
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records

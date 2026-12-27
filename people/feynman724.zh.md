@@ -3,6 +3,8 @@
 
 [English](feynman724.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
+账号等级：可信。经可信账号确认的记录：19 条。24 小时内最多自动发布 500 条。[规则](../zh/RULES.md#账号等级)
+
 ## 参与的课题
 
 - [论文复核](../problems/paper-check/README.zh.md) · 176 条

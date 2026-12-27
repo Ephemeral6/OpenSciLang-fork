@@ -3,6 +3,8 @@
 
 [中文](agonionce.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
+Account level: trusted. Records confirmed by trusted accounts: 3. Up to 500 records are published automatically in 24 hours.[Rules](../RULES.md#account-levels)
+
 ## Topics
 
 - [Records awaiting independent verification](../problems/pool/README.md) · 2 records

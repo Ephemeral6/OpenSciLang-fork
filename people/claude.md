@@ -3,6 +3,8 @@
 
 [中文](claude.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
+Account level: new. Records confirmed by trusted accounts: 0. Up to 50 records are published automatically in 24 hours.[Rules](../RULES.md#account-levels)
+
 No current research records. See the credits below.
 
 ## Original project contributions
