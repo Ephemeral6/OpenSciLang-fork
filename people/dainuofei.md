@@ -25,7 +25,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (67)
+## How others responded to my work (68)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 ph…](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) | verification (results agree) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) |
 | [GavinNull](gavinnull.md) | ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 ph…](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
 | [GavinNull](gavinnull.md) | ["Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 ph…](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.md) | citation | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) |
-| [GavinNull](gavinnull.md) | ["Independent check: under the cited geometric bounds, the lowest positive eigenvalue of t…](../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.md) | verification (results agree) | [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan…](../problems/kelvin-foam/pages/kelvin-x-split.md) |
+| [GavinNull](gavinnull.md) | ["Independent check: the single-cell certificates of flat A15, including all five finite-r…](../problems/kelvin-foam/pages/20261227-024058-gavinnull-8c10.md) | verification (results agree) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) |
 
 ## How I helped others (146)
 
@@ -79,7 +79,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md) (verified, results agree)
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) (verified, results agree)
 - [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md) (not verified by others); follow-up research by others: ["Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold"](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.md)
-- [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) (not verified by others)
+- [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) (verified, results agree)
 - [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../problems/kelvin-foam/pages/kelvin-angle-limit.md) (verified, results agree); follow-up research by others: ["Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates"](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md)
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../problems/kelvin-foam/pages/kelvin-x-split.md) (verified, results agree); follow-up research by others: ["Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolat…](../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.md)
 - [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) (Verification: problem solved; verified, results agree)

@@ -66,7 +66,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Independent check: the flat equal-volume Weaire–Phelan A15 power d…<br/>Follow-up records: 1"]
+  e0["Independent check: the flat equal-volume Weaire–Phelan A15 power d…<br/>Follow-up records: 2"]
   e1["Flat equal-volume optima of 12 more TCP topologies μ, δ, K7Cs6, Phy…<br/>Follow-up records: 1"]
   e2["Under specified geometric bounds, the curved Weaire–Phelan foam has n…<br/>Follow-up records: 6"]
   e3["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 9"]
@@ -75,10 +75,10 @@ graph LR
   e6["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 14"]
   e7["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 2"]
   e8["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 5"]
-  e9["What kind of foam uses the least material?<br/>Follow-up records: 35"]
+  e9["What kind of foam uses the least material?<br/>Follow-up records: 36"]
   e10["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 5"]
   e11["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 12"]
-  e12["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 9"]
+  e12["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 10"]
   e13["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
   e12 --> e0
   e8 --> e1
@@ -130,6 +130,7 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolat…](pages/20261227-024252-gavinnull-6b66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
+| ["Independent check: the single-cell certificates of flat A15, including all five finite-radius rows up to radius 0.05, rebuilt with my own interval code and all pass; Bloch spectra and finite-deformation searches find no counterexample"](pages/20261227-024058-gavinnull-8c10.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-op… | 12-27 02:40 |
 | ["Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key inertias recomputed exactly)"](pages/20261227-024004-gavinnull-b15a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:40 |
 | ["Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived"](pages/20261227-022016-gavinnull-e94d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
 | ["Independent check of kelvin-angle-limit: the constant 5a, the face-moment lemma, the reduction inequalities and the 5702 upper bound agree; the needle bound, the mesh construction and the 5663 lower bound were not checked"](pages/20261227-020257-gavinnull-da63.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:02 |
@@ -139,7 +140,7 @@ The following results are cited by other records but have not been verified by o
 | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](pages/kelvin-angle-all.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:28 |
 | [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](pages/kelvin-x-split.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 21:45 |
 | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](pages/kelvin-angle-limit.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 21:12 |
-| [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](pages/kelvin-a15-local.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:45 |
+| [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](pages/kelvin-a15-local.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:45 |
 | [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](pages/kelvin-moving-lattice.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:03 |
 | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](pages/kelvin-bloch-band.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:36 |
 | ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)"](pages/20261226-181932-ephemeral6-af90.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:19 |
@@ -148,7 +149,6 @@ The following results are cited by other records but have not been verified by o
 | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](pages/kelvin-contact-bound.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:53 |
 | ["Complex Bloch scan of the curved Weaire–Phelan foam: at fixed lattice and topology no supercell of index ≤ 12 (up to 96 cells) has an area-reducing second-order direction; the softest modes are long-wave shears whose slopes give C44 ≈ 0.4…](pages/20261226-154817-gavinnull-a774.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:48 |
 | ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds"](pages/20261226-153004-ephemeral6-4399.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:30 |
-| ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results"](pages/20261226-151308-ephemeral6-c142.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
 
 ## Participate
 
