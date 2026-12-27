@@ -1,0 +1,62 @@
+# extraction (step 1)
+9644d53f056758fb2ab1d3d04a45e25d  all_columns_catalog.fits.gz
+nrows 1817594
+rows 4762 mismatched cells vs sample.csv 0
+IDENTICAL (after stripping CR line endings)
+
+# row lists used by the controls
+NROWS 58246,62714,105973,162224,287439,404945,445339,586888,601555,640597,649133,666066,707805,746428,763086,801024,830606,847158,934046,937769,978223,988587,1023834,1074142,1135005,1137693,1246508,1249737,1437312,1499073,1547834,1560981,1629490,1681434,1795532
+WROWS 205511,733730,771672,911596,1094229,1778011,19,53171,96846,136517,179512,220961,267825,303565,353748,394940,442860,490505,543520,593232,638788,679430,729241,771081,805654,848314,894296,933484,967524,1018546,1072832,1115401,1154517,1213005,1272309,1318604,1367053,1410164,1457718,1504272,1554615,1601725,1645859,1697973,1739996,1795082
+
+# settings, controls, lambda scan (summarize.py)
+r3      R=3 lam=1 V=50  status={'W': 4647, 'N': 115}  N by bin 250/500/1000: 54/46/15  agree with record: 4762/4762
+r3plus  R=3 lam=11/10 V=50  status={'W': 4654, 'N': 108}  N by bin 250/500/1000: 53/41/14  agree with record: 4762/4762
+r5      R=5 lam=1 V=50  status={'W': 4725, 'N': 37}  N by bin 250/500/1000: 2/22/13  agree with record: 4762/4762
+main    R=5 lam=11/10 V=50  status={'W': 4727, 'N': 35}  N by bin 250/500/1000: 2/20/13  agree with record: 4762/4762
+r8      R=8 lam=1 V=50  status={'W': 4735, 'N': 27}  N by bin 250/500/1000: 2/15/10  agree with record: 4762/4762
+r8plus  R=8 lam=11/10 V=50  status={'W': 4739, 'N': 23}  N by bin 250/500/1000: 2/14/7  agree with record: 4762/4762
+free    R=5 lam=11/10 V=None  status={'W': 4750, 'N': 12}  N by bin 250/500/1000: 2/7/3  agree with record: 4762/4762
+ctl_rot {'U': 35} N rows: []
+ctl_soundW {'U': 46} N rows: []
+ctl_brokenW {'U': 43, 'N': 3} N rows: [205511, 733730, 1778011]
+lamscan:
+{'row': 58246, 'lam_tried': 2.5212201495811355, 'last_excluded': 2.4011620472201294, 'witness_L': 2.4757286092955035, 'witness_r': 865.203806051594}
+{'row': 62714, 'lam_tried': 1.547810464921875, 'last_excluded': 1.40390971875, 'witness_L': 1.4880007586562223, 'witness_r': 348.3074815822783}
+{'row': 105973, 'lam_tried': 1.547810464921875, 'last_excluded': 1.4741052046875, 'witness_L': 1.5387156310522527, 'witness_r': 1047.751452573175}
+{'row': 162224, 'lam_tried': 1.337056875, 'last_excluded': 1.2733875, 'witness_L': 1.3091864532996502, 'witness_r': 685.9694855957512}
+{'row': 287439, 'lam_tried': 1.155, 'last_excluded': 1.1, 'witness_L': 1.1133695987829024, 'witness_r': 1076.55695621504}
+{'row': 404945, 'lam_tried': 1.7917840894551855, 'last_excluded': 1.7064610375763671, 'witness_L': 1.788082024262301, 'witness_r': 870.6051335415478}
+{'row': 445339, 'fail': True}
+{'row': 586888, 'lam_tried': 1.6252009881679688, 'last_excluded': 1.4741052046875, 'witness_L': 1.579685521017316, 'witness_r': 838.5644136868253}
+{'row': 601555, 'lam_tried': 1.9754419586243421, 'last_excluded': 1.7917840894551855, 'witness_L': 1.9177517970593363, 'witness_r': 734.7665880431407}
+{'row': 640597, 'lam_tried': 1.337056875, 'last_excluded': 1.2733875, 'witness_L': 1.3059996317786908, 'witness_r': 626.0346550214525}
+{'row': 649133, 'lam_tried': 2.2868209973525038, 'last_excluded': 2.177924759383337, 'witness_L': 2.2855984195318633, 'witness_r': 953.6332507865063}
+{'row': 666066, 'lam_tried': 1.4741052046875, 'last_excluded': 1.40390971875, 'witness_L': 1.4307360661455355, 'witness_r': 713.1204190566842}
+{'row': 707805, 'lam_tried': 1.155, 'last_excluded': 1.1, 'witness_L': 1.1215421413676958, 'witness_r': 1337.8209092379816}
+{'row': 746428, 'lam_tried': 1.7064610375763671, 'last_excluded': 1.6252009881679688, 'witness_L': 1.7060431441533035, 'witness_r': 639.3138540389075}
+{'row': 763086, 'lam_tried': 1.155, 'last_excluded': 1.1, 'witness_L': 1.1234253818349125, 'witness_r': 1359.7925190856838}
+{'row': 801024, 'lam_tried': 2.2868209973525038, 'last_excluded': 2.177924759383337, 'witness_L': 2.1969169058332074, 'witness_r': 1228.5098064765969}
+{'row': 830606, 'lam_tried': 1.40390971875, 'last_excluded': 1.337056875, 'witness_L': 1.359503477983678, 'witness_r': 764.5770586877156}
+{'row': 847158, 'lam_tried': 1.40390971875, 'last_excluded': 1.337056875, 'witness_L': 1.3674737741131207, 'witness_r': 942.0246954697101}
+{'row': 934046, 'lam_tried': 1.7064610375763671, 'last_excluded': 1.6252009881679688, 'witness_L': 1.6624555698469363, 'witness_r': 785.3914296685097}
+{'row': 937769, 'lam_tried': 1.21275, 'last_excluded': 1.155, 'witness_L': 1.20199560639967, 'witness_r': 573.4711030334933}
+{'row': 978223, 'lam_tried': 1.155, 'last_excluded': 1.1, 'witness_L': 1.1478527913375451, 'witness_r': 1466.5823799824216}
+{'row': 988587, 'lam_tried': 1.2733875, 'last_excluded': 1.21275, 'witness_L': 1.2206552111974998, 'witness_r': 973.9737377754675}
+{'row': 1023834, 'lam_tried': 1.155, 'last_excluded': 1.1, 'witness_L': 1.1030961531922712, 'witness_r': 1157.51635692135}
+{'row': 1074142, 'lam_tried': 1.2733875, 'last_excluded': 1.21275, 'witness_L': 1.2489541579154235, 'witness_r': 1390.9341150307419}
+{'row': 1135005, 'lam_tried': 1.40390971875, 'last_excluded': 1.337056875, 'witness_L': 1.36403377951376, 'witness_r': 1032.010007397652}
+{'row': 1137693, 'lam_tried': 2.177924759383337, 'last_excluded': 1.8813732939279448, 'witness_L': 2.1113000047817927, 'witness_r': 1303.7402833845154}
+{'row': 1246508, 'lam_tried': 1.4741052046875, 'last_excluded': 1.40390971875, 'witness_L': 1.4596419874595712, 'witness_r': 691.0575558900653}
+{'row': 1249737, 'lam_tried': 1.547810464921875, 'last_excluded': 1.4741052046875, 'witness_L': 1.5224961808938846, 'witness_r': 804.8913381778854}
+{'row': 1437312, 'lam_tried': 2.2868209973525038, 'last_excluded': 2.177924759383337, 'witness_L': 2.2287391617246346, 'witness_r': 689.0358595816947}
+{'row': 1499073, 'lam_tried': 1.40390971875, 'last_excluded': 1.337056875, 'witness_L': 1.3990585540053626, 'witness_r': 1123.1497420913058}
+{'row': 1547834, 'lam_tried': 1.9754419586243421, 'last_excluded': 1.8813732939279448, 'witness_L': 1.9686181774534788, 'witness_r': 1093.8255075687732}
+{'row': 1560981, 'lam_tried': 1.8813732939279448, 'last_excluded': 1.7917840894551855, 'witness_L': 1.8445524972338996, 'witness_r': 380.92308085271765}
+{'row': 1629490, 'lam_tried': 1.4741052046875, 'last_excluded': 1.40390971875, 'witness_L': 1.462153079338299, 'witness_r': 723.871241888256}
+{'row': 1681434, 'lam_tried': 1.40390971875, 'last_excluded': 1.337056875, 'witness_L': 1.367665534313187, 'witness_r': 1217.1940965933381}
+{'row': 1795532, 'lam_tried': 1.40390971875, 'last_excluded': 1.337056875, 'witness_L': 1.4001457123781382, 'witness_r': 879.675531064829}
+
+# witness controls (wcontrol.py, main setting)
+{'base_ok': 4727, 'lam_below_L_fails': 4727, 'pushed_out_fails': 4727, 'pushed_out_reason_cost': 4727, 'n': 4727}
+
+# wall time with 16 processes: main 2m31s, r5 1m25s, r3 14s, r3plus 1m14s, r8 3m00s, r8plus 30s, free 7s
