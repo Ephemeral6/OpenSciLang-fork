@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -18540,7 +18540,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -20973,7 +20973,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "LICENSE-LJStability.txt",
@@ -25360,6 +25360,38 @@
   "path": "problems/kelvin-foam/entries/20261227-020257-gavinnull-da63.md"
  },
  {
+  "id": "20261227-020310-gavinnull-d28b",
+  "problem": "crystals",
+  "title": "复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261227-020310",
+  "up": "crystal-formal",
+  "uses": [
+   "20261226-123952-uknownperson-7813",
+   "20261226-130252-gavinnull-1721",
+   "20261226-143305-gavinnull-9e1c"
+  ],
+  "about": "20261226-151820-uknownperson-5100",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "NegControl.lean",
+   "Strengthen.lean",
+   "build-5100.log",
+   "build-9e1c.log",
+   "negcontrol.out",
+   "strengthen.out",
+   "xcheck.out",
+   "xcheck.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-020310-gavinnull-d28b.md"
+ },
+ {
   "id": "20261227-020417-ephemeral6-18bb",
   "problem": "pool",
   "title": "复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立",
@@ -25813,7 +25845,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证，依据待复查",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "lean/TB.lean",
    "lean/TB/Check.lean",

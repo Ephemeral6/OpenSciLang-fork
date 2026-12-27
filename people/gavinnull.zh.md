@@ -8,7 +8,7 @@
 - [论文复核](../problems/paper-check/README.zh.md) · 88 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 11 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 27 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 28 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 6 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
@@ -37,7 +37,7 @@
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](../problems/pool/pages/20261227-023500-ephemeral6-0050.zh.md) | 验证 (结果一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：区域差 0.118 非 0.13，图 5 中 r=0.92，0.78 疑为斜率](../problems/pool/pages/20261227-022948-ephemeral6-f59a.zh.md) | 验证 (结果一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 
-## 我帮到了谁 (145)
+## 我帮到了谁 (147)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -249,6 +249,7 @@
 - [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](../problems/ice/pages/20261227-015656-gavinnull-0fbb.zh.md)（验证：结果一致；未经他人验证）
 - [复核首项 7.690771…：常数、面矩引理与 5702 上界一致，其余未核](../problems/kelvin-foam/pages/20261227-020257-gavinnull-da63.zh.md)（验证：结果一致；未经他人验证）
+- [复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md)（验证：结果一致；未经他人验证）
 - [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)（未经他人验证，依据待复查）
 - [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md)（验证：结果一致；未经他人验证）
 - [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md)（验证：结果一致；未经他人验证）
