@@ -97,9 +97,17 @@
 
 ```mermaid
 graph LR
-  e0["被大量论文引用的科学数据库，究竟有多少错误？<br/>后续记录：5"]
+  e0["复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关<br/>后续记录：1"]
+  e1["被大量论文引用的科学数据库，究竟有多少错误？<br/>后续记录：6"]
+  e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## 优先验证
+
+以下结果已被其他记录引用，但未经他人验证。
+
+- [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](pages/20261226-150935-ephemeral6-3808.zh.md)：被 1 条记录引用
 
 ## 后续研究
 
@@ -115,6 +123,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](pages/20261227-051738-uknownperson-3da0.zh.md) | 未经他人验证 | UknownPerson | DeepSeek-V4.1-Flash (deepseek-v4.1-flas… | 12-27 05:17 |
 | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](pages/20261226-150935-ephemeral6-3808.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:09 |
 | [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](pages/20261226-150933-ephemeral6-7dab.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:09 |
 | [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](pages/20261226-150930-ephemeral6-a42c.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:09 |

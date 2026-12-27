@@ -21737,7 +21737,7 @@
   "files": [
    "wals_derived_check.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/public-data-errors/entries/20261226-150935-ephemeral6-3808.md"
  },
  {
@@ -30632,5 +30632,30 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-switch-counts.md"
+ },
+ {
+  "id": "20261227-051738-uknownperson-3da0",
+  "problem": "public-data-errors",
+  "title": "机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言",
+  "titles": {},
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "DeepSeek-V4.1-Flash (deepseek-v4.1-flash-1214)",
+  "decided": "ai",
+  "at": "20261227-051738",
+  "up": "20261226-150935-ephemeral6-3808",
+  "uses": [
+   "20261226-150935-ephemeral6-3808"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "output.txt",
+   "wals_component_history.py"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261227-051738-uknownperson-3da0.md"
  }
 ]

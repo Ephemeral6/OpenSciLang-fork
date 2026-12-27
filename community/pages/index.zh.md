@@ -107,9 +107,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md) · 未经他人验证
 - 2026-12-27 · [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../../problems/color-categories/pages/color-switch-counts.zh.md) · 未经他人验证
 - 2026-12-27 · [群体的颜色分界也是每个人的分界吗？](../../problems/color-categories/pages/color-speakers.zh.md) · 研究中
 - 2026-12-27 · [经常出现在物体上的颜色，人们会分得更细吗？](../../problems/color-categories/pages/color-need.zh.md) · 待研究
 - 2026-12-27 · [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../../problems/color-categories/pages/color-boundaries.zh.md) · 待研究
 - 2026-12-27 · [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) · 未经他人验证
-- 2026-12-27 · [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) · 未经他人验证
