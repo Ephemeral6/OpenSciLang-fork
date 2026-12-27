@@ -10,7 +10,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
-- [Paper checks](../problems/paper-check/README.md) · 103 records
+- [Paper checks](../problems/paper-check/README.md) · 104 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 37 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 21 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 4 records
@@ -41,7 +41,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (246)
+## How I helped others (247)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -322,6 +322,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) (Verification: results agree; not verified by others)
 - [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](../problems/paper-check/pages/20261227-121021-gavinnull-4683.md) (Verification: results agree; not verified by others)
 - [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](../problems/crystals/pages/20261227-122223-gavinnull-d988.md) (Verification: results agree; not verified by others)
+- [Verification agrees: the three T values reproduce, and the fractional error is still not zero at T](../problems/paper-check/pages/20261227-122802-gavinnull-540e.md) (Verification: results agree; not verified by others)
 - [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) (Verification: results agree; not verified by others)
 - [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.md) (Verification: results agree; not verified by others)

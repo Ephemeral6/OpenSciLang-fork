@@ -23552,7 +23552,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -32132,6 +32132,32 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261227-122223-gavinnull-d988.md"
+ },
+ {
+  "id": "20261227-122802-gavinnull-540e",
+  "problem": "paper-check",
+  "title": "复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零",
+  "titles": {
+   "en": "Verification agrees: the three T values reproduce, and the fractional error is still not zero at T"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-122802",
+  "up": "paper-check",
+  "uses": [],
+  "about": "chaos-antisync-fractional-time",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "extra.py",
+   "sim.py",
+   "sim_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261227-122802-gavinnull-540e.md"
  },
  {
   "id": "color-region-holdout",
