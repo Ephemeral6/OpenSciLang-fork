@@ -1,0 +1,68 @@
+languages: 2662 value rows: 76475
+95A {'combined present': 1142, 'both present, derived==combined': 1094, 'components present, combined absent': 26, 'combined present, component missing': 48}
+96A {'combined present': 879, 'both present, derived==combined': 806, 'combined present, component missing': 73}
+97A {'combined present': 1316, 'both present, derived==combined': 1290, 'combined present, component missing': 26, 'components present, combined absent': 3}
+
+Rows with combined value but missing component(s): 147 languages: 94
+by kind: {'forced-other (5)': 125, 'definite (1-4)': 8, 'unforced-other (5)': 14}
+  forced-other (5): rows=125 languages=76 by feature={'95A': 44, '96A': 58, '97A': 23}
+  definite (1-4): rows=8 languages=5 by feature={'95A': 4, '96A': 1, '97A': 3}
+  unforced-other (5): rows=14 languages=14 by feature={'96A': 14}
+
+Definite rows, with 'split signature' donors: same genus, components present, derived value == orphan value, and donor's OWN combined value absent
+  bia 'Bila' glotto=bila1255 iso=bip genus=Bantoid 95A=4 missing=['83A', '85A'] have={'83A': None, '85A': None, '87A': None, '90A': None} source=''
+     genus base rate: 57/60 genus languages with both components derive 95A=4
+     donor-signature: brq 'Bera' glotto=bera1259 iso=brf 83A=2 85A=2 src83A='Meinhof-1938-39[285]'
+     genus languages with components but no 95A (any derived value): 2
+  bia 'Bila' glotto=bila1255 iso=bip genus=Bantoid 97A=4 missing=['83A', '87A'] have={'83A': None, '85A': None, '87A': None, '90A': None} source=''
+     genus base rate: 81/86 genus languages with both components derive 97A=4
+     donor-signature: brq 'Bera' glotto=bera1259 iso=brf 83A=2 87A=2 src83A='Meinhof-1938-39[285]'
+     donor-signature: nng 'Nyanga' glotto=nyan1304 iso=nyj 83A=2 87A=2 src83A='Mateene-1980[21]'
+     genus languages with components but no 97A (any derived value): 2
+  cea 'Cree (Swampy)' glotto=swam1239 iso=csw genus=Algonquian 95A=3 missing=['85A'] have={'83A': '2', '85A': None, '87A': None, '90A': None} source=''
+     genus base rate: 0/6 genus languages with both components derive 95A=3
+     genus languages with components but no 95A (any derived value): 3
+  fni 'Fulfulde (Nigerian)' glotto=nige1253 iso=fuv genus=Peul-Serer 95A=4 missing=['83A', '85A'] have={'83A': None, '85A': None, '87A': None, '90A': None} source=''
+     genus base rate: 1/1 genus languages with both components derive 95A=4
+     genus languages with components but no 95A (any derived value): 0
+  fni 'Fulfulde (Nigerian)' glotto=nige1253 iso=fuv genus=Peul-Serer 96A=4 missing=['83A', '90A'] have={'83A': None, '85A': None, '87A': None, '90A': None} source=''
+     genus base rate: 1/1 genus languages with both components derive 96A=4
+     genus languages with components but no 96A (any derived value): 0
+  fni 'Fulfulde (Nigerian)' glotto=nige1253 iso=fuv genus=Peul-Serer 97A=4 missing=['83A', '87A'] have={'83A': None, '85A': None, '87A': None, '90A': None} source=''
+     genus base rate: 1/1 genus languages with both components derive 97A=4
+     genus languages with components but no 97A (any derived value): 0
+  gbk 'Gbaya (Northwest)' glotto=nort2775 iso=gya genus=Gbaya-Manza-Ngbaka 97A=3 missing=['83A', '87A'] have={'83A': None, '85A': None, '87A': None, '90A': None} source=''
+     genus base rate: 3/3 genus languages with both components derive 97A=3
+     donor-signature: gbs 'Gbaya (Southwest)' glotto=sout2785 iso=gso 83A=2 87A=1 src83A='Tucker-and-Bryan-1966[102]'
+     genus languages with components but no 97A (any derived value): 1
+  ngb 'Ngbaka (Minagende)' glotto=ngba1285 iso=nga genus=Gbaya-Manza-Ngbaka 95A=4 missing=['83A'] have={'83A': None, '85A': '2', '87A': None, '90A': None} source=''
+     genus base rate: 2/2 genus languages with both components derive 95A=4
+     genus languages with components but no 95A (any derived value): 0
+
+Components present but combined absent: 29 (language, feature) pairs, 28 distinct languages
+Source field empty for combined rows: {'95A': 1142, '96A': 879, '97A': 1316} non-empty: {'95A': 0, '96A': 0, '97A': 0}
+Control 81A vs 83A determinate conflicts: [('yuk', '2', '1')]
+Affected languages, all 83A/85A/87A/90A/95A/96A/97A rows (value, source):
+  bia: {'95A': ('4', ''), '97A': ('4', '')}
+  brq: {'83A': ('2', 'Meinhof-1938-39[285]'), '85A': ('2', 'Meinhof-1938-39[279]'), '87A': ('2', 'Meinhof-1938-39[285]')}
+  gbk: {'97A': ('3', '')}
+  gbs: {'83A': ('2', 'Tucker-and-Bryan-1966[102]'), '87A': ('1', 'Tucker-and-Bryan-1966[105]')}
+  fni: {'95A': ('4', ''), '96A': ('4', ''), '97A': ('4', '')}
+  cea: {'83A': ('2', ''), '95A': ('3', '')}
+  ngb: {'85A': ('2', 'GrandEury-1991[395]'), '95A': ('4', '')}
+
+Unforced-other rows (value 5 although the present component is 1 or 2):
+  all "Ala'ala" 96A=5 missing=['83A'] have={'83A': None, '85A': '4', '87A': '2', '90A': '1'}
+  awe 'Arrernte (Western)' 96A=5 missing=['83A'] have={'83A': None, '85A': '1', '87A': '2', '90A': '1'}
+  bfi 'Bafia' 96A=5 missing=['83A'] have={'83A': None, '85A': '2', '87A': '2', '90A': '1'}
+  brh 'Brahui' 96A=5 missing=['83A'] have={'83A': None, '85A': '1', '87A': '1', '90A': '1'}
+  cld 'Chaldean (Modern)' 96A=5 missing=['83A'] have={'83A': None, '85A': '2', '87A': '2', '90A': '1'}
+  cnm 'Canamarí' 96A=5 missing=['83A'] have={'83A': None, '85A': '1', '87A': '2', '90A': '1'}
+  efi 'Efik' 96A=5 missing=['83A'] have={'83A': None, '85A': None, '87A': None, '90A': '1'}
+  hwr 'Hawrami' 96A=5 missing=['83A'] have={'83A': None, '85A': '2', '87A': '2', '90A': '1'}
+  kyo 'Kanyok' 96A=5 missing=['83A'] have={'83A': None, '85A': '2', '87A': '2', '90A': '1'}
+  lda 'Luganda' 96A=5 missing=['83A'] have={'83A': None, '85A': '2', '87A': '2', '90A': '1'}
+  mco 'Mixe (Coatlán)' 96A=5 missing=['83A'] have={'83A': None, '85A': '2', '87A': '1', '90A': '1'}
+  mgq 'Mango' 96A=5 missing=['83A'] have={'83A': None, '85A': None, '87A': '2', '90A': '1'}
+  mud 'Mundani' 96A=5 missing=['83A'] have={'83A': None, '85A': None, '87A': '2', '90A': '1'}
+  nrg 'Nanerge' 96A=5 missing=['83A'] have={'83A': None, '85A': None, '87A': '2', '90A': '1'}
