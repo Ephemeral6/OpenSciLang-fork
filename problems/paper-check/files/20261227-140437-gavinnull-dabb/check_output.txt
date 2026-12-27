@@ -1,0 +1,32 @@
+== Table 3 ==
+total > BC (printed): ['C8', 'C9', 'C10', 'C12', 'C13', 'C15']
+total = BC (printed): ['C7']
+sum of phases > BC sum: ['C8', 'C9', 'C10', 'C12', 'C13', 'C15']
+smallest positive gap 4e+04 t vs worst-case rounding of two 3-s.f. totals 1e4 t
+max supercritical: C2 1.37e+06 (BC 8.98e+05)
+max in oil       : C15 2.43e+06 (BC 1.88e+06)
+max in water     : C2 3.24e+05 (BC 2.61e+05)
+max total        : C15 3.19e+06 (BC 3.04e+06)
+== Figure 5 (embedded raster on PDF p. 8) ==
+8 gridlines, 103.83 px per 1e6 t, zero line y = 386.7
+BC   top_y=  72 est= 3.031e6 table=3.04e6 diff=-0.009e6
+C1   top_y=  95 est= 2.809e6 table=2.80e6 diff=+0.009e6
+C2   top_y=  82 est= 2.935e6 table=2.94e6 diff=-0.005e6
+C3   top_y=  89 est= 2.867e6 table=2.87e6 diff=-0.003e6
+C4   top_y=  85 est= 2.906e6 table=2.90e6 diff=+0.006e6
+C5   top_y=  72 est= 3.031e6 table=3.03e6 diff=+0.001e6
+C6   top_y=  76 est= 2.992e6 table=2.99e6 diff=+0.002e6
+C7   top_y=  72 est= 3.031e6 table=3.04e6 diff=-0.009e6
+C8   top_y=  68 est= 3.069e6 table=3.08e6 diff=-0.011e6
+C9   top_y=  65 est= 3.098e6 table=3.10e6 diff=-0.002e6
+C10  top_y=  64 est= 3.108e6 table=3.11e6 diff=-0.002e6
+C11  top_y=  74 est= 3.012e6 table=3.01e6 diff=+0.002e6
+C12  top_y=  60 est= 3.146e6 table=3.15e6 diff=-0.004e6
+C13  top_y=  68 est= 3.069e6 table=3.08e6 diff=-0.011e6
+C14  top_y=  90 est= 2.858e6 table=2.85e6 diff=+0.008e6
+C15  top_y=  55 est= 3.195e6 table=3.19e6 diff=+0.005e6
+C16  top_y=  85 est= 2.906e6 table=2.91e6 diff=-0.004e6
+max |fig - table| = 0.011e6 t
+bars taller than BC by >1 px: ['C8', 'C9', 'C10', 'C12', 'C13', 'C15']
+bars within 1 px of BC: ['C5', 'C7']
+ratio C15/BC from figure: 1.0540  table: 1.0493
