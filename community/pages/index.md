@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-27 · [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](../../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recomputation agrees: 8 WALS combined word-order values do lack components; version comparison supports leftovers from language splits](../../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](../../problems/color-categories/pages/color-one-step.md) · not verified by others
 - 2026-12-27 · [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](../../problems/color-categories/pages/color-personal-totals.md) · not verified by others
 - 2026-12-27 · [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day…](../../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) · Verification: results agree; not verified by others
