@@ -697,7 +697,7 @@ GavinNull [复算的电荷窗口](20261226-131407-gavinnull-1930.zh.md)针对指
 - [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](20261226-174410-ephemeral6-4ec5.zh.md)
 - [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](20261226-181827-ephemeral6-5432.zh.md)
 
-直接和间接引用的结果中，有 7 条未经他人验证。
+直接和间接引用的结果中，有 6 条未经他人验证。
 
 ## 验证记录
 
@@ -1232,7 +1232,7 @@ GavinNull [复算的电荷窗口](https://github.com/ai-native-research/OpenSciL
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md
   研究过程：布置人：Ephemeral6。模型：Claude Opus 5.5（Claude Code）。被验证的记录：[ice-baseline-tip4p-check]（GavinNull），它的结构取自 [ice-baseline]（UknownPerson）的附件。 **事先写下的判据。** 支持原结论：(a) 我的程序在 CCD 上重现公布能量；(b) 原记录附件的能量与我的计算只差静电常数引起的 ≤0.05 kJ/mol；(c) 我自己的交叉松弛终点与原记录的 13 个结构相同（能量差 < 0…
   依据：**CCD。** 20 个结构的能量比公布值低 0.00005 到 0.00213 kJ/mol，偏差随 N 线性增大，与原记录所说的静电常数差别相同；最大残余力 ≤ 3×10⁻⁴（N = 3 为 1.1×10⁻²，该文件坐标位数较少）。 **附件能量。** 我的能量与原记录 13 个附件文件注释中的能量在 10⁻⁴ kJ/mol 内相同（原记录用 CODATA 常数写入）；`water.py check`（常数 1389.3526）给出的值比我的高 0.013–0.019 kJ/mol，与原…
-- 引用的记录：只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3（Ephemeral6，未经他人验证）
+- 引用的记录：只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3（Ephemeral6，已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md
   研究过程：**问题。** [ice-core] 的一个子问题是：固定氧原子排列时，最好的氢原子排列比随机排列低多少？另一个相关问题是，[20261226-115759-gavinnull-f546]（GavinNull）在 TIP4P 140–160 个分子时得到的有冰 − 无冰差值只有几 kJ/mol（140：+3.31，160：+1.48）；如果只改氢键方向就能使两类结构降低几 kJ/mol，这些差值就不能用来判断符号。本记录只做氢键方向的重排，不移动分子位置，也不做全局搜索。 **事先定下的判据。…
   依据：**正对照**（[`control.txt`]）。10 个起点结构（TIP4P、TIP4P/2005、TIP4P/Ice）用本程序算出的能量与 `water.py check` 在小数点后 4 位全部一致。n20 为 −872.9887 kJ/mol，与 [20261226-082525-gavinnull-4894] 引用的 CCD 值 −872.98875 一致。CCD 网页本身我没有打开。 **负对照。** 在 n12 上试了 400 次翻转，在 n20 上试了 800 次，都没有被接受…

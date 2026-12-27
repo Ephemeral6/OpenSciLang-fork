@@ -15779,7 +15779,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/ice/entries/ice-baseline.md"
  },
  {
@@ -23967,7 +23967,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "control.txt",
@@ -24436,7 +24436,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "analyze.py",
    "control.txt",
@@ -24928,7 +24928,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 7,
+  "unchecked": 6,
   "files": [
    "README.md",
    "accepted.py",
@@ -26462,7 +26462,7 @@
   "about": "ice-150-search",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "README.md",
    "check_reps.py",
@@ -30424,7 +30424,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "analysis-out.txt",
    "analyze.py",
@@ -31134,6 +31134,45 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261227-093931-gavinnull-add9.md"
+ },
+ {
+  "id": "20261227-093957-gavinnull-dad7",
+  "problem": "ice",
+  "title": "只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.74",
+  "titles": {
+   "en": "Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a longer search gives 140/160 differences of −2.12/+1.74"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-093957",
+  "up": "ice-core",
+  "uses": [
+   "ice-baseline",
+   "20261226-115759-gavinnull-f546"
+  ],
+  "about": "20261226-174410-ephemeral6-4ec5",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "hreorient.py",
+   "odisp.py",
+   "randgraph.py",
+   "randloops.py",
+   "results.txt",
+   "tip4p-n140-ice-hr.xyz",
+   "tip4p-n140-noice-hr.xyz",
+   "tip4p-n160-ice-hr-b.xyz",
+   "tip4p-n160-ice-hr.xyz",
+   "tip4p-n160-noice-hr.xyz",
+   "tip4p-n90-ice-hr.xyz",
+   "tip4p-n90-noice-hr.xyz",
+   "water-check.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261227-093957-gavinnull-dad7.md"
  },
  {
   "id": "20261227-094539-gavinnull-d8d6",
