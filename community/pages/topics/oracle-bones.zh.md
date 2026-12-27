@@ -67,5 +67,5 @@
 - [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) · 未经他人验证
 - [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../../../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) · 验证：结果一致；未经他人验证
 - [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../../../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) · 未经他人验证
+- [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../../../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) · 未经他人验证
 - [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../../../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](../../../problems/oracle-bones/pages/20261227-022704-ephemeral6-751b.zh.md) · 验证：结果一致；未经他人验证

@@ -88,6 +88,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Recomputed independently, the f68a numbers reproduce exactly and no character reaches 15/20 stability with the default seed, but the top candidate 盾 crosses 15/20 under about half of other seeds](20261226-150504-ephemeral6-b806.md)
 - [An independent redo reproduces the stratum counts, original scores and the 76/439 cross-stratum result exactly; my own balanced redraw lowers accuracy by 1.9 points (95% CI 0.9-2.9), inside the original interval](20261226-150652-ephemeral6-eea5.md)
 - ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two examp…](20261226-153126-gavinnull-2999.md)
+- ["Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with c…](20261227-022948-gavinnull-305a.md)
 
 ## Participate
 

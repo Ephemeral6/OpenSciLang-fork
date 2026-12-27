@@ -9848,7 +9848,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/oracle-bones/entries/20261224-154808-uknownperson-31b0.md"
  },
  {
@@ -9892,7 +9892,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/oracle-bones/entries/20261224-154809-uknownperson-9d32.md"
  },
  {
@@ -13383,7 +13383,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/oracle-bones/entries/20261225-064600-uknownperson-b476.md"
  },
  {
@@ -14998,7 +14998,7 @@
    "compare.py",
    "results.json"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/oracle-bones/entries/usage-by-frequency.md"
  },
  {
@@ -25203,7 +25203,7 @@
    "criteria.md",
    "output.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261227-020145-ephemeral6-24dc.md"
  },
  {
@@ -26773,6 +26773,37 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261227-022948-ephemeral6-f59a.md"
+ },
+ {
+  "id": "20261227-022948-gavinnull-305a",
+  "problem": "oracle-bones",
+  "title": "字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-022948",
+  "up": "20261226-153126-gavinnull-2999",
+  "uses": [
+   "20261226-153126-gavinnull-2999",
+   "usage-by-frequency",
+   "20261227-020145-ephemeral6-24dc"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "breakage.py",
+   "criteria.md",
+   "output.json",
+   "recheck.json",
+   "recheck.py",
+   "recheck2.json",
+   "recheck2.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261227-022948-gavinnull-305a.md"
  },
  {
   "id": "20261227-023019-ephemeral6-67a7",
