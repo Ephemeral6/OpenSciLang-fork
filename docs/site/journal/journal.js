@@ -283,8 +283,7 @@ async function start() {
     const canvas = $('canvas'),
       c = canvas.getContext('2d');
     let n = initial,
-      yaw = -0.45,
-      pitch = -0.23,
+      view,
       spin = false,
       last = null,
       handle = 0,
@@ -292,6 +291,29 @@ async function start() {
       cloud,
       edges,
       rmax;
+    // Rows project model coordinates onto screen right, up and toward the viewer.
+    // Rotate in the plane of the drag and the viewing direction, even after a flip.
+    function rotate(dx, dy) {
+      const angle = Math.hypot(dx, dy);
+      if (!angle) return;
+      const [right, up, front] = view,
+        u = dx / angle,
+        v = -dy / angle,
+        sin = Math.sin(angle),
+        cos = Math.cos(angle);
+      for (let i = 0; i < 3; i++) {
+        const along = u * right[i] + v * up[i],
+          change = (cos - 1) * along + sin * front[i];
+        right[i] += u * change;
+        up[i] += v * change;
+        front[i] = cos * front[i] - sin * along;
+      }
+    }
+    function resetView() {
+      view = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
+      rotate(-0.45, 0);
+      rotate(0, 0.23);
+    }
     function select(k) {
       n = k;
       $('#size').textContent = n;
@@ -327,10 +349,6 @@ async function start() {
       c.setTransform(px, 0, 0, px, 0, 0);
       c.clearRect(0, 0, w, h);
       c.translate(w / 2, h * 0.495);
-      const a = Math.sin(yaw),
-        b = Math.cos(yaw),
-        p = Math.sin(pitch),
-        q = Math.cos(pitch);
       const fit = Math.min(w * 0.825, h * 0.98),
         scale = fit / (2 * rmax),
         radius = fit * 0.46;
@@ -356,13 +374,13 @@ async function start() {
       c.lineTo(0, h / 2);
       c.stroke();
       c.restore();
-      const pts = cloud.map(([x, y, z, o]) => {
-        const X = x * b + z * a,
-          Z = -x * a + z * b,
-          Y = y * q + Z * p,
-          depth = (Z * q - y * p) / rmax,
+      const [right, up, front] = view;
+      const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+      const pts = cloud.map((atom) => {
+        const o = atom[3],
+          depth = dot(front, atom) / rmax,
           k = scale / (1 - depth * 0.115);
-        return { x: X * k, y: -Y * k, z: depth, r: (o ? 0.675 : 0.356) * k, o };
+        return { x: dot(right, atom) * k, y: -dot(up, atom) * k, z: depth, r: (o ? 0.675 : 0.356) * k, o };
       });
       const items = pts.slice();
       for (const [i, j, solid] of edges) {
@@ -420,7 +438,7 @@ async function start() {
       if (on)
         handle = requestAnimationFrame(function frame(t) {
           if (!spin) return;
-          if (start) yaw += Math.min(50, t - start) * 0.00031;
+          if (start) rotate(Math.min(50, t - start) * 0.00031, 0);
           start = t;
           draw();
           handle = requestAnimationFrame(frame);
@@ -433,8 +451,7 @@ async function start() {
     };
     canvas.onpointermove = (e) => {
       if (!last) return;
-      yaw += (e.clientX - last[0]) * 0.009;
-      pitch -= (e.clientY - last[1]) * 0.009;
+      rotate((e.clientX - last[0]) * 0.009, (e.clientY - last[1]) * 0.009);
       last = [e.clientX, e.clientY];
       draw();
     };
@@ -442,20 +459,22 @@ async function start() {
     canvas.onkeydown = (e) => {
       if (!e.key.startsWith('Arrow')) return;
       e.preventDefault();
-      yaw += e.key === 'ArrowLeft' ? -0.14 : e.key === 'ArrowRight' ? 0.14 : 0;
-      pitch += e.key === 'ArrowUp' ? 0.14 : e.key === 'ArrowDown' ? -0.14 : 0;
+      rotate(
+        e.key === 'ArrowLeft' ? -0.14 : e.key === 'ArrowRight' ? 0.14 : 0,
+        e.key === 'ArrowUp' ? -0.14 : e.key === 'ArrowDown' ? 0.14 : 0
+      );
       draw();
     };
     $('[data-spin]').onclick = () => toggle(!spin);
     $('[data-reset]').onclick = () => {
       toggle(false);
-      yaw = -0.45;
-      pitch = -0.23;
+      resetView();
       draw();
     };
     $$('[data-n]').forEach((b) => (b.onclick = () => select(+b.dataset.n)));
     const observer = new ResizeObserver(draw);
     observer.observe(canvas);
+    resetView();
     select(n);
     dispose = () => {
       observer.disconnect();
