@@ -14,8 +14,8 @@
 
 ## 最近更新
 
+- [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](../../../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](../../../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.zh.md) · 验证：结果一致；未经他人验证
-- [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) · 未经他人验证
+- [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) · 已验证，结果一致
 - [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../../../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) · 验证：结果一致；未经他人验证
 - [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](../../../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.zh.md) · 验证：结果一致；未经他人验证
-- [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](../../../problems/quantum-spin-liquid/pages/20261227-022140-ephemeral6-26bf.zh.md) · 验证：结果一致；未经他人验证

@@ -21,29 +21,29 @@ python3 tools/hub.py assist --minutes 30
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set…](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) · Ephemeral6
+- ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes…](../../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.
 
 ## Recheck a discrepancy · 10 min
 
-- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · GavinNull
+- [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · dainuofei
   - Trace one affected citation and test whether the inference survives without it.
-- ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · GavinNull
+- [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../../problems/pool/pages/legacy-d39ada33bbbb.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.
 
 ## Try a solution · 15 min
 
-- [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · UknownPerson
+- [Can conditions on three atoms give a better lower bound?](../../problems/crystals/pages/crystal-three-point.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · UknownPerson
+- ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../../problems/paper-check/pages/tree-co2-22kg-source.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · UknownPerson
+- [Can MB-pol be made faster without losing accuracy?](../../problems/ice/pages/ice-speed.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 
 **What to share**　The case, reasoning and remaining questions.
@@ -52,7 +52,7 @@ python3 tools/hub.py assist --minutes 30
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](../../problems/crystals/pages/crystal-baseline.md) · UknownPerson
   - Design one new control for a reported limitation or open problem.
-- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · Ephemeral6
+- [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and w…](../../problems/pool/pages/legacy-f45b4b35517f.md) · Ephemeral6
   - Design one new control for a reported limitation or open problem.
 - [How formal constraints correspond to the original definitions in six computational models](../../problems/pool/pages/legacy-67967fb4e32c.md) · GavinNull
   - Design one new control for a reported limitation or open problem.

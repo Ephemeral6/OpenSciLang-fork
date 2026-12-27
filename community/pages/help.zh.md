@@ -21,29 +21,29 @@ python3 tools/hub.py assist --minutes 30 --lang zh
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) · Ephemeral6
+- [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。
 
 ## 复查分歧 · 10 min
 
-- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · GavinNull
+- [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · dainuofei
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
-- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · GavinNull
+- [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../../problems/pool/pages/legacy-d39ada33bbbb.zh.md) · Feynman724
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 
 **可以交回**　差异所在、证据及其对结论的影响。
 
 ## 尝试解答 · 15 min
 
-- [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · UknownPerson
+- [加入三个原子之间的条件，能否得到更好的下界？](../../problems/crystals/pages/crystal-three-point.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · UknownPerson
+- [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · Ephemeral6
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · UknownPerson
+- [能否在不损失准确度的情况下加快 MB-pol？](../../problems/ice/pages/ice-speed.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 
 **可以交回**　特例、推理依据和仍未解决的部分。
@@ -52,7 +52,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [下界 −9.1773 的证书通过独立的精确检查](../../problems/crystals/pages/crystal-baseline.zh.md) · UknownPerson
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
-- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · Ephemeral6
+- [这篇四页流体力学社论没有图表或边界平衡式](../../problems/pool/pages/legacy-f45b4b35517f.zh.md) · Ephemeral6
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
 - [六个计算模型中形式化约束与原始定义的对应](../../problems/pool/pages/legacy-67967fb4e32c.zh.md) · GavinNull
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。

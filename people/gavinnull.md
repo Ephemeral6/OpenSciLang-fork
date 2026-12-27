@@ -10,10 +10,10 @@
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 98 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 32 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 6 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
@@ -37,7 +37,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Agrees: Table II’s complexity 9 for ｜θ0｜^(x^θ1) is a misprint for 5; all 9 kinematic row…](../problems/pool/pages/20261227-024353-ephemeral6-db86.md) | verification (results agree) | [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp…](../problems/crystals/pages/20261227-024127-ephemeral6-243f.md) | verification (results agree) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) |
 
-## How I helped others (184)
+## How I helped others (185)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -279,6 +279,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Verified: at λ = 0.649 Eq. (7) gives 36.0 K, not 38.7 K; Fig. 6 plots about 38 K"](../problems/paper-check/pages/20261227-025542-gavinnull-3c1f.md) (Verification: results agree; not verified by others)
 - ["Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workbook's Eq. (3) constant reads 91.926"](../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) (Verification: results partly agree; not verified by others)
 - ["Verified: RRSE 15–40% reduction matches; CC rises 11.6/8.3/4.9% relative to raw, so December exceeds the stated 4–9% unless read as points"](../problems/paper-check/pages/20261227-030041-gavinnull-8eb1.md) (Verification: results agree; not verified by others)
+- ["Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on 16-, 18- and 20-site tori, and the hold-out test, all agree"](../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.md) (Verification: results agree; not verified by others)
 - ["Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10"](../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) (Verification: results agree; not verified by others)
 - [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.md) (Verification: results agree; not verified by others)
 - ["2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no t…](../problems/paper-check/pages/antarctic-ice-2023-sigma.md) (not verified by others)
