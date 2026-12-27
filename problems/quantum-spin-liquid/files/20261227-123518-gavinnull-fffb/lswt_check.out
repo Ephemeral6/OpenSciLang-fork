@@ -1,0 +1,70 @@
+<venv>/site-packages/scipy/integrate/_quadpack_py.py:1286: IntegrationWarning: The occurrence of roundoff error is detected, which prevents
+  the requested tolerance from being achieved.  The error may be
+  underestimated.
+  quad_r = quad(f, low, high, args=args, full_output=self.full_output,
+<venv>/site-packages/scipy/integrate/_quadpack_py.py:1286: IntegrationWarning: The maximum number of subdivisions (200) has been achieved.
+  If increasing the limit yields no improvement it is advised to analyze
+  the integrand in order to determine the difficulties.  If the position of a
+  local difficulty can be determined (singularity, discontinuity) one will
+  probably gain from splitting up the interval and calling the integrator
+  on the subranges.  Perhaps a special-purpose integrator should be used.
+  quad_r = quad(f, low, high, args=args, full_output=self.full_output,
+== controls ==
+Neel g=0   level 5: Delta = 0.196601964843
+Neel g=0   level 6: Delta = 0.196601964843
+Neel g=0   level 7: Delta = 0.196601964843
+Neel g=0   level 8: Delta = 0.196601964843
+Neel g=0   nquad    : Delta = 0.196601964843  (literature 0.1966)
+Coll g=50  level 7  : Delta = 0.196609237834  (g->inf: two Neel sublattices -> 0.1966)
+Coll g=1e4 level 7  : Delta = 0.196601965025
+== zeros of m = 1/2 - Delta ==
+level 6: Neel m=0 at g = 0.37792321;  collinear m=0 at g = 0.51270514
+level 7: Neel m=0 at g = 0.37792321;  collinear m=0 at g = 0.51270514
+level 8: Neel m=0 at g = 0.37792321;  collinear m=0 at g = 0.51270514
+nquad    : collinear m=0 at g = 0.51270514
+  collinear g=0.505   m = -0.11870727
+  collinear g=0.51    m = -0.02928625
+  collinear g=0.5127  m = -0.00004876
+  collinear g=0.515   m = +0.01975699
+  collinear g=0.52    m = +0.05282035
+  collinear g=0.55    m = +0.14660141
+  collinear g=0.6     m = +0.20355966
+  collinear g=0.7     m = +0.24654084
+  collinear g=1.0     m = +0.28167332
+  Neel      g=0.0     m = +0.30339804
+  Neel      g=0.1     m = +0.26872707
+  Neel      g=0.2     m = +0.21713923
+  Neel      g=0.3     m = +0.13016950
+  Neel      g=0.38    m = -0.00502420
+  Neel      g=0.4     m = -0.06052998
+  Neel      g=0.45    m = -0.30747497
+  Neel      g=0.49    m = -1.10056656
+== Neel divergence, eps = 1/2 - g, L = ln(1/eps) ==
+eps=1.00e-02 L=  4.605 Delta(l8)=1.6005665584 Delta(l9)=1.6005665584 Delta/L^2=0.075471
+eps=3.16e-03 L=  5.756 Delta(l8)=2.3492076005 Delta(l9)=2.3492076005 Delta/L^2=0.070894
+eps=1.00e-03 L=  6.908 Delta(l8)=3.2412881412 Delta(l9)=3.2412881412 Delta/L^2=0.067927
+eps=3.16e-04 L=  8.059 Delta(l8)=4.2722622027 Delta(l9)=4.2722622027 Delta/L^2=0.065779
+eps=1.00e-04 L=  9.210 Delta(l8)=5.4396556503 Delta(l9)=5.4396556503 Delta/L^2=0.064124
+eps=3.16e-05 L= 10.362 Delta(l8)=6.7422698260 Delta(l9)=6.7422698260 Delta/L^2=0.062799
+eps=1.00e-05 L= 11.513 Delta(l8)=8.1795664011 Delta(l9)=8.1795664011 Delta/L^2=0.061710
+eps=3.16e-06 L= 12.664 Delta(l8)=9.7513161067 Delta(l9)=9.7513161067 Delta/L^2=0.060800
+eps=1.00e-06 L= 13.816 Delta(l8)=11.4574250460 Delta(l9)=11.4574250460 Delta/L^2=0.060028
+eps=3.16e-07 L= 14.967 Delta(l8)=13.2978559003 Delta(l9)=13.2978559003 Delta/L^2=0.059364
+eps=1.00e-07 L= 16.118 Delta(l8)=15.2725941850 Delta(l9)=15.2725941850 Delta/L^2=0.058788
+eps=3.16e-08 L= 17.269 Delta(l8)=17.3816343851 Delta(l9)=17.3816343851 Delta/L^2=0.058282
+eps=1.00e-08 L= 18.421 Delta(l8)=19.6249744341 Delta(l9)=19.6249744341 Delta/L^2=0.057836
+eps=3.16e-09 L= 19.572 Delta(l8)=22.0026135678 Delta(l9)=22.0026135678 Delta/L^2=0.057439
+eps=1.00e-09 L= 20.723 Delta(l8)=24.5145515070 Delta(l9)=24.5145515070 Delta/L^2=0.057083
+eps=3.16e-10 L= 21.875 Delta(l8)=27.1607881504 Delta(l9)=27.1607881504 Delta/L^2=0.056763
+eps=1.00e-10 L= 23.026 Delta(l8)=29.9413234618 Delta(l9)=29.9413234618 Delta/L^2=0.056473
+eps=3.16e-11 L= 24.177 Delta(l8)=32.8561574283 Delta(l9)=32.8561574283 Delta/L^2=0.056209
+eps=1.00e-11 L= 25.328 Delta(l8)=35.9052900452 Delta(l9)=35.9052900452 Delta/L^2=0.055968
+eps=3.16e-12 L= 26.480 Delta(l8)=39.0887213111 Delta(l9)=39.0887213111 Delta/L^2=0.055747
+eps=1.00e-12 L= 27.631 Delta(l8)=42.4064512253 Delta(l9)=42.4064512253 Delta/L^2=0.055544
+fit a L^2 + b L + c over L>=4.61: a = 0.050757  b = 0.136762  c = -0.119982
+fit a L^2 + b L + c over L>=9.21: a = 0.050666  b = 0.140242  c = -0.150442
+fit a L^2 + b L + c over L>=13.82: a = 0.050661  b = 0.140451  c = -0.152531
+local a = (1/2) d^2Delta/dL^2: [0.054109 0.052394 0.051461 0.051008 0.050805 0.050719 0.050683 0.050669
+ 0.050664 0.050662 0.050661 0.050661 0.050661 0.050661 0.050661 0.050661
+ 0.050661 0.050661 0.050661]
+1/(2 pi^2) = 0.050661;  1/pi^2 = 0.101321;  1/(4 pi^2) = 0.025330
