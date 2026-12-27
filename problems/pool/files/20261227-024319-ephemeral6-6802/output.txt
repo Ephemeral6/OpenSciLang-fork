@@ -1,0 +1,57 @@
+Np = 21
+Q(0)=100.000 Q(14h)=626.318 Q(40h)=108.628 max=626.318
+mean=297.7644 SStot=716713.9261 Var_pop=34129.2346
+continuous peak t=(b-1)k=13.8889 h
+PASS positive control: Eq.18 direct == identity (|diff|=0.00e+00)
+No random errors: RMSE 0.49 -> Eh in [99.99928, 99.99931], printed 99.99, compatible=False
+   printed Eh requires RMSE in [1.306, 2.263]
+Random errors: RMSE 6.65 -> Eh in [99.87023, 99.87062], printed 99.88, compatible=False
+   printed Eh requires RMSE in [6.265, 6.532]
+PASS row 1 incompatible under half-unit rounding (would print 100.00)
+PASS row 2 incompatible under half-unit rounding
+PASS row 1 compatible under truncation to 2 decimals
+PASS row 2 truncation gives 99.87, still not 99.88
+row 2 with SSE/(Np-1): Eh in [99.87641, 99.87678]
+PASS row 2 becomes compatible if RMSE used Np-1=20
+row 1 with SSE/(Np-1): Eh in [99.99932, 99.99934]
+  alt drop t=0   N=20 Eh(6.65) in [99.86890, 99.86929]
+PASS alt drop t=0: row 2 still incompatible
+  alt drop t=40h N=20 Eh(6.65) in [99.86958, 99.86997]
+PASS alt drop t=40h: row 2 still incompatible
+  alt drop both  N=19 Eh(6.65) in [99.86726, 99.86766]
+PASS alt drop both: row 2 still incompatible
+  alt dt=1h      N=41 Eh(6.65) in [99.86982, 99.87021]
+PASS alt dt=1h: row 2 still incompatible
+  alt dt=0.5h    N=81 Eh(6.65) in [99.86954, 99.86993]
+PASS alt dt=0.5h: row 2 still incompatible
+PASS neg control: injected RMSE=6.40 judged compatible with 99.88 (checker not one-sided)
+PASS neg control: b=5 changes SStot by >1% (883905.1324 vs 716713.9261)
+  k=11000: Eh(6.65) in [99.84091, 99.84139]
+  row 2 compatible would need Var_pop >= 35324.8 (actual 34129.2)
+PASS Eq.15: (37+1)*4*4+1 = 609
+PASS Eqs.16-17: T*/T == (Np+2)/(2Np) for Np=2..200 (exact)
+T*/T at Np=37: 39/74 0.527027027027027
+  Fig.5 check Np=2 T*/T=1.0000
+  Fig.5 check Np=3 T*/T=0.8333
+  Fig.5 check Np=4 T*/T=0.7500
+  Fig.5 check Np=10 T*/T=0.6000
+  Fig.5 check Np=100 T*/T=0.5100
+  no restart GPUs= 1 total=6014.74 min = 100.25 h = 4.18 d
+  no restart GPUs=10 total=779.22 min = 12.99 h = 0.54 d
+  no restart GPUs=37 total=473.62 min = 7.89 h = 0.33 d
+  restart    GPUs= 1 total=3321.14 min = 55.35 h = 2.31 d
+  restart    GPUs=10 total=479.93 min = 8.00 h = 0.33 d
+  restart    GPUs=37 total=473.62 min = 7.89 h = 0.33 d
+PASS serial no-restart = 100.25 h (record 100.25 h; paper 'about 4 days')
+PASS serial restart = 55.35 h (record 55.35 h)
+PASS 37 GPUs = 7.89 h (record 7.89 h; paper 'about 8 h')
+PASS 10 GPUs no restart = 12.99 h (record 12.99 h; paper 'about 13 h')
+PASS 10 GPUs restart = 8.00 h (record 8.00 h)
+  ratios: serial-no-restart/13h=7.71, serial-restart/13h=4.26
+  per-Jacobian physical-time ratio incl. p1 spin-up: 0.5441 vs Eq.17 0.5270
+  sleep 15 in submission loop: 609*15 s = 2.54 h
+PASS continuous U(-0.05,0.05) variance = 8.3333e-04 m2, not 1e-3
+  half-width needed for 1e-3: 0.05477 m; 11-level 1 cm discrete uniform var = 1.0000e-03
+  Secchia 16.57/780 = 0.0212
+
+SUMMARY: all checks passed
