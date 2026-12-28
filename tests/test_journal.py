@@ -114,6 +114,18 @@ class Journal(unittest.TestCase):
             self.assertEqual(sum(n >= 17 for _, n, _, _ in wind["months"]), 146)
             self.assertEqual(len(index["records"]), len(offline["records"]))
             self.assertTrue(index["records"])
+            record_ids = {r["id"] for r in index["records"]}
+            topics = {r["id"] for r in index["records"] if r["id"] == r["problem"] and r["id"] != "pool"}
+            reviews = {r["id"]: r["synthesis"] for r in index["records"] if "synthesis" in r}
+            self.assertEqual(set(reviews), topics)
+            for topic, review in reviews.items():
+                self.assertEqual(review["topic"], topic)
+                self.assertIn(review["focus"], record_ids)
+                for row in review["rows"]:
+                    self.assertIn(row["id"], record_ids)
+                    for key in ("check", "evidence"):
+                        if key in row:
+                            self.assertIn(row[key]["id"], record_ids)
             for brief in index["records"]:
                 if brief.get("answer"):
                     self.assertEqual(brief["result"], "holds")

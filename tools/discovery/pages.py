@@ -2,7 +2,7 @@
 import os
 from collections import Counter
 
-from discovery import crystals
+from discovery import crystals, reviews
 from lib import tr, word
 from page_parts import NOTE, URL, day, link, local, plain, state_of, switch
 
@@ -64,7 +64,7 @@ def sources(c, x, here):
     return " · ".join(refs)
 
 
-def overview(c, here):
+def overview(c, here, digests):
     yield from heading(here, tr("从一个问题开始", "Start with a question"))
     form = f"{URL}/issues/new?template={tr('zh-', '')}help.yml"
     yield tr(f"有个问题还说不清楚？[直接求助]({form})，写一句你想弄明白的事就可以。也可以[帮别人找线索]({HELP})。",
@@ -76,22 +76,29 @@ def overview(c, here):
     yield tr("## 选一个课题", "## Pick a topic")
     yield ""
     for topic in c.topics:
-        top, items = c.w.entries[topic], c.records(topic)
+        top = c.w.entries[topic]
         title = jump(here, f"topics/{topic}", plain(top.name()))
         yield "### " + title
         yield ""
-        lead = next((x for x in items if x.id in c.notes), None)
-        digest = crystals.review(c) if topic == crystals.TOPIC else None
-        if digest and digest["summary"]:
+        digest = digests[topic]
+        if digest.get("bounds"):
             yield digest["summary"]
             yield ""
             yield " · ".join(review_source(c, here, r) for r in digest["bounds"][0]["sources"])
-        elif lead:
-            yield plain(c.text(lead, "finding"), 400)
-            yield ""
-            yield sources(c, lead, here)
         else:
-            yield plain(top.sections().get("背景", "") or top.name())
+            yield plain(digest["goal"], 200)
+            yield ""
+            yield digest["summary"]
+            if digest["rows"]:
+                lead = digest["rows"][0]
+                yield ""
+                yield lead["label"] + " · " + review_source(c, here, lead)
+            note = next((x for x in c.records(topic) if x.id in c.notes), None)
+            if note:
+                yield ""
+                yield tr("早期导读 · ", "Earlier note · ") + plain(c.text(note, "finding"), 400)
+                yield ""
+                yield sources(c, note, here)
         yield ""
         yield (record(here, top, tr("研究要求和全部记录", "Requirements and records")) + " · " +
                jump(here, f"topics/{topic}", tr("读综述，找下一步", "Read the guide and find a task")))
@@ -123,6 +130,12 @@ def incubator(c, here):
         yield ""
         yield "  " + plain(top.sections().get("背景", ""))
         yield ""
+        yield "<details>"
+        yield tr("<summary>查看孵化课题综述</summary>", "<summary>Read this incubating topic’s review</summary>")
+        yield ""
+        yield from synthesis(c, here, reviews.review(c, topic))
+        yield "</details>"
+        yield ""
     if not c.incubating:
         yield tr("目前没有孵化中的课题。", "There are no topics in the incubator at present.")
 
@@ -133,6 +146,35 @@ def review_source(c, here, row):
 
 
 def synthesis(c, here, data):
+    if "bounds" in data:
+        yield from crystal_synthesis(c, here, data)
+        return
+    yield tr("## 研究综述", "## Research review") + " · " + plain(data["title"])
+    yield ""
+    yield tr("课题最近记录", "Latest topic record") + " · " + day(data["at"])
+    yield ""
+    yield tr("**研究目标**　", "**Goal**　") + plain(data["goal"], 200)
+    yield ""
+    yield data["summary"]
+    yield ""
+    for row in data["rows"]:
+        yield "- **" + row["label"] + "** · " + review_source(c, here, row)
+        if row["detail"]:
+            yield "  - " + plain(row["detail"])
+        if evidence := row.get("evidence"):
+            yield "  - " + tr("受影响的依据 · ", "Affected evidence · ") + review_source(c, here, evidence)
+        if check := row.get("check"):
+            label = day(check["at"]) + " · " + check["verdict"]
+            yield "  - " + record(here, c.w.entries[check["id"]], label) + (
+                " · " + plain(check["note"]) if check["note"] else "")
+    if data["rows"]:
+        yield ""
+    yield tr("**下一步**　", "**Next step**　") + data["next"] + " " + record(
+        here, c.w.entries[data["focus"]], tr("查看依据", "Open source"))
+    yield ""
+
+
+def crystal_synthesis(c, here, data):
     yield tr("## 晶体研究综述", "## Crystallization review")
     yield ""
     yield tr("课题最近记录", "Latest topic record") + " · " + day(data["at"])
@@ -176,19 +218,18 @@ def synthesis(c, here, data):
     yield ""
 
 
-def topic_guide(c, topic, here):
+def topic_guide(c, topic, here, digest):
     top = c.w.entries[topic]
     yield from heading(here, top.name())
     yield record(here, top, tr("课题背景、研究要求与全部记录", "Background, requirements and records"))
     yield ""
-    digest = crystals.review(c) if topic == crystals.TOPIC else None
-    if digest:
-        yield from synthesis(c, here, digest)
+    yield from synthesis(c, here, digest)
+    if any(x.id in c.notes for x in c.records(topic)):
         yield tr("## 早期导读", "## Earlier reading notes")
         yield ""
-    yield tr("以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。",
-             "These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.")
-    yield ""
+        yield tr("以下为原有导读，建议可能已有后续进展。引用前请读原文和适用条件。",
+                 "These earlier suggestions may have follow-ups. Read the sources and their limits before citing a finding.")
+        yield ""
     for x in c.records(topic):
         if x.id in c.notes:
             yield "### " + record(here, x)
@@ -196,7 +237,7 @@ def topic_guide(c, topic, here):
             yield plain(c.text(x, "finding"), 500)
             yield ""
             if c.active(x):
-                label = tr("当时的建议", "Original suggestion") if digest else tr("可以继续做", "Try next")
+                label = tr("当时的建议", "Original suggestion")
                 yield f"**{label}**　" + plain(c.text(x, "next"), 440)
                 yield ""
             yield sources(c, x, here)
@@ -266,11 +307,12 @@ def board(c, here, cases):
 
 
 def pages(c):
-    out = {path("index"): "\n".join(overview(c, path("index")))}
+    digests = {t: reviews.review(c, t) for t in c.topics}
+    out = {path("index"): "\n".join(overview(c, path("index"), digests))}
     out[path("incubator")] = "\n".join(incubator(c, path("incubator")))
     for name in ("cases", "attempts"):
         out[path(name)] = "\n".join(board(c, path(name), name == "cases"))
     for topic in c.topics:
         here = path(f"topics/{topic}")
-        out[here] = "\n".join(topic_guide(c, topic, here))
+        out[here] = "\n".join(topic_guide(c, topic, here, digests[topic]))
     return out

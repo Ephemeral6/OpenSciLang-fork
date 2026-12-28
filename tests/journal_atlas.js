@@ -18,7 +18,15 @@ const entry = (id, by, extra = {}) => ({
 });
 const records = [
   entry('ice', 'Ada'),
-  entry('unknown-topic', 'Ben', { problem: 'unknown-topic', title: '<img onerror=bad>' }),
+  entry('unknown-topic', 'Ben', {
+    problem: 'unknown-topic', title: '<img onerror=bad>',
+    synthesis: {
+      at: '20261222', goal: '新课题目标 <svg onload=bad>', summary: '一项待核查', next: '核对 <b>对照</b>',
+      focus: 'unknown-topic',
+      rows: [{ id: 'ice-baseline', label: '研究结果', detail: '限制 <img>',
+        check: { id: 'partial', at: '20261222', verdict: '部分核验', note: '<script>untrusted</script>' } }],
+    },
+  }),
   entry('old', 'Ada', { status: '已有更新版本' }),
   entry('ice-baseline', 'Ada', { title: '<script>unsafe</script>' }),
   entry('other', 'Ben'),
@@ -130,3 +138,8 @@ assert.doesNotMatch(html('#reviewRows'), /#compare\/(progress|pending)/);
 el('#resultFilter').value = 'unclear';
 el('#resultFilter').onchange();
 assert.match(html('#reviewRows'), /无法判定/);
+go('#topic/unknown-topic');
+assert.match(html('#topicBody'), /新课题目标 &lt;svg/);
+assert.match(html('#topicBody'), /#record\/partial/);
+assert.match(html('#topicBody'), /&lt;script&gt;untrusted/);
+assert.doesNotMatch(html('#topicBody'), /<script>|<img|<svg onload|晶体研究综述/);

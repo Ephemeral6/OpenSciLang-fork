@@ -2437,6 +2437,12 @@ select,
 .synthNext { background: var(--fog); padding: 13px 16px; font-size: 14px; }
 .synthNext b { color: var(--teal); }
 .synthNext a { margin-left: 6px; }
+.reviewCounts, .reviewMeta { color: var(--body); font-size: 14px; }
+.reviewCounts { font-variant-numeric: tabular-nums; }
+.reviewTitle { display: block; margin: 6px 0; color: var(--ink); font-size: 17px; font-weight: 600; }
+.reviewCheck { border-left: 3px solid var(--line); padding-left: 12px; font-size: 14px; }
+.reviewCheck a { color: var(--blue); margin-right: 8px; }
+.reviewTitle:hover, .reviewCheck a:hover { text-decoration: underline; }
 @container (max-width: 510px) {
   .synthMeasure { grid-template-columns: minmax(0, 1fr); }
 }

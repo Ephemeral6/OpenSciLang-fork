@@ -1,14 +1,14 @@
 """Read-only search of the same cases and attempts shown on the community pages."""
 import json
 
-from discovery import crystals
+from discovery import reviews
 from discovery.catalog import Catalog
 from lib import LANGS, tr, word
 
 
 def configure(parser):
     parser.add_argument("category", nargs="?", choices=("cases", "attempts", "review"), default="cases",
-                        help=tr("研究求助与悬案（默认）、受阻尝试或晶体综述", "Open questions (default), past attempts or the crystal review"))
+                        help=tr("研究求助与悬案（默认）、受阻尝试或课题综述", "Open questions (default), past attempts or topic reviews"))
     parser.add_argument("--topic", metavar="ID", help=tr("按课题筛选", "Filter by topic"))
     parser.add_argument("--lang", choices=LANGS, help=tr("仅本次使用", "For this run only"))
     parser.add_argument("--json", action="store_true")
@@ -40,16 +40,19 @@ def run(w, a):
     c = Catalog(w)
     if a.category == "review":
         from discovery.pages import path, synthesis
-        if a.search or (a.topic and a.topic != crystals.TOPIC):
-            raise SystemExit(tr("综述试点仅支持 --topic crystals，不支持 --search。",
-                                "The pilot supports --topic crystals only, without --search."))
-        data = crystals.review(c)
+        if a.search:
+            raise SystemExit(tr("综述支持 --topic，不支持 --search。", "Use --topic for reviews. Search is unavailable."))
+        if a.topic and a.topic not in c.open:
+            raise SystemExit(tr("找不到可用的课题。", "Topic unavailable."))
+        topics = [a.topic] if a.topic else c.topics
+        data = [reviews.review(c, t) for t in topics]
         if a.json:
-            print(json.dumps(data, ensure_ascii=False, indent=2))
+            print(json.dumps(data[0] if a.topic else data, ensure_ascii=False, indent=2))
         elif data:
-            print("\n".join(synthesis(c, path("topics/crystals"), data)))
+            for item in data:
+                print("\n".join(synthesis(c, path("topics/" + item["topic"]), item)))
         else:
-            print(tr("暂无可展示的晶体研究。", "No public crystal review available."))
+            print(tr("暂无公开课题。", "No listed topics yet."))
         return
     if a.category == "cases":
         entries, key, label = c.cases, "case", tr("问题", "Question")

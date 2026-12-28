@@ -33,6 +33,9 @@ def records(root, w=None):
     w = w or lib.world(root)
     if w.bad or w.twice:
         raise ValueError("Invalid or duplicate records")
+    from discovery.catalog import Catalog
+    from discovery.reviews import review
+    catalog = Catalog(w)
     for x in sorted(w.entries.values(), key=lambda item: (item.at, item.id)):
         if x.gone or x.notice or lib.archived(x.problem) or not w.listed(x.problem):
             continue
@@ -43,10 +46,8 @@ def records(root, w=None):
         body = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
         body = re.sub(r"<!--.*?-->", "", body, flags=re.S).strip()
         extra = {}
-        if x.id == "crystals":
-            from discovery.catalog import Catalog
-            from discovery.crystals import review
-            extra["synthesis"] = review(Catalog(w))
+        if x.id == x.problem and x.id in catalog.topics:
+            extra["synthesis"] = review(catalog, x.id)
         yield dict(
             id=x.id, problem=x.problem, title=x.name(), at=x.at, by=x.get("by"),
             by_id=x.by_id, ai=x.get("ai"), status=w.status(x.id),
