@@ -1,0 +1,13 @@
+domain size 16776960
+both drops equal 237268 share 1.414249%
+bound violations 0
+max d-v 254 ; (input,k) pairs attaining r_k-1 with r_k>=2: 416208
+equal but R does not divide eps 116710 of which with some r_k=0 0
+mismatches of 'equal iff s*r1<R and s*r2<R' 0 ; divisible but unequal 0
+(input,k) pairs with d-v=254 4
+sum-first deficit eps-(v1+v2): max 255 ties 32640
+distribute-first deficit histogram {0: 446546, 1: 16330414}
+I=0 but d1+d2>=1 13817600
+current_floor pairs 33423360 overflow closed form 8355840 brute 8355840 256//1 mod 256 = 0 300//1 mod 256 = 44
+Ex10.2 Rt 90 I_floor 0 sum-first [0, 0, 0, 0, 0] distribute-first [2, 2, 2, 2, 1] sum 9
+Ex10.1 I_with 20.000 A, I_without 24.000 A, overestimate 20.000%
