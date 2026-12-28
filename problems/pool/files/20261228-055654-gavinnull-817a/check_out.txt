@@ -1,0 +1,36 @@
+control v0=0 a=2 T=1: [Fraction(1, 1), Fraction(3, 1), Fraction(5, 1), Fraction(7, 1)]
+control v0=0 a=7/3 T=5/2: [Fraction(1, 1), Fraction(3, 1), Fraction(5, 1), Fraction(7, 1)]
+v0=1 a=2 T=1 segments: [Fraction(2, 1), Fraction(4, 1), Fraction(6, 1), Fraction(8, 1)] ratio: [Fraction(1, 1), Fraction(2, 1), Fraction(3, 1), Fraction(4, 1)]
+durations 1,2 from rest a=2 segments: [Fraction(1, 1), Fraction(8, 1)] ratio: [Fraction(1, 1), Fraction(8, 1)]
+linear drag, g=1, T=1:  k, s2/s1, s2/(v_t*T)
+  k=1.0e-6   s2/s1=2.99999866666722 s2/(vt*T)=1.49999883333396e-6
+  k=1.0e-5   s2/s1=2.99998666672222 s2/(vt*T)=1.49998833339583e-5
+  k=0.0001   s2/s1=2.99986667222205 s2/(vt*T)=0.000149988333958308
+  k=0.001    s2/s1=2.99866722205189 s2/(vt*T)=0.00149883395807509
+  k=0.01     s2/s1=2.98672205226461 s2/(vt*T)=0.0148839557587249
+  k=0.1      s2/s1=2.87205590642454 s2/(vt*T)=0.138933350420223
+  k=1.0      s2/s1=2.08616126963049 s2/(vt*T)=0.76745584206517
+  k=10.0     s2/s1=1.11110046202761 s2/(vt*T)=0.999995460213139
+  k=100.0    s2/s1=1.01010101010101 s2/(vt*T)=1.0
+  k=1.0e+3   s2/s1=1.001001001001 s2/(vt*T)=1.0
+max s2/s1 over scan: 2.9999986666672222221 (< 3)
+k=1e-8: (3 - s2/s1)/k = 1.33333332778 (expected 4/3)
+g=10,k=1 increments: ['3.67879441171', '7.67455842065', '9.14451785131', '9.68528570521']  d1 - 10/e = -4.5918e-41
+  ratios: ['1.0', '2.08616126963', '2.48573767052', '2.63273361359']
+v0=1/10 a=2 T=1 ratio: ['1', '31/11', '51/11', '71/11']
+v0=1/100 a=2 T=1 ratio: ['1', '301/101', '501/101', '701/101']
+from rest, timing starts at t=1: [Fraction(3, 1), Fraction(5, 1), Fraction(7, 1), Fraction(9, 1)]
+v0 in {0,1/8,...,2} with d2/d1 = 3: ['0']
+boundaries 0,1,3,6 from rest ratio: ['1', '8', '27']
+Euler L steps/interval=1 segments: ['0', '2', '4', '6'] ratio: d1=0
+Euler L steps/interval=2 segments: ['1/2', '5/2', '9/2', '13/2'] ratio: ['1', '5', '9', '13']
+Euler L steps/interval=4 segments: ['3/4', '11/4', '19/4', '27/4'] ratio: ['1', '11/3', '19/3', '9']
+Euler L steps/interval=10 segments: ['9/10', '29/10', '49/10', '69/10'] ratio: ['1', '29/9', '49/9', '23/3']
+Euler R steps/interval=1 segments: ['2', '4', '6', '8'] ratio: ['1', '2', '3', '4']
+Euler R steps/interval=2 segments: ['3/2', '7/2', '11/2', '15/2'] ratio: ['1', '7/3', '11/3', '5']
+Euler R steps/interval=4 segments: ['5/4', '13/4', '21/4', '29/4'] ratio: ['1', '13/5', '21/5', '29/5']
+Euler R steps/interval=10 segments: ['11/10', '31/10', '51/10', '71/10'] ratio: ['1', '31/11', '51/11', '71/11']
+Euler T steps/interval=1 segments: ['1', '3', '5', '7'] ratio: ['1', '3', '5', '7']
+Euler T steps/interval=2 segments: ['1', '3', '5', '7'] ratio: ['1', '3', '5', '7']
+Euler T steps/interval=4 segments: ['1', '3', '5', '7'] ratio: ['1', '3', '5', '7']
+Euler T steps/interval=10 segments: ['1', '3', '5', '7'] ratio: ['1', '3', '5', '7']
