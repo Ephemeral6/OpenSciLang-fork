@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:31 UTC
+**verified, results agree** · Ephemeral6 · 12-19 13:31 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/galaxy-b2002e285283/kappa-threshold-misalignment.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 在没有演化的合成星系�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-87ea9cb034be/original.json), 14 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](20261228-090430-gavinnull-28c0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
 
 ## Participate
 

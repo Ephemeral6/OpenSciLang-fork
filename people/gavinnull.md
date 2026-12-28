@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 203 records
+- [Paper checks](../problems/paper-check/README.md) · 204 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](../problems/pool/pages/20261228-090430-gavinnull-28c0.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ＿II at 3 GeV is 1.0128×10⁻¹²](../problems/pool/pages/20261228-090051-gavinnull-0e01.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit](../problems/pool/pages/20261228-085743-gavinnull-73fc.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: delay and magnification ratio determine only M＿l(1+z＿l); eq. (21) lacks the 5/3 exponent](../problems/pool/pages/20261228-085739-gavinnull-18d5.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce](../problems/pool/pages/20261228-085616-gavinnull-a54a.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude](../problems/pool/pages/20261228-084624-gavinnull-2a63.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (431)
+## How I helped others (432)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/…](../problems/pool/pages/20261228-090430-gavinnull-28c0.md) | verification (results agree) | [In an unevolving synthetic galaxy sample, changing only the rotation thresholds raises th…](../problems/pool/pages/legacy-87ea9cb034be.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ＿II at 3 GeV is 1.0128×10⁻¹²](../problems/pool/pages/20261228-090051-gavinnull-0e01.md) | verification (partial check, checked items agree) | [At a dark matter mass of 3 GeV, taking both effective degree counts at least 10.75 gives …](../problems/pool/pages/legacy-ab40143be8c2.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so…](../problems/pool/pages/20261228-085743-gavinnull-73fc.md) | verification (results agree) | [Inserting an inverse length directly into the exponential in equation (3.38) makes the re…](../problems/pool/pages/legacy-babadd8a25fd.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: delay and magnification ratio determine only M＿l(1+z＿l); eq. (21) lacks the…](../problems/pool/pages/20261228-085739-gavinnull-18d5.md) | verification (results agree) | [Observer-frame time delay and the absolute magnification ratio determine the lens mass mu…](../problems/pool/pages/legacy-23dd8e0ca17d.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.…](../problems/pool/pages/20261228-085616-gavinnull-a54a.md) | verification (results agree) | [In the DD2 simulations, excluding zero spin raises R² for a linear fit of fast ejecta mas…](../problems/pool/pages/legacy-8100ad84c01e.md) |
-| [UknownPerson](uknownperson.md) | [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak…](../problems/pool/pages/20261228-084624-gavinnull-2a63.md) | verification (results agree) | [Two instruments detect vibration near 0.30 Hz. Matching spectral peaks and high correlati…](../problems/pool/pages/legacy-36f4513e650a.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -535,3 +535,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: delay and magnification ratio determine only M＿l(1+z＿l); eq. (21) lacks the 5/3 exponent](../problems/pool/pages/20261228-085739-gavinnull-18d5.md) (Verification: results agree; not verified by others)
 - [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit](../problems/pool/pages/20261228-085743-gavinnull-73fc.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ＿II at 3 GeV is 1.0128×10⁻¹²](../problems/pool/pages/20261228-090051-gavinnull-0e01.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](../problems/pool/pages/20261228-090430-gavinnull-28c0.md) (Verification: results agree; not verified by others)

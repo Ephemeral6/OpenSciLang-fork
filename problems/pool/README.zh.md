@@ -54,7 +54,7 @@
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 152 |
-| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 47 |
+| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 46 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 19 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核：Fig. 12 冷气体行两红移阈值不同属实，11/25→12/25 玩具算例精确复现](pages/20261228-090430-gavinnull-28c0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
 | [复算相符：自由度 ≥ 10.75 时 3 GeV 的最小 κ_II 为 1.0128×10⁻¹²](pages/20261228-090051-gavinnull-0e01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:00 |
 | [复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变](pages/20261228-085743-gavinnull-73fc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
 | [复核一致：时延与放大率比只定出 M_l(1+z_l)，式 (21) 缺 5/3 指数](pages/20261228-085739-gavinnull-18d5.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
@@ -85,7 +86,6 @@
 | [复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符](pages/20261228-082629-gavinnull-4857.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:26 |
 | [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](pages/20261228-082327-gavinnull-f87e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
 | [复核成立：六个精确 j/f 值、式 (6) 量纲问题与百分比均可独立复现](pages/20261228-082118-gavinnull-43fb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:21 |
-| [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](pages/20261228-081858-gavinnull-b345.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:18 |
 
 ## 参与
 

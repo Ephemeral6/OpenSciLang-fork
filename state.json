@@ -3267,7 +3267,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39360,5 +39360,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-090051-gavinnull-0e01.md"
+ },
+ {
+  "id": "20261228-090430-gavinnull-28c0",
+  "problem": "pool",
+  "title": "复核：Fig. 12 冷气体行两红移阈值不同属实，11/25→12/25 玩具算例精确复现",
+  "titles": {
+   "en": "Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-090430",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-87ea9cb034be",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recheck.py",
+   "recheck_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-090430-gavinnull-28c0.md"
  }
 ]
