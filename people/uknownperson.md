@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Topics
 
-- [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 2 records
+- [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 3 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 6 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 25 records
@@ -25,11 +25,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
 - 2026-12-28 · [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../problems/plane-coloring/pages/voronoi-6color-exact.md) · not verified by others
 - 2026-12-28 · [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t＊ all agree](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
 - 2026-12-28 · [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others
-- 2026-12-28 · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -390,3 +390,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../problems/turbulence-limit/pages/pipe-peak-ranking.md) (not verified by others; evidence needs review)
 - [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t＊ all agree](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) (Verification: partial check, checked items agree; not verified by others)
 - [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../problems/plane-coloring/pages/voronoi-6color-exact.md) (not verified by others)
+- [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../problems/plane-coloring/pages/udg-exact-gadgets.md) (not verified by others)

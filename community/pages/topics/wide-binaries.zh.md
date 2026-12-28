@@ -11,13 +11,13 @@
 
 **研究目标**　测出选样、质量估计、未分辨伴星和测量误差各能改变多少相对速度。找出在这些变化下仍能区分引力模型的观测量，或给出目前无法分辨的效应范围。
 
-共 30 项研究结果。整项核验一致 0 项，部分核验相符 15 项，尚待核验 15 项，有分歧或需复查 0 项。
+共 31 项研究结果。整项核验一致 0 项，部分核验相符 15 项，尚待核验 16 项，有分歧或需复查 0 项。
 
 - **研究结果** · [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) · 部分核验，已核内容一致
   - 全部是模拟。两星视差误差相同且独立，没有视差零点、星等相关误差和误差低估。自行不加噪声。真实样本的距离分布、天区分布和其他选样（如自行差门槛、RUWE）都没有模拟。
   - [2026-12-27 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md) · 未复核错误注入对照 C4–C6。
-- **新报告的结果** · [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](../../../problems/wide-binaries/pages/wide-proxima-vector.zh.md) · 未经他人验证
-  - 期刊站点返回 403，未核实期刊版，未取得原始程序、完整协方差或未舍入观测。反推数值的小数位仅描述图形间一致性。投影、方向、时间标记和元素角定义都是待证假设。未模拟其他恒星、银河外场、长期观测者运动或测量系统误差。单个系统的符号差异不能决定引力理论，也不能推出其他分析沿用了同样的处理。
+- **新报告的结果** · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 未经他人验证
+  - 原文文字由 pypdf 提取，引文按提取文本照录。公式排版会被打乱：Chae 式 (23) 的提取文本不完整，我用第 20 页的“gN ≈ a0(1.2s/rM)−2”确认含义。只有 Banik 式 (8) 和 Yoon 图 6 渲染成图片看过。
 - **最近一次计入的核验** · [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · 部分核验，已核内容一致
   - [2026-12-27 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.zh.md) · 未复核完整扫参表和相对误差缩放的逐格数值。
 - **开放问题** · [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
@@ -30,12 +30,12 @@
 - [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
 - [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../../problems/wide-binaries/pages/wide-perspective.zh.md) · 研究中
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
-- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 待研究
+- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 研究中
 
 ## 最近更新
 
+- [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 未经他人验证
 - [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](../../../problems/wide-binaries/pages/wide-proxima-vector.zh.md) · 未经他人验证
 - [从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？](../../../problems/wide-binaries/pages/wide-proxima-phase.zh.md) · 未经他人验证
 - [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](../../../problems/wide-binaries/pages/wide-semimajor-36.zh.md) · 未经他人验证
 - [同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.19](../../../problems/wide-binaries/pages/wide-harps-turns.zh.md) · 未经他人验证
-- [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../../../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证

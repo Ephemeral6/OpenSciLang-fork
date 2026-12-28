@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (313)
+## 别人如何回应我的工作 (314)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) | 接续 | [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 验证 (部分一致) | [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md) | 验证 (结果一致) | [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md) | 验证 (结果一致) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：［120］ 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](../problems/pool/pages/20261228-094359-gavinnull-da67.zh.md) | 验证 (部分核验，已核内容一致) | [引文中最高 30% 的增益指最优条件下的发电量](../problems/pool/pages/legacy-65c586723242.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：表 1 得 R1=0.42 m、R2=27/70 m，NACA 0021 周长约 94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.zh.md) | 验证 (结果一致) | [由实度和弦长反推两组风洞试验的叶片半径](../problems/pool/pages/legacy-96c790ebebd3.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -288,7 +288,7 @@
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md)（待研究）
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md)（研究中）；他人的后续研究：[复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md)
 - [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)（研究中）；他人的后续研究：[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次换序，各项数字独立重现](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.zh.md)
-- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md)（待研究）
+- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md)（研究中）；他人的后续研究：[四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md)
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md)（待研究）
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)（研究中，依据待复查）；他人的后续研究：[复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md)、[圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md)
 - [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../problems/wide-binaries/pages/wide-perspective.zh.md)（研究中）；他人的后续研究：[复算一致：透视速度差/轨道速度 ∝ s^1.5/d，20 kau、100 pc 时约一成](../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.zh.md)

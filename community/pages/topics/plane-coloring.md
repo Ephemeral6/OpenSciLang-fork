@@ -11,14 +11,15 @@ Latest topic record · 2026-12-28
 
 **Goal**　Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
 
-Research results (2) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 2 · Disputed or needing review 0.
+Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 0.
 
-- **Finding** · [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../../../problems/plane-coloring/pages/voronoi-6color-exact.md) · not verified by others
-  - This proof strictly excludes ＄＼rho ＼ge 1＄ for all index-6 2D lattice Voronoi tilings (regardless of lattice shape, scaling, or boundary rules). It does not address non-lattice per…
+- **Finding** · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../../../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
+  - All five graphs satisfy ＄＼chi ＼le 4＄ and do not establish a new lower bound ruling out 4- or 5-colorings of the full plane; they serve as a verifiable exact building-block library…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/plane-coloring/pages/voronoi-6color-exact.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/plane-coloring/pages/udg-exact-gadgets.md)
 
 ## Recent records
 
+- [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../../../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
 - [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../../../problems/plane-coloring/pages/voronoi-6color-exact.md) · not verified by others
 - [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../../../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others

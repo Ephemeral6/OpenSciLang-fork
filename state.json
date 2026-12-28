@@ -21082,7 +21082,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -40468,6 +40468,31 @@
   "path": "problems/turbulence-limit/entries/pipe-fit-errors.md"
  },
  {
+  "id": "20261228-114058-gavinnull-255b",
+  "problem": "wide-binaries",
+  "title": "四篇论文 a₀ 相同；1.5 M⊙ 下 s/r_M≳0.7 与 g_N≲10⁻¹⁰ 差 1.7 倍",
+  "titles": {
+   "en": "Four papers share a₀; at 1.5 M⊙, s/r_M≳0.7 and g_N≲10⁻¹⁰ differ by a factor of 1.7"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-114058",
+  "up": "wide-a0-scale",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "a0_scale.py",
+   "a0_scale_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261228-114058-gavinnull-255b.md"
+ },
+ {
   "id": "20261228-114457-gavinnull-0798",
   "problem": "kelvin-foam",
   "title": "曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）",
@@ -40644,5 +40669,32 @@
   ],
   "leaning": 0,
   "path": "problems/plane-coloring/entries/voronoi-6color-exact.md"
+ },
+ {
+  "id": "udg-exact-gadgets",
+  "problem": "plane-coloring",
+  "title": "Q(√3,√11)精确坐标下五类单位距离小图的色数与四色约束证明",
+  "titles": {
+   "en": "Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-120844",
+  "up": "plane-coloring",
+  "uses": [
+   "plane-coloring"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "udg_exact_gadgets.py",
+   "udg_gadgets_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/plane-coloring/entries/udg-exact-gadgets.md"
  }
 ]
