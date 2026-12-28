@@ -1,0 +1,56 @@
+﻿Python 3.12.3, python-flint 0.9.0, NumPy/SciPy; a remote Linux server (Intel Xeon Gold 6530)
+== fcheck.py cap_K10_r1.044.json
+cap_K10_r1.044.json: shells 56  mass(r<=261/250) = 10.000000000000 <= K=10: True
+ceiling (exact rational) = -8.707190613415   (2894-bit numerator)
+F(0) = 0.289886101  M2 = 8005.060  [0,1/512] lower 0.274618: True
+tail k>=400: F >= 0.407203: True
+[0.001953125, 400]: 28962 intervals, smallest certified lower bound 1.9623e-06 near k=2.1133; smallest node value F = 3.6606e-05 near k=12.4980; 13s
+VALID ceiling = -8.707190613415
+== fcheck.py cap_K12_r1.05.json
+cap_K12_r1.05.json: shells 57  mass(r<=21/20) = 12.000000000000 <= K=12: True
+ceiling (exact rational) = -8.824300960823   (3013-bit numerator)
+F(0) = 0.464044852  M2 = 8233.027  [0,1/512] lower 0.448342: True
+tail k>=400: F >= 0.390073: True
+[0.001953125, 400]: 28342 intervals, smallest certified lower bound 3.7183e-06 near k=10.7246; smallest node value F = 5.3971e-06 near k=38.6309; 12s
+VALID ceiling = -8.824300960823
+== fcheck.py cap_K12_r1.2.json
+cap_K12_r1.2.json: shells 59  mass(r<=6/5) = 12.000000000000 <= K=12: True
+ceiling (exact rational) = -8.705884964423   (2754-bit numerator)
+F(0) = 0.300956745  M2 = 8157.469  [0,1/512] lower 0.285398: True
+tail k>=400: F >= 0.395807: True
+[0.001953125, 400]: 28968 intervals, smallest certified lower bound 1.3614e-07 near k=10.6309; smallest node value F = 1.2235e-05 near k=10.6230; 14s
+VALID ceiling = -8.705884964423
+== fcheck.py cap_K12_r1.3.json
+cap_K12_r1.3.json: shells 57  mass(r<=13/10) = 12.000000000000 <= K=12: True
+ceiling (exact rational) = -8.644253056900   (2408-bit numerator)
+F(0) = 0.346780025  M2 = 8123.135  [0,1/512] lower 0.331286: True
+tail k>=400: F >= 0.398345: True
+[0.001953125, 400]: 28712 intervals, smallest certified lower bound 3.9208e-07 near k=3.0684; smallest node value F = 2.1844e-05 near k=47.8535; 14s
+VALID ceiling = -8.644253056900
+== negative controls (negctl.py, then fcheck.py)
+neg_w101.json: shells 57  mass(r<=13/10) = 12.120000000000 <= K=13: True
+ceiling (exact rational) = -8.730175820030   (2408-bit numerator)
+F(0) = 8.461700696  M2 = 8163.759  [0,1/512] lower 8.446130: True
+tail k>=400: F >= 0.392335: True
+[0.001953125, 400]: 20798 intervals, smallest certified lower bound 1.8896e-04 near k=75.0762; smallest node value F = -1.6066e-03 near k=75.0684; 10s
+NOT CERTIFIED (problem near k=75.068359375) ceiling = -8.730175820030
+neg_K1199.json: shells 57  mass(r<=13/10) = 12.000000000000 <= K=1199/100: False
+ceiling (exact rational) = -8.644253056900   (2408-bit numerator)
+F(0) = 0.346780025  M2 = 8123.135  [0,1/512] lower 0.331286: True
+tail k>=400: F >= 0.398345: True
+[0.001953125, 400]: 28712 intervals, smallest certified lower bound 3.9208e-07 near k=3.0684; smallest node value F = 2.1844e-05 near k=47.8535; 14s
+NOT CERTIFIED (problem near k=None) ceiling = -8.644253056900
+== fmin.py (floating point, not a proof)
+cap_K10_r1.044.json scale 1.0: grid min 3.5152e-05 at k=12.4972; refined min F = 3.5149e-05 at k=12.49716; local minima below 1e-4: 6
+cap_K12_r1.05.json scale 1.0: grid min 5.2560e-06 at k=38.6310; refined min F = 5.2553e-06 at k=38.63099; local minima below 1e-4: 7
+cap_K12_r1.2.json scale 1.0: grid min 1.1945e-05 at k=10.6223; refined min F = 1.1944e-05 at k=10.62233; local minima below 1e-4: 10
+cap_K12_r1.3.json scale 1.0: grid min 3.8796e-06 at k=47.8550; refined min F = 3.8792e-06 at k=47.85499; local minima below 1e-4: 7
+cap_K12_r1.3.json scale 1.01: grid min -7.0853e-01 at k=1.1545; refined min F = -7.0853e-01 at k=1.15447; local minima below 1e-4: 37
+== hcp_lb.py 1.60 1.67 70 20
+c/a in [8/5,167/100], 70 segments, Rc = 20: 48516 vectors, 2873 distinct (p2, j^2)
+HCP energy per atom >= -8.632797 for every c/a in the range and every scale (weakest segment [1.63100,1.63200], tail <= 1.216e-03)
+above -8.644253056900: True
+== hcp_lb.py 1.60 1.67 700 30
+c/a in [8/5,167/100], 700 segments, Rc = 30: 163608 vectors, 8916 distinct (p2, j^2)
+HCP energy per atom >= -8.613322 for every c/a in the range and every scale (weakest segment [1.63260,1.63270], tail <= 3.367e-04)
+above -8.644253056900: True
