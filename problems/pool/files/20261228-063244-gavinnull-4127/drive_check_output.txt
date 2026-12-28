@@ -1,0 +1,11 @@
+4D Jacobian eigenvalues at origin (A=0.1): [0.1243672  0.34449715 0.8756328  2.42550285]
+A=0.0 window=1200.0: n=49 T_mean=24.008611 min=24.0086 max=24.0086 T_mean/T_z=2.77000
+A=0.0 window=6000.0: n=248 T_mean=24.008611 min=24.0086 max=24.0086 T_mean/T_z=2.77000
+A=0.01 window=1200.0: n=48 T_mean=24.033797 min=23.6595 max=24.3675 T_mean/T_z=2.77291
+A=0.01 window=6000.0: n=248 T_mean=24.032811 min=23.6573 max=24.3691 T_mean/T_z=2.77279
+A=0.03 window=1200.0: n=49 T_mean=24.270347 min=23.1774 max=25.0873 T_mean/T_z=2.80020
+A=0.03 window=6000.0: n=247 T_mean=24.259540 min=22.9960 max=25.0873 T_mean/T_z=2.79895
+A=0.05 window=1200.0: n=47 T_mean=24.883834 min=22.4125 max=25.7347 T_mean/T_z=2.87098
+A=0.05 window=6000.0: n=240 T_mean=24.875144 min=22.3918 max=25.7347 T_mean/T_z=2.86998
+A=0.1 window=1200.0: n=45 T_mean=26.002106 min=26.0021 max=26.0021 T_mean/T_z=3.00000
+A=0.1 window=6000.0: n=230 T_mean=26.002106 min=26.0021 max=26.0021 T_mean/T_z=3.00000

@@ -1,0 +1,11 @@
+linearization at origin, w=1: roots of l^2 - l + k^2 = [0.8756328 0.1243672]
+discriminant 1-4k^2 = 0.5644
+w=1.0 tol=1e-10: n=82 T mean=24.0086114218 std=1.06e-12 last=24.0086114218 u at z=0 cross=1.67349004 max|z|=4.012324
+w=1.0 tol=1e-12: n=82 T mean=24.0086114220 std=9.21e-14 last=24.0086114220 u at z=0 cross=1.67349004 max|z|=4.012176
+w=2.77 tol=1e-10: n=82 T mean=8.6673687443 std=4.22e-13 last=8.6673687443 u at z=0 cross=1.67349004 max|z|=4.012324
+w=2.77 tol=1e-12: n=82 T mean=8.6673687444 std=3.61e-14 last=8.6673687444 u at z=0 cross=1.67349004 max|z|=4.011819
+w=1 start z0=3.0: T=24.00861142 max|z|=4.011819
+w=1 start z0=9.0: T=19.77661760 max|z|=10.242992
+w=1 start z0=15.0: T=19.32977266 max|z|=16.513211
+mpmath return time from converged section point: 24.0086114219529  u(T)= 1.6734900394368  u0= 1.67349003943667
+24.00861/2.77 = 8.667368231046932
