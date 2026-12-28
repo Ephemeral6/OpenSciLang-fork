@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 21,
+  "leaning": 22,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -20896,7 +20896,7 @@
    "shell_stream.py",
    "stream_logs.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/turbulence-limit/entries/20261226-145806-gavinnull-d1a0.md"
  },
  {
@@ -24805,7 +24805,7 @@
    "reduced/G.npz",
    "synth_file.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/turbulence-limit/entries/20261226-182410-ephemeral6-27ed.md"
  },
  {
@@ -27335,7 +27335,7 @@
    "reduced/map_E.npz",
    "reduced/map_F.npz"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261227-020439-ephemeral6-33ca.md"
  },
  {
@@ -29953,7 +29953,7 @@
    "synth_check.log",
    "synth_check.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261227-024542-gavinnull-b847.md"
  },
  {
@@ -33998,7 +33998,7 @@
    "stream_summary.txt",
    "synth.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261227-151124-gavinnull-9410.md"
  },
  {
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -42946,5 +42946,47 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-wall-gradient.md"
+ },
+ {
+  "id": "pipe-ring-energy",
+  "problem": "turbulence-limit",
+  "title": "一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到",
+  "titles": {
+   "en": "Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-143542",
+  "up": "pipe-wall-gradient",
+  "uses": [
+   "pipe-wall-gradient",
+   "pipe-shell-response",
+   "pipe-shell-g"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 13,
+  "files": [
+   "claim.json",
+   "controls.csv",
+   "controls.py",
+   "differences.csv",
+   "direct.csv",
+   "energy.png",
+   "energy.py",
+   "modes.csv",
+   "omit.csv",
+   "phase.csv",
+   "phase.py",
+   "plot.py",
+   "scales.csv",
+   "scores.csv",
+   "stencils.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-ring-energy.md"
  }
 ]

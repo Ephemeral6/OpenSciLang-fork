@@ -126,6 +126,12 @@ For a common complex predictor with positive power t, real inner product c with 
 
 Results cited directly or indirectly still awaiting complete verification: 12.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](pipe-ring-energy.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 14:35 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

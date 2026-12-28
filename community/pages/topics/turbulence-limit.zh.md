@@ -11,22 +11,23 @@
 
 **研究目标**　只研究充分发展、不可压缩的光滑圆管流。用相同的近壁峰定义比较外推，找出已有数据能区分哪些增长规律，以及下一次测量需要达到什么精度。
 
-共 20 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 1 项，有分歧或需复查 19 项。
+共 21 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 1 项，有分歧或需复查 20 项。
 
 - **研究结果** · [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md) · 未经他人验证
   - 本次虽抓到了三篇论文的完整 HTML 正文，但核心判断与摘录主要集中于摘要、定义句、参考文献 24–26 及表 1 原始 PNG；并未逐节通读三篇论文的全部推导和所有附图（例如 Pirozzoli 2024 的图 7 或 Chen–Sreenivasan 2025 的各高阶矩拟合图）。
-- **分歧与复查** · [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../../../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) · 未经他人验证，依据待复查
+- **分歧与复查** · [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../../../problems/turbulence-limit/pages/pipe-ring-energy.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
-  - 受影响的依据 · [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../../../problems/turbulence-limit/pages/pipe-shell-response.zh.md) · 未经他人验证，依据待复查
+  - 受影响的依据 · [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../../../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) · 未经他人验证，依据待复查
 - **最近一次计入的核验** · [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 部分核验，已核内容一致，依据待复查
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) · (1) Y 系列峰值仍取自 pipe-y5197-drift 附件 profiles.csv（SHA-256 吻合），未从 Zenodo 22769112 重新下载原始数据；(2) 蒙特卡洛覆盖率使用步长 0.005 的 p 网格（601 点）而非 0.001 步长；(3) 未重跑 793e 的 tlim＿errors.py 来逐项解释其与 7919 在 …
 - **开放问题** · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
   - 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
-**下一步**　复查有分歧的步骤或受影响的依据，说明结论是否改变。 [查看依据](../../../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md)
+**下一步**　复查有分歧的步骤或受影响的依据，说明结论是否改变。 [查看依据](../../../problems/turbulence-limit/pages/pipe-ring-energy.zh.md)
 
 ## 正在征集和待核查的问题
 
+- [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../../../problems/turbulence-limit/pages/pipe-ring-energy.zh.md) · 未经他人验证，依据待复查
 - [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../../../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) · 未经他人验证，依据待复查
 - [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../../../problems/turbulence-limit/pages/pipe-shell-response.zh.md) · 未经他人验证，依据待复查
 - [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../../../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) · 未经他人验证，依据待复查
@@ -64,8 +65,8 @@
 
 ## 最近更新
 
+- [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../../../problems/turbulence-limit/pages/pipe-ring-energy.zh.md) · 未经他人验证，依据待复查
 - [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../../../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) · 未经他人验证，依据待复查
 - [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../../../problems/turbulence-limit/pages/pipe-shell-response.zh.md) · 未经他人验证，依据待复查
 - [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../../../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) · 未经他人验证，依据待复查
 - [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../../../problems/turbulence-limit/pages/pipe-shell-g.zh.md) · 未经他人验证，依据待复查
-- [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](../../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

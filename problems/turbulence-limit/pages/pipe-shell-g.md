@@ -149,6 +149,7 @@ Results cited directly or indirectly still awaiting complete verification: 9.
 ## Cited by
 
 - [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](pipe-shell-response.md)
+- [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](pipe-ring-energy.md)
 
 ## Participate
 

@@ -202,6 +202,8 @@
 
 ### 公开征集与分歧
 
+- [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../../problems/turbulence-limit/pages/pipe-ring-energy.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../../problems/turbulence-limit/pages/pipe-shell-response.zh.md) · 未经他人验证，依据待复查

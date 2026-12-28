@@ -202,6 +202,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](../../problems/turbulence-limit/pages/pipe-ring-energy.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../../problems/turbulence-limit/pages/pipe-wall-gradient.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../../problems/turbulence-limit/pages/pipe-shell-response.md) · not verified by others; evidence needs review

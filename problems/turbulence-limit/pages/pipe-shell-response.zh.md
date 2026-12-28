@@ -131,6 +131,10 @@ python plot.py out response.png
 |---|---|---|---|---|
 | [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](pipe-wall-gradient.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 14:25 |
 
+## 被引用
+
+- [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](pipe-ring-energy.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
