@@ -5,7 +5,21 @@
 
 [Background, requirements and records](../../../problems/public-data-errors/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · How many errors do widely cited scientific databases contain?
+
+Latest topic record · 2026-12-27
+
+**Goal**　Establish or rule out specific errors. Recompute values and check original sources or upstream files. Trace the first affected release, flags and corrections. Finding that the doc…
+
+Research results (6) · Full agreement 4 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 0.
+
+- **Finding** · [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · verified, results agree
+  - Chinese original · - 本记录确定的是数据变化机制：8 个值均早于对应的组成值删除/改挂，且都能由当时的组成值精确派生。尚无维护方对这 8 个值的明确回复，因此不称为“已确认错误”。issue ＃34 中 Dryer 称 fni 的三个值为“necessarily erroneous”，这也只直接覆盖 fni。
+  - [2026-12-27 · results agree](../../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) · Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned
+- **Partial check** · [Recomputed: PWT export shares are three to four orders of magnitude lower in some years for Iraq, Zimbabwe and Georgia](../../../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.md) · partial check, checked items agree
+  - [2026-12-27 · partial check, checked items agree](../../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) · The review did not cover the PWT 10.0 changelog and original outliers reference.
+
+**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.md)
 
 ## Recent records
 

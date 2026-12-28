@@ -5,7 +5,26 @@
 
 [Background, requirements and records](../../../problems/deep-mantle/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?
+
+Latest topic record · 2026-12-28
+
+**Goal**　Using the same reference Earth model and region boundaries, compare three profiles that are light throughout, dense throughout, or light above a dense base. Identify combinations …
+
+Research results (9) · Full agreement 0 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 7.
+
+- **Finding** · [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](../../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · partial check, checked items agree
+  - Chinese original · - 一维与三维的差别。 这里的核只描述球对称密度扰动对 2 阶 Love 数的影响，不含侧向异常（如 ＄Y＿{20}＄、＄Y＿{22}＄）通过球谐耦合产生的潮汐形变，也没有用 GPS 站点残差。Lau 等 2017 使用的三维核本次没有计算，所以本结果不能用来排除任何密度剖面。球对称扰动还会改变总质量，我用两种质量补偿…
+  - [2026-12-26 · partial check, checked items agree](../../../problems/deep-mantle/pages/m2-love-kernels.md) · Control experiments including the homogeneous sphere were not repeated.
+- **Dispute or recheck** · [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
+  - Check whether the affected evidence changes the result.
+  - Affected evidence · [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thi…](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
+- **Latest counted check** · [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · verified, conclusions differ; evidence needs review
+  - [2026-12-28 · results partly agree](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) · Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256
+- **Open question** · [Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · in progress; evidence needs review
+  - Chinese original · 1. 在 PREM 上解二阶潮汐形变的径向方程（含自引力；可先取弹性、不含频散，若加入 M2 周期 12.42 h 的滞弹性改正请注明），求 ＄h＿2＄、＄k＿2＄，并与文献中 PREM 的已知值对照（须注明所引文献和数值）。
+
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md)
 
 ## Open calls and checks
 

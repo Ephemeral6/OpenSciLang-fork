@@ -5,7 +5,18 @@
 
 [Background, requirements and records](../../../problems/bronze-age-tin/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · Where did the tin on a Bronze Age shipwreck come from?
+
+Latest topic record · 2026-12-27
+
+**Goal**　For each ingot, identify compatible sources, excluded sources and gaps in the ore reference data. Distinguish three claims about a specific mine, a broader region and a transport …
+
+Research results (1) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 0.
+
+- **Finding** · [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](../../../problems/bronze-age-tin/pages/tin-weight-triangle.md) · not verified by others
+  - The comparison concerns similarity within this workbook. Isotopes informed the labels, group sizes vary, lead ratios share a denominator, and equal weighting within blocks and the…
+
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/bronze-age-tin/pages/tin-weight-triangle.md)
 
 ## Recent records
 

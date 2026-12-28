@@ -45,7 +45,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ## Earlier reading notes
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+These earlier suggestions may have follow-ups. Read the sources and their limits before citing a finding.
 
 ### [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no ver…](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md)
 

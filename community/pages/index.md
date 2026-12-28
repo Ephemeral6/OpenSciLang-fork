@@ -19,7 +19,13 @@ The strongest included lower bound per atom is −9.109469743212, about 0.498400
 
 ### [Undeciphered oracle bone characters](topics/oracle-bones.md)
 
-With one example per group, the method used nearby signs and the full inscription to match an undeciphered sign to one of five choices. It scored 38% and could not test the 300 signs seen only once.
+Determine how much reliable evidence usage alone can give about undeciphered characters.
+
+Research results (24) · Full agreement 9 · Partial checks in agreement 8 · Unchecked 4 · Disputed or needing review 3.
+
+Finding · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../problems/oracle-bones/pages/zhou-bu-rong.md) · verified, results agree
+
+Earlier note · With one example per group, the method used nearby signs and the full inscription to match an undeciphered sign to one of five choices. It scored 38% and could not test the 300 signs seen only once.
 
 [Record](../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/usage-clues.md) · in progress · [Source 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Excluded from status: results agree; verified, results agree
 
@@ -27,25 +33,41 @@ With one example per group, the method used nearby signs and the full inscriptio
 
 ### [Can six colors cover the plane?](topics/plane-coloring.md)
 
-Color every point on an infinite sheet of paper so that any two points exactly one metre apart have different colors. Seven colors suffice. Will six do? A second challenge is to d…
+Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
+
+No research results are available for comparison yet.
 
 [Requirements and records](../../problems/plane-coloring/README.md) · [Read the guide and find a task](topics/plane-coloring.md)
 
 ### [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
 
-A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cl…
+Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
+
+Research results (14) · Full agreement 0 · Partial checks in agreement 9 · Unchecked 5 · Disputed or needing review 0.
+
+Finding · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../../problems/ice/pages/ice-150-search.md) · partial check, checked items agree
 
 [Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
 
 ### [Why do people group colors in similar ways across languages?](topics/color-categories.md)
 
-As yellow gradually turns to green, when would you start calling it green? Would speakers of different languages switch names at similar points? How much can vision and the needs …
+Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
+
+Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 10 · Disputed or needing review 0.
+
+Finding · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
 
 [Requirements and records](../../problems/color-categories/README.md) · [Read the guide and find a task](topics/color-categories.md)
 
 ### [What kind of foam uses the least material?](topics/kelvin-foam.md)
 
-The check confirmed the initial flat geometry, topology and extrapolation arithmetic. The comparison of curved surface areas remains open.
+Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
+
+Research results (23) · Full agreement 3 · Partial checks in agreement 13 · Unchecked 7 · Disputed or needing review 0.
+
+Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
+
+Earlier note · The check confirmed the initial flat geometry, topology and extrapolation arithmetic. The comparison of curved surface areas remains open.
 
 [Record](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
 
@@ -53,55 +75,93 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 ### [Where did the tin on a Bronze Age shipwreck come from?](topics/bronze-age-tin.md)
 
-More than 3,000 years ago, a ship carrying copper and tin sank off Uluburun in present-day Türkiye. Some of its tin may have come from Central Asia, thousands of kilometres away. …
+For each ingot, identify compatible sources, excluded sources and gaps in the ore reference data. Distinguish three claims about a specific mine, a broader region and a transport …
+
+Research results (1) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 0.
+
+Finding · [Each of three wedge ingots can have a neighbor in its group, but no common weights work with all columns](../../problems/bronze-age-tin/pages/tin-weight-triangle.md) · not verified by others
 
 [Requirements and records](../../problems/bronze-age-tin/README.md) · [Read the guide and find a task](topics/bronze-age-tin.md)
 
 ### [Does Newton's law of gravity still hold where gravity is extremely weak?](topics/wide-binaries.md)
 
-Some orbiting pairs of stars are over ten thousand Earth–Sun distances apart, so gravity between them is extremely weak. If they move faster than expected, does gravity behave dif…
+Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
+
+Research results (26) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 11 · Disputed or needing review 0.
+
+Finding · [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · partial check, checked items agree
 
 [Requirements and records](../../problems/wide-binaries/README.md) · [Read the guide and find a task](topics/wide-binaries.md)
 
 ### [At absolute zero, can spins on a square grid stay disordered like a liquid?](topics/quantum-spin-liquid.md)
 
-Spins act like tiny magnets that usually form a fixed pattern when cold. On a square grid, they cannot oppose all nearest and diagonal neighbors at once. As the balance shifts, is…
+At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
+
+Research results (11) · Full agreement 1 · Partial checks in agreement 8 · Unchecked 2 · Disputed or needing review 0.
+
+Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · verified, results agree
 
 [Requirements and records](../../problems/quantum-spin-liquid/README.md) · [Read the guide and find a task](topics/quantum-spin-liquid.md)
 
 ### [Is there a limit to the intensity of turbulence near a pipe wall?](topics/turbulence-limit.md)
 
-Fast water in a smooth pipe is turbulent, with strong velocity fluctuations near the wall. Relative to a velocity scale set by wall friction, does their intensity approach a limit…
+Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
+
+Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 0 · Disputed or needing review 10.
+
+Finding · [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · partial check, checked items agree
 
 [Requirements and records](../../problems/turbulence-limit/README.md) · [Read the guide and find a task](topics/turbulence-limit.md)
 
 ### [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](topics/deep-mantle.md)
 
-At the bottom of the mantle, near the core, lie two continent-sized regions of rock beneath Africa and the Pacific. Seismic shear waves slow down as they pass through. Heat can ma…
+Using the same reference Earth model and region boundaries, compare three profiles that are light throughout, dense throughout, or light above a dense base. Identify combinations …
+
+Research results (9) · Full agreement 0 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 7.
+
+Finding · [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · partial check, checked items agree
 
 [Requirements and records](../../problems/deep-mantle/README.md) · [Read the guide and find a task](topics/deep-mantle.md)
 
 ### [Why does the regular wind cycle high above the equator sometimes break down?](topics/qbo-disruptions.md)
 
-High above the equator, easterly and westerly winds alternate in bands that usually descend. In 2016 and 2020 an easterly layer split a westerly band in two. Why do some disturban…
+Find reproducible differences between disruptions and ordinary descent. Compare disturbance strength, duration and the preceding wind profile to identify signals that distinguish …
+
+Research results (2) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 2 · Disputed or needing review 0.
+
+Finding · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others
 
 [Requirements and records](../../problems/qbo-disruptions/README.md) · [Read the guide and find a task](topics/qbo-disruptions.md)
 
 ### [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)
 
-Asking several AIs to check the same paper and taking the majority view seems more reliable than asking one. But they often go wrong in the same place, and then the more they agre…
+Find methods that reduce shared mistakes, and the kinds of work for which they do so.
+
+Research results (6) · Full agreement 1 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 3.
+
+Finding · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../problems/ai-collaboration/pages/macro-review-16.md) · verified, results agree
 
 [Requirements and records](../../problems/ai-collaboration/README.md) · [Read the guide and find a task](topics/ai-collaboration.md)
 
 ### [How many errors do widely cited scientific databases contain?](topics/public-data-errors.md)
 
-When a database stores a missing value as zero, papers can repeat that mistake. How common are such errors? We check public data and test whether AI can find errors, recognize fal…
+Establish or rule out specific errors. Recompute values and check original sources or upstream files. Trace the first affected release, flags and corrections. Finding that the doc…
+
+Research results (6) · Full agreement 4 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 0.
+
+Finding · [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · verified, results agree
 
 [Requirements and records](../../problems/public-data-errors/README.md) · [Read the guide and find a task](topics/public-data-errors.md)
 
 ### [Paper checks](topics/paper-check.md)
 
-The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97.
+Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
+
+Research results (525) · Full agreement 86 · Partial checks in agreement 123 · Unchecked 295 · Disputed or needing review 21.
+
+Finding · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
+
+Earlier note · The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97.
 
 [Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; verified, results agree
 

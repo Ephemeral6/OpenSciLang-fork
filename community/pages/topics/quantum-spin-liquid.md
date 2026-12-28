@@ -5,7 +5,27 @@
 
 [Background, requirements and records](../../../problems/quantum-spin-liquid/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · At absolute zero, can spins on a square grid stay disordered like a liquid?
+
+Latest topic record · 2026-12-28
+
+**Goal**　At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
+
+Research results (11) · Full agreement 1 · Partial checks in agreement 8 · Unchecked 2 · Disputed or needing review 0.
+
+- **Finding** · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · verified, results agree
+  - Chinese original · - 上表的界来自有理端点的能差异号。浮点求解器只为证书提出候选，结论依赖模型、程序和整数运算正确，未做形式化验证。开边界基准表含舍入的绝对误差小于 ＄10^{-9}＄。图的采样折线没有逐段误差保证。
+  - [2026-12-26 · results agree](../../../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) · Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds
+- **Recent finding** · [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0…](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) · not verified by others
+  - Chinese original · - 交叉点是浮点 Lanczos 的数值结果，没有区间算术或 Temple 界证书。每个括号点的 ＄｜F｜＄ 都至少是该点最大簇残差的 1900 倍（最紧处在 ＄g=0.272497＄：＄8.42＼times10^{-6}＄ 对 ＄4.3＼times10^{-9}＄），也远大于去掉最后 30 步后的漂移（＄＼le1.4…
+- **Latest counted check** · [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)](../../../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) · partial check, checked items agree
+  - [2026-12-27 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) · The review did not cover the real-space calculation and other cross-checks.
+- **Partial check** · [On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) · partial check, checked items agree
+  - [2026-12-27 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.md) · The review did not cover the triplet momenta.
+- **Open question** · [Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refere…](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · in progress
+  - Chinese original · 模型。 ＄N=16＄，格点 ＄i=x+4y＄，＄x,y＼in＼{0,1,2,3＼}＄，坐标模 4。最近邻键 ＄(x,y)＄–＄(x+1,y)＄、＄(x,y)＄–＄(x,y+1)＄，系数 1；次近邻键 ＄(x,y)＄–＄(x+1,y+1)＄、＄(x,y)＄–＄(x+1,y-1)＄，系数 ＄g＄。每个无序格点对只计一次。＄…
+
+**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md)
 
 ## Open calls and checks
 

@@ -5,7 +5,18 @@
 
 [Background, requirements and records](../../../problems/qbo-disruptions/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · Why does the regular wind cycle high above the equator sometimes break down?
+
+Latest topic record · 2026-12-27
+
+**Goal**　Find reproducible differences between disruptions and ordinary descent. Compare disturbance strength, duration and the preceding wind profile to identify signals that distinguish …
+
+Research results (2) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 2 · Disputed or needing review 0.
+
+- **Finding** · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../../../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others
+  - This limits the interpretation of the two-month lead while leaving the reported KIT value intact. The primary estimate reproduced the negative sign in 2019-11 but failed the state…
+
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/qbo-disruptions/pages/qbo-igra-paired-days.md)
 
 ## Recent records
 

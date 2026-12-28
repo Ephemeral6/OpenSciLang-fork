@@ -5,7 +5,28 @@
 
 [Background, requirements and records](../../../problems/ai-collaboration/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · How can several AIs avoid making the same mistake?
+
+Latest topic record · 2026-12-28
+
+**Goal**　Find methods that reduce shared mistakes, and the kinds of work for which they do so.
+
+Research results (6) · Full agreement 1 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 3.
+
+- **Finding** · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../../problems/ai-collaboration/pages/macro-review-16.md) · verified, results agree
+  - Chinese original · 这次看到了随错误意见改错的实例，也看到了逆着错误意见改对的实例。组间净变化的证据还不足以确认提示方向有稳定影响。每张表只有 24 道合成题，16 位读者是同一模型的会话。每人同时见到多条意见，其他题的意见可能影响无提示题。首答时各组已有差异，尤其不能把 5/73 与 2/154 直接解释成提示造成的额外错误。没有测量实…
+  - [2026-12-26 · results agree](../../../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) · All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers
+- **Dispute or recheck** · [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · verified, conclusions differ; evidence needs review
+  - Check whether the affected evidence changes the result.
+  - Affected evidence · [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed](../../../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md) · partial check, checked items agree; evidence needs review
+  - [2026-12-27 · results partly agree](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) · The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 times rather than 1–2
+- **Recent finding** · [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · partial check, checked items agree
+  - Chinese original · - 准确率差距的来源未分离。 GPT 读者用低推理强度，Sonnet 读者用默认设置，各花约十万 token。差距可能主要来自推理用量，而不是模型系列。本实验不能说明“换系列”与“给更多推理预算”哪个更有效。
+  - [2026-12-26 · partial check, checked items agree](../../../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.md) · The simulation distribution and likelihood ratio were not recomputed.
+- **Open question** · [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
+  - Compare two conditions on the same problems: the reader sees only the original material, or also an answer from someone else, which may be right or wrong. How many errors that wou…
+
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md)
 
 ## Open calls and checks
 

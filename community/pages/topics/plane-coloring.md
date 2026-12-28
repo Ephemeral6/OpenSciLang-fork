@@ -5,4 +5,12 @@
 
 [Background, requirements and records](../../../problems/plane-coloring/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · Can six colors cover the plane?
+
+Latest topic record · 2026-12-27
+
+**Goal**　Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
+
+No research results are available for comparison yet.
+
+**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../../problems/plane-coloring/README.md)

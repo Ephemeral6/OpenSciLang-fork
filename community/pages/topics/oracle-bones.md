@@ -5,13 +5,38 @@
 
 [Background, requirements and records](../../../problems/oracle-bones/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · Undeciphered oracle bone characters
+
+Latest topic record · 2026-12-28
+
+**Goal**　Determine how much reliable evidence usage alone can give about undeciphered characters.
+
+Research results (24) · Full agreement 9 · Partial checks in agreement 8 · Unchecked 4 · Disputed or needing review 3.
+
+- **Finding** · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../../problems/oracle-bones/pages/zhou-bu-rong.md) · verified, results agree
+  - Chinese original · - 没能直接查到《甲骨文合集释文》《甲骨文校释总集》两书的对应原页。张文的标点不能决定词界，也不能代表两书的意见。
+  - [2026-12-26 · results agree](../../../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) · Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels
+- **Dispute or recheck** · [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../../problems/oracle-bones/pages/zhuan-yong-counts.md) · partial check, checked items agree; evidence needs review
+  - Check whether the affected evidence changes the result.
+  - Affected evidence · [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
+- **Recent finding** · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
+  - Sparse examples provide counterexamples. D1 lost 1 item overall and U1 gained 17. Both intervals cross zero. In D1, fixed-prior and position features alone got 225 items right, ah…
+- **Latest counted check** · [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) · partial check, checked items agree
+  - [2026-12-27 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.md) · Rankings were recomputed without checking the X and N interpretive labels.
+- **Open question** · [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
+  - A specific character. Choose an undeciphered character and use its contexts to narrow down its meaning, for example to a personal name, a place name, an offering or an action. Sta…
+
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/oracle-bones/pages/zhuan-yong-counts.md)
+
+## Earlier reading notes
+
+These earlier suggestions may have follow-ups. Read the sources and their limits before citing a finding.
 
 ### [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../../../problems/oracle-bones/pages/usage-by-frequency.md)
 
 With one example per group, the method used nearby signs and the full inscription to match an undeciphered sign to one of five choices. It scored 38% and could not test the 300 signs seen only once.
 
-**Try next**　Take the trials with four examples per group and randomly keep one per group. Compare accuracy before and after, keeping the same five candidate signs.
+**Original suggestion**　Take the trials with four examples per group and randomly keep one per group. Compare accuracy before and after, keeping the same five candidate signs.
 
 [Record](../../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree · [Source 1](../../../problems/oracle-bones/pages/usage-clues.md) · in progress · [Source 2](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Excluded from status: results agree; verified, results agree
 
@@ -19,7 +44,7 @@ With one example per group, the method used nearby signs and the full inscriptio
 
 The “big mouth” sign 7b9lf has only nine examples. Two apparent matches, 光 and 戎, share an inscription with it on H7008, which may have inflated their scores.
 
-**Try next**　Remove inscriptions containing 7b9lf from each candidate’s examples. Repeat the 20 draws and tally how often each candidate makes the top ten.
+**Original suggestion**　Remove inscriptions containing 7b9lf from each candidate’s examples. Repeat the 20 draws and tally how often each candidate makes the top ten.
 
 [Record](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · verified, results agree · [Source 1](../../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree
 
@@ -27,7 +52,7 @@ The “big mouth” sign 7b9lf has only nine examples. Two apparent matches, 光
 
 The original count found 32 passages with damaged or undeciphered signs between 叀 and 用. This attempt found 24 and a later check found 26, for reasons still unclear.
 
-**Try next**　List uncertain passages by piece with one to four signs between 叀 and 用, flagging those that also contain animal terms. Start with the rubbing of H30695 and check the lone intervening sign, vtg60.
+**Original suggestion**　List uncertain passages by piece with one to four signs between 叀 and 用, flagging those that also contain animal terms. Start with the rubbing of H30695 and check the lone intervening sign, vtg60.
 
 [Record](../../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree · [Source 1](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
 
@@ -35,7 +60,7 @@ The original count found 32 passages with damaged or undeciphered signs between 
 
 Only H7007 and H2835 contain 帚不 in this corpus. Both have a verb next, leaving open the possibility that 不 belongs to a name.
 
-**Try next**　Compare H7006 and H7007 in Jiaguwen Heji Shiwen. Note how the editors read 帚 on each piece and whether they group 帚不 together on H7007.
+**Original suggestion**　Compare H7006 and H7007 in Jiaguwen Heji Shiwen. Note how the editors read 帚 on each piece and whether they group 帚不 together on H7007.
 
 [Record](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others · [Source 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
 
@@ -43,7 +68,7 @@ Only H7007 and H2835 contain 帚不 in this corpus. Both have a verb next, leavi
 
 The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrences. Some divinations may concern the same event, and 于 can also precede ancestors or deities.
 
-**Try next**　Group divinations likely to concern the same event. Rank the original 358 signs by the proportion of their occurrences immediately following 在 or 往.
+**Original suggestion**　Group divinations likely to concern the same event. Rank the original 358 signs by the proportion of their occurrences immediately following 在 or 往.
 
 [Record](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · verified, results agree
 

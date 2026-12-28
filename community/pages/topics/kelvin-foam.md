@@ -5,13 +5,39 @@
 
 [Background, requirements and records](../../../problems/kelvin-foam/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · What kind of foam uses the least material?
+
+Latest topic record · 2026-12-27
+
+**Goal**　Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
+
+Research results (23) · Full agreement 3 · Partial checks in agreement 13 · Unchecked 7 · Disputed or needing review 0.
+
+- **Finding** · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
+  - Chinese original · - 证明是人工推导，没有形式化，需要几何专家审查。引理 A 的常数（dH 归一化、∫h du = M）经过立方体解析核对和 6 个多面体的 Monte Carlo 核对。区间证书依赖 mpmath 区间算术的正确性。
+  - [2026-12-26 · results agree](../../../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) · Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound …
+- **Recent finding** · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · not verified by others
+  - I use the parent record's lower bound of 5,952, finite criterion for all weights and latitude-ring construction without rederiving them in full. The scripts check the listed finit…
+- **Latest counted check** · [Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent d…](../../../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) · partial check, checked items agree
+  - [2026-12-27 · partial check, checked items agree](../../../problems/kelvin-foam/pages/20261227-113129-gavinnull-1f55.md) · Some step-size checks, four perturbation curves and the Z descent values remain unchecked.
+- **Inconclusive attempt** · [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
+  - Only the Kelvin foam converged for m ≤ 4. The A15 and σ calculations at m = 2 did not fully converge, and no independent value was obtained for N56.
+- **Partial check** · [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../../../problems/kelvin-foam/pages/kelvin-m-triplet.md) · partial check, checked items agree
+  - [2026-12-27 · partial check, checked items agree](../../../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.md) · The trial-field upper bound, CR lower bound and geometry estimates were not independently reproduced.
+- **Open question** · [How small can the mean surface area of equal-volume cells be?](../../../problems/kelvin-foam/pages/kelvin-bound.md) · in progress
+  - Start with an explicit class, for example cells with planar faces and a fixed upper limit on their number of faces. Identify an existing lower bound for the class and its source. …
+
+**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/kelvin-foam/pages/kelvin-m-triplet.md)
+
+## Earlier reading notes
+
+These earlier suggestions may have follow-ups. Read the sources and their limits before citing a finding.
 
 ### [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md)
 
 The check confirmed the initial flat geometry, topology and extrapolation arithmetic. The comparison of curved surface areas remains open.
 
-**Try next**　Use a sparse Newton solver or Surface Evolver for N56, σ and A15, then compare extrapolations from m = 2, 4 and 8.
+**Original suggestion**　Use a sparse Newton solver or Surface Evolver for N56, σ and A15, then compare extrapolations from m = 2, 4 and 8.
 
 [Record](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
 

@@ -5,7 +5,23 @@
 
 [Background, requirements and records](../../../problems/color-categories/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · Why do people group colors in similar ways across languages?
+
+Latest topic record · 2026-12-27
+
+**Goal**　Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
+
+Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 10 · Disputed or needing review 0.
+
+- **Finding** · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
+  - Chinese original · - 这里的“换词”指对两张色片给出了不同的记录代码。没有同人重复测量，无法分清稳定分类、偶然用词和记录误差。不能由此推断视觉辨别阈值或语言差异的成因。
+  - [2026-12-27 · partial check, checked items agree](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Three transcription controls, RMSE values and several Brier scores remain unchecked.
+- **Recent finding** · [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../../../problems/color-categories/pages/color-donor-mix.md) · not verified by others
+  - Predictions for the 79 languages share donors and cannot count as independent replications. Sampling covers this language set and chart without accounting for participant resampli…
+- **Open question** · [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
+  - Given only the distribution of names for each chip, how small or large could the fraction of people switching terms be? First assume that the same people each answered once per ch…
+
+**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/color-categories/pages/color-switch-counts.md)
 
 ## Open calls and checks
 

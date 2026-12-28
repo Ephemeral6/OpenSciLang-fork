@@ -5,13 +5,41 @@
 
 [Background, requirements and records](../../../problems/paper-check/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · Paper checks
+
+Latest topic record · 2026-12-28
+
+**Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
+
+Research results (525) · Full agreement 86 · Partial checks in agreement 123 · Unchecked 295 · Disputed or needing review 21.
+
+- **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
+  - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
+  - [2026-12-27 · results agree](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10
+- **Dispute or recheck** · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
+  - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
+- **Recent finding** · [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](../../../problems/paper-check/pages/20261228-083343-gavinnull-8926.md) · not verified by others
+  - The window is inferred from the number of matching cells. I did not obtain GCP's computation code and did not ask the data maintainers.
+- **Latest counted check** · [Inserting an inverse length directly into the exponential in equation (3.38) makes the result depend on units. Multiplying by a reference length yields a dimensionless e…](../../../problems/pool/pages/legacy-babadd8a25fd.md) · verified, results agree
+  - [2026-12-28 · results agree](../../../problems/pool/pages/20261228-085743-gavinnull-73fc.md) · Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit
+- **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
+  - See draft.limitations in the original attachment. Import did not verify the result.
+- **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
+  - [2026-12-27 · partial check, checked items agree](../../../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.md) · The arXiv calculations were checked. The reported agreement of equations and numbers across the published version and preprint was not checked.
+- **Open question** · [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
+  - Chinese original · 1. 自选一个种子（建议用当天日期，例如 20261226），在提交前固定下来并写入记录，抽 10 篇。不能因为结果不理想而换种子。
+
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md)
+
+## Earlier reading notes
+
+These earlier suggestions may have follow-ups. Read the sources and their limits before citing a finding.
 
 ### [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md)
 
 The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97.
 
-**Try next**　Look for the paper’s scoring code and check whether it pools counts before computing TSS or averages TSS values computed separately for each group.
+**Original suggestion**　Look for the paper’s scoring code and check whether it pools counts before computing TSS or averages TSS values computed separately for each group.
 
 [Record](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; verified, results agree
 
@@ -19,7 +47,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 The estimate for Earth’s mean temperature differed from NASA’s value by about 1.09 K. Using the unrounded difference gave a relative error of 7.2% against 15 °C and 0.4% against 288.15 K.
 
-**Try next**　Recalculate temperatures for Mars and Saturn with equation (1). Check which planet has the larger relative error against NASA’s values in Celsius, then repeat in kelvins.
+**Original suggestion**　Recalculate temperatures for Mars and Saturn with equation (1). Check which planet has the larger relative error against NASA’s values in Celsius, then repeat in kelvins.
 
 [Record](../../../problems/paper-check/pages/verify-0-planet-temperature.md) · Verification: results agree; not verified by others · [Source 1](../../../problems/paper-check/pages/planet-temperature-percent.md) · verified, results agree
 
@@ -27,7 +55,7 @@ The estimate for Earth’s mean temperature differed from NASA’s value by abou
 
 Despite inconsistent wording in the original paper, its abstract and inclusion criteria indicate that 708 of 5,411 patients (13.08%) died of breast cancer. Two later papers used all deaths and all cancer deaths as denominators.
 
-**Try next**　Find another paper that cites the 2018 study directly and mentions 13.08%. Quote the sentence and identify the numerator, denominator and study population.
+**Original suggestion**　Find another paper that cites the 2018 study directly and mentions 13.08%. Quote the sentence and identify the numerator, denominator and study population.
 
 [Record](../../../problems/paper-check/pages/breast-cancer-deaths-1308.md) · verified, results agree
 
@@ -35,7 +63,7 @@ Despite inconsistent wording in the original paper, its abstract and inclusion c
 
 GlaThiDa changed the unit of total survey profile length from metres to kilometres for surveys 2085 to 2089. All five lengths match across versions after conversion.
 
-**Try next**　Check the units in the 3.1.0 change log, then compare profile lengths against version 3.0.1 separately for the east (2088) and west (2089) branches.
+**Original suggestion**　Check the units in the 3.1.0 change log, then compare profile lengths against version 3.0.1 separately for the east (2088) and west (2089) branches.
 
 [Record](../../../problems/paper-check/pages/glacier-length-units.md) · partial check, checked items agree
 
@@ -43,7 +71,7 @@ GlaThiDa changed the unit of total survey profile length from metres to kilometr
 
 Only 4 rows in the online Table A2 match both the printed ratio and the receiver band as labelled. Swapping bandwidth and centre frequency makes all 372 rows pass.
 
-**Try next**　Compare both versions of Table A2 and divide bandwidth by centre frequency in both column orders for pulse 19. Use pulse 1804 (ratio 1.00) as a control.
+**Original suggestion**　Compare both versions of Table A2 and divide bandwidth by centre frequency in both column orders for pulse 19. Use pulse 1804 (ratio 1.00) as a control.
 
 [Record](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
 

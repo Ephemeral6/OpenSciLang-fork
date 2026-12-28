@@ -5,7 +5,24 @@
 
 [Background, requirements and records](../../../problems/turbulence-limit/README.md)
 
-These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+## Research review · Is there a limit to the intensity of turbulence near a pipe wall?
+
+Latest topic record · 2026-12-28
+
+**Goal**　Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
+
+Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 0 · Disputed or needing review 10.
+
+- **Finding** · [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · partial check, checked items agree
+  - Chinese original · - 只排除了公开文件和简单规则能给出的解释，没有读到写汇总表的 statistics.f，也没有向维护者确认，所以“另一套统计量”是推断，不是已核实的事实。
+  - [2026-12-28 · partial check, checked items agree](../../../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) · The review did not cover the centreline velocity and local discrepancy in the C TKE file.
+- **Dispute or recheck** · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · not verified by others; evidence needs review
+  - Check whether the affected evidence changes the result.
+  - Affected evidence · [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and …](../../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) · not verified by others; evidence needs review
+- **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
+  - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
+
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/cs-peak-reading.md)
 
 ## Open calls and checks
 
