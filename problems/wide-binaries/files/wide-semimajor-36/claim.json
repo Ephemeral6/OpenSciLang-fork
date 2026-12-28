@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "statement": "在束缚椭圆轨道上，令 t 为模型投影间距与参考间距之比，p 为投影与真实间距之比，h 为半长轴上限与参考间距之比。半长轴不超过上限当且仅当速率平方与当地圆速平方之比 F 不超过 2−t/(ph)。",
+  "source": {
+    "url": "https://arxiv.org/abs/2610.40388v3",
+    "version": "v3",
+    "locator": "第 2 节第 1 至 3 式和第 14 式的半长轴区间。阈值转换为本文推导。"
+  },
+  "assumptions": [
+    "真实间距等于半长轴乘以 2−F，0<F<2。参考间距为正，单位统一。",
+    "p 在 0 与 1 之间且可取 1。只计算上限对应的 F 门槛。"
+  ],
+  "falsifier": "若取任一可行椭圆状态，直接检查半长轴与用这个门槛比较 F 的结论不一致，则等价关系不成立。",
+  "limitations": [
+    "门槛可能非正，此时没有可行 F。表达式不直接计算排除的概率。"
+  ],
+  "method": {
+    "name": "投影间距给出的速率平方比上限",
+    "description": "以 t 除以投影比例 p 和上限比例 h 的乘积，再用 2 减去所得比值。",
+    "variables": {
+      "t": {
+        "type": "rational",
+        "unit": "1",
+        "description": "模型投影间距与参考间距的比值"
+      },
+      "p": {
+        "type": "rational",
+        "unit": "1",
+        "description": "模型投影与实际间距之比"
+      },
+      "h": {
+        "type": "rational",
+        "unit": "1",
+        "description": "半长轴上限与参考间距之比"
+      }
+    },
+    "domain": "t > 0 and p > 0 and p <= 1 and h > 0",
+    "expression": "2-t/(p*h)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "unreachable",
+      "kind": "negative",
+      "inputs": {
+        "t": 1,
+        "p": "1/50",
+        "h": 20
+      },
+      "expected": "-1/2"
+    },
+    {
+      "name": "boundary",
+      "kind": "example",
+      "inputs": {
+        "t": 1,
+        "p": "1/25",
+        "h": "25/2"
+      },
+      "expected": 0
+    },
+    {
+      "name": "inclined",
+      "kind": "positive",
+      "inputs": {
+        "t": 1,
+        "p": "1/5",
+        "h": 10
+      },
+      "expected": "3/2"
+    },
+    {
+      "name": "in plane",
+      "kind": "example",
+      "inputs": {
+        "t": 1,
+        "p": 1,
+        "h": 3
+      },
+      "expected": "5/3"
+    },
+    {
+      "name": "shifted",
+      "kind": "example",
+      "inputs": {
+        "t": "9/10",
+        "p": "3/4",
+        "h": 2
+      },
+      "expected": "7/5"
+    },
+    {
+      "name": "invalid direction",
+      "kind": "invalid",
+      "inputs": {
+        "t": 1,
+        "p": "6/5",
+        "h": 2
+      }
+    },
+    {
+      "name": "zero",
+      "kind": "invalid",
+      "inputs": {
+        "t": 1,
+        "p": 0,
+        "h": 2
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "颠倒比例",
+      "expression": "2-p*h/t"
+    },
+    {
+      "name": "漏掉投影",
+      "expression": "2-t/h"
+    },
+    {
+      "name": "漏掉间距误差",
+      "expression": "2-1/(p*h)"
+    }
+  ]
+}
