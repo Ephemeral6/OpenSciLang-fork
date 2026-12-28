@@ -60,13 +60,16 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 92 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 89 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [胡克 1678 年原文第 [1]–[4] 页的比例、零点和适用范围表述与原记录一致](pages/20261228-055124-gavinnull-53bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
+| [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](pages/20261228-055121-gavinnull-8c99.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 | [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](pages/20261228-055027-gavinnull-555b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
+| [共线乘法表示与 ±3c/5 算例可复现，已报告的 §5 转录错误也一致](pages/20261228-054854-gavinnull-4575.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:48 |
 | [1687 年初版推论一的证明止于“终点在 D”，五处版本差别和力学例子均复现](pages/20261228-054437-gavinnull-b35e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [三个共线速度合成反例的数值全部复现](pages/20261228-054429-gavinnull-7b44.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [复核一致：推论一在 Motte 译本第 21 页，引第二、第一定律，有初速度时顶点偏移 u·t](pages/20261228-054327-gavinnull-4979.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
@@ -83,9 +86,6 @@
 | [复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现](pages/20261228-052318-gavinnull-52bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
 | [推论一在三版拉丁文和 Motte 英译本中的写法与原记录所述一致](pages/20261228-052032-gavinnull-2d35.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
 | [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](pages/20261228-051937-gavinnull-7a7b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
-| [静态复核一致：series 有两个 cast、一个溢出和一个 returns 目标，未运行编译器](pages/20261228-051925-gavinnull-6c97.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
-| [欧姆 1827 年德文版的公式及符号与原记录所列页码一致](pages/20261228-051911-gavinnull-1487.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
-| [复核一致：欧姆德文版第 35–36、148 页的单段关系与 300% 取整误差界](pages/20261228-051850-gavinnull-53e7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
 
 ## 参与
 

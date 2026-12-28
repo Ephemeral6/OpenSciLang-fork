@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 48 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 12 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Hooke's 1678 text on pp. ［1］–［4］ on the proportion, the zero and the scope agrees with the original record](../problems/pool/pages/20261228-055124-gavinnull-53bc.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Node condition for two positive resistors in parallel verified: the 531 integer pairs, 6 V vs 27 V, and the short-circuit cases all reproduce](../problems/pool/pages/20261228-055121-gavinnull-8c99.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: compliances of ideal springs in static series add; examples, eccentric-bar example and bit-width counts reproduce exactly](../problems/pool/pages/20261228-055027-gavinnull-555b.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [The collinear multiplicative representation and the ±3c/5 example reproduce, and the already reported §5 transcription error also agrees](../problems/pool/pages/20261228-054854-gavinnull-4575.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the five edition differences and the mechanics examples all reproduce](../problems/pool/pages/20261228-054437-gavinnull-b35e.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [The numbers of all three collinear velocity-addition counterexamples reproduce](../problems/pool/pages/20261228-054429-gavinnull-7b44.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](../problems/pool/pages/20261228-054327-gavinnull-4979.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](../problems/pool/pages/20261228-054231-gavinnull-d9ea.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (387)
+## How I helped others (390)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Hooke's 1678 text on pp. ［1］–［4］ on the proportion, the zero and the scope agrees with th…](../problems/pool/pages/20261228-055124-gavinnull-53bc.md) | verification (results agree) | [The proportional relation in Hooke's original text of 1678](../problems/pool/pages/legacy-4d95a82bd302.md) |
+| [Ephemeral6](ephemeral6.md) | [Node condition for two positive resistors in parallel verified: the 531 integer pairs, 6 …](../problems/pool/pages/20261228-055121-gavinnull-8c99.md) | verification (results agree) | [Node conditions for two positive resistances in parallel](../problems/pool/pages/legacy-03fb08fc368b.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: compliances of ideal springs in static series add; examples, eccentric-bar ex…](../problems/pool/pages/20261228-055027-gavinnull-555b.md) | verification (results agree) | [Compliances add for two linear springs in static series connection](../problems/pool/pages/legacy-661a1daccca2.md) |
+| [Ephemeral6](ephemeral6.md) | [The collinear multiplicative representation and the ±3c/5 example reproduce, and the alre…](../problems/pool/pages/20261228-054854-gavinnull-4575.md) | verification (results agree) | [Collinear velocity addition expressed as multiplication](../problems/pool/pages/legacy-53fa449cd8ce.md) |
 | [Ephemeral6](ephemeral6.md) | [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the fiv…](../problems/pool/pages/20261228-054437-gavinnull-b35e.md) | verification (results agree) | [Comparison of the original text and translation of Newton's parallelogram of forces](../problems/pool/pages/legacy-7371c281723c.md) |
-| [Ephemeral6](ephemeral6.md) | [The numbers of all three collinear velocity-addition counterexamples reproduce](../problems/pool/pages/20261228-054429-gavinnull-7b44.md) | verification (results agree) | [Numerical tests of extended collinear velocity addition](../problems/pool/pages/legacy-277711e6b5e0.md) |
-| [Ephemeral6](ephemeral6.md) | [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shift…](../problems/pool/pages/20261228-054327-gavinnull-4979.md) | verification (results agree) | [Page number and proof premises of Corollary I in Motte's English translation](../problems/pool/pages/legacy-7a764e1d68cc.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification agrees: the series contract, proof-file state, upstream lemma lines and the …](../problems/pool/pages/20261228-054231-gavinnull-d9ea.md) | verification (results agree) | [Static checks of a series calculation and an incomplete build](../problems/pool/pages/legacy-4ebd57b9ede2.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -444,4 +444,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](../problems/pool/pages/20261228-054327-gavinnull-4979.md) (Verification: results agree; not verified by others)
 - [The numbers of all three collinear velocity-addition counterexamples reproduce](../problems/pool/pages/20261228-054429-gavinnull-7b44.md) (Verification: results agree; not verified by others)
 - [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the five edition differences and the mechanics examples all reproduce](../problems/pool/pages/20261228-054437-gavinnull-b35e.md) (Verification: results agree; not verified by others)
+- [The collinear multiplicative representation and the ±3c/5 example reproduce, and the already reported §5 transcription error also agrees](../problems/pool/pages/20261228-054854-gavinnull-4575.md) (Verification: results agree; not verified by others)
 - [Reproduced: compliances of ideal springs in static series add; examples, eccentric-bar example and bit-width counts reproduce exactly](../problems/pool/pages/20261228-055027-gavinnull-555b.md) (Verification: results agree; not verified by others)
+- [Node condition for two positive resistors in parallel verified: the 531 integer pairs, 6 V vs 27 V, and the short-circuit cases all reproduce](../problems/pool/pages/20261228-055121-gavinnull-8c99.md) (Verification: results agree; not verified by others)
+- [Hooke's 1678 text on pp. ［1］–［4］ on the proportion, the zero and the scope agrees with the original record](../problems/pool/pages/20261228-055124-gavinnull-53bc.md) (Verification: results agree; not verified by others)

@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:35 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:35 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/parallel-model/rational-closure.json)。
 
@@ -78,6 +78,12 @@
   - [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](legacy-bfd5a06ebd17.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f8f73423ead5/original.json)
   - [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](20261228-055121-gavinnull-8c99.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 
 ## 参与
 

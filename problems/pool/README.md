@@ -60,13 +60,16 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 92 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 89 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Hooke's 1678 text on pp. [1]–[4] on the proportion, the zero and the scope agrees with the original record](pages/20261228-055124-gavinnull-53bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
+| [Node condition for two positive resistors in parallel verified: the 531 integer pairs, 6 V vs 27 V, and the short-circuit cases all reproduce](pages/20261228-055121-gavinnull-8c99.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 | [Reproduced: compliances of ideal springs in static series add; examples, eccentric-bar example and bit-width counts reproduce exactly](pages/20261228-055027-gavinnull-555b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
+| [The collinear multiplicative representation and the ±3c/5 example reproduce, and the already reported §5 transcription error also agrees](pages/20261228-054854-gavinnull-4575.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:48 |
 | [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the five edition differences and the mechanics examples all reproduce](pages/20261228-054437-gavinnull-b35e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [The numbers of all three collinear velocity-addition counterexamples reproduce](pages/20261228-054429-gavinnull-7b44.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](pages/20261228-054327-gavinnull-4979.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](pages/20261228-052318-gavinnull-52bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
 | [Corollary I in three Latin editions and Motte's translation reads as the original record says](pages/20261228-052032-gavinnull-2d35.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
 | [The single-segment relation is indeed on page 416 of the English translation, and the error bounds 32,895.25 V and 300% reproduce; the link to the original text actually points to page 478](pages/20261228-051937-gavinnull-7a7b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
-| [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not run](pages/20261228-051925-gavinnull-6c97.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
-| [The formulas and symbols of Ohm's 1827 German edition agree with the page numbers given in the original record](pages/20261228-051911-gavinnull-1487.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
-| [Recheck agrees: the single-segment relation on pp. 35–36 and 148 of Ohm's German edition and the 300% rounding error bound](pages/20261228-051850-gavinnull-53e7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
 
 ## Participate
 

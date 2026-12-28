@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:35 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:35 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/hooke-source/ut-tensio-sic-vis.json)。
 
@@ -57,6 +57,12 @@
   - [胡克弹性定律的 Rattle 表述](legacy-a37a6dd73d2f.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a3ac7fb28f0f/original.json)
   - [弹簧自重、预载与量化的影响](legacy-a3ac7fb28f0f.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [胡克 1678 年原文第 [1]–[4] 页的比例、零点和适用范围表述与原记录一致](20261228-055124-gavinnull-53bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 
 ## 参与
 
