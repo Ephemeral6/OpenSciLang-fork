@@ -10414,7 +10414,7 @@
   "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/oracle-bones/entries/20261224-155349-uknownperson-f207.md"
  },
  {
@@ -10438,7 +10438,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/uncertain-sightings.md"
  },
  {
@@ -10462,7 +10462,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261224-160032-uknownperson-5d2f.md"
  },
  {
@@ -18182,7 +18182,7 @@
    "positions.tsv",
    "recount.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/zhuan-yong-counts.md"
  },
  {
@@ -21465,7 +21465,7 @@
   ],
   "about": "zhuan-yong-counts",
   "result": "holds",
-  "status": "未经他人验证，依据待复查",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "count.py"
@@ -34021,5 +34021,33 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-014910-gavinnull-75d4.md"
+ },
+ {
+  "id": "20261228-015646-gavinnull-ff2b",
+  "problem": "oracle-bones",
+  "title": "独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现",
+  "titles": {
+   "en": "An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-015646",
+  "up": "uncertain-sightings",
+  "uses": [
+   "zhuan-yong-counts"
+  ],
+  "about": "20261226-150651-ephemeral6-1534",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "combos.py",
+   "output.txt",
+   "recount_zy.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261228-015646-gavinnull-ff2b.md"
  }
 ]

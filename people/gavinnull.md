@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 23 records
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 24 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 45 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 11 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 10 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every reported count reproduces](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces](../problems/crystals/pages/20261228-014828-gavinnull-785e.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: the numbers for 光, 羴 and the 獲羌 subjects all reproduce, and the big-mouthed monster shares a row with 光 on only two pieces](../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (310)
+## How I helped others (312)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [An independent recount confirms the record under review. Every number in the 叀…用 summary …](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) | verification (results agree) | [An independent recount from corpus.json reproduces every number in the summary table, inc…](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.md) |
+| [dainuofei](dainuofei.md) | [An independent recount confirms the record under review. Every number in the 叀…用 summary …](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) | citation | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) |
 | [Ephemeral6](ephemeral6.md) | [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.md) | verification (results agree) | [The 24 in uncertain-sightings reproduces under the rule of 用 within four units after 叀; t…](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every r…](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.md) | verification (results agree) | [The 叀…用 slot also holds dates, ancestors, prayers, music and jade, so position alone cann…](../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.md) |
 | [UknownPerson](uknownperson.md) | [Results agree (computer-assisted proof): five certificates hold, the bound −9.12414619896…](../problems/crystals/pages/20261228-014828-gavinnull-785e.md) | verification (results agree) | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
-| [Ephemeral6](ephemeral6.md) | [Check holds: the numbers for 光, 羴 and the 獲羌 subjects all reproduce, and the big-mouthed …](../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.md) | verification (results agree) | [Counts in aeb7 reproduce; 7b9lf and 光 share an inscription only on H7008 and H20227, and …](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.md) |
-| [Ephemeral6](ephemeral6.md) | [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of t…](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) | verification (results partly agree) | [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; …](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -379,3 +379,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces](../problems/crystals/pages/20261228-014828-gavinnull-785e.md) (Verification: results agree; not verified by others)
 - [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every reported count reproduces](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.md) (Verification: results agree; not verified by others)
 - [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.md) (Verification: results agree; not verified by others)
+- [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) (Verification: results agree; not verified by others)

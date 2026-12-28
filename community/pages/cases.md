@@ -83,8 +83,6 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ### Open calls and disagreements
 
-- [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.md) · Verification: results agree; not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
 - [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Verification: results agree; verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · in progress

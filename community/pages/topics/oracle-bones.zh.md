@@ -52,7 +52,6 @@
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 已验证，结果一致
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 未经他人验证
 - [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) · 已验证，结果一致
-- [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md) · 验证：结果一致；已验证，结论有分歧
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧
@@ -65,8 +64,8 @@
 
 ## 最近更新
 
+- [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../../../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) · 验证：结果一致；未经他人验证
 - [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../../../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](../../../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](../../../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.zh.md) · 验证：结果一致；未经他人验证
 - [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../../../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) · 验证：部分一致；未经他人验证
-- [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../../../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md) · 验证：结果一致；未经他人验证

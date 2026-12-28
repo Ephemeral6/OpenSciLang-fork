@@ -110,7 +110,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](20261226-150651-ephemeral6-1534.md) | Verification: results agree; not verified by others; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
+| [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](20261226-150651-ephemeral6-1534.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
+
+## Cited by
+
+- [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](20261228-015646-gavinnull-ff2b.md)
 
 ## Participate
 

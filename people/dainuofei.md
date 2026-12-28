@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (85)
+## How others responded to my work (86)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [An independent recount confirms the record under review. Every number in the 叀…用 summary …](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) | citation | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identica…](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) | verification (results agree) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) |
 | [GavinNull](gavinnull.md) | [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cas…](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.md) | verification (results agree) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) |
 | [UknownPerson](uknownperson.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | follow-up, citation | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [UknownPerson](uknownperson.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
-| [GavinNull](gavinnull.md) | [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per …](../problems/crystals/pages/20261227-130456-gavinnull-d923.md) | citation | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) |
 
 ## How I helped others (161)
 
@@ -51,7 +51,7 @@ Contributions are grouped by numeric GitHub account ID. Each directly related pa
 
 ## Authored records
 
-- [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../problems/oracle-bones/pages/zhuan-yong-counts.md) (verified, results agree)
+- [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../problems/oracle-bones/pages/zhuan-yong-counts.md) (verified, results agree); follow-up research by others: [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md)
 - [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../problems/oracle-bones/pages/zhou-bu-rong.md) (verified, results agree); follow-up research by others: [Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.md)
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md) (verified, results agree)
 - [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../problems/kelvin-foam/pages/kelvin-odd-gap.md) (verified, results agree); follow-up research by others: [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](../problems/kelvin-foam/pages/kelvin-double-bloch.md), [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md), [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.md), [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.md)
