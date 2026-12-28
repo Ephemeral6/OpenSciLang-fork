@@ -1,0 +1,13 @@
+n_e=1e+21 cm^-3 omega=5.3407e+15: lambda0=3.526970e-07 m (c=3e8: 3.529412e-07 m) wp/w=0.3340 dn=5.7440e-02 approx=5.5790e-02
+n_e=0.01 cm^-3 omega=9.4183e+11: lambda0=2.000000e-03 m (c=3e8: 2.001385e-03 m) wp/w=0.0000 dn=0.0000e+00 approx=1.7940e-17
+Table I dn=1/10000000000000000000  L_c=5.000e+37 m
+Table I dn=1/100000000000000000  L_c=5.000e+35 m
+Table I dn=1/100000000000  L_c=5.000e+29 m
+Table I dn=1/10000000  L_c=5.000e+25 m
+boost: omega0p=121/200 Omegap=1 np=65/121 dnp=56/121
+naive boosted/rest L_c(-1) = 79/200
+naive boosted/rest L_c(+1) = 107/200
+j=-1 dkz=-7/25 |dk|/kappa=4.000e+17 coh len pi/|dk|=6.30250e-07 m |dk|Lc/pi=1.0000e+12
+j=+1 dkz=7/25 |dk|/kappa=1.200e+18 coh len pi/|dk|=6.30250e-07 m |dk|Lc/pi=3.0000e+12
+r=1/100 j=-1 |dk|L/pi = 99/200
+r=1/100 j=+1 |dk|L/pi = 101/200
