@@ -1,0 +1,10 @@
+H_f, H_r [Wh/m^2] = 6000 1200 ; exact BG_E = 4/25 ; exact E_bi [Wh] = 2784
+hours with G_f>0: 11 ; BG_P min/max = 1/25 16/25 ; unweighted mean = 316/1375 0.2298181818181818
+BG_P(12) = 1/25 ; BG_P(6.5) = 34/25
+dt=1 h: trap E_bi=2832 Wh, left-rect E_bi=2832 Wh, BG_E(trap)=9/50
+dt=1/2 h: trap E_bi=2808 Wh, left-rect E_bi=2808 Wh, BG_E(trap)=17/100
+dt=1/4 h: trap E_bi=2796 Wh, left-rect E_bi=2796 Wh, BG_E(trap)=33/200
+  15-min W samples summed without dt: 11184 ; ratio 4
+noon P [W] = 416 ; P/(A G_f) = 26/125 ; P/(A(G_f+G_r)) = 104/525 ; P/(2A G_f) = 13/125
+rel. change vs eta_f: front-norm 1/25 ; total-norm -1/105
+G_r/G_f needed for BG_P=3/10 at phi=4/5: 3/8
