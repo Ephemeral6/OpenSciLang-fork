@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 225 条
+- [论文复核](../problems/paper-check/README.zh.md) · 226 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：［120］ 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](../problems/pool/pages/20261228-094359-gavinnull-da67.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核成立：末日升温 0.1 K 使首日分配从 0 变为 −19 m³，截零多出 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核一致：P 窗时延下 Eq.19 的 1e-15 下限使米制 q ≥ 5.5 无定义，厘米制全部保留](../problems/pool/pages/20261228-093335-gavinnull-85ac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复算一致：137 行中 23/22 行不相容，季总量 74448,1 对月合计 7448,11](../problems/pool/pages/20261228-093158-gavinnull-d137.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核成立：三天各 10 mm 改为一天 30 mm，饱和响应下 γ 由 3/40 降至 3/80](../problems/pool/pages/20261228-092828-gavinnull-74c4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (454)
+## 我帮到了谁 (455)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md) | 验证 (结果一致) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：［120］ 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](../problems/pool/pages/20261228-094359-gavinnull-da67.zh.md) | 验证 (部分核验，已核内容一致) | [引文中最高 30% 的增益指最优条件下的发电量](../problems/pool/pages/legacy-65c586723242.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：末日升温 0.1 K 使首日分配从 0 变为 −19 m³，截零多出 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.zh.md) | 验证 (部分核验，已核内容一致) | [合成六月中，仅将月末最后一天升温 0.1 K，首日分配量就从零降到 −19 立方米](../problems/pool/pages/legacy-950b492fb018.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：P 窗时延下 Eq.19 的 1e-15 下限使米制 q ≥ 5.5 无定义，厘米制全部保留](../problems/pool/pages/20261228-093335-gavinnull-85ac.zh.md) | 验证 (部分核验，已核内容一致) | [合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留](../problems/pool/pages/legacy-4c1f0f4b1fb7.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：137 行中 23/22 行不相容，季总量 74448,1 对月合计 7448,11](../problems/pool/pages/20261228-093158-gavinnull-d137.zh.md) | 验证 (部分核验，已核内容一致) | [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../problems/pool/pages/legacy-bac4b15aad4d.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：三天各 10 mm 改为一天 30 mm，饱和响应下 γ 由 3/40 降至 3/80](../problems/pool/pages/20261228-092828-gavinnull-74c4.zh.md) | 验证 (部分核验，已核内容一致) | [五天累计同为 30 mm 的合成算例中，降水由三天均摊改为一天集中时，饱和响应下的 γ 从 3/40 降至 3/80，线性响应下则不变](../problems/pool/pages/legacy-c979727c2344.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -558,3 +558,4 @@
 - [复核一致：P 窗时延下 Eq.19 的 1e-15 下限使米制 q ≥ 5.5 无定义，厘米制全部保留](../problems/pool/pages/20261228-093335-gavinnull-85ac.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核成立：末日升温 0.1 K 使首日分配从 0 变为 −19 m³，截零多出 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：［120］ 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](../problems/pool/pages/20261228-094359-gavinnull-da67.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md)（验证：结果一致；未经他人验证）

@@ -55,7 +55,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 46 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 148 |
-| [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
+| [Energy science](pages/pool-energy.md) | 44 | 44 | 34 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 54 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 19 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 26 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](pages/20261228-094522-gavinnull-ec16.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:45 |
 | [Reproduced: the 30% from [120] is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](pages/20261228-094359-gavinnull-da67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
 | [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](pages/20261228-094023-gavinnull-08f3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:40 |
 | [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](pages/20261228-093335-gavinnull-85ac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:33 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](pages/20261228-091225-gavinnull-0c67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:12 |
 | [Confirmed: FC 95% intervals for n=4 are [1.37, 9.76] and [0, 5.76]](pages/20261228-090527-gavinnull-3e38.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:05 |
 | [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](pages/20261228-090456-gavinnull-825c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
-| [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](pages/20261228-090430-gavinnull-28c0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
 
 ## Participate
 

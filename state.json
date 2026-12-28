@@ -4060,7 +4060,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -40047,5 +40047,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-094359-gavinnull-da67.md"
+ },
+ {
+  "id": "20261228-094522-gavinnull-ec16",
+  "problem": "pool",
+  "title": "复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）",
+  "titles": {
+   "en": "Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-094522",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-5c50814b3e31",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_delay.py",
+   "check_side.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-094522-gavinnull-ec16.md"
  }
 ]

@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (526) · Full agreement 91 · Partial checks in agreement 140 · Unchecked 274 · Disputed or needing review 21.
+Research results (526) · Full agreement 92 · Partial checks in agreement 140 · Unchecked 273 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
@@ -20,8 +20,8 @@ Research results (526) · Full agreement 91 · Partial checks in agreement 140 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](../../../problems/paper-check/pages/20261228-083943-gavinnull-a541.md) · not verified by others
   - Capture times are not publication times. "Had appeared by 2001" and "Arbor Day cited EEA by 2014" are only the latest bounds given by the captures. I found no earlier readable ver…
-- **Latest counted check** · [The cited 30% gain refers to energy under optimal conditions. A bifacial solar example yields 16% more integrated energy despite a 23% average of sampled power gains.](../../../problems/pool/pages/legacy-65c586723242.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-094359-gavinnull-da67.md) · Full text of ［120］: Wiley's /doi/full and /doi/pdfdirect both returned 403 (Cloudflare challenge page), and the NVA handle page is an application page that needs JavaScript, so no…
+- **Latest counted check** · [Across nine wind speed bins, averaging individual delay reductions gives 69.2%. Comparing mean delays gives 70.7%. The reported data split alone cannot distinguish inter…](../../../problems/pool/pages/legacy-5c50814b3e31.md) · verified, results agree
+  - [2026-12-28 · results agree](../../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others
 - [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](../../../problems/pool/pages/20261228-094359-gavinnull-da67.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](../../../problems/pool/pages/20261228-094023-gavinnull-08f3.md) · Verification: partial check, checked items agree; not verified by others
 - [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](../../../problems/pool/pages/20261228-093335-gavinnull-85ac.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](../../../problems/pool/pages/20261228-093158-gavinnull-d137.md) · Verification: partial check, checked items agree; not verified by others
-- [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response](../../../problems/pool/pages/20261228-092828-gavinnull-74c4.md) · Verification: partial check, checked items agree; not verified by others
