@@ -1,0 +1,14 @@
+PFM region gap: 0.06 - (-0.06) = 0.12 percentage points
+gap range from rounding: 0.11 to 0.13
+R=10.0 um, w=0.75 um: formula 14.4375 %, grid 14.44 %
+R=1.0 um, w=0.75 um: formula 93.7500 %, grid 93.75 %
+R=5.0 um, w=0.75 um: formula 27.7500 %, grid 27.75 %
+R=10 um, w=0.5 um: 9.7500 %
+R=10 um, w=1.0 um: 19.0000 %
+ring share > 90 % for R below 1.0969 um (bisection)
+FFT lobe 5.0 um^-1: half-period 100.0 nm if cycles/um, 628.3 nm if rad/um
+qx fringe 30.0 um^-1: half-period 16.7 nm if cycles/um, 104.7 nm if rad/um
+angle 0 deg: 1-(E.P)^2 = 0.000000000000, 1-(E.(-P))^2 = 0.000000000000
+angle 45 deg: 1-(E.P)^2 = 0.500000000000, 1-(E.(-P))^2 = 0.500000000000
+angle 90 deg: 1-(E.P)^2 = 1.000000000000, 1-(E.(-P))^2 = 1.000000000000
+angle 137 deg: 1-(E.P)^2 = 0.465121763128, 1-(E.(-P))^2 = 0.465121763128
