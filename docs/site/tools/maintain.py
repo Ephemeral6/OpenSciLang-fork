@@ -339,7 +339,8 @@ def browser_check(site, topics, shots):
         flags = [exe, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}"]
         errors.extend(cover_errors(site, origin, flags))
         flags.append("--virtual-time-budget=8000")
-        for route in ["home", "topics", "library", "lab", "about"] + [f"topic/{t}" for t in topics]:
+        labs = ["lab/" + name for name in ("wind", "math", "ice", "oracle", "transit")]
+        for route in ["home", "topics", "library", "lab", "about"] + labs + [f"topic/{t}" for t in topics]:
             result = subprocess.run(flags + ["--dump-dom", f"{base}#{route}"], capture_output=True,
                                     text=True, encoding="utf-8", timeout=90)
             if result.returncode:
@@ -349,7 +350,7 @@ def browser_check(site, topics, shots):
         if shots:
             shots.mkdir(parents=True, exist_ok=True)
             for w in WIDTHS:
-                for route in ("home", "topics"):
+                for route in ("home", "topics", "lab"):
                     path = (shots / f"{route}-{w}.png").resolve()
                     if screenshot(site, origin, flags, route, w, path):
                         notes.append(str(path))
@@ -361,9 +362,10 @@ def browser_check(site, topics, shots):
 def check(browser=False, shots=None):
     errors, notes = [], []
     if shutil.which("node"):
-        r = subprocess.run(["node", "--check", str(JS)], capture_output=True, text=True)
-        if r.returncode:
-            errors.append("journal.js: " + r.stderr.strip())
+        for script in (JS, JS.with_name("lab.js")):
+            r = subprocess.run(["node", "--check", str(script)], capture_output=True, text=True)
+            if r.returncode:
+                errors.append(script.name + ": " + r.stderr.strip())
     with tempfile.TemporaryDirectory() as folder:
         r = subprocess.run([sys.executable, str(SITE / "tools/journal.py"), "--output", folder], cwd=ROOT,
                            capture_output=True, text=True, encoding="utf-8")

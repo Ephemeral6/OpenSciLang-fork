@@ -8,6 +8,12 @@
 
 [研究站前端](journal/index.html)沿用原站配图，结合 Silhouette-my 在 [Fusion #221](https://github.com/ai-native-research/OpenSciLang/pull/221) 中提出的互动实验、原记录与复核对照、浏览器本地关注等设计。[原始预览页](../preview/OpenSciLang-Fusion.html)保留供对照。
 
+## 动手研究
+
+[动手研究](https://ai-native-research.github.io/OpenSciLang/#lab)打开后可以直接选取测风样本、寻找着色反例、检查甲骨文计数、比较水模型或复算凌星得分。下次回来时可以在本机接着做。每个问题都能查看数据来源、方法局限和相关进展。
+
+观察结果后，写下自己的问题，把当前条件和观察一起复制给同伴或 AI 继续核对。进度和问题草稿只保存在本机浏览器里。如果浏览器限制存储，请在关闭页面前复制任务。网站不会自动投稿，也不会将页面操作计为独立验证。
+
 ## 构建与预览
 
 在仓库根目录用 Git 和 Python 3.9 或更高版本运行以下命令。每次构建请使用新的输出目录。

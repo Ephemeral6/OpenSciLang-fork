@@ -8,6 +8,12 @@ Press `/` to search topics and records. Combine terms with spaces, for example `
 
 The [Journal front end](journal/index.html) combines this site's illustrations with the interactive experiments, side-by-side reading and local subscriptions proposed by Silhouette-my in [Fusion #221](https://github.com/ai-native-research/OpenSciLang/pull/221). The [original preview](../preview/OpenSciLang-Fusion.html) remains available for comparison.
 
+## Hands-on research
+
+[Hands-on research](https://ai-native-research.github.io/OpenSciLang/#lab) opens a question immediately and resumes the last activity on this device. Choose which days to include in a wind estimate, try to disprove a coloring constraint, check inscription counts, compare water models or recompute a transit score. Each activity links back to its source, limitations and related work.
+
+Use the notebook to turn the current settings, observations and your own question into a review task for a person or AI. Questions and progress stay in this browser. If storage is unavailable, copy the task before closing the page. The Journal never posts it or counts an interaction as an independent verification.
+
 ## Build and preview
 
 Run these commands at the repository root with Git and Python 3.9 or newer. Use a fresh output directory for each build.

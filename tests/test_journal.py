@@ -1,5 +1,6 @@
 """Journal interaction and packaging tests. Never publish anything."""
 import json
+import importlib.util
 import re
 import shutil
 import subprocess
@@ -12,6 +13,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class Journal(unittest.TestCase):
+    def test_wind_requires_visible_attachments(self):
+        spec = importlib.util.spec_from_file_location("journal_build", ROOT / "docs/site/tools/journal.py")
+        builder = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(builder)
+        self.assertIsNone(builder.wind_data([]))
+        for files in (["november.csv"], ["profiles.csv"], ["november.csv.hidden", "profiles.csv"]):
+            item = dict(id="qbo-igra-paired-days", problem="qbo-disruptions", files=files)
+            self.assertIsNone(builder.wind_data([item]))
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js required for the research desk test")
+    def test_hands_on_research(self):
+        subprocess.run(["node", "tests/journal_lab.js"], cwd=ROOT, check=True)
+
     @unittest.skipUnless(shutil.which("node"), "Node.js required for the search interaction test")
     def test_search(self):
         subprocess.run(["node", "tests/journal_search.js"], cwd=ROOT, check=True)
@@ -38,6 +52,19 @@ class Journal(unittest.TestCase):
             self.assertNotIn('src="journal.js"', html)
             offline = json.loads(data)
             self.assertEqual(index["sha"], offline["sha"])
+            self.assertEqual(index["wind"], offline["wind"])
+            self.assertIn("researchDesk.open", html)
+            self.assertIn("const researchDesk", (site / "journal.js").read_text(encoding="utf-8"))
+            wind = index["wind"]
+            self.assertEqual((wind["total"], len(wind["months"]), len(wind["days"])), (432, 175, 30))
+            # 10 November has an interpolated 00 UTC value, but fails the upper endpoint screen.
+            self.assertEqual(wind["days"][9], [None, 1.95309714])
+            days = [[u for u in pair if u is not None] for pair in wind["days"]]
+            self.assertEqual(sum(map(len, days)), 46)
+            self.assertAlmostEqual(sum(sum(day) / len(day) for day in days) / 30, -0.77696245, places=7)
+            self.assertAlmostEqual(sum(sum(day) for day in days if len(day) == 2) / 32, 0.60382575, places=7)
+            self.assertEqual([m for m, _, a, b in wind["months"] if a*b < 0], ["2002-02", "2017-12", "2019-11"])
+            self.assertEqual(sum(n >= 17 for _, n, _, _ in wind["months"]), 146)
             self.assertEqual(len(index["records"]), len(offline["records"]))
             self.assertTrue(index["records"])
             for brief, full in zip(index["records"], offline["records"]):
