@@ -1,0 +1,34 @@
+== 1. Angstrom threshold: tau440 - tau500 > 0.00401 at tau500 = 0.08 ==
+alpha* = ln(1+0.00401/0.08)/ln(500/440) = 0.38260
+  alpha=0.000  tau440-tau500=0.000000  >0.00401: False
+  alpha=0.380  tau440-tau500=0.003982  >0.00401: False
+  alpha=0.383  tau440-tau500=0.004014  >0.00401: True
+  alpha=0.500  tau440-tau500=0.005280  >0.00401: True
+  alpha=1.000  tau440-tau500=0.010909  >0.00401: True
+  alpha=1.500  tau440-tau500=0.016909  >0.00401: True
+
+== 2. Eq.(1) in degree space at 78 N ==
+  dLat=1: I=330.000  great-circle=111.195 km
+  dLon=1: I=330.000  great-circle=23.118 km
+  distance ratio = 4.8098; 1/cos(78 deg) = 4.8097
+  A dLon=1.0: I=330.000, 23.12 km;  B dLat=0.9: I=366.667, 100.08 km
+  B farther (4.33x) but I_B > I_A: True
+  P=(68, 15): I=33.0000  great-circle=1111.95 km
+  Q=(78, 25): I=33.0000  great-circle=230.91 km
+  R=(70, 15): I=41.2500  great-circle=889.56 km
+  S=(78, 50): I=9.4286  great-circle=797.15 km
+  n1=(77.9, 15): I=3300.0000  great-circle=11.12 km
+  n2=(78, 15.4): I=825.0000  great-circle=9.25 km
+
+== 3. Sec. 3.2 arithmetic ==
+  dMAEtraining = 0.001671 (paper: 0.001671)
+  dMAEval      = 0.001868 (paper: 0.001738)
+  rel. training drop = 41.671%
+  rel. val drop      = 42.167%  (paper: 42.167%, attributed to MAEtraining)
+  0.001738/0.00443   = 39.233%
+  val-train gap +BBE = 0.000223 (paper: 0.000223); -BBE = 0.000420 (paper: 0.00042)
+  abstract val MAE 0.0079 / Sec. 3.1 val MAE 0.00443 = 1.7833
+
+== 4. Input counts (Table 1 vs Tables 2, 3; Sec. 2.2.4) ==
+  Table 1 non-BBE items = 11 (Table 2 input layer: 13)
+  BBE params 2 x 7 days x 3 countries = 42; 13 + 42 = 55 (Table 3 input layer: 55)
