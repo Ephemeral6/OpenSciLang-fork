@@ -58,7 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 40 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 24 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 30 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 29 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 116 |
 
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](pages/20261228-075019-gavinnull-93e7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
+| [Verification holds: at r=3/4 the minimum after one step from a central unit pulse is −1/2, and the mass and energy identities hold exactly](pages/20261228-075000-gavinnull-2062.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
 | [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](pages/20261228-074422-gavinnull-61cf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:44 |
 | [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](pages/20261228-074340-gavinnull-189a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 | [Reproduced: two-sided decay forces η to be odd; with the paper's even symmetry, η≡μ≡0](pages/20261228-074300-gavinnull-a892.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](pages/20261228-071257-gavinnull-0d3b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 | [The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coalesces indirectly and a 21 mm bridge does not coalesce](pages/20261228-071203-gavinnull-7b69.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 | [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 GPa lower at 15% and 20%](pages/20261228-070844-gavinnull-abac.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:08 |
-| [The composed circuit contract's source, digests, arithmetic facts and cited line numbers all check out; the Rattle build itself was not reproduced](pages/20261228-070354-gavinnull-429d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:03 |
-| [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](pages/20261228-065959-gavinnull-b4d2.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:59 |
 
 ## Participate
 

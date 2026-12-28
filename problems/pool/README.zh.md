@@ -55,7 +55,7 @@
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 28 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 154 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
-| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 30 |
+| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 29 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 24 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 40 |
@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [乙醇检出限复算相符：3σ/S 为 0.68620 与 0.07372，印刷值 0.68、0.08 舍入相容](pages/20261228-075019-gavinnull-93e7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
+| [复核成立：r=3/4 时中心单位脉冲一步后最小值为 −1/2，质量与能量恒等式精确成立](pages/20261228-075000-gavinnull-2062.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
 | [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](pages/20261228-074422-gavinnull-61cf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:44 |
 | [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](pages/20261228-074340-gavinnull-189a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 | [复核一致：双端衰减迫使 η 为奇，加原文偶对称则 η≡μ≡0](pages/20261228-074300-gavinnull-a892.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
@@ -84,8 +86,6 @@
 | [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](pages/20261228-071257-gavinnull-0d3b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 | [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](pages/20261228-071203-gavinnull-7b69.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 | [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](pages/20261228-070844-gavinnull-abac.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:08 |
-| [电路组合契约的源码、摘要、算术事实与引用行号均复核相符，Rattle 构建本身未复现](pages/20261228-070354-gavinnull-429d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:03 |
-| [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](pages/20261228-065959-gavinnull-b4d2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:59 |
 
 ## 参与
 

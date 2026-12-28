@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2023 | [Temperature-Compensated Solution Concentration Measurements Using Photonic Crystal Fiber-Tip Sensors](https://doi.org/10.3390/s23187703)  | `crystal-4c6d983f9e1a` | [1](../../../pool/pages/legacy-cd53afb87836.zh.md) |
+| 2023 | [Temperature-Compensated Solution Concentration Measurements Using Photonic Crystal Fiber-Tip Sensors](https://doi.org/10.3390/s23187703)  | `crystal-4c6d983f9e1a` | [1](../../../pool/pages/20261228-075019-gavinnull-93e7.zh.md) [2](../../../pool/pages/legacy-cd53afb87836.zh.md) |
 | 2022 | [Sagnac Interferometric Temperature Sensor Based on Boron-Doped Polarization-Maintaining Photonic Crystal Fibers](https://doi.org/10.3390/opt3040034)  | `crystal-0c4e8ab031da` | [1](../../../pool/pages/20261227-023704-ephemeral6-729c.zh.md) [2](../../../pool/pages/legacy-fbdf9c5a10a8.zh.md) |
 | 2021 | [Photonic Band Gaps and Resonance Modes in 2D Twisted Moiré Photonic Crystal](https://doi.org/10.3390/photonics8100408)  | `crystal-8eece053d0db` | [1](../../../pool/pages/legacy-abb0a1c924eb.zh.md) |
 | 2020 | [Helicity Enhanced Torsion Sensor Based on Liquid Filled Twisted Photonic Crystal Fibers](https://doi.org/10.3390/s20051490)  | `crystal-d6e6b2ac8d87` | [1](../../../pool/pages/legacy-591fa01ab7c2.zh.md) |

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · UknownPerson · 12-19 11:55 UTC
+**partial check, checked items agree** · UknownPerson · 12-19 11:55 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/crystal-4c6d983f9e1a/thermal-concentration-observables.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 由稳态散布与 3 秒 Allan 
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-cd53afb87836/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](20261228-075019-gavinnull-93e7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
 
 ## Participate
 

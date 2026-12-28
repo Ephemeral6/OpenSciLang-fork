@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 163 records
+- [Paper checks](../problems/paper-check/README.md) · 165 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](../problems/pool/pages/20261228-075019-gavinnull-93e7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Verification holds: at r=3/4 the minimum after one step from a central unit pulse is −1/2, and the mass and energy identities hold exactly](../problems/pool/pages/20261228-075000-gavinnull-2062.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](../problems/pool/pages/20261228-074422-gavinnull-61cf.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../problems/pool/pages/20261228-074340-gavinnull-189a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: two-sided decay forces η to be odd; with the paper's even symmetry, η≡μ≡0](../problems/pool/pages/20261228-074300-gavinnull-a892.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Recomputation agrees: at the first zero of velocity, the displacement and the averaged envelope differ by 7.48×10⁻⁶](../problems/pool/pages/20261228-074136-gavinnull-f730.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces](../problems/pool/pages/20261228-073831-gavinnull-2bbc.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (384)
+## How I helped others (386)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed val…](../problems/pool/pages/20261228-075019-gavinnull-93e7.md) | verification (partial check, checked items agree) | [Using printed values for steady scatter and three-second Allan deviation gives ethanol de…](../problems/pool/pages/legacy-cd53afb87836.md) |
+| [Ephemeral6](ephemeral6.md) | [Verification holds: at r=3/4 the minimum after one step from a central unit pulse is −1/2…](../problems/pool/pages/20261228-075000-gavinnull-2062.md) | verification (results agree) | [In a constructed zero-flux discretization, a central pulse reaches −1/2 after one step at…](../problems/pool/pages/legacy-b807995432ec.md) |
 | [UknownPerson](uknownperson.md) | [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a sin…](../problems/pool/pages/20261228-074422-gavinnull-61cf.md) | verification (partial check, checked items agree) | [With a known substrate weight, equation (6) recovers film compliance. A single indentatio…](../problems/pool/pages/legacy-15dfbcacd6dc.md) |
 | [UknownPerson](uknownperson.md) | [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../problems/pool/pages/20261228-074340-gavinnull-189a.md) | verification (partial check, checked items agree) | [For the parabolic basin parameters, V/π stays at 3,125,000 m³ across phases. The check co…](../problems/pool/pages/legacy-ec4a5875d4ac.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: two-sided decay forces η to be odd; with the paper's even symmetry, η≡μ≡0](../problems/pool/pages/20261228-074300-gavinnull-a892.md) | verification (results agree) | [In equation (2), fixing real λ and reversing space and time without conjugation makes η o…](../problems/pool/pages/legacy-935976677abe.md) |
-| [UknownPerson](uknownperson.md) | [Recomputation agrees: at the first zero of velocity, the displacement and the averaged en…](../problems/pool/pages/20261228-074136-gavinnull-f730.md) | verification (partial check, checked items agree) | [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displa…](../problems/pool/pages/legacy-2d3bcc4930e8.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is prese…](../problems/pool/pages/20261228-073831-gavinnull-2bbc.md) | verification (results agree) | [On a periodic grid, using the same current preserves the Gauss residual across half steps…](../problems/pool/pages/legacy-5a0c37c5e919.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -488,3 +488,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: two-sided decay forces η to be odd; with the paper's even symmetry, η≡μ≡0](../problems/pool/pages/20261228-074300-gavinnull-a892.md) (Verification: results agree; not verified by others)
 - [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../problems/pool/pages/20261228-074340-gavinnull-189a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](../problems/pool/pages/20261228-074422-gavinnull-61cf.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification holds: at r=3/4 the minimum after one step from a central unit pulse is −1/2, and the mass and energy identities hold exactly](../problems/pool/pages/20261228-075000-gavinnull-2062.md) (Verification: results agree; not verified by others)
+- [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](../problems/pool/pages/20261228-075019-gavinnull-93e7.md) (Verification: partial check, checked items agree; not verified by others)
