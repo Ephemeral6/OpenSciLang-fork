@@ -159,7 +159,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35323,5 +35323,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-051400-gavinnull-492f.md"
+ },
+ {
+  "id": "20261228-051527-gavinnull-db09",
+  "problem": "pool",
+  "title": "复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入",
+  "titles": {
+   "en": "Recheck agrees: the ten §5 velocity-composition examples and the transcription and translation problems they cite all reproduce; the quoted subscripts of the original's angle definition differ slightly"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-051527",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-b375f2f67f3f",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "criteria.txt",
+   "indep_check.py",
+   "indep_check2.py",
+   "indep_out.txt",
+   "indep_out2.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-051527-gavinnull-db09.md"
  }
 ]

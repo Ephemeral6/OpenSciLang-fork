@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:18 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:18 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/velocity-attack/non-collinear.json).
 
@@ -61,6 +61,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Collinear velocity addition expressed as multiplication](legacy-53fa449cd8ce.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b375f2f67f3f/original.json)
   - [How do two velocities of 3c/5 combine in different inertial frames?](legacy-ef80c2367068.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recheck agrees: the ten §5 velocity-composition examples and the transcription and translation problems they cite all reproduce; the quoted subscripts of the original's angle definition differ slightly](20261228-051527-gavinnull-db09.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
 
 ## Participate
 

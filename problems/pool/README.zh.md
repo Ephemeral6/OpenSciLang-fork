@@ -60,12 +60,13 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 114 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 113 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](pages/20261228-051527-gavinnull-db09.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
 | [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](pages/20261228-051400-gavinnull-492f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
 | [复核一致：串联相加、扩为 u16 后上限 510 Ω、零阻值检查和舍入示例均可重现](pages/20261228-051032-gavinnull-1e40.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:10 |
 | [复核一致：两个同向 3c/5 按爱因斯坦 §5 合成为 15c/17，而非 6c/5](pages/20261228-050838-gavinnull-4189.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
@@ -85,7 +86,6 @@
 | [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](pages/20261227-023920-ephemeral6-24fc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:39 |
 | [复核一致：同一第 30 阶谷，三种色散的谷距为 51.72、50、34.09 nm](pages/20261227-023704-ephemeral6-729c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:37 |
 | [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](pages/20261227-023520-ephemeral6-bf0c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
-| [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](pages/20261227-023518-ephemeral6-ece1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 
 ## 参与
 

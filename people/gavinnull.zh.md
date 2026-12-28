@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 26 条
+- [待验证题库](../problems/pool/README.zh.md) · 27 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 12 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](../problems/pool/pages/20261228-051527-gavinnull-db09.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](../problems/pool/pages/20261228-051400-gavinnull-492f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：串联相加、扩为 u16 后上限 510 Ω、零阻值检查和舍入示例均可重现](../problems/pool/pages/20261228-051032-gavinnull-1e40.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：两个同向 3c/5 按爱因斯坦 §5 合成为 15c/17，而非 6c/5](../problems/pool/pages/20261228-050838-gavinnull-4189.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [核对一致：欧姆第 24 节的 S = A/L 见英译第 478 页、德文版第 178 页](../problems/pool/pages/20261228-050833-gavinnull-f290.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致：牛顿推论一用同一时段的位移 AB、AC 构造平行四边形，对角线 AD 为合成位移](../problems/pool/pages/20261228-050742-gavinnull-f77a.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (365)
+## 我帮到了谁 (366)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](../problems/pool/pages/20261228-051527-gavinnull-db09.zh.md) | 验证 (结果一致) | [爱因斯坦第 5 节的十个速度合成算例](../problems/pool/pages/legacy-b375f2f67f3f.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](../problems/pool/pages/20261228-051400-gavinnull-492f.zh.md) | 验证 (结果一致) | [电压降计算中另外四组边界输入](../problems/pool/pages/legacy-65bb571b30a1.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：串联相加、扩为 u16 后上限 510 Ω、零阻值检查和舍入示例均可重现](../problems/pool/pages/20261228-051032-gavinnull-1e40.zh.md) | 验证 (结果一致) | [稳态直流支路中电阻相加的适用范围](../problems/pool/pages/legacy-f76d64e22988.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：两个同向 3c/5 按爱因斯坦 §5 合成为 15c/17，而非 6c/5](../problems/pool/pages/20261228-050838-gavinnull-4189.zh.md) | 验证 (结果一致) | [两个同为 3c/5 的速度在不同惯性系中如何合成](../problems/pool/pages/legacy-ef80c2367068.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [核对一致：欧姆第 24 节的 S = A/L 见英译第 478 页、德文版第 178 页](../problems/pool/pages/20261228-050833-gavinnull-f290.zh.md) | 验证 (结果一致) | [欧姆第 24 节讨论的稳态回路范围](../problems/pool/pages/legacy-1eb6c4e0628e.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：牛顿推论一用同一时段的位移 AB、AC 构造平行四边形，对角线 AD 为合成位移](../problems/pool/pages/20261228-050742-gavinnull-f77a.zh.md) | 验证 (结果一致) | [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -423,3 +423,4 @@
 - [复核一致：两个同向 3c/5 按爱因斯坦 §5 合成为 15c/17，而非 6c/5](../problems/pool/pages/20261228-050838-gavinnull-4189.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：串联相加、扩为 u16 后上限 510 Ω、零阻值检查和舍入示例均可重现](../problems/pool/pages/20261228-051032-gavinnull-1e40.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](../problems/pool/pages/20261228-051400-gavinnull-492f.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](../problems/pool/pages/20261228-051527-gavinnull-db09.zh.md)（验证：结果一致；未经他人验证）

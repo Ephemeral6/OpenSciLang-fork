@@ -60,12 +60,13 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 114 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 113 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recheck agrees: the ten §5 velocity-composition examples and the transcription and translation problems they cite all reproduce; the quoted subscripts of the original's angle definition differ slightly](pages/20261228-051527-gavinnull-db09.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
 | [Verified, results agree: the four caller-side misuse inputs for the voltage kernel and the no-vacuous-contract finding reproduce at the reference-model level](pages/20261228-051400-gavinnull-492f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
 | [Verification agrees: series addition, the 510 Ω bound after widening to u16, the zero-resistance check and the rounding examples reproduce](pages/20261228-051032-gavinnull-1e40.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:10 |
 | [Verification agrees: two codirectional 3c/5 compose to 15c/17 under Einstein's §5, not 6c/5](pages/20261228-050838-gavinnull-4189.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Agrees: D13 25 °C pairs 3 and 4 exceed ±5 GPa with opposite signs, mean −2.08 GPa; 35 of 70 pairs fall below −5](pages/20261227-023920-ephemeral6-24fc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:39 |
 | [Agrees: three dispersion curves sharing the order-30 dip at 1500 nm give gaps of 51.72, 50.00 and 34.09 nm](pages/20261227-023704-ephemeral6-729c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:37 |
 | [Holds: 13 of 17 ESR halo formulas are tied to units; pole ranges, tails and duplicate pairs reproduce; Table 3 labels the r/(θ0｜θ1｜^r) row rank 9, Table 1 rank 10](pages/20261227-023520-ephemeral6-bf0c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
-| [Agrees: with r = 0.93, sample 2 diffusivity uncertainty is 7.91% (21.03% if ignored); phase scaling counterexample holds](pages/20261227-023518-ephemeral6-ece1.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 
 ## Participate
 
