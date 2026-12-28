@@ -1,0 +1,6 @@
+max sum 255+255 = 510
+bit_length(510) = 9
+u16 max - 510 = 65025
+pairs = 65536 wrap mismatches = 0
+negative control, u8 result: wrap mismatches = 32640
+control 2*(3+4) = 14
