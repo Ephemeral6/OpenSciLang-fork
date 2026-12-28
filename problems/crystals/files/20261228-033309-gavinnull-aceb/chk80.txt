@@ -1,0 +1,22 @@
+== lower certificate, s = 2
+[certificate] deg p=80 roots of p in [0,inf) (own Descartes, sympy VAS)=(0, 0); deg G=87 roots of G in [0,inf)=(0, 0); p(0)=0.00626171 G(0)=0.000244141 -> A ok, B ok
+exact lower bound -H(0)/2 = -9.13167556676995743805975185918
+C from B-basis sum (j+2) a_j equals C exactly: True
+h(1/3) via U-basis == via monomials: True  value 2.34308524181
+h(7/2) via U-basis == via monomials: True  value -1.69998126766e-05
+== lower controls
+[p*(1+1e-12)] deg p=80 roots of p in [0,inf) (own Descartes, sympy VAS)=(0, 0); deg G=87 roots of G in [0,inf)=(0, 0); p(0)=0.00626171 G(0)=0.000244141 -> A ok, B ok
+[p*(1-1e-12)] deg p=80 roots of p in [0,inf) (own Descartes, sympy VAS)=(0, 0); deg G=87 roots of G in [0,inf)=(42, 42); p(0)=0.00626171 G(0)=0.000244141 -> A ok, B FAILS
+[s=2+1e-9] deg p=80 roots of p in [0,inf) (own Descartes, sympy VAS)=(0, 0); deg G=87 roots of G in [0,inf)=(2, 2); p(0)=0.00626171 G(0)=0.000244141 -> A ok, B FAILS
+[a0-1e-4] deg p=80 roots of p in [0,inf) (own Descartes, sympy VAS)=(14, 14); deg G=87 roots of G in [0,inf)=(1, 1); p(0)=0.00616171 G(0)=0.000244141 -> A FAILS, B FAILS
+== dual certificate
+rows 81 (k 40, x 41); min multiplier >= 0: True; k values >= 0: True; x in [-1,1): True
+delta = 2.94249e-42
+upper bound M/(1+delta) = -9.13167556676995743708912020524
+width upper - lower = 9.7063165e-19  lower<=upper: True
+claimed: -9.131675566769957438060 <= L <= -9.131675566769957437089 -> True
+== dual controls
+max multiplier (row 54, x) *(1+1e-9): delta=305479.0276 bound=-2.98928726858e-05
+last multiplier set to 0: delta=8.941e+13 bound=-1.021e-13
+k rows scaled as -p(k)<=0: delta=1.845e+15 bound=-4.95e-15
+time 23.1s
