@@ -3773,7 +3773,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3839,7 +3839,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39876,5 +39876,59 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-092828-gavinnull-74c4.md"
+ },
+ {
+  "id": "20261228-093158-gavinnull-d137",
+  "problem": "pool",
+  "title": "复算一致：137 行中 23/22 行不相容，季总量 74448,1 对月合计 7448,11",
+  "titles": {
+   "en": "Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-093158",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-bac4b15aad4d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_months.out",
+   "check_months.py",
+   "check_table.out",
+   "check_table.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-093158-gavinnull-d137.md"
+ },
+ {
+  "id": "20261228-093335-gavinnull-85ac",
+  "problem": "pool",
+  "title": "复核一致：P 窗时延下 Eq.19 的 1e-15 下限使米制 q ≥ 5.5 无定义，厘米制全部保留",
+  "titles": {
+   "en": "Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-093335",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-4c1f0f4b1fb7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "floor_check.out",
+   "floor_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-093335-gavinnull-85ac.md"
  }
 ]

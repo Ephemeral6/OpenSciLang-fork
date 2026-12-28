@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:31 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 14:31 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/evap-590de83f895b/net-norm-eta-domain.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 按显示精度给舍入留出�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-bac4b15aad4d/original.json), 30 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](20261228-093158-gavinnull-d137.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:31 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:32 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 14:32 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/quake-a057421b7059/quake-unit-floor-site-distance.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 合成幂律算例中，位移�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-4c1f0f4b1fb7/original.json), 30 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](20261228-093335-gavinnull-85ac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:33 |
 
 ## Participate
 

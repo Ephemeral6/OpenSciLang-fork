@@ -36,7 +36,7 @@
 | 2021 | [Long-term variations in actual evapotranspiration over the Tibetan Plateau](https://doi.org/10.5194/essd-13-3513-2021)  | `evap-7f88abbb5369` | [1](../../../pool/pages/20261226-072815-gavinnull-43d4.zh.md) [2](../../../pool/pages/legacy-be0220429f34.zh.md) |
 | 2021 | [Synthesis of global actual evapotranspiration from 1982 to 2019](https://doi.org/10.5194/essd-13-447-2021)  | `evap-2a8a03a54c32` | [1](../../../pool/pages/legacy-7c8cc920e32e.zh.md) |
 | 2020 | [Evapotranspiration over agroforestry sites in Germany](https://doi.org/10.5194/bg-17-5183-2020)  | `evap-722823101c33` | [1](../../../pool/pages/20261226-060834-gavinnull-0d06.zh.md) [2](../../../pool/pages/legacy-bd2ed6ba47e8.zh.md) |
-| 2020 | [Irrigation Effect on Evapotranspiration (in Absheron)](https://doi.org/10.33619/2414-2948/60/21)  | `evap-590de83f895b` | [1](../../../pool/pages/legacy-bac4b15aad4d.zh.md) |
+| 2020 | [Irrigation Effect on Evapotranspiration (in Absheron)](https://doi.org/10.33619/2414-2948/60/21)  | `evap-590de83f895b` | [1](../../../pool/pages/20261228-093158-gavinnull-d137.zh.md) [2](../../../pool/pages/legacy-bac4b15aad4d.zh.md) |
 | 2019 | [Spatio-Temporal Variability of Drought in Pakistan Using Standardized Precipitation Evapotranspiration Index](https://doi.org/10.3390/app9214588)  | `evap-cd854a462209` | [1](../../../paper-check/pages/20261227-121021-gavinnull-4683.zh.md) [2](../../../paper-check/pages/drought-pakistan-tau-typo.zh.md) |
 | 2018 | [Historical gridded reconstruction of potential evapotranspiration for the UK](https://doi.org/10.5194/essd-10-951-2018)  | `evap-5c95afc0f025` | [1](../../../pool/pages/legacy-98ef89078314.zh.md) |
 

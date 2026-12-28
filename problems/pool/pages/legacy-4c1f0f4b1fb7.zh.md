@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 14:32 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 14:32 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/quake-a057421b7059/quake-unit-floor-site-distance.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-4c1f0f4b1fb7/original.json)，30 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：P 窗时延下 Eq.19 的 1e-15 下限使米制 q ≥ 5.5 无定义，厘米制全部保留](20261228-093335-gavinnull-85ac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:33 |
 
 ## 参与
 

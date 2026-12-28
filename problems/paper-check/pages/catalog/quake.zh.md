@@ -16,7 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [Ground-motion dataset for shallow earthquakes in Colombia](https://doi.org/10.5194/essd-18-7403-2026)  | `quake-8a6a3caf471e` | [1](../../../pool/pages/legacy-a3630d7191e6.zh.md) |
-| 2026 | [Scaling Analysis of Seismic Ground Motion Signals](https://doi.org/10.3390/e28090972)  | `quake-a057421b7059` | [1](../../../pool/pages/legacy-4c1f0f4b1fb7.zh.md) |
+| 2026 | [Scaling Analysis of Seismic Ground Motion Signals](https://doi.org/10.3390/e28090972)  | `quake-a057421b7059` | [1](../../../pool/pages/20261228-093335-gavinnull-85ac.zh.md) [2](../../../pool/pages/legacy-4c1f0f4b1fb7.zh.md) |
 | 2024 | [Estimating ground motion intensities using simulation-based estimates of local crustal seismic response](https://doi.org/10.5194/nhess-24-3519-2024)  | `quake-a09c6e528d0e` | [1](../../../pool/pages/legacy-286fa6e394dd.zh.md) |
 | 2024 | [Modelling seismic ground motion and its uncertainty in different tectonic contexts: challenges and application to the 2020 European Seismic Hazard Model (ESHM20)](https://doi.org/10.5194/nhess-24-1795-2024)  | `quake-c954d45eb440` | [1](../../../pool/pages/legacy-e51f6d70a23e.zh.md) |
 | 2022 | [Directional amplification and ground motion polarization in Casamicciola area (Ischia volcanic island) after the 21 August 2017 Md 4.0 earthquake](https://doi.org/10.3389/feart.2022.999222)  | `quake-908bbf75e17e` | [1](../../../pool/pages/legacy-18a28fa03094.zh.md) |
