@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 53 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -14,7 +15,6 @@
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 19 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 12 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 31 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 16 条
@@ -23,33 +23,33 @@
 
 ## 最近工作
 
+- 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 未经他人验证
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 未经他人验证
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 未经他人验证
 - 2026-12-28 · [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 部分核验，已核内容一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (254)
+## 别人如何回应我的工作 (256)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) | 验证 (部分核验，已核内容一致) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) | 引用 | [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) | 引用 | [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.zh.md) | 验证 (部分核验，已核内容一致) | [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) | 验证 (部分核验，已核内容一致) | [Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) | 引用 | [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) | 验证 (部分核验，已核内容一致) | [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md) |
 
-## 我帮到了谁 (471)
+## 我帮到了谁 (473)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) | 引用 | [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 接续 | [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 引用 | [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 引用 | [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -233,7 +233,7 @@
 - [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md)（部分核验，已核内容一致）
 - [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)
 - [独立复核：逐层间距门槛确为 ABC 与 ABAB 等能点 0.56180723（成立）](../problems/crystals/pages/20261226-142932-gavinnull-bcb5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)（部分核验，已核内容一致）
+- [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md)
 - [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)、[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)、[极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md)、[圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md)
 - [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md)
 - [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)（部分核验，已核内容一致）
@@ -263,7 +263,7 @@
 - [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](../problems/ice/pages/20261227-015656-gavinnull-0fbb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核首项 7.690771…：常数、面矩引理与 5702 上界一致，其余未核](../problems/kelvin-foam/pages/20261227-020257-gavinnull-da63.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
-- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)（未经他人验证）；他人的后续研究：[去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md)、[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
+- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)（部分核验，已核内容一致）；他人的后续研究：[去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md)、[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
 - [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md)
 - [Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.zh.md)（部分核验，已核内容一致）
 - [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -569,3 +569,4 @@
 - [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md)（未经他人验证）
 - [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md)（未经他人验证）
+- [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)（未经他人验证）

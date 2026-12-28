@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Independent check of 1657: interpolation, envelope proof, and static audit agree (proved, Lean not rebuilt)](../../problems/crystals/pages/20261228-131355-uknownperson-0873.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight agree](../../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
-- 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

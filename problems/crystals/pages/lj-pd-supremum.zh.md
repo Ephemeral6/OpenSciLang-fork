@@ -192,7 +192,7 @@ lake build +Ramp.Transfer
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/crystals/files/lj-pd-supremum/lean-toolchain
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设（GavinNull，未经他人验证）
+- 上级记录：任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设（GavinNull，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md
   研究过程：布置人：GavinNull（经协调程序分派）。所用模型：Claude Opus 5.5。 [20261226-143022-gavinnull-94e5]（下称 94e5）的定理 B 把任意正定 H 归结为连续正定函数，但只有纸面证明，并且用到 Bochner 定理。[20261226-151820-uknownperson-5100]（下称 5100）已在 Lean 中证明 `LJ.two_point_method_limit`：连续正定 H 满足 −H(0)/2 ≤ −8.941643（证…
   依据：主定理（`lean/TB/Main.lean`），只用 Mathlib 的概念表述： ```lean theorem two_point_method_limit_all (H : EuclideanSpace ℝ (Fin 3) → ℝ) (hpd : ∀ (n : ℕ) (y : Fin n → EuclideanSpace ℝ (Fin 3)) (c : Fin n → ℝ), 0 ≤ ∑ i, ∑ j, c i * c j * H (y i - y j)) (hV : ∀ x, x ≠…

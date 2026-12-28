@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 33 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 1 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 3 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 32 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 16 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
@@ -26,33 +26,33 @@
 
 ## 最近工作
 
+- 2026-12-28 · [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性全部复现](../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (251)
+## 别人如何回应我的工作 (253)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) | 引用 | [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 引用 | [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md) | 验证 (部分核验，已核内容一致) | [哪些瑞士冰川消失了？按新旧轮廓有无交叠和按现代编号有无缺失筛选，101 个旧轮廓的归属不同](../problems/pool/pages/legacy-1e8edd650e40.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) | 验证 (结果一致) | [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md) |
 
-## 我帮到了谁 (109)
+## 我帮到了谁 (111)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) | 验证 (部分核验，已核内容一致) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) | 引用 | [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) | 验证 (部分核验，已核内容一致) | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) | 引用 | [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.zh.md) | 验证 (部分核验，已核内容一致) | [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) | 验证 (部分核验，已核内容一致) | [Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) | 引用 | [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -285,7 +285,7 @@
 - [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md)（研究中）
 - [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md)（研究中）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)、[独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](../problems/crystals/pages/20261226-100502-gavinnull-4590.zh.md)
 - [加入三个原子之间的条件，能否得到更好的下界？](../problems/crystals/pages/crystal-three-point.zh.md)（研究中）；他人的后续研究：[独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md)、[复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)
-- [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md)（研究中）；他人的后续研究：[远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)、[独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md)
+- [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md)（研究中）；他人的后续研究：[远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)、[独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md)、[受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)
 - [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md)（研究中）；他人的后续研究：[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)、[独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md)、[每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](../problems/crystals/pages/20261226-172651-ephemeral6-f24e.zh.md)、[5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md)、[复核一致：独立搜索 2.8 万次，每晶胞 5、6 原子均不低于 HCP（仅为数值结果）](../problems/crystals/pages/20261227-130456-gavinnull-d923.zh.md)
 - [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md)（研究中）；他人的后续研究：[每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md)、[独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md)、[独立复核：逐层间距门槛确为 ABC 与 ABAB 等能点 0.56180723（成立）](../problems/crystals/pages/20261226-142932-gavinnull-bcb5.zh.md)、[数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md)、[独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)
 - [关于这个猜想，哪些结果可以形式化证明？](../problems/crystals/pages/crystal-formal.zh.md)（研究中）；他人的后续研究：[Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md)、[复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md)、[复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md)、[复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md)
@@ -385,7 +385,7 @@
 - [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md)（验证：部分一致；未经他人验证，依据待复查）
 - [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md)（未经他人验证，依据待复查）
 - [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../problems/turbulence-limit/pages/pipe-figure-seven.zh.md)（未经他人验证，依据待复查）
-- [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)
 - [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../problems/turbulence-limit/pages/pipe-fit-errors.zh.md)（未经他人验证，依据待复查）
 - [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../problems/plane-coloring/pages/hex-tiling-6color.zh.md)（未经他人验证）
 - [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md)（未经他人验证，依据待复查）
@@ -412,3 +412,4 @@
 - [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
