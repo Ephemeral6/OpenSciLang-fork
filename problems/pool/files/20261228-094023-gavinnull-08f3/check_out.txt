@@ -1,0 +1,13 @@
+threshold factor 1-1/alpha = 0.95 ; minimum Tbar allowing a negative active day: 282.10526315789474 K
+base   : Tbar=284.210526 K R1=0.0000 m3 sum(R)-RM=0.000e+00 min w=0.000e+00 clipped excess=0.0000 m3
+warm+0.1: Tbar=284.213860 K R1=-7.4279 m3 sum(R)-RM=0.000e+00 min w=-7.428e-06 clipped excess=7.4279 m3
+dR_1 per m3 of R_M: -7.4278964217909375e-06 ; R_M giving -19 m3: 2557924.736842105 m3
+linear dw1 for +0.1 K: -7.42798353909465e-06
+record last=284.1: Tbar=283.996667 K R1=19.0004 m3 sum(R)-RM=0.000e+00 min w=7.434e-06 clipped excess=0.0000 m3
+   exact R1 = 1618819/85199 ; exact sum = 2556030 ; clipped sum = 2556030
+record last=284.2: Tbar=284.000000 K R1=0.0000 m3 sum(R)-RM=0.000e+00 min w=0.000e+00 clipped excess=0.0000 m3
+   exact R1 = 0 ; exact sum = 2556030 ; clipped sum = 2556030
+record last=284.3: Tbar=284.003333 K R1=-19.0000 m3 sum(R)-RM=0.000e+00 min w=-7.433e-06 clipped excess=19.0000 m3
+   exact R1 = -19 ; exact sum = 2556030 ; clipped sum = 2556049
+two active days: w(268.1 K) = 5343/10726 ; check 5343/10726: True
+one active day: w(268.1 K) = 1
