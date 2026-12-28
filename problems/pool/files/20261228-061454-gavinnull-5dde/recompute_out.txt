@@ -1,0 +1,15 @@
+a (4pi^2) [AU] = 0.12601801
+R* from eq.(9) [Rsun] = 2.5421667
+R*=1.00, 4pi^2               a/R*=   27.097924  T14=  2.64888 h  T23=  2.49451 h  approx P/pi*(1+k)/(a/R)=2.64824 h
+R*=eq9, 4pi^2                a/R*=   10.659381  T14=  6.74279 h  T23=  6.34888 h  approx P/pi*(1+k)/(a/R)=6.73227 h
+table a/R*=27.09             a/R*=       27.09  T14=  2.64965 h  T23=  2.49524 h  approx P/pi*(1+k)/(a/R)=2.64902 h
+R*=1.00, 4pi (as printed)    a/R*=     39.6874  T14=  1.80838 h  T23=  1.70302 h  approx P/pi*(1+k)/(a/R)=1.80818 h
+R*=eq9, 4pi (as printed)     a/R*=   15.611644  T14=  4.60003 h  T23=  4.33171 h  approx P/pi*(1+k)/(a/R)=4.59669 h
+alt consts Rsun=6.957e+8: a/R*(R*=1)=27.0982, a/R*(eq9)=10.65949, T14 eq9=6.74272 h
+alt consts Rsun=6.96e+8: a/R*(R*=1)=27.08652, a/R*(eq9)=10.65489, T14 eq9=6.74564 h
+ratio check a/R*(1)/a/R*(eq9) = 2.5421667
+baseline M*=1: a/R* = 18.3697  T14 = 3.9086 h  samples(30 min) = 7.817
+R*=1.00, 4pi^2 samples in T14 at 30 min cadence = 5.2978
+R*=eq9, 4pi^2 samples in T14 at 30 min cadence = 13.486
++10% M*: R* change = 7.923 %,  a/R* change = -4.35 %
+Rp for rp=0.03: R*=1 -> 3.272 R_earth(equatorial 6378.1 km); R*=eq9 -> 8.319
