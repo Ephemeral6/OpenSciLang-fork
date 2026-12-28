@@ -1,0 +1,17 @@
+A1 Eq.(7) root satisfies integrated Eq.(6): True
+A2 rationalised root equals Eq.(7) root: True
+A3 limit mw->mn: H*c*sigma*t/(6*L*mu_n) | Eq.(8): H*c*sigma*t/(6*L*mu_n) True
+A4 fill time t_f = 3*L**2*(mu_n + mu_w)/(H*c*sigma)
+A5 F(x) = lambda*x**2/2 - x**2/2 + x ; tau = K t/(mn L^2) = H*c*sigma*t/(6*L**2*mu_n) ; F(1) = (lambda + 1)/2 ; F'(x) = lambda*x - x + 1
+A6 radicand at t_f (mu_w<mu_n allowed): L**2*mu_w**2
+B1 lambda = 3  tau(0.5 s) = 1/4
+B2 tau_fill = 2  t_fill [s] = 4
+C0 example lambda=3, tau=1/4, bits=8 grid: (53, 54, 256)  root: (53, 54)  exact x = 0.20710678118654752
+C1 grid vs root brackets: 32580 admissible cases, 0 mismatches, 0 undecided, 28365 rejected (tau>tau_fill), 117 exact hits (width 0)
+C2 max integer seen incl. worst-case A bound: 9007199254740992 <= 2^53: True  2^53 = 9007199254740992
+C3 tau=tau_fill, lambda=3/1 (c/d=2/1), bits=16: (65536, 65536, 65536) ; lambda=1/3, tau_fill=2/3, bits=16: (65536, 65536, 65536) ; tau slightly above (2/1+1/1024): None
+C4 lambda=1, tau=5/16, bits=4: (5, 5, 16)  (expect exact 5/16 -> k=5)
+D1 ODE (Eq. 6) l(0.5 s)/L = 0.20710678118657874  closed form = 0.20710678118654752  in [53/256,54/256]: True
+D2 ODE l(4 s)/L = 1.0000000000003006  (expect 1, fill)
+N1 if H were the half-gap: x = 0.11237243569579453  in bracket: False
+N2 B without factor 2 gives k = 28 (not 53)
