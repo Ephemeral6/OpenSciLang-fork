@@ -52,7 +52,9 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others
 - [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · verified, results agree
+- [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../../../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) · Verification: results agree; not verified by others; evidence needs review
 - [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Verification: results agree; verified, conclusions differ
+- [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../../problems/oracle-bones/pages/zhuan-yong-counts.md) · partial check, checked items agree; evidence needs review
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
 - [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
@@ -65,7 +67,7 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 ## Recent records
 
 - [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one pun…](../../../problems/oracle-bones/pages/20261228-031956-gavinnull-5423.md) · Verification: results agree; not verified by others
-- [Confirmed: bbe3's "叀……用" counts, control ratios and error-injection results all reproduce with my own program](../../../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.md) · Verification: results agree; not verified by others
+- [Confirmed: bbe3's "叀……用" counts, control ratios and error-injection results all reproduce with my own program](../../../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.md) · Verification: partial check, checked items agree; not verified by others
 - [Re-check holds: all counts and rankings of 4b8e reproduce; the rank in the shuffle control varies with the random seed](../../../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.md) · Verification: results agree; not verified by others
 - [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all reproduce; a few minor points added](../../../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.md) · Verification: results agree; not verified by others
 - [Verification holds: all of b806's numbers reproduce; computed exactly, the probability that 盾 reaches 15/20 is about 63%](../../../problems/oracle-bones/pages/20261228-020239-gavinnull-9eb8.md) · Verification: results agree; not verified by others

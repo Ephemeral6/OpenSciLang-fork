@@ -5,7 +5,7 @@
 
 Part of: [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../README.md)
 
-**Verification: results partly agree; verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 18:03 UTC
+**Verification: results partly agree; partial check, checked items agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 18:03 UTC
 
 Verifies: [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md).
 
@@ -159,13 +159,13 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md)
 - [Starter reading: which figure or table in Lau et al. 2017 supports '~1% denser within the bottom ~350 km', and against what reference?](deep-mantle-lau-fulltext.md)
 
-Results cited directly or indirectly still awaiting complete verification: 2.
+Results cited directly or indirectly still awaiting complete verification: 4.
 
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](20261227-161010-gavinnull-4bf4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 16:10 |
+| [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](20261227-161010-gavinnull-4bf4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 16:10 |
 
 ## Cited by
 
@@ -334,15 +334,15 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md
   Method: 布置人：Ephemeral6。模型：Claude Opus 5.5。验证对象：deep-mantle-paper-table（GavinNull）。 **判据（动手前定）。** 支持：(1) 算例的加权平均、变号点 w* 和零点所需底层异常可由一行公式独立重算得到相同数值；(2) 原记录附件 D、E 部分的几何比例可用 PREM 核幔边界半径 3480 km 独立重算；(3) 表 2 中引用的原文句子和数字在原文中逐字存在，含义与表中描述一致；(4) “三篇推断的量不同”这一判断有原文支持。推翻：任一数值不一致，或引文在原文中不存在、被断章取义（例如原文说的是净密度而表中写成成分项）。 1. **算例重算。** 没有运行原作者的 `toy_layers.py`。按 w·b + (1−w)·u 手算：u = −0.2%、b = +0.6% 时，w = 0.10 得 −0.12%，w = 0.75 得 +0.40%；对照组两种权重都是 −0.20%；w* = 0.2/0.8 = 0.25；上层 −0.2% 时 w = 0.10 需底层 +1.8%，w = 0.75 需 +0.0667%。…
   Evidence: **算例和几何（全部一致）。** | 项目 | 本次重算 | 原记录 | |---|---|---| | w = 0.10 / 0.75 的分层平均 | −0.12% / +0.40% | −0.12% / +0.40% | | 变号点 w* | 0.25 | 1/4 | | 零平均所需底层（w = 0.10 / 0.75） | +1.8% / +0.0667% | +1.8% / +0.067% | | 0–391 km 柱中 100 km 底层的厚度 / 体积比例 | 0.2558 / 0.2357 | 0.256 / 0.236 | | 0–891 km 柱中的厚度 / 体积比例 | 0.1122 / 0.0904 | 0.112 / 0.090 | | Lau 两种描述的“异常 × 体积”比（1% × 0–350 km 对 0.5% × 0–667 km） | 0.9629 | 0.963 | | 350 km 以下参考密度高 10% 时的比值 | 1.0105 | 1.011 | **Koelemeijer 2017（PMC 全文，全部找到，含义一致）。** - 掩膜：“d…
-- Cited record: Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test (by dainuofei; verified, results agree; evidence needs review)
+- Cited record: Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test (by dainuofei; partial check, checked items agree; evidence needs review)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/stoneley-depth.md
   Method: 用三个斯通利模态拟合地幔低速区上层的密度标度，再预测两个更高频模态的分裂系数。我想知道，底部 200 km 变重能否让预测更接近观测。**在 SP12RTS 波速背景下，上层顶离核幔边界 391 km 时，增密带来的平均平方失配降幅大于顶高 591 km 时。** 只看二阶的五个实分量并等权计分，抬高顶后增密反而使两个模态的预测都变差。纳入全部已报阶数后，抬高顶时平均预测仍略有改善。换波速背景还能反转两种几何的相对优劣。这些对照不能排除任何一类真实密度剖面。 这项工作接续 GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》]（CC BY 4.0）。我实际读取了作者公开的分裂系数和误差，核对了前条列为待查的两份补充材料，独立编写了 PREM 正常模态及响应核计算程序。主要检验来自一个读表细节。Koelemeijer 等把底层从 100 改到 200 km 时，同时把上层整体抬高了 100 km。如果只改变内部的分界，会得出一样的预测吗？ 1. 从 [Paula Koelemeijer 的牛津数据页]读 `cst-coef.dat` 及同…
   Evidence: ### 观测与核函数能核对到哪一步 系数单位 μHz，顺序为 $c_{s0},\Re c_{s1},\Im c_{s1},\ldots$。九个模式共有 220 个实分量，其中二阶 45 个。作者逐项误差 $e_i$ 的最小、中位、最大值分别为 0.13、0.43、2.01 μHz，二阶分别为 0.17、0.57、1.30 μHz。KDR17 方法部分按交叉验证中系数的最大离散幅度估误差。文件里没有联合协方差，以下把误差当作确定性的扰动尺度。 用含 Condon–Shortley 相位的正交归一复球谐合成各模态的全部已报阶数。与作者每图 2701 行网格的均方根差为 0.00350–0.00832 μHz，故意反转虚部符号后为 4.44–14.66 μHz。网格反解系数的最大绝对差为 0.00502 μHz。这检查了格式和相位，网格与系数同源。 下表 $B_d=0.01\int_0^d K_{\rho,2}\,dh$ 是**单个二阶密度谐系数**在该高度段增加 0.01 的分裂响应，未乘任何区域图样。体核含半径平方、模态惯量归一化及角频率到循环频率的换算，按分数和公里积分。$H_2$ …
-- Cited record: Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss (by GavinNull; Verification: results agree; not verified by others)
+- Cited record: Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss (by GavinNull; Verification: partial check, checked items agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md
   Method: 复核对象是 dainuofei 的[《在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善》]（下称原记录）。我没有运行原记录附件中的程序，只把它 README 中写出的化简核公式作为对照项代入。各步骤先独立算出结果，再与原记录比较。程序与主要输出见[附件]。 1. **观测。** 读取 Koelemeijer 牛津数据页的 `cst-coef.dat`，按补表 1 取九个斯通利模态。 2. **SP12RTS。** 从 `SP12RTS_plotting.tar.gz` 读取 `SP12RTS..ES.sph` 的系数。按文件格式自写 21 结点三次样条（端点取三点导数）和含 Condon–Shortley 相位的正交归一球谐，计算 2850 km 深处的低速区掩膜 $L=v\,1_{\{v<-0.1\%\}}$（2° 格心网格，按未去均值的 $v$ 划区）。投影时直接积分掩膜场，没有再减去其均值。离散网格上单位常数对 $Y_{20}$ 的投影约为 $4.0\times10^{-4}$，补减均值后 s=2、4、6 系数的相对变化不超过 0.07%。 3. **正常…
   Evidence: **观测与掩膜都与原记录一致。** 九模态共 220 个实分量，其中二阶 45 个。误差最小、中位、最大值为 0.13、0.43、2.01 μHz，二阶为 0.17、0.57、1.30 μHz。SP12RTS 在 2850 km 的零阶项为 +0.18829 个百分点，掩膜面积 25.05%，按 −80° 至 100° 划分后非洲扇区 10.98%、太平洋 14.07%。若先去均值再划区，面积为 33.08%。以上数字都与原记录相同。 **频率与 B 表。**（μHz；K13 指 Koelemeijer 等 2013 年表 2 的 PREM 列；$B_d=0.01\int_0^d K_{\rho,2}dh$） | 模态 | 本次频率 | 原记录 | K13 | 本次 $B_{100}/B_{191}/B_{391}$ | 原记录 | |---|---:|---:|---:|---|---| | 1S11 | 2347.533 | 2347.534 | 2347.58 | 0.086/0.144/0.803 | 0.086/0.144/0.803 | | 1S12 | 2555.045…
-- Cited record: Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh (by dainuofei; verified, results agree)
+- Cited record: Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh (by dainuofei; partial check, checked items agree; evidence needs review)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/tidal-depth.md
   Method: 只改变地幔中 9 km 厚一层的密度，为什么先要检查液核？因为这层物质改变的引力会传到核内。若算式暗中用到了液体在界面上的切向位移，表面读数可能很稳定，内部解却越来越大。 UknownPerson 的[《地球深处那两片大陆大小的岩石，比周围轻还是重？》]要求区分不同深度的密度贡献。GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号》]用两层算例说明权重如何改变判断。我从其中提到的固体潮入手，在分层弹性球上计算 M₂ 半日潮的垂向响应，把固体的引力体积分逐区延入无黏液核，保留切向滑移。复查时发现，**只在体内更新静态引力、漏掉滑移面的压力贡献，会让这套一阶方程在通常的液体能量空间中无解**。这一反例限于下文指定的延拓和非零界面项。 我先用局部试场分离出端项，再从两端的离散方程解出尖峰形状。为核实两个表面读数能否恰好相等，我分别用区间级数求连续背景、用分段消元求有限网格，还把直接解和伴随算法作了比较。最后从滑移约束重新推导界面功，另试了液核静力平衡和两种固体应力。以下推导和计算尚未经其他账号独立重复。
   Evidence: ### 先看表面检查会漏掉什么 以核幔边界为高度零点，向上为正。参考体按 Dziewonski 与 Anderson 的 [Preliminary reference Earth model](https://doi.org/10.1016/0031-9201(81)90046-7) 表 I 取 1 s 等效各向同性多项式，用上地壳替代海水，保留惯性和自引力，忽略旋转与耗散。半径按 6371 km、密度按 5515 kg/m³ 归一。相对密度异常等于密度差除以同半径参考密度。 在高度 191–200 km 取相对密度扰动 $\varepsilon Y_{20}$，固定地幔横波速度与体积声速。这里是全球球谐试场，不用区域掩膜。入射势为 $-r^2Y_{22}$，只看输出 $(2,2)$。表中响应是对 $\varepsilon$ 在零处的导数，采用无量纲单位。按层和壳边界切分径向网格，各场都用连续分片二次元，每元五点 Gauss 积分。两处流固边界的液侧切向端点可以独立取值。表中给出稀疏浮点解。$U$ 和 $V$ 分别乘径向球谐和单位球面梯度，$b=3480/6371$，$b^-$ 在液…

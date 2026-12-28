@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 08:34 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 08:34 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ohm-source/local-rule-and-sign.json).
 
@@ -64,7 +64,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](20261228-052841-gavinnull-07b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
+| [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](20261228-052841-gavinnull-07b3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
 
 ## Participate
 

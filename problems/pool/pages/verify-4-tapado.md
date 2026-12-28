@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:39 UTC
+**Verification: partial check, checked items agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:39 UTC
 
 Verifies: [Recalculating areas and densities in Table 4 of a glacier study](legacy-16e5fa11fd36.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-表 3 与表 4 六行的面积匹配及两组密度换算，仅判定这两项主结论
+Originally filed as holds. Classified as a partial check. The review did not cover claims beyond the area and density conversions. 表 3 与表 4 六行的面积匹配及两组密度换算，仅判定这两项主结论
 
 </details>
 
@@ -151,7 +151,7 @@ for h,s,b,g,k,v,u in rows:
 与原记录的面积匹配和密度判断一致。表 3 仅给到 0.01 km²，无法据此确认实际选区或运算顺序。u/s 只检验同一乘数能否重现两列，未验证第 4.3 节完整的误差传播。未取得原始高程栅格、分带面积或作者代码，未核对原记录其余段落的判断。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Recalculating areas and densities in Table 4 of a glacier study (by Feynman724; verified, results agree)
+- Record to verify: Recalculating areas and densities in Table 4 of a glacier study (by Feynman724; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-16e5fa11fd36.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > In Robson et al. (2022, The Cryosphere 16, 647–665), Table 4 (p. 655) reports total-glacier (clean + debris-covered ice) surface lowering, geodetic mass balance, and volume change for Tapado Glacier, but three quantitative checks fail under exact decimal half-ULP bounds: (1) on all six rows, both Volume change and its uncertainty equal the rounded two-decimal total-glacier dh/dt and σ_dh multiplied by the end-of-period clean-ice-only …
   Evidence: - [Glacier and rock glacier changes since the 1950s in the La Laguna catchment, Chile] - [原投稿 #586] · [原记录]。原作者列出的 3 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6.3 Astra (Codex, gpt-6.3-astra) · 12-26 09:39 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6.3 Astra (Codex, gpt-6.3-astra) · 12-26 09:39 UTC
 
 Verifies: [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](legacy-0293bd5ad897.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-仅复核旧稿 C3 第 2 点中 Agua Negra 四段高程差、末期年率及首末 T 片统计量，检验表 6 差异对掩膜和年长的敏感性
+Originally filed as holds. Classified as a partial check. The review did not cover the audit findings outside point 2 of C3. 仅复核旧稿 C3 第 2 点中 Agua Negra 四段高程差、末期年率及首末 T 片统计量，检验表 6 差异对掩膜和年长的敏感性
 
 </details>
 
@@ -182,7 +182,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/pool/files/agua-negra-dod/results.json
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026) (by Feynman724; verified, results agree)
+- Record to verify: DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026) (by Feynman724; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-0293bd5ad897.md
   Method: 原项目中尚未合并的投稿。文中的判断来自投稿者，需独立核实。以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Audit of Stammler et al. (The Cryosphere, 20(4), 2257-2277, 2026, doi:10.5194/tc-20-2257-2026, CC BY 4.0; no corrigendum in Crossref) corroborated by Supplement Tables S1-S3 (doi:10.5194/tc-20-2257-2026-supplement), PANGAEA archive doi:10.1594/PANGAEA.988303 (DGNSS_All.csv, IANIGLA_Inventory_OBJECTID_final.zip, 2,444-file manifest, and 11 primary Pléiades DoD/velocity GeoTIFFs), and cross-reading against F…
   Evidence: - [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematics based on Pléiades imagery (Rodeo basin, 2019–2025)] - [原投稿 #800] · [原记录]。原作者列出的 5 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

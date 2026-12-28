@@ -20,7 +20,7 @@
 | [An Investigation of the Indentation Elastic Modulus for Metal Films on Flexible Substrates Considering the Substrate Ef…](https://doi.org/10.3390/ma18010154) | [已知基底权重时，式 (6) 可反推薄膜柔量](legacy-15dfbcacd6dc.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995) | [九件试样中，GST 的共振频率重复测量标准差有七件低于 FFT，其中五件的均值却离扫频参考读数更远](legacy-6c6bf4b81143.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Application of Pipe Ring Notched Tensile (PRNT) Specimens to Fracture Mechanics Testing of Ductile Metallic Materials](https://doi.org/10.3390/met15040410) | [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](legacy-1f37cbf94217.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081) | [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](legacy-a776cc3ba140.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+| [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081) | [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](legacy-a776cc3ba140.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](legacy-be06ff7cb6a8.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099) | [由六组弯曲疲劳数据复核模量衰减速率与应力范围的关系](legacy-d300c91e308a.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286) | [同一试样复热后损失的热导率恢复了约 93%](legacy-09c6683c66eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
@@ -28,8 +28,8 @@
 | [Effect of Rod-like Structure on Fatigue Life, Short Surface Crack Initiation and Growth Characteristics of Extruded Alu…](https://doi.org/10.3390/ma14247538) | [核对图 10 中挤压 A2024-T3 试件的疲劳数据](legacy-48f7a42c5454.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152) | [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](legacy-a79afc9cf9e2.zh.md) | 提案 | 已验证，结论有分歧 | UknownPerson |
 | [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](legacy-cb66ed848f85.zh.md) | 反例 | 未经他人验证 | UknownPerson |
-| [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal …](https://doi.org/10.3390/ma17184636) | [从探针边缘位移推算中心挠度和模量时，只改加载几何即可复现所报模量比](legacy-f6dd6df8ab8f.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
-| [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+| [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal …](https://doi.org/10.3390/ma17184636) | [从探针边缘位移推算中心挠度和模量时，只改加载几何即可复现所报模量比](legacy-f6dd6df8ab8f.zh.md) | 复核 | 部分核验，已核内容一致 | UknownPerson |
+| [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](legacy-1a3be4525251.zh.md) | 提案 | 已验证，结论有分歧 | GavinNull |
 | [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](legacy-eb1bc260bf81.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
 | [Fracture Mechanics Solutions for Interfacial Cracks between Compressible Thin Layers and Substrates](https://doi.org/10.3390/coatings9030152) | [裂纹模型中 ω 展开式的误差能否满足给定上界](legacy-273ae7260f43.zh.md) | 复核 | 未经他人验证 | GavinNull |
@@ -42,7 +42,7 @@
 | [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101) | [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](legacy-282f4b716f1b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Models of buoyancy-driven dykes using continuum plasticity or fracture mechanics: a comparison](https://doi.org/10.5194/gmd-18-6219-2025) | [浮力驱动岩脉的连续塑性与断裂模型（Li 等，2025）复核：孔隙线弹性断裂标度、尖端应力式 (F1) 与代码缺陷](legacy-d58cea28c83d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multilayer Graphene as an Endoreversible Otto Engine](https://doi.org/10.3390/nano13091548) | [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](legacy-61737a0ab294.zh.md) | 反例 | 未经他人验证 | GavinNull |
-| [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](legacy-7c50ecf24786.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
+| [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](legacy-7c50ecf24786.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Perspective of graphene-based electronic devices: Graphene synthesis and diverse applications](https://doi.org/10.1063/1.5054823) | [两篇石墨烯综述缺乏可对齐的层数与归一化信息](legacy-b42e1175eb23.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Research into mechanical modeling based on characteristics of the fracture mechanics of ice cutting for scientific dril…](https://doi.org/10.5194/tc-18-3351-2024) | [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](legacy-c17f7c938da4.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Review of Experimental, Theoretical and Numerical Advances in Multi-Crack Fracture Mechanics](https://doi.org/10.3390/math12243881) | [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](legacy-fd01db3d8533.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
@@ -50,22 +50,22 @@
 | [Steel Catenary Riser Fatigue Assessment: Fracture Mechanics Approach Versus S–N Curve Method](https://doi.org/10.3390/ma17225677) | [裂纹路径都在同一 Paris 区段时，长度放大四倍、应力范围不变，扩展周次约为原来的 0.54337 倍](legacy-7c2bfa431e94.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Effect of Hybridized Carbon Nanotubes, Silica Nanoparticles, and Core-Shell Rubber on Tensile, Fracture Mechanics a…](https://doi.org/10.3390/nano9071057) | [橡胶与二氧化硅混合配方的断裂韧度高于两种单填料配方](legacy-2eab008ab010.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](legacy-95602faa389d.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
-| [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280) | [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](legacy-1e6d6120e980.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+| [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280) | [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](legacy-1e6d6120e980.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](verify-8-p3ht-modulus.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
-| [吸附氧分子的总结合能相同且为正时，单空位石墨烯每原子结合能高约 3%](cross-3-oxygen-normalization.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
-| [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](cross-7-gas-gap.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
+| [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](verify-8-p3ht-modulus.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
+| [吸附氧分子的总结合能相同且为正时，单空位石墨烯每原子结合能高约 3%](cross-3-oxygen-normalization.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
+| [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](cross-7-gas-gap.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](20261226-091848-gavinnull-18ab.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
 | [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](20261226-181357-ephemeral6-48cb.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:13 |
 | [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](20261226-182855-ephemeral6-4959.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:28 |
-| [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](20261227-020202-ephemeral6-6fea.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
+| [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](20261227-020202-ephemeral6-6fea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
 | [复核一致：强度差0.1 MPa的两组，式(13)模量差0.048 GPa，实测差4 GPa](20261227-021210-ephemeral6-dae3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
-| [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](20261227-022912-ephemeral6-27a4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](20261227-022912-ephemeral6-27a4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
 | [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](20261227-023518-ephemeral6-ece1.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 | [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](20261227-023920-ephemeral6-24fc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:39 |
 | [复现成立：周期裂纹修正能量模型中固定几何比和 K_Ic 时破坏应力按 λ^(−1/2) 缩放](20261228-061740-gavinnull-bc8a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:17 |

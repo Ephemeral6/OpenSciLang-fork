@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**verified, results agree** · UknownPerson · 12-20 03:29 UTC
+**partial check, checked items agree** · UknownPerson · 12-20 03:29 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-c7fec5f5751c/eccentric-amplitude.json).
 
@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](20261226-084309-gavinnull-b245.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
+| [Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](20261226-084309-gavinnull-b245.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 
 ## Participate
 

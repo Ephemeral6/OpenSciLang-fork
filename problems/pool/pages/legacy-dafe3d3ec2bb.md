@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**verified, results agree** · GavinNull · 12-23 14:43 UTC
+**partial check, checked items agree** · GavinNull · 12-23 14:43 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/storage-17ce6bceed59/celsius-activity.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Reproducing all 28 values in Table 2 requires a different temperature denominator among the cases tested](cross-7-sugar-activity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
+| [Reproducing all 28 values in Table 2 requires a different temperature denominator among the cases tested](cross-7-sugar-activity.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## Participate
 

@@ -40,13 +40,13 @@ $m(g)=\tfrac12-\tfrac12\left[\big\langle A_{\mathbf k}/\sqrt{A_{\mathbf k}^2-B_{
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g_c = 0.377923 (S=1/2), from three converged quadratures](20261226-161039-ephemeral6-e3c4.md) | Verification: results partly agree; verified, results agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:10 |
+| [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g_c = 0.377923 (S=1/2), from three converged quadratures](20261226-161039-ephemeral6-e3c4.md) | Verification: results partly agree; partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:10 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g_c=0.3779232137, reproduced with three integration methods](20261227-154950-gavinnull-d6ac.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:49 |
+| [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g_c=0.3779232137, reproduced with three integration methods](20261227-154950-gavinnull-d6ac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:49 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [能源科学](pool-energy.zh.md)
 
-**已验证，结果一致** · Monkeypox966 · 12-19 18:33 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 18:33 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbine-b36098664f95/betz-momentum-wake-and-shape-factor-audit.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](20261227-020422-ephemeral6-8be5.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
+| [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](20261227-020422-ephemeral6-8be5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
 
 ## 参与
 

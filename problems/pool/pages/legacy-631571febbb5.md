@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 14:04 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 14:04 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sea-28680c84c76a/table-elicitation-inconsistency.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](verify-2-expert-tsls.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:27 |
+| [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](verify-2-expert-tsls.md) | Verification: partial check, checked items agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:27 |
 
 ## Participate
 

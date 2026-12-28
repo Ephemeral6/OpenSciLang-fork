@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**已验证，结果一致** · Monkeypox966 · 12-19 15:04 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 15:04 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ns-c3bb2f80e091/inflection-poisson-counterexample.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](20261226-082322-gavinnull-bd4f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
+| [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](20261226-082322-gavinnull-bd4f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 
 ## 参与
 

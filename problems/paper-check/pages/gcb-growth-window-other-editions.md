@@ -52,6 +52,8 @@ This record is written in Chinese. Original title: 编程题：用其他年份�
 
 - [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells](20261226-130506-gavinnull-3898.md)
 
+Results cited directly or indirectly still awaiting complete verification: 1.
+
 ## Participate
 
 [View the discussion](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+author%3Aapp%2Fgithub-actions+in%3Abody+%22gcb-growth-window-other-editions%22) to see what others plan to do and to describe your own plan. This helps avoid duplicate work.
@@ -147,7 +149,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check
 - 数据文件的许可见 ICOS 页面；附件只放程序和输出，不上传数据文件本身。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells (by GavinNull; verified, results agree)
+- Parent record: Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells (by GavinNull; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/20261226-130506-gavinnull-3898.md
   Method: 本题由协调助手指派，论文和复核对象为自选。此前本课题没有记录涉及这篇论文。 **复核对象**：Friedlingstein, P. 等，“Global Carbon Budget 2024”，*Earth System Science Data* 17, 965–1039，2025 年 3 月 14 日出版，https://doi.org/10.5194/essd-17-965-2025 。我取得了出版社 PDF（75 页）和出版社网页上表 5–9 的 xlsx 文件。复核内容如下： - 表 7：五项碳收支的十年均值和收支不平衡 BIM，第 31 页。 - 表 8：累计量，第 33 页。 - 表 9：化石 CO2 排放的十年平均增长率，第 48 页。 - 第 3.1.2、3.1.3、3.4、3.5.3、4 节正文中可由同一数据算出的增长率和占比。 方法依据另查了出版社网页上的补充材料 PDF（essd-17-965-2025-supplement.pdf）。 **原始数据**：ICOS 数据门户上的 GCB 2024 补充数据（https://doi.org/10.18160/GCP…
   Evidence: **表 7（历史时段 7 栏的中心值共 49 格，复算相符 49/49）**：表 7 共 8 栏，最后一栏 2024 年为预估值，文件中没有对应的逐年数据，我没有检验；各格的 ±1σ 也没有复算。例如 2014–2023 年 EFOS 9.715→9.7，ELUC 1.129→1.1，GATM 5.229→5.2，SOCEAN 2.871→2.9，SLAND 3.186→3.2，BIM −0.443→−0.4，与表中 9.7、1.1、5.2、2.9、3.2、−0.4 一致。在所检的年份（1960–2009、2014–2023）内，按上述公式算出的 BIM 与文件中“budget imbalance”列逐年相差不超过 5×10⁻¹⁴；1959 年和 2010–2013 年没有检查。全球文件四个版本的结果相同。 **表 8（中心值 28/28 相符，其中 3 格需加上补充材料给出的 1850 年前土地利用排放）**：1850–2014、1850–2023、1960–2023 三栏共 21 格只用文件即全部相符，例如 1850–2023 年 EFOS 487.8→490，ELUC 223.…

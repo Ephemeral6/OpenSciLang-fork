@@ -26,12 +26,14 @@
 
 - [下界 −9.1773 的证书通过独立的精确检查](crystal-baseline.zh.md)
 
+直接和间接引用的结果中，有 1 条尚待完整验证。
+
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](crystal-two-point-limit.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
-| [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
+| [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](crystal-two-point-limit.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
+| [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
 | [独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](20261226-100502-gavinnull-4590.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 
 ## 参与
@@ -107,7 +109,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pa
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-bound.zh.md
   背景：起点是[已检查的下界 −9.1773 的证书]。其[论文]称，在数值实验中，更大的函数族也没有低于约 9.13。因此，接近 −9.13 的严格下界可能是下一步，要明显超过它可能需要其他方法。目标是六方密堆积的能量 −8.611070。
   待解决：提交更好的下界。开始前，先在本记录的后续记录中找到目前最好的下界。 1. 选择 s 和多项式 p，在 `crystal.py --help` 给出的两个条件下，用线性规划使 H(0) 最小。可以调整的有尺度 s、p 的次数，以及施加条件的位置。 2. 留出少量余量，将系数转换为分数，运行 `python3 problems/crystals/tools/crystal.py bound FILE`。舍入可能破坏条件，因此以这一步的输出为准。 3. 附上文件，并在标题中写明下界，例如“每原子能量…
-- 引用的记录：下界 −9.1773 的证书通过独立的精确检查（UknownPerson，已验证，结果一致）
+- 引用的记录：下界 −9.1773 的证书通过独立的精确检查（UknownPerson，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-baseline.zh.md
   研究过程：1. 编写 [`crystal.py`]，未使用[原仓库]的代码。程序用 Ewald 求和计算周期排列的能量，用精确分数检查能量下界。 2. 从原仓库 `paper.tex`（提交 `1e2843c`）的表 1 抄录 23 个系数，检查证明所需的两个条件：权重 p 不为负，由它得到的函数 H 不超过 V。 3. 用三种方式检查程序：将面心立方和体心立方的晶格求和与直接求和比较，在 20 个距离上将 H 与数值积分比较，并测试故意改动的证书。这些检查见 [`test_crystals.py`]。…
   依据：运行 `python3 problems/crystals/tools/crystal.py bound problems/crystals/files/crystal-baseline/lower-bound-9.1773.json`，输出为： ``` (A) proved on 29 intervals, (B) proved on 34 intervals VALID: energy per atom >= -9.177267110 for any number of points ``…

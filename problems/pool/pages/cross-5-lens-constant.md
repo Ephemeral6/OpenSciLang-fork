@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:53 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:53 UTC
 
 Verifies: [At source offset y = 3/2, the review’s constant magnification term for a point lens gives 17/30. The comparison formula gives 17/15, revealing a factor of two.](legacy-441bb5e458f7.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-仅核对点质量透镜几何光学下的放大率常数项、干涉项系数和 y=3/2 的两像求和
+Originally filed as holds. Classified as a partial check. The review did not cover the sampled results beyond point-mass geometric optics. 仅核对点质量透镜几何光学下的放大率常数项、干涉项系数和 y=3/2 的两像求和
 
 </details>
 
@@ -121,7 +121,7 @@ $$
 本次不判断频率与相位的换算、等温球模型、波动光学数值或模型简并。未复算图线，也无法据此确定绘图时使用了哪条公式。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: At source offset y = 3/2, the review’s constant magnification term for a point lens gives 17/30. The comparison formula gives 17/15, revealing a factor of two. (by Ephemeral6; verified, results agree)
+- Record to verify: At source offset y = 3/2, the review’s constant magnification term for a point lens gives 17/30. The comparison formula gives 17/15, revealing a factor of two. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-441bb5e458f7.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Grespan 与 Biesiada 的引力波强透镜综述（Universe 9, 200, 2023，§3.1–3.2）与 Takahashi 和 Nakamura 2003 年预印本式 (18)–(21) 对读。点质量透镜的几何光学放大率在综述式 (31) 少了常数项的一半，y=3/2 给出 17/30 对 17/15。按 w=8πM_Lz f、Δt=4M_Lz ΔT（G=c=1，Δt 为鞍点减极小点），式 (30)、(41) 的相位应为 exp(iwΔT)。奇异等温球的式 (37) 若采用式 (36) 相同的时间零点，前因子须为 exp[iw(y²/2+y+1/2)]，且复幂取 e^(−iπn/4) 分支。只测 |F|² 无法检验公共相位。另给出理想化模型简并。在两像几何光学下只测通量比 r∈(0,1) 与正时延，改变源偏移和质量可使两模型匹配。等温球两像的绝对放大率均为点质量模型的两倍。只有源距离、未透镜振幅和取向等已独立约束时，才可用绝对振幅区分。给定匹配…
   Evidence: - [Strong Gravitational Lensing of Gravitational Waves: A Review] - [原投稿 #199] · [原记录]。原作者列出的 14 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [凝聚态物理](pool-matter.zh.md)
 
-**已验证，结果一致** · Ephemeral6 · 12-19 12:25 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 12:25 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/superconductivity-9896ea659ee9/coulomb-bec-energy-map.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [库珀对间距增大 10% 时，线性近似高估能量降幅 10%](cross-0-coulomb.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
+| [库珀对间距增大 10% 时，线性近似高估能量降幅 10%](cross-0-coulomb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## 参与
 

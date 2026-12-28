@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:51 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:51 UTC
 
 Verifies: [A common temperature shift preserves satellite bias. Shifting only the reference can change which samples pass the 2 °C cutoff, producing a 0.444 °C discrepancy in one example.](legacy-f08598874b88.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-第 2.3 节共同平移的不变性、阈值筛选及两组单侧平移算例
+Originally filed as holds. Classified as a partial check. The review did not cover the formal draft and spatial filtering. 第 2.3 节共同平移的不变性、阈值筛选及两组单侧平移算例
 
 </details>
 
@@ -121,7 +121,7 @@ for d in (mine, other):
 结论限于固定配对、同一单位及精确算术下的偏差定义。按有效日平均和空集无定义是这里的约定，未查明实际程序的缺测处理或浮点边界行为。未运行形式化草案、卫星数据处理、空间滤波或海洋同化实验。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: A common temperature shift preserves satellite bias. Shifting only the reference can change which samples pass the 2 °C cutoff, producing a 0.444 °C discrepancy in one example. (by Ephemeral6; verified, results agree)
+- Record to verify: A common temperature shift preserves satellite bias. Shifting only the reference can change which samples pass the 2 °C cutoff, producing a 0.444 °C discrepancy in one example. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-f08598874b88.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 把 Iversen 等 2023（Ocean Sci. 19, 729–744）Sect. 2.3 的卫星 SST 偏差校正规则（与参考 SLSTR 的日差、删除 |差|&gt;2 °C、11 天简单平均）写成整数 centi-°C 的 Rattle 草案与 AnTT 义务。原文无气候基准期与距平，故把基准期探针改写为偏移检验：共同平移（换 K、同基准距平）下偏差精确不变；单侧平移（不同基准距平，或原文对参考加 0.17 °C）一旦让样本跨过 ±2 °C 阈值，偏差就不再是简单平移，手算例差 400/9 cC ≈ 0.444 °C；本例将 K 与 °C 混用会删去全部样本。由调用方保证同单位，空集偏差未定义。
   Evidence: - [Improving sea surface temperature in a regional ocean model through refined sea surface temperature assimilation] - [原投稿 #230] · [原记录]。原作者列出的 9 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

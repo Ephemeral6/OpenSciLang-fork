@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [Assuming the normalized operating frequency corresponds to 4.28 GHz gives a lattice constant near 37.4334 mm. Rounding to whole micrometres requires at least 12 ppm frequency tolerance.](legacy-5fff9744ec2c.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-只复核图 2 工作频率若为 4.28 GHz 时的晶格常数和真空波长，检验频率约定与舍入。
+Originally filed as holds. Classified as a partial check. The review did not cover the gamma and kappa relations following equation (3). 只复核图 2 工作频率若为 4.28 GHz 时的晶格常数和真空波长，检验频率约定与舍入。
 
 </details>
 
@@ -107,7 +107,7 @@ for s in (-1, 1):
 若两项输入均取末位半个单位的舍入范围，即 0.53442 ± 0.000005 和 4.28 ± 0.005 GHz，因 a 与前者成正比、与后者成反比，端点约为 37.3894 和 37.4776 mm。多留小数便于核算，不能据此推断尺寸精度。若工作频率另选，归一化值只限定 fa。未查原记录附件，未复核整数微米容差、材料张量或跨论文比较，也未运行电磁仿真。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Assuming the normalized operating frequency corresponds to 4.28 GHz gives a lattice constant near 37.4334 mm. Rounding to whole micrometres requires at least 12 ppm frequency tolerance. (by Ephemeral6; verified, results agree)
+- Record to verify: Assuming the normalized operating frequency corresponds to 4.28 GHz gives a lattice constant near 37.4334 mm. Rounding to whole micrometres requires at least 12 ppm frequency tolerance. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-5fff9744ec2c.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 从 Sun 等 2019（Crystals 9:137）选两条量化关系做最小模型：§3.1 式(3)后的 γ=μd/(μd²−μf²)、κ=μf/(μd²−μf²)，以及 Fig.2 的无量纲工作频率 0.53442(2πc/a)。用 Fraction 精确复算原文参数：γ=175/528≈0.331439，κ=155/528≈0.293561，μ 横向块本征值 26.4 与 1.6。原文只给无量纲频率，未写晶格常数和真空波长；若假设工作频率就是材料参数所在的 4.28 GHz，则 a≈37.4334 mm、λ0≈70.045 mm，这一步是推断。契约由归一化频率、晶格常数和材料参考频率及容差检查频差，返回工作频率与真空波长；窗口容差 tol 由 agent 自选，原文没有给。以整数 μm 取 a=37433 μm 后至少需要 12 ppm 容差。对比文献 Peng 等 2022 不能直接复用双极化模型，原因是它不满足原文 p.3 的对偶约束 εd=μd、εf=−…
   Evidence: - [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal] - [原投稿 #271] · [原记录]。原作者列出的 11 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

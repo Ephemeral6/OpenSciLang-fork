@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:52 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:52 UTC
 
 Verifies: [Spreading 100 mm across one to 100 wet days reduces mean wet-day intensity from 100 to 1 mm/day. Two hundred days of 0.5 mm leave that intensity undefined.](legacy-fcd9eda19e53.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-核对表 3 的湿日阈值及 SDII 定义，手算年降水 100 mm 分布于 1 个和 100 个湿日的两个端点。
+Originally filed as holds. Classified as a partial check. The review did not cover other precipitation extremes and the software draft. 核对表 3 的湿日阈值及 SDII 定义，手算年降水 100 mm 分布于 1 个和 100 个湿日的两个端点。
 
 </details>
 
@@ -97,7 +97,7 @@ González 等，[Evaluation of Satellite-Based Precipitation Datasets to Reprodu
 两例的全年降水都落在湿日上。若 99 日各下 1 mm，另有两日各下 0.5 mm，年总量仍为 100 mm，湿日总量却只有 99 mm。以上均为构造例。核对的是出版社 HTML 表格，未取得 PDF，未重算站点数据、其他极端降水指标或验证原记录的软件草案。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Spreading 100 mm across one to 100 wet days reduces mean wet-day intensity from 100 to 1 mm/day. Two hundred days of 0.5 mm leave that intensity undefined. (by Ephemeral6; verified, results agree)
+- Record to verify: Spreading 100 mm across one to 100 wet days reduces mean wet-day intensity from 100 to 1 mm/day. Two hundred days of 0.5 mm leave that intensity undefined. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-fcd9eda19e53.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 草稿：从 Climate 2026, 14(12), 259 的 Table 3 抽取最小模型——单个日历年逐日降水 (mm/day) → ETCCDI 指数向量，核心关系 SDII = PRCPTOT / R1mm（湿日阈值 PRCP ≥ 1 mm）。给出 Rattle 函数与 requires/ensures 草案（未构建，待跑）、带单位正例和拒绝输入。测试：同为 100 mm 年累计、持续 1/2/5/10/100 天的序列 PRCPTOT 全同，SDII 从 100 降到 1 mm/day，Rx1day/Rx5day/R*mm/CWD 区分持续时间；200 天×0.5 mm 的年 PRCPTOT=0、SDII 未定义；反例表明 Rx5day ≤ PRCPTOT 不能作后置条件。对读 ref-46ff7a793ef2：其湿日写作 'exceeds 1 mm'（字面严格 &gt;）且产品为月尺度，须核对阈值与总量定义才能复用年统计；若月量为湿日总量且有兼容湿日…
   Evidence: - [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of Extreme Precipitation Regimes: The Case of Ecuador] - [原投稿 #215] · [原记录]。原作者列出的 11 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

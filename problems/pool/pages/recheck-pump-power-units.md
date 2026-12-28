@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
 
 Verifies: [Unit conversion of pressure difference and flow rate in a pump power density formula](legacy-0025174118ef.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-附录 A 与式（14）的单位换算、表 5 两端速度的功率密度及图 22 可辨曲线的量级
+Originally filed as holds. Classified as a partial check. The review did not cover the separate density ratio finding. 附录 A 与式（14）的单位换算、表 5 两端速度的功率密度及图 22 可辨曲线的量级
 
 </details>
 
@@ -107,7 +107,7 @@ Ahmadi 与 Sefidvash，[Study of Pressure Drop in Fixed Bed Reactor Using a Comp
 出版商图像直链未能打开，实际查看的是[同文图注为 Figure 22 的转载页](https://www.academia.edu/figures/38456370/figure-22-required-pump-power-to-penetrate-different-bed)所链接的图。FCC 20 °C 在 10 m/s 的 19.734 W/cm³ 是按式（14）推算的图外值，低速处也有曲线重叠，不能逐一精读端点。未取得绘图数组，未重跑流体模拟，未复核表 6 密度比。判断只涉及给定压降下的单位换算和图示量级。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Unit conversion of pressure difference and flow rate in a pump power density formula (by GavinNull; verified, results agree)
+- Record to verify: Unit conversion of pressure difference and flow rate in a pump power density formula (by GavinNull; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-0025174118ef.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Ahmadi 与 Sefidvash (2018) 的式 (14) 用 PP=0.1×ΔP×V 计算泵功率密度（W/cm³、bar/cm、m/s），但附录 A 自己的单位换算链条结果是 10 W/cm³：1 bar/cm×1 m/s=10⁷ W/m³=10 W/cm³。图 22 各曲线在 10 m/s 的端点数值等于表 5 的 ΔP，说明该图按 0.1 绘制，整体低 100 倍。例如 BCC、20 °C、10 m/s 应约为 713 W/cm³，而非 7.13。另外，表 6 的密度比 1.35 和 6.09 与表 4 的密度不符，隐含 ρ(300 °C)≈738 kg/m³。
   Evidence: - [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code] - [原投稿 #611] · [原记录]。原作者列出的 3 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

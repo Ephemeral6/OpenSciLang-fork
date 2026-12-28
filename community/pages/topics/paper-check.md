@@ -37,7 +37,7 @@ GlaThiDa changed the unit of total survey profile length from metres to kilometr
 
 **Try next**　Check the units in the 3.1.0 change log, then compare profile lengths against version 3.0.1 separately for the east (2088) and west (2089) branches.
 
-[Record](../../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
+[Record](../../../problems/paper-check/pages/glacier-length-units.md) · partial check, checked items agree
 
 ### [The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md)
 
@@ -57,6 +57,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../../problems/paper-check/pages/topic-background-numbers.md) · open
 - [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
 - [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
+- [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../../problems/pool/pages/unteraar-ice-units.md) · partial check, checked items agree; evidence needs review
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
@@ -77,13 +78,13 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Unsuccessful and incomplete work
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
-- [Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres](../../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
+- [Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres](../../../problems/paper-check/pages/glacier-length-units.md) · partial check, checked items agree
 - [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
 - [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../../problems/pool/pages/legacy-9a403026a657.md) · not verified by others
 - [The editorial provides no update equation. In a separate Rusanov test over a sloping bed, one step leaves a dry cell carrying nonzero discharge despite nonnegative depth.](../../../problems/pool/pages/legacy-017d7c5b42e0.md) · not verified by others
 - [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and w…](../../../problems/pool/pages/legacy-f45b4b35517f.md) · not verified by others
 - [The wind tunnel study reports rotational speed without power measurements. Treating printed solidity and chord lengths as exact gives radii of 0.42 and 0.386 m. Rounding…](../../../problems/pool/pages/legacy-96c790ebebd3.md) · not verified by others
-- [The review defines daytime sea temperature anomalies relative to the preceding night. In a separate synthetic test, changing the climate baseline preserves the trend but…](../../../problems/pool/pages/legacy-f7559f30ae6a.md) · verified, results agree
+- [The review defines daytime sea temperature anomalies relative to the preceding night. In a separate synthetic test, changing the climate baseline preserves the trend but…](../../../problems/pool/pages/legacy-f7559f30ae6a.md) · partial check, checked items agree
 - [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four efficiency estimates in a separate paper agree within rounding. All four lack veri…](../../../problems/pool/pages/legacy-61ac00803816.md) · not verified by others
 - [The two-page perovskite editorial gives no quantitative measurements for an efficiency model. A proposed follow-up checks an experimental paper for scan direction, activ…](../../../problems/pool/pages/legacy-23af8240fa45.md) · not verified by others
 - [Neither graphene review supplies comparable layer counts and normalization. The cited mobility of 350,000 cm²/(V·s) traces to holes in one low-temperature, encapsulated …](../../../problems/pool/pages/legacy-b42e1175eb23.md) · not verified by others
@@ -100,4 +101,4 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](../../../problems/pool/pages/20261228-063003-gavinnull-f7cb.md) · Verification: results agree; not verified by others
 - [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../../../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) · Verification: partial check, checked items agree; not verified by others
 - [Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per year; the paper gives no base year or reference surface](../../../problems/pool/pages/20261228-062458-gavinnull-7916.md) · Verification: results agree; not verified by others
-- [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](../../../problems/pool/pages/20261228-062428-gavinnull-4758.md) · Verification: results agree; not verified by others
+- [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](../../../problems/pool/pages/20261228-062428-gavinnull-4758.md) · Verification: partial check, checked items agree; not verified by others

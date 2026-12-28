@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:54 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:54 UTC
 
 Verifies: [Increasing pair spacing by 10% gives a calculated Coulomb energy change of −11.86 meV versus the linear estimate of −13 meV. Conversion to kelvin gives an energy scale.](legacy-d29da9063c3f.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-复算六近邻库仑能、间距增加 10% 的有限差与一阶近似及其等效温度，检查电荷和计数约定
+Originally filed as holds. Classified as a partial check. The review did not cover the comparison across papers. 复算六近邻库仑能、间距增加 10% 的有限差与一阶近似及其等效温度，检查电荷和计数约定
 
 </details>
 
@@ -121,7 +121,7 @@ print(sqrt(.13/u),13.25*sqrt(.2*sqrt(3)/4))
 §5 说这是粗估，未明确给出有效电荷和分摊约定。数值吻合不能证明作者采用了上述一阶算法。间距增加 10% 是类比假设，能量折合的 K 也不能视为测得的转变温度。本次未核实材料的实际电荷、屏蔽或凝聚机制，也未复核原记录的跨文献比较。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Increasing pair spacing by 10% gives a calculated Coulomb energy change of −11.86 meV versus the linear estimate of −13 meV. Conversion to kelvin gives an energy scale. (by Ephemeral6; verified, results agree)
+- Record to verify: Increasing pair spacing by 10% gives a calculated Coulomb energy change of −11.86 meV versus the linear estimate of −13 meV. Conversion to kelvin gives an energy scale. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-d29da9063c3f.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 〔草稿〕Egami (2026) 第 5 节给出一条可核对的跨尺度映射：空穴浓度 x=0.2 → 二维六角格子 Cooper 对间距 13.25 Å → 六近邻点电荷 Coulomb 能 0.13 eV（ε=50ε0）→ 间距变化 10% 时 −13 meV = −151 K，并称其“与 Tc 量级可比”。本组合件把这条链写成带单位与定义域的有向映射 x[per Cu], a[Å] → d[Å] → E6[eV] → ΔE[eV] → T_E=ΔE/k_B[K]，并与对读文献 Yanagisawa (2019) 的 E_cond/N[meV/site] 对接。〔测试〕自写脚本复现：d=13.25 Å 需要原文未给出的 CuO2 晶格常数 a≈3.899 Å；用未均摊六邻居和解释 0.13 eV 时，所需 |q|≈1e（q=2e 得 0.52 eV）；−13 meV 是线性近似，按 d→1.1d 精确计算为 −11.86 meV = −137.6 K。关于赛道探针（…
   Evidence: - [Electron Correlation and High-Temperature Superconductivity] - [原投稿 #159] · [原记录]。原作者列出的 9 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

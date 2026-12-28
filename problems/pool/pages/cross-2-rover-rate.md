@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:59 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:59 UTC
 
 Verifies: [Multiplying mean calibration factors and counts gives a rover reference rate near 450 counts per minute. In the synthetic case, this lowers estimated volumetric moisture by about 0.03.](legacy-dfc65d888467.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-表 1 的平均系数乘平均静态干土参考计数率、四行移动参考值的均值及末行系数
+Originally filed as holds. Classified as a partial check. The review did not cover the moisture conversion, cross-paper corrections and formal draft. 表 1 的平均系数乘平均静态干土参考计数率、四行移动参考值的均值及末行系数
 
 </details>
 
@@ -111,7 +111,7 @@ print(307.6/16.8, 16.8*25.7)
 未取得原始未舍入计数，不能确定末行应如何修改。未复核含水率换算、跨文献修正或形式化草案，未运行原记录附件。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Multiplying mean calibration factors and counts gives a rover reference rate near 450 counts per minute. In the synthetic case, this lowers estimated volumetric moisture by about 0.03. (by Ephemeral6; verified, results agree)
+- Record to verify: Multiplying mean calibration factors and counts gives a rover reference rate near 450 counts per minute. In the synthetic case, this lowers estimated volumetric moisture by about 0.03. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-dfc65d888467.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 把 McJannet et al. (2017) 的“静态 CRNS 标定 → rover 土壤水分”拆成两个接口：A 由并排计数把静态 N0（cph）换算为 rover N0（cpm，Table 1），B 为 Eq. (5) 计数→体积含水率，并逐项对齐单位、修正约定、极点和非负域。合成算例 θ = 0.3 m^3 m^-3 精确成立；8 类错误输入被拒绝。复算 Table 1 发现 2 Mar 2017 行的 scaling factor 印为 16.8，而 307.6/16.8 = 18.31；逐行 N0 取均值与把表底平均 k = 17.3 乘平均静态 N0 是两种算法，后者重算 rover N0 会得到约 450 cpm，在合成算例上使 θ 偏低约 0.03。与 Baatz et al. (2025) 对比：气压符号映射需确认，湿度参考值不同，同一 N0 不能跨约定复用。全部为草稿与数值测试；Rattle/AnTT 未构建（待跑），尚未经人工复核。
   Evidence: - [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors] - [原投稿 #213] · [原记录]。原作者列出的 13 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

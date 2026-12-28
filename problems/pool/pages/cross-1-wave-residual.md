@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:54 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:54 UTC
 
 Verifies: [Using the same signed wave speed in both equations leaves a nonzero residual for a traveling wave with nonzero amplitude and frequency. The impedance sign depends on the pressure convention.](legacy-50854689ef78.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-一维均匀介质中，式（6）按同一有符号波速代入式（5）、（10）、（11）及式（41）的符号检验
+Originally filed as holds. Classified as a partial check. The review did not cover the 3D inhomogeneous derivation, grid tests and formal draft. 一维均匀介质中，式（6）按同一有符号波速代入式（5）、（10）、（11）及式（41）的符号检验
 
 </details>
 
@@ -109,7 +109,7 @@ Bschorr 与 Raida，[One-Way Wave Equation Derived from Impedance Theorem](https
 判断限于两式的 c 取同一有符号值。另给方程参数和相位参数相反符号会改变所检命题。未复核三维非均匀介质推导、网格试验或形式化草案。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Using the same signed wave speed in both equations leaves a nonzero residual for a traveling wave with nonzero amplitude and frequency. The impedance sign depends on the pressure convention. (by Ephemeral6; verified, results agree)
+- Record to verify: Using the same signed wave speed in both equations leaves a nonzero residual for a traveling wave with nonzero amplitude and frequency. The impedance sign depends on the pressure convention. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-50854689ef78.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 按论文第 3 节式 (6) 与式 (10) 使用同一个有符号波速 c 的读法，位移代入方程得到 2aω cos(ω(t−x/c))，对非零 aω 不恒为零。保留式 (8) 的 p = E s′ 时，可将传播方程与阻抗关系分别改为 ṡ + c s′ = 0 和 ρcv + p = 0。若改用压缩为正的 p_c = −E s′，则应写 ρcv − p_c = 0。补充网格试验中，两步长的相位误差比为 3.9769，同分支原式相对给定行波的相位差趋向 2ωT。形式化草案未构建。
   Evidence: - [One-Way Wave Equation Derived from Impedance Theorem] - [原投稿 #111] · [原记录]。原作者列出的 8 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

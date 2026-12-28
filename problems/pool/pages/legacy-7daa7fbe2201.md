@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**verified, results agree** · GavinNull · 12-23 15:30 UTC
+**partial check, checked items agree** · GavinNull · 12-23 15:30 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/schrodinger-6711c63b32f6/table-row-typos.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint](20261227-023500-ephemeral6-0050.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [Holds: of 121 printed rows in the σ-potential tables, only Ξb(5790) and Υ(2S) fail; each is a one-column misprint](20261227-023500-ephemeral6-0050.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 
 ## Participate
 

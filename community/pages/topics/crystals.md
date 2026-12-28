@@ -29,7 +29,7 @@ In numerical calculations, face-centred cubic packing is only about 0.0009 highe
 
 **Try next**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
 
-[Record](../../../problems/crystals/pages/crystal-counterexample.md) · in progress · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · in progress
+[Record](../../../problems/crystals/pages/crystal-counterexample.md) · in progress · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · partial check, checked items agree · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · in progress
 
 ### [How low can the energy of one atom and its surroundings be?](../../../problems/crystals/pages/crystal-local.md)
 
@@ -53,7 +53,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 **Try next**　Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once.
 
-[Record](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../../problems/crystals/pages/crystal-formal.md) · in progress
+[Record](../../../problems/crystals/pages/crystal-baseline.md) · partial check, checked items agree · [Source 1](../../../problems/crystals/pages/crystal-formal.md) · in progress
 
 ## Open calls and checks
 
@@ -68,12 +68,12 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 ## Unsuccessful and incomplete work
 
 - [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no ver…](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · verified, results agree
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../../../problems/crystals/pages/crystal-baseline.md) · partial check, checked items agree
 
 ## Recent records
 
 - [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../../../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) · Verification: results agree; not verified by others
-- [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.md) · Verification: results agree; not verified by others
+- [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](../../../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) · Verification: results agree; not verified by others
-- [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](../../../problems/crystals/pages/20261228-025325-gavinnull-6c69.md) · Verification: results agree; not verified by others
+- [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](../../../problems/crystals/pages/20261228-025325-gavinnull-6c69.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](../../../problems/crystals/pages/20261228-022129-gavinnull-83ad.md) · Verification: results agree; not verified by others

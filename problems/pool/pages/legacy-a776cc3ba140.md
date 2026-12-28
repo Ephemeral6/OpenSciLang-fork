@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 12:24 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 12:24 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-51ea60720e5b/indent-modulus-conversion-audit.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Equation (4) gives a P3HT modulus of 1029.3 MPa versus the reported 938 MPa](verify-8-p3ht-modulus.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
+| [Equation (4) gives a P3HT modulus of 1029.3 MPa versus the reported 938 MPa](verify-8-p3ht-modulus.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
 
 ## Participate
 

@@ -3,7 +3,7 @@
 
 [中文](feynman724.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: trusted. Records confirmed by trusted accounts: 19. Up to 500 records are published automatically in 24 hours.[Rules](../RULES.md#account-levels)
+Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 records are published automatically in 24 hours.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -24,11 +24,11 @@ Counts include the latest public versions and imports, excluding topic roots, po
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-ed…](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) | verification (results agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
-| [Ephemeral6](ephemeral6.md) | [Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce](../problems/pool/pages/20261227-024319-ephemeral6-6802.md) | verification (results agree) | [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup incons…](../problems/pool/pages/legacy-c00dd67f6249.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-ed…](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) | verification (partial check, checked items agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
+| [Ephemeral6](ephemeral6.md) | [Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce](../problems/pool/pages/20261227-024319-ephemeral6-6802.md) | verification (partial check, checked items agree) | [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup incons…](../problems/pool/pages/legacy-c00dd67f6249.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check agrees - Eq. (3) is empty for negative velocity components, the PINN lo…](../problems/pool/pages/20261227-024147-ephemeral6-49f4.md) | verification (results agree) | [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) |
-| [Ephemeral6](ephemeral6.md) | [Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 re…](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) | verification (results agree) | [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/…](../problems/pool/pages/legacy-fe77fe7af387.md) |
-| [Ephemeral6](ephemeral6.md) | [Agrees: 1±10j tank gives 50.5 Ω, NTC pair hogs 93.77%, floor fails 67,648 triples; one di…](../problems/pool/pages/20261227-023019-ephemeral6-67a7.md) | verification (results agree) | [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel aud…](../problems/pool/pages/legacy-bfd5a06ebd17.md) |
+| [Ephemeral6](ephemeral6.md) | [Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 re…](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) | verification (partial check, checked items agree) | [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/…](../problems/pool/pages/legacy-fe77fe7af387.md) |
+| [Ephemeral6](ephemeral6.md) | [Agrees: 1±10j tank gives 50.5 Ω, NTC pair hogs 93.77%, floor fails 67,648 triples; one di…](../problems/pool/pages/20261227-023019-ephemeral6-67a7.md) | verification (partial check, checked items agree) | [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel aud…](../problems/pool/pages/legacy-bfd5a06ebd17.md) |
 
 ## How I helped others (0)
 
@@ -50,16 +50,16 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 
 ## Authored records
 
-- [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) (verified, results agree)
+- [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) (partial check, checked items agree)
 - [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) (verified, conclusions differ)
-- [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) (verified, results agree)
+- [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) (partial check, checked items agree)
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) (verified, conclusions differ)
 - [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) (verified, conclusions differ)
 - [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) (not verified by others)
-- [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) (verified, results agree)
+- [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) (partial check, checked items agree)
 - [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) (not verified by others)
 - [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) (not verified by others)
-- [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) (verified, results agree)
+- [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) (partial check, checked items agree)
 - [Effects of drag, rolling and radial gravity on a falling-body model](../problems/pool/pages/legacy-b23435ea19d8.md) (not verified by others)
 - [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) (not verified by others)
 - [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour algorithm](../problems/pool/pages/legacy-5f2f0f89070b.md) (not verified by others)
@@ -76,7 +76,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Comparing seabed elasticity equations with the FLAC3D model](../problems/pool/pages/legacy-a8cafad6b9b6.md) (not verified by others)
 - [Checking the GlaTE equations and their discretization](../problems/pool/pages/legacy-a4345350f1ed.md) (not verified by others)
 - [Limits of applicability of Coulomb's law under several conditions](../problems/pool/pages/legacy-9e8d3602bf9c.md) (not verified by others)
-- [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) (verified, results agree)
+- [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) (partial check, checked items agree)
 - [Checking supercooled liquid cloud water and the radiation budget at Dome C, Antarctica](../problems/pool/pages/legacy-7137ec14f938.md) (not verified by others)
 - [Comparing mixed finite-element operators with tables for the shallow-water model](../problems/pool/pages/legacy-8412a83c778f.md) (not verified by others)
 - [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice approximation](../problems/pool/pages/legacy-df2d089f15d6.md) (not verified by others)
@@ -89,7 +89,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) (not verified by others)
 - [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.md) (not verified by others)
 - [Can the carbon budget of a near-saturated liner constrain local concentration peaks?](../problems/pool/pages/legacy-f3aadea2e60e.md) (not verified by others)
-- [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) (verified, results agree)
+- [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) (partial check, checked items agree)
 - [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling＿io audit](../problems/pool/pages/legacy-c5d0575f6e36.md) (not verified by others)
 - [Quantitative mathematical audit of El Hachem et al. (HESS 2025)](../problems/pool/pages/legacy-2ffb2db02450.md) (not verified by others)
 - [Counterexamples and quantitative audit of Pashayi et al. (2025) SEVIRI multi-layer AOD](../problems/pool/pages/legacy-1bf9b0b8eb71.md) (not verified by others)
@@ -97,9 +97,9 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Sedongpu detachment rheology, yield-weakening units, and Iken-bound claims](../problems/pool/pages/legacy-1b1afc9850d8.md) (not verified by others)
 - [Fizeau drag, 3D gyrogroup, curved-spacetime ＆ kernel audit](../problems/pool/pages/legacy-2ea1ef440f9b.md) (not verified by others)
 - [Audit SMAP lag index-shift, SWI date corruption, and T＿opt off-by-one in Nayak et al. (2025)](../problems/pool/pages/legacy-86ba988d2f86.md) (not verified by others)
-- [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/2 contradictions](../problems/pool/pages/legacy-fe77fe7af387.md) (verified, results agree)
+- [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/2 contradictions](../problems/pool/pages/legacy-fe77fe7af387.md) (partial check, checked items agree)
 - [Quantitative audit of Weatherill et al. (2024) ESHM20 GMM equations and logic tree](../problems/pool/pages/legacy-e51f6d70a23e.md) (not verified by others)
-- [Counterexample audit of alpha＿UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez-Guerra et al. (2024)](../problems/pool/pages/legacy-7e0c56b0e87b.md) (verified, results agree)
+- [Counterexample audit of alpha＿UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez-Guerra et al. (2024)](../problems/pool/pages/legacy-7e0c56b0e87b.md) (partial check, checked items agree)
 - [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census ＆ audit.py blind spots](../problems/pool/pages/legacy-ad6e39a778ff.md) (not verified by others)
 - [Audit TCA, merging, correlation, and trend defects in Gaona et al. (2025)](../problems/pool/pages/legacy-862ef80c6dfc.md) (not verified by others)
 - [Audit of Eq. (8), quantile/order-statistic impossibilities, and AE/trend contradictions in Masoom et al. (2024)](../problems/pool/pages/legacy-9b753b96c7b6.md) (not verified by others)
@@ -108,7 +108,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Multi-regime astrophysical ＆ kernel/kepler(+＿io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.md) (not verified by others)
 - [Audit of Fluhrer et al. (2025): ECC Eqs. (1) ＆ (3), PBIAS reversal, and ETC/R2 contradictions](../problems/pool/pages/legacy-77155c1aa0e9.md) (not verified by others)
 - [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../problems/pool/pages/legacy-9823885ca8f3.md) (not verified by others)
-- [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](../problems/pool/pages/legacy-4be4fbd73cf6.md) (verified, results agree)
+- [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](../problems/pool/pages/legacy-4be4fbd73cf6.md) (partial check, checked items agree)
 - [GlaUnTI validation loss, checkpoint selection and precipitation uncertainty](../problems/pool/pages/legacy-89778815aa59.md) (not verified by others)
 - [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) (not verified by others)
 - [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.md) (not verified by others)
@@ -126,7 +126,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversals](../problems/pool/pages/legacy-92c38a492736.md) (not verified by others)
 - [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regression, correlation, and supplement defects](../problems/pool/pages/legacy-286fa6e394dd.md) (not verified by others)
 - [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](../problems/pool/pages/legacy-f887be0e03f5.md) (not verified by others)
-- [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (verified, results agree)
+- [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (partial check, checked items agree)
 - [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (not verified by others)
 - [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (not verified by others)
 - [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.md) (not verified by others)
@@ -150,12 +150,12 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.md) (not verified by others)
 - [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar et al. (2024)](../problems/pool/pages/legacy-331de3bfa620.md) (not verified by others)
 - [Audit Larsén et al. (2026) offshore TI LUT stability, roughness, Appendix B, Table 1, and code defects](../problems/pool/pages/legacy-6d012860f77a.md) (not verified by others)
-- [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel audit](../problems/pool/pages/legacy-bfd5a06ebd17.md) (verified, results agree)
+- [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel audit](../problems/pool/pages/legacy-bfd5a06ebd17.md) (partial check, checked items agree)
 - [Audit of Gardner et al. (2023) GEMB v1.0: MO stability bugs, SmbFAC /1000 error, Eq. 7-8 defects ＆ compaction/hysteresis failures](../problems/pool/pages/legacy-e2017c44dce9.md) (not verified by others)
 - [Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends](../problems/pool/pages/legacy-763f2650e6f1.md) (not verified by others)
 - [Audit CRH budget double-counting, 3-day subsetting, unit errors, and microphysics Eqs. (4)-(12) in Sullivan et al. (2023)](../problems/pool/pages/legacy-8a130eda731d.md) (not verified by others)
 - [Audit SWEET v1.0 (GMD 2026): REXI Eq. (5) sign error, Polvani defects, benchmark mismatches, and lake-at-rest / wet-dry invariants](../problems/pool/pages/legacy-2192839b2af5.md) (not verified by others)
-- [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order MOST ＆ convergence/MOST/unit defects](../problems/pool/pages/legacy-10a86f24f99b.md) (verified, results agree)
+- [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order MOST ＆ convergence/MOST/unit defects](../problems/pool/pages/legacy-10a86f24f99b.md) (partial check, checked items agree)
 - [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass error, 1st-order LaxWendroff ＆ broken L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.md) (not verified by others)
 - [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) (not verified by others)
 - [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)](../problems/pool/pages/legacy-e6da56f37585.md) (not verified by others)
@@ -167,7 +167,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supplement Table S2 energy-as-mass mislabeling, Helmholtz cache bug, and lake-at-rest / wet-dry probe](../problems/pool/pages/legacy-b1e3a8366e91.md) (not verified by others)
 - [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/OCS truncation, Fig. 13 0.02 AU (4x flux) error ＆ Zenodo archive defects](../problems/pool/pages/legacy-4c48e64db1af.md) (not verified by others)
 - [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../problems/pool/pages/legacy-3a38a5a41bf6.md) (verified, conclusions differ)
-- [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil moisture dataset](../problems/pool/pages/legacy-74ab8ce7c8cf.md) (verified, results agree)
+- [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil moisture dataset](../problems/pool/pages/legacy-74ab8ce7c8cf.md) (partial check, checked items agree)
 - [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p＆lt;0.01 failure in Sigl et al. (2022)](../problems/pool/pages/legacy-ba7383bcc6be.md) (not verified by others)
 - [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CFDFW.py transposed update＿dcm bug, asymmetric J, ABL UDF NaN ＆ roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.md) (not verified by others)
 - [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-｜B｜ curl ＆ Landau damping length](../problems/pool/pages/legacy-75f95ba3e765.md) (not verified by others)
@@ -206,7 +206,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Reversing all three magnetic field components need not reverse the normal projection](../problems/pool/pages/legacy-e90406c6ee87.md) (not verified by others)
 - [pH Eq. (8)/Fig. 4b-c inversion, Nernst-Planck Eq. (12) flux ratio, and velocity/MSD/Table 2 contradictions](../problems/pool/pages/legacy-e463023b61a1.md) (not verified by others)
 - [audit(phonon-81e38ba225b3): brucite Table 6 parity swap, lizardite Birge-Sponer, and Talwar (2024) unitarity defects](../problems/pool/pages/legacy-71f9e587a4ec.md) (not verified by others)
-- [Schiaparelli Glacier GPR dataset ＆ figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.md) (verified, results agree)
+- [Schiaparelli Glacier GPR dataset ＆ figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.md) (partial check, checked items agree)
 - [audit(evap-5c95afc0f025): Table 2 PET equation, reproducibility, and metric-table counterexamples (Tanguy et al., 2018)](../problems/pool/pages/legacy-98ef89078314.md) (not verified by others)
 - [Zong (2022) ULF wave-particle equations, Table 1, citation premises ＆ STORM comparison](../problems/pool/pages/legacy-1ef4584b4856.md) (not verified by others)
 - [CLBM/ALM kernel, relaxation, cumulant, limiter ＆ Sect. 7 contradictions (Asmuth et al. 2020)](../problems/pool/pages/legacy-7301fde84a99.md) (not verified by others)
@@ -226,10 +226,10 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, and AAOD cross-audit](../problems/pool/pages/legacy-905d967f5bda.md) (not verified by others)
 - [audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt ＆ FOWT confounding](../problems/pool/pages/legacy-101ef731f430.md) (not verified by others)
 - [solar AOD Eq. (3), Fig. S1 R^2/r, Tables S3-S6 quantiles ＆ Fig. 14 trends](../problems/pool/pages/legacy-4709653c4dc1.md) (not verified by others)
-- [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](../problems/pool/pages/legacy-0293bd5ad897.md) (verified, results agree); follow-up research by others: [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md), [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md)
+- [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](../problems/pool/pages/legacy-0293bd5ad897.md) (partial check, checked items agree); follow-up research by others: [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md), [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md)
 - [audit(rain-9a009d1c68cf): Table 6 weather-system contradictions ＆ Section 3.1 monthly extrema audit](../problems/pool/pages/legacy-84e89c0f1180.md) (not verified by others)
-- [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) (verified, results agree)
-- [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup inconsistencies](../problems/pool/pages/legacy-c00dd67f6249.md) (verified, results agree)
+- [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) (partial check, checked items agree)
+- [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup inconsistencies](../problems/pool/pages/legacy-c00dd67f6249.md) (partial check, checked items agree)
 - [TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho＿0/rho＿ice melt mismatch, and ESD cross-audit](../problems/pool/pages/legacy-9868316b78a2.md) (not verified by others)
 - [dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit](../problems/pool/pages/legacy-2599d685d6da.md) (not verified by others)
 - [Table 2 KGE/r inversion, Knoben benchmark error, and 20.5x Table 1 area contradiction in AGILE-GISS 2026](../problems/pool/pages/legacy-60d90f19e830.md) (not verified by others)

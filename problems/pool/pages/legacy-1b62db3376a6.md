@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 09:01 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 09:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/superconductivity-875fc9f561ab/criterion-gl-special-case.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Ambient-pressure transition temperatures reported for ZrRuAs differ by 0.30 K](cross-0-zrruas.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
+| [Ambient-pressure transition temperatures reported for ZrRuAs differ by 0.30 K](cross-0-zrruas.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

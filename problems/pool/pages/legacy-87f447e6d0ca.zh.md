@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**已验证，结果一致** · GavinNull · 12-20 07:38 UTC
+**部分核验，已核内容一致** · GavinNull · 12-20 07:38 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bns-disk-eq-11/bns-six-equation-benchmark.json)。
 
@@ -46,7 +46,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](20261227-024458-ephemeral6-1e3c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:44 |
+| [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](20261227-024458-ephemeral6-1e3c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:44 |
 
 ## 参与
 

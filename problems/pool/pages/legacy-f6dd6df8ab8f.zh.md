@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [材料科学](pool-materials.zh.md)
 
-**已验证，结果一致** · UknownPerson · 12-19 13:01 UTC
+**部分核验，已核内容一致** · UknownPerson · 12-19 13:01 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-c4abb76b6d5b/ceramic-modulus-measurement-chain.json)。
 
@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](20261227-020202-ephemeral6-6fea.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
+| [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](20261227-020202-ephemeral6-6fea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
 
 ## 参与
 

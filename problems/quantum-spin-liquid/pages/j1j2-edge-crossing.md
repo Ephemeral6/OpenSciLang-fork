@@ -123,7 +123,7 @@ On a 4×4 lattice assume the gap F between the lowest excited singlet and triple
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds](20261226-103047-gavinnull-abf5.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
+| [Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds](20261226-103047-gavinnull-abf5.md) | Verification: results agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 
 ## Cited by
 

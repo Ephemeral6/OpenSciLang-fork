@@ -99,23 +99,26 @@ graph LR
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](pages/20261226-124416-gavinnull-0434.zh.md)：被 8 条记录引用
-- [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](pages/20261226-142551-gavinnull-a8ee.zh.md)：被 7 条记录引用
+- [重算一致：正对圆轨道 u=1，质量×4 时减半，投影中位数 0.55–0.68，u＜√2](pages/20261226-152231-ephemeral6-9934.zh.md)：被 15 条记录引用
+- [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](pages/20261226-152232-ephemeral6-205d.zh.md)：被 15 条记录引用
+- [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](pages/20261226-153043-ephemeral6-e412.zh.md)：被 15 条记录引用
+- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](pages/20261226-162953-ephemeral6-ce24.zh.md)：被 15 条记录引用
+- [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](pages/20261226-174321-ephemeral6-b4e4.zh.md)：被 15 条记录引用
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](pages/20261226-075016-gavinnull-2d28.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
-| [宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](pages/wide-shift-audit.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
-| [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](pages/20261226-124416-gavinnull-0434.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](pages/20261226-075016-gavinnull-2d28.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
+| [宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](pages/wide-shift-audit.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
+| [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](pages/20261226-124416-gavinnull-0434.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](pages/wide-a0-scale.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
 | [入门题：话题背景引用的三篇论文，原文是否真的这样说？](pages/wide-cite-check.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
-| [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](pages/wide-perspective.zh.md) | 已解决 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
-| [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](pages/wide-calibrate-close.zh.md) | 已解决 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
-| [重算一致：正对圆轨道 u=1，质量×4 时减半，投影中位数 0.55–0.68，u＜√2](pages/20261226-152231-ephemeral6-9934.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](pages/wide-perspective.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
+| [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](pages/wide-calibrate-close.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
+| [重算一致：正对圆轨道 u=1，质量×4 时减半，投影中位数 0.55–0.68，u＜√2](pages/20261226-152231-ephemeral6-9934.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 | [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](pages/wide-36-geometry.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 13:32 |
-| [复核成立：9934 的复算可重现，其阴性对照尾部差异来自 e 的截断方式](pages/20261227-153048-gavinnull-c8df.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:30 |
+| [复核成立：9934 的复算可重现，其阴性对照尾部差异来自 e 的截断方式](pages/20261227-153048-gavinnull-c8df.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:30 |
 
 ## 被引用
 
@@ -131,24 +134,24 @@ graph LR
 |---|---|---|---|---|
 | [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](pages/wide-thermal-36.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 05:58 |
 | [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](pages/wide-36-members.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 05:45 |
-| [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](pages/20261228-023421-gavinnull-c497.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:34 |
+| [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](pages/20261228-023421-gavinnull-c497.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:34 |
 | [复核一致：半解析求积重现 P(u＞1.2)=0.808919%、三箱判定与混合比例下界](pages/20261228-014136-gavinnull-0eaa.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 01:41 |
 | [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](pages/20261227-155114-gavinnull-9533.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:51 |
-| [复核相符：表格 8 行、中位数、台阶反例和截断热分布升幅均独立重现](pages/20261227-154708-gavinnull-f4d3.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:47 |
-| [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](pages/20261227-153539-gavinnull-558e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:35 |
-| [复核成立：9934 的复算可重现，其阴性对照尾部差异来自 e 的截断方式](pages/20261227-153048-gavinnull-c8df.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:30 |
+| [复核相符：表格 8 行、中位数、台阶反例和截断热分布升幅均独立重现](pages/20261227-154708-gavinnull-f4d3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:47 |
+| [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](pages/20261227-153539-gavinnull-558e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:35 |
+| [复核成立：9934 的复算可重现，其阴性对照尾部差异来自 e 的截断方式](pages/20261227-153048-gavinnull-c8df.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:30 |
 | [在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化](pages/wide-36-marginal.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 13:44 |
 | [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](pages/wide-36-geometry.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 13:32 |
-| [复算一致：透视速度差/轨道速度 ∝ s^1.5/d，20 kau、100 pc 时约一成](pages/20261227-131854-gavinnull-c094.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:18 |
+| [复算一致：透视速度差/轨道速度 ∝ s^1.5/d，20 kau、100 pc 时约一成](pages/20261227-131854-gavinnull-c094.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:18 |
 | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](pages/wide-all-e-tail.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 13:13 |
-| [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](pages/20261227-111111-gavinnull-5869.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 11:11 |
-| [复算一致：深度项为等距项的 0.72–0.91 倍，视向速度扣不掉；“约四成”依赖轨道分布](pages/20261227-093931-gavinnull-add9.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:39 |
+| [重算一致：n=3 时视差筛选仅在 η≳1 使深度项降 5% 以上，并抬高真实 u](pages/20261227-111111-gavinnull-5869.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 11:11 |
+| [复算一致：深度项为等距项的 0.72–0.91 倍，视向速度扣不掉；“约四成”依赖轨道分布](pages/20261227-093931-gavinnull-add9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:39 |
 | [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](pages/20261227-041144-gavinnull-432f.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 04:11 |
-| [独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](pages/20261227-034718-gavinnull-f1b3.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:47 |
+| [独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](pages/20261227-034718-gavinnull-f1b3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:47 |
 | [真实星表里视差筛选的 η 普遍很小，仅 100 pc 内大间距小箱的牛顿基准变化超过 5%](pages/20261227-034002-gavinnull-beb9.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:40 |
-| [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](pages/20261227-024118-gavinnull-bc9e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:41 |
-| [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](pages/20261227-022550-gavinnull-00f2.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
-| [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](pages/20261227-022517-gavinnull-12c9.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
+| [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](pages/20261227-024118-gavinnull-bc9e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:41 |
+| [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](pages/20261227-022550-gavinnull-00f2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
+| [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](pages/20261227-022517-gavinnull-12c9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 
 ## 参与
 

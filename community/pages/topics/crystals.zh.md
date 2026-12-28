@@ -29,7 +29,7 @@
 
 **可以继续做**　从多个随机初态同时优化晶胞和原子位置，记录随机种子。先确认能找回六方密堆积，再为看似能量更低的排列计算严格上界。
 
-[原记录](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中 · [相关记录 1](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
+[原记录](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中 · [相关记录 1](../../../problems/crystals/pages/crystal-baseline.zh.md) · 部分核验，已核内容一致 · [相关记录 2](../../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
 
 ### [一个原子及其周围的能量最低是多少？](../../../problems/crystals/pages/crystal-local.zh.md)
 
@@ -53,7 +53,7 @@
 
 **可以继续做**　用 Lean 4 编译原证明，核对势函数和原子对的计数方式是否与课题一致，并列出所用公理。
 
-[原记录](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
+[原记录](../../../problems/crystals/pages/crystal-baseline.zh.md) · 部分核验，已核内容一致 · [相关记录 1](../../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 
 ## 正在征集和待核查的问题
 
@@ -68,12 +68,12 @@
 ## 失败与受阻的尝试
 
 - [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 已验证，结果一致
-- [下界 −9.1773 的证书通过独立的精确检查](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致
+- [下界 −9.1773 的证书通过独立的精确检查](../../../problems/crystals/pages/crystal-baseline.zh.md) · 部分核验，已核内容一致
 
 ## 最近更新
 
 - [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../../../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) · 验证：结果一致；未经他人验证
-- [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.zh.md) · 验证：结果一致；未经他人验证
+- [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../../../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md) · 验证：结果一致；未经他人验证
-- [复核成立：等能层距 45 位一致，常数和反例重现；未重做周期 7、8 随机搜索](../../../problems/crystals/pages/20261228-025325-gavinnull-6c69.zh.md) · 验证：结果一致；未经他人验证
+- [复核成立：等能层距 45 位一致，常数和反例重现；未重做周期 7、8 随机搜索](../../../problems/crystals/pages/20261228-025325-gavinnull-6c69.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](../../../problems/crystals/pages/20261228-022129-gavinnull-83ad.zh.md) · 验证：结果一致；未经他人验证

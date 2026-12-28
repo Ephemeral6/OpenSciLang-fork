@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:59 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:59 UTC
 
 Verifies: [Were the vegetation index columns in Table 2 swapped?](legacy-0e6fbf93707a.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-表 2 的三个 NDVI 日期列及表 4 全深度的两个五月相关系数，考虑任删 8 个传感器和末位舍入
+Originally filed as holds. Classified as a partial check. The review did not cover all 16 combinations and per-depth bounds. 表 2 的三个 NDVI 日期列及表 4 全深度的两个五月相关系数，考虑任删 8 个传感器和末位舍入
 
 </details>
 

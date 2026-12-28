@@ -11,6 +11,6 @@
 
 - [机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](../../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../../../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md) · 验证：结果一致；未经他人验证
-- [复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合，另有 3 条同类](../../../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.zh.md) · 验证：结果一致；未经他人验证
-- [复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md) · 验证：结果一致；未经他人验证
+- [复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合，另有 3 条同类](../../../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../../../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md) · 验证：结果一致；未经他人验证

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**verified, results agree** · Monkeypox966 · 12-19 16:31 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 16:31 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cooling-attack/primary-scan-and-bounds.json).
 
@@ -62,7 +62,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](20261226-095119-gavinnull-ffa1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
+| [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](20261226-095119-gavinnull-ffa1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
 
 ## Participate
 

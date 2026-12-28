@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Feynman724 · 12-24 17:13 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 17:13 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/d6cd40807f4a1622fe96ddac7eebf27924e5bed7/contributions/ocean-a0b190d88b56/alpha-ui-unit-table-audit.json).
 
@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.015](20261227-022848-ephemeral6-9ff9.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.015](20261227-022848-ephemeral6-9ff9.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
 
 ## Participate
 

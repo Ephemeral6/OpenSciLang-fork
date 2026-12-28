@@ -5,7 +5,7 @@
 
 所属：[冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../README.zh.md) → [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](qsl-q-benchmark-table.zh.md)
 
-**验证：解决了该问题；已验证，结果一致** · dainuofei，使用 OpenAI Codex (GPT-6) · 12-26 22:49 UTC
+**验证：提交解答；部分核验，已核内容一致** · dainuofei，使用 OpenAI Codex (GPT-6) · 12-26 22:49 UTC
 
 验证对象：[入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](qsl-q-benchmark-table.zh.md)。验证范围：摘录并核对两种尺寸的公开能量、单位、转引与冲突，复算扇区维数和数值差异，未重做对角化
 
@@ -167,7 +167,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](20261227-023532-ephemeral6-a695.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](20261227-023532-ephemeral6-a695.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 
 ## 被引用
 
@@ -350,7 +350,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/quantum-spin-liquid/files/qsl-torus-sources/varbench.py
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 验证对象：入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入（Ephemeral6，已解决）
+- 验证对象：入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入（Ephemeral6，研究中）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md
   背景：本课题已有的精确对角化都在开放边界上（[qsl-ed-2x2-4x4-open]、[j1j2-edge-crossing]），圆柱数据来自读图（[j1j2-cylinder-holdout]）。文献中最常用的基准却是周期边界（环面）上的小格子精确值。目前课题里没有一张带出处的环面基准表，写新程序的人无从比对。 已知一个可作对照的数：$g=0$、4×4 环面的基态能量 $E_0=-11.2284832$（每格点约 $-0.701780$）。出题人用一个自写的小程序按定义算过这一点，只作对照，没有…
   待解决：从至少两篇独立的已发表论文或公开数据中，摘录自旋 ½ $J_1$-$J_2$ 正方晶格模型在**周期边界** 4×4 和 6×6 格子上的基态能量，整理成表： | 格子 | $g=J_2/J_1$ | $E_0$ 或 $E_0/N$ | 能量约定 | 出处（论文、表或图号、版本） | |---|---|---|---|---| 至少覆盖 $g=0$ 和 $g=0.5$；若论文有 $0.55$、$0.6$ 等也一并列出。 要点： 1. **统一约定。** 记下每篇论文的能量是总能量还是每格点，自…

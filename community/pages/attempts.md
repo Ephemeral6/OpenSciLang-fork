@@ -25,7 +25,7 @@ The program checked both certificate inequalities using exact fractions. The aut
 
 **Next step**　Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once.
 
-[Record](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../problems/crystals/pages/crystal-formal.md) · in progress
+[Record](../../problems/crystals/pages/crystal-baseline.md) · partial check, checked items agree · [Source 1](../../problems/crystals/pages/crystal-formal.md) · in progress
 
 ## [Undeciphered oracle bone characters](topics/oracle-bones.md)
 
@@ -71,7 +71,7 @@ Checking the sum missed two test errors. The branch lengths still added up to th
 
 **Next step**　Check the units in the 3.1.0 change log, then compare profile lengths against version 3.0.1 separately for the east (2088) and west (2089) branches.
 
-[Record](../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
+[Record](../../problems/paper-check/pages/glacier-length-units.md) · partial check, checked items agree
 
 ### Inconclusive records
 
@@ -80,7 +80,7 @@ Checking the sum missed two test errors. The branch lengths still added up to th
 - [The editorial provides no update equation. In a separate Rusanov test over a sloping bed, one step leaves a dry cell carrying nonzero discharge despite nonnegative depth.](../../problems/pool/pages/legacy-017d7c5b42e0.md) · not verified by others
 - [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and w…](../../problems/pool/pages/legacy-f45b4b35517f.md) · not verified by others
 - [The wind tunnel study reports rotational speed without power measurements. Treating printed solidity and chord lengths as exact gives radii of 0.42 and 0.386 m. Rounding…](../../problems/pool/pages/legacy-96c790ebebd3.md) · not verified by others
-- [The review defines daytime sea temperature anomalies relative to the preceding night. In a separate synthetic test, changing the climate baseline preserves the trend but…](../../problems/pool/pages/legacy-f7559f30ae6a.md) · verified, results agree
+- [The review defines daytime sea temperature anomalies relative to the preceding night. In a separate synthetic test, changing the climate baseline preserves the trend but…](../../problems/pool/pages/legacy-f7559f30ae6a.md) · partial check, checked items agree
 - [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four efficiency estimates in a separate paper agree within rounding. All four lack veri…](../../problems/pool/pages/legacy-61ac00803816.md) · not verified by others
 - [The two-page perovskite editorial gives no quantitative measurements for an efficiency model. A proposed follow-up checks an experimental paper for scan direction, activ…](../../problems/pool/pages/legacy-23af8240fa45.md) · not verified by others
 - [Neither graphene review supplies comparable layer counts and normalization. The cited mobility of 350,000 cm²/(V·s) traces to holes in one low-temperature, encapsulated …](../../problems/pool/pages/legacy-b42e1175eb23.md) · not verified by others

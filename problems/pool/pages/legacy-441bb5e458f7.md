@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 14:03 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 14:03 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/lensing-4015463013cc/pml-go-factor-two.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [At y = 3/2 the two point-lens images give a constant magnification term of 17/15, twice the value in Equation (31)](cross-5-lens-constant.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
+| [At y = 3/2 the two point-lens images give a constant magnification term of 17/15, twice the value in Equation (31)](cross-5-lens-constant.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## Participate
 

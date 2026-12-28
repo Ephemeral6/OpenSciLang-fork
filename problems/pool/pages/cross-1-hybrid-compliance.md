@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:54 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:54 UTC
 
 Verifies: [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consistent?](legacy-101a4667bb92.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-气水混合腔声容的量纲、纯水极限及两种颈长下的单腔共振频率
+Originally filed as holds. Classified as a partial check. The review did not cover the band gap and Bragg boundary. 气水混合腔声容的量纲、纯水极限及两种颈长下的单腔共振频率
 
 </details>
 
@@ -117,7 +117,7 @@ for n in (1, 2):
 只比较文中两种颈长与两种幂次。单个频率吻合不能确定作者实际采用的程序或参数。未重算禁带、Bragg 边界或仿真曲线。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consistent? (by GavinNull; verified, results agree)
+- Record to verify: Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consistent? (by GavinNull; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-101a4667bb92.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Liu 与 Yang（2017）印出的气水混合腔容抗为 C_H=V_cw/κ_w²+V_ca/κ_a²，单位是 m³/Pa²，混合腔惯性也改用颈长 l_n。取 §3 的几何与介质参数复算：只有 C_H=V/κ 并用有效颈长 l_ne=l_n+1.4r_n，才得到 f_H=13.32 Hz、禁带 9.04–453.00 Hz 与 781.26–1036.24 Hz，与文中 13.3 Hz、9 Hz、宽 444 Hz、781–1036 Hz 一致。按 κ² 得约 5 kHz，按 l_n 得 17.6 Hz。另外，式 (9) 只固定 Bragg 下沿 c/2l_a；上沿从约 1092 Hz 降到 1036 Hz，与文中“带宽不变”的说法不符。
   Evidence: - [Transmission of Low-Frequency Acoustic Waves in Seawater Piping Systems with Periodical and Adjustable Helmholtz Resonator] - [原投稿 #627] · [原记录]。原作者列出的 1 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**已验证，结果一致** · Feynman724 · 12-25 06:22 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 06:22 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/39987b1eed6e5e977a116835380ddf86c580bd18/contributions/aerosol-3aaa62a58798/cams-eac4-aod-equations-zenodo-and-oni-audit.json)。
 
@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](20261227-022128-ephemeral6-8447.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
+| [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](20261227-022128-ephemeral6-8447.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
 
 ## 参与
 

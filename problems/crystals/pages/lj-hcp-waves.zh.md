@@ -124,14 +124,14 @@ python3 problems/crystals/tools/crystal.py upper "$d/example.json" --radius 20
 - [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](20261226-132810-gavinnull-0b7f.zh.md)
 - [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](20261226-115921-gavinnull-7203.zh.md)
 
-直接和间接引用的结果中，有 2 条尚待完整验证。
+直接和间接引用的结果中，有 6 条尚待完整验证。
 
 ## 验证记录
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 5.46≤γ＜5.47 均已证明](20261226-151726-gavinnull-4efb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
-| [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](20261226-152218-ephemeral6-abff.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](20261226-152218-ephemeral6-abff.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 
 ## 被引用
 
@@ -295,7 +295,7 @@ python3 problems/crystals/tools/crystal.py upper "$d/example.json" --radius 20
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/crystals/files/lj-hcp-waves/waves.py
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界（dainuofei，已验证，结果一致）
+- 上级记录：四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界（dainuofei，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-four.zh.md
   研究过程：研究 UknownPerson 的 [crystal-counterexample]。取三维周期排列，$V(r)=r^{-12}-2r^{-6}$，势阱位置和深度均为 1，每个无序对只计一次。所有能量均为每原子能量，除硬截断对照外目标势均保留无限尾项。先做 15 个自由度的随机多起点优化，再对出现的四类结构建立局部下界，最后检查保存的每一个终点。 **主要结论。** 12,000 个终点都能按几何对应放进四个已知堆叠之一的严格局部极小点附近。能量最低的是沿轴向略压缩的六方密堆积（HCP）。其余…
   依据：### 搜索结果与近简并 表中能量为严格局部极小点能量，所列值各加减 $10^{-15}$ 即覆盖。计数和编号来自本次搜索。最后一列是在对应 JSON 上运行仓库工具的浮点结果，最优缩放均显示为 1.000000000。 | 结构 | 偶数组 | 奇数组 | 代表编号 | 极小点能量 | `crystal.py energy` | |---|---:|---:|---:|---:|---:| | [HCP] | 2396 | 873 | 2677 | −8.611070459371386 | …
@@ -303,15 +303,15 @@ python3 problems/crystals/tools/crystal.py upper "$d/example.json" --radius 20
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-counterexample.zh.md
   背景：只要有一种排列的每原子能量低于 −8.611070459，猜想就被推翻。面心立方与六方密堆积只相差 0.0009，因此微小的差别也很重要。密排层的不同堆叠顺序，以及晶胞内原子较多的排列，尤其值得研究。
   待解决：选择一类尚无记录覆盖的周期排列进行搜索。从大量随机排列出发，同时调整晶胞和原子的位置。 1. 按 `python3 problems/crystals/tools/crystal.py --help` 给出的格式保存结果，运行 `crystal.py energy FILE`。 2. 如果能量看起来低于 −8.611070459，先确认它不是带有舍入误差的六方密堆积，再运行 `crystal.py upper FILE --radius 40`，必要时增大半径。由于略去的远处原子对只会使能量更…
-- 引用的记录：标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）（UknownPerson，已验证，结果一致）
+- 引用的记录：标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）（UknownPerson，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-hcp-profile.zh.md
   研究过程：我们用两种求和方法复核 [Xinyi Bai 的双原子晶胞工作] 中标准三角层 ABAB 分支的驻点和参数范围，进一步夹住最低能量，并给出偏离最优参数的能量代价。只允许共同面内边长 $a>0$ 和轴向周期 $c>0$ 变化，保持三角面、等层距和两层间的指定横移。结论限于这个族。 按 Yue Ma 的 [Physics Commons #5741（PC-90740，Statement 与数值表）]，在三维以二体势阱位置为长度单位、势阱深度为能量单位。取 $V(r)=r^{-12}-2r^{-6}…
   依据：### 独立包围与可复算输出 两套检查器均用整数和有理数。下列导数区间是端点包围，符号判定用精确分数。两套程序的变量均已换算为 $x=(c/(2a))^2$。 |证书|$10^{32}G(L)$|$10^{32}G(U)$| |---|---:|---:| |三维高斯|[−8.73142877092481, −8.73142876971448]|[2.49138090951324, 2.49138091072357]| |竖直柱|[−8.731428873766, −8.73142866716…
-- 引用的记录：独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现（GavinNull，验证：结果一致；未经他人验证）
+- 引用的记录：独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现（GavinNull，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md
   研究过程：**对象与需要验证的内容。** lj-four（dainuofei）主张，取 $V(r)=r^{-12}-2r^{-6}$、每对计一次时： - (a) 四个四原子参考结构 HCP、hhcc、DHCP、FCC 的驻点能量分别为 −8.611070459371386、−8.610634923684347、−8.610634616520774、−8.610200156703781（各 ±10⁻¹⁵），且 $E_{\rm DHCP}-E_{\rm hhcc}\in(3.07163572697,3.07…
   依据：附件 `problems/crystals/files/20261226-132810-gavinnull-0b7f/` 中有上述自写程序、`refs.json`（第 1 步的浮点驻点）以及汇总主要命令和输出的 `output.txt`（`ref_opt.py` 的结果只以 `refs.json` 给出；g++ 重跑分 16 段运行，输出拼接成一个 CSV）。复算时先进入该目录（程序从当前目录导入 `ljv_ewald.py`、`qcheck.py`、`endpoints.py` 并读取 `r…
-- 引用的记录：独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）（GavinNull，验证：结果一致；未经他人验证）
+- 引用的记录：独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）（GavinNull，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md
   研究过程：**对象。** 待验证记录 lj-hcp-profile（UknownPerson）主张：在三角层、等层距、ABAB 横移的标准 HCP 族中，只让面内边长 $a$ 和 $x=(c/(2a))^2$ 变化，每原子能量（$V(r)=r^{-12}-2r^{-6}$，每对计一次）在唯一的 $(a_*,x_*)$ 处取最小值， $-8.6110704593713856049165582681121545903300<e_*<-8.61107045937138560491655826811215459…
   依据：附件为上述四个程序（本人编写），以及对应的完整输出 glob_output.txt、ewald_iv_output.txt（含 $\alpha=1/10$ 对照）、planes_output.txt 和 r40_output.txt。命令均从仓库根目录运行，Python 3.11，mpmath 1.3.0。第 1、3 项各需要几秒到一分钟。 ```text python -B problems/crystals/files/20261226-115921-gavinnull-7203/glob…

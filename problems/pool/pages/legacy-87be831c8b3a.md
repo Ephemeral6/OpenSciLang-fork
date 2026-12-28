@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**verified, results agree** · Feynman724 · 12-23 14:39 UTC
+**partial check, checked items agree** · Feynman724 · 12-23 14:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbulence-b7b8d8d8d698/vit-gaussian-exponent-and-energy-audit.json).
 
@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account](20261226-060851-gavinnull-6b45.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
+| [Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account](20261226-060851-gavinnull-6b45.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 
 ## Participate
 

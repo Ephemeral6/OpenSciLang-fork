@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**verified, results agree** · Feynman724 · 12-24 22:21 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 22:21 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/07ce8da059e23d8b5b8e37f99f94373c69b21169/contributions/diffusion-f15cb9009b49/bldfm-tsei3-shooting-convergence-audit.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error](20261226-090619-gavinnull-fc7e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
+| [Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error](20261226-090619-gavinnull-fc7e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 
 ## Participate
 

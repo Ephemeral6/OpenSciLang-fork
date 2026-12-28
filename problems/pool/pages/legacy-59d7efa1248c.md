@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 08:35 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/circuit-compose/two-paths.json).
 
@@ -82,7 +82,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](20261228-053039-gavinnull-8433.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
+| [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](20261228-053039-gavinnull-8433.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
 
 ## Participate
 

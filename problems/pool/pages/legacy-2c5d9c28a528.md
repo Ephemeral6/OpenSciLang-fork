@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**verified, results agree** · Monkeypox966 · 12-19 15:04 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 15:04 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ns-c3bb2f80e091/inflection-poisson-counterexample.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion](20261226-082322-gavinnull-bd4f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
+| [Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion](20261226-082322-gavinnull-bd4f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 
 ## Participate
 

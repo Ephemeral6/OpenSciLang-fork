@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 14:31 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 14:31 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/evap-c8070c7cd3dc/aridity-label-mismatch.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Reclassifying Table 5 gives 5 mismatches under mixed thresholds, 4 under UNESCO and 7 under UNEP](verify-4-aridity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Reclassifying Table 5 gives 5 mismatches under mixed thresholds, 4 under UNESCO and 7 under UNEP](verify-4-aridity.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

@@ -21,7 +21,7 @@
 
 **下一步**　从多个随机初态同时优化晶胞和原子位置，记录随机种子。先确认能找回六方密堆积，再为看似能量更低的排列计算严格上界。
 
-[原记录](../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中 · [相关记录 1](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
+[原记录](../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中 · [相关记录 1](../../problems/crystals/pages/crystal-baseline.zh.md) · 部分核验，已核内容一致 · [相关记录 2](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
 
 ### 把三个原子之间的距离放在一起考虑，能否提高每原子能量的下界？
 
@@ -69,8 +69,12 @@
 
 ### 公开征集与分歧
 
+- [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) · 验证：结果一致；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md) · 验证：结果一致；已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
+- [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
@@ -105,6 +109,8 @@
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 待研究
+- [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../problems/pool/pages/unteraar-ice-units.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../../problems/pool/pages/legacy-016450d9c51c.zh.md) · 已验证，结论有分歧
@@ -174,6 +180,8 @@
 
 ### 公开征集与分歧
 
+- [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
+- [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../problems/wide-binaries/pages/wide-perspective.zh.md) · 研究中
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 待研究
 
@@ -181,39 +189,81 @@
 
 ### 公开征集与分歧
 
+- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 研究中
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md) · 研究中
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 待研究
+- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) · 研究中
 
 ## [管壁附近的湍流强度有没有上限？](topics/turbulence-limit.zh.md)
 
 ### 公开征集与分歧
 
+- [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 验证：结果一致；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：提交解答；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) · 验证：结果一致；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.zh.md) · 验证：部分核验，已核内容一致；部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md) · 验证：部分一致；部分核验，已核内容一致，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) · 已验证，结论有分歧，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
-- [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) · 验证：结果一致；已验证，结论有分歧
+- [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md) · 验证：提交解答；部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) · 验证：部分核验，已核内容一致；已验证，结论有分歧，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
+- [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 研究中，依据待复查
+- [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 研究中，依据待复查
+- [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中，依据待复查
+- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究，依据待复查
+- [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
-- [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中
-- [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 研究中
-- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究
 
 ## [地球深处那两片大陆大小的岩石，比周围轻还是重？](topics/deep-mantle.zh.md)
 
 ### 公开征集与分歧
 
+- [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md) · 验证：部分一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
-- [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；已验证，结论有分歧
-  - 对照原记录与复核，找出第一处影响结论的差异。
+- [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：提交解答；已验证，结论有分歧，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
+- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：提交解答；部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：部分核验，已核内容一致；部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../problems/deep-mantle/pages/tidal-depth.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · 研究中，依据待复查
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中，依据待复查
+- [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 研究中，依据待复查
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
-- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 已验证，结果一致，依据待复查
+- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 部分核验，已核内容一致，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
@@ -222,8 +272,12 @@
 
 ### 公开征集与分歧
 
-- [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 已验证，结论有分歧
-  - 对照原记录与复核，找出第一处影响结论的差异。
+- [5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.zh.md) · 验证：部分一致；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 已验证，结论有分歧，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中

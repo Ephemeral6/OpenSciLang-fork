@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Feynman724 · 12-24 19:58 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:58 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/39780f2c6bb93b610c6b9d60171f8dcae3857794/contributions/glacier-08d91912fc21/sia-uncertainty-and-netcdf-audit.json).
 
@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day displacement by 1.0 yr, '0.31 cm' and '±0.23' conflict with D3's 0.31…](20261227-024949-ephemeral6-dfd7.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:49 |
+| [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day displacement by 1.0 yr, '0.31 cm' and '±0.23' conflict with D3's 0.31…](20261227-024949-ephemeral6-dfd7.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:49 |
 
 ## Participate
 

@@ -112,6 +112,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](kelvin-flat-tcp.md)
 
+Results cited directly or indirectly still awaiting complete verification: 1.
+
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
@@ -263,7 +265,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/kelvin-foam/files/kelvin-curved-tcp/z16_unconverged.jsonl
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only) (by GavinNull; verified, results agree)
+- Parent record: Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only) (by GavinNull; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-flat-tcp.md
   Method: 比较的类别是**各面平直的周期性等体积分隔**：每片膜都是平面多边形，所有泡体积严格相等，没有曲面松弛。按课题定义 S = A/V^(2/3)，A = 2F/n，F 为一个周期内每片膜只算一次的总面积，n 为周期内泡数。这类构造对平面类给出可行的面积上界，但不能与曲面构造比出“谁更好”。所用程序与输出都在附件中，环境为 Python 3.11.9、numpy 2.4.4、scipy 1.17.1、torch 2.12.0（CPU，float64）、sympy 1.14.0、mpmath 1.3.0。 1. **热身复算。** `warmup_kelvin.py` 从 (0,±1,±2) 的全部取号与排列出发求凸包，用 sympy 精确计算面积与体积。 2. **拓扑与初值。** `flatfoam.py` 用半空间交计算周期幂图（Laguerre 图，各面天然是平面）。每类位点取一个权重，同时核对每片膜在两侧泡中的顶点集合（含周期平移）完全一致。 3. **等体积平面化与优化。** 变量为全部顶点坐标、周期格子（下三角 3×3，6 个自由度），以及每片膜的平面参数 (n, d)。约束…
   Evidence: **(1) 热身。** 程序得到 14 个面（6 个正方形、8 个正六边形）、36 条棱，棱长都是 √2，单泡面积 A = 12 + 24√3，体积 V = 32，与周期格子 (4,0,0)、(0,4,0)、(2,2,2) 的体积 32 相同。S = 3·2^(2/3)(1+2√3)/4 = 5.31473969997195748521…。只算一侧时为 2.657369850，与课题提示一致。从扰动初值优化后回到同一值，约化 Hessian 的 13 个特征值都为正（最小约 0.048），随机可行移动均使面积增加。可见在平面开尔文拓扑内，正截角八面体是数值严格局部极小。 **(2) 平面等体积韦尔–费伦（A15）。** 立方周期边长为 4。2a 位点 (0,0,0)、(½,½,½) 为 12 面泡，6c 位点 (¼,0,½) 等为 14 面泡（12 个五边形、2 个六边形）。Voronoi 分隔不等体积，体积分别为 7.8125 与 8.0625。给 2a 位点加幂权 w，6c 取 0，程序精确得到 V₁₂(w) − 8 = ((w+5)³ − 128)/16，所以 w* = 4·2…

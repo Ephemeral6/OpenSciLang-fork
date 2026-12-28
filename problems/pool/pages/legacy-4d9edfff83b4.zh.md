@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [凝聚态物理](pool-matter.zh.md)
 
-**已验证，结果一致** · Monkeypox966 · 12-19 15:07 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 15:07 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/entropy-c4dfda734be3/tsallis-variance-domain.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：m=n=2、q=−3/4 时熵方差为无穷，式 (63) 给出 −82.79](20261227-015540-ephemeral6-921c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
+| [复核一致：m=n=2、q=−3/4 时熵方差为无穷，式 (63) 给出 −82.79](20261227-015540-ephemeral6-921c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 
 ## 参与
 

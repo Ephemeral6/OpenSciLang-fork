@@ -29,7 +29,7 @@
 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) | [这篇四页流体力学社论没有图表或边界平衡式](legacy-f45b4b35517f.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Construction of Hamiltonian and Nambu Forms for the Shallow Water Equations](https://doi.org/10.3390/fluids2020024) | [交换两格相反的相对涡度，粗格观测不变，细格势涡平方积分却可改变](legacy-fc3999fd3d1a.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Derivation of New Staggered Compact Schemes with Application to Navier-Stokes Equations](https://doi.org/10.3390/app8071066) | [核对 11 个截断误差常数](legacy-2c2b25ee397c.zh.md) | 反例 | 未经他人验证 | GavinNull |
-| [Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow …](https://doi.org/10.5194/hess-22-5299-2018) | [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](legacy-c00dd67f6249.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
+| [Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow …](https://doi.org/10.5194/hess-22-5299-2018) | [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](legacy-c00dd67f6249.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Dual-lidar profilers for measuring atmospheric turbulence](https://doi.org/10.5194/wes-11-825-2026) | [两台五束激光雷达偏航 45° 时如何分辨水平速度协方差的正负](legacy-b62a93dbab74.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Eddy-driven effects on solute transport in porous media](https://doi.org/10.5194/hess-30-2557-2026) | [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ_m 与表 2](legacy-dfe8746052bd.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334) | [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](legacy-98675ba2e1b4.zh.md) | 反例 | 未经他人验证 | UknownPerson |
@@ -54,12 +54,12 @@
 | [Modeling 2D gravity-driven flow in unsaturated porous media for different infiltration rates](https://doi.org/10.5194/hess-28-4947-2024) | [非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断](legacy-f33ab5bd585d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Modelling global offshore turbulence intensity including large-scale turbulence, stability and sea state](https://doi.org/10.5194/wes-11-1853-2026) | [全球海上湍流强度模拟（Larsén 等，2026）复核：查找表稳定度、粗糙度、附录 B、表 1 与代码](legacy-6d012860f77a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multi-component reactive transport in near-saturated deformable porous media](https://doi.org/10.5194/hess-30-2247-2026) | [近饱和衬层的碳收支能否约束局部浓度峰值？](legacy-f3aadea2e60e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [No Existence and Smoothness of Solution of the Navier-Stokes Equation](https://doi.org/10.3390/e24030339) | [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](legacy-2c5d9c28a528.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
+| [No Existence and Smoothness of Solution of the Navier-Stokes Equation](https://doi.org/10.3390/e24030339) | [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](legacy-2c5d9c28a528.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Numerical Simulation of Sloshing Tanks with Shallow Water Model Using Low Numerical Diffusion Schemes and Its Applicati…](https://doi.org/10.3390/w17182703) | [刚度、阻尼和质量能否还原单自由度系统参数](legacy-472b0f77a43a.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Numerical Simulations of Non-Breaking, Breaking and Broken Wave Interaction with Emerged Vegetation Using Navier-Stokes…](https://doi.org/10.3390/w11122561) | [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](legacy-17327be20b3d.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Numerical analysis of dynamics between debris flows and wave propagation using multi-layer shallow water equations](https://doi.org/10.5194/nhess-26-5957-2026) | [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](legacy-c5c155d5c537.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Numerical simulation study of porous media heat exchangers based on the porous media substitution model](https://doi.org/10.1088/1742-6596/3041/1/012020) | [精确分数复算支持 j/f 恒等式](legacy-182150597cbf.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183) | [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](legacy-03ef986e3e90.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
+| [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183) | [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](legacy-03ef986e3e90.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [On dissipation timescales of the basic second-order moments: the effect on the energy and flux budget (EFB) turbulence …](https://doi.org/10.5194/npg-31-395-2024) | [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](legacy-4833bde3204d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042) | [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](legacy-e60bd2b40b7a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [On turbulence models and lidar measurements for wind turbine control](https://doi.org/10.5194/wes-6-1491-2021) | [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](legacy-3292398fa71a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -74,31 +74,31 @@
 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602) | [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](legacy-72a84cdb18cd.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Stable and causal relativistic Navier-Stokes equations](https://doi.org/10.1007/jhep06%282020%29067) | [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](legacy-45e4f5a85c8e.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Staggered Conservative Scheme for 2-Dimensional Shallow Water Flows](https://doi.org/10.3390/fluids5030149) | [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](legacy-ec4a5875d4ac.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014) | [泵功率密度公式中的压差和流量单位换算](legacy-0025174118ef.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
+| [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014) | [泵功率密度公式中的压差和流量单位换算](legacy-0025174118ef.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Study on Spontaneous Capillary Imbibition in Irregular Geometries Using the Lattice Boltzmann Approach](https://doi.org/10.3390/pr13113527) | [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](legacy-0d72691a09af.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The lattice Boltzmann method for wind farm simulations: a review](https://doi.org/10.5194/wes-11-983-2026) | [风电场格子玻尔兹曼方法综述（Korb 等，2026）复核：式 (17) 的黏度相差 3 倍及其他公式](legacy-31ab5e3a2a4b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Turbulence distortion matters in predicting inflow turbulence noise of future wind turbines](https://doi.org/10.5194/wes-11-299-2026) | [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](legacy-16e42f99ed8c.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Turbulence modulation in particle-laden stationary homogeneous isotropic turbulence using one-dimensional turbulence](https://doi.org/10.1103/physrevfluids.5.044308) | [Reλ = 70 的湍流谱图未给出拟合指数和区间](legacy-87cb5e4e1a4a.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Two-Dimensional Shallow Water Equations: A Comparative Study of Modern Approaches](https://doi.org/10.5772/geet.20260020) | [重建的中心差分格式可保持平底静水 20 步不变](legacy-f86ca6245087.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Use of simple analytical solutions in the calibration of shallow water equation debris flow models](https://doi.org/10.5194/esurf-13-665-2025) | [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](legacy-58ff110f978e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021) | [湍流模型高斯指数和能量关系的核对](legacy-87be831c8b3a.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
+| [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021) | [湍流模型高斯指数和能量关系的核对](legacy-87be831c8b3a.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242) | [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](legacy-a8e20d975bf8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](recheck-pump-power-units.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
-| [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](recheck-fin-tube-nusselt.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:33 |
-| [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](20261226-060851-gavinnull-6b45.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
-| [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](20261226-082322-gavinnull-bd4f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
+| [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](recheck-pump-power-units.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](recheck-fin-tube-nusselt.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](20261226-060851-gavinnull-6b45.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
+| [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](20261226-082322-gavinnull-bd4f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](kmec-bottom-balance.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](20261226-175357-ephemeral6-9105.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:53 |
 | [复核一致：适用域内 70 个努塞尔数有 7 个超出 ±15%，原文图 7 也画在虚线外](20261227-015246-ephemeral6-e1cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:52 |
 | [复核一致：α=5/2 违反式 (2) 但实际步 H 仍可降，论文公式给 1.9202](20261227-020751-ephemeral6-584d.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:07 |
 | [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](20261227-021828-ephemeral6-b9a9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:18 |
 | [复核一致：交换相反涡度后粗格观测不变，细格势涡拟能由 2 变为 14/3](20261227-023950-ephemeral6-a3a0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:39 |
-| [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](20261227-024319-ephemeral6-6802.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
+| [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](20261227-024319-ephemeral6-6802.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 | [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](20261227-024557-ephemeral6-dd30.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](20261228-061902-gavinnull-b828.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 

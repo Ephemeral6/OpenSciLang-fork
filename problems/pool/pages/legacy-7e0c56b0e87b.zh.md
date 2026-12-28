@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**已验证，结果一致** · Feynman724 · 12-24 17:13 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 17:13 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/d6cd40807f4a1622fe96ddac7eebf27924e5bed7/contributions/ocean-a0b190d88b56/alpha-ui-unit-table-audit.json)。
 
@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](20261227-022848-ephemeral6-9ff9.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](20261227-022848-ephemeral6-9ff9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
 
 ## 参与
 

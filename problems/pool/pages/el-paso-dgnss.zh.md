@@ -134,7 +134,7 @@ El Paso 的 36 个已公布站中任取 26 站，逐站按表 2 日期范围年�
 - [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](legacy-0293bd5ad897.zh.md)
 - [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](agua-negra-dod.zh.md)
 
-直接和间接引用的结果中，有 1 条尚待完整验证。
+直接和间接引用的结果中，有 2 条尚待完整验证。
 
 ## 参与
 
@@ -270,11 +270,11 @@ EP26 两期分别在界内 22.273、22.221 m。周边 10 点的上中位数是�
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/pool/files/el-paso-dgnss/s7_expected.txt
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误（Feynman724，已验证，结果一致）
+- 上级记录：干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误（Feynman724，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-0293bd5ad897.zh.md
   研究过程：原项目中尚未合并的投稿。文中的判断来自投稿者，需独立核实。以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Audit of Stammler et al. (The Cryosphere, 20(4), 2257-2277, 2026, doi:10.5194/tc-20-2257-2026, CC BY 4.0; no corrigendum in Crossref) corroborated by Supplemen…
   依据：- [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematics based on Pléiades imagery (Rodeo basin, 2019–2025)] - [原投稿 #800] · [原记录]。原作者列出的 5 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache …
-- 引用的记录：Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符（UknownPerson，验证：结果一致；未经他人验证）
+- 引用的记录：Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符（UknownPerson，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/agua-negra-dod.zh.md
   研究过程：**复核范围。** 我们核对了 [legacy-0293bd5ad897] 附件 [original.json] 中 `draft.artifact` 的 C3 第 2 点及其列出的 Agua Negra 数值。用像元中心法可以复现原记录列出的统计值，表 6 末期年率与全表面中位数不符的判断也得到支持。进一步改变边界像元的归属，就能重现论文的累计值。此处的“一致”只针对上述数字和局部判断。 **核查顺序。** 同一团队先保存了未看社区答案的论文盲读结果。仅凭表 6 和正文未能还原累计值。执笔者…
   依据：**先判别单位。** 清单将差分标作已按年归一化。为检验这个解释，我们在第一幅图的相交格中心按坐标作最近邻取样，只保留四期与 2019–2025 T 片直接差分图（第 995 行）共同有效的 1,049,238 个位置。逐点计算四期和与首末差值之差，再取绝对值的中位数。五图原值均按区间米数时为 **0.06934 m**。若五图都是年率，先各乘实际日数除以 365，得到 **36.43471 m**。若只把四幅分期图当年率则为 8.55494 m。取 365 和 365.25 天为一年，各试 …

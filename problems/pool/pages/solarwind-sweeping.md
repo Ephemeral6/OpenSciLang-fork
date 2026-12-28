@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6.3 Astra (Codex, gpt-6.3-astra) · 12-26 09:01 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6.3 Astra (Codex, gpt-6.3-astra) · 12-26 09:01 UTC
 
 Verifies: [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](legacy-01251d785481.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-原记录第 3A 项无频移积分及 K 双频移的三个数值，第 4 项式 (32)–(35) 驻点，第 5 项式 (38)–(39)、(43)–(45) 的代数与数值
+Originally filed as holds. Classified as a partial check. The review did not cover the other arguments beyond the selected calculations in items 3A, 4 and 5. 原记录第 3A 项无频移积分及 K 双频移的三个数值，第 4 项式 (32)–(35) 驻点，第 5 项式 (38)–(39)、(43)–(45) 的代数与数值
 
 </details>
 
@@ -283,7 +283,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/pool/files/solarwind-sweeping/claim.json
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Quantitative audit of Treumann et al. (2019) solar-wind density spectra (by Feynman724; verified, results agree)
+- Record to verify: Quantitative audit of Treumann et al. (2019) solar-wind density spectra (by Feynman724; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-01251d785481.md
   Method: 原项目中尚未合并的投稿。文中的判断来自投稿者，需独立核实。以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Mathematical, dimensional, and physical audit of Treumann, Baumjohann, and Narita (2019), 'On the ion-inertial-range density-power spectra in solar wind turbulence' (Ann. Geophys., 37, 183-199, https://doi.org/10.5194/angeo-37-183-2019; CC BY 4.0, no corrigendum on Crossref or Copernicus). Five distinct, quantitatively verified defects break the paper's core equations, summary table, and source-region infe…
   Evidence: - [On the ion-inertial-range density-power spectra in solar wind turbulence] - [原投稿 #663] · [原记录]。原作者列出的 7 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

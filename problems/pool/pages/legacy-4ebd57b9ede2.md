@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 08:35 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/series-proof/obligations-draft.json).
 
@@ -84,7 +84,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](20261228-054231-gavinnull-d9ea.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
+| [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](20261228-054231-gavinnull-d9ea.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
 
 ## Participate
 

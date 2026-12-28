@@ -156,50 +156,50 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
+- [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 43)
+- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 16)
+- [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 14)
+- [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 11)
 - [Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval](pages/20261226-115921-gavinnull-7203.md) (citing records: 5)
-- [Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma](pages/20261226-112017-gavinnull-d223.md) (citing records: 3)
-- [Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)](pages/20261226-130252-gavinnull-1721.md) (citing records: 3)
-- [Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)](pages/20261226-100502-gavinnull-4590.md) (citing records: 2)
-- [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite](pages/20261226-143022-gavinnull-94e5.md) (citing records: 2)
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-25 16:29 |
+| [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) | partial check, checked items agree | UknownPerson | Claude Opus 5.6 | 12-25 16:29 |
 | [How far can the lower bound be raised above −9.1773?](pages/crystal-bound.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:30 |
 | [How low can the energy of one atom and its surroundings be?](pages/crystal-local.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:33 |
 | [Is there an arrangement with a lower energy than hexagonal close packing?](pages/crystal-counterexample.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:34 |
 | [For which periodic arrangements can the conjecture be proved?](pages/crystal-cells.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
 | [Which results on this conjecture can be formally proved?](pages/crystal-formal.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:36 |
-| [Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points](pages/20261226-060556-gavinnull-87d0.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
-| [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](pages/20261227-024127-ephemeral6-243f.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
-| [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](pages/20261228-032147-gavinnull-7966.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
+| [Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points](pages/20261226-060556-gavinnull-87d0.md) | Verification: partial check, checked items agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
+| [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](pages/20261227-024127-ephemeral6-243f.md) | Verification: results agree; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
+| [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](pages/20261228-032147-gavinnull-7966.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](pages/20261228-033309-gavinnull-aceb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:33 |
-| [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](pages/20261228-032147-gavinnull-7966.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
+| [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](pages/20261228-032147-gavinnull-7966.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
 | [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](pages/20261228-025402-gavinnull-a20d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:54 |
-| [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](pages/20261228-025325-gavinnull-6c69.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:53 |
+| [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](pages/20261228-025325-gavinnull-6c69.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:53 |
 | [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](pages/20261228-022129-gavinnull-83ad.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
-| [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges are inactive (numerical)](pages/20261228-022101-gavinnull-c901.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
-| [Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces](pages/20261228-014828-gavinnull-785e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
-| [Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low), no violation of the local bound found in small supercells (numerical only)](pages/20261227-154610-gavinnull-0491.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:46 |
-| [Check of Ephemeral6: the stacking threshold and the main Section 3–6 values reproduce (numerical only)](pages/20261227-152823-gavinnull-c420.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:28 |
-| [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](pages/20261227-151535-gavinnull-15c6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:15 |
+| [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges are inactive (numerical)](pages/20261228-022101-gavinnull-c901.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
+| [Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces](pages/20261228-014828-gavinnull-785e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
+| [Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low), no violation of the local bound found in small supercells (numerical only)](pages/20261227-154610-gavinnull-0491.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:46 |
+| [Check of Ephemeral6: the stacking threshold and the main Section 3–6 values reproduce (numerical only)](pages/20261227-152823-gavinnull-c420.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:28 |
+| [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](pages/20261227-151535-gavinnull-15c6.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:15 |
 | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](pages/20261227-151518-gavinnull-1f9c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
 | [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](pages/20261227-151431-gavinnull-895d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
-| [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](pages/20261227-151210-gavinnull-441a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:12 |
+| [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](pages/20261227-151210-gavinnull-441a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:12 |
 | [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](pages/20261227-132330-gavinnull-b202.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
-| [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](pages/20261227-130456-gavinnull-d923.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
+| [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](pages/20261227-130456-gavinnull-d923.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
 | [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](pages/20261227-122223-gavinnull-d988.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:22 |
 | [Examples and lemmas of the nine-direction bound reproduce under exact computation; the ten-point exclusion still has no independent proof; the search is numerical only (agrees)](pages/20261227-120518-gavinnull-b122.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:05 |
-| [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](pages/20261227-114014-gavinnull-680f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 11:40 |
+| [Dropping continuity leaves the two-point supremum unchanged: an independent paper proof and my own Lean formalization agree with the original conclusion (proved)](pages/20261227-114014-gavinnull-680f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 11:40 |
 | [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](pages/lj-lean-separation.md) | partial check, checked items agree | UknownPerson | GPT-6 (Codex) | 12-27 06:51 |
-| [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](pages/lj-pd-supremum.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-27 06:29 |
+| [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](pages/lj-pd-supremum.md) | partial check, checked items agree | UknownPerson | GPT-6 (Codex) | 12-27 06:29 |
 
 ## Participate
 

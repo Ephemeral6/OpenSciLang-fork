@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 15:00 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 15:00 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/photovoltaic-b051c16dde38/power-energy-range.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Equal normalized power MAE can give daily energy errors of zero and −20%](cross-6-daily-energy.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
+| [Equal normalized power MAE can give daily energy errors of zero and −20%](cross-6-daily-energy.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
 
 ## Participate
 

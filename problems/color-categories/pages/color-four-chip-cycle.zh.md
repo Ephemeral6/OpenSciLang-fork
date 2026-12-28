@@ -146,6 +146,8 @@ python -B -X utf8 verify.py WCS-Data-20110316.zip new-rectangles.csv --lp
 - [群体的颜色分界也是每个人的分界吗？](color-speakers.zh.md)
 - [人类为什么会把颜色分成相似的几类？](../README.zh.md)
 
+直接和间接引用的结果中，有 1 条尚待完整验证。
+
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
@@ -308,7 +310,7 @@ python -B -X utf8 verify.py WCS-Data-20110316.zip new-rectangles.csv --lp
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/color-categories/files/color-four-chip-cycle/verify.py
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：两张色片的用词比例完全相同，25 人中仍有 11 人换了词（UknownPerson，已验证，结果一致）
+- 上级记录：两张色片的用词比例完全相同，25 人中仍有 11 人换了词（UknownPerson，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/pages/color-switch-counts.zh.md
   研究过程：世界颜色调查里，25 位 Cavineña 语使用者给色片 E4 和 E5 起名。两张的记录都是 PU 18 次、JA 6 次、SA 1 次。把每个人的两次回答对起来，5 人从 PU 换成 JA，4 人反过来，另有 1 人从 JA 换成 SA、1 人从 SA 换成 PU。**汇总时，方向相反的变化抵消了。** 我沿用 `color-categories` 的词频总变差 $D$，先回答 `color-speakers` 的问题。若只知道两张的词频，哪些换词人数有可能？再用留出的语言检验一个估计实…
   依据：### 词频给出的范围 同样的 $m$ 人每人每张答一次时，可能的换词率下界就是总变差，上界由两张合计最常用的词决定。两端均能配出来。 $$ D=\tfrac12\sum_i |p_i-q_i|\le R\le U=\min(1,2-\max_i(p_i+q_i)). $$ 但端点之间有些整数人数不可能。只有两种代码时，可行人数从最小值开始每次加 2。有至少三种代码且两边频数逐项相同时，只缺 1。其他完整配对情形没有缺口。上述 30,370 对中有 1,663 对出现缺口。 若只有各自全部回答…

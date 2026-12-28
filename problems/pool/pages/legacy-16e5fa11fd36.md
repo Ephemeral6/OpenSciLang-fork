@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Feynman724 · 12-23 13:20 UTC
+**partial check, checked items agree** · Feynman724 · 12-23 13:20 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/glacier-000996a703dd/table4-area-density-audit.json).
 
@@ -41,8 +41,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [All six Tapado area ratios match end-date clean ice but the full-period rates imply an incompatible density](verify-4-tapado.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:39 |
-| [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](20261226-062456-gavinnull-6d2a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
+| [All six Tapado area ratios match end-date clean ice but the full-period rates imply an incompatible density](verify-4-tapado.md) | Verification: partial check, checked items agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:39 |
+| [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](20261226-062456-gavinnull-6d2a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 
 ## Participate
 

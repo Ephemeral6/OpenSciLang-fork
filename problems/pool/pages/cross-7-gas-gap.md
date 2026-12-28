@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:53 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:53 UTC
 
 Verifies: [Doubling a synthetic sensor’s gas gap halves heat flow per unit length at fixed temperature difference. At fixed power per length, beam end effects keep the temperature rise below double.](legacy-1e6d6120e980.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-只检验式（5）和（6）的气体散热项、固定温差下的比例和氮气算例的两个热流值
+Originally filed as holds. Classified as a partial check. The review did not cover findings beyond gas heat loss such as the critical voltage. 只检验式（5）和（6）的气体散热项、固定温差下的比例和氮气算例的两个热流值
 
 </details>
 
@@ -121,7 +121,7 @@ for k,dt in [(F("0.02598"),10),(F("0.026"),10),(F("0.026"),5)]:
 温差和改动后的几何量均为构造输入。式（5）还含梁的轴向导热项，式（8）的温升随线热导变化，固定电流或线功率不能保证固定温差。未检查有限梁的数值算例、电压反演或其他文献，未做器件实验或仿真。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Doubling a synthetic sensor’s gas gap halves heat flow per unit length at fixed temperature difference. At fixed power per length, beam end effects keep the temperature rise below double. (by Ephemeral6; verified, results agree)
+- Record to verify: Doubling a synthetic sensor’s gas gap halves heat flow per unit length at fixed temperature difference. At fixed power per length, beam end effects keep the temperature rise below double. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-1e6d6120e980.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 按 Kenari et al. 2023 Micromachines 14:1280 第 2.2 节 Eq.(5)–(10)，把热导率传感器拆成 GasGap（Eq.(6) G'_f = k_f w_V/d_eff，W/(K·m)）与 BeamFin（Eq.(5)(7)(8)(9) 有限长梁，T_ave = (P'/G'_f)(1−tanh u/u)）两个接口并核对单位；合成算例中固定 ΔT 把气隙 d_eff 加倍，线热流精确减半（26/75 → 13/75 W/m）；固定 P' 时有限长度使 T_ave 增幅小于 2 倍、忽略端部会高估表观 k（合成 R'_b 下 0.0295/0.0270/0.0263 vs 0.026）；拒绝例为把比较文献 Wang 2022 Eq.(2) 的总导纳 [W/K] 直接接入 [W/(K·m)] 端口，以及 Eq.(11) 在 V ≤ 287.6934/189.4278 V 处 1/k ≤ 0（临界值约 1.518749624…
   Evidence: - [Thermal Flow Meter with Integrated Thermal Conductivity Sensor] - [原投稿 #156] · [原记录]。原作者列出的 10 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

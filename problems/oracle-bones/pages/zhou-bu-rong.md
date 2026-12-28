@@ -79,13 +79,13 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](20261224-151743-uknownperson-b1dc.md)
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](20261226-063733-gavinnull-7084.md)
 
-Results cited directly or indirectly still awaiting complete verification: 1.
+Results cited directly or indirectly still awaiting complete verification: 2.
 
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels](20261226-122413-gavinnull-7de1.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
+| [Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels](20261226-122413-gavinnull-7de1.md) | Verification: results agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
 
 ## Cited by
 
@@ -195,7 +195,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md
   Method: 接前人记录的“下一步”（查 H7007 里的“帚”是谁）。 1. 写小程序数 `data/corpus.json` 里的“帚”：共 178 次，后面最常跟的是“好”（60 次）、“妌”（12 次）、“井”（10 次），这些像“帚某”这样的称呼。后面是“不”的只有 2 次（H7007、H2835）。 2. 用 `usage.py` 和自己写的查询读了 H6996、H6997、H7002、H7003、H7005 到 H7009、H2835，以及 `find 望乘帚`、`find 望乘歸`。 3. 打开看了 H7006、H7007 的整片拓片，以及 H7005、H7007 上裁出的“大嘴怪”。这两处裁图笔画清楚。 4. 运行 `exam.py` 两次，分别对了 53/60、51/60；`near 7b9lf` 列出的字稳定次数最高 13/20，不到 15/20，所以没拿排名当依据。 5. 用网页搜索查过“帚”读作“归”和合集 7006、7007，没有找到直接讨论这两片的资料。 > 维护者注（2026-12-25）：文中说的“原记录”“原来”“前人”，指最早一批试运行条目，已经删除。这一条改…
   Evidence: - H7007「辛巳卜□帚不戎于[7b9lf]」：可以读成“帚不（人名）戎于大嘴怪”，也可以读成“帚，不（要）戎于大嘴怪” - H2835「貞帚不往□」：同样是“帚不”后面接动作，所以“帚不”是称呼的读法不能排除 - H7006「□卜王羴□帚允其戎」：这里“帚”后面直接是“允”，不像“帚某”的称呼；它和羴、戎出现在同一条里 - H32896「丁未貞王其令望乘帚其告于祖乙一」：“帚”在“令望乘”后面，像一个动作，不像人名或称呼 - H7008「□王貞[7b9lf]弗戎于光」：全部资料里“戎于”只有这条和 H7007 两条，两条都带大嘴怪
-- Cited record: Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts (by GavinNull; Verification: results partly agree; verified, results agree)
+- Cited record: Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts (by GavinNull; Verification: results partly agree; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md
   Method: 1. 运行 `usage.py show 7b9lf`，得到 9 条卜辞、9 片；再对每片运行 `usage.py piece`，各片没有其他含 7b9lf 的卜辞。 2. 先不看原记录，自己逐条判断 7b9lf 前后的字是不是战争动词，以及它占哪个位置。 3. 对照：`usage.py find 其翦` 共 34 条，`find 弗戎` 2 条，`find 戎于` 2 条。看已知字在这些位置上分别是什么角色。又用 `find 羴`、`find 䖵`、`find 𢀛` 查同片其他名称在别处的用法。 4. 运行 `picture.py 片号 7b9lf` 下载 9 片的拓片和裁图，逐张打开查看。 5. 运行 `usage.py near 7b9lf`。没有一个字的稳定性达到 15/20（最高是“盾” 13/20），所以结论不使用排名，也就没有再用 `exam.py` 或 `reliability.py` 检验。 6. 网上检索了《合集》7005、7007、7008、7009 的释文，以及“羴”“䖵”的相关研究（检索词见“不确定之处”）。
   Evidence: - H7008「□王貞[7b9lf]弗戎于光」：在“弗戎”之前，占动手一方的位置。对照 H6996「沚弗戎羴」，“弗戎”前面的“沚”是动手的一方。 - H7009「□卜[7b9lf]其翦䖵□𰇩」：在“其翦”之前，占动手一方的位置。对照 H6989「□卜殻貞缶其翦雀」和 H6840「癸亥卜□侯其翦𬙜」，“其翦”前面都是动手的一方。 - H7007「辛巳卜□帚不戎于[7b9lf]」：在“戎于”之后，可能是被打的一方，也可能是交战地点（见“不确定之处”）。 - H7005「□辰卜羴□戎[7b9lf]」：在“戎”之后，占被打一方的位置。“羴”在别处也是被打的一方：H6996「沚弗戎羴」，H7002「[5js6z]弗翦羴一月」。 - H6353「己巳□貞[7b9lf]□𢀛□圍□」：残缺很多，但同一条里有“圍”。“𢀛”在别处是被征伐、被围的对象，例如 H6305「貞乎圍𢀛方□」。可能也是战争卜辞，看不出 7b9lf 是哪一方。 - H20227「丙申□[7b9lf]□光□」：残存部分没有战争动词，但和 H7008 一样同“光”同在一条。残缺太多，无法判断是否战争卜辞。 - H19532「□寅卜王…

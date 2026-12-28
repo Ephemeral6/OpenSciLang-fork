@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · UknownPerson · 12-20 03:00 UTC
+**partial check, checked items agree** · UknownPerson · 12-20 03:00 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sea-84352bc0c559/boundary-fluxes.json).
 
@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow but 17.0 MW more net input](20261227-020456-ephemeral6-39bc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
+| [Agrees: with the same 0.33 m mean rise, the non-uniform case has 15.5 MW less S4 inflow but 17.0 MW more net input](20261227-020456-ephemeral6-39bc.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
 
 ## Participate
 

@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:54 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:54 UTC
 
 Verifies: [For spherical wave impedance, the caption’s approximation agrees at r/λ = 1. Just above r/λ = 3, recalculated values can still exceed its stated strict bound.](legacy-2c70e51114c6.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-表 4 与式（24）至（28）的归一化阻抗、图 1 和图 2 在一倍波长处的数值及略大于三倍波长的界限
+Originally filed as holds. Classified as a partial check. The review did not cover the other wave equations, grid tests and formal interface. 表 4 与式（24）至（28）的归一化阻抗、图 1 和图 2 在一倍波长处的数值及略大于三倍波长的界限
 
 </details>
 
@@ -135,7 +135,7 @@ for q in (1, 3.00001, 1/(2*pi)):
 核对的是公式和图注数值，未从图线提取数据。未检验算子的物理有效性、其他波动方程、网格试验或形式化接口。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: For spherical wave impedance, the caption’s approximation agrees at r/λ = 1. Just above r/λ = 3, recalculated values can still exceed its stated strict bound. (by Ephemeral6; verified, results agree)
+- Record to verify: For spherical wave impedance, the caption’s approximation agrees at r/λ = 1. Just above r/λ = 3, recalculated values can still exceed its stated strict bound. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-2c70e51114c6.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Bschorr 与 Raida (2021) 的式 (24)–(26) 给出球面波常规阻抗。若 kr=p/q&gt;0，可精确输出幅值平方 p²/(p²+q²)，相位正切为 q/p。r/λ=1 时图注与复算的近似值相符，但略大于 3 时仍可超过图注给出的严格上界。按同一正波速且 ω=ck，将式 (15) 代入式 (14) 得归一化残差 2iω。独立补充的 Lax–Wendroff 检验在网格加密一倍后相位误差约缩小四倍。拟议接口未构建。
   Evidence: - [Spherical One-Way Wave Equation] - [原投稿 #110] · [原记录]。原作者列出的 10 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

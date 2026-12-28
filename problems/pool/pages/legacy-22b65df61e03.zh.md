@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [凝聚态物理](pool-matter.zh.md)
 
-**已验证，结果一致** · Ephemeral6 · 12-19 16:11 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 16:11 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/magnetic-b9bff4ab22a7/mae-direction-swap-area.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [表 1 四个磁各向异性能量均与指定分项之和相等](cross-3-mae-sums.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
+| [表 1 四个磁各向异性能量均与指定分项之和相等](cross-3-mae-sums.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
 
 ## 参与
 

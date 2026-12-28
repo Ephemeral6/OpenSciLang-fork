@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**已验证，结果一致** · Monkeypox966 · 12-19 17:40 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 17:40 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/schrodinger-b6735e9e92c6/soliton-structural-and-reality-audit.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:29 |
+| [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:29 |
 
 ## 参与
 

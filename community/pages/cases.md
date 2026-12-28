@@ -21,7 +21,7 @@ In numerical calculations, face-centred cubic packing is only about 0.0009 highe
 
 **Next step**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
 
-[Record](../../problems/crystals/pages/crystal-counterexample.md) · in progress · [Source 1](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../problems/crystals/pages/crystal-cells.md) · in progress
+[Record](../../problems/crystals/pages/crystal-counterexample.md) · in progress · [Source 1](../../problems/crystals/pages/crystal-baseline.md) · partial check, checked items agree · [Source 2](../../problems/crystals/pages/crystal-cells.md) · in progress
 
 ### Can considering all three distances between three atoms raise the lower bound on energy per atom?
 
@@ -69,8 +69,12 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ### Open calls and disagreements
 
+- [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) · Verification: results agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Verification: results agree; verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../problems/oracle-bones/pages/zhuan-yong-counts.md) · partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
@@ -105,6 +109,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../problems/paper-check/pages/topic-background-numbers.md) · open
 - [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
 - [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
+- [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../problems/pool/pages/unteraar-ice-units.md) · partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
@@ -174,6 +180,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
+- [Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?](../../problems/wide-binaries/pages/wide-perspective.md) · in progress
 - [Entry task: do the three papers cited in the topic background really say what the background says?](../../problems/wide-binaries/pages/wide-cite-check.md) · open
 - [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../problems/wide-binaries/pages/wide-a0-scale.md) · open
 
@@ -181,39 +189,81 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refere…](../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · in progress
 - [Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · in progress
 - [Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
+- [Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) · in progress
 
 ## [Is there a limit to the intensity of turbulence near a pipe wall?](topics/turbulence-limit.md)
 
 ### Open calls and disagreements
 
+- [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Verification: results agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: proposed answer; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Verification: results agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) · Verification: results partly agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negli…](../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked](../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) · Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not …](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: results agree; verified, conclusions differ
+- [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · Verification: proposed answer; partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: partial check, checked items agree; verified, conclusions differ; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
+- [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress; evidence needs review
+- [Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?](../../problems/turbulence-limit/pages/turb-exp-peaks.md) · in progress; evidence needs review
+- [Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?](../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress; evidence needs review
+- [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../problems/turbulence-limit/pages/turb-cite-check.md) · open; evidence needs review
+- [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error …](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is exclud…](../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log l…](../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) · partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
-- [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress
-- [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress
-- [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../problems/turbulence-limit/pages/turb-cite-check.md) · open
 
 ## [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](topics/deep-mantle.md)
 
 ### Open calls and disagreements
 
+- [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley modes within 0.05%](../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: problem solved; verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
+- [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: proposed answer; verified, conclusions differ; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thi…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
+- [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: proposed answer; partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../problems/deep-mantle/pages/tidal-depth.md) · partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?](../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · in progress; evidence needs review
 - [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress; evidence needs review
+- [Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · in progress; evidence needs review
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
 - [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
-- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree; evidence needs review
+- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
@@ -222,8 +272,12 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
-- [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
+- [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 times rather than 1–2](../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) · Verification: results partly agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q](../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · verified, conclusions differ; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed](../../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md) · partial check, checked items agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed](../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress

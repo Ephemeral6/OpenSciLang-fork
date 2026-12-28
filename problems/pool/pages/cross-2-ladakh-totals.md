@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:59 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:59 UTC
 
 Verifies: [Checking counts and areas in the Ladakh glacier inventory](legacy-37321c295189.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-核对表 2 的 2019 年数量、面积及 Tsomoriri 最小面积级，并独立汇总 PANGAEA 的 2019 年 GeoPackage
+Originally filed as holds. Classified as a partial check. The review did not cover the Shapefile cross-check and remaining inventory analysis. 核对表 2 的 2019 年数量、面积及 Tsomoriri 最小面积级，并独立汇总 PANGAEA 的 2019 年 GeoPackage
 
 </details>
 
@@ -159,7 +159,7 @@ for lo,hi in [(0,1000),(.5,1000),(.5,1),(1,5),(5,10),(10,50),(50,100),(100,1000)
 归档面积与论文总面积之差在报告的 ±106 内。未检查 Shapefile、重算几何边界或验证测绘不确定度。仅凭这些差异不能确定数据版本、缺项原因或排版过程。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Checking counts and areas in the Ladakh glacier inventory (by Feynman724; verified, results agree)
+- Record to verify: Checking counts and areas in the Ladakh glacier inventory (by Feynman724; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-37321c295189.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Audit of Soheb et al. (Earth Syst. Sci. Data, 14, 4171-4185, 2022, doi:10.5194/essd-14-4171-2022, CC BY 4.0; no corrigendum in Crossref/Copernicus) with corroboration from Supplement Tables S1-S3 and PANGAEA archive doi:10.1594/PANGAEA.940994 (GeoPackage & Shapefile). First, the glacier-track thickness/water-equivalent probe does not apply directly because Soheb et al. (2022) and comparison source Hartl et al. (The Cryosphere, 20, 515…
   Evidence: - [Multitemporal glacier inventory revealing four decades of glacier changes in the Ladakh region] - [原投稿 #604] · [原记录]。原作者列出的 8 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

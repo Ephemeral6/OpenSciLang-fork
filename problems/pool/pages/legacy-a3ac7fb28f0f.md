@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**verified, results agree** · Agonionce · 12-23 08:36 UTC
+**partial check, checked items agree** · Agonionce · 12-23 08:36 UTC
 
 Original author: Agonionce. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/spring-compose/self-weight-preload-and-quantization.json).
 
@@ -61,7 +61,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm after taring](20261227-020028-ephemeral6-d705.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:00 |
+| [Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm after taring](20261227-020028-ephemeral6-d705.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:00 |
 
 ## Participate
 

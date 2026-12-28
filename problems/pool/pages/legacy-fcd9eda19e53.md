@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 14:31 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 14:31 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/rain-a33374363f62/sdii-duration-contract.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The same 100 mm of rainfall gives 100 or 1 mm per wet day over one or 100 wet days](cross-8-wet-days.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:52 |
+| [The same 100 mm of rainfall gives 100 or 1 mm per wet day over one or 100 wet days](cross-8-wet-days.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:52 |
 
 ## Participate
 

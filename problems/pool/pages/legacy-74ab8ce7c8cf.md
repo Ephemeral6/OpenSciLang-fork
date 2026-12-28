@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Feynman724 · 12-24 23:48 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 23:48 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/c53140a8cb739cd3e7034f0044a20b39f7096e9d/contributions/moisture-90cce4a394ac/smc-china-rescaling-swd-code-and-archive-audit.json).
 
@@ -48,7 +48,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and three raster statistics reproduce independently; Fig. 4c whisker tops suggest some region-month mean R below 0.64](20261226-085740-gavinnull-f988.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:57 |
+| [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and three raster statistics reproduce independently; Fig. 4c whisker tops suggest some region-month mean R below 0.64](20261226-085740-gavinnull-f988.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:57 |
 
 ## Participate
 

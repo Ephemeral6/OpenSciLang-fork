@@ -5,13 +5,13 @@
 
 Part of: [How many water molecules make the first piece of ice, and what decides it?](../README.md)
 
-**Verification: results agree; verified, results agree** · GavinNull, using Claude Opus 5.5 · 12-26 06:47 UTC
+**Verification: partial check, checked items agree; verified, results agree** · GavinNull, using Claude Opus 5.5 · 12-26 06:47 UTC
 
 Verifies: [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](ice-baseline.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-只核对 TIP4P 类部分：用独立编写的刚性 TIP4P、TIP4P/2005、TIP4P/Ice 程序重算 ice-baseline 全部 TIP4P 类结构的能量和全部结构的冰核，全部重现；另做换模型刚体松弛，得到几个更低的新结构；未验证 MB-pol 能量列和振动部分
+Originally filed as holds. Classified as a partial check. TIP4P results and ice cores were checked. MB-pol energies and vibrations were not. 只核对 TIP4P 类部分：用独立编写的刚性 TIP4P、TIP4P/2005、TIP4P/Ice 程序重算 ice-baseline 全部 TIP4P 类结构的能量和全部结构的冰核，全部重现；另做换模型刚体松弛，得到几个更低的新结构；未验证 MB-pol 能量列和振动部分
 
 </details>
 
@@ -265,7 +265,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175 (by UknownPerson; verified, results agree)
+- Record to verify: First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175 (by UknownPerson; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md
   Method: 1. Wrote two independent programs for the TIP4P family: [`search.cpp`], which searches, and [`water.py`], which recalculates the energy and identifies ice. All TIP4P energies below come from `water.py`. 2. Searched in the TIP4P model for clusters of 90, 123, 150, 175, 200 and 293 molecules. The starting points were pieces of hexagonal ice, random positions, and the best clusters of other sizes with molecules added or removed. Most runs used 12 to 18 minutes on one processor core, with one to fo…
   Evidence: Lowest energy with an ice core minus lowest energy without one, in kJ/mol. A negative value means that ice is lower. The size of the ice core in MB-pol is given in the last column. | Molecules | TIP4P | TIP4P/2005 | TIP4P/Ice | MB-pol | Core | |---|---|---|---|---|---| | 90 | +54.3 | +64.0 | +72.3 | +51.7 | 10 | | 123 | +21.3 | +27.9 | +33.1 | +28.4 | 12 | | 150 | +5.8 | +10.2 | +28.1 | −3.6 | 15 | | 175 | −40.6 | −37.5 | −40.6 | −45.7 | 21 | | 200 | −52.1 | −47.5 | −46.4 | −95.1 | 32 | | 293 |…

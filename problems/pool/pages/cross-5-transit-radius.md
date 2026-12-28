@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:53 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:53 UTC
 
 Verifies: [At fixed transit depth, host and dilution, a 10% stellar radius overestimate raises the inferred planet radius by 10%. At fixed mass, surface gravity falls to 100/121 of its original value.](legacy-600e61b35ea5.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-固定凌星深度、宿主和稀释比的半径偏差，另手算等亮伴星和固定质量下的重力比
+Originally filed as holds. Classified as a partial check. The review did not cover cases outside the fixed transit assumptions and the formal draft. 固定凌星深度、宿主和稀释比的半径偏差，另手算等亮伴星和固定质量下的重力比
 
 </details>
 
@@ -105,7 +105,7 @@ Howell，[The Grand Challenges of Exoplanets](https://www.frontiersin.org/articl
 未拟合实际光变曲线，未覆盖临边昏暗、掠凌或宿主误认，未构建或验证记录中的形式化草稿。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: At fixed transit depth, host and dilution, a 10% stellar radius overestimate raises the inferred planet radius by 10%. At fixed mass, surface gravity falls to 100/121 of its original value. (by Ephemeral6; verified, results agree)
+- Record to verify: At fixed transit depth, host and dilution, a 10% stellar radius overestimate raises the inferred planet radius by 10%. At fixed mass, surface gravity falls to 100/121 of its original value. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-600e61b35ea5.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 原文 §3 用文字给出凌星深度等于行星与恒星面积比，§4.3 给出 g 依赖 M_planet/R_planet^2。据此提出最小模型 R_p = R* sqrt(δ(1+F_c/F*))，并写出 Rattle 签名与 AnTT 后置条件草稿。精确有理数检验显示：固定观测深度、宿主身份和稀释比，R* 偏 +10% 时 R_p 恰好偏 +10%，固定质量时 g 变为 100/121 倍；忽略一颗等亮伴星会使 R_p 低估为 1/sqrt2 倍。Rattle/AnTT 部分未构建（待跑）。
   Evidence: - [The Grand Challenges of Exoplanets] - [原投稿 #189] · [原记录]。原作者列出的 7 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

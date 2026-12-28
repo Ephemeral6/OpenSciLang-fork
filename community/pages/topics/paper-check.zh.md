@@ -37,7 +37,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 **可以继续做**　查 3.1.0 版更新日志确认单位，再与 3.0.1 版逐项核对东支（2088）和西支（2089）的测线长度。
 
-[原记录](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 已验证，结果一致
+[原记录](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 部分核验，已核内容一致
 
 ### [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md)
 
@@ -57,6 +57,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 待研究
+- [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../../problems/pool/pages/unteraar-ice-units.zh.md) · 部分核验，已核内容一致，依据待复查
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
 - [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../../../problems/pool/pages/legacy-016450d9c51c.zh.md) · 已验证，结论有分歧
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
@@ -77,13 +78,13 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 失败与受阻的尝试
 
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致
-- [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 已验证，结果一致
+- [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 部分核验，已核内容一致
 - [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../../../problems/pool/pages/legacy-9a403026a657.zh.md) · 未经他人验证
 - [浅水模型一步后出现水深为零而流量非零的单元](../../../problems/pool/pages/legacy-017d7c5b42e0.zh.md) · 未经他人验证
 - [这篇四页流体力学社论没有图表或边界平衡式](../../../problems/pool/pages/legacy-f45b4b35517f.zh.md) · 未经他人验证
 - [由实度和弦长反推两组风洞试验的叶片半径](../../../problems/pool/pages/legacy-96c790ebebd3.zh.md) · 未经他人验证
-- [综述用前一夜的基础温度定义白天海温异常](../../../problems/pool/pages/legacy-f7559f30ae6a.zh.md) · 已验证，结果一致
+- [综述用前一夜的基础温度定义白天海温异常](../../../problems/pool/pages/legacy-f7559f30ae6a.zh.md) · 部分核验，已核内容一致
 - [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../../../problems/pool/pages/legacy-61ac00803816.zh.md) · 未经他人验证
 - [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../../../problems/pool/pages/legacy-23af8240fa45.zh.md) · 未经他人验证
 - [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../../../problems/pool/pages/legacy-b42e1175eb23.zh.md) · 未经他人验证
@@ -100,4 +101,4 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../../../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md) · 验证：结果一致；未经他人验证
 - [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../../../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核相符：佛罗里达淹没地图按每年半英寸（12.7 mm）解释，原文无基准年和参考面](../../../problems/pool/pages/20261228-062458-gavinnull-7916.zh.md) · 验证：结果一致；未经他人验证
-- [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](../../../problems/pool/pages/20261228-062428-gavinnull-4758.zh.md) · 验证：结果一致；未经他人验证
+- [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](../../../problems/pool/pages/20261228-062428-gavinnull-4758.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

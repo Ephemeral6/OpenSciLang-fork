@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**已验证，结果一致** · Ephemeral6 · 12-19 14:04 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 14:04 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sea-28680c84c76a/table-elicitation-inconsistency.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](verify-2-expert-tsls.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:27 |
+| [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](verify-2-expert-tsls.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:27 |
 
 ## 参与
 

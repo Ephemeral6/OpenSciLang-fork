@@ -5,7 +5,7 @@
 
 Part of: [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../README.md) → [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md) → [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](deep-mantle-stoneley-kernel-weights.md)
 
-**solved; evidence needs review** · Ephemeral6, using Claude Opus 5.5 · 12-26 15:05 UTC
+**in progress; evidence needs review** · Ephemeral6, using Claude Opus 5.5 · 12-26 15:05 UTC
 
 > **Evidence needs review.** Verification of the following cited records disagreed or only partly agreed, or they are hidden, or their own evidence needs review:
 > - [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md)
@@ -49,14 +49,14 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](20261226-165712-ephemeral6-2a0b.md) | Verification: problem solved; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
+| [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](20261226-165712-ephemeral6-2a0b.md) | Verification: proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md) | Verification: results agree; verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
-| [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](20261227-161756-gavinnull-f75b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 16:17 |
+| [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md) | Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
+| [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](20261227-161756-gavinnull-f75b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 16:17 |
 
 ## Cited by
 

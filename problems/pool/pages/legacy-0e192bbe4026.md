@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · UknownPerson · 12-19 19:36 UTC
+**partial check, checked items agree** · UknownPerson · 12-19 19:36 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cloud-d4c7cef9d4c6/clear-sky-reference.json).
 
@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records](20261226-082943-gavinnull-fe0a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
+| [Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records](20261226-082943-gavinnull-fe0a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 
 ## Participate
 

@@ -111,20 +111,20 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](20261226-151758-ephemeral6-767b.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
-| [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](deep-mantle-table-audit.zh.md) | 验证：部分一致；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
+| [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](deep-mantle-table-audit.zh.md) | 验证：部分一致；部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](stoneley-depth.zh.md) | 已验证，结果一致，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:26 |
+| [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](stoneley-depth.zh.md) | 部分核验，已核内容一致，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:26 |
 | [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](deep-mantle-stoneley-kernel-weights.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 13:01 |
-| [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
+| [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
 | [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](deep-mantle-s3-count.zh.md) | 待研究，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](deep-mantle-lau-fulltext.zh.md) | 待研究，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](20261226-151900-ephemeral6-cb6f.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
-| [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](tidal-depth.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 16:39 |
-| [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](20261227-095028-gavinnull-60f8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 09:50 |
+| [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](tidal-depth.zh.md) | 部分核验，已核内容一致，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 16:39 |
+| [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](20261227-095028-gavinnull-60f8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 09:50 |
 | [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](20261227-143815-gavinnull-962d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:38 |
 
 ## 被引用

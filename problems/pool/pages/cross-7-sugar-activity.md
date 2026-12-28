@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:53 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:53 UTC
 
 Verifies: [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substitutions](legacy-dafe3d3ec2bb.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-复算表 2 全部 14 个活度系数和 14 个过量吉布斯能数值，比较温标、分母、单位与中间舍入，补查两种组成解释下的平衡支
+Originally filed as holds. Classified as a partial check. The review did not cover other findings including the ideal eutectic and specific heat. 复算表 2 全部 14 个活度系数和 14 个过量吉布斯能数值，比较温标、分母、单位与中间舍入，补查两种组成解释下的平衡支
 
 </details>
 
@@ -181,7 +181,7 @@ for convert in (False,True):
 没有作者的计算表、未舍入输入或原始量热数据。分支选择假设表中温度可视为对应液相线温度。复原数字不能确认实际编程步骤，也不能确定真实非理想程度。未重做实验，未核验理想共晶点、比热等其他结论。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substitutions (by GavinNull; verified, results agree)
+- Record to verify: Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substitutions (by GavinNull; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-dafe3d3ec2bb.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Wisutthimateekorn 与 Lerkkasemsan 表 2 的 14 个活度系数和 14 个过量吉布斯能，只有把式 (3)–(5) 的温度代入摄氏度、并让 J/g 焓直接除以摩尔气体常数时，才能在刊印位数下全部复现。改用开尔文和摩尔焓，并只在析出固相所在的一支计算，γ 落在 0.81–1.14，不是 1.21–4.97。理想液相线给出共晶点 77.6 °C、质量分数约 0.50，与 DSC 的 76.4 °C 接近。“活度系数约为 2”来自单位处理，不是测得的非理想性。
   Evidence: - [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage] - [原投稿 #601] · [原记录]。原作者列出的 3 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

@@ -181,6 +181,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](lj-fixed-80.md)
 
+Results cited directly or indirectly still awaiting complete verification: 2.
+
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
@@ -191,10 +193,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
-| [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](lj-nine-directions.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
-| [Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)](20261226-124457-gavinnull-fbb2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
-| [Independent check: the sharp nine-direction bound for near angles 57.995°–62.030° and far angles ≥ 95.970° holds (proved, computer-assisted); own graph enumeration and two own interval branch-and-bound solvers](20261226-135129-gavinnull-e861.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
+| [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md) | partial check, checked items agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
+| [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](lj-nine-directions.md) | partial check, checked items agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
+| [Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)](20261226-124457-gavinnull-fbb2.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| [Independent check: the sharp nine-direction bound for near angles 57.995°–62.030° and far angles ≥ 95.970° holds (proved, computer-assisted); own graph enumeration and two own interval branch-and-bound solvers](20261226-135129-gavinnull-e861.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 
 ## Cited by
 

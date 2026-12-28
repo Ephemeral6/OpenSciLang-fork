@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: partial check, checked items agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [With positive constant background acceleration a, equation (24) gives a rotation speed growing as √(ar) at large radius. This rules out a flat outer curve under that additive model.](legacy-c6be26e1807d.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-仅复核式（24）在点质量固定、背景加速度为正常量时的远场极限及相对于文中 Tully–Fisher 速率的下界
+Originally filed as holds. Classified as a partial check. The review did not cover the hypothetical galaxy parameters and other cases. 仅复核式（24）在点质量固定、背景加速度为正常量时的远场极限及相对于文中 Tully–Fisher 速率的下界
 
 </details>
 
@@ -119,7 +119,7 @@ Annila 与 Wikström，[Dark matter and dark energy denote the gravitation of th
 这是对式（24）的形式极限检验。未假定模型在任意远处都适用，未检验随半径变化的背景、实际星系质量分布、原记录的假想星系参数或其他公式与图。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: With positive constant background acceleration a, equation (24) gives a rotation speed growing as √(ar) at large radius. This rules out a flat outer curve under that additive model. (by Monkeypox966; verified, results agree)
+- Record to verify: With positive constant background acceleration a, equation (24) gives a rotation speed growing as √(ar) at large radius. This rules out a flat outer curve under that additive model. (by Monkeypox966; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-c6be26e1807d.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 核对 Annila & Wikström (Front. Phys. 10:995977, 2022，CC BY 4.0 出版版 PDF 15 页，高分辨率目视检查 pp. 1–12 全部公式 Eqs. 1–27 与 Figs. 1–7)，以纯标准库精确有理/数值脚本（-O 安全 check()）并另用 SymPy 独立复核，区分四组内部代数、量纲和符号问题与条件性模型对照：(1) p. 9 Eq. (24) 线性叠加旋转曲线 v²/r = a + a_o 恒满足精确多项式恒等式 v⁴ − 4 v_TF⁴ = ((a r² − G M_o)/r)² ≥ 0：全定义域 v(r) ≥ √2 v_TF 且远场 a ≫ a_o 发散为 √(a r) → ∞（不收敛至 Tully–Fisher 平坦尾 v⁴ = a G M_o；若把 a_o 换作 v²/r，只有在 a ≪ a_o 时才近似成立）。对假设旋涡星系（5×10¹⁰ M_⊙，v_obs = 165 km/s），Eq…
   Evidence: - [Dark matter and dark energy denote the gravitation of the expanding universe] - [原投稿 #315] · [原记录]。原作者列出的 5 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

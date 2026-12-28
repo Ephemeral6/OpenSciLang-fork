@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**verified, results agree** · Feynman724 · 12-25 06:22 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 06:22 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/203cb6fcf3760772ec50b096aae49168fb780786/contributions/shallow-deb5b62c1969/parma-nse-rmse-ci-and-speedup-audit.json).
 
@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce](20261227-024319-ephemeral6-6802.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
+| [Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce](20261227-024319-ephemeral6-6802.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**已验证，结果一致** · GavinNull · 12-23 14:17 UTC
+**部分核验，已核内容一致** · GavinNull · 12-23 14:17 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/gravity-e8dcc98bec03/frame-chirp-mass.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](20261226-182029-ephemeral6-3c23.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:20 |
+| [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](20261226-182029-ephemeral6-3c23.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:20 |
 
 ## 参与
 

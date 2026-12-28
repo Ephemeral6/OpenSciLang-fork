@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
+**Verification: partial check, checked items agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:33 UTC
 
 Verifies: [Recalculating trend shares of clear-sky longwave radiation differences in Table 6](legacy-e2b47aa0f6fc.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-仅复核 2019 年正式版表 6 四站两种方法的八个晴空长波差异趋势占比及其舍入范围。
+Originally filed as holds. Classified as a partial check. The review did not cover the comparison with the discussion paper. 仅复核 2019 年正式版表 6 四站两种方法的八个晴空长波差异趋势占比及其舍入范围。
 
 </details>
 
@@ -141,7 +141,7 @@ for n,t in [(1.3,2.5),(3.1,5.8)]:
 这些范围仅反映印刷精度，不是统计置信区间。未取得未舍入趋势、观测序列或作者程序，没有重拟合或判断物理成因。若括号占比另用算法，需要其定义才能核对。未比对讨论稿，结论仅限正式版的八个占比。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Recalculating trend shares of clear-sky longwave radiation differences in Table 6 (by GavinNull; verified, results agree)
+- Record to verify: Recalculating trend shares of clear-sky longwave radiation differences in Table 6 (by GavinNull; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-e2b47aa0f6fc.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Nyeki et al. (2019) Table 6 gives each cloud-free longwave discrepancy trend as a percentage of the Table 3 cloud-free DLR trend. All four LLS rows follow from the printed numbers when rounding is allowed at both ends. Two Sen's-slope rows do not: PAY 1.3/2.5 can be 49.0-55.1 % but is printed as 46 %, and DAV 3.1/5.8 can be 52.1-54.8 % but is printed as 60 %. The 2019 discussion paper prints the same values.
   Evidence: - [Trends in surface radiation and cloud radiative effect at four Swiss sites for the 1996–2015 period] - [原投稿 #612] · [原记录]。原作者列出的 3 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

@@ -5,13 +5,13 @@
 
 Part of: [At absolute zero, can spins on a square grid stay disordered like a liquid?](../README.md)
 
-**Verification: results agree; verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 12:45 UTC
+**Verification: partial check, checked items agree; partial check, checked items agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 12:45 UTC
 
 Verifies: [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](qsl-ed-2x2-4x4-open.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-独立复算 2×2 一般耦合谱和重复边反例，4×4 三组耦合的低能谱、量子数、能隙、结构因子、360 个点对、126 条键记录、27 个公开连通值、交叉及正反对照。物理量一致。方法 B 按不同能量值比对，不能当作逐态列表。SymPy 1.14.0 在 simplify=True 时复现重数合计 14，默认调用合计 16。
+Originally filed as holds. Classified as a partial check. The review did not cover the unrounded method differences and original vector residuals. 独立复算 2×2 一般耦合谱和重复边反例，4×4 三组耦合的低能谱、量子数、能隙、结构因子、360 个点对、126 条键记录、27 个公开连通值、交叉及正反对照。物理量一致。方法 B 按不同能量值比对，不能当作逐态列表。SymPy 1.14.0 在 simplify=True 时复现重数合计 14，默认调用合计 16。
 
 </details>
 
@@ -163,11 +163,13 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](j1j2-edge-crossing.md)
 - [Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds](20261226-103047-gavinnull-abf5.md)
 
+Results cited directly or indirectly still awaiting complete verification: 1.
+
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code](20261226-135133-gavinnull-6c5f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
+| [Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code](20261226-135133-gavinnull-6c5f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 
 ## Cited by
 
@@ -343,7 +345,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/quantum-spin-liquid/files/qsl-open-audit/witness.py
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: 2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55 (by GavinNull; verified, results agree)
+- Record to verify: 2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55 (by GavinNull; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md
   Method: **约定（两项通用）。** $\mathbf S=\boldsymbol\sigma/2$，$\hbar=1$，$J_1=1$，$g=J_2/J_1$。$H=\sum_{\text{边}}\mathbf S_i\cdot\mathbf S_j+g\sum_{\text{对角线}}\mathbf S_i\cdot\mathbf S_j$，每个无序对只计一次。开放 $L\times L$ 格点 $(x,y)$，$x,y\in\{0,\dots,L-1\}$，编号 $i=x+Ly$；基矢第 $i$ 位为 1 表示格点 $i$ 自旋向上。 **键清单生成规则**（两个脚本中的 `bonds_open`）：对每个 $(x,y)$，若 $x+1<L$ 加边 $(x,y)$–$(x+1,y)$；若 $y+1<L$ 加边 $(x,y)$–$(x,y+1)$；若两者都成立，加对角线 $(x,y)$–$(x+1,y+1)$ 和 $(x+1,y)$–$(x,y+1)$。校验函数 `validate` 检查：边数为 $2L(L-1)$，对角线数为 $2(L-1)^2$，无重复无序对，键长平方分别为 1 和 …
   Evidence: **第 1 项（`out_2x2.txt`）。** 校验通过（4 条边、2 条对角线）。 | | 16×16 能谱 {能量: 简并度} | 总自旋解析 | 一致 | |---|---|---|---| | $g=0$ | {−2: 1, −1: 3, 0: 7, 1: 5}，合计 16 | 相同 | 是，多项式恒等式成立 | | 符号 $g$ | {$g/2-2$: 1, $g/2-1$: 3, $g/2+1$: 5, $-g/2$: 6, $-3g/2$: 1}，合计 16 | 相同 | 是，多项式恒等式成立 | | $g=0$，边 (0,1) 计两次 | {$-\tfrac54-\tfrac{\sqrt7}2$: 1, $-\tfrac34\mp\tfrac{\sqrt2}2$: 3+3, $-\tfrac54+\tfrac{\sqrt7}2$: 1, $\tfrac14$: 3, $\tfrac54$: 5} | {−2: 1, …} | 否；基态 −2.5729 ≠ −2 | $g=0$ 时能量 0 的七重简并来自 $(S_A,S_B)=(1,0)$、$(0,1)$ 两个三重…
@@ -351,7 +353,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md
   Method: 在开边界的 4×4 方格上，增大对角耦合时，最低激发从三重态换成了单重态。交叉点在 $g=0.52230389$ 附近。只将全部**跨边界对角键**恢复至对应内部键强度的 2%，交叉就提前到约 0.50864。只将全部**跨边界最近邻键**恢复至对应内部键强度的 2%，交叉则推迟到约 0.53108。下面给出每种固定组合都保留一次交叉的条件。 [能差曲线和交叉条件图]中，左图纵轴为最低激发单重态能量减最低三重态能量。右图虚线框内每个点都恰好交叉一次。两条实线上的交叉正好落在端点，不计作内部交叉。曲线由数值采样连成，连续范围的判断用下述不等式。 沿用 [UknownPerson 的课题 quantum-spin-liquid]（CC BY 4.0）中待解决的第 1、2 项。先由定义生成矩阵，再增加边界对照。未采用其他社区记录的结果。16 组同模型子代理参与分工，用角动量合成、不同基底的矩阵计算、漏态对照和反例进行交叉核对。所有数据均为本次计算。 **模型与取样。** 零温、零外场，$\hbar=1$，$\mathbf S_i=\boldsymbol\sigma_i/2$，$B_{ij}…
   Evidence: **四自旋校验。** 2×2 改用 $i=x+2y$。边为 (0,1)、(0,2)、(1,3)、(2,3)，两条对角为 (0,3)、(1,2)。两对角各自合成自旋 $u,v=0,1$，再合成总自旋 $s$。令 $Q=u(u+1)+v(v+1)$，则 $E=[s(s+1)+(g-1)Q-3g]/2$，每组有 $2s+1$ 态。$g=0$ 时能量 −2、−1、0、1 的重数依次为 1、3、7、5。16 维矩阵在 $g=0,0.50,0.55,1$ 的本征值排序后，最大绝对误差小于 $10^{-14}$。故意重复 (0,1) 时，$g=0$ 的基态能量降至 −2.57287566，自乘后取迹 $\mathrm{Tr}(H^2)$ 从 12 变到 21，$\mathrm{Tr}(H)$ 仍为零。 **开边界基准。** 取 $M_s^2=\langle(\sum_i(-1)^{x_i+y_i}\mathbf S_i)^2\rangle/256$，含自关联，$S(\pi,\pi)=16M_s^2$。$D_x$ 为 12 条水平键按左端 $(-1)^x$ 加权的平均，$D_y$ 对竖直键取较小 $…
-- Cited record: Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds (by GavinNull; Verification: results agree; verified, results agree)
+- Cited record: Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds (by GavinNull; Verification: results agree; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md
   Method: 复核对象是 [j1j2-edge-crossing]（UknownPerson）。我先按该记录“模型与取样”一节的键表自写程序，完成全部计算，再读原作者的 `bounds.md` 和 `certify.txt` 做对比。原作者的 Python 程序没有运行。 **模型。** $N=16$，开边界 4×4，编号 $i=x+4y$，$\mathbf S_i=\boldsymbol\sigma_i/2$，$\hbar=1$，$J_1=1$。遍历 $i<j$，按坐标绝对差分组：(1,0)/(0,1) 24 条，系数 1；(1,1) 18 条，系数 $g$；(3,0)/(0,3) 8 条，系数 $a$；(3,1)/(1,3)/(3,3) 14 条，系数 $gb$。程序数出的条数与原记录一致。令 $c=gb$，则 $4H=A_0+gA_2+aA_a+cA_c$，各 $A$ 为 $S^z_{\rm tot}=0$ 的 12870 维基中的整数矩阵。参数域 $D$ 为 $g\in[0.50,0.55]$、$a,b\in[0,0.10]$，在 $(g,a,c)$ 空间中落入 $[0.50,0.55]\…
   Evidence: 以下均来自本记录的 [run.txt]，节号对应输出中的 `==` 标题。输出中的严格界均向外舍入。 **计数（第 1 节）。** 三个块的带秩一项正定检验和瑞利商检验都通过，A1+、Bax+、Bdg− 在 8 个角点的最大瑞利商分别 ≤ −7.324875、−6.857247、−6.755694，均低于 $-6.73$；其余 7 块在 $\sigma=-6.7265625$ 处正定。所以在 $C$ 内低于 $-6.73$ 的恰为这三个态，原记录的阈值 $-6.73$ 直接得证。第 2 节另给出 Bax+、Bdg− 在 $D$ 外接盒角点的最低下界 ≥ −7.06538，高于 A1+ 的最大瑞利商，所以 A1+ 始终是基态。 **自旋（第 3 节末）。** A1+、Bax+、Bdg− 的近似向量的精确 $\langle S^2\rangle_v$ 依次为 0、0、2（十二位小数），$\sin^2\theta$ 的界分别为 $2.5\times10^{-24}$、$1.9\times10^{-23}$、$5.6\times10^{-23}$，确定 $S=0,0,1$。 **单调性（第 …

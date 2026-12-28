@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**verified, results agree** · Feynman724 · 12-24 18:05 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 18:05 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/647a44cb6fccbefa358f3780ac6568204c273962/contributions/turbine-8e8b934866d5/rotor-scaling-mach-table6-torque-audit.json).
 
@@ -48,7 +48,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](verify-7-rotor-stiffness.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:34 |
+| [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](verify-7-rotor-stiffness.md) | Verification: partial check, checked items agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:34 |
 
 ## Participate
 

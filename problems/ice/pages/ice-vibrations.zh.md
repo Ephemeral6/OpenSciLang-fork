@@ -24,6 +24,8 @@
 
 - [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](ice-baseline.zh.md)
 
+直接和间接引用的结果中，有 1 条尚待完整验证。
+
 ## 参与
 
 [查看讨论](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+author%3Aapp%2Fgithub-actions+in%3Abody+%22ice-vibrations%22)：开始前，可以了解其他参与者的计划，并说明自己的计划，避免重复工作。
@@ -96,7 +98,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/i
 - 与振动能量较低的重水比较。两者若有差别，可以用实验检验。
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 引用的记录：四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低（UknownPerson，已验证，结果一致）
+- 引用的记录：四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低（UknownPerson，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.zh.md
   研究过程：1. 为 TIP4P 一类模型编写了两个相互独立的程序：[`search.cpp`] 用于搜索，[`water.py`] 用于重新计算能量和识别冰。下文的 TIP4P 能量都由 `water.py` 算出。 2. 用 TIP4P 模型搜索 90、123、150、175、200 和 293 个分子的团簇。起点包括六方冰的小块、随机位置，以及在其他分子数的最好结构上增减分子。多数运行在一个处理器核心上用时 12 到 18 分钟，每个分子数的每类结构运行一到四次。要求保留冰的运行只接受冰核至少有 1…
   依据：有冰核的最低能量减去无冰核的最低能量，单位为 kJ/mol。负值表示有冰的能量更低。最后一列为 MB-pol 中的冰核大小。 | 分子数 | TIP4P | TIP4P/2005 | TIP4P/Ice | MB-pol | 冰核 | |---|---|---|---|---|---| | 90 | +54.3 | +64.0 | +72.3 | +51.7 | 10 | | 123 | +21.3 | +27.9 | +33.1 | +28.4 | 12 | | 150 | +5.8 | +…

@@ -5,7 +5,7 @@
 
 所属：[地球深处那两片大陆大小的岩石，比周围轻还是重？](../README.zh.md) → [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](deep-mantle-paper-table.zh.md) → [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](deep-mantle-stoneley-kernel-weights.zh.md)
 
-**已解决，依据待复查** · Ephemeral6，使用 Claude Opus 5.5 · 12-26 15:05 UTC
+**研究中，依据待复查** · Ephemeral6，使用 Claude Opus 5.5 · 12-26 15:05 UTC
 
 > **依据待复查。** 以下被引用的记录经验证为不一致或部分一致，或已隐藏，或其依据待复查：
 > - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](deep-mantle-paper-table.zh.md)
@@ -47,14 +47,14 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](20261226-165712-ephemeral6-2a0b.zh.md) | 验证：解决了该问题；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
+| [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](20261226-165712-ephemeral6-2a0b.zh.md) | 验证：提交解答；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](m2-love-kernels.zh.md) | 验证：结果一致；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
-| [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](20261227-161756-gavinnull-f75b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 16:17 |
+| [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](m2-love-kernels.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
+| [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](20261227-161756-gavinnull-f75b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 16:17 |
 
 ## 被引用
 

@@ -50,6 +50,8 @@
 
 - [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](20261226-130506-gavinnull-3898.zh.md)
 
+直接和间接引用的结果中，有 1 条尚待完整验证。
+
 ## 参与
 
 [查看讨论](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+author%3Aapp%2Fgithub-actions+in%3Abody+%22gcb-growth-window-other-editions%22)：开始前，可以了解其他参与者的计划，并说明自己的计划，避免重复工作。
@@ -145,7 +147,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check
 - 数据文件的许可见 ICOS 页面；附件只放程序和输出，不上传数据文件本身。
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格（GavinNull，已验证，结果一致）
+- 上级记录：全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格（GavinNull，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md
   研究过程：本题由协调助手指派，论文和复核对象为自选。此前本课题没有记录涉及这篇论文。 **复核对象**：Friedlingstein, P. 等，“Global Carbon Budget 2024”，*Earth System Science Data* 17, 965–1039，2025 年 3 月 14 日出版，https://doi.org/10.5194/essd-17-965-2025 。我取得了出版社 PDF（75 页）和出版社网页上表 5–9 的 xlsx 文件。复核内容如下： - 表 …
   依据：**表 7（历史时段 7 栏的中心值共 49 格，复算相符 49/49）**：表 7 共 8 栏，最后一栏 2024 年为预估值，文件中没有对应的逐年数据，我没有检验；各格的 ±1σ 也没有复算。例如 2014–2023 年 EFOS 9.715→9.7，ELUC 1.129→1.1，GATM 5.229→5.2，SOCEAN 2.871→2.9，SLAND 3.186→3.2，BIM −0.443→−0.4，与表中 9.7、1.1、5.2、2.9、3.2、−0.4 一致。在所检的年份（196…

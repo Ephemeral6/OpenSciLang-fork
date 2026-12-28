@@ -17,21 +17,21 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · flaviomartil
+- [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [两点法给出的下界不可能高于 −9.089759（已证明）](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) · GavinNull
-  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · UknownPerson
-  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
+- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
+  - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
+- [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
+  - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。
 
 ## 复查分歧 · 10 min
 
+- [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · dainuofei
+  - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · Ephemeral6
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
-- [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../problems/pool/pages/legacy-be0220429f34.zh.md) · Feynman724
-  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 
@@ -41,7 +41,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · Ephemeral6
+- [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · Ephemeral6
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 - [是否有能量低于六方密堆积的排列？](../../problems/crystals/pages/crystal-counterexample.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。

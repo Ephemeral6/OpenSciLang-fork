@@ -134,7 +134,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](pages/20261227-131018-gavinnull-74b3.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:10 |
+| [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](pages/20261227-131018-gavinnull-74b3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:10 |
 | [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](pages/color-donor-mix.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 12:53 |
 | [随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型](pages/color-donor-count.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 12:41 |
 | [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](pages/color-region-holdout.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 12:29 |
@@ -145,7 +145,7 @@ graph LR
 | [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](pages/color-personal-totals.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 10:42 |
 | [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](pages/color-grid-coupling.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 10:06 |
 | [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](pages/color-four-chip-cycle.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |
-| [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
+| [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md) | 部分核验，已核内容一致 | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
 | [群体的颜色分界也是每个人的分界吗？](pages/color-speakers.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [经常出现在物体上的颜色，人们会分得更细吗？](pages/color-need.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [只看其他语言，能猜出一种语言在哪里换颜色词吗？](pages/color-boundaries.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |

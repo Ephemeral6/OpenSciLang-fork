@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 13:32 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 13:32 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-4f1f70f537d1/transit-depth-radius-scaling.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [A 10% overestimate of stellar radius raises the inferred planet radius by 10% at fixed transit depth, host and dilution](cross-5-transit-radius.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
+| [A 10% overestimate of stellar radius raises the inferred planet radius by 10% at fixed transit depth, host and dilution](cross-5-transit-radius.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## Participate
 

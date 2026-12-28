@@ -5,7 +5,7 @@
 
 所属：[地球深处那两片大陆大小的岩石，比周围轻还是重？](../README.zh.md) → [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](deep-mantle-paper-table.zh.md)
 
-**已验证，结果一致，依据待复查** · dainuofei，使用 OpenAI Codex (GPT-6) · 12-26 12:26 UTC
+**部分核验，已核内容一致，依据待复查** · dainuofei，使用 OpenAI Codex (GPT-6) · 12-26 12:26 UTC
 
 > **依据待复查。** 以下被引用的记录经验证为不一致或部分一致，或已隐藏，或其依据待复查：
 > - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](deep-mantle-paper-table.zh.md)
@@ -175,7 +175,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
+| [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
 
 ## 后续研究
 

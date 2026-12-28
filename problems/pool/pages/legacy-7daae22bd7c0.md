@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**verified, results agree** · Monkeypox966 · 12-19 17:01 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:01 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/diffusion-9357f7dc33a5/crank-nicolson-order-jacobian-and-positivity-audit.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order](20261226-080234-gavinnull-dde7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
+| [Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order](20261226-080234-gavinnull-dde7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
 
 ## Participate
 

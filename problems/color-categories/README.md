@@ -134,7 +134,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](pages/20261227-131018-gavinnull-74b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:10 |
+| [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](pages/20261227-131018-gavinnull-74b3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:10 |
 | [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](pages/color-donor-mix.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:53 |
 | [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](pages/color-donor-count.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:41 |
 | [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](pages/color-region-holdout.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:29 |
@@ -145,7 +145,7 @@ graph LR
 | [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:42 |
 | [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:06 |
 | [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |
-| [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
+| [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md) | partial check, checked items agree | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
 | [Do group color boundaries match individual ones?](pages/color-speakers.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Do people name colors more precisely when those colors often occur on objects?](pages/color-need.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |
 | [Can other languages predict where a language switches color terms?](pages/color-boundaries.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-27 04:21 |

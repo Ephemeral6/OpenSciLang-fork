@@ -17,21 +17,21 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · flaviomartil
+- [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · dainuofei
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) · GavinNull
-  - Repeat one check from primary sources. Record the result before comparing with the study.
-- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
-  - Repeat one check from primary sources. Record the result before comparing with the study.
+- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
+  - Check one key step of the proposed answer independently. Record the result before comparing.
+- [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
+  - Check one key step of the proposed answer independently. Record the result before comparing.
 
 **What to share**　Independent steps, comparison and untested scope.
 
 ## Recheck a discrepancy · 10 min
 
+- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · dainuofei
+  - Trace one affected citation and test whether the inference survives without it.
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · Ephemeral6
   - Trace one affected citation and test whether the inference survives without it.
-- [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../problems/pool/pages/legacy-be0220429f34.md) · Feynman724
-  - Repeat one disputed step independently, then compare both sets of assumptions and results.
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
@@ -41,7 +41,7 @@ python3 tools/hub.py assist --minutes 30
 
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../problems/wide-binaries/pages/wide-a0-scale.md) · Ephemeral6
+- [Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.

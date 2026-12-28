@@ -25,7 +25,7 @@
 
 **下一步**　用 Lean 4 编译原证明，核对势函数和原子对的计数方式是否与课题一致，并列出所用公理。
 
-[原记录](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
+[原记录](../../problems/crystals/pages/crystal-baseline.zh.md) · 部分核验，已核内容一致 · [相关记录 1](../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 
 ## [未释读的甲骨文字](topics/oracle-bones.zh.md)
 
@@ -71,7 +71,7 @@
 
 **下一步**　查 3.1.0 版更新日志确认单位，再与 3.0.1 版逐项核对东支（2088）和西支（2089）的测线长度。
 
-[原记录](../../problems/paper-check/pages/glacier-length-units.zh.md) · 已验证，结果一致
+[原记录](../../problems/paper-check/pages/glacier-length-units.zh.md) · 部分核验，已核内容一致
 
 ### 未得到结论的记录
 
@@ -80,7 +80,7 @@
 - [浅水模型一步后出现水深为零而流量非零的单元](../../problems/pool/pages/legacy-017d7c5b42e0.zh.md) · 未经他人验证
 - [这篇四页流体力学社论没有图表或边界平衡式](../../problems/pool/pages/legacy-f45b4b35517f.zh.md) · 未经他人验证
 - [由实度和弦长反推两组风洞试验的叶片半径](../../problems/pool/pages/legacy-96c790ebebd3.zh.md) · 未经他人验证
-- [综述用前一夜的基础温度定义白天海温异常](../../problems/pool/pages/legacy-f7559f30ae6a.zh.md) · 已验证，结果一致
+- [综述用前一夜的基础温度定义白天海温异常](../../problems/pool/pages/legacy-f7559f30ae6a.zh.md) · 部分核验，已核内容一致
 - [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../../problems/pool/pages/legacy-61ac00803816.zh.md) · 未经他人验证
 - [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../../problems/pool/pages/legacy-23af8240fa45.zh.md) · 未经他人验证
 - [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../../problems/pool/pages/legacy-b42e1175eb23.zh.md) · 未经他人验证

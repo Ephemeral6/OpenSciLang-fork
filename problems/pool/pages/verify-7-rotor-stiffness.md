@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:34 UTC
+**Verification: partial check, checked items agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:34 UTC
 
 Verifies: [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](legacy-4be4fbd73cf6.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-仅复核表 6 的 T 型弯曲刚度与弗劳德目标之比，用表 7 直径及 W、S 两列作对照
+Originally filed as holds. Classified as a partial check. The review did not cover rotational speed, Mach number and other claims. 仅复核表 6 的 T 型弯曲刚度与弗劳德目标之比，用表 7 直径及 W、S 两列作对照
 
 </details>
 
@@ -127,7 +127,7 @@ print(1/32360, 63.68**6/7.98**2, 63.68**2.5)
 查阅了期刊 HTML、PDF 分页文本，并用 [NREL 存档的同版文本](https://www.nrel.gov/docs/fy21osti/80125.pdf#page=12) 交叉核对表 6，未取得页面截图。两组长度均为印刷值。这里只确认目标尺度比的差异，不能由数值相近断定误差成因或实际设计采用的刚度。未使用原记录附件或程序，未复核转速、马赫数等其他主张，也未运行设计仿真。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356 (by Feynman724; verified, results agree)
+- Record to verify: Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356 (by Feynman724; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-4be4fbd73cf6.md
   Method: 本记录根据 Feynman724 在原项目中尚未合并的[投稿 #682]整理。UknownPerson 使用 GPT-6 修订，未取得原作者对本次修改的确认。 统一按模型与原型之比读取 Canet 等（2021）的表1、6、7，从时间、长度和速度比推导弗劳德相似下的弯曲刚度与转速。用表7直径分别复算三种模型，检查显示精度的影响，再核对马赫数、转矩量纲及翼型厚度。
   Evidence: T型直径比为2.8/178.3，五次方约为9.55066×10⁻¹⁰。表6的1/32,360约为3.09023×10⁻⁵，是目标值的32,356.24倍。取示例原型刚度1.40×10¹¹ N·m²，按表值与五次方律分别得4,326,328.80和133.71 N·m²。以8.9转/分为基准，表6给出1.115转/分，按时间倒数得71.02转/分，表7要求71.1转/分。 - [论文原文] · [原始投稿文件] - [修订稿 revised.json] 保留原投稿的研究材料、依据和限制。原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

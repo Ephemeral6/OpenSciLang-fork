@@ -29,6 +29,8 @@
 
 - [下界 −9.1773 的证书通过独立的精确检查](crystal-baseline.zh.md)
 
+直接和间接引用的结果中，有 1 条尚待完整验证。
+
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
@@ -108,7 +110,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pa
 下界达到六方密堆积的能量时，本问题解决。小幅改进的主要价值在于说明下界受什么限制，因此请写明条件在哪些位置取等号。
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 引用的记录：下界 −9.1773 的证书通过独立的精确检查（UknownPerson，已验证，结果一致）
+- 引用的记录：下界 −9.1773 的证书通过独立的精确检查（UknownPerson，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-baseline.zh.md
   研究过程：1. 编写 [`crystal.py`]，未使用[原仓库]的代码。程序用 Ewald 求和计算周期排列的能量，用精确分数检查能量下界。 2. 从原仓库 `paper.tex`（提交 `1e2843c`）的表 1 抄录 23 个系数，检查证明所需的两个条件：权重 p 不为负，由它得到的函数 H 不超过 V。 3. 用三种方式检查程序：将面心立方和体心立方的晶格求和与直接求和比较，在 20 个距离上将 H 与数值积分比较，并测试故意改动的证书。这些检查见 [`test_crystals.py`]。…
   依据：运行 `python3 problems/crystals/tools/crystal.py bound problems/crystals/files/crystal-baseline/lower-bound-9.1773.json`，输出为： ``` (A) proved on 29 intervals, (B) proved on 34 intervals VALID: energy per atom >= -9.177267110 for any number of points ``…

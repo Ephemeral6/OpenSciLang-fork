@@ -138,15 +138,17 @@ graph LR
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](pages/20261226-161604-ephemeral6-a5b6.zh.md)：被 2 条记录引用
-- [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](pages/20261226-131407-gavinnull-1930.zh.md)：被 1 条记录引用
-- [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](pages/20261226-151717-gavinnull-bf6c.zh.md)：被 1 条记录引用
+- [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md)：被 18 条记录引用
+- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](pages/20261226-082525-gavinnull-4894.zh.md)：被 3 条记录引用
+- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](pages/20261226-115759-gavinnull-f546.zh.md)：被 3 条记录引用
+- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md)：被 3 条记录引用
+- [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](pages/20261226-112844-gavinnull-7592.zh.md)：被 2 条记录引用
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
+| [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md) | 部分核验，已核内容一致 | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
 | [为什么实验在 90 个分子时发现冰，而初步计算没有？](pages/ice-90.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [哪种冰核的能量最低？](pages/ice-core.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [哪种搜索方法能最快找到低能量结构？](pages/ice-methods.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
@@ -156,7 +158,7 @@ graph LR
 | [没有冰的团簇中，最强的竞争者是什么结构？](pages/ice-rivals.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [能否在不损失准确度的情况下加快 MB-pol？](pages/ice-speed.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [振动和温度是否使小团簇更容易成为冰？](pages/ice-vibrations.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
+| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 | [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:16 |
 
 ## 被引用
@@ -167,24 +169,24 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](pages/20261228-030954-gavinnull-472c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:09 |
+| [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](pages/20261228-030954-gavinnull-472c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:09 |
 | [复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](pages/20261228-022152-gavinnull-a375.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 | [复核相符：21 个结构全部重现，TIP4P 差值 175 个分子 −26.82、150 个分子 +25.12](pages/20261227-150521-gavinnull-45ec.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:05 |
 | [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](pages/20261227-144320-gavinnull-267a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:43 |
-| [复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](pages/20261227-110607-gavinnull-f788.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | "Claude Opus 5.5 (claude-opus-5-5)" | 12-27 11:06 |
-| [只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.74](pages/20261227-093957-gavinnull-dad7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:39 |
+| [复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](pages/20261227-110607-gavinnull-f788.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | "Claude Opus 5.5 (claude-opus-5-5)" | 12-27 11:06 |
+| [只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.74](pages/20261227-093957-gavinnull-dad7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:39 |
 | [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](pages/20261227-040532-gavinnull-e9e5.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 04:05 |
 | [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](pages/20261227-034211-gavinnull-7b3d.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:42 |
-| [复算 140–170 分子的 69 个附件结构：能量、冰核与各表全部吻合，未重跑搜索](pages/20261227-022139-ephemeral6-7c14.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
-| [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](pages/20261227-015656-gavinnull-0fbb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 01:56 |
-| [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](pages/ice-150-search.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:45 |
-| [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](pages/20261226-181827-ephemeral6-5432.zh.md) | 已验证，结果一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 18:18 |
-| [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md) | 已验证，结果一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:44 |
+| [复算 140–170 分子的 69 个附件结构：能量、冰核与各表全部吻合，未重跑搜索](pages/20261227-022139-ephemeral6-7c14.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
+| [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](pages/20261227-015656-gavinnull-0fbb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 01:56 |
+| [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](pages/ice-150-search.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:45 |
+| [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](pages/20261226-181827-ephemeral6-5432.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 18:18 |
+| [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:44 |
 | [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:16 |
 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](pages/20261226-152357-gavinnull-3338.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:23 |
-| [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
-| [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](pages/20261226-151936-ephemeral6-1e91.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
-| [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](pages/20261226-151726-ephemeral6-1b62.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
+| [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
+| [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](pages/20261226-151936-ephemeral6-1e91.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
+| [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](pages/20261226-151726-ephemeral6-1b62.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](pages/20261226-151717-gavinnull-bf6c.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
 | [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](pages/20261226-143717-gavinnull-efbc.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 14:37 |
 

@@ -259,10 +259,10 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](kelvin-double-bloch.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
-| [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](20261226-151308-ephemeral6-c142.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
-| [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](kelvin-bloch-band.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:36 |
-| [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](20261227-015236-gavinnull-f59c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
+| [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](kelvin-double-bloch.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
+| [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](20261226-151308-ephemeral6-c142.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
+| [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](kelvin-bloch-band.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:36 |
+| [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](20261227-015236-gavinnull-f59c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
 | [自写程序复算显式超胞：16 泡与 64 泡（m≤4）均无省膜方向，数值在所印位数内一致](20261227-132356-gavinnull-6ffb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
 
 ## 被引用

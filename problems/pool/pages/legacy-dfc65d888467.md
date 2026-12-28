@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 14:30 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 14:30 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/moisture-cf2ee7898327/rover-n0-theta-interface.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](cross-2-rover-rate.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
+| [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](cross-2-rover-rate.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 
 ## Participate
 

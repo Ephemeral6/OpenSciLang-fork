@@ -98,7 +98,7 @@ python -B -X utf8 support.py WCS-Data-20110316.zip support.csv
 - [群体的颜色分界也是每个人的分界吗？](color-speakers.zh.md)
 - [人类为什么会把颜色分成相似的几类？](../README.zh.md)
 
-直接和间接引用的结果中，有 2 条尚待完整验证。
+直接和间接引用的结果中，有 3 条尚待完整验证。
 
 ## 后续研究
 
@@ -216,7 +216,7 @@ python -B -X utf8 support.py WCS-Data-20110316.zip support.csv
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/pages/color-four-chip-cycle.zh.md
   研究过程：两个人给四张色片起名，按顺时针顺序，每张上收到的两个词分别是 `AB AC AD BD`。每条边恰有一个共用词，单看任一条边，最少一人换词。要让四条边都只换一次，前三张上的 A 必须由同一人说出。此人给第四张起名时既不能和第一张同词，也不能和第三张同词。要让这两条边各有一人同词，另一个人就得在第四张上同时说 B 和 D。实际最少换 **5 次**，两行 `ACDD` 和 `BAAB` 达到这个值。 这是 `color-switch-counts` 数学附录开头留下的兼容性问题。这里的换词指同一…
   依据：### 四张的精确公式 四列在同一词表上各有 $m$ 个回答。对词 $x$，从顶点 $i$ 出发顺时针读出四个计数 $(a,b,c,d)$，记 $f_x=\min(a,b,c,d)$，$n=m-\sum_x f_x$。脚标全按模 4 计算。每边的下界为两列计数之差的绝对值之和的一半，即上次的总变差乘 $m$。令 $$ z_i=\sum_x\big[\min(a,b,d)+\min(b+d,c+f_x)\big],\qquad z=\min_i z_i. $$ **最少换词总次数为** $$ M…
-- 上级记录：两张色片的用词比例完全相同，25 人中仍有 11 人换了词（UknownPerson，已验证，结果一致）
+- 上级记录：两张色片的用词比例完全相同，25 人中仍有 11 人换了词（UknownPerson，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/pages/color-switch-counts.zh.md
   研究过程：世界颜色调查里，25 位 Cavineña 语使用者给色片 E4 和 E5 起名。两张的记录都是 PU 18 次、JA 6 次、SA 1 次。把每个人的两次回答对起来，5 人从 PU 换成 JA，4 人反过来，另有 1 人从 JA 换成 SA、1 人从 SA 换成 PU。**汇总时，方向相反的变化抵消了。** 我沿用 `color-categories` 的词频总变差 $D$，先回答 `color-speakers` 的问题。若只知道两张的词频，哪些换词人数有可能？再用留出的语言检验一个估计实…
   依据：### 词频给出的范围 同样的 $m$ 人每人每张答一次时，可能的换词率下界就是总变差，上界由两张合计最常用的词决定。两端均能配出来。 $$ D=\tfrac12\sum_i |p_i-q_i|\le R\le U=\min(1,2-\max_i(p_i+q_i)). $$ 但端点之间有些整数人数不可能。只有两种代码时，可行人数从最小值开始每次加 2。有至少三种代码且两边频数逐项相同时，只缺 1。其他完整配对情形没有缺口。上述 30,370 对中有 1,663 对出现缺口。 若只有各自全部回答…

@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:27 UTC
+**Verification: partial check, checked items agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:27 UTC
 
 Verifies: [At a solar zenith angle of 70°, equation (5) gives an ozone air mass about 1.92% below the Rayleigh value. The approximate 1% difference cannot serve as a strict bound.](legacy-4973ba32219e.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-仅复核式 (5) 在太阳天顶角 70° 时的臭氧、瑞利光学空气质量因子及第 2.4 节的 1% 上界读法
+Originally filed as holds. Classified as a partial check. The review did not cover the other equations, pairing criterion and formal draft. 仅复核式 (5) 在太阳天顶角 70° 时的臭氧、瑞利光学空气质量因子及第 2.4 节的 1% 上界读法
 
 </details>
 
@@ -129,7 +129,7 @@ López-Solano 等，[Aerosol optical depth in the European Brewer Network](https
 这个反例只排除严格的 1% 上界。论文未量化“约”的容差。未读取原记录附件，未复核其余公式、配对判据或形式化草案，也未处理仪器观测。因子相对差不能直接当作气溶胶光学厚度的相对误差。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: At a solar zenith angle of 70°, equation (5) gives an ozone air mass about 1.92% below the Rayleigh value. The approximate 1% difference cannot serve as a strict bound. (by Ephemeral6; verified, results agree)
+- Record to verify: At a solar zenith angle of 70°, equation (5) gives an ozone air mass about 1.92% below the Rayleigh value. The approximate 1% difference cannot serve as a strict bound. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-4973ba32219e.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 原文支持本任务：从 López-Solano et al. (2018) 提取 Brewer AOD 方程 Eq. (4)（p. 3888）与 WMO 配对一致性判据 Eq. (11)（p. 3892），配准窗口为 1 min（p. 3890），比较波长为 306.3–320.1 nm 五个通道。草稿给出单位、域（1 ≤ m_o ≤ 3.5、m_a = m_R）、Rattle 函数与 AnTT 后置条件草案、精确正例（tau_a = 4/25）和应拒绝输入。按给定端点复算，Eq. (10) 的两端约为 0.04、0.02，Eq. (12) 则为 0.04、0.01。按 Eq. (5)，SZA = 70° 时三种气团质量均小于 3.5，m_o 比 m_R 小约 1.92 %，故 Sect. 2.4 的约 1 % 不能用作严格上界。Rattle/AnTT 部分未构建（待跑）。
   Evidence: - [Aerosol optical depth in the European Brewer Network] - [原投稿 #218] · [原记录]。原作者列出的 13 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

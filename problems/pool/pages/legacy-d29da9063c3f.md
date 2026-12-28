@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 12:25 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 12:25 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/superconductivity-9896ea659ee9/coulomb-bec-energy-map.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [A 10% increase in Cooper pair spacing makes the linear estimate of the Coulomb energy drop 10% too large](cross-0-coulomb.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
+| [A 10% increase in Cooper pair spacing makes the linear estimate of the Coulomb energy drop 10% too large](cross-0-coulomb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

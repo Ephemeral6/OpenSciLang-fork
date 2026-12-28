@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**已验证，结果一致** · Feynman724 · 12-23 13:20 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-23 13:20 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/glacier-000996a703dd/table4-area-density-audit.json)。
 
@@ -39,8 +39,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](verify-4-tapado.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:39 |
-| [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](20261226-062456-gavinnull-6d2a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
+| [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](verify-4-tapado.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:39 |
+| [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](20261226-062456-gavinnull-6d2a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 
 ## 参与
 

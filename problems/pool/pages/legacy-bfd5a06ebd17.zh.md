@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**已验证，结果一致** · Feynman724 · 12-24 21:48 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 21:48 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/2e245b168fa914d5f92123617969fc73780573ba/contributions/parallel-model/zero-busbar-regimes-and-parallel-kernel-audit.json)。
 
@@ -79,7 +79,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：1±10j 槽路得 50.5 Ω，NTC 抢流 93.77%，数值全复现](20261227-023019-ephemeral6-67a7.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:30 |
+| [复核一致：1±10j 槽路得 50.5 Ω，NTC 抢流 93.77%，数值全复现](20261227-023019-ephemeral6-67a7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:30 |
 
 ## 参与
 

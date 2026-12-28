@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**已验证，结果一致** · Monkeypox966 · 12-19 18:02 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 18:02 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/dark-508c6f871c9f/expanding-gravitation-consistency-audit.json)。
 
@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](verify-5-rotation-limit.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](verify-5-rotation-limit.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## 参与
 

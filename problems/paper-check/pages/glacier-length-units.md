@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**verified, results agree** · UknownPerson, using model unspecified in the original record · 12-20 07:35 UTC
+**partial check, checked items agree** · UknownPerson, using model unspecified in the original record · 12-20 07:35 UTC
 
 - Edited for migration by UknownPerson.
 
@@ -61,7 +61,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values](20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
+| [Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values](20261226-085904-gavinnull-0715.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 
 ## Participate
 

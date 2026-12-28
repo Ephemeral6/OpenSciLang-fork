@@ -20,7 +20,7 @@
 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](legacy-1d46be014109.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power seri…](https://doi.org/10.3389/fphy.2023.1229142) | [球形扩散模型的外推边界与表 5 的数值核对](legacy-f3f16658bb67.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Acoustic Waves in Piezoelectric Layered Structure for Selective Detection of Liquid Viscosity](https://doi.org/10.3390/s23177329) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](legacy-6a6e2e92988d.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
-| [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensiona…](https://doi.org/10.3390/math14173124) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](legacy-ffbd2121f048.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
+| [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensiona…](https://doi.org/10.3390/math14173124) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](legacy-ffbd2121f048.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](legacy-d6cc05efe486.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Asymptotic Behavior for the Discrete in Time Heat Equation](https://doi.org/10.3390/math10173128) | [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](legacy-c2f48679db86.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899) | [在重建的判定器中，交替使用频率 100 和 137 后，四条单频下入选的关系被拒绝](legacy-55ee959f5d24.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -29,34 +29,34 @@
 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081) | [式（2）中固定实数 λ，同时反演时空且不取共轭，双端衰减要求 η 为奇函数](legacy-935976677abe.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Elastic Properties Measurement Using Guided Acoustic Waves](https://doi.org/10.3390/s21196675) | [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](legacy-f205647a7c32.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Energy Transfer from Magnetohydrodynamic-scale Slow-mode Waves to Kinetic-scale Ion Acoustic Waves](https://doi.org/10.3847/2041-8213/ae2ac7) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](legacy-da1192296918.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
-| [Exact Solutions for a Modified Schrödinger Equation](https://doi.org/10.3390/math7100908) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](legacy-ef4de45b09a4.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
+| [Exact Solutions for a Modified Schrödinger Equation](https://doi.org/10.3390/math7100908) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](legacy-ef4de45b09a4.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Exact Solutions to Fractional Schrödinger–Hirota Equation Using Auxiliary Equation Method](https://doi.org/10.3390/axioms13100663) | [图 1 的整数阶特例满足式（9）至（11）](legacy-4bfd0eb9eb6c.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](legacy-1941897bb0a7.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191) | [另设显式三点波动格式可得 CFL 必要条件](legacy-20c01e9c2f1d.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](legacy-5a0c37c5e919.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Hadron spectroscopy using the light-front holographic Schrödinger equation and the ’t Hooft equation](https://doi.org/10.1103/physrevd.104.074013) | [用纵向势与横向方程复核表 V 至 VII](legacy-7daa7fbe2201.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
+| [Hadron spectroscopy using the light-front holographic Schrödinger equation and the ’t Hooft equation](https://doi.org/10.1103/physrevd.104.074013) | [用纵向势与横向方程复核表 V 至 VII](legacy-7daa7fbe2201.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Homotopy Perturbation ρ-Laplace Transform Method and Its Application to the Fractional Diffusion Equation and the Fract…](https://doi.org/10.3390/fractalfract3020014) | [全直线上取正振幅 A 的高斯脉冲，一阶摄动后恰在 κ 大于 1/2 时出现负值](legacy-b85e435c9f43.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Inverse Boundary Conditions Interface Problems for the Heat Equation with Cylindrical Symmetry](https://doi.org/10.3390/sym16081065) | [双层圆柱解满足界面温度与通量连续](legacy-876e200079df.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Ion acoustic waves near a comet nucleus: Rosetta observations at comet 67P/Churyumov–Gerasimenko](https://doi.org/10.5194/angeo-39-53-2021) | [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](legacy-75f95ba3e765.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Long-Term Residual Stress Monitoring via Surface Acoustic Waves Using Piezoelectric Patch Transducers](https://doi.org/10.3390/app152011132) | [钢材载荷与应力对应 100 mm²](legacy-b139045a4671.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641) | [先将场变换到介质共动系，应用本构关系再变回实验室系](legacy-eb0363e24647.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](legacy-7daae22bd7c0.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
-| [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](legacy-6bc6b683131e.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
+| [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](legacy-7daae22bd7c0.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
+| [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](legacy-6bc6b683131e.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Modulation of Surface Elastic Waves and Surface Acoustic Waves by Acoustic–Elastic Metamaterials](https://doi.org/10.3390/cryst14110997) | [归一化测点信号不足以检验能流守恒](legacy-b7313845244b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [New Stable, Explicit, Shifted-Hopscotch Algorithms for the Heat Equation](https://doi.org/10.3390/mca26030061) | [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](legacy-088c445a756d.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Nondestructive Evaluation of Thermal Aging in Al6061 Alloy by Measuring Acoustic Nonlinearity of Laser-Generated Surfac…](https://doi.org/10.3390/met10010038) | [三种收发方式都在 20 分钟、2 小时和 100 小时出现局部谷值](legacy-6ac615011cf3.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Numerical Simulation of Feller’s Diffusion Equation](https://doi.org/10.3390/math7111067) | [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](legacy-3d665f36b6ef.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [On the Directivity of Acoustic Waves Generated by the Angle Beam Wedge Actuator in Thin-Walled Structures](https://doi.org/10.3390/act8030064) | [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](legacy-d41a0ab43953.zh.md) | 提案 | 已验证，结论有分歧 | UknownPerson |
 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874) | [在另设的有限记忆离散模型中，分数阶介于 1 和 2 时，固定窗口的最坏截断误差界随时间无界增长，交错振荡历史则给出有界对照](legacy-cbfcd8035d93.zh.md) | 提案 | 未经他人验证 | ExamineeRedBamboo |
-| [One-Way Wave Equation Derived from Impedance Theorem](https://doi.org/10.3390/acoustics2010012) | [两式沿用同一有符号波速时，振幅和频率非零的行波代入后残差不恒为零](legacy-50854689ef78.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
-| [Relative Humidity Measurement of Air in Low-Temperature Ranges Using Low-Frequency Acoustic Waves and Correlation Signa…](https://doi.org/10.3390/s22166238) | [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](legacy-7881d1c4c9aa.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
+| [One-Way Wave Equation Derived from Impedance Theorem](https://doi.org/10.3390/acoustics2010012) | [两式沿用同一有符号波速时，振幅和频率非零的行波代入后残差不恒为零](legacy-50854689ef78.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
+| [Relative Humidity Measurement of Air in Low-Temperature Ranges Using Low-Frequency Acoustic Waves and Correlation Signa…](https://doi.org/10.3390/s22166238) | [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](legacy-7881d1c4c9aa.zh.md) | 复核 | 部分核验，已核内容一致 | UknownPerson |
 | [Sixth-Order Combined Compact Finite Difference Scheme for the Numerical Solution of One-Dimensional Advection-Diffusion…](https://doi.org/10.3390/math9091027) | [四点周期扩散算例中，紧致空间算子接入四阶龙格库塔法后，同一步保持总量且没有放大任何傅里叶模态，非负脉冲仍出现负值](legacy-046f9274568e.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Solitary wave solutions for the nonlinear Schrodinger equation with power law nonlinearity](https://doi.org/10.1088/1742-6596/3027/1/012028) | [一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹](legacy-05ad608040cf.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Spherical One-Way Wave Equation](https://doi.org/10.3390/acoustics3020021) | [球面波阻抗在 r/λ = 1 时的复算近似值与图注相符](legacy-2c70e51114c6.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-| [The Boundary Layer Dispersion and Footprint Model: a fast numerical solver of the Eulerian steady-state advection-diffu…](https://doi.org/10.5194/gmd-19-6259-2026) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](legacy-10a86f24f99b.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
+| [Spherical One-Way Wave Equation](https://doi.org/10.3390/acoustics3020021) | [球面波阻抗在 r/λ = 1 时的复算近似值与图注相符](legacy-2c70e51114c6.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
+| [The Boundary Layer Dispersion and Footprint Model: a fast numerical solver of the Eulerian steady-state advection-diffu…](https://doi.org/10.5194/gmd-19-6259-2026) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](legacy-10a86f24f99b.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [The Secular Dressed Diffusion Equation](https://doi.org/10.3390/universe9020068) | [在另设的零通量离散模型中，取 DΔt/Δv² = 3/4，中心单位脉冲一步后的最小值为 −1/2，质量和能量恒等式仍精确成立](legacy-b807995432ec.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [The Time-Dependent Schrödinger Equation, Riccati Equation, and Airy Functions](https://doi.org/10.3390/physics7020019) | [指定高斯初值下，三组算例在数值精度内保持平方范数](legacy-450b1224d4ce.zh.md) | 未得到结论 | 已验证，结果一致 | Ephemeral6 |
-| [Transmission of Low-Frequency Acoustic Waves in Seawater Piping Systems with Periodical and Adjustable Helmholtz Resona…](https://doi.org/10.3390/jmse5040056) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](legacy-101a4667bb92.zh.md) | 复核 | 已验证，结果一致 | GavinNull |
+| [Transmission of Low-Frequency Acoustic Waves in Seawater Piping Systems with Periodical and Adjustable Helmholtz Resona…](https://doi.org/10.3390/jmse5040056) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](legacy-101a4667bb92.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
 | [Traveling Wave Solutions for Time-Fractional mKdV-ZK Equation of Weakly Nonlinear Ion-Acoustic Waves in Magnetized Elec…](https://doi.org/10.3390/sym15020361) | [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](legacy-b26125aed053.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Tychonoff Solutions of the Time-Fractional Heat Equation](https://doi.org/10.3390/fractalfract6060292) | [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](legacy-fa2c55c522bc.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 
@@ -64,25 +64,25 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [气水混合腔声容的分母应为体积模量的一次幂](cross-1-hybrid-compliance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
-| [球面波阻抗在一倍波长处与两幅图注的近似值相符](cross-1-spherical-impedance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
-| [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](cross-1-wave-residual.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
-| [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](20261226-080234-gavinnull-dde7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
+| [气水混合腔声容的分母应为体积模量的一次幂](cross-1-hybrid-compliance.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
+| [球面波阻抗在一倍波长处与两幅图注的近似值相符](cross-1-spherical-impedance.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
+| [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](cross-1-wave-residual.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
+| [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](20261226-080234-gavinnull-dde7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
 | [复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符](20261226-082422-gavinnull-ca79.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
-| [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](20261226-090619-gavinnull-fc7e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
-| [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](20261226-095708-gavinnull-6def.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
-| [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:29 |
+| [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](20261226-090619-gavinnull-fc7e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
+| [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](20261226-095708-gavinnull-6def.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
+| [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:29 |
 | [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](20261226-173413-ephemeral6-83f5.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:34 |
-| [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](20261226-180043-ephemeral6-688a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:00 |
+| [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](20261226-180043-ephemeral6-688a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:00 |
 | [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](20261227-015458-ephemeral6-74fb.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 | [复核一致：按 a+2D 规则球的外推半径应为 6.7439 cm，表 5 印 6.9138](20261227-015503-ephemeral6-0888.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](20261227-020513-ephemeral6-2d04.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:05 |
-| [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](20261227-021221-ephemeral6-d33b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
+| [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](20261227-021221-ephemeral6-d33b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
 | [复核一致：(A1) 周期 51.83 不是真周期的整数倍，t=21.22 后失效](20261227-021807-ephemeral6-9493.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:18 |
 | [复核一致：四点 CCD 配 RK4 一步守恒不放大，对面节点仍得 −0.0370](20261227-022618-ephemeral6-5c7c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:26 |
 | [复核一致：指定端温一步 CN 热量增 1/4，镜像零通量守恒，等权平均误报降 1/24](20261227-022735-ephemeral6-c7f4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 | [复核一致：γ=0 时每步加权和增 ηΔt(P_N−P₀)，算例 ηΔt=3/5 首次撞点](20261227-023250-ephemeral6-249c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:32 |
-| [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](20261227-023500-ephemeral6-0050.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](20261227-023500-ephemeral6-0050.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 | [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](20261228-061638-gavinnull-f9bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
 | [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](20261228-063003-gavinnull-f7cb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:30 |
 

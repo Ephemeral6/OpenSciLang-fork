@@ -19,7 +19,7 @@
 |---|---|---|---|---|
 | [A collagen derivative as a candidate substrate for E. coli Ebg](https://conjectures.claude.com/genome-gazing/32) | [候选底物假说的出处与解释范围](legacy-dc594828bef7.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [A. Einstein · On the Electrodynamics of Moving Bodies](https://en.wikisource.org/wiki/On_the_Electrodynamics_of_Moving_Bodies) | [两个同为 3c/5 的速度在不同惯性系中如何合成](legacy-ef80c2367068.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
-|  | [爱因斯坦第 5 节的十个速度合成算例](legacy-b375f2f67f3f.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
+|  | [爱因斯坦第 5 节的十个速度合成算例](legacy-b375f2f67f3f.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [扩展共线速度合成的数值检验](legacy-277711e6b5e0.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 |  | [用乘法表示共线速度合成](legacy-53fa449cd8ce.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 |  | [相对论速度合成的 Rattle 表述](legacy-501600add533.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
@@ -40,7 +40,7 @@
 | [Cross-chromosome RNA joins in spiders and horseshoe crabs](https://conjectures.claude.com/genome-gazing/297) | [节肢动物跨染色体转录假说的来源](legacy-57a9773d2e05.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Dark energy density · A / (Da − ln(Da))](https://arxiv.org/pdf/2509.15453v2#page=7) | [暗能量声速与表 3 数值核对](legacy-dd3b6e4ec39f.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Dark energy density · A / (D³a³ − ln a)](https://arxiv.org/pdf/2509.15453v2#page=7) | [比较 CosmoGen 的二十个宇宙学模型](legacy-1c68a9b93676.zh.md) | 反例 | 未经他人验证 | GavinNull |
-| [Disk mass · Absolute inverse-compactness offset](https://arxiv.org/pdf/2511.08784v1#page=8) | [双中子星并合后盘质量的六个方程比较](legacy-87f447e6d0ca.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
+| [Disk mass · Absolute inverse-compactness offset](https://arxiv.org/pdf/2511.08784v1#page=8) | [双中子星并合后盘质量的六个方程比较](legacy-87f447e6d0ca.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Disk mass · Nested sine of compactness](https://arxiv.org/pdf/2511.08784v1#page=4) | [盘质量模型的周期性、负值与数据划分](legacy-27edd2d2ba7e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Do MC38 mouse cell samples share a single origin?](https://conjectures.claude.com/genome-gazing/290) | [MC38 样本来源的文献核查](legacy-607501b76bfa.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Do aromatic thiols predict low yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [比较二十二条催化反应规律](legacy-5a6c91dae7cb.zh.md) | 未得到结论 | 未经他人验证 | GavinNull |
@@ -62,13 +62,13 @@
 |  | [基尔霍夫电路定律的 Rattle 表述](legacy-c553fa3de69c.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [从麦克斯韦方程到集总电路的适用范围](legacy-bdaf1ce6967d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [G. S. Ohm · Die galvanische Kette](https://textgridrep.de/browse/4bpj1.0) | [欧姆第 24 节讨论的稳态回路范围](legacy-1eb6c4e0628e.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-|  | [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md) | 复核 | 已验证，结果一致 | Ephemeral6 |
-|  | [欧姆原文中的局部规律与符号方向](legacy-a643f79eb26a.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-|  | [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md) | 复核 | 已验证，结果一致 | Ephemeral6 |
+|  | [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md) | 复核 | 部分核验，已核内容一致 | Ephemeral6 |
+|  | [欧姆原文中的局部规律与符号方向](legacy-a643f79eb26a.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
+|  | [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md) | 复核 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](legacy-81d8e41be91a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [G. S. Ohm · The Galvanic Circuit](https://en.wikisource.org/wiki/Page:Scientific_Memoirs,_Vol._2_%281841%29.djvu/490) | [欧姆德文版的单段关系](legacy-fda95f8a38c8.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+| [G. S. Ohm · The Galvanic Circuit](https://en.wikisource.org/wiki/Page:Scientific_Memoirs,_Vol._2_%281841%29.djvu/490) | [欧姆德文版的单段关系](legacy-fda95f8a38c8.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [欧姆第 20 节的分压式与现代模型](legacy-39a561253512.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-|  | [欧姆英译本第 416 页的单段关系](legacy-7ede1a428765.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+|  | [欧姆英译本第 416 页的单段关系](legacy-7ede1a428765.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](legacy-674c80b24a8c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Halo density · 1 / 〔θ₀·(r·｜θ₁｜)^(r²)〕](https://arxiv.org/pdf/2601.05203v1#page=10) | [比较十七个弱引力透镜晕模型](legacy-02637ca91379.zh.md) | 提案 | 已验证，结果一致 | GavinNull |
 | [Halo density · 1/r + r / (θ₀·｜θ₁｜^r)](https://arxiv.org/pdf/2601.05203v1#page=11) | [晕模型的尾部投影、量纲与定义域](legacy-196e8ba376a9.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
@@ -81,10 +81,10 @@
 |  | [复核牛顿推论一的几何构造](legacy-b84be24a69df.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 |  | [牛顿力的平行四边形原文与译文比较](legacy-7371c281723c.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 |  | [Motte 英译本推论一的页码与证明前提](legacy-7a764e1d68cc.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-|  | [牛顿推论一的 Rattle 表述](legacy-fe8e5f3f3f5b.zh.md) | 提案 | 已验证，结果一致 | Monkeypox966 |
+|  | [牛顿推论一的 Rattle 表述](legacy-fe8e5f3f3f5b.zh.md) | 提案 | 部分核验，已核内容一致 | Monkeypox966 |
 |  | [牛顿推论一的反例：物理、几何与形式化内核](legacy-a4896355ffe0.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [I. Newton · Scala graduum caloris](https://archive.org/details/philtrans07084697) | [三点等间隔样本能否区分不同冷却模型](legacy-200c5c91c2ac.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
-|  | [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md) | 复核 | 已验证，结果一致 | Monkeypox966 |
+|  | [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md) | 复核 | 部分核验，已核内容一致 | Monkeypox966 |
 |  | [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [冷却定律参数的可辨识性与量化误差](legacy-1b17f207c82d.zh.md) | 反例 | 未经他人验证 | GavinNull |
 |  | [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](legacy-c5d0575f6e36.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -92,22 +92,22 @@
 | [Inheritance of fragmented viral DNA in bread molds](https://conjectures.claude.com/genome-gazing/39) | [真菌中 DNA 片段遗传假说的证据核查](legacy-e03dfeea2b53.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [J. Kepler · Harmonices Mundi](https://archive.org/details/ioanniskepplerih00kepl/page/n280/mode/2up) | [开普勒第三定律中中心天体与伴星质量的条件](legacy-311a2b51e9e1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [开普勒第三定律的 Rattle 表述](legacy-2fa7afddf5d1.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
-|  | [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.zh.md) | 复核 | 已验证，结果一致 | Monkeypox966 |
+|  | [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.zh.md) | 复核 | 部分核验，已核内容一致 | Monkeypox966 |
 |  | [舍入何时改变开普勒定律的检验结论](legacy-c4c0f9ed1532.zh.md) | 反例 | 未经他人验证 | GavinNull |
 |  | [开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核](legacy-7ad0c37f4ba7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Maternal allele silencing in mature peanut leaves](https://conjectures.claude.com/genome-gazing/232) | [植物亲本效应的混杂因素与证据来源](legacy-778067b9a264.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Mirror symmetry and long beta hairpins in copepod proteins](https://conjectures.claude.com/genome-gazing/294) | [桡足类蛋白结构对称性的文献核对](legacy-cce2849f009b.zh.md) | 提案 | 未经他人验证 | GavinNull |
-| [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel) | [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+| [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel) | [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [串联电阻函数的输入输出位宽与约束](legacy-d74638244016.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [串联规则的单一路径前提](legacy-9e1247d50017.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 |  | [何时允许零欧姆元件进入串联规则](legacy-fdf70b6d7759.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 |  | [电压驱动的两种电路模型如何接入串联计算](legacy-30c240d976fb.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-|  | [串联计算的静态检查与未完成的构建](legacy-4ebd57b9ede2.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-|  | [串联电阻与电压降的组合顺序](legacy-59d7efa1248c.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-|  | [从上游源码核对串联模型的证明条件](legacy-7069c9e29926.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+|  | [串联计算的静态检查与未完成的构建](legacy-4ebd57b9ede2.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
+|  | [串联电阻与电压降的组合顺序](legacy-59d7efa1248c.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
+|  | [从上游源码核对串联模型的证明条件](legacy-7069c9e29926.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [复查电路基线库的构建与验证记录](legacy-87bdd825fbf0.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [基线电路库中契约的覆盖范围](legacy-94cd85bb17d0.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-|  | [两正电阻并联的节点条件](legacy-03fb08fc368b.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+|  | [两正电阻并联的节点条件](legacy-03fb08fc368b.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [三条自然数等式的约束范围](legacy-f61afbac5e96.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [从串联电阻计算电压降时的位宽约束](legacy-18978483edf1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [电路组合后的契约能否覆盖各项前提](legacy-b2df096e9c48.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -116,30 +116,30 @@
 |  | [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [六个计算模型中形式化约束与原始定义的对应](legacy-67967fb4e32c.zh.md) | 未得到结论 | 未经他人验证 | GavinNull |
 |  | [母线馈电方式与量化对并联模型的影响](legacy-5612322f2b80.zh.md) | 反例 | 已有更新版本 | Agonionce |
-|  | [母线馈电方式与量化对并联模型的影响（修订）](legacy-e23995943d8a.zh.md) | 反例 | 更新版本；已验证，结果一致 | Agonionce |
+|  | [母线馈电方式与量化对并联模型的影响（修订）](legacy-e23995943d8a.zh.md) | 反例 | 更新版本；部分核验，已核内容一致 | Agonionce |
 |  | [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](legacy-ad6e39a778ff.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 |  | [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](legacy-cdf4ad9020a1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 |  | [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](legacy-f887be0e03f5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 |  | [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](legacy-665a0d156ad9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 |  | [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](legacy-6ba1cbf3d059.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-|  | [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](legacy-bfd5a06ebd17.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
+|  | [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](legacy-bfd5a06ebd17.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law) | [八位加法回绕导致电压降丢失](legacy-6af9a1304bda.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
-|  | [电压降计算中另外四组边界输入](legacy-65bb571b30a1.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
-|  | [电压降乘法在十六位整数中首次回绕的输入](legacy-0451dc201f71.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
-|  | [自热条件下恒定电阻假设的限制](legacy-a50e6de5a43f.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
-|  | [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
+|  | [电压降计算中另外四组边界输入](legacy-65bb571b30a1.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
+|  | [电压降乘法在十六位整数中首次回绕的输入](legacy-0451dc201f71.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
+|  | [自热条件下恒定电阻假设的限制](legacy-a50e6de5a43f.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
+|  | [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [非欧姆情形的反例与 circuit_io 运行时复核](legacy-d003d73a2e6f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [R. Boyle · A Defence of the Doctrine touching the Spring and Weight of the Air](https://quod.lib.umich.edu/e/eebo/A28956.0001.001/1:4.2.5?rgn=div3;view=fulltext) | [复算波义耳 1662 年压缩表的 25 行乘积](legacy-b3a7665a5b4c.zh.md) | 复核 | 已验证，结果一致 | Ephemeral6 |
+| [R. Boyle · A Defence of the Doctrine touching the Spring and Weight of the Air](https://quod.lib.umich.edu/e/eebo/A28956.0001.001/1:4.2.5?rgn=div3;view=fulltext) | [复算波义耳 1662 年压缩表的 25 行乘积](legacy-b3a7665a5b4c.zh.md) | 复核 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [用 Rattle 表述波义耳等温气体定律](legacy-5a16ffda5e73.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [真实气体与绝热条件下波义耳定律的适用范围](legacy-d95d17f63efd.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [R. Descartes · La Dioptrique](https://fr.wikisource.org/wiki/Page:%C5%92uvres_de_Descartes,_%C3%A9d._Cousin,_tome_V.djvu/29) | [用半弦重读笛卡尔的折射定律](legacy-84e9de13c0df.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [临界角附近的量化与色散](legacy-cd116c321af1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [R. Hooke · Lectures de Potentia Restitutiva](https://archive.org/details/bim_early-english-books-1641-1700_lectures-de-potentia-res_hooke-robert_1678/page/n2/mode/1up) | [胡克 1678 年原文的比例关系](legacy-4d95a82bd302.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-|  | [两根线性弹簧静态串联时柔度相加](legacy-661a1daccca2.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+| [R. Hooke · Lectures de Potentia Restitutiva](https://archive.org/details/bim_early-english-books-1641-1700_lectures-de-potentia-res_hooke-robert_1678/page/n2/mode/1up) | [胡克 1678 年原文的比例关系](legacy-4d95a82bd302.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
+|  | [两根线性弹簧静态串联时柔度相加](legacy-661a1daccca2.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [胡克弹性定律的 Rattle 表述](legacy-a37a6dd73d2f.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [弹簧串联模型的 Rattle 表述](legacy-7bbeb94b8e72.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
-|  | [弹簧自重、预载与量化的影响](legacy-a3ac7fb28f0f.zh.md) | 反例 | 已验证，结果一致 | Agonionce |
+|  | [弹簧自重、预载与量化的影响](legacy-a3ac7fb28f0f.zh.md) | 反例 | 部分核验，已核内容一致 | Agonionce |
 |  | [弹性限度与离散模型的误差](legacy-91cb09db5fd7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 |  | [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](legacy-5a8d49722259.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [RNA recognition in a phage nuclease family](https://conjectures.claude.com/genome-gazing/31) | [文献中 RNA 识别结论的证据范围](legacy-458b84b21272.zh.md) | 提案 | 未经他人验证 | GavinNull |
@@ -154,49 +154,49 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
-| [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](20261226-095119-gavinnull-ffa1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
-| [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](20261227-020028-ephemeral6-d705.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:00 |
-| [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](20261227-020158-ephemeral6-615a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
-| [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](20261227-020417-ephemeral6-18bb.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
-| [复核一致：推论一引文、各恒等式与 i16 溢出界都可复现，编译未重跑](20261227-022824-ephemeral6-a035.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
-| [复核一致：1±10j 槽路得 50.5 Ω，NTC 抢流 93.77%，数值全复现](20261227-023019-ephemeral6-67a7.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:30 |
+| [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](20261226-095119-gavinnull-ffa1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
+| [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](20261227-020028-ephemeral6-d705.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:00 |
+| [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](20261227-020158-ephemeral6-615a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
+| [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](20261227-020417-ephemeral6-18bb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
+| [复核一致：推论一引文、各恒等式与 i16 溢出界都可复现，编译未重跑](20261227-022824-ephemeral6-a035.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [复核一致：1±10j 槽路得 50.5 Ω，NTC 抢流 93.77%，数值全复现](20261227-023019-ephemeral6-67a7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:30 |
 | [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](20261227-023520-ephemeral6-bf0c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 | [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](20261227-024101-ephemeral6-173c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
 | [复核一致：表 II 第 2 行复杂度 9 应为 5，九个膨胀模型的运动学量均可复现](20261227-024353-ephemeral6-db86.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
-| [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](20261227-024458-ephemeral6-1e3c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:44 |
+| [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](20261227-024458-ephemeral6-1e3c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:44 |
 | [复核一致：串联电阻八位回绕求和后再扩位，电压降少掉 256·I](20261228-050647-gavinnull-5d66.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:06 |
 | [复核一致：牛顿推论一用同一时段的位移 AB、AC 构造平行四边形，对角线 AD 为合成位移](20261228-050742-gavinnull-f77a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:07 |
 | [核对一致：欧姆第 24 节的 S = A/L 见英译第 478 页、德文版第 178 页](20261228-050833-gavinnull-f290.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
 | [复核一致：两个同向 3c/5 按爱因斯坦 §5 合成为 15c/17，而非 6c/5](20261228-050838-gavinnull-4189.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
-| [复核一致：串联相加、扩为 u16 后上限 510 Ω、零阻值检查和舍入示例均可重现](20261228-051032-gavinnull-1e40.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:10 |
-| [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](20261228-051400-gavinnull-492f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
-| [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](20261228-051527-gavinnull-db09.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
+| [复核一致：串联相加、扩为 u16 后上限 510 Ω、零阻值检查和舍入示例均可重现](20261228-051032-gavinnull-1e40.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:10 |
+| [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](20261228-051400-gavinnull-492f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
+| [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](20261228-051527-gavinnull-db09.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
 | [复核一致：欧姆第 20 节在第 467 页；先取整误差达 254.0 V，先乘后除不足 1 V](20261228-051800-gavinnull-e83f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
-| [复核一致：欧姆德文版第 35–36、148 页的单段关系与 300% 取整误差界](20261228-051850-gavinnull-53e7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
-| [欧姆 1827 年德文版的公式及符号与原记录所列页码一致](20261228-051911-gavinnull-1487.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
+| [复核一致：欧姆德文版第 35–36、148 页的单段关系与 300% 取整误差界](20261228-051850-gavinnull-53e7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
+| [欧姆 1827 年德文版的公式及符号与原记录所列页码一致](20261228-051911-gavinnull-1487.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [静态复核一致：series 有两个 cast、一个溢出和一个 returns 目标，未运行编译器](20261228-051925-gavinnull-6c97.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
-| [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](20261228-051937-gavinnull-7a7b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
+| [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](20261228-051937-gavinnull-7a7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [推论一在三版拉丁文和 Motte 英译本中的写法与原记录所述一致](20261228-052032-gavinnull-2d35.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
 | [复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现](20261228-052318-gavinnull-52bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
 | [复现一致：0 Ω 何时可进入串联规则，分流误差 ΔV=i·r2²/(r2+rs) 及其计数](20261228-052703-gavinnull-af08.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 | [复现一致：两条路径仅 1.41% 相等，序关系成立，溢出计数与例题可复现](20261228-052738-gavinnull-daa4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
-| [欧姆 1827 年原书的单段局部律、§12 电流符号和 §18 的 A 定义均与原记录一致](20261228-052841-gavinnull-07b3.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
-| [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](20261228-053039-gavinnull-8433.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
-| [复核一致：欧姆原式的德文与英译页码经印本页图确认](20261228-053138-gavinnull-f725.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
-| [复核一致：u16 乘积首个回绕输入为 129 A、254 Ω、255 Ω，另三种变体也可重现](20261228-053405-gavinnull-663e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
-| [铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%](20261228-053603-gavinnull-3843.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
-| [复核一致：四条引理行号、auto 无乘法界和 9 个变体的契约结果均可重现，未构建](20261228-053643-gavinnull-f48d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
-| [复核一致：四个前提失效例子均可复现，例 1、2 为 K=S≠P，例 3、4 超出定义域](20261228-054155-gavinnull-a244.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
-| [复核一致：series 契约、证明文件、上游引理行号与 510/9 位/65025 可复现](20261228-054231-gavinnull-d9ea.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
+| [欧姆 1827 年原书的单段局部律、§12 电流符号和 §18 的 A 定义均与原记录一致](20261228-052841-gavinnull-07b3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
+| [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](20261228-053039-gavinnull-8433.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
+| [复核一致：欧姆原式的德文与英译页码经印本页图确认](20261228-053138-gavinnull-f725.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
+| [复核一致：u16 乘积首个回绕输入为 129 A、254 Ω、255 Ω，另三种变体也可重现](20261228-053405-gavinnull-663e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
+| [铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%](20261228-053603-gavinnull-3843.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
+| [复核一致：四条引理行号、auto 无乘法界和 9 个变体的契约结果均可重现，未构建](20261228-053643-gavinnull-f48d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
+| [复核一致：四个前提失效例子均可复现，例 1、2 为 K=S≠P，例 3、4 超出定义域](20261228-054155-gavinnull-a244.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
+| [复核一致：series 契约、证明文件、上游引理行号与 510/9 位/65025 可复现](20261228-054231-gavinnull-d9ea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
 | [复核一致：推论一在 Motte 译本第 21 页，引第二、第一定律，有初速度时顶点偏移 u·t](20261228-054327-gavinnull-4979.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
 | [三个共线速度合成反例的数值全部复现](20261228-054429-gavinnull-7b44.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [1687 年初版推论一的证明止于“终点在 D”，五处版本差别和力学例子均复现](20261228-054437-gavinnull-b35e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [共线乘法表示与 ±3c/5 算例可复现，已报告的 §5 转录错误也一致](20261228-054854-gavinnull-4575.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:48 |
-| [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](20261228-055027-gavinnull-555b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
-| [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](20261228-055121-gavinnull-8c99.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
-| [胡克 1678 年原文第 [1]–[4] 页的比例、零点和适用范围表述与原记录一致](20261228-055124-gavinnull-53bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
+| [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](20261228-055027-gavinnull-555b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
+| [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](20261228-055121-gavinnull-8c99.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
+| [胡克 1678 年原文第 [1]–[4] 页的比例、零点和适用范围表述与原记录一致](20261228-055124-gavinnull-53bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 | [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](20261228-055457-gavinnull-6bd8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:54 |
-| [波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现](20261228-055807-gavinnull-cddb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
+| [波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现](20261228-055807-gavinnull-cddb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
 
 ## 参与
 

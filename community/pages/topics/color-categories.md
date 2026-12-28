@@ -15,7 +15,7 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
-- [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Verification: results agree; not verified by others
+- [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Verification: partial check, checked items agree; not verified by others
 - [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../../../problems/color-categories/pages/color-donor-mix.md) · not verified by others
 - [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](../../../problems/color-categories/pages/color-donor-count.md) · not verified by others
 - [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](../../../problems/color-categories/pages/color-region-holdout.md) · not verified by others

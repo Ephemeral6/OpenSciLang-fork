@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: partial check, checked items agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [Omitting 2π when converting Raman shifts to angular frequency raises the thermal occupation from 1.557 to 12.17 at 100 cm⁻¹ and 290 K. At fixed frequency the polarization pattern survives.](legacy-ec71e390ed7b.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-只复核正拉曼位移 100 cm⁻¹、290 K 时式（7）的热占据数、Stokes 因子及漏乘 2π 的影响。
+Originally filed as holds. Classified as a partial check. The review did not cover the limiting behaviour beyond the specified Raman case. 只复核正拉曼位移 100 cm⁻¹、290 K 时式（7）的热占据数、Stokes 因子及漏乘 2π 的影响。
 
 </details>
 
@@ -121,7 +121,7 @@ for y in (x, x/(2*pi), x*2*pi):
 100 cm⁻¹ 是题设算例，未将它认作实测峰位。错误换算是人为对照，不能据此判断作者的程序如何处理单位。未查原记录附件，未复核谱函数、偏振拟合或低频极限。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Omitting 2π when converting Raman shifts to angular frequency raises the thermal occupation from 1.557 to 12.17 at 100 cm⁻¹ and 290 K. At fixed frequency the polarization pattern survives. (by Ephemeral6; verified, results agree)
+- Record to verify: Omitting 2π when converting Raman shifts to angular frequency raises the thermal occupation from 1.557 to 12.17 at 100 cm⁻¹ and 290 K. At fixed frequency the polarization pattern survives. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-ec71e390ed7b.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > composer 草稿：把 Benshalom 等 (J. Phys. Chem. C 127, 18099–18106, 2023; PMC10510386) 的 eq 7 I(Ω,T)_{μνξρ} = Σ_{λλ'} χ*^{μν}_λ χ^{ξρ}_{λ'} [n(Ω,T)+1] J_{λλ'}(Ω) 拆成两个接口：A = 谱函数 J(Ω)（eq 5、6、8：G^{-1}=g0^{-1}+Σ，g0=diag(2ω_s/(Ω²−ω_s²))，Σ=[[iΓ_Ag,γ],[γ,iΓ_Bg]]）；B = 张量收缩与 Stokes 热权重 [n(Ω,T)+1]（eq 7、9、2）。对齐结论：(1) 接口 A 对所有频率量是 −1 次齐次的，Ω、ω_s、Γ、γ 只需同一单位（cm^-1 或 rad/s 均可，J 按 1/单位 缩放；脚本中比值 1.0 只是齐次性的同义反复，不是物理检验）；(2) 接口 B 的 n(Ω,T) 定义在能量 ℏΩ 上（原文 eq 7 下方）…
   Evidence: - [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering] - [原投稿 #175] · [原记录]。原作者列出的 15 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 16:11 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 16:11 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/crystal-97a908afe78b/gyrotropic-scale-contract.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](verify-6-lattice-scale.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](verify-6-lattice-scale.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

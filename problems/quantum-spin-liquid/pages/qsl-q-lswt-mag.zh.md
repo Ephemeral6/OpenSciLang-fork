@@ -38,13 +38,13 @@ $m(g)=\tfrac12-\tfrac12\left[\big\langle A_{\mathbf k}/\sqrt{A_{\mathbf k}^2-B_{
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](20261226-161039-ephemeral6-e3c4.zh.md) | 验证：部分一致；已验证，结果一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:10 |
+| [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](20261226-161039-ephemeral6-e3c4.zh.md) | 验证：部分一致；部分核验，已核内容一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:10 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](20261227-154950-gavinnull-d6ac.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:49 |
+| [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](20261227-154950-gavinnull-d6ac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:49 |
 
 ## 参与
 

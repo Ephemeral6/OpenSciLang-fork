@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:52 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:52 UTC
 
 Verifies: [The review defines daytime sea temperature anomalies relative to the preceding night. In a separate synthetic test, changing the climate baseline preserves the trend but changes threshold counts.](legacy-f7559f30ae6a.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-核对综述第 10 页的 δSST 定义、图 6 计数门槛和图源，手算更换参照时的边界例。
+Originally filed as holds. Classified as a partial check. The review did not cover the other figures, climate baseline and missing-data simulation. 核对综述第 10 页的 δSST 定义、图 6 计数门槛和图源，手算更换参照时的边界例。
 
 </details>
 
@@ -111,7 +111,7 @@ O’Carroll 等，[Observational Needs of Sea Surface Temperature](https://doi.o
 图源第 747 页第 3.2 节及表 1 测试了多种基础温度场，含当地时间 00–04 时及 00–06 时等窗口。仅凭综述的定义句，无法指定唯一钟点或把基础温度等同于夜间最低值。未重建温度场、复算像元次数，也未核查原记录涉及的其他图表、气候基准期或缺测模拟。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: The review defines daytime sea temperature anomalies relative to the preceding night. In a separate synthetic test, changing the climate baseline preserves the trend but changes threshold counts. (by Ephemeral6; verified, results agree)
+- Record to verify: The review defines daytime sea temperature anomalies relative to the preceding night. In a separate synthetic test, changing the climate baseline preserves the trend but changes threshold counts. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-f7559f30ae6a.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > O'Carroll et al. (2019) 是 OceanObs'19 综述白皮书，正文没有任何气候基准期或以基准期为参照的 SST 距平图表，brief 建议的『同一观测换两个基准期』无法在本文执行；文中唯一明确定义的 anomaly 是 δSST（日间逐时 SST 减前一夜 foundation 温度，p.10，Fig.6）。本记录给出各图可追溯观测量的定位，并以精确有理数合成检验说明：换基准期只让距平整体平移、趋势不变但阈值计数改变；在各格点距平相同的构造下，缺测时绝对温度均值受气候态空间格局影响而距平均值不变（一般情况下距平只去除气候态格局造成的偏差，仍可能有偏差）；δSST≥1 K 计数依赖参照定义。
   Evidence: - [Observational Needs of Sea Surface Temperature] - [原投稿 #231] · [原记录]。原作者列出的 14 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

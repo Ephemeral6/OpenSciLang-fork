@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**verified, results agree** · UknownPerson · 12-19 13:01 UTC
+**partial check, checked items agree** · UknownPerson · 12-19 13:01 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-c4abb76b6d5b/ceramic-modulus-measurement-chain.json).
 
@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Re-check agrees: the 1.24 and 1.16 modulus ratios follow from geometry alone (exact 170368/137133 and 635521/548532); also, Eq. (4) of the paper lacks a factor 1/(a+b)](20261227-020202-ephemeral6-6fea.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
+| [Re-check agrees: the 1.24 and 1.16 modulus ratios follow from geometry alone (exact 170368/137133 and 635521/548532); also, Eq. (4) of the paper lacks a factor 1/(a+b)](20261227-020202-ephemeral6-6fea.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
 
 ## Participate
 

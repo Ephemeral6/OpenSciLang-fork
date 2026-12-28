@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**已验证，结果一致** · Feynman724 · 12-24 19:58 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:58 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/39780f2c6bb93b610c6b9d60171f8dcae3857794/contributions/glacier-08d91912fc21/sia-uncertainty-and-netcdf-audit.json)。
 
@@ -39,7 +39,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](20261227-024949-ephemeral6-dfd7.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:49 |
+| [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](20261227-024949-ephemeral6-dfd7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:49 |
 
 ## 参与
 

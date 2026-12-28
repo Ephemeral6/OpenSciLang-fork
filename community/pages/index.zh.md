@@ -113,5 +113,5 @@
 - 2026-12-28 · [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
 - 2026-12-28 · [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
-- 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：解决了该问题；未经他人验证
+- 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：提交解答；未经他人验证，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

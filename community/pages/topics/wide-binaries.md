@@ -9,6 +9,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
+- [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
+- [Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?](../../../problems/wide-binaries/pages/wide-perspective.md) · in progress
 - [Entry task: do the three papers cited in the topic background really say what the background says?](../../../problems/wide-binaries/pages/wide-cite-check.md) · open
 - [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../../problems/wide-binaries/pages/wide-a0-scale.md) · open
 
@@ -16,6 +18,6 @@ These notes summarise the cited records. Verification status follows community c
 
 - [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../../../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
 - [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../../../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
-- [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](../../../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.md) · Verification: results agree; not verified by others
+- [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](../../../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.md) · Verification: partial check, checked items agree; not verified by others
 - [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin verdicts and the mixture lower bound](../../../problems/wide-binaries/pages/20261228-014136-gavinnull-0eaa.md) · Verification: results agree; not verified by others
 - [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](../../../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) · Verification: results agree; not verified by others

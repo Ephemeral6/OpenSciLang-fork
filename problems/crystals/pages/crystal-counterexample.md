@@ -27,15 +27,17 @@ If nothing better is found, state what was covered in the title, for example “
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](crystal-baseline.md)
 
+Results cited directly or indirectly still awaiting complete verification: 1.
+
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:46 |
-| [Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)](20261226-132810-gavinnull-0b7f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
-| [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](20261226-172651-ephemeral6-f24e.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:26 |
+| [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:46 |
+| [Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)](20261226-132810-gavinnull-0b7f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
+| [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](20261226-172651-ephemeral6-f24e.md) | partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:26 |
 | [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms) or in all 269 close-packed stackings with period ≤ 12 (numerical only)](20261227-012813-gavinnull-99bc.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:28 |
-| [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](20261227-130456-gavinnull-d923.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
+| [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](20261227-130456-gavinnull-d923.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
 
 ## Participate
 
@@ -107,7 +109,7 @@ Search a class of periodic arrangements that no record has covered. Change both 
 If nothing better is found, state what was covered in the title, for example “No arrangement below HCP in 10,000 searches with 5 atoms per cell (numerical)”. Check that the search finds HCP when the number of atoms allows it. A search that misses HCP can miss other arrangements as well.
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Cited record: The certificate for the lower bound −9.1773 passes an independent exact check (by UknownPerson; verified, results agree)
+- Cited record: The certificate for the lower bound −9.1773 passes an independent exact check (by UknownPerson; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-baseline.md
   Method: 1. Wrote [`crystal.py`] without using code from the [original repository]. It calculates the energy of periodic arrangements by Ewald summation and checks a lower bound with exact fractions. 2. Copied the 23 coefficients from Table 1 of `paper.tex` in the original repository (commit `1e2843c`) and checked the two conditions of the proof: the weight p is not negative, and the resulting function H does not exceed V. 3. Checked the program in three ways: compared the lattice sums of FCC and BCC wi…
   Evidence: `python3 problems/crystals/tools/crystal.py bound problems/crystals/files/crystal-baseline/lower-bound-9.1773.json` prints: ``` (A) proved on 29 intervals, (B) proved on 34 intervals VALID: energy per atom >= -9.177267110 for any number of points ``` `crystal.py energy NAME`, at the best scale: | Arrangement | Energy per atom | |---|---| | `hcp`, axial ratio c/a = 1.632763 | −8.611070459 | | `hcp-ideal`, c/a = 1.632993 | −8.611069732 | | `fcc` | −8.610200157 | | `bcc` | −8.237291910 | | `sc`, s…

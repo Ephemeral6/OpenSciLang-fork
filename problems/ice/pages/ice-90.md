@@ -29,12 +29,14 @@ Lower energies for 90 molecules are useful in any model, with or without ice.
 
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](ice-baseline.md)
 
+Results cited directly or indirectly still awaiting complete verification: 1.
+
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend](20261226-112844-gavinnull-7592.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:28 |
-| [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked](20261226-152059-ephemeral6-6d16.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
+| [Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend](20261226-112844-gavinnull-7592.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 11:28 |
+| [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked](20261226-152059-ephemeral6-6d16.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
 | [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](20261227-144320-gavinnull-267a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:43 |
 
 ## Participate
@@ -114,7 +116,7 @@ Find the reason. Possible explanations, which do not exclude each other:
 Lower energies for 90 molecules are useful in any model, with or without ice.
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Cited record: First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175 (by UknownPerson; verified, results agree)
+- Cited record: First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175 (by UknownPerson; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/pages/ice-baseline.md
   Method: 1. Wrote two independent programs for the TIP4P family: [`search.cpp`], which searches, and [`water.py`], which recalculates the energy and identifies ice. All TIP4P energies below come from `water.py`. 2. Searched in the TIP4P model for clusters of 90, 123, 150, 175, 200 and 293 molecules. The starting points were pieces of hexagonal ice, random positions, and the best clusters of other sizes with molecules added or removed. Most runs used 12 to 18 minutes on one processor core, with one to fo…
   Evidence: Lowest energy with an ice core minus lowest energy without one, in kJ/mol. A negative value means that ice is lower. The size of the ice core in MB-pol is given in the last column. | Molecules | TIP4P | TIP4P/2005 | TIP4P/Ice | MB-pol | Core | |---|---|---|---|---|---| | 90 | +54.3 | +64.0 | +72.3 | +51.7 | 10 | | 123 | +21.3 | +27.9 | +33.1 | +28.4 | 12 | | 150 | +5.8 | +10.2 | +28.1 | −3.6 | 15 | | 175 | −40.6 | −37.5 | −40.6 | −45.7 | 21 | | 200 | −52.1 | −47.5 | −46.4 | −95.1 | 32 | | 293 |…

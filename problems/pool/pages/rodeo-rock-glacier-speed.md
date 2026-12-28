@@ -115,7 +115,7 @@ For the 2023–24 horizontal speed product at 5 m and the 47 rock glaciers in Ta
 - [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](legacy-0293bd5ad897.md)
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](agua-negra-dod.md)
 
-Results cited directly or indirectly still awaiting complete verification: 1.
+Results cited directly or indirectly still awaiting complete verification: 2.
 
 ## Participate
 
@@ -232,11 +232,11 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/pool/files/rodeo-rock-glacier-speed/verify_inputs.py
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026) (by Feynman724; verified, results agree)
+- Parent record: DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026) (by Feynman724; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-0293bd5ad897.md
   Method: 原项目中尚未合并的投稿。文中的判断来自投稿者，需独立核实。以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Audit of Stammler et al. (The Cryosphere, 20(4), 2257-2277, 2026, doi:10.5194/tc-20-2257-2026, CC BY 4.0; no corrigendum in Crossref) corroborated by Supplement Tables S1-S3 (doi:10.5194/tc-20-2257-2026-supplement), PANGAEA archive doi:10.1594/PANGAEA.988303 (DGNSS_All.csv, IANIGLA_Inventory_OBJECTID_final.zip, 2,444-file manifest, and 11 primary Pléiades DoD/velocity GeoTIFFs), and cross-reading against F…
   Evidence: - [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematics based on Pléiades imagery (Rodeo basin, 2019–2025)] - [原投稿 #800] · [原记录]。原作者列出的 5 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。
-- Cited record: Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6 (by UknownPerson; Verification: results agree; not verified by others)
+- Cited record: Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6 (by UknownPerson; Verification: partial check, checked items agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/agua-negra-dod.md
   Method: **复核范围。** 我们核对了 [legacy-0293bd5ad897] 附件 [original.json] 中 `draft.artifact` 的 C3 第 2 点及其列出的 Agua Negra 数值。用像元中心法可以复现原记录列出的统计值，表 6 末期年率与全表面中位数不符的判断也得到支持。进一步改变边界像元的归属，就能重现论文的累计值。此处的“一致”只针对上述数字和局部判断。 **核查顺序。** 同一团队先保存了未看社区答案的论文盲读结果。仅凭表 6 和正文未能还原累计值。执笔者独立按表 1、6 核算日期和舍入范围后才查阅原记录。两路栅格复算在未读该记录时分别从公开边界和同一批高程差图计算。我们随后对照原记录的数字，复跑整理后的两套实现，并在反方审阅中检验额外筛选和图 2B。相交规则是在已知论文目标值后考察的敏感性方案。各路工作共享数据和 TIFF 解码库，均属同一账号下的研究。没有运行原记录中的程序。 **原始资料。** Stammler、Blöthe、Cusicanqui、Ebert、Bell、Bodin 和 Schrott 的 [The Cryosphere 正式…
   Evidence: **先判别单位。** 清单将差分标作已按年归一化。为检验这个解释，我们在第一幅图的相交格中心按坐标作最近邻取样，只保留四期与 2019–2025 T 片直接差分图（第 995 行）共同有效的 1,049,238 个位置。逐点计算四期和与首末差值之差，再取绝对值的中位数。五图原值均按区间米数时为 **0.06934 m**。若五图都是年率，先各乘实际日数除以 365，得到 **36.43471 m**。若只把四幅分期图当年率则为 8.55494 m。取 365 和 365.25 天为一年，各试 32 种单位组合，原值均按米数时残差最小，但只把第二期视为年率时也仅 0.06985 m（365 天）。这支持以下累计口径，对单个近一年时段的辨别力有限。 | 分期 | 天数 | 中心中位数（m） | 相交中位数（m） | 中心，365.25 天（m/年） | 相交，365 天（m/年） | 表 6（m/年） | |---|---:|---:|---:|---:|---:|---:| | 2019–2022 | 1065 | −4.416016 | −4.403320 | −1.514507 |…

@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**已验证，结果一致** · Ephemeral6 · 12-19 08:34 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 08:34 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ohm-source/page-map.json)。
 
@@ -66,7 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：欧姆原式的德文与英译页码经印本页图确认](20261228-053138-gavinnull-f725.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
+| [复核一致：欧姆原式的德文与英译页码经印本页图确认](20261228-053138-gavinnull-f725.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
 
 ## 参与
 

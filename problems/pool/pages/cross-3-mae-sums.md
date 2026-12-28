@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:50 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:50 UTC
 
 Verifies: [All four tabulated magnetic anisotropy energies match the component sums. Swapping the two crystal directions reverses the sign while preserving the magnitude of the energy difference per area.](legacy-22b65df61e03.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-仅核对表 1 两种结构的 TE + DA、TE + SDA 共四个 MAE 印值。
+Originally filed as holds. Classified as a partial check. The review did not cover other tables, cross-paper sign conventions and further inferences. 仅核对表 1 两种结构的 TE + DA、TE + SDA 共四个 MAE 印值。
 
 </details>
 
@@ -115,7 +115,7 @@ for te,g,da,sda,a,b in [(586,584,-1353,-1336,-767,-750),
 只验证表内加法，未取得未舍入数据或重做第一性原理计算。实验行没有对应分项，未纳入检验。未核对其他表、跨论文符号约定或原记录的其余推论。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: All four tabulated magnetic anisotropy energies match the component sums. Swapping the two crystal directions reverses the sign while preserving the magnitude of the energy difference per area. (by Ephemeral6; verified, results agree)
+- Record to verify: All four tabulated magnetic anisotropy energies match the component sums. Swapping the two crystal directions reverses the sign while preserving the magnitude of the energy difference per area. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-22b65df61e03.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > 从 Crystals 2020, 10, 1118 抽取最小模型 MAE=(E[100]-E[001])/A 与 MAE=MCAE+SMAE，给出 Rattle/AnTT 契约草案（未构建）。测试：Table 1 四个 MAE 值与 TE+DA、TE+SDA 精确相等；交换方向后符号翻转、量级不变；1 mJ/m^2 per V/nm = 1000 fJ/(V m)，与引言换算一致。附带观察：Table 2 Fe4、Table 3 Fe1/Fe3/Fe4 的 s+p+d 与 Total 不一致（HTML 与 PDF 同值）。维护者补查 JAP 139, 103904 (2026) §II 式 (1)，Ki 取反向能差，负号表示垂直取向。交换只在通用差值函数上测试，跨文献比较还要对齐能量分量、面积、界面数与场定义。
   Evidence: - [Anatomy of Magnetic Anisotropy and Voltage-Controlled Magnetic Anisotropy in Metal Oxide Heterostructure from First Principles] - [原投稿 #273] · [原记录]。原作者列出的 11 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

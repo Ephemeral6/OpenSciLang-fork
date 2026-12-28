@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:55 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:55 UTC
 
 Verifies: [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks.](legacy-cb9962fcd82e.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-核对固定辐照度下两组短路电流密度对应的效率，并检验各量同时四舍五入能否解释差异。
+Originally filed as holds. Classified as a partial check. The review did not cover transport equations, material parameters and cross-paper comparisons. 核对固定辐照度下两组短路电流密度对应的效率，并检验各量同时四舍五入能否解释差异。
 
 </details>
 
@@ -119,7 +119,7 @@ for j, w in [("28.18", "1.2280"), ("28.19", "1.2276")]:
 若电压采用截断，分别取 1.2280 和 1.2276 V 都可显示为 1.22 V，对应效率为 30.978431808% 和 30.9793305888%，均能四舍五入到 30.98%。这是构造的对照。未取得未舍入的 SCAPS 输出，未重跑模拟，无法判定实际取舍方式。未复核原记录的输运方程、材料参数或跨论文比较。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks. (by Monkeypox966; verified, results agree)
+- Record to verify: At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks. (by Monkeypox966; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-cb9962fcd82e.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > Audit of Sabbah (Materials 2022, 15, 3229) against Ali et al. (Crystals 2025, 15, 171). Under the usual field convention the printed hole drift term leaves residual +8 for a normalized zero-flux test. At 100 mW/cm² the reported optimal values 1.22 V, 28.18 or 28.19 mA/cm² and 89.52% cannot yield 30.98% under simultaneous nearest rounding. Minimum gaps are approximately 0.0650 and 0.0541 percentage points. Table 1 and §3.2 give absorbe…
   Evidence: - [Numerical Simulation of 30% Efficient Lead-Free Perovskite CsSnGeI3-Based Solar Cells] - [原投稿 #333] · [原记录]。原作者列出的 8 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。

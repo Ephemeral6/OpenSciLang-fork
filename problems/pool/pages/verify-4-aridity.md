@@ -7,13 +7,13 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [Reclassifying the same 18 aridity indices with mixed, UNESCO and UNEP thresholds gives five, four and seven label mismatches respectively. None reproduces all of Table 5.](legacy-e1295cec073b.md).
 
 <details><summary>Scope (Chinese original)</summary>
 
-表 3 的两套阈值重分表 5 全部 18 格并核对第 3.3 节 PM 计数
+Originally filed as holds. Classified as a partial check. The review did not cover the other equations and model analysis beyond the classification thresholds. 表 3 的两套阈值重分表 5 全部 18 格并核对第 3.3 节 PM 计数
 
 </details>
 
@@ -137,7 +137,7 @@ for limits in [(750,750,650),(750,650,650),(750,750,750),(650,650,650)]:
 未取得逐站同一时段的降水和 PET 原始序列，不能从观测值重建 AI。这里只检验已刊指数对应的类别及计数，未复核记录中的其他公式或模型性能，也不能据此判断作者实际使用了哪套代码。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Record to verify: Reclassifying the same 18 aridity indices with mixed, UNESCO and UNEP thresholds gives five, four and seven label mismatches respectively. None reproduces all of Table 5. (by Ephemeral6; verified, results agree)
+- Record to verify: Reclassifying the same 18 aridity indices with mixed, UNESCO and UNEP thresholds gives five, four and seven label mismatches respectively. None reproduces all of Table 5. (by Ephemeral6; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/pages/legacy-e1295cec073b.md
   Method: 以下摘录原作者的摘要。完整方法及原始材料见 [original.json] 中的 `draft.artifact`。 > critic 结论（kind=counterexample）：在 Tegos 等 2023（Hydrology 10(3):64，MDPI HTML 全文，agent 核对）中固定一条可复核预测——“Table 5 的气候区标签由 Table 3 阈值和同表 AI 值唯一决定”——改变一个条件（只换阈值方案：本文混合方案（参数法暂用 UNESCO） / 全 UNESCO / 全 UNEP）后，三种方案下分别有 5/18、4/18、7/18 个单元格标签与阈值不符，这三种方案均不能让 18 格全部自洽（例：Kettleman PM 的 AI=0.155 标为 Semi-arid，而 UNESCO 阈值 0.03–0.2 为 Arid；Gerber Thornthwaite 的 AI=0.762、Durham 0.695 在 UNEP 下 &gt;0.65 应为 Humid，却标 Sub-humid）。这是表格层面的反例，不推翻“PET 模型改变 AI 分类”的定性结…
   Evidence: - [On the Sensitivity of Standardized-Precipitation-Evapotranspiration and Aridity Indexes Using Alternative Potential Evapotranspiration Models] - [原投稿 #216] · [原记录]。原作者列出的 14 项依据见附件 `draft.evidence`。 - 原项目代码沿用 [Apache 2.0]，第三方材料保留原许可。
