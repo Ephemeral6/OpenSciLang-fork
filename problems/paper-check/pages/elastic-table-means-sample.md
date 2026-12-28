@@ -53,7 +53,8 @@ This record is written in Chinese. Original title: 编程题：随机抽 10 篇�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](20261228-115012-gavinnull-a306.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:50 |
+| [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](20261228-115012-gavinnull-a306.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 11:50 |
+| [Partial verification holds: all 54 summary values across three papers reproduce, with 30 of 31 mismatches in one table](20261228-133636-uknownperson-ecb1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 
 ## Participate
 

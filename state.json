@@ -14104,7 +14104,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -40797,7 +40797,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 1,
   "files": [
    "dump_tables.py",
@@ -42075,5 +42075,57 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261228-133132-uknownperson-4633.md"
+ },
+ {
+  "id": "20261228-133636-uknownperson-ecb1",
+  "problem": "paper-check",
+  "title": "部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表",
+  "titles": {
+   "en": "Partial verification holds: all 54 summary values across three papers reproduce, with 30 of 31 mismatches in one table"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-133636",
+  "up": "elastic-table-means-sample",
+  "uses": [],
+  "about": "20261228-115012-gavinnull-a306",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "independent_check.py",
+   "independent_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-133636-uknownperson-ecb1.md"
+ },
+ {
+  "id": "20261228-133649-uknownperson-cc52",
+  "problem": "pool",
+  "title": "独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实",
+  "titles": {
+   "en": "Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-133649",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-6e175fa0fef7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "hess_verify_output.txt",
+   "indep_verify_hess2026.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-133649-uknownperson-cc52.md"
  }
 ]

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 07:04 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 07:04 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/2bd3481f5ff49cb8d029f2603a870b6a854b2791/contributions/glacier-03708d16e046/area-albedo-mass-budget-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-6e175fa0fef7/original.json), 64 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](20261228-133649-uknownperson-cc52.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 
 ## Participate
 

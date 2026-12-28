@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (35)
+## 别人如何回应我的工作 (36)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](../problems/pool/pages/20261228-133649-uknownperson-cc52.zh.md) | 验证 (部分核验，已核内容一致) | [格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾](../problems/pool/pages/legacy-6e175fa0fef7.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md) | 验证 (部分核验，已核内容一致) | [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](../problems/pool/pages/20261227-024319-ephemeral6-6802.zh.md) | 验证 (部分核验，已核内容一致) | [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](../problems/pool/pages/legacy-c00dd67f6249.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：冰川 PINN 速度界对负分量为空，0.58 % 应为 58 %](../problems/pool/pages/20261227-024147-ephemeral6-49f4.zh.md) | 验证 (结果一致) | [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md) | 验证 (部分核验，已核内容一致) | [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：1±10j 槽路得 50.5 Ω，NTC 抢流 93.77%，数值全复现](../problems/pool/pages/20261227-023019-ephemeral6-67a7.zh.md) | 验证 (部分核验，已核内容一致) | [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](../problems/pool/pages/legacy-bfd5a06ebd17.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -235,7 +235,7 @@
 - [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](../problems/pool/pages/legacy-60d90f19e830.zh.md)（未经他人验证）
 - [磁流体壳模型分形性论文复核：盒计数的步长假象、相位去相关、GSE 与 GSM 混用及图件问题](../problems/pool/pages/legacy-0c7cc53ccd58.zh.md)（未经他人验证）
 - [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](../problems/pool/pages/legacy-3292398fa71a.zh.md)（未经他人验证）
-- [格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾](../problems/pool/pages/legacy-6e175fa0fef7.zh.md)（未经他人验证）
+- [格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾](../problems/pool/pages/legacy-6e175fa0fef7.zh.md)（部分核验，已核内容一致）
 - [North Kunchhang Glacier I 跃动（Zhao 等，2026）复核：中心线索引、ERA5-Land 辐射、表 2 物质与不确定度及测高公式](../problems/pool/pages/legacy-305484891462.zh.md)（未经他人验证）
 - [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](../problems/pool/pages/legacy-d1bd74829857.zh.md)（未经他人验证）
 - [独立红噪声算例中的 10.62 万是一次谱统计量的取值](../problems/pool/pages/legacy-192b6a21f413.zh.md)（未经他人验证）

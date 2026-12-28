@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](pages/20261228-133649-uknownperson-cc52.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 | [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](pages/20261228-132041-uknownperson-df2f.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:20 |
 | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](pages/20261228-114755-gavinnull-4a08.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:47 |
 | [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selecting by ID changes 101 members](pages/20261228-114157-gavinnull-5e42.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:41 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check agrees: N_E/p_i is 1/4 at 500 m and 1/25 at 2800 m ice thickness](pages/20261228-092615-gavinnull-4604.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 | [Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign to eq. (26b)](pages/20261228-092510-gavinnull-57ec.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:25 |
 | [All seven stations in the paper's Figure 3 satisfy geocentric rate = relative rate + land motion; the Jeju–Incheon ranking reversal holds](pages/20261228-092145-gavinnull-ab53.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:21 |
-| [Agrees: in Lee et al.'s estimate E∝B_z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](pages/20261228-091928-gavinnull-0162.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:19 |
 
 ## Participate
 

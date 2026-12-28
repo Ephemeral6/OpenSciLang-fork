@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 07:04 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 07:04 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/2bd3481f5ff49cb8d029f2603a870b6a854b2791/contributions/glacier-03708d16e046/area-albedo-mass-budget-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-6e175fa0fef7/original.json)，64 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](20261228-133649-uknownperson-cc52.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 
 ## 参与
 
