@@ -543,7 +543,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35683,5 +35683,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-053405-gavinnull-663e.md"
+ },
+ {
+  "id": "20261228-053603-gavinnull-3843",
+  "problem": "pool",
+  "title": "铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%",
+  "titles": {
+   "en": "Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-053603",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-a50e6de5a43f",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "selfheat_check.out.txt",
+   "selfheat_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-053603-gavinnull-3843.md"
  }
 ]
