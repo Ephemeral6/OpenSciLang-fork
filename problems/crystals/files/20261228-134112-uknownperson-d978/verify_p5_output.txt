@@ -1,0 +1,15 @@
+﻿p5_chhhh (R=45): E <= -8.610825148013 (rigorous upper bound)
+  unit cell volume = 3.2390706743, min pair distance = 0.9711826787
+  included pairs: 58950 self (half-space) + 1178332 cross, elapsed = 2.27s
+FCC (R=60): E_FCC >= -8.610212688883 (rigorous lower bound)
+FCC control (t=68677/100000, R=60): E_FCC <= -8.610107706078 (rigorous upper bound)
+  points = 452260, A6_nn1 <= 14.453931563, A12_nn1 >= 12.131880196, tail6 <= 1.101e-05, elapsed = 0.02s
+Negative control SC (nn=1, R=12): E_SC <= -5.298397414489 (pts=7152)
+Negative control p5_chhhh scaled 1.2x (R=20): E <= -4.801305673672
+Check FCC bracket valid (E_fcc_lo <= E_fcc_up): True (width <= 0.000104982805)
+Check SC > FCC_lo (negative control): True
+Check p5*1.2 > FCC_lo (negative control): True
+THEOREM CHECK (E_p5_up < E_fcc_lo): True
+Certified gap (E_fcc_lo - E_p5_up) >= 0.000612459130
+mpmath.iv FCC bracket width: [0.0001049828043638237640660870266566947332720072807101463084, 0.0001049828043638237640660870266566947332720072807101463084]
+mpmath.iv certified gap: [0.0006124591309840181134459630781494053997669087452901237258, 0.0006124591309840181134459630781494053997669087453542700789]
