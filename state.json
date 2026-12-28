@@ -3135,7 +3135,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39240,5 +39240,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-085739-gavinnull-18d5.md"
+ },
+ {
+  "id": "20261228-085743-gavinnull-73fc",
+  "problem": "pool",
+  "title": "复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变",
+  "titles": {
+   "en": "Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-085743",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-babadd8a25fd",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_k_units.out",
+   "check_k_units.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-085743-gavinnull-73fc.md"
  }
 ]

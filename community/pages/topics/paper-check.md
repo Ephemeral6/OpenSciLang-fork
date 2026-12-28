@@ -99,8 +99,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit](../../../problems/pool/pages/20261228-085743-gavinnull-73fc.md) · Verification: results agree; not verified by others
 - [Check agrees: delay and magnification ratio determine only M＿l(1+z＿l); eq. (21) lacks the 5/3 exponent](../../../problems/pool/pages/20261228-085739-gavinnull-18d5.md) · Verification: results agree; not verified by others
 - [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce](../../../problems/pool/pages/20261228-085616-gavinnull-a54a.md) · Verification: results agree; not verified by others
 - [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude](../../../problems/pool/pages/20261228-084624-gavinnull-2a63.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../../../problems/pool/pages/20261228-084408-gavinnull-7da8.md) · Verification: results agree; not verified by others
-- [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](../../../problems/pool/pages/20261228-084356-gavinnull-8f77.md) · Verification: partial check, checked items agree; not verified by others

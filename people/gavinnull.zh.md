@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 201 条
+- [论文复核](../problems/paper-check/README.zh.md) · 202 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变](../problems/pool/pages/20261228-085743-gavinnull-73fc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：时延与放大率比只定出 M＿l(1+z＿l)，式 (21) 缺 5/3 指数](../problems/pool/pages/20261228-085739-gavinnull-18d5.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现](../problems/pool/pages/20261228-085616-gavinnull-a54a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](../problems/pool/pages/20261228-084356-gavinnull-8f77.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (429)
+## 我帮到了谁 (430)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变](../problems/pool/pages/20261228-085743-gavinnull-73fc.zh.md) | 验证 (结果一致) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：时延与放大率比只定出 M＿l(1+z＿l)，式 (21) 缺 5/3 指数](../problems/pool/pages/20261228-085739-gavinnull-18d5.zh.md) | 验证 (结果一致) | [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](../problems/pool/pages/legacy-23dd8e0ca17d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现](../problems/pool/pages/20261228-085616-gavinnull-a54a.zh.md) | 验证 (结果一致) | [在 DD2 模拟中，去掉零自旋点后，快速抛射质量与自旋的线性拟合 R² 从 0.1588 升至 0.6387](../problems/pool/pages/legacy-8100ad84c01e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) | 验证 (结果一致) | [两套仪器均测得约 0.30 Hz 的振动](../problems/pool/pages/legacy-36f4513e650a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) | 验证 (结果一致) | [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](../problems/pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](../problems/pool/pages/20261228-084356-gavinnull-8f77.zh.md) | 验证 (部分核验，已核内容一致) | [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](../problems/pool/pages/legacy-7252d5ca454e.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -533,3 +533,4 @@
 - [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现](../problems/pool/pages/20261228-085616-gavinnull-a54a.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：时延与放大率比只定出 M＿l(1+z＿l)，式 (21) 缺 5/3 指数](../problems/pool/pages/20261228-085739-gavinnull-18d5.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变](../problems/pool/pages/20261228-085743-gavinnull-73fc.zh.md)（验证：结果一致；未经他人验证）
