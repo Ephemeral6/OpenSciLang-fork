@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 26 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 14 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 3 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 6 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 25 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
@@ -25,11 +25,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [Q(√3,√11)精确坐标下五类单位距离小图的色数与四色约束证明](../problems/plane-coloring/pages/udg-exact-gadgets.zh.md) · 未经他人验证
 - 2026-12-28 · [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](../problems/plane-coloring/pages/voronoi-6color-exact.zh.md) · 未经他人验证
 - 2026-12-28 · [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
-- 2026-12-28 · [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../problems/plane-coloring/pages/hex-tiling-6color.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -43,15 +43,15 @@
 | [GavinNull](gavinnull.zh.md) | [复核成立：末日升温 0.1 K 使首日分配从 0 变为 −19 m³，截零多出 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.zh.md) | 验证 (部分核验，已核内容一致) | [合成六月中，仅将月末最后一天升温 0.1 K，首日分配量就从零降到 −19 立方米](../problems/pool/pages/legacy-950b492fb018.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：两高度风相干不变，仅改海面相位配对，式 (9) 份额由 36% 变为 0](../problems/pool/pages/20261228-092704-gavinnull-aaae.zh.md) | 验证 (结果一致) | [在 0.125 Hz 处，两高度风相干均为 0.96](../problems/pool/pages/legacy-2b8a423b382e.zh.md) |
 
-## 我帮到了谁 (83)
+## 我帮到了谁 (85)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) | 验证 (部分核验，已核内容一致) | [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) | 验证 (部分核验，已核内容一致) | [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) | 验证 (部分核验，已核内容一致) | [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) | 验证 (部分核验，已核内容一致) | [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 验证 (部分一致) | [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -391,3 +391,5 @@
 - [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](../problems/plane-coloring/pages/voronoi-6color-exact.zh.md)（未经他人验证）
 - [Q(√3,√11)精确坐标下五类单位距离小图的色数与四色约束证明](../problems/plane-coloring/pages/udg-exact-gadgets.zh.md)（未经他人验证）
+- [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

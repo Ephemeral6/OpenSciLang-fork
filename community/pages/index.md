@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-28 · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
-- 2026-12-28 · [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../../problems/plane-coloring/pages/voronoi-6color-exact.md) · not verified by others
+- 2026-12-28 · [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

@@ -55,6 +55,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recomputation agrees: perspective velocity difference / orbital speed ∝ s^1.5/d, about one tenth at 20 kau and 100 pc](20261227-131854-gavinnull-c094.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:18 |
+| [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](20261228-121055-uknownperson-dcb1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:10 |
 
 ## Participate
 

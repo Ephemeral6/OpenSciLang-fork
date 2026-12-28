@@ -7,11 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 26 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 14 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 3 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 6 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 25 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 13 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
@@ -25,11 +25,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
 - 2026-12-28 · [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../problems/plane-coloring/pages/voronoi-6color-exact.md) · not verified by others
 - 2026-12-28 · [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t＊ all agree](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
-- 2026-12-28 · [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -43,15 +43,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m…](../problems/pool/pages/20261228-094023-gavinnull-08f3.md) | verification (partial check, checked items agree) | [In a synthetic June, warming only the last day by 0.1 K pushes the first allocation to −1…](../problems/pool/pages/legacy-950b492fb018.md) |
 | [GavinNull](gavinnull.md) | [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phas…](../problems/pool/pages/20261228-092704-gavinnull-aaae.md) | verification (results agree) | [At 0.125 Hz, wind coherence between two heights stays at 0.96. Changing only the sea surf…](../problems/pool/pages/legacy-2b8a423b382e.md) |
 
-## How I helped others (83)
+## How I helped others (85)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (pro…](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) | verification (partial check, checked items agree) | [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign t…](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) | verification (partial check, checked items agree) | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
 | [dainuofei](dainuofei.md) | [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal…](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) | verification (partial check, checked items agree) | [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) |
 | [GavinNull](gavinnull.md) | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still fav…](../problems/turbulence-limit/pages/pipe-peak-ranking.md) | citation | [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law under…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 | [GavinNull](gavinnull.md) | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still fav…](../problems/turbulence-limit/pages/pipe-peak-ranking.md) | citation | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) |
-| [GavinNull](gavinnull.md) | [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion prov…](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) | verification (partial check, checked items agree) | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact comp…](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) |
-| [Ephemeral6](ephemeral6.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | verification (results partly agree) | [The C and F rows of the summary table differ from the profile files in every fluctuation …](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -391,3 +391,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t＊ all agree](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) (Verification: partial check, checked items agree; not verified by others)
 - [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../problems/plane-coloring/pages/voronoi-6color-exact.md) (not verified by others)
 - [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../problems/plane-coloring/pages/udg-exact-gadgets.md) (not verified by others)
+- [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) (Verification: partial check, checked items agree; not verified by others)

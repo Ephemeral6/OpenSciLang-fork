@@ -22064,7 +22064,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 8,
   "files": [
    "firstorder.py",
@@ -40696,5 +40696,59 @@
   ],
   "leaning": 0,
   "path": "problems/plane-coloring/entries/udg-exact-gadgets.md"
+ },
+ {
+  "id": "20261228-121055-uknownperson-dcb1",
+  "problem": "wide-binaries",
+  "title": "复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误",
+  "titles": {
+   "en": "Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-121055",
+  "up": "wide-perspective",
+  "uses": [],
+  "about": "20261226-162953-ephemeral6-ce24",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_wide_perspective.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261228-121055-uknownperson-dcb1.md"
+ },
+ {
+  "id": "20261228-121125-uknownperson-aa4d",
+  "problem": "crystals",
+  "title": "独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）",
+  "titles": {
+   "en": "Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-121125",
+  "up": "20261226-124538-uknownperson-4080",
+  "uses": [
+   "20261226-151302-gavinnull-b63b"
+  ],
+  "about": "20261226-151302-gavinnull-b63b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_virial.py",
+   "virial_verify_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-121125-uknownperson-aa4d.md"
  }
 ]

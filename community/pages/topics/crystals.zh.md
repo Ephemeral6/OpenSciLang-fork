@@ -112,8 +112,8 @@
 
 ## 最近更新
 
+- [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../../../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 - [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../../../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) · 未计入状态：结果一致；未经他人验证
 - [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../../../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md) · 未计入状态：结果一致；未经他人验证

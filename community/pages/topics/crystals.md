@@ -112,8 +112,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../../../problems/crystals/pages/20261228-113555-uknownperson-4458.md) · Verification: partial check, checked items agree; not verified by others
 - [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 - [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../../../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) · Excluded from status: results agree; not verified by others
 - [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.md) · Excluded from status: partial check, checked items agree; not verified by others
-- [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](../../../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) · Excluded from status: results agree; not verified by others

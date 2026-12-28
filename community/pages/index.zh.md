@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [Q(√3,√11)精确坐标下五类单位距离小图的色数与四色约束证明](../../problems/plane-coloring/pages/udg-exact-gadgets.zh.md) · 未经他人验证
-- 2026-12-28 · [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](../../problems/plane-coloring/pages/voronoi-6color-exact.zh.md) · 未经他人验证
+- 2026-12-28 · [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
