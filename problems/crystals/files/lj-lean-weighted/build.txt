@@ -1,0 +1,48 @@
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release) Python 3.12.3 jobs 3
+Base inputs a33df2825662c6a3599e869eaaa9112164d61dc30d8182f2815d9feea2753275 142 modules precompiled
+Fresh extension output, including GroundState.lean
+Basic OK 42.86 s 74927a8f5433046229803e46a23055648d4d1582c65859a8c4852a916917fd9a
+SpectralData OK 45.99 s 1e5ac0cf7e7a394a678f605ccd04077c02b12a6ab8a4d369bb48a924d009140e
+Angular OK 46.95 s 33da171cca3bba7b2724273d93e91c946bd98c95076345501a9d6b2cdaa12b5b
+Quartic OK 45.14 s e435186fe0370f198ac7daa5006f4b5481c0068e27a9e041d0081cd750d43aa3
+Edge OK 43.09 s 4f92210b4dabeb3763cb3b1853eb58fd3d25ebc512c605683535438263b762a9
+Weight OK 49.31 s 1a2a1842f9ae75ff0632b059a46c2bbaee869c6be266a456087c263a70e74e05
+Spatial OK 47.88 s a0c4c0f8d54041f87b1709a0fae2e3bec497a22f4004c4f4075d925d24e6fc02
+Color OK 49.67 s f1a0e2aa77f3cf96ad47e5eb83a02ca1b2c312519df7e0e107eefd9931320925
+Joint OK 51.97 s 0fa94ba1f7d73a00595b56c93983f8c3593db0b15b35e899107518e92354e419
+Directions OK 40.77 s 84125ae9d3a76e3bc74578a74d486ff9f34561a7a5ddfc9800c23cba001a9581
+Rows OK 35.03 s 5a1dd49567242ffae46252e4d9ae59f427e211f584d748f4bcff924e5501afdf
+Lens OK 37.76 s 33a66eb1ad2d7f62b28fda851d6cb4a0ac54d0d532aa30a99d4b8944c27ca854
+Quartics OK 36.26 s 588ff4c87a737d5f95ca6411b7da4f69c0cccc6ca20e563be4ea7e11f76dd43c
+Centre OK 34.45 s 483b0f8bf6df07f532a0f503370d62bec7195e8b3525d9d949fc9750702e4723
+DualGraph OK 34.39 s cc74bd2c50d38c205150834c6a9546cf82539704c885867a1844aeae4f794008
+SpatialProofs OK 142.3 s 6e0f2f207e66f874437c6bfc2e5ba4293032bffd2d2d67a167f422cf47725dc9
+GroundState OK 35.33 s e4cdffaefbedfce88e36e3a8e014ee297c4798a1aa8e651d28cba92f13a7639b
+Charges OK 35.5 s 494dcf12e506ca38b072007ed4201f9ca790df8435ae990ab44522438f687016
+Assemble OK 42.78 s e15f4d82a18501a4605c878cab8d05cda9353fe2779f028f18a015c7aabb21a3
+Purse OK 36.38 s 1f58cc025045c78faea6d22b132659d38d3f098e2d3be68dfa52e119e167436b
+Sample OK 36.23 s 2319fb2b1ca49cfcafc7d1b0847ca9e8dd2f4b200e0d25453c9edbd4c461a205
+WeightedCW OK 29.38 s 1e5013f7f4e76a1a0a4a6b78ed9372dc7b74eb50b19fca393fb3487f468fecde
+OneCentre OK 30.8 s 115c6c8221d54714473e95b37833b220e5eef5e8429171e33f75aebe0d92ad1f
+Discharge OK 33.61 s 7db44c9db4f8380bcc5338b8a47a3205b88f1765c94abd4839dad285829c3d60
+Spectral OK 69.99 s 8602eb8f30fef2d5e50d0ca97cf19e4fac4309adf5c5a46957e3d4a0df3776ea
+LayerSum OK 34.83 s baf9608083816dba77796ed96cbc4e1a3250fcf0d7ff48e66dac818a99f09bba
+Controls OK 34.56 s 053e7f9a9229411d52f7347269710ad91954d39e564ef50cfb931a73f2ac115d
+Costs OK 39.84 s d4e6f52f945f64dcaf69b47419c15779e2519072967fd6d8a5ff05c1de2eb155
+WeightedMain OK 32.58 s 81f6c42f0ea5b612edbd7ae0c278b6ed8a52d39a282fefbed96298750e8fde02
+'WC.pair96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC.energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC.energy_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC.separation_per_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'WC.Controls.missing_layer' depends on axioms: [propext]
+'WC.Controls.changed_coefficient' depends on axioms: [propext]
+'WC.Controls.crossed_jump' depends on axioms: [propext]
+'WC.Controls.wrong_endpoint' depends on axioms: [propext]
+'WC.Controls.short_cover' does not depend on any axioms
+'WC.Controls.missing_correction' does not depend on any axioms
+'WC.Controls.bad_spectrum' does not depend on any axioms
+
+Passed 29 of 29 elapsed 463.58 s
