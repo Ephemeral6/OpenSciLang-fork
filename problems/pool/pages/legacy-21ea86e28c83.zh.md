@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 08:33 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 08:33 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/6b70a235abeff70972b86c91e1958f584c515dae/contributions/glacier-3da2765d032c/wavi-mitgcm-coupled-interface-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-21ea86e28c83/original.json)，62 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](20261228-134518-uknownperson-84a1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:45 |
 
 ## 参与
 

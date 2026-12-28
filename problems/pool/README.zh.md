@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](pages/20261228-134518-uknownperson-84a1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:45 |
 | [独立复核79N冰川与Malles审计：已核核心缺陷与数据一致](pages/20261228-134350-uknownperson-e5a8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](pages/20261228-134328-uknownperson-098b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](pages/20261228-134239-uknownperson-309a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
@@ -85,7 +86,6 @@
 | [复核成立：同配方 PF 比 303 K 为 1.43、423 K 为 3.30，无恒定倍率](pages/20261228-094227-gavinnull-f945.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:42 |
 | [复核成立：末日升温 0.1 K 使首日分配从 0 变为 −19 m³，截零多出 19 m³](pages/20261228-094023-gavinnull-08f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:40 |
 | [复核一致：P 窗时延下 Eq.19 的 1e-15 下限使米制 q ≥ 5.5 无定义，厘米制全部保留](pages/20261228-093335-gavinnull-85ac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:33 |
-| [复算一致：137 行中 23/22 行不相容，季总量 74448,1 对月合计 7448,11](pages/20261228-093158-gavinnull-d137.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:31 |
 
 ## 参与
 

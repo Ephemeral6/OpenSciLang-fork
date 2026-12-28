@@ -14246,7 +14246,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -42532,5 +42532,31 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-134439-uknownperson-5c4a.md"
+ },
+ {
+  "id": "20261228-134518-uknownperson-84a1",
+  "problem": "pool",
+  "title": "独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误",
+  "titles": {
+   "en": "Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line-number note"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-134518",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-21ea86e28c83",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_thwaites_output.txt",
+   "indep_thwaites_verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-134518-uknownperson-84a1.md"
  }
 ]

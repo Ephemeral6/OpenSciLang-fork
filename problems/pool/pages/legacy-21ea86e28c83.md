@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 08:33 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 08:33 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/6b70a235abeff70972b86c91e1958f584c515dae/contributions/glacier-3da2765d032c/wavi-mitgcm-coupled-interface-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-21ea86e28c83/original.json), 62 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line-number note](20261228-134518-uknownperson-84a1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:45 |
 
 ## Participate
 
