@@ -1859,7 +1859,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37685,6 +37685,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-072627-gavinnull-ebdd.md"
+ },
+ {
+  "id": "20261228-072756-gavinnull-d900",
+  "problem": "pool",
+  "title": "复核相符：热源移至 0.74 后 S1 变号，闭环有正实特征值 μ≈0.386825",
+  "titles": {
+   "en": "Check agrees: after moving a heat source to 0.74, S1 changes sign and the closed loop has a positive real eigenvalue μ≈0.386825"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-072756",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-02908cb50b6c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_shift.out.txt",
+   "check_shift.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-072756-gavinnull-d900.md"
  },
  {
   "id": "20261228-072926-gavinnull-a7cd",

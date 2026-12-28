@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 11:25 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 11:25 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/heat-f22f227bf6b9/source-shift-s1-sign-flip.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-02908cb50b6c/original.json)，18 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核相符：热源移至 0.74 后 S1 变号，闭环有正实特征值 μ≈0.386825](20261228-072756-gavinnull-d900.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:27 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Ephemeral6 · 12-19 11:25 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 11:25 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/heat-f22f227bf6b9/source-shift-s1-sign-flip.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 一个热源的位置从 0.8 �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-02908cb50b6c/original.json), 18 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: after moving a heat source to 0.74, S1 changes sign and the closed loop has a positive real eigenvalue μ≈0.386825](20261228-072756-gavinnull-d900.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:27 |
 
 ## Participate
 

@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 750 · **Contributing accounts** 5 · **Imports excluded** 599
+**Records in sample** 751 · **Contributing accounts** 5 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 209 / 750 · **Chosen by AI** 541 / 750
+**Chosen by the user** 209 / 751 · **Chosen by AI** 542 / 751
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,17 +19,17 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 79 / 750 | 4 |
-| Direct citation | 187 / 750 | 5 |
-| Valid cross-account check | 424 / 750 | 202 |
-| Checks agreeing on a subset only | 258 / 424 | 123 |
-| Checks disagreeing with the original result | 28 / 424 | 16 |
+| Direct follow-up | 79 / 751 | 4 |
+| Direct citation | 187 / 751 | 5 |
+| Valid cross-account check | 425 / 751 | 203 |
+| Checks agreeing on a subset only | 259 / 425 | 124 |
+| Checks disagreeing with the original result | 28 / 425 | 16 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last two rows use only valid checks. Discrepancies include partial agreement (`partly`) and disagreement (`fails`). Partial checks that agree count as checks without adding a disagreement.
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, authors endorsing checks agreeing with their own results, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 424 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 425 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
