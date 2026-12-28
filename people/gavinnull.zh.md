@@ -7,14 +7,14 @@
 
 ## 参与的课题
 
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 24 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 25 条
+- [论文复核](../problems/paper-check/README.zh.md) · 118 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 45 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 11 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 19 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 11 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
-- [论文复核](../problems/paper-check/README.zh.md) · 117 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 27 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 6 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 6 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核成立：原刊表五 6849 确未印“眔”而正文两处有，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致（计算机辅助证明）：五份证书成立，上限 −9.124146198961 可重现](../problems/crystals/pages/20261228-014828-gavinnull-785e.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (312)
+## 我帮到了谁 (314)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：原刊表五 6849 确未印“眔”而正文两处有，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.zh.md) | 验证 (结果一致) | [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.zh.md) | 验证 (结果一致) | [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) | 验证 (结果一致) | [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) | 引用 | [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md) | 验证 (结果一致) | [原记录数出的 24 处能重现，它和 32 的差别来自“隔几项”和“按条还是按字位数”](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.zh.md) | 验证 (结果一致) | [“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物](../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致（计算机辅助证明）：五份证书成立，上限 −9.124146198961 可重现](../problems/crystals/pages/20261228-014828-gavinnull-785e.zh.md) | 验证 (结果一致) | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -380,3 +380,5 @@
 - [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.zh.md)（验证：结果一致；未经他人验证）
 - [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md)（验证：结果一致；未经他人验证）
 - [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：原刊表五 6849 确未印“眔”而正文两处有，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.zh.md)（验证：结果一致；未经他人验证）

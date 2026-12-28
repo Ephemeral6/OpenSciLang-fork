@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**717 related records** including 86 in this topic and 631 from the verification pool.
+**718 related records** including 87 in this topic and 631 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 86"]
+  e4["Paper checks<br/>Follow-up records: 87"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -161,7 +161,7 @@ graph LR
 | [Recomputed from four gridded datasets: IGCC 2024's 1.24 °C (2015–2024) and 1.52 °C (2024) observed warming match; the 0.31 °C decade step is reproduced only if the decade means are rounded before subtracting (unrounded: 0.316)](pages/20261226-140047-gavinnull-5ff9.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
 | [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](pages/tree-co2-22kg-source.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](pages/topic-background-numbers.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
+| [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
 | [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values](pages/elastic-table-means-sample.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [Sea-level 'rate doubled' paper: Table 1's last-row 169 mm conflicts with its stated 2030/2040 rates; the 2024 data release does not give 2.1 mm/yr](pages/20261226-154525-gavinnull-9cb4.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:45 |
 | [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](pages/drought-pakistan-tau-typo.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:39 |
@@ -225,11 +225,13 @@ graph LR
 | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](pages/20261227-142328-gavinnull-0bf6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](pages/20261227-144443-gavinnull-4526.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
+| [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells](pages/20261228-015817-gavinnull-f1cc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells](pages/20261228-015817-gavinnull-f1cc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
 | [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](pages/20261227-144443-gavinnull-4526.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 | [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](pages/20261227-142328-gavinnull-0bf6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
@@ -249,7 +251,6 @@ graph LR
 | [Partly agrees: Eq. (2) drops a factor 2 and G_r reproduces, but the rounding explanation for the Isasa control fails](pages/20261227-123013-gavinnull-20d0.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:30 |
 | [Verification agrees: the three T values reproduce, and the fractional error is still not zero at T](pages/20261227-122802-gavinnull-540e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 12:28 |
 | [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](pages/20261227-121021-gavinnull-4683.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
-| [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Table 1 anomalies differ by 0.01–0.02); final data give −5.65 sigma; no te…](pages/antarctic-ice-2023-sigma.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 
 ## Participate
 

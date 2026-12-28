@@ -21392,7 +21392,7 @@
   "uses": [],
   "about": "20261226-130506-gavinnull-3898",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "output_global-v1.1_national-v1.0.txt",
@@ -21515,7 +21515,7 @@
   ],
   "about": "rong-pairs",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "pairs.py"
@@ -34049,5 +34049,57 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-015646-gavinnull-ff2b.md"
+ },
+ {
+  "id": "20261228-015817-gavinnull-f1cc",
+  "problem": "paper-check",
+  "title": "复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同",
+  "titles": {
+   "en": "Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-015817",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261226-150542-ephemeral6-3cf2",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output_table9_variants.txt",
+   "output_verify_global-v1.1_national-v1.01.txt",
+   "table9_variants.py",
+   "verify_gcb2024.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-015817-gavinnull-f1cc.md"
+ },
+ {
+  "id": "20261228-015910-gavinnull-d753",
+  "problem": "oracle-bones",
+  "title": "复核成立：原刊表五 6849 确未印“眔”而正文两处有，按正文读就没有同序只差“眔”的一对",
+  "titles": {
+   "en": "Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while two places in the main text have it; read as in the main text, there is no same-order pair differing only in 眔"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-015910",
+  "up": "20261226-122413-gavinnull-7de1",
+  "uses": [],
+  "about": "20261226-150653-ephemeral6-02c3",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "enum.py",
+   "enum_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261228-015910-gavinnull-d753.md"
  }
 ]

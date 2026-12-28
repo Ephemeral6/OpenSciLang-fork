@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **717 条相关记录**，其中本课题 86 条，另有 631 条来自待验证题库。
+共 **718 条相关记录**，其中本课题 87 条，另有 631 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：0"]
-  e4["论文复核<br/>后续记录：86"]
+  e4["论文复核<br/>后续记录：87"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：0"]
@@ -161,7 +161,7 @@ graph LR
 | [四个格点数据集重算：IGCC 2024 的 1.24 °C 和 1.52 °C 可复现](pages/20261226-140047-gavinnull-5ff9.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
 | [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](pages/tree-co2-22kg-source.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](pages/topic-background-numbers.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](pages/20261226-150542-ephemeral6-3cf2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
+| [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](pages/20261226-150542-ephemeral6-3cf2.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
 | [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](pages/elastic-table-means-sample.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [海平面翻倍论文：表 1 末行与文中速率不符，2024 版数据得不出 2.1 mm/年](pages/20261226-154525-gavinnull-9cb4.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:45 |
 | [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](pages/drought-pakistan-tau-typo.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:39 |
@@ -225,11 +225,13 @@ graph LR
 | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](pages/20261227-142447-gavinnull-2a38.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
+| [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
 | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 | [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](pages/20261227-142447-gavinnull-2a38.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
@@ -249,7 +251,6 @@ graph LR
 | [部分一致：式 (2) 漏因子 2、G_r 可复算成立，Isasa 对照的舍入解释不成立](pages/20261227-123013-gavinnull-20d0.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:30 |
 | [复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零](pages/20261227-122802-gavinnull-540e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 12:28 |
 | [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](pages/20261227-121021-gavinnull-4683.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
-| [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](pages/antarctic-ice-2023-sigma.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 
 ## 参与
 

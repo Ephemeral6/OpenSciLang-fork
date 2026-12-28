@@ -64,8 +64,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while two places in the main text have it; read as in the main text, there is no same-order pair…](../../../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.md) · Verification: results agree; not verified by others
 - [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../../../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) · Verification: results agree; not verified by others
 - [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](../../../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.md) · Verification: results agree; not verified by others
 - [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every reported count reproduces](../../../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.md) · Verification: results agree; not verified by others
 - [Check holds: the numbers for 光, 羴 and the 獲羌 subjects all reproduce, and the big-mouthed monster shares a row with 光 on only two pieces](../../../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.md) · Verification: results agree; not verified by others
-- [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](../../../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) · Verification: results partly agree; not verified by others
