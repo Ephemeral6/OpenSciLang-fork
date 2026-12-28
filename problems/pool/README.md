@@ -60,12 +60,13 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 88 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 87 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The A×D deviation range of Boyle's 1662 condensation table, its 5 inconsistent rows and the signs of the rarefaction residuals all reproduce](pages/20261228-055807-gavinnull-cddb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
 | [Agrees: Kirchhoff's laws are on pp. 513–514 of Annalen vol. 64; Fig. 4 bridge numbers reproduce](pages/20261228-055457-gavinnull-6bd8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:54 |
 | [Hooke's 1678 text on pp. [1]–[4] on the proportion, the zero and the scope agrees with the original record](pages/20261228-055124-gavinnull-53bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 | [Node condition for two positive resistors in parallel verified: the 531 integer pairs, 6 V vs 27 V, and the short-circuit cases all reproduce](pages/20261228-055121-gavinnull-8c99.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](pages/20261228-052738-gavinnull-daa4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 | [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts](pages/20261228-052703-gavinnull-af08.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 | [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](pages/20261228-052318-gavinnull-52bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
-| [Corollary I in three Latin editions and Motte's translation reads as the original record says](pages/20261228-052032-gavinnull-2d35.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
 
 ## Participate
 

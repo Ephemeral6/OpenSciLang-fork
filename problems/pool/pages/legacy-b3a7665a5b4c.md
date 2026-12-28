@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/boyle-source/condensation-table.json).
 
@@ -51,6 +51,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [A Rattle formulation of Boyle's law for isothermal gases](legacy-5a16ffda5e73.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d17f63efd/original.json)
   - [Scope of Boyle's law for real gases and adiabatic conditions](legacy-d95d17f63efd.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The A×D deviation range of Boyle's 1662 condensation table, its 5 inconsistent rows and the signs of the rarefaction residuals all reproduce](20261228-055807-gavinnull-cddb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
 
 ## Participate
 
