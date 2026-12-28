@@ -1,0 +1,7 @@
+original (23, 26, 1, 358)
+shuffle seed 0 (2, 26, 23, 358)
+shuffle seed 1 (6, 26, 1, 358)
+shuffle seed 2 (3, 26, 9, 358)
+shuffle seed 3 (2, 26, 25, 358)
+shuffle seed 4 (2, 26, 18, 358)
+drop 在 (target k, n, rank, chars) (10, 26, 9, 357)
