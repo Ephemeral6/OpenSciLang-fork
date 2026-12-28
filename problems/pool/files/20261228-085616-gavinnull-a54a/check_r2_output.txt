@@ -1,0 +1,55 @@
+Positive controls (paper Sec. 3.1 quotes R2 ~0.77 for M_ej, 0.97 for M_disk, first six models):
+M_ej  a=0..0.5                     R2=0.7793 slope=+1.0394 intercept=-0.0719
+M_disk a=0..0.5                    R2=0.9759 slope=+0.2506 intercept=+0.0255
+
+Target:
+M_fast a=0..0.5 (6 pts)            R2=0.1588 slope=+1.7483 intercept=+0.6674
+M_fast a=0.1..0.5 (5 pts)          R2=0.6387 slope=+4.4560 intercept=-0.3254
+rounding range (+-0.0005 on each value, corner search): 6 pts [0.1584,0.1591], 5 pts [0.6383,0.6392]
+negative control: R2 of 2000 random permutations of the 5 pts: median=0.1515
+
+Resolution comparisons (Table 2):
+|HR-MR| M_fast at a=0            = 1.026 e-5 Msun (LR 0.286 -> |HR-LR| = 1.284)
+step a=0.0->0.1: -1.523 e-5 Msun, |step|<=1.026? False
+step a=0.1->0.2: +0.233 e-5 Msun, |step|<=1.026? True
+step a=0.2->0.3: +0.910 e-5 Msun, |step|<=1.026? True
+step a=0.3->0.4: +1.060 e-5 Msun, |step|<=1.026? False
+step a=0.4->0.5: -0.960 e-5 Msun, |step|<=1.026? True
+count |step| <= 1.026: 3 of 5
+net change a=0.1->0.5: +1.243 e-5 Msun
+sum of positive steps a=0.1->0.5: +2.203 e-5 Msun
+net change a=0->0.5:   -0.280 e-5 Msun
+a=0.8 M_ej MR/HR = 5.186/0.780 = 6.649
+a=0.8 M_ej NN/HR = 3.38/0.780  = 4.333
+a=0.8 MR M_ej / a=0.7 HR M_ej = 5.186/2.050 = 2.530 (text: 'approximately 2.5')
+a=0 M_ej |HR-MR| = 0.009 vs step a=0.1->0.2 |-0.009| (1e-2 Msun)
+
+Further Table 1 items (a=0..0.8, HR):
+M_ej    R2(a=0..0.5)=0.7793 decreasing steps: ['0.1->0.2', '0.7->0.8']
+M_fast  R2(a=0..0.5)=0.1588 decreasing steps: ['0.0->0.1', '0.4->0.5']
+M_fb    R2(a=0..0.5)=0.8656 decreasing steps: ['0.7->0.8']
+M_disk  R2(a=0..0.5)=0.9759 decreasing steps: ['0.5->0.6']
+M_sp1   R2(a=0..0.5)=0.7754 decreasing steps: ['0.3->0.4']
+M_sp2   R2(a=0..0.5)=0.7857 decreasing steps: []
+M_sp1 range excl a08: 2.100e-04..1.652e-02 Msun (text Sec.3.2: 2.1e-3..1.652e-2)
+M_sp2 range excl a08: 4.200e-05..4.740e-03 Msun (text Sec.3.2: 4.21e-5..4.74e-3)
+M_sp1/M_sp2 at max 3.485, at min 5.000
+M_fast(a=0.8) = 8.863e-04 Msun (abstract of v2 PDF: ~3e-4); NN 2.770e-04; MR 2.260e-04
+Roberts+2016 0.08 Msun vs Q2.6a07 M_ej 0.0205 Msun: ratio 3.902 (text: 'our model yields about four times more')
+M_fast 6 pts: slope/se = 0.869; slope/(|HR-MR|/sqrt(Sxx)) = 0.713
+M_fast 5 pts: slope/se = 2.303; slope/(|HR-MR|/sqrt(Sxx)) = 1.373
+
+Kerr / units (M_BH = 3.6 Msun gravitational mass, fixed):
+chirp mass = 1.9128 Msun; Q = 2.5714
+a=0.0: M_irr=3.6000 Msun, areal horizon radius 2GM_irr/c^2=10.632 km, r_isco=6.0000 M = 31.896 km
+a=0.5: M_irr=3.4773 Msun, areal horizon radius 2GM_irr/c^2=10.270 km, r_isco=4.2330 M = 22.503 km
+a=0.8: M_irr=3.2199 Msun, areal horizon radius 2GM_irr/c^2=9.510 km, r_isco=2.9066 M = 15.452 km
+density unit Msun/(GMsun/c^2)^3 = 6.1755e+17 g/cm^3; 6.2e6 g/cm^3 = 1.0040e-11 code units
+G(5 Msun)/c^3 = 24.628 us; 7 ms = 284.2 M_tot; 13 ms = 527.9 M_tot
+221 m = 0.0416 M_BH; 346 m = 0.0651 M_BH; 4.5 km = 0.8465 M_BH; GM_BH/c^2 = 5.316 km
+
+Other Table 1/2 ratios:
+a=0 relative |HR-MR|/HR: M_ej 0.450, M_fast 0.654, M_fb 0.227, M_disk 0.036 (text: ~45 and 65 per cent)
+a=0 HR/NN: M_fast 2.565, M_ej 1.053, M_sp1 1.615; NN/HR M_sp2 7.881
+a07/a01: M_sp1 56.97, M_sp2 47.40; a07/a04: M_sp1 16.20, M_sp2 8.17 (text Sec.3.2: ~47 and ~8 'in both')
+a=0.8 |HR-MR|/HR: M_fast 0.745, M_fb 0.252, M_disk 0.327
