@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 137 records
+- [Paper checks](../problems/paper-check/README.md) · 138 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 53 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](../problems/pool/pages/20261228-064947-gavinnull-b996.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio cS0/cA0 of a free plate unchanged](../problems/pool/pages/20261228-064945-gavinnull-2d4f.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](../problems/pool/pages/20261228-064808-gavinnull-8c93.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](../problems/pool/pages/20261228-063940-gavinnull-a102.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](../problems/pool/pages/20261228-063515-gavinnull-3b15.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (406)
+## How I helped others (407)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Reproduced: when density is unknown, the first torsional frequency of a free-free circula…](../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) | verification (partial check, checked items agree) | [Two circular rods with free ends can share a first torsional frequency yet have different…](../problems/pool/pages/legacy-a9bbd89dd563.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](../problems/pool/pages/20261228-064947-gavinnull-b996.md) | verification (results agree) | [At h = 2 and K = 9/4, the fractional logistic map’s period-doubling equations yield 1/3 a…](../problems/pool/pages/legacy-6bd8b8ec7dec.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio c…](../problems/pool/pages/20261228-064945-gavinnull-2d4f.md) | verification (results agree) | [In a free, lossless isotropic plate, scaling both bulk wave speeds and thickness together…](../problems/pool/pages/legacy-f205647a7c32.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies…](../problems/pool/pages/20261228-064808-gavinnull-8c93.md) | verification (results agree) | [Holding efficiency fixed, doubling LIPB lifetime from 500 to 1,000 cycles predicts 79.1 o…](../problems/pool/pages/legacy-f2bfca58fc4e.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the E…](../problems/pool/pages/20261228-063940-gavinnull-a102.md) | verification (partial check, checked items agree) | [An independent wave scheme shows roughly fourfold frequency error reduction when grid res…](../problems/pool/pages/legacy-20c01e9c2f1d.md) |
-| [Ephemeral6](ephemeral6.md) | [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify nu…](../problems/pool/pages/20261228-063515-gavinnull-3b15.md) | verification (partial check, checked items agree) | [Separating vegetation drag force density from phase-averaged power reveals a reporting li…](../problems/pool/pages/legacy-17327be20b3d.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -464,3 +464,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](../problems/pool/pages/20261228-064808-gavinnull-8c93.md) (Verification: results agree; not verified by others)
 - [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio cS0/cA0 of a free plate unchanged](../problems/pool/pages/20261228-064945-gavinnull-2d4f.md) (Verification: results agree; not verified by others)
 - [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](../problems/pool/pages/20261228-064947-gavinnull-b996.md) (Verification: results agree; not verified by others)
+- [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) (Verification: partial check, checked items agree; not verified by others)

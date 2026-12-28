@@ -20,7 +20,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995)  | `elastic-be57d8288664` | [1](../../../pool/pages/legacy-6c6bf4b81143.md) |
 | 2022 | [High-Sensitivity Pressure Sensors Based on a Low Elastic Modulus Adhesive](https://doi.org/10.3390/s22093425)  | `elastic-aa2d51292269` | [1](../../../pool/pages/legacy-c9e2570824e7.md) |
 | 2022 | [Influence of the Number of Parallel-Joints on Size Effect of Elastic Modulus and Characteristic Elastic Modulus](https://doi.org/10.3389/feart.2022.862850)  | `elastic-d6159b110969` | [1](../../../pool/pages/legacy-d295b7432616.md) |
-| 2019 | [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010)  | `elastic-88988747ee18` | [1](../../../pool/pages/legacy-a9bbd89dd563.md) |
 | 2019 | [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005)  | `elastic-2549eed17857` | [1](../../../pool/pages/legacy-cb66ed848f85.md) |
 
 ## Other candidates
@@ -182,6 +181,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Viscoelastic Finite Line Contact of Thin Bonded Layered Solids of Low Elastic Modulus](https://doi.org/10.3390/app10103363)  | `elastic-e86efdec4a94` | — |
 | 2019 | [Combined Effects of Color and Elastic Modulus on Antifouling Performance: A Study of Graphene Oxide/Silicone Rubber Composite Membranes](https://doi.org/10.3390/ma12162608)  | `elastic-62925cc18c05` | — |
 | 2019 | [Creep, Hardness, and Elastic Modulus of Lingual Fixed Retainer Adhesives](https://doi.org/10.3390/ma12040646)  | `elastic-14eb0ffa02a5` | — |
+| 2019 | [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010)  | `elastic-88988747ee18` | [1](../../../pool/pages/legacy-a9bbd89dd563.md) |
 | 2019 | [Does group velocity always reflect elastic modulus in shear wave elastography?](https://doi.org/10.1117/1.jbo.24.7.076003)  | `elastic-385997b3f2a5` | — |
 | 2019 | [Durability Prediction of GFRP Rebar Based on Elastic Modulus Degradation](https://doi.org/10.3389/fmats.2019.00258)  | `elastic-459db778ea7e` | — |
 | 2019 | [Effect of Elastic Modulus on the Accuracy of the Finite Element Method in Simulating Precision Glass Molding](https://doi.org/10.3390/ma12223788)  | `elastic-b7b35d69d3db` | — |
