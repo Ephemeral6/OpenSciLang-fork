@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (45)
+## 别人如何回应我的工作 (46)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](../problems/pool/pages/20261228-134518-uknownperson-84a1.zh.md) | 验证 (部分核验，已核内容一致) | [Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例](../problems/pool/pages/legacy-21ea86e28c83.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [核验 95bb45e7：ESSD 2024 公式、表1、训练集R与趋势矛盾相符](../problems/pool/pages/20261228-134455-uknownperson-04ac.zh.md) | 验证 (部分核验，已核内容一致) | [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](../problems/pool/pages/legacy-95bb45e73b0b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：式(1)缺平方且 Jensen 上界排除刊发值，log(0.24)＜0 与面积冲突成立](../problems/pool/pages/20261228-134404-uknownperson-827f.zh.md) | 验证 (部分核验，已核内容一致) | [用 ICESat-2 重建冰川动态复核：式 (1) 不确定度、log(0.24) 噪声方差、冰川编号泄漏与 TDX 面积](../problems/pool/pages/legacy-43d2af436dcb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核79N冰川与Malles审计：已核核心缺陷与数据一致](../problems/pool/pages/20261228-134350-uknownperson-e5a8.zh.md) | 验证 (部分核验，已核内容一致) | [79N 冰川冰舌融化的海洋环流复核：TEF 式 (8) 符号、图 8 的 Q2.mean 错误与 GETM 密度比不一致](../problems/pool/pages/legacy-9868316b78a2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：Zhao 2026 索引错误、辐射放大与公式误差均证实](../problems/pool/pages/20261228-134349-uknownperson-8265.zh.md) | 验证 (部分核验，已核内容一致) | [North Kunchhang Glacier I 跃动（Zhao 等，2026）复核：中心线索引、ERA5-Land 辐射、表 2 物质与不确定度及测高公式](../problems/pool/pages/legacy-305484891462.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](../problems/pool/pages/20261228-134328-uknownperson-098b.zh.md) | 验证 (部分核验，已核内容一致) | [哥白尼全球实际蒸散产品（Guzinski 等，2026）复核：CLMS ETa 方程、Cm 范围与验证表](../problems/pool/pages/legacy-8ba7c56ca43d.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -218,7 +218,7 @@
 - [格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ＿d、AVA v0 与帕米尔对照](../problems/pool/pages/legacy-a641b11f7eb5.zh.md)（未经他人验证）
 - [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](../problems/pool/pages/legacy-44965f2b9828.zh.md)（未经他人验证）
 - [用卫星土壤水分校准模型复核：图 10c 与表 1 不符、图 6a 的 R² 误报、式 (1) 与孔隙率失效边界](../problems/pool/pages/legacy-a2a5ba5f8c06.zh.md)（未经他人验证）
-- [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](../problems/pool/pages/legacy-95bb45e73b0b.zh.md)（未经他人验证）
+- [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](../problems/pool/pages/legacy-95bb45e73b0b.zh.md)（部分核验，已核内容一致）
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../problems/pool/pages/legacy-033313c2ccbe.zh.md)（已验证，结论有分歧）
 - [印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较](../problems/pool/pages/legacy-e14178c24877.zh.md)（未经他人验证）
 - [冰川由陆地末端转为湖泊末端的动力变化复核：8 年前缘消融体积、Coulomb 单位、人为漂浮与 ISSM 对照](../problems/pool/pages/legacy-539e3b353bec.zh.md)（未经他人验证）

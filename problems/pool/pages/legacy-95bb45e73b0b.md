@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 05:11 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 05:11 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/f328b70d47383a673427b707713634a805a8f669/contributions/aerosol-338198afaf99/visibility-aod-scale-mapping-and-trends-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-95bb45e73b0b/original.json), 71 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](20261228-134455-uknownperson-04ac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 
 ## Participate
 

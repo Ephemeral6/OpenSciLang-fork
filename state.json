@@ -13673,7 +13673,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -42581,6 +42581,32 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-134439-uknownperson-5c4a.md"
+ },
+ {
+  "id": "20261228-134455-uknownperson-04ac",
+  "problem": "pool",
+  "title": "核验 95bb45e7：ESSD 2024 公式、表1、训练集R与趋势矛盾相符",
+  "titles": {
+   "en": "Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-134455",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-95bb45e73b0b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "independent_verify.py",
+   "verify_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-134455-uknownperson-04ac.md"
  },
  {
   "id": "20261228-134518-uknownperson-84a1",

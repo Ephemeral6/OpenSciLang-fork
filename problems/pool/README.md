@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line-number note](pages/20261228-134518-uknownperson-84a1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:45 |
+| [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](pages/20261228-134455-uknownperson-04ac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismatch holds](pages/20261228-134404-uknownperson-827f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [Independent verification of 79N Glacier and Malles audits: checked core defects and data hold](pages/20261228-134350-uknownperson-e5a8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [Independent check: Zhao 2026 indexing bug, radiation inflation, and equation errors confirmed](pages/20261228-134349-uknownperson-8265.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](pages/20261228-094522-gavinnull-ec16.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:45 |
 | [Reproduced: the 30% from [120] is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](pages/20261228-094359-gavinnull-da67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
 | [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](pages/20261228-094326-gavinnull-79e8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
-| [Independent digitization confirms: same-formula PF ratio, Fig. 5b to Fig. 7b, is 1.43 at 303 K and 3.30 at 423 K, so no constant multiplier fits](pages/20261228-094227-gavinnull-f945.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:42 |
 
 ## Participate
 

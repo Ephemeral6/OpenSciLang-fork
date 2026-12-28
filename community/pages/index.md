@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 153 · Unchecked 260 · Disputed or needing review 21.
+Research results (530) · Full agreement 96 · Partial checks in agreement 154 · Unchecked 259 · Disputed or needing review 21.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -172,7 +172,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 ## Recently posted
 
 - 2026-12-28 · [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line-number note](../../problems/pool/pages/20261228-134518-uknownperson-84a1.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](../../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](../../problems/pool/pages/20261228-134455-uknownperson-04ac.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
