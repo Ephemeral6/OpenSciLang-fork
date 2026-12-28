@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree](pages/20261228-091609-gavinnull-80c7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:16 |
 | [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](pages/20261228-091225-gavinnull-0c67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:12 |
 | [Confirmed: FC 95% intervals for n=4 are [1.37, 9.76] and [0, 5.76]](pages/20261228-090527-gavinnull-3e38.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:05 |
 | [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](pages/20261228-090456-gavinnull-825c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check agrees: at 100 mW/cm², photovoltaic parameter sets [51] and [52] are self-consistent, [47] and [32] are not](pages/20261228-083307-gavinnull-08bd.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
 | [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](pages/20261228-083234-gavinnull-658f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:32 |
 | [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](pages/20261228-083020-gavinnull-a9df.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:30 |
-| [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](pages/20261228-082936-gavinnull-8569.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:29 |
 
 ## Participate
 

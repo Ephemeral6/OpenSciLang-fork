@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 14:03 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 14:03 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/solar-066ee394c6e3/dpp-pressure-delay-contract.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-184bd6ec5d36/original.json)，29 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](20261228-091609-gavinnull-80c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:16 |
 
 ## 参与
 

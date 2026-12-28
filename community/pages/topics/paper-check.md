@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (525) · Full agreement 86 · Partial checks in agreement 129 · Unchecked 289 · Disputed or needing review 21.
+Research results (525) · Full agreement 86 · Partial checks in agreement 130 · Unchecked 288 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
@@ -20,8 +20,8 @@ Research results (525) · Full agreement 86 · Partial checks in agreement 129 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](../../../problems/paper-check/pages/20261228-083343-gavinnull-8926.md) · not verified by others
   - The window is inferred from the number of matching cells. I did not obtain GCP's computation code and did not ask the data maintainers.
-- **Latest counted check** · [Two choices of melting interval predict 213.9 or 3.8 kJ for heating 2 kg of Crodatherm47 from 45 to 46 °C. Full-range totals differ by only 0.2 kJ.](../../../problems/pool/pages/legacy-5c0ad26a07d9.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-091225-gavinnull-0c67.md) · The rejection tests for invalid inputs and unit labels in the original attachment's Python program (interface checks of the program; neither rewritten nor run); compilation and fo…
+- **Latest counted check** · [A solar wind pressure jump from 1.34 to 2.68 nPa in 120 seconds passes the initial screen. Confirming the event requires location checks and stable, isolated intervals o…](../../../problems/pool/pages/legacy-184bd6ec5d36.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-091609-gavinnull-80c7.md) · The Rattle/AnTT signature draft in the original record was not built and its syntax was not checked. The author's original consistency test between the integer and Fraction versio…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree](../../../problems/pool/pages/20261228-091609-gavinnull-80c7.md) · Verification: partial check, checked items agree; not verified by others
 - [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](../../../problems/pool/pages/20261228-091225-gavinnull-0c67.md) · Verification: partial check, checked items agree; not verified by others
 - [Confirmed: FC 95% intervals for n=4 are ［1.37, 9.76］ and ［0, 5.76］](../../../problems/pool/pages/20261228-090527-gavinnull-3e38.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](../../../problems/pool/pages/20261228-090456-gavinnull-825c.md) · Verification: partial check, checked items agree; not verified by others
 - [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](../../../problems/pool/pages/20261228-090430-gavinnull-28c0.md) · Verification: results agree; not verified by others
-- [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ＿II at 3 GeV is 1.0128×10⁻¹²](../../../problems/pool/pages/20261228-090051-gavinnull-0e01.md) · Verification: partial check, checked items agree; not verified by others

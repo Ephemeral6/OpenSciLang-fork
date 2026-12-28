@@ -3465,7 +3465,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39494,5 +39494,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-091225-gavinnull-0c67.md"
+ },
+ {
+  "id": "20261228-091609-gavinnull-80c7",
+  "problem": "pool",
+  "title": "复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符",
+  "titles": {
+   "en": "Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-091609",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-184bd6ec5d36",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_output.txt",
+   "check_v285655.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-091609-gavinnull-80c7.md"
  }
 ]

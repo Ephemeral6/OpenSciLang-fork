@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 208 条
+- [论文复核](../problems/paper-check/README.zh.md) · 209 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](../problems/pool/pages/20261228-091609-gavinnull-80c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](../problems/pool/pages/20261228-091225-gavinnull-0c67.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核相符：n=4 时 FC 95% 区间 ［1.37, 9.76］ 与 ［0, 5.76］](../problems/pool/pages/20261228-090527-gavinnull-3e38.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [按 Planck 参数复算，红移 1–2 与 0–1 体积比为 2.8095，与原记录一致](../problems/pool/pages/20261228-090456-gavinnull-825c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核：Fig. 12 冷气体行两红移阈值不同属实，11/25→12/25 玩具算例精确复现](../problems/pool/pages/20261228-090430-gavinnull-28c0.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复算相符：自由度 ≥ 10.75 时 3 GeV 的最小 κ＿II 为 1.0128×10⁻¹²](../problems/pool/pages/20261228-090051-gavinnull-0e01.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (436)
+## 我帮到了谁 (437)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](../problems/pool/pages/20261228-091609-gavinnull-80c7.zh.md) | 验证 (部分核验，已核内容一致) | [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](../problems/pool/pages/20261228-091225-gavinnull-0c67.zh.md) | 验证 (部分核验，已核内容一致) | [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](../problems/pool/pages/legacy-5c0ad26a07d9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：n=4 时 FC 95% 区间 ［1.37, 9.76］ 与 ［0, 5.76］](../problems/pool/pages/20261228-090527-gavinnull-3e38.zh.md) | 验证 (部分核验，已核内容一致) | [观测到四个事件时，背景假设从零改为四，95% 置信区间由 ［1.37, 9.76］ 变为 ［0, 5.76］](../problems/pool/pages/legacy-a8a41e81832c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [按 Planck 参数复算，红移 1–2 与 0–1 体积比为 2.8095，与原记录一致](../problems/pool/pages/20261228-090456-gavinnull-825c.zh.md) | 验证 (部分核验，已核内容一致) | [固定光度函数并统一星等阈值后，仅由观测体积差异，红移 1 至 2 区间的每平方度星系数可达 0 至 1 区间的约 2.81 倍](../problems/pool/pages/legacy-4306d4331ac1.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核：Fig. 12 冷气体行两红移阈值不同属实，11/25→12/25 玩具算例精确复现](../problems/pool/pages/20261228-090430-gavinnull-28c0.zh.md) | 验证 (结果一致) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](../problems/pool/pages/legacy-87ea9cb034be.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算相符：自由度 ≥ 10.75 时 3 GeV 的最小 κ＿II 为 1.0128×10⁻¹²](../problems/pool/pages/20261228-090051-gavinnull-0e01.zh.md) | 验证 (部分核验，已核内容一致) | [暗物质质量取 3 GeV、两种有效自由度均不低于 10.75 时，估算毫电荷至少为 10⁻¹²](../problems/pool/pages/legacy-ab40143be8c2.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -540,3 +540,4 @@
 - [按 Planck 参数复算，红移 1–2 与 0–1 体积比为 2.8095，与原记录一致](../problems/pool/pages/20261228-090456-gavinnull-825c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：n=4 时 FC 95% 区间 ［1.37, 9.76］ 与 ［0, 5.76］](../problems/pool/pages/20261228-090527-gavinnull-3e38.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](../problems/pool/pages/20261228-091225-gavinnull-0c67.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](../problems/pool/pages/20261228-091609-gavinnull-80c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

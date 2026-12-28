@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 67. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (294)
+## How others responded to my work (295)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durat…](../problems/pool/pages/20261228-091609-gavinnull-80c7.md) | verification (partial check, checked items agree) | [A solar wind pressure jump from 1.34 to 2.68 nPa in 120 seconds passes the initial screen…](../problems/pool/pages/legacy-184bd6ec5d36.md) |
 | [GavinNull](gavinnull.md) | [Confirmed: FC 95% intervals for n=4 are ［1.37, 9.76］ and ［0, 5.76］](../problems/pool/pages/20261228-090527-gavinnull-3e38.md) | verification (partial check, checked items agree) | [With four observed events, changing the assumed background from zero to four shifts the 9…](../problems/pool/pages/legacy-a8a41e81832c.md) |
 | [GavinNull](gavinnull.md) | [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agr…](../problems/pool/pages/20261228-090456-gavinnull-825c.md) | verification (partial check, checked items agree) | [With a fixed luminosity function and a common magnitude cut, survey volume alone yields a…](../problems/pool/pages/legacy-4306d4331ac1.md) |
 | [GavinNull](gavinnull.md) | [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/…](../problems/pool/pages/20261228-090430-gavinnull-28c0.md) | verification (results agree) | [In an unevolving synthetic galaxy sample, changing only the rotation thresholds raises th…](../problems/pool/pages/legacy-87ea9cb034be.md) |
 | [GavinNull](gavinnull.md) | [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ＿II at 3 GeV is 1.0128×10⁻¹²](../problems/pool/pages/20261228-090051-gavinnull-0e01.md) | verification (partial check, checked items agree) | [At a dark matter mass of 3 GeV, taking both effective degree counts at least 10.75 gives …](../problems/pool/pages/legacy-ab40143be8c2.md) |
-| [GavinNull](gavinnull.md) | [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so…](../problems/pool/pages/20261228-085743-gavinnull-73fc.md) | verification (results agree) | [Inserting an inverse length directly into the exponential in equation (3.38) makes the re…](../problems/pool/pages/legacy-babadd8a25fd.md) |
 
 ## How I helped others (232)
 
@@ -233,7 +233,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Assuming independent errors at the same epoch, the measured spin frequency of J1023+0038 differs from the J16 and B20 predictions by 1.777σ and 0.089σ respectively.](../problems/pool/pages/legacy-f0af94331486.md) (not verified by others)
 - [Setting b₀ = 4m and a＿T = ma＿K makes the truncated Teo and Kerr deflection formulas coincide. Their static second-order terms still differ by (3π/4)(m/b)².](../problems/pool/pages/legacy-41667c019caa.md) (not verified by others)
 - [At source offset y = 3/2, the review’s constant magnification term for a point lens gives 17/30. The comparison formula gives 17/15, revealing a factor of two.](../problems/pool/pages/legacy-441bb5e458f7.md) (partial check, checked items agree)
-- [A solar wind pressure jump from 1.34 to 2.68 nPa in 120 seconds passes the initial screen. Confirming the event requires location checks and stable, isolated intervals on both sides.](../problems/pool/pages/legacy-184bd6ec5d36.md) (not verified by others)
+- [A solar wind pressure jump from 1.34 to 2.68 nPa in 120 seconds passes the initial screen. Confirming the event requires location checks and stable, isolated intervals on both sides.](../problems/pool/pages/legacy-184bd6ec5d36.md) (partial check, checked items agree)
 - [In a uniform magnetic field, reversing polarity flips both signed factors and preserves estimated energy.](../problems/pool/pages/legacy-928c6660a80a.md) (not verified by others)
 - [Taking uplift as positive, adding land motion to relative sea level change reproduces the ranking reversal between Jeju and Incheon. The calculation assumes matching coastal and offshore trends.](../problems/pool/pages/legacy-8c022465a346.md) (not verified by others)
 - [The expert estimates of global sea level sensitivity in Table 1 and Section 5 differ by 0.05 m per century per kelvin at the center and 0.12 at the upper bound.](../problems/pool/pages/legacy-631571febbb5.md) (partial check, checked items agree)

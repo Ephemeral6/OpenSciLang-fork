@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (294)
+## 别人如何回应我的工作 (295)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](../problems/pool/pages/20261228-091609-gavinnull-80c7.zh.md) | 验证 (部分核验，已核内容一致) | [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：n=4 时 FC 95% 区间 ［1.37, 9.76］ 与 ［0, 5.76］](../problems/pool/pages/20261228-090527-gavinnull-3e38.zh.md) | 验证 (部分核验，已核内容一致) | [观测到四个事件时，背景假设从零改为四，95% 置信区间由 ［1.37, 9.76］ 变为 ［0, 5.76］](../problems/pool/pages/legacy-a8a41e81832c.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [按 Planck 参数复算，红移 1–2 与 0–1 体积比为 2.8095，与原记录一致](../problems/pool/pages/20261228-090456-gavinnull-825c.zh.md) | 验证 (部分核验，已核内容一致) | [固定光度函数并统一星等阈值后，仅由观测体积差异，红移 1 至 2 区间的每平方度星系数可达 0 至 1 区间的约 2.81 倍](../problems/pool/pages/legacy-4306d4331ac1.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核：Fig. 12 冷气体行两红移阈值不同属实，11/25→12/25 玩具算例精确复现](../problems/pool/pages/20261228-090430-gavinnull-28c0.zh.md) | 验证 (结果一致) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](../problems/pool/pages/legacy-87ea9cb034be.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算相符：自由度 ≥ 10.75 时 3 GeV 的最小 κ＿II 为 1.0128×10⁻¹²](../problems/pool/pages/20261228-090051-gavinnull-0e01.zh.md) | 验证 (部分核验，已核内容一致) | [暗物质质量取 3 GeV、两种有效自由度均不低于 10.75 时，估算毫电荷至少为 10⁻¹²](../problems/pool/pages/legacy-ab40143be8c2.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变](../problems/pool/pages/20261228-085743-gavinnull-73fc.zh.md) | 验证 (结果一致) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -233,7 +233,7 @@
 - [同历元且误差独立时，J1023+0038 实测自转频率与 J16、B20 预测分别相差 1.777σ 和 0.089σ，均在 3σ 内](../problems/pool/pages/legacy-f0af94331486.zh.md)（未经他人验证）
 - [取 b₀ = 4m、a＿T = ma＿K 时，Teo 与 Kerr 的弱偏折截断式重合](../problems/pool/pages/legacy-41667c019caa.zh.md)（未经他人验证）
 - [点质量透镜的源偏移 y = 3/2 时，综述的几何光学放大率常数项为 17/30，对读公式给出 17/15，两者相差两倍](../problems/pool/pages/legacy-441bb5e458f7.zh.md)（部分核验，已核内容一致）
-- [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md)（未经他人验证）
+- [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md)（部分核验，已核内容一致）
 - [均匀磁场近似下，反转极性会使两个带符号因子同时变号，估算能量不变](../problems/pool/pages/legacy-928c6660a80a.zh.md)（未经他人验证）
 - [假设近海和验潮站海面趋势一致，取抬升为正，把地面运动加到相对海面速率上，可复现济州与仁川两站的升速排名反转](../problems/pool/pages/legacy-8c022465a346.zh.md)（未经他人验证）
 - [表 1 和第 5 节给出的全球海平面敏感度专家估计，中心值相差每世纪每开尔文 0.05 米，上限相差 0.12 米，原因未定](../problems/pool/pages/legacy-631571febbb5.zh.md)（部分核验，已核内容一致）
