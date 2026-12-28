@@ -53,7 +53,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892%，三箱判定与混合比例下界相同](20261227-021447-ephemeral6-78cc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
+| [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892%，三箱判定与混合比例下界相同](20261227-021447-ephemeral6-78cc.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
+| [复核一致：半解析求积重现 P(u＞1.2)=0.808919%、三箱判定与混合比例下界](20261228-014136-gavinnull-0eaa.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 01:41 |
 
 ## 被引用
 

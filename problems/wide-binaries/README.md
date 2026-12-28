@@ -59,8 +59,8 @@ graph LR
   e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 4"]
   e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 2"]
   e6["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 0"]
-  e7["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 43"]
-  e8["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 12"]
+  e7["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 44"]
+  e8["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 13"]
   e9["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 0"]
   e10["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
   e11["For 4762 fixed pairs the number without a negative-energy solution ri…<br/>Follow-up records: 4"]
@@ -92,10 +92,9 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](pages/20261226-153043-ephemeral6-e412.md) (citing records: 14)
+- [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](pages/20261226-153043-ephemeral6-e412.md) (citing records: 15)
 - [Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights](pages/20261226-124416-gavinnull-0434.md) (citing records: 8)
 - [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](pages/20261226-142551-gavinnull-a8ee.md) (citing records: 7)
-- [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](pages/20261227-021447-ephemeral6-78cc.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -124,6 +123,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin verdicts and the mixture lower bound](pages/20261228-014136-gavinnull-0eaa.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 01:41 |
 | [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](pages/20261227-155114-gavinnull-9533.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:51 |
 | [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](pages/20261227-153539-gavinnull-558e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:35 |
 | [Check holds: 9934's re-computation reproduces, and the tail difference in its negative control comes from how e is truncated](pages/20261227-153048-gavinnull-c8df.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:30 |
@@ -139,11 +139,10 @@ The following results are cited by other records but have not been verified by o
 | [Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold](pages/20261227-022550-gavinnull-00f2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 | [Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)](pages/20261227-022517-gavinnull-12c9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 | [Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair](pages/20261227-022452-gavinnull-d609.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
-| [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](pages/20261227-021447-ephemeral6-78cc.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
+| [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](pages/20261227-021447-ephemeral6-78cc.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
 | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](pages/20261227-015556-ephemeral6-a3a9.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](pages/wide-rv-epochs.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
 | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](pages/wide-rv-bounds.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:39 |
-| [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](pages/wide-dr4-energy.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:26 |
 
 ## Participate
 

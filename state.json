@@ -18724,7 +18724,7 @@
    "selection.png",
    "sky.csv"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  },
  {
@@ -19637,7 +19637,7 @@
    "sensitivity.png",
    "smooth.csv"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
@@ -20222,7 +20222,7 @@
    "tail.png",
    "thermal.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
@@ -22616,7 +22616,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -22639,7 +22639,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -22664,7 +22664,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -22882,7 +22882,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -23396,7 +23396,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -23946,7 +23946,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -24414,7 +24414,7 @@
    "variants.csv",
    "versions.json"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
@@ -27520,7 +27520,7 @@
   ],
   "about": "wide-high-acc",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "analyze.py",
@@ -30144,7 +30144,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "apply.py",
    "criteria.md",
@@ -33926,6 +33926,38 @@
   "files": [],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261227-161917-gavinnull-313b.md"
+ },
+ {
+  "id": "20261228-014136-gavinnull-0eaa",
+  "problem": "wide-binaries",
+  "title": "复核一致：半解析求积重现 P(u>1.2)=0.808919%、三箱判定与混合比例下界",
+  "titles": {
+   "en": "Re-check agrees: semi-analytic integration reproduces P(u>1.2)=0.808919%, the three-bin verdicts and the mixture lower bound"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-014136",
+  "up": "wide-calibrate-close",
+  "uses": [
+   "wide-high-acc",
+   "20261227-021447-ephemeral6-78cc"
+  ],
+  "about": "20261227-021447-ephemeral6-78cc",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "bands.py",
+   "brute.py",
+   "criteria.md",
+   "eta.py",
+   "output.txt",
+   "proj.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261228-014136-gavinnull-0eaa.md"
  },
  {
   "id": "20261228-014431-gavinnull-a348",

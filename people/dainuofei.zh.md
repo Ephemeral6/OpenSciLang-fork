@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (87)
+## 别人如何回应我的工作 (88)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) | 引用 | [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：半解析求积重现 P(u＞1.2)=0.808919%、三箱判定与混合比例下界](../problems/wide-binaries/pages/20261228-014136-gavinnull-0eaa.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md) | 验证 (结果一致) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.zh.md) | 验证 (结果一致) | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 接续、引用 | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
 
 ## 我帮到了谁 (161)
 

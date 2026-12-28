@@ -13,8 +13,8 @@
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
 - [论文复核](../problems/paper-check/README.zh.md) · 118 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 19 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 11 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 27 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 6 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (326)
+## 我帮到了谁 (328)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -375,6 +375,7 @@
 - [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：半解析求积重现 P(u＞1.2)=0.808919%、三箱判定与混合比例下界](../problems/wide-binaries/pages/20261228-014136-gavinnull-0eaa.zh.md)（验证：结果一致；未经他人验证）
 - [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md)（验证：部分一致；未经他人验证）
 - [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致（计算机辅助证明）：五份证书成立，上限 −9.124146198961 可重现](../problems/crystals/pages/20261228-014828-gavinnull-785e.zh.md)（验证：结果一致；未经他人验证）
