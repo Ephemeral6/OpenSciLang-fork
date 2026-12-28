@@ -24,7 +24,6 @@
 | 2024 | [Simulation of Sloped-Bed Tuned Liquid Dampers Using a Nonlinear Shallow Water Model](https://doi.org/10.3390/w16101394)  | `shallow-90387a107df8` | [1](../../../pool/pages/legacy-d3314cecd7dd.zh.md) |
 | 2023 | [A mixed finite-element discretisation of the shallow-water equations](https://doi.org/10.5194/gmd-16-1265-2023)  | `shallow-56ce60d7fa5b` | [1](../../../pool/pages/legacy-8412a83c778f.zh.md) |
 | 2022 | [Improved double Fourier series on a sphere and its application to a semi-implicit semi-Lagrangian shallow-water model](https://doi.org/10.5194/gmd-15-2561-2022)  | `shallow-0a774e016cc3` | [1](../../../pool/pages/legacy-b1e3a8366e91.zh.md) |
-| 2022 | [Macroscopic Lattice Boltzmann Method for Shallow Water Equations](https://doi.org/10.3390/w14132065)  | `shallow-e384346c7a87` | [1](../../../pool/pages/legacy-251f347cf015.zh.md) |
 | 2021 | [Shallow Water Equations in Hydraulics: Modeling, Numerics and Applications](https://doi.org/10.3390/w13243598) 社论 | `shallow-c83f79a2fad4` | [1](../../../pool/pages/legacy-017d7c5b42e0.zh.md) |
 | 2020 | [Extending square conservation to arbitrarily structured C-grids with shallow water equations](https://doi.org/10.5194/gmd-13-581-2020)  | `shallow-ef8c73317dd1` | [1](../../../pool/pages/legacy-e5f48e0d6e03.zh.md) |
 | 2020 | [Staggered Conservative Scheme for 2-Dimensional Shallow Water Flows](https://doi.org/10.3390/fluids5030149)  | `shallow-0bc8a663250c` | [1](../../../pool/pages/legacy-ec4a5875d4ac.zh.md) |
@@ -81,6 +80,7 @@
 | 2022 | [Boundary Feedback Stabilization of Two-Dimensional Shallow Water Equations with Viscosity Term](https://doi.org/10.3390/math10214036)  | `shallow-c5a5e920fa6d` | — |
 | 2022 | [Flood Prediction with Two-Dimensional Shallow Water Equations: A Case Study of Tongo-Bassa Watershed in Cameroon](https://doi.org/10.3390/app122211622)  | `shallow-4cd1b7ac8583` | — |
 | 2022 | [Lie Symmetry Analysis, Particular Solutions and Conservation Laws of a New Extended (3+1)-Dimensional Shallow Water Wave Equation](https://doi.org/10.3390/sym14091855)  | `shallow-dabc45630e08` | — |
+| 2022 | [Macroscopic Lattice Boltzmann Method for Shallow Water Equations](https://doi.org/10.3390/w14132065)  | `shallow-e384346c7a87` | [1](../../../pool/pages/legacy-251f347cf015.zh.md) |
 | 2022 | [On the Efficiency of Staggered C-Grid Discretization for the Inviscid Shallow Water Equations from the Perspective of Nonstandard Calculus](https://doi.org/10.3390/math10091387)  | `shallow-28289cf757c4` | — |
 | 2022 | [Sawi Transform Based Homotopy Perturbation Method for Solving Shallow Water Wave Equations in Fuzzy Environment](https://doi.org/10.3390/math10162900)  | `shallow-62086872d3bf` | — |
 | 2022 | [Solution of Shallow-Water Equations by a Layer-Integrated Hydrostatic Least-Squares Finite-Element Method](https://doi.org/10.3390/w14040530)  | `shallow-7d6f89037b13` | — |

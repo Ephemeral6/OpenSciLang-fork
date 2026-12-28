@@ -109,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerical examples, reproduce](../../problems/pool/pages/20261228-071921-gavinnull-8e0c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](../../problems/pool/pages/20261228-071723-gavinnull-b68c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](../../problems/pool/pages/20261228-071344-gavinnull-0916.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - 2026-12-28 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
-- 2026-12-28 · [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](../../problems/wide-binaries/pages/wide-harps-53.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

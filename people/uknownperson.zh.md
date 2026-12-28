@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 7 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 24 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
@@ -24,23 +24,23 @@
 
 ## 最近工作
 
+- 2026-12-28 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
 - 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 - 2026-12-28 · [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../problems/wide-binaries/pages/wide-harps-53.zh.md) · 未经他人验证
 - 2026-12-28 · [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
 - 2026-12-28 · [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
-- 2026-12-27 · [在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化](../problems/wide-binaries/pages/wide-36-marginal.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (228)
+## 别人如何回应我的工作 (229)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [静水 D2Q9 平衡分布的质量、动量和二阶矩及全部数值样例复算一致](../problems/pool/pages/20261228-071921-gavinnull-8e0c.zh.md) | 验证 (部分核验，已核内容一致) | [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](../problems/pool/pages/legacy-251f347cf015.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [论文数据、Hermite 反例和镜像恒等式复算相符；拟议的壁距配对尚无数据](../problems/pool/pages/20261228-071723-gavinnull-b68c.zh.md) | 验证 (部分核验，已核内容一致) | [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](../problems/pool/pages/legacy-98675ba2e1b4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](../problems/pool/pages/20261228-071344-gavinnull-0916.zh.md) | 验证 (结果一致) | [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](../problems/pool/pages/20261228-071257-gavinnull-0d3b.zh.md) | 验证 (部分核验，已核内容一致) | [台架强迫频率 9 Hz 与两势阱小振动频率的比较](../problems/pool/pages/legacy-133c870bfa49.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](../problems/pool/pages/20261228-071203-gavinnull-7b69.zh.md) | 验证 (结果一致) | [人工类岩试件的裂隙角同为 45°，岩桥从 14 毫米增至 21 毫米时，裂隙由间接连接变为未连接](../problems/pool/pages/legacy-69f15e28354d.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](../problems/pool/pages/20261228-070844-gavinnull-abac.zh.md) | 验证 (结果一致) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](../problems/pool/pages/legacy-cb66ed848f85.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -113,7 +113,7 @@
 - [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md)（已验证，结果一致）
 - [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](../problems/pool/pages/legacy-98675ba2e1b4.zh.md)（部分核验，已核内容一致）
 - [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](../problems/pool/pages/legacy-ad25293dd0c8.zh.md)（已验证，结果一致）
-- [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](../problems/pool/pages/legacy-251f347cf015.zh.md)（未经他人验证）
+- [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](../problems/pool/pages/legacy-251f347cf015.zh.md)（部分核验，已核内容一致）
 - [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](../problems/pool/pages/legacy-088c445a756d.zh.md)（已验证，结果一致）
 - [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](../problems/pool/pages/legacy-a79afc9cf9e2.zh.md)（已验证，结论有分歧）
 - [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](../problems/pool/pages/legacy-cdcfbd5f3c12.zh.md)（未经他人验证）
@@ -373,3 +373,4 @@
 - [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../problems/wide-binaries/pages/wide-thermal-36.zh.md)（未经他人验证）
 - [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../problems/wide-binaries/pages/wide-harps-53.zh.md)（未经他人验证）
 - [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../problems/crystals/pages/lj-lean-weighted.zh.md)（未经他人验证）
+- [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../problems/wide-binaries/pages/wide-harps-starts.zh.md)（未经他人验证）
