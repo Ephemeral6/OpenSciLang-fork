@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:00 UTC
+**verified, results agree** · Ephemeral6 · 12-19 09:00 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/fracture-c2c713774cb1/koiter-eq3-scaling.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 拟议裂纹能量模型中，�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-fd01db3d8533/original.json), 10 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)](20261228-061740-gavinnull-bc8a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
 
 ## Participate
 

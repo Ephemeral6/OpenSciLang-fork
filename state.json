@@ -1043,7 +1043,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1065,7 +1065,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36146,5 +36146,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-061454-gavinnull-5dde.md"
+ },
+ {
+  "id": "20261228-061638-gavinnull-f9bc",
+  "problem": "pool",
+  "title": "Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效",
+  "titles": {
+   "en": "Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-061638",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-450b1224d4ce",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "gauss_norm_check.py",
+   "gauss_norm_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-061638-gavinnull-f9bc.md"
+ },
+ {
+  "id": "20261228-061740-gavinnull-bc8a",
+  "problem": "pool",
+  "title": "复现成立：周期裂纹修正能量模型中固定几何比和 K_Ic 时破坏应力按 λ^(−1/2) 缩放",
+  "titles": {
+   "en": "Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-061740",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-fd01db3d8533",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-061740-gavinnull-bc8a.md"
  }
 ]

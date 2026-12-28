@@ -3,7 +3,7 @@
 
 [English](ephemeral6.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：166 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：168 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (269)
+## 别人如何回应我的工作 (271)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复现成立：周期裂纹修正能量模型中固定几何比和 K＿Ic 时破坏应力按 λ^(−1/2) 缩放](../problems/pool/pages/20261228-061740-gavinnull-bc8a.zh.md) | 验证 (结果一致) | [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](../problems/pool/pages/20261228-061638-gavinnull-f9bc.zh.md) | 验证 (结果一致) | [指定高斯初值下，三组算例在数值精度内保持平方范数](../problems/pool/pages/legacy-450b1224d4ce.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](../problems/pool/pages/20261228-061454-gavinnull-5dde.zh.md) | 验证 (结果一致) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../problems/pool/pages/legacy-99e16f9ce75f.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现](../problems/pool/pages/20261228-055807-gavinnull-cddb.zh.md) | 验证 (结果一致) | [复算波义耳 1662 年压缩表的 25 行乘积](../problems/pool/pages/legacy-b3a7665a5b4c.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](../problems/pool/pages/20261228-055457-gavinnull-6bd8.zh.md) | 验证 (结果一致) | [基尔霍夫 1845 年原文中的电路定律](../problems/pool/pages/legacy-af77ff534802.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [胡克 1678 年原文第 ［1］–［4］ 页的比例、零点和适用范围表述与原记录一致](../problems/pool/pages/20261228-055124-gavinnull-53bc.zh.md) | 验证 (结果一致) | [胡克 1678 年原文的比例关系](../problems/pool/pages/legacy-4d95a82bd302.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](../problems/pool/pages/20261228-055121-gavinnull-8c99.zh.md) | 验证 (结果一致) | [两正电阻并联的节点条件](../problems/pool/pages/legacy-03fb08fc368b.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -162,8 +162,8 @@
 - [三条自然数等式的约束范围](../problems/pool/pages/legacy-f61afbac5e96.zh.md)（未经他人验证）
 - [从串联电阻计算电压降时的位宽约束](../problems/pool/pages/legacy-18978483edf1.zh.md)（未经他人验证）
 - [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../problems/pool/pages/legacy-99e16f9ce75f.zh.md)（已验证，结果一致）
-- [指定高斯初值下，三组算例在数值精度内保持平方范数](../problems/pool/pages/legacy-450b1224d4ce.zh.md)（未经他人验证）
-- [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md)（未经他人验证）
+- [指定高斯初值下，三组算例在数值精度内保持平方范数](../problems/pool/pages/legacy-450b1224d4ce.zh.md)（已验证，结果一致）
+- [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md)（已验证，结果一致）
 - [正向流动的矩形曼宁断面上，判据化为 F ＆gt; 3/2 + 3h/B](../problems/pool/pages/legacy-45cbeeb3a3bc.zh.md)（未经他人验证）
 - [当 Rᵣ = rₛ 且 ξ 为正，由 α 的模定义的实标量满足 (1 + z)⁴ = 1 + (rₛ/ξ)²，通常与复总红移的模不同](../problems/pool/pages/legacy-66dbe6f7ce80.zh.md)（未经他人验证）
 - [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../problems/pool/pages/legacy-fd2316203e34.zh.md)（未经他人验证）

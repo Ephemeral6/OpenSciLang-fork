@@ -57,8 +57,8 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 131 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 55 |
-| [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
+| [Materials science](pages/pool-materials.md) | 34 | 34 | 21 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 23 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 88 |
 
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)](pages/20261228-061740-gavinnull-bc8a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
+| [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](pages/20261228-061638-gavinnull-f9bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
 | [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](pages/20261228-061454-gavinnull-5dde.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
 | [The A×D deviation range of Boyle's 1662 condensation table, its 5 inconsistent rows and the signs of the rarefaction residuals all reproduce](pages/20261228-055807-gavinnull-cddb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
 | [Agrees: Kirchhoff's laws are on pp. 513–514 of Annalen vol. 64; Fig. 4 bridge numbers reproduce](pages/20261228-055457-gavinnull-6bd8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:54 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](pages/20261228-053138-gavinnull-f725.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
 | [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](pages/20261228-053039-gavinnull-8433.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
 | [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](pages/20261228-052841-gavinnull-07b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
-| [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](pages/20261228-052738-gavinnull-daa4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
-| [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts](pages/20261228-052703-gavinnull-af08.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 
 ## Participate
 

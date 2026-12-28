@@ -16,7 +16,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [Solitary wave solutions for the nonlinear Schrodinger equation with power law nonlinearity](https://doi.org/10.1088/1742-6596/3027/1/012028)  | `schrodinger-15f3952b1adb` | [1](../../../pool/pages/legacy-05ad608040cf.md) |
-| 2025 | [The Time-Dependent Schrödinger Equation, Riccati Equation, and Airy Functions](https://doi.org/10.3390/physics7020019)  | `schrodinger-641d637d613b` | [1](../../../pool/pages/legacy-450b1224d4ce.md) |
 | 2024 | [Exact Solutions to Fractional Schrödinger–Hirota Equation Using Auxiliary Equation Method](https://doi.org/10.3390/axioms13100663)  | `schrodinger-493e69f969c9` | [1](../../../pool/pages/legacy-1941897bb0a7.md) [2](../../../pool/pages/legacy-4bfd0eb9eb6c.md) |
 
 ## Other candidates
@@ -35,6 +34,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Evaluation of Optical Receiver Modes Using a Schrödinger Equation](https://doi.org/10.3390/photonics13010025)  | `schrodinger-3c574d641867` | — |
 | 2025 | [Kink Soliton Solutions in the Logarithmic Schrödinger Equation](https://doi.org/10.3390/math13050827)  | `schrodinger-b3b11ada386c` | — |
 | 2025 | [Solutions to the Schrödinger Equation: Nonlocal Terms and Geometric Constraints](https://doi.org/10.3390/math13010137)  | `schrodinger-1f4672bbde4d` | — |
+| 2025 | [The Time-Dependent Schrödinger Equation, Riccati Equation, and Airy Functions](https://doi.org/10.3390/physics7020019)  | `schrodinger-641d637d613b` | [1](../../../pool/pages/legacy-450b1224d4ce.md) |
 | 2024 | [A ∂¯-Dressing Method for the Kundu-Nonlinear Schrödinger Equation](https://doi.org/10.3390/math12020278)  | `schrodinger-d11ebe65e5c9` | — |
 | 2024 | [Commentary: Solutions of the Schrodinger equation of the shifted screened Kratzer potential and its thermodynamic functions using the extended Nikiforov–Uvarov method](https://doi.org/10.3389/fphy.2024.1361070)  | `schrodinger-283a8918a317` | — |
 | 2024 | [Linearly Implicit Conservative Schemes for the Nonlocal Schrödinger Equation](https://doi.org/10.3390/math12213339)  | `schrodinger-56cc358dd8b5` | — |

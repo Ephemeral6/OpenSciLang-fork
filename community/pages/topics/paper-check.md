@@ -92,12 +92,12 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending the fitting interval to 20–511 m reverses the reconstructed slope relative to th…](../../../problems/pool/pages/legacy-e3c8b6d8c140.md) · not verified by others
 - [On a finite interval, a source-free fractional heat example with zero initial data gives heat content about 0.201389 at t = 0.6. No insulation condition was imposed.](../../../problems/pool/pages/legacy-fa2c55c522bc.md) · not verified by others
 - [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum alone leaves the baseline year, reference frame and vertical land motion unspec…](../../../problems/pool/pages/legacy-fd2316203e34.md) · not verified by others
-- [For the chosen Gaussian initial condition, three numerical cases preserve the squared norm. Adding an imaginary potential or loss makes it decrease. General self-adjoint…](../../../problems/pool/pages/legacy-450b1224d4ce.md) · not verified by others
+- [For the chosen Gaussian initial condition, three numerical cases preserve the squared norm. Adding an imaginary potential or loss makes it decrease. General self-adjoint…](../../../problems/pool/pages/legacy-450b1224d4ce.md) · verified, results agree
 
 ## Recent records
 
+- [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K＿Ic the failure stress scales as λ^(−1/2)](../../../problems/pool/pages/20261228-061740-gavinnull-bc8a.md) · Verification: results agree; not verified by others
+- [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](../../../problems/pool/pages/20261228-061638-gavinnull-f9bc.md) · Verification: results agree; not verified by others
 - [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](../../../problems/pool/pages/20261228-061454-gavinnull-5dde.md) · Verification: results agree; not verified by others
 - [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](../../../problems/paper-check/pages/20261228-030308-gavinnull-3188.md) · Verification: results agree; not verified by others
 - [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce independently; three minor locator/definition issues](../../../problems/paper-check/pages/20261228-030253-gavinnull-309b.md) · Verification: results agree; not verified by others
-- [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade IV is printed as 3.24, and the new findings reproduce](../../../problems/paper-check/pages/20261228-030239-gavinnull-0b91.md) · Verification: results agree; not verified by others
-- [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; thickness and width average rows also do not match](../../../problems/paper-check/pages/20261228-025622-gavinnull-d837.md) · Verification: results agree; not verified by others

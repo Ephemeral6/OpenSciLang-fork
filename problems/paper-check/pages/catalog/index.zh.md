@@ -17,7 +17,7 @@
 |---|---:|---:|---:|
 | [波动方程](wave.zh.md) | 180 | 6 | [2](wave.zh.md#pending) |
 | [热方程](heat.zh.md) | 53 | 6 | [4](heat.zh.md#pending) |
-| [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [3](schrodinger.zh.md#pending) |
+| [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [2](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [4](maxwell.zh.md#pending) |
 | [扩散方程](diffusion.zh.md) | 192 | 8 | [3](diffusion.zh.md#pending) |
 | [声波](acoustic.zh.md) | 160 | 11 | [7](acoustic.zh.md#pending) |
@@ -63,7 +63,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [断裂力学](fracture.zh.md) | 66 | 11 | [11](fracture.zh.md#pending) |
+| [断裂力学](fracture.zh.md) | 66 | 11 | [10](fracture.zh.md#pending) |
 | [弹性模量](elastic.zh.md) | 180 | 13 | [7](elastic.zh.md#pending) |
 | [热导率](conductivity.zh.md) | 286 | 7 | [2](conductivity.zh.md#pending) |
 | [石墨烯](graphene.zh.md) | 148 | 4 | [2](graphene.zh.md#pending) |
