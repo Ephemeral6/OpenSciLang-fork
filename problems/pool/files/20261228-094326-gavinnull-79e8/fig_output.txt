@@ -1,0 +1,9 @@
+Fig14 axis px: x 104..712 (10..16 m/s), y 386..22 (0..300 rpm)
+  type1 blue points (v m/s, rpm): [(10.41, 116.7), (12.33, 239.3), (14.1, 265.0), (15.22, 282.3)]
+  type2 orange points (v m/s, rpm): [(10.41, 41.6), (12.33, 134.7), (14.1, 191.5), (15.22, 227.1)]
+Fig2 front view blue blobs (cx, cy, area): [(22.6, 285.4, 4762), (151.2, 307.5, 15482), (275.9, 301.2, 7154)]
+Fig2 front view red blobs: [(71.8, 306.1, 5384), (225.1, 304.5, 2263)]
+Fig2 top view blue blobs (cx offset by 340): [(463.8, 141.4, 933), (27.6, 151.1, 947), (254.7, 488.5, 897)]
+Fig2 top view red blobs: [(252.9, 115.4, 367), (108.1, 328.6, 357), (384.4, 336.4, 342)]
+front view: red half-span / blue half-span = 0.605
+top view: blue distances [245.8, 246.6, 228.2] red [145.0, 156.3, 155.6] mean ratio 0.634

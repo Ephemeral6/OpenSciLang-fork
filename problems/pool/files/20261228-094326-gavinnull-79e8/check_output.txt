@@ -1,0 +1,15 @@
+1) Radius from sigma = N c / R (exact fractions)
+   R1 = 21/50 = 0.42 m;  R2 = 27/70 = 0.38571428571428573 m
+   if sigma = N c / D: D1 = 0.4200, D2 = 0.3857 m (R = 0.2100, 0.1929)
+   sigma1/sigma2 = 10/7 ; c1/c2 = 14/9 (equal radius needs these equal)
+2) Rounding intervals for a common R
+   sigma1=0.50+-0.005, sigma2=0.35+-0.005: R1 in [0.4158,0.4242], R2 in [0.3803,0.3913], overlap none
+   sigma1=0.5+-0.05,  sigma2=0.35+-0.005: R1 in [0.3818,0.4667], R2 in [0.3803,0.3913], overlap [0.3818,0.3913]
+   control: sigma2 = sigma1*c2/c1 = 0.32142857142857145 would give R2 = 0.42
+3) NACA 0021 perimeter (standard NACA 4-digit thickness distribution)
+   open TE (a4=-0.1015) c=45 mm: perimeter 94.378 mm, TE gap 0.198 mm, perimeter incl. TE base 94.576 mm
+   open TE (a4=-0.1015) c=70 mm: perimeter 146.810 mm, TE gap 0.309 mm, perimeter incl. TE base 147.119 mm
+   closed TE (a4=-0.1036) c=45 mm: perimeter 94.416 mm, TE gap -0.000 mm, perimeter incl. TE base 94.416 mm
+   closed TE (a4=-0.1036) c=70 mm: perimeter 146.869 mm, TE gap -0.000 mm, perimeter incl. TE base 146.869 mm
+   control t->0: 90.000000 mm (expect 90) ; polyline 200k pts c=45 open TE: 94.378 mm
+   ply width check p.49: 94 + 6 = 100 mm vs. cut width 100 mm
