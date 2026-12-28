@@ -60,12 +60,13 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 106 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 105 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复现一致：0 Ω 何时可进入串联规则，分流误差 ΔV=i·r2²/(r2+rs) 及其计数](pages/20261228-052703-gavinnull-af08.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 | [复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现](pages/20261228-052318-gavinnull-52bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
 | [推论一在三版拉丁文和 Motte 英译本中的写法与原记录所述一致](pages/20261228-052032-gavinnull-2d35.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
 | [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](pages/20261228-051937-gavinnull-7a7b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
@@ -85,7 +86,6 @@
 | [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](pages/20261227-024557-ephemeral6-dd30.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [复核一致：式 (11) 在 8 个等质量模型上为负，表 1 的 MSE 与 R² 不相容](pages/20261227-024458-ephemeral6-1e3c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:44 |
 | [复核一致：表 II 第 2 行复杂度 9 应为 5，九个膨胀模型的运动学量均可复现](pages/20261227-024353-ephemeral6-db86.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
-| [复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅](pages/20261227-024345-ephemeral6-91fe.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 
 ## 参与
 

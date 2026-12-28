@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:34 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:34 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/series-model/drive-mode.json).
 
@@ -79,6 +79,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](legacy-cdf4ad9020a1.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fdf70b6d7759/original.json)
   - [The single-path premise of the series rule](legacy-9e1247d50017.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts](20261228-052703-gavinnull-af08.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 
 ## Participate
 

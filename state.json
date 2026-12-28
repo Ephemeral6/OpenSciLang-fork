@@ -399,7 +399,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35528,5 +35528,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-052318-gavinnull-52bb.md"
+ },
+ {
+  "id": "20261228-052703-gavinnull-af08",
+  "problem": "pool",
+  "title": "复现一致：0 Ω 何时可进入串联规则，分流误差 ΔV=i·r2²/(r2+rs) 及其计数",
+  "titles": {
+   "en": "Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-052703",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-fdf70b6d7759",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_shunt.py",
+   "check_shunt_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-052703-gavinnull-af08.md"
  }
 ]

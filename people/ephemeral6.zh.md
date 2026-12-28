@@ -3,7 +3,7 @@
 
 [English](ephemeral6.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：146 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：147 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (249)
+## 别人如何回应我的工作 (250)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复现一致：0 Ω 何时可进入串联规则，分流误差 ΔV=i·r2²/(r2+rs) 及其计数](../problems/pool/pages/20261228-052703-gavinnull-af08.zh.md) | 验证 (结果一致) | [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现](../problems/pool/pages/20261228-052318-gavinnull-52bb.zh.md) | 验证 (结果一致) | [串联规则的单一路径前提](../problems/pool/pages/legacy-9e1247d50017.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [推论一在三版拉丁文和 Motte 英译本中的写法与原记录所述一致](../problems/pool/pages/20261228-052032-gavinnull-2d35.zh.md) | 验证 (结果一致) | [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](../problems/pool/pages/20261228-051937-gavinnull-7a7b.zh.md) | 验证 (结果一致) | [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [静态复核一致：series 有两个 cast、一个溢出和一个 returns 目标，未运行编译器](../problems/pool/pages/20261228-051925-gavinnull-6c97.zh.md) | 验证 (部分一致) | [串联电阻函数的输入输出位宽与约束](../problems/pool/pages/legacy-d74638244016.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [欧姆 1827 年德文版的公式及符号与原记录所列页码一致](../problems/pool/pages/20261228-051911-gavinnull-1487.zh.md) | 验证 (结果一致) | [由德文版页图复核欧姆公式及符号](../problems/pool/pages/legacy-0565884b247e.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -135,7 +135,7 @@
 - [串联规则的单一路径前提](../problems/pool/pages/legacy-9e1247d50017.zh.md)（已验证，结果一致）
 - [欧姆原文中的局部规律与符号方向](../problems/pool/pages/legacy-a643f79eb26a.zh.md)（未经他人验证）
 - [核对欧姆原式的德文与英文页码](../problems/pool/pages/legacy-d1500b2a7e39.zh.md)（未经他人验证）
-- [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.zh.md)（未经他人验证）
+- [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.zh.md)（已验证，结果一致）
 - [电压驱动的两种电路模型如何接入串联计算](../problems/pool/pages/legacy-30c240d976fb.zh.md)（未经他人验证）
 - [串联计算的静态检查与未完成的构建](../problems/pool/pages/legacy-4ebd57b9ede2.zh.md)（未经他人验证）
 - [串联电阻与电压降的组合顺序](../problems/pool/pages/legacy-59d7efa1248c.zh.md)（未经他人验证）
