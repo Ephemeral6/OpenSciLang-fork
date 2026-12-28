@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 45,
+  "leaning": 46,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 26,
+  "leaning": 27,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 24,
+  "leaning": 25,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -42643,6 +42643,47 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-134455-uknownperson-04ac.md"
+ },
+ {
+  "id": "20261228-134459-gavinnull-e3ce",
+  "problem": "crystals",
+  "title": "硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）",
+  "titles": {
+   "en": "The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-134459",
+  "up": "crystal-bound",
+  "uses": [
+   "20261228-125222-gavinnull-d058",
+   "20261227-031208-gavinnull-13c8",
+   "lj-r36-fft-check",
+   "20261228-014828-gavinnull-785e",
+   "lj-fixed-80",
+   "20261226-100203-gavinnull-5509",
+   "lj-neighbor-shell",
+   "20261226-112017-gavinnull-d223",
+   "lj-weighted-centres",
+   "20261226-124457-gavinnull-fbb2",
+   "20261226-083713-gavinnull-9aae",
+   "20261226-105642-uknownperson-6cd9"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 15,
+  "files": [
+   "hardcore.py",
+   "numeric.txt",
+   "output.txt",
+   "phi_scan.py",
+   "wc_slack.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-134459-gavinnull-e3ce.md"
  },
  {
   "id": "20261228-134518-uknownperson-84a1",

@@ -205,6 +205,7 @@ Control rejected: large scaled residual
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](lj-lean-separation.zh.md)
 - [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](20261227-132330-gavinnull-b202.zh.md)
 - [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](lj-lean-weighted.zh.md)
+- [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](20261228-134459-gavinnull-e3ce.zh.md)
 
 ## 参与
 

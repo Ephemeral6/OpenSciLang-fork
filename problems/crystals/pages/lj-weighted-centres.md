@@ -333,6 +333,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 ## Cited by
 
 - [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](lj-nine-directions.md)
+- [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](20261228-134459-gavinnull-e3ce.md)
 
 ## Participate
 

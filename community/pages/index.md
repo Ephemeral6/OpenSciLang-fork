@@ -173,7 +173,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 - 2026-12-28 · [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../../problems/turbulence-limit/pages/pipe-shell-response.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../../problems/turbulence-limit/pages/pipe-shell-bands.md) · not verified by others; evidence needs review
+- 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
 - 2026-12-28 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · not verified by others
-- 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

@@ -102,6 +102,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 ## Cited by
 
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](lj-lean-separation.md)
+- [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](20261228-134459-gavinnull-e3ce.md)
 
 ## Participate
 

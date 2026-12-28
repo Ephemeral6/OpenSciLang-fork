@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 32. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 54 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 32. No lim
 
 ## Recent work
 
+- 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
 - 2026-12-28 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · not verified by others
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · partial check, checked items agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on b…](../problems/turbulence-limit/pages/pipe-shell-g.md) | citation | [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" …](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of 305a: single-example usage accuracy with both neighbours broken matc…](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) | verification (partial check, checked items agree) | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (476)
+## How I helped others (482)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [UknownPerson](uknownperson.md) | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument…](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
-| [UknownPerson](uknownperson.md) | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument…](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) | citation | [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained …](../problems/crystals/pages/lj-force-balanced-limit.md) |
-| [UknownPerson](uknownperson.md) | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument…](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [UknownPerson](uknownperson.md) | [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0…](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
-| [UknownPerson](uknownperson.md) | [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0…](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) | citation | [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion prov…](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) |
+| [UknownPerson](uknownperson.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
+| [UknownPerson](uknownperson.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
+| [UknownPerson](uknownperson.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
+| [UknownPerson](uknownperson.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
+| [UknownPerson](uknownperson.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -571,3 +571,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) (partial check, checked items agree)
 - [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) (partial check, checked items agree)
 - [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) (not verified by others)
+- [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) (not verified by others)

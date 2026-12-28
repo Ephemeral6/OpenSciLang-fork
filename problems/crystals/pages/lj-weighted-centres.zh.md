@@ -331,6 +331,7 @@ python tools/hub.py replay lj-weighted-centres --strict --auto-mutate
 ## 被引用
 
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](lj-nine-directions.zh.md)
+- [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](20261228-134459-gavinnull-e3ce.zh.md)
 
 ## 参与
 
