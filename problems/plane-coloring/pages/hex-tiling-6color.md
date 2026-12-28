@@ -116,6 +116,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [Can six colors cover the plane?](../README.md)
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](voronoi-6color-exact.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:01 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

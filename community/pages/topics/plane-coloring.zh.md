@@ -11,13 +11,14 @@
 
 **研究目标**　构造覆盖整个平面的六色方案，或证明六色也不够。另一条可以独立推进的路线是给出明确的有限点集，证明它不能用五色涂好，并尽量减少点数。
 
-共 1 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 1 项，有分歧或需复查 0 项。
+共 2 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 2 项，有分歧或需复查 0 项。
 
-- **研究结果** · [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../../../problems/plane-coloring/pages/hex-tiling-6color.zh.md) · 未经他人验证
-  - 定理 1 仅排除 ＄A＿2＄ 子格周期的正六边形铺砌；非晶格的周期六色或非周期小半径六色（如 ＄R＼in［0.25, ＼sqrt{13}/13］＄ 及 ＄R＼le ＼sqrt{7}/14＄）未在本记录中排除。
+- **研究结果** · [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](../../../problems/plane-coloring/pages/voronoi-6color-exact.zh.md) · 未经他人验证
+  - 本证明严格排除了所有指数 6 二维格 Voronoi 周期铺砌的 ＄＼rho ＼ge 1＄ 情况（无论晶格形状、缩放或边界规则）；但对于非晶格的周期六色方案、非 Voronoi 任意可测/非可测着色，或周期更大（指数 ＄＞6＄）的 6 色周期涂法，本证明不涉及。
 
-**下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../../problems/plane-coloring/pages/hex-tiling-6color.zh.md)
+**下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../../problems/plane-coloring/pages/voronoi-6color-exact.zh.md)
 
 ## 最近更新
 
+- [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](../../../problems/plane-coloring/pages/voronoi-6color-exact.zh.md) · 未经他人验证
 - [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../../../problems/plane-coloring/pages/hex-tiling-6color.zh.md) · 未经他人验证

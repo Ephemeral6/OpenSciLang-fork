@@ -44,7 +44,9 @@
 
 ```mermaid
 graph LR
-  e0["给无限平面涂色，六种颜色够吗？<br/>后续记录：1"]
+  e0["任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.99…<br/>后续记录：1"]
+  e1["给无限平面涂色，六种颜色够吗？<br/>后续记录：2"]
+  e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -54,10 +56,15 @@ graph LR
 |---|---|---|---|---|
 | [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](pages/hex-tiling-6color.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 11:48 |
 
+## 被引用
+
+- [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](pages/voronoi-6color-exact.zh.md)
+
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](pages/voronoi-6color-exact.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:01 |
 | [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](pages/hex-tiling-6color.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 11:48 |
 
 ## 参与

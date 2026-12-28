@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 2 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 6 条
-- [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 1 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 25 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
@@ -25,11 +25,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](../problems/plane-coloring/pages/voronoi-6color-exact.zh.md) · 未经他人验证
 - 2026-12-28 · [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../problems/plane-coloring/pages/hex-tiling-6color.zh.md) · 未经他人验证
 - 2026-12-28 · [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
-- 2026-12-28 · [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -389,3 +389,4 @@
 - [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../problems/plane-coloring/pages/hex-tiling-6color.zh.md)（未经他人验证）
 - [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md)（未经他人验证，依据待复查）
 - [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](../problems/plane-coloring/pages/voronoi-6color-exact.zh.md)（未经他人验证）

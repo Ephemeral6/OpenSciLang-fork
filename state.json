@@ -40585,5 +40585,33 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261228-115811-uknownperson-17b3.md"
+ },
+ {
+  "id": "voronoi-6color-exact",
+  "problem": "plane-coloring",
+  "title": "任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）",
+  "titles": {
+   "en": "No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-120128",
+  "up": "hex-tiling-6color",
+  "uses": [
+   "hex-tiling-6color",
+   "plane-coloring"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "output.txt",
+   "voronoi_6color_complete_proof.py"
+  ],
+  "leaning": 0,
+  "path": "problems/plane-coloring/entries/voronoi-6color-exact.md"
  }
 ]

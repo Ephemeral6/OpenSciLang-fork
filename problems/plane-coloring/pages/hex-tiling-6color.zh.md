@@ -116,6 +116,12 @@ python -u hex_deep_probe.py
 
 - [给无限平面涂色，六种颜色够吗？](../README.zh.md)
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](voronoi-6color-exact.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:01 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
