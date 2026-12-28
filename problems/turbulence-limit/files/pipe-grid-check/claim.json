@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "statement": "假设末段单元宽度向管轴非减且增量非增。末个已知中心的壁距为 x，末个中心间距为 p，该间距相对上一个间距增加 q。若管轴前还缺 m 个中心，则管轴壁距至多是 x+(m+1/2)p+(m²/2+m+1/4)q。",
+  "source": {
+    "url": "https://newton.dma.uniroma1.it/pipe/",
+    "version": "2024–2025",
+    "locator": "stat_new 与 tke_2024 数据的第一列，末端缺行的上界为本文推导。"
+  },
+  "assumptions": [
+    "径向单元连续，坐标为两面的算术中点。最后三个已知单元及其后所有单元满足宽度非减且增量非增。",
+    "各量均在壁面单位内，采样包含连续三个中心，假设剩余一或两个中心。"
+  ],
+  "falsifier": "若任一具有上述非减宽度和非增增量的连续网格，在补上缺失中心后，实际管轴壁距大于公式结果，则上界失效。",
+  "limitations": [
+    "表达式不含输入舍入误差。它只计算给定末端几何条件下的上界。"
+  ],
+  "method": {
+    "name": "从最后三个已知单元中心约束管轴壁距",
+    "description": "以最后的中心间距作等宽外推，再加入由间距增量限制的最大修正。",
+    "variables": {
+      "x": {
+        "type": "rational",
+        "unit": "1",
+        "description": "末个中心的壁距"
+      },
+      "p": {
+        "type": "rational",
+        "unit": "1",
+        "description": "末个中心间距"
+      },
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "末个间距减前一个间距"
+      },
+      "m": {
+        "type": "integer",
+        "unit": "1",
+        "description": "未列出的管轴侧单元数"
+      }
+    },
+    "domain": "m >= 1 and m <= 2 and p > q and q >= 0 and x > 2*p-q",
+    "expression": "x+(m+1/2)*p+(m*m/2+m+1/4)*q",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "one missing",
+      "kind": "positive",
+      "inputs": {
+        "x": "75/2",
+        "p": "17/2",
+        "q": 1,
+        "m": 1
+      },
+      "expected": 52
+    },
+    {
+      "name": "two missing",
+      "kind": "example",
+      "inputs": {
+        "x": 29,
+        "p": "15/2",
+        "q": 1,
+        "m": 2
+      },
+      "expected": 52
+    },
+    {
+      "name": "tapered",
+      "kind": "negative",
+      "inputs": {
+        "x": 10,
+        "p": 2,
+        "q": 1,
+        "m": 1
+      },
+      "expected": "59/4"
+    },
+    {
+      "name": "fractional",
+      "kind": "example",
+      "inputs": {
+        "x": 10,
+        "p": 2,
+        "q": "1/2",
+        "m": 2
+      },
+      "expected": "137/8"
+    },
+    {
+      "name": "negative increment",
+      "kind": "invalid",
+      "inputs": {
+        "x": 10,
+        "p": 2,
+        "q": -1,
+        "m": 1
+      }
+    },
+    {
+      "name": "unsupported",
+      "kind": "invalid",
+      "inputs": {
+        "x": 10,
+        "p": 2,
+        "q": 1,
+        "m": 3
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略伸展",
+      "expression": "x+(m+1/2)*p"
+    },
+    {
+      "name": "忽略半格",
+      "expression": "x+m*p+(m*m/2+m+1/4)*q"
+    },
+    {
+      "name": "漏掉末格增量",
+      "expression": "x+(m+1/2)*p+(m*m/2+1/4)*q"
+    }
+  ]
+}
