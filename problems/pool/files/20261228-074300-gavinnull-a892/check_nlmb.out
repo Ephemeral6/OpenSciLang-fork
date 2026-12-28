@@ -1,0 +1,24 @@
+C1  R(-t,-x)-R(t,x) = 0
+C2  d/dt[eta+eta~] = R - R~ = 0
+C2  control u=mu=0, eta=c: residuals [0, 0, 0] ; eta+eta~ = 2*c
+C3  mu with eta=0: Eq(mu1(t), C1*exp(-2*I*lambda*t)) ; |mu|^2 = 1
+C5  zero-curvature residual Z11, Z22 = 0 0
+C5  (2,1) entry numerator: -w*(-2*Omega*lambda_*mut0 + 2*Omega*mut0*s0 + I*eta0*ut0 + I*etat0*ut0 - 2*lambda_*mut0 + 2*mut0*s0)
+C5  (1,2) entry numerator: -mu0*w*(Omega - 1)
+C5  with Omega=0          : [mu0*w/2, -w*(I*eta0*ut0 + I*etat0*ut0 - 2*lambda_*mut0 + 2*mut0*s0)/(4*(-lambda_ + s0))]
+C5  with Omega=1, et=-e0  : [0, -mut0*w]
+C5  with Omega=1, et=-e0, w=0: [0, 0]
+C5  with Omega=1, et=-e0, mu0=mu0~=0: [0, 0]
+C6  d/dt(eta^2+mu mu~) = -mu0*ut0*(eta0 + etat0)
+C4  u_t+u_x for u=f(t-x): 0
+C4  a1= 1 ah1= 1  min|den|=1.916e+00  max|u|=1.61862  |u(-15)|=1.45e-14 |u(15)|=2.72e-26
+C4  a1=-1 ah1=-1  min|den|=1.916e+00  max|u|=1.61862  |u(-15)|=1.45e-14 |u(15)|=2.72e-26
+C4  a1= 1 ah1=-1  min|den|=0.000e+00  max|u|=inf  |u(-15)|=1.45e-14 |u(15)|=2.72e-26
+C4  a1=-1 ah1= 1  min|den|=0.000e+00  max|u|=inf  |u(-15)|=1.45e-14 |u(15)|=2.72e-26
+C4  a1*ah1=-1: den(0)= 0j
+C4  scan a1*ah1=1: min normalised |den| over 2000 random params = 0.09907494640078666
+C4  Fig.1 params: peak |u| = 1.61862027 at t-x = -0.0965 ; |u(0)| = 1.550806 (paper text: 1.67)
+C4  max rel. diff |u|^2 vs 4.81 exp(-1.8s)/(cosh 6.2s + cos 0.2s) on |s|<=5: 4.654402697125431e-15
+S2  residuals mu-eq, eta-eq: 0 0 ; eta+eta~ = 0 ; eta^2+mu mu~ = c**2
+D1  True
+D2  True
