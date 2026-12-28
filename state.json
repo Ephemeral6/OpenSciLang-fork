@@ -40173,5 +40173,58 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-094731-gavinnull-b494.md"
+ },
+ {
+  "id": "wide-proxima-vector",
+  "problem": "wide-binaries",
+  "title": "比邻星的轨道图与速度表在银河坐标 V 分量上符号相反",
+  "titles": {
+   "en": "Proxima's plotted orbit and velocity table have opposite signs for Galactic V"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-100312",
+  "up": "wide-proxima-phase",
+  "uses": [
+   "wide-proxima-phase"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "Vbox.csv",
+   "apsides.csv",
+   "assignments.csv",
+   "best_fits.csv",
+   "boxes.csv",
+   "boxes.py",
+   "camera.csv",
+   "camera.py",
+   "claim.json",
+   "compare.py",
+   "errors.csv",
+   "jacobian.csv",
+   "local.csv",
+   "mc.csv",
+   "orbit.png",
+   "plot.py",
+   "positions.csv",
+   "readplots.py",
+   "sky_fits.csv",
+   "skyfit.py",
+   "space.py",
+   "stars.csv",
+   "states.csv",
+   "stress.csv",
+   "triangulate.py",
+   "triangulated.csv",
+   "uncertainty.csv",
+   "uncertainty.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-proxima-vector.md"
  }
 ]

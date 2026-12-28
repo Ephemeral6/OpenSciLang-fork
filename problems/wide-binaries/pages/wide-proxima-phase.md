@@ -142,6 +142,12 @@ On a Newtonian ellipse, if e is eccentricity and x is the cosine of eccentric an
 
 `python3 tools/hub.py replay wide-proxima-phase`
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](wide-proxima-vector.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 10:03 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

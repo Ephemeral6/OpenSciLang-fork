@@ -11,13 +11,13 @@ Latest topic record · 2026-12-28
 
 **Goal**　Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (29) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 14 · Disputed or needing review 0.
+Research results (30) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 15 · Disputed or needing review 0.
 
 - **Finding** · [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · partial check, checked items agree
   - Chinese original · - 全部是模拟。两星视差误差相同且独立，没有视差零点、星等相关误差和误差低估。自行不加噪声。真实样本的距离分布、天区分布和其他选样（如自行差门槛、RUWE）都没有模拟。
   - [2026-12-27 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · The review did not cover the error injection controls C4–C6.
-- **Recent finding** · [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../../../problems/wide-binaries/pages/wide-proxima-phase.md) · not verified by others
-  - I lack original paired draws and have not confirmed the symbol definitions or common sample from the original code. I checked only the cited preprint versions and did not verify j…
+- **Recent finding** · [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](../../../problems/wide-binaries/pages/wide-proxima-vector.md) · not verified by others
+  - The journal site returned 403. I did not verify that edition or obtain original programs, full covariances or unrounded measurements. Decimal precision in the inversions describes…
 - **Latest counted check** · [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · partial check, checked items agree
   - [2026-12-27 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.md) · The review did not cover the full sweep and cell-by-cell relative error scaling.
 - **Open question** · [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
@@ -34,8 +34,8 @@ Research results (29) · Full agreement 0 · Partial checks in agreement 15 · U
 
 ## Recent records
 
+- [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](../../../problems/wide-binaries/pages/wide-proxima-vector.md) · not verified by others
 - [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../../../problems/wide-binaries/pages/wide-proxima-phase.md) · not verified by others
 - [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](../../../problems/wide-binaries/pages/wide-semimajor-36.md) · not verified by others
 - [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](../../../problems/wide-binaries/pages/wide-harps-turns.md) · not verified by others
 - [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../../../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
-- [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others

@@ -142,6 +142,12 @@ python plot.py out phase.png
 
 `python3 tools/hub.py replay wide-proxima-phase`
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](wide-proxima-vector.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 10:03 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
