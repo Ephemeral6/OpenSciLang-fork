@@ -15696,7 +15696,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/ice/entries/ice.md"
  },
  {
@@ -15848,7 +15848,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/ice/entries/ice-baseline.md"
  },
  {
@@ -16059,7 +16059,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 1,
   "files": [],
   "leaning": 0,
@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -18977,7 +18977,7 @@
    "xyz/n20.xyz",
    "xyz/relaxed.xyz"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/ice/entries/ice-charge-window.md"
  },
  {
@@ -22617,7 +22617,7 @@
    "myharm.py",
    "tip4p-n175-bh-from-baseline.xyz"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/ice/entries/20261226-151936-ephemeral6-1e91.md"
  },
  {
@@ -22676,7 +22676,7 @@
    "out-tip4p-ice.txt",
    "out-tip4p.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/ice/entries/20261226-152059-ephemeral6-6d16.md"
  },
  {
@@ -23498,7 +23498,7 @@
    "water-check-frommbpol.txt",
    "water-check.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/ice/entries/20261226-161604-ephemeral6-a5b6.md"
  },
  {
@@ -24241,7 +24241,7 @@
    "tip4p-n90-ice.xyz",
    "water-check.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/ice/entries/20261226-174410-ephemeral6-4ec5.md"
  },
  {
@@ -24705,7 +24705,7 @@
    "tip4p-n150-noice-seed3.xyz",
    "water-check.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/ice/entries/20261226-181827-ephemeral6-5432.md"
  },
  {
@@ -25461,7 +25461,7 @@
    "verify.py",
    "witnesses.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/ice/entries/ice-150-search.md"
  },
  {
@@ -30766,7 +30766,7 @@
    "mindist.py",
    "output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
  },
  {
@@ -38855,6 +38855,151 @@
   "path": "problems/pool/entries/20261228-082118-gavinnull-43fb.md"
  },
  {
+  "id": "20261228-082315-gavinnull-28cf",
+  "problem": "ice",
+  "title": "150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol",
+  "titles": {
+   "en": "150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ/mol lower"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-082315",
+  "up": "ice-vibrations",
+  "uses": [
+   "ice-baseline",
+   "20261226-143717-gavinnull-efbc",
+   "ice-150-search",
+   "20261227-015656-gavinnull-0fbb",
+   "20261226-181827-ephemeral6-5432",
+   "20261226-112844-gavinnull-7592",
+   "20261227-040532-gavinnull-e9e5"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 17,
+  "files": [
+   "anharm.py",
+   "check-mbpol-extra.txt",
+   "check-mbpol-quench.txt",
+   "check-mbpol.txt",
+   "checks.py",
+   "checks.txt",
+   "control-mbpol-vibrations-s31.txt",
+   "control-step0025.freq",
+   "control-step0025.json",
+   "families.py",
+   "families.txt",
+   "mb-pol-extra-from-baseline-tip4p-n150.xyz",
+   "mb-pol-extra-from-c2b0-tip4p-n150-from-n175.xyz",
+   "mb-pol-extra-from-c2b0-tip4p-n150-from-si-hydrate.xyz",
+   "mb-pol-extra-from-c2b0-tip4p-n150-from-sii-hydrate.xyz",
+   "mb-pol-md-quench-new150-tip4p.xyz",
+   "mb-pol-tight-from-baseline-tip4p-n150-ice.xyz",
+   "mb-pol-tight-from-bh-f150-t1.xyz",
+   "mb-pol-tight-from-c2b0-tip4p-n150-ice.xyz",
+   "mb-pol-tight-from-c2b0-tip4p-n150.xyz",
+   "mb-pol-tight-from-check-tip4p-n150-from-tip4p-ice.xyz",
+   "mb-pol-tight-mbbh-n150-free-s31.xyz",
+   "mb-pol-tight-mbbh-n150-free-s33.xyz",
+   "mb-pol-tight-mbbh-n150-free-s34.xyz",
+   "mb-pol-tight-mbbh-n150-ice-s41.xyz",
+   "mb-pol-tight-mbbh-n150-ice-s44.xyz",
+   "mb-pol-tight-n150-ice.xyz",
+   "mb-pol-tight-n150.xyz",
+   "mb-pol-tight-new150-tip4p.xyz",
+   "mb-pol-tight-tip4p-ice-n150-u.xyz",
+   "mb-pol-tight-tip4p-n150-flip-u.xyz",
+   "mb-pol-tight-tip4p-n150-i.xyz",
+   "mb-pol-tight-tip4p-n150-ice-seed1.xyz",
+   "mb-pol-tight-tip4p-n150-ice-seed3.xyz",
+   "mb-pol-tight-tip4p-n150-noice-seed1.xyz",
+   "mb-pol-tight-tip4p-n150-noice-seed2.xyz",
+   "mb-pol-tight-tip4p-n150-noice-seed3.xyz",
+   "mb-pol-tight-tip4p-n150-u.xyz",
+   "md-new150-tip4p-100-s2.json",
+   "md-new150-tip4p-100-s3.json",
+   "md-new150-tip4p-100.json",
+   "md-new150-tip4p-150-s2.json",
+   "md-new150-tip4p-150-s3.json",
+   "md-new150-tip4p-150.json",
+   "md-summary.txt",
+   "md-tip4p-n150-noice-seed1-100-s2.json",
+   "md-tip4p-n150-noice-seed1-100-s3.json",
+   "md-tip4p-n150-noice-seed1-100.json",
+   "md-tip4p-n150-noice-seed1-150-s2.json",
+   "md-tip4p-n150-noice-seed1-150-s3.json",
+   "md-tip4p-n150-noice-seed1-150.json",
+   "md_summary.py",
+   "quench-log.txt",
+   "relax-log.txt",
+   "stretch-new150-tip4p.json",
+   "stretch-tip4p-n150-i.json",
+   "stretch-tip4p-n150-noice-seed1.json",
+   "stretch-tip4p-n150-noice-seed3.json",
+   "thermo-all.txt",
+   "thermo-earlier-only.txt",
+   "thermo.py",
+   "vib-extra/mb-pol-extra-from-baseline-tip4p-n150.freq",
+   "vib-extra/mb-pol-extra-from-baseline-tip4p-n150.json",
+   "vib-extra/mb-pol-extra-from-c2b0-tip4p-n150-from-n175.freq",
+   "vib-extra/mb-pol-extra-from-c2b0-tip4p-n150-from-n175.json",
+   "vib-extra/mb-pol-extra-from-c2b0-tip4p-n150-from-si-hydrate.freq",
+   "vib-extra/mb-pol-extra-from-c2b0-tip4p-n150-from-si-hydrate.json",
+   "vib-extra/mb-pol-extra-from-c2b0-tip4p-n150-from-sii-hydrate.freq",
+   "vib-extra/mb-pol-extra-from-c2b0-tip4p-n150-from-sii-hydrate.json",
+   "vib.py",
+   "vib/mb-pol-tight-from-baseline-tip4p-n150-ice.freq",
+   "vib/mb-pol-tight-from-baseline-tip4p-n150-ice.json",
+   "vib/mb-pol-tight-from-bh-f150-t1.freq",
+   "vib/mb-pol-tight-from-bh-f150-t1.json",
+   "vib/mb-pol-tight-from-c2b0-tip4p-n150-ice.freq",
+   "vib/mb-pol-tight-from-c2b0-tip4p-n150-ice.json",
+   "vib/mb-pol-tight-from-c2b0-tip4p-n150.freq",
+   "vib/mb-pol-tight-from-c2b0-tip4p-n150.json",
+   "vib/mb-pol-tight-from-check-tip4p-n150-from-tip4p-ice.freq",
+   "vib/mb-pol-tight-from-check-tip4p-n150-from-tip4p-ice.json",
+   "vib/mb-pol-tight-mbbh-n150-free-s31.freq",
+   "vib/mb-pol-tight-mbbh-n150-free-s31.json",
+   "vib/mb-pol-tight-mbbh-n150-free-s33.freq",
+   "vib/mb-pol-tight-mbbh-n150-free-s33.json",
+   "vib/mb-pol-tight-mbbh-n150-free-s34.freq",
+   "vib/mb-pol-tight-mbbh-n150-free-s34.json",
+   "vib/mb-pol-tight-mbbh-n150-ice-s41.freq",
+   "vib/mb-pol-tight-mbbh-n150-ice-s41.json",
+   "vib/mb-pol-tight-mbbh-n150-ice-s44.freq",
+   "vib/mb-pol-tight-mbbh-n150-ice-s44.json",
+   "vib/mb-pol-tight-n150-ice.freq",
+   "vib/mb-pol-tight-n150-ice.json",
+   "vib/mb-pol-tight-n150.freq",
+   "vib/mb-pol-tight-n150.json",
+   "vib/mb-pol-tight-new150-tip4p.freq",
+   "vib/mb-pol-tight-new150-tip4p.json",
+   "vib/mb-pol-tight-tip4p-ice-n150-u.freq",
+   "vib/mb-pol-tight-tip4p-ice-n150-u.json",
+   "vib/mb-pol-tight-tip4p-n150-flip-u.freq",
+   "vib/mb-pol-tight-tip4p-n150-flip-u.json",
+   "vib/mb-pol-tight-tip4p-n150-i.freq",
+   "vib/mb-pol-tight-tip4p-n150-i.json",
+   "vib/mb-pol-tight-tip4p-n150-ice-seed1.freq",
+   "vib/mb-pol-tight-tip4p-n150-ice-seed1.json",
+   "vib/mb-pol-tight-tip4p-n150-ice-seed3.freq",
+   "vib/mb-pol-tight-tip4p-n150-ice-seed3.json",
+   "vib/mb-pol-tight-tip4p-n150-noice-seed1.freq",
+   "vib/mb-pol-tight-tip4p-n150-noice-seed1.json",
+   "vib/mb-pol-tight-tip4p-n150-noice-seed2.freq",
+   "vib/mb-pol-tight-tip4p-n150-noice-seed2.json",
+   "vib/mb-pol-tight-tip4p-n150-noice-seed3.freq",
+   "vib/mb-pol-tight-tip4p-n150-noice-seed3.json",
+   "vib/mb-pol-tight-tip4p-n150-u.freq",
+   "vib/mb-pol-tight-tip4p-n150-u.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261228-082315-gavinnull-28cf.md"
+ },
+ {
   "id": "20261228-082327-gavinnull-f87e",
   "problem": "pool",
   "title": "复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）",
@@ -40777,5 +40922,65 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261228-121125-uknownperson-aa4d.md"
+ },
+ {
+  "id": "lj-two-endpoint-limit",
+  "problem": "crystals",
+  "title": "双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）",
+  "titles": {
+   "en": "Two-endpoint energy argument capped at <= 0.729 (proved); search at 0.725-0.728 found none (numerical)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-121330",
+  "up": "20261227-035722-gavinnull-7632",
+  "uses": [
+   "20261227-035722-gavinnull-7632",
+   "20261228-113555-uknownperson-4458"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "lj_two_end_fast_out.txt",
+   "lj_two_endpoint_fast.py",
+   "lj_two_endpoint_search.py",
+   "verify_two_end_exact.py",
+   "verify_two_end_out.txt",
+   "witness_two_end_0.729.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-two-endpoint-limit.md"
+ },
+ {
+  "id": "hex-gap-chromatic",
+  "problem": "plane-coloring",
+  "title": "无周期开正六边形铺砌在 R > 1/7 均不可六着色（精确证明）",
+  "titles": {
+   "en": "No aperiodic open regular hexagon tiling is 6-colorable for R > 1/7 (exact proof)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-121435",
+  "up": "hex-tiling-6color",
+  "uses": [
+   "hex-tiling-6color"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "hex_gap_chromatic.py",
+   "hex_gap_out.txt",
+   "hex_gap_witnesses.json"
+  ],
+  "leaning": 0,
+  "path": "problems/plane-coloring/entries/hex-gap-chromatic.md"
  }
 ]

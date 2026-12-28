@@ -44,8 +44,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["No lattice 6-coloring of the regular hexagonal tiling exists general…<br/>Follow-up records: 1"]
-  e1["Can six colors cover the plane?<br/>Follow-up records: 3"]
+  e0["No lattice 6-coloring of the regular hexagonal tiling exists general…<br/>Follow-up records: 2"]
+  e1["Can six colors cover the plane?<br/>Follow-up records: 4"]
   e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -65,6 +65,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](pages/hex-gap-chromatic.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:14 |
 | [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](pages/udg-exact-gadgets.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:08 |
 | [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](pages/voronoi-6color-exact.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:01 |
 | [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](pages/hex-tiling-6color.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 11:48 |

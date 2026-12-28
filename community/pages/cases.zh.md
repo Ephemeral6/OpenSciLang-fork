@@ -152,7 +152,7 @@
 
 ### 公开征集与分歧
 
-- [振动和温度是否使小团簇更容易成为冰？](../../problems/ice/pages/ice-vibrations.zh.md) · 待研究
+- [振动和温度是否使小团簇更容易成为冰？](../../problems/ice/pages/ice-vibrations.zh.md) · 研究中
 - [能否在不损失准确度的情况下加快 MB-pol？](../../problems/ice/pages/ice-speed.zh.md) · 待研究
 - [没有冰的团簇中，最强的竞争者是什么结构？](../../problems/ice/pages/ice-rivals.zh.md) · 研究中
 - [从多少个分子开始，有冰的团簇能量更低？](../../problems/ice/pages/ice-range.zh.md) · 研究中

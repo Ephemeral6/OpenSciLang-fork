@@ -35,9 +35,9 @@ Earlier note · With one example per group, the method used nearby signs and the
 
 Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
 
-Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 0.
+Research results (4) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 0.
 
-Finding · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
+Finding · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
 
 [Requirements and records](../../problems/plane-coloring/README.md) · [Read the guide and find a task](topics/plane-coloring.md)
 
@@ -45,7 +45,7 @@ Finding · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints
 
 Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (14) · Full agreement 0 · Partial checks in agreement 9 · Unchecked 5 · Disputed or needing review 0.
+Research results (15) · Full agreement 0 · Partial checks in agreement 9 · Unchecked 6 · Disputed or needing review 0.
 
 Finding · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../../problems/ice/pages/ice-150-search.md) · partial check, checked items agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-28 · [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
+- 2026-12-28 · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

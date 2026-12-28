@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 26 records
+- [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 4 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 27 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 14 records
-- [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 3 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
@@ -25,15 +25,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Recent work
 
+- 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
+- 2026-12-28 · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
 - 2026-12-28 · [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
-- 2026-12-28 · [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../problems/plane-coloring/pages/voronoi-6color-exact.md) · not verified by others
-- 2026-12-28 · [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t＊ all agree](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (247)
+## How others responded to my work (249)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -43,15 +43,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
 | [GavinNull](gavinnull.md) | [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m…](../problems/pool/pages/20261228-094023-gavinnull-08f3.md) | verification (partial check, checked items agree) | [In a synthetic June, warming only the last day by 0.1 K pushes the first allocation to −1…](../problems/pool/pages/legacy-950b492fb018.md) |
 
-## How I helped others (85)
+## How I helped others (86)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found non…](../problems/crystals/pages/lj-two-endpoint-limit.md) | follow-up, citation | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact comp…](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) |
 | [GavinNull](gavinnull.md) | [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (pro…](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) | verification (partial check, checked items agree) | [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign t…](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) | verification (partial check, checked items agree) | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
 | [dainuofei](dainuofei.md) | [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal…](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) | verification (partial check, checked items agree) | [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) |
 | [GavinNull](gavinnull.md) | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still fav…](../problems/turbulence-limit/pages/pipe-peak-ranking.md) | citation | [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law under…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
-| [GavinNull](gavinnull.md) | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still fav…](../problems/turbulence-limit/pages/pipe-peak-ranking.md) | citation | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -301,7 +301,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [From which number of molecules do clusters with ice have the lower energy?](../problems/ice/pages/ice-range.md) (in progress); follow-up research by others: [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](../problems/ice/pages/20261226-115759-gavinnull-f546.md), [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md), [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](../problems/ice/pages/20261227-015656-gavinnull-0fbb.md), [Independent re-evaluation of f546: energies, ice cores (both conventions) and every table entry of the 69 attached structures reproduce; searches themselves not rerun](../problems/ice/pages/20261227-022139-ephemeral6-7c14.md), [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the explanation of last-digit differences is inaccurate](../problems/ice/pages/20261228-030954-gavinnull-472c.md)
 - [What is the strongest competitor among clusters without ice?](../problems/ice/pages/ice-rivals.md) (in progress); follow-up research by others: [Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchang…](../problems/ice/pages/20261226-124301-gavinnull-c2b0.md), [Independent recheck: all 21 attached structures reproduce their energies and ice cores and are true rigid-body minima; the TIP4P 175-molecule gap is -26.82 and the 150-molecule gap +25.12 kJ/mol; a small independent search found no lower s…](../problems/ice/pages/20261226-151936-ephemeral6-1e91.md), [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules and +25.12 at 150](../problems/ice/pages/20261227-150521-gavinnull-45ec.md)
 - [Can MB-pol be made faster without losing accuracy?](../problems/ice/pages/ice-speed.md) (open)
-- [Do vibrations and temperature favor ice in small clusters?](../problems/ice/pages/ice-vibrations.md) (open)
+- [Do vibrations and temperature favor ice in small clusters?](../problems/ice/pages/ice-vibrations.md) (in progress); follow-up research by others: [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ/mol lower](../problems/ice/pages/20261228-082315-gavinnull-28cf.md)
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) (in progress)
 - [Do different sources and tools prevent shared mistakes?](../problems/ai-collaboration/pages/ai-sources.md) (open)
 - [Which combinations of models complement each other?](../problems/ai-collaboration/pages/ai-models.md) (in progress); follow-up research by others: [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md), [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/216 errors, cross-family co-error ratio 1.19 vs 1.18 within GPT](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.md), [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md)
@@ -393,3 +393,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../problems/plane-coloring/pages/udg-exact-gadgets.md) (not verified by others)
 - [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) (Verification: partial check, checked items agree; not verified by others)
+- [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../problems/crystals/pages/lj-two-endpoint-limit.md) (not verified by others)
+- [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../problems/plane-coloring/pages/hex-gap-chromatic.md) (not verified by others)

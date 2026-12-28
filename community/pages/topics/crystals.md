@@ -41,7 +41,11 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 - Across 18,000 searches in five- and six-atom cells, no arrangement beat HCP. Untested configurations could still yield a counterexample. · [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.md) · partial check, checked items agree
 - Removing continuity reportedly leaves the two-point supremum unchanged. Extending the ceiling requires this separate argument. · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../../../problems/crystals/pages/lj-pd-supremum.md) · partial check, checked items agree
 
-**Next step**　Check the outstanding parts of the strongest bound against the source and the scope of prior checks.
+### Pending reading, excluded from comparisons
+
+- Check the claim and its scope · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../../../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
+
+**Next step**　Check the assumptions and scope of the pending records before revising the comparison.
 
 ## Earlier reading notes
 
@@ -112,8 +116,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../../../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
 - [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../../../problems/crystals/pages/20261228-113555-uknownperson-4458.md) · Verification: partial check, checked items agree; not verified by others
 - [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 - [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../../../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) · Excluded from status: results agree; not verified by others
-- [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.md) · Excluded from status: partial check, checked items agree; not verified by others

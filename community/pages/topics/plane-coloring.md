@@ -11,15 +11,16 @@ Latest topic record · 2026-12-28
 
 **Goal**　Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
 
-Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 0.
+Research results (4) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 0.
 
-- **Finding** · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../../../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
-  - All five graphs satisfy ＄＼chi ＼le 4＄ and do not establish a new lower bound ruling out 4- or 5-colorings of the full plane; they serve as a verifiable exact building-block library…
+- **Finding** · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../../../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
+  - The UNSAT conclusions are cross-checked by two independently implemented pure Python backtracking solvers (Solver A and Solver B differ in data structures and symmetry breaking), …
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/plane-coloring/pages/udg-exact-gadgets.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/plane-coloring/pages/hex-gap-chromatic.md)
 
 ## Recent records
 
+- [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../../../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
 - [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../../../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
 - [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../../../problems/plane-coloring/pages/voronoi-6color-exact.md) · not verified by others
 - [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../../../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others
