@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [Reproduced: the fracture mechanics editorial has only two inline stress notations and no reproducible rule; the disc Eq. (1) comes from its reference ［11］](../../problems/pool/pages/20261228-075646-gavinnull-872c.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](../../problems/pool/pages/20261228-075019-gavinnull-93e7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Verification holds: at r=3/4 the minimum after one step from a central unit pulse is −1/2, and the mass and energy identities hold exactly](../../problems/pool/pages/20261228-075000-gavinnull-2062.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
