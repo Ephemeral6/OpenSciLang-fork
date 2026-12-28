@@ -1,0 +1,41 @@
+[0] Python 3.12.3 Linux ('glibc', '2.39')
+[1] n1*h1 - n2*h2 = R*(n1*sin(theta1) - n2*sin(theta2))  (R*(Snell residual))
+    h2 = R*n1*sin(theta1)/n2 ; h2 <= R  <=>  n1*R*sin(theta1) <= n2*R
+[2] threshold n1/n2 for TIR at 45 deg = 1/sin45 = 1.4142135623730951
+    water         n1=1.333   n2=1.0       n1*h1=0.942573  precondition n1*h1<=n2*R: True
+    water         n1=1.333   n2=1.000293  n1*h1=0.942573  precondition n1*h1<=n2*R: True
+    fused silica  n1=1.458   n2=1.0       n1*h1=1.030962  precondition n1*h1<=n2*R: False
+    fused silica  n1=1.458   n2=1.000293  n1*h1=1.030962  precondition n1*h1<=n2*R: False
+    crown BK7     n1=1.5168  n2=1.0       n1*h1=1.072540  precondition n1*h1<=n2*R: False
+    crown BK7     n1=1.5168  n2=1.000293  n1*h1=1.072540  precondition n1*h1<=n2*R: False
+    generic glass n1=1.5     n2=1.0       n1*h1=1.060660  precondition n1*h1<=n2*R: False
+    generic glass n1=1.5     n2=1.000293  n1*h1=1.060660  precondition n1*h1<=n2*R: False
+    flint SF11    n1=1.785   n2=1.0       n1*h1=1.262186  precondition n1*h1<=n2*R: False
+    flint SF11    n1=1.785   n2=1.000293  n1*h1=1.262186  precondition n1*h1<=n2*R: False
+[3] ball, speed halved: rebound iff sin(theta1) > 1/2, i.e. theta1 > 30.000000 deg from the normal HB
+    theta1=20 deg  h2/R=0.684040  passes=True
+    theta1=30 deg  h2/R=1.000000  passes=True
+    theta1=31 deg  h2/R=1.030076  passes=False
+    theta1=45 deg  h2/R=1.414214  passes=False
+    theta1=60 deg  h2/R=1.732051  passes=False
+[4] 200000 random n in [1.01,3]: n*sin(asin(1/n)) > 1 in 978 cases, math.asin ValueError in 978
+    example n=2.0534819031307 theta_c=0.5086261328523176  n*sin(theta_c)=1.0000000000000002  (1+2.220e-16)
+    control: math.asin(1.0) = 1.5707963267948966
+    clamped: asin(min(1, x)) for the example = 1.5707963267948966
+[5a] air->water 3:4, R=100, h1=87: n1*h1 = 261 <= n2*R = 400 ; h2 = 261/4 = 65.25 ; integer division 4*(261//4) = 260
+     theta2(h1=87) = 40.7304 deg
+     exact 60 deg: sin theta2 = 0.649519, theta2 = 40.5054 deg
+     h1 in 0..100 solvable: 101
+[5b] glass->air 3:2, 45 deg: 1.5*sin45 = 1.0607; h1=71: 3*71=213 vs 2*100=200
+     critical angle asin(2/3) = 41.8103 deg
+     solvable h1: 0..66 (67 values), unsolvable 34
+[5c] (a/100)*sin(asin((b/100)/(a/100)))/(b/100) > 1: (79401, 3029, (14, 11))
+     a*sin(asin(b/a))/b > 1: (79401, 3294, (25, 7))
+     n1=0.13, n2=0.11: 0.9999999999999999
+     exact rational: 13/100 * 11/13 == 11/100 -> True
+[5d] n=1.5 angle ratio vs sine ratio:
+     theta1=10  angle ratio=1.5043  sine ratio=1.5000
+     theta1=30  angle ratio=1.5407  sine ratio=1.5000
+     theta1=60  angle ratio=1.7014  sine ratio=1.5000
+     theta1=80  angle ratio=1.9495  sine ratio=1.5000
+[5e] 255*255 = 65025 <= 65535 (u16 max): True
