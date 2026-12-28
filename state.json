@@ -3201,7 +3201,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39282,6 +39282,34 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-085616-gavinnull-a54a.md"
+ },
+ {
+  "id": "20261228-085736-gavinnull-05be",
+  "problem": "pool",
+  "title": "复核一致：v3 式（7）与图 2 均给出 −1 边带较短、+1 边带约为其 3 倍",
+  "titles": {
+   "en": "Check agrees: v3 Eq. (7) and Fig. 2 both give a shorter −1 sideband length, with +1 about 3 times longer"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-085736",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-310b135b43fd",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cwe_check.py",
+   "cwe_check_out.txt",
+   "extras.py",
+   "extras_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-085736-gavinnull-05be.md"
  },
  {
   "id": "20261228-085739-gavinnull-18d5",

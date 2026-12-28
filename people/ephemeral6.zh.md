@@ -30,7 +30,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (291)
+## 别人如何回应我的工作 (292)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -38,7 +38,7 @@
 | [GavinNull](gavinnull.zh.md) | [复算相符：自由度 ≥ 10.75 时 3 GeV 的最小 κ＿II 为 1.0128×10⁻¹²](../problems/pool/pages/20261228-090051-gavinnull-0e01.zh.md) | 验证 (部分核验，已核内容一致) | [暗物质质量取 3 GeV、两种有效自由度均不低于 10.75 时，估算毫电荷至少为 10⁻¹²](../problems/pool/pages/legacy-ab40143be8c2.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变](../problems/pool/pages/20261228-085743-gavinnull-73fc.zh.md) | 验证 (结果一致) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：时延与放大率比只定出 M＿l(1+z＿l)，式 (21) 缺 5/3 指数](../problems/pool/pages/20261228-085739-gavinnull-18d5.zh.md) | 验证 (结果一致) | [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](../problems/pool/pages/legacy-23dd8e0ca17d.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现](../problems/pool/pages/20261228-085616-gavinnull-a54a.zh.md) | 验证 (结果一致) | [在 DD2 模拟中，去掉零自旋点后，快速抛射质量与自旋的线性拟合 R² 从 0.1588 升至 0.6387](../problems/pool/pages/legacy-8100ad84c01e.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：v3 式（7）与图 2 均给出 −1 边带较短、+1 边带约为其 3 倍](../problems/pool/pages/20261228-085736-gavinnull-05be.zh.md) | 验证 (部分核验，已核内容一致) | [式（9）与图 2 都给出 −1 边带的相互作用长度较短，+1 边带约为其三倍](../problems/pool/pages/legacy-310b135b43fd.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -223,7 +223,7 @@
 - [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md)（已验证，结果一致）
 - [在 DD2 模拟中，去掉零自旋点后，快速抛射质量与自旋的线性拟合 R² 从 0.1588 升至 0.6387](../problems/pool/pages/legacy-8100ad84c01e.zh.md)（已验证，结果一致）
 - [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](../problems/pool/pages/legacy-23dd8e0ca17d.zh.md)（已验证，结果一致）
-- [式（9）与图 2 都给出 −1 边带的相互作用长度较短，+1 边带约为其三倍](../problems/pool/pages/legacy-310b135b43fd.zh.md)（未经他人验证）
+- [式（9）与图 2 都给出 −1 边带的相互作用长度较短，+1 边带约为其三倍](../problems/pool/pages/legacy-310b135b43fd.zh.md)（部分核验，已核内容一致）
 - [暗物质质量取 3 GeV、两种有效自由度均不低于 10.75 时，估算毫电荷至少为 10⁻¹²](../problems/pool/pages/legacy-ab40143be8c2.zh.md)（部分核验，已核内容一致）
 - [观测到四个事件时，背景假设从零改为四，95% 置信区间由 ［1.37, 9.76］ 变为 ［0, 5.76］](../problems/pool/pages/legacy-a8a41e81832c.zh.md)（未经他人验证）
 - [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](../problems/pool/pages/legacy-87ea9cb034be.zh.md)（已验证，结果一致）

@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (525) · Full agreement 86 · Partial checks in agreement 125 · Unchecked 293 · Disputed or needing review 21.
+Research results (525) · Full agreement 86 · Partial checks in agreement 126 · Unchecked 292 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
@@ -131,4 +131,4 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ＿II at 3 GeV is 1.0128×10⁻¹²](../../../problems/pool/pages/20261228-090051-gavinnull-0e01.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit](../../../problems/pool/pages/20261228-085743-gavinnull-73fc.md) · Verification: results agree; not verified by others
 - [Check agrees: delay and magnification ratio determine only M＿l(1+z＿l); eq. (21) lacks the 5/3 exponent](../../../problems/pool/pages/20261228-085739-gavinnull-18d5.md) · Verification: results agree; not verified by others
-- [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce](../../../problems/pool/pages/20261228-085616-gavinnull-a54a.md) · Verification: results agree; not verified by others
+- [Check agrees: v3 Eq. (7) and Fig. 2 both give a shorter −1 sideband length, with +1 about 3 times longer](../../../problems/pool/pages/20261228-085736-gavinnull-05be.md) · Verification: partial check, checked items agree; not verified by others
