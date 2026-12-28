@@ -121,7 +121,46 @@ def wrong_account(match, author, author_id):
     return match[2].lower() != author.lower()
 
 
-def review_edit(mb, commit, parent, mails, can_review):
+def scope_edit(parent, commit, paths):
+    """Filling a missing scope or narrowing a full check requires manual review in its own right."""
+    sources = [m for p in paths if (m := ENTRY_PATH.fullmatch(p))]
+    if len(sources) != 1:
+        return False
+    source = sources[0][0]
+    topic, xid = sources[0].groups()
+    translations = set(paths) - {source}
+    if not translations <= {f"problems/{topic}/translations/{xid}.{lang}.md" for lang in ("zh", "en")}:
+        return False
+
+    def split(ref, path):
+        # Compare the remaining bytes, including comments, ordering and the entire body.
+        data = git("cat-file", "blob", f"{ref}:{path}", binary=True)
+        if len(data) > MAX_BYTES:
+            raise ValueError
+        prefix, end, body = re.split(rb"(\r?\n---\r?\n)", data, maxsplit=1)
+        head = parse((prefix + end).decode("utf-8"))[0]
+        fields = (b"coverage:", b"unchecked:") if path == source else (b"unchecked:",)
+        return head, ([line for line in prefix.split(b"\n") if not line.startswith(fields)], end, body)
+
+    try:
+        old, before = split(parent, source)
+        new, after = split(commit, source)
+        allowed = ((None, "full"), (None, "partial"), ("full", "partial"))
+        if (before != after or old.get("result") != "holds" or not old.get("about")
+                or "unchecked" in old or (old.get("coverage"), new.get("coverage")) not in allowed
+                or (new.get("coverage") == "partial") != bool(new.get("unchecked"))):
+            return False
+        for path in translations:
+            old_tr, before = split(parent, path)
+            new_tr, after = split(commit, path)
+            if before != after or "unchecked" in old_tr or not new_tr.get("unchecked"):
+                return False
+    except ValueError:
+        return False
+    return True
+
+
+def review_edit(mb, commit, parent, mails, can_review, pending):
     """Only flag a follow-up edit for manual review. Git metadata cannot authorize a merge."""
     if not can_review or parent == mb or mails[0] != mails[1]:
         return False
@@ -133,13 +172,14 @@ def review_edit(mb, commit, parent, mails, can_review):
     if not diff or any(st != "M" or p not in before or not p.endswith(".md")
                        for st, p in zip(diff[::2], diff[1::2])):
         return False
-    return can_review(who[2], int(who[1]))
+    return (pending or scope_edit(parent, commit, diff[1::2])) and can_review(who[2], int(who[1]))
 
 
 def history(mb, head, paths, author, moved, author_id, human, can_review):
     """合并后每个提交都会公开，因此逐个检查作者、删除过的文件和密钥。moved 为 {原作者: 代为搬入的记录编号}。"""
     out, again = [], tr("请运行 python3 tools/hub.py submit，它会将改动合并为一个提交后重新推送", "Run python3 tools/hub.py submit, which combines the changes into one commit and pushes again")
     commits = git("rev-list", f"{mb}..{head}").split()
+    pending = bool(human)  # One scope edit cannot authorize unrelated edits in the same history.
     if len(commits) > MAX_COMMITS:
         return [tr(f"包含 {len(commits)} 个提交，上限为 {MAX_COMMITS} 个。{again}", f"The branch contains {len(commits)} commits; the limit is {MAX_COMMITS}. {again}")]
     size = int(git("rev-list", "--disk-usage", "--objects", f"{mb}..{head}"))
@@ -152,7 +192,7 @@ def history(mb, head, paths, author, moved, author_id, human, can_review):
             continue
         actors = mails[1:] if moved_commit(c, mails, author, moved, author_id) else mails
         if author and any((who := NOREPLY.fullmatch(m)) and wrong_account(who, author, author_id) for m in actors):
-            if human and review_edit(mb, c, parents, mails, can_review):
+            if review_edit(mb, c, parents, mails, can_review, pending):
                 human.append(tr(f"提交 {c[:10]} 另有维护者署名，请核对身份和修改内容。",
                                 f"Commit {c[:10]} names another maintainer. Review the identity and edits."))
             else:
