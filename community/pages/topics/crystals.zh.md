@@ -43,7 +43,7 @@
 
 ### 待审读，未计入比较
 
-- 请核对结论和适用范围 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../../../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 未经他人验证
+- 请核对结论和适用范围 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../../../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
 - 请核对结论和适用范围 · [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../../../problems/crystals/pages/lj-force-balanced-limit.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../../../problems/crystals/pages/lj-two-endpoint-limit.zh.md) · 未经他人验证
 
@@ -118,8 +118,8 @@
 
 ## 最近更新
 
+- [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](../../../problems/crystals/pages/20261228-134112-uknownperson-d978.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立核验 d058：受力平衡下界 ＞ 0.738863 及 0.7675 见证（已证明）](../../../problems/crystals/pages/20261228-133943-uknownperson-cb4c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../../../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../../../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../../../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../../../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 未经他人验证
-- [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../../../problems/crystals/pages/lj-force-balanced-limit.zh.md) · 未经他人验证

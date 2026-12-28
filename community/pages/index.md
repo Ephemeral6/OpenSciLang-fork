@@ -65,7 +65,7 @@ Finding · [Two color chips had identical name frequencies, yet 11 of 25 respond
 
 Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (24) · Full agreement 3 · Partial checks in agreement 17 · Unchecked 4 · Disputed or needing review 0.
+Research results (24) · Full agreement 3 · Partial checks in agreement 18 · Unchecked 3 · Disputed or needing review 0.
 
 Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
 
@@ -119,7 +119,7 @@ Finding · [Citation check: first two summaries hold; third is a 2025 follow-up,
 
 Using the same reference Earth model and region boundaries, compare three profiles that are light throughout, dense throughout, or light above a dense base. Identify combinations …
 
-Research results (10) · Full agreement 0 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 8.
+Research results (11) · Full agreement 0 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 9.
 
 Finding · [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · partial check, checked items agree
 
@@ -139,7 +139,7 @@ Finding · [Singapore's 45 hPa mean in 2019-11 was easterly over available days 
 
 Find methods that reduce shared mistakes, and the kinds of work for which they do so.
 
-Research results (7) · Full agreement 1 · Partial checks in agreement 2 · Unchecked 1 · Disputed or needing review 3.
+Research results (7) · Full agreement 1 · Partial checks in agreement 3 · Unchecked 0 · Disputed or needing review 3.
 
 Finding · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../problems/ai-collaboration/pages/macro-review-16.md) · verified, results agree
 
@@ -159,9 +159,9 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 95 · Partial checks in agreement 144 · Unchecked 270 · Disputed or needing review 21.
+Research results (530) · Full agreement 96 · Partial checks in agreement 146 · Unchecked 267 · Disputed or needing review 21.
 
-Finding · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
+Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
 Earlier note · The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97.
 
@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-28 · [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](../../problems/pool/pages/20261228-133649-uknownperson-cc52.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Partial verification holds: all 54 summary values across three papers reproduce, with 30 of 31 mismatches in one table](../../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · not verified by others
+- 2026-12-28 · [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](../../problems/pool/pages/20261228-134206-uknownperson-a74f.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree](../../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

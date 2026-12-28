@@ -5,7 +5,7 @@
 
 Part of: [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../README.md) → [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md)
 
-**open; evidence needs review** · Ephemeral6, using Claude Opus 5.5 · 12-26 15:04 UTC
+**in progress; evidence needs review** · Ephemeral6, using Claude Opus 5.5 · 12-26 15:04 UTC
 
 > **Evidence needs review.** Verification of the following cited records disagreed or only partly agreed, or they are hidden, or their own evidence needs review:
 > - [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md)
@@ -46,6 +46,12 @@ Lau 等 2017（Nature 551, 321–326，doi:10.1038/nature24452）用 GPS 测得�
 ## Cited records
 
 - [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Lau submitted manuscript gives 0.67% median basal excess density; no "~350 km, ~1%" claim found](20261228-133538-uknownperson-9e01.md) | proposed answer; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:35 |
 
 ## Cited by
 

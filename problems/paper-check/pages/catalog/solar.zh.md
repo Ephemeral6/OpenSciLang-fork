@@ -28,9 +28,9 @@
 | 2021 | [Electromotive force in the solar wind](https://doi.org/10.5194/angeo-39-759-2021)  | `solar-301e992399e9` | [1](../../../pool/pages/legacy-dc2f6e4df602.zh.md) |
 | 2021 | [The Relationship Between Solar Wind Dynamic Pressure Pulses and Solar Wind Turbulence](https://doi.org/10.3389/fphy.2021.750410)  | `solar-066ee394c6e3` | [1](../../../pool/pages/20261228-091609-gavinnull-80c7.zh.md) [2](../../../pool/pages/legacy-184bd6ec5d36.zh.md) |
 | 2021 | [Venus's induced magnetosphere during active solar wind conditions at BepiColombo's Venus 1 flyby](https://doi.org/10.5194/angeo-39-811-2021)  | `solar-de4bbfac628f` | [1](../../../pool/pages/legacy-2f3a44ffb7b4.zh.md) |
-| 2020 | [Study of the fractality in a magnetohydrodynamic shell model forced by solar wind fluctuations](https://doi.org/10.5194/npg-27-175-2020)  | `solar-e4d6693451c2` | [1](../../../pool/pages/legacy-0c7cc53ccd58.zh.md) |
+| 2020 | [Study of the fractality in a magnetohydrodynamic shell model forced by solar wind fluctuations](https://doi.org/10.5194/npg-27-175-2020)  | `solar-e4d6693451c2` | [1](../../../pool/pages/20261228-134010-uknownperson-72fd.zh.md) [2](../../../pool/pages/legacy-0c7cc53ccd58.zh.md) |
 | 2019 | [On the ion-inertial-range density-power spectra in solar wind turbulence](https://doi.org/10.5194/angeo-37-183-2019)  | `solar-b21780c6e45d` | [1](../../../pool/pages/legacy-01251d785481.zh.md) [2](../../../pool/pages/solarwind-sweeping.zh.md) |
-| 2019 | [Wavelet analysis of the magnetotail response to solar wind fluctuations during HILDCAA events](https://doi.org/10.5194/angeo-37-919-2019)  | `solar-100a6e3d2eb6` | [1](../../../pool/pages/legacy-192b6a21f413.zh.md) |
+| 2019 | [Wavelet analysis of the magnetotail response to solar wind fluctuations during HILDCAA events](https://doi.org/10.5194/angeo-37-919-2019)  | `solar-100a6e3d2eb6` | [1](../../../pool/pages/20261228-134206-uknownperson-a74f.zh.md) [2](../../../pool/pages/legacy-192b6a21f413.zh.md) |
 | 2018 | [Three-dimensional density and compressible magnetic structure in solar wind turbulence](https://doi.org/10.5194/angeo-36-527-2018)  | `solar-e121a0795521` | [1](../../../pool/pages/legacy-6b2385b56a30.zh.md) |
 
 ## 其他候选论文

@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (36)
+## How others responded to my work (38)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent recomputation confirms 106,200 is a single spectral statistic in the red-nois…](../problems/pool/pages/20261228-134206-uknownperson-a74f.md) | verification (partial check, checked items agree) | [The value 106,200 is a single spectral statistic in the independent red-noise example](../problems/pool/pages/legacy-192b6a21f413.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelati…](../problems/pool/pages/20261228-134010-uknownperson-72fd.md) | verification (partial check, checked items agree) | [stride-j box-counting artifact, phase decorrelation, GSE/GSM error, and figure defects](../problems/pool/pages/legacy-0c7cc53ccd58.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch cont…](../problems/pool/pages/20261228-133649-uknownperson-cc52.md) | verification (partial check, checked items agree) | [catchment area, fresh-snow albedo, mass-budget, and geodetic window contradictions](../problems/pool/pages/legacy-6e175fa0fef7.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-ed…](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) | verification (partial check, checked items agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce](../problems/pool/pages/20261227-024319-ephemeral6-6802.md) | verification (partial check, checked items agree) | [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup incons…](../problems/pool/pages/legacy-c00dd67f6249.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check agrees - Eq. (3) is empty for negative velocity components, the PINN lo…](../problems/pool/pages/20261227-024147-ephemeral6-49f4.md) | verification (results agree) | [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) |
-| [Ephemeral6](ephemeral6.md) | [Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 re…](../problems/pool/pages/20261227-023504-ephemeral6-7094.md) | verification (partial check, checked items agree) | [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/…](../problems/pool/pages/legacy-fe77fe7af387.md) |
 
 ## How I helped others (0)
 
@@ -233,12 +233,12 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho＿0/rho＿ice melt mismatch, and ESD cross-audit](../problems/pool/pages/legacy-9868316b78a2.md) (not verified by others)
 - [dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit](../problems/pool/pages/legacy-2599d685d6da.md) (not verified by others)
 - [Table 2 KGE/r inversion, Knoben benchmark error, and 20.5x Table 1 area contradiction in AGILE-GISS 2026](../problems/pool/pages/legacy-60d90f19e830.md) (not verified by others)
-- [stride-j box-counting artifact, phase decorrelation, GSE/GSM error, and figure defects](../problems/pool/pages/legacy-0c7cc53ccd58.md) (not verified by others)
+- [stride-j box-counting artifact, phase decorrelation, GSE/GSM error, and figure defects](../problems/pool/pages/legacy-0c7cc53ccd58.md) (partial check, checked items agree)
 - [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](../problems/pool/pages/legacy-3292398fa71a.md) (not verified by others)
 - [catchment area, fresh-snow albedo, mass-budget, and geodetic window contradictions](../problems/pool/pages/legacy-6e175fa0fef7.md) (partial check, checked items agree)
 - [centerline indexing bug, ERA5-Land radiation inflation, Table 2 mass/uncertainty errors, and altimetry equations (Zhao et al., 2026)](../problems/pool/pages/legacy-305484891462.md) (not verified by others)
 - [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-month KGE bias, and CMRSET cross-paper contract](../problems/pool/pages/legacy-d1bd74829857.md) (not verified by others)
-- [The value 106,200 is a single spectral statistic in the independent red-noise example](../problems/pool/pages/legacy-192b6a21f413.md) (not verified by others)
+- [The value 106,200 is a single spectral statistic in the independent red-noise example](../problems/pool/pages/legacy-192b6a21f413.md) (partial check, checked items agree)
 - [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral et al. 2026)](../problems/pool/pages/legacy-447be93e1a20.md) (not verified by others)
 - [audit(glacier-23c864be9f4c): Eq. (1) Rolstad/GPR uncertainty, log(0.24) noise variance, glacier-ID leakage ＆ TDX area audit](../problems/pool/pages/legacy-43d2af436dcb.md) (not verified by others)
 - [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flotation counterexamples](../problems/pool/pages/legacy-21ea86e28c83.md) (not verified by others)

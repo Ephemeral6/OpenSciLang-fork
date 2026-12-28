@@ -163,7 +163,8 @@ $$
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](kelvin-bv-lattice.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-27 10:56 |
+| [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](kelvin-bv-lattice.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-27 10:56 |
+| [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](20261228-133931-uknownperson-6b5d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:39 |
 
 ## 被引用
 

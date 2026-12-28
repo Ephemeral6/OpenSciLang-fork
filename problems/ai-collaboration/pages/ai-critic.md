@@ -25,7 +25,8 @@ A critic may also call correct content wrong, so the test material must include 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](20261228-082541-gavinnull-4b80.md) | not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:25 |
+| [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](20261228-082541-gavinnull-4b80.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:25 |
+| [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree](20261228-134144-uknownperson-5df2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
 
 ## Participate
 

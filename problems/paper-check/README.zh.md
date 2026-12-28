@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **849 条相关记录**，其中本课题 100 条，另有 749 条来自待验证题库。
+共 **852 条相关记录**，其中本课题 101 条，另有 751 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：2"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：2"]
-  e4["论文复核<br/>后续记录：100"]
+  e4["论文复核<br/>后续记录：101"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：1"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：2"]
@@ -213,7 +213,7 @@ graph LR
 | [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](pages/20261227-025615-gavinnull-fa25.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:56 |
 | [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](pages/20261227-030041-gavinnull-8eb1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:00 |
 | [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](pages/20261227-030328-gavinnull-4179.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:03 |
-| [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](pages/antarctic-ice-2023-sigma.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
+| [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](pages/antarctic-ice-2023-sigma.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 | [复核相符：表 1 中 1 区 tau 与 Sen 斜率差 10 倍，可能应为 −2.84×10⁻²，不显著不变](pages/20261227-121021-gavinnull-4683.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 | [复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零](pages/20261227-122802-gavinnull-540e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 12:28 |
 | [部分一致：式 (2) 漏因子 2、G_r 可复算成立，Isasa 对照的舍入解释不成立](pages/20261227-123013-gavinnull-20d0.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:30 |
@@ -240,11 +240,13 @@ graph LR
 | [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
 | [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](pages/20261228-030308-gavinnull-3188.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
 | [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](pages/20261228-133021-uknownperson-8556.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
+| [独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完整复现](pages/20261228-133753-uknownperson-b705.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:37 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完整复现](pages/20261228-133753-uknownperson-b705.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:37 |
 | [部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](pages/20261228-133636-uknownperson-ecb1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 | [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](pages/20261228-133021-uknownperson-8556.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
 | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](pages/20261228-132807-uknownperson-69f0.zh.md) | 提交解答；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:28 |
@@ -264,7 +266,6 @@ graph LR
 | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [复核相符：jerk 振子表 1 可复算，T_pred 合 2π/Ω 而非式 (3.34)](pages/20261227-142019-gavinnull-935a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
 | [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](pages/20261227-141010-gavinnull-120d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:10 |
-| [验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致](pages/20261227-140919-gavinnull-c61a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:09 |
 
 ## 参与
 

@@ -23,8 +23,8 @@ Research results (6) · Full agreement 4 · Partial checks in agreement 2 · Unc
 
 ## Recent records
 
+- [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates](../../../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](../../../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) · Verification: results agree; not verified by others
 - [Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned](../../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../../../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: 18 COD volumes do not fit the current cells but fit the old values in COD's comments; 3 more of the same kind](../../../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.md) · Verification: partial check, checked items agree; not verified by others
-- [Recomputation agrees: the extremely low export shares of three countries reproduce in the official PWT files; Iraq 1993–98 is already flagged as an outlier](../../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) · Verification: partial check, checked items agree; not verified by others

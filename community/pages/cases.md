@@ -262,6 +262,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Lau submitted manuscript gives 0.67% median basal excess density; no "～350 km, ～1%" claim found](../../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.md) · proposed answer; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) · proposed answer; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
@@ -285,7 +287,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?](../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · in progress; evidence needs review
 - [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress; evidence needs review
 - [Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · in progress; evidence needs review
-- [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
+- [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · in progress; evidence needs review
 - [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · in progress; evidence needs review
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?

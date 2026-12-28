@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Feynman724 · 12-25 07:03 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 07:03 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/fa06330e34f2cba986fe36125208f1667eb46c18/contributions/solar-e4d6693451c2/shell-forcing-box-counting-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-0c7cc53ccd58/original.json), 57 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed](20261228-134010-uknownperson-72fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 
 ## Participate
 

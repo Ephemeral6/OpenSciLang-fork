@@ -11,17 +11,17 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 95 · Partial checks in agreement 144 · Unchecked 270 · Disputed or needing review 21.
+Research results (530) · Full agreement 96 · Partial checks in agreement 146 · Unchecked 267 · Disputed or needing review 21.
 
-- **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
-  - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
-  - [2026-12-27 · results agree](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10
+- **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
+  - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
+  - [2026-12-28 · results agree](../../../problems/paper-check/pages/20261228-133753-uknownperson-b705.md) · Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce
 - **Dispute or recheck** · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [catchment area, fresh-snow albedo, mass-budget, and geodetic window contradictions](../../../problems/pool/pages/legacy-6e175fa0fef7.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-133649-uknownperson-cc52.md) · Did not download or re-digitize PDF figures from the paper or supplement (Fig. S1 23 elevation-band bars, Fig. 5c dual y-axes and 10 bars, Fig. 5b plotted end-year check, Fig. S2b…
+- **Latest counted check** · [The value 106,200 is a single spectral statistic in the independent red-noise example](../../../problems/pool/pages/legacy-192b6a21f413.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-134206-uknownperson-a74f.md) · The paper authors' original implementation (Marques de Souza Franco et al., 2019, DOI 10.5194/angeo-37-919-2019) is unavailable, so order-of-magnitude proximity to Figs. 6c/8c can…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](../../../problems/pool/pages/20261228-134206-uknownperson-a74f.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed](../../../problems/pool/pages/20261228-134010-uknownperson-72fd.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce](../../../problems/paper-check/pages/20261228-133753-uknownperson-b705.md) · Verification: results agree; not verified by others
 - [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](../../../problems/pool/pages/20261228-133649-uknownperson-cc52.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification holds: all 54 summary values across three papers reproduce, with 30 of 31 mismatches in one table](../../../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.md) · Verification: partial check, checked items agree; not verified by others
-- [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../../../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) · Verification: partial check, checked items agree; not verified by others
-- [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · proposed answer; not verified by others
-- [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](../../../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) · not verified by others

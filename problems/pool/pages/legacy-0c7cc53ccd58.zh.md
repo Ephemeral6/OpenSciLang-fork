@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 07:03 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 07:03 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/fa06330e34f2cba986fe36125208f1667eb46c18/contributions/solar-e4d6693451c2/shell-forcing-box-counting-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-0c7cc53ccd58/original.json)，57 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核磁流体壳模型分形论文：步长假象、相位去相关与坐标混用核实](20261228-134010-uknownperson-72fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 
 ## 参与
 

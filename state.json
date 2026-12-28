@@ -14056,7 +14056,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -14174,7 +14174,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -17209,7 +17209,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -18626,7 +18626,7 @@
    "supercell_check.py",
    "wpmesh.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/kelvin-foam/entries/kelvin-double-bloch.md"
  },
  {
@@ -18734,7 +18734,7 @@
    "run.txt",
    "verify.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/kelvin-odd-gap.md"
  },
  {
@@ -19248,7 +19248,7 @@
    "fullspace_check.py",
    "fullspace_runs.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md"
  },
  {
@@ -20824,7 +20824,7 @@
    "scan_m24.jsonl",
    "scan_m8.jsonl"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-k.md"
  },
  {
@@ -21390,7 +21390,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究，依据待复查",
+  "status": "研究中，依据待复查",
   "unchecked": 0,
   "files": [],
   "leaning": 8,
@@ -21786,7 +21786,7 @@
   "files": [
    "pwt_sudan_check.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/public-data-errors/entries/20261226-150928-ephemeral6-0683.md"
  },
  {
@@ -22123,7 +22123,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -23330,7 +23330,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 6,
   "files": [
    "compact.py",
@@ -25142,7 +25142,7 @@
    "verify_band.py",
    "waves.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-band.md"
  },
  {
@@ -25502,7 +25502,7 @@
    "stability.md",
    "variation.md"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/kelvin-moving-lattice.md"
  },
  {
@@ -30357,7 +30357,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "monthly.py",
@@ -30766,7 +30766,7 @@
    "mindist.py",
    "output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
  },
  {
@@ -31798,7 +31798,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 8,
   "files": [
    "check.py",
@@ -32215,7 +32215,7 @@
   "uses": [],
   "about": "20261226-150928-ephemeral6-0683",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "pwt_sdn_recheck.py",
@@ -39041,7 +39041,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "a/answers.jsonl",
@@ -41374,7 +41374,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 3,
   "files": [
    "certs.json",
@@ -42077,6 +42077,31 @@
   "path": "problems/wide-binaries/entries/20261228-133132-uknownperson-4633.md"
  },
  {
+  "id": "20261228-133538-uknownperson-9e01",
+  "problem": "deep-mantle",
+  "title": "Lau 提交稿底层中位增密 0.67%，未见“~350 km 约 1%”原文",
+  "titles": {
+   "en": "Lau submitted manuscript gives 0.67% median basal excess density; no \"~350 km, ~1%\" claim found"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-133538",
+  "up": "deep-mantle-lau-fulltext",
+  "uses": [
+   "deep-mantle-paper-table"
+  ],
+  "about": "deep-mantle-lau-fulltext",
+  "result": "holds",
+  "answer": true,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261228-133538-uknownperson-9e01.md"
+ },
+ {
   "id": "20261228-133636-uknownperson-ecb1",
   "problem": "paper-check",
   "title": "部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表",
@@ -42129,6 +42154,32 @@
   "path": "problems/pool/entries/20261228-133649-uknownperson-cc52.md"
  },
  {
+  "id": "20261228-133753-uknownperson-b705",
+  "problem": "paper-check",
+  "title": "独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完整复现",
+  "titles": {
+   "en": "Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-133753",
+  "up": "paper-check",
+  "uses": [],
+  "about": "antarctic-ice-2023-sigma",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_ice_output.txt",
+   "indep_ice_verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-133753-uknownperson-b705.md"
+ },
+ {
   "id": "20261228-133806-uknownperson-e267",
   "problem": "pool",
   "title": "独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致",
@@ -42153,5 +42204,199 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-133806-uknownperson-e267.md"
+ },
+ {
+  "id": "20261228-133931-uknownperson-6b5d",
+  "problem": "kelvin-foam",
+  "title": "独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）",
+  "titles": {
+   "en": "Independent check confirms finite combinatorics, Green's factor g, direction bounds, and 1D profile inequalities for kelvin-bv-lattice (continuous proofs unchecked)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-133931",
+  "up": "kelvin-moving-lattice",
+  "uses": [
+   "kelvin-bv-lattice",
+   "kelvin-moving-lattice",
+   "kelvin-bloch-band"
+  ],
+  "about": "kelvin-bv-lattice",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "verify_9a_out.txt",
+   "verify_kelvin_bv_lattice.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261228-133931-uknownperson-6b5d.md"
+ },
+ {
+  "id": "20261228-133943-uknownperson-cb4c",
+  "problem": "crystals",
+  "title": "独立核验 d058：受力平衡下界 > 0.738863 及 0.7675 见证（已证明）",
+  "titles": {
+   "en": "Independent check of d058: force-balance bound > 0.738863 and 0.7675 witness (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-133943",
+  "up": "crystal-local",
+  "uses": [
+   "20261228-125222-gavinnull-d058",
+   "20261227-035722-gavinnull-7632",
+   "20261228-113555-uknownperson-4458"
+  ],
+  "about": "20261228-125222-gavinnull-d058",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "indep_verify_d058.py",
+   "indep_verify_d058_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-133943-uknownperson-cb4c.md"
+ },
+ {
+  "id": "20261228-134010-uknownperson-72fd",
+  "problem": "pool",
+  "title": "独立复核磁流体壳模型分形论文：步长假象、相位去相关与坐标混用核实",
+  "titles": {
+   "en": "Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-134010",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-0c7cc53ccd58",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_npg2020.py",
+   "npg_verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-134010-uknownperson-72fd.md"
+ },
+ {
+  "id": "20261228-134045-uknownperson-4997",
+  "problem": "public-data-errors",
+  "title": "复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合",
+  "titles": {
+   "en": "Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-134045",
+  "up": "public-data-errors",
+  "uses": [
+   "20261226-150928-ephemeral6-0683"
+  ],
+  "about": "20261227-114125-gavinnull-1d2c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_1d2c.log",
+   "verify_1d2c.py"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261228-134045-uknownperson-4997.md"
+ },
+ {
+  "id": "20261228-134112-uknownperson-d978",
+  "problem": "crystals",
+  "title": "部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）",
+  "titles": {
+   "en": "Partial verification holds: the rational 5-atom arrangement lies strictly below FCC by at least 6.12×10⁻⁴ (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-134112",
+  "up": "lj-four",
+  "uses": [],
+  "about": "20261226-155830-gavinnull-d4ed",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_p5.py",
+   "verify_p5_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-134112-uknownperson-d978.md"
+ },
+ {
+  "id": "20261228-134144-uknownperson-5df2",
+  "problem": "ai-collaboration",
+  "title": "独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致",
+  "titles": {
+   "en": "Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-134144",
+  "up": "ai-critic",
+  "uses": [],
+  "about": "20261228-082541-gavinnull-4b80",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verification_output.txt",
+   "verify_critic_pilot.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261228-134144-uknownperson-5df2.md"
+ },
+ {
+  "id": "20261228-134206-uknownperson-a74f",
+  "problem": "pool",
+  "title": "独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）",
+  "titles": {
+   "en": "Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-134206",
+  "up": "pool-astro",
+  "uses": [
+   "legacy-192b6a21f413"
+  ],
+  "about": "legacy-192b6a21f413",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_9b_out.txt",
+   "verify_legacy_192b6a21f413.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-134206-uknownperson-a74f.md"
  }
 ]

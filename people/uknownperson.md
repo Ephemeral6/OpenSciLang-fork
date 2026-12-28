@@ -7,30 +7,30 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 174 records
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 35 records
+- [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 3 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 10 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 3 records
-- [Paper checks](../problems/paper-check/README.md) · 171 records
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 19 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 11 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 4 records
-- [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 33 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 9 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 
 ## Recent work
 
-- 2026-12-28 · [Independent exact re-check: all r=1/4 integer heat-rounding claims C1–C6 hold](../problems/pool/pages/20261228-133806-uknownperson-e267.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](../problems/pool/pages/20261228-133649-uknownperson-cc52.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Partial verification holds: all 54 summary values across three papers reproduce, with 30 of 31 mismatches in one table](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](../problems/pool/pages/20261228-134206-uknownperson-a74f.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Partial verification holds: the rational 5-atom arrangement lies strictly below FCC by at least 6.12×10⁻⁴ (proved)](../problems/crystals/pages/20261228-134112-uknownperson-d978.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed](../problems/pool/pages/20261228-134010-uknownperson-72fd.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 
-## How I helped others (149)
+## How I helped others (163)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [Independent exact re-check: all r=1/4 integer heat-rounding claims C1–C6 hold](../problems/pool/pages/20261228-133806-uknownperson-e267.md) | verification (partial check, checked items agree) | [Independent exact re-check of the archived heat-rounding note: all claims about integer F…](../problems/pool/pages/20261227-015458-ephemeral6-74fb.md) |
-| [Feynman724](feynman724.md) | [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch cont…](../problems/pool/pages/20261228-133649-uknownperson-cc52.md) | verification (partial check, checked items agree) | [catchment area, fresh-snow albedo, mass-budget, and geodetic window contradictions](../problems/pool/pages/legacy-6e175fa0fef7.md) |
-| [GavinNull](gavinnull.md) | [Partial verification holds: all 54 summary values across three papers reproduce, with 30 …](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.md) | verification (partial check, checked items agree) | [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the …](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) |
-| [GavinNull](gavinnull.md) | [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting co…](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) | verification (partial check, checked items agree) | [Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main sett…](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md) |
-| [dainuofei](dainuofei.md) | [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting co…](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
+| [Feynman724](feynman724.md) | [Independent recomputation confirms 106,200 is a single spectral statistic in the red-nois…](../problems/pool/pages/20261228-134206-uknownperson-a74f.md) | verification (partial check, checked items agree) | [The value 106,200 is a single spectral statistic in the independent red-noise example](../problems/pool/pages/legacy-192b6a21f413.md) |
+| [GavinNull](gavinnull.md) | [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked a…](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) | verification (partial check, checked items agree) | [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an e…](../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.md) |
+| [GavinNull](gavinnull.md) | [Partial verification holds: the rational 5-atom arrangement lies strictly below FCC by at…](../problems/crystals/pages/20261228-134112-uknownperson-d978.md) | verification (partial check, checked items agree) | [No arrangement below HCP in 20,000 random-start searches each with 5 and 6 atoms per cell…](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.md) |
+| [GavinNull](gavinnull.md) | [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching…](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.md) | verification (partial check, checked items agree) | [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.011, matchin…](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.md) |
+| [Ephemeral6](ephemeral6.md) | [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching…](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.md) | citation | [Recomputed: Sudan's 2017 cgdpe differs threefold between two PWT archives after a documen…](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -432,6 +432,15 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) (Verification: partial check, checked items agree; not verified by others)
+- [Lau submitted manuscript gives 0.67% median basal excess density; no "～350 km, ～1%" claim found](../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.md) (proposed answer; not verified by others; evidence needs review)
 - [Partial verification holds: all 54 summary values across three papers reproduce, with 30 of 31 mismatches in one table](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](../problems/pool/pages/20261228-133649-uknownperson-cc52.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce](../problems/paper-check/pages/20261228-133753-uknownperson-b705.md) (Verification: results agree; not verified by others)
 - [Independent exact re-check: all r=1/4 integer heat-rounding claims C1–C6 hold](../problems/pool/pages/20261228-133806-uknownperson-e267.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and 1D profile inequalities for kelvin-bv-lattice (continuous proofs unchecked)](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of d058: force-balance bound ＞ 0.738863 and 0.7675 witness (proved)](../problems/crystals/pages/20261228-133943-uknownperson-cb4c.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed](../problems/pool/pages/20261228-134010-uknownperson-72fd.md) (Verification: partial check, checked items agree; not verified by others)
+- [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial verification holds: the rational 5-atom arrangement lies strictly below FCC by at least 6.12×10⁻⁴ (proved)](../problems/crystals/pages/20261228-134112-uknownperson-d978.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](../problems/pool/pages/20261228-134206-uknownperson-a74f.md) (Verification: partial check, checked items agree; not verified by others)

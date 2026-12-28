@@ -165,7 +165,8 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](kelvin-bv-lattice.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-27 10:56 |
+| [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](kelvin-bv-lattice.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-27 10:56 |
+| [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and 1D profile inequalities for kelvin-bv-lattice (continuous proofs unchecked)](20261228-133931-uknownperson-6b5d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:39 |
 
 ## Cited by
 
