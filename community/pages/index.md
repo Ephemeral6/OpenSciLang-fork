@@ -109,7 +109,7 @@ Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triple
 
 Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (18) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 17.
+Research results (19) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 18.
 
 Finding · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../../problems/turbulence-limit/pages/pipe-shell-response.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../../problems/turbulence-limit/pages/pipe-shell-bands.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../../problems/pool/pages/20261228-135259-uknownperson-9628.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · not verified by others
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

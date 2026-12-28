@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 13 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 14 条
 - [论文复核](../problems/paper-check/README.zh.md) · 184 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 16 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../problems/turbulence-limit/pages/pipe-shell-response.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](../problems/pool/pages/20261228-135259-uknownperson-9628.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](../problems/pool/pages/20261228-135247-uknownperson-ffd3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) · 未经他人验证，依据待复查
-- 2026-12-28 · [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](../problems/pool/pages/20261228-134518-uknownperson-84a1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -457,3 +457,4 @@
 - [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](../problems/pool/pages/20261228-135247-uknownperson-ffd3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](../problems/pool/pages/20261228-135259-uknownperson-9628.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md)（未经他人验证，依据待复查）
+- [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../problems/turbulence-limit/pages/pipe-shell-response.zh.md)（未经他人验证，依据待复查）

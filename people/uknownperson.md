@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 13 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
 - [Paper checks](../problems/paper-check/README.md) · 184 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../problems/turbulence-limit/pages/pipe-shell-response.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../problems/turbulence-limit/pages/pipe-shell-bands.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](../problems/turbulence-limit/pages/pipe-shell-g.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line-number note](../problems/pool/pages/20261228-134518-uknownperson-84a1.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -457,3 +457,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) (Verification: partial check, checked items agree; not verified by others)
 - [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../problems/turbulence-limit/pages/pipe-shell-bands.md) (not verified by others; evidence needs review)
+- [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../problems/turbulence-limit/pages/pipe-shell-response.md) (not verified by others; evidence needs review)

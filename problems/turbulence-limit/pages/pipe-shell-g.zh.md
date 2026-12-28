@@ -146,6 +146,10 @@ python plot.py out power.png
 |---|---|---|---|---|
 | [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](pipe-shell-bands.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 14:02 |
 
+## 被引用
+
+- [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](pipe-shell-response.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

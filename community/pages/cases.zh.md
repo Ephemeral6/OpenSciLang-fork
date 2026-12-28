@@ -202,6 +202,8 @@
 
 ### 公开征集与分歧
 
+- [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../../problems/turbulence-limit/pages/pipe-shell-response.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../../problems/turbulence-limit/pages/pipe-shell-g.zh.md) · 未经他人验证，依据待复查

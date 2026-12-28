@@ -135,6 +135,12 @@ At a harmonic satisfying 0 ＜ 2k ＜ N, three independently and uniformly shift
 
 Results cited directly or indirectly still awaiting complete verification: 10.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](pipe-shell-response.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 14:13 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
