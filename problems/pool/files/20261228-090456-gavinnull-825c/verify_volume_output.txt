@@ -1,0 +1,15 @@
+Dc(1)=3406.317 Mpc  Dc(2)=5319.969 Mpc
+Vc per deg2: (0,1]=4.013180e+06  (1,2]=1.127517e+07 Mpc^3  ratio=2.809536
+direct dV/dz integration ratio=2.809536
+ Om=0.300 ratio=2.8539
+ Om=0.315 ratio=2.8095
+ Om=0.330 ratio=2.7680
+peak of dVc/dz/dOmega at z=2.4169
+ M_lim(z=0.5, m=28, flat) = -13.89517
+ M_lim(z=1.0, m=28, flat) = -15.41400
+ M_lim(z=2.0, m=28, flat) = -16.82235
+ M_lim(z=1.5, ratio=0.1) = -18.75548
+ M_lim(z=1.5, ratio=1)   = -16.25548
+n(M<-21)=8.224546e-04 Mpc^-3  N per deg2: (0,1]=3300.7  (1,2]=9273.3  ratio=2.8095
+K(z=9, flat)=-2.500000
+Table1 faint all <0.4: True  bright all >0.4: True
