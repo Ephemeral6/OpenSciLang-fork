@@ -58,7 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 40 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 24 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 33 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 32 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 116 |
 
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](pages/20261228-073104-gavinnull-4098.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
+| [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof](pages/20261228-072926-gavinnull-a7cd.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 07:29 |
 | [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation](pages/20261228-072627-gavinnull-ebdd.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:26 |
 | [Check holds: PRNT η_pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointwise interpolation](pages/20261228-072308-gavinnull-42a5.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:23 |
 | [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduce; two citation locators are slightly off](pages/20261228-072041-gavinnull-1a69.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:20 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio cS0/cA0 of a free plate unchanged](pages/20261228-064945-gavinnull-2d4f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 | [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](pages/20261228-064808-gavinnull-8c93.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 | [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](pages/20261228-063940-gavinnull-a102.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:39 |
-| [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](pages/20261228-063515-gavinnull-3b15.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
-| [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T_z=T_1/ω](pages/20261228-063244-gavinnull-4127.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
 
 ## Participate
 

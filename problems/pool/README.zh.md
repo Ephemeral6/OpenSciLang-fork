@@ -55,7 +55,7 @@
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 28 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 154 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
-| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 33 |
+| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 32 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 24 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 40 |
@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](pages/20261228-073104-gavinnull-4098.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
+| [共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价：精确抽样无不一致，并有符号证明](pages/20261228-072926-gavinnull-a7cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 07:29 |
 | [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](pages/20261228-072627-gavinnull-ebdd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:26 |
 | [复核成立：PRNT η_pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值](pages/20261228-072308-gavinnull-42a5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:23 |
 | [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](pages/20261228-072041-gavinnull-1a69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:20 |
@@ -84,8 +86,6 @@
 | [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](pages/20261228-064945-gavinnull-2d4f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 | [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](pages/20261228-064808-gavinnull-8c93.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 | [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](pages/20261228-063940-gavinnull-a102.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:39 |
-| [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](pages/20261228-063515-gavinnull-3b15.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
-| [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T_z=T_1/ω](pages/20261228-063244-gavinnull-4127.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
 
 ## 参与
 

@@ -1881,7 +1881,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1903,7 +1903,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37685,5 +37685,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-072627-gavinnull-ebdd.md"
+ },
+ {
+  "id": "20261228-072926-gavinnull-a7cd",
+  "problem": "pool",
+  "title": "共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价：精确抽样无不一致，并有符号证明",
+  "titles": {
+   "en": "The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-072926",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-45e4f5a85c8e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bdnk_check.py",
+   "bdnk_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-072926-gavinnull-a7cd.md"
+ },
+ {
+  "id": "20261228-073104-gavinnull-4098",
+  "problem": "pool",
+  "title": "复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加",
+  "titles": {
+   "en": "Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-073104",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-c2f48679db86",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_kernel.py",
+   "check_kernel_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-073104-gavinnull-4098.md"
  }
 ]

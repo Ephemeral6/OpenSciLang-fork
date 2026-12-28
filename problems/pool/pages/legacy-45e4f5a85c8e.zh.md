@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 11:26 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 11:26 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ns-f4342eea3386/bdnk-conformal-large-k-causality.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-45e4f5a85c8e/original.json)，12 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价：精确抽样无不一致，并有符号证明](20261228-072926-gavinnull-a7cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 07:29 |
 
 ## 参与
 

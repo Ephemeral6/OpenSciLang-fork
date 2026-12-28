@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Ephemeral6 · 12-19 11:25 UTC
+**verified, results agree** · Ephemeral6 · 12-19 11:25 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/heat-9615528a9196/n1-closed-form-mass-budget.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 全直线上的一维离散时�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c2f48679db86/original.json), 16 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](20261228-073104-gavinnull-4098.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
 
 ## Participate
 

@@ -97,8 +97,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](../../../problems/pool/pages/20261228-073104-gavinnull-4098.md) · Verification: results agree; not verified by others
+- [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof](../../../problems/pool/pages/20261228-072926-gavinnull-a7cd.md) · Verification: partial check, checked items agree; not verified by others
 - [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation](../../../problems/pool/pages/20261228-072627-gavinnull-ebdd.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: PRNT η＿pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointwise interpolation](../../../problems/pool/pages/20261228-072308-gavinnull-42a5.md) · Verification: partial check, checked items agree; not verified by others
 - [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduce; two citation locators are slightly off](../../../problems/pool/pages/20261228-072041-gavinnull-1a69.md) · Verification: partial check, checked items agree; not verified by others
-- [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerical examples, reproduce](../../../problems/pool/pages/20261228-071921-gavinnull-8e0c.md) · Verification: partial check, checked items agree; not verified by others
-- [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](../../../problems/pool/pages/20261228-071723-gavinnull-b68c.md) · Verification: partial check, checked items agree; not verified by others
