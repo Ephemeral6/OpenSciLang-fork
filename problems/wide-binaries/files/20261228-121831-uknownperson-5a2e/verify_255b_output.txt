@@ -1,0 +1,62 @@
+﻿=== INDEPENDENT VERIFICATION: 20261228-114058-gavinnull-255b ===
+Python 3.12.3, NumPy 1.26.4, Seed: 271828182
+
+[Step 1: r_M = sqrt(GM/a0)]
+  M=1.0: GM=1.32712e+20, r_M=1.05164e+15 m = 7029.75 au (7.0297 kau)
+  M=1.5: GM=1.99069e+20, r_M=1.28799e+15 m = 8609.65 au (8.6096 kau)
+  M=2.0: GM=2.65425e+20, r_M=1.48724e+15 m = 9941.57 au (9.9416 kau)
+  M=1.0, a0=1.00e-10: r_M=7700.70 au
+  M=1.0, a0=1.25e-10: r_M=6887.72 au
+
+[Step 2: g_N(s) at s=2 and 30 kau]
+  M=1.0, s= 2.0 kau: g_N=1.4825e-09 m/s^2, g_N/a0=12.35434, s/r_M=0.2845
+  M=1.0, s=30.0 kau: g_N=6.5890e-12 m/s^2, g_N/a0=0.05491, s/r_M=4.2676
+  M=1.5, s= 2.0 kau: g_N=2.2238e-09 m/s^2, g_N/a0=18.53151, s/r_M=0.2323
+  M=1.5, s=30.0 kau: g_N=9.8835e-12 m/s^2, g_N/a0=0.08236, s/r_M=3.4845
+  M=2.0, s= 2.0 kau: g_N=2.9650e-09 m/s^2, g_N/a0=24.70868, s/r_M=0.2012
+  M=2.0, s=30.0 kau: g_N=1.3178e-11 m/s^2, g_N/a0=0.10982, s/r_M=3.0176
+
+[Step 3: Pairwise equivalence masses, ranges, and ratios]
+  Chae s/rM=0.15 vs s=1 kau:     M = 0.899 M_sun  (ref: 0.90)
+  Chae s/rM=0.7  vs s=5 kau:     M = 1.032 M_sun  (ref: 1.03)
+  Chae gN=1e-10 vs 5 kau (r=s):  M = 0.422 M_sun  (ref: 0.42)
+  Chae gN=1e-10 vs 5 kau (1.2s): M = 0.607 M_sun  (ref: 0.61)
+  Chae gN=1e-9  vs 2 kau (r=s):  M = 0.675 M_sun  (ref: 0.67)
+  Chae gN=1e-9  vs 2 kau (1.2s): M = 0.971 M_sun  (ref: 0.97)
+  Yoon gN=1e-11 vs 50 kau (r=s): M = 4.216 M_sun  (ref: 4.22)
+  Pitt gN=30a0  vs 1.25 kAU:     M = 0.949 M_sun  (ref: 0.95)
+  Pitt gN=0.2a0 vs 20 kAU:       M = 1.619 M_sun  (ref: 1.62)
+  Pitt gN=a0 vs 7.07 kAU (r=s):  M = 1.011 M_sun  (ref: 1.01)
+  Pitt gN=a0 vs 7.07 kAU (1.2s): M = 1.457 M_sun  (ref: 1.46)
+
+  Ranges & conversions:
+  Banik 2-30 kAU, M=0.464-4.31: min s/rM = 0.1370 (ref 0.137), max s/rM = 6.265 (ref 6.27)
+  Banik gN/a0 range: 53.25 to 0.0255 (ref 53.2 to 0.025)
+  Banik r_sky/r_M=0.2-1 at M=1.5: 1.72-8.61 kau (ref 1.72-8.61)
+  Chae s/rM=0.7: gN(s)/a0=2.041 (ref 2.04), gN(1.2s)/a0=1.417 (1.701e-10 m/s^2, ref 1.42 a0, 1.70e-10)
+  Chae log10(1.70e-10 / 1e-10) = 0.231 dex (ref 0.23 dex)
+  Chae s/rM=1.6 at M=1.0: s=11.25 kau (ref 11.25)
+  Yoon gN=1e-10/1e-10.3/1e-11 at M=1.0 (3D r): [7.7, 10.88, 24.35] (ref 7.70, 10.88, 24.35)
+  Yoon same at r=1.2s (s): [6.42, 9.06, 20.29] (ref 6.42, 9.06, 20.29)
+  Pitt 7.07 kAU at M=1.5: gN(s)/a0=1.483 (ref 1.48), gN(1.2s)/a0=1.030 (ref 1.03); M=1.0 gN(s)/a0=0.989 (ref 0.99)
+
+  M=1.5 comparison table ratios:
+  s/rM=0.7 (s=6.03) vs gN=1e-10 (r=1.2s, s=7.86): accel ratio=1.701 (ref 1.70), sep ratio=1.304 (ref 1.30)
+  5 kau vs gN=1e-10 (r=1.2s): accel ratio=2.471 (ref 2.47), sep ratio=1.572 (ref 1.57)
+  5 kau vs gN=1e-10 (r=s, s=9.43): accel ratio=3.558 (ref 3.56), sep ratio=1.886 (ref 1.89)
+
+[Step 4: Banik Eq. (8) projection posterior via nonsingular x=cosh(t) quadrature]
+  x quantiles: 16%=1.0095, 50%=1.1109, 84%=1.5701, 90%=1.8494, 97.5%=3.0771
+  (ref:        16%=1.010,  50%=1.111,  84%=1.570,  90%=1.849,  97.5%=3.077)
+  median gN(r)/gN(s) = 0.8103 (-0.091 dex)  (ref: 0.810, -0.09 dex)
+  P(x <= 1.2) = 0.6261  (ref: 0.626)
+  Fixed-r isotropic: median 1/sin(60 deg) = 1.1547 (ref 1.155), <(s/r)^2> = 2/3 = 0.6667
+  P(r > r_M | s/r_M = q) = P(x > 1/q):
+    q=0.055: P(r>r_M)=0.0002  (ref: 0.0002)
+    q=0.140: P(r>r_M)=0.0027  (ref: 0.0027)
+    q=0.300: P(r>r_M)=0.0202  (ref: 0.0200)
+    q=0.500: P(r>r_M)=0.0804  (ref: 0.0800)
+    q=0.700: P(r>r_M)=0.2123  (ref: 0.2120)
+    q=0.800: P(r>r_M)=0.3249  (ref: 0.3250)
+  MC positive control (r^-1.6, 0.9<s<1.1, n=418644): med x=1.1113, P(x>1/0.7)=0.2118 (quad: 1.111, 0.212)
+  MC negative control (flat r, 0.9<s<1.1, n=153774): med x=1.3846, P(x>1/0.7)=0.4787 (ref: 1.378, 0.477)
