@@ -1,0 +1,5 @@
+D=0.0118 abs>=35 kept=10 sigma_k=36.2 smax=3738.0 | ripple[0,200]=0.136; ripple[0,300]=0.136; slope[20,300] true 0.288 rec 0.288 /100m; slope[20,350] true 0.372 rec 0.381 /100m; slope[20,511] true 0.305 rec -0.042 /100m
+D=0.0118 rel>=2.6% kept=5 sigma_k=104.4 smax=3738.0 | ripple[0,200]=0.187; ripple[0,300]=0.299; slope[20,300] true 0.288 rec 0.442 /100m; slope[20,350] true 0.372 rec 0.453 /100m; slope[20,511] true 0.305 rec -0.125 /100m
+D=0.0163 abs>=35 kept=9 sigma_k=37.5 smax=3200.8 | ripple[0,200]=0.073; ripple[0,300]=0.112; slope[20,300] true 0.288 rec 0.294 /100m; slope[20,350] true 0.372 rec 0.411 /100m; slope[20,511] true 0.305 rec -0.036 /100m
+D=0.0163 rel>=2.6% kept=5 sigma_k=88.7 smax=3200.8 | ripple[0,200]=0.167; ripple[0,300]=0.285; slope[20,300] true 0.288 rec 0.409 /100m; slope[20,350] true 0.372 rec 0.500 /100m; slope[20,511] true 0.305 rec -0.092 /100m
+(2.64/1.5)^(4/3) = 2.125  (2.64/1.5)^(2/3) = 1.4577
