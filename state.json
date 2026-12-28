@@ -1285,7 +1285,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36921,5 +36921,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-063515-gavinnull-3b15.md"
+ },
+ {
+  "id": "20261228-063940-gavinnull-a102",
+  "problem": "pool",
+  "title": "复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立",
+  "titles": {
+   "en": "Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-063940",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-20c01e9c2f1d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.out",
+   "check.py",
+   "check2.out",
+   "check2.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-063940-gavinnull-a102.md"
  }
 ]

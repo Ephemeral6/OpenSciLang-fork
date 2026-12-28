@@ -15,7 +15,6 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/legacy-20c01e9c2f1d.zh.md) |
 | 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/legacy-cbfcd8035d93.zh.md) |
 
 ## 其他候选论文
@@ -146,6 +145,7 @@
 | 2022 | [An Envelope Travel-Time Objective Function for Reducing Source–Velocity Trade-Offs in Wave-Equation Tomography](https://doi.org/10.3390/rs14205223)  | `wave-08331a0e80a2` | — |
 | 2022 | [Computational Analysis of PDE-Based Shape Analysis Models by Exploring the Damped Wave Equation](https://doi.org/10.3390/a15090304)  | `wave-a71d6f5376de` | — |
 | 2022 | [Determination of the viscoelastic parameters for the generalized viscoelastic wave equation](https://doi.org/10.1093/gji/ggac488)  | `wave-0e3d600111e7` | — |
+| 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/legacy-20c01e9c2f1d.zh.md) |
 | 2022 | [Finite Difference Pre-Stack Depth Migration of One-Way Wave Equation in Isotropic Visco-Acoustic Media of a Ray-Centered Coordinate System](https://doi.org/10.3390/en15124302)  | `wave-776a5a39be55` | — |
 | 2022 | [Finite Time Blowup in a Fourth-Order Dispersive Wave Equation with Nonlinear Damping and a Non-Local Source](https://doi.org/10.3390/axioms11050212)  | `wave-a7e2ecf94208` | — |
 | 2022 | [Fractional Nonlinearity for the Wave Equation with Friction and Viscoelastic Damping](https://doi.org/10.3390/axioms11100524)  | `wave-d4703204e1d2` | — |

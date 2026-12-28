@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](pages/20261228-063940-gavinnull-a102.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:39 |
 | [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](pages/20261228-063515-gavinnull-3b15.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
 | [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T_z=T_1/ω](pages/20261228-063244-gavinnull-4127.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
 | [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](pages/20261228-063003-gavinnull-f7cb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:30 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the five edition differences and the mechanics examples all reproduce](pages/20261228-054437-gavinnull-b35e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [The numbers of all three collinear velocity-addition counterexamples reproduce](pages/20261228-054429-gavinnull-7b44.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](pages/20261228-054327-gavinnull-4979.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
-| [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](pages/20261228-054231-gavinnull-d9ea.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
 
 ## Participate
 

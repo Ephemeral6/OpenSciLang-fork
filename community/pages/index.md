@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](../../problems/pool/pages/20261228-063940-gavinnull-a102.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](../../problems/pool/pages/20261228-063515-gavinnull-3b15.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../../problems/pool/pages/20261228-063244-gavinnull-4127.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
 - 2026-12-28 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: proposed answer; not verified by others; evidence needs review

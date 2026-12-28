@@ -15,7 +15,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Wave equation](wave.md) | 180 | 6 | [2](wave.md#pending) |
+| [Wave equation](wave.md) | 180 | 6 | [1](wave.md#pending) |
 | [Heat equation](heat.md) | 53 | 6 | [4](heat.md#pending) |
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [2](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [4](maxwell.md#pending) |
