@@ -129,6 +129,10 @@ For the same samples and variance definition, let a and b be the first two premu
 
 Results cited directly or indirectly still awaiting complete verification: 5.
 
+## Cited by
+
+- [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](pipe-shell-g.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

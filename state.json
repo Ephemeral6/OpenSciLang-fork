@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 19,
+  "leaning": 20,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -20896,7 +20896,7 @@
    "shell_stream.py",
    "stream_logs.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261226-145806-gavinnull-d1a0.md"
  },
  {
@@ -24805,7 +24805,7 @@
    "reduced/G.npz",
    "synth_file.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261226-182410-ephemeral6-27ed.md"
  },
  {
@@ -27335,7 +27335,7 @@
    "reduced/map_E.npz",
    "reduced/map_F.npz"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261227-020439-ephemeral6-33ca.md"
  },
  {
@@ -29953,7 +29953,7 @@
    "synth_check.log",
    "synth_check.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261227-024542-gavinnull-b847.md"
  },
  {
@@ -33998,7 +33998,7 @@
    "stream_summary.txt",
    "synth.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261227-151124-gavinnull-9410.md"
  },
  {
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -42633,6 +42633,58 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-134518-uknownperson-84a1.md"
+ },
+ {
+  "id": "pipe-shell-g",
+  "problem": "turbulence-limit",
+  "title": "用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降",
+  "titles": {
+   "en": "Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-135105",
+  "up": "20261227-020439-ephemeral6-33ca",
+  "uses": [
+   "20261227-020439-ephemeral6-33ca",
+   "20261227-024542-gavinnull-b847",
+   "20261226-145806-gavinnull-d1a0",
+   "20261227-151124-gavinnull-9410",
+   "pipe-grid-check",
+   "pipe-spectral-scale"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 9,
+  "files": [
+   "claim.json",
+   "compare.py",
+   "comparisons.csv",
+   "controls.csv",
+   "controls.py",
+   "fetch.py",
+   "fits.csv",
+   "harmonics.csv",
+   "inner.csv",
+   "leaders.csv",
+   "modes.csv",
+   "origin.csv",
+   "origin.py",
+   "plot.py",
+   "power.png",
+   "reference.csv",
+   "reference.py",
+   "reverse.csv",
+   "reverse.py",
+   "runs.csv",
+   "shell.py",
+   "transform.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-shell-g.md"
  },
  {
   "id": "20261228-135247-uknownperson-ffd3",

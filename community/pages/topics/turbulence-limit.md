@@ -11,22 +11,23 @@ Latest topic record · 2026-12-28
 
 **Goal**　Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (16) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 15.
+Research results (17) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 16.
 
 - **Finding** · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
   - Although full HTML texts were fetched for all three papers, our verification focused on abstracts, definitions, Refs. 24–26, and the original Table 1 PNG; we did not read every se…
-- **Dispute or recheck** · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
+- **Dispute or recheck** · [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](../../../problems/turbulence-limit/pages/pipe-shell-g.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
-  - Affected evidence · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
+  - Affected evidence · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
 - **Latest counted check** · [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is exclud…](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · partial check, checked items agree; evidence needs review
   - [2026-12-28 · partial check, checked items agree](../../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) · (1) Yao-series peaks were taken from pipe-y5197-drift's profiles.csv attachment (SHA-256 matched), not re-downloaded from Zenodo 22769112; (2) the Monte Carlo coverage check used …
 - **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
   - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/pipe-shell-g.md)
 
 ## Open calls and checks
 
+- [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](../../../problems/turbulence-limit/pages/pipe-shell-g.md) · not verified by others; evidence needs review
 - [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](../../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
 - [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
 - [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
@@ -60,8 +61,8 @@ Research results (16) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](../../../problems/turbulence-limit/pages/pipe-shell-g.md) · not verified by others; evidence needs review
 - [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agree](../../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](../../../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](../../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
 - [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · proposed answer; not verified by others
-- [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others

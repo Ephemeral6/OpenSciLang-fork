@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (335)
+## 别人如何回应我的工作 (336)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 接续、引用 | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) | 引用 | [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md) | 引用 | [复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差约 3 倍（已有修订）](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](../problems/pool/pages/20261228-133806-uknownperson-e267.zh.md) | 验证 (部分核验，已核内容一致) | [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](../problems/pool/pages/20261227-015458-ephemeral6-74fb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Lau 提交稿底层中位增密 0.67%，未见“～350 km 约 1%”原文](../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.zh.md) | 提交解答 | [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) | 提交解答 | [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -419,7 +419,7 @@
 - [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](../problems/paper-check/pages/20261227-020255-ephemeral6-f095.zh.md)（已验证，结果一致）
 - [复核一致：开普勒算例与圆环、五体数值均复现，第 XII 条 2 倍仅对真平均运动成立](../problems/pool/pages/20261227-020417-ephemeral6-18bb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](../problems/pool/pages/20261227-020422-ephemeral6-8be5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md)（已验证，结论有分歧，依据待复查）
+- [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md)（已验证，结论有分歧，依据待复查）；他人的后续研究：[用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md)
 - [复核一致：均值同为 0.33 米，非均匀 S4 入流少 15.5 MW，净输入多 17.0](../problems/pool/pages/20261227-020456-ephemeral6-39bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](../problems/pool/pages/20261227-020513-ephemeral6-2d04.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：按源表 5 自印的 L＿Edd，表 3 仍有 7 个爱丁顿比不符](../problems/pool/pages/20261227-020530-ephemeral6-f162.zh.md)（验证：结果一致；未经他人验证）
