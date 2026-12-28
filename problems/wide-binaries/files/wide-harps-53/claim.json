@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "statement": "在主值反正切约定下，若取正投影方向，且法向量视线分量为正，则有向倾角位于 0 至 90 度的判据是归一深度乘西向速度大于投影单位向量的西分量乘视向速度。",
+  "source": {
+    "url": "https://doi.org/10.5281/zenodo.17113129",
+    "version": "2025-09-13",
+    "locator": "MCMCwb3D_general.py 的 log_likelihood 和 arXiv:2508.11996v6 第 2 节第 5–10 式。法向量符号判据为本文推导。"
+  },
+  "assumptions": [
+    "西、北、朝向观测者为坐标正方向，旋转角在负 90 至 90 度的开区间内。",
+    "取观测投影方向，单位西分量 x，角动量视线分量为正，西向速度 a 为正。"
+  ],
+  "falsifier": "若在上述范围内按原始轨道旋转直接算出的角动量北分量与该表达式异号，则判据不成立。",
+  "limitations": [
+    "只核对角动量北分量除以投影间距，正值对应正锐角。没有复算速度误差、轨道分布和档案权重。"
+  ],
+  "method": {
+    "name": "有向倾角的分支判据",
+    "description": "计算位置与速度叉积的北分量除以投影间距。正号表示正锐角分支，零是判据分界。",
+    "variables": {
+      "l": {
+        "type": "rational",
+        "unit": "1",
+        "description": "视线深度除以投影间距"
+      },
+      "a": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "西向速度"
+      },
+      "x": {
+        "type": "rational",
+        "unit": "1",
+        "description": "投影方向的西分量"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "向观测者的速度"
+      }
+    },
+    "domain": "a > 0 and -1 < x < 1",
+    "expression": "l*a-x*b",
+    "output": {
+      "type": "rational",
+      "unit": "m/s"
+    }
+  },
+  "cases": [
+    {
+      "name": "acute",
+      "kind": "positive",
+      "inputs": {
+        "l": 3,
+        "a": 200,
+        "x": "-4/5",
+        "b": -500
+      },
+      "expected": 200
+    },
+    {
+      "name": "opposite",
+      "kind": "negative",
+      "inputs": {
+        "l": 1,
+        "a": 200,
+        "x": "-4/5",
+        "b": -500
+      },
+      "expected": -200
+    },
+    {
+      "name": "switch",
+      "kind": "boundary",
+      "inputs": {
+        "l": 2,
+        "a": 200,
+        "x": "-4/5",
+        "b": -500
+      },
+      "expected": 0
+    },
+    {
+      "name": "back",
+      "kind": "example",
+      "inputs": {
+        "l": "-3/2",
+        "a": 300,
+        "x": "-3/5",
+        "b": -200
+      },
+      "expected": -570
+    },
+    {
+      "name": "approaching",
+      "kind": "example",
+      "inputs": {
+        "l": "1/2",
+        "a": 120,
+        "x": "-3/5",
+        "b": 350
+      },
+      "expected": 270
+    },
+    {
+      "name": "bad projection",
+      "kind": "invalid",
+      "inputs": {
+        "l": 1,
+        "a": 200,
+        "x": 2,
+        "b": 350
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "反向叉积",
+      "expression": "x*b-l*a"
+    },
+    {
+      "name": "视向差改号",
+      "expression": "l*a+x*b"
+    },
+    {
+      "name": "忽略投影方向",
+      "expression": "l*a-b"
+    }
+  ]
+}
