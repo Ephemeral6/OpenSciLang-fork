@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 12 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 31 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 16 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、区间、网格与错误注入结果](../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次换序，各项数字独立重现](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](../problems/crystals/pages/20261228-032147-gavinnull-7966.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (358)
+## 我帮到了谁 (359)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、区间、网格与错误注入结果](../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.zh.md) | 验证 (结果一致) | [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) | 验证 (结果一致) | [复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次换序，各项数字独立重现](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.zh.md) | 验证 (结果一致) | [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.zh.md) | 验证 (结果一致) | [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](../problems/crystals/pages/20261228-032147-gavinnull-7966.zh.md) | 验证 (结果一致) | [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](../problems/crystals/pages/20261227-024127-ephemeral6-243f.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -416,3 +416,4 @@
 - [复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次换序，各项数字独立重现](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、区间、网格与错误注入结果](../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.zh.md)（验证：结果一致；未经他人验证）

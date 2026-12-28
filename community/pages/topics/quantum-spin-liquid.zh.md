@@ -14,8 +14,8 @@
 
 ## 最近更新
 
+- [复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、区间、网格与错误注入结果](../../../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次换序，各项数字独立重现](../../../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](../../../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.zh.md) · 验证：结果一致；未经他人验证
 - [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](../../../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../../../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](../../../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.zh.md) · 验证：结果一致；未经他人验证
