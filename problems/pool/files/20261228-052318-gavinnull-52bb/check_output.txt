@@ -1,0 +1,8 @@
+series  R = 30 ohm  V = 60 V  Vr1 = 24 Vr2 = 36
+shunt   R = 24 ohm  V = 48 V  Ir1 = 2 Ir2 = 4/3 Is = 2/3 Vr1 = 24 Vr2 = 24
+short   R = 12 ohm  V = 24 V
+control shunt->inf equals series: True  shunt != series: True
+pairs 65536 min 0 max 510 bit_length 9 fits u8 False fits u16 True
+u8 wrap control 255+255 mod 256 = 254
+max circuit V = 255*(255+255) = 130050  max voltage(u8,u16) = 16711425
+voltage(i, 0) = 0 for all i in 0..255: True
