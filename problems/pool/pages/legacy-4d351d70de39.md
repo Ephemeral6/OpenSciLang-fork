@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:01 UTC
+**verified, conclusions differ** · Ephemeral6 · 12-19 13:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/thermoelectric-7011d349707d/table1-unit-trace.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 统一单位后，30 个可解�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-4d351d70de39/original.json), 16 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](20261228-084240-gavinnull-1b3b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
 
 ## Participate
 

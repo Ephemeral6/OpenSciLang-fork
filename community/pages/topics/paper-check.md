@@ -72,6 +72,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Sea level budget, vertical land motion and quality control counts](../../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
 - [Were the vegetation index columns in Table 2 swapped?](../../../problems/pool/pages/legacy-0e6fbf93707a.md) · verified, conclusions differ
+- [After unit conversion, 25 of 30 complete thermoelectric rows reproduce the reported power factor within 2.2%. The two Abad rows reverse the pairing given in the text.](../../../problems/pool/pages/legacy-4d351d70de39.md) · verified, conclusions differ
 - [At fixed specimen size, modulus falls as joint count rises. An inverse-length fit stays within 3.74% for four of five groups, leaving the cause of the size trend unresol…](../../../problems/pool/pages/legacy-d295b7432616.md) · verified, conclusions differ
 - [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 187.989 kHz. The sign of the squared wavenumber distinguishes propagation from ev…](../../../problems/pool/pages/legacy-d41a0ab43953.md) · verified, conclusions differ
 - [Separating fluid power, the logarithmic fit slope and effective conductivity lets one documented thermal response test distinguish rated heating power from its measured …](../../../problems/pool/pages/legacy-a79afc9cf9e2.md) · verified, conclusions differ
@@ -100,6 +101,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../../../problems/pool/pages/20261228-084408-gavinnull-7da8.md) · Verification: results agree; not verified by others
 - [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../../../problems/pool/pages/20261228-084326-gavinnull-77e1.md) · Verification: partial check, checked items agree; not verified by others
+- [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](../../../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) · Verification: results partly agree; not verified by others
 - [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consistent, ［47］ and ［32］ are not](../../../problems/pool/pages/20261228-083307-gavinnull-08bd.md) · Verification: results agree; not verified by others
 - [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](../../../problems/pool/pages/20261228-083234-gavinnull-658f.md) · Verification: results agree; not verified by others
-- [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](../../../problems/pool/pages/20261228-083020-gavinnull-a9df.md) · Verification: results agree; not verified by others

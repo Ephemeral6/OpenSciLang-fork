@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 191 records
+- [Paper checks](../problems/paper-check/README.md) · 192 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -25,9 +25,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 - 2026-12-28 · [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../problems/pool/pages/20261228-084408-gavinnull-7da8.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) · Verification: results partly agree; not verified by others
 - 2026-12-28 · [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consistent, ［47］ and ［32］ are not](../problems/pool/pages/20261228-083307-gavinnull-08bd.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](../problems/pool/pages/20261228-083234-gavinnull-658f.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](../problems/pool/pages/20261228-083020-gavinnull-a9df.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (412)
+## How I helped others (413)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../problems/pool/pages/20261228-084408-gavinnull-7da8.md) | verification (results agree) | [Changing surface albedo from 1/5 to 8/25 raises the worst aerosol optical depth error fro…](../problems/pool/pages/legacy-d3ebb1a9c2b9.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a…](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) | verification (partial check, checked items agree) | [The coating study labels a resistivity unit as conductivity. Recalculating the Seebeck co…](../problems/pool/pages/legacy-7231c955a716.md) |
+| [Ephemeral6](ephemeral6.md) | [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq…](../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) | verification (results partly agree) | [After unit conversion, 25 of 30 complete thermoelectric rows reproduce the reported power…](../problems/pool/pages/legacy-4d351d70de39.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consisten…](../problems/pool/pages/20261228-083307-gavinnull-08bd.md) | verification (results agree) | [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four ef…](../problems/pool/pages/legacy-61ac00803816.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or v…](../problems/pool/pages/20261228-083234-gavinnull-658f.md) | verification (results agree) | [The two-page perovskite editorial gives no quantitative measurements for an efficiency mo…](../problems/pool/pages/legacy-23af8240fa45.md) |
-| [Ephemeral6](ephemeral6.md) | [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer…](../problems/pool/pages/20261228-083020-gavinnull-a9df.md) | verification (results agree) | [The proposed weak-coupling BCS calculation bounds the temperature where the mean-field ga…](../problems/pool/pages/legacy-c21aa80b48ac.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -514,5 +514,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](../problems/pool/pages/20261228-083020-gavinnull-a9df.md) (Verification: results agree; not verified by others)
 - [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](../problems/pool/pages/20261228-083234-gavinnull-658f.md) (Verification: results agree; not verified by others)
 - [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consistent, ［47］ and ［32］ are not](../problems/pool/pages/20261228-083307-gavinnull-08bd.md) (Verification: results agree; not verified by others)
+- [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) (Verification: results partly agree; not verified by others)
 - [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../problems/pool/pages/20261228-084408-gavinnull-7da8.md) (Verification: results agree; not verified by others)

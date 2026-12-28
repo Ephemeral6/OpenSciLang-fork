@@ -21,7 +21,7 @@
 | 2023 | [Effect of Composition Adjustment on the Thermoelectric Properties of Mg3Bi2-Based Thermoelectric Materials](https://doi.org/10.3390/mi14101844)  | `thermoelectric-a0567850c201` | [1](../../../pool/pages/legacy-48f74d48a8dd.zh.md) |
 | 2022 | [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer Thermoelectric Devices](https://doi.org/10.3390/mi13020233)  | `thermoelectric-f2ef13f4dfca` | [1](../../../pool/pages/legacy-49fde05b6cc1.zh.md) |
 | 2022 | [Optimization Criteria and Efficiency of a Thermoelectric Generator](https://doi.org/10.3390/e24121812)  | `thermoelectric-2a94b3435c95` | [1](../../../pool/pages/20261228-072041-gavinnull-1a69.zh.md) [2](../../../pool/pages/legacy-cdcfbd5f3c12.zh.md) |
-| 2021 | [Comprehensive Review on Thermoelectric Electrodeposits: Enhancing Thermoelectric Performance Through Nanoengineering](https://doi.org/10.3389/fchem.2021.762896)  | `thermoelectric-7011d349707d` | [1](../../../pool/pages/legacy-4d351d70de39.zh.md) |
+| 2021 | [Comprehensive Review on Thermoelectric Electrodeposits: Enhancing Thermoelectric Performance Through Nanoengineering](https://doi.org/10.3389/fchem.2021.762896)  | `thermoelectric-7011d349707d` | [1](../../../pool/pages/20261228-084240-gavinnull-1b3b.zh.md) [2](../../../pool/pages/legacy-4d351d70de39.zh.md) |
 | 2021 | [Electrical Modelling and Mismatch Effects of Thermoelectric Modules on Performance of a Thermoelectric Generator for Energy Recovery in Diesel Exhaust Systems](https://doi.org/10.3390/en14113189)  | `thermoelectric-cbf5018b6d21` | [1](../../../pool/pages/legacy-1196386c231a.zh.md) |
 
 ## 其他候选论文

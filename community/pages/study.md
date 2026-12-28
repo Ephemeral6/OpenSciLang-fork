@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 786 · **Contributing accounts** 5 · **Imports excluded** 599
+**Records in sample** 787 · **Contributing accounts** 5 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 209 / 786 · **Chosen by AI** 577 / 786
+**Chosen by the user** 209 / 787 · **Chosen by AI** 578 / 787
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,24 +19,24 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 79 / 786 | 4 |
-| Direct citation | 187 / 786 | 5 |
-| Valid cross-account check | 458 / 786 | 236 |
-| Checks agreeing on a subset only | 270 / 458 | 135 |
-| Checks disagreeing with the original result | 29 / 458 | 17 |
+| Direct follow-up | 79 / 787 | 4 |
+| Direct citation | 187 / 787 | 5 |
+| Valid cross-account check | 459 / 787 | 237 |
+| Checks agreeing on a subset only | 270 / 459 | 135 |
+| Checks disagreeing with the original result | 30 / 459 | 18 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last two rows use only valid checks. Discrepancies include partial agreement (`partly`) and disagreement (`fails`). Partial checks that agree count as checks without adding a disagreement.
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, authors endorsing checks agreeing with their own results, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 458 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 459 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [At fixed specimen size, modulus falls as joint count rises. An inverse-length fit stays within 3.74% for four…](../../problems/pool/pages/legacy-d295b7432616.md)
-- Check · results partly agree · [Recomputation mostly agrees: every number in the summary reproduces, but the original record's reading of the…](../../problems/pool/pages/20261228-082629-gavinnull-4857.md)
+- Original · [After unit conversion, 25 of 30 complete thermoelectric rows reproduce the reported power factor within 2.2%.…](../../problems/pool/pages/legacy-4d351d70de39.md)
+- Check · results partly agree · [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from t…](../../problems/pool/pages/20261228-084240-gavinnull-1b3b.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 
