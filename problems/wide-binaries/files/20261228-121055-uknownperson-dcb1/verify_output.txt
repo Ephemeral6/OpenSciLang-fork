@@ -1,0 +1,88 @@
+﻿=== INDEPENDENT VERIFICATION: 20261226-162953-ephemeral6-ce24 ===
+Environment: Python 3.12.3, NumPy 1.26.4, SymPy 1.13.1
+Seed: 314159265 (independent of original seeds 20261227/20261228/20261229)
+Note: Author Python scripts were NOT executed or inspected.
+
+[1. Exact symbolic derivation (SymPy)]
+  v_t1 - v_t2 (exact)     = [V_e*sin(theta), V_r*sin(theta), 0] = +sin(theta)*(V_e*n_m + V_r*e)
+  (v_t1 - v_t2)_proj      = [0, V_r*sin(theta), 0] = +sin(theta)*V_r*e
+  D1^2 = (V_e**2 + V_r**2)*sin(theta)**2,  D2^2 = V_r**2*sin(theta)**2
+  sin(theta)/theta        = theta**4/120 - theta**2/6 + 1 + O(theta^6)
+  sin(2*theta)/sin(theta) = 2*cos(theta)
+  Confirmed: record prose first-order vector has OPPOSITE sign (-theta instead of +theta);
+             magnitudes D1, D2 are unaffected because |-dv| == |dv|.
+
+[2. Hipparcos Galactic->ICRS matrix check]
+  max|A^T A - I| = 2.22e-16, det(A) = 1.000000000000000
+  NGP (RA, Dec)  = (192.85948 deg, +27.12825 deg)  [ref: 192.85948, +27.12825]
+  GC  (RA, Dec)  = (266.40499 deg, -28.93617 deg)  [ref: 266.40510, -28.93617]
+
+[3. Positive, negative, and analytic controls]
+  V=0 (N=100000): max(D1,D2,D3) = (0.0, 0.0, 0.0)
+  V perp plane (|V|=40, th=1e-3): max D1=1.39e-14, max D2=6.49e-15, med D3=0.012550 km/s
+  Theta-doubled ratio & exact-vs-first-order max relative error (N=20000):
+    th=1e-04: med(D1_2th/D1_th)=2.000000 (exact 2.000000), max|D1-D1_fo|/D1_fo=1.714e-09 (analytic th^2/6=1.667e-09)
+    th=1e-03: med(D1_2th/D1_th)=1.999999 (exact 1.999999), max|D1-D1_fo|/D1_fo=1.667e-07 (analytic th^2/6=1.667e-07)
+    th=1e-02: med(D1_2th/D1_th)=1.999900 (exact 1.999900), max|D1-D1_fo|/D1_fo=1.667e-05 (analytic th^2/6=1.667e-05)
+  Error scaling ratio (1e-2 / 1e-3) = 100.00 (expected 100.0)
+  Isotropic D1/(th*V) (N=100000): med=0.8650 (analytic 0.8660), p90=0.9950 (analytic 0.9950)
+  Isotropic D2/(th*V) (N=100000): med=0.4990 (analytic 0.5000), p90=0.9021 (analytic 0.9000)
+  Rough-estimate check (M=1.5, |V|=40):
+    s=10 kau, d=100 pc: th=0.000485 rad, D1=0.019393 km/s, vc=0.36479 km/s, D1/vc=5.32%, D2(V||e)=0.0e+00, D2(V||n1)=4.70e-06 km/s
+    s=30 kau, d=50 pc: th=0.002909 rad, D1=0.116355 km/s, vc=0.21061 km/s, D1/vc=55.25%, D2(V||e)=0.0e+00, D2(V||n1)=1.69e-04 km/s
+
+[4. Independent full 504-cell sweep & scaling constants k]
+  k a_iso40 (N=200000): D1=5.640/6.478, D2=3.251/5.866, D3=4.416/8.501
+  k b_thin  (N=200000): D1=5.884/10.596, D2=3.390/8.115, D3=4.602/11.990
+  k b_mix   (N=200000): D1=6.165/11.832, D2=3.557/8.939, D3=4.850/13.428
+  Direct MC recomputed 504 cells (N=40000 per (case, s, d)).
+  Relative std (CV) of k across 168 cells per model (our MC):
+    a_iso40: D1_med=0.18%, D1_p90=0.02%, D2_med=0.50%, D2_p90=0.12%, D3_med=0.38%, D3_p90=0.59%
+    b_thin : D1_med=0.33%, D1_p90=0.33%, D2_med=0.57%, D2_p90=0.43%, D3_med=0.51%, D3_p90=0.59%
+    b_mix  : D1_med=0.38%, D1_p90=0.38%, D2_med=0.58%, D2_p90=0.52%, D3_med=0.63%, D3_p90=0.62%
+  Ratio p90/med of k (our N=200000 reference):
+    a_iso40: D1=1.149, D2=1.804, D3=1.925
+    b_thin : D1=1.801, D2=2.394, D3=2.605
+    b_mix  : D1=1.919, D2=2.513, D3=2.769
+  Headline ratio check (b_mix, M=1, s=20 kau):
+    d= 50.0 pc: D1=34.92%, D2=20.10%, D3=27.32%
+    d=100.0 pc: D1=17.59%, D2=10.21%, D3=13.79%
+    d=250.0 pc: D1=6.99%, D2=4.03%, D3=5.48%
+
+[5. Distance thresholds d* (pc) for b_mix, M=1]
+  s= 2 kau: D2(5%/10%)=(6.4, 3.2), D3=(8.7, 4.3), D1=(11.0, 5.5)
+  s= 5 kau: D2(5%/10%)=(25.2, 12.6), D3=(34.3, 17.1), D1=(43.6, 21.8)
+  s=10 kau: D2(5%/10%)=(71.1, 35.6), D3=(97.0, 48.5), D1=(123.3, 61.6)
+  s=20 kau: D2(5%/10%)=(201.2, 100.6), D3=(274.4, 137.2), D1=(348.7, 174.4)
+  s=30 kau: D2(5%/10%)=(369.7, 184.8), D3=(504.0, 252.0), D1=(640.7, 320.3)
+  s=50 kau: D2(5%/10%)=(795.5, 397.7), D3=(1084.5, 542.2), D1=(1378.5, 689.2)
+
+[6. Cell-by-cell comparison against ALL rows of sweep.csv]
+  Rows compared: 504 / 504
+  max rel diff vc_kms=4.07e-06, theta_rad=2.72e-06
+  Direct MC vs sweep.csv (signed mean / RMS / max |rel diff|):
+    D1_med: mean=-0.044%, rms=0.53%, max=1.90% at ('b_mix', 50000, 250, 0.5)
+    D1_p90: mean=-0.037%, rms=0.55%, max=2.08% at ('b_mix', 50000, 150, 1.5)
+    D2_med: mean=-0.035%, rms=0.92%, max=2.70% at ('b_mix', 30000, 10, 2.0)
+    D2_p90: mean=-0.040%, rms=0.68%, max=2.14% at ('b_mix', 50000, 250, 0.5)
+    D3_med: mean=+0.044%, rms=0.88%, max=3.18% at ('b_thin', 30000, 150, 2.0)
+    D3_p90: mean=+0.077%, rms=1.11%, max=3.39% at ('a_iso40', 5000, 10, 0.5)
+  CV of k inside sweep.csv itself (168 cells per model):
+    a_iso40: D1_med=0.23%, D1_p90=0.02%, D2_med=0.69%, D2_p90=0.22%, D3_med=0.55%, D3_p90=1.01%
+    b_thin : D1_med=0.47%, D1_p90=0.48%, D2_med=0.86%, D2_p90=0.58%, D3_med=0.75%, D3_p90=0.89%
+    b_mix  : D1_med=0.56%, D1_p90=0.69%, D2_med=0.82%, D2_p90=0.74%, D3_med=0.79%, D3_p90=0.99%
+
+[7. RV subtraction experiment (b_mix, s=30 kau, d=50 pc, N=100000)]
+  exact Vr (+sign)    : med=0.00000 km/s, p90=0.00000 km/s
+  star 1 Vr (+sign)   : med=0.00009 km/s, p90=0.00023 km/s
+  star 1 Vr+1km/s (+) : med=0.00197 km/s, p90=0.00480 km/s
+  no subtraction      : med=0.06385 km/s, p90=0.15918 km/s
+  pop mean (+sign)    : med=0.04923 km/s, p90=0.13277 km/s
+  exact Vr (WRONG -)  : med=0.12769 km/s, p90=0.31837 km/s
+  pop mean median reduction: 22.9%
+
+[8. El-Badry 2019 comparison (sigma_1D=25 km/s, N=100000)]
+  d= 34.4 pc: s=0.1pc: |d1D|_med=0.038, D2_med=0.049, D3_med=0.069 | s=1.0pc: |d1D|_med=0.378, D2_med=0.489, D3_med=0.686 | s=10.0pc: |d1D|_med=3.786, D2_med=4.850, D3_med=6.895
+  d=100.0 pc: s=0.1pc: |d1D|_med=0.013, D2_med=0.017, D3_med=0.024 | s=1.0pc: |d1D|_med=0.129, D2_med=0.169, D3_med=0.235 | s=10.0pc: |d1D|_med=1.303, D2_med=1.687, D3_med=2.370
+
+ALL DONE in 6.21s
