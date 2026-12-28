@@ -1,0 +1,39 @@
+seed=16180 N=16000000 batches=16 alpha=1.32 kepler_maxres=4.44e-16 max(u^2+s/a-2)=-3.928e-09 viol_v*1.1=1921212
+gamma=-1.0 baseline median=0.53624 frac(u>1.2)=0.008824 +- 0.000021
+  sharp x=0.01  dmedian=+0.0000 frac=0.008823 rel=-0.00% +- 0.00%  TVtheta=0.000098 1-Z=0.000098
+  sharp x=0.03  dmedian=+0.0002 frac=0.008808 rel=-0.17% +- 0.01%  TVtheta=0.000871 1-Z=0.000872
+  sharp x=0.1   dmedian=+0.0011 frac=0.008487 rel=-3.81% +- 0.07%  TVtheta=0.008996 1-Z=0.008996
+  sharp x=0.2   dmedian=+0.0016 frac=0.007159 rel=-18.87% +- 0.14%  TVtheta=0.033118 1-Z=0.033118
+  sharp x=0.3   dmedian=+0.0003 frac=0.004966 rel=-43.72% +- 0.14%  TVtheta=0.069406 1-Z=0.069406
+  sharp x=0.5   dmedian=-0.0075 frac=0.000440 rel=-95.01% +- 0.07%  TVtheta=0.169600 1-Z=0.169600
+  sharp x=0.55  dmedian=-0.0106 frac=0.000014 rel=-99.84% +- 0.01%  TVtheta=0.198960 1-Z=0.198960
+  sharp x=0.56  dmedian=-0.0113 frac=0.000000 rel=-100.00% +- 0.00%  TVtheta=0.205002 1-Z=0.205002
+  sharp x=0.6   dmedian=-0.0141 frac=0.000000 rel=-100.00% +- 0.00%  TVtheta=0.229666 1-Z=0.229666
+  exp   x=0.01  dmedian=-0.0002 frac=0.008589 rel=-2.66% +- 0.01%  TVtheta=0.004694 1-Z=0.015232
+  exp   x=0.03  dmedian=-0.0007 frac=0.008155 rel=-7.58% +- 0.02%  TVtheta=0.013249 1-Z=0.043798
+  exp   x=0.1   dmedian=-0.0031 frac=0.006894 rel=-21.87% +- 0.06%  TVtheta=0.038688 1-Z=0.131111
+  exp   x=0.2   dmedian=-0.0070 frac=0.005538 rel=-37.23% +- 0.07%  TVtheta=0.068487 1-Z=0.233561
+  exp   x=0.3   dmedian=-0.0110 frac=0.004516 rel=-48.82% +- 0.08%  TVtheta=0.093807 1-Z=0.318316
+  exp   x=0.5   dmedian=-0.0185 frac=0.003084 rel=-65.05% +- 0.07%  TVtheta=0.136233 1-Z=0.452025
+  exp   x=0.55  dmedian=-0.0204 frac=0.002815 rel=-68.10% +- 0.07%  TVtheta=0.145608 1-Z=0.479838
+  exp   x=0.56  dmedian=-0.0207 frac=0.002764 rel=-68.67% +- 0.07%  TVtheta=0.147435 1-Z=0.485177
+  exp   x=0.6   dmedian=-0.0222 frac=0.002572 rel=-70.85% +- 0.07%  TVtheta=0.154593 1-Z=0.505838
+gamma=-1.5 baseline median=0.51694 frac(u>1.2)=0.004931 +- 0.000013
+  sharp x=0.01  dmedian=+0.0000 frac=0.004930 rel=-0.00% +- 0.00%  TVtheta=0.000008 1-Z=0.000008
+  sharp x=0.03  dmedian=+0.0000 frac=0.004928 rel=-0.06% +- 0.00%  TVtheta=0.000125 1-Z=0.000125
+  sharp x=0.1   dmedian=+0.0002 frac=0.004830 rel=-2.04% +- 0.04%  TVtheta=0.002340 1-Z=0.002340
+  sharp x=0.2   dmedian=+0.0002 frac=0.004264 rel=-13.52% +- 0.10%  TVtheta=0.012122 1-Z=0.012122
+  sharp x=0.3   dmedian=-0.0006 frac=0.003115 rel=-36.83% +- 0.12%  TVtheta=0.030979 1-Z=0.030979
+  sharp x=0.5   dmedian=-0.0062 frac=0.000302 rel=-93.87% +- 0.08%  TVtheta=0.096880 1-Z=0.096880
+  sharp x=0.55  dmedian=-0.0085 frac=0.000010 rel=-99.80% +- 0.02%  TVtheta=0.118917 1-Z=0.118917
+  sharp x=0.56  dmedian=-0.0091 frac=0.000000 rel=-100.00% +- 0.00%  TVtheta=0.123579 1-Z=0.123579
+  sharp x=0.6   dmedian=-0.0113 frac=0.000000 rel=-100.00% +- 0.00%  TVtheta=0.143036 1-Z=0.143036
+  exp   x=0.01  dmedian=-0.0004 frac=0.004811 rel=-2.42% +- 0.01%  TVtheta=0.002812 1-Z=0.011734
+  exp   x=0.03  dmedian=-0.0011 frac=0.004586 rel=-6.98% +- 0.02%  TVtheta=0.008207 1-Z=0.034426
+  exp   x=0.1   dmedian=-0.0037 frac=0.003913 rel=-20.63% +- 0.04%  TVtheta=0.025432 1-Z=0.107296
+  exp   x=0.2   dmedian=-0.0075 frac=0.003168 rel=-35.75% +- 0.06%  TVtheta=0.047069 1-Z=0.197681
+  exp   x=0.3   dmedian=-0.0111 frac=0.002595 rel=-47.36% +- 0.06%  TVtheta=0.066342 1-Z=0.275681
+  exp   x=0.5   dmedian=-0.0180 frac=0.001782 rel=-63.86% +- 0.06%  TVtheta=0.100049 1-Z=0.403989
+  exp   x=0.55  dmedian=-0.0197 frac=0.001628 rel=-66.99% +- 0.06%  TVtheta=0.107702 1-Z=0.431446
+  exp   x=0.56  dmedian=-0.0200 frac=0.001599 rel=-67.58% +- 0.06%  TVtheta=0.109201 1-Z=0.436747
+  exp   x=0.6   dmedian=-0.0213 frac=0.001488 rel=-69.81% +- 0.06%  TVtheta=0.115100 1-Z=0.457349

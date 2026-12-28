@@ -1,0 +1,5 @@
+seed=5772
+sharp gamma=-1.0 x=0.3: N_drawn=36000000 N_bin=669428 N(u>1.2)=3003 frac=0.004486 +- 0.000082
+exp gamma=-1.0 x=0.1: N_drawn=43518164 N_bin=608084 N(u>1.2)=3835 frac=0.006307 +- 0.000102
+sharp gamma=-1.5 x=0.2: N_drawn=36000000 N_bin=612111 N(u>1.2)=2440 frac=0.003986 +- 0.000081
+sharp gamma=-1.0 x=0.03: N_drawn=64000000 N_bin=639888 N(u>1.2)=5164 frac=0.008070 +- 0.000112
