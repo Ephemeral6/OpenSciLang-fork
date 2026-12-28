@@ -1,0 +1,1 @@
+nu||grad u||^2 = 12  boundary work = 12  steady balance 0 = -visc + bwork: True
