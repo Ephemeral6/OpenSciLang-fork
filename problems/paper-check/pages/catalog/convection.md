@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [A Phenomenological Interpretation of Laminar Natural Convection Correlations](https://doi.org/10.3390/app16042094)  | `convection-9451499727a7` | [1](../../../pool/pages/legacy-976043342f9f.md) |
+| 2026 | [A Phenomenological Interpretation of Laminar Natural Convection Correlations](https://doi.org/10.3390/app16042094)  | `convection-9451499727a7` | [1](../../../pool/pages/20261228-081858-gavinnull-b345.md) [2](../../../pool/pages/legacy-976043342f9f.md) |
 | 2026 | [Simulating the effect of natural convection in a tundra snow cover](https://doi.org/10.5194/tc-20-2439-2026)  | `convection-91e1b15b68db` | [1](../../../pool/pages/legacy-af5679a86b2d.md) |
 | 2020 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334)  | `convection-e948904b0d56` | [1](../../../pool/pages/20261228-071723-gavinnull-b68c.md) [2](../../../pool/pages/legacy-98675ba2e1b4.md) |
 | 2020 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242)  | `convection-9e7ad310b03a` | [1](../../../pool/pages/20261228-081702-gavinnull-0fc8.md) [2](../../../pool/pages/legacy-a8e20d975bf8.md) |

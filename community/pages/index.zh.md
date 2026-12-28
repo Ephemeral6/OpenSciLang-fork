@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](../../problems/pool/pages/20261228-081702-gavinnull-0fc8.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](../../problems/pool/pages/20261228-081012-gavinnull-45b6.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 - 2026-12-28 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

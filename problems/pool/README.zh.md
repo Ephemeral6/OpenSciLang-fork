@@ -57,7 +57,7 @@
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 28 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 22 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 57 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 56 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 40 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 116 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](pages/20261228-081858-gavinnull-b345.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:18 |
 | [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](pages/20261228-081702-gavinnull-0fc8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:17 |
 | [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](pages/20261228-081012-gavinnull-45b6.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:10 |
 | [复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度](pages/20261228-080805-gavinnull-61c4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:08 |
@@ -85,7 +86,6 @@
 | [复算一致：同源电流下跨半步高斯残差在精确算术中保持不变，单侧滤波会漂移，所报数值全部重现](pages/20261228-073831-gavinnull-2bbc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:38 |
 | [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](pages/20261228-073120-gavinnull-707b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
 | [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](pages/20261228-073104-gavinnull-4098.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
-| [共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价：精确抽样无不一致，并有符号证明](pages/20261228-072926-gavinnull-a7cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 07:29 |
 
 ## 参与
 
