@@ -1,0 +1,13 @@
+f_GW,0 [mHz] = 3.788381  chirp mass [Msun] = 0.28635398
+Eq5 SNR_res(P=1yr,Mp=1MJup) = 38.8748
+Eq6 with R=1: 220.179  -> implied R = S_N(f)/S_N(1mHz) = 32.0787
+K [m/s] = 37.5472  eps = 0.0149732  SNR_tot*eps/sqrt2 = 38.6661  diff vs Eq5 = -0.5367 %
+M_A x 1.0: Eq6 threshold = 0.1285099 MJup (0.0%);  Eq5-only (no chirp-mass term) = 0.1285099 (0.0%)
+M_A x 1.05: Eq6 threshold = 0.1253936 MJup (-2.425%);  Eq5-only (no chirp-mass term) = 0.130604 (1.6295%)
+   finite-diff dlnMp/dlnMA (5%): -0.503142
+M_A x 0.95: Eq6 threshold = 0.1319543 MJup (2.6802%);  Eq5-only (no chirp-mass term) = 0.1263986 (-1.6429%)
+M_A x 1.001: Eq6 threshold = 0.1284445 MJup (-0.050873%);  Eq5-only (no chirp-mass term) = 0.128552 (0.032721%)
+   finite-diff dlnMp/dlnMA (0.1%): -0.509118
+analytic small-Mp: -1 + M_A/M_DWD = -0.509119
+closed form ratio (1/1.05MA+1/MB)/(1/MA+1/MB) - 1 = -2.42437 %
+control M_B x 1.05: Eq6 threshold change = -2.3381 %
