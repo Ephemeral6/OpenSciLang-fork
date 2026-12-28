@@ -80,8 +80,8 @@ def page(a: Activity):
         out.append(f'| {label} | {ratio(key)} | {metrics[key]["on_moved"]} |')
     out += ["", tr("前三行以全部样本为分母。每行每条新记录只计一次，同一条可以既接续又引用。最后两行只看有效核查，分歧包括部分一致（`partly`）和不一致（`fails`）。部分核验且已核内容一致的记录计入核查次数，不计入分歧。",
                    "The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last two rows use only valid checks. Discrepancies include partial agreement (`partly`) and disagreement (`fails`). Partial checks that agree count as checks without adding a disagreement."), "",
-            tr("按原作者账号判断是否跨账号。核查只计其他账号对研究结果提交的有效验证，排除同账号更正、解答问题、更新版本及已被推翻的验证。",
-               "We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks."), "",
+            tr("按原作者账号判断是否跨账号。核查只计其他账号对研究结果提交的有效验证，排除同账号更正、原作者对赞同自己结果的核验作出的相符回评、解答问题、更新版本及已被推翻的验证。",
+               "We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, authors endorsing checks agreeing with their own results, answers to questions, version updates and overturned checks."), "",
             tr(f"**核查者也是原记录迁入者**　{ratio('by_importer')}。分母为全部有效跨账号核查。迁入者可能已经读过原结论，跨账号不保证独立。",
                f"**Checks by the importer of the original record**　{ratio('by_importer')} of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence."), "",
             tr("## 核对与复算", "## Inspect and reproduce"), ""]

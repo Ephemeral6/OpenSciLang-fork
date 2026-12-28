@@ -27,6 +27,9 @@ const records = [
   entry('self', 'Ada', { about: 'ice-baseline', result: 'holds' }),
   entry('partial', 'Ada', { about: 'other', result: 'holds', coverage: 'partial' }),
   entry('unclear', 'Ada', { about: 'other', result: 'inconclusive' }),
+  entry('progress', 'Ada', { about: 'question', result: null, progress: true, reported_result: 'partly' }),
+  entry('circular', 'Ben', { about: 'other', result: 'holds', review_state: 'excluded' }),
+  entry('pending', 'Ben', { about: 'other', result: 'partly', review_state: 'pending' }),
   entry('reply', 'Ben', {
     about: 'ice-baseline',
     up: 'ice-baseline',
@@ -73,7 +76,7 @@ vm.runInNewContext(journal, {
   window: { addEventListener: document.addEventListener, scrollTo() {} },
 });
 const html = (id) => el(id).innerHTML;
-assert.match(html('main'), /研究记录<span>5</);
+assert.match(html('main'), /研究记录<span>6</);
 assert.match(html('main'), /复核他人<span>2</);
 assert.match(html('main'), /他人回应<span>1</);
 assert.match(html('#featuredWork'), /#compare\/reply/);
@@ -89,7 +92,8 @@ assert.equal(el('#profileMatchCount').textContent, '1 条');
 assert.doesNotMatch(html('#profileResults'), /无法判定/);
 openPanel('replies');
 assert.equal(el('#profileMatchCount').textContent, '1 条');
-assert.match(html('#profileResults'), /复核、接续、引用/);
+assert.match(html('#profileResults'), /复核了/);
+assert.doesNotMatch(html('#profileResults'), /接续了|引用了/);
 
 function go(hash) {
   location.hash = hash;
@@ -99,7 +103,7 @@ function go(hash) {
 go('#person/ben');
 openPanel('replies');
 el('#authorType').oninput({ target: { value: '解答' } });
-assert.equal(el('#profileMatchCount').textContent, '1 条');
+assert.equal(el('#profileMatchCount').textContent, '2 条');
 assert.match(html('#profileResults'), /#compare\/answer/);
 assert.doesNotMatch(html('#profileResults'), /结果一致/);
 go('#tasks');
@@ -110,7 +114,15 @@ assert.match(el('#instruction').value, /ice-baseline/);
 assert.doesNotMatch(el('#instruction').value, /unsafe/);
 assert.match(el('#instruction').value, /不要自动投稿/);
 go('#reviews');
-assert.doesNotMatch(html('#reviewRows'), /#compare\/answer/);
+assert.doesNotMatch(html('#reviewRows'), /#compare\/(answer|progress)/);
+assert.match(html('#reviewRows'), /不计入状态/);
+assert.match(html('#reviewRows'), /等待确认/);
+el('#resultFilter').value = 'agree';
+el('#resultFilter').onchange();
+assert.doesNotMatch(html('#reviewRows'), /#compare\/(answer|circular)/);
+el('#resultFilter').value = 'other';
+el('#resultFilter').onchange();
+assert.doesNotMatch(html('#reviewRows'), /#compare\/(progress|pending)/);
 el('#resultFilter').value = 'unclear';
 el('#resultFilter').onchange();
 assert.match(html('#reviewRows'), /无法判定/);

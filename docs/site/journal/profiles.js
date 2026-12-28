@@ -66,10 +66,12 @@ function createProfiles({
         if (index.has(id) && !links.some((l) => l.original.id === id && l.kind === kind))
           links.push({ kind, original: index.get(id) });
       }
-      if (other.answer) connect(other.about, '解答');
-      else if (isReview(other)) connect(other.about, '复核');
-      connect(other.up, '接续');
-      other.uses.forEach((id) => connect(id, '引用'));
+      if (isReview(other)) connect(other.about, '复核');
+      if (other.answer || other.progress) connect(other.about, '解答');
+      if (!other.about) connect(other.up, '接续');
+      other.uses.forEach((id) => {
+        if (id !== other.about) connect(id, '引用');
+      });
       if (links.length) replies.push({ other, links });
     }
     const directions = [...new Set(posts.map(direction))]
@@ -168,7 +170,7 @@ function createProfiles({
     const profileDate = (x) => `<time datetime="${date(x.at).replaceAll('.', '-')}">${date(x.at)}</time>`;
     const originalLine = (r) => `<a class="sourceName" href="${link(r)}">${ESC(r.title)}</a>`;
     const profileResult = (r) =>
-      `<span class="chip ${r.result === 'holds' && r.coverage !== 'partial' ? 'green' : 'amber'}">${ESC(verdict(r))}</span>`;
+      `<span class="chip ${reviewFilter(r) === 'agree' ? 'green' : 'amber'}">${ESC(verdict(r))}</span>`;
     const reviewLink = (r) => `<a class="link" href="#compare/${r.id}">${ico('compare', 16)}并排对照</a>`;
     function entry(r, mode = 'works', links = []) {
       const checking = mode === 'checks',
@@ -199,7 +201,7 @@ function createProfiles({
       if (!x) return;
       const { original: r, other: v } = x,
         canCheck = v.about === r.id && isReview(v),
-        answer = v.about === r.id && v.answer;
+        answer = v.about === r.id && (v.answer || v.progress);
       $('#featuredWork').innerHTML =
         `<div class="exampleTop"><a href="${directionLink(direction(r))}">${ESC(label(direction(r)))}</a>
         ${samples.length > 1 ? `<div class="arrows"><span>${state.example + 1} / ${samples.length}</span><button aria-label="上一例" data-example="-1">${ico('left', 15)}</button><button aria-label="下一例" data-example="1">${ico('right', 15)}</button></div>` : ''}</div>
@@ -296,6 +298,8 @@ function createProfiles({
                 ['partial', '部分核验'],
                 ['other', '部分一致或不一致'],
                 ['unclear', '无法判定'],
+                ['pending', '等待确认'],
+                ['excluded', '不计入状态'],
               ]
             : ['复核', '解答', '引用', '接续'].map((x) => [x, x]);
       const note = {

@@ -4,18 +4,19 @@ import re
 from urllib.parse import quote
 
 from lib import tr, use, word
-from papers import Catalog, FIELDS, TRACKS, checks_by_target, record_keys
+from papers import Catalog, FIELDS, TRACKS, checks_by_target, source_keys
 
 
 def progress(w, groups, suffix, label):
     """Count distinct first-level claims with a current other-account check."""
     targets = checks_by_target(w, (x for rows in groups.values() for x, _ in rows))
     checked = [(x, others) for x, others in targets.values() if others]
+    complete = sum(any(map(w.complete_check, replies)) for _, replies in checked)
     lines = [label("## 独立复核进度", "## Independent checks"), "",
-             label(f"原始研究 {len(targets)} 条，其中 {len(checked)} 条有其他账号的有效复核，"
-                   f"{len(targets) - len(checked)} 条尚无。每条研究只计一次，范围以复核记录为准。",
-                   f"{len(checked)} of {len(targets)} original records have a current check by another account. "
-                   f"{len(targets) - len(checked)} remain. Each original counts once. See each check for its scope."), ""]
+             label(f"原始研究 {len(targets)} 条，其中 {complete} 条有其他账号的有效整项复核，"
+                   f"{len(targets) - complete} 条仍待完整核验。局部复核保留在表中，不计作整项完成。",
+                   f"{complete} of {len(targets)} original records have a current full check by another account. "
+                   f"{len(targets) - complete} remain. Partial checks appear below and leave the original in the queue."), ""]
     lines += [label("按最新版本领取待复核记录", "List current records awaiting checks") +
               " · `python3 tools/hub.py papers --pending --limit 40`", ""]
     if checked:
@@ -25,7 +26,7 @@ def progress(w, groups, suffix, label):
             return f"[{title(x.name())}](../../../{x.problem}/pages/{x.id}{suffix})"
         for x, others in sorted(checked, key=lambda row: row[0].id):
             for r in others:
-                lines.append(f"| {link(x)} | {link(r)} | {word(w.result(r))} | {title(r.get('redid'))} |")
+                lines.append(f"| {link(x)} | {link(r)} | {word(w.result(r))} | {title(r.scope())} |")
         lines.append("")
     return lines
 
@@ -37,13 +38,12 @@ def records_page(w, cat, suffix, header, label):
         if xid == "paper-check":
             continue
         x = w.entries[xid]
-        keys = list(record_keys(x))
-        target = w.entries.get(x.get("about"))
-        if not keys and target and not target.gone:
-            keys = list(record_keys(target))
+        keys = source_keys(w, x)
         key = next((k for k in keys if k.startswith("10.")), keys[0] if keys else "")
         task = cat.by_key.get(key)
-        if x.get("result") in ("holds", "fails", "partly", "inconclusive"):
+        if w.response_data(x).get("answer") or w.response_data(x).get("progress"):
+            group = label("解答与进展", "Answers and progress")
+        elif x.get("result") in ("holds", "fails", "partly", "inconclusive"):
             group = label("复核记录", "Verification records")
         elif x.problem == "paper-check":
             group = label("本课题", "This topic")

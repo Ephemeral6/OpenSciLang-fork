@@ -747,15 +747,13 @@ async function start() {
               : '物理与化学';
   const itemsOf = (t) => feed.filter((r) => r.problem === t);
   const people = Array.from(new Map(list.map((r) => [key(r), r])).values());
-  const reviewFilter = (r) =>
-    r.result === 'inconclusive'
-      ? 'unclear'
-      : r.result !== 'holds'
-        ? 'other'
-        : r.coverage === 'partial'
-          ? 'partial'
-          : 'agree';
-  const isReview = (r) => r.about && !r.answer && r.result !== 'replaces' && map.has(r.about);
+  const isReview = (r) => r.about && map.has(r.about) && !r.answer && !r.progress && r.result !== 'replaces';
+  function reviewFilter(r) {
+    if (r.review_state) return r.review_state;
+    if (r.result === 'inconclusive') return 'unclear';
+    if (r.result !== 'holds') return 'other';
+    return r.coverage === 'partial' ? 'partial' : 'agree';
+  }
   const reviews = feed.filter(isReview);
   const { skyView, galaxy, atlas } = createSky({
     $,
@@ -1228,6 +1226,11 @@ async function start() {
     return `<article class="read">${md(r.body, r)}${r.files.length ? `<h2>附件（${r.files.length}）</h2><p class="small">附件由投稿者提供，打开程序前请先核查内容。</p><div class="group">${r.files.map((file) => ex(src + `problems/${r.problem}/files/${r.id}/` + file.split('/').map(encodeURIComponent).join('/'), ESC(file), 'inline')).join('')}</div>` : ''}</article>`;
   }
   function verdict(r) {
+    const status = { excluded: '（不计入状态）', pending: '（等待确认）' }[r.review_state] || '';
+    return finding(r) + status;
+  }
+  function finding(r) {
+    if (r.progress) return '部分解答';
     if (r.answer) return '提交解答';
     if (r.result === 'holds' && r.coverage === 'partial') return '部分核验，已核内容一致';
     return { holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本',
@@ -1239,12 +1242,13 @@ async function start() {
     if (!orig) return record(r);
     const result = verdict(r);
     const update = r.result === 'replaces';
-    const heading = r.answer ? '问题与解答对照' : update ? '版本对照' : '原记录与复核对照';
-    const label = r.answer ? '解答' : update ? '更新版本' : '复核记录';
+    const answer = r.answer || r.progress;
+    const heading = answer ? '问题与解答对照' : update ? '版本对照' : '原记录与复核对照';
+    const label = answer ? '解答' : update ? '更新版本' : '复核记录';
     main.innerHTML = `<div class="wrap page">${crumb('研究记录', '#library')}<div class="paperHead"><h1 class="pageTitle">${heading}</h1>${bookmark(r)}</div>
- <div class="panel wash" style="margin-bottom:24px"><div class="group"><b>${r.answer || update ? '关系' : '复核结论'}</b><span class="subject">${ESC(result)}</span>${by(r)}</div><p style="margin:10px 0 0">${ESC(r.scope || (r.answer || update ? '' : '核对范围见复核记录的研究过程和依据。'))}</p></div>
+ <div class="panel wash" style="margin-bottom:24px"><div class="group"><b>${answer || update ? '关系' : '复核结论'}</b><span class="subject">${ESC(result)}</span>${by(r)}</div><p style="margin:10px 0 0">${ESC(r.scope || (answer || update ? '' : '核对范围见复核记录的研究过程和依据。'))}</p></div>
  <div class="tabs" id="compareFilters"><button class="active" data-part="all">全文</button><button data-part="method">研究过程</button><button data-part="evidence">依据</button><button data-part="limits">不确定之处</button></div>
- <div class="compare">${[orig, r].map((item, i) => `<article class="panel"><div class="cardFoot" style="padding-top:0"><span class="subject">${i ? label : r.answer ? '问题' : '原记录'}</span>${go(link(item), '单独阅读')}</div><h2 style="margin:12px 0">${ESC(item.title)}</h2>${meta(item)}<div class="part">${readItem(item)}</div></article>`).join('')}</div></div>`;
+ <div class="compare">${[orig, r].map((item, i) => `<article class="panel"><div class="cardFoot" style="padding-top:0"><span class="subject">${i ? label : answer ? '问题' : '原记录'}</span>${go(link(item), '单独阅读')}</div><h2 style="margin:12px 0">${ESC(item.title)}</h2>${meta(item)}<div class="part">${readItem(item)}</div></article>`).join('')}</div></div>`;
     const patterns = {
       method: /研究过程|做了什么|method/i,
       evidence: /依据|evidence/i,
@@ -1275,7 +1279,8 @@ async function start() {
     );
   }
   function checkSummary(r) {
-    if (!r.coverage && !r.reported_result) return '';
+    if (r.progress) return '<section class="panel wash"><strong>部分解答</strong><p>这条记录回答了问题的一部分，未计作核验分歧。</p></section>';
+    if (!r.coverage && !r.reported_result && !r.review_state) return '';
     return `<section class="panel wash"><strong>复核结论　${ESC(verdict(r))}</strong>
       <p class="small" style="margin-top:8px;overflow-wrap:anywhere">${ESC(r.scope)}</p></section>`;
   }
@@ -1336,7 +1341,7 @@ async function start() {
       <div class="flow">${action(r)}${labLink(r)}${bookmark(r, true)}</div></div><img alt="" src="${cover(t)}"></div>
       <div class="article"><div><div class="tabs">${options.map(([v, k]) => `<button data-tab="${v}">${k}</button>`).join('')}</div><div id="topicBody"></div></div>
       <aside class="aside topicSide"><div class="panel wash"><h3>下一步可以做什么？</h3><p>${ESC(jobs.find((j) => j.r.problem === t)?.title || '核对一条证据，提出一个具体问题。')}</p>${go('#tasks/' + t, '挑选课题任务')}</div>
-      <div class="panel"><h3>复核与分歧</h3><p>共 ${checks.length} 条复核记录，其中 ${checks.filter((x) => ['partly', 'fails'].includes(x.result)).length} 条部分一致或不一致。</p>${go('#reviews/' + t, '对照复核记录')}</div>
+      <div class="panel"><h3>复核与分歧</h3><p>共 ${checks.length} 条复核记录，其中 ${checks.filter((x) => reviewFilter(x) === 'other').length} 条计入分歧。</p>${go('#reviews/' + t, '对照复核记录')}</div>
       ${ex(src + 'problems/' + t + '/README.zh.md', '仓库课题原文')}</aside></div></div>`;
     const body = $('#topicBody');
     function show(which) {
@@ -1348,7 +1353,7 @@ async function start() {
       else if (which === 'recent' || which === 'check')
         paginate(body, which === 'recent' ? items : items.filter(needsCheck));
       else if (which === 'tree') {
-        const chains = items.filter((x) => (!x.about || x.answer) && related(x.id).length);
+        const chains = items.filter((x) => related(x.id).length);
         body.innerHTML = `<h2 class="sub">解答与复核</h2>${
           chains.length
             ? chains
@@ -1397,7 +1402,7 @@ async function start() {
   }
   function reviewDesk(id) {
     main.innerHTML = `<div class="wrap page narrow">${crumb('研究成果', '#library')}<h1 class="pageTitle">复核中心</h1><p class="lead">每个判断都有范围。打开原记录和复核记录，逐项比较方法、证据与局限。</p>
-      <div class="filter"><select id="resultFilter" aria-label="复核结果">${option('', '全部复核') + option('agree', '结果一致') + option('partial', '部分核验') + option('other', '部分一致或不一致') + option('unclear', '无法判定')}</select><select id="reviewTopic" aria-label="所属课题">${option('', '全部课题与题库') + [...ordering, 'pool'].map((t) => option(t, fieldName(t))).join('')}</select></div>
+      <div class="filter"><select id="resultFilter" aria-label="复核结果">${option('', '全部复核') + option('agree', '结果一致') + option('partial', '部分核验') + option('other', '部分一致或不一致') + option('unclear', '无法判定') + option('pending', '等待确认') + option('excluded', '不计入状态')}</select><select id="reviewTopic" aria-label="所属课题">${option('', '全部课题与题库') + [...ordering, 'pool'].map((t) => option(t, fieldName(t))).join('')}</select></div>
       <p id="checkTotal" class="muted"></p><div id="reviewRows"></div></div>`;
     if (id === 'partly') $('#resultFilter').value = 'other';
     else if (topics.includes(id) || id === 'pool') $('#reviewTopic').value = id;

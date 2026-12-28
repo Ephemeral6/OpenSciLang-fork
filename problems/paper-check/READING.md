@@ -6,7 +6,7 @@
 
 ## Find records awaiting independent checks
 
-Use `--pending` to list the latest visible version of each original study. Checks of earlier versions do not carry over. The queue omits records with a current check by another account. Replace LOGIN with your GitHub username to exclude your own work.
+Use `--pending` to list the latest visible version of each original study. Checks of earlier versions do not carry over. A record leaves the queue only after a full check by another account counts toward its status. Partial checks and legacy objections without a declared scope remain visible in the progress table and leave the task open. Their discrepancies still count. Replace LOGIN with your GitHub username to exclude your own work.
 
 ```sh
 python3 tools/hub.py papers --pending --limit 40

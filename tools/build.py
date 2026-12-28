@@ -318,6 +318,9 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
     uses = [w.entries[u] for u in x.list("uses") if u in w.entries]
     if uses:
         out += [tr("## 引用的记录", "## Cited records"), "", *[f"- {link(u, here)}" for u in uses], ""]
+        if withdrawn := w.withdrawn_evidence(x.id):
+            out += [tr("直接或间接引用的下列结果已由作者撤回。", "The authors withdrew these directly or indirectly cited results."),
+                    *[f"- {link(w.entries[u], here)}" for u in withdrawn], ""]
         soft = w.unchecked(x.id)
         if soft:
             out += [tr(f"直接和间接引用的结果中，有 {len(soft)} 条尚待完整验证。", f"Results cited directly or indirectly still awaiting complete verification: {len(soft)}."), ""]
@@ -452,7 +455,7 @@ def build():
             out.update(paper_pages.pages(w, NOTE))
         finally:
             sys.path.pop(0)
-    out["state.json"] = json.dumps([dict(id=x.id, problem=x.problem, title="已撤回的记录" if x.withdrawn else x.title, titles={} if x.gone else {k: v[0] for k, v in x.other.items()}, by=x.get("by"), by_id=x.by_id, ai=x.get("ai"), decided=x.get("decided"), at=x.at, up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None, **x.verification_data(),
+    out["state.json"] = json.dumps([dict(id=x.id, problem=x.problem, title="已撤回的记录" if x.withdrawn else x.title, titles={} if x.gone else {k: v[0] for k, v in x.other.items()}, by=x.get("by"), by_id=x.by_id, ai=x.get("ai"), decided=x.get("decided"), at=x.at, up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None, **w.response_data(x),
                                          status=w.status(x.id), unchecked=len(w.unchecked(x.id)), files=[name for name, _ in attached(x) if not name.endswith(".hidden")], leaning=w.leaning(x.id), path=x.path) for x in sorted(w.entries.values(), key=lambda x: (x.at, x.id)) if not archived(x.problem)], ensure_ascii=False, indent=1)
     for d in [ROOT / "people", ROOT / "archive/pages", ROOT / discovery.DIRECTORY, *(ROOT / "problems").glob("*/pages")]:
         shutil.rmtree(d, ignore_errors=True)

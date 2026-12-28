@@ -10,7 +10,7 @@ import secrets
 from urllib.parse import unquote
 
 import bibliography
-from lib import CONFIG, UNVERIFIED, tr, word
+from lib import CONFIG, PARTIAL, UNVERIFIED, tr, word
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 SNAPSHOT = "c41ca6ae70d0bf0714f6cf7dd6721846ba874faa876e67aa488c76e8e5ebb610"
@@ -106,6 +106,18 @@ def record_keys(x):
             continue
 
 
+def source_keys(w, record):
+    """Find the nearest declared source on a review chain without following citations."""
+    seen = set()
+    while record and not record.gone and record.id not in seen:
+        seen.add(record.id)
+        keys = list(dict.fromkeys(record_keys(record)))
+        if keys or record.get("paper"):
+            return keys
+        record = w.entries.get(record.get("about"))
+    return []
+
+
 def checks_by_target(w, records):
     """One current version per original claim. Replies never become new targets."""
     targets = {}
@@ -129,10 +141,10 @@ def pending(w, a):
     records = (w.entries[k] for k in w.topic_records("paper-check") if k != "paper-check")
     rows = []
     for xid, (x, replies) in sorted(checks_by_target(w, records).items()):
-        if replies or (a.reviewer and x.author == w.resolve_account(a.reviewer)):
+        if any(map(w.complete_check, replies)) or (a.reviewer and x.author == w.resolve_account(a.reviewer)):
             continue
         # Multiple records can address one source. Keep all IDs and source keys.
-        keys = list(dict.fromkeys(record_keys(x)))
+        keys = source_keys(w, x)
         rows.append(dict(record=xid, sources=keys))
     page = rows[a.offset:a.offset + a.limit]
     if a.json:
@@ -150,7 +162,7 @@ def related(w):
     for x in w.entries.values():
         if x.gone or not x.claim or w.latest(x.id) != x.id:
             continue
-        for key in sorted(set(record_keys(x))):
+        for key in sorted(source_keys(w, x)):
             records[key].append(x)
     return records
 
@@ -197,7 +209,7 @@ class Catalog:
         return dict(id=task.get("id", key), key=key, title=source["title"], url=source["url"],
                     year=source["year"], version=source["version"], track=track, field=topic.get("field"),
                     role=task.get("role"), flag=self.flags.get(task.get("id"), {}).get("flag"),
-                    records=len(refs), unverified=sum(self.world.mark(x.id) == UNVERIFIED for x in refs))
+                    records=len(refs), unverified=sum(self.world.mark(x.id) in (UNVERIFIED, PARTIAL) for x in refs))
 
     def details(self, key):
         item = self.info(key)

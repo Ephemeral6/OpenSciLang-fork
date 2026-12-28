@@ -8,10 +8,11 @@ from trusted import trust_everyone
 
 def setUpModule():
     # Let test_flow load lib from its temporary repository during discovery.
-    global lib, Activity, Catalog
+    global lib, Activity, Catalog, profiles, study
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
     try:
         import lib
+        from community import profiles, study
         from community.activity import Activity
         from discovery.catalog import Catalog
     finally:
@@ -78,7 +79,6 @@ class CommunityActivity(unittest.TestCase):
         self.assertEdges(a, ("reader", "paper", "cite"))
 
     def test_rename_and_reused_login_are_distinct(self):
-        from community import profiles, study
         self.add("original", "Ephemeral6")
         self.add("alias", "Renamed", by_id=251460380, about="original", result="holds")
         self.add("another", "Ephemeral6", by_id=900, about="original", result="holds")
