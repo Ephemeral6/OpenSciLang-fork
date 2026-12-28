@@ -1,0 +1,19 @@
+series max 510 fits u16: True min 0
+cases 16777216 circuit max 130050 = 255*510: True fits u32: True
+voltage max over full u16 domain 16711425 fits u32: True
+I*(R1+R2) == I*R1 + I*R2 on all u8^3: True
+example: Rs 30 V 60 V1 24 V2 36 sum 60
+neg: u8 + u8 into u8 overflows at 510 > 255: True
+neg: u8 * u16 into u16 would overflow: True
+neg: i*kOhm mix 2 A * 12 kOhm entered as 12 gives 24 V instead of 24000
+triples over u16: 1869936
+first over u16 (lex): [129, 254, 255] 65661
+series pairs > 255: 32640 zero-sum pairs: [[0, 0]]
+inverse V//(r1+r2) != i when r1+r2>0: 0
+swap i<->r1 differs: 16646400 255*65280 = 16646400
+circuit(2,3,4) = 14
+N1 1A 2||2: series rule 4 true 1
+N1b 3A 6||3: series rule 27 true 6
+N2 circuit(12,2,18) = 240
+N3 circuit(2,12,1) = 26 true 2*(12+1000) = 2024
+N4 series(voltage(2,12),18) = 42 voltage(2,200) = 400
