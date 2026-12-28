@@ -3245,7 +3245,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39440,5 +39440,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-090456-gavinnull-825c.md"
+ },
+ {
+  "id": "20261228-090527-gavinnull-3e38",
+  "problem": "pool",
+  "title": "复核相符：n=4 时 FC 95% 区间 [1.37, 9.76] 与 [0, 5.76]",
+  "titles": {
+   "en": "Confirmed: FC 95% intervals for n=4 are [1.37, 9.76] and [0, 5.76]"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-090527",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-a8a41e81832c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fc.py",
+   "fc_out.txt",
+   "rate.py",
+   "rate_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-090527-gavinnull-3e38.md"
  }
 ]
