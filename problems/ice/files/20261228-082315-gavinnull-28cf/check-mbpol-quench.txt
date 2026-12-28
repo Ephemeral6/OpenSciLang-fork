@@ -1,0 +1,1 @@
+mb-pol-md-quench-new150-tip4p.xyz: mb-pol  n = 150  E = -7474.1958 kJ/mol  per molecule -49.8280  Ih 20  Ic 0  largest group 17  ice core: yes  largest force 0.0497

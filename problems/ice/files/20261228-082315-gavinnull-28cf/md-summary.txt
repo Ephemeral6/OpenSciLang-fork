@@ -1,0 +1,31 @@
+runs: file T seed excess +- block_err  hbonds(sampled every 1 ps)
+  new150-tip4p               100 1    20.53 +- 3.01  263-272
+  new150-tip4p               100 2    29.83 +- 3.32  265-271
+  new150-tip4p               100 3    29.81 +- 2.25  261-272
+  new150-tip4p               150 1    63.06 +- 4.46  255-264
+  new150-tip4p               150 2    66.17 +- 4.22  254-264
+  new150-tip4p               150 3    71.51 +- 3.77  258-263
+  tip4p-n150-noice-seed1     100 1    29.53 +- 3.30  257-268
+  tip4p-n150-noice-seed1     100 2    30.18 +- 2.68  259-268
+  tip4p-n150-noice-seed1     100 3    26.34 +- 2.83  259-267
+  tip4p-n150-noice-seed1     150 1    69.37 +- 5.13  249-256
+  tip4p-n150-noice-seed1     150 2    82.51 +- 4.12  245-266
+  tip4p-n150-noice-seed1     150 3    61.90 +- 5.28  247-261
+
+mean over seeds (SE from seed spread):
+  new150-tip4p               100  n=3  U_anh =  26.72 +- 3.10
+  new150-tip4p               150  n=3  U_anh =  66.92 +- 2.47
+  tip4p-n150-noice-seed1     100  n=3  U_anh =  28.68 +- 1.19
+  tip4p-n150-noice-seed1     150  n=3  U_anh =  71.26 +- 6.02
+
+ice - ice-free:
+  T=100  dU_anh =  -1.96 +- 3.32   A_anh(ice)=-23.71  A_anh(free)=-25.70  dA_anh =  +1.99   (lowest order -dU_anh =  +1.96)
+  T=150  dU_anh =  -4.34 +- 6.51   A_anh(ice)=-56.74  A_anh(free)=-61.18  dA_anh =  +4.44   (lowest order -dU_anh =  +4.34)
+
+quenched MD frames (mbpol.py relax, tolerance 0.05): E (largest ice group, ice core)
+  new150-tip4p             100 K  9 frames:  -7474.1958 (17,yes), -7474.1954 (17,yes), -7474.1943 (17,yes), -7474.0296 (17,yes), -7474.0294 (17,yes), -7474.0293 (17,yes), -7474.0292 (17,yes), -7474.0288 (17,yes), -7474.0287 (17,yes)
+  new150-tip4p             150 K  9 frames:  -7474.1958 (17,yes), -7474.1955 (17,yes), -7474.1953 (17,yes), -7474.1949 (17,yes), -7474.1932 (17,yes), -7474.0298 (17,yes), -7474.0290 (17,yes), -7474.0280 (17,yes), -7469.1316 (18,yes)
+  new150-tip4p             lowest quenched -7474.1958
+  tip4p-n150-noice-seed1   100 K  9 frames:  -7454.1317 (0,no), -7454.1312 (0,no), -7454.1311 (0,no), -7454.1307 (0,no), -7453.4466 (0,no), -7453.4466 (0,no), -7453.4464 (0,no), -7453.4456 (0,no), -7448.8949 (0,no)
+  tip4p-n150-noice-seed1   150 K  9 frames:  -7454.1315 (0,no), -7454.1313 (0,no), -7453.4468 (0,no), -7453.4464 (0,no), -7453.4463 (0,no), -7446.5102 (1,no), -7446.4455 (1,no), -7445.4927 (1,no), -7429.8830 (1,no)
+  tip4p-n150-noice-seed1   lowest quenched -7454.1317

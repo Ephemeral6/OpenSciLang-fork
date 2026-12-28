@@ -1,0 +1,37 @@
+﻿1. A_anh difference (ice - ice-free) from U_anh(T) = aT^2 + bT^3 fitted at 100 and 150 K
+   A(100) = -2 U(100) + (4/9) U(150),  A(150) = -3.375 U(100) + 0.5 U(150)
+   T = 100 K: dA_anh = +1.99, SE 7.24 (seeds independent), 6.70 (seeds paired)
+   T = 150 K: dA_anh = +4.44, SE 11.66 (seeds independent), 11.39 (seeds paired)
+
+2. F - E against E within each class (H2O)
+   T =   0 K ice      ( 8): slope -0.124, r -0.713, fitted change over the E range -7.12, residual sd 3.18
+   T =   0 K ice-free (14): slope -0.106, r -0.417, fitted change over the E range -4.61, residual sd 3.74
+   T = 150 K ice      ( 8): slope -0.170, r -0.700, fitted change over the E range -9.73, residual sd 4.52
+   T = 150 K ice-free (14): slope -0.094, r -0.265, fitted change over the E range -4.10, residual sd 5.55
+
+3. Hydrogen bonds compared with the first structure of each skeleton (families.txt; water.bonds criterion)
+   skeleton 1: tip4p-n150-i             vs new150-tip4p            : bonds 279/278, O-O pairs lost 2, gained 3, shared 276 of which donor reversed 0
+   skeleton 2: tip4p-n150-noice-seed3   vs tip4p-n150-noice-seed1  : bonds 280/281, O-O pairs lost 3, gained 2, shared 278 of which donor reversed 24
+   skeleton 2: tip4p-n150-noice-seed2   vs tip4p-n150-noice-seed1  : bonds 282/281, O-O pairs lost 2, gained 3, shared 279 of which donor reversed 23
+   skeleton 3: tip4p-ice-n150-u         vs tip4p-n150-flip-u       : bonds 281/281, O-O pairs lost 1, gained 1, shared 280 of which donor reversed 11
+   skeleton 3: tip4p-n150-u             vs tip4p-n150-flip-u       : bonds 281/281, O-O pairs lost 1, gained 1, shared 280 of which donor reversed 18
+   skeleton 4: tip4p-n150-ice-seed3     vs tip4p-n150-ice-seed1    : bonds 279/279, O-O pairs lost 0, gained 0, shared 279 of which donor reversed 7
+   skeleton 5: mbbh-n150-free-s34       vs mbbh-n150-free-s31      : bonds 281/280, O-O pairs lost 1, gained 2, shared 279 of which donor reversed 14
+   skeleton 5: mbbh-n150-free-s33       vs mbbh-n150-free-s31      : bonds 280/280, O-O pairs lost 2, gained 2, shared 278 of which donor reversed 23
+   skeleton 5: from-bh-f150-t1          vs mbbh-n150-free-s31      : bonds 279/280, O-O pairs lost 1, gained 0, shared 279 of which donor reversed 13
+   skeleton 6: mbbh-n150-ice-s41        vs mbbh-n150-ice-s44       : bonds 278/278, O-O pairs lost 0, gained 0, shared 278 of which donor reversed 12
+   skeleton 6: from-c2b0-tip4p-n150-ice vs mbbh-n150-ice-s44       : bonds 278/278, O-O pairs lost 0, gained 0, shared 278 of which donor reversed 6
+   skeleton 6: n150-ice                 vs mbbh-n150-ice-s44       : bonds 277/278, O-O pairs lost 1, gained 0, shared 277 of which donor reversed 13
+
+4. Lowest-F ice-free structure on a 1 K grid (0-300 K)
+   H2O from 0 K: tip4p-n150-noice-seed1
+   H2O from 216 K: tip4p-n150-ice-seed3
+   D2O from 0 K: tip4p-n150-noice-seed1
+   D2O from 238 K: tip4p-n150-ice-seed3
+
+5. The four earlier MB-pol structures not in the 12-structure set, against the lowest-F ice-free structure of that set
+   12-structure set: 5 ice, 7 ice-free
+   mb-pol-from-baseline-tip4p-n150                      ice no core  1 E  -7402.5690 imag 0 lowest  21.1 ZPE  10239.53 F_vib(150)  10005.54; F above the lowest of its class in the set: min 7.37 over 0-300 K
+   mb-pol-from-c2b0-tip4p-n150-from-n175                ice no core  0 E  -7341.1597 imag 0 lowest  18.1 ZPE  10229.67 F_vib(150)   9996.95; F above the lowest of its class in the set: min 59.57 over 0-300 K
+   mb-pol-from-c2b0-tip4p-n150-from-si-hydrate          ice no core  0 E  -7304.7742 imag 0 lowest  21.1 ZPE  10225.43 F_vib(150)   9986.85; F above the lowest of its class in the set: min 74.40 over 0-300 K
+   mb-pol-from-c2b0-tip4p-n150-from-sii-hydrate         ice no core  0 E  -7283.1545 imag 0 lowest  18.2 ZPE  10220.38 F_vib(150)   9980.93; F above the lowest of its class in the set: min 91.48 over 0-300 K

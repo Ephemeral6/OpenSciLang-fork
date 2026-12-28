@@ -1,0 +1,19 @@
+tin/new150-tip4p.xyz: mb-pol  n = 150  E = -7474.0284 kJ/mol  per molecule -49.8269  Ih 20  Ic 0  largest group 17  ice core: yes  largest force 0.0495
+tin/new150-tip4p-2005.xyz: mb-pol  n = 150  E = -7474.0284 kJ/mol  per molecule -49.8269  Ih 20  Ic 0  largest group 17  ice core: yes  largest force 0.0484
+tin/new150-tip4p-ice.xyz: mb-pol  n = 150  E = -7474.0287 kJ/mol  per molecule -49.8269  Ih 20  Ic 0  largest group 17  ice core: yes  largest force 0.0442
+tin/tip4p-2005-n150-flip-u.xyz: mb-pol  n = 150  E = -7449.7042 kJ/mol  per molecule -49.6647  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.0476
+tin/tip4p-2005-n150-i.xyz: mb-pol  n = 150  E = -7469.9121 kJ/mol  per molecule -49.7994  Ih 20  Ic 0  largest group 17  ice core: yes  largest force 0.0496
+tin/tip4p-ice-n150-i.xyz: mb-pol  n = 150  E = -7469.9104 kJ/mol  per molecule -49.7994  Ih 20  Ic 0  largest group 17  ice core: yes  largest force 0.0493
+tin/tip4p-ice-n150-flip-u.xyz: mb-pol  n = 150  E = -7449.7036 kJ/mol  per molecule -49.6647  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.0431
+tin/tip4p-2005-n150-u.xyz: mb-pol  n = 150  E = -7444.0436 kJ/mol  per molecule -49.6270  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.0354
+tin/tip4p-n150-flip-u.xyz: mb-pol  n = 150  E = -7449.7024 kJ/mol  per molecule -49.6647  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.0428
+tin/tip4p-n150-ice-seed2.xyz: mb-pol  n = 150  E = -7439.2900 kJ/mol  per molecule -49.5953  Ih 11  Ic 0  largest group 10  ice core: yes  largest force 0.0487
+tin/tip4p-n150-ice-seed1.xyz: mb-pol  n = 150  E = -7439.2918 kJ/mol  per molecule -49.5953  Ih 11  Ic 0  largest group 10  ice core: yes  largest force 0.0485
+tin/tip4p-ice-n150-u.xyz: mb-pol  n = 150  E = -7446.0889 kJ/mol  per molecule -49.6406  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.0379
+tin/tip4p-n150-ice-seed3.xyz: mb-pol  n = 150  E = -7433.1652 kJ/mol  per molecule -49.5544  Ih 10  Ic 0  largest group 9  ice core: no  largest force 0.0486
+tin/tip4p-n150-i.xyz: mb-pol  n = 150  E = -7469.9131 kJ/mol  per molecule -49.7994  Ih 20  Ic 0  largest group 17  ice core: yes  largest force 0.045
+tin/tip4p-n150-noice-seed2.xyz: mb-pol  n = 150  E = -7449.4222 kJ/mol  per molecule -49.6628  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.0497
+tin/tip4p-n150-noice-seed1.xyz: mb-pol  n = 150  E = -7454.1315 kJ/mol  per molecule -49.6942  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.0402
+tin/tip4p-n150-noice-seed3.xyz: mb-pol  n = 150  E = -7449.9153 kJ/mol  per molecule -49.6661  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.0406
+tin/tip4p-n150-u.xyz: mb-pol  n = 150  E = -7444.0440 kJ/mol  per molecule -49.6270  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.0473
+DONE
