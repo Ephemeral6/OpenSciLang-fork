@@ -1,0 +1,111 @@
+$ python -I lpcheck.py cert-R14.json 2926/1000000000000 --procs 16
+cert cert-R14.json  shells 1 ramps 588 R 14 h 1/50 D 20.176971086 lam 0.999882838000 eta 1463/500000000000 (2.926000e-09) lamscale 1
+G(0) = -0.999999999429   F(0) = 1.171625714e-04   (exact sign of F(0)-eta: True)
+tail: S = 13.665861, T = sum|C_x| = 36990.9912; lam(S/k+T/k^2+D/k^3) < 1-eta for k >= K = 200
+region A [0, 1/4]: moment series (N=60, remainder 2.16e-133) proves F - eta > 0; 16 leaves, max depth 0, min leaf lower bound 1.171e-04
+cross-check k=0.2: series F = 0.007643545077561, closed form F = [0.00764354507756122096866292181152979720865 +/- 8.48e-42]
+region B [1/4, 5601/28] : 2797 cells of half-width 1/28, Taylor order 20, prec 160
+region B: 2797/2797 cells proved, 3148 leaves, max depth 12
+   small leaf: k ~ 20.917001  lower bound of k^3(F-eta) = 3.951e-09
+   small leaf: k ~ 35.888393  lower bound of k^3(F-eta) = 1.362e-01
+   small leaf: k ~ 38.151786  lower bound of k^3(F-eta) = 2.085e-01
+   smallest float F at a cell centre: 1.171620e-04 near k = 7.0000
+RESULT: F(k) > eta = 1463/500000000000 proved for all k >= 0
+A6 = 18.273034839622913  A12 = 18.364879469290557  c^6 = A12/A6 = 1.005026238415
+E(1)        rounded up: -9.089530032673
+E*          rounded up: -9.089759667932
+E*/(1-eta)  rounded up: -9.089759694529
+time 2.2s
+
+$ python -I lpcheck.py cert-R20.json 29999/1000000000000 --procs 16
+cert cert-R20.json  shells 2 ramps 878 R 20 h 1/50 D 20.174815266 lam 0.999967183655 eta 29999/1000000000000 (2.999900e-08) lamscale 1
+G(0) = -0.999999998851   F(0) = 3.281749431e-05   (exact sign of F(0)-eta: True)
+tail: S = 13.701687, T = sum|C_x| = 24900.8739; lam(S/k+T/k^2+D/k^3) < 1-eta for k >= K = 165
+region A [0, 1/4]: moment series (N=60, remainder 2.44e-114) proves F - eta > 0; 16 leaves, max depth 0, min leaf lower bound 3.173e-05
+cross-check k=0.2: series F = 0.036973637822745, closed form F = [0.03697363782274497701117801941864443537548 +/- 6.40e-42]
+region B [1/4, 165] : 3295 cells of half-width 1/40, Taylor order 20, prec 160
+region B: 3295/3295 cells proved, 3447 leaves, max depth 12
+   small leaf: k ~ 41.183337  lower bound of k^3(F-eta) = 9.620e-08
+   small leaf: k ~ 11.725000  lower bound of k^3(F-eta) = 3.296e-03
+   small leaf: k ~ 12.575000  lower bound of k^3(F-eta) = 5.719e-03
+   smallest float F at a cell centre: 3.281678e-05 near k = 3.3750
+RESULT: F(k) > eta = 29999/1000000000000 proved for all k >= 0
+A6 = 18.252885801286926  A12 = 18.285440612370440  c^6 = A12/A6 = 1.001783543240
+E(1)        rounded up: -9.109866532767
+E*          rounded up: -9.109895511586
+E*/(1-eta)  rounded up: -9.109895784874
+time 2.5s
+
+$ python -I lpcheck.py cert-R24.json 29999/1000000000000 --procs 16
+cert cert-R24.json  shells 2 ramps 1077 R 24 h 1/50 D 20.177802221 lam 0.999995469764 eta 29999/1000000000000 (2.999900e-08) lamscale 1
+G(0) = -0.999999998776   F(0) = 4.531459738e-06   (exact sign of F(0)-eta: True)
+tail: S = 13.713142, T = sum|C_x| = 40563.9107; lam(S/k+T/k^2+D/k^3) < 1-eta for k >= K = 209
+region A [0, 1/4]: moment series (N=60, remainder 1.34e-104) proves F - eta > 0; 16 leaves, max depth 0, min leaf lower bound 1.623e-06
+cross-check k=0.2: series F = 0.055676392896451, closed form F = [0.0556763928964507711250794992388672570914 +/- 4.55e-41]
+region B [1/4, 209] : 5010 cells of half-width 1/48, Taylor order 20, prec 160
+region B: 5010/5010 cells proved, 5266 leaves, max depth 11
+   small leaf: k ~ 21.397349  lower bound of k^3(F-eta) = 5.737e-09
+   small leaf: k ~ 23.513021  lower bound of k^3(F-eta) = 4.162e-06
+   small leaf: k ~ 11.437500  lower bound of k^3(F-eta) = 1.879e-04
+   smallest float F at a cell centre: 4.531238e-06 near k = 2.8958
+RESULT: F(k) > eta = 29999/1000000000000 proved for all k >= 0
+A6 = 18.253283682463000  A12 = 18.274590232386519  c^6 = A12/A6 = 1.001167272163
+E(1)        rounded up: -9.115947268690
+E*          rounded up: -9.115959689406
+E*/(1-eta)  rounded up: -9.115959962876
+time 3.3s
+
+$ python -I lpcheck.py cert-R28.json 169017/100000000000 --procs 16
+cert cert-R28.json  shells 161 ramps 1356 R 28 h 1/50 D 20.166736799 lam 1.000000000000 eta 169017/100000000000 (1.690170e-06) lamscale 1
+G(0) = 1.216549530331   F(0) = 2.216549530e+00   (exact sign of F(0)-eta: True)
+tail: S = 13.718120, T = sum|C_x| = 29862.4604; lam(S/k+T/k^2+D/k^3) < 1-eta for k >= K = 180
+region A [0, 1/4]: moment series (N=60, remainder 2.30e-96) proves F - eta > 0; 16 leaves, max depth 0, min leaf lower bound 5.013e-02
+cross-check k=0.2: series F = 0.271238644228702, closed form F = [0.27123864422870198617935222132723004010025 +/- 8.37e-42]
+region B [1/4, 180] : 5033 cells of half-width 1/56, Taylor order 20, prec 160
+region B: 5033/5033 cells proved, 5092 leaves, max depth 5
+   small leaf: k ~ 4.508371  lower bound of k^3(F-eta) = 1.509e-10
+   small leaf: k ~ 4.718750  lower bound of k^3(F-eta) = 3.780e-08
+   small leaf: k ~ 4.294643  lower bound of k^3(F-eta) = 1.403e-06
+   smallest float F at a cell centre: 1.796555e-06 near k = 4.0893
+RESULT: F(k) > eta = 169017/100000000000 proved for all k >= 0
+A6 = 18.232949360821372  A12 = 18.226255932134922  c^6 = A12/A6 = 0.999632893804
+E(1)        rounded up: -9.119821394753
+E*          rounded up: -9.119822623804
+E*/(1-eta)  rounded up: -9.119838037881
+time 4.5s
+
+$ python -I lpcheck.py cert-R36.json 29999/1000000000000 --procs 16
+cert cert-R36.json  shells 2 ramps 1664 R 36 h 1/50 D 20.176549406 lam 0.999996238886 eta 29999/1000000000000 (2.999900e-08) lamscale 1
+G(0) = -0.393073200299   F(0) = 6.069282781e-01   (exact sign of F(0)-eta: True)
+tail: S = 13.727880, T = sum|C_x| = 36822.6260; lam(S/k+T/k^2+D/k^3) < 1-eta for k >= K = 199
+region A [0, 1/4]: moment series (N=60, remainder 6.11e-83) proves F - eta > 0; 19 leaves, max depth 2, min leaf lower bound 3.182e-06
+cross-check k=0.2: series F = 0.011314570605301, closed form F = [0.0113145706053010021795617852982416697074 +/- 4.61e-41]
+region B [1/4, 199] : 7155 cells of half-width 1/72, Taylor order 20, prec 160
+region B: 7155/7155 cells proved, 7496 leaves, max depth 11
+   small leaf: k ~ 20.079034  lower bound of k^3(F-eta) = 7.692e-09
+   small leaf: k ~ 19.907986  lower bound of k^3(F-eta) = 2.710e-05
+   small leaf: k ~ 17.756944  lower bound of k^3(F-eta) = 8.599e-05
+   smallest float F at a cell centre: 3.761038e-06 near k = 1.7083
+RESULT: F(k) > eta = 29999/1000000000000 proved for all k >= 0
+A6 = 18.243634245645488  A12 = 18.238909230708806  c^6 = A12/A6 = 0.999741004732
+E(1)        rounded up: -9.124145313211
+E*          rounded up: -9.124145925245
+E*/(1-eta)  rounded up: -9.124146198961
+time 6.2s
+
+# negative controls
+$ python -I lpcheck.py cert-R36.json 30001/1000000000000 --procs 16
+   FAILED cell near k = 20.079022990, bound -6.328e-10
+RESULT: NOT PROVED
+$ python -I lpcheck.py cert-R36.json 0 --procs 16 --lamscale 1000001/1000000
+   FAILED cell near k = 20.078993056, bound -6.989e-03
+   FAILED cell near k = 21.396918403, bound -7.143e-03
+RESULT: NOT PROVED
+$ python -I controls.py
+cert-R14.json: local min of F near k = 20.916998481: F = [2.9266614078221870857287157017417144e-9 +/- 5.45e-44]
+cert-R20.json: local min of F near k = 41.183342010: F = [3.00006967428691715279304468974320772e-8 +/- 4.52e-44]
+cert-R24.json: local min of F near k = 21.397360173: F = [3.00001344062621263742581371126820523e-8 +/- 5.89e-44]
+cert-R28.json: local min of F near k = 4.508571477: F = [1.690172682923225973082192616658441074e-6 +/- 4.83e-43]
+cert-R36.json: local min of F near k = 20.079023001: F = [3.0000908241755960861001372562139810e-8 +/- 2.63e-43]
+cert-R36.json with lam*1000001/1000000: F(20.079023001) = [-9.69999061757335797383037766436487628e-7 +/- 1.23e-43]  strictly negative: True
+cert-R36.json with lam*100000003001/100000000000: F(20.079023001) = [-9.090857916782803902241999209000e-12 +/- 4.99e-43]  strictly negative: True
