@@ -1,0 +1,16 @@
+Theorem 1 search, h_i >= L* : patterns 81
+  min diff (1e-6 per atom) 5.899796e-12  n=1 eps=(1,) x=[np.float64(0.96), np.float64(0.5618072)]
+  min diff (1e-6 per atom) 5.899796e-12  n=2 eps=(1, 1) x=[np.float64(0.96), np.float64(0.5618072), np.float64(0.5618072)]
+  min diff (1e-6 per atom) 5.904194e-12  n=8 eps=(1, 1, 1, 1, 1, 1, 1, 1) x=[np.float64(0.96), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072)]
+  min diff (1e-6 per atom) 5.907774e-12  n=7 eps=(1, 1, 1, 1, 1, 1, 1) x=[np.float64(0.96), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072)]
+  min diff (1e-6 per atom) 5.908316e-12  n=3 eps=(1, 1, 1) x=[np.float64(0.96), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072)]
+  min diff (1e-6 per atom) 5.908316e-12  n=6 eps=(1, 1, 1, 1, 1, 1) x=[np.float64(0.96), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072), np.float64(0.5618072)]
+  min over patterns other than all-same: 0.00022577882475986323
+Theorem 1 search, NEGATIVE CONTROL h_i >= L*-1e-4 : patterns 81
+  min diff (1e-6 per atom) -6.299204e+01  n=1 eps=(1,) x=[np.float64(0.96), np.float64(0.5617072)]
+  min diff (1e-6 per atom) -6.299204e+01  n=2 eps=(1, 1) x=[np.float64(0.96), np.float64(0.5617072), np.float64(0.5617072)]
+  min diff (1e-6 per atom) -6.299204e+01  n=3 eps=(1, 1, 1) x=[np.float64(0.96), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072)]
+  min diff (1e-6 per atom) -6.299204e+01  n=6 eps=(1, 1, 1, 1, 1, 1) x=[np.float64(0.96), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072)]
+  min diff (1e-6 per atom) -6.299204e+01  n=4 eps=(1, 1, 1, 1) x=[np.float64(0.96), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072)]
+  min diff (1e-6 per atom) -6.299204e+01  n=5 eps=(1, 1, 1, 1, 1) x=[np.float64(0.96), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072), np.float64(0.5617072)]
+  min over patterns other than all-same: -5.767858669486962
