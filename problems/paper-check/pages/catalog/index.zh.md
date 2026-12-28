@@ -83,7 +83,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [海平面变化](sea.zh.md) | 286 | 19 | [14](sea.zh.md#pending) |
+| [海平面变化](sea.zh.md) | 286 | 19 | [13](sea.zh.md#pending) |
 | [冰川](glacier.zh.md) | 286 | 37 | [26](glacier.zh.md#pending) |
 | [土壤水分](moisture.zh.md) | 286 | 15 | [11](moisture.zh.md#pending) |
 | [降水](rain.zh.md) | 238 | 18 | [15](rain.zh.md#pending) |

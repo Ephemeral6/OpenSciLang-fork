@@ -1131,7 +1131,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36304,6 +36304,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-062428-gavinnull-4758.md"
+ },
+ {
+  "id": "20261228-062458-gavinnull-7916",
+  "problem": "pool",
+  "title": "复核相符：佛罗里达淹没地图按每年半英寸（12.7 mm）解释，原文无基准年和参考面",
+  "titles": {
+   "en": "Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per year; the paper gives no base year or reference surface"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-062458",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-fd2316203e34",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-062458-gavinnull-7916.md"
  },
  {
   "id": "20261228-062703-gavinnull-4ce0",

@@ -24,7 +24,6 @@
 | 2023 | [DSCIM-Coastal v1.1: an open-source modeling platform for global impacts of sea level rise](https://doi.org/10.5194/gmd-16-4331-2023)  | `sea-93842a747f46` | [1](../../../pool/pages/legacy-fbc70d004797.zh.md) |
 | 2023 | [The acceleration of sea-level rise along the coast of the Netherlands started in the 1960s](https://doi.org/10.5194/os-19-991-2023)  | `sea-3fcb4fc4c165` | [1](../../../pool/pages/legacy-dc649a39965f.zh.md) |
 | 2022 | [A newly reconciled dataset for identifying sea level rise and variability in Dublin Bay](https://doi.org/10.5194/os-18-511-2022)  | `sea-516dfcf328d6` | [1](../../../pool/pages/legacy-daa7d863c683.zh.md) |
-| 2021 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124)  | `sea-05ddfa9d8611` | [1](../../../pool/pages/legacy-fd2316203e34.zh.md) |
 | 2021 | [Spatially Modeling the Synergistic Impacts of Global Warming and Sea-Level Rise on Coral Reefs in the South China Sea](https://doi.org/10.3390/rs13132626)  | `sea-886cad2ee649` | [1](../../../paper-check/pages/20261227-015849-ephemeral6-8823.zh.md) [2](../../../paper-check/pages/20261227-024029-gavinnull-1d6f.zh.md) |
 | 2019 | [Simulating barrier island response to sea level rise with the barrier island and inlet environment (BRIE) model v1.0](https://doi.org/10.5194/gmd-12-4013-2019)  | `sea-b0ec741b8608` | [1](../../../pool/pages/legacy-d12837429092.zh.md) |
 | 2017 | [Land Subsidence in Chiayi, Taiwan, from Compaction Well, Leveling and ALOS/PALSAR: Aquaculture-Induced Relative Sea Level Rise](https://doi.org/10.3390/rs10010040)  | `sea-26434c290684` | [1](../../../pool/pages/legacy-25bced33bd62.zh.md) |
@@ -213,6 +212,7 @@
 | 2021 | [Designing Coastal Adaptation Strategies to Tackle Sea Level Rise](https://doi.org/10.3389/fmars.2021.740602)  | `sea-a4bd9b912a1b` | — |
 | 2021 | [Economic evaluation of sea-level rise adaptation strongly influenced by hydrodynamic feedbacks](https://doi.org/10.1073/pnas.2025961118)  | `sea-a1b797445eb4` | — |
 | 2021 | [European Copernicus Services to Inform on Sea-Level Rise Adaptation: Current Status and Perspectives](https://doi.org/10.3389/fmars.2021.703425)  | `sea-51de588cbd42` | — |
+| 2021 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124)  | `sea-05ddfa9d8611` | [1](../../../pool/pages/legacy-fd2316203e34.zh.md) |
 | 2021 | [Future Changes in the Global and Regional Sea Level Rise and Sea Surface Temperature Based on CMIP6 Models](https://doi.org/10.3390/atmos12010090)  | `sea-aa39096eb23c` | — |
 | 2021 | [High-End Scenarios of Sea-Level Rise for Coastal Risk-Averse Stakeholders](https://doi.org/10.3389/fmars.2021.569992)  | `sea-d541bebf8f17` | — |
 | 2021 | [Impact Assessment Analysis of Sea Level Rise in Denmark: A Case Study of Falster Island, Guldborgsund](https://doi.org/10.3390/su13137503)  | `sea-2ada57febf32` | — |

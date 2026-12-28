@@ -91,13 +91,13 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](../../../problems/pool/pages/legacy-266c57125e2d.zh.md) · 未经他人验证
 - [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](../../../problems/pool/pages/legacy-e3c8b6d8c140.zh.md) · 未经他人验证
 - [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../../../problems/pool/pages/legacy-fa2c55c522bc.zh.md) · 未经他人验证
-- [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../../../problems/pool/pages/legacy-fd2316203e34.zh.md) · 未经他人验证
+- [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../../../problems/pool/pages/legacy-fd2316203e34.zh.md) · 已验证，结果一致
 - [指定高斯初值下，三组算例在数值精度内保持平方范数](../../../problems/pool/pages/legacy-450b1224d4ce.zh.md) · 已验证，结果一致
 
 ## 最近更新
 
 - [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../../../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核相符：佛罗里达淹没地图按每年半英寸（12.7 mm）解释，原文无基准年和参考面](../../../problems/pool/pages/20261228-062458-gavinnull-7916.zh.md) · 验证：结果一致；未经他人验证
 - [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](../../../problems/pool/pages/20261228-062428-gavinnull-4758.zh.md) · 验证：结果一致；未经他人验证
 - [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](../../../problems/pool/pages/20261228-061902-gavinnull-b828.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复现成立：周期裂纹修正能量模型中固定几何比和 K＿Ic 时破坏应力按 λ^(−1/2) 缩放](../../../problems/pool/pages/20261228-061740-gavinnull-bc8a.zh.md) · 验证：结果一致；未经他人验证
-- [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](../../../problems/pool/pages/20261228-061638-gavinnull-f9bc.zh.md) · 验证：结果一致；未经他人验证

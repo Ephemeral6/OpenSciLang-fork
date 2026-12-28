@@ -54,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 42 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 19 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 131 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 130 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 55 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 21 |
@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](pages/20261228-062703-gavinnull-4ce0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:27 |
+| [Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per year; the paper gives no base year or reference surface](pages/20261228-062458-gavinnull-7916.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 | [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](pages/20261228-062428-gavinnull-4758.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 | [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](pages/20261228-061902-gavinnull-b828.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 | [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)](pages/20261228-061740-gavinnull-bc8a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduction agrees: all four premise-failure examples reproduce; examples 1 and 2 are K = S ≠ P, examples 3 and 4 lie outside the domain](pages/20261228-054155-gavinnull-a244.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
 | [Verification agrees: the four lemma line numbers, the absence of a multiplication bound in auto and the contract results for the 9 variants all reproduce; no build](pages/20261228-053643-gavinnull-f48d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](pages/20261228-053603-gavinnull-3843.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
-| [Verification agrees: u16 product wrap first fails at 129 A, 254 Ω, 255 Ω; the other three variants also reproduce](pages/20261228-053405-gavinnull-663e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
 
 ## Participate
 

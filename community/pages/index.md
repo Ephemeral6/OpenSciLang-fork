@@ -110,7 +110,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-28 · [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](../../problems/pool/pages/20261228-062428-gavinnull-4758.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per year; the paper gives no base year or reference surface](../../problems/pool/pages/20261228-062458-gavinnull-7916.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
 - 2026-12-28 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: problem solved; not verified by others

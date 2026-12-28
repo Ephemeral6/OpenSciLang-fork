@@ -88,7 +88,7 @@ Checking the sum missed two test errors. The branch lengths still added up to th
 - [Two inline stress symbols in the four-page fracture editorial give no reproducible calculation. The disk geometry and comparison formula come from its eleventh reference.](../../problems/pool/pages/legacy-266c57125e2d.md) · not verified by others
 - [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending the fitting interval to 20–511 m reverses the reconstructed slope relative to th…](../../problems/pool/pages/legacy-e3c8b6d8c140.md) · not verified by others
 - [On a finite interval, a source-free fractional heat example with zero initial data gives heat content about 0.201389 at t = 0.6. No insulation condition was imposed.](../../problems/pool/pages/legacy-fa2c55c522bc.md) · not verified by others
-- [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum alone leaves the baseline year, reference frame and vertical land motion unspec…](../../problems/pool/pages/legacy-fd2316203e34.md) · not verified by others
+- [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum alone leaves the baseline year, reference frame and vertical land motion unspec…](../../problems/pool/pages/legacy-fd2316203e34.md) · verified, results agree
 - [For the chosen Gaussian initial condition, three numerical cases preserve the squared norm. Adding an imaginary potential or loss makes it decrease. General self-adjoint…](../../problems/pool/pages/legacy-450b1224d4ce.md) · verified, results agree
 
 ## [Records awaiting independent verification](../../problems/pool/README.md)
