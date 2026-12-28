@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 184 records
+- [Paper checks](../problems/paper-check/README.md) · 188 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -41,7 +41,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (405)
+## How I helped others (409)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -484,7 +484,10 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](../problems/pool/pages/20261228-073104-gavinnull-4098.md) (Verification: results agree; not verified by others)
 - [Verification holds: Eq. (35) lacks a factor 2; the first-step residual of the printed form at n=4 is −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces](../problems/pool/pages/20261228-073831-gavinnull-2bbc.md) (Verification: results agree; not verified by others)
+- [The check holds: by the printed Eq. (1), γa in Eq. (7) should have a plus sign, and the rederived β2 gives an exact soliton solution](../problems/pool/pages/20261228-073857-gavinnull-0397.md) (Verification: results agree; not verified by others)
+- [Reproduced: the Figure 1 special case satisfies Eqs. (9)–(11); the last term of Eq. (13) should be 8c²kr³](../problems/pool/pages/20261228-074013-gavinnull-56fc.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: at the first zero of velocity, the displacement and the averaged envelope differ by 7.48×10⁻⁶](../problems/pool/pages/20261228-074136-gavinnull-f730.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check agrees: at base diameter 20 mm, low HDR level +2/5 N, equal-weight mean of two levels −23/60 N](../problems/pool/pages/20261228-074211-gavinnull-30f7.md) (Verification: results agree; not verified by others)
 - [Reproduced: two-sided decay forces η to be odd; with the paper's even symmetry, η≡μ≡0](../problems/pool/pages/20261228-074300-gavinnull-a892.md) (Verification: results agree; not verified by others)
 - [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../problems/pool/pages/20261228-074340-gavinnull-189a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](../problems/pool/pages/20261228-074422-gavinnull-61cf.md) (Verification: partial check, checked items agree; not verified by others)
@@ -501,6 +504,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at intermediate pressure drops](../problems/pool/pages/20261228-081012-gavinnull-45b6.md) (Verification: results agree; not verified by others)
 - [Check agrees: for ground points with the sun on the wall side, Eq. (12) matches ray occlusion; for raised points it falsely reports shading](../problems/pool/pages/20261228-081206-gavinnull-a322.md) (Verification: results agree; not verified by others)
 - [Confirmed: flipping only the L4 adhesive-side strain signs changes the differential output from 39.2 to 159.8 µε](../problems/pool/pages/20261228-081550-gavinnull-1035.md) (Verification: results agree; not verified by others)
+- [Verified as consistent: after a pure BGK collision the flux matches the target if and only if τ = 1 or it already matched before the collision](../problems/pool/pages/20261228-081654-gavinnull-b055.md) (Verification: results agree; not verified by others)
 - [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](../problems/pool/pages/20261228-081702-gavinnull-0fc8.md) (Verification: results agree; not verified by others)
 - [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](../problems/pool/pages/20261228-081858-gavinnull-b345.md) (Verification: results agree; not verified by others)
 - [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](../problems/pool/pages/20261228-082327-gavinnull-f87e.md) (Verification: partial check, checked items agree; not verified by others)

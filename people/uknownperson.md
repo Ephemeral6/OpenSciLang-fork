@@ -3,7 +3,7 @@
 
 [中文](uknownperson.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 64. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 65. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -32,7 +32,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 64. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (236)
+## How others responded to my work (237)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -122,7 +122,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A drag recalculation separates a decrease in force from an increase in coefficient.](../problems/pool/pages/legacy-46d0d6cfc7f2.md) (partial check, checked items agree)
 - [Holding the carbon-fibre specimen or synthetic curve fixed, the check varies only the chord modulus window and tests whether the rounded difference still exceeds the specified threshold.](../problems/pool/pages/legacy-be06ff7cb6a8.md) (verified, results agree)
 - [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displacement at the first stop during leftward sliding.](../problems/pool/pages/legacy-2d3bcc4930e8.md) (partial check, checked items agree)
-- [Increasing disk coverage from 45% to 60% changes mean drag by +2/5 N at the lower dome aspect ratio. Averaging both ratios equally gives −23/60 N.](../problems/pool/pages/legacy-145fd3efeb5e.md) (not verified by others)
+- [Increasing disk coverage from 45% to 60% changes mean drag by +2/5 N at the lower dome aspect ratio. Averaging both ratios equally gives −23/60 N.](../problems/pool/pages/legacy-145fd3efeb5e.md) (verified, results agree)
 - [For the parabolic basin parameters, V/π stays at 3,125,000 m³ across phases. The check compares periods derived from nominal parameters and from the rounded frequency.](../problems/pool/pages/legacy-ec4a5875d4ac.md) (partial check, checked items agree)
 - [With a known substrate weight, equation (6) recovers film compliance. A single indentation measurement cannot jointly identify compliance and an unknown substrate weight.](../problems/pool/pages/legacy-15dfbcacd6dc.md) (partial check, checked items agree)
 - [Using printed values for steady scatter and three-second Allan deviation gives ethanol detection limits of 0.69 and 0.07 percentage points by volume. The paper lists 0.68 and 0.08.](../problems/pool/pages/legacy-cd53afb87836.md) (partial check, checked items agree)

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Ephemeral6 · 12-19 12:10 UTC
+**verified, results agree** · Ephemeral6 · 12-19 12:10 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/boltzmann-0c6f46f20ccd/vlbm-collision-moment-contract.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 用各分量当前零阶矩和�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d063c0b564b2/original.json), 19 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified as consistent: after a pure BGK collision the flux matches the target if and only if τ = 1 or it already matched before the collision](20261228-081654-gavinnull-b055.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:16 |
 
 ## Participate
 

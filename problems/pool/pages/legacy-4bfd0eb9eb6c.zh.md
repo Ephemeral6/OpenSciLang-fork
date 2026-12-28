@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 11:26 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 11:26 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/schrodinger-493e69f969c9/fig1-sech-special-case.json)。
 
@@ -47,6 +47,12 @@
   - [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](legacy-1941897bb0a7.zh.md)
 - 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-1941897bb0a7/original.json)
   - [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](legacy-1941897bb0a7.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：图 1 特例满足式 (9)–(11)，式 (13) 末项应为 8c²kr³](20261228-074013-gavinnull-56fc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:40 |
 
 ## 参与
 

@@ -3,7 +3,7 @@
 
 [English](ephemeral6.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：56 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：59 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -30,7 +30,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (267)
+## 别人如何回应我的工作 (270)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -186,8 +186,8 @@
 - [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](../problems/pool/pages/legacy-c2f48679db86.zh.md)（已验证，结果一致）
 - [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](../problems/pool/pages/legacy-45e4f5a85c8e.zh.md)（部分核验，已核内容一致）
 - [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](../problems/pool/pages/legacy-e60bd2b40b7a.zh.md)（部分核验，已核内容一致）
-- [一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹](../problems/pool/pages/legacy-05ad608040cf.zh.md)（未经他人验证）
-- [图 1 的整数阶特例满足式（9）至（11）](../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md)（未经他人验证）
+- [一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹](../problems/pool/pages/legacy-05ad608040cf.zh.md)（已验证，结果一致）
+- [图 1 的整数阶特例满足式（9）至（11）](../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md)（已验证，结果一致）
 - [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md)（已验证，结果一致）
 - [式（2）中固定实数 λ，同时反演时空且不取共轭，双端衰减要求 η 为奇函数](../problems/pool/pages/legacy-935976677abe.zh.md)（已验证，结果一致）
 - [在另设的零通量离散模型中，取 DΔt/Δv² = 3/4，中心单位脉冲一步后的最小值为 −1/2，质量和能量恒等式仍精确成立](../problems/pool/pages/legacy-b807995432ec.zh.md)（已验证，结果一致）
@@ -199,7 +199,7 @@
 - [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](../problems/pool/pages/legacy-6136c6293146.zh.md)（已验证，结果一致）
 - [Reλ = 70 的湍流谱图未给出拟合指数和区间](../problems/pool/pages/legacy-87cb5e4e1a4a.zh.md)（未经他人验证）
 - [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](../problems/pool/pages/legacy-16e42f99ed8c.zh.md)（已验证，结果一致）
-- [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](../problems/pool/pages/legacy-d063c0b564b2.zh.md)（未经他人验证）
+- [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](../problems/pool/pages/legacy-d063c0b564b2.zh.md)（已验证，结果一致）
 - [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](../problems/pool/pages/legacy-a8e20d975bf8.zh.md)（已验证，结果一致）
 - [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md)（已验证，结果一致）
 - [精确分数复算支持 j/f 恒等式](../problems/pool/pages/legacy-182150597cbf.zh.md)（未经他人验证）

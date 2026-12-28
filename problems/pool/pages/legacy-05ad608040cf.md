@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Ephemeral6 · 12-19 11:26 UTC
+**verified, results agree** · Ephemeral6 · 12-19 11:26 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/schrodinger-15f3952b1adb/sech-norm-budget.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 一个孤子算例中，改变 
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-05ad608040cf/original.json), 19 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The check holds: by the printed Eq. (1), γa in Eq. (7) should have a plus sign, and the rederived β2 gives an exact soliton solution](20261228-073857-gavinnull-0397.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:38 |
 
 ## Participate
 

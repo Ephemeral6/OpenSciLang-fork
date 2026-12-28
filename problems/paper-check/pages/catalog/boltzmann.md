@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [Large-eddy simulation of thermally stratified atmospheric boundary layers with a lattice Boltzmann method](https://doi.org/10.5194/wes-11-2567-2026)  | `boltzmann-c8f79d2e419c` | [1](../../../pool/pages/legacy-d0ecd12e6c00.md) |
-| 2026 | [Lattice Boltzmann Methods for compressible magnetohydrodynamics](https://doi.org/10.1093/mnras/stag1979)  | `boltzmann-0c6f46f20ccd` | [1](../../../pool/pages/legacy-d063c0b564b2.md) |
+| 2026 | [Lattice Boltzmann Methods for compressible magnetohydrodynamics](https://doi.org/10.1093/mnras/stag1979)  | `boltzmann-0c6f46f20ccd` | [1](../../../pool/pages/20261228-081654-gavinnull-b055.md) [2](../../../pool/pages/legacy-d063c0b564b2.md) |
 | 2026 | [The lattice Boltzmann method for wind farm simulations: a review](https://doi.org/10.5194/wes-11-983-2026)  | `boltzmann-eb0ed7e4a9a0` | [1](../../../pool/pages/legacy-31ab5e3a2a4b.md) |
 | 2025 | [Study on Spontaneous Capillary Imbibition in Irregular Geometries Using the Lattice Boltzmann Approach](https://doi.org/10.3390/pr13113527)  | `boltzmann-1bb028487556` | [1](../../../pool/pages/20261228-072627-gavinnull-ebdd.md) [2](../../../pool/pages/legacy-0d72691a09af.md) |
 | 2022 | [Low Dissipative Entropic Lattice Boltzmann Method](https://doi.org/10.3390/math10213928)  | `boltzmann-fdf9113cc740` | [1](../../../pool/pages/20261227-020751-ephemeral6-584d.md) [2](../../../pool/pages/legacy-abb378de93f5.md) |

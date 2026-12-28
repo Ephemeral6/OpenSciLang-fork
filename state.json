@@ -1947,7 +1947,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1969,7 +1969,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -2079,7 +2079,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -2453,7 +2453,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37884,6 +37884,60 @@
   "path": "problems/pool/entries/20261228-073831-gavinnull-2bbc.md"
  },
  {
+  "id": "20261228-073857-gavinnull-0397",
+  "problem": "pool",
+  "title": "复核成立：按印刷式 (1)，式 (7) 中 γa 应为正号，重推的 β2 给出精确孤子解",
+  "titles": {
+   "en": "The check holds: by the printed Eq. (1), γa in Eq. (7) should have a plus sign, and the rederived β2 gives an exact soliton solution"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-073857",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-05ad608040cf",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "compare.out",
+   "compare.py",
+   "derive.out",
+   "derive.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-073857-gavinnull-0397.md"
+ },
+ {
+  "id": "20261228-074013-gavinnull-56fc",
+  "problem": "pool",
+  "title": "复核一致：图 1 特例满足式 (9)–(11)，式 (13) 末项应为 8c²kr³",
+  "titles": {
+   "en": "Reproduced: the Figure 1 special case satisfies Eqs. (9)–(11); the last term of Eq. (13) should be 8c²kr³"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-074013",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-4bfd0eb9eb6c",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_fsh.py",
+   "check_fsh_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-074013-gavinnull-56fc.md"
+ },
+ {
   "id": "20261228-074136-gavinnull-f730",
   "problem": "pool",
   "title": "复算一致：首次速度为零时的位移与平均包络相差 7.48×10⁻⁶",
@@ -37908,6 +37962,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-074136-gavinnull-f730.md"
+ },
+ {
+  "id": "20261228-074211-gavinnull-30f7",
+  "problem": "pool",
+  "title": "复核相符：基径 20 mm 低高径比档 +2/5 N，两档等权 −23/60 N",
+  "titles": {
+   "en": "Check agrees: at base diameter 20 mm, low HDR level +2/5 N, equal-weight mean of two levels −23/60 N"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-074211",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-145fd3efeb5e",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_table3.py",
+   "check_table3_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-074211-gavinnull-30f7.md"
  },
  {
   "id": "20261228-074300-gavinnull-a892",
@@ -38387,6 +38467,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-081550-gavinnull-1035.md"
+ },
+ {
+  "id": "20261228-081654-gavinnull-b055",
+  "problem": "pool",
+  "title": "复核一致：纯 BGK 碰撞后通量达标当且仅当 τ = 1 或碰撞前已达标",
+  "titles": {
+   "en": "Verified as consistent: after a pure BGK collision the flux matches the target if and only if τ = 1 or it already matched before the collision"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-081654",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-d063c0b564b2",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "vlbm_bgk_check.py",
+   "vlbm_bgk_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-081654-gavinnull-b055.md"
  },
  {
   "id": "20261228-081702-gavinnull-0fc8",

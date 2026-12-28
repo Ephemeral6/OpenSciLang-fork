@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 184 条
+- [论文复核](../problems/paper-check/README.zh.md) · 188 条
 - [待验证题库](../problems/pool/README.zh.md) · 51 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (405)
+## 我帮到了谁 (409)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -484,7 +484,10 @@
 - [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](../problems/pool/pages/20261228-073104-gavinnull-4098.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：同源电流下跨半步高斯残差在精确算术中保持不变，单侧滤波会漂移，所报数值全部重现](../problems/pool/pages/20261228-073831-gavinnull-2bbc.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：按印刷式 (1)，式 (7) 中 γa 应为正号，重推的 β2 给出精确孤子解](../problems/pool/pages/20261228-073857-gavinnull-0397.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：图 1 特例满足式 (9)–(11)，式 (13) 末项应为 8c²kr³](../problems/pool/pages/20261228-074013-gavinnull-56fc.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：首次速度为零时的位移与平均包络相差 7.48×10⁻⁶](../problems/pool/pages/20261228-074136-gavinnull-f730.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核相符：基径 20 mm 低高径比档 +2/5 N，两档等权 −23/60 N](../problems/pool/pages/20261228-074211-gavinnull-30f7.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：双端衰减迫使 η 为奇，加原文偶对称则 η≡μ≡0](../problems/pool/pages/20261228-074300-gavinnull-a892.zh.md)（验证：结果一致；未经他人验证）
 - [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -501,6 +504,7 @@
 - [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](../problems/pool/pages/20261228-081012-gavinnull-45b6.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：太阳在墙侧时地面点遮挡与式 (12) 等价，抬高测点后误报遮挡](../problems/pool/pages/20261228-081206-gavinnull-a322.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：只翻转 L4 胶侧应变符号，差分输出由 39.2 变为 159.8 µε](../problems/pool/pages/20261228-081550-gavinnull-1035.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ = 1 或碰撞前已达标](../problems/pool/pages/20261228-081654-gavinnull-b055.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](../problems/pool/pages/20261228-081702-gavinnull-0fc8.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

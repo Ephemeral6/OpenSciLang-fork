@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Ephemeral6 · 12-19 11:26 UTC
+**verified, results agree** · Ephemeral6 · 12-19 11:26 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/schrodinger-493e69f969c9/fig1-sech-special-case.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Under the lemma’s positive derivative convention, two of six plotted solutions coincide up to sign. The other four give nonzero residuals even away from singularities.](legacy-1941897bb0a7.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-1941897bb0a7/original.json)
   - [Under the lemma’s positive derivative convention, two of six plotted solutions coincide up to sign. The other four give nonzero residuals even away from singularities.](legacy-1941897bb0a7.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: the Figure 1 special case satisfies Eqs. (9)–(11); the last term of Eq. (13) should be 8c²kr³](20261228-074013-gavinnull-56fc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:40 |
 
 ## Participate
 

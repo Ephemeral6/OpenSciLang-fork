@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · UknownPerson · 12-19 11:39 UTC
+**verified, results agree** · UknownPerson · 12-19 11:39 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/moisture-34b20fc30d2c/drag-sign-reversal.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 圆盘名义覆盖率由 45% �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-145fd3efeb5e/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: at base diameter 20 mm, low HDR level +2/5 N, equal-weight mean of two levels −23/60 N](20261228-074211-gavinnull-30f7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:42 |
 
 ## Participate
 
