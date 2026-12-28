@@ -1,0 +1,39 @@
+﻿=== INDEPENDENT VERIFICATION: legacy-0c7cc53ccd58 (Dominguez et al. 2020) ===
+
+[1. Publisher HTML verbatim checks (npg.copernicus.org/articles/27/175/2020/)]
+  Abstract_activity: he dependence of these fractal dimensions on the solar cycle. We show that all measures of activity have a peak near solar maximum. Moreover, both the fractal dimension computed for the fluctuations of v ⋅ b z time series and the fractal dimension o
+  Sect2_shells: nt study. In the model, the wave-vector space ( k space) is divided into N discrete shells of radius k n = k 0 2 n ( n = 0 , 1 , … , N ). Then, two complex dynamical variables u n ( t ) and b n ( t ) , representing, respectively, velocity and magneti
+  Sect2_Eq3: can calculate the magnetic energy dissipation rate defined as follows: (3) ϵ b ( t ) = η ∑ n = 1 N k n 2 b n 2 . Note that a dissipation rate for the velocity field can also be defined. However, this is not relevant to our model, as it wo
+  Sect2_phase: Sun). Given that the forcing term must be a complex number in Eq. ( 2 ), a random phase φ is needed for each datum that is calculated from Eq. ( 4 ) for the magnetic case. Then, (6) f b ( t ) = f ̃ b ( t ) e 2 π i φ , where the amplitude f
+  Sect2_GSE_GSM: istance with 1 min of resolution. The coordinate system of the data is the geocentric solar ecliptic (GSE). Thus, the z axis is the projection of the axis of the Earth's magnetic dipole (positive to the north) on the plane perpendicular to the x axis
+  Sect3_scatter: the i th μ ‾ datum in the series, and N ‾ is the total number of data, the scatter diagram is a plot of μ ‾ 1 + ( i + 1 ) j versus μ ‾ 1 + i ⋅ j , for 0 ≤ i ≤ ( N ‾ - 1 ) / j and with a j integer. Then, the scatter diagram is divided in square cells of 
+  Sect6_peak2002:  40, whereas it quickly increases above 50 when approaching solar maximum, reaching 178 in 2002. Thus we set N s =40 as the threshold. If the number of sunspots in a year is greater than N s , the year is classified as closer to solar maximum; i
+  Sect6_up_peak: NOT FOUND
+  Fig4_caption: f n . For clarity, separate plots are shown for two sets of values for n : from 0 to 5 (a, c) , and from 5 to 10 (b, d) . The grey region corresponds to years of maximum solar activity, as described in the text. Download As stated in Sect. 5 ,
+  Fig3b_caption: d solar cycle. (b) Curves are distinguished for years corresponding to the maximum (black lines: years 1998 to 2005) or minimum (red lines: years 1996, 1997, and 2006 to 2008) of the solar cycle. Download Figure 3 a shows that there is a general trend for t
+
+[2. 3D GOY MHD shell-model invariants, indexing & RK4 viscous limit]
+  |dE/dt|/sc=1.27e-17, |dHc/dt|/sc=8.60e-18, |dHm/dt|=5.69e-16 (conserved)
+  Negative control |dA_2D/dt|=0.6508 (NOT conserved, as expected for 3D MHD)
+  Shell count: n=0..19 gives 20 shells vs Eq.(3) n=1..19 (19 shells, omits n=0)
+  RK4 stability limit (nu=1e-4, N=19): dt_max(k0=1)=1.013e-07, dt_max(k0=2^-4)=2.594e-05
+
+[3. Sect. 3 Eq. (7) box-counting: OOB index, stride-j depletion & heavy-tail compression]
+  OOB test (N=452593, j=100): i_max=4525 -> 1+(i+1)j=452601 > N (True)
+  OOB test (N=527040, j=1): i_max=527039 -> 1+(i+1)j=527041 > N (True)
+  OOB test (N=100, j=10): i_max=9 -> 1+(i+1)j=101 > N (True)
+  Synthetic i.i.d. N=60000: Gaussian span/std=8.3, 0.2%-heavy-tail span/std=45.8
+    j=  1 (M_stride=59999, M_full=59999): G_stride=1.687, G_full=1.687, Heavy_full=1.061 (diff=-0.626), Rank G=1.973 vs H=1.973 (diff=+0.001)
+    j= 10 (M_stride= 5999, M_full=59990): G_stride=1.439, G_full=1.664, Heavy_full=1.044 (diff=-0.621), Rank G=1.974 vs H=1.974 (diff=+0.000)
+    j=100 (M_stride=  599, M_full=59900): G_stride=0.745, G_full=1.672, Heavy_full=1.037 (diff=-0.636), Rank G=1.974 vs H=1.974 (diff=+0.001)
+
+[4. Eq. (4) + Eq. (6) phase-randomization decorrelation theorem]
+  lag= 1: theo=0.9802, ACF(f_tilde)=0.9790, |ACF(f_b)|=0.0064
+  lag= 5: theo=0.9048, ACF(f_tilde)=0.8986, |ACF(f_b)|=0.0102
+  lag=25: theo=0.6065, ACF(f_tilde)=0.5900, |ACF(f_b)|=0.0078
+  Sign absorption check |(-a)e^(2pi i phi) - (+a)e^(2pi i (phi+0.5))| = 1.30e-15
+
+[5. GSE vs GSM dipole-tilt cross-projection & IEEE tick rounding]
+  psi_max = 34.40 deg -> sin(psi_max) = 0.5650 (56.5% By leakage), cos = 0.8251
+  Example (By_GSE=10, Bz_GSE=0 nT) -> Bz_GSM = 5.65 nT
+  IEEE round-half-to-even: 2.5->'2', 7.5->'8', 1.25->'1.2'
