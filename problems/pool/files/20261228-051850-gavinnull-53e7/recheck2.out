@@ -1,0 +1,37 @@
+{
+ "C1": {
+  "active_drop_ne_S_lambda": 355,
+  "active_parts": 355,
+  "circuits": 200,
+  "formula_violations": 0,
+  "loop_sum_nonzero": 0,
+  "passive_mismatch": 0,
+  "passive_parts": 427
+ },
+ "C2": {
+  "argmax": [
+   "1/2",
+   "1/2"
+  ],
+  "grid_max_rel": {
+   "step_1/3": "5/4",
+   "step_1/7": "33/16"
+  },
+  "max_rel": "3",
+  "points_with_rel_eq_3": [
+   [
+    "1/2",
+    "1/2"
+   ]
+  ],
+  "random_points": 200000,
+  "violations_gt_3": 0
+ },
+ "C3": {
+  "series_max_err_over_bound": 0.9832440790923735,
+  "series_triples": 100000,
+  "series_violations": 0,
+  "single_max_err_over_bound": 0.9941623166682644,
+  "single_violations": 0
+ }
+}

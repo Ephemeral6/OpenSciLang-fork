@@ -1,0 +1,65 @@
+{
+ "R1_battery_resistor": {
+  "S": "2",
+  "S_lambda": [
+   "2",
+   "8"
+  ],
+  "du": [
+   "-8",
+   "8"
+  ]
+ },
+ "R1_netzero": {
+  "S": "2",
+  "S_times_2": "4",
+  "du": [
+   "-3",
+   "7",
+   "-4"
+  ],
+  "first_two_sum": "4"
+ },
+ "R2_same_S_diff_drop": {
+  "S": [
+   "1",
+   "1"
+  ],
+  "element_drop": [
+   "1",
+   "1/2"
+  ]
+ },
+ "R3_rel_err": {
+  "argmax": [
+   "1/2",
+   "1/2"
+  ],
+  "at_0.4_1000": "1.0",
+  "at_0.5_0.5": "3",
+  "max": "3",
+  "points": 10000
+ },
+ "R4": {
+  "series_violations": 0,
+  "series_worst": "39/2",
+  "single_violations": 0,
+  "single_worst": "39/4"
+ },
+ "R5": {
+  "max_u8_u16": 16711425,
+  "u16_wrap_first": [
+   2,
+   32768,
+   65536,
+   0
+  ],
+  "u32_max": 4294967295,
+  "u8_narrow_first": [
+   1,
+   256,
+   256,
+   0
+  ]
+ }
+}
