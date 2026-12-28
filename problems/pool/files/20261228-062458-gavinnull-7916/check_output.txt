@@ -1,0 +1,18 @@
+half_inch_per_yr_mm 12.7
+4.5in_over_50yr_mm_per_yr 2.286
+ratio 5.555555555555555
+1m_linear_from 2000 mm/yr 10.0 in/yr 0.3937
+1m_linear_from 2017 mm/yr 12.048 in/yr 0.4743
+1m_linear_from 2018 mm/yr 12.195 in/yr 0.4801
+1m_linear_from 2021 mm/yr 12.658 in/yr 0.4984
+base_year_if_half_inch_linear 2021.259842519685
+half_inch_x_83yr_(2017-2100)_mm 1054.1
+Melet_43cm_over_1995.5-2100_mm/yr 4.115
+43cm_rebased_2017_rate 3 365.5
+43cm_rebased_2017_rate 4 344.0
+pooled_pct_from_community_pcts [20.4, 41.0, 38.7]
+CedarKey integer_solutions [(1, 5, 6)]
+ConchKey integer_solutions [(3, 6, 2)]
+FortMyersBeach integer_solutions [(5, 7, 9)]
+summed_counts [9, 18, 17] pct [20.5, 40.9, 38.6]
+counts_matching_23/43/34_of_44 [(10, 19, 15)]
