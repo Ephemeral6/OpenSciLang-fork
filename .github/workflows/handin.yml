@@ -1,5 +1,5 @@
 # 新建和更新 PR 由 arrive.yml 触发检查，另有定时补查，间隔由 GitHub 决定，通常为数小时。仅 /retry 评论请求重查。
-# 首次投稿者的工作流需要维护者批准，此时只有 requested 事件。
+# 首次投稿者可能只有 requested 事件。重跑接收工作流时没有 requested，改用 completed。
 # 此工作流有写权限，只能运行 main 上的程序，不得检出或运行 PR 中的代码。
 name: Submission check
 
@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       retry_pr:
-        description: "PR number to retry if the check failed (optional)"
+        description: "PR number to recheck after a failure or request for review (optional)"
         required: false
         type: string
 
@@ -22,8 +22,11 @@ permissions: {}
 
 jobs:
   check:
+    # 首次运行只在 requested 时入队。重跑或缺少尝试次数时保留 completed 兜底。
     if: >-
       ${{ !github.event.repository.fork &&
+          (github.event_name != 'workflow_run' || github.event.action == 'requested' ||
+           github.event.workflow_run.run_attempt != 1) &&
           (github.event_name != 'issue_comment' ||
            (github.event.issue.pull_request && github.event.issue.state == 'open' &&
             github.event.comment.user.type == 'User' && github.event.comment.body == '/retry')) }}
