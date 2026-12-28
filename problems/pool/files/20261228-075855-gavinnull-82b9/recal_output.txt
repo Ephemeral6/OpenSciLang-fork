@@ -1,0 +1,24 @@
+reported ratio 11.9/9 = 1.322222
+2-even field (E=657,nu=0.035) refit E=657 GPa: K_I=9.000000 MPa*m^0.5, K_II=2.41e-19, K/K0=1.000000, E'/E=1.000000
+2-even field (E=657,nu=0.035) refit E=919 GPa: K_I=12.589041 MPa*m^0.5, K_II=6.27e-17, K/K0=1.398782, E'/E=1.398782
+2-even field (E=657,nu=0.035) refit E=860 GPa: K_I=11.780822 MPa*m^0.5, K_II=7.81e-17, K/K0=1.308980, E'/E=1.308980
+
+scenarios: original calibration -> recalibration, ratio K_odd/K_even
+  even 657 / odd 860 -> both 860: K_even=11.7808, K_odd=11.9000, ratio=1.010116 (closed form 1.010116)
+  even 919 / odd 860 -> both 860: K_even=8.4222, K_odd=11.9000, ratio=1.412933 (closed form 1.412933)
+  even 657 / odd 860 -> even 919 / odd 860: K_even=12.5890, K_odd=11.9000, ratio=0.945267 (closed form 0.945267)
+  even 919 / odd 860 -> even 657 / odd 860: K_even=6.4342, K_odd=11.9000, ratio=1.849501 (closed form 1.849501)
+  common 860 -> common 657 (uniform rescale): K_even=6.8756, K_odd=9.0910, ratio=1.322222 (closed form 1.322222)
+
+control: same field refit with nu=0.30 (E fixed): K_I=9.601014, K_II=7.789e-17
+control: relative rms residual with nu=0.30: 8.6049e-02 (nonzero => not a pure rescale)
+
+(1+nu)*(kappa+1), plane stress, simplified: 4
+2-even K=9 E=657: u_y(R=65 A, theta=pi) = 17.6240 A, u_y/R = 0.2711, u_y/(2R) = 0.1356
+2-even K=9 E=860: u_y(R=65 A, theta=pi) = 13.4639 A, u_y/R = 0.2071, u_y/(2R) = 0.1036
+2-odd K=11.9 E=860: u_y(R=65 A, theta=pi) = 17.8023 A, u_y/R = 0.2739, u_y/(2R) = 0.1369
+sqrt(100/65) = 1.2403
+Fig.13a text: mode I drop 1-5.2/10 = 0.48 ; mode II drop 1-9.5/11.5 = 0.1739
+G=K^2/E ratio odd/even with E_even=657: 1.3356
+G=K^2/E ratio odd/even with E_even=919: 1.8682
+G=K^2/E ratio odd/even with E_even=860: 1.7483
