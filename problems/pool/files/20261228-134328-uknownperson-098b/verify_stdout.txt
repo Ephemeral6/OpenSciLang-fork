@@ -1,0 +1,45 @@
+﻿=== [1] Appendix A (Eqs. A1, A4, A5) ===
+Eq.(A4) [0,pi] = -8.88e-16; [0,pi/2] linear mean = 0.99934 (2/D(1)=0.99934)
+  LAI=0.01: kd_exact=0.98867, pyTSEB_5deg=1.20890, half_hemi=0.99934 (+1.1%)
+  LAI=1.00: kd_exact=0.81323, pyTSEB_5deg=0.81497, half_hemi=0.99934 (+22.9%)
+  LAI=4.00: kd_exact=0.70183, pyTSEB_5deg=0.70255, half_hemi=0.99934 (+42.4%)
+  LAI=8.00: kd_exact=0.64948, pyTSEB_5deg=0.65001, half_hemi=0.99934 (+53.9%)
+  pyTSEB _calc_taud(LAI=0)=0.99746023, deficit=0.00253977
+  Eq.(A5) NIR LAI=  0.0: true=0.25000, lit_A5=0.19586 (-21.66%)
+  Eq.(A5) NIR LAI=  1.0: true=0.27681, lit_A5=0.21400 (-22.69%)
+  Eq.(A5) NIR LAI=  8.0: true=0.32118, lit_A5=0.24297 (-24.35%)
+  Eq.(A5) NIR LAI=100.0: true=0.32318, lit_A5=0.24424 (-24.42%)
+  Eq.(A1): psi=75/thetaS=30 LAI=0 tau=1.02160; LAI=0.2 exp_ratio=2.94x (true=0.95414, A1=0.95049)
+
+=== [2] Table 4 vs Table 11 (Cm) & Controls ===
+  Cab       : W=110.0000, RMSE= 8.480, RMSE/W=0.0771
+  Car       : W= 30.0000, RMSE= 4.477, RMSE/W=0.1492
+  Cw        : W=  0.0525, RMSE= 0.008, RMSE/W=0.1524
+  Ant       : W= 40.0000, RMSE= 4.617, RMSE/W=0.1154
+  Cbrown    : W=  2.0000, RMSE= 0.232, RMSE/W=0.1160
+  LAI       : W=  8.0000, RMSE= 0.592, RMSE/W=0.0740
+  Leaf Angle: W= 60.0000, RMSE= 6.436, RMSE/W=0.1073
+  Cm pub [0.0017,0.0031]: W=0.0014, Pop+r ceil=0.000860, RMSE_min=0.0035 (2.50x W, 4.07x ceil)
+  Cm code [0.0017,0.0331]: W=0.0314, RMSE/W=0.1274
+
+=== [3] Eq. (19)-(20) fIPAR ===
+  Literal Eq.(20) LAI steps: [-3.7233, 2.8153, -10.2877, 3.3139, -14.1442, 3.3305]
+  Corrected Beer-Lambert: fg*=0.665920, LAI*=2.252522, res=0.00e+00
+
+=== [4] Units & Singularities ===
+  ETLook conv=28.40 W m^-2/(mm d^-1); lit=80.3784 vs true=3.1955 (25.15x)
+  Eq.(17)-(18) LE=100: lv_C=2453600, lv_K=1806234 (-26.38%), ET_C=3.5214, ET_K=4.7834 (+35.84%)
+  Eq.(15): PAR=-0.1756, NIR=+1.6251
+
+=== [5] Cross-table Checks ===
+  FR-Lam dist=433.25 km
+  ES-Agu dist=305.32 km
+  Table 10 Ensemble: [1.8211, 1.8817]
+  Table 10 TSEB-PT : [1.8037, 1.8571]
+  Table 10 ETLook  : [1.8224, 1.8762]
+  Table 10 WaPOR ET: [1.7009, 1.7478]
+  Table 10 strict gap = 0.0559 mm/d
+  Non-EBC implied Bias: TSEB=+0.2607, ETLook=-0.0500, Ens=+0.1052
+  Table 5 sums: {'S3A SW': 0.94, 'S3A PAR': 0.98, 'S3A NIR': 1.03, 'S3B SW': 0.94, 'S3B PAR': 0.98, 'S3B NIR': 1.04}
+  Table 8 r_err=0.592; Table 9 implied LE=189.6, H=270.5, Bias(H+LE)=-87
+  Table C2 RMSE 10-AOI means: {'TsHARP': 0.853, 'DMS-Ref': 0.748, 'DMS-WaPOR': 0.759, 'DMS-WaPOR-sel': 0.751}
