@@ -1,0 +1,17 @@
+Fig6: image 866x525 px, frame rows 39-466, cols 113-783; 237.2 px per heave unit, 191.4 px per period
+  tick check (frame calibration): x []  y []
+  experimental (blue) curve: 253 clean columns, x 0.084-3.082
+  peak1: highest/lowest clean column 304 centre row 212.5 (+0.2686); parabola x=1.025 row 212.1 -> +0.2702 (27 cols)
+  peak2: highest/lowest clean column 484 centre row 247.0 (+0.1232); parabola x=1.963 row 247.0 -> +0.1232 (36 cols)
+  peak3: highest/lowest clean column 692 centre row 240.5 (+0.1506); parabola x=2.987 row 242.4 -> +0.1428 (20 cols)
+  trough1: highest/lowest clean column 215 centre row 397.0 (-0.5091); parabola x=0.547 row 396.5 -> -0.5070 (15 cols)
+  trough2: highest/lowest clean column 399 centre row 321.0 (-0.1888); parabola x=1.526 row 321.0 -> -0.1886 (30 cols)
+  trough3: highest/lowest clean column 581 centre row 318.5 (-0.1782); parabola x=2.454 row 318.5 -> -0.1784 (6 cols)
+  raw (highest clean column): peak3 higher than peak2 by 6.5 px = 0.0274 heave units
+  parabola: last positive peak higher than previous by 4.7 px at full size = 0.0196 heave units
+  figure width at which the parabola difference would be 5 px: 931 px
+    same difference if the figure is 1410 px wide: 7.6 px
+    same difference if the figure is 700 px wide: 3.8 px
+    same difference if the figure is 550 px wide: 3.0 px
+  curve ends at x=3.082, value +0.1232 (below peak3, so peak3 is a local maximum)
+  trough3 vs trough2 (|depth| change): -2.4 px, i.e. trough3 is shallower

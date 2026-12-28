@@ -1,0 +1,39 @@
+Fig6: image 2819x1884 px, frame rows 64-1660, cols 241-2743; 886.7 px per heave unit, 714.9 px per period
+  tick check (frame calibration): x [0.498 0.999 1.5   2.001 2.503 3.003]  y [ 0.8    0.598  0.401  0.198  0.001 -0.201 -0.4   -0.602]
+  experimental (blue) curve: 787 clean columns, x 0.087-3.083
+  peak1: highest/lowest clean column 956 centre row 713.5 (+0.2675); parabola x=1.026 row 711.6 -> +0.2696 (39 cols)
+  peak2: highest/lowest clean column 1627 centre row 843.0 (+0.1214); parabola x=1.960 row 842.2 -> +0.1223 (129 cols)
+  peak3: highest/lowest clean column 2335 centre row 827.5 (+0.1389); parabola x=2.958 row 827.6 -> +0.1388 (100 cols)
+  trough1: highest/lowest clean column 622 centre row 1401.5 (-0.5085); parabola x=0.548 row 1400.0 -> -0.5068 (42 cols)
+  trough2: highest/lowest clean column 1321 centre row 1118.5 (-0.1893); parabola x=1.529 row 1119.0 -> -0.1899 (88 cols)
+  trough3: highest/lowest clean column 2081 centre row 1079.5 (-0.1453); parabola x=2.454 row 1113.6 -> -0.1837 (54 cols)
+  raw (highest clean column): peak3 higher than peak2 by 15.5 px = 0.0175 heave units
+  parabola: last positive peak higher than previous by 14.6 px at full size = 0.0165 heave units
+  figure width at which the parabola difference would be 5 px: 963 px
+    same difference if the figure is 1410 px wide: 7.3 px
+    same difference if the figure is 700 px wide: 3.6 px
+    same difference if the figure is 550 px wide: 2.9 px
+  curve ends at x=3.083, value +0.1231 (below peak3, so peak3 is a local maximum)
+  trough3 vs trough2 (|depth| change): -5.5 px, i.e. trough3 is shallower
+Fig7: image 2837x1844 px, frame rows 41-1637, cols 259-2776
+  tick check: x [0.2001 0.3    0.3998 0.5005 0.6003 0.7   ]  y [0.3002 0.2499 0.2002 0.1498 0.1002 0.0498]
+    ring candidates (col,row,diam,score): [(590, 605, 36, 0.97), (1949, 318, 32, 0.76), (1008, 492, 24, 0.63), (461, 1634, 24, 0.41), (449, 1341, 24, 0.4)]
+  exp markers (mean amplitude, damping factor): [(0.57, 0.2893), (0.3083, 0.2511), (0.1921, 0.2263), (0.1562, 0.0007), (0.1528, 0.0649)]
+    ring candidates (col,row,diam,score): [(2451, 654, 30, 1.0), (840, 792, 36, 1.0), (1678, 626, 36, 1.0), (622, 759, 30, 0.92), (1157, 725, 30, 0.8)]
+  comp markers (mean amplitude, damping factor): [(0.7096, 0.2156), (0.4946, 0.2217), (0.3497, 0.2), (0.2616, 0.1853), (0.201, 0.1925)]
+   LSQ exp, all 5 points: slope 0.5335, intercept 0.0193
+   LSQ exp, without the two smallest-amplitude points: slope 0.1630, intercept 0.1974
+   LSQ comp, all 5 points: slope 0.0623, intercept 0.1779
+   LSQ comp, without the two smallest-amplitude points: slope 0.0378, intercept 0.1929
+   drawn line exp-fit: slope 0.5339, intercept 0.0190 (9961 px, x 0.155-0.571)
+   drawn line comp-fit: slope 0.0634, intercept 0.1775 (799 px, x 0.210-0.710)
+Fig8: image 2742x1677 px, frame rows 52-1470, cols 229-2706
+  tick check: x [0.1    0.2    0.2999 0.4    0.5    0.6001 0.7   ]  y [0.2899 0.2799 0.2699 0.2598 0.2498 0.24   0.2299 0.2199 0.2098]
+    ring candidates (col,row,diam,score): [(989, 737, 30, 0.99), (1918, 211, 32, 0.98), (582, 1095, 30, 0.91)]
+  exp markers (mean amplitude, damping factor): [(0.5703, 0.2888), (0.308, 0.2517), (0.1931, 0.2264)]
+    ring candidates (col,row,diam,score): [(1650, 1162, 32, 0.92), (2412, 1246, 30, 0.44)]
+  comp markers (mean amplitude, damping factor): [(0.7097, 0.2158), (0.4946, 0.2217)]
+   LSQ exp, all 3 points: slope 0.1612, intercept 0.1981
+   LSQ comp, all 2 points: slope -0.0275, intercept 0.2353
+   drawn line exp-fit: slope 0.1611, intercept 0.1980 (13845 px, x 0.194-0.561)
+   drawn line comp-fit: slope 0.0368, intercept 0.1935 (8377 px, x 0.353-0.710)
