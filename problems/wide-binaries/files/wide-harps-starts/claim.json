@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "statement": "在热偏心率轨道模型中，从测量误差与轨道变量提出独立候选时，若当前态和候选态都在支持内且深度似然相同，独立 Metropolis 比值等于当前速率与候选速率之比的三次方。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/wide-binaries/entries/wide-harps-53.md",
+    "version": "wide-harps-53",
+    "locator": "研究过程中的热分布换元和速度立方权重。接受率应用为本篇推导。"
+  },
+  "assumptions": [
+    "候选从速度误差、对数质量先验、视线余弦、投影符号、缩放的 Beta 分布和角度副本独立提出。",
+    "当前和候选点都满足先验界限，深度似然相同。两速率非零，单位相同。"
+  ],
+  "falsifier": "若在等深度似然时按六维换元计算的正反概率流比要求另一个速率幂次，表达式即不成立。",
+  "limitations": [
+    "只检验独立提议的未截断比值，实际接受概率还需与 1 取较小者。未重放整条链。"
+  ],
+  "method": {
+    "name": "等深度似然下的独立候选比值",
+    "description": "用当前速率 v 除以提议速率 w 取三次方，得到与 1 比较之前的接受比。",
+    "variables": {
+      "v": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "当前相对速率"
+      },
+      "w": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "提议相对速率"
+      }
+    },
+    "domain": "v > 0 and w > 0",
+    "expression": "(v/w)**3",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "equal",
+      "kind": "negative",
+      "inputs": {
+        "v": 540,
+        "w": 540
+      },
+      "expected": 1
+    },
+    {
+      "name": "twice speed",
+      "kind": "positive",
+      "inputs": {
+        "v": 300,
+        "w": 600
+      },
+      "expected": "1/8"
+    },
+    {
+      "name": "reverse",
+      "kind": "example",
+      "inputs": {
+        "v": 600,
+        "w": 300
+      },
+      "expected": 8
+    },
+    {
+      "name": "fractional",
+      "kind": "example",
+      "inputs": {
+        "v": "999/2",
+        "w": 333
+      },
+      "expected": "27/8"
+    },
+    {
+      "name": "scale",
+      "kind": "example",
+      "inputs": {
+        "v": 2,
+        "w": 3
+      },
+      "expected": "8/27"
+    },
+    {
+      "name": "zero speed",
+      "kind": "invalid",
+      "inputs": {
+        "v": 600,
+        "w": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "方向颠倒",
+      "expression": "(w/v)**3"
+    },
+    {
+      "name": "未校正",
+      "expression": "1"
+    },
+    {
+      "name": "平方",
+      "expression": "(v/w)**2"
+    }
+  ]
+}
