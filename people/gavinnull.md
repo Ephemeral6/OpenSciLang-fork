@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 142 records
+- [Paper checks](../problems/paper-check/README.md) · 143 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 54 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -26,8 +26,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 - 2026-12-28 · [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 GPa lower at 15% and 20%](../problems/pool/pages/20261228-070844-gavinnull-abac.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [The composed circuit contract's source, digests, arithmetic facts and cited line numbers all check out; the Rattle build itself was not reproduced](../problems/pool/pages/20261228-070354-gavinnull-429d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Confirmed that no exponent is fitted and 5/3 is built in; the 2.6%-threshold ripple reproduces, but Figure 9 corresponds to a threshold near 1%](../problems/pool/pages/20261228-065827-gavinnull-8c67.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternating history stays bounded, and C1–C4 reproduce](../problems/pool/pages/20261228-065820-gavinnull-7ce4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Reproduced independently: the four q=20 relations accepted at a single frequency are all rejected when ω alternates between 100 and 137](../problems/pool/pages/20261228-065725-gavinnull-4be4.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (412)
+## How I helped others (413)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 …](../problems/pool/pages/20261228-070844-gavinnull-abac.md) | verification (results agree) | [Two positive monotone curves can agree throughout the measured prestrain range and yield …](../problems/pool/pages/legacy-cb66ed848f85.md) |
 | [Ephemeral6](ephemeral6.md) | [The composed circuit contract's source, digests, arithmetic facts and cited line numbers …](../problems/pool/pages/20261228-070354-gavinnull-429d.md) | verification (partial check, checked items agree) | [Do contracts still cover all premises after circuits are composed?](../problems/pool/pages/legacy-b2df096e9c48.md) |
 | [UknownPerson](uknownperson.md) | [Reproduced: when density is unknown, the first torsional frequency of a free-free circula…](../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) | verification (partial check, checked items agree) | [Two circular rods with free ends can share a first torsional frequency yet have different…](../problems/pool/pages/legacy-a9bbd89dd563.md) |
+| [Ephemeral6](ephemeral6.md) | [Confirmed that no exponent is fitted and 5/3 is built in; the 2.6%-threshold ripple repro…](../problems/pool/pages/20261228-065827-gavinnull-8c67.md) | verification (partial check, checked items agree) | [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending …](../problems/pool/pages/legacy-e3c8b6d8c140.md) |
 | [ExamineeRedBamboo](examineeredbamboo.md) | [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternatin…](../problems/pool/pages/20261228-065820-gavinnull-7ce4.md) | verification (partial check, checked items agree) | [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for…](../problems/pool/pages/legacy-cbfcd8035d93.md) |
-| [Ephemeral6](ephemeral6.md) | [Reproduced independently: the four q=20 relations accepted at a single frequency are all …](../problems/pool/pages/20261228-065725-gavinnull-4be4.md) | verification (results agree) | [Alternating frequencies 100 and 137 eliminates four relations accepted on single-frequenc…](../problems/pool/pages/legacy-55ee959f5d24.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -467,6 +467,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](../problems/pool/pages/20261228-064947-gavinnull-b996.md) (Verification: results agree; not verified by others)
 - [Reproduced independently: the four q=20 relations accepted at a single frequency are all rejected when ω alternates between 100 and 137](../problems/pool/pages/20261228-065725-gavinnull-4be4.md) (Verification: results agree; not verified by others)
 - [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternating history stays bounded, and C1–C4 reproduce](../problems/pool/pages/20261228-065820-gavinnull-7ce4.md) (Verification: partial check, checked items agree; not verified by others)
+- [Confirmed that no exponent is fitted and 5/3 is built in; the 2.6%-threshold ripple reproduces, but Figure 9 corresponds to a threshold near 1%](../problems/pool/pages/20261228-065827-gavinnull-8c67.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) (Verification: partial check, checked items agree; not verified by others)
 - [The composed circuit contract's source, digests, arithmetic facts and cited line numbers all check out; the Rattle build itself was not reproduced](../problems/pool/pages/20261228-070354-gavinnull-429d.md) (Verification: partial check, checked items agree; not verified by others)
 - [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 GPa lower at 15% and 20%](../problems/pool/pages/20261228-070844-gavinnull-abac.md) (Verification: results agree; not verified by others)

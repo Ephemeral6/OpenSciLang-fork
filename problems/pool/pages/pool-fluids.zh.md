@@ -46,7 +46,7 @@
 | [From Lattice Boltzmann Method to Lattice Boltzmann Flux Solver](https://doi.org/10.3390/e17117713) | [D2Q9 碰撞和界面重构算例均保持零阶与一阶矩](legacy-f23ee50676c1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Impact of swell waves on atmospheric surface turbulence: wave–turbulence decomposition methods](https://doi.org/10.5194/wes-9-1631-2024) | [在 0.125 Hz 处，两高度风相干均为 0.96](legacy-2b8a423b382e.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Improved double Fourier series on a sphere and its application to a semi-implicit semi-Lagrangian shallow-water model](https://doi.org/10.5194/gmd-15-2561-2022) | [球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验](legacy-b1e3a8366e91.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822) | [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](legacy-e3c8b6d8c140.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
+| [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822) | [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](legacy-e3c8b6d8c140.zh.md) | 未得到结论 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Large-eddy simulation of thermally stratified atmospheric boundary layers with a lattice Boltzmann method](https://doi.org/10.5194/wes-11-2567-2026) | [稳定层结大气边界层的格子玻尔兹曼大涡模拟（Korb 等，2026）复核：方程、VirtualFluids v0.3.0 与存档数据](legacy-d0ecd12e6c00.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Lattice Boltzmann Methods for compressible magnetohydrodynamics](https://doi.org/10.1093/mnras/stag1979) | [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](legacy-d063c0b564b2.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Low Dissipative Entropic Lattice Boltzmann Method](https://doi.org/10.3390/math10213928) | [候选 α = 5/2 不满足式（2）](legacy-abb378de93f5.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
@@ -102,6 +102,7 @@
 | [复核一致：圆管分段线性面积平均公式和相位翻转反例成立，原文式 (6) 多一个 π](20261227-024557-ephemeral6-dd30.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](20261228-061902-gavinnull-b828.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 | [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](20261228-063515-gavinnull-3b15.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
+| [确认原文未拟合指数、5/3 为预设；2.6% 阈值波纹复现，但图 9 对应约 1% 阈值](20261228-065827-gavinnull-8c67.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:58 |
 
 ## 参与
 

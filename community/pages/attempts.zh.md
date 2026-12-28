@@ -86,7 +86,7 @@
 - [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../../problems/pool/pages/legacy-b42e1175eb23.zh.md) · 未经他人验证
 - [Reλ = 70 的湍流谱图未给出拟合指数和区间](../../problems/pool/pages/legacy-87cb5e4e1a4a.zh.md) · 未经他人验证
 - [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](../../problems/pool/pages/legacy-266c57125e2d.zh.md) · 未经他人验证
-- [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](../../problems/pool/pages/legacy-e3c8b6d8c140.zh.md) · 未经他人验证
+- [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](../../problems/pool/pages/legacy-e3c8b6d8c140.zh.md) · 部分核验，已核内容一致
 - [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../../problems/pool/pages/legacy-fa2c55c522bc.zh.md) · 部分核验，已核内容一致
 - [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../../problems/pool/pages/legacy-fd2316203e34.zh.md) · 已验证，结果一致
 - [指定高斯初值下，三组算例在数值精度内保持平方范数](../../problems/pool/pages/legacy-450b1224d4ce.zh.md) · 已验证，结果一致

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (285)
+## 别人如何回应我的工作 (286)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [电路组合契约的源码、摘要、算术事实与引用行号均复核相符，Rattle 构建本身未复现](../problems/pool/pages/20261228-070354-gavinnull-429d.zh.md) | 验证 (部分核验，已核内容一致) | [电路组合后的契约能否覆盖各项前提](../problems/pool/pages/legacy-b2df096e9c48.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [确认原文未拟合指数、5/3 为预设；2.6% 阈值波纹复现，但图 9 对应约 1% 阈值](../problems/pool/pages/20261228-065827-gavinnull-8c67.zh.md) | 验证 (部分核验，已核内容一致) | [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](../problems/pool/pages/legacy-e3c8b6d8c140.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复现：单频下入选的四条 q=20 关系在 ω 交替取 100 和 137 后全部被拒绝](../problems/pool/pages/20261228-065725-gavinnull-4be4.zh.md) | 验证 (结果一致) | [在重建的判定器中，交替使用频率 100 和 137 后，四条单频下入选的关系被拒绝](../problems/pool/pages/legacy-55ee959f5d24.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：h = 2、K = 9/4 时 2 周期解为 1/3 和 2/3，与 α 无关](../problems/pool/pages/20261228-064947-gavinnull-b996.zh.md) | 验证 (结果一致) | [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](../problems/pool/pages/legacy-6bd8b8ec7dec.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](../problems/pool/pages/20261228-064945-gavinnull-2d4f.zh.md) | 验证 (结果一致) | [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](../problems/pool/pages/legacy-f205647a7c32.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](../problems/pool/pages/20261228-064808-gavinnull-8c93.zh.md) | 验证 (结果一致) | [电池循环寿命加倍时，模型预测与图 9a 的读数相差 34.8 个点](../problems/pool/pages/legacy-f2bfca58fc4e.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -174,7 +174,7 @@
 - [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md)（部分核验，已核内容一致）
 - [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](../problems/pool/pages/legacy-17327be20b3d.zh.md)（部分核验，已核内容一致）
 - [另设显式三点波动格式可得 CFL 必要条件](../problems/pool/pages/legacy-20c01e9c2f1d.zh.md)（部分核验，已核内容一致）
-- [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](../problems/pool/pages/legacy-e3c8b6d8c140.zh.md)（未经他人验证）
+- [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](../problems/pool/pages/legacy-e3c8b6d8c140.zh.md)（部分核验，已核内容一致）
 - [电池循环寿命加倍时，模型预测与图 9a 的读数相差 34.8 个点](../problems/pool/pages/legacy-f2bfca58fc4e.zh.md)（已验证，结果一致）
 - [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](../problems/pool/pages/legacy-f205647a7c32.zh.md)（已验证，结果一致）
 - [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](../problems/pool/pages/legacy-6bd8b8ec7dec.zh.md)（已验证，结果一致）

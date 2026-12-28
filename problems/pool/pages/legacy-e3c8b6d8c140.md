@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:02 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 09:02 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbulence-b47234a77831/hts-resolution-baseline.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 光学湍流模型预设 5/3 �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e3c8b6d8c140/original.json), 16 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Confirmed that no exponent is fitted and 5/3 is built in; the 2.6%-threshold ripple reproduces, but Figure 9 corresponds to a threshold near 1%](20261228-065827-gavinnull-8c67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:58 |
 
 ## Participate
 

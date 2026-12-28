@@ -21,7 +21,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Evolution of small-scale turbulence at large Richardson numbers](https://doi.org/10.5194/npg-31-219-2024)  | `turbulence-0ec221f17af0` | [1](../../../pool/pages/legacy-077ecedbabeb.md) |
 | 2024 | [Impact of swell waves on atmospheric surface turbulence: wave–turbulence decomposition methods](https://doi.org/10.5194/wes-9-1631-2024)  | `turbulence-6e18154c1dec` | [1](../../../pool/pages/legacy-2b8a423b382e.md) |
 | 2024 | [On dissipation timescales of the basic second-order moments: the effect on the energy and flux budget (EFB) turbulence closure for stably stratified turbulence](https://doi.org/10.5194/npg-31-395-2024)  | `turbulence-2b1e26a3e404` | [1](../../../pool/pages/legacy-4833bde3204d.md) |
-| 2022 | [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822)  | `turbulence-b47234a77831` | [1](../../../pool/pages/legacy-e3c8b6d8c140.md) |
 | 2021 | [On turbulence models and lidar measurements for wind turbine control](https://doi.org/10.5194/wes-6-1491-2021)  | `turbulence-da033816af5d` | [1](../../../pool/pages/legacy-3292398fa71a.md) |
 | 2020 | [Turbulence modulation in particle-laden stationary homogeneous isotropic turbulence using one-dimensional turbulence](https://doi.org/10.1103/physrevfluids.5.044308)  | `turbulence-bf66a1f72d6d` | [1](../../../pool/pages/legacy-87cb5e4e1a4a.md) |
 
@@ -143,6 +142,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Dynamic Coefficients of Tilting Pad Bearing by Perturbing the Turbulence Model](https://doi.org/10.3390/app12136348)  | `turbulence-eb2332fc91bc` | — |
 | 2022 | [Floc Size Distributions of Cohesive Sediment in Homogeneous Isotropic Turbulence](https://doi.org/10.3389/feart.2022.815652)  | `turbulence-e25edf981eb8` | — |
 | 2022 | [Generalized Entropy Production in Collisionless Plasma Flows and Turbulence](https://doi.org/10.1103/physrevx.12.031011)  | `turbulence-b9a7595f4330` | — |
+| 2022 | [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822)  | `turbulence-b47234a77831` | [1](../../../pool/pages/legacy-e3c8b6d8c140.md) |
 | 2022 | [Influence of Synthetic Jets on Multiscale Features in Wall-Bounded Turbulence](https://doi.org/10.3390/act11070199)  | `turbulence-cfb20938b5bc` | — |
 | 2022 | [Liutex-Represented Vortex Spectrum in Turbulence](https://doi.org/10.3390/e25010025)  | `turbulence-43dc07423923` | — |
 | 2022 | [Low-Altitude Sensing of Urban Atmospheric Turbulence with UAV](https://doi.org/10.3390/drones6030061)  | `turbulence-f5872e4cb029` | — |

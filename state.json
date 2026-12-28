@@ -1307,7 +1307,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37235,6 +37235,36 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-065820-gavinnull-7ce4.md"
+ },
+ {
+  "id": "20261228-065827-gavinnull-8c67",
+  "problem": "pool",
+  "title": "确认原文未拟合指数、5/3 为预设；2.6% 阈值波纹复现，但图 9 对应约 1% 阈值",
+  "titles": {
+   "en": "Confirmed that no exponent is fitted and 5/3 is built in; the 2.6%-threshold ripple reproduces, but Figure 9 corresponds to a threshold near 1%"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-065827",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-e3c8b6d8c140",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fig9_compare.out",
+   "fig9_compare.py",
+   "hts_resolution.out",
+   "hts_resolution.py",
+   "k10_extra.out",
+   "k10_extra.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-065827-gavinnull-8c67.md"
  },
  {
   "id": "20261228-065959-gavinnull-b4d2",

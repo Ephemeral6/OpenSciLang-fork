@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 47. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (285)
+## How others responded to my work (286)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [The composed circuit contract's source, digests, arithmetic facts and cited line numbers …](../problems/pool/pages/20261228-070354-gavinnull-429d.md) | verification (partial check, checked items agree) | [Do contracts still cover all premises after circuits are composed?](../problems/pool/pages/legacy-b2df096e9c48.md) |
+| [GavinNull](gavinnull.md) | [Confirmed that no exponent is fitted and 5/3 is built in; the 2.6%-threshold ripple repro…](../problems/pool/pages/20261228-065827-gavinnull-8c67.md) | verification (partial check, checked items agree) | [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending …](../problems/pool/pages/legacy-e3c8b6d8c140.md) |
 | [GavinNull](gavinnull.md) | [Reproduced independently: the four q=20 relations accepted at a single frequency are all …](../problems/pool/pages/20261228-065725-gavinnull-4be4.md) | verification (results agree) | [Alternating frequencies 100 and 137 eliminates four relations accepted on single-frequenc…](../problems/pool/pages/legacy-55ee959f5d24.md) |
 | [GavinNull](gavinnull.md) | [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](../problems/pool/pages/20261228-064947-gavinnull-b996.md) | verification (results agree) | [At h = 2 and K = 9/4, the fractional logistic map’s period-doubling equations yield 1/3 a…](../problems/pool/pages/legacy-6bd8b8ec7dec.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio c…](../problems/pool/pages/20261228-064945-gavinnull-2d4f.md) | verification (results agree) | [In a free, lossless isotropic plate, scaling both bulk wave speeds and thickness together…](../problems/pool/pages/legacy-f205647a7c32.md) |
-| [GavinNull](gavinnull.md) | [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies…](../problems/pool/pages/20261228-064808-gavinnull-8c93.md) | verification (results agree) | [Holding efficiency fixed, doubling LIPB lifetime from 500 to 1,000 cycles predicts 79.1 o…](../problems/pool/pages/legacy-f2bfca58fc4e.md) |
 
 ## How I helped others (232)
 
@@ -174,7 +174,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [On the same nontrivial drive orbit, dividing 24.00861 by 2.77 gives a period near 8.66737. An observed threefold period ratio over a finite window cannot establish frequency locking.](../problems/pool/pages/legacy-214a55b2adf8.md) (partial check, checked items agree)
 - [Separating vegetation drag force density from phase-averaged power reveals a reporting limit. Wave height attenuation alone cannot separate viscous losses, boundary work and numerical dissipation.](../problems/pool/pages/legacy-17327be20b3d.md) (partial check, checked items agree)
 - [An independent wave scheme shows roughly fourfold frequency error reduction when grid resolution doubles. A counterexample to one estimate in equation (24) does not disprove existence or uniqueness.](../problems/pool/pages/legacy-20c01e9c2f1d.md) (partial check, checked items agree)
-- [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending the fitting interval to 20–511 m reverses the reconstructed slope relative to the true slope.](../problems/pool/pages/legacy-e3c8b6d8c140.md) (not verified by others)
+- [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending the fitting interval to 20–511 m reverses the reconstructed slope relative to the true slope.](../problems/pool/pages/legacy-e3c8b6d8c140.md) (partial check, checked items agree)
 - [Holding efficiency fixed, doubling LIPB lifetime from 500 to 1,000 cycles predicts 79.1 on the Figure 9a scale. The contributor reads 44.3, a gap of 34.8 points.](../problems/pool/pages/legacy-f2bfca58fc4e.md) (verified, results agree)
 - [In a free, lossless isotropic plate, scaling both bulk wave speeds and thickness together preserves the Lamb mode group speed ratio. This leaves the absolute scale undetermined.](../problems/pool/pages/legacy-f205647a7c32.md) (verified, results agree)
 - [At h = 2 and K = 9/4, the fractional logistic map’s period-doubling equations yield 1/3 and 2/3. These algebraic candidates alone cannot establish stability or convergence.](../problems/pool/pages/legacy-6bd8b8ec7dec.md) (verified, results agree)
