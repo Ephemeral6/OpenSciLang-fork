@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification holds: Eq. (35) lacks a factor 2; the first-step residual of the printed form at n=4 is −40/1681](pages/20261228-073120-gavinnull-707b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
 | [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](pages/20261228-073104-gavinnull-4098.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
 | [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof](pages/20261228-072926-gavinnull-a7cd.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 07:29 |
 | [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation](pages/20261228-072627-gavinnull-ebdd.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:26 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](pages/20261228-064947-gavinnull-b996.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 | [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio cS0/cA0 of a free plate unchanged](pages/20261228-064945-gavinnull-2d4f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 | [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](pages/20261228-064808-gavinnull-8c93.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
-| [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](pages/20261228-063940-gavinnull-a102.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:39 |
 
 ## Participate
 

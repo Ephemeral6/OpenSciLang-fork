@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 156 条
+- [论文复核](../problems/paper-check/README.zh.md) · 157 条
 - [待验证题库](../problems/pool/README.zh.md) · 51 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](../problems/pool/pages/20261228-073104-gavinnull-4098.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价：精确抽样无不一致，并有符号证明](../problems/pool/pages/20261228-072926-gavinnull-a7cd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](../problems/pool/pages/20261228-072627-gavinnull-ebdd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核成立：PRNT η＿pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值](../problems/pool/pages/20261228-072308-gavinnull-42a5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](../problems/pool/pages/20261228-072041-gavinnull-1a69.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (377)
+## 我帮到了谁 (378)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.zh.md) | 验证 (部分核验，已核内容一致) | [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](../problems/pool/pages/legacy-e60bd2b40b7a.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](../problems/pool/pages/20261228-073104-gavinnull-4098.zh.md) | 验证 (结果一致) | [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](../problems/pool/pages/legacy-c2f48679db86.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价：精确抽样无不一致，并有符号证明](../problems/pool/pages/20261228-072926-gavinnull-a7cd.zh.md) | 验证 (部分核验，已核内容一致) | [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](../problems/pool/pages/legacy-45e4f5a85c8e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](../problems/pool/pages/20261228-072627-gavinnull-ebdd.zh.md) | 验证 (部分核验，已核内容一致) | [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](../problems/pool/pages/legacy-0d72691a09af.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：PRNT η＿pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值](../problems/pool/pages/20261228-072308-gavinnull-42a5.zh.md) | 验证 (部分核验，已核内容一致) | [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](../problems/pool/pages/legacy-1f37cbf94217.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](../problems/pool/pages/20261228-072041-gavinnull-1a69.zh.md) | 验证 (部分核验，已核内容一致) | [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](../problems/pool/pages/legacy-cdcfbd5f3c12.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -481,3 +481,4 @@
 - [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](../problems/pool/pages/20261228-072627-gavinnull-ebdd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价：精确抽样无不一致，并有符号证明](../problems/pool/pages/20261228-072926-gavinnull-a7cd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](../problems/pool/pages/20261228-073104-gavinnull-4098.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

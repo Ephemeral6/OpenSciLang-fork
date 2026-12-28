@@ -1925,7 +1925,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37737,5 +37737,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-073104-gavinnull-4098.md"
+ },
+ {
+  "id": "20261228-073120-gavinnull-707b",
+  "problem": "pool",
+  "title": "复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681",
+  "titles": {
+   "en": "Verification holds: Eq. (35) lacks a factor 2; the first-step residual of the printed form at n=4 is −40/1681"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-073120",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-e60bd2b40b7a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_euler.out.txt",
+   "check_euler.py",
+   "couette.out.txt",
+   "couette.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-073120-gavinnull-707b.md"
  }
 ]
