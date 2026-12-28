@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "statement": "同一样本和方差定义下，若前两个方位模态的预乘轴向谱为 a 和 b，谱与总量的摩擦速度之比为 r，总轴向方差为 t，则 t−r²(a+b/2) 必须非负。",
+  "source": {
+    "url": "https://newton.dma.uniroma1.it/pipe/",
+    "version": "2024–2025",
+    "locator": "方位向预乘谱的列 5 及归一化说明。非负余量和摩擦速度换算由本文推导。"
+  },
+  "assumptions": [
+    "两项均为单边谱，a 和 b 已分别乘以其正模态编号 1 和 2。",
+    "同一物理单元、速度分量、样本权重及总方差，未列出各项非负。"
+  ],
+  "falsifier": "若在精度容差外得到负余量，则共同样本、归一化和谱定义中至少一项不能同时满足。",
+  "limitations": [
+    "正余量不是同一批样本的充分证据。此公式只测试前两个模态，正文还测试更长的前缀。"
+  ],
+  "method": {
+    "name": "两个预乘谱模态贡献后的方差余量",
+    "description": "先把第二项除以 2，再将两项之和乘以摩擦速度比的平方，最后从总方差中扣除。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "首模态预乘方差"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第二模态预乘方差"
+      },
+      "r": {
+        "type": "rational",
+        "unit": "1",
+        "description": "谱采用的摩擦速度除以总量采用的摩擦速度"
+      },
+      "t": {
+        "type": "rational",
+        "unit": "1",
+        "description": "目标尺度上的总方差"
+      }
+    },
+    "domain": "a >= 0 and b >= 0 and r > 0 and t >= 0",
+    "expression": "t-r**2*(a+b/2)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "additional power",
+      "kind": "positive",
+      "inputs": {
+        "a": 1,
+        "b": 4,
+        "r": 1,
+        "t": 5
+      },
+      "expected": 2
+    },
+    {
+      "name": "incompatible",
+      "kind": "negative",
+      "inputs": {
+        "a": 1,
+        "b": 2,
+        "r": 2,
+        "t": 4
+      },
+      "expected": -4
+    },
+    {
+      "name": "equality",
+      "kind": "example",
+      "inputs": {
+        "a": 1,
+        "b": 6,
+        "r": "1/2",
+        "t": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "different scales",
+      "kind": "example",
+      "inputs": {
+        "a": "1/2",
+        "b": "2/3",
+        "r": "3/2",
+        "t": 2
+      },
+      "expected": "1/8"
+    },
+    {
+      "name": "nonphysical",
+      "kind": "invalid",
+      "inputs": {
+        "a": 1,
+        "b": -1,
+        "r": 2,
+        "t": 3
+      }
+    },
+    {
+      "name": "bad scale",
+      "kind": "invalid",
+      "inputs": {
+        "a": 1,
+        "b": 2,
+        "r": 0,
+        "t": 3
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "未除模态编号",
+      "expression": "t-r**2*(a+b)"
+    },
+    {
+      "name": "尺度相反",
+      "expression": "t-(a+b/2)/r**2"
+    },
+    {
+      "name": "当成速度",
+      "expression": "t-r*(a+b/2)"
+    }
+  ]
+}
