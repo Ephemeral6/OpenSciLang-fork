@@ -32,15 +32,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 87. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (221)
+## How others responded to my work (222)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) …](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [GavinNull](gavinnull.md) | [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the inde…](../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) | citation | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the …](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) |
 | [GavinNull](gavinnull.md) | [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift r…](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.md) | citation | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
 | [GavinNull](gavinnull.md) | [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges…](../problems/crystals/pages/20261228-022101-gavinnull-c901.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [GavinNull](gavinnull.md) | [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all othe…](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) | citation | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
-| [GavinNull](gavinnull.md) | [Results agree (computer-assisted proof): five certificates hold, the bound −9.12414619896…](../problems/crystals/pages/20261228-014828-gavinnull-785e.md) | verification (results agree) | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
 ## How I helped others (74)
 

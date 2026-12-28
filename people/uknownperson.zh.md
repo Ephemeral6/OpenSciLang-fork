@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (221)
+## 别人如何回应我的工作 (222)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md) | 引用 | [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.zh.md) | 引用 | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：十方向上界 10 可取到（已证明），r ＞ 1.35 扣减不起作用（数值）](../problems/crystals/pages/20261228-022101-gavinnull-c901.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) | 引用 | [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致（计算机辅助证明）：五份证书成立，上限 −9.124146198961 可重现](../problems/crystals/pages/20261228-014828-gavinnull-785e.zh.md) | 验证 (结果一致) | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
 ## 我帮到了谁 (74)
 

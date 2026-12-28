@@ -80,8 +80,8 @@
 
 ## 最近更新
 
+- [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../../../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../../../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：等能层距 45 位一致，常数和反例重现；未重做周期 7、8 随机搜索](../../../problems/crystals/pages/20261228-025325-gavinnull-6c69.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](../../../problems/crystals/pages/20261228-022129-gavinnull-83ad.zh.md) · 验证：结果一致；未经他人验证
-- [复核成立：十方向上界 10 可取到（已证明），r ＞ 1.35 扣减不起作用（数值）](../../../problems/crystals/pages/20261228-022101-gavinnull-c901.zh.md) · 验证：结果一致；未经他人验证

@@ -80,8 +80,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../../../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) · Verification: results agree; not verified by others
 - [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](../../../problems/crystals/pages/20261228-032147-gavinnull-7966.md) · Verification: results agree; not verified by others
 - [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](../../../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) · Verification: results agree; not verified by others
 - [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](../../../problems/crystals/pages/20261228-025325-gavinnull-6c69.md) · Verification: results agree; not verified by others
 - [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](../../../problems/crystals/pages/20261228-022129-gavinnull-83ad.md) · Verification: results agree; not verified by others
-- [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges are inactive (numerical)](../../../problems/crystals/pages/20261228-022101-gavinnull-c901.md) · Verification: results agree; not verified by others

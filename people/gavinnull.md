@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 14 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 51 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 12 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 31 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 16 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently reproduced](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag all reproduce; only one high-precision value has a slip](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](../problems/crystals/pages/20261228-032147-gavinnull-7966.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley modes within 0.05%](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one punctuation difference](../problems/oracle-bones/pages/20261228-031956-gavinnull-5423.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (356)
+## How I helped others (358)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) …](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) | verification (results agree) | [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root count…](../problems/crystals/pages/20261227-024512-ephemeral6-c502.md) |
+| [UknownPerson](uknownperson.md) | [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) …](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, s…](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) | verification (results agree) | [Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singl…](../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag all reprodu…](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.md) | verification (results agree) | [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithm…](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hc…](../problems/crystals/pages/20261228-032147-gavinnull-7966.md) | verification (results agree) | [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp…](../problems/crystals/pages/20261227-024127-ephemeral6-243f.md) |
-| [Ephemeral6](ephemeral6.md) | [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley mode…](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.md) | verification (results agree) | [Agrees: direct angular quadrature of a 3-D energy integrand gives the same degree-2 densi…](../problems/deep-mantle/pages/20261227-022448-ephemeral6-7346.md) |
-| [dainuofei](dainuofei.md) | [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley mode…](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.md) | citation | [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 3…](../problems/deep-mantle/pages/stoneley-woodhouse.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -415,3 +415,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](../problems/crystals/pages/20261228-032147-gavinnull-7966.md) (Verification: results agree; not verified by others)
 - [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag all reproduce; only one high-precision value has a slip](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.md) (Verification: results agree; not verified by others)
 - [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently reproduced](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) (Verification: results agree; not verified by others)
+- [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) (Verification: results agree; not verified by others)

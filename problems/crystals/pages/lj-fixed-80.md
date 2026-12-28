@@ -148,6 +148,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The two-point LP method cannot give a lower bound above −9.089759 (proved)](20261226-151906-gavinnull-0b4d.md)
 - [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](20261227-024512-ephemeral6-c502.md)
 - [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](20261227-031208-gavinnull-13c8.md)
+- [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](20261228-033309-gavinnull-aceb.md)
 
 ## Participate
 
