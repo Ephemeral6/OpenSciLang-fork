@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The composed circuit contract's source, digests, arithmetic facts and cited line numbers all check out; the Rattle build itself was not reproduced](pages/20261228-070354-gavinnull-429d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:03 |
 | [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](pages/20261228-065959-gavinnull-b4d2.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:59 |
 | [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternating history stays bounded, and C1–C4 reproduce](pages/20261228-065820-gavinnull-7ce4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:58 |
 | [Reproduced independently: the four q=20 relations accepted at a single frequency are all rejected when ω alternates between 100 and 137](pages/20261228-065725-gavinnull-4be4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:57 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](pages/20261228-061638-gavinnull-f9bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
 | [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](pages/20261228-061454-gavinnull-5dde.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
 | [The A×D deviation range of Boyle's 1662 condensation table, its 5 inconsistent rows and the signs of the rarefaction residuals all reproduce](pages/20261228-055807-gavinnull-cddb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
-| [Agrees: Kirchhoff's laws are on pp. 513–514 of Annalen vol. 64; Fig. 4 bridge numbers reproduce](pages/20261228-055457-gavinnull-6bd8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:54 |
 
 ## Participate
 

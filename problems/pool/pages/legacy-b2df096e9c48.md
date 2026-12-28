@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:07 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 09:07 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/circuit-proof/composed-goals.json).
 
@@ -92,6 +92,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Scope of applicability of adding resistances in a steady-state DC branch](legacy-f76d64e22988.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b2df096e9c48/original.json)
   - [The single-segment relation in the German edition of Ohm](legacy-fda95f8a38c8.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The composed circuit contract's source, digests, arithmetic facts and cited line numbers all check out; the Rattle build itself was not reproduced](20261228-070354-gavinnull-429d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:03 |
 
 ## Participate
 

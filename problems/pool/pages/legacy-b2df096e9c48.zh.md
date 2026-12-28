@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 09:07 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 09:07 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/circuit-proof/composed-goals.json)。
 
@@ -90,6 +90,12 @@
   - [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b2df096e9c48/original.json)
   - [欧姆德文版的单段关系](legacy-fda95f8a38c8.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [电路组合契约的源码、摘要、算术事实与引用行号均复核相符，Rattle 构建本身未复现](20261228-070354-gavinnull-429d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:03 |
 
 ## 参与
 
