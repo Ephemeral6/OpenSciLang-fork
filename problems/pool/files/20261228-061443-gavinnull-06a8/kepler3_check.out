@@ -1,0 +1,27 @@
+Gaussian year 2pi/k = 365.2568983 d
+massless-body T^2/a^3 in sidereal yr: 1.00000293 ; in Julian yr: 1.00003777
+
+body        T[Jul yr]        R_jul        R_sid R_sid(n=L-w)    dev_sid     theory      resid
+Mercury     0.2408467    1.0000330    0.9999982    1.0000003   -1.8e-06  1.0000028   -4.6e-06
+Venus       0.6151973    1.0000211    0.9999863    0.9999864   -1.4e-05  1.0000005   -1.4e-05
+EM Bary     1.0000174    1.0000270    0.9999922    1.0000102   -7.8e-06  0.9999999   -7.7e-06
+Mars        1.8808480    1.0000004    0.9999655    1.0000120   -3.4e-05  1.0000026   -3.7e-05
+Jupiter    11.8626068    0.9991417    0.9991069    0.9992468   -8.9e-04  0.9990490   +5.8e-05
+Saturn     29.4480064    0.9998175    0.9997826    0.9990977   -2.2e-04  0.9997171   +6.6e-05
+Uranus     84.0175262    0.9990140    0.9989792    1.0008846   -1.0e-03  0.9999593   -9.8e-04
+Neptune   164.7903053    0.9987720    0.9987372    0.9957958   -1.3e-03  0.9999514   -1.2e-03
+
+max |R_sid - 1| = 1.26e-03 (Neptune)
+max |R_jul - 1| = 1.23e-03
+mass correction Mercury  1/(1+m/M)-1 =      -0.2 ppm
+mass correction Venus    1/(1+m/M)-1 =      -2.4 ppm
+mass correction EM Bary  1/(1+m/M)-1 =      -3.0 ppm
+mass correction Mars     1/(1+m/M)-1 =      -0.3 ppm
+mass correction Jupiter  1/(1+m/M)-1 =    -953.9 ppm
+mass correction Saturn   1/(1+m/M)-1 =    -285.8 ppm
+mass correction Uranus   1/(1+m/M)-1 =     -43.7 ppm
+mass correction Neptune  1/(1+m/M)-1 =     -51.5 ppm
+
+Moon a = 2.569555e-03 au ; T(solar const) = 1.3025e-04 sid yr = 1.1418 h
+ratio 27.321661 d / T = 574.3
+control: Moon period with G(M_E+M_M) = 27.285 d

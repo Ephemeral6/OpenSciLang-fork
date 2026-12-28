@@ -1,0 +1,19 @@
+Table 2a: body  K_jul  dev_vs_EMB[ppm]  mass_pred_vs_EMB[ppm]
+Mercury  1.0000395      +5.2      +2.9
+Venus    1.0000818     +47.5      +0.6
+EM Bary  1.0000343      +0.0      +0.0
+Mars     0.9999966     -37.7      +2.7
+Jupiter  0.9992723    -761.9    -950.8
+Saturn   0.9989209   -1113.4    -282.8
+Uranus   0.9991380    -896.2     -40.6
+Neptune  0.9987593   -1274.9     -48.5
+max |K-1| = 0.12407 %
+Io        K = 1046.645 Julian yr^2/au^3
+Europa    K = 1047.080 Julian yr^2/au^3
+Ganymede  K = 1047.424 Julian yr^2/au^3
+Callisto  K = 1047.403 Julian yr^2/au^3
+spread (max-min)/min = 7.44e-04 ; Msun/MJup(system, IAU) = 1047.3486
+Callisto with solar K=1: 0.5157 d
+25597981167156455710900 75 25604078554299674367000 75 -2.3814e-04
+12347136921307619508 18444524064526275608 -0.3306
+Earth-Neptune bits: 62  worst-case bits: 82
