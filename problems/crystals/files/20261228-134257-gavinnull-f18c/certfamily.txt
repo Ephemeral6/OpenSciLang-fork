@@ -1,0 +1,20 @@
+=== certified family checks (mpmath iv) ===
+s= 6  lam_F in [0.97123354, 0.97123382]  FT: a2<=0.13651, a2*Vt(1-a2) <= 0.35594 -> incompatible | Theil: (i)-(iii) incompatible, certified ratio >= 89.11
+s= 7  lam_F in [0.98547667, 0.98547668]  FT: a2<=0.10697, a2*Vt(1-a2) <= 0.11794 -> incompatible | Theil: (i)-(iii) incompatible, certified ratio >= 272.4
+s= 8  lam_F in [0.99222874, 0.99222875]  FT: a2<=0.089160, a2*Vt(1-a2) <= 0.049651 -> incompatible | Theil: (i)-(iii) incompatible, certified ratio >= 732.1
+s= 9  lam_F in [0.99566022, 0.99566023]  FT: a2<=0.077165, a2*Vt(1-a2) <= 0.023561 -> incompatible | Theil: (i)-(iii) incompatible, certified ratio >= 1836
+s=10  lam_F in [0.99749481, 0.99749482]  FT: a2<=0.068436, a2*Vt(1-a2) <= 0.011893 -> incompatible | Theil: (i)-(iii) incompatible, certified ratio >= 4499
+s=11  lam_F in [0.99851482, 0.99851483]  FT: a2<=0.061726, a2*Vt(1-a2) <= 0.0061570 -> incompatible | Theil: (i)-(iii) incompatible, certified ratio >= 11260
+s=12  lam_F in [0.99910005, 0.99910006]  FT: a2<=0.056358, a2*Vt(1-a2) <= 0.0031660 -> incompatible | Theil: (i)-(iii) incompatible, certified ratio >= 31450
+s=13  lam_F in [0.99944464, 0.99944465]  FT: a2<=0.051934, a2*Vt(1-a2) <= 0.0015489 -> incompatible | Theil: (i)-(iii) incompatible, certified ratio >= 134800
+s=14  lam_F in [0.99965198, 0.99965199]  FT: a2<=0.048205, a2*Vt(1-a2) <= 0.00065776 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.048269, (i) fails for alpha >= 0.048255)
+s=15  lam_F in [0.99977906, 0.99977907]  FT: a2<=0.045006, a2*Vt(1-a2) <= 0.00016485 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.045139, (i) fails for alpha >= 0.045101)
+s=16  lam_F in [0.99985817, 0.99985818]  FT: a2<=0.042224, a2*Vt(1-a2) <= -0.00010407 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.042386, (i) fails for alpha >= 0.042339)
+s=17  lam_F in [0.99990809, 0.99990810]  FT: a2<=0.039778, a2*Vt(1-a2) <= -0.00024500 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.039947, (i) fails for alpha >= 0.039898)
+s=18  lam_F in [0.99993996, 0.99993997]  FT: a2<=0.037608, a2*Vt(1-a2) <= -0.00031233 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.037773, (i) fails for alpha >= 0.037724)
+s=19  lam_F in [0.99996050, 0.99996051]  FT: a2<=0.035666, a2*Vt(1-a2) <= -0.00033747 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.035822, (i) fails for alpha >= 0.035776)
+s=20  lam_F in [0.99997386, 0.99997387]  FT: a2<=0.033918, a2*Vt(1-a2) <= -0.00033878 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.034062, (i) fails for alpha >= 0.034020)
+s=24  lam_F in [0.99999475, 0.99999476]  FT: a2<=0.028368, a2*Vt(1-a2) <= -0.00026601 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.028467, (i) fails for alpha >= 0.028437)
+s=30  lam_F in [0.99999948, 0.99999949]  FT: a2<=0.022783, a2*Vt(1-a2) <= -0.00015993 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.022840, (i) fails for alpha >= 0.022820)
+s=40  lam_F in [0.99999998, 0.99999999]  FT: a2<=0.017152, a2*Vt(1-a2) <= -0.000076889 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.017179, (i) fails for alpha >= 0.017168)
+s=60  lam_F in [0.99999999, 1.00000000]  FT: a2<=0.011477, a2*Vt(1-a2) <= -0.000027754 -> incompatible | Theil: window empty ((iii) fails for alpha <= 0.011485, (i) fails for alpha >= 0.011481)

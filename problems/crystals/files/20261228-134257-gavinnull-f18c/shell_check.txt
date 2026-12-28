@@ -1,0 +1,2 @@
+N = 21 | all |x| <= 0.9711827: True | all |x| >= 0.738863: True | min pair distance^2 / 0.738863^2 = 1.0027204339667217 | pairs ok: True
+control: same points scaled by 0.997 -> pairs ok: False (expected False if the configuration is tight)

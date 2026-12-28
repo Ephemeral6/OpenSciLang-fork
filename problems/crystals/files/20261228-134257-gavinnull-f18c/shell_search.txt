@@ -1,0 +1,11 @@
+N = 13: found
+N = 14: found
+N = 15: found
+N = 16: found
+N = 17: found
+N = 18: found
+N = 19: found
+N = 20: found
+N = 21: found
+N = 22: not found
+wrote shell_cfg.json with N = 21
