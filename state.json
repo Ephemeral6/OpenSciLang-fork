@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -20896,7 +20896,7 @@
    "shell_stream.py",
    "stream_logs.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/turbulence-limit/entries/20261226-145806-gavinnull-d1a0.md"
  },
  {
@@ -24805,7 +24805,7 @@
    "reduced/G.npz",
    "synth_file.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/turbulence-limit/entries/20261226-182410-ephemeral6-27ed.md"
  },
  {
@@ -27335,7 +27335,7 @@
    "reduced/map_E.npz",
    "reduced/map_F.npz"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261227-020439-ephemeral6-33ca.md"
  },
  {
@@ -29953,7 +29953,7 @@
    "synth_check.log",
    "synth_check.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261227-024542-gavinnull-b847.md"
  },
  {
@@ -33998,7 +33998,7 @@
    "stream_summary.txt",
    "synth.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261227-151124-gavinnull-9410.md"
  },
  {
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -42737,5 +42737,47 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-135259-uknownperson-9628.md"
+ },
+ {
+  "id": "pipe-shell-bands",
+  "problem": "turbulence-limit",
+  "title": "圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消",
+  "titles": {
+   "en": "Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-140259",
+  "up": "pipe-shell-g",
+  "uses": [
+   "pipe-shell-g",
+   "20261227-020439-ephemeral6-33ca",
+   "20261227-024542-gavinnull-b847"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 10,
+  "files": [
+   "audit.csv",
+   "bands.png",
+   "bands.py",
+   "claim.json",
+   "controls.csv",
+   "controls.py",
+   "dyadic.csv",
+   "moments.csv",
+   "plot.py",
+   "primary.npz",
+   "resolved.csv",
+   "rotation.py",
+   "shifts.csv",
+   "split.py",
+   "tails.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-shell-bands.md"
  }
 ]

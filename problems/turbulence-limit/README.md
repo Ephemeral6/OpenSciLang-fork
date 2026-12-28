@@ -46,6 +46,7 @@ Give file names, release, tabulated $Re_\tau$, peak extraction rule, fit weights
 - Relative standard error of a fitted coefficient in percent · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](pages/pipe-fit-errors.md)
 - Bound the wall distance of the axis from the last three known cell centers · [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](pages/pipe-grid-check.md)
 - Absolute error contrast for predictions bracketing the observation · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](pages/pipe-peak-ranking.md)
+- Power variance for three independently shifted terms · [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](pages/pipe-shell-bands.md)
 - Fractional squared error reduction for a real slope · [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](pages/pipe-shell-g.md)
 - Variance remaining after two premultiplied spectral modes · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](pages/pipe-spectral-scale.md)
 
@@ -55,35 +56,37 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 36"]
-  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 19"]:::changed
+  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 37"]
+  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 20"]:::changed
   e2["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data…<br/>Follow-up records: 5"]:::changed
-  e3["Snapshot shell numbers reproduce exactly azimuthal low modes are 2.5…<br/>Follow-up records: 3"]:::changed
+  e3["Snapshot shell numbers reproduce exactly azimuthal low modes are 2.5…<br/>Follow-up records: 4"]:::changed
   e4["Chen–Sreenivasan peak law with published constants sits about 0.21 ab…<br/>Follow-up records: 1"]:::changed
-  e5["The azimuthal low-mode excess of the shell variance is a coherent imp…<br/>Follow-up records: 1"]:::changed
+  e5["The azimuthal low-mode excess of the shell variance is a coherent imp…<br/>Follow-up records: 2"]:::changed
   e6["Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F<br/>Follow-up records: 2"]:::changed
   e7["Pipe cases C and F have peak discrepancies, but the budget grids agre…<br/>Follow-up records: 4"]:::changed
-  e8["Distinguishing two growth laws for the near-wall peak in pipe DNS dep…<br/>Follow-up records: 9"]:::changed
-  e9["Entry-level task: check that the three papers cited in the topic back…<br/>Follow-up records: 1"]:::changed
-  e10["Reading task: write down the exact Chen–Sreenivasan prediction for th…<br/>Follow-up records: 4"]:::changed
-  e11["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 5"]:::changed
-  e12["Survey task: which public pipe-flow experiments report the near-wall …<br/>Follow-up records: 3"]:::changed
-  e13["Programming task: why do the database summary table and the profile f…<br/>Follow-up records: 7"]:::changed
-  e14["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 45"]
-  e14 --> e0
+  e8["Slopes from five lower Reynolds numbers reduce squared-fluctuation pr…<br/>Follow-up records: 1"]:::changed
+  e9["Distinguishing two growth laws for the near-wall peak in pipe DNS dep…<br/>Follow-up records: 9"]:::changed
+  e10["Entry-level task: check that the three papers cited in the topic back…<br/>Follow-up records: 1"]:::changed
+  e11["Reading task: write down the exact Chen–Sreenivasan prediction for th…<br/>Follow-up records: 4"]:::changed
+  e12["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 5"]:::changed
+  e13["Survey task: which public pipe-flow experiments report the near-wall …<br/>Follow-up records: 3"]:::changed
+  e14["Programming task: why do the database summary table and the profile f…<br/>Follow-up records: 7"]:::changed
+  e15["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 46"]
+  e15 --> e0
   e0 --> e1
-  e8 --> e2
+  e9 --> e2
   e1 --> e3
-  e11 --> e4
+  e12 --> e4
   e3 --> e5
   e7 --> e6
-  e13 --> e7
-  e1 --> e8
-  e14 --> e9
-  e2 --> e10
-  e0 --> e11
-  e14 --> e12
-  e0 --> e13
+  e14 --> e7
+  e5 --> e8
+  e1 --> e9
+  e15 --> e10
+  e2 --> e11
+  e0 --> e12
+  e15 --> e13
+  e0 --> e14
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -91,10 +94,10 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](pages/20261226-084215-gavinnull-793e.md) (citing records: 18)
-- [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](pages/20261226-143259-gavinnull-5860.md) (citing records: 11)
+- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](pages/20261226-084215-gavinnull-793e.md) (citing records: 19)
+- [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](pages/20261226-143259-gavinnull-5860.md) (citing records: 12)
 - [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) (citing records: 10)
-- [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](pages/20261228-023739-gavinnull-1eab.md) (citing records: 6)
+- [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](pages/20261228-023739-gavinnull-1eab.md) (citing records: 7)
 - [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re_τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded](pages/20261226-123617-gavinnull-7919.md) (citing records: 5)
 
 ## Follow-up research
@@ -115,6 +118,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](pages/pipe-shell-bands.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 14:02 |
 | [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](pages/pipe-shell-g.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 13:51 |
 | [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agree](pages/20261228-132524-uknownperson-3091.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:25 |
 | [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](pages/20261228-131904-uknownperson-3eac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:19 |
@@ -134,7 +138,6 @@ The following results are cited by other records and still need complete verific
 | [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](pages/20261228-021339-gavinnull-f313.md) | Excluded from status: results agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-28 02:13 |
 | [Check agrees: open texts indeed contain only the form of the peak formula and 11.5, no slope; the subscription originals match the 98f4 transcription](pages/20261227-161917-gavinnull-313b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 16:19 |
 | [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](pages/20261227-151124-gavinnull-9410.md) | Verification: results partly agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:11 |
-| [Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximation](pages/20261227-145125-gavinnull-36a2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:51 |
 
 ## Participate
 

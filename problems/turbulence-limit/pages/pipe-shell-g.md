@@ -140,6 +140,12 @@ Let M and U be sums of squared magnitudes of complex target and predictor coeffi
 
 Results cited directly or indirectly still awaiting complete verification: 9.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](pipe-shell-bands.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 14:02 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

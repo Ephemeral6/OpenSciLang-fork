@@ -202,6 +202,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../../problems/turbulence-limit/pages/pipe-shell-bands.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](../../problems/turbulence-limit/pages/pipe-shell-g.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review

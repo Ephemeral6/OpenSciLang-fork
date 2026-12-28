@@ -202,6 +202,8 @@
 
 ### 公开征集与分歧
 
+- [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../../problems/turbulence-limit/pages/pipe-shell-g.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
