@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Topics
 
+- [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 25 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 13 records
@@ -24,11 +25,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Recent work
 
+- 2026-12-28 · [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others
 - 2026-12-28 · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -343,7 +344,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)](../problems/crystals/pages/20261226-151820-uknownperson-5100.md) (verified, results agree); follow-up research by others: [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis](../problems/crystals/pages/20261227-021349-gavinnull-1657.md)
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) (in progress)
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) (in progress)
-- [Can six colors cover the plane?](../problems/plane-coloring/README.md) (open)
+- [Can six colors cover the plane?](../problems/plane-coloring/README.md) (in progress)
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) (in progress)
 - [Can other languages predict where a language switches color terms?](../problems/color-categories/pages/color-boundaries.md) (in progress)
 - [Do people name colors more precisely when those colors often occur on objects?](../problems/color-categories/pages/color-need.md) (in progress)
@@ -385,3 +386,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../problems/turbulence-limit/pages/pipe-figure-seven.md) (not verified by others; evidence needs review)
 - [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) (Verification: partial check, checked items agree; not verified by others)
 - [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../problems/turbulence-limit/pages/pipe-fit-errors.md) (not verified by others; evidence needs review)
+- [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../problems/plane-coloring/pages/hex-tiling-6color.md) (not verified by others)

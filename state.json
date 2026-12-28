@@ -30911,7 +30911,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -40466,5 +40466,34 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-fit-errors.md"
+ },
+ {
+  "id": "hex-tiling-6color",
+  "problem": "plane-coloring",
+  "title": "任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921",
+  "titles": {
+   "en": "No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-114835",
+  "up": "plane-coloring",
+  "uses": [
+   "plane-coloring"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "hex_deep_out.txt",
+   "hex_deep_probe.py",
+   "hex_tiling_analysis.py",
+   "hex_tiling_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/plane-coloring/entries/hex-tiling-6color.md"
  }
 ]

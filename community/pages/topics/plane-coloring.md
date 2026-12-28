@@ -7,10 +7,17 @@
 
 ## Research review · Can six colors cover the plane?
 
-Latest topic record · 2026-12-27
+Latest topic record · 2026-12-28
 
 **Goal**　Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
 
-No research results are available for comparison yet.
+Research results (1) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 0.
 
-**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../../problems/plane-coloring/README.md)
+- **Finding** · [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../../../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others
+  - Theorem 1 rules out only ＄A＿2＄-sublattice periodic 6-colorings of the regular hexagonal tiling; non-lattice periodic 6-colorings and non-periodic colorings at small radii (such as…
+
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/plane-coloring/pages/hex-tiling-6color.md)
+
+## Recent records
+
+- [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../../../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others

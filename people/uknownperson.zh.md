@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 1 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 25 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
@@ -24,11 +25,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../problems/plane-coloring/pages/hex-tiling-6color.zh.md) · 未经他人验证
 - 2026-12-28 · [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
-- 2026-12-28 · [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -343,7 +344,7 @@
 - [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](../problems/crystals/pages/20261226-151820-uknownperson-5100.zh.md)（已验证，结果一致）；他人的后续研究：[任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md)（研究中）
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md)（研究中）
-- [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md)（待研究）
+- [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md)（研究中）
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md)（研究中）
 - [只看其他语言，能猜出一种语言在哪里换颜色词吗？](../problems/color-categories/pages/color-boundaries.zh.md)（研究中）
 - [经常出现在物体上的颜色，人们会分得更细吗？](../problems/color-categories/pages/color-need.zh.md)（研究中）
@@ -385,3 +386,4 @@
 - [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../problems/turbulence-limit/pages/pipe-figure-seven.zh.md)（未经他人验证，依据待复查）
 - [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../problems/turbulence-limit/pages/pipe-fit-errors.zh.md)（未经他人验证，依据待复查）
+- [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../problems/plane-coloring/pages/hex-tiling-6color.zh.md)（未经他人验证）

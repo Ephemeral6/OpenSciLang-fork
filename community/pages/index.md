@@ -35,7 +35,9 @@ Earlier note · With one example per group, the method used nearby signs and the
 
 Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
 
-No research results are available for comparison yet.
+Research results (1) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 0.
+
+Finding · [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others
 
 [Requirements and records](../../problems/plane-coloring/README.md) · [Read the guide and find a task](topics/plane-coloring.md)
 
@@ -169,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others
 - 2026-12-28 · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../../problems/crystals/pages/20261228-113555-uknownperson-4458.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

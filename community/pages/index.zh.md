@@ -35,7 +35,9 @@
 
 构造覆盖整个平面的六色方案，或证明六色也不够。另一条可以独立推进的路线是给出明确的有限点集，证明它不能用五色涂好，并尽量减少点数。
 
-目前还没有可比较的研究结果。
+共 1 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 1 项，有分歧或需复查 0 项。
+
+研究结果 · [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../../problems/plane-coloring/pages/hex-tiling-6color.zh.md) · 未经他人验证
 
 [研究要求和全部记录](../../problems/plane-coloring/README.zh.md) · [读综述，找下一步](topics/plane-coloring.zh.md)
 
@@ -169,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../../problems/plane-coloring/pages/hex-tiling-6color.zh.md) · 未经他人验证
 - 2026-12-28 · [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
-- 2026-12-28 · [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
