@@ -8,11 +8,11 @@
 ## 参与的课题
 
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 17 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 46 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 13 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
 - [论文复核](../problems/paper-check/README.zh.md) · 118 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 45 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 19 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 11 条
@@ -24,10 +24,10 @@
 ## 最近工作
 
 - 2026-12-28 · [复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](../problems/ice/pages/20261228-022152-gavinnull-a375.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](../problems/crystals/pages/20261228-022129-gavinnull-83ad.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：b806 的数字全部重现；精确算“盾”过 15/20 的概率约 63%](../problems/oracle-bones/pages/20261228-020239-gavinnull-9eb8.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (321)
+## 我帮到了谁 (322)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](../problems/ice/pages/20261228-022152-gavinnull-a375.zh.md) | 验证 (结果一致) | [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](../problems/crystals/pages/20261228-022129-gavinnull-83ad.zh.md) | 验证 (结果一致) | [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.zh.md) | 验证 (结果一致) | [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不成立](../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) | 验证 (结果一致) | [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) | 验证 (结果一致) | [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) | 引用 | [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -387,4 +387,5 @@
 - [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md)（验证：结果一致；未经他人验证）
 - [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](../problems/crystals/pages/20261228-022129-gavinnull-83ad.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](../problems/ice/pages/20261228-022152-gavinnull-a375.zh.md)（验证：结果一致；未经他人验证）

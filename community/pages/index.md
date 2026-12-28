@@ -110,7 +110,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-28 · [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](../../problems/ice/pages/20261228-022152-gavinnull-a375.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](../../problems/crystals/pages/20261228-022129-gavinnull-83ad.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 - 2026-12-27 · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

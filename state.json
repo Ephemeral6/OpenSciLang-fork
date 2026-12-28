@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 39,
+  "leaning": 40,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16887,7 +16887,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17053,7 +17053,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 21,
+  "leaning": 22,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17450,7 +17450,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -17925,7 +17925,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -22304,7 +22304,7 @@
   "uses": [],
   "about": "20261226-111958-gavinnull-627b",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "capcheck-output.txt",
@@ -34238,6 +34238,36 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261228-022121-gavinnull-e6bc.md"
+ },
+ {
+  "id": "20261228-022129-gavinnull-83ad",
+  "problem": "crystals",
+  "title": "复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）",
+  "titles": {
+   "en": "Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-022129",
+  "up": "lj-three-harmonic",
+  "uses": [
+   "20261226-111958-gavinnull-627b"
+  ],
+  "about": "20261226-151827-ephemeral6-0253",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "fcheck.py",
+   "fmin.py",
+   "hcp_lb.py",
+   "negctl.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-022129-gavinnull-83ad.md"
  },
  {
   "id": "20261228-022152-gavinnull-a375",
