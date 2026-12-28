@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 138 条
+- [论文复核](../problems/paper-check/README.zh.md) · 139 条
 - [待验证题库](../problems/pool/README.zh.md) · 53 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -24,10 +24,10 @@
 ## 最近工作
 
 - 2026-12-28 · [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](../problems/pool/pages/20261228-065959-gavinnull-b4d2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核相符：1＜ν＜2 时固定窗口的最坏误差界发散，交错历史有界，C1–C4 均重现](../problems/pool/pages/20261228-065820-gavinnull-7ce4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核成立：h = 2、K = 9/4 时 2 周期解为 1/3 和 2/3，与 α 无关](../problems/pool/pages/20261228-064947-gavinnull-b996.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](../problems/pool/pages/20261228-064945-gavinnull-2d4f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](../problems/pool/pages/20261228-064808-gavinnull-8c93.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (407)
+## 我帮到了谁 (408)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](../problems/pool/pages/20261228-065959-gavinnull-b4d2.zh.md) | 验证 (部分核验，已核内容一致) | [两根自由端圆杆可以具有相同的一阶扭转频率和不同的动态弹性模量](../problems/pool/pages/legacy-a9bbd89dd563.zh.md) |
+| [ExamineeRedBamboo](examineeredbamboo.zh.md) | [复核相符：1＜ν＜2 时固定窗口的最坏误差界发散，交错历史有界，C1–C4 均重现](../problems/pool/pages/20261228-065820-gavinnull-7ce4.zh.md) | 验证 (部分核验，已核内容一致) | [在另设的有限记忆离散模型中，分数阶介于 1 和 2 时，固定窗口的最坏截断误差界随时间无界增长，交错振荡历史则给出有界对照](../problems/pool/pages/legacy-cbfcd8035d93.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：h = 2、K = 9/4 时 2 周期解为 1/3 和 2/3，与 α 无关](../problems/pool/pages/20261228-064947-gavinnull-b996.zh.md) | 验证 (结果一致) | [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](../problems/pool/pages/legacy-6bd8b8ec7dec.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](../problems/pool/pages/20261228-064945-gavinnull-2d4f.zh.md) | 验证 (结果一致) | [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](../problems/pool/pages/legacy-f205647a7c32.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](../problems/pool/pages/20261228-064808-gavinnull-8c93.zh.md) | 验证 (结果一致) | [电池循环寿命加倍时，模型预测与图 9a 的读数相差 34.8 个点](../problems/pool/pages/legacy-f2bfca58fc4e.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md) | 验证 (部分核验，已核内容一致) | [另设显式三点波动格式可得 CFL 必要条件](../problems/pool/pages/legacy-20c01e9c2f1d.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -464,4 +464,5 @@
 - [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](../problems/pool/pages/20261228-064808-gavinnull-8c93.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](../problems/pool/pages/20261228-064945-gavinnull-2d4f.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：h = 2、K = 9/4 时 2 周期解为 1/3 和 2/3，与 α 无关](../problems/pool/pages/20261228-064947-gavinnull-b996.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：1＜ν＜2 时固定窗口的最坏误差界发散，交错历史有界，C1–C4 均重现](../problems/pool/pages/20261228-065820-gavinnull-7ce4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](../problems/pool/pages/20261228-065959-gavinnull-b4d2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · ExamineeRedBamboo · 12-19 09:52 UTC
+**partial check, checked items agree** · ExamineeRedBamboo · 12-19 09:52 UTC
 
 Original author: ExamineeRedBamboo. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/wave-6fda25e2f20d/finite-memory-truncation.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 在另设的有限记忆离散�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-cbfcd8035d93/original.json), 22 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternating history stays bounded, and C1–C4 reproduce](20261228-065820-gavinnull-7ce4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:58 |
 
 ## Participate
 

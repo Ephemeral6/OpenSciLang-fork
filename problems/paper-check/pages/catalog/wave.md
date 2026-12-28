@@ -9,16 +9,6 @@ Select a title for the source or a number for a record. Save a first answer befo
 
 Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID`
 
-<a id="pending"></a>
-
-## Awaiting independent checks
-
-| Year | Paper | Task ID | Records |
-|---|---|---|---|
-| 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/legacy-cbfcd8035d93.md) |
-
-## Other candidates
-
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [A Closed-Form Master Element for the Fractal P-Wave Equation: Galerkin Formulation and Euclidean Limit](https://doi.org/10.3390/fractalfract10060364)  | `wave-09e1068f5e14` | — |
@@ -180,6 +170,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Logarithmic Decay of Wave Equation with Kelvin-Voigt Damping](https://doi.org/10.3390/math8050715)  | `wave-fe54733acd06` | — |
 | 2020 | [Modeling of Strength Characteristics of Polymer Concrete Via the Wave Equation with a Fractional Derivative](https://doi.org/10.3390/math8101843)  | `wave-ff4a0633b85d` | — |
 | 2020 | [Nonchiral intermediate long-wave equation and interedge effects in narrow quantum Hall systems](https://doi.org/10.1103/physrevb.102.155308)  | `wave-29c088320cd8` | — |
+| 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/legacy-cbfcd8035d93.md) |
 | 2020 | [One-Way Wave Equation Derived from Impedance Theorem](https://doi.org/10.3390/acoustics2010012)  | `wave-9ee2f9b9a2bb` | [1](../../../pool/pages/legacy-50854689ef78.md) |
 | 2020 | [Stable Symmetric Matrix Form Framework for the Elastic Wave Equation Combined with Perfectly Matched Layer and Discretized in the Curve Domain](https://doi.org/10.3390/sym12020202)  | `wave-f5acd94c3e24` | — |
 | 2019 | [A Deformed Wave Equation and Huygens’ Principle](https://doi.org/10.3390/math8010010)  | `wave-cee84739f57d` | — |

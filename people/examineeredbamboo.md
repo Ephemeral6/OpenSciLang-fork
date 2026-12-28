@@ -11,13 +11,15 @@ Account level: new. Records confirmed by trusted accounts: 0. Up to 50 records a
 
 ## Recent work
 
-- 2026-12-19 · [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for orders strictly between one and two at fixed window length. Alternating histories provide a bounded control.](../problems/pool/pages/legacy-cbfcd8035d93.md) · not verified by others
+- 2026-12-19 · [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for orders strictly between one and two at fixed window length. Alternating histories provide a bounded control.](../problems/pool/pages/legacy-cbfcd8035d93.md) · partial check, checked items agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (0)
+## How others responded to my work (1)
 
-No cross-account activity yet.
+| Account | Their new record | Relation | My original record |
+|---|---|---|---|
+| [GavinNull](gavinnull.md) | [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternatin…](../problems/pool/pages/20261228-065820-gavinnull-7ce4.md) | verification (partial check, checked items agree) | [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for…](../problems/pool/pages/legacy-cbfcd8035d93.md) |
 
 ## How I helped others (0)
 
@@ -39,4 +41,4 @@ The archive includes this account’s work in 2 files, with 535 retained text li
 
 ## Authored records
 
-- [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for orders strictly between one and two at fixed window length. Alternating histories provide a bounded control.](../problems/pool/pages/legacy-cbfcd8035d93.md) (not verified by others)
+- [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for orders strictly between one and two at fixed window length. Alternating histories provide a bounded control.](../problems/pool/pages/legacy-cbfcd8035d93.md) (partial check, checked items agree)

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**未经他人验证** · ExamineeRedBamboo · 12-19 09:52 UTC
+**部分核验，已核内容一致** · ExamineeRedBamboo · 12-19 09:52 UTC
 
 原作者 ExamineeRedBamboo，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/wave-6fda25e2f20d/finite-memory-truncation.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-cbfcd8035d93/original.json)，22 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核相符：1＜ν＜2 时固定窗口的最坏误差界发散，交错历史有界，C1–C4 均重现](20261228-065820-gavinnull-7ce4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:58 |
 
 ## 参与
 

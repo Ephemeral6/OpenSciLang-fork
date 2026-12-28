@@ -110,8 +110,8 @@
 ## 最近的研究记录
 
 - 2026-12-28 · [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](../../problems/pool/pages/20261228-065959-gavinnull-b4d2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核相符：1＜ν＜2 时固定窗口的最坏误差界发散，交错历史有界，C1–C4 均重现](../../problems/pool/pages/20261228-065820-gavinnull-7ce4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
-- 2026-12-28 · [复核成立：h = 2、K = 9/4 时 2 周期解为 1/3 和 2/3，与 α 无关](../../problems/pool/pages/20261228-064947-gavinnull-b996.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../../problems/wide-binaries/pages/wide-harps-53.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：提交解答；未经他人验证，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

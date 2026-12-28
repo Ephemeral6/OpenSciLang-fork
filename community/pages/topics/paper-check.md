@@ -98,7 +98,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](../../../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) · Verification: partial check, checked items agree; not verified by others
+- [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternating history stays bounded, and C1–C4 reproduce](../../../problems/pool/pages/20261228-065820-gavinnull-7ce4.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](../../../problems/pool/pages/20261228-064947-gavinnull-b996.md) · Verification: results agree; not verified by others
 - [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio cS0/cA0 of a free plate unchanged](../../../problems/pool/pages/20261228-064945-gavinnull-2d4f.md) · Verification: results agree; not verified by others
 - [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](../../../problems/pool/pages/20261228-064808-gavinnull-8c93.md) · Verification: results agree; not verified by others
-- [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](../../../problems/pool/pages/20261228-063940-gavinnull-a102.md) · Verification: partial check, checked items agree; not verified by others
