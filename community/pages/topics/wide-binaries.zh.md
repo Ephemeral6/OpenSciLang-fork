@@ -14,8 +14,8 @@
 
 ## 最近更新
 
+- [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../../../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
 - [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../../../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
 - [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](../../../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：半解析求积重现 P(u＞1.2)=0.808919%、三箱判定与混合比例下界](../../../problems/wide-binaries/pages/20261228-014136-gavinnull-0eaa.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](../../../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：表格 8 行、中位数、台阶反例和截断热分布升幅均独立重现](../../../problems/wide-binaries/pages/20261227-154708-gavinnull-f4d3.zh.md) · 验证：结果一致；未经他人验证

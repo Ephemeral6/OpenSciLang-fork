@@ -36122,6 +36122,58 @@
   "path": "problems/pool/entries/20261228-055807-gavinnull-cddb.md"
  },
  {
+  "id": "wide-thermal-36",
+  "problem": "wide-binaries",
+  "title": "同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92",
+  "titles": {
+   "en": "With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-055857",
+  "up": "wide-36-members",
+  "uses": [
+   "wide-36-members"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "attribution.csv",
+   "batch.csv",
+   "claim.json",
+   "collect.py",
+   "components.csv",
+   "conditional.csv",
+   "conditional.py",
+   "delete.csv",
+   "density.csv",
+   "difference.csv",
+   "factorial.csv",
+   "factorial.py",
+   "fit.py",
+   "grid.csv",
+   "individual.csv",
+   "joint.csv",
+   "local_summary.csv",
+   "moments.csv",
+   "orbit_data.py",
+   "plot.py",
+   "pointwise.csv",
+   "printed.py",
+   "synthetic.csv",
+   "synthetic.py",
+   "table2.csv",
+   "thermal.png",
+   "thermal.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-thermal-36.md"
+ },
+ {
   "id": "20261228-061454-gavinnull-5dde",
   "problem": "pool",
   "title": "复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时",

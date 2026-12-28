@@ -14,8 +14,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../../../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
 - [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../../../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
 - [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](../../../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.md) · Verification: results agree; not verified by others
 - [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin verdicts and the mixture lower bound](../../../problems/wide-binaries/pages/20261228-014136-gavinnull-0eaa.md) · Verification: results agree; not verified by others
 - [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](../../../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) · Verification: results agree; not verified by others
-- [Verification agrees: the 8 table rows, medians, step counterexample and truncated-thermal rises all reproduce independently](../../../problems/wide-binaries/pages/20261227-154708-gavinnull-f4d3.md) · Verification: results agree; not verified by others
