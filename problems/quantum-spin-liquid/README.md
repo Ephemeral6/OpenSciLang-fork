@@ -58,9 +58,9 @@ graph LR
   e4["Starter task: compile a sourced table of published ground-state energ…<br/>Follow-up records: 3"]
   e5["Starter task: check whether the three papers cited in the topic backg…<br/>Follow-up records: 0"]
   e6["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 5"]
-  e7["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 6"]
-  e8["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 3"]
-  e9["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 34"]
+  e7["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 7"]
+  e8["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 4"]
+  e9["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 35"]
   e9 --> e0
   e9 --> e1
   e6 --> e2
@@ -109,6 +109,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](pages/20261228-130521-uknownperson-8afe.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:05 |
 | [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](pages/20261228-124541-uknownperson-341c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:45 |
 | [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](pages/20261228-033810-gavinnull-68a7.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:38 |
 | [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently reproduced](pages/20261228-032506-gavinnull-baac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 03:25 |
@@ -120,7 +121,7 @@ The following results are cited by other records and still need complete verific
 | [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](pages/20261227-024511-ephemeral6-4cd5.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [Exact diagonalization of the 4×8 cylinder: Q_4 = 0.272494(3), T_4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0.025](pages/20261227-024313-gavinnull-5179.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:43 |
 | [On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated](pages/20261227-024004-ephemeral6-499e.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-27 02:40 |
-| [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site direction](pages/qsl-torus-4x6.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
+| [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site direction](pages/qsl-torus-4x6.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
 | [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold](pages/20261227-023532-ephemeral6-a695.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 | [Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice](pages/20261227-022943-ephemeral6-785a.md) | Verification: partial check, checked items agree; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
 | [Double-precision re-check of qsl-sharp: the six models are feasible; independent SLP finds the same extremal bond class, values within 1e-10 and 41 active faces; every other class stays below its bound](pages/20261227-022140-ephemeral6-26bf.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
@@ -128,7 +129,6 @@ The following results are cited by other records and still need complete verific
 | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](pages/qsl-torus-sources.md) | proposed answer; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:49 |
 | [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)](pages/20261226-171302-ephemeral6-3224.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:13 |
 | [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g_c = 0.377923 (S=1/2), from three converged quadratures](pages/20261226-161039-ephemeral6-e3c4.md) | partial answer; partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:10 |
-| [Independent check of qsl-sharp holds — own exact-arithmetic code finds the same maximising bond class, extremal values inside the 32-digit intervals and the same 41-face patterns; the sharp global bound and uniqueness were only rerun](pages/20261226-155505-gavinnull-15ea.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:55 |
 
 ## Participate
 

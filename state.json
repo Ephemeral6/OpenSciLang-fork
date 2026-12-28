@@ -29284,7 +29284,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 6,
   "files": [
    "analyze.py",
@@ -30506,7 +30506,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 14,
   "files": [
    "apply.py",
@@ -41356,6 +41356,37 @@
   "path": "problems/plane-coloring/entries/hex-below-seventh.md"
  },
  {
+  "id": "20261228-125252-uknownperson-f43d",
+  "problem": "wide-binaries",
+  "title": "复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性全部复现",
+  "titles": {
+   "en": "Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shifts, and sensitivities reproduce"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-125252",
+  "up": "20261227-015556-ephemeral6-a3a9",
+  "uses": [],
+  "about": "20261227-034002-gavinnull-beb9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "beb9_apply_output.txt",
+   "beb9_sens_output.txt",
+   "indep_beb9_apply.py",
+   "indep_beb9_kernels.py",
+   "indep_fits_extract.py",
+   "kernels_output.txt",
+   "run_sens.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261228-125252-uknownperson-f43d.md"
+ },
+ {
   "id": "20261228-125643-uknownperson-82b6",
   "problem": "crystals",
   "title": "独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）",
@@ -41414,5 +41445,33 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261228-130200-uknownperson-225a.md"
+ },
+ {
+  "id": "20261228-130521-uknownperson-8afe",
+  "problem": "quantum-spin-liquid",
+  "title": "部分独立复核：4×6 环面固定耦合低能谱与对称块均一致",
+  "titles": {
+   "en": "Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-130521",
+  "up": "qsl-torus-4x4",
+  "uses": [],
+  "about": "qsl-torus-4x6",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "levels_4x6.json",
+   "qsl_ed_indep.py",
+   "run_controls.py",
+   "verify_4x6.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261228-130521-uknownperson-8afe.md"
  }
 ]

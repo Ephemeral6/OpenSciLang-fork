@@ -89,7 +89,7 @@ Finding · [Each of three wedge ingots can have a neighbor in its group, but no 
 
 Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (31) · Full agreement 0 · Partial checks in agreement 16 · Unchecked 15 · Disputed or needing review 0.
+Research results (31) · Full agreement 0 · Partial checks in agreement 17 · Unchecked 14 · Disputed or needing review 0.
 
 Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
 
@@ -99,7 +99,7 @@ Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻
 
 At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
 
-Research results (11) · Full agreement 1 · Partial checks in agreement 8 · Unchecked 2 · Disputed or needing review 0.
+Research results (11) · Full agreement 1 · Partial checks in agreement 9 · Unchecked 1 · Disputed or needing review 0.
 
 Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](../../problems/crystals/pages/20261228-130200-uknownperson-225a.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](../../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

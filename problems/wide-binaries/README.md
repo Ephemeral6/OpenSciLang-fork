@@ -66,13 +66,13 @@ graph LR
   e0["Projection check passes: face-on circular orbits give u=1, a 4x mass …<br/>Follow-up records: 13"]
   e1["Independent recount confirms wide-shift-audit: 2.287% shifted-control…<br/>Follow-up records: 2"]
   e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distri…<br/>Follow-up records: 10"]
-  e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 6"]
-  e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 4"]
-  e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 2"]
+  e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 7"]
+  e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 5"]
+  e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 3"]
   e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 9"]
   e7["Two lists of 36 wide binaries share only 32 pairs and differ by two t…<br/>Follow-up records: 7"]
   e8["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 2"]
-  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 60"]
+  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 61"]
   e10["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 13"]
   e11["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 0"]
   e12["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
@@ -84,7 +84,7 @@ graph LR
   e18["Within inclination sectors, the archive for pair 17 matches an angula…<br/>Follow-up records: 1"]
   e19["More fast Gaia eDR3 pairs than predicted by projection alone in all t…<br/>Follow-up records: 10"]
   e20["With separate distances and bounded errors 35 of 4762 Gaia pairs admi…<br/>Follow-up records: 8"]
-  e21["Programming task: how large is the perspective effect relative to the…<br/>Follow-up records: 9"]
+  e21["Programming task: how large is the perspective effect relative to the…<br/>Follow-up records: 10"]
   e22["Do two Proxima histograms allow a true anomaly interval as wide as 25…<br/>Follow-up records: 1"]
   e23["With bounded errors Gaia radial velocity differences rule out binding…<br/>Follow-up records: 2"]
   e24["With a single thermal eccentricity model, switching lists of 36 binar…<br/>Follow-up records: 6"]
@@ -153,6 +153,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shifts, and sensitivities reproduce](pages/20261228-125252-uknownperson-f43d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:52 |
 | [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](pages/20261228-121831-uknownperson-5a2e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:18 |
 | [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](pages/20261228-121055-uknownperson-dcb1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:10 |
 | [Four papers share a₀; at 1.5 M⊙, s/r_M≳0.7 and g_N≲10⁻¹⁰ differ by a factor of 1.7](pages/20261228-114058-gavinnull-255b.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 11:40 |
@@ -172,7 +173,6 @@ The following results are cited by other records and still need complete verific
 | [Verification agrees: the 8 table rows, medians, step counterexample and truncated-thermal rises all reproduce independently](pages/20261227-154708-gavinnull-f4d3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:47 |
 | [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](pages/20261227-153539-gavinnull-558e.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:35 |
 | [Check holds: 9934's re-computation reproduces, and the tail difference in its negative control comes from how e is truncated](pages/20261227-153048-gavinnull-c8df.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:30 |
-| [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](pages/wide-36-marginal.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 13:44 |
 
 ## Participate
 
