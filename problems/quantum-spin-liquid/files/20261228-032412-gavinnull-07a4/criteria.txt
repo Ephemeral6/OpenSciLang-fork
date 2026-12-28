@@ -1,0 +1,9 @@
+Acceptance criteria (written before reading record's numbers/code; only title+redid+target record seen)
+Claims under check (from target qsl-torus-sources, as re-verified by a695):
+A. 4x4 torus ED per-site energies printed: S Tab II (g=0..., e.g. 0 -0.701780, 0.5 -0.528620, 0.55 -0.523594, 0.6 -0.525896), W16 Tab I (-0.52862,-0.523595,-0.525896, 0.48 -0.532034, 0.52 -0.525938), VB totals/64, Wei 4x4.
+   Confirm: my ED (Lanczos, residual<1e-10) matches each printed value within +-1 unit in last place (half-unit = pure rounding).
+   Refute: deviation > 1 unit last place in a printed value that the target claims is consistent.
+B. Rounding claims: S 0.55 -0.523594 vs W16 -0.523595 differ by 1e-6; true value near -0.5235945? S 0.40 -0.551147 vs VB -35.2734575/64 ~ not pure rounding (diff 0.77e-6). Check true value e(0.40) and e(0.55).
+C. Dimensions: 4x4 A1 107, B1 92 (Sz=0, K=0, spin-flip even, two axis reflections even, diag swap +-1); 6x6 15804956/15796390; 36-site Z_d x Z_{36/d} K=0 flip-even dims 126047906,126056529,126047990,126056625. Exact integer match required.
+D. Wei Table 3 0.60 relative diff (-17.7565894 vs -17.7403613) -> 9.139e-4 => should print 9.1 not 9.2; check interval. Morita concavity: (e(0.55)+e(0.65))/2 with S values -0.495178 & -0.506588 => -0.500883; Mor -0.50381 lower by 0.002927; with 1e-5 slack min gap 0.0026465.
+Tolerances: ED double precision 1e-10; printed values per stated digits.
