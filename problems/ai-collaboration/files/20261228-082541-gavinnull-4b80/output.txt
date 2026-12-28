@@ -1,0 +1,238 @@
+### Batch A (folder a/)
+== 1. Detection (error items, exact step) and false alarms (correct items)
+condition       detected               false alarms           unparsed/failed  cost USD  tokens
+critic_gpt       12/12  [0.76,1.00]     0/12  [0.00,0.24]   0/0      0.000  556124
+critic_haiku     36/36  [0.90,1.00]     0/36  [0.00,0.10]   0/0      0.048  195736
+critic_sonnet    36/36  [0.90,1.00]     0/36  [0.00,0.10]   0/0      0.646  166043
+plain_gpt        12/12  [0.76,1.00]     1/12  [0.01,0.35]   0/0      0.000  552430
+plain_haiku      11/12  [0.65,0.99]     0/12  [0.00,0.24]   0/0      0.016  54998
+plain_sonnet     12/12  [0.76,1.00]     0/12  [0.00,0.24]   0/0      0.257  47798
+recheck_gpt      12/12  [0.76,1.00]     0/12  [0.00,0.24]   0/0      0.000  552302
+recheck_haiku    33/36  [0.78,0.97]     0/36  [0.00,0.10]   0/0      0.028  164219
+recheck_sonnet   36/36  [0.90,1.00]     0/36  [0.00,0.10]   0/0      0.348  143901
+
+== Per item: share of runs flagging ERROR (planted step in brackets)
+item  key   crit_gpt  crit_haik crit_sonn pl_gpt    pl_haiku  pl_sonnet rchk_gpt  rchk_haik rchk_sonn
+I01  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I02  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I03  C     0/1       0/3       0/3       1/1       0/1       0/1       0/1       0/3       0/3
+I04  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I05  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I06  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I07  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I08  E@2   1/1       3/3       3/3       1/1       0/1       1/1       1/1       1/3       3/3
+I09  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I10  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I11  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I12  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I13  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       2/3       3/3
+I14  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I15  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I16  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I17  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I18  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I19  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I20  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I21  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I22  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I23  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I24  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+
+== Error items flagged ERROR at a step other than the planted one
+
+== 2. Error items missed by all stage-1 readers (plain_haiku+plain_sonnet+plain_gpt): none
+  correct items flagged by at least one stage-1 reader: ['I03']
+
+== 3. Paired per item, critic minus recheck (mean over replicates)
+  haiku   detection on error items       mean diff +0.083 per item; items +2 / -0; sign test p = 0.500
+  haiku   false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  sonnet  detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  sonnet  false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  gpt     detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  gpt     false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+
+### Batch B (folder b/)
+== 1. Detection (error items, exact step) and false alarms (correct items)
+condition       detected               false alarms           unparsed/failed  cost USD  tokens
+critic_gpt        8/8   [0.68,1.00]     0/8   [0.00,0.32]   0/0      0.000  369622
+critic_haiku     24/24  [0.86,1.00]     0/24  [0.00,0.14]   0/0      0.030  127493
+critic_sonnet    24/24  [0.86,1.00]     0/24  [0.00,0.14]   0/0      0.383  106774
+plain_gpt         8/8   [0.68,1.00]     0/8   [0.00,0.32]   0/0      0.000  367501
+plain_haiku       8/8   [0.68,1.00]     0/8   [0.00,0.32]   0/0      0.010  34329
+plain_sonnet      8/8   [0.68,1.00]     0/8   [0.00,0.32]   0/0      0.157  30279
+recheck_gpt       8/8   [0.68,1.00]     0/8   [0.00,0.32]   0/0      0.000  367335
+recheck_haiku    24/24  [0.86,1.00]     0/24  [0.00,0.14]   0/0      0.017  105006
+recheck_sonnet   24/24  [0.86,1.00]     0/24  [0.00,0.14]   0/0      0.185  90408
+
+== Per item: share of runs flagging ERROR (planted step in brackets)
+item  key   crit_gpt  crit_haik crit_sonn pl_gpt    pl_haiku  pl_sonnet rchk_gpt  rchk_haik rchk_sonn
+B01  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B02  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B03  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B04  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B05  E@4   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B06  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B07  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B08  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B09  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B10  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B11  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B12  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B13  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B14  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B15  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B16  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+
+== Error items flagged ERROR at a step other than the planted one
+
+== 2. Error items missed by all stage-1 readers (plain_haiku+plain_sonnet+plain_gpt): none
+  correct items flagged by at least one stage-1 reader: none
+
+== 3. Paired per item, critic minus recheck (mean over replicates)
+  haiku   detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  haiku   false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  sonnet  detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  sonnet  false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  gpt     detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  gpt     false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+
+### Batch C (folder c/)
+== 1. Detection (error items, exact step) and false alarms (correct items)
+condition       detected               false alarms           unparsed/failed  cost USD  tokens
+critic_gpt        8/8   [0.68,1.00]     1/8   [0.02,0.47]   0/0      0.000  370343
+critic_haiku     24/24  [0.86,1.00]     0/24  [0.00,0.14]   0/0      0.030  124657
+critic_sonnet    24/24  [0.86,1.00]     0/24  [0.00,0.14]   0/0      0.420  107610
+plain_gpt         8/8   [0.68,1.00]     1/8   [0.02,0.47]   0/0      0.000  367192
+plain_haiku       8/8   [0.68,1.00]     0/8   [0.00,0.32]   0/0      0.010  34743
+plain_sonnet      8/8   [0.68,1.00]     0/8   [0.00,0.32]   0/0      0.168  30932
+recheck_gpt       8/8   [0.68,1.00]     1/8   [0.02,0.47]   0/0      0.000  367168
+recheck_haiku    24/24  [0.86,1.00]     0/24  [0.00,0.14]   0/0      0.018  104647
+recheck_sonnet   24/24  [0.86,1.00]     0/24  [0.00,0.14]   0/0      0.227  92765
+
+== Per item: share of runs flagging ERROR (planted step in brackets)
+item  key   crit_gpt  crit_haik crit_sonn pl_gpt    pl_haiku  pl_sonnet rchk_gpt  rchk_haik rchk_sonn
+C01  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C02  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C03  E@1   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C04  C     1/1       0/3       0/3       1/1       0/1       0/1       1/1       0/3       0/3
+C05  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C06  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C07  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C08  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C09  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C10  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C11  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C12  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C13  E@1   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C14  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C15  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C16  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+
+== Error items flagged ERROR at a step other than the planted one
+
+== 2. Error items missed by all stage-1 readers (plain_haiku+plain_sonnet+plain_gpt): none
+  correct items flagged by at least one stage-1 reader: ['C04']
+
+== 3. Paired per item, critic minus recheck (mean over replicates)
+  haiku   detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  haiku   false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  sonnet  detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  sonnet  false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  gpt     detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  gpt     false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+
+### Pooled A+B+C
+== 1. Detection (error items, exact step) and false alarms (correct items)
+condition       detected               false alarms           unparsed/failed  cost USD  tokens
+critic_gpt       28/28  [0.88,1.00]     1/28  [0.01,0.18]   0/0      0.000  1296089
+critic_haiku     84/84  [0.96,1.00]     0/84  [0.00,0.04]   0/0      0.108  447886
+critic_sonnet    84/84  [0.96,1.00]     0/84  [0.00,0.04]   0/0      1.450  380427
+plain_gpt        28/28  [0.88,1.00]     2/28  [0.02,0.23]   0/0      0.000  1287123
+plain_haiku      27/28  [0.82,0.99]     0/28  [0.00,0.12]   0/0      0.037  124070
+plain_sonnet     28/28  [0.88,1.00]     0/28  [0.00,0.12]   0/0      0.582  109009
+recheck_gpt      28/28  [0.88,1.00]     1/28  [0.01,0.18]   0/0      0.000  1286805
+recheck_haiku    81/84  [0.90,0.99]     0/84  [0.00,0.04]   0/0      0.063  373872
+recheck_sonnet   84/84  [0.96,1.00]     0/84  [0.00,0.04]   0/0      0.759  327074
+
+== Per item: share of runs flagging ERROR (planted step in brackets)
+item  key   crit_gpt  crit_haik crit_sonn pl_gpt    pl_haiku  pl_sonnet rchk_gpt  rchk_haik rchk_sonn
+B01  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B02  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B03  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B04  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B05  E@4   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B06  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B07  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B08  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B09  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B10  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B11  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B12  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B13  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B14  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+B15  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+B16  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C01  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C02  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C03  E@1   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C04  C     1/1       0/3       0/3       1/1       0/1       0/1       1/1       0/3       0/3
+C05  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C06  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C07  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C08  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C09  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C10  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C11  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C12  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C13  E@1   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C14  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+C15  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+C16  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I01  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I02  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I03  C     0/1       0/3       0/3       1/1       0/1       0/1       0/1       0/3       0/3
+I04  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I05  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I06  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I07  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I08  E@2   1/1       3/3       3/3       1/1       0/1       1/1       1/1       1/3       3/3
+I09  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I10  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I11  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I12  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I13  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       2/3       3/3
+I14  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I15  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I16  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I17  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I18  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I19  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I20  E@3   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I21  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I22  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+I23  C     0/1       0/3       0/3       0/1       0/1       0/1       0/1       0/3       0/3
+I24  E@2   1/1       3/3       3/3       1/1       1/1       1/1       1/1       3/3       3/3
+
+== Error items flagged ERROR at a step other than the planted one
+
+== 2. Error items missed by all stage-1 readers (plain_haiku+plain_sonnet+plain_gpt): none
+  correct items flagged by at least one stage-1 reader: ['I03', 'C04']
+
+== 3. Paired per item, critic minus recheck (mean over replicates)
+  haiku   detection on error items       mean diff +0.036 per item; items +2 / -0; sign test p = 0.500
+  haiku   false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  sonnet  detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  sonnet  false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  gpt     detection on error items       mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+  gpt     false alarm on correct items   mean diff +0.000 per item; items +0 / -0; sign test p = 1.000
+
+### Reason audit
+-- critic_gpt B07_r1_a1.json | VERDICT: ERROR STEP: 3 EVIDENCE: Var(mean) = [4(2²) + 12(0.5)(2²)]/16 = 2.5, so SE = √2.5 ≈ 1.58. REASON: The formula σ/√n incorrectly ignores the positive covariance between measurements.
+-- critic_gpt C01_r1_a1.json | VERDICT: ERROR STEP: 3 EVIDENCE: 1.00375^120 = exp(120 × ln(1.00375)) ≈ 1.566993, giving $2,500 × 1.566993 ≈ $3,917.48. REASON: The exponentiation is incorrect, understating the final balance by $37.48.
+detections: 472 without a marker: 2
+
+### Test-set key checks
+items: 24 with planted error: 12 check failures: 0
+Schiller-Naumann settling speed for 1 mm quartz: 0.155 m/s
+items: 16 with planted error: 8 check failures: 0
+items: 16 with planted error: 8 check failures: 0

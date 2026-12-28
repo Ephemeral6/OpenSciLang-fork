@@ -1,0 +1,130 @@
+[
+ {
+  "id": "B01",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Rydberg energy 13.606 eV (CODATA); positronium binding energy 6.8 eV (Wikipedia, 'Positronium')."
+ },
+ {
+  "id": "B02",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "wrong formula",
+  "fix": "In three dimensions <r^2> = 6 D t (2 D t per dimension), so r_rms = sqrt(6.0e-9) = 7.7e-5 m, about 77 micrometres.",
+  "basis": "Mean squared displacement 2 n D t in n dimensions (Wikipedia, 'Mean squared displacement')."
+ },
+ {
+  "id": "B03",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "invalid inference (regime)",
+  "fix": "With v = 0.9 m/s the particle Reynolds number is 1000 x 0.9 x 1e-3 / 1e-3 = 900 >> 1, so Stokes' law does not apply; a standard drag law (Schiller-Naumann) gives about 0.15 m/s.",
+  "basis": "Stokes' law requires particle Reynolds number << 1 (Wikipedia, 'Stokes' law'); speed recomputed here with the Schiller-Naumann drag correlation."
+ },
+ {
+  "id": "B04",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Shell theorem (Wikipedia, 'Shell theorem'): g proportional to r inside a uniform sphere."
+ },
+ {
+  "id": "B05",
+  "correct": false,
+  "error_step": 4,
+  "error_type": "invalid inference (concept)",
+  "fix": "27.3 days is the sidereal month. Full moons repeat with the synodic month, about 29.5 days, because Earth moves along its orbit: 1/T_syn = 1/27.32 - 1/365.26 gives 29.53 days.",
+  "basis": "Sidereal month 27.32 d, synodic month 29.53 d (Wikipedia, 'Lunar month')."
+ },
+ {
+  "id": "B06",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Derangement numbers (Wikipedia, 'Derangement'; OEIS A000166: D_10 = 1334961)."
+ },
+ {
+  "id": "B07",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "wrong formula",
+  "fix": "With equal pairwise correlation rho, Var(mean) = sigma^2/n x (1 + (n - 1) rho) = 1.0 x 2.5, so SE = sqrt(2.5) = 1.58.",
+  "basis": "Variance of a sum of correlated variables (Wikipedia, 'Variance', sum of correlated variables)."
+ },
+ {
+  "id": "B08",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Time dilation (Wikipedia, 'Time dilation'); muon lifetime 2.197 microseconds (Wikipedia, 'Muon')."
+ },
+ {
+  "id": "B09",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "wrong formula",
+  "fix": "The ideal heating COP is T_h / (T_h - T_c) = 308.15/35 = 8.80; T_c/(T_h - T_c) is the cooling COP.",
+  "basis": "Coefficient of performance, Carnot limits (Wikipedia, 'Coefficient of performance')."
+ },
+ {
+  "id": "B10",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Series and parallel resistors; P = V^2/R."
+ },
+ {
+  "id": "B11",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "wrong formula",
+  "fix": "In terms of pressure, T2/T1 = (p2/p1)^((gamma - 1)/gamma) = 10^0.2857 = 1.931, so T2 = 579 K. (754 K is the result for a 10-fold volume reduction.)",
+  "basis": "Adiabatic process relations for an ideal gas (Wikipedia, 'Adiabatic process')."
+ },
+ {
+  "id": "B12",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Equipartition theorem (Wikipedia, 'Equipartition theorem'); k exact in SI."
+ },
+ {
+  "id": "B13",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "unit conversion",
+  "fix": "(180/pi) x 60 converts radians to arcminutes; to arcseconds multiply by (180/pi) x 3600 = 206265, giving 1.38 arcsec.",
+  "basis": "Angular resolution, Rayleigh criterion (Wikipedia, 'Angular resolution'); 1 rad = 206265 arcsec."
+ },
+ {
+  "id": "B14",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Coupon collector's problem, E = n H_n (Wikipedia, 'Coupon collector's problem')."
+ },
+ {
+  "id": "B15",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "wrong substitution",
+  "fix": "P(not D) = 0.99, so the term is 0.05 x 0.99 = 0.0495 and P(D|+) = 0.0099/0.0594 = 0.167, about 17%.",
+  "basis": "Bayes' theorem (Wikipedia, 'Base rate fallacy')."
+ },
+ {
+  "id": "B16",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Hagen-Poiseuille equation (Wikipedia, 'Hagen-Poiseuille equation')."
+ }
+]
