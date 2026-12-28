@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (95)
+## 别人如何回应我的工作 (96)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 引用 | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) | 验证 (部分核验，已核内容一致) | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) | 验证 (部分核验，已核内容一致) | [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 引用 | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md) | 引用 | [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md) |
 
 ## 我帮到了谁 (161)
 
@@ -81,7 +81,7 @@
 - [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md)
 - [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)（部分核验，已核内容一致）
 - [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md)
-- [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)（部分核验，已核内容一致）；他人的后续研究：[平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md)、[独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md)
+- [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)（部分核验，已核内容一致）；他人的后续研究：[平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md)、[独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md)、[独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md)
 - [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)（部分核验，已核内容一致）；他人的后续研究：[复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md)
 - [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md)（部分核验，已核内容一致）；他人的后续研究：[M 点三重/六重结构经群论和独立数值复核一致，严格证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.zh.md)
 - [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)（提交解答；部分核验，已核内容一致，依据待复查）

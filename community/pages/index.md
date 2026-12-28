@@ -65,7 +65,7 @@ Finding · [Two color chips had identical name frequencies, yet 11 of 25 respond
 
 Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (24) · Full agreement 3 · Partial checks in agreement 15 · Unchecked 6 · Disputed or needing review 0.
+Research results (24) · Full agreement 3 · Partial checks in agreement 16 · Unchecked 5 · Disputed or needing review 0.
 
 Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](../../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](../../problems/color-categories/pages/20261228-123359-uknownperson-e436.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

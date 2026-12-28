@@ -183,6 +183,7 @@ Results cited directly or indirectly still awaiting complete verification: 13.
 
 - [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric](20261227-035100-gavinnull-bc6a.md)
 - [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](20261228-122015-uknownperson-55c4.md)
+- [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](20261228-124433-uknownperson-b957.md)
 
 ## Participate
 
