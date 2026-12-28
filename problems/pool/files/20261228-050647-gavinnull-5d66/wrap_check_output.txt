@@ -1,0 +1,13 @@
+I=1: pairs=65536 wrong=32640 lost_values=[256] control_wrong=0
+I=3: pairs=65536 wrong=32640 lost_values=[768] control_wrong=0
+I=7: pairs=65536 wrong=32640 lost_values=[1792] control_wrong=0
+R=(127,128) exact_sum=255 wrapped_sum=255 V_true(I=1)=255 V_narrow(I=1)=255
+R=(128,128) exact_sum=256 wrapped_sum=0 V_true(I=1)=256 V_narrow(I=1)=0
+R=(200,100) exact_sum=300 wrapped_sum=44 V_true(I=1)=300 V_narrow(I=1)=44
+R=(255,255) exact_sum=510 wrapped_sum=254 V_true(I=1)=510 V_narrow(I=1)=254
+R=(255,1) exact_sum=256 wrapped_sum=0 V_true(I=1)=256 V_narrow(I=1)=0
+lexicographic first mismatch, ranges 0..255: [1, 1, 255]
+lexicographic first mismatch, ranges 1..255: [1, 1, 255]
+3 resistors (step 5): triples=140608 wrong=115804 wrap_counts=[0, 1, 2]
+I=3 narrow_store_wrong=32640 promoted_expr_wrong=0 widen_first_wrong=0
+128+128 stored in uint8_t = 0, V(I=3) = 0 (true 768)
