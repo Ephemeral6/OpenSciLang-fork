@@ -1,0 +1,22 @@
+Eq5 - S simplifies to 0
+Eq8 - S simplifies to 0
+implied Sp = 23.64, Sn = -17.63, STC = Sp - Sn = 41.27 uV/K
+ratio of reported slopes dUp/dUn = 0.72414
+Eq8, k=0.727, STC=41.27, Sn=-17.63: S = 133.54 (reported 132.35)
+rounding box (corners, monotone in each input): 130.08 .. 137.02
+k that gives 132.35 with implied STC, Sn: 0.72483
+three S values: mean 129.453, population sd 2.113, sample sd 2.588 (paper 2.11)
+Sn_poly(150) = 17.678;  Sn_poly(423.15) = 20.144;  Sn_poly(25) = 18.385
+control E(100) = 4.0962 mV (NIST table 4.096)
+control E(150) = 6.1383 mV (NIST table 6.138)
+control E(200) = 8.1385 mV (NIST table 8.138)
+control E(500) = 20.6443 mV (NIST table 20.644)
+control E(1000) = 41.2756 mV (NIST table 41.276)
+STC(150 degC) = dE/dt = 40.279 uV/K; central difference 40.279
+Eq8 k=0.727, STC=40.279, Sn=-17.63: S = 129.91
+Eq8 k=0.727, STC=40.279, Sn=+Sn_poly(150): S = 165.22
+Eq8 k=0.727, STC=40.279, Sn=-Sn_poly(150): S = 129.86
+Eq6 with STC(150): Sp = STC + Sn = 22.65; Eq6 would give S = 127.65
+negative control, k=1/0.727: S = -127.53
+Ni: 7.57e-08 vs 6.99e-08 Ohm*m, deviation +8.3%, 1/rho = 1.32e+07 S/m
+Cr20Ni80: 1.16e-06 vs 1.1e-06 Ohm*m, deviation +5.5%, 1/rho = 8.62e+05 S/m
