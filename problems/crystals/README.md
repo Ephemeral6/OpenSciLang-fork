@@ -107,7 +107,7 @@ graph LR
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]:::changed
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
   e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 40"]
-  e9["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 14"]
+  e9["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 15"]
   e10["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 9"]
   e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 15"]
   e12["Which results on this conjecture can be formally proved?<br/>Follow-up records: 4"]
@@ -115,7 +115,7 @@ graph LR
   e14["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 14"]
   e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 24"]
   e16["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 6"]
-  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 83"]
+  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 84"]
   e18["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e19["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 4"]
   e20["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -179,6 +179,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check of Ephemeral6: the stacking threshold and the main Section 3–6 values reproduce (numerical only)](pages/20261227-152823-gavinnull-c420.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:28 |
 | [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](pages/20261227-151535-gavinnull-15c6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:15 |
 | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](pages/20261227-151518-gavinnull-1f9c.md) | Verification: results agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
 | [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](pages/20261227-151431-gavinnull-895d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
@@ -198,7 +199,6 @@ The following results are cited by other records but have not been verified by o
 | [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-point ceiling -8.878496 (proved)](pages/20261227-022428-gavinnull-dc6d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
 | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis](pages/20261227-021349-gavinnull-1657.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 02:13 |
 | [Independent check: the Lean 4 project of record 5100 rebuilds from its attachments, its three main theorems use only the standard axioms, and their statements match the topic's conventions (proved)](pages/20261227-020310-gavinnull-d28b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:03 |
-| [Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (proved)](pages/20261227-014946-gavinnull-156d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:49 |
 
 ## Participate
 

@@ -79,8 +79,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Check of Ephemeral6: the stacking threshold and the main Section 3–6 values reproduce (numerical only)](../../../problems/crystals/pages/20261227-152823-gavinnull-c420.md) · Verification: results agree; not verified by others
 - [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](../../../problems/crystals/pages/20261227-151535-gavinnull-15c6.md) · Verification: results agree; not verified by others
 - [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](../../../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) · Verification: results agree; not verified by others; evidence needs review
 - [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](../../../problems/crystals/pages/20261227-151431-gavinnull-895d.md) · Verification: results agree; not verified by others
 - [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](../../../problems/crystals/pages/20261227-151210-gavinnull-441a.md) · Verification: results agree; not verified by others
-- [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](../../../problems/crystals/pages/20261227-132330-gavinnull-b202.md) · Verification: results partly agree; not verified by others

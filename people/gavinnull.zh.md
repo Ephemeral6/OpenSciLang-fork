@@ -10,7 +10,7 @@
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 19 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 19 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 11 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 43 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 44 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [论文复核](../problems/paper-check/README.zh.md) · 117 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (300)
+## 我帮到了谁 (301)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -365,6 +365,7 @@
 - [复核相符：下界 −9.131675567 精确复算独立重现（已证明），Lean 编译未复现](../problems/crystals/pages/20261227-151431-gavinnull-895d.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md)（验证：结果一致；未经他人验证，依据待复查）
 - [复核相符：间距 0.9822 时单中心份额可低于 HCP（已证明），另以自建构型独立重现](../problems/crystals/pages/20261227-151535-gavinnull-15c6.zh.md)（验证：结果一致；未经他人验证）
+- [复核 Ephemeral6：堆垛门槛与第 3–6 节的主要数值重现（仅为数值结果）](../problems/crystals/pages/20261227-152823-gavinnull-c420.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：9934 的复算可重现，其阴性对照尾部差异来自 e 的截断方式](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md)（验证：结果一致；未经他人验证）
