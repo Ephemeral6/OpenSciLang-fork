@@ -1,0 +1,13 @@
+cases 16776960
+p1!=p2 16153000 0.9628
+p1 max err 65025/256 argmax count 1 [(255, 255, 1)]
+p2 max err 508/509 (2, 254, 255)
+S==0 & p2>=1 13616228
+p3!=p1 16656402 0.9928 max 255 ties 32640 d==A%L all True
+closure p2 nonzero 16330414 0.9734 range 0 1
+drop_le_emf p2<=A all True
+Rh 19229/4000 4.80725 ratio 13.735 I 2.49623 I*R0 0.87368 share 0.07281
+int kernel 10 rel -0.1667
+exact 11.25 bankers 8 halfup 15 trunc 8
+trunc <=1% 35967 strict <1% 35950 of 130050 sup max 766
+halfup <=1% 82635
