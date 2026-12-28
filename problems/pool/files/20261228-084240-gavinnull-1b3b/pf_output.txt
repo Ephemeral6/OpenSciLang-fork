@@ -1,0 +1,54 @@
+UNPARSEABLE: Manzano et al. (2016) Bi_2Te_3 '−-58' '670' '225'
+FAIL Abad et al. (2015)               Te                     S=     285 sig=    12.5 PF_rep=    280 PF_calc=   101.53 rel=+1.7578
+FAIL Abad et al. (2015)                                      S=     285 sig=    43.7 PF_rep=     82 PF_calc=   354.95 rel=-0.7690
+PASS Wu et al. (2016a)                Pb_49Te_51             S=     524 sig=    0.14 PF_rep=    3.9 PF_calc=     3.84 rel=+0.0146
+PASS Li and Wang, (2009)              Bi_0.22Sb_1.48Te_3.30  S=     119 sig=    78.7 PF_rep=  111.5 PF_calc=   111.45 rel=+0.0005
+PASS Diliberto et al. (2008)          Bi_1.93Te_3.07         S=     −65 sig=   833.3 PF_rep=    352 PF_calc=   352.07 rel=-0.0002
+PASS Kim and Oh (2010a)               Bi_39Te_61             S=     −67 sig= 1,204.8 PF_rep=    540 PF_calc=   540.83 rel=-0.0015
+PASS Kim and Oh (2010a)               Sb_35Te_65             S=      63 sig=   179.5 PF_rep=     70 PF_calc=    71.24 rel=-0.0175
+PASS Lee et al. (2010)                Bi_2Te_3               S=      53 sig=   1,690 PF_rep=  476.3 PF_calc=   474.72 rel=+0.0033
+PASS Richoux et al. (2010)            Bi_0.38Sb_1.43Te_3.19  S=     230 sig=    54.3 PF_rep=    287 PF_calc=   287.25 rel=-0.0009
+PASS Ma et al. (2011)                 Bi_39.3Te_60.7         S=   −58.3 sig=   1,036 PF_rep=  352.2 PF_calc=   352.13 rel=+0.0002
+PASS Zou et al. (2012)                Bi_2Te_2.7Se_0.5       S=     −92 sig=    95.0 PF_rep=   80.4 PF_calc=    80.41 rel=-0.0001
+PASS Kim and Oh (2013)                Bi_39.5Te_60.5         S=   −59.8 sig= 1,408.5 PF_rep=    506 PF_calc=   503.69 rel=+0.0046
+PASS Kim and Oh (2013)                Sb_42.9Te_57.1         S=   485.4 sig=   210.5 PF_rep=  4,960 PF_calc=  4959.66 rel=+0.0001
+PASS Manzano et al. (2013)            Bi_46Te_54             S=     −72 sig=   851.1 PF_rep=    440 PF_calc=   441.21 rel=-0.0027
+FAIL Cao et al. (2013)                Bi_2Te_3               S=    −140 sig=     600 PF_rep=  1,247 PF_calc=  1176.00 rel=+0.0604
+PASS Zou et al. (2014)                Bi_2Te_2.65Se_0.44     S=     −88 sig=     142 PF_rep=  110.0 PF_calc=   109.96 rel=+0.0003
+FAIL Maas et al. (2014)               Bi_2Te_3               S=     −90 sig=   512.8 PF_rep=    500 PF_calc=   415.37 rel=+0.2038
+PASS Zhou et al. (2015)               Bi_2Te_3               S=     −81 sig=     520 PF_rep=    340 PF_calc=   341.17 rel=-0.0034
+PASS Uda et al. (2015)                Bi_37.5Te_62.5         S=   −81.9 sig=   526.3 PF_rep=    354 PF_calc=   353.02 rel=+0.0028
+PASS Chang et al. (2015)              Bi_39Te_61             S=      71 sig=     390 PF_rep=  195.8 PF_calc=   196.60 rel=-0.0041
+PASS Shin and Oh (2015)               Bi_39.4Te_60.6         S=   −59.5 sig= 1,587.3 PF_rep=    559 PF_calc=   561.94 rel=-0.0052
+PASS Shin and Oh (2015)               Sb_43.1Te_56.9         S=   441.2 sig=   281.7 PF_rep=  5,480 PF_calc=  5483.50 rel=-0.0006
+PASS Kulsi et al. (2015)              Bi_1.6Te_3.4           S=     −29 sig=   4,033 PF_rep=    340 PF_calc=   339.18 rel=+0.0024
+PASS Lei et al. (2016a)               Bi_2Te_3               S=    −200 sig=     400 PF_rep=  1,600 PF_calc=  1600.00 rel=+0.0000
+PASS Na et al. (2016)                 Bi_2.17Te_2.83         S=    −146 sig=     691 PF_rep=  1,473 PF_calc=  1472.94 rel=+0.0000
+PASS Kulsi et al. (2016)              Bi-Te                  S=     −32 sig=   1,247 PF_rep=    130 PF_calc=   127.69 rel=+0.0181
+PASS Kang et al. (2017)               Bi_2Te_3               S=   −72.3 sig=   1,408 PF_rep=    732 PF_calc=   736.00 rel=-0.0054
+FAIL Lei et al. (2017)                Bi_0.5Sb_1.5Te_3       S=     150 sig=     100 PF_rep=    230 PF_calc=   225.00 rel=+0.0222
+PASS Xiaolong and Zhen, (2014)        Bi_2Se_3               S=      20 sig=   1,309 PF_rep=  52.57 PF_calc=    52.36 rel=+0.0040
+PASS Schumacher et al. (2012)         Sb_39.08Te_60.92       S=     161 sig=     280 PF_rep=    726 PF_calc=   725.79 rel=+0.0003
+complete parseable rows: 30; pass |PF_rep/PF_calc-1|<=0.022: 25
+Manzano 2016 with |S|=58: PF_calc=225.388 rel=-0.0017 -> PASS; totals 26/31
+Abad swapped: S=285 sig=12.5 PF=82 calc=101.53 rel=-0.1924
+Abad swapped: S=285 sig=43.7 PF=280 calc=354.95 rel=-0.2112
+data rows: 73 ; rows lacking S, sigma or PF: 42
+negative control (factor 1e-2 instead of 1e-4) passes: 0
+Abad rho=229 uOhm m -> sigma=43.668 S/cm
+Abad rho=798 uOhm m -> sigma=12.531 S/cm
+Abad implied |S| text noSLS: 253.13 uV/K
+Abad implied |S| text SLS: 256.12 uV/K
+Abad implied |S| table r1: 473.29 uV/K
+Abad implied |S| table r2: 136.98 uV/K
+Abad ZT from PF_rep=280, kappa=1, T=300: 0.0840
+Abad ZT from PF_rep=82, kappa=1, T=300: 0.0246
+Kulsi2016: ZT_calc=0.0833 (T=300) ZT_rep=0.08
+Jiang2014: ZT_calc=0.0182 (T=300) ZT_rep=0.017
+Li2015: ZT_calc=1.1568 (T=330) ZT_rep=1.14
+Chen2010 S=-65 T=300 ZT=0.45: sigma=2662.7 S/cm
+Chen2010 S=-70 T=300 ZT=0.45: sigma=2295.9 S/cm
+Chen2010 S=-75 T=350 ZT=0.9: sigma=3428.6 S/cm
+Eq2 ZT=0.45: eta(+TC/TH)=0.01415 eta(+TH/TC, as printed)=0.01230
+Eq2 ZT=0.9: eta(+TC/TH)=0.02418 eta(+TH/TC, as printed)=0.02124
+Eq2 ZT=0.675: eta(+TC/TH)=0.01954 eta(+TH/TC, as printed)=0.01708
