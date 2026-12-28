@@ -202,6 +202,50 @@ class Flow(unittest.TestCase):
         errors = check.history("main", "pr", {"guide.md", f"{E}/follow.md"}, "bob", {}, None, [], allow)
         self.assertIn("其他账号", "".join(errors))
 
+    def test_maintainer_scope_correction_never_auto_merges(self):
+        xid = claim(2, by="bob", about=self.first, result="holds")
+        path = f"{E}/{xid}.md"
+        tr = f"problems/{TOP}/translations/{xid}.en.md"
+        source = (ROOT / path).read_text(encoding="utf-8")
+        translation = ("---\nredid: Checked the counts\n---\n\n# Counts\n\n## Method\nRecounted.\n"
+                       "## Evidence\nThree samples.\n## Uncertainties\nSmall sample.\n## Open problems\nMore samples.\n")
+        put(path, source.replace("coverage: full\n", ""))
+        put(tr, translation)
+        self.addCleanup(shutil.rmtree, ROOT / f"problems/{TOP}/translations", ignore_errors=True)
+        git("checkout", "-qb", "draft")
+        git("add", "-A")
+        git("commit", "-qm", "draft")
+        allow = lambda who, uid: (who, uid) == ("editor", 42)
+
+        def edit(branch, text, translated, base="draft"):
+            git("checkout", "-qb", branch, base)
+            put(path, text)
+            put(tr, translated)
+            git("-c", "user.email=42+editor@users.noreply.github.com", "commit", "-qam", "scope")
+            git("checkout", "-q", "main")
+            return check.run("main", branch, "bob", can_review=allow)
+
+        full = edit("full", source, translation)
+        self.assertEqual(full["errors"], [])
+        self.assertIn("维护者署名", "".join(full["human"]))
+        partial = source.replace("coverage: full", "coverage: partial\nunchecked: 尚未核验表二")
+        en = translation.replace("the counts", "the counts\nunchecked: Table 2 was not checked")
+        for base in ("draft", "full"):
+            r = edit("narrow-" + base, partial, en, base)
+            self.assertEqual(r["errors"], [])
+            self.assertIn("维护者署名", "".join(r["human"]))
+        for permission in (None, lambda who, uid: False):
+            r = check.run("main", "narrow-draft", "bob", can_review=permission)
+            self.assertIn("其他账号", "".join(r["errors"]))
+        for branch, text, translated in (
+            ("body", partial + "\ncoverage: full\n", en),
+            ("redid", partial.replace("全部统计", "其他统计"), en),
+            ("translated", partial, en + "\nAltered.\n"),
+        ):
+            self.assertIn("其他账号", "".join(edit(branch, text, translated)["errors"]))
+        r = edit("widen", source, translation, "narrow-draft")
+        self.assertIn("其他账号", "".join(r["errors"]))
+
     def test_template_left(self):
         claim(2, by="bob", title="【一句话】")
         self.bad("有未填写的内容")
