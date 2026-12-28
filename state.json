@@ -279,7 +279,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35351,5 +35351,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-051527-gavinnull-db09.md"
+ },
+ {
+  "id": "20261228-051800-gavinnull-e83f",
+  "problem": "pool",
+  "title": "复核一致：欧姆第 20 节在第 467 页；先取整误差达 254.0 V，先乘后除不足 1 V",
+  "titles": {
+   "en": "Verification agrees: Ohm §20 is on p. 467; rounding first gives errors up to 254.0 V, multiplying first below 1 V"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-051800",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-39a561253512",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "divider_order.py",
+   "divider_order_output.txt",
+   "secondary.py",
+   "secondary_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-051800-gavinnull-e83f.md"
  }
 ]
