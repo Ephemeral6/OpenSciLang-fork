@@ -1,0 +1,29 @@
+﻿=== INDEPENDENT VERIFICATION: color-four-chip-cycle ===
+[1. Toy examples & exact formula enumeration]
+  blue-green (4x AB): s=0, 2n=0, 3m-z=0, M=0, g=0
+  AB AC AD BD: s=4, 2n=4, 3m-z=5, M_formula=5, M_brute=5
+  ABC ABD ACD BCD: s=4, M_formula=6, M_brute=6 (1.5*s=6.0)
+  Ordered 4-column count space size (V=2..5): 493,325 (ref: 493,325)
+  Brute-force verified formula M on 14,114 cases: mismatches=0
+  Worst-case block construction verified for 1900 (k,n) pairs (3<=k<=40, 1<=n<=50).
+
+[2. WCS-Data-20110316.zip full recomputation]
+  term.txt: tot=863,280, col0=26,160, valid=793,108 (ref: 863,280 / 26,160 / 793,108)
+
+  Main (step=1): langs=105, excluded=[5, 78, 91, 92, 93], speakers=2,547, obs_pairs=657,148, sq=27,885, gap>0=2,325 (8.34%), under_by_max(s,2n)=1,571
+    sum_s=631,048, sum_O=945,081, sum_g=2,857, sum_exc=314,033, forced=0.910%
+    lang_mean gap=8.05%, two-tier forced=0.1055 pp vs excess=11.4619 pp (ratio=0.92%)
+    exact_gap (O-s=g>0)=25, zero_gap_pos_exc (g=0,O>s)=22,886
+    ex lang 8 H6-H7-I7-I6: (14, 7, 8, 8, 1) (ref: m=14, s=7, M=O=8, g=1)
+    ex lang 1 C11-C12-D12-D11: (25, 22, 22, 67, 0) (ref: m=25, s=M=22, O=67, g=0)
+    HiGHS LP dual certs: 2325 / 2325 passed, total ineq=2,206,296
+
+  Sensitivity rows:
+    Full-speaker only : sq=18,496, gap=1,539, sum_g=1,907, sum_exc=209,073, forced=0.912%
+    Allow multi-tran  : sq=28,718, gap=2,414, sum_g=2,971, sum_exc=330,208, forced=0.900% (valid=811,615)
+    Step= 2 (dedup=0): sq=27,855, gap=2,089, sum_g=2,551, sum_exc=300,283, forced=0.850%
+    Step= 5 (dedup=0): sq=27,715, gap=1,515, sum_g=1,867, sum_exc=276,228, forced=0.676%
+    Step=10 (dedup=0): sq=27,587, gap=1,083, sum_g=1,267, sum_exc=253,252, forced=0.500%
+    Step=20 (dedup=1): sq=13,750, gap=381, sum_g=453, sum_exc=119,879, forced=0.378%
+
+ALL DONE in 217.7s
