@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "statement": "若 b 是正拟合系数而 s 是同一尺度的非负绝对标准误，则相对标准误的百分数为 100s/b。",
+  "source": {
+    "url": "https://doi.org/10.1017/jfm.2024.467",
+    "version": "JFM 989 A5 (2024)",
+    "locator": "表 2 和式 (5.5)。百分数的含义为本记录检验的假设。"
+  },
+  "assumptions": [
+    "分母为正，系数与标准误使用相同单位。",
+    "s 是绝对标准误，百分数采用同一系数作为分母。"
+  ],
+  "falsifier": "若印刷百分数的舍入区间与 100s/b 在印刷 s、b 舍入范围内的所有可能值不相交，则三者在该定义下不兼容。",
+  "limitations": [
+    "只重算指定的输入。舍入区间及图 6 的回归检验见附件。"
+  ],
+  "method": {
+    "name": "拟合系数的相对标准误百分数",
+    "description": "把系数的绝对标准误除以正系数，再乘以 100。",
+    "variables": {
+      "s": {
+        "type": "rational",
+        "unit": "1",
+        "description": "绝对标准误"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "正系数"
+      }
+    },
+    "domain": "s >= 0 and b > 0",
+    "expression": "100*s/b",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "unit ratio",
+      "kind": "positive",
+      "inputs": {
+        "s": 1,
+        "b": 1
+      },
+      "expected": 100
+    },
+    {
+      "name": "not one percent",
+      "kind": "negative",
+      "inputs": {
+        "s": "1/20",
+        "b": 4
+      },
+      "expected": "5/4"
+    },
+    {
+      "name": "printed central values",
+      "kind": "example",
+      "inputs": {
+        "s": "729/1000",
+        "b": "156/5"
+      },
+      "expected": "243/104"
+    },
+    {
+      "name": "rounded lower bound",
+      "kind": "example",
+      "inputs": {
+        "s": "1457/2000",
+        "b": "125/4"
+      },
+      "expected": "1457/625"
+    },
+    {
+      "name": "upper bound",
+      "kind": "example",
+      "inputs": {
+        "s": "1459/2000",
+        "b": "623/20"
+      },
+      "expected": "1459/623"
+    },
+    {
+      "name": "zero denominator",
+      "kind": "invalid",
+      "inputs": {
+        "s": 2,
+        "b": 0
+      }
+    },
+    {
+      "name": "negative SE",
+      "kind": "invalid",
+      "inputs": {
+        "s": -1,
+        "b": 4
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "未换算百分数",
+      "expression": "s/b"
+    },
+    {
+      "name": "按方差而非标准误",
+      "expression": "100*s**2/b"
+    },
+    {
+      "name": "小数点错误",
+      "expression": "10*s/b"
+    }
+  ]
+}
