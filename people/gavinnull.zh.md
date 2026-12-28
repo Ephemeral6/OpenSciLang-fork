@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (288)
+## 别人如何回应我的工作 (289)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) | 引用 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) | 验证 (部分核验，已核内容一致) | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
 ## 我帮到了谁 (482)
 
@@ -240,7 +240,7 @@
 - [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](../problems/ice/pages/20261226-143717-gavinnull-efbc.zh.md)（未经他人验证）
 - [复核 rong-pairs：按正文读 6849，表五只差“眔”的一对消失，也无只换“不／弗”的对](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md)（未经他人验证）；他人的后续研究：[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)
-- [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md)（未经他人验证，依据待复查）；他人的后续研究：[方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md)、[用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md)
+- [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md)（未经他人验证，依据待复查）；他人的后续研究：[方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md)、[用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md)、[单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md)
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)（部分核验，已核内容一致）
 - [独立复算一致：半长轴有上限时，热分布高速比例最多升 0.294% 后下降](../problems/wide-binaries/pages/20261226-151503-gavinnull-07a4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md)（部分核验，已核内容一致）

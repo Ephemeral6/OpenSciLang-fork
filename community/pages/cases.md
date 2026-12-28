@@ -202,6 +202,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../../problems/turbulence-limit/pages/pipe-wall-gradient.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../../problems/turbulence-limit/pages/pipe-shell-response.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../../problems/turbulence-limit/pages/pipe-shell-bands.md) · not verified by others; evidence needs review

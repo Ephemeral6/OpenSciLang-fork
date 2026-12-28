@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 15 records
 - [Paper checks](../problems/paper-check/README.md) · 184 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../problems/turbulence-limit/pages/pipe-wall-gradient.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../problems/turbulence-limit/pages/pipe-shell-response.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../problems/turbulence-limit/pages/pipe-shell-bands.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on both axes in the highest case](../problems/turbulence-limit/pages/pipe-shell-g.md) · not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 
-## How I helped others (182)
+## How I helped others (183)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a …](../problems/turbulence-limit/pages/pipe-wall-gradient.md) | citation | [Public near-wall snapshots: a single instant deviates from the long-time variance by abou…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
 | [Ephemeral6](ephemeral6.md) | [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometime…](../problems/turbulence-limit/pages/pipe-shell-bands.md) | citation | [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially unif…](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) |
 | [GavinNull](gavinnull.md) | [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometime…](../problems/turbulence-limit/pages/pipe-shell-bands.md) | citation | [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimutha…](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) |
 | [Feynman724](feynman724.md) | [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) | verification (partial check, checked items agree) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral…](../problems/pool/pages/legacy-447be93e1a20.md) |
 | [Feynman724](feynman724.md) | [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) | verification (partial check, checked items agree) | [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-mon…](../problems/pool/pages/legacy-d1bd74829857.md) |
-| [Ephemeral6](ephemeral6.md) | [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on b…](../problems/turbulence-limit/pages/pipe-shell-g.md) | follow-up, citation | [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially unif…](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -458,3 +458,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) (Verification: partial check, checked items agree; not verified by others)
 - [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../problems/turbulence-limit/pages/pipe-shell-bands.md) (not verified by others; evidence needs review)
 - [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../problems/turbulence-limit/pages/pipe-shell-response.md) (not verified by others; evidence needs review)
+- [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../problems/turbulence-limit/pages/pipe-wall-gradient.md) (not verified by others; evidence needs review)

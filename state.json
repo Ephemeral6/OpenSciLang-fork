@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 22,
+  "leaning": 23,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -20896,7 +20896,7 @@
    "shell_stream.py",
    "stream_logs.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261226-145806-gavinnull-d1a0.md"
  },
  {
@@ -24805,7 +24805,7 @@
    "reduced/G.npz",
    "synth_file.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261226-182410-ephemeral6-27ed.md"
  },
  {
@@ -27335,7 +27335,7 @@
    "reduced/map_E.npz",
    "reduced/map_F.npz"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/turbulence-limit/entries/20261227-020439-ephemeral6-33ca.md"
  },
  {
@@ -29953,7 +29953,7 @@
    "synth_check.log",
    "synth_check.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/turbulence-limit/entries/20261227-024542-gavinnull-b847.md"
  },
  {
@@ -33998,7 +33998,7 @@
    "stream_summary.txt",
    "synth.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/turbulence-limit/entries/20261227-151124-gavinnull-9410.md"
  },
  {
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -42899,5 +42899,52 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-shell-response.md"
+ },
+ {
+  "id": "pipe-wall-gradient",
+  "problem": "turbulence-limit",
+  "title": "单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转",
+  "titles": {
+   "en": "Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-142545",
+  "up": "pipe-shell-response",
+  "uses": [
+   "pipe-shell-response",
+   "20261226-145806-gavinnull-d1a0"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 12,
+  "files": [
+   "bands.csv",
+   "claim.json",
+   "controls.csv",
+   "controls.py",
+   "crossings.csv",
+   "intersection.csv",
+   "modes.csv",
+   "normalization.csv",
+   "omit.csv",
+   "plane.py",
+   "plot.py",
+   "response.py",
+   "rings.csv",
+   "scores.csv",
+   "sensitivity.py",
+   "source.py",
+   "sources.csv",
+   "sqrt.csv",
+   "thresholds.csv",
+   "wall.csv",
+   "wall.png"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-wall-gradient.md"
  }
 ]
