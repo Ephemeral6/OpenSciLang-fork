@@ -1,0 +1,53 @@
+C1 [4, 2, 1]: geometric fits=True, linear fits=False
+C1 [4, 2, 0]: geometric fits=False, linear fits=True
+
+C2 h_rad(T)/h_rad(dT->0) = (T^2+Ta^2)(T+Ta)/(4 Ta^3)
+  Ta= 0 C: 631 C ->  12.88   1000 C ->  32.16
+  Ta=10 C: 631 C ->  11.74   1000 C ->  29.15
+  Ta=15 C: 631 C ->  11.22   1000 C ->  27.80
+  Ta=20 C: 631 C ->  10.73   1000 C ->  26.53
+  Ta=25 C: 631 C ->  10.28   1000 C ->  25.34
+
+C3 (h + h_rad(1000 C)) / (h + h_rad,0)
+  eps=0.6 Ta=10 C: h_rad0= 3.09 h_rad(1000)=  90.1 W/m2K; ratio h=10:  7.65, h=100:  1.84
+  eps=0.6 Ta=20 C: h_rad0= 3.43 h_rad(1000)=  91.0 W/m2K; ratio h=10:  7.52, h=100:  1.85
+  eps=0.7 Ta=10 C: h_rad0= 3.60 h_rad(1000)= 105.1 W/m2K; ratio h=10:  8.46, h=100:  1.98
+  eps=0.7 Ta=20 C: h_rad0= 4.00 h_rad(1000)= 106.1 W/m2K; ratio h=10:  8.29, h=100:  1.98
+  eps=0.8 Ta=10 C: h_rad0= 4.12 h_rad(1000)= 120.1 W/m2K; ratio h=10:  9.21, h=100:  2.11
+  eps=0.8 Ta=20 C: h_rad0= 4.57 h_rad(1000)= 121.3 W/m2K; ratio h=10:  9.01, h=100:  2.12
+  eps=0.9 Ta=10 C: h_rad0= 4.63 h_rad(1000)= 135.1 W/m2K; ratio h=10:  9.92, h=100:  2.25
+  eps=0.9 Ta=20 C: h_rad0= 5.14 h_rad(1000)= 136.4 W/m2K; ratio h=10:  9.67, h=100:  2.25
+  eps=1.0 Ta=10 C: h_rad0= 5.15 h_rad(1000)= 150.1 W/m2K; ratio h=10: 10.57, h=100:  2.38
+  eps=1.0 Ta=20 C: h_rad0= 5.71 h_rad(1000)= 151.6 W/m2K; ratio h=10: 10.28, h=100:  2.38
+
+NIST Shomate cp(alpha-Fe), J/kg K: {25: 449.0, 232: 534.0, 400: 607.0, 631: 768.0}
+
+C4 Sb freezing point inferred by Newton's equal-ratio method (true 630.6 C)
+  cp=const cal=tin+body 36C  eps=0.6 Ta=10: h=10  406.8  h=25  472.4  h=50  523.6  h=100  565.4 C
+  cp=const cal=tin+body 36C  eps=0.6 Ta=20: h=10  403.8  h=25  469.4  h=50  521.1  h=100  563.6 C
+  cp=const cal=tin+body 36C  eps=0.8 Ta=10: h=10  389.7  h=25  450.6  h=50  503.0  h=100  549.6 C
+  cp=const cal=tin+body 36C  eps=0.8 Ta=20: h=10  386.8  h=25  447.5  h=50  500.3  h=100  547.5 C
+  cp=const cal=tin+body 36C  eps=0.9 Ta=10: h=10  383.3  h=25  441.9  h=50  494.2  h=100  542.4 C
+  cp=const cal=tin+body 36C  eps=0.9 Ta=20: h=10  380.5  h=25  438.8  h=50  491.4  h=100  540.3 C
+  cp=const cal=tin+boil 100C eps=0.6 Ta=10: h=10  429.9  h=25  488.9  h=50  534.8  h=100  572.3 C
+  cp=const cal=tin+boil 100C eps=0.6 Ta=20: h=10  428.8  h=25  487.4  h=50  533.5  h=100  571.3 C
+  cp=const cal=tin+boil 100C eps=0.8 Ta=10: h=10  414.5  h=25  469.3  h=50  516.4  h=100  558.1 C
+  cp=const cal=tin+boil 100C eps=0.8 Ta=20: h=10  413.6  h=25  467.9  h=50  514.9  h=100  557.0 C
+  cp=const cal=tin+boil 100C eps=0.9 Ta=10: h=10  408.8  h=25  461.5  h=50  508.5  h=100  551.7 C
+  cp=const cal=tin+boil 100C eps=0.9 Ta=20: h=10  408.0  h=25  460.1  h=50  507.0  h=100  550.5 C
+  cp=cp(T) cal=tin+body 36C  eps=0.6 Ta=10: h=10  464.2  h=25  561.2  h=50  640.8  h=100  708.4 C
+  cp=cp(T) cal=tin+body 36C  eps=0.6 Ta=20: h=10  461.9  h=25  560.0  h=50  641.3  h=100  711.0 C
+  cp=cp(T) cal=tin+body 36C  eps=0.8 Ta=10: h=10  439.8  h=25  528.4  h=50  608.4  h=100  682.5 C
+  cp=cp(T) cal=tin+body 36C  eps=0.8 Ta=20: h=10  437.5  h=25  526.6  h=50  608.1  h=100  684.3 C
+  cp=cp(T) cal=tin+body 36C  eps=0.9 Ta=10: h=10  430.9  h=25  515.4  h=50  594.8  h=100  671.0 C
+  cp=cp(T) cal=tin+body 36C  eps=0.9 Ta=20: h=10  428.6  h=25  513.5  h=50  594.2  h=100  672.4 C
+  cp=cp(T) cal=tin+boil 100C eps=0.6 Ta=10: h=10  479.8  h=25  561.5  h=50  627.8  h=100  683.6 C
+  cp=cp(T) cal=tin+boil 100C eps=0.6 Ta=20: h=10  478.9  h=25  560.4  h=50  627.1  h=100  683.7 C
+  cp=cp(T) cal=tin+boil 100C eps=0.8 Ta=10: h=10  459.1  h=25  533.9  h=50  600.9  h=100  662.3 C
+  cp=cp(T) cal=tin+boil 100C eps=0.8 Ta=20: h=10  458.4  h=25  532.8  h=50  600.0  h=100  662.1 C
+  cp=cp(T) cal=tin+boil 100C eps=0.9 Ta=10: h=10  451.4  h=25  523.0  h=50  589.5  h=100  652.8 C
+  cp=cp(T) cal=tin+boil 100C eps=0.9 Ta=20: h=10  450.8  h=25  521.9  h=50  588.5  h=100  652.4 C
+
+control eps->0, h=10, const cp: 630.6
+control h->0 (radiation only), eps=0.8: 313.7
+control eps->0, h=10, cp(T) (heat capacity effect alone): 818.4
