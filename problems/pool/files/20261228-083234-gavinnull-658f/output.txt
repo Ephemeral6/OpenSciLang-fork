@@ -1,0 +1,40 @@
+--- case-sensitive counts per page (page2 split: body / references) ---
+'area' [0, 0] p2 body: 0
+'scan' [0, 0] p2 body: 0
+'hysteresis' [0, 0] p2 body: 0
+'steady' [0, 0] p2 body: 0
+'MPP' [0, 0] p2 body: 0
+'J-V' [0, 0] p2 body: 0
+'J–V' [0, 0] p2 body: 0
+'fill factor' [0, 0] p2 body: 0
+'%' [0, 0] p2 body: 0
+'cm2' [0, 0] p2 body: 0
+'cm' [0, 0] p2 body: 0
+'Table' [0, 0] p2 body: 0
+'Figure' [0, 0] p2 body: 0
+'=' [0, 0] p2 body: 0
+'efficiency' [4, 0] p2 body: 0
+'Efficiency' [0, 1] p2 body: 0
+'PCE' [1, 0] p2 body: 0
+--- all digit tokens in body text (page1 after 'Correspondence', page2 before References) ---
+['[1]', '[2]', 'FAPbI3-PSCs', 'PbI2', 'FAPbI3', '(111)', 'FAPbI3,', 'SnTiO3', '[3].', 'SnTiO3', '[4].', 'Cs2AgBiBr6', '[5].', 'SnO2/absorber', '[6].', '2024,', '14,', '862.', 'https://doi.org/10.3390/cryst14100862']
+['2024,', '14,', '862', '2', '2', '[7]', '1997', '[8]', 'Rb2AgI3', 'Rb2AgI3', 'Rb2AgI3', '[9]', 'Cs2CuCl4', '[10]']
+--- page-1 image ---
+R5.png 9453 (500, 175)
+--- HTML element counts (styles removed) ---
+class="html-disp-formula 0
+class="html-fig 0
+class="html-table 0
+<table 1
+<math 0
+id="fig_ 0
+id="table_ 0
+html-caption 0
+html-body found: False
+--- Gan et al. 2022 (Crystals 12, 1194): area mentions ---
+... port Corp, Irvine, CA, USA). In the experimental test, J–V curves were tested in the range of 0 to 1.2 V with a scan speed of 100 mV/s. The effective area of shading was 0.1 cm2. All J–V curve tests were performed in air at a temperat ...
+... Corp, Irvine, CA, USA). In the experimental test, J–V curves were tested in the range of 0 to 1.2 V with a scan speed of 100 mV\u002Fs. The effective area of shading was 0.1 cm\u003Csup>2\u003C\u002Fsup>. All J–V curve tests were perf ...
+--- synthetic PCE arithmetic (own code) ---
+P_rev 11/5 eta_rev 11/50 eta_active 11/45 ratio 10/9
+eta_fwd 147/800 HI 29/176 0.16477272727272727 eta_ss 1/5 gap 1/50
+eta for P=11 mW on 0.1 cm2: 11/10
