@@ -1,0 +1,24 @@
+Heating 45 -> 46 degC, m = 2 kg
+  L=210.0 cp_m=1.90:  Table 1 (45-47)=  213.80 kJ  Fig.4 sim (46-48)=    3.80 kJ
+  L=210.0 cp_m=1.95:  Table 1 (45-47)=  213.90 kJ  Fig.4 sim (46-48)=    3.80 kJ
+  L=210.0 cp_m=2.00:  Table 1 (45-47)=  214.00 kJ  Fig.4 sim (46-48)=    3.80 kJ
+  L=213.0 cp_m=1.90:  Table 1 (45-47)=  216.80 kJ  Fig.4 sim (46-48)=    3.80 kJ
+  L=213.0 cp_m=1.95:  Table 1 (45-47)=  216.90 kJ  Fig.4 sim (46-48)=    3.80 kJ
+  L=213.0 cp_m=2.00:  Table 1 (45-47)=  217.00 kJ  Fig.4 sim (46-48)=    3.80 kJ
+Heating across both full windows, 45 -> 48 degC
+  L=210.0 cp_m=1.90:  A=  431.60  B=  431.40  A-B= 0.20 kJ
+  L=210.0 cp_m=1.95:  A=  431.80  B=  431.60  A-B= 0.20 kJ
+  L=210.0 cp_m=2.00:  A=  432.00  B=  431.80  A-B= 0.20 kJ
+  L=213.0 cp_m=1.90:  A=  437.60  B=  437.40  A-B= 0.20 kJ
+  L=213.0 cp_m=1.95:  A=  437.80  B=  437.60  A-B= 0.20 kJ
+  L=213.0 cp_m=2.00:  A=  438.00  B=  437.80  A-B= 0.20 kJ
+Heating 44 -> 50 degC (L=210, cp_m=1.95)
+  Table 1 (45-47): Q=443.60  sensible=23.60  stepwise-sum=443.60  reverse=-443.60 kJ
+  Fig.4 sim (46-48): Q=443.40  sensible=23.40  stepwise-sum=443.40  reverse=-443.40 kJ
+  omitted / correct / doubled latent: 23.4 / 443.4 / 863.4 kJ
+grid enthalpy: max |quad - closed form| = 3.78e-10 J/kg; max h = 252400.0 J/kg
+upper bound s=450,L=213: 252400  s=460: 252300
+max |m*dh| for m=1e6: 252400000000  i32 max: 2147483647  i64 max: 9223372036854775807
+control full-window (45.0, 47.0) 427.8 expected 427.8
+control full-window (46.0, 48.0) 427.8 expected 427.8
+control 40->44 (sensible only): 15.2 expected 15.2
