@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 128 records
+- [Paper checks](../problems/paper-check/README.md) · 129 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 53 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](../problems/pool/pages/20261228-062428-gavinnull-4758.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](../problems/pool/pages/20261228-061902-gavinnull-b828.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K＿Ic the failure stress scales as λ^(−1/2)](../problems/pool/pages/20261228-061740-gavinnull-bc8a.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](../problems/pool/pages/20261228-061638-gavinnull-f9bc.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](../problems/pool/pages/20261228-061454-gavinnull-5dde.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (397)
+## How I helped others (398)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron t…](../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) | verification (partial check, checked items agree) | [Setting i = j with ω₀ ＆gt; 0 makes the electronic numerator vanish in Eq. (10). The equat…](../problems/pool/pages/legacy-f9c8b4e1cffe.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), …](../problems/pool/pages/20261228-062428-gavinnull-4758.md) | verification (results agree) | [With Rᵣ = rₛ and ξ positive, the real scalar defined from the magnitude of α satisfies (1…](../problems/pool/pages/legacy-66dbe6f7ce80.md) |
 | [Ephemeral6](ephemeral6.md) | [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers…](../problems/pool/pages/20261228-061902-gavinnull-b828.md) | verification (partial check, checked items agree) | [For forward flow in a rectangular Manning channel, the threshold becomes F ＆gt; 3/2 + 3h/…](../problems/pool/pages/legacy-45cbeeb3a3bc.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fi…](../problems/pool/pages/20261228-061740-gavinnull-bc8a.md) | verification (results agree) | [A proposed crack energy model predicts nominal failure stress proportional to λ^(−1/2) un…](../problems/pool/pages/legacy-fd01db3d8533.md) |
 | [Ephemeral6](ephemeral6.md) | [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 de…](../problems/pool/pages/20261228-061638-gavinnull-f9bc.md) | verification (results agree) | [For the chosen Gaussian initial condition, three numerical cases preserve the squared nor…](../problems/pool/pages/legacy-450b1224d4ce.md) |
-| [Ephemeral6](ephemeral6.md) | [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hour…](../problems/pool/pages/20261228-061454-gavinnull-5dde.md) | verification (results agree) | [Replacing the tabulated stellar radius with the value from equation (9) changes the centr…](../problems/pool/pages/legacy-99e16f9ce75f.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -455,3 +455,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K＿Ic the failure stress scales as λ^(−1/2)](../problems/pool/pages/20261228-061740-gavinnull-bc8a.md) (Verification: results agree; not verified by others)
 - [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](../problems/pool/pages/20261228-061902-gavinnull-b828.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](../problems/pool/pages/20261228-062428-gavinnull-4758.md) (Verification: results agree; not verified by others)
+- [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) (Verification: partial check, checked items agree; not verified by others)

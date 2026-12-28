@@ -1153,7 +1153,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36304,5 +36304,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-062428-gavinnull-4758.md"
+ },
+ {
+  "id": "20261228-062703-gavinnull-4ce0",
+  "problem": "pool",
+  "title": "复算确认：所印式（10）取 i = j 且 ω₀ > 0 时，电子项分子为零，该项等于 0",
+  "titles": {
+   "en": "Reproduced: in Eq. (10) as printed, with i = j and ω₀ > 0 the numerator of the electron term is zero and the term equals 0"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-062703",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-f9c8b4e1cffe",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_eq10.out",
+   "check_eq10.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-062703-gavinnull-4ce0.md"
  }
 ]

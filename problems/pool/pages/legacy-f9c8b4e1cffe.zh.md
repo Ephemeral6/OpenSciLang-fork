@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [凝聚态物理](pool-matter.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 09:00 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 09:00 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/phonon-c25cbada5385/eq10-two-interfaces.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-f9c8b4e1cffe/original.json)，14 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](20261228-062703-gavinnull-4ce0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:27 |
 
 ## 参与
 

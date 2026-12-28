@@ -54,7 +54,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 |---|---:|---:|---:|
 | [Superconductivity](superconductivity.md) | 210 | 6 | [2](superconductivity.md#pending) |
 | [Ferroelectricity](ferro.md) | 181 | 5 | [4](ferro.md#pending) |
-| [Phonons](phonon.md) | 286 | 7 | [5](phonon.md#pending) |
+| [Phonons](phonon.md) | 286 | 7 | [4](phonon.md#pending) |
 | [Entanglement entropy](entropy.md) | 141 | 4 | [3](entropy.md#pending) |
 | [Photonic crystals](crystal.md) | 285 | 8 | [6](crystal.md#pending) |
 | [Magnetic anisotropy](magnetic.md) | 195 | 5 | [3](magnetic.md#pending) |

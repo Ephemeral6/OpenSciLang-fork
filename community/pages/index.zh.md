@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](../../problems/pool/pages/20261228-062428-gavinnull-4758.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](../../problems/pool/pages/20261228-061902-gavinnull-b828.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
 - 2026-12-28 · [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：解决了该问题；未经他人验证

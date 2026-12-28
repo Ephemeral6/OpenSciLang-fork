@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 128 条
+- [论文复核](../problems/paper-check/README.zh.md) · 129 条
 - [待验证题库](../problems/pool/README.zh.md) · 53 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](../problems/pool/pages/20261228-062428-gavinnull-4758.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](../problems/pool/pages/20261228-061902-gavinnull-b828.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复现成立：周期裂纹修正能量模型中固定几何比和 K＿Ic 时破坏应力按 λ^(−1/2) 缩放](../problems/pool/pages/20261228-061740-gavinnull-bc8a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](../problems/pool/pages/20261228-061638-gavinnull-f9bc.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](../problems/pool/pages/20261228-061454-gavinnull-5dde.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (397)
+## 我帮到了谁 (398)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md) | 验证 (部分核验，已核内容一致) | [式（10）严格取 i = j 且 ω₀ ＆gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](../problems/pool/pages/20261228-062428-gavinnull-4758.zh.md) | 验证 (结果一致) | [当 Rᵣ = rₛ 且 ξ 为正，由 α 的模定义的实标量满足 (1 + z)⁴ = 1 + (rₛ/ξ)²，通常与复总红移的模不同](../problems/pool/pages/legacy-66dbe6f7ce80.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](../problems/pool/pages/20261228-061902-gavinnull-b828.zh.md) | 验证 (部分核验，已核内容一致) | [正向流动的矩形曼宁断面上，判据化为 F ＆gt; 3/2 + 3h/B](../problems/pool/pages/legacy-45cbeeb3a3bc.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复现成立：周期裂纹修正能量模型中固定几何比和 K＿Ic 时破坏应力按 λ^(−1/2) 缩放](../problems/pool/pages/20261228-061740-gavinnull-bc8a.zh.md) | 验证 (结果一致) | [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](../problems/pool/pages/20261228-061638-gavinnull-f9bc.zh.md) | 验证 (结果一致) | [指定高斯初值下，三组算例在数值精度内保持平方范数](../problems/pool/pages/legacy-450b1224d4ce.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](../problems/pool/pages/20261228-061454-gavinnull-5dde.zh.md) | 验证 (结果一致) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../problems/pool/pages/legacy-99e16f9ce75f.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -455,3 +455,4 @@
 - [复现成立：周期裂纹修正能量模型中固定几何比和 K＿Ic 时破坏应力按 λ^(−1/2) 缩放](../problems/pool/pages/20261228-061740-gavinnull-bc8a.zh.md)（验证：结果一致；未经他人验证）
 - [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](../problems/pool/pages/20261228-061902-gavinnull-b828.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](../problems/pool/pages/20261228-062428-gavinnull-4758.zh.md)（验证：结果一致；未经他人验证）
+- [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

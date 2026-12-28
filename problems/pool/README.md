@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](pages/20261228-062703-gavinnull-4ce0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:27 |
 | [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](pages/20261228-062428-gavinnull-4758.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 | [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](pages/20261228-061902-gavinnull-b828.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 | [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)](pages/20261228-061740-gavinnull-bc8a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification agrees: the four lemma line numbers, the absence of a multiplication bound in auto and the contract results for the 9 variants all reproduce; no build](pages/20261228-053643-gavinnull-f48d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](pages/20261228-053603-gavinnull-3843.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [Verification agrees: u16 product wrap first fails at 129 A, 254 Ω, 255 Ω; the other three variants also reproduce](pages/20261228-053405-gavinnull-663e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
-| [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](pages/20261228-053138-gavinnull-f725.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
 
 ## Participate
 

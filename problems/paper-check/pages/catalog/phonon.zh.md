@@ -16,7 +16,6 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [Ultrabroadband phonon laser frequency comb](https://doi.org/10.1117/1.ap.8.2.026004)  | `phonon-ec2896383a03` | [1](../../../pool/pages/legacy-7252d5ca454e.zh.md) |
-| 2024 | [Competition between Electron–Phonon and Spin–Phonon Interaction on the Band Gap and Phonon Spectrum in Magnetic Semiconductors](https://doi.org/10.3390/app14051686)  | `phonon-c25cbada5385` | [1](../../../pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | 2024 | [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002)  | `phonon-77c345125c1a` | [1](../../../pool/pages/legacy-bb1da2abc10f.zh.md) |
 | 2022 | [Molecular overtones and two-phonon combination bands in the near-infrared spectra of talc, brucite and lizardite](https://doi.org/10.5194/ejm-34-627-2022)  | `phonon-81e38ba225b3` | [1](../../../pool/pages/legacy-71f9e587a4ec.zh.md) |
 | 2020 | [Measuring the Electron–Phonon Interaction in Two-Dimensional Superconductors with He-Atom Scattering](https://doi.org/10.3390/condmat5040079)  | `phonon-191545d1da3f` | [1](../../../pool/pages/legacy-4f4d7ce6f985.zh.md) |
@@ -151,6 +150,7 @@
 | 2025 | [Water Is Cool: Advanced Phonon Dynamics in Ice Ih and Ice XI via Machine Learning Potentials and Quantum Nuclear Vibrations](https://doi.org/10.1021/acs.jctc.4c01582)  | `phonon-003ecd4ac16e` | — |
 | 2024 | [Bandlike charge transport and electron–phonon coupling in organic molecular crystals](https://doi.org/10.1088/1361-648x/ad9da6)  | `phonon-806034f8fe7b` | — |
 | 2024 | [Coherent optical response driven by non-equilibrium electron–phonon dynamics in a layered transition-metal dichalcogenide](https://doi.org/10.1063/5.0188537)  | `phonon-9cae59d6cc7d` | — |
+| 2024 | [Competition between Electron–Phonon and Spin–Phonon Interaction on the Band Gap and Phonon Spectrum in Magnetic Semiconductors](https://doi.org/10.3390/app14051686)  | `phonon-c25cbada5385` | [1](../../../pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | 2024 | [Composition-Dependent Phonon and Thermodynamic Characteristics of C-Based XxY1−xC (X, Y ≡ Si, Ge, Sn) Alloys](https://doi.org/10.3390/inorganics12040100)  | `phonon-7dca1c62c80a` | — |
 | 2024 | [Controlled Phonon Transport via Chemical Bond Stretching and Defect Engineering: The Case Study of Filled β-Mn-Type Phases](https://doi.org/10.1021/acs.inorgchem.4c02562)  | `phonon-f5f944aa3324` | — |
 | 2024 | [Controlling Ultrafast Magnetization Dynamics via Coherent Phonon Excitation in a Ferromagnet Monolayer](https://doi.org/10.1021/acs.nanolett.4c02325)  | `phonon-51254da2aff2` | — |
