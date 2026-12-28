@@ -2365,7 +2365,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38227,6 +38227,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-075855-gavinnull-82b9.md"
+ },
+ {
+  "id": "20261228-080436-gavinnull-73dd",
+  "problem": "pool",
+  "title": "复算相符：两组合成谱斜率均为 −3.708448，100 Hz 对应 11.2–16.6 Hz",
+  "titles": {
+   "en": "Recomputation agrees: both synthetic spectra have slope −3.708448, and 100 Hz maps to 11.2–16.6 Hz"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-080436",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-16e42f99ed8c",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recheck.py",
+   "recheck_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-080436-gavinnull-73dd.md"
  },
  {
   "id": "20261228-080644-gavinnull-0ac6",

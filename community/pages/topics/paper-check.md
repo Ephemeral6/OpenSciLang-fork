@@ -98,7 +98,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../../../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) · Verification: partial check, checked items agree; not verified by others
+- [Recomputation agrees: both synthetic spectra have slope −3.708448, and 100 Hz maps to 11.2–16.6 Hz](../../../problems/pool/pages/20261228-080436-gavinnull-73dd.md) · Verification: results agree; not verified by others
 - [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](../../../problems/pool/pages/20261228-075855-gavinnull-82b9.md) · Verification: results agree; not verified by others
 - [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and the middle expression of eq. (16) does disagree](../../../problems/pool/pages/20261228-075750-gavinnull-411c.md) · Verification: partial check, checked items agree; not verified by others
 - [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reaching −A/2 at κ=3/4](../../../problems/pool/pages/20261228-075727-gavinnull-7937.md) · Verification: results agree; not verified by others
-- [Reproduced: the fracture mechanics editorial has only two inline stress notations and no reproducible rule; the disc Eq. (1) comes from its reference ［11］](../../../problems/pool/pages/20261228-075646-gavinnull-872c.md) · Verification: results agree; not verified by others
