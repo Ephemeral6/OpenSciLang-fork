@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Advanced Photovoltaic Technologies and Intelligent Integration in Solar Photovoltaic and Photovoltaic–Thermal Systems: A Materials Innovation Perspective](https://doi.org/10.3390/en19102441)  | `photovoltaic-88d57e9c1b70` | [1](../../../pool/pages/legacy-65c586723242.zh.md) |
+| 2026 | [Advanced Photovoltaic Technologies and Intelligent Integration in Solar Photovoltaic and Photovoltaic–Thermal Systems: A Materials Innovation Perspective](https://doi.org/10.3390/en19102441)  | `photovoltaic-88d57e9c1b70` | [1](../../../pool/pages/20261228-094359-gavinnull-da67.zh.md) [2](../../../pool/pages/legacy-65c586723242.zh.md) |
 | 2024 | [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551)  | `photovoltaic-218f3582086d` | [1](../../../pool/pages/20261227-022855-ephemeral6-fd4f.zh.md) [2](../../../pool/pages/legacy-1bf947d3cd92.zh.md) [3](../../../pool/pages/verify-7-pv-yield.zh.md) |
 | 2024 | [Wall Shading Losses of Photovoltaic Systems](https://doi.org/10.3390/en17205089)  | `photovoltaic-14958c63016d` | [1](../../../paper-check/pages/20261226-175029-ephemeral6-226d.zh.md) [2](../../../paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md) [3](../../../pool/pages/20261228-081206-gavinnull-a322.zh.md) [4](../../../pool/pages/legacy-b5d7f18ea6b2.zh.md) |
 | 2023 | [Irradiance and cloud optical properties from solar photovoltaic systems](https://doi.org/10.5194/amt-16-4975-2023)  | `photovoltaic-3420dc37af8f` | [1](../../../pool/pages/legacy-03fc4294fe54.zh.md) |

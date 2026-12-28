@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: the 30% from [120] is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](pages/20261228-094359-gavinnull-da67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
 | [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](pages/20261228-094023-gavinnull-08f3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:40 |
 | [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](pages/20261228-093335-gavinnull-85ac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:33 |
 | [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](pages/20261228-093158-gavinnull-d137.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:31 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Confirmed: FC 95% intervals for n=4 are [1.37, 9.76] and [0, 5.76]](pages/20261228-090527-gavinnull-3e38.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:05 |
 | [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](pages/20261228-090456-gavinnull-825c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
 | [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](pages/20261228-090430-gavinnull-28c0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
-| [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ_II at 3 GeV is 1.0128×10⁻¹²](pages/20261228-090051-gavinnull-0e01.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:00 |
 
 ## Participate
 

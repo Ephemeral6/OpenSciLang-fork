@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (308)
+## 别人如何回应我的工作 (309)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核一致：［120］ 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](../problems/pool/pages/20261228-094359-gavinnull-da67.zh.md) | 验证 (部分核验，已核内容一致) | [引文中最高 30% 的增益指最优条件下的发电量](../problems/pool/pages/legacy-65c586723242.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：P 窗时延下 Eq.19 的 1e-15 下限使米制 q ≥ 5.5 无定义，厘米制全部保留](../problems/pool/pages/20261228-093335-gavinnull-85ac.zh.md) | 验证 (部分核验，已核内容一致) | [合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留](../problems/pool/pages/legacy-4c1f0f4b1fb7.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：137 行中 23/22 行不相容，季总量 74448,1 对月合计 7448,11](../problems/pool/pages/20261228-093158-gavinnull-d137.zh.md) | 验证 (部分核验，已核内容一致) | [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../problems/pool/pages/legacy-bac4b15aad4d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：三天各 10 mm 改为一天 30 mm，饱和响应下 γ 由 3/40 降至 3/80](../problems/pool/pages/20261228-092828-gavinnull-74c4.zh.md) | 验证 (部分核验，已核内容一致) | [五天累计同为 30 mm 的合成算例中，降水由三天均摊改为一天集中时，饱和响应下的 γ 从 3/40 降至 3/80，线性响应下则不变](../problems/pool/pages/legacy-c979727c2344.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：该 AOD 论文未写波长和留出分组，42.167% 是验证集降幅](../problems/pool/pages/20261228-092810-gavinnull-27da.zh.md) | 验证 (结果一致) | [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：整段正仿射变换并重算极值后，式 (4)–(6) 的 SWI 不变，附件示例相符](../problems/pool/pages/20261228-092657-gavinnull-763f.zh.md) | 验证 (结果一致) | [对整段输入做正斜率仿射变换，重新计算极值且不裁剪，土壤水分指数保持不变](../problems/pool/pages/legacy-1fc986f87dd5.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -255,7 +255,7 @@
 - [综述用前一夜的基础温度定义白天海温异常](../problems/pool/pages/legacy-f7559f30ae6a.zh.md)（部分核验，已核内容一致）
 - [由实度和弦长反推两组风洞试验的叶片半径](../problems/pool/pages/legacy-96c790ebebd3.zh.md)（未经他人验证）
 - [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md)（未经他人验证）
-- [引文中最高 30% 的增益指最优条件下的发电量](../problems/pool/pages/legacy-65c586723242.zh.md)（未经他人验证）
+- [引文中最高 30% 的增益指最优条件下的发电量](../problems/pool/pages/legacy-65c586723242.zh.md)（部分核验，已核内容一致）
 - [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](../problems/pool/pages/legacy-e42340a01de6.zh.md)（部分核验，已核内容一致）
 - [产量下降时，单年回收模型的份额可达 101/11](../problems/pool/pages/legacy-a29dadb46b71.zh.md)（未经他人验证）
 - [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md)（未经他人验证）
