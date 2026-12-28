@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "statement": "令 F 为速率平方与当地圆速平方之比，z 和 q 为单位半径与单位速度的视线分量，c 为二者内积。则开普勒轨道偏心率向量的视线分量是 F(z−cq)−z。",
+  "source": {
+    "url": "https://arxiv.org/abs/2508.11996v6",
+    "version": "v6",
+    "locator": "Chae 第 2 节第 5–13 式的轨道方向和速率。本文用偏心率向量改写相角条件。"
+  },
+  "assumptions": [
+    "以相同的视线正向、同一正引力参数和相对速度方向计算，所有输入量均无量纲。",
+    "两单位向量不共线，轨道束缚，两个视线分量和内积几何相容。"
+  ],
+  "falsifier": "若对一组可实现的单位向量按叉积定义得到的偏心率向量视线分量与公式不同，等式即不成立。",
+  "limitations": [
+    "仅检验向量恒等式，不验归档方式、所占概率或分组结论。"
+  ],
+  "method": {
+    "name": "偏心率向量的视线分量",
+    "description": "从半径方向的视线分量减去内积乘速度方向的视线分量，乘以速率平方比，再减去半径方向的视线分量。",
+    "variables": {
+      "f": {
+        "type": "rational",
+        "unit": "1",
+        "description": "速率平方与当地圆速平方之比"
+      },
+      "z": {
+        "type": "rational",
+        "unit": "1",
+        "description": "单位半径的视线分量"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "单位半径与单位速度的内积"
+      },
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "单位速度的视线分量"
+      }
+    },
+    "domain": "f > 0 and f < 2 and z >= -1 and z <= 1 and q >= -1 and q <= 1 and c > -1 and c < 1 and (c-z*q)**2 <= (1-z**2)*(1-q**2)",
+    "expression": "f*(z-c*q)-z",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "inward",
+      "kind": "positive",
+      "inputs": {
+        "f": 1,
+        "z": "-3/5",
+        "c": "-7/25",
+        "q": "-3/5"
+      },
+      "expected": "-21/125"
+    },
+    {
+      "name": "boundary",
+      "kind": "negative",
+      "inputs": {
+        "f": "25/32",
+        "z": "-3/5",
+        "c": "-7/25",
+        "q": "-3/5"
+      },
+      "expected": 0
+    },
+    {
+      "name": "lower speed",
+      "kind": "example",
+      "inputs": {
+        "f": "1/2",
+        "z": "-3/5",
+        "c": "-7/25",
+        "q": "-3/5"
+      },
+      "expected": "27/125"
+    },
+    {
+      "name": "reflection",
+      "kind": "example",
+      "inputs": {
+        "f": 1,
+        "z": "3/5",
+        "c": "-7/25",
+        "q": "3/5"
+      },
+      "expected": "21/125"
+    },
+    {
+      "name": "in plane",
+      "kind": "example",
+      "inputs": {
+        "f": 1,
+        "z": 0,
+        "c": "4/5",
+        "q": "3/5"
+      },
+      "expected": "-12/25"
+    },
+    {
+      "name": "orthogonal",
+      "kind": "example",
+      "inputs": {
+        "f": "3/4",
+        "z": "-4/5",
+        "c": 0,
+        "q": "-3/5"
+      },
+      "expected": "1/5"
+    },
+    {
+      "name": "incompatible",
+      "kind": "invalid",
+      "inputs": {
+        "f": 1,
+        "z": "9/10",
+        "c": 0,
+        "q": "9/10"
+      }
+    },
+    {
+      "name": "escape",
+      "kind": "invalid",
+      "inputs": {
+        "f": 2,
+        "z": 0,
+        "c": "3/5",
+        "q": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略速度方向",
+      "expression": "f*z-z"
+    },
+    {
+      "name": "忽略半径项",
+      "expression": "f*(z-c*q)"
+    },
+    {
+      "name": "相反视线",
+      "expression": "z-f*(z-c*q)"
+    }
+  ]
+}
