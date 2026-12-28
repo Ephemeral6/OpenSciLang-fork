@@ -1,0 +1,8 @@
+theory Omega = 1.0625  17/16 = 1.0625
+(a) OA-lattice, eps=0.1: R0=0.500000 Rmin=0.500000 Rmax=0.500000 Omega_fit=1.0625000000 Omega_endpoints=1.0625000000 indiv_mean=1.0250000000 indiv_range=[1.019840,1.028803] pred=1.0625000000 diff=-7.04e-14
+(neg1) eps=0: R0=0.500000 Rmin=0.500000 Rmax=0.500000 Omega_fit=1.0000000000 Omega_endpoints=1.0000000000 indiv_mean=1.0000000000 indiv_range=[1.000000,1.000000] pred=1.0000000000 diff=-3.33e-16
+(neg2) middle-expression prediction: Omega = 1.0, dR/dt(0) = 0.0018750000000000004
+(b) iid seed 0: R0=0.518450 Rmin=0.489140 Rmax=0.521479 Omega_fit=1.0628111034 Omega_endpoints=1.0628044114 indiv_mean=1.0256758328 indiv_range=[1.020494,1.029250] pred=1.0634395410 diff=-6.28e-04
+(b) iid seed 1: R0=0.487337 Rmin=0.487183 Rmax=0.504422 Omega_fit=1.0622525604 Omega_endpoints=1.0622485661 indiv_mean=1.0245607925 indiv_range=[1.019450,1.028466] pred=1.0618748676 diff=3.78e-04
+(b) iid seed 2: R0=0.530071 Rmin=0.509844 Rmax=0.546111 Omega_fit=1.0638485284 Omega_endpoints=1.0638220945 indiv_mean=1.0278514409 indiv_range=[1.022230,1.030972] pred=1.0640487736 diff=-2.00e-04
+(c) gamma=0.01: R(0)=0.50000 R(50)=0.29713 R(100)=0.19739 ; OA pred R(50)=0.30327 R(100)=0.18394
