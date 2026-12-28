@@ -37,7 +37,7 @@
 
 **可以继续做**　对照《甲骨文合集释文》中的 H7006 和 H7007，记录编者在两片上怎样读“帚”，在 H7007 上是否把“帚不”连读。
 
-[原记录](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
+[原记录](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
 
 ### [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)
 
@@ -50,9 +50,10 @@
 ## 正在征集和待核查的问题
 
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 已验证，结果一致
-- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 已验证，结果一致
+- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 未经他人验证
 - [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) · 已验证，结果一致
 - [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md) · 验证：结果一致；未经他人验证，依据待复查
+- [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md) · 验证：结果一致；已验证，结论有分歧
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧
 - [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
@@ -64,8 +65,8 @@
 
 ## 最近更新
 
+- [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../../../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) · 验证：部分一致；未经他人验证
 - [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../../../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../../../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) · 验证：结果一致；未经他人验证
 - [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
 - [复算一致：两字无同片、分属两批，扎堆名单逐项重现；“都在 8000 段”指扎堆段](../../../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.zh.md) · 验证：结果一致；未经他人验证
-- [复算一致：66 片中 32 片、334 字中第一；严格窄框架下 22 片，与另一字并列第一](../../../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.zh.md) · 验证：结果一致；未经他人验证

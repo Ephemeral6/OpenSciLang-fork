@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-27 · [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

@@ -37,7 +37,7 @@ Only H7007 and H2835 contain 帚不 in this corpus. Both have a verb next, leavi
 
 **Try next**　Compare H7006 and H7007 in Jiaguwen Heji Shiwen. Note how the editors read 帚 on each piece and whether they group 帚不 together on H7007.
 
-[Record](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · verified, results agree · [Source 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
+[Record](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others · [Source 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
 
 ### [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
 
@@ -50,9 +50,10 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 ## Open calls and checks
 
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree
-- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · verified, results agree
+- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others
 - [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · verified, results agree
 - [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](../../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.md) · Verification: results agree; not verified by others; evidence needs review
+- [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Verification: results agree; verified, conclusions differ
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
 - [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
@@ -64,8 +65,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](../../../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) · Verification: results partly agree; not verified by others
 - [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a single permutation does not guarantee C ＜ U in all 8 cells](../../../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.md) · Verification: results agree; not verified by others
 - [Verification agrees: under every unit rule 2lep3 is first, 般 and 乘 are in the top 6, and 占曰 cannot be removed](../../../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.md) · Verification: results agree; not verified by others
 - [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
 - [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster…](../../../problems/oracle-bones/pages/20261227-120713-gavinnull-cb92.md) · Verification: results agree; not verified by others
-- [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](../../../problems/oracle-bones/pages/20261227-112001-gavinnull-ffca.md) · Verification: results agree; not verified by others

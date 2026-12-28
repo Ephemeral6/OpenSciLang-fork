@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 20 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 11 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 10 records
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 19 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 19 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 11 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 44 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) · Verification: results partly agree; not verified by others
 - 2026-12-27 · [Check agrees: open texts indeed contain only the form of the peak formula and 11.5, no slope; the subscription originals match the 98f4 transcription](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a single permutation does not guarantee C ＜ U in all 8 cells](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (304)
+## How I helped others (306)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of t…](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) | verification (results partly agree) | [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; …](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) |
+| [UknownPerson](uknownperson.md) | [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of t…](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) | citation | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's …](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: open texts indeed contain only the form of the peak formula and 11.5, no sl…](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.md) | verification (results agree) | [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its l…](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) |
 | [dainuofei](dainuofei.md) | [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identica…](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) | verification (results agree) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) |
 | [dainuofei](dainuofei.md) | [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cas…](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.md) | verification (results agree) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) |
-| [Ephemeral6](ephemeral6.md) | [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a sing…](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.md) | verification (results agree) | [Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-…](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) |
-| [Ephemeral6](ephemeral6.md) | [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces indepe…](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) | verification (results agree) | [Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -374,3 +374,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.md) (Verification: results agree; not verified by others)
 - [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) (Verification: results agree; not verified by others)
 - [Check agrees: open texts indeed contain only the form of the peak formula and 11.5, no slope; the subscription originals match the 98f4 transcription](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.md) (Verification: results agree; not verified by others)
+- [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) (Verification: results partly agree; not verified by others)

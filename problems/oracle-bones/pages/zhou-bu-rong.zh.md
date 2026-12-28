@@ -77,6 +77,8 @@ python3 problems/oracle-bones/files/zhou-bu-rong/compare.py
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](20261224-151743-uknownperson-b1dc.zh.md)
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](20261226-063733-gavinnull-7084.zh.md)
 
+直接和间接引用的结果中，有 1 条未经他人验证。
+
 ## 验证记录
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
@@ -186,7 +188,7 @@ python3 problems/oracle-bones/files/zhou-bu-rong/compare.py
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/oracle-bones/files/zhou-bu-rong/compare.py
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”（UknownPerson，已验证，结果一致）
+- 上级记录：H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”（UknownPerson，未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md
   研究过程：接前人记录的“下一步”（查 H7007 里的“帚”是谁）。 1. 写小程序数 `data/corpus.json` 里的“帚”：共 178 次，后面最常跟的是“好”（60 次）、“妌”（12 次）、“井”（10 次），这些像“帚某”这样的称呼。后面是“不”的只有 2 次（H7007、H2835）。 2. 用 `usage.py` 和自己写的查询读了 H6996、H6997、H7002、H7003、H7005 到 H7009、H2835，以及 `find 望乘帚`、`find 望乘歸`。 3. …
   依据：- H7007「辛巳卜□帚不戎于[7b9lf]」：可以读成“帚不（人名）戎于大嘴怪”，也可以读成“帚，不（要）戎于大嘴怪” - H2835「貞帚不往□」：同样是“帚不”后面接动作，所以“帚不”是称呼的读法不能排除 - H7006「□卜王羴□帚允其戎」：这里“帚”后面直接是“允”，不像“帚某”的称呼；它和羴、戎出现在同一条里 - H32896「丁未貞王其令望乘帚其告于祖乙一」：“帚”在“令望乘”后面，像一个动作，不像人名或称呼 - H7008「□王貞[7b9lf]弗戎于光」：全部资料里“戎于”只…

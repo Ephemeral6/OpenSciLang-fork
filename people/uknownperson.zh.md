@@ -36,11 +36,11 @@
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) | 引用 | [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：间距 0.9822 时单中心份额可低于 HCP（已证明），另以自建构型独立重现](../problems/crystals/pages/20261227-151535-gavinnull-15c6.zh.md) | 验证 (结果一致) | [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) | 引用 | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](../problems/paper-check/pages/20261227-144443-gavinnull-4526.zh.md) | 验证 (结果一致) | [由图 9 算得的 TSS 为 0.98，正文为 0.97](../problems/paper-check/pages/verify-0-transit-tss.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261227-144320-gavinnull-267a.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -223,7 +223,7 @@
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md)（研究中）；他人的后续研究：[四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md)、[“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md)、[重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)、[重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md)、[数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md)
 - [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)（已验证，结果一致）
 - [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md)（已验证，结论有分歧）
-- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)（已验证，结果一致）；他人的后续研究：[H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md)、[复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)、[复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md)
+- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)（未经他人验证）；他人的后续研究：[H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md)、[306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md)、[复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)、[复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md)
 - [专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片](../problems/oracle-bones/pages/20261224-154630-uknownperson-aeb7.zh.md)（已验证，结果一致）
 - [旧测试：比较前后各两个字，2400 题答对 2070 题（86%）](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.zh.md)（已验证，结果一致）
 - [哪种根据用法识字的方法正确率最高？](../problems/oracle-bones/pages/best-reader.zh.md)（已有更新版本）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md)、[复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)、[整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)

@@ -30,17 +30,17 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (190)
+## 别人如何回应我的工作 (191)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) | 验证 (部分一致) | [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md) | 验证 (结果一致) | [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md) | 验证 (结果一致) | [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.zh.md) | 验证 (结果一致) | [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md) | 验证 (结果一致) | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md) | 验证 (结果一致) | [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.zh.md) |
 
-## 我帮到了谁 (233)
+## 我帮到了谁 (232)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -296,7 +296,7 @@
 - [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)（已解决）；他人的后续研究：[让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)、[Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md)、[换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)、[给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md)、[从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md)
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)（研究中）；他人的后续研究：[复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md)
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)（研究中）；他人的后续研究：[CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)
-- [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md)（验证：结果一致；未经他人验证）
+- [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md)（验证：结果一致；已验证，结论有分歧）
 - [数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md)（验证：结果一致；未经他人验证）
 - [“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物](../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.zh.md)（验证：结果一致；未经他人验证）
 - [原记录数出的 24 处能重现，它和 32 的差别来自“隔几项”和“按条还是按字位数”](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.zh.md)（验证：结果一致；未经他人验证）

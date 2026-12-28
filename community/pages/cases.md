@@ -71,7 +71,7 @@ Only H7007 and H2835 contain 帚不 in this corpus. Both have a verb next, leavi
 
 **Next step**　Compare H7006 and H7007 in Jiaguwen Heji Shiwen. Note how the editors read 帚 on each piece and whether they group 帚不 together on H7007.
 
-[Record](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
+[Record](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others · [Source 1](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
 
 ### After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?
 
@@ -85,6 +85,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 - [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.md) · Verification: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
+- [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Verification: results agree; verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?

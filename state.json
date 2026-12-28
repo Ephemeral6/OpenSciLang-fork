@@ -10130,10 +10130,10 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/oracle-bones/entries/20261224-151743-uknownperson-b1dc.md"
  },
  {
@@ -18362,7 +18362,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 0,
+  "unchecked": 1,
   "files": [
    "boxes.tsv",
    "compare.py"
@@ -20154,7 +20154,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 0,
+  "unchecked": 1,
   "files": [
    "check.py",
    "table.tsv"
@@ -21115,7 +21115,7 @@
   ],
   "about": "20261224-151743-uknownperson-b1dc",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "zhou_count.py"
@@ -28288,7 +28288,7 @@
   "about": "20261226-122413-gavinnull-7de1",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 0,
+  "unchecked": 1,
   "files": [
    "boxes-output.txt",
    "criteria.md",
@@ -33889,5 +33889,33 @@
   "files": [],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261227-161917-gavinnull-313b.md"
+ },
+ {
+  "id": "20261228-014431-gavinnull-a348",
+  "problem": "oracle-bones",
+  "title": "306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立",
+  "titles": {
+   "en": "All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-014431",
+  "up": "oracle-bones",
+  "uses": [
+   "20261226-150418-ephemeral6-306e",
+   "20261224-151743-uknownperson-b1dc"
+  ],
+  "about": "20261226-150418-ephemeral6-306e",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "recheck.py",
+   "recheck_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261228-014431-gavinnull-a348.md"
  }
 ]
