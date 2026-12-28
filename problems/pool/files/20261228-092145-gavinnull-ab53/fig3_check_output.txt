@@ -1,0 +1,35 @@
+== 1. text-only sign test ==
+geo = rel + VLM: implied Incheon rel = 3.88, Jeju geo = 4.04; consistent with 'Jeju highest rel' and 'Incheon highest geo': True
+geo = rel - VLM: implied Incheon rel = 7.52, Jeju geo = 7.16; consistent with 'Jeju highest rel' and 'Incheon highest geo': False
+== 2. Figure 3 digitisation ==
+rel gridline values kept: [10, 8, 6, 4, 2, 0, -2, -4, -6] dropped rows: [153.5]
+rel: 9 gridlines, -14.851 mm/yr per 1000 px, max grid residual 0.007
+vlm gridline values kept: [10, 8, 6, 4, 2, 0, -2, -4, -6] dropped rows: [1334.0, 1543.0]
+vlm: 9 gridlines, -14.848 mm/yr per 1000 px, max grid residual 0.008
+geo gridline values kept: [10, 8, 6, 4, 2, 0, -2, -4, -6] dropped rows: [2387.0, 2514.5]
+geo: 9 gridlines, -14.636 mm/yr per 1000 px, max grid residual 0.012
+station     rel    VLM     T3    geo  rel+VLM  rel-VLM
+Incheon    3.91   1.82   1.82   5.71     5.72     2.09
+Mokpo      3.65  -1.39  -1.39   2.26     2.26     5.04
+Jeju       5.64  -1.56  -1.56   4.07     4.08     7.20
+Yeosu      2.12   2.17   2.17   4.26     4.29    -0.05
+Busan      2.61   0.27   0.27   2.88     2.88     2.34
+Ulsan      3.60   0.10   0.10   3.69     3.70     3.50
+Mukho      3.00   0.67   0.68   3.67     3.67     2.32
+max |geo-(rel+VLM)| = 0.03; max |geo-(rel-VLM)| = 4.31
+rank by rel: ['Jeju', 'Incheon', 'Mokpo', 'Ulsan', 'Mukho', 'Busan', 'Yeosu']
+rank by geo: ['Incheon', 'Yeosu', 'Jeju', 'Ulsan', 'Mukho', 'Busan', 'Mokpo']
+== 3a. Table 2 (exact fractions) ==
+whole 2024+GIA = 3.58 (table 3.58); change = 0.8451% (table 0.85)
+A     2024+GIA = 3.77 (table 3.77); change = 2.4457% (table 2.45)
+B     2024+GIA = 3.51 (table 3.51); change = 2.9326% (table 2.93)
+C     2024+GIA = 4.60 (table 4.60); change = 10.8434% (table 10.84)
+D     2024+GIA = 3.24 (table 3.24); change = -1.8182% (table -1.82)
+== 3b. Table 3 ALT-TG significance, |VLM| > 1.96 sigma ==
+Incheon  +1.82 [+0.66, +2.98] -> uplift
+Mokpo    -1.39 [-2.41, -0.37] -> subsidence
+Jeju     -1.56 [-2.44, -0.68] -> subsidence
+Yeosu    +2.17 [+1.31, +3.03] -> uplift
+Busan    +0.27 [-0.38, +0.92] -> no trend
+Ulsan    +0.10 [-0.66, +0.86] -> no trend
+Mukho    +0.68 [-0.34, +1.70] -> no trend
