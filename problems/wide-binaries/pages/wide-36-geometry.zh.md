@@ -97,6 +97,7 @@ python plot.py out geometry.png
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化](wide-36-marginal.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 13:44 |
+| [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](wide-36-members.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 05:45 |
 
 ## 参与
 

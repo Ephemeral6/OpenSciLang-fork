@@ -97,6 +97,7 @@ Using the celestial north pole for deprojection and the primary sight line for r
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](wide-36-marginal.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 13:44 |
+| [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](wide-36-members.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 05:45 |
 
 ## Participate
 

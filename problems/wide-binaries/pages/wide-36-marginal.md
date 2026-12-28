@@ -140,6 +140,10 @@ At exact projected separation with aligned sight lines and both roots within the
 
 Results cited directly or indirectly that have not been verified by others: 1.
 
+## Cited by
+
+- [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](wide-36-members.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

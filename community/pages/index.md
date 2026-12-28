@@ -109,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
 - 2026-12-28 · [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](../../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: problem solved; not verified by others; evidence needs review
 - 2026-12-27 · [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](../../problems/wide-binaries/pages/wide-36-marginal.md) · not verified by others
-- 2026-12-27 · [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

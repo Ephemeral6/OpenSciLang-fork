@@ -35907,6 +35907,51 @@
   "path": "problems/pool/entries/20261228-054437-gavinnull-b35e.md"
  },
  {
+  "id": "wide-36-members",
+  "problem": "wide-binaries",
+  "title": "两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统",
+  "titles": {
+   "en": "Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-054509",
+  "up": "wide-36-geometry",
+  "uses": [
+   "wide-36-geometry",
+   "wide-36-marginal"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "claim.json",
+   "counts.csv",
+   "crossings.csv",
+   "effects.csv",
+   "extract.py",
+   "groups.csv",
+   "measure.py",
+   "member_data.py",
+   "members.png",
+   "membership.csv",
+   "noise.csv",
+   "order.csv",
+   "perturb.py",
+   "plot.py",
+   "quadrature.py",
+   "ranks.csv",
+   "ranks.py",
+   "scores.csv",
+   "splits.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-36-members.md"
+ },
+ {
   "id": "20261228-055027-gavinnull-555b",
   "problem": "pool",
   "title": "复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现",

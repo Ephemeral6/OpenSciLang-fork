@@ -44,6 +44,7 @@ Specify the catalog version, pair IDs, mass source, distance and velocity units,
 
 - Does reprojection miss the input separation by over 5%? · [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](pages/wide-36-geometry.md)
 - Prior weight ratio for two orbits after eliminating semimajor axis · [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](pages/wide-36-marginal.md)
+- Squared ratio of relative speed to Newtonian escape speed at projected separation · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](pages/wide-36-members.md)
 - Tail bound with a limited outward rise in log-axis density · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](pages/wide-all-e-tail.md)
 - Joint feasibility of two velocities and their difference · [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](pages/wide-rv-epochs.md)
 
@@ -59,9 +60,9 @@ graph LR
   e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 6"]
   e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 4"]
   e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 2"]
-  e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 1"]
+  e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 2"]
   e7["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 0"]
-  e8["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 47"]
+  e8["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 48"]
   e9["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 13"]
   e10["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 0"]
   e11["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
@@ -125,6 +126,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](pages/wide-36-members.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 05:45 |
 | [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](pages/20261228-023421-gavinnull-c497.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:34 |
 | [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin verdicts and the mixture lower bound](pages/20261228-014136-gavinnull-0eaa.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 01:41 |
 | [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](pages/20261227-155114-gavinnull-9533.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:51 |
@@ -144,7 +146,6 @@ The following results are cited by other records but have not been verified by o
 | [Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold](pages/20261227-022550-gavinnull-00f2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 | [Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)](pages/20261227-022517-gavinnull-12c9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 | [Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair](pages/20261227-022452-gavinnull-d609.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
-| [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](pages/20261227-021447-ephemeral6-78cc.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
 
 ## Participate
 

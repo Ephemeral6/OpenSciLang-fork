@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 3 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 4 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
 - 2026-12-27 · [在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化](../problems/wide-binaries/pages/wide-36-marginal.zh.md) · 未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](../problems/color-categories/pages/color-donor-mix.zh.md) · 未经他人验证
-- 2026-12-27 · [随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型](../problems/color-categories/pages/color-donor-count.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -369,3 +369,4 @@
 - [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md)（未经他人验证）
 - [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../problems/wide-binaries/pages/wide-36-geometry.zh.md)（未经他人验证）
 - [在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化](../problems/wide-binaries/pages/wide-36-marginal.zh.md)（未经他人验证）
+- [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../problems/wide-binaries/pages/wide-36-members.zh.md)（未经他人验证）
