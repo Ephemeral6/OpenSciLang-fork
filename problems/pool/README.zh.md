@@ -58,14 +58,15 @@
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 19 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
-| [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 36 |
+| [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 116 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 113 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](pages/20261228-084624-gavinnull-2a63.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:46 |
 | [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](pages/20261228-084408-gavinnull-7da8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:44 |
 | [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](pages/20261228-084356-gavinnull-8f77.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](pages/20261228-084326-gavinnull-77e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
@@ -79,13 +80,12 @@
 | [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](pages/20261228-082817-gavinnull-e9bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:28 |
 | [复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符](pages/20261228-082629-gavinnull-4857.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:26 |
 | [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](pages/20261228-082327-gavinnull-f87e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
+| [复核成立：六个精确 j/f 值、式 (6) 量纲问题与百分比均可独立复现](pages/20261228-082118-gavinnull-43fb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:21 |
 | [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](pages/20261228-081858-gavinnull-b345.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:18 |
 | [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](pages/20261228-081702-gavinnull-0fc8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:17 |
 | [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ = 1 或碰撞前已达标](pages/20261228-081654-gavinnull-b055.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:16 |
 | [复核相符：只翻转 L4 胶侧应变符号，差分输出由 39.2 变为 159.8 µε](pages/20261228-081550-gavinnull-1035.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:15 |
 | [复核一致：太阳在墙侧时地面点遮挡与式 (12) 等价，抬高测点后误报遮挡](pages/20261228-081206-gavinnull-a322.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:12 |
-| [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](pages/20261228-081012-gavinnull-45b6.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:10 |
-| [复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度](pages/20261228-080805-gavinnull-61c4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:08 |
 
 ## 参与
 

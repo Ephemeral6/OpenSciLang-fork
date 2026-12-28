@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude](../../problems/pool/pages/20261228-084624-gavinnull-2a63.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../../problems/pool/pages/20261228-084408-gavinnull-7da8.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](../../problems/pool/pages/20261228-084356-gavinnull-8f77.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
 - 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

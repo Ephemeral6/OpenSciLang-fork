@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:35 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 08:35 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kepler-model/same-center-boundary.json)。
 
@@ -55,6 +55,12 @@
   - [开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核](legacy-7ad0c37f4ba7.zh.md)
 - 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b1836bb0a992/original.json)
   - [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [一致：JPL Table 1 八颗行星 T²/a³ 在 1 的 ±0.13% 内，月球套用太阳常数差 574 倍](20261228-061443-gavinnull-06a8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
 
 ## 参与
 

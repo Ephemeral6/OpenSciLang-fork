@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 196 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 51 records
+- [Paper checks](../problems/paper-check/README.md) · 199 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 12 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude](../problems/pool/pages/20261228-084624-gavinnull-2a63.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../problems/pool/pages/20261228-084408-gavinnull-7da8.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](../problems/pool/pages/20261228-084356-gavinnull-8f77.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) · Verification: results partly agree; not verified by others
-- 2026-12-28 · [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a difference of 0.12 percentage points](../problems/pool/pages/20261228-083822-gavinnull-3a52.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (417)
+## How I helped others (427)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak…](../problems/pool/pages/20261228-084624-gavinnull-2a63.md) | verification (results agree) | [Two instruments detect vibration near 0.30 Hz. Matching spectral peaks and high correlati…](../problems/pool/pages/legacy-36f4513e650a.md) |
 | [UknownPerson](uknownperson.md) | [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../problems/pool/pages/20261228-084408-gavinnull-7da8.md) | verification (results agree) | [Changing surface albedo from 1/5 to 8/25 raises the worst aerosol optical depth error fro…](../problems/pool/pages/legacy-d3ebb1a9c2b9.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of…](../problems/pool/pages/20261228-084356-gavinnull-8f77.md) | verification (partial check, checked items agree) | [Substituting ordinary frequency for angular frequency would underestimate the classical p…](../problems/pool/pages/legacy-7252d5ca454e.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a…](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) | verification (partial check, checked items agree) | [The coating study labels a resistivity unit as conductivity. Recalculating the Seebeck co…](../problems/pool/pages/legacy-7231c955a716.md) |
 | [Ephemeral6](ephemeral6.md) | [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq…](../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) | verification (results partly agree) | [After unit conversion, 25 of 30 complete thermoelectric rows reproduce the reported power…](../problems/pool/pages/legacy-4d351d70de39.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a diff…](../problems/pool/pages/20261228-083822-gavinnull-3a52.md) | verification (results agree) | [Oppositely poled regions differ in strain by 0.12 percentage points. Measurements at diff…](../problems/pool/pages/legacy-2d8bccab471a.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -449,7 +449,14 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Node condition for two positive resistors in parallel verified: the 531 integer pairs, 6 V vs 27 V, and the short-circuit cases all reproduce](../problems/pool/pages/20261228-055121-gavinnull-8c99.md) (Verification: partial check, checked items agree; not verified by others)
 - [Hooke's 1678 text on pp. ［1］–［4］ on the proportion, the zero and the scope agrees with the original record](../problems/pool/pages/20261228-055124-gavinnull-53bc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Agrees: Kirchhoff's laws are on pp. 513–514 of Annalen vol. 64; Fig. 4 bridge numbers reproduce](../problems/pool/pages/20261228-055457-gavinnull-6bd8.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification agrees: the source quotations for the three premises of the odd-number law and all numbers in the four counterexamples reproduce](../problems/pool/pages/20261228-055654-gavinnull-817a.md) (Verification: results agree; not verified by others)
 - [The A×D deviation range of Boyle's 1662 condensation table, its 5 inconsistent rows and the signs of the rarefaction residuals all reproduce](../problems/pool/pages/20261228-055807-gavinnull-cddb.md) (Verification: partial check, checked items agree; not verified by others)
+- [The half-chord reading of Descartes, its solvability precondition and the 45° total-reflection example reproduce; float counts depend on the platform](../problems/pool/pages/20261228-060310-gavinnull-7205.md) (Verification: results agree; not verified by others)
+- [All four numerical results reproduce under the stated model; with iron's temperature-dependent heat capacity, antimony back-calculates to 440–683 °C](../problems/pool/pages/20261228-060451-gavinnull-c8a0.md) (Verification: partial check, checked items agree; not verified by others)
+- [Recomputation of Coulomb's three torsion-balance trials reproduces independently: the 10.9% deviation, the exponent 1.919 and the corrected ranges all agree](../problems/pool/pages/20261228-060616-gavinnull-4b7d.md) (Verification: results agree; not verified by others)
+- [Holds: the kernel lemmas do not pin voltage; voltage = r gives 30 V instead of 60 V, and three lemmas pin i·r](../problems/pool/pages/20261228-060753-gavinnull-242b.md) (Verification: partial check, checked items agree; not verified by others)
+- [Width constraints reproduce: series output ≤ 510 fits in u16, voltage ≤ 130050 fits in u32](../problems/pool/pages/20261228-061223-gavinnull-a718.md) (Verification: partial check, checked items agree; not verified by others)
+- [Agrees: in JPL Table 1, T²/a³ of the eight planets is within ±0.13% of 1; the solar constant applied to the Moon is off by a factor of 574](../problems/pool/pages/20261228-061443-gavinnull-06a8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](../problems/pool/pages/20261228-061454-gavinnull-5dde.md) (Verification: results agree; not verified by others)
 - [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](../problems/pool/pages/20261228-061638-gavinnull-f9bc.md) (Verification: results agree; not verified by others)
 - [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K＿Ic the failure stress scales as λ^(−1/2)](../problems/pool/pages/20261228-061740-gavinnull-bc8a.md) (Verification: results agree; not verified by others)
@@ -500,6 +507,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](../problems/pool/pages/20261228-075855-gavinnull-82b9.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: both synthetic spectra have slope −3.708448, and 100 Hz maps to 11.2–16.6 Hz](../problems/pool/pages/20261228-080436-gavinnull-73dd.md) (Verification: results agree; not verified by others)
 - [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check agrees: the main paper has no spectral fit window or exponent, the comparison paper explicitly states there is no clear inertial range, and the formula and table recomputations reproduce](../problems/pool/pages/20261228-080711-gavinnull-5716.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation agrees: with modulation parameter 20 and ψ₀=0.3, the phase error at t=2000 is 33.5283 rad](../problems/pool/pages/20261228-080805-gavinnull-61c4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at intermediate pressure drops](../problems/pool/pages/20261228-081012-gavinnull-45b6.md) (Verification: results agree; not verified by others)
 - [Check agrees: for ground points with the sun on the wall side, Eq. (12) matches ray occlusion; for raised points it falsely reports shading](../problems/pool/pages/20261228-081206-gavinnull-a322.md) (Verification: results agree; not verified by others)
@@ -507,6 +515,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verified as consistent: after a pure BGK collision the flux matches the target if and only if τ = 1 or it already matched before the collision](../problems/pool/pages/20261228-081654-gavinnull-b055.md) (Verification: results agree; not verified by others)
 - [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](../problems/pool/pages/20261228-081702-gavinnull-0fc8.md) (Verification: results agree; not verified by others)
 - [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](../problems/pool/pages/20261228-081858-gavinnull-b345.md) (Verification: results agree; not verified by others)
+- [Verification holds: the six exact j/f values, the dimension problem in eq (6) and the percentages all reproduce independently](../problems/pool/pages/20261228-082118-gavinnull-43fb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](../problems/pool/pages/20261228-082327-gavinnull-f87e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation mostly agrees: every number in the summary reproduces, but the original record's reading of the Conclusion 2 formula does not match the paper](../problems/pool/pages/20261228-082629-gavinnull-4857.md) (Verification: results partly agree; not verified by others)
 - [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.md) (Verification: partial check, checked items agree; not verified by others)
@@ -521,3 +530,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](../problems/pool/pages/20261228-084356-gavinnull-8f77.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../problems/pool/pages/20261228-084408-gavinnull-7da8.md) (Verification: results agree; not verified by others)
+- [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude](../problems/pool/pages/20261228-084624-gavinnull-2a63.md) (Verification: results agree; not verified by others)

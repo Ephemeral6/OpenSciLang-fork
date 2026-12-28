@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Ephemeral6 · 12-19 12:00 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 12:00 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbulence-bf66a1f72d6d/hit-scales-no-fit-window.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: Reλ = 70 的湍流谱图未给
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-87cb5e4e1a4a/original.json), 24 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: the main paper has no spectral fit window or exponent, the comparison paper explicitly states there is no clear inertial range, and the formula and table recomputations reproduce](20261228-080711-gavinnull-5716.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:07 |
 
 ## Participate
 

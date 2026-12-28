@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:35 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:35 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/snell-model/sine-lines-domain.json)。
 
@@ -49,6 +49,12 @@
   - [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md)
 - 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cd116c321af1/original.json)
   - [临界角附近的量化与色散](legacy-cd116c321af1.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [笛卡尔半弦读法、有解前提与 45° 全反射例可复现，浮点计数随平台而变](20261228-060310-gavinnull-7205.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:03 |
 
 ## 参与
 

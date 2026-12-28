@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kernel-vacuity-attack/split-voltage-vacuity.json).
 
@@ -83,6 +83,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [When formal assertions pass automatically because their premises do not hold](legacy-de323f48b4aa.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f61afbac5e96/original.json)
   - [Failure of two kinds of physical premise in the voltage model](legacy-bf91c0143051.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Holds: the kernel lemmas do not pin voltage; voltage = r gives 30 V instead of 60 V, and three lemmas pin i·r](20261228-060753-gavinnull-242b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:07 |
 
 ## Participate
 

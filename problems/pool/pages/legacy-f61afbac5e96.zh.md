@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:35 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 08:35 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kernel-vacuity-attack/split-voltage-vacuity.json)。
 
@@ -81,6 +81,12 @@
   - [形式化断言何时因前提不成立而自动通过](legacy-de323f48b4aa.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f61afbac5e96/original.json)
   - [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [一致：内核引理约束不住 voltage，改成 r 时得 30 V 而非 60 V，三条引理可钉死 i·r](20261228-060753-gavinnull-242b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:07 |
 
 ## 参与
 

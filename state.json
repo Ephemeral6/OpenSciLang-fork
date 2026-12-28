@@ -831,7 +831,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -879,7 +879,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -903,7 +903,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -927,7 +927,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -951,7 +951,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -975,7 +975,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -999,7 +999,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -2321,7 +2321,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -2541,7 +2541,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3091,7 +3091,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36651,6 +36651,32 @@
   "path": "problems/pool/entries/20261228-055457-gavinnull-6bd8.md"
  },
  {
+  "id": "20261228-055654-gavinnull-817a",
+  "problem": "pool",
+  "title": "复核一致：奇数律三个前提的原文引文和四组反例数值全部复现",
+  "titles": {
+   "en": "Verification agrees: the source quotations for the three premises of the odd-number law and all numbers in the four counterexamples reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-055654",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-18313c622f38",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-055654-gavinnull-817a.md"
+ },
+ {
   "id": "20261228-055807-gavinnull-cddb",
   "problem": "pool",
   "title": "波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现",
@@ -36728,6 +36754,168 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-thermal-36.md"
+ },
+ {
+  "id": "20261228-060310-gavinnull-7205",
+  "problem": "pool",
+  "title": "笛卡尔半弦读法、有解前提与 45° 全反射例可复现，浮点计数随平台而变",
+  "titles": {
+   "en": "The half-chord reading of Descartes, its solvability precondition and the 45° total-reflection example reproduce; float counts depend on the platform"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-060310",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-84e9de13c0df",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_halfchord.linux.out.txt",
+   "check_halfchord.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-060310-gavinnull-7205.md"
+ },
+ {
+  "id": "20261228-060451-gavinnull-c8a0",
+  "problem": "pool",
+  "title": "四项数值在所设模型下均可复现；计入铁热容随温度变化后锑反推为 440–683 °C",
+  "titles": {
+   "en": "All four numerical results reproduce under the stated model; with iron's temperature-dependent heat capacity, antimony back-calculates to 440–683 °C"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-060451",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-200c5c91c2ac",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cooling_check.py",
+   "cooling_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-060451-gavinnull-c8a0.md"
+ },
+ {
+  "id": "20261228-060616-gavinnull-4b7d",
+  "problem": "pool",
+  "title": "库仑三组扭秤读数复算独立重现：10.9% 偏差、指数 1.919 及修正区间均相符",
+  "titles": {
+   "en": "Recomputation of Coulomb's three torsion-balance trials reproduces independently: the 10.9% deviation, the exponent 1.919 and the corrected ranges all agree"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-060616",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-aa901273198d",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "coulomb_recheck.out",
+   "coulomb_recheck.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-060616-gavinnull-4b7d.md"
+ },
+ {
+  "id": "20261228-060753-gavinnull-242b",
+  "problem": "pool",
+  "title": "一致：内核引理约束不住 voltage，改成 r 时得 30 V 而非 60 V，三条引理可钉死 i·r",
+  "titles": {
+   "en": "Holds: the kernel lemmas do not pin voltage; voltage = r gives 30 V instead of 60 V, and three lemmas pin i·r"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-060753",
+  "up": "pool-classic",
+  "uses": [
+   "archive-ephemeral6-1"
+  ],
+  "about": "legacy-f61afbac5e96",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "recount.out.txt",
+   "recount.py",
+   "voltage_lemmas.out.txt",
+   "voltage_lemmas.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-060753-gavinnull-242b.md"
+ },
+ {
+  "id": "20261228-061223-gavinnull-a718",
+  "problem": "pool",
+  "title": "位宽约束复现一致：串联输出 ≤ 510 放进 u16，电压 ≤ 130050 放进 u32",
+  "titles": {
+   "en": "Width constraints reproduce: series output ≤ 510 fits in u16, voltage ≤ 130050 fits in u32"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-061223",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-18978483edf1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_series_voltage.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-061223-gavinnull-a718.md"
+ },
+ {
+  "id": "20261228-061443-gavinnull-06a8",
+  "problem": "pool",
+  "title": "一致：JPL Table 1 八颗行星 T²/a³ 在 1 的 ±0.13% 内，月球套用太阳常数差 574 倍",
+  "titles": {
+   "en": "Agrees: in JPL Table 1, T²/a³ of the eight planets is within ±0.13% of 1; the solar constant applied to the Moon is off by a factor of 574"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-061443",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-311a2b51e9e1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "extra_check.out",
+   "extra_check.py",
+   "kepler3_check.out",
+   "kepler3_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-061443-gavinnull-06a8.md"
  },
  {
   "id": "20261228-061454-gavinnull-5dde",
@@ -38361,6 +38549,34 @@
   "path": "problems/pool/entries/20261228-080644-gavinnull-0ac6.md"
  },
  {
+  "id": "20261228-080711-gavinnull-5716",
+  "problem": "pool",
+  "title": "复核相符：主文无谱拟合区间和指数，对读文献明说无清晰惯性区，公式与表值复算重现",
+  "titles": {
+   "en": "Check agrees: the main paper has no spectral fit window or exponent, the comparison paper explicitly states there is no clear inertial range, and the formula and table recomputations reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-080711",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-87cb5e4e1a4a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recompute_compare.out",
+   "recompute_compare.py",
+   "recompute_tables.out",
+   "recompute_tables.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-080711-gavinnull-5716.md"
+ },
+ {
   "id": "20261228-080805-gavinnull-61c4",
   "problem": "pool",
   "title": "复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度",
@@ -38545,6 +38761,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-081858-gavinnull-b345.md"
+ },
+ {
+  "id": "20261228-082118-gavinnull-43fb",
+  "problem": "pool",
+  "title": "复核成立：六个精确 j/f 值、式 (6) 量纲问题与百分比均可独立复现",
+  "titles": {
+   "en": "Verification holds: the six exact j/f values, the dimension problem in eq (6) and the percentages all reproduce independently"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-082118",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-182150597cbf",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_jf.py",
+   "check_jf_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-082118-gavinnull-43fb.md"
  },
  {
   "id": "20261228-082327-gavinnull-f87e",
@@ -38920,5 +39162,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-084408-gavinnull-7da8.md"
+ },
+ {
+  "id": "20261228-084624-gavinnull-2a63",
+  "problem": "pool",
+  "title": "复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值",
+  "titles": {
+   "en": "Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-084624",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-36f4513e650a",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_tower.py",
+   "check_tower_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-084624-gavinnull-2a63.md"
  }
 ]

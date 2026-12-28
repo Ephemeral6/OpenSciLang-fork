@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kepler-model/same-center-boundary.json).
 
@@ -57,6 +57,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit](legacy-7ad0c37f4ba7.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b1836bb0a992/original.json)
   - [Kepler's original table of 1619 and the centre-of-mass correction](legacy-b1836bb0a992.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: in JPL Table 1, T²/a³ of the eight planets is within ±0.13% of 1; the solar constant applied to the Moon is off by a factor of 574](20261228-061443-gavinnull-06a8.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
 
 ## Participate
 

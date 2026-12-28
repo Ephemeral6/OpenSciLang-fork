@@ -90,7 +90,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four efficiency estimates in a separate paper agree within rounding. All four lack veri…](../../../problems/pool/pages/legacy-61ac00803816.md) · verified, results agree
 - [The two-page perovskite editorial gives no quantitative measurements for an efficiency model. A proposed follow-up checks an experimental paper for scan direction, activ…](../../../problems/pool/pages/legacy-23af8240fa45.md) · verified, results agree
 - [Neither graphene review supplies comparable layer counts and normalization. The cited mobility of 350,000 cm²/(V·s) traces to holes in one low-temperature, encapsulated …](../../../problems/pool/pages/legacy-b42e1175eb23.md) · verified, results agree
-- [The turbulence spectrum at Reλ = 70 lacks a fitted exponent and interval. The comparison at Reλ = 30 reports no clear inertial range, limiting cross-study slope checks.](../../../problems/pool/pages/legacy-87cb5e4e1a4a.md) · not verified by others
+- [The turbulence spectrum at Reλ = 70 lacks a fitted exponent and interval. The comparison at Reλ = 30 reports no clear inertial range, limiting cross-study slope checks.](../../../problems/pool/pages/legacy-87cb5e4e1a4a.md) · partial check, checked items agree
 - [Two inline stress symbols in the four-page fracture editorial give no reproducible calculation. The disk geometry and comparison formula come from its eleventh reference.](../../../problems/pool/pages/legacy-266c57125e2d.md) · verified, results agree
 - [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending the fitting interval to 20–511 m reverses the reconstructed slope relative to th…](../../../problems/pool/pages/legacy-e3c8b6d8c140.md) · partial check, checked items agree
 - [On a finite interval, a source-free fractional heat example with zero initial data gives heat content about 0.201389 at t = 0.6. No insulation condition was imposed.](../../../problems/pool/pages/legacy-fa2c55c522bc.md) · partial check, checked items agree
@@ -99,8 +99,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude](../../../problems/pool/pages/20261228-084624-gavinnull-2a63.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../../../problems/pool/pages/20261228-084408-gavinnull-7da8.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](../../../problems/pool/pages/20261228-084356-gavinnull-8f77.md) · Verification: partial check, checked items agree; not verified by others
 - [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../../../problems/pool/pages/20261228-084326-gavinnull-77e1.md) · Verification: partial check, checked items agree; not verified by others
 - [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](../../../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) · Verification: results partly agree; not verified by others
-- [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a difference of 0.12 percentage points](../../../problems/pool/pages/20261228-083822-gavinnull-3a52.md) · Verification: results agree; not verified by others

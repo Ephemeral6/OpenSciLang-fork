@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/snell-model/sine-lines-domain.json).
 
@@ -51,6 +51,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [A Rattle formulation of the law of refraction](legacy-8ec4d7ef48ac.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cd116c321af1/original.json)
   - [Quantization and dispersion near the critical angle](legacy-cd116c321af1.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The half-chord reading of Descartes, its solvability precondition and the 45° total-reflection example reproduce; float counts depend on the platform](20261228-060310-gavinnull-7205.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:03 |
 
 ## Participate
 

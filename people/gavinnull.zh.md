@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 196 条
-- [待验证题库](../problems/pool/README.zh.md) · 51 条
+- [论文复核](../problems/paper-check/README.zh.md) · 199 条
+- [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 12 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](../problems/pool/pages/20261228-084356-gavinnull-8f77.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](../problems/pool/pages/20261228-084240-gavinnull-1b3b.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-28 · [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](../problems/pool/pages/20261228-083822-gavinnull-3a52.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (417)
+## 我帮到了谁 (427)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) | 验证 (结果一致) | [两套仪器均测得约 0.30 Hz 的振动](../problems/pool/pages/legacy-36f4513e650a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) | 验证 (结果一致) | [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](../problems/pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](../problems/pool/pages/20261228-084356-gavinnull-8f77.zh.md) | 验证 (部分核验，已核内容一致) | [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](../problems/pool/pages/legacy-7252d5ca454e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md) | 验证 (部分核验，已核内容一致) | [涂层研究表中电导率一栏使用了电阻率单位](../problems/pool/pages/legacy-7231c955a716.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](../problems/pool/pages/20261228-084240-gavinnull-1b3b.zh.md) | 验证 (部分一致) | [统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内](../problems/pool/pages/legacy-4d351d70de39.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](../problems/pool/pages/20261228-083822-gavinnull-3a52.zh.md) | 验证 (结果一致) | [相反极化区域的应变相差 0.12 个百分点](../problems/pool/pages/legacy-2d8bccab471a.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -449,7 +449,14 @@
 - [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](../problems/pool/pages/20261228-055121-gavinnull-8c99.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [胡克 1678 年原文第 ［1］–［4］ 页的比例、零点和适用范围表述与原记录一致](../problems/pool/pages/20261228-055124-gavinnull-53bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](../problems/pool/pages/20261228-055457-gavinnull-6bd8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：奇数律三个前提的原文引文和四组反例数值全部复现](../problems/pool/pages/20261228-055654-gavinnull-817a.zh.md)（验证：结果一致；未经他人验证）
 - [波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现](../problems/pool/pages/20261228-055807-gavinnull-cddb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [笛卡尔半弦读法、有解前提与 45° 全反射例可复现，浮点计数随平台而变](../problems/pool/pages/20261228-060310-gavinnull-7205.zh.md)（验证：结果一致；未经他人验证）
+- [四项数值在所设模型下均可复现；计入铁热容随温度变化后锑反推为 440–683 °C](../problems/pool/pages/20261228-060451-gavinnull-c8a0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [库仑三组扭秤读数复算独立重现：10.9% 偏差、指数 1.919 及修正区间均相符](../problems/pool/pages/20261228-060616-gavinnull-4b7d.zh.md)（验证：结果一致；未经他人验证）
+- [一致：内核引理约束不住 voltage，改成 r 时得 30 V 而非 60 V，三条引理可钉死 i·r](../problems/pool/pages/20261228-060753-gavinnull-242b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [位宽约束复现一致：串联输出 ≤ 510 放进 u16，电压 ≤ 130050 放进 u32](../problems/pool/pages/20261228-061223-gavinnull-a718.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [一致：JPL Table 1 八颗行星 T²/a³ 在 1 的 ±0.13% 内，月球套用太阳常数差 574 倍](../problems/pool/pages/20261228-061443-gavinnull-06a8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](../problems/pool/pages/20261228-061454-gavinnull-5dde.zh.md)（验证：结果一致；未经他人验证）
 - [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](../problems/pool/pages/20261228-061638-gavinnull-f9bc.zh.md)（验证：结果一致；未经他人验证）
 - [复现成立：周期裂纹修正能量模型中固定几何比和 K＿Ic 时破坏应力按 λ^(−1/2) 缩放](../problems/pool/pages/20261228-061740-gavinnull-bc8a.zh.md)（验证：结果一致；未经他人验证）
@@ -500,6 +507,7 @@
 - [复核一致：固定泊松比时 K 与所设模量成正比，两结构模量不同比例改变则比值改变](../problems/pool/pages/20261228-075855-gavinnull-82b9.zh.md)（验证：结果一致；未经他人验证）
 - [复算相符：两组合成谱斜率均为 −3.708448，100 Hz 对应 11.2–16.6 Hz](../problems/pool/pages/20261228-080436-gavinnull-73dd.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](../problems/pool/pages/20261228-080644-gavinnull-0ac6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核相符：主文无谱拟合区间和指数，对读文献明说无清晰惯性区，公式与表值复算重现](../problems/pool/pages/20261228-080711-gavinnull-5716.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度](../problems/pool/pages/20261228-080805-gavinnull-61c4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](../problems/pool/pages/20261228-081012-gavinnull-45b6.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：太阳在墙侧时地面点遮挡与式 (12) 等价，抬高测点后误报遮挡](../problems/pool/pages/20261228-081206-gavinnull-a322.zh.md)（验证：结果一致；未经他人验证）
@@ -507,6 +515,7 @@
 - [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ = 1 或碰撞前已达标](../problems/pool/pages/20261228-081654-gavinnull-b055.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](../problems/pool/pages/20261228-081702-gavinnull-0fc8.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：六个精确 j/f 值、式 (6) 量纲问题与百分比均可独立复现](../problems/pool/pages/20261228-082118-gavinnull-43fb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符](../problems/pool/pages/20261228-082629-gavinnull-4857.zh.md)（验证：部分一致；未经他人验证）
 - [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -521,3 +530,4 @@
 - [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](../problems/pool/pages/20261228-084356-gavinnull-8f77.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md)（验证：结果一致；未经他人验证）
