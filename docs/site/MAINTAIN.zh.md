@@ -40,7 +40,7 @@ python3 docs/site/tools/maintain.py check --browser --shots .cache/journal-shots
 - 检查页面引用的记录是否仍然公开且为当前版本，检查 WebP 文件结构和 300 KB 大小上限
 - 用无头 Chrome 或 Edge 逐张解码封面，确认首页、课题列表、记录列表、实验页、关于页和各课题页的正文已加载，并检查 `undefined`、`NaN` 和 `[object Object]`
 
-必须是 0 个错误。然后打开截图，在 375、768、1280 像素三种宽度下确认没有溢出，新封面在卡片尺寸下能看懂。最后运行测试：
+必须是 0 个错误。然后打开首页、课题列表和动手研究的截图，在 375、768、1280 像素三种宽度下确认没有溢出，新封面在卡片尺寸下能看懂。最后运行测试：
 
 ```sh
 python3 -m unittest discover -s tests -p "test_journal*.py"
@@ -64,7 +64,9 @@ python3 -m unittest discover -s tests -p "test_journal*.py"
 
 ## 流程 C：页面引用的记录
 
-首屏的冰、互动实验和复核对照引用了固定的记录编号（`trialID`、`checkID`、`iceID`、`reviewID`）。
+首页、动手研究和复核对照引用了 `journal.js` 中的固定记录编号。`labIds` 将每个问题关联到公开来源和对应的复核记录。
+
+构建时，在线版和离线版都会将 `lab.js` 和 `lab.css` 合入研究站。检查 `#lab/` 下的五个入口（`wind`、`math`、`oracle`、`ice`、`transit`）。风向题从 `qbo-igra-paired-days` 公开的 `november.csv` 和 `profiles.csv` 两张派生表读取数据。如果记录或任一文件不公开，站点会移除该题。不要执行附件程序。调整每月最少双时次齐全天数时，核对可比月份总数和异号月份名单是否同步变化。
 
 - 记录不再公开时，status 报 `missing-id`。旧记录仍然可见但已有更新版本时，status 报 `superseded-id` 并列出最新编号。如果新版也不公开，会另作提示。两种情况都会让 check 报错。换成当前公开的记录，并核对引用它的文案。
 - 状态变化时（例如从“未经他人验证”变为“已验证，结果一致”），status 会显示新状态。检查首页、实验页和关于页的说法是否仍然准确。

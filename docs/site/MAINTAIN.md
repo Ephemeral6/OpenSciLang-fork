@@ -40,7 +40,7 @@ It:
 - checks that named records are public and current, validates WebP container and frame headers and enforces the 300 KB limit
 - uses headless Chrome or Edge to decode every cover, confirm that the home, topics, library, lab, about and individual topic pages loaded, and detect `undefined`, `NaN` and `[object Object]` in the main content
 
-It must report 0 errors. Then open the screenshots and confirm there is no overflow at 375, 768 and 1280 px, and that new covers read clearly at card size. Finally run the tests:
+It must report 0 errors. Inspect the home, topics and hands-on research screenshots at 375, 768 and 1280 px for overflow and legible covers. Finally run the tests:
 
 ```sh
 python3 -m unittest discover -s tests -p "test_journal*.py"
@@ -64,7 +64,9 @@ python3 -m unittest discover -s tests -p "test_journal*.py"
 
 ## Procedure C: records named by the page
 
-The ice hero, the interactive lab and the review comparison name fixed record IDs (`trialID`, `checkID`, `iceID`, `reviewID`).
+The home page, hands-on research and comparisons use the named record IDs in `journal.js`. The `labIds` mapping connects each activity to its public source and any comparison.
+
+The builder bundles `lab.js` and `lab.css` with the Journal in both editions. Check all five routes under `#lab/` (`wind`, `math`, `oracle`, `ice`, `transit`). For the wind activity, the builder reads the public derived tables `november.csv` and `profiles.csv` from `qbo-igra-paired-days`. If the record or either file is unavailable, omit the activity. Never execute attachment programs. Check that changing the minimum number of paired days changes the denominator as well as the list of exceptions.
 
 - When a record is no longer public, status reports `missing-id`. For a visible record with a newer version, it reports `superseded-id`, gives the latest ID and flags whether that version is unavailable. Both cases fail check. Point to a current public record and review the copy that cites it.
 - When a status changes (for example from unverified to verified and consistent), status shows the new status. Check that the home, lab and about pages are still accurate.

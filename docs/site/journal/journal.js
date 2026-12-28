@@ -536,7 +536,21 @@ async function start() {
   const trialID = 'uncertain-sightings',
     checkID = '20261226-150433-ephemeral6-10c9',
     iceID = 'ice-baseline',
-    reviewID = 'ice-baseline-tip4p-check';
+    reviewID = 'ice-baseline-tip4p-check',
+    windID = 'qbo-igra-paired-days',
+    geometryID = 'plane-coloring',
+    transitID = 'transit-tss-two-groups',
+    transitCheckID = 'verify-0-transit-tss';
+  const labIds = { wind: windID, math: geometryID, oracle: trialID, ice: iceID, transit: transitID,
+    iceCheck: reviewID, oracleCheck: checkID, transitCheck: transitCheckID };
+  const labByTopic = new Map([['qbo-disruptions', 'wind'], ['plane-coloring', 'math'],
+    ['ice', 'ice'], ['oracle-bones', 'oracle'], ['paper-check', 'transit']]);
+  function labLink(r) {
+    const k = labByTopic.get(r.problem);
+    if (!k || !map.has(labIds[k]) || (k === 'wind' && !D.wind)) return '';
+    if (!roots(r) && ![labIds[k], labIds[k+'Check'], 'ice-90', 'transit-figure-9'].includes(r.id)) return '';
+    return go('#lab/' + k, '动手研究');
+  }
   const link = (r) => (roots(r) ? '#topic/' + r.id : '#record/' + r.id);
   const ex = (url, txt, cls = 'link') =>
     `<a class="${cls}" target="_blank" rel="noopener noreferrer" href="${ESC(url)}">${txt}${ico('up', 15)}</a>`;
@@ -667,7 +681,7 @@ async function start() {
       ['home', '首页'],
       ['topics', '研究课题'],
       ['library', '研究记录'],
-      ['lab', '互动实验'],
+      ['lab', '动手研究'],
       ['saved', '我的关注'],
     ];
     $('#top').innerHTML =
@@ -711,13 +725,13 @@ async function start() {
    .map((r) => row(r))
    .join(
      ''
-   )}</div></div><aside>${head('试做一步', '', go('#lab', '进入实验'))}${trial()}<div class="panel" style="margin-top:22px"><h3>第一次参与？</h3><p>从核对一个数字或一处引文开始，了解怎样记录证据、描述局限和提交结果。</p>${go('#participate', '查看参与指南')}</div></aside></section></div>`;
+   )}</div></div><aside>${head('动手研究', '', go('#lab', '换个问题'))}${trial()}<div class="panel" style="margin-top:22px"><h3>第一次参与？</h3><p>从核对一个数字或一处引文开始，了解怎样记录证据、描述局限和提交结果。</p>${go('#participate', '查看参与指南')}</div></aside></section></div>`;
     setGap(3);
     model(90);
   }
 
   let dispose = () => {};
-  function model(initial) {
+  function model(initial, onSelect) {
     dispose();
     const canvas = $('canvas'),
       c = canvas.getContext('2d');
@@ -755,6 +769,7 @@ async function start() {
     }
     function select(k) {
       n = k;
+      if (onSelect) onSelect(n);
       $('#size').textContent = n;
       $$('[data-n]').forEach((b) => {
         b.classList.toggle('active', +b.dataset.n === n);
@@ -1045,12 +1060,12 @@ async function start() {
     const compare = (x) =>
       `<div class="panel"><span class="subject">${ESC({ holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本' }[x.result] || '相关记录')}</span><h3 style="font-size:16px">${ESC(x.id === r.id ? original.title : x.title)}</h3>${go('#compare/' + x.id, '并排对照')}</div>`;
     main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
- <aside class="aside">${join}${original ? compare(r) : ''}${reviews.map(compare).join('')}${[iceID, 'ice-90', reviewID, trialID, checkID].includes(r.id) ? go('#lab/' + (r.problem === 'ice' ? 'ice' : 'oracle'), '打开互动实验') : ''}</aside></div></div>`;
+ <aside class="aside">${join}${original ? compare(r) : ''}${reviews.map(compare).join('')}${labLink(r)}</aside></div></div>`;
   }
   function topic(t) {
     const r = map.get(t),
       items = feed.filter((x) => x.problem === t);
-    main.innerHTML = `<div class="wrap page">${crumb('研究课题', '#topics')}<div class="article"><div><span class="subject">${ESC(field(t))}　/　${items.length} 条记录</span><h1 class="pageTitle">${ESC(r.title)}</h1><div class="actions">${action(r)}${bookmark(r)}${['ice', 'oracle-bones'].includes(t) ? go(t === 'ice' ? '#lab/ice' : '#lab', '互动实验') : ''}</div>
+    main.innerHTML = `<div class="wrap page">${crumb('研究课题', '#topics')}<div class="article"><div><span class="subject">${ESC(field(t))}　/　${items.length} 条记录</span><h1 class="pageTitle">${ESC(r.title)}</h1><div class="actions">${action(r)}${bookmark(r)}${labLink(r)}</div>
  <div class="tabs"><button class="active" data-tab="brief">课题说明</button><button data-tab="recent">研究记录（${items.length}）</button><button data-tab="check">待复核</button></div><div id="topicBody"></div></div><aside class="aside"><div class="crop"><img alt="" src="${cover(t)}"></div><h3>最近更新</h3>${items
    .slice(0, 3)
    .map((x) => row(x, true))
@@ -1178,72 +1193,19 @@ async function start() {
       );
   }
 
-  function transit() {
-    const score = ([tn, fp, fn, tp]) => tp / (tp + fn) - fp / (tn + fp),
-      id = 'transit-tss-two-groups';
-    const counts = [
-      [149310, 463, 2475, 147752],
-      [101000, 0, 2475, 46525],
-      [48310, 463, 0, 101227],
-    ];
-    const pooled = score(counts[0]),
-      avg = (score(counts[1]) + score(counts[2])) / 2;
-    $('#experiment').innerHTML =
-      `<div class="lab"><div class="subject">核对统计口径　/　凌星探测</div><h3>同一批预测，为什么会算出两个分数？</h3><p>真技能统计量 TSS 等于命中率减去误报率。用图 9 中的 30 万条预测，分别试试整体计算和分成两组计算。</p><div class="switch"><button data-calc="all">合并计算</button><button data-calc="split">两组等权平均</button></div><div class="labstat" id="score" aria-live="polite"></div><div class="scroll"><table><thead><tr><th>数据</th><th>真负例</th><th>误报</th><th>漏报</th><th>真正例</th><th>TSS</th></tr></thead><tbody>${counts.map((c, i) => `<tr><td>${['图 9 合计', 'A 组', 'B 组'][i]}</td>${c.map((k) => `<td>${k.toLocaleString()}</td>`).join('')}<td>${score(c).toFixed(6)}</td></tr>`).join('')}</tbody></table></div><p id="why"></p><div class="actions">${go('#record/' + id, '查看构造与计算过程')}${go('#compare/verify-0-transit-tss', '对照图 9 复核记录')}</div></div>`;
-    function calc(split) {
-      const value = split ? avg : pooled;
-      $('#score').innerHTML =
-        `<span><b>${value.toFixed(2)}</b> TSS</span><span>舍入前 ${value.toFixed(10)}</span>`;
-      $('#why').textContent = split
-        ? '两组各有 15 万条预测。A 组集中了所有漏报，B 组集中了所有误报，分母又随组内类别比例变化。这组人为构造说明汇总方法会影响分数，无法证明论文采用了这种分组。'
-        : '把两组的对应列相加即可还原图 9。用 147752 ÷ 150227 减去 463 ÷ 149773，保留两位小数得到 0.98。论文正文报告的是 0.97。';
-      $$('[data-calc]').forEach((b) => {
-        const active = split === (b.dataset.calc === 'split');
-        b.classList.toggle('active', active);
-        b.setAttribute('aria-pressed', active);
-      });
-      $$('#experiment tbody tr').forEach((tr, i) => tr.classList.toggle('active', split ? i > 0 : i === 0));
-    }
-    $$('[data-calc]').forEach((b) => (b.onclick = () => calc(b.dataset.calc === 'split')));
-    calc(false);
+  function lab(id) {
+    researchDesk.open(id, { D, map, ids: labIds, main, stage, model, go, ex, link, badge, by, row, src, ico, notify });
   }
-
-  function lab(mode) {
-    const ice = mode === 'ice',
-      tss = mode === 'transit';
-    main.innerHTML = `<div class="wrap page">${crumb('互动实验')}<h1 class="pageTitle">互动实验</h1><p class="lead">改变一个条件，观察结果如何变化，再与公开记录中的证据对照。</p>
- <div class="tabs"><a href="#lab/oracle" class="${ice || tss ? '' : 'active'}">甲骨文计数</a><a href="#lab/ice" class="${ice ? 'active' : ''}">水团簇与冰核</a><a href="#lab/transit" class="${tss ? 'active' : ''}">凌星数据复算</a></div>
- <section class="section" id="experiment">${
-   tss
-     ? ''
-     : ice
-       ? `<div class="hero" style="border-radius:12px"><div class="wrap heroWrap"><div class="intro"><div class="tagline">水团簇结构</div><h1 style="font-size:36px">冰核何时更稳定？</h1><p>切换水分子数，观察含冰核的候选结构。下表是含冰核与无冰核结构的最低能量之差。负数表示含冰核的一方能量更低。</p><div class="actions">${go('#record/' + iceID, '查阅初步计算')}${go('#compare/' + reviewID, '查看复核范围')}</div></div>${stage()}</div></div><div class="scroll"><table><thead><tr><th>分子数</th><th>TIP4P</th><th>TIP4P/2005</th><th>TIP4P/Ice</th><th>MB-pol</th></tr></thead><tbody>${Object.entries(
-           D.energy
-         )
-           .map(
-             ([n, v]) =>
-               `<tr data-energy="${n}"><td>${n}</td>${v.map((a) => `<td>${a > 0 ? '+' : ''}${a.toFixed(1)}</td>`).join('')}</tr>`
-           )
-           .join(
-             ''
-           )}</tbody></table></div><p class="small">单位为 kJ/mol。模型展示 MB-pol 含冰核候选结构的氧、氢坐标，细线辅助标出邻近的氧原子。这里只比较已搜索到的初步结构，未求得严格的全局最小值。</p><section class="section">${head('后续研究')}${map.has('20261227-034211-gavinnull-7b3d') ? row(map.get('20261227-034211-gavinnull-7b3d')) : ''}</section>`
-       : `<div class="twoCol"><div>${trial()}<div class="read"><h2>计数方法</h2><p>按项目语料的切字方式，逐行寻找每个“叀”之后最近的、至少隔一个字的“用”。把中间有“□”或方括号字的片段单独列出。一个方括号编号只算一个字。</p><p>这里只复算释文中的匹配次数，不能据此确定字义或判断拓片的原貌。</p></div><div class="actions">${action(map.get(trialID), '继续核对')}${go('#record/' + trialID, '原记录')}</div></div><div class="panel"><h3>含疑字的匹配片段</h3><p class="small">片号 · 卜辞序号</p><div id="trialRows"></div></div></div>`
- }</section></div>`;
-    if (tss) transit();
-    else if (ice) model(150);
-    else setGap(3);
-  }
-
   function help() {
     const candidates = active.filter((x) => x.status === '未经他人验证' && !x.about).slice(0, 4);
-    main.innerHTML = `<div class="wrap page narrow">${crumb('参与研究')}<h1 class="pageTitle">从一个可核对的问题开始</h1><p class="lead">查一处引文，重算一组数字，或尝试解答一个问题。写下你实际检查的范围和仍然无法确定的部分。</p><div class="actions" style="margin-top:24px"><a class="btn" href="#lab">试做一步 ${ico('arrow')}</a>${go('#topics', '选择课题')}${ex(repo + '/issues/new?template=zh-topic.yml', '开设课题')}</div><section class="section">${head('等待独立复核')}${candidates.map((x) => row(x)).join('')}</section><section class="section">${head('方法与工具')}<div class="actions">${ex(src + 'docs/science.zh.md', '科学计算工具')}${ex(src + 'docs/replay.zh.md', '命题复算')}${ex(src + 'problems/paper-check/READING.zh.md', '独立盲读')}${ex(src + 'docs/community.zh.md', '社区互助')}</div></section><section class="section">${head('投稿指南')}<div class="read">${md(D.guide.split('## 第一步').pop().replace(/^：/, '## 第一步　'))}</div></section></div>`;
+    main.innerHTML = `<div class="wrap page narrow">${crumb('参与研究')}<h1 class="pageTitle">从一个可核对的问题开始</h1><p class="lead">查一处引文，重算一组数字，或尝试解答一个问题。写下你实际检查的范围和仍然无法确定的部分。</p><div class="actions" style="margin-top:24px"><a class="btn" href="#lab">动手研究 ${ico('arrow')}</a>${go('#topics', '选择课题')}${ex(repo + '/issues/new?template=zh-topic.yml', '开设课题')}</div><section class="section">${head('等待独立复核')}${candidates.map((x) => row(x)).join('')}</section><section class="section">${head('方法与工具')}<div class="actions">${ex(src + 'docs/science.zh.md', '科学计算工具')}${ex(src + 'docs/replay.zh.md', '命题复算')}${ex(src + 'problems/paper-check/READING.zh.md', '独立盲读')}${ex(src + 'docs/community.zh.md', '社区互助')}</div></section><section class="section">${head('投稿指南')}<div class="read">${md(D.guide.split('## 第一步').pop().replace(/^：/, '## 第一步　'))}</div></section></div>`;
   }
   function about() {
     main.innerHTML = `<div class="wrap page narrow">${crumb('关于社区')}<h1 class="pageTitle">OpenSciLang 开放科研社区</h1><p class="lead">我们把问题、研究过程和复核记录一起公开。任何人都可以从一处证据开始，独立复核或继续研究。</p>
  <div class="read"><h2>资料范围</h2><p>资料来自 ${ex(repo + '/tree/' + D.sha, D.sha.slice(0, 8))}。索引含 ${list.length.toLocaleString()} 项，其中 ${topics.length} 个课题、${active.length} 条课题内记录，另有 ${list.filter((r) => r.problem === 'pool').length} 项题库内容。页面显示已收录的研究，联网后可打开原仓库查看后续进展。自动检查通过仅代表符合投稿要求。</p><h2>来源与署名</h2>
  <p>原始网站和课题插图取自 ${ex(src + 'docs/site/README.zh.md', 'OpenSciLang 网站资料')}。锡锭、平面着色与赤道风封面是示意图。水分子结构来自 ${by(map.get(iceID))} 提供的 ${go('#record/' + iceID, 'MB-pol 坐标与能量表')}。甲骨文计数使用 ${ex(src + 'problems/oracle-bones/data/corpus.json', '项目释文语料')}，参考 ${go('#record/' + trialID, '原记录')} 和 ${go('#record/' + checkID, '独立复核')}。插图及语料的第三方来源见 ${ex(src + 'NOTICE', 'NOTICE')}。</p>
  <p>交互实验、对照阅读与本地关注的设计参考了 Silhouette-my 的 ${ex(repo + '/pull/221', 'Fusion 预览版')}。本版重新实现了页面与交互。研究记录保留原作者署名，采用 ${ex('https://creativecommons.org/licenses/by/4.0/deed.zh-hans', 'CC BY 4.0')}，代码和文档采用 ${ex(src + 'LICENSE', 'Apache 2.0')}。</p>
- <p>${D.license ? '<a class="inline" download="LICENSE.txt" href="' + D.license + '">下载代码许可</a>　<a class="inline" download="NOTICE.txt" href="' + D.notice + '">下载署名与来源说明</a>' : ''}</p><h2>参与和隐私</h2><p>搜索、实验、收藏和关注在本机运行。投稿需前往 GitHub，在那里提交表单后内容立即公开。请勿提交隐私信息和密钥。</p><div class="actions">${go('#participate', '参与指南')}${ex(src + 'zh/SECURITY.md', '隐私报告流程')}</div></div></div>`;
+ <p>${D.license ? '<a class="inline" download="LICENSE.txt" href="' + D.license + '">下载代码许可</a>　<a class="inline" download="NOTICE.txt" href="' + D.notice + '">下载署名与来源说明</a>' : ''}</p><h2>参与和隐私</h2><p>搜索、动手研究、收藏和关注在本机运行。研究进度和问题草稿保存在本机浏览器中。投稿需前往 GitHub，在那里提交表单后内容立即公开。请勿提交隐私信息和密钥。</p><div class="actions">${go('#participate', '参与指南')}${ex(src + 'zh/SECURITY.md', '隐私报告流程')}</div></div></div>`;
   }
   function modal(title, html) {
     dlg.innerHTML = `<div class="row between"><h2>${title}</h2><button class="round" data-close aria-label="关闭">${ico('close')}</button></div>${html}`;

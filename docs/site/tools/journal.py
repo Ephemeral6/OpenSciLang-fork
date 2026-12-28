@@ -2,8 +2,10 @@
 
 import argparse
 import base64
+import csv
 import hashlib
 import json
+import math
 import re
 import subprocess
 import sys
@@ -46,6 +48,50 @@ def records(root):
             files=[name for name, _ in lib.attached(x, root) if not name.endswith(".hidden")],
             body=re.sub(r"^# .+\n?", "", body).strip(),
         )
+
+
+def wind_data(items, root=ROOT):
+    """Use only the public derived tables. Never run research attachments."""
+    rid = "qbo-igra-paired-days"
+    record = next((r for r in items if r["id"] == rid and r["problem"] == "qbo-disruptions"), None)
+    if not record or not {"november.csv", "profiles.csv"}.issubset(record["files"]):
+        return None
+    folder = root / "problems/qbo-disruptions/files" / rid
+
+    def rows(name):
+        with (folder / name).open(encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f):
+                if row["site"] == "SNM00048698":
+                    yield row
+
+    def speed(value):
+        v = float(value)
+        if not math.isfinite(v):
+            raise ValueError("Invalid wind speed")
+        return v
+
+    # available45 can be populated even if the 30/50 hPa endpoints failed.
+    samples = {}
+    for r in rows("november.csv"):
+        key = (r["date"], int(r["hour"]))
+        if key in samples or r["complete"] not in ("0", "1"):
+            raise ValueError("Invalid wind sample")
+        samples[key] = speed(r["available45"]) if r["complete"] == "1" else None
+    days = [[samples[f"2019-11-{day:02}", h] for h in (0, 12)] for day in range(1, 31)]
+    if len(samples) != 60 or any(pair == [None, None] for pair in days):
+        raise ValueError("Unexpected November coverage")
+
+    # Keep the denominator, including months too sparse for the paired comparison.
+    months = {}
+    for r in rows("profiles.csv"):
+        n = int(r["paired_days"])
+        if r["month"] in months or not 0 <= n <= int(r["days"]) <= 31:
+            raise ValueError("Invalid monthly coverage")
+        months[r["month"]] = [r["month"], n, speed(r["u45"]), speed(r["paired_45"])] if n >= 15 else None
+    calendar = [f"{y}-{m:02}" for y in range(1990, 2026) for m in range(1, 13)]
+    if set(months) != set(calendar):
+        raise ValueError("Unexpected wind study period")
+    return dict(days=days, total=len(calendar), months=[months[m] for m in calendar if months[m]])
 
 
 def ice_data():
@@ -107,9 +153,12 @@ def build(out):
     items = list(records(ROOT))
     xyz, energy = ice_data()
     data = dict(sha=sha, guide=read(ROOT / "docs/start.zh.md"), records=items,
-                xyz=xyz, energy=energy, examples=list(examples()))
+                xyz=xyz, energy=energy, examples=list(examples()), wind=wind_data(items))
     images = {p.stem: p.read_bytes() for p in (SITE / "art/photo").glob("*.webp")}
     html, css, js = [read(SOURCE / name) for name in ("index.html", "journal.css", "journal.js")]
+    # Serve the same bundle and CSP-protected code in both editions.
+    css += "\n" + read(SOURCE / "lab.css")
+    js = read(SOURCE / "lab.js") + "\n" + js
     site = out / "site"
     # Each build uses a new output directory, so previously hidden records cannot linger.
     if site.exists() and any(site.iterdir()):
