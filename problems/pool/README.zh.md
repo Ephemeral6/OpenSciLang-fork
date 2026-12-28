@@ -67,6 +67,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](pages/20261228-134206-uknownperson-a74f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
+| [独立复核新奥勒松降水记录：表6两行与Zenodo及XML矛盾，已核内容一致](pages/20261228-134120-uknownperson-01fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
 | [独立复核磁流体壳模型分形论文：步长假象、相位去相关与坐标混用核实](pages/20261228-134010-uknownperson-72fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](pages/20261228-133806-uknownperson-e267.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:38 |
 | [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](pages/20261228-133649-uknownperson-cc52.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
@@ -85,7 +86,6 @@
 | [复核成立：三天各 10 mm 改为一天 30 mm，饱和响应下 γ 由 3/40 降至 3/80](pages/20261228-092828-gavinnull-74c4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:28 |
 | [复核相符：该 AOD 论文未写波长和留出分组，42.167% 是验证集降幅](pages/20261228-092810-gavinnull-27da.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:28 |
 | [复核成立：两高度风相干不变，仅改海面相位配对，式 (9) 份额由 36% 变为 0](pages/20261228-092704-gavinnull-aaae.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:27 |
-| [复核成立：整段正仿射变换并重算极值后，式 (4)–(6) 的 SWI 不变，附件示例相符](pages/20261228-092657-gavinnull-763f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 
 ## 参与
 

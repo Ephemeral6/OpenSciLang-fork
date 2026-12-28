@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 174 条
+- [论文复核](../problems/paper-check/README.zh.md) · 175 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 35 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
@@ -28,9 +28,9 @@
 
 - 2026-12-28 · [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](../problems/pool/pages/20261228-134206-uknownperson-a74f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [独立复核新奥勒松降水记录：表6两行与Zenodo及XML矛盾，已核内容一致](../problems/pool/pages/20261228-134120-uknownperson-01fd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](../problems/crystals/pages/20261228-134112-uknownperson-d978.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立复核磁流体壳模型分形论文：步长假象、相位去相关与坐标混用核实](../problems/pool/pages/20261228-134010-uknownperson-72fd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 
-## 我帮到了谁 (163)
+## 我帮到了谁 (164)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Feynman724](feynman724.zh.md) | [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](../problems/pool/pages/20261228-134206-uknownperson-a74f.zh.md) | 验证 (部分核验，已核内容一致) | [独立红噪声算例中的 10.62 万是一次谱统计量的取值](../problems/pool/pages/legacy-192b6a21f413.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md) | 验证 (部分核验，已核内容一致) | [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立复核新奥勒松降水记录：表6两行与Zenodo及XML矛盾，已核内容一致](../problems/pool/pages/20261228-134120-uknownperson-01fd.zh.md) | 验证 (部分核验，已核内容一致) | [新奥勒松天气系统与降水复核：表 6 的矛盾与 3.1 节的月极值](../problems/pool/pages/legacy-84e89c0f1180.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](../problems/crystals/pages/20261228-134112-uknownperson-d978.zh.md) | 验证 (部分核验，已核内容一致) | [五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md) | 引用 | [复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差约 3 倍（已有修订）](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -442,5 +442,6 @@
 - [独立复核磁流体壳模型分形论文：步长假象、相位去相关与坐标混用核实](../problems/pool/pages/20261228-134010-uknownperson-72fd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](../problems/crystals/pages/20261228-134112-uknownperson-d978.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核新奥勒松降水记录：表6两行与Zenodo及XML矛盾，已核内容一致](../problems/pool/pages/20261228-134120-uknownperson-01fd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](../problems/pool/pages/20261228-134206-uknownperson-a74f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (38)
+## How others responded to my work (39)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent recomputation confirms 106,200 is a single spectral statistic in the red-nois…](../problems/pool/pages/20261228-134206-uknownperson-a74f.md) | verification (partial check, checked items agree) | [The value 106,200 is a single spectral statistic in the independent red-noise example](../problems/pool/pages/legacy-192b6a21f413.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of Ny-Ålesund precipitation audit: Table 6 rows ＃2 and ＃3 contradict Ze…](../problems/pool/pages/20261228-134120-uknownperson-01fd.md) | verification (partial check, checked items agree) | [audit(rain-9a009d1c68cf): Table 6 weather-system contradictions ＆ Section 3.1 monthly ext…](../problems/pool/pages/legacy-84e89c0f1180.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelati…](../problems/pool/pages/20261228-134010-uknownperson-72fd.md) | verification (partial check, checked items agree) | [stride-j box-counting artifact, phase decorrelation, GSE/GSM error, and figure defects](../problems/pool/pages/legacy-0c7cc53ccd58.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch cont…](../problems/pool/pages/20261228-133649-uknownperson-cc52.md) | verification (partial check, checked items agree) | [catchment area, fresh-snow albedo, mass-budget, and geodetic window contradictions](../problems/pool/pages/legacy-6e175fa0fef7.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-ed…](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) | verification (partial check, checked items agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
-| [Ephemeral6](ephemeral6.md) | [Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce](../problems/pool/pages/20261227-024319-ephemeral6-6802.md) | verification (partial check, checked items agree) | [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup incons…](../problems/pool/pages/legacy-c00dd67f6249.md) |
 
 ## How I helped others (0)
 
@@ -227,7 +227,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt ＆ FOWT confounding](../problems/pool/pages/legacy-101ef731f430.md) (not verified by others)
 - [solar AOD Eq. (3), Fig. S1 R^2/r, Tables S3-S6 quantiles ＆ Fig. 14 trends](../problems/pool/pages/legacy-4709653c4dc1.md) (not verified by others)
 - [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](../problems/pool/pages/legacy-0293bd5ad897.md) (partial check, checked items agree); follow-up research by others: [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md), [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md)
-- [audit(rain-9a009d1c68cf): Table 6 weather-system contradictions ＆ Section 3.1 monthly extrema audit](../problems/pool/pages/legacy-84e89c0f1180.md) (not verified by others)
+- [audit(rain-9a009d1c68cf): Table 6 weather-system contradictions ＆ Section 3.1 monthly extrema audit](../problems/pool/pages/legacy-84e89c0f1180.md) (partial check, checked items agree)
 - [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) (partial check, checked items agree)
 - [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup inconsistencies](../problems/pool/pages/legacy-c00dd67f6249.md) (partial check, checked items agree)
 - [TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho＿0/rho＿ice melt mismatch, and ESD cross-audit](../problems/pool/pages/legacy-9868316b78a2.md) (not verified by others)

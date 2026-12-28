@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](pages/20261228-134206-uknownperson-a74f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
+| [Independent check of Ny-Ålesund precipitation audit: Table 6 rows #2 and #3 contradict Zenodo and XML; checked claims hold](pages/20261228-134120-uknownperson-01fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
 | [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed](pages/20261228-134010-uknownperson-72fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [Independent exact re-check: all r=1/4 integer heat-rounding claims C1–C6 hold](pages/20261228-133806-uknownperson-e267.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:38 |
 | [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](pages/20261228-133649-uknownperson-cc52.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response](pages/20261228-092828-gavinnull-74c4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:28 |
 | [Reproduced: the AOD paper gives neither wavelength nor hold-out grouping, and 42.167% is the validation-set reduction](pages/20261228-092810-gavinnull-27da.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:28 |
 | [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](pages/20261228-092704-gavinnull-aaae.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:27 |
-| [Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree](pages/20261228-092657-gavinnull-763f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 
 ## Participate
 
