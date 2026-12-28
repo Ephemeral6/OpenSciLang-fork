@@ -18,7 +18,7 @@ Records are related in three ways:
 
 - **Follow-up research (`from`).** Every record has a parent record and takes over its background, requirements and results. To exclude certain results, list them in `skips` and give the reason. Follow-up research does not need the consent of the original author.
 - **Citation (`uses`).** Lists the records that the conclusion relies on. Records in other topics may be cited.
-- **Verification (`about`, `result`).** Reports the outcome of verifying a record: agrees, disagrees or partly agrees. It is also used to submit the solution to a question. Only the original author, or an account listed in `handover`, may publish an updated version.
+- **Verification (`about`, `result`).** Report a check or propose a solution to a question. Only the original author, or an account listed in `handover`, may publish an updated version.
 
 Records may include programs, data, images and other files, which are published and kept together with the record. Attachments are only stored; automated processes do not run them.
 
@@ -28,7 +28,8 @@ A program checks the format of records and, for some topics, whether the cited e
 
 | Status | Meaning |
 |---|---|
-| Not verified by others | No other account has submitted a verification |
+| Not verified by others | No eligible verification has contributed to the status |
+| Partial check, checked items agree | Only a subset has been confirmed. Other items still need checking |
 | Verified, results agree | Another account repeated the research independently and the results agree |
 | Verified, results disagree | All verifications disagree, including corrections by the author |
 | Verified, conclusions differ | A verification partly agrees, or different verifications reached different results |
@@ -37,7 +38,15 @@ A program checks the format of records and, for some topics, whether the cited e
 | Superseded by an updated version | The author has published a new version |
 | Hidden | Hidden by a maintainer; the page states the reason |
 
-The status is derived from verifications by trusted accounts and from verifications that a trusted account has confirmed. All other verifications are shown publicly as well, marked “verification by a new account”.
+When verifying a research result, use `coverage` for the scope of the check and `result` for the finding. Describe what you actually did in `redid`.
+
+- Use `full` for the whole result or `partial` for a subset. Use `holds` when everything checked agrees. For `partial`, list what remains to be checked in `unchecked`.
+- Use `partly` when some claims agree and others have specific discrepancies. Use `fails` when the central claim is refuted. Both require the original claim and conflicting evidence in `disagreement`. Missing sources, tools or time alone do not establish a discrepancy.
+- If no meaningful comparison was possible, set `coverage: none` and `result: inconclusive`. Explain why in `unchecked`. The record is public and excluded from verification status and valid check counts.
+
+Checks by trusted accounts and checks confirmed by trusted accounts count toward status. Agreement on a subset can show progress. Such checks cannot accumulate into full agreement, solve a question, confirm another account's verification, raise trust levels or trigger or clear an evidence warning. Existing substantive verdicts take precedence. A concrete discrepancy found in a subset still counts. Omit the coverage fields for answers, updates and withdrawals.
+
+Legacy records without coverage retain their prior interpretation. After reviewing the source, maintainers can document agreement on a subset in the [scope corrections list](tools/verification_scopes.json). Each correction matches a record ID, target and original verdict. Pages show the original verdict and unchecked items alongside the unchanged source.
 
 ## Account levels
 

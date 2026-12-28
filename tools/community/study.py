@@ -23,7 +23,7 @@ def snapshot(a: Activity, topic=None):
         if kinds:
             edges.append(dict(source=e.source.id, target=e.target.id, kinds=kinds,
                               target_moved=bool(e.target.get("moved_by")),
-                              result=e.source.get("result") if "verify" in kinds else None))
+                              **(e.source.verification_data() if "verify" in kinds else {"result": None})))
 
     n = len(records)
     metrics = {k: _metric((x.id for x in records.values() if x.get("decided") == k), n)
@@ -76,8 +76,8 @@ def page(a: Activity):
                        ("verify", tr("有效跨账号核查", "Valid cross-account check")),
                        ("disagree", tr("核查中与原结果有分歧", "Checks disagreeing with the original result"))):
         out.append(f'| {label} | {ratio(key)} | {metrics[key]["on_moved"]} |')
-    out += ["", tr("前三行以全部样本为分母。每行每条新记录只计一次，同一条可以既接续又引用。最后一行只看有效核查，分歧包括部分一致（`partly`）和不一致（`fails`）。",
-                   "The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`)."), "",
+    out += ["", tr("前三行以全部样本为分母。每行每条新记录只计一次，同一条可以既接续又引用。最后一行只看有效核查，分歧包括部分一致（`partly`）和不一致（`fails`）。部分核验且已核内容一致的记录计入核查次数，不计入分歧。",
+                   "The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`). Partial checks that agree count as checks without adding a disagreement."), "",
             tr("按原作者账号判断是否跨账号。核查只计其他账号对研究结果提交的有效验证，排除同账号更正、解答问题、更新版本及已被推翻的验证。",
                "We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks."), "",
             tr(f"**核查者也是原记录迁入者**　{ratio('by_importer')}。分母为全部有效跨账号核查。迁入者可能已经读过原结论，跨账号不保证独立。",

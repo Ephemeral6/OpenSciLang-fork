@@ -44,6 +44,43 @@ class Records(unittest.TestCase):
             lib.use("zh")
         self.assertLess(time.monotonic() - start, 30)
 
+    def test_verification_fields(self):
+        base = {**self.TOP, **self.record()}
+        def errors(verdict, fields):
+            path, text = next(iter(self.record("check").items()))
+            head = f"about: record\nresult: {verdict}\nredid: 独立核对原记录表格\n{fields}"
+            return "\n".join(check.entries(base, {path: text.replace("uses: []", head)}, "u9", author_id=9)[0])
+
+        missing = "coverage: partial\nunchecked: 未获取原文"
+        difference = "\ndisagreement: 原表有三行，复算只有两行"
+        self.assertIn("coverage", errors("holds", ""))
+        self.assertIn("unchecked", errors("holds", "coverage: partial"))
+        self.assertIn("unchecked", errors("holds", "coverage: full\nunchecked: 只算了部分"))
+        self.assertIn("inconclusive", errors("holds", "coverage: none\nunchecked: 未取得数据"))
+        self.assertIn("disagreement", errors("holds", missing + difference))
+        self.assertEqual(errors("holds", missing), "")
+        self.assertEqual(errors("inconclusive", "coverage: none\nunchecked: 未取得数据"), "")
+        for verdict in ("partly", "fails"):
+            self.assertIn("disagreement", errors(verdict, missing))
+            for reason in ("没有发现差异。", "No discrepancy found.", "原文未能获取，未核对"):
+                fields = f"coverage: partial\nunchecked: 原文未能获取，未核对\ndisagreement: {reason}"
+                self.assertIn("disagreement", errors(verdict, fields))
+            self.assertEqual(errors(verdict, missing + difference), "")
+            self.assertEqual(errors(verdict, "coverage: full" + difference), "")
+
+    def test_historical_scope_is_targeted_and_preserves_the_source(self):
+        xid = "20261227-132330-gavinnull-b202"
+        path = f"problems/crystals/entries/{xid}.md"
+        text = "---\nabout: lj-lean-separation\nresult: partly\nredid: 检查数值\n---\n# 核查\n"
+        x = lib.Entry(path, text)
+        self.assertEqual(x.get("result"), "partly")
+        self.assertEqual(x.verification_data(), dict(result="holds", coverage="partial", reported_result="partly"))
+        self.assertIn("Lean", x.scope())
+        self.assertEqual(lib.Entry(path, text.replace("lj-lean-separation", "other")).outcome, "partly")
+        self.assertEqual(lib.Entry(path.replace("b202", "bbbb"), text).outcome, "partly")
+        x.withdrawn = True
+        self.assertFalse(x.scope())
+
     def test_many_commits(self):
         """提交过多时提示合并为一个提交，不再逐个检查。"""
         with mock.patch.object(check, "git", return_value="a\n" * (check.MAX_COMMITS + 1)) as git:

@@ -1,0 +1,48 @@
+{
+  "20261226-151758-ephemeral6-767b": {
+    "about": "deep-mantle-paper-table",
+    "zh": "未取得 Richards 和 Robson 的原文。",
+    "en": "The original Richards and Robson papers were unavailable."
+  },
+  "20261226-151900-ephemeral6-cb6f": {
+    "about": "deep-mantle-stoneley-kernel-weights",
+    "zh": "仅用 Cowling 近似复算三个模态的 K0，未复核 K2 和其余模态。",
+    "en": "Only K0 for three modes was checked in the Cowling approximation. K2 and the other modes remain unchecked."
+  },
+  "20261226-152216-ephemeral6-0125": {
+    "about": "20261226-142502-gavinnull-19fa",
+    "zh": "独立复算了下界，未复现 Lean 编译和公理检查。",
+    "en": "The bound was recomputed independently. Lean compilation and the axiom check were not repeated."
+  },
+  "20261226-152217-ephemeral6-bff3": {
+    "about": "20261226-143022-gavinnull-94e5",
+    "zh": "复核了纸面定理和证书数值，未复现 Lean 编译和公理检查。",
+    "en": "The paper proof and certificate values were checked. Lean compilation and the axiom check remain unverified."
+  },
+  "20261226-151726-gavinnull-4efb": {
+    "about": "lj-hcp-waves",
+    "reported_result": "holds",
+    "zh": "独立重做了定理第 1–3 项，第 4 项自由边界推论只阅读了推导。",
+    "en": "Items 1–3 were reproduced. The free-boundary argument in item 4 was read but not verified."
+  },
+  "20261226-152218-ephemeral6-abff": {
+    "about": "lj-hcp-waves",
+    "zh": "仅做数值检验，未复核任意超胞的严格证明。",
+    "en": "Numerical checks only. The proof for arbitrary supercells was not verified."
+  },
+  "20261227-021517-ephemeral6-0c1e": {
+    "about": "20261227-013328-gavinnull-98f4",
+    "zh": "复算了三行，未核对零参数检验和原文斜率等。",
+    "en": "Three rows were recomputed. The parameter-free test and the published slope were among the unchecked items."
+  },
+  "20261227-132330-gavinnull-b202": {
+    "about": "lj-lean-separation",
+    "zh": "独立核对了数学结论，未编译 Lean 项目。",
+    "en": "The mathematical result was checked independently. The Lean project was not compiled."
+  },
+  "20261228-051925-gavinnull-6c97": {
+    "about": "legacy-d74638244016",
+    "zh": "静态核对相符，未构建或运行 Rattle 编译器。",
+    "en": "Static checks agreed. The Rattle compiler was neither built nor run."
+  }
+}

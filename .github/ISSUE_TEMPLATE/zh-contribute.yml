@@ -16,6 +16,7 @@ body:
   - type: dropdown
     id: how
     attributes:
+      description: 只核验了部分且相符，选“验证：结果一致”并选 partial。只有发现具体差异时才选部分一致或不一致。
       label: 提交类型
       options:
         - 后续研究的结果
@@ -24,8 +25,28 @@ body:
         - 验证：部分一致
         - 解决了该问题
         - 未得到结论的尝试
+        - 验证：无法判定
     validations:
       required: true
+  - type: dropdown
+    id: coverage
+    attributes:
+      label: 核验范围
+      description: 验证研究结果时必选。full 完整核验，partial 只核验一部分，none 无法核验（选“验证：无法判定”）。其他投稿留空。
+      options:
+        - full
+        - partial
+        - none
+  - type: input
+    id: unchecked
+    attributes:
+      label: 未核内容
+      description: partial 或 none 时必填。列出未核验的部分及原因。
+  - type: input
+    id: disagreement
+    attributes:
+      label: 具体分歧
+      description: 选择部分一致或不一致时必填。指出原记录的具体主张及与之不符的证据。
   - type: input
     id: title
     attributes:

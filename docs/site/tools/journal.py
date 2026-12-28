@@ -44,7 +44,7 @@ def records(root):
             id=x.id, problem=x.problem, title=x.name(), at=x.at, by=x.get("by"),
             by_id=x.by_id, ai=x.get("ai"), status=w.status(x.id),
             up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None,
-            result=x.get("result") or None, scope=x.get("redid"),
+            **x.verification_data(), scope=x.scope(),
             files=[name for name, _ in lib.attached(x, root) if not name.endswith(".hidden")],
             body=re.sub(r"^# .+\n?", "", body).strip(),
         )

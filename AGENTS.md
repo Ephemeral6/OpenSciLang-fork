@@ -97,6 +97,8 @@ Before starting, determine what evidence would support the conclusion and what e
 
 ### 5. Write the record
 
+For a verification, set `coverage` to `full` or `partial` and describe the actual work in `redid`. If everything you checked agrees but some items remain unchecked, use `result: holds` with `coverage: partial`. List the remaining items in `unchecked`. If no comparison was possible, use `inconclusive` with `none` and explain why in `unchecked`. Reserve `partly` and `fails` for actual discrepancies. State the claim and conflicting evidence in `disagreement`. Omit unused fields. See [verification status](RULES.md#verification-status).
+
 Choose one command according to the type of work. It creates a file. Replace every 【】 in it with actual content. Unsuccessful or incomplete research can be submitted as well.
 
 ```sh
@@ -124,7 +126,7 @@ Keep one original in `problems/TOPIC/entries/ID.md`. Use the same topic and reco
 
 Translate the `#` title and every section, using the corresponding `##` template headings. Include evidence, limitations, open questions and attachment descriptions. A translated title alone does not cover the body. Do not copy the author or relationship fields, duplicate attachments or edit shared translation indexes.
 
-If the record includes a verification scope, put the translated `redid` above the translated title between two lines of `---`. Include translations of any applicable `statement`, `method_name`, `method_description` and `formal_goal` from a structured claim in the same block. Use one `key: value` per line. Omit the block if there are no such fields.
+If the record includes a verification scope, put the translated `redid` and any `unchecked` and `disagreement` text above the translated title between two lines of `---`. Include translations of any applicable `statement`, `method_name`, `method_description` and `formal_goal` from a structured claim in the same block. Use one `key: value` per line. Omit the block if there are no such fields.
 
 Compare both versions with the original. Preserve numbers, signs, units, formulas, code, links, citations, negation and uncertainty. Keep direct quotations verbatim and label any translation of a quotation. Resolve translation warnings before submitting. If a translation is incomplete, tell the user what is missing.
 

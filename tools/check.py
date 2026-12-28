@@ -10,7 +10,7 @@ DAY = 24 * 3600
 NOREPLY = re.compile(r"(?:(\d+)\+)?([^@+]+)@users\.noreply\.github\.com", re.I)
 MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
 GENERATED = re.compile(r"state\.json|people/.+|(?:archive|community)/pages/.+|problems/[a-z0-9-]+/README(\.zh)?\.md|problems/[a-z0-9-]+/pages/.+")
-FIELDS = {"by", "by_id", "moved_by_id", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "ongoing", "until", "handover", "check", "sign", "title_en", "title_zh", "lang", "moved_by", "source", "paper", "kind", "pool"}
+FIELDS = {"by", "by_id", "moved_by_id", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "coverage", "unchecked", "disagreement", "call", "ongoing", "until", "handover", "check", "sign", "title_en", "title_zh", "lang", "moved_by", "source", "paper", "kind", "pool"}
 MAX_COMMITS = 100  # 一条 PR 中的提交数量，每个提交都要检查
 CONTROL = re.compile(r"[\x00-\x08\x0e-\x1f\x7f\u202a-\u202e\u2066-\u2069]")  # 影响页面显示的控制字符
 RESERVED = re.compile(r"(con|prn|aux|nul|conin\$|conout\$|com\d|lpt\d) *(\..*)?|git~1", re.I)  # Windows 无法保存的名称
@@ -349,8 +349,13 @@ def check_translations(new, translations, attachments, errors, warns):
             if not title or not parts or parts.keys() != x.parts.keys() or any(v and not parts[k] for k, v in x.parts.items()):
                 errors.append(at(path, tr("译文需要一级标题和与原文一一对应的完整小节",
                                           "Include a translated # title and all corresponding sections of the original")))
-            if fields.keys() - {"redid"} and methods.attachment(x) not in attachments:
+            if fields.keys() - {"redid", "unchecked", "disagreement"} and methods.attachment(x) not in attachments:
                 errors.append(at(path, tr("命题和方法的译文须有对应的 claim.json", "Translated claims and methods require a matching claim.json")))
+            for field in ("unchecked", "disagreement"):
+                if field in fields and not x.get(field):
+                    errors.append(at(path, tr(f"原文缺少 {field}，不能在译文新增", f"The source has no {field} to translate")))
+                elif x.get(field) and field not in fields:
+                    warns.append(at(path, tr(f"请在译文开头补译 {field}", f"Translate {field} above the title")))
             if "redid" in fields and not x.get("redid"):
                 errors.append(at(path, tr("原文没有 redid，不能另加验证范围", "The source record has no redid to translate")))
             elif x.get("redid") and "redid" not in fields:
@@ -483,6 +488,42 @@ def entries(files, new, author, system=(), *, author_id=None):
     return errors, human, warns, added
 
 
+def check_verification(x, old, say):
+    """Only new records pass through this gate. Older sources retain their reported fields."""
+    result, coverage = x.get("result"), x.get("coverage")
+    if not old or not old.claim or result not in ("holds", "partly", "fails", "inconclusive"):
+        if any(x.get(k) for k in ("coverage", "unchecked", "disagreement")):
+            say(tr("只有验证研究结果时才填写 coverage、unchecked 和 disagreement",
+                   "Use coverage, unchecked and disagreement only to verify a research result"))
+        if old and not old.claim and result in ("partly", "fails", "inconclusive"):
+            say(tr("未完成解答请提交后续研究，不能把问题标为有分歧",
+                   "Submit unfinished work on a question as follow-up research"))
+        return
+    for k in ("coverage", "unchecked", "disagreement"):
+        if isinstance(x.head.get(k), list):
+            say(tr(f"{k} 应为单行文字", f"{k} must be plain text on one line"))
+    if coverage not in ("full", "partial", "none"):
+        say(tr("验证须填写 coverage: full（完整）、partial（部分）或 none（未能核验）",
+               "Set coverage to full, partial or none"))
+    elif (coverage == "none") != (result == "inconclusive"):
+        say(tr("未能核验请同时填写 coverage: none 和 result: inconclusive",
+               "Use coverage: none and result: inconclusive together when no comparison was possible"))
+    if coverage in ("partial", "none") and len(x.get("unchecked").strip()) < 4:
+        say(tr("请在 unchecked 说明哪些内容未核验", "Describe what remains unchecked in unchecked"))
+    if coverage == "full" and x.get("unchecked"):
+        say(tr("填写了 unchecked 时不能选择 full", "Full coverage cannot have unchecked items"))
+    if result in ("partly", "fails"):
+        # Reject empty or explicitly non-answers. The evidence itself needs human review.
+        difference = x.get("disagreement").strip().rstrip("。.!！").casefold()
+        if (len(difference) < 6 or difference == x.get("unchecked").strip().rstrip("。.!！").casefold()
+                or difference in {"未发现任何差异", "没有发现差异", "没有发现错误", "没有发现不一致", "未能完成全部验证",
+                                  "no differences", "no discrepancy", "no discrepancy found", "not checked", "not verified"}):
+            say(tr("请在 disagreement 写出原结论和复核中发现的具体差异。只核验一部分且相符请用 holds 和 partial",
+                   "Give the claim and the observed difference in disagreement. Use holds and partial if the checked items agree"))
+    elif x.get("disagreement"):
+        say(tr("填写 disagreement 时请使用 partly 或 fails", "Use partly or fails when supplying disagreement"))
+
+
 def check_entry(w, x, say, human, warn, author, system, author_id):
     if RESERVED.fullmatch(x.id):
         say(tr("这个编号在 Windows 上无法保存，请更换", "this ID cannot be stored on Windows; choose another one"))
@@ -607,6 +648,7 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         say(tr("uses 形成了循环", "uses forms a loop"))
     # 验证
     a, res = x.get("about"), x.get("result")
+    check_verification(x, old, say)
     if bool(a) != bool(res):
         say(tr("about 和 result 必须同时填写，或同时留空", "about and result must both be filled in or both be empty"))
     elif a:
@@ -617,7 +659,7 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         elif loops(w, x.id, lambda e: e.list("about")):
             say(tr("about 形成了循环", "about forms a loop"))
         elif res not in RESULTS:
-            say(tr("result 只能是 holds（一致）、fails（不一致）、partly（部分一致）、replaces（作者更新）或 withdrawn（作者撤回）", "result must be holds (agrees), fails (disagrees), partly (partly agrees), replaces (updated by the author) or withdrawn (withdrawn by the author)"))
+            say(tr("result 只能是 holds（一致）、fails（不一致）、partly（有具体分歧）、inconclusive（无法判定）、replaces（作者更新）或 withdrawn（作者撤回）", "result must be holds (agrees), fails (disagrees), partly (mixed findings), inconclusive (unable to assess), replaces (updated by the author) or withdrawn (withdrawn by the author)"))
         elif res == "replaces" and not w.may_replace(a, x.author):
             say(tr("replaces 只能由原作者或 handover 中指定的账号使用。其他情况请使用 fails，或提交后续研究", "replaces may only be used by the original author or an account listed in handover; otherwise use fails or submit follow-up research"))
         elif res == "withdrawn":

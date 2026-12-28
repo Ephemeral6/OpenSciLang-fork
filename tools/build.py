@@ -10,7 +10,7 @@ from urllib.parse import quote
 from credits import record_credit
 from community.activity import Activity
 from community import profiles, study, tasks
-from lib import archived, ROOT, CONFIG, IMAGES, LANGS, UNVERIFIED, attached, hidden_file, size_text, tr, use, word, world
+from lib import archived, ROOT, CONFIG, IMAGES, LANGS, PARTIAL, UNVERIFIED, attached, hidden_file, size_text, tr, use, word, world
 from page_parts import NOTE, URL, clean, day, full_links, language_targets, link, local, page, safe, same_language, state_of, switch, table, when
 from discovery.catalog import Catalog
 from discovery.cli import preview
@@ -34,8 +34,8 @@ def tree(w, top):
 
 
 def most_needed(w, top, n=5):
-    """未经他人验证、且被引用最多的结果。"""
-    got = [(w.leaning(x), x) for x in w.under(top) if w.entries[x].claim and w.latest(x) == x and w.mark(x) == UNVERIFIED]
+    """尚待完整验证、且被引用最多的结果。"""
+    got = [(w.leaning(x), x) for x in w.under(top) if w.entries[x].claim and w.latest(x) == x and w.mark(x) in (UNVERIFIED, PARTIAL)]
     return [(k, w.entries[x]) for k, x in sorted(got, key=lambda g: (-g[0], g[1])) if k][:n]
 
 
@@ -270,7 +270,7 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
         out += [f"**{state_of(w, x)}** · " + (by if x.gone or x.get("moved_by") else tr(f"{by}，使用 {ai}", f"{by}, using {ai}")) + f" · {when(x)} UTC" + (tr(" · 通过网页提交", " · submitted through the web") if x.get("issue") else ""), ""]
     new = w.unconfirmed(x.id) if not x.gone else []
     if new:
-        agree = sum(r.get("result") == "holds" for r in new)
+        agree = sum(r.outcome in ("holds", "scoped") for r in new)
         out += [tr(f"**新账号验证：** {agree} 条一致，{len(new) - agree} 条有异议。经可信账号确认后计入状态，见[账号等级]({URL}/blob/main/zh/RULES.md#账号等级)。",
                    f"**Verifications by new accounts:** {agree} agree, {len(new) - agree} disagree or only partly agree. They count toward the status once a trusted account has confirmed them. See [account levels]({URL}/blob/main/RULES.md#account-levels)."), ""]
     if x.get("moved_by") and not x.hidden:
@@ -318,7 +318,7 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
         out += [tr("## 引用的记录", "## Cited records"), "", *[f"- {link(u, here)}" for u in uses], ""]
         soft = w.unchecked(x.id)
         if soft:
-            out += [tr(f"直接和间接引用的结果中，有 {len(soft)} 条未经他人验证。", f"Results cited directly or indirectly that have not been verified by others: {len(soft)}."), ""]
+            out += [tr(f"直接和间接引用的结果中，有 {len(soft)} 条尚待完整验证。", f"Results cited directly or indirectly still awaiting complete verification: {len(soft)}."), ""]
     said = w.replies.get(x.id, [])
     if said:
         out += [tr("## 验证记录", "## Verifications"), "", table(w, said, here), ""]
@@ -329,7 +329,7 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
         out += [heading, "", tr("箭头指向后续研究。橙色边框表示依据待复查。", "Arrows point to follow-up research. An orange border means that the evidence needs review."), "", tree(w, x.id), ""]
         needed = most_needed(w, x.id) if not x.gone else []
         if needed:
-            out += [tr("## 优先验证", "## Verification needed most"), "", tr("以下结果已被其他记录引用，但未经他人验证。", "The following results are cited by other records but have not been verified by others."), "",
+            out += [tr("## 优先验证", "## Verification needed most"), "", tr("以下结果已被其他记录引用，仍需完整验证。", "The following results are cited by other records and still need complete verification."), "",
                     *[f"- {link(e, here)}" + tr(f"：被 {k} 条记录引用", f" (citing records: {k})") for k, e in needed], ""]
     kids = [k for k in w.children(x.id) if k not in said and not (x.get("pool") and (top or k.get("paper")))]
     if kids:
@@ -374,10 +374,10 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
 
 def pool_top(w, x, here):
     """题库首页：各分组的论文和记录数量。"""
-    out = [tr("| 领域 | 论文 | 记录 | 未经他人验证 |", "| Field | Papers | Records | Not verified by others |"), "|---|---:|---:|---:|"]
+    out = [tr("| 领域 | 论文 | 记录 | 尚待完整验证 |", "| Field | Papers | Records | Awaiting full verification |"), "|---|---:|---:|---:|"]
     for g in sorted(w.children(x.id), key=lambda g: (g.id == "pool-classic", g.name())):
         items = [k for k in w.children(g.id) if k.get("paper")]
-        out.append(f"| {link(g, here)} | {len({k.get('paper') for k in items})} | {len(items)} | {sum(w.mark(k.id) == UNVERIFIED for k in items)} |")
+        out.append(f"| {link(g, here)} | {len({k.get('paper') for k in items})} | {len(items)} | {sum(w.mark(k.id) in (UNVERIFIED, PARTIAL) for k in items)} |")
     return out
 
 
@@ -450,7 +450,7 @@ def build():
             out.update(paper_pages.pages(w, NOTE))
         finally:
             sys.path.pop(0)
-    out["state.json"] = json.dumps([dict(id=x.id, problem=x.problem, title="已撤回的记录" if x.withdrawn else x.title, titles={} if x.gone else {k: v[0] for k, v in x.other.items()}, by=x.get("by"), by_id=x.by_id, ai=x.get("ai"), decided=x.get("decided"), at=x.at, up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None, result=x.get("result") or None,
+    out["state.json"] = json.dumps([dict(id=x.id, problem=x.problem, title="已撤回的记录" if x.withdrawn else x.title, titles={} if x.gone else {k: v[0] for k, v in x.other.items()}, by=x.get("by"), by_id=x.by_id, ai=x.get("ai"), decided=x.get("decided"), at=x.at, up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None, **x.verification_data(),
                                          status=w.status(x.id), unchecked=len(w.unchecked(x.id)), files=[name for name, _ in attached(x) if not name.endswith(".hidden")], leaning=w.leaning(x.id), path=x.path) for x in sorted(w.entries.values(), key=lambda x: (x.at, x.id)) if not archived(x.problem)], ensure_ascii=False, indent=1)
     for d in [ROOT / "people", ROOT / "archive/pages", ROOT / discovery.DIRECTORY, *(ROOT / "problems").glob("*/pages")]:
         shutil.rmtree(d, ignore_errors=True)

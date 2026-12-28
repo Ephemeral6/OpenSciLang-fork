@@ -134,7 +134,7 @@ No empirical claim.
         ref = "five-specimen-average"
         path = self.record("review", ref)
         entry = self.entries / "review.md"
-        text = entry.read_text(encoding="utf-8").replace("uses:", f"about: {ref}\nresult: holds\nredid: test cases\nuses:")
+        text = entry.read_text(encoding="utf-8").replace("uses:", f"about: {ref}\nresult: holds\ncoverage: full\nredid: test cases\nuses:")
         entry.write_text(text, encoding="utf-8")
         original = json.loads(self.hub("claim", ref, "--show"))
         doc = original["claim"]

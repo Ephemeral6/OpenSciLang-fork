@@ -185,6 +185,8 @@ class Topics(test_trust.Views):
         text = "先统计每个城市在三个季节中录到的鸟鸣次数，再按时段分组，计算各组的平均值和标准差，最后比较两个城市的差别。"
         def record(name, by, body, about="", result="holds", at="20260103-000000"):
             reply = f"about: {about}\nresult: {result}\nredid: 重复了全部统计\n" if about else ""
+            if about and result == "holds":
+                reply += "coverage: full\n"
             return {f"problems/topic/entries/{name}.md": f"---\nby: u{by}\nby_id: {by}\nai: 测试\ndecided: ai\nat: {at}\nfrom: topic\nuses: []\n{reply}---\n\n# 鸟鸣的差别\n\n## 研究过程\n{body}\n\n## 依据\n公开录音\n\n## 不确定之处\n样本较少\n"}
         self.files |= record("first", 1, text)
         errors, _, warns = self.submit(10, record("again", 10, text.replace("，", " , ")))

@@ -38,6 +38,12 @@ GOOD = "- H7008「□王貞[7b9lf]弗戎于光」：甲\n- H7007「戎于[7b9lf]
 def claim(n, up="way", by="ann", uses="", about="", result="", proof=GOOD, title=None, extra="", more=""):
     xid = f"20260101-0000{n:02d}-{by}-00{n:02x}"
     reply = f"about: {about}\nresult: {result}\nredid: 重复了全部统计\n" if about else ""
+    if result in ("holds", "fails", "partly") and about:
+        target = ROOT / E / (about + ".md")
+        if target.is_file() and "## 依据" in target.read_text(encoding="utf-8"):
+            reply += "coverage: full\n"
+            if result != "holds":
+                reply += "disagreement: 表中第一个统计数和复算相差一例\n"
     put(f"{E}/{xid}.md", f"---\nby: {by}\nai: 测试\ndecided: ai\nat: {xid[:15]}\nfrom: {up}\nuses: [{uses}]\nsign: 7b9lf\n{reply}{more}---\n\n# {title or '结果 ' + str(n)}\n\n## 研究过程\n统计了全部用例{extra}\n\n## 依据\n{proof}\n\n## 不确定之处\n用例较少\n\n## 待解决\n增加用例\n")
     return xid
 
@@ -852,10 +858,10 @@ class DailyLimit(unittest.TestCase):
                 self.assertAlmostEqual(late(size)[1], time.time() + hours * 3600, delta=60)
 
 
-FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
+FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "核验范围": "full", "未核内容": "", "具体分歧": "", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
 QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞", "问题说明": "列出重复的卜辞，并说明判断方法"}
 
-FORM_EN = {"Record ID": "way", "Type of submission": "Result of follow-up research", "Conclusion": "Usage of [7b9lf]", "Method": "Counted every example", "Evidence": GOOD, "Uncertainties": "_No response_", "Open problems": "_No response_", "AI used": "_No response_"}
+FORM_EN = {"Record ID": "way", "Type of submission": "Result of follow-up research", "Coverage": "full", "Unchecked items": "", "Discrepancy": "", "Conclusion": "Usage of [7b9lf]", "Method": "Counted every example", "Evidence": GOOD, "Uncertainties": "_No response_", "Open problems": "_No response_", "AI used": "_No response_"}
 QUESTION_EN = {"Record ID": "way", "Question": "How can duplicates be excluded?", "Details": "List them"}
 
 
@@ -1249,8 +1255,16 @@ class Web(unittest.TestCase):
         x, errors = self.form()
         self.assertEqual(x.by_id, 9)
         self.assertEqual((errors, x.get("by"), x.get("from"), x.get("decided")), ([], "Eve", "way", "human"))
-        x, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果不一致")
+        x, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果不一致", 具体分歧="表中漏掉了两个用例")
         self.assertEqual((errors, x.get("about"), x.get("result"), x.get("from")), ([], self.first, "fails", "way"))
+
+    def test_web_coverage(self):
+        x, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果一致", 核验范围="partial", 未核内容="未复核第二组")
+        self.assertEqual((errors, x.outcome), ([], "scoped"))
+        self.assertIn("disagreement", "".join(self.form(相关记录编号=self.first, 提交类型="验证：部分一致")[1]))
+        x, errors = self.form(FORM_EN, **{"Record ID": self.first, "Type of submission": "Verification: inconclusive",
+                                        "Coverage": "none", "Unchecked items": "Missing data"})
+        self.assertEqual((errors, x.outcome), ([], "inconclusive"))
 
     def test_question(self):
         x, errors = self.form(QUESTION)
@@ -1296,6 +1310,8 @@ class Web(unittest.TestCase):
         options = []
         for name in ("zh-contribute", "contribute"):
             text = (SRC / f".github/ISSUE_TEMPLATE/{name}.yml").read_text(encoding="utf-8")
+            text, rest = text.split("    id: coverage")
+            self.assertEqual(re.findall(r"^        - (.+)$", rest, re.M), ["full", "partial", "none"])
             options += [x.strip('"') for x in re.findall(r"^        - (.+)$", text, re.M)]
         self.assertEqual(options, list(webform.HOW))
 

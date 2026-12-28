@@ -43,7 +43,7 @@ def records_page(w, cat, suffix, header, label):
             keys = list(record_keys(target))
         key = next((k for k in keys if k.startswith("10.")), keys[0] if keys else "")
         task = cat.by_key.get(key)
-        if x.get("result") in ("holds", "fails", "partly"):
+        if x.get("result") in ("holds", "fails", "partly", "inconclusive"):
             group = label("复核记录", "Verification records")
         elif x.problem == "paper-check":
             group = label("本课题", "This topic")

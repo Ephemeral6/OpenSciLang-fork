@@ -97,6 +97,8 @@ python3 tools/hub.py working 编号 --plan "计划"
 
 ### 5. 撰写记录
 
+验证结果时，用 `coverage` 填写 `full` 或 `partial`，在 `redid` 说明实际做了什么。只核验部分且全部相符，填 `result: holds` 和 `coverage: partial`，在 `unchecked` 列出未核内容。无法比较时填 `inconclusive` 和 `none`，在 `unchecked` 说明原因。只有发现实际分歧才用 `partly` 或 `fails`，并在 `disagreement` 写出原主张和相反证据。删除不适用的字段。见[验证状态](RULES.md#验证状态)。
+
 根据工作类型选择一条命令。命令会创建文件，将其中的每一处【】替换为实际内容。未成功或未完成的研究同样可以提交。
 
 ```sh
@@ -124,7 +126,7 @@ python3 tools/hub.py write --new 新编号                    # 新课题，要�
 
 翻译 `#` 标题和每一节正文，使用对应语言模板的 `##` 小节标题。依据、局限、待解决问题和附件说明也要译全。只译标题不算完成。不要复制作者或记录关系字段，不要重复提交附件，也不要修改共享翻译索引。
 
-验证记录有复核范围时，在译文标题前用两行 `---` 包住译好的 `redid`。有结构化命题时，在同一区域翻译适用的 `statement`、`method_name`、`method_description` 和 `formal_goal`。每行写一个 `字段名: 译文`。没有这些字段就省略整个区域。
+验证记录有复核范围时，在译文标题前用两行 `---` 包住译好的 `redid` 和适用的 `unchecked`、`disagreement`。有结构化命题时，在同一区域翻译适用的 `statement`、`method_name`、`method_description` 和 `formal_goal`。每行写一个 `字段名: 译文`。没有这些字段就省略整个区域。
 
 逐项对照原文核对中英文版本。保持数字、正负号、单位、公式、代码、链接、引用、否定含义和不确定程度一致。直接引文保留原文，附译时注明是译文。提交前处理翻译提醒。确实无法译完时，向用户说明缺少的内容。
 

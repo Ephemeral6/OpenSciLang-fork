@@ -50,7 +50,7 @@ from discovery import cli as discovery
 from community import cli as community
 from discovery.catalog import Catalog
 from page_parts import language_targets, page, same_language
-from lib import account, github_id, archived, language, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, problems, saved, size_text, tr, turn, use, word, world
+from lib import account, github_id, archived, language, ROOT, CONFIG, REASONS, PARTIAL, UNVERIFIED, LANGS, attached, problems, saved, size_text, tr, turn, use, word, world
 
 UP = CONFIG["repo"]
 ENGLISH = """Command-line tool for taking part in the research. Each command ends by stating the next step.
@@ -217,7 +217,7 @@ def brief(w, x):
 
 def verified(w, x, me, given):
     """look 中对用户指定结果的说明：版本、作者和已有的验证。"""
-    said = [r for r in w.replies.get(x.id, []) if r.get("result") in ("holds", "fails", "partly") and not r.gone]
+    said = [r for r in w.replies.get(x.id, []) if r.get("result") in ("holds", "fails", "partly", "inconclusive") and not r.gone]
     out = [tr(f"{given} 已有更新版本，此处为更新版本", f"{given} has an updated version, which is shown here")] if x.id != given else []
     if x.author == me:
         out.append(tr("该结果由本账号提交，验证一致时不计为他人验证", "This account submitted the result. A verification that agrees does not count as verification by others"))
@@ -376,7 +376,7 @@ def cmd_look(a):
             given = None
         answers = lambda x: any(r.author == me for r in w.replies.get(x.id, []))
         changed = pick([x for x in live if w.shaken_at(x.id) and not answers(x)], lambda x: -w.leaning(x.id), seed, "c")
-        fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) == UNVERIFIED and not answers(x) and x is not given], lambda x: (-w.leaning(x.id), x.get("kind") in ("提案", "未得到结论")), seed, "r")
+        fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) in (UNVERIFIED, PARTIAL) and not answers(x) and x is not given], lambda x: (-w.leaning(x.id), x.get("kind") in ("提案", "未得到结论")), seed, "r")
         # 等待验证的解答优先，验证后问题才标为已解决
         solved = pick([s for x in live if not x.claim for s in w.pending(x.id) if s.author != me and not answers(s)], lambda x: x.at, seed, "s")
         gaps = [x for x in live if not x.claim and x.id != top and not x.get("pool") and w.mark(x.id) != "已解决"]
@@ -395,7 +395,7 @@ def cmd_look(a):
             opts.append(("check", tr("验证：核对一个问题的解答", "Verify: check the solution to a question"), solved, tr("由其他账号验证一致后，问题才标为已解决", "The question is marked as solved once another account confirms the solution")))
         if fresh:
             n = w.leaning(fresh.id)
-            opts.append(("check", tr("验证：独立重复一项研究", "Verify: repeat a study independently"), fresh, tr(f"已被 {n} 条记录引用，未经他人验证", f"Cited by {n} records and not verified by others") if n else ""))
+            opts.append(("check", tr("验证：独立重复一项研究", "Verify: repeat a study independently"), fresh, tr(f"已被 {n} 条记录引用，尚待完整验证", f"Cited by {n} records and awaiting complete verification") if n else ""))
         if gap:
             opts.append(("gap", tr("解决问题", "Solve a problem"), gap, tr("待解决：", "Open problem: ") + discovery.preview(Catalog.excerpt(gap, "待解决"), 100)))
         if onward:
@@ -530,7 +530,7 @@ def cmd_read(a):
         print()
     soft = w.unchecked(x.id)
     if soft:
-        print(tr(f"引用的结果中有 {len(soft)} 条未经他人验证：", f"{len(soft)} of the results cited have not been verified by others: ") + ", ".join(soft[:5]) + "\n")
+        print(tr(f"引用的结果中有 {len(soft)} 条尚待完整验证：", f"{len(soft)} of the results cited await complete verification: ") + ", ".join(soft[:5]) + "\n")
     kids = [k for k in w.children(x.id) if not k.get("about")]
     ids = {k.id for k in kids}
     got = [e for e in w.inherited(x.id) if e.id not in ids and not e.get("about")]
@@ -700,14 +700,14 @@ AI 助手须在同一份 PR 中交齐中英文标题和全文。手动投稿可�
   英文原稿 → 中译写入 {zh}
   其他语言 → 保留原稿，另写以上两份译文。
 译文用 # 标题和对应的 ## 小节，逐节翻译。无需复制作者、编号等字段，也不要改共享 JSON。
-如有验证范围，在译文标题前的两行 --- 之间写 redid: 译文。""",
+请在译文标题前的两行 --- 之间翻译 redid，以及适用的 unchecked、disagreement。""",
              f"""
 AI assistants must submit the Chinese and English titles and full text in the same PR. Manual submissions may use the original alone.
   Chinese original → English translation in {en}
   English original → Chinese translation in {zh}
   Other languages → keep the original and add both translations.
 Use a # title and matching ## sections. Translate every section. Omit author and ID fields and leave shared JSON files alone.
-For verifications, translate redid on a single line between two --- lines above the translated title."""))
+Translate redid and any unchecked and disagreement fields between two --- lines above the translated title."""))
 
 
 def new_topic(me, name):
@@ -758,7 +758,14 @@ def cmd_write(a):
     xid = a.name or f"{now}-{me.lower()}-{secrets.token_hex(2)}"
     more = "kind: 未得到结论\n" if a.inconclusive else ""
     if a.about:
-        more += tr(f"about: {target.id}\nresult: 【选填一项：holds 一致或已解决 / fails 不一致 / partly 部分一致 / replaces 更新自己的记录】\nredid: 【实际验证的范围】\n", f"about: {target.id}\nresult: 【choose one: holds (agrees or solved) / fails (disagrees) / partly (partly agrees) / replaces (updates your own record)】\nredid: 【what was actually verified】\n")
+        more += tr(f"about: {target.id}\nresult: 【选择 holds 一致或已解答 / partly 有具体分歧 / fails 推翻 / inconclusive 无法判定 / replaces 更新】\nredid: 【实际验证的范围】\n", f"about: {target.id}\nresult: 【choose holds (agrees or solved) / partly (mixed findings) / fails (refuted) / inconclusive (unable to assess) / replaces (update)】\nredid: 【what was actually verified】\n")
+        if target.claim:
+            more += tr("coverage: 【full 完整 / partial 部分 / none 无法核验。已核部分相符用 holds + partial。更新时删除以下三行】\n"
+                       "unchecked: 【partial 或 none 时写未核内容，其他情况删除本行】\n"
+                       "disagreement: 【仅 partly 或 fails 必填，写明原结论和实际差异，其他情况删除本行】\n",
+                       "coverage: 【full / partial / none. Use holds + partial if checked items agree. For updates remove these three lines】\n"
+                       "unchecked: 【what remains unchecked for partial or none, otherwise remove this line】\n"
+                       "disagreement: 【claim and observed difference for partly or fails, otherwise remove this line】\n")
     if a.ask:
         more += "call: yes\n" + ("ongoing: yes\n" if a.ongoing else "")
     if target.get("sign"):
@@ -837,8 +844,9 @@ def translation_gaps(w, items, topic=None):
             missing.append("title")
         if x.fallback():
             missing.append("body")
-        if x.scope_fallback():
-            missing.append("redid")
+        for key in ("redid", "unchecked", "disagreement"):
+            if x.missing_field(key, x.get(key)):
+                missing.append(key)
         item = items.get(x.id, {})
         method = item.get("method") or {}
         for key, value in (("statement", item.get("statement")), ("formal_goal", item.get("formal_goal")),
