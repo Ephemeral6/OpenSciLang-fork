@@ -1,0 +1,36 @@
+n | P_n(s) with G_n = h^{-1/2} P_n(s) e^{-s}, s=|x|/sqrt(h) | (5)==(6) | mass | 2nd moment | FT
+1 | 1/2 | (True, mpf('2.46519032881566189191165176650871e-32')) | 1 | 2*h (2nh= 2*h ) | True
+2 | s/4 + 1/4 | (True, mpf('2.46519032881566189191165176650871e-32')) | 1 | 4*h (2nh= 4*h ) | True
+3 | s**2/16 + 3*s/16 + 3/16 | (True, mpf('2.46519032881566189191165176650871e-32')) | 1 | 6*h (2nh= 6*h ) | True
+4 | s**3/96 + s**2/16 + 5*s/32 + 5/32 | (True, mpf('3.69778549322349283786747764976306e-32')) | 1 | 8*h (2nh= 8*h ) | True
+5 | s**4/768 + 5*s**3/384 + 15*s**2/256 + 35*s/256 + 35/256 | ('skip', mpf('2.46519032881566189191165176650871e-32')) | 1 | 10*h (2nh= 10*h ) | True
+6 | s**5/7680 + s**4/512 + 7*s**3/512 + 7*s**2/128 + 63*s/512 + 63/512 | ('skip', mpf('2.97536639774472075176655192289122e-26')) | 1 | 12*h (2nh= 12*h ) | True
+7 | s**6/92160 + 7*s**5/30720 + 7*s**4/3072 + 7*s**3/512 + 105*s**2/2048 + 231*s/2048 + 231/2048 | ('skip', mpf('3.59917788007086636219101157910271e-30')) | 1 | 14*h (2nh= 14*h ) | True
+8 | s**7/1290240 + s**6/46080 + 3*s**5/10240 + 5*s**4/2048 + 55*s**3/4096 + 99*s**2/2048 + 429*s/4096 + 429/4096 | ('skip', mpf('4.88723982687704970071484962710351e-29')) | 1 | 16*h (2nh= 16*h ) | True
+Prop 1(iv): (G_n - G_{n-1})/h - G_n'' == 0 for x>0
+2 0
+3 0
+4 0
+5 0
+6 0
+7 0
+8 0
+control n=1 pointwise x>0, G_1/h - G_1'' = 0
+negative control mass with K(|x|/h): h**(3/4)
+Duhamel n=1: M_n=4*sqrt(pi)/9 + 2 target=4*sqrt(pi)/9 + 2 equal=True
+Duhamel n=2: M_n=sqrt(pi) + 2 target=sqrt(pi) + 2 equal=True
+Duhamel n=3: M_n=2 + 5*sqrt(pi)/3 target=2 + 5*sqrt(pi)/3 equal=True
+Duhamel n=4: M_n=2 + 22*sqrt(pi)/9 target=2 + 22*sqrt(pi)/9 equal=True
+numeric int (G_3 * 1_[-1,1]) dx = 2.0 (expect 2)
+grid N sum change == dt*sum(g) + boundary net input every step: True
+grid D sum change == dt*sum(g) + boundary net input every step: True
+E1 n=1 match=True  P'(0)-P(0)=n/a
+E1 n=2 match=True  P'(0)-P(0)=0
+E1 n=3 match=True  P'(0)-P(0)=0
+E1 n=4 match=True  P'(0)-P(0)=0
+E1 n=5 match=True  P'(0)-P(0)=0
+E1 n=6 match=True  P'(0)-P(0)=0
+E1 n=7 match=True  P'(0)-P(0)=0
+E1 n=8 match=True  P'(0)-P(0)=0
+grid N dSum n=1..4: ['0', '0', '0', '0']
+grid D dSum n=1..4: ['-19/97', '-2607/9409', '-282492/912673', '-28189816/88529281']
