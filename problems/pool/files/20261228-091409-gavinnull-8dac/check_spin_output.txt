@@ -1,0 +1,17 @@
+== z using the predicted values quoted in Baglio+2025 App. B ==
+J16: dnu = 160.000 nHz, sigma = 90.0500 nHz, z = 1.7768, z(meas err only) = 1.7778, |dnu|<=3sigma exact: True
+B20: dnu = 8.000 nHz, sigma = 90.2718 nHz, z = 0.0886, z(meas err only) = 0.0889, |dnu|<=3sigma exact: True
+
+== own extrapolation of the published ephemerides ==
+J16 @ T_asc (MJD 60461.9796): nu_pred = 592.421466889577 Hz +- 3.11 nHz; dnu = 160.42 nHz; z = 1.7814
+J16 @ obs_start (MJD 60459.5214): nu_pred = 592.421466890223 Hz +- 3.11 nHz; dnu = 159.78 nHz; z = 1.7742
+J16 @ obs_mid (MJD 60467.5724): nu_pred = 592.421466888107 Hz +- 3.12 nHz; dnu = 161.89 nHz; z = 1.7977
+J16 @ obs_end (MJD 60475.6234): nu_pred = 592.421466885992 Hz +- 3.12 nHz; dnu = 164.01 nHz; z = 1.8212
+B20 @ T_asc (MJD 60461.9796): nu_pred = 592.421467041862 Hz +- 6.73 nHz; dnu = 8.14 nHz; z = 0.0902
+B20 @ obs_start (MJD 60459.5214): nu_pred = 592.421467042399 Hz +- 6.72 nHz; dnu = 7.60 nHz; z = 0.0842
+B20 @ obs_mid (MJD 60467.5724): nu_pred = 592.421467040639 Hz +- 6.75 nHz; dnu = 9.36 nHz; z = 0.1037
+B20 @ obs_end (MJD 60475.6234): nu_pred = 592.421467038879 Hz +- 6.78 nHz; dnu = 11.12 nHz; z = 0.1232
+
+== controls ==
+neg control (dnu=300 nHz, s_p=3 nHz): z = 3.331 (> 3 expected)
+pos control (nu_p = nu_m): z = 0.000
