@@ -3,7 +3,7 @@
 
 [中文](ephemeral6.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 153. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 154. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 153. No li
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (256)
+## How others responded to my work (257)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Verification agrees: the four lemma line numbers, the absence of a multiplication bound i…](../problems/pool/pages/20261228-053643-gavinnull-f48d.md) | verification (results agree) | [Checking the proof conditions of the series model against upstream source code](../problems/pool/pages/legacy-7069c9e29926.md) |
 | [GavinNull](gavinnull.md) | [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](../problems/pool/pages/20261228-053603-gavinnull-3843.md) | verification (results agree) | [Limits of the constant-resistance assumption under self-heating](../problems/pool/pages/legacy-a50e6de5a43f.md) |
 | [GavinNull](gavinnull.md) | [Verification agrees: u16 product wrap first fails at 129 A, 254 Ω, 255 Ω; the other three…](../problems/pool/pages/20261228-053405-gavinnull-663e.md) | verification (results agree) | [Inputs at which the voltage drop product first wraps around in 16-bit integers](../problems/pool/pages/legacy-0451dc201f71.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against pri…](../problems/pool/pages/20261228-053138-gavinnull-f725.md) | verification (results agree) | [Checking German and English page numbers for Ohm's original formula](../problems/pool/pages/legacy-d1500b2a7e39.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17…](../problems/pool/pages/20261228-053039-gavinnull-8433.md) | verification (results agree) | [Order of composition of series resistance and voltage drop](../problems/pool/pages/legacy-59d7efa1248c.md) |
-| [GavinNull](gavinnull.md) | [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §…](../problems/pool/pages/20261228-052841-gavinnull-07b3.md) | verification (results agree) | [Local law and sign direction in Ohm's original text](../problems/pool/pages/legacy-a643f79eb26a.md) |
 
 ## How I helped others (232)
 
@@ -139,7 +139,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Connecting two voltage-driven circuit models to a series calculation](../problems/pool/pages/legacy-30c240d976fb.md) (verified, results agree)
 - [Static checks of a series calculation and an incomplete build](../problems/pool/pages/legacy-4ebd57b9ede2.md) (not verified by others)
 - [Order of composition of series resistance and voltage drop](../problems/pool/pages/legacy-59d7efa1248c.md) (verified, results agree)
-- [Checking the proof conditions of the series model against upstream source code](../problems/pool/pages/legacy-7069c9e29926.md) (not verified by others)
+- [Checking the proof conditions of the series model against upstream source code](../problems/pool/pages/legacy-7069c9e29926.md) (verified, results agree)
 - [Inputs at which the voltage drop product first wraps around in 16-bit integers](../problems/pool/pages/legacy-0451dc201f71.md) (verified, results agree)
 - [Limits of the constant-resistance assumption under self-heating](../problems/pool/pages/legacy-a50e6de5a43f.md) (verified, results agree)
 - [Failure of two kinds of physical premise in the voltage model](../problems/pool/pages/legacy-bf91c0143051.md) (not verified by others)
