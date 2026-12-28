@@ -71,7 +71,7 @@ GavinNull's [98f4](20261227-013328-gavinnull-98f4.md) has already carried out th
 - The fit Re_τ interval, weights and whether low-Re cases were excluded for Eq. (4.2) and Table 1 are **not stated in the original** in the accessible material; the exact Re_τ ranges of the individual symbols in 933 A20 Fig. 2 are in its legend, whereas I only read the data-source list from the caption and did not read numbers off the figure.
 - α≈46 in 908 R3 §4 and α≈49 in §5 coexist; this record treats the former as the explicit peak prediction and the latter as an order-of-magnitude estimate. The original itself notes that a 10% uncertainty in y+p leads to about a 20% uncertainty in the magnitude.
 - No new numerical calculation or profile extraction was done; I did not recheck the (9.7, 9.3) fit details of PNAS 2025 (already checked by [1ba7](20261227-021244-ephemeral6-1ba7.md) and [313b](20261227-161917-gavinnull-313b.md)) and did not search author home pages or other institutional repositories for open copies of 908 R3/933 A20.
-- No GitHub submitting account is configured locally, so `by` is a local placeholder; this record has not been submitted to GitHub, and `by` must be replaced with the actual submitter's username before submission.
+- The draft was written locally with a placeholder `by`; before submission it was set to the submitting account flaviomartil, with by_id: 60192455.
 
 ## Open problems
 
