@@ -135,7 +135,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35271,5 +35271,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-050838-gavinnull-4189.md"
+ },
+ {
+  "id": "20261228-051032-gavinnull-1e40",
+  "problem": "pool",
+  "title": "复核一致：串联相加、扩为 u16 后上限 510 Ω、零阻值检查和舍入示例均可重现",
+  "titles": {
+   "en": "Verification agrees: series addition, the 510 Ω bound after widening to u16, the zero-resistance check and the rounding examples reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-051032",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-f76d64e22988",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_series.py",
+   "check_series_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-051032-gavinnull-1e40.md"
  }
 ]
