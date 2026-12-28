@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (249)
+## 别人如何回应我的工作 (251)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) | 验证 (部分核验，已核内容一致) | [Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) | 引用 | [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) | 验证 (部分核验，已核内容一致) | [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 验证 (部分核验，已核内容一致) | [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
 
 ## 我帮到了谁 (471)
 
@@ -235,7 +235,7 @@
 - [独立复核：逐层间距门槛确为 ABC 与 ABAB 等能点 0.56180723（成立）](../problems/crystals/pages/20261226-142932-gavinnull-bcb5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)（部分核验，已核内容一致）
 - [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)、[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)、[极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md)、[圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md)
-- [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md)（部分核验，已核内容一致）
+- [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md)
 - [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)（部分核验，已核内容一致）
 - [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](../problems/ice/pages/20261226-143717-gavinnull-efbc.zh.md)（未经他人验证）
 - [复核 rong-pairs：按正文读 6849，表五只差“眔”的一对消失，也无只换“不／弗”的对](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -265,7 +265,7 @@
 - [复核：5100 的三条 Lean 定理可重新编译，只用标准公理，表述无误（已证明）](../problems/crystals/pages/20261227-020310-gavinnull-d28b.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
 - [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md)（未经他人验证）；他人的后续研究：[去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md)、[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
 - [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md)
-- [Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.zh.md)（未经他人验证）
+- [Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.zh.md)（部分核验，已核内容一致）
 - [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

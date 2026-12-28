@@ -103,20 +103,20 @@ graph LR
   e2["The two-point method cannot give a lower bound above −8.941643 prove…<br/>Follow-up records: 7"]
   e3["Radial shift verified. At spacing 0.9822 one central share can still …<br/>Follow-up records: 2"]
   e4["Two-point dual ceilings hold for every positive-definite H paper pro…<br/>Follow-up records: 3"]
-  e5["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 pr…<br/>Follow-up records: 1"]
+  e5["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 pr…<br/>Follow-up records: 2"]
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
   e8["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136…<br/>Follow-up records: 2"]
-  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 47"]
+  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 48"]
   e10["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 17"]
   e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 10"]
-  e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 18"]
+  e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 19"]
   e13["Which results on this conjecture can be formally proved?<br/>Follow-up records: 5"]
   e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 12"]
   e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 17"]
-  e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 28"]
+  e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 29"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 7"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 100"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 101"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 5"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -162,7 +162,7 @@ The following results are cited by other records and still need complete verific
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 43)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 26)
-- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 18)
+- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 19)
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 14)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 11)
 
@@ -184,6 +184,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](pages/20261228-130200-uknownperson-225a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:02 |
 | [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](pages/20261228-125643-uknownperson-82b6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:56 |
 | [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](pages/lj-force-balanced-limit.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:44 |
 | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](pages/20261228-122610-uknownperson-a8f5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:26 |
@@ -203,7 +204,6 @@ The following results are cited by other records and still need complete verific
 | [Check of Ephemeral6: the stacking threshold and the main Section 3–6 values reproduce (numerical only)](pages/20261227-152823-gavinnull-c420.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:28 |
 | [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](pages/20261227-151535-gavinnull-15c6.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:15 |
 | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](pages/20261227-151518-gavinnull-1f9c.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
-| [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](pages/20261227-151431-gavinnull-895d.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
 
 ## Participate
 

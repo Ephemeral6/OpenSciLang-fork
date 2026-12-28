@@ -117,8 +117,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](../../../problems/crystals/pages/20261228-130200-uknownperson-225a.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](../../../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) · Verification: partial check, checked items agree; not verified by others
 - [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](../../../problems/crystals/pages/lj-force-balanced-limit.md) · not verified by others
 - [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../../../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](../../../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) · Verification: partial check, checked items agree; not verified by others
-- [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../../../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others

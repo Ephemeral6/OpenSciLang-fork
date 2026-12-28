@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -20623,7 +20623,7 @@
    "lean/lakefile.toml",
    "lean/lean-toolchain"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-143305-gavinnull-9e1c.md"
  },
  {
@@ -28261,7 +28261,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 4,
   "files": [
    "build.log",
@@ -41384,5 +41384,35 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261228-125643-uknownperson-82b6.md"
+ },
+ {
+  "id": "20261228-130200-uknownperson-225a",
+  "problem": "crystals",
+  "title": "独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）",
+  "titles": {
+   "en": "Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-130200",
+  "up": "20261226-143305-gavinnull-9e1c",
+  "uses": [
+   "20261227-022428-gavinnull-dc6d",
+   "20261226-143305-gavinnull-9e1c",
+   "20261228-125643-uknownperson-82b6"
+  ],
+  "about": "20261227-022428-gavinnull-dc6d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "indep_verify_dc6d.py",
+   "indep_verify_dc6d_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-130200-uknownperson-225a.md"
  }
 ]

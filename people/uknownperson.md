@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 31 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 32 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 2 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
@@ -25,11 +25,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../problems/plane-coloring/pages/hex-below-seventh.md) · not verified by others
 - 2026-12-28 · [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](../problems/crystals/pages/lj-force-balanced-limit.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -43,15 +43,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selec…](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) | verification (partial check, checked items agree) | [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for m…](../problems/pool/pages/legacy-1e8edd650e40.md) |
 | [GavinNull](gavinnull.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
 
-## How I helped others (103)
+## How I helped others (105)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Le…](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) | verification (partial check, checked items agree) | [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-p…](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.md) |
+| [GavinNull](gavinnull.md) | [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Le…](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) | citation | [Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with int…](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (prov…](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) | verification (partial check, checked items agree) | [Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with int…](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (prov…](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence beh…](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.md) | verification (partial check, checked items agree) | [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0…](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) |
-| [GavinNull](gavinnull.md) | [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial …](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.md) | verification (partial check, checked items agree) | [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstru…](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.md) |
-| [dainuofei](dainuofei.md) | [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial …](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.md) | citation | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -407,3 +407,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.md) (Verification: partial check, checked items agree; not verified by others)
 - [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../problems/plane-coloring/pages/hex-below-seventh.md) (not verified by others)
 - [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) (Verification: partial check, checked items agree; not verified by others)
