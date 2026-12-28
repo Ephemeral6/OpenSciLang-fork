@@ -120,7 +120,7 @@ Results cited directly or indirectly still awaiting complete verification: 13.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair](20261227-022452-gavinnull-d609.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
+| [Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair](20261227-022452-gavinnull-d609.md) | Verification: partial check, checked items agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
 
 ## Follow-up research
 
@@ -137,6 +137,7 @@ Results cited directly or indirectly still awaiting complete verification: 13.
 - [Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold](20261227-022550-gavinnull-00f2.md)
 - [Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked](20261227-024118-gavinnull-bc9e.md)
 - [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc](20261227-041144-gavinnull-432f.md)
+- [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](20261228-133132-uknownperson-4633.md)
 
 ## Participate
 

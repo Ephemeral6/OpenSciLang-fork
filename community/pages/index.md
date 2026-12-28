@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

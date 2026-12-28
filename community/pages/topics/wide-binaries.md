@@ -34,8 +34,8 @@ Research results (32) · Full agreement 0 · Partial checks in agreement 17 · U
 
 ## Recent records
 
+- [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../../../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · Verification: partial check, checked items agree; not verified by others
 - [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · proposed answer; not verified by others
 - [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shifts, and sensitivities reproduce](../../../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · Verification: partial check, checked items agree; not verified by others

@@ -34,8 +34,8 @@
 
 ## 最近更新
 
+- [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../../../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · 提交解答；未经他人验证
 - [复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性全部复现](../../../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
