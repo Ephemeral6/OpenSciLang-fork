@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "statement": "对目标与残差分别沿管轴拆成平均和去均值两项，若目标平均项占总功率 f，两项的归一化平方误差分别为 a 和 b，则整体误差是 fa+(1−f)b。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-ring-energy.md",
+    "version": "pipe-ring-energy",
+    "locator": "主评分的定义。本记录将其扩展至整张壳面，并作轴向正交分解。"
+  },
+  "assumptions": [
+    "两个目标功率均非零，沿轴向等权，预测和目标共用相同投影与归一化。",
+    "每项以对应目标功率归一化。"
+  ],
+  "falsifier": "若相同投影下直接相除的整体功率比与加权和不等，则分解失败。",
+  "limitations": [
+    "不适用于各行归一化后才求平均的评分。"
+  ],
+  "method": {
+    "name": "按平均与偏差功率合并误差",
+    "description": "用 f 和 1−f 分别乘两个分量的误差，再将乘积相加。",
+    "variables": {
+      "f": {
+        "type": "rational",
+        "unit": "1",
+        "description": "目标平均分量功率占比"
+      },
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "平均分量误差"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "去均值分量误差"
+      }
+    },
+    "domain": "f > 0 and f < 1 and a >= 0 and b >= 0",
+    "expression": "f*a+(1-f)*b",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "major component",
+      "kind": "positive",
+      "inputs": {
+        "f": "3/4",
+        "a": "1/4",
+        "b": "3/4"
+      },
+      "expected": "3/8"
+    },
+    {
+      "name": "not simple average",
+      "kind": "negative",
+      "inputs": {
+        "f": "1/5",
+        "a": 2,
+        "b": 1
+      },
+      "expected": "6/5"
+    },
+    {
+      "name": "equal losses",
+      "kind": "example",
+      "inputs": {
+        "f": "1/7",
+        "a": "3/2",
+        "b": "3/2"
+      },
+      "expected": "3/2"
+    },
+    {
+      "name": "rational",
+      "kind": "example",
+      "inputs": {
+        "f": "1/3",
+        "a": "1/2",
+        "b": "3/4"
+      },
+      "expected": "2/3"
+    },
+    {
+      "name": "missing component",
+      "kind": "invalid",
+      "inputs": {
+        "f": 0,
+        "a": 2,
+        "b": 3
+      }
+    },
+    {
+      "name": "negative error",
+      "kind": "invalid",
+      "inputs": {
+        "f": "1/4",
+        "a": 2,
+        "b": -1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "权重互换",
+      "expression": "f*b+(1-f)*a"
+    },
+    {
+      "name": "直接平均",
+      "expression": "(a+b)/2"
+    },
+    {
+      "name": "忽略去均值项",
+      "expression": "f*a"
+    }
+  ]
+}
