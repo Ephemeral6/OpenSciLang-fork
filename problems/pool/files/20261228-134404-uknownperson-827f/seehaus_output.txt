@@ -1,0 +1,28 @@
+=== 1. LOG(0.24) NOISE VARIANCE (p. 6111) ===
+ln(0.24)    = -1.4271 (< 0)
+log10(0.24) = -0.6198 (< 0)
+exp(ln(0.24))^2 = 0.0576
+
+=== 2. EQ. (1) DIMENSION, JUMP & JENSEN BOUNDS (p. 6113, d_cor = 10 km) ===
+sqrt(1000) = 31.6228, sqrt(5) = 2.2361
+Larsen-B (A=7459.0 km^2, E[var]=0.2, sqrt(E[var])=0.4472):
+  literal pi*d_cor (km): max sigma=0.01298 m/a, max dV=0.0968 km^3/a (pub: 0.02/0.17)
+  literal pi*d_cor (m):  max sigma=0.000410 m/a, max dV=0.00306 km^3/a
+  pi*d_cor^2 (10 km):    max sigma=0.0410 m/a, max dV=0.306 km^3/a
+Svalbard (A=2993.8 km^2, E[var]=0.18, sqrt(E[var])=0.4243):
+  literal pi*d_cor (km): max sigma=0.01944 m/a, max dV=0.0582 km^3/a (pub: 0.03/0.1)
+  literal pi*d_cor (m):  max sigma=0.000615 m/a, max dV=0.00184 km^3/a
+  pi*d_cor^2 (10 km):    max sigma=0.0615 m/a, max dV=0.184 km^3/a
+
+=== 3. MATERN 5/2 GLACIER-ID CORRELATION (l_ID = 1, p. 6111) ===
+|dID|=1: 52.40%
+|dID|=2: 13.87%
+
+=== 4. IMPLIED AREAS & HALF-ULP INTERVALS (pp. 6115, 6119) ===
+A_LB  = 7459.0 km^2, half-ULP = [7390.2, 7528.9] km^2
+95%   = [6983.8, 7190.1] km^2 (assuming 94.5%-95.5%)
+A_TDX = 7305.6 km^2, half-ULP = [7248.3, 7363.6] km^2
+Gap TDX_lo - 95%_hi = 58.2 km^2; LB_lo - TDX_hi = 26.6 km^2
+
+=== 5. VOLUME TO MASS CONVERSION (4.55 +/- 0.17 km^3/a at 850 +/- 60 kg/m^3) ===
+Mass loss = 3.87 +/- 0.27 Gt/a (density err only), +/- 0.31 Gt/a (with dV err)
