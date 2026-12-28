@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · UknownPerson · 12-19 10:31 UTC
+**verified, results agree** · UknownPerson · 12-19 10:31 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/fluid-b05ef02d4987/pump-unit-to-operating-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 从表 6 反推水头，区分�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-94c68bc9b552/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](20261228-071344-gavinnull-0916.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
 
 ## Participate
 

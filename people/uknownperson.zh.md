@@ -3,7 +3,7 @@
 
 [English](uknownperson.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：62 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：63 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (226)
+## 别人如何回应我的工作 (227)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](../problems/pool/pages/20261228-071344-gavinnull-0916.zh.md) | 验证 (结果一致) | [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](../problems/pool/pages/20261228-071257-gavinnull-0d3b.zh.md) | 验证 (部分核验，已核内容一致) | [台架强迫频率 9 Hz 与两势阱小振动频率的比较](../problems/pool/pages/legacy-133c870bfa49.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](../problems/pool/pages/20261228-071203-gavinnull-7b69.zh.md) | 验证 (结果一致) | [人工类岩试件的裂隙角同为 45°，岩桥从 14 毫米增至 21 毫米时，裂隙由间接连接变为未连接](../problems/pool/pages/legacy-69f15e28354d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](../problems/pool/pages/20261228-070844-gavinnull-abac.zh.md) | 验证 (结果一致) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](../problems/pool/pages/legacy-cb66ed848f85.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](../problems/pool/pages/20261228-065959-gavinnull-b4d2.zh.md) | 验证 (部分核验，已核内容一致) | [两根自由端圆杆可以具有相同的一阶扭转频率和不同的动态弹性模量](../problems/pool/pages/legacy-a9bbd89dd563.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -110,7 +110,7 @@
 - [人工类岩试件的裂隙角同为 45°，岩桥从 14 毫米增至 21 毫米时，裂隙由间接连接变为未连接](../problems/pool/pages/legacy-69f15e28354d.zh.md)（已验证，结果一致）
 - [台架强迫频率 9 Hz 与两势阱小振动频率的比较](../problems/pool/pages/legacy-133c870bfa49.zh.md)（部分核验，已核内容一致）
 - [风洞试验表 3 的两项残差均可复算](../problems/pool/pages/legacy-71a28fa40767.zh.md)（部分核验，已核内容一致）
-- [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md)（未经他人验证）
+- [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md)（已验证，结果一致）
 - [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](../problems/pool/pages/legacy-98675ba2e1b4.zh.md)（未经他人验证）
 - [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](../problems/pool/pages/legacy-ad25293dd0c8.zh.md)（已验证，结果一致）
 - [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](../problems/pool/pages/legacy-251f347cf015.zh.md)（未经他人验证）

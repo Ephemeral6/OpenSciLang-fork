@@ -20,7 +20,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602)  | `fluid-0f05a069438c` | [1](../../../pool/pages/legacy-72a84cdb18cd.md) |
 | 2024 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) Editorial | `fluid-2198b0a62795` | [1](../../../pool/pages/legacy-f45b4b35517f.md) |
 | 2024 | [Transient Flow Dynamics in Tesla Valve Configurations: Insights from Computational Fluid Dynamics Simulations](https://doi.org/10.3390/w16233492)  | `fluid-38fdac69bccd` | [1](../../../paper-check/pages/20261227-024434-gavinnull-a6f4.md) [2](../../../paper-check/pages/tesla-valve-joukowsky-mesh.md) |
-| 2022 | [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874)  | `fluid-b05ef02d4987` | [1](../../../pool/pages/legacy-94c68bc9b552.md) |
 
 ## Other candidates
 
@@ -116,6 +115,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Computational Fluid Dynamics Approach for Oscillating and Interacting Convective Flows](https://doi.org/10.3390/fluids7110339)  | `fluid-4c47fd5e4359` | — |
 | 2022 | [Computational Fluid Dynamics Model for Analysis of the Turbulent Limits of Hydrogen Combustion](https://doi.org/10.3390/fluids7110343)  | `fluid-855acfd52806` | — |
 | 2022 | [Computational Fluid Dynamics Simulation on Thermal Performance of Al/Al2O3/SWCNT Nanocoolants for Turning Operations](https://doi.org/10.3390/nano12193508)  | `fluid-39cef2fae407` | — |
+| 2022 | [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874)  | `fluid-b05ef02d4987` | [1](../../../pool/pages/legacy-94c68bc9b552.md) |
 | 2022 | [Integration of Computational Fluid Dynamics and Artificial Neural Network for Optimization Design of Battery Thermal Management System](https://doi.org/10.3390/batteries8070069)  | `fluid-e8df1d7cace0` | — |
 | 2022 | [Pedestrian Wind Comfort Assessment Using Computational Fluid Dynamics Simulations With Varying Number of Wind Directions](https://doi.org/10.3389/fbuil.2022.858067)  | `fluid-7ba7854ff621` | — |
 | 2022 | [The Fluid-Structure-Thermal Performance Analysis of Gas Foil Thrust Bearing by Using Computational Fluid Dynamics](https://doi.org/10.3390/lubricants10110294)  | `fluid-dc4dbb121670` | — |

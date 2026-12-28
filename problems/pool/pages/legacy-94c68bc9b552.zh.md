@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · UknownPerson · 12-19 10:31 UTC
+**已验证，结果一致** · UknownPerson · 12-19 10:31 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/fluid-b05ef02d4987/pump-unit-to-operating-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-94c68bc9b552/original.json)，5 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](20261228-071344-gavinnull-0916.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
 
 ## 参与
 

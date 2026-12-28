@@ -39,7 +39,7 @@
 | [Evolution of small-scale turbulence at large Richardson numbers](https://doi.org/10.5194/npg-31-219-2024) | [分层湍流模型方程的逐项核对](legacy-077ecedbabeb.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Exact Solutions for Gravity-Segregated Flows in Porous Media](https://doi.org/10.3390/math10142455) | [矩形通道中的流层在随动系向两侧扩展，实验室系左缘却在 t = 1 时到达 x = −2 后折返](legacy-d725221dc91f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Experimental Study on Horizontal Cylinders with Triangular Fins under Natural Convection](https://doi.org/10.3390/en11040836) | [翅片数加倍后平均换热系数下降，总热导却增加约 6.4%](legacy-abc4c7e8d93e.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
-| [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874) | [从表 6 反推水头，区分实测轴工况与单位化数值](legacy-94c68bc9b552.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874) | [从表 6 反推水头，区分实测轴工况与单位化数值](legacy-94c68bc9b552.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
 | [Experimental investigation of the interplay between transverse mixing and pH reaction in porous media](https://doi.org/10.5194/hess-28-4755-2024) | [横向混合与反应实验复核：pH 式 (8) 与图 4b、4c 颠倒、Nernst-Planck 式 (12) 通量比及表 2 矛盾](legacy-e463023b61a1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Experimental study of forced convection heat transport in porous media](https://doi.org/10.5194/npg-25-279-2018) | [砾石柱中流动孔隙率减小能否单独解释热对流速度](legacy-ce0160b0539f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Extending square conservation to arbitrarily structured C-grids with shallow water equations](https://doi.org/10.5194/gmd-13-581-2020) | [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](legacy-e5f48e0d6e03.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -103,6 +103,7 @@
 | [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](20261228-061902-gavinnull-b828.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 | [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](20261228-063515-gavinnull-3b15.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
 | [确认原文未拟合指数、5/3 为预设；2.6% 阈值波纹复现，但图 9 对应约 1% 阈值](20261228-065827-gavinnull-8c67.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:58 |
+| [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](20261228-071344-gavinnull-0916.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
 
 ## 参与
 

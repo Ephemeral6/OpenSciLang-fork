@@ -57,7 +57,7 @@
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 31 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 24 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 59 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 40 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 113 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](pages/20261228-071344-gavinnull-0916.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
 | [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](pages/20261228-071257-gavinnull-0d3b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 | [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](pages/20261228-071203-gavinnull-7b69.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 | [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](pages/20261228-070844-gavinnull-abac.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:08 |
@@ -85,7 +86,6 @@
 | [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](pages/20261228-062703-gavinnull-4ce0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:27 |
 | [复核相符：佛罗里达淹没地图按每年半英寸（12.7 mm）解释，原文无基准年和参考面](pages/20261228-062458-gavinnull-7916.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 | [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](pages/20261228-062428-gavinnull-4758.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
-| [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](pages/20261228-061902-gavinnull-b828.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 
 ## 参与
 

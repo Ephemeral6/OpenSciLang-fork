@@ -1595,7 +1595,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37398,5 +37398,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-071257-gavinnull-0d3b.md"
+ },
+ {
+  "id": "20261228-071344-gavinnull-0916",
+  "problem": "pool",
+  "title": "复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m",
+  "titles": {
+   "en": "Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-071344",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-94c68bc9b552",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "backcalc_head.out",
+   "backcalc_head.py",
+   "envelope.out",
+   "envelope.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-071344-gavinnull-0916.md"
  }
 ]
