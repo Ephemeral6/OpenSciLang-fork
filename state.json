@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -40426,5 +40426,45 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
+ },
+ {
+  "id": "pipe-fit-errors",
+  "problem": "turbulence-limit",
+  "title": "圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差",
+  "titles": {
+   "en": "One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-113622",
+  "up": "pipe-figure-seven",
+  "uses": [
+   "pipe-figure-seven",
+   "pipe-grid-check"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 6,
+  "files": [
+   "arithmetic.csv",
+   "arithmetic.py",
+   "claim.json",
+   "controls.py",
+   "errors.png",
+   "examples.csv",
+   "feasible.csv",
+   "geometry.py",
+   "lines.csv",
+   "marker_bounds.csv",
+   "plot.py",
+   "propagation.csv",
+   "regression.py",
+   "sensitivity.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-fit-errors.md"
  }
 ]

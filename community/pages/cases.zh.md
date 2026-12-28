@@ -202,6 +202,8 @@
 
 ### 公开征集与分歧
 
+- [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查

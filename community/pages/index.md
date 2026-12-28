@@ -107,9 +107,9 @@ Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triple
 
 Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (13) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 13.
+Research results (14) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 14.
 
-Dispute or recheck · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
+Dispute or recheck · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
 
 [Requirements and records](../../problems/turbulence-limit/README.md) · [Read the guide and find a task](topics/turbulence-limit.md)
 
@@ -169,9 +169,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../../problems/crystals/pages/20261228-113555-uknownperson-4458.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

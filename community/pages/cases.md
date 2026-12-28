@@ -202,6 +202,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review

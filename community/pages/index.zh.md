@@ -107,9 +107,9 @@
 
 只研究充分发展、不可压缩的光滑圆管流。用相同的近壁峰定义比较外推，找出已有数据能区分哪些增长规律，以及下一次测量需要达到什么精度。
 
-共 13 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 0 项，有分歧或需复查 13 项。
+共 14 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 0 项，有分歧或需复查 14 项。
 
-分歧与复查 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
+分歧与复查 · [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
 
 [研究要求和全部记录](../../problems/turbulence-limit/README.zh.md) · [读综述，找下一步](topics/turbulence-limit.zh.md)
 
@@ -169,9 +169,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
