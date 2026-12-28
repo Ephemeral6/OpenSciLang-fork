@@ -1,0 +1,25 @@
+F(0), F(1): y_i -d + y_i
+G(0)-F(0), G(1)-F(1): 0 0
+G'(u) = 2*u*(u - 1)*(3*d + 32*epsilon*u - 16*epsilon)
+G'(u) - u(1-u)[-6d+32e(1-2u)] = 0
+G'(0), G'(1): 0 0
+int_0^1 F du = -d/2 + y_i  (trapezoid = y_i - d/2)
+int_0^1 bump du = 8*epsilon/15
+mirror bias T_hat - T = L/2 - R/2
+Delta T_hat - Delta T - Delta(L-R)/2 = 0
+
+Ra=1000: monotone decreasing=True, d_min=0.055, 6*d_min=0.33, 32*eps=0.32, condition=True
+  trapezoid mean = 4537/1500 = 3.0246667; Simpson mean = 3.0312222; published 3.027
+  bumped (eps=0.01) = 303/100 = 3.0300000; gap = 2/375
+  trap < pub < bumped: True
+  max G' over open cells = -5.157e-06 (must be <0); min G = 1.2160 (must be >0)
+  eps=0.0045: mean=3.0270667, displays 3.027
+  eps=0.005: mean=3.0273333, displays 3.027
+  gap between the two = 1/3750
+  eps range giving 3.027 display: [0.003438, 0.005313)
+
+Ra=10000: monotone decreasing=True, d_min=0.054, 6*d_min=0.324, 32*eps=0.32, condition=True
+  trapezoid mean = 57869/12000 = 4.8224167; Simpson mean = 4.8449444; published 4.826
+  bumped (eps=0.01) = 19311/4000 = 4.8277500; gap = 2/375
+  trap < pub < bumped: True
+  max G' over open cells = -2.159e-06 (must be <0); min G = 1.5270 (must be >0)
