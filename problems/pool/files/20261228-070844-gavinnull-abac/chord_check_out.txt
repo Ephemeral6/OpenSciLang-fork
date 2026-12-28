@@ -1,0 +1,15 @@
+max |E1-E2| on [0,0.10] (GPa): 0.0
+min E1, min E2 on [0,1] (GPa): 149.000000 99.955971
+E1 non-increasing on [0,1]: True
+E2 non-increasing on [0,1]: True
+eps=0.005  E1= 186.65034  E2= 186.65034  diff=  0.00000  rel= 0.0000%
+eps=0.050  E1= 150.73463  E2= 150.73463  diff=  0.00000  rel= 0.0000%
+eps=0.100  E1= 149.05677  E2= 149.05677  diff=  0.00000  rel= 0.0000%
+eps=0.120  E1= 149.01446  E2= 148.81487  diff=  0.19959  rel= 0.1339%
+eps=0.150  E1= 149.00186  E2= 147.76765  diff=  1.23421  rel= 0.8283%
+eps=0.200  E1= 149.00006  E2= 144.24643  diff=  4.75363  rel= 3.1904%
+eps=0.300  E1= 149.00000  E2= 132.57503  diff= 16.42497  rel=11.0235%
+Eq.1 refit to E2 at the 12 measured prestrains: Ea=149.000000 GPa xi=68.390000
+unloading: E at 0.10 = 136.44007, at 0.20 = 135.51329, limit = 135.5
+loading: E at 0.10 = 145.34559, at 0.20 = 143.09325, limit = 143.0
+chord: E at 0.10 = 149.05677, at 0.20 = 149.00006, limit = 149.0
