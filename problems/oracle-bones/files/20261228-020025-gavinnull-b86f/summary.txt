@@ -1,0 +1,9 @@
+seeds: 13
+dec-1: n 1200-1200  diff mean -1.89  sd 0.93  min -3.83  max -0.92
+dec-2: n 1183-1184  diff mean -2.07  sd 1.46  min -3.63  max 1.69
+dec-4: n 1126-1130  diff mean -2.08  sd 0.96  min -3.64  max -0.53
+dec-8: n 1014-1020  diff mean -2.21  sd 1.25  min -4.33  max -0.20
+und-1: n 1172-1172  diff mean -3.14  sd 1.28  min -4.61  max -0.43
+und-2: n 1002-1002  diff mean -2.86  sd 0.90  min -4.69  max -1.50
+und-4: n 554-554  diff mean -2.57  sd 1.14  min -4.51  max -0.54
+TOTAL: n 7254-7261  diff mean -2.38  sd 0.44  min -3.07  max -1.78
