@@ -1,0 +1,61 @@
+[1] Crossref metadata
+  Reinert2026_TC: update-to=None, updated-by=None
+  Malles2025_ESD: update-to=None, updated-by=None
+[2] JATS XML checks
+  TC Ch1.E1: 1 c d = κ ln⁡ 1 2 h k max + z 0 , ice z 0 , ice 2 ,
+  TC Ch1.E2: 2 ρ plume ( x , y ) = 1 D plume ∫ - H - H + D plume ρ ( x , y , z ) d z ,
+  TC Ch1.E3: 3 b ( x , y ) = - g ρ plume - ρ 0 ρ 0
+  TC Ch1.E4: 4 Fr = u plume - b D plume .
+  TC Ch1.E6: 6 Q C ( x , C ) = ∬ c &gt; C u ( x , y , z ) d A ,
+  TC Ch1.E7: 7 Q S T ( x , S , T ) = ∬ t &gt; T , s &gt; S u ( x , y , z ) d A .
+  TC Ch1.E8: 8 q ( S , T ) = - ∂ 2 Q S T ( S , T ) ∂ S ∂ T ,
+  TC Eq8 xref snippet: 'stream function of Eq.\xa0(<xref ref-type="disp-formula" rid="Ch1.E8"/>) differs from the thermohaline '
+  ESD Ch1.T1: Table 1 Estimates of submarine melt rates (median, with the interquartile range in brackets) between 2015 and 2019 of marine-terminating glaciers in the NEMO-ANHA4 domain. Q sm represents submarine melt rates, Q fa the total frontal ablation rates, and Δ Q sm the difference in submarine melt rates between the halfsolid and noOGGM NEMO runs over the period. n is the number of marine-terminating glaciers in the region.
+  ESD Ch1.T2: Table 2 Average of ocean variables in the vicinity of marine-terminating glacier fronts over 2015 to 2019, weighted by submerged frontal cross-sectional area. T f is thermal forcing, T potential temperature, S salinity, and d o the distance-averaged ocean depth of grid cells taken into account for the calculation. The percent difference between the halfsolid and noOGGM NEMO runs (i.e., halfsolid minus noOGGM) is give
+[3] TEF NetCDF checks (Zenodo 21107642)
+  TEF_lon_047_t207_s211.nc (21.5W) sha256=d12cb96feb52:
+    nanmax|+d2Q2/dSdT-q2|=1.136e-06, nanmax|-d2Q2/dSdT-q2|=7.463e+06, int(q2)=+0.5159 mSv, Q2[0,0]=+0.5159 mSv
+    S_div true=34.14 (Qin=-33.5928, Qout=34.1087) vs mean=34.14 (Qin=-26.7788, Qout=16.8011) | dQin=-20.3%, dQout=-50.7%
+    T_div true=0.78 (Qin=-33.1927, Qout=33.7086) vs mean=0.78 (Qin=-27.8331, Qout=19.7198) | dQin=-16.1%, dQout=-41.5%
+  TEF_lon_107_t207_s211.nc (20.0W) sha256=3be9ef159380:
+    nanmax|+d2Q2/dSdT-q2|=1.265e-06, nanmax|-d2Q2/dSdT-q2|=1.551e+07, int(q2)=-5.9987 mSv, Q2[0,0]=-5.9987 mSv
+    S_div true=34.06 (Qin=-34.5906, Qout=28.5919) vs mean=34.05 (Qin=-27.1029, Qout=10.5264) | dQin=-21.6%, dQout=-63.2%
+    T_div true=0.64 (Qin=-34.8615, Qout=28.8628) vs mean=0.64 (Qin=-28.5217, Qout=14.6405) | dQin=-18.2%, dQout=-49.3%
+  TEF_lon_147_t207_s211.nc (19.0W) sha256=134e2f78beac:
+    nanmax|+d2Q2/dSdT-q2|=5.220e-07, nanmax|-d2Q2/dSdT-q2|=6.079e+06, int(q2)=-6.4332 mSv, Q2[0,0]=-6.4332 mSv
+    S_div true=33.93 (Qin=-32.4719, Qout=26.0388) vs mean=33.93 (Qin=-25.0372, Qout=8.8702) | dQin=-22.9%, dQout=-65.9%
+    T_div true=0.32 (Qin=-32.5310, Qout=26.0978) vs mean=0.34 (Qin=-26.1879, Qout=12.6684) | dQin=-19.5%, dQout=-51.5%
+  TEF_t220.nc sha256=2be32a3b7743: max|(-dQ/dT)-q|=1.790e-08, max|(+dQ/dT)-q|=2.102e+05
+    lon=-19.0000: Q(Tmin)=+0.7085, Qmax=+3.9884 (T=-1.68 C), Qmin=-32.6397, Q_PW_in=-3.2799, Q_out=+36.6281 mSv
+    lon=-19.1750: Q(Tmin)=+0.7085, Qmax=+4.3881 (T=-1.68 C), Qmin=-33.9823, Q_PW_in=-3.6796, Q_out=+38.3704 mSv
+    lon=-19.7250: Q(Tmin)=+0.7073, Qmax=+0.9477 (T=-1.58 C), Qmin=-34.9660, Q_PW_in=-0.2404, Q_out=+35.9138 mSv
+[4] out_geometry_2d.nc area check
+  sha256=5b9c6a81b58a, dims=[('lonc', 312), ('latc', 273)], ice_cells=7542
+  A_tongue(f32)=1769333248.0 m^2, A_tongue(f64)=1769333299.8 m^2 (1769.333300 km^2, +26.38% vs 1400 km^2)
+[5] Passive code archive checks
+  Figure_3_melt_rate.ipynb C10: ds["meltrate"] = ds.vm.where(ds.ice_mask) * 3600 * 24 * 365.2425
+  Figure_3_melt_rate.ipynb C29: ice_draft = ds.glIceD * 920 / 1025
+  Figure_6_inflow_transect.ipynb C25: rho0 = 1027.2
+  Figure_6_inflow_transect.ipynb C25: rho1 = 1027.5
+  Figure_6_inflow_transect.ipynb C31: rho_alt = 1027.45
+  Figure_6_inflow_transect.ipynb C35: plume[var].plot(ax=ax, label=fr"plume is $\rho \geq {rho1 - 1000:.1f}$")
+  Figure_6_inflow_transect.ipynb C35: plume_alt[var].plot(ax=ax, label=fr"plume is $\rho \geq {rho_alt - 1000:.2f}$", color=color_alt)
+  Figure_7_overturning.ipynb C24: Q_thresh = 1.0
+  Figure_8_TS_transports.ipynb C7: bulk = calc_bulk_values(Q[dim], Q.mean(other))
+  config: <rho_0>1025.0</rho_0>
+  config: <rho_ice>920.0</rho_ice>
+  sealevel.F90 L63: z = z + dtm*fwf
+  fluxes_under_ice.F90 L5: use parameters_ice, only: rhoi=>rho_ice
+  fluxes_under_ice.F90 L88: vm = A1T*(T-Tb)/(ci/c*(Tb-Ti)+Li/c)  ! melt rate in m/s
+  fluxes_under_ice.F90 L93: !     KK-TODO: check normalization with rhoi and rho0
+[6] Exact analytical checks
+  Reinert melt: v_1025=20.133 km^3/yr, m_1025=11.379 m/yr, M=20.637 Gt/yr, v_fw=20.637 km^3/yr (+2.50%), v_ice=22.431 km^3/yr, m_ice=12.678 m/yr (from 11.4: 12.701), peak_ice=115.87 m/yr
+  Sect 3.1 barotropic: 6.70 - 5.99 = +0.71 mSv; 0.638 + 0.070 = 0.708 mSv; 0.638/0.708 = 90.1%, 35.0/35.7 = 98.04%
+  Froude: full rho b=-0.00220, Fr=2.134; literal anomaly b=-0.08250 (37.56x), Fr=0.348 (6.129x smaller)
+  Malles Table 1 count sum = 1324 (printed 1325)
+  Malles GrIS_liq implied density: 1000.5 kg/m^3
+  Malles OGGM_liq implied density: 1006.6 kg/m^3
+  Malles GrIS_sol implied density: 903.3 kg/m^3
+  Malles OGGM_sol implied density: 887.3 kg/m^3
+  Malles 136 Gt/a -> 4.310 mSv_fw vs printed 4.4 mSv
+  Malles Eq(3) k*d=200 m/a vs raw q_sm*(h/d)=1.25 m/d (456.56 m/a)
