@@ -1,0 +1,3 @@
+F table: 9001 nodes, max enclosure width 8.40e-19, 87s
+sigma = 217/1000: rigorous B >= [5.0908472106232972087005620276814865151 +/- 4.97e-38]  (enclosure of the lower Riemann sum: [5.09084721062329720870056202768149 +/- 3.49e-33])
+q(R) enclosure: [5.56849927e-29 +/- 1.10e-38]; elapsed 92s
