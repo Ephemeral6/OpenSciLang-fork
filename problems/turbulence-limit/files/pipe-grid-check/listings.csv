@@ -1,0 +1,8 @@
+directory,found,expected,additional,absent
+stat_new/,6,6,,
+stat_2025/,4,4,,
+stat/,6,6,,
+tke_2024/,6,6,,
+stat_2025/Retau1140_FY/,1,1,,
+stat_2025/Retau1140_L/,1,1,,
+stat_2025/Retau1140_LL/,1,1,,
