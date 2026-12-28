@@ -181,7 +181,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](deep-mantle-vbg-crossover.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](deep-mantle-vbg-crossover.zh.md) | 研究中，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## 被引用
 
@@ -192,6 +192,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 - [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](stoneley-woodhouse.zh.md)
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](20261227-013009-gavinnull-9748.zh.md)
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](20261227-015429-ephemeral6-b2ec.zh.md)
+- [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](20261228-030029-gavinnull-2dfd.zh.md)
 
 ## 参与
 

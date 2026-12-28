@@ -9,10 +9,11 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
+- [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
-- [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: problem solved; not verified by others; evidence needs review
+- [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: problem solved; verified, conclusions differ
 - [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thi…](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
-- [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress
+- [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress; evidence needs review
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
 - [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?](../../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
 - [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
@@ -21,8 +22,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](../../../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) · Verification: results agree; not verified by others
 - [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](../../../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.md) · Verification: results agree; not verified by others
 - [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](../../../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) · Verification: results agree; not verified by others
 - [Confirmed: the arithmetic and quotes reproduce (one Lau quote is abbreviated); most Richards entries also match](../../../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.md) · Verification: results agree; not verified by others
-- [Independent reproduction: on the same mesh the surface derivatives can be made equal, while the ratio of first-order fluid-core norms reaches 1532.7 on the finest mesh](../../../problems/deep-mantle/pages/20261227-095028-gavinnull-60f8.md) · Verification: results agree; not verified by others

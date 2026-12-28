@@ -9,10 +9,11 @@
 
 ## 正在征集和待核查的问题
 
+- [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
-- [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
+- [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：解决了该问题；已验证，结论有分歧
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
-- [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中
+- [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中，依据待复查
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
@@ -21,8 +22,8 @@
 
 ## 最近更新
 
+- [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../../../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](../../../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../../../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md) · 验证：结果一致；未经他人验证
 - [一致：算例和引文可重现（一处 Lau 引文为缩写），Richards 多数条目也相符](../../../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.zh.md) · 验证：结果一致；未经他人验证
-- [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](../../../problems/deep-mantle/pages/20261227-095028-gavinnull-60f8.zh.md) · 验证：结果一致；未经他人验证

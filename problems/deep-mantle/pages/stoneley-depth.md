@@ -183,7 +183,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](deep-mantle-vbg-crossover.md) | in progress | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](deep-mantle-vbg-crossover.md) | in progress; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## Cited by
 
@@ -194,6 +194,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](stoneley-woodhouse.md)
 - [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography](20261227-013009-gavinnull-9748.md)
 - [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](20261227-015429-ephemeral6-b2ec.md)
+- [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](20261228-030029-gavinnull-2dfd.md)
 
 ## Participate
 

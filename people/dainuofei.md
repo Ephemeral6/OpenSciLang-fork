@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (88)
+## How others responded to my work (89)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not…](../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) | citation | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
 | [GavinNull](gavinnull.md) | [An independent recount confirms the record under review. Every number in the 叀…用 summary …](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) | citation | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) |
 | [GavinNull](gavinnull.md) | [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin v…](../problems/wide-binaries/pages/20261228-014136-gavinnull-0eaa.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identica…](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) | verification (results agree) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) |
 | [GavinNull](gavinnull.md) | [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cas…](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.md) | verification (results agree) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) |
-| [GavinNull](gavinnull.md) | [Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low…](../problems/crystals/pages/20261227-154610-gavinnull-0491.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
 ## How I helped others (161)
 

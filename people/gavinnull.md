@@ -7,15 +7,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 18 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 15 records
 - [Paper checks](../problems/paper-check/README.md) · 123 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 28 records
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 11 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 50 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 12 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 22 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 17 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 10 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 27 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the explanation of last-digit differences is inaccurate](../problems/ice/pages/20261228-030954-gavinnull-472c.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](../problems/paper-check/pages/20261228-030308-gavinnull-3188.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce independently; three minor locator/definition issues](../problems/paper-check/pages/20261228-030253-gavinnull-309b.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade IV is printed as 3.24, and the new findings reproduce](../problems/paper-check/pages/20261228-030239-gavinnull-0b91.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all reproduce; a few minor points added](../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (343)
+## How I helped others (346)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the …](../problems/ice/pages/20261228-030954-gavinnull-472c.md) | verification (results agree) | [Independent re-evaluation of f546: energies, ice cores (both conventions) and every table…](../problems/ice/pages/20261227-022139-ephemeral6-7c14.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.12…](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) | verification (results agree) | [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit f…](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% i…](../problems/paper-check/pages/20261228-030308-gavinnull-3188.md) | verification (results agree) | [Independent recomputation agrees: excluding Venus, 6.47–37.55% with Celsius values as den…](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce inde…](../problems/paper-check/pages/20261228-030253-gavinnull-309b.md) | verification (results agree) | [Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent afte…](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade IV is print…](../problems/paper-check/pages/20261228-030239-gavinnull-0b91.md) | verification (results agree) | [Independent check agrees: 13.08% is 708 of 5,411 breast cancer patients; Table 1 sums to …](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.md) |
-| [Ephemeral6](ephemeral6.md) | [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all re…](../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.md) | verification (results agree) | [Re-check of 7084: counts, quoted parallels and the 3-of-4 position reading all reproduce;…](../problems/oracle-bones/pages/20261227-015931-ephemeral6-f0d2.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -400,8 +400,10 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](../problems/crystals/pages/20261228-025325-gavinnull-6c69.md) (Verification: results agree; not verified by others)
 - [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; thickness and width average rows also do not match](../problems/paper-check/pages/20261228-025622-gavinnull-d837.md) (Verification: results agree; not verified by others)
+- [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) (Verification: results partly agree; not verified by others; evidence needs review)
 - [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all reproduce; a few minor points added](../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.md) (Verification: results agree; not verified by others)
 - [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade IV is printed as 3.24, and the new findings reproduce](../problems/paper-check/pages/20261228-030239-gavinnull-0b91.md) (Verification: results agree; not verified by others)
 - [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce independently; three minor locator/definition issues](../problems/paper-check/pages/20261228-030253-gavinnull-309b.md) (Verification: results agree; not verified by others)
 - [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](../problems/paper-check/pages/20261228-030308-gavinnull-3188.md) (Verification: results agree; not verified by others)
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) (Verification: results agree; not verified by others)
+- [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the explanation of last-digit differences is inaccurate](../problems/ice/pages/20261228-030954-gavinnull-472c.md) (Verification: results agree; not verified by others)
