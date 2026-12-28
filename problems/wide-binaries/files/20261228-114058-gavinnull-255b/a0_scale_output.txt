@@ -1,0 +1,90 @@
+== Step 1: r_M = sqrt(G M / a0), a0 = 1.2e-10 m s^-2
+  M = 1.0 Msun: r_M = 1.05164e+15 m = 7029.7484 au = 7.03 kau
+  M = 1.5 Msun: r_M = 1.28799e+15 m = 8609.6483 au = 8.61 kau
+  M = 2.0 Msun: r_M = 1.48724e+15 m = 9941.5655 au = 9.94 kau
+  a0 sensitivity (M = 1): a0 = 1.0e-10 -> 7701 au; 1.2e-10 -> 7030 au; 1.25e-10 -> 6888 au
+
+== Step 2: G M / s^2 for M = 1.5 Msun (also 1.0 and 2.0 for reference)
+  s =    2 kau, M = 1.0: gN(s) = 1.4825e-09 m s^-2, gN/a0 = 12.35, s/r_M = 0.2845
+  s =    2 kau, M = 1.5: gN(s) = 2.2238e-09 m s^-2, gN/a0 = 18.53, s/r_M = 0.2323
+  s =    2 kau, M = 2.0: gN(s) = 2.9650e-09 m s^-2, gN/a0 = 24.71, s/r_M = 0.2012
+  s =   30 kau, M = 1.0: gN(s) = 6.5890e-12 m s^-2, gN/a0 = 0.05491, s/r_M = 4.2676
+  s =   30 kau, M = 1.5: gN(s) = 9.8835e-12 m s^-2, gN/a0 = 0.08236, s/r_M = 3.4845
+  s =   30 kau, M = 2.0: gN(s) = 1.3178e-11 m s^-2, gN/a0 = 0.1098, s/r_M = 3.0176
+
+== Step 3a: boundaries stated in kau -> s/r_M and gN(s)/a0 (projected, r = s)
+  cut                           M=0.464 s/rM  gN/a0   M=1     s/rM  gN/a0   M=1.5   s/rM  gN/a0   M=2     s/rM  gN/a0   M=4.31  s/rM  gN/a0
+  Chae24 'Gamma=0' s<~1          0.209   22.930         0.142   49.417         0.116   74.126         0.101   98.835         0.069  212.989
+  Chae24 Newtonian s<2           0.418    5.732         0.285   12.354         0.232   18.532         0.201   24.709         0.137   53.247
+  Chae24 MOND s>~5               1.044    0.917         0.711    1.977         0.581    2.965         0.503    3.953         0.343    8.520
+  Banik24 lower 2                0.418    5.732         0.285   12.354         0.232   18.532         0.201   24.709         0.137   53.247
+  Banik24 upper 30               6.265    0.025         4.268    0.055         3.484    0.082         3.018    0.110         2.056    0.237
+  Pittordis25 lower 1.25         0.261   14.675         0.178   31.627         0.145   47.441         0.126   63.254         0.086  136.313
+  Pittordis25 bin6 lower 7.07    1.477    0.459         1.006    0.988         0.821    1.483         0.711    1.977         0.485    4.260
+  Pittordis25 upper 20           4.177    0.057         2.845    0.124         2.323    0.185         2.012    0.247         1.370    0.532
+  Yoon25 lower 0.2               0.042  573.241         0.028 1235.434         0.023 1853.151         0.020 2470.868         0.014 5324.721
+  Yoon25 perspective 30          6.265    0.025         4.268    0.055         3.484    0.082         3.018    0.110         2.056    0.237
+  Yoon25 upper 50               10.442    0.009         7.113    0.020         5.807    0.030         5.029    0.040         3.426    0.085
+
+== Step 3b: boundaries stated in s/r_M -> s (kau); gN/a0 projected and via Chae Eq.23 (r = 1.2 s)
+  Chae24 deep-Newton upper 0.055   s =   0.39 /   0.47 /   0.55 kau (M=1/1.5/2); gN(s)/a0 = 330.579; Eq.23 gN/a0 = 229.568 (2.755e-08 m s^-2)
+  Chae24 0.15                      s =   1.05 /   1.29 /   1.49 kau (M=1/1.5/2); gN(s)/a0 =  44.444; Eq.23 gN/a0 =  30.864 (3.704e-09 m s^-2)
+  Chae24 transition 0.3            s =   2.11 /   2.58 /   2.98 kau (M=1/1.5/2); gN(s)/a0 =  11.111; Eq.23 gN/a0 =   7.716 (9.259e-10 m s^-2)
+  Chae24 0.5                       s =   3.51 /   4.30 /   4.97 kau (M=1/1.5/2); gN(s)/a0 =   4.000; Eq.23 gN/a0 =   2.778 (3.333e-10 m s^-2)
+  Chae24 MOND 0.7                  s =   4.92 /   6.03 /   6.96 kau (M=1/1.5/2); gN(s)/a0 =   2.041; Eq.23 gN/a0 =   1.417 (1.701e-10 m s^-2)
+  Chae24 0.75                      s =   5.27 /   6.46 /   7.46 kau (M=1/1.5/2); gN(s)/a0 =   1.778; Eq.23 gN/a0 =   1.235 (1.481e-10 m s^-2)
+  Chae24 0.8                       s =   5.62 /   6.89 /   7.95 kau (M=1/1.5/2); gN(s)/a0 =   1.562; Eq.23 gN/a0 =   1.085 (1.302e-10 m s^-2)
+  r = r_M, s/rM = 1                s =   7.03 /   8.61 /   9.94 kau (M=1/1.5/2); gN(s)/a0 =   1.000; Eq.23 gN/a0 =   0.694 (8.333e-11 m s^-2)
+  Chae24 1.6                       s =  11.25 /  13.78 /  15.91 kau (M=1/1.5/2); gN(s)/a0 =   0.391; Eq.23 gN/a0 =   0.271 (3.255e-11 m s^-2)
+  Chae24 2.5                       s =  17.57 /  21.52 /  24.85 kau (M=1/1.5/2); gN(s)/a0 =   0.160; Eq.23 gN/a0 =   0.111 (1.333e-11 m s^-2)
+  Yoon25 Fig.3 last bin 2          s =  14.06 /  17.22 /  19.88 kau (M=1/1.5/2); gN(s)/a0 =   0.250; Eq.23 gN/a0 =   0.174 (2.083e-11 m s^-2)
+
+== Step 3c: boundaries stated as gN -> s (kau), projected (r = s) and r = 1.2 s
+  gN = 1e-9            r = s:   2.44 /   2.98 /   3.44 kau; r = 1.2 s: s =   2.03 /   2.49 /   2.87 kau (M=1/1.5/2)
+  gN = a0 = 1.2e-10    r = s:   7.03 /   8.61 /   9.94 kau; r = 1.2 s: s =   5.86 /   7.17 /   8.28 kau (M=1/1.5/2)
+  gN = 1e-10           r = s:   7.70 /   9.43 /  10.89 kau; r = 1.2 s: s =   6.42 /   7.86 /   9.08 kau (M=1/1.5/2)
+  gN = 10^-10.3        r = s:  10.88 /  13.32 /  15.38 kau; r = 1.2 s: s =   9.06 /  11.10 /  12.82 kau (M=1/1.5/2)
+  gN = 1e-11           r = s:  24.35 /  29.82 /  34.44 kau; r = 1.2 s: s =  20.29 /  24.85 /  28.70 kau (M=1/1.5/2)
+
+== Step 3d: mass that makes each paired statement in the papers exact
+  Chae24 'gN <~ 1e-10 or s >~ 5 kau': M = 0.422 (r = s), 0.607 (r = 1.2 s)
+  Chae24 'gN > 1e-9 or s < 2 kau':    M = 0.675 (r = s), 0.971 (r = 1.2 s)
+  Chae24 's/rM >~ 0.7 or s >~ 5 kau': M = 1.032
+  Chae24 's/rM <~ 0.15 or s <~ 1 kau': M = 0.899
+  Chae24 's/rM = 1.6 <-> s ~ 11 kau for 1 Msun': 1.6 r_M(1) = 11.25 kau
+  Banik24 'rsky/rM down to 0.14' at 2 kAU: M = 4.13; 2 kAU / r_M(4.31) = 0.137
+  Banik24 'r_M up to 14 kAU' for M = 4: r_M(4) = 14.06 kau
+  Pittordis25 '~30 a0' at 1.25 kAU: M = 0.95; '0.2 a0' at 20 kAU: M = 1.62 (r = s)
+  Pittordis25 bins >= 7.07 kAU '<~ a0': max M with G M / s^2 <= a0 is 1.01; with G M / r^2 <= a0 at r = 1.2 s is 1.46
+  Yoon25 'up to ~1e-11' at s = 50 kau: M = 4.22 (r = s); gN(50 kau, 1 Msun) = 2.372e-12 (r = s), 1.647e-12 (r = 1.2 s)
+  Yoon25 'gN = 1e-11 <-> tens of kau for solar mass': r = 24.35 kau
+
+== Step 3e: common comparison at M = 1.5; G M / s^2 (projected) and G M / r^2 with r = 1.2 s
+  Chae24 s/rM >~ 0.7             s =  6.027 kau: GM/s^2 =  2.0408 a0; GM/(1.2 s)^2 =  1.4172 a0
+  Chae24 s >~ 5 kau              s =  5.000 kau: GM/s^2 =  2.9650 a0; GM/(1.2 s)^2 =  2.0591 a0
+  gN <~ 1e-10 (3D), r = 1.2 s    s =  7.859 kau: GM/s^2 =  1.2000 a0; GM/(1.2 s)^2 =  0.8333 a0
+  gN <~ 1e-10 (3D), r = s        s =  9.431 kau: GM/s^2 =  0.8333 a0; GM/(1.2 s)^2 =  0.5787 a0
+  Pittordis25 rp >= 7.07         s =  7.071 kau: GM/s^2 =  1.4825 a0; GM/(1.2 s)^2 =  1.0295 a0
+  Banik24 lower 2                s =  2.000 kau: GM/s^2 = 18.5315 a0; GM/(1.2 s)^2 = 12.8691 a0
+  Banik24 upper 30               s = 30.000 kau: GM/s^2 =  0.0824 a0; GM/(1.2 s)^2 =  0.0572 a0
+  s = r_M                        s =  8.610 kau: GM/s^2 =  1.0000 a0; GM/(1.2 s)^2 =  0.6944 a0
+  max/min among Chae 0.7, Chae 5 kau, gN 1e-10, Pittordis 7.07:
+    with r = 1.2 s for the 3D cut: g ratio 2.471, s ratio 1.572
+    with r = s for the 3D cut:     g ratio 3.558, s ratio 1.886
+
+== Step 4: projection, r >= s so G M / s^2 >= G M / r^2
+  fixed r, isotropic: median r/s = 1/sin(60 deg) = 1.1547; <(s/r)^2> = 2/3 = 0.6667
+  Banik Eq.8: median x = r/s = 1.1109; 16/84% = 1.0095 / 1.5701; 90% = 1.8494; 97.5% = 3.0771
+  Banik Eq.8: median gN(r)/gN(s) = 0.8103; P(x <= 1.2) = 0.6261
+  Banik Eq.8: P(r > r_M | s/r_M = q) = P(x > 1/q):
+    q = 0.055: 0.0002
+    q = 0.140: 0.0027
+    q = 0.150: 0.0033
+    q = 0.200: 0.0069
+    q = 0.300: 0.0202
+    q = 0.500: 0.0804
+    q = 0.700: 0.2123
+    q = 0.800: 0.3249
+    q = 1.000: 1.0000
+  MC control (seed 20261228, prior r^-1.6, s in [0.9,1.1], N = 26090): median x = 1.1139, P(x > 1/0.7) = 0.2154
+  negative control (flat prior on [0.01, 20]): median x = 1.3776, P(x > 1/0.7) = 0.4766
