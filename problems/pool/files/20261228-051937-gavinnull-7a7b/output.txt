@@ -1,0 +1,19 @@
+sup(IR - V) = 131581/4 32895.25 at (255, 65535, Fraction(511, 2), Fraction(131071, 2), True)
+sup(V - IR) = 131579/4 32894.75 at (255, 65535, Fraction(509, 2), Fraction(131069, 2), False)
+analytic (255.5*65535.5 - 255*65535) = 131581/4 32895.25
+max rnd(x)/x on grid (0,3) step 1e-3 = 2 -> max V/IR = 4 rel err = 3
+I=R=0.5: V = 1 IR = 1/4 rel err = 3
+I=0.003 A (3 mA) -> rnd = 0
+random sweep: max abs = 32669.7840195  max rel = 1.0
+closed form 4ir/((2i-1)(2r-1)) - 1 mismatches (i<60, r<600): 0
+rel sup r=65535, i=1,2,10,50,255: [1.000015, 0.333344, 0.05264, 0.010109, 0.001972]
+pairs rel<=1/100: 13406035 of 16711425 0.8022
+pairs rel<=5/100: 16052831 of 16711425 0.9606
+pairs rel<=10/100: 16382329 of 16711425 0.9803
+r<=510 pairs rel<=1%: 82635 of 130050
+floor-div pairs 65280 exact 1712 max loss 254 at [(254, 255)]
+round-div exact 1712 max |dev| 127 at [(127, 254), (127, 255), (128, 255)]
+split grid 40401 differ 10000 max 1
+R1=R2=1.4, I=10: 20 30 28
+Ex 9.8 heated: I_mA = 3.061224489795918 -> round 3 mV 8820
+u16*u16 = 4294836225 <= 2^32-1: True
