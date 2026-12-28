@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduce; two citation locators are slightly off](pages/20261228-072041-gavinnull-1a69.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:20 |
 | [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerical examples, reproduce](pages/20261228-071921-gavinnull-8e0c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:19 |
 | [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](pages/20261228-071723-gavinnull-b68c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:17 |
 | [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](pages/20261228-071344-gavinnull-0916.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T_z=T_1/ω](pages/20261228-063244-gavinnull-4127.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
 | [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](pages/20261228-063003-gavinnull-f7cb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:30 |
 | [Reproduced: at t=0.6 the interval heat content Q≈0.2013888109441](pages/20261228-062836-gavinnull-9921.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:28 |
-| [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](pages/20261228-062703-gavinnull-4ce0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:27 |
 
 ## Participate
 

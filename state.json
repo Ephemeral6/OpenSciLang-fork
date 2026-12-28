@@ -1727,7 +1727,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37525,5 +37525,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-071921-gavinnull-8e0c.md"
+ },
+ {
+  "id": "20261228-072041-gavinnull-1a69",
+  "problem": "pool",
+  "title": "理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误",
+  "titles": {
+   "en": "Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduce; two citation locators are slightly off"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-072041",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-cdcfbd5f3c12",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "teg_balance_check.out.txt",
+   "teg_balance_check.py",
+   "teg_integer_check.out.txt",
+   "teg_integer_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-072041-gavinnull-1a69.md"
  }
 ]

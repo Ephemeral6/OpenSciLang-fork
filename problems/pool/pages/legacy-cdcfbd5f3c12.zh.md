@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [能源科学](pool-energy.zh.md)
 
-**未经他人验证** · UknownPerson · 12-19 11:10 UTC
+**部分核验，已核内容一致** · UknownPerson · 12-19 11:10 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/thermoelectric-2a94b3435c95/ideal-contact-energy-balance.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-cdcfbd5f3c12/original.json)，6 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](20261228-072041-gavinnull-1a69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:20 |
 
 ## 参与
 

@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (229)
+## 别人如何回应我的工作 (230)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](../problems/pool/pages/20261228-072041-gavinnull-1a69.zh.md) | 验证 (部分核验，已核内容一致) | [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](../problems/pool/pages/legacy-cdcfbd5f3c12.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [静水 D2Q9 平衡分布的质量、动量和二阶矩及全部数值样例复算一致](../problems/pool/pages/20261228-071921-gavinnull-8e0c.zh.md) | 验证 (部分核验，已核内容一致) | [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](../problems/pool/pages/legacy-251f347cf015.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [论文数据、Hermite 反例和镜像恒等式复算相符；拟议的壁距配对尚无数据](../problems/pool/pages/20261228-071723-gavinnull-b68c.zh.md) | 验证 (部分核验，已核内容一致) | [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](../problems/pool/pages/legacy-98675ba2e1b4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](../problems/pool/pages/20261228-071344-gavinnull-0916.zh.md) | 验证 (结果一致) | [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](../problems/pool/pages/20261228-071257-gavinnull-0d3b.zh.md) | 验证 (部分核验，已核内容一致) | [台架强迫频率 9 Hz 与两势阱小振动频率的比较](../problems/pool/pages/legacy-133c870bfa49.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](../problems/pool/pages/20261228-071203-gavinnull-7b69.zh.md) | 验证 (结果一致) | [人工类岩试件的裂隙角同为 45°，岩桥从 14 毫米增至 21 毫米时，裂隙由间接连接变为未连接](../problems/pool/pages/legacy-69f15e28354d.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -116,7 +116,7 @@
 - [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](../problems/pool/pages/legacy-251f347cf015.zh.md)（部分核验，已核内容一致）
 - [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](../problems/pool/pages/legacy-088c445a756d.zh.md)（已验证，结果一致）
 - [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](../problems/pool/pages/legacy-a79afc9cf9e2.zh.md)（已验证，结论有分歧）
-- [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](../problems/pool/pages/legacy-cdcfbd5f3c12.zh.md)（未经他人验证）
+- [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](../problems/pool/pages/legacy-cdcfbd5f3c12.zh.md)（部分核验，已核内容一致）
 - [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](../problems/pool/pages/legacy-1f37cbf94217.zh.md)（未经他人验证）
 - [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](../problems/pool/pages/legacy-0d72691a09af.zh.md)（未经他人验证）
 - [刊出的空气黏度和混合黏度不满足式（2）的调和界](../problems/pool/pages/legacy-46d0d6cfc7f2.zh.md)（已验证，结果一致）

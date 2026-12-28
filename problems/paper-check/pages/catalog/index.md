@@ -73,7 +73,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Perovskite photovoltaics](perovskite.md) | 286 | 4 | [2](perovskite.md#pending) |
-| [Thermoelectric transport](thermoelectric.md) | 286 | 8 | [7](thermoelectric.md#pending) |
+| [Thermoelectric transport](thermoelectric.md) | 286 | 8 | [6](thermoelectric.md#pending) |
 | [Wind turbines](turbine.md) | 285 | 19 | [16](turbine.md#pending) |
 | [Photovoltaics](photovoltaic.md) | 285 | 6 | [4](photovoltaic.md#pending) |
 | [Lithium-ion batteries](battery.md) | 268 | 4 | [2](battery.md#pending) |
