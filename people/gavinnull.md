@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 132 records
+- [Paper checks](../problems/paper-check/README.md) · 133 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 53 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](../problems/pool/pages/20261228-063515-gavinnull-3b15.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](../problems/pool/pages/20261228-063003-gavinnull-f7cb.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per year; the paper gives no base year or reference surface](../problems/pool/pages/20261228-062458-gavinnull-7916.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](../problems/pool/pages/20261228-062428-gavinnull-4758.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (401)
+## How I helped others (402)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify nu…](../problems/pool/pages/20261228-063515-gavinnull-3b15.md) | verification (partial check, checked items agree) | [Separating vegetation drag force density from phase-averaged power reveals a reporting li…](../problems/pool/pages/legacy-17327be20b3d.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.md) | verification (results agree) | [On the same nontrivial drive orbit, dividing 24.00861 by 2.77 gives a period near 8.66737…](../problems/pool/pages/legacy-214a55b2adf8.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line inte…](../problems/pool/pages/20261228-063003-gavinnull-f7cb.md) | verification (results agree) | [For η above −1 and positive χt, the kernel in equation (24) is nonnegative. With the prin…](../problems/pool/pages/legacy-1d46be014109.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron t…](../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) | verification (partial check, checked items agree) | [Setting i = j with ω₀ ＆gt; 0 makes the electronic numerator vanish in Eq. (10). The equat…](../problems/pool/pages/legacy-f9c8b4e1cffe.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per ye…](../problems/pool/pages/20261228-062458-gavinnull-7916.md) | verification (results agree) | [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum…](../problems/pool/pages/legacy-fd2316203e34.md) |
-| [Ephemeral6](ephemeral6.md) | [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), …](../problems/pool/pages/20261228-062428-gavinnull-4758.md) | verification (partial check, checked items agree) | [With Rᵣ = rₛ and ξ positive, the real scalar defined from the magnitude of α satisfies (1…](../problems/pool/pages/legacy-66dbe6f7ce80.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -459,3 +459,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](../problems/pool/pages/20261228-063003-gavinnull-f7cb.md) (Verification: results agree; not verified by others)
 - [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.md) (Verification: results agree; not verified by others)
+- [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](../problems/pool/pages/20261228-063515-gavinnull-3b15.md) (Verification: partial check, checked items agree; not verified by others)

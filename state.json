@@ -1263,7 +1263,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36895,5 +36895,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-063244-gavinnull-4127.md"
+ },
+ {
+  "id": "20261228-063515-gavinnull-3b15",
+  "problem": "pool",
+  "title": "Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现",
+  "titles": {
+   "en": "Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-063515",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-17327be20b3d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_veg_power.py",
+   "check_veg_power_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-063515-gavinnull-3b15.md"
  }
 ]

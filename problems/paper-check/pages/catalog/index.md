@@ -26,7 +26,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Navier–Stokes equations](ns.md) | 57 | 5 | [4](ns.md#pending) |
+| [Navier–Stokes equations](ns.md) | 57 | 5 | [3](ns.md#pending) |
 | [Lattice Boltzmann](boltzmann.md) | 286 | 9 | [8](boltzmann.md#pending) |
 | [Turbulence](turbulence.md) | 201 | 11 | [9](turbulence.md#pending) |
 | [Natural convection](convection.md) | 226 | 6 | [4](convection.md#pending) |
