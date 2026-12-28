@@ -1,0 +1,30 @@
+DAYS ('2013', 'I') Mar durations 27 printed 30
+MEAN ('2013', 'I') Mar printed total/printed days = 20.42 printed mean 22.7
+MEAN ('2013', 'I') Apr printed total/printed days = 27.21 printed mean 282
+MSUM ('2013', 'I') Jun sum of periods 1300.56 printed 1300.16
+DAYS ('2013', 'I') Jun durations 25 printed 30
+MEAN ('2013', 'I') Jun printed total/printed days = 43.34 printed mean 41.9
+DAYS ('2013', 'I') Jul durations 40 printed 31
+DAYS ('2013', 'I') Aug durations 26 printed 31
+SEASON ('2013', 'I') sum of period totals 7448.53 printed 74448.1 | duration sum 179 printed days 183
+MSUM ('2013', 'II') Apr sum of periods 660.04 printed 660.64
+MSUM ('2013', 'II') May sum of periods 234.48 printed 834.48
+MEAN ('2013', 'II') May printed total/printed days = 26.92 printed mean 7.6
+MEAN ('2013', 'II') Aug printed total/printed days = 34.44 printed mean 34.14
+SEASON ('2013', 'II') sum of period totals 3820.86 printed 3821.45 | duration sum 180 printed days 181
+DAYS ('2013', 'III') Apr durations 25 printed 30
+SEASON ('2013', 'III') sum of period totals 2361.17 printed 2452.2 | duration sum 175 printed days 180
+MSUM ('2014', 'I') May sum of periods 1516.02 printed 1514.02
+MSUM ('2014', 'I') Aug sum of periods 1559.2 printed 1359.2
+MEAN ('2014', 'I') Aug printed total/printed days = 43.85 printed mean 50.3
+SEASON ('2014', 'I') sum of period totals 7413.39 printed 7411.4 | duration sum 169 printed days 177
+SEASON ('2014', 'II') sum of period totals 3515.37 printed 3515.41 | duration sum 169 printed days 169
+MSUM ('2014', 'III') Jun sum of periods 538 printed 250.9
+SEASON ('2014', 'III') sum of period totals 2255.58 printed 1968.6 | duration sum 169 printed days 169
+SEASON ('2015', 'I') sum of period totals 6291.56 printed 6291.56 | duration sum 167 printed days None
+SEASON ('2015', 'II') sum of period totals 3184.97 printed 3185.0 | duration sum 166 printed days None
+MSUM ('2015', 'III') Aug sum of periods 283.2 printed 112.7
+SEASON ('2015', 'III') sum of period totals 1966.58 printed 1795.6 | duration sum 167 printed days None
+bad month sums 7 bad month days 5 bad month means 6
+III Aug table monthly daily means 2013-2015 mean = 4.67 (text p.186 says 46,4)
+Eq.(1) control: 100*1*1.4*(25-18.75) = 875.000
