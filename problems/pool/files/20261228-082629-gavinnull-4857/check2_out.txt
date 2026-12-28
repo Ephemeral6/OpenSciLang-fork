@@ -1,0 +1,33 @@
+a) E=C/l with C = arithmetic mean of E*l (alternative criterion)
+  n= 2 C=266.50 maxrel=0.0291
+  n= 4 C=157.10 maxrel=0.1351
+  n= 6 C=104.58 maxrel=0.0171
+  n= 8 C=76.66 maxrel=0.0373
+  n=10 C=57.94 maxrel=0.0196
+  45deg (Table 6): E*l=[298.8 286.4 310.  285.  274.4] max/min=1.130 slope=-1.0266 C=290.9 maxrel(C/l)=0.062  Eq25 maxrel=0.284
+b) Eq 6 refit E=a n^-b per l: log-linear OLS and nonlinear LSQ vs Table 3
+  l=100 logOLS a=5.475 b=0.953 | NLS a=5.201 b=0.915 | Table3 a=5.201 b=0.908
+  l=200 logOLS a=2.487 b=0.913 | NLS a=2.404 b=0.888 | Table3 a=2.404 b=0.889
+  l=400 logOLS a=1.381 b=0.952 | NLS a=1.258 b=0.883 | Table3 a=1.258 b=0.853
+  l=600 logOLS a=0.916 b=0.940 | NLS a=0.789 b=0.826 | Table3 a=0.790 b=0.828
+  l=800 logOLS a=0.691 b=0.947 | NLS a=0.625 b=0.872 | Table3 a=0.625 b=0.821
+c) max relative error over the 25 cells
+  Eq9                                                max=0.2456 at n=10 l=800 (pred 0.08969 vs 0.072)
+  Eq19 (0.0108)                                      max=0.3185 at n=4 l=800 (pred 0.26502 vs 0.201)
+  Eq19 with 0.011                                    max=0.3173 at n=4 l=800 (pred 0.26477 vs 0.201)
+  Concl1                                             max=9.4584 at n=8 l=200 (pred 4.00556 vs 0.383)
+  Concl2 as e^(-0.0055 l e^(0.0463n)) [HTML MathML]  max=10.6891 at n=10 l=800 (pred 0.84161 vs 0.072)
+  Concl2 as e^(-0.0055l)*e^(0.0463n)                 max=21.3059 at n=10 l=200 (pred 6.35717 vs 0.285)
+d) equal joint density n/l pairs
+  E(2,100)=2.745 E(4,200)=0.692 ratio=3.967
+  E(4,200)=0.692 E(8,400)=0.194 ratio=3.567
+  E(2,200)=1.298 E(4,400)=0.397 ratio=3.270
+  E(2,400)=0.674 E(4,800)=0.201 ratio=3.353
+e) if E=C/l (C=mean E*l), |dE/dl|=C/l^2=5e-4 -> l_c=sqrt(C/5e-4)
+  n= 2 l_c=730.1 mm
+  n= 4 l_c=560.5 mm
+  n= 6 l_c=457.3 mm
+  n= 8 l_c=391.6 mm
+  n=10 l_c=340.4 mm
+f) Eq 24 refit Ew=c n^p to Table 5 by nonlinear LSQ
+  c=0.7359 p=-0.6673 R2=0.9832 ; Eq24 R2=0.9832

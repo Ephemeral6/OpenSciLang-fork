@@ -1,0 +1,43 @@
+1) Row monotonicity of Table 2 (fixed l, increasing n)
+  l= 100  E=[2.745 1.499 1.053 0.739 0.591]  strictly decreasing=True  max ratio E(n+2)/E(n)=0.800
+  l= 200  E=[1.298 0.692 0.518 0.383 0.285]  strictly decreasing=True  max ratio E(n+2)/E(n)=0.749
+  l= 400  E=[0.674 0.397 0.261 0.194 0.143]  strictly decreasing=True  max ratio E(n+2)/E(n)=0.743
+  l= 600  E=[0.432 0.296 0.172 0.128 0.098]  strictly decreasing=True  max ratio E(n+2)/E(n)=0.766
+  l= 800  E=[0.337 0.201 0.133 0.098 0.072]  strictly decreasing=True  max ratio E(n+2)/E(n)=0.737
+  column monotonicity (fixed n, increasing l): True
+
+2) E*l per n, log-log slope, one-parameter fit E=C/l
+  n= 2  E*l=[274.5 259.6 269.6 259.2 269.6]  max/min=1.0590  slope=-1.0092  maxrelerr%: logLSQ=2.94 linLSQ=4.61 minimax=2.87 (C=266.63)
+  n= 4  E*l=[149.9 138.4 158.8 177.6 160.8]  max/min=1.2832  slope=-0.9245  maxrelerr%: logLSQ=13.13 linLSQ=16.17 minimax=12.41 (C=155.57)
+  n= 6  E*l=[105.3 103.6 104.4 103.2 106.4]  max/min=1.0310  slope=-0.9988  maxrelerr%: logLSQ=1.72 linLSQ=1.66 minimax=1.53 (C=104.78)
+  n= 8  E*l=[73.9 76.6 77.6 76.8 78.4]  max/min=1.0609  slope=-0.9764  maxrelerr%: logLSQ=3.71 linLSQ=4.75 minimax=2.95 (C=76.08)
+  n=10  E*l=[59.1 57.  57.2 58.8 57.6]  max/min=1.0368  slope=-1.0050  maxrelerr%: logLSQ=1.97 linLSQ=2.81 minimax=1.81 (C=58.03)
+
+3) Eq 15 E(l)=d+f*exp(-g*l) with Table 4 parameters vs Table 2
+  n= 2 pred=[2.1978 1.0457 0.4875 0.4164 0.4073] relerr%=[-19.93 -19.44 -27.67  -3.61  20.87]  max|rel|=27.67%
+  n= 4 pred=[1.558  0.7713 0.344  0.2787 0.2688] relerr%=[  3.94  11.46 -13.36  -5.83  33.73]  max|rel|=33.73%
+  n= 6 pred=[1.0484 0.5374 0.2257 0.1687 0.1583] relerr%=[ -0.43   3.75 -13.53  -1.9   19.04]  max|rel|=19.04%
+  n= 8 pred=[0.7291 0.3915 0.1688 0.1229 0.1135] relerr%=[ -1.33   2.23 -13.    -3.98  15.77]  max|rel|=15.77%
+  n=10 pred=[0.5806 0.3161 0.1369 0.0985 0.0902] relerr%=[-1.75 10.91 -4.27  0.49 25.34]  max|rel|=25.34%
+
+4) Conclusion 1 and 2 formulas vs Table 2 / Eq 9 / Eq 19
+  n= 2 l=100  Table2=2.745  Concl1=12.7205  Concl2=13.6924  Eq9=2.7752  Eq19=2.2237
+  n=10 l=100  Table2=0.591  Concl1=5.3983  Concl2=5.1919  Eq9=0.6508  Eq19=0.5158
+  n= 2 l=800  Table2=0.337  Concl1=1.9105  Concl2=2.1161  Eq9=0.3308  Eq19=0.4059
+  n=10 l=800  Table2=0.072  Concl1=0.7066  Concl2=0.8416  Eq9=0.0897  Eq19=0.0751
+
+5) Eq 8 printed b=-1.289 l+0.914 vs Table 3 b (0.908..0.821)
+  l=100  printed=-127.986  with x1e-4=0.9011
+  l=200  printed=-256.886  with x1e-4=0.8882
+  l=400  printed=-514.686  with x1e-4=0.8624
+  l=600  printed=-772.486  with x1e-4=0.8367
+  l=800  printed=-1030.286  with x1e-4=0.8109
+
+6) CSEM / CEM: Eq 23, Eq 24, Conclusions 3, 4 vs Table 5; implied gamma from Eq 22
+  n= 2  T5 L=450.34  Eq23=457.267  Concl3=920.482 | T5 Ew=0.455  Eq15(L)=0.4545  Eq24=0.4635  Concl4=2.035 | gamma=5.0001e-04
+  n= 4  T5 L=439.29  Eq23=434.747  Concl3=862.522 | T5 Ew=0.320  Eq15(L)=0.3202  Eq24=0.2919  Concl4=1.749 | gamma=4.9998e-04
+  n= 6  T5 L=419.93  Eq23=412.227  Concl3=804.562 | T5 Ew=0.215  Eq15(L)=0.2148  Eq24=0.2228  Concl4=1.463 | gamma=5.0001e-04
+  n= 8  T5 L=388.48  Eq23=389.707  Concl3=746.602 | T5 Ew=0.174  Eq15(L)=0.1743  Eq24=0.1839  Concl4=1.177 | gamma=4.9999e-04
+  n=10  T5 L=363.17  Eq23=367.187  Concl3=688.642 | T5 Ew=0.153  Eq15(L)=0.1529  Eq24=0.1584  Concl4=0.891 | gamma=5.0000e-04
+  gamma range under table rounding of f,g: 4.9120e-04 .. 5.0896e-04
+  OLS Table5 L(n) = -11.257 n + 479.787 ;  power fit Ew = 0.7727 n^-0.7028
