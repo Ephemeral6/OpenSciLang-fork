@@ -1,0 +1,38 @@
+polygons 1931/2016: 2491 1400  CSV rows: 2491
+sum SGI2016 area km2: 961.399  sum CSV end_area km2: 992.561  rows with ',' in sgi_2016_ids: 118
+transform: Inverse of Swiss Oblique Mercator 1903M + CH1903 to CH1903+ (1) + Swiss Oblique Mercator 1995 | accuracy m: 0.2
+blank sgi_2016_ids == (end_area==0): True
+
+[grid/pyproj] invalid after transform: 90
+  all                    n= 2491 A0=1494.2114 km2 | 85a: 62.42519 km3 100.0000 % | own dt: 61.58729 km3 100.0000 %
+  blank 2016 id          n= 1204 A0=  76.7282 km2 | 85a:  2.23649 km3   3.5827 % | own dt:  2.11444 km3   3.4332 %
+  q=0                    n= 1221 A0=  68.6004 km2 | 85a:  2.25575 km3   3.6135 % | own dt:  2.15000 km3   3.4910 %
+  blank but q>0          n=   42 A0=  10.7146 km2 | 85a:  0.04028 km3   0.0645 % | own dt:  0.02144 km3   0.0348 %
+  q=0 but id present     n=   59 A0=   2.5868 km2 | 85a:  0.05955 km3   0.0954 % | own dt:  0.05701 km3   0.0926 %
+  q=0, dist>7.9 m        n= 1211 A0=  67.3711 km2 | 85a:  2.21688 km3   3.5513 % | own dt:  2.11176 km3   3.4289 %
+  q<=1 m2                n= 1222 A0=  68.6222 km2 | 85a:  2.25647 km3   3.6147 % | own dt:  2.15069 km3   3.4921 %
+  q=0, gaps<100%         n= 1016 A0=  61.1533 km2 | 85a:  1.83846 km3   2.9451 % | own dt:  1.74638 km3   2.8356 %
+  q=0 with B32-11/13 swap n= 1221 A0=  68.6005 km2 | 85a:  2.25564 km3   3.6133 % | own dt:  2.14988 km3   3.4908 %
+  near<=7.9 m: 10  gaps=100% in q=0: 205  dh>0 in q=0: 174
+  A51e-11: q=0.07224 m2 blank=True near=False dh=-0.3842701
+  B52-36: q=0.00000 m2 blank=False near=True dh=1.0388886
+  B32-11: q=12106.30038 m2 blank=True near=False dh=-0.15182336
+  B32-13: q=0.00000 m2 blank=True near=False dh=-0.2334707
+  area-weighted dh: all -0.4915 m/a, q=0 -0.3869 m/a, ratio 0.787
+
+[offset +2e6/+1e6] invalid after transform: 290
+  all                    n= 2491 A0=1494.2114 km2 | 85a: 62.42519 km3 100.0000 % | own dt: 61.58729 km3 100.0000 %
+  blank 2016 id          n= 1204 A0=  76.7282 km2 | 85a:  2.23649 km3   3.5827 % | own dt:  2.11444 km3   3.4332 %
+  q=0                    n= 1221 A0=  68.6004 km2 | 85a:  2.25575 km3   3.6135 % | own dt:  2.15000 km3   3.4910 %
+  blank but q>0          n=   42 A0=  10.7146 km2 | 85a:  0.04028 km3   0.0645 % | own dt:  0.02144 km3   0.0348 %
+  q=0 but id present     n=   59 A0=   2.5868 km2 | 85a:  0.05955 km3   0.0954 % | own dt:  0.05701 km3   0.0926 %
+  q=0, dist>7.9 m        n= 1211 A0=  67.3711 km2 | 85a:  2.21688 km3   3.5513 % | own dt:  2.11176 km3   3.4289 %
+  q<=1 m2                n= 1222 A0=  68.6222 km2 | 85a:  2.25647 km3   3.6147 % | own dt:  2.15069 km3   3.4921 %
+  q=0, gaps<100%         n= 1016 A0=  61.1533 km2 | 85a:  1.83846 km3   2.9451 % | own dt:  1.74638 km3   2.8356 %
+  q=0 with B32-11/13 swap n= 1221 A0=  68.6005 km2 | 85a:  2.25564 km3   3.6133 % | own dt:  2.14988 km3   3.4908 %
+  near<=7.9 m: 10  gaps=100% in q=0: 205  dh>0 in q=0: 174
+  A51e-11: q=0.29819 m2 blank=True near=False dh=-0.3842701
+  B52-36: q=0.00000 m2 blank=False near=True dh=1.0388886
+  B32-11: q=12125.19590 m2 blank=True near=False dh=-0.15182336
+  B32-13: q=0.00000 m2 blank=True near=False dh=-0.2334707
+  area-weighted dh: all -0.4915 m/a, q=0 -0.3869 m/a, ratio 0.787
