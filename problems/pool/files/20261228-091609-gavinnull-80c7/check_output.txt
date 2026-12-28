@@ -1,0 +1,72 @@
+p_up=1.33809754 p_down=2.67619508 dp=1.33809754 nPa
+dp>1 nPa: True  dt=120 s <300 s: True
+dprelative = dp/mean = 2/3 =0.666667
+dp/p_up = 1.0  dp/p_down = 0.5
+1 nPa in units cm^-3 (km/s)^2: 597863.740656
+smallest integer S with S*m_p>1nPa: 597864
+ S=597863 -> 0.999998761 nPa
+ S=597864 -> 1.000000434 nPa
+record's m_p=1.6726219e-27: p_up=1.33809752
+control m_p=1.6726e-27: p_up=1.33808000
+
+Table 2 listed durations: n = 36
+tol 0.001 h: mismatches = 11
+tol 0.002 h: mismatches = 11
+tol 0.010 h: mismatches = 9
+tol 0.100 h: mismatches = 4
+1    USW    computed=  2.6175 listed=  2.618 diff= -0.0005 h 
+1    LSSWT  computed=  7.9567 listed=  7.957 diff= -0.0003 h 
+2    USW    computed= 11.6667 listed= 11.677 diff= -0.0103 h MISMATCH
+2    LSSWT  computed=  6.2164 listed=  6.223 diff= -0.0066 h MISMATCH
+3    USW    computed=  4.4483 listed=  4.448 diff= +0.0003 h 
+3    LSSWT  computed= 13.4028 listed= 13.428 diff= -0.0252 h MISMATCH
+4    USW    computed= 31.6075 listed= 31.608 diff= -0.0005 h 
+4    LSSWT  computed= 23.1264 listed= 23.126 diff= +0.0004 h 
+5    USW    computed=  2.1881 listed=  2.188 diff= +0.0001 h 
+5    LSSWT  computed=  7.0328 listed=  7.033 diff= -0.0002 h 
+6    USW    computed=  2.2128 listed=  2.213 diff= -0.0002 h 
+6    LSSWT  computed=  7.3989 listed=  6.401 diff= +0.9979 h MISMATCH
+6b   LSSWT  computed= 28.6131 listed= 28.738 diff= -0.1249 h MISMATCH
+7    USW    computed=  4.8958 listed=  4.896 diff= -0.0002 h 
+7    LSSWT  computed= 13.6283 listed= 13.619 diff= +0.0093 h MISMATCH
+8    USW    computed=  8.8742 listed=  8.874 diff= +0.0002 h 
+8    LSSWT  computed=  6.7117 listed=  6.880 diff= -0.1683 h MISMATCH
+9    USW    computed=  2.5178 listed=  2.518 diff= -0.0002 h 
+9    LSSWT  computed= 11.2289 listed= 12.863 diff= -1.6341 h MISMATCH
+9b   LSSWT  computed= 24.6325 listed= 24.563 diff= +0.0695 h MISMATCH
+9c   LSSWT  computed= 24.9319 listed= 24.863 diff= +0.0689 h MISMATCH
+10   USW    computed= 12.1217 listed= 12.122 diff= -0.0003 h 
+10   LSSWT  computed= 14.9650 listed= 14.965 diff= +0.0000 h 
+11   USW    computed=  2.5869 listed=  2.587 diff= -0.0001 h 
+11   LSSWT  computed= 19.9650 listed= 19.965 diff= +0.0000 h 
+11b  USW    computed=  4.5886 listed=  4.589 diff= -0.0004 h 
+12   USW    computed=  3.4117 listed=  3.412 diff= -0.0003 h 
+12   LSSWT  computed= 15.4808 listed= 15.481 diff= -0.0002 h 
+13   USW    computed=  2.0833 listed=  2.083 diff= +0.0003 h 
+13   LSSWT  computed=  6.2586 listed=  6.259 diff= -0.0004 h 
+14   USW    computed=  4.1406 listed=  4.141 diff= -0.0004 h 
+14   LSSWT  computed= 15.4653 listed= 15.553 diff= -0.0877 h MISMATCH
+15   USW    computed=  4.1578 listed=  4.158 diff= -0.0002 h 
+15   LSSWT  computed=  9.9992 listed=  9.999 diff= +0.0002 h 
+16   USW    computed=  4.5881 listed=  4.588 diff= +0.0001 h 
+16   LSSWT  computed=  7.2544 listed=  7.254 diff= +0.0004 h 
+
+transcription cross-check: parsed 36, mine 36, identical: True
+
+ndpp-USW computed vs dpp-USW listed (Column 6):
+1   ndpp=  2.6175  dpp-USW listed=  2.618 diff= -0.0005
+2   ndpp=  4.3036  dpp-USW listed= 11.677 diff= -7.3734
+3   ndpp=  4.4483  dpp-USW listed=  4.448 diff= +0.0003
+4   ndpp= 31.6075  dpp-USW listed= 31.608 diff= -0.0005
+5   ndpp=  2.1881  dpp-USW listed=  2.188 diff= +0.0001
+6   ndpp=  2.2128  dpp-USW listed=  2.213 diff= -0.0002
+7   ndpp=  4.8958  dpp-USW listed=  4.896 diff= -0.0002
+8   ndpp=  8.8742  dpp-USW listed=  8.874 diff= +0.0002
+9   ndpp=  2.5178  dpp-USW listed=  2.518 diff= -0.0002
+10  ndpp= 12.1217  dpp-USW listed= 12.122 diff= -0.0003
+11  ndpp=  2.5869  dpp-USW listed=  2.587 diff= -0.0001
+12  ndpp=  3.4117  dpp-USW listed=  3.412 diff= -0.0003
+13  ndpp=  2.0833  dpp-USW listed=  2.083 diff= +0.0003
+14  ndpp=  4.1406  dpp-USW listed=  4.141 diff= -0.0004
+15  ndpp=  4.1636  dpp-USW listed=  4.158 diff= +0.0056
+16  ndpp=  4.5881  dpp-USW listed=  4.588 diff= +0.0001
