@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:59 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:59 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbine-fbc828604bd3/no-power-geometry-check.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 由实度和弦长反推两组�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-96c790ebebd3/original.json), 19 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](20261228-094326-gavinnull-79e8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
 
 ## Participate
 

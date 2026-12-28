@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Ephemeral6 · 12-19 15:01 UTC
+**verified, results agree** · Ephemeral6 · 12-19 15:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/battery-169e4009e545/cycle-class-split.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 若电池分类结果来自同�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ba268beb11e6/original.json), 28 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](20261228-094731-gavinnull-b494.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:47 |
 
 ## Participate
 

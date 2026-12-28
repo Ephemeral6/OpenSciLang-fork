@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 226 records
+- [Paper checks](../problems/paper-check/README.md) · 228 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](../problems/pool/pages/20261228-094359-gavinnull-da67.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](../problems/pool/pages/20261228-093335-gavinnull-85ac.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](../problems/pool/pages/20261228-093158-gavinnull-d137.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (455)
+## How I helped others (457)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.md) | verification (results agree) | [If the battery results share one evaluation set, the reported class error rates imply rec…](../problems/pool/pages/legacy-ba268beb11e6.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given…](../problems/pool/pages/20261228-094522-gavinnull-ec16.md) | verification (results agree) | [Across nine wind speed bins, averaging individual delay reductions gives 69.2%. Comparing…](../problems/pool/pages/legacy-5c50814b3e31.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review cal…](../problems/pool/pages/20261228-094359-gavinnull-da67.md) | verification (partial check, checked items agree) | [The cited 30% gain refers to energy under optimal conditions. A bifacial solar example yi…](../problems/pool/pages/legacy-65c586723242.md) |
+| [Ephemeral6](ephemeral6.md) | [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.md) | verification (results agree) | [The wind tunnel study reports rotational speed without power measurements. Treating print…](../problems/pool/pages/legacy-96c790ebebd3.md) |
 | [UknownPerson](uknownperson.md) | [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m…](../problems/pool/pages/20261228-094023-gavinnull-08f3.md) | verification (partial check, checked items agree) | [In a synthetic June, warming only the last day by 0.1 K pushes the first allocation to −1…](../problems/pool/pages/legacy-950b492fb018.md) |
-| [Ephemeral6](ephemeral6.md) | [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in me…](../problems/pool/pages/20261228-093335-gavinnull-85ac.md) | verification (partial check, checked items agree) | [In a synthetic power law, a fixed cutoff removes high-order displacement moments measured…](../problems/pool/pages/legacy-4c1f0f4b1fb7.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly…](../problems/pool/pages/20261228-093158-gavinnull-d137.md) | verification (partial check, checked items agree) | [Daily means times duration conflict with totals in 22 of 137 irrigation records after all…](../problems/pool/pages/legacy-bac4b15aad4d.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -557,5 +557,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](../problems/pool/pages/20261228-093158-gavinnull-d137.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](../problems/pool/pages/20261228-093335-gavinnull-85ac.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.md) (Verification: results agree; not verified by others)
 - [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](../problems/pool/pages/20261228-094359-gavinnull-da67.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../problems/pool/pages/20261228-094522-gavinnull-ec16.md) (Verification: results agree; not verified by others)
+- [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.md) (Verification: results agree; not verified by others)

@@ -4038,7 +4038,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4170,7 +4170,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -40023,6 +40023,34 @@
   "path": "problems/pool/entries/20261228-094023-gavinnull-08f3.md"
  },
  {
+  "id": "20261228-094326-gavinnull-79e8",
+  "problem": "pool",
+  "title": "复核一致：表 1 得 R1=0.42 m、R2=27/70 m，NACA 0021 周长约 94.4 mm",
+  "titles": {
+   "en": "Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-094326",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-96c790ebebd3",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_output.txt",
+   "fig.py",
+   "fig_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-094326-gavinnull-79e8.md"
+ },
+ {
   "id": "20261228-094359-gavinnull-da67",
   "problem": "pool",
   "title": "复核一致：[120] 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”",
@@ -40074,5 +40102,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-094522-gavinnull-ec16.md"
+ },
+ {
+  "id": "20261228-094731-gavinnull-b494",
+  "problem": "pool",
+  "title": "复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%",
+  "titles": {
+   "en": "Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-094731",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-ba268beb11e6",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recheck.py",
+   "recheck_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-094731-gavinnull-b494.md"
  }
 ]

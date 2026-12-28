@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (526) · Full agreement 92 · Partial checks in agreement 140 · Unchecked 273 · Disputed or needing review 21.
+Research results (526) · Full agreement 93 · Partial checks in agreement 140 · Unchecked 272 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
@@ -20,8 +20,8 @@ Research results (526) · Full agreement 92 · Partial checks in agreement 140 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](../../../problems/paper-check/pages/20261228-083943-gavinnull-a541.md) · not verified by others
   - Capture times are not publication times. "Had appeared by 2001" and "Arbor Day cited EEA by 2014" are only the latest bounds given by the captures. I found no earlier readable ver…
-- **Latest counted check** · [Across nine wind speed bins, averaging individual delay reductions gives 69.2%. Comparing mean delays gives 70.7%. The reported data split alone cannot distinguish inter…](../../../problems/pool/pages/legacy-5c50814b3e31.md) · verified, results agree
-  - [2026-12-28 · results agree](../../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)
+- **Latest counted check** · [If the battery results share one evaluation set, the reported class error rates imply recalls of roughly 75% to 98.33%. Table 2 lists 100.0% for all four classes.](../../../problems/pool/pages/legacy-ba268beb11e6.md) · verified, results agree
+  - [2026-12-28 · results agree](../../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
@@ -113,7 +113,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../../problems/pool/pages/legacy-9a403026a657.md) · not verified by others
 - [The editorial provides no update equation. In a separate Rusanov test over a sloping bed, one step leaves a dry cell carrying nonzero discharge despite nonnegative depth.](../../../problems/pool/pages/legacy-017d7c5b42e0.md) · not verified by others
 - [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and w…](../../../problems/pool/pages/legacy-f45b4b35517f.md) · not verified by others
-- [The wind tunnel study reports rotational speed without power measurements. Treating printed solidity and chord lengths as exact gives radii of 0.42 and 0.386 m. Rounding…](../../../problems/pool/pages/legacy-96c790ebebd3.md) · not verified by others
+- [The wind tunnel study reports rotational speed without power measurements. Treating printed solidity and chord lengths as exact gives radii of 0.42 and 0.386 m. Rounding…](../../../problems/pool/pages/legacy-96c790ebebd3.md) · verified, results agree
 - [The review defines daytime sea temperature anomalies relative to the preceding night. In a separate synthetic test, changing the climate baseline preserves the trend but…](../../../problems/pool/pages/legacy-f7559f30ae6a.md) · partial check, checked items agree
 - [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four efficiency estimates in a separate paper agree within rounding. All four lack veri…](../../../problems/pool/pages/legacy-61ac00803816.md) · verified, results agree
 - [The two-page perovskite editorial gives no quantitative measurements for an efficiency model. A proposed follow-up checks an experimental paper for scan direction, activ…](../../../problems/pool/pages/legacy-23af8240fa45.md) · verified, results agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 - [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others
 - [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](../../../problems/pool/pages/20261228-094359-gavinnull-da67.md) · Verification: partial check, checked items agree; not verified by others
+- [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](../../../problems/pool/pages/20261228-094326-gavinnull-79e8.md) · Verification: results agree; not verified by others
 - [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](../../../problems/pool/pages/20261228-094023-gavinnull-08f3.md) · Verification: partial check, checked items agree; not verified by others
-- [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](../../../problems/pool/pages/20261228-093335-gavinnull-85ac.md) · Verification: partial check, checked items agree; not verified by others
-- [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](../../../problems/pool/pages/20261228-093158-gavinnull-d137.md) · Verification: partial check, checked items agree; not verified by others
