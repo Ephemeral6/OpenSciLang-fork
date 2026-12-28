@@ -1,0 +1,16 @@
+B 0 2 ref 309.28 nearest 309.299 diff 0.019 all [np.float64(309.3)] 1.9s
+B 0 3 ref 468.56 nearest 468.6 diff 0.04 all [np.float64(468.6)] 1.9s
+B 1 12 ref 2555.09 nearest 2555.108 diff 0.018 all [np.float64(2555.11)] 1.9s
+B 2 16 ref 3443.51 nearest 3443.588 diff 0.078 all [np.float64(3443.59)] 1.9s
+B 2 25 ref 5398.3 nearest 5398.405 diff 0.105 all [np.float64(5398.41), np.float64(5426.45)] 1.8s
+B 3 26 ref 5620.47 nearest 5620.597 diff 0.127 all [np.float64(5583.77), np.float64(5620.6)] 1.8s
+B 1 11 ref 2347.534 nearest 2347.586 diff 0.052 all [np.float64(2347.59)] 1.8s
+B 2 17 ref 3657.406 nearest 3657.501 diff 0.095 all [np.float64(3657.5)] 1.8s
+A 0 2 ref 309.28 nearest 293.255 diff -16.025 all [np.float64(279.33), np.float64(279.44), np.float64(279.48), np.float64(279.53), np.float64(279.57), np.float64(293.26)] 1.8s
+A 0 3 ref 468.56 nearest nan diff nan all [] 1.8s
+A 1 12 ref 2555.09 nearest nan diff nan all [] 1.7s
+A 2 16 ref 3443.51 nearest nan diff nan all [] 1.8s
+A 2 25 ref 5398.3 nearest 5425.102 diff 26.802 all [np.float64(5425.1)] 1.8s
+A 3 26 ref 5620.47 nearest 5584.955 diff -35.515 all [np.float64(5584.95)] 1.8s
+A 1 11 ref 2347.534 nearest nan diff nan all [] 1.8s
+A 2 17 ref 3657.406 nearest nan diff nan all [] 1.8s

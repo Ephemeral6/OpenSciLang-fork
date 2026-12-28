@@ -1,0 +1,7 @@
+n rows 199
+rho max abs diff 0.000005 (np.float64(6151.0), 7, np.float64(3.435774980379846), np.float64(3.43577))
+vpv max abs diff 0.000005 (np.float64(5771.0), 6, np.float64(10.157825003924035), np.float64(10.15783))
+vph max abs diff 0.000005 (np.float64(5771.0), 6, np.float64(10.157825003924035), np.float64(10.15783))
+vsv max abs diff 0.000005 (np.float64(5085.7), 3, np.float64(6.570644957276761), np.float64(6.57064))
+vsh max abs diff 0.000005 (np.float64(5085.7), 3, np.float64(6.570644957276761), np.float64(6.57064))
+eta max abs diff 0.000005 (np.float64(6311.0), 9, np.float64(0.91423511222728), np.float64(0.91424))

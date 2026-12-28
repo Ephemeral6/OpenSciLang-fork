@@ -1,0 +1,4 @@
+TI dens + TI vel     slope fixed=-0.023767 raised=-0.047232 Q=-0.023465 alpha*=0.2460 alpha(raised=0)=0.0801 Q(0.3)=-0.001268 ratio*=0.3248
+iso dens + iso vel   slope fixed=-0.022102 raised=-0.043688 Q=-0.021586 alpha*=0.2674 alpha(raised=0)=0.0865 Q(0.3)=-0.000704 ratio*=0.3948
+TI dens + iso vel    slope fixed=-0.020390 raised=-0.043036 Q=-0.022646 alpha*=0.2549 alpha(raised=0)=0.0879 Q(0.3)=-0.001022 ratio*=0.3548
+iso dens + TI vel    slope fixed=-0.025032 raised=-0.047330 Q=-0.022297 alpha*=0.2589 alpha(raised=0)=0.0799 Q(0.3)=-0.000917 ratio*=0.3664

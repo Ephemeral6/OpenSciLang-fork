@@ -1,0 +1,24 @@
+obs degree-2 {'(1, 12)': [np.float64(9.63), np.float64(1.66), np.float64(2.03), np.float64(-10.22), np.float64(6.02)], '(2, 16)': [np.float64(19.37), np.float64(2.3), np.float64(1.77), np.float64(-17.07), np.float64(9.31)], '(2, 17)': [np.float64(16.43), np.float64(2.31), np.float64(1.14), np.float64(-18.09), np.float64(9.3)], '(2, 25)': [np.float64(27.47), np.float64(4.41), np.float64(-2.02), np.float64(-24.84), np.float64(15.65)], '(3, 26)': [np.float64(33.04), np.float64(3.75), np.float64(1.58), np.float64(-30.44), np.float64(14.27)]}
+D_m {(1, 12): 240.3022, (2, 16): 761.6808000000001, (2, 17): 690.3187, (2, 25): 1640.0774999999999, (3, 26): 2238.427}
+2S17 map check: rms(map)=9.2437 rms(diff)=0.00352 rms(diff, Im flipped)=6.1545
+SP12RTS 2850 km: degree-0 mean = 0.18829 %
+mask area fraction = 0.2505
+L2 (fraction) = [ 0.00376939  0.00045152 -0.00019819 -0.00366631  0.00145302]  | SP12 deg2 analytic [ 0.00684743  0.00131792  0.00044577 -0.00743527  0.00268477] numeric [ 0.0068495   0.00131786  0.00044575 -0.00743489  0.00268463] maxdiff 2.0673763342343027e-06
+TX2011 nan count 0 lat -88.0 88.0 lon -178.0 180.0
+case TI
+  1S12 f=2555.131 uHz  CMB+-300km KE=0.600  B100,191,391=0.1091 0.2220 1.1255
+  2S16 f=3443.613 uHz  CMB+-300km KE=0.709  B100,191,391=0.1606 0.6659 2.8969
+  2S17 f=3657.526 uHz  CMB+-300km KE=0.770  B100,191,391=0.2084 0.9057 3.6587
+  2S25 f=5398.430 uHz  CMB+-300km KE=0.796  B100,191,391=0.7344 3.2415 8.3186
+  3S26 f=5620.624 uHz  CMB+-300km KE=0.884  B100,191,391=0.9305 4.0277 9.8779
+[TI] slope fixed=-0.023763 raised=-0.047224 Q=-0.023461 | alpha*(Q=0)=0.2460 alpha(Delta_raised=0)=0.0801 alpha(Delta_fixed=0)=-0.0838 | Q(0.30)=-0.001266 Q(0.25)=-0.000093 | P/S ratio for Q=0 at 0.30: 0.3249; Q(0.30, ratio 0.25)=0.000542
+  direct refit geo 391: slope(baseline1)=-0.023763 slope(baseline2)=-0.023763 2nd diff=-3.33e-16 analytic=-0.023763
+  direct refit geo 591: slope(baseline1)=-0.047224 slope(baseline2)=-0.047224 2nd diff=6.94e-18 analytic=-0.047224
+  negative control (no velocity change): slopes {'391': 0.0, '591': 0.0, 'Q': 0.0}
+case iso
+  1S12 f=2555.231 uHz  CMB+-300km KE=0.601  B100,191,391=0.1090 0.2220 1.1260
+  2S16 f=3443.351 uHz  CMB+-300km KE=0.709  B100,191,391=0.1612 0.6671 2.9006
+  2S17 f=3657.390 uHz  CMB+-300km KE=0.770  B100,191,391=0.2086 0.9059 3.6586
+  2S25 f=5397.058 uHz  CMB+-300km KE=0.707  B100,191,391=0.6541 2.8808 7.3897
+  3S26 f=5620.304 uHz  CMB+-300km KE=0.897  B100,191,391=0.9443 4.0857 10.0191
+[iso] slope fixed=-0.022093 raised=-0.043670 Q=-0.021577 | alpha*(Q=0)=0.2675 alpha(Delta_raised=0)=0.0866 alpha(Delta_fixed=0)=-0.0901 | Q(0.30)=-0.000701 Q(0.25)=0.000378 | P/S ratio for Q=0 at 0.30: 0.3952; Q(0.30, ratio 0.25)=0.000971

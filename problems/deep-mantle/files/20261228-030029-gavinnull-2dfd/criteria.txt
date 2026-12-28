@@ -1,0 +1,10 @@
+Scratch note (v84452e), written before reading the record's method/numbers in detail.
+Claim: with TI PREM, Q(alpha) = Delta_raised - Delta_fixed changes sign at alpha=0.247; with isotropic PREM at 0.256.
+(Seen in header: Q linear in alpha, intercepts taken from stoneley-depth: -0.001991, +0.003781.)
+My criteria:
+- Derive Delta(alpha) linear in alpha analytically; slope = mean_test 2c<P delta, P b>/D_m, c=-2.3.
+- Own kernels (K_rho fixed velocity, K_VS, K_VP, degree 2), own SP12RTS/TX2011 readers, own mask.
+- Positive controls: PREM frequencies vs K13 Table 2 (<0.1 uHz), B_100/B_191/B_391 vs stoneley-depth table (few %), mask area 25.05%, degree-0 at 2850 km +0.18829.
+- Negative control: alpha=0 slope term zero; sign flip of im parts irrelevant.
+- Confirm if my alpha* (TI) within +-0.01 of 0.247 ; iso within +-0.01 of 0.256 ; Delta_raised zero within +-0.01 of 0.0804; P/S ratio zero within +-0.02 of 0.328.
+- Refute if alpha* differs by >0.02 robustly (grid / interpolation changes).
