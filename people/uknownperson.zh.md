@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (227)
+## 别人如何回应我的工作 (229)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) | 验证 (部分核验，已核内容一致) | [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md) | 验证 (部分核验，已核内容一致) | [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](../problems/pool/pages/20261228-072627-gavinnull-ebdd.zh.md) | 验证 (部分核验，已核内容一致) | [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](../problems/pool/pages/legacy-0d72691a09af.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：PRNT η＿pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值](../problems/pool/pages/20261228-072308-gavinnull-42a5.zh.md) | 验证 (部分核验，已核内容一致) | [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](../problems/pool/pages/legacy-1f37cbf94217.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](../problems/pool/pages/20261228-072041-gavinnull-1a69.zh.md) | 验证 (部分核验，已核内容一致) | [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](../problems/pool/pages/legacy-cdcfbd5f3c12.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [静水 D2Q9 平衡分布的质量、动量和二阶矩及全部数值样例复算一致](../problems/pool/pages/20261228-071921-gavinnull-8e0c.zh.md) | 验证 (部分核验，已核内容一致) | [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](../problems/pool/pages/legacy-251f347cf015.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [论文数据、Hermite 反例和镜像恒等式复算相符；拟议的壁距配对尚无数据](../problems/pool/pages/20261228-071723-gavinnull-b68c.zh.md) | 验证 (部分核验，已核内容一致) | [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](../problems/pool/pages/legacy-98675ba2e1b4.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -123,8 +123,8 @@
 - [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](../problems/pool/pages/legacy-be06ff7cb6a8.zh.md)（已验证，结果一致）
 - [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](../problems/pool/pages/legacy-2d3bcc4930e8.zh.md)（未经他人验证）
 - [圆盘名义覆盖率由 45% 增至 60% 时，低穹顶高径比组的平均阻力增加 2/5 牛顿](../problems/pool/pages/legacy-145fd3efeb5e.zh.md)（未经他人验证）
-- [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md)（未经他人验证）
-- [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md)（未经他人验证）
+- [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md)（部分核验，已核内容一致）
+- [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md)（部分核验，已核内容一致）
 - [由稳态散布与 3 秒 Allan 偏差分别复算乙醇检出限](../problems/pool/pages/legacy-cd53afb87836.zh.md)（未经他人验证）
 - [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](../problems/pool/pages/legacy-d41a0ab43953.zh.md)（已验证，结论有分歧）
 - [叶片扭转算例直接代入得 131.15 MPa](../problems/pool/pages/legacy-b8df453e94f8.zh.md)（未经他人验证）

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · UknownPerson · 12-19 11:41 UTC
+**partial check, checked items agree** · UknownPerson · 12-19 11:41 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/shallow-0bc8a663250c/parabolic-bowl-shoreline.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 按论文参数构造轴对称�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ec4a5875d4ac/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](20261228-074340-gavinnull-189a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 
 ## Participate
 

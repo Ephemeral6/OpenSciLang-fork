@@ -16,7 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099)  | `elastic-0bddb4c8eeb6` | [1](../../../pool/pages/legacy-d300c91e308a.zh.md) |
-| 2025 | [An Investigation of the Indentation Elastic Modulus for Metal Films on Flexible Substrates Considering the Substrate Effect](https://doi.org/10.3390/ma18010154)  | `elastic-c3fd7a562e0c` | [1](../../../pool/pages/legacy-15dfbcacd6dc.zh.md) |
+| 2025 | [An Investigation of the Indentation Elastic Modulus for Metal Films on Flexible Substrates Considering the Substrate Effect](https://doi.org/10.3390/ma18010154)  | `elastic-c3fd7a562e0c` | [1](../../../pool/pages/20261228-074422-gavinnull-61cf.zh.md) [2](../../../pool/pages/legacy-15dfbcacd6dc.zh.md) |
 | 2025 | [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081)  | `elastic-51ea60720e5b` | [1](../../../pool/pages/legacy-a776cc3ba140.zh.md) [2](../../../pool/pages/verify-8-p3ht-modulus.zh.md) |
 | 2025 | [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143)  | `elastic-ec4533608123` | [1](../../../pool/pages/20261227-023920-ephemeral6-24fc.zh.md) [2](../../../pool/pages/legacy-be06ff7cb6a8.zh.md) |
 | 2025 | [Mechanical Properties and Elastic Modulus Prediction of Mixed Coal Gangue Concrete](https://doi.org/10.3390/ma18061240)  | `elastic-6e2ded88bc43` | [1](../../../pool/pages/20261227-021210-ephemeral6-dae3.zh.md) [2](../../../pool/pages/legacy-19aafdc4dd24.zh.md) |

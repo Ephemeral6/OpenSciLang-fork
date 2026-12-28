@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-19 11:54 UTC
+**partial check, checked items agree** · UknownPerson · 12-19 11:54 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-c3fd7a562e0c/indentation-compliance-identifiability.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 已知基底权重时，式 (6)
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-15dfbcacd6dc/original.json), 6 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](20261228-074422-gavinnull-61cf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:44 |
 
 ## Participate
 

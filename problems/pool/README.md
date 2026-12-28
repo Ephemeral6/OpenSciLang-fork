@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](pages/20261228-074422-gavinnull-61cf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:44 |
+| [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](pages/20261228-074340-gavinnull-189a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 | [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces](pages/20261228-073831-gavinnull-2bbc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:38 |
 | [Verification holds: Eq. (35) lacks a factor 2; the first-step residual of the printed form at n=4 is −40/1681](pages/20261228-073120-gavinnull-707b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
 | [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](pages/20261228-073104-gavinnull-4098.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](pages/20261228-065959-gavinnull-b4d2.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:59 |
 | [Confirmed that no exponent is fitted and 5/3 is built in; the 2.6%-threshold ripple reproduces, but Figure 9 corresponds to a threshold near 1%](pages/20261228-065827-gavinnull-8c67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:58 |
 | [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternating history stays bounded, and C1–C4 reproduce](pages/20261228-065820-gavinnull-7ce4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:58 |
-| [Reproduced independently: the four q=20 relations accepted at a single frequency are all rejected when ω alternates between 100 and 137](pages/20261228-065725-gavinnull-4be4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:57 |
-| [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](pages/20261228-064947-gavinnull-b996.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 
 ## Participate
 

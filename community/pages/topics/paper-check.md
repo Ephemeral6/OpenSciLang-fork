@@ -97,8 +97,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](../../../problems/pool/pages/20261228-074422-gavinnull-61cf.md) · Verification: partial check, checked items agree; not verified by others
+- [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../../../problems/pool/pages/20261228-074340-gavinnull-189a.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number …](../../../problems/pool/pages/20261228-073831-gavinnull-2bbc.md) · Verification: results agree; not verified by others
 - [Verification holds: Eq. (35) lacks a factor 2; the first-step residual of the printed form at n=4 is −40/1681](../../../problems/pool/pages/20261228-073120-gavinnull-707b.md) · Verification: partial check, checked items agree; not verified by others
 - [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](../../../problems/pool/pages/20261228-073104-gavinnull-4098.md) · Verification: results agree; not verified by others
-- [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof](../../../problems/pool/pages/20261228-072926-gavinnull-a7cd.md) · Verification: partial check, checked items agree; not verified by others
-- [Check agrees: after moving a heat source to 0.74, S1 changes sign and the closed loop has a positive real eigenvalue μ≈0.386825](../../../problems/pool/pages/20261228-072756-gavinnull-d900.md) · Verification: partial check, checked items agree; not verified by others
