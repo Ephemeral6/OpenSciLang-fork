@@ -93,6 +93,27 @@ class Records(unittest.TestCase):
         self.assertFalse(lib.Entry(path, text.replace("coverage: full\n", "")).correction)
         self.assertFalse(lib.Entry(path, text.replace("full", "partial")).correction)
 
+    def test_scope_limits_stay_in_their_clause(self):
+        draft = "原记录中未构建的“建议契约”及 Rattle/AnTT 草案不在核验范围内。"
+        self.assertFalse(check.limited_scope("", draft, {}))
+        self.assertFalse(check.limited_scope("", "复算原记录的算例；未检查别的论文", {}))
+        for text in ("原记录说明混频实验没有检验散度关系。本次也做了该实验。",
+                     "原记录在 draft.limitations 中同样说明未复算现场谱。",
+                     "合同草案原作者未构建，不在本复核范围。",
+                     "对照实验只是方案，未执行，也不在核验范围内。",
+                     "草案是原作者未构建的计划，不在核验范围内。"):
+            self.assertFalse(check.limited_scope("", text, {}), text)
+            self.assertTrue(check.limited_scope("", text + "其余对照没有逐项验证。", {}))
+        self.assertTrue(check.limited_scope("", "原记录说明了三组对照，我没有检验第三组。", {}))
+        self.assertTrue(check.limited_scope("", "原记录说明的对照本次未复算。", {}))
+        self.assertTrue(check.limited_scope("", draft + "未核对其余三项", {}))
+        self.assertTrue(check.limited_scope("", "未执行的计划不在本次复核范围；其余对照没有验证", {}))
+        self.assertTrue(check.limited_scope("", "未构建的草案和表 2 不在复核范围", {}))
+        self.assertTrue(check.limited_scope("", "未复现图 3 中的实验结果", {}))
+        self.assertEqual(check.limited_scope("", "", {"依据": "> 只核验了其中两行\n已复算\n未核对其余三项"}),
+                         "“依据”第 3 行")
+        self.assertEqual(check.limited_scope("", "未复核原记录的对照", {}), "redid")
+
     def test_legacy_agreement_with_counterevidence(self):
         xid = "20261226-132117-uknownperson-8a08"
         path = f"problems/turbulence-limit/entries/{xid}.md"
@@ -123,6 +144,7 @@ class Records(unittest.TestCase):
                                  {}, [], [], review)
         self.assertEqual(len(review), 1)
         self.assertIn("partial", review[0])
+        self.assertIn("“不确定之处”第 1 行", review[0])
 
     def test_duplicate_sections_and_citations(self):
         path, text = next(iter(self.record().items()))

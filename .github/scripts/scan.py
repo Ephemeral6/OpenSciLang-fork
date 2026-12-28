@@ -7,7 +7,7 @@ from lib import blocked, tr, use, world
 from submission import CLOSED, LATE, MERGE_DENIED, PAUSED, WORKFLOW_DIFF, NAME, checks, clock, for_pr, merge_guidance, message, queued
 
 MAX, ATTEMPTS = 30, 3
-EACH = 50  # 每个账号同时处理的 PR 数量，其余的等前面的处理完
+EACH = 50  # 每个账号同时排队的 PR 数量，不含草稿和已有终态的投稿
 RETRY_PR = os.environ.get("RETRY_PR", "")
 COMMENT_AT = os.environ.get("COMMENT_AT", "")
 PASSED = ("success", "Passed and merged / 检查通过，已合并")
@@ -232,6 +232,11 @@ def scan(pr):
         requested = False
     until = queued(prior[0].get("description")) if prior else None
     count = retry_count(prior, requested) if until is None else 0 if ready(pr, until) else None
+    # 规则更新后，维护者可以通过手动工作流重跑旧的审核提示。
+    # 评论、定时扫描和权限不足的状态都不能触发。look 仍执行主线全部检查。
+    if (requested and not COMMENT_AT and os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+            and prior and (prior[0]["state"], prior[0].get("description")) == HUMAN):
+        count = 0
     if count is None:
         # 权限不足已经转给维护者。只回应新的重查留言，不重复检查或变更状态。
         if (requested and COMMENT_AT and prior[0]["state"] == "pending"
@@ -270,13 +275,21 @@ def main():
     if closed:
         sync_closed(pull(closed[1]))
         return
+    RESULTS.clear()
     RESULTS.update(latest())
     prs = pages(f"repos/{REPO}/pulls?state=open&base=main&sort=created&direction=asc")
     # 各账号轮流处理，一个账号的大量投稿不会挤占其他人的检查
-    turns, order = Counter(), []
-    for pr in prs:
+    turns, order, banned = Counter(), [], blocked()
+    for i, pr in enumerate(prs):
+        requested = str(pr["number"]) == RETRY_PR
+        # 只用这一轮已取得的状态做预筛，不为排队额外请求 GitHub。
+        # 封禁账号仍须走关闭流程。取不到状态时由 scan 做完整判断。
+        s = RESULTS.get((pr["number"], pr["head"]["sha"]))
+        if not requested and f"id:{pr['user'].get('id')}" not in banned:
+            if pr.get("draft") or (s and queued(s.get("description")) is None and retry_count([s], False) is None):
+                continue
         turns[pr["user"]["login"]] += 1
-        order.append((str(pr["number"]) != RETRY_PR, turns[pr["user"]["login"]], len(order)))
+        order.append((not requested, turns[pr["user"]["login"]], i))
     records.cache_clear()
     done, broken, told = 0, [], set()
     for asked, k, i in sorted(order):

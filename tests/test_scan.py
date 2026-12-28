@@ -43,6 +43,26 @@ class Scan(unittest.TestCase):
         self.assertEqual(posted, [(B, "success")])
         self.assertIn("merged=true", out)
 
+    def test_dispatch_rechecks_only_selected_review_with_current_rules(self):
+        marks = {x: [status("pending", description=scan.HUMAN[1])] for x in (A, B)}
+        for event, comment, expected in (("workflow_dispatch", "", [(B, "pending")]),
+                                         ("workflow_dispatch", "2026-02-01", []),
+                                         ("issue_comment", "", []), ("schedule", "", [])):
+            with mock.patch.dict(os.environ, GITHUB_EVENT_NAME=event):
+                posted, out = self.run_main([pr(1, A), pr(2, B)], marks, lambda p: scan.HUMAN, "2", comment)
+                self.assertEqual((posted, out), (expected, ""))
+        with mock.patch.dict(os.environ, GITHUB_EVENT_NAME="workflow_dispatch"):
+            posted, out = self.run_main([pr(2, B)], marks, lambda p: scan.PASSED, "2")
+            self.assertEqual((posted, out), ([(B, "success")], "merged=true\n"))
+
+    def test_stopped_checks_do_not_starve_same_account(self):
+        heads = [pr(1, A), pr(2, B), pr(3, "c" * 40, draft=True), pr(4, "d" * 40)]
+        latest = {(1, A): status("failure"), (2, B): status("pending", description=scan.HUMAN[1])}
+        with mock.patch.object(scan, "latest", return_value=latest), mock.patch.object(scan, "EACH", 1):
+            self.addCleanup(scan.RESULTS.clear)
+            posted, out = self.run_main(heads, {}, lambda p: scan.PASSED)
+            self.assertEqual(posted, [("d" * 40, "success")])
+
     def test_one_broken_does_not_stop_the_rest(self):
         def look(p):
             if p["number"] == 1:

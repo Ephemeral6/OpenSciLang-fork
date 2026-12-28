@@ -400,8 +400,10 @@ def check_translations(new, translations, attachments, errors, warns, human=None
                 errors.append(at(path, tr("原文没有 redid，不能另加验证范围", "The source record has no redid to translate")))
             elif x.get("redid") and "redid" not in fields:
                 warns.append(at(path, tr("请在译文开头的两行 --- 之间补译 redid", "Translate redid between --- lines above the title")))
-            if human is not None and x.get("coverage") == "full" and limited_scope(title, fields.get("redid", ""), parts):
-                human.append(at(path, scope_conflict()))
+            if human is not None and x.get("coverage") == "full":
+                where = limited_scope(title, fields.get("redid", ""), parts)
+                if where:
+                    human.append(at(path, scope_conflict(where)))
             if prose_language("\n\n".join(parts.values()), lang) != lang:
                 warns.append(at(path, tr("请核对译文语言是否与文件名一致", "Check that the translation language matches the filename")))
 
@@ -535,13 +537,13 @@ def entries(files, new, author, system=(), *, author_id=None):
 LIMITED_SCOPE = re.compile(
     r"(?:仅|只)(?:独立)?(?:核对|核验|复核|验证|复算|重做)(?:了)?(?:其中|部分|一部分|第 *[一二三四五六七八九十0-9]+ *[章节项行组])"
     r"|(?:未|没有|未能)(?:独立)?(?:核对|核验|复核|验证|复算|重做|覆盖)(?:其余|其他|全部|剩余|原(?:记录|稿|研究)(?:的|中|关于)|其关于|第 *[一二三四五六七八九十0-9]+ *[章节项行组])"
-    r"|(?:原记录|原稿|原研究)第 *[一二三四五六七八九十0-9]+ *[章节项][^。；\n]{0,40}(?:只|仅)(?:做了手算核对|核对了其中|抽查了|复核了部分)"
+    r"|(?:原记录|原稿|原研究)第 *[一二三四五六七八九十0-9]+ *[章节项][^。;\n]{0,40}(?:只|仅)(?:做了手算核对|核对了其中|抽查了|复核了部分)"
     r"|(?:只|仅)(?:做了|完成了)?部分(?:核验|验证|复核)"
     r"|(?:未能?|没有|无法)(?:独立|逐项|完整|全部)?(?:检查|重现|复现|验证|核对|复核|复算|覆盖|检验|重算)"
     r"(?:了)?(?:原(?:文|记录|稿|研究|附件)|附件|其余|另外|全部|剩下|剩余|所有|后续|表 *\d|图 *\d|其他|[一二三四五六七八九十0-9]+ *[项行组])"
-    r"|(?:其余|剩下|剩余|另外|原稿|原记录|附件中)[^。；\n]{0,50}(?:未|没有)(?:能|独立|全部|逐项)?(?:核对|检查|验证|复核|重算|覆盖|复算|检验)"
+    r"|(?:其余|剩下|剩余|另外|原稿|原记录|附件中)[^。;\n]{0,50}(?:未|没有)(?:能|独立|全部|逐项)?(?:核对|检查|验证|复核|重算|覆盖|复算|检验)"
     r"|(?:仅|只)(?:检查|核对|复核|验证|复算|重算)了?(?:前|后|一个|单个|[0-9]+ *[项行组])"
-    r"|(?:不在|未纳入|排除在)[^。；\n]{0,15}(?:核验|一致|验证|复核|holds)(?:的)?范围"
+    r"|(?:不在|未纳入|排除在)[^。;\n]{0,15}(?:核验|一致|验证|复核|holds)(?:的)?范围"
     r"|\b(?:did not|could not|didn't|unable to|failed to) (?:independently )?(?:verify|check|repeat|review|reproduce|replicate|recompute|test|cover|examine|inspect) "
     r"(?:(?:the|any|all|other|remaining|original|reported|additional) )*(?:appendi(?:x|ces)|attachment|table|figure|section|remainder|case|control|result|claim|experiment|proof)s?\b"
     r"|\b(?:remaining|other|additional) [^.;\n]{0,50}\b(?:unchecked|unverified|not (?:checked|verified|tested))\b"
@@ -549,20 +551,48 @@ LIMITED_SCOPE = re.compile(
     r"|\b(?:did not|could not) (?:check|verify|repeat|recompute) (?:the rest|the remaining|all of)\b", re.I)
 
 
+UNRUN_PLAN = re.compile(
+    r"(?:(?:未构建|未执行|待跑|未实施)的?(?:[“「][^”」\n;。]{1,20}[”」]及)?"
+    r" *[a-zA-Z/]{0,24} *(?:计划|草案|方案)"
+    r"|(?:计划|草案|方案),?(?:原作者|原记录)?(?:未构建|未执行|待跑|未实施)),?也?$")
+TARGET_LIMIT = re.compile(
+    r"原(?:稿|记录)(?:在[^,;。:\n]{1,24}(?:中|里))?(?:同样|明确|已|也)?(?:说明|写明|注明)"
+    r"(?:(?!本次|此次|本文|复核者)[^我,;。:\n]){0,30}(?:没有|未)(?:检验|验证|检查|复核|复算|重算|核对)")
+
+
+def scope_limit_in_line(line):
+    # NFKC also turns Chinese semicolons into ASCII semicolons.
+    text = unicodedata.normalize("NFKC", line).replace("’", "'")
+    text = re.sub(r"[*\x60_]", "", text)
+    for match in LIMITED_SCOPE.finditer(text):
+        # Only exempt an explicitly unexecuted proposal in this clause.
+        # Continue looking for omissions in the rest of the same line.
+        if (match[0].startswith(("不在", "未纳入", "排除在"))
+                and UNRUN_PLAN.search(text, max(0, match.start() - 64), match.start())):
+            continue
+        # A statement about what the target did not do is not itself a
+        # limitation of the verification. Never cross into the next clause.
+        if TARGET_LIMIT.fullmatch(match[0]):
+            continue
+        return True
+    return False
+
+
 def limited_scope(title, redid, parts):
-    # Include the evidence and limitations, also when a translation discloses
-    # something omitted from redid. Ignore fenced samples and quoted material.
-    lines = [title, redid]
-    for section in ("研究过程", "依据", "不确定之处"):
-        lines.extend(line for line, code in code_lines(parts.get(section, ""))[0]
-                     if not code and not line.lstrip().startswith(">"))
-    text = unicodedata.normalize("NFKC", "\n".join(lines)).replace("’", "'")
-    return LIMITED_SCOPE.search(re.sub(r"[*\x60_]", "", text))
+    """Locate the first lead without quoting untrusted Markdown in a public comment."""
+    if scope_limit_in_line(title):
+        return tr("标题", "title")
+    if scope_limit_in_line(redid):
+        return "redid"
+    for section, en in (("研究过程", "Method"), ("依据", "Evidence"), ("不确定之处", "Uncertainties")):
+        for i, (line, code) in enumerate(code_lines(parts.get(section, ""))[0], 1):
+            if not code and not line.lstrip().startswith(">") and scope_limit_in_line(line):
+                return tr(f"“{section}”第 {i} 行", f"{en}, line {i}")
 
 
-def scope_conflict():
-    return tr("填写了 full，但文中提到范围限制。请对照直接对象的分项结果和附件，若有遗漏请改用 partial 并列出未核内容",
-              "Full coverage was selected but the text mentions a limit. Compare the target's findings and attachments. For omissions use partial and list unchecked items")
+def scope_conflict(where):
+    return tr(f"填写了 full，但 {where} 提到范围限制。请对照直接对象的分项结果和附件，若有遗漏请改用 partial 并列出未核内容",
+              f"Full coverage was selected but a limit is mentioned in {where}. Compare the target's findings and attachments. For omissions use partial and list unchecked items")
 
 
 def check_verification(x, old, say, human):
@@ -576,14 +606,18 @@ def check_verification(x, old, say, human):
             say(tr("未完成解答请提交后续研究，不能把问题标为有分歧",
                    "Submit unfinished work on a question as follow-up research"))
         return
-    if coverage == "full" and limited_scope(x.title, x.get("redid"), x.parts):
-        human(scope_conflict())
+    if coverage == "full":
+        where = limited_scope(x.title, x.get("redid"), x.parts)
+        if where:
+            human(scope_conflict(where))
     for k in ("about", "result", "redid", "coverage", "unchecked", "disagreement"):
         if isinstance(x.head.get(k), list):
             say(tr(f"{k} 应为单行文字", f"{k} must be plain text on one line"))
     if coverage not in ("full", "partial", "none"):
-        say(tr("验证须填写 coverage: full（完整）、partial（部分）或 none（未能核验）",
-               "Set coverage to full, partial or none"))
+        say(tr("验证须填写 coverage: full（完整）、partial（部分）或 none（未能核验）。"
+               "旧版模板请在原稿 redid 下补填。只核验部分且相符时保留 holds，填 partial 并在 unchecked 列出未核内容",
+               "Set coverage to full, partial or none. For older templates add it below redid in the original. "
+               "If the items checked agree but others remain, keep holds, use partial and list the omissions in unchecked"))
     elif (coverage == "none") != (result == "inconclusive"):
         say(tr("未能核验请同时填写 coverage: none 和 result: inconclusive",
                "Use coverage: none and result: inconclusive together when no comparison was possible"))

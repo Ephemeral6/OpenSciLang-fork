@@ -1555,5 +1555,12 @@
     "reported_result": "holds",
     "zh": "复算了 2 A 算例，未核对原记录所称该算例见于 ohm-source 原项目文件。",
     "en": "The 2 A example was recomputed. Its reported provenance in the original ohm-source files was not checked."
+  },
+  "20261228-083822-gavinnull-3a52": {
+    "about": "legacy-2d8bccab471a",
+    "reported_result": "holds",
+    "reported_coverage": "full",
+    "zh": "复算了应变差、环面积占比和倒空间换算。未见原附件第九节已报告的零环宽、环宽大于半径、浮点应变及应变越界等输入拒绝测试的核验结果。",
+    "en": "The strain differences, rim fractions and reciprocal-space conversions were recomputed. The check does not cover the rejection tests reported in section 9 of the target attachment for zero width, width greater than the radius, floating-point strain and out-of-range strain."
   }
 }
