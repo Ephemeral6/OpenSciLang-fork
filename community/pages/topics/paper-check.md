@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (525) · Full agreement 86 · Partial checks in agreement 126 · Unchecked 292 · Disputed or needing review 21.
+Research results (525) · Full agreement 86 · Partial checks in agreement 127 · Unchecked 291 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
@@ -20,8 +20,8 @@ Research results (525) · Full agreement 86 · Partial checks in agreement 126 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](../../../problems/paper-check/pages/20261228-083343-gavinnull-8926.md) · not verified by others
   - The window is inferred from the number of matching cells. I did not obtain GCP's computation code and did not ask the data maintainers.
-- **Latest counted check** · [In an unevolving synthetic galaxy sample, changing only the rotation thresholds raises the median axis ratio gap from 11/25 to 12/25. Threshold choice complicates compar…](../../../problems/pool/pages/legacy-87ea9cb034be.md) · verified, results agree
-  - [2026-12-28 · results agree](../../../problems/pool/pages/20261228-090430-gavinnull-28c0.md) · Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly
+- **Latest counted check** · [With a fixed luminosity function and a common magnitude cut, survey volume alone yields about 2.81 times as many galaxies per square degree at redshifts 1–2 as at 0–1.](../../../problems/pool/pages/legacy-4306d4331ac1.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-090456-gavinnull-825c.md) · I did not see the PDF of the published version, so the following were not checked: the page numbers cited in the original record (p.2, p.5, p.11, p.14, etc.), footnote 22 (Schecht…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](../../../problems/pool/pages/20261228-090456-gavinnull-825c.md) · Verification: partial check, checked items agree; not verified by others
 - [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](../../../problems/pool/pages/20261228-090430-gavinnull-28c0.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ＿II at 3 GeV is 1.0128×10⁻¹²](../../../problems/pool/pages/20261228-090051-gavinnull-0e01.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit](../../../problems/pool/pages/20261228-085743-gavinnull-73fc.md) · Verification: results agree; not verified by others
 - [Check agrees: delay and magnification ratio determine only M＿l(1+z＿l); eq. (21) lacks the 5/3 exponent](../../../problems/pool/pages/20261228-085739-gavinnull-18d5.md) · Verification: results agree; not verified by others
-- [Check agrees: v3 Eq. (7) and Fig. 2 both give a shorter −1 sideband length, with +1 about 3 times longer](../../../problems/pool/pages/20261228-085736-gavinnull-05be.md) · Verification: partial check, checked items agree; not verified by others

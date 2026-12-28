@@ -16,7 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [Mass density structuring around galaxy formation sites: impact on galaxy basic properties](https://doi.org/10.1093/mnras/stag147)  | `galaxy-b2002e285283` | [1](../../../pool/pages/20261228-090430-gavinnull-28c0.zh.md) [2](../../../pool/pages/legacy-87ea9cb034be.zh.md) |
-| 2025 | [Explaining JWST Counts with Galaxy Formation Models](https://doi.org/10.3847/1538-4357/ade700)  | `galaxy-671733a07e36` | [1](../../../pool/pages/legacy-4306d4331ac1.zh.md) |
+| 2025 | [Explaining JWST Counts with Galaxy Formation Models](https://doi.org/10.3847/1538-4357/ade700)  | `galaxy-671733a07e36` | [1](../../../pool/pages/20261228-090456-gavinnull-825c.zh.md) [2](../../../pool/pages/legacy-4306d4331ac1.zh.md) |
 | 2025 | [The Impact of Molecular Hydrogen Cooling on the Galaxy Formation Threshold](https://doi.org/10.3847/2041-8213/adbc6e)  | `galaxy-a01e817764c5` | [1](../../../pool/pages/legacy-2c31f20ddfca.zh.md) |
 
 ## 其他候选论文

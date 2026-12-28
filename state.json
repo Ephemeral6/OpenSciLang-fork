@@ -3289,7 +3289,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39414,5 +39414,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-090430-gavinnull-28c0.md"
+ },
+ {
+  "id": "20261228-090456-gavinnull-825c",
+  "problem": "pool",
+  "title": "按 Planck 参数复算，红移 1–2 与 0–1 体积比为 2.8095，与原记录一致",
+  "titles": {
+   "en": "Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-090456",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-4306d4331ac1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_volume.py",
+   "verify_volume_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-090456-gavinnull-825c.md"
  }
 ]

@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](pages/20261228-090456-gavinnull-825c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
 | [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](pages/20261228-090430-gavinnull-28c0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
 | [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ_II at 3 GeV is 1.0128×10⁻¹²](pages/20261228-090051-gavinnull-0e01.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:00 |
 | [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit](pages/20261228-085743-gavinnull-73fc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](pages/20261228-082936-gavinnull-8569.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:29 |
 | [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](pages/20261228-082817-gavinnull-e9bc.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:28 |
 | [Recomputation mostly agrees: every number in the summary reproduces, but the original record's reading of the Conclusion 2 formula does not match the paper](pages/20261228-082629-gavinnull-4857.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:26 |
-| [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](pages/20261228-082327-gavinnull-f87e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
 
 ## Participate
 
