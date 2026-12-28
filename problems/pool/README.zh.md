@@ -55,7 +55,7 @@
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 28 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 154 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
-| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 33 |
+| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 32 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 26 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 40 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](pages/20261228-064945-gavinnull-2d4f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 | [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](pages/20261228-064808-gavinnull-8c93.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 | [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](pages/20261228-063940-gavinnull-a102.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:39 |
 | [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](pages/20261228-063515-gavinnull-3b15.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
@@ -85,7 +86,6 @@
 | [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](pages/20261228-055027-gavinnull-555b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
 | [共线乘法表示与 ±3c/5 算例可复现，已报告的 §5 转录错误也一致](pages/20261228-054854-gavinnull-4575.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:48 |
 | [1687 年初版推论一的证明止于“终点在 D”，五处版本差别和力学例子均复现](pages/20261228-054437-gavinnull-b35e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
-| [三个共线速度合成反例的数值全部复现](pages/20261228-054429-gavinnull-7b44.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 
 ## 参与
 

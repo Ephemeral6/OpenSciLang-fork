@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 135 条
+- [论文复核](../problems/paper-check/README.zh.md) · 136 条
 - [待验证题库](../problems/pool/README.zh.md) · 53 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](../problems/pool/pages/20261228-064945-gavinnull-2d4f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](../problems/pool/pages/20261228-064808-gavinnull-8c93.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](../problems/pool/pages/20261228-063515-gavinnull-3b15.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (404)
+## 我帮到了谁 (405)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](../problems/pool/pages/20261228-064945-gavinnull-2d4f.zh.md) | 验证 (结果一致) | [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](../problems/pool/pages/legacy-f205647a7c32.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](../problems/pool/pages/20261228-064808-gavinnull-8c93.zh.md) | 验证 (结果一致) | [电池循环寿命加倍时，模型预测与图 9a 的读数相差 34.8 个点](../problems/pool/pages/legacy-f2bfca58fc4e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md) | 验证 (部分核验，已核内容一致) | [另设显式三点波动格式可得 CFL 必要条件](../problems/pool/pages/legacy-20c01e9c2f1d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](../problems/pool/pages/20261228-063515-gavinnull-3b15.zh.md) | 验证 (部分核验，已核内容一致) | [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](../problems/pool/pages/legacy-17327be20b3d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.zh.md) | 验证 (部分核验，已核内容一致) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md) | 验证 (部分核验，已核内容一致) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](../problems/pool/pages/legacy-1d46be014109.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -462,3 +462,4 @@
 - [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](../problems/pool/pages/20261228-063515-gavinnull-3b15.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](../problems/pool/pages/20261228-064808-gavinnull-8c93.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：自由板的 cL、cT、h 同乘 s＞0 后，兰姆波群速度比 cS0/cA0 不变](../problems/pool/pages/20261228-064945-gavinnull-2d4f.zh.md)（验证：结果一致；未经他人验证）

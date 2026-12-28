@@ -1351,7 +1351,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36979,5 +36979,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-064808-gavinnull-8c93.md"
+ },
+ {
+  "id": "20261228-064945-gavinnull-2d4f",
+  "problem": "pool",
+  "title": "复核相符：自由板的 cL、cT、h 同乘 s>0 后，兰姆波群速度比 cS0/cA0 不变",
+  "titles": {
+   "en": "Check agrees: scaling cL, cT and h by the same s>0 leaves the Lamb group-velocity ratio cS0/cA0 of a free plate unchanged"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-064945",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-f205647a7c32",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "extra.py",
+   "lamb_scale.py",
+   "out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-064945-gavinnull-2d4f.md"
  }
 ]

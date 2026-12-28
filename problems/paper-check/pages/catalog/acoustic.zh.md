@@ -19,7 +19,6 @@
 | 2025 | [Long-Term Residual Stress Monitoring via Surface Acoustic Waves Using Piezoelectric Patch Transducers](https://doi.org/10.3390/app152011132)  | `acoustic-556d44424d9e` | [1](../../../pool/pages/legacy-b139045a4671.zh.md) |
 | 2024 | [Modulation of Surface Elastic Waves and Surface Acoustic Waves by Acoustic–Elastic Metamaterials](https://doi.org/10.3390/cryst14110997)  | `acoustic-59d9276c060f` | [1](../../../pool/pages/legacy-b7313845244b.zh.md) |
 | 2023 | [Traveling Wave Solutions for Time-Fractional mKdV-ZK Equation of Weakly Nonlinear Ion-Acoustic Waves in Magnetized Electron–Positron Plasma](https://doi.org/10.3390/sym15020361)  | `acoustic-a552bf4ade14` | [1](../../../pool/pages/legacy-b26125aed053.zh.md) |
-| 2021 | [Elastic Properties Measurement Using Guided Acoustic Waves](https://doi.org/10.3390/s21196675)  | `acoustic-cda39dc1a2de` | [1](../../../pool/pages/legacy-f205647a7c32.zh.md) |
 | 2021 | [Ion acoustic waves near a comet nucleus: Rosetta observations at comet 67P/Churyumov–Gerasimenko](https://doi.org/10.5194/angeo-39-53-2021)  | `acoustic-9a150011a7f7` | [1](../../../pool/pages/legacy-75f95ba3e765.zh.md) |
 | 2019 | [Nondestructive Evaluation of Thermal Aging in Al6061 Alloy by Measuring Acoustic Nonlinearity of Laser-Generated Surface Acoustic Waves](https://doi.org/10.3390/met10010038)  | `acoustic-77113acaf8cd` | [1](../../../pool/pages/legacy-6ac615011cf3.zh.md) |
 
@@ -142,6 +141,7 @@
 | 2021 | [Analysis of Flame Suppression Capabilities Using Low-Frequency Acoustic Waves and Frequency Sweeping Techniques](https://doi.org/10.3390/sym13071299)  | `acoustic-111888460fe2` | — |
 | 2021 | [Analysis of Propagation and Distribution Characteristics of Leakage Acoustic Waves in Water Supply Pipelines](https://doi.org/10.3390/s21165450)  | `acoustic-0aff6e2fdb39` | — |
 | 2021 | [Bandgap tunability of surface acoustic waves in a two-dimensional magneto-electro-elastic phononic crystal](https://doi.org/10.1063/5.0049717)  | `acoustic-25015899176d` | — |
+| 2021 | [Elastic Properties Measurement Using Guided Acoustic Waves](https://doi.org/10.3390/s21196675)  | `acoustic-cda39dc1a2de` | [1](../../../pool/pages/legacy-f205647a7c32.zh.md) |
 | 2021 | [Horizontal Refraction of Acoustic Waves in Shallow-Water Waveguides Due to an Inhomogeneous Bottom Structure](https://doi.org/10.3390/jmse9111269)  | `acoustic-6b6cc1c210ad` | — |
 | 2021 | [Measurement of the Thermal Effect of Standing Surface Acoustic Waves in Microchannel by Fluoresence Intensity](https://doi.org/10.3390/mi12080934)  | `acoustic-6cfda101e656` | — |
 | 2021 | [Mechanisms and Applications of Neuromodulation Using Surface Acoustic Waves—A Mini-Review](https://doi.org/10.3389/fnins.2021.629056)  | `acoustic-c625b72032e2` | — |

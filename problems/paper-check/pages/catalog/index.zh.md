@@ -20,7 +20,7 @@
 | [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [2](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [4](maxwell.zh.md#pending) |
 | [扩散方程](diffusion.zh.md) | 192 | 8 | [2](diffusion.zh.md#pending) |
-| [声波](acoustic.zh.md) | 160 | 11 | [7](acoustic.zh.md#pending) |
+| [声波](acoustic.zh.md) | 160 | 11 | [6](acoustic.zh.md#pending) |
 
 ## 流体力学
 
