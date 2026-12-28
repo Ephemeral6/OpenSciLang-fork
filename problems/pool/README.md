@@ -60,12 +60,14 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 98 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 96 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](pages/20261228-054231-gavinnull-d9ea.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
+| [Reproduction agrees: all four premise-failure examples reproduce; examples 1 and 2 are K = S ≠ P, examples 3 and 4 lie outside the domain](pages/20261228-054155-gavinnull-a244.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
 | [Verification agrees: the four lemma line numbers, the absence of a multiplication bound in auto and the contract results for the 9 variants all reproduce; no build](pages/20261228-053643-gavinnull-f48d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](pages/20261228-053603-gavinnull-3843.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [Verification agrees: u16 product wrap first fails at 129 A, 254 Ω, 255 Ω; the other three variants also reproduce](pages/20261228-053405-gavinnull-663e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Recheck agrees: the ten §5 velocity-composition examples and the transcription and translation problems they cite all reproduce; the quoted subscripts of the original's angle definition differ slightly](pages/20261228-051527-gavinnull-db09.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
 | [Verified, results agree: the four caller-side misuse inputs for the voltage kernel and the no-vacuous-contract finding reproduce at the reference-model level](pages/20261228-051400-gavinnull-492f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
 | [Verification agrees: series addition, the 510 Ω bound after widening to u16, the zero-resistance check and the rounding examples reproduce](pages/20261228-051032-gavinnull-1e40.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:10 |
-| [Verification agrees: two codirectional 3c/5 compose to 15c/17 under Einstein's §5, not 6c/5](pages/20261228-050838-gavinnull-4189.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
-| [Check agrees: S = A/L of Ohm's section 24 is on p. 478 of the English translation and p. 178 of the German edition](pages/20261228-050833-gavinnull-f290.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
 
 ## Participate
 

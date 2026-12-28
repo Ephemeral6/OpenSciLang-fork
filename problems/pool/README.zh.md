@@ -60,12 +60,14 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 98 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 96 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：series 契约、证明文件、上游引理行号与 510/9 位/65025 可复现](pages/20261228-054231-gavinnull-d9ea.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
+| [复核一致：四个前提失效例子均可复现，例 1、2 为 K=S≠P，例 3、4 超出定义域](pages/20261228-054155-gavinnull-a244.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
 | [复核一致：四条引理行号、auto 无乘法界和 9 个变体的契约结果均可重现，未构建](pages/20261228-053643-gavinnull-f48d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%](pages/20261228-053603-gavinnull-3843.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [复核一致：u16 乘积首个回绕输入为 129 A、254 Ω、255 Ω，另三种变体也可重现](pages/20261228-053405-gavinnull-663e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
@@ -84,8 +86,6 @@
 | [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](pages/20261228-051527-gavinnull-db09.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
 | [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](pages/20261228-051400-gavinnull-492f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
 | [复核一致：串联相加、扩为 u16 后上限 510 Ω、零阻值检查和舍入示例均可重现](pages/20261228-051032-gavinnull-1e40.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:10 |
-| [复核一致：两个同向 3c/5 按爱因斯坦 §5 合成为 15c/17，而非 6c/5](pages/20261228-050838-gavinnull-4189.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
-| [核对一致：欧姆第 24 节的 S = A/L 见英译第 478 页、德文版第 178 页](pages/20261228-050833-gavinnull-f290.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
 
 ## 参与
 

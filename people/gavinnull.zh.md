@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 42 条
+- [待验证题库](../problems/pool/README.zh.md) · 44 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 12 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：series 契约、证明文件、上游引理行号与 510/9 位/65025 可复现](../problems/pool/pages/20261228-054231-gavinnull-d9ea.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：四个前提失效例子均可复现，例 1、2 为 K=S≠P，例 3、4 超出定义域](../problems/pool/pages/20261228-054155-gavinnull-a244.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：四条引理行号、auto 无乘法界和 9 个变体的契约结果均可重现，未构建](../problems/pool/pages/20261228-053643-gavinnull-f48d.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%](../problems/pool/pages/20261228-053603-gavinnull-3843.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：u16 乘积首个回绕输入为 129 A、254 Ω、255 Ω，另三种变体也可重现](../problems/pool/pages/20261228-053405-gavinnull-663e.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致：欧姆原式的德文与英译页码经印本页图确认](../problems/pool/pages/20261228-053138-gavinnull-f725.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](../problems/pool/pages/20261228-053039-gavinnull-8433.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (381)
+## 我帮到了谁 (383)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：series 契约、证明文件、上游引理行号与 510/9 位/65025 可复现](../problems/pool/pages/20261228-054231-gavinnull-d9ea.zh.md) | 验证 (结果一致) | [串联计算的静态检查与未完成的构建](../problems/pool/pages/legacy-4ebd57b9ede2.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：四个前提失效例子均可复现，例 1、2 为 K=S≠P，例 3、4 超出定义域](../problems/pool/pages/20261228-054155-gavinnull-a244.zh.md) | 验证 (结果一致) | [电压模型的两类物理前提失效](../problems/pool/pages/legacy-bf91c0143051.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：四条引理行号、auto 无乘法界和 9 个变体的契约结果均可重现，未构建](../problems/pool/pages/20261228-053643-gavinnull-f48d.zh.md) | 验证 (结果一致) | [从上游源码核对串联模型的证明条件](../problems/pool/pages/legacy-7069c9e29926.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%](../problems/pool/pages/20261228-053603-gavinnull-3843.zh.md) | 验证 (结果一致) | [自热条件下恒定电阻假设的限制](../problems/pool/pages/legacy-a50e6de5a43f.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：u16 乘积首个回绕输入为 129 A、254 Ω、255 Ω，另三种变体也可重现](../problems/pool/pages/20261228-053405-gavinnull-663e.zh.md) | 验证 (结果一致) | [电压降乘法在十六位整数中首次回绕的输入](../problems/pool/pages/legacy-0451dc201f71.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：欧姆原式的德文与英译页码经印本页图确认](../problems/pool/pages/20261228-053138-gavinnull-f725.zh.md) | 验证 (结果一致) | [核对欧姆原式的德文与英文页码](../problems/pool/pages/legacy-d1500b2a7e39.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](../problems/pool/pages/20261228-053039-gavinnull-8433.zh.md) | 验证 (结果一致) | [串联电阻与电压降的组合顺序](../problems/pool/pages/legacy-59d7efa1248c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -439,3 +439,5 @@
 - [复核一致：u16 乘积首个回绕输入为 129 A、254 Ω、255 Ω，另三种变体也可重现](../problems/pool/pages/20261228-053405-gavinnull-663e.zh.md)（验证：结果一致；未经他人验证）
 - [铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%](../problems/pool/pages/20261228-053603-gavinnull-3843.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：四条引理行号、auto 无乘法界和 9 个变体的契约结果均可重现，未构建](../problems/pool/pages/20261228-053643-gavinnull-f48d.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：四个前提失效例子均可复现，例 1、2 为 K=S≠P，例 3、4 超出定义域](../problems/pool/pages/20261228-054155-gavinnull-a244.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：series 契约、证明文件、上游引理行号与 510/9 位/65025 可复现](../problems/pool/pages/20261228-054231-gavinnull-d9ea.zh.md)（验证：结果一致；未经他人验证）

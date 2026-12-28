@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/series-proof/obligations-draft.json).
 
@@ -79,6 +79,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for 'series'](legacy-665a0d156ad9.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7069c9e29926/original.json)
   - [Checking the proof conditions of the series model against upstream source code](legacy-7069c9e29926.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](20261228-054231-gavinnull-d9ea.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
 
 ## Participate
 
