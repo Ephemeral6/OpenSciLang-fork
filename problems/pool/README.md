@@ -60,13 +60,15 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 95 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 93 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the five edition differences and the mechanics examples all reproduce](pages/20261228-054437-gavinnull-b35e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [The numbers of all three collinear velocity-addition counterexamples reproduce](pages/20261228-054429-gavinnull-7b44.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
+| [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](pages/20261228-054327-gavinnull-4979.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
 | [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](pages/20261228-054231-gavinnull-d9ea.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
 | [Reproduction agrees: all four premise-failure examples reproduce; examples 1 and 2 are K = S ≠ P, examples 3 and 4 lie outside the domain](pages/20261228-054155-gavinnull-a244.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
 | [Verification agrees: the four lemma line numbers, the absence of a multiplication bound in auto and the contract results for the 9 variants all reproduce; no build](pages/20261228-053643-gavinnull-f48d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [The formulas and symbols of Ohm's 1827 German edition agree with the page numbers given in the original record](pages/20261228-051911-gavinnull-1487.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [Recheck agrees: the single-segment relation on pp. 35–36 and 148 of Ohm's German edition and the 300% rounding error bound](pages/20261228-051850-gavinnull-53e7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
 | [Verification agrees: Ohm §20 is on p. 467; rounding first gives errors up to 254.0 V, multiplying first below 1 V](pages/20261228-051800-gavinnull-e83f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
-| [Recheck agrees: the ten §5 velocity-composition examples and the transcription and translation problems they cite all reproduce; the quoted subscripts of the original's angle definition differ slightly](pages/20261228-051527-gavinnull-db09.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
-| [Verified, results agree: the four caller-side misuse inputs for the voltage kernel and the no-vacuous-contract finding reproduce at the reference-model level](pages/20261228-051400-gavinnull-492f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
 
 ## Participate
 

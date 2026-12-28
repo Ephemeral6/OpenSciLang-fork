@@ -60,13 +60,15 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 95 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 93 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [1687 年初版推论一的证明止于“终点在 D”，五处版本差别和力学例子均复现](pages/20261228-054437-gavinnull-b35e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [三个共线速度合成反例的数值全部复现](pages/20261228-054429-gavinnull-7b44.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
+| [复核一致：推论一在 Motte 译本第 21 页，引第二、第一定律，有初速度时顶点偏移 u·t](pages/20261228-054327-gavinnull-4979.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
 | [复核一致：series 契约、证明文件、上游引理行号与 510/9 位/65025 可复现](pages/20261228-054231-gavinnull-d9ea.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
 | [复核一致：四个前提失效例子均可复现，例 1、2 为 K=S≠P，例 3、4 超出定义域](pages/20261228-054155-gavinnull-a244.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
 | [复核一致：四条引理行号、auto 无乘法界和 9 个变体的契约结果均可重现，未构建](pages/20261228-053643-gavinnull-f48d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
@@ -84,8 +86,6 @@
 | [欧姆 1827 年德文版的公式及符号与原记录所列页码一致](pages/20261228-051911-gavinnull-1487.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [复核一致：欧姆德文版第 35–36、148 页的单段关系与 300% 取整误差界](pages/20261228-051850-gavinnull-53e7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
 | [复核一致：欧姆第 20 节在第 467 页；先取整误差达 254.0 V，先乘后除不足 1 V](pages/20261228-051800-gavinnull-e83f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
-| [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](pages/20261228-051527-gavinnull-db09.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
-| [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](pages/20261228-051400-gavinnull-492f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
 
 ## 参与
 
