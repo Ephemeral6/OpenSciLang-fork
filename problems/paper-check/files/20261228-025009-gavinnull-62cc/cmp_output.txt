@@ -1,0 +1,14 @@
+mine(4-mean) - author annual GMST, 1850-2024: max|d|=0.0046, mean d=-0.0005
+1850 mine -0.0508 author -0.052
+1900 mine 0.1216 author 0.123
+1950 mine 0.1089 author 0.108
+2000 mine 0.6711 author 0.671
+2016 mine 1.2754 author 1.273
+2023 mine 1.4388 author 1.438
+2024 mine 1.5242 author 1.523
+(2015, 2024) author-annual-avg 1.2442  mine 1.2445
+(2005, 2014) author-annual-avg 0.9300  mine 0.9285
+(2005, 2024) author-annual-avg 1.0871  mine 1.0865
+(2011, 2020) author-annual-avg 1.0983  mine 1.0974
+author 2015-24 minus 2005-14: 0.3142
+author 2023-2016: 0.165
