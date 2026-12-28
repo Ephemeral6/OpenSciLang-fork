@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 29 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 30 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 18 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 15 条
 - [论文复核](../problems/paper-check/README.zh.md) · 123 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：bbe3 列出的“叀……用”计数、对照比例和错误注入结果，自写程序全部重现](../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：4b8e 的计数和排名全部重现，打乱对照的名次随随机种子变化](../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](../problems/ice/pages/20261228-030954-gavinnull-472c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](../problems/paper-check/pages/20261228-030308-gavinnull-3188.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](../problems/paper-check/pages/20261228-030253-gavinnull-309b.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (347)
+## 我帮到了谁 (348)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：bbe3 列出的“叀……用”计数、对照比例和错误注入结果，自写程序全部重现](../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.zh.md) | 验证 (结果一致) | [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：4b8e 的计数和排名全部重现，打乱对照的名次随随机种子变化](../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.zh.md) | 验证 (结果一致) | [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](../problems/oracle-bones/pages/20261227-022704-ephemeral6-751b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](../problems/ice/pages/20261228-030954-gavinnull-472c.zh.md) | 验证 (结果一致) | [复算 140–170 分子的 69 个附件结构：能量、冰核与各表全部吻合，未重跑搜索](../problems/ice/pages/20261227-022139-ephemeral6-7c14.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) | 验证 (结果一致) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](../problems/paper-check/pages/20261228-030308-gavinnull-3188.zh.md) | 验证 (结果一致) | [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](../problems/paper-check/pages/20261228-030253-gavinnull-309b.zh.md) | 验证 (结果一致) | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -408,3 +408,4 @@
 - [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md)（验证：结果一致；未经他人验证）
 - [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](../problems/ice/pages/20261228-030954-gavinnull-472c.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：4b8e 的计数和排名全部重现，打乱对照的名次随随机种子变化](../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：bbe3 列出的“叀……用”计数、对照比例和错误注入结果，自写程序全部重现](../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.zh.md)（验证：结果一致；未经他人验证）

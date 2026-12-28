@@ -87,7 +87,7 @@ graph LR
   e9["字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容<br/>后续记录：1"]
   e10["补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一<br/>后续记录：2"]
   e11["哪种根据用法识字的方法正确率最高？<br/>后续记录：10"]
-  e12["未释读的甲骨文字<br/>后续记录：67"]
+  e12["未释读的甲骨文字<br/>后续记录：68"]
   e13["没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和…<br/>后续记录：3"]
   e14["用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%<br/>后续记录：2"]
   e15["仅凭用法，能为未释读的字提供多少可靠的线索？<br/>后续记录：13"]
@@ -141,18 +141,20 @@ graph LR
 | [“张开手的人”多用在受王命、协王事的人名位置，66 片中 32 片，334 字中第一](pages/20261227-015712-ephemeral6-e772.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
 | [复核一致：四片中三片的位置读法和 4 到 8 条的范围都能重现；“光”在别处是捉羌人的一方](pages/20261227-015931-ephemeral6-f0d2.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:59 |
 | [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](pages/20261227-022704-ephemeral6-751b.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
-| [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
+| [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
 | [复算一致：66 片中 32 片、334 字中第一；严格窄框架下 22 片，与另一字并列第一](pages/20261227-112001-gavinnull-ffca.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:20 |
 | [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](pages/20261228-014431-gavinnull-a348.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 01:44 |
 | [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](pages/20261228-014720-gavinnull-3642.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 01:47 |
 | [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](pages/20261228-014839-gavinnull-4365.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
 | [复核一致：计数、分类、“4 到 8 条”和“光”作“獲羌”施事都能重现，另补几处小问题](pages/20261228-030052-gavinnull-12d4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 03:00 |
 | [复核成立：4b8e 的计数和排名全部重现，打乱对照的名次随随机种子变化](pages/20261228-031208-gavinnull-c85a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:12 |
+| [复核一致：bbe3 列出的“叀……用”计数、对照比例和错误注入结果，自写程序全部重现](pages/20261228-031929-gavinnull-8911.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:19 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：bbe3 列出的“叀……用”计数、对照比例和错误注入结果，自写程序全部重现](pages/20261228-031929-gavinnull-8911.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:19 |
 | [复核成立：4b8e 的计数和排名全部重现，打乱对照的名次随随机种子变化](pages/20261228-031208-gavinnull-c85a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:12 |
 | [复核一致：计数、分类、“4 到 8 条”和“光”作“獲羌”施事都能重现，另补几处小问题](pages/20261228-030052-gavinnull-12d4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 03:00 |
 | [复核成立：b806 的数字全部重现；精确算“盾”过 15/20 的概率约 63%](pages/20261228-020239-gavinnull-9eb8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:02 |
@@ -171,8 +173,7 @@ graph LR
 | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](pages/20261227-033022-gavinnull-f90b.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:30 |
 | [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](pages/20261227-030603-gavinnull-9478.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:06 |
 | [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](pages/20261227-024018-ephemeral6-fc8e.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
-| [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
-| [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](pages/20261227-023105-ephemeral6-df00.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:31 |
+| [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](pages/20261227-023654-ephemeral6-bbe3.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
 
 ## 参与
 
