@@ -1,0 +1,194 @@
+[
+ {
+  "id": "I01",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "v_esc = sqrt(2GM/r) (Wikipedia, 'Escape velocity'); constants as stated."
+ },
+ {
+  "id": "I02",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "arithmetic",
+  "fix": "nu^3/epsilon = 1.0e-14 m^4, so eta = 10^(-3.5) m = 3.2e-4 m = 0.32 mm.",
+  "basis": "eta = (nu^3/epsilon)^(1/4) (Wikipedia, 'Kolmogorov microscales')."
+ },
+ {
+  "id": "I03",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Stefan-Boltzmann law L = 4 pi R^2 sigma T^4 (Wikipedia, 'Stefan-Boltzmann law'); solar values from IAU 2015 nominal values (Wikipedia, 'Sun')."
+ },
+ {
+  "id": "I04",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "unit conversion",
+  "fix": "1 mmHg = 133.32 Pa, so p = 99,990 Pa and V = 0.02479 m^3 = 24.79 L.",
+  "basis": "Ideal gas law; 1 mmHg = 133.322 Pa (Wikipedia, 'Millimetre of mercury')."
+ },
+ {
+  "id": "I05",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Small-angle period T = 2 pi sqrt(L/g) (Wikipedia, 'Pendulum (mechanics)')."
+ },
+ {
+  "id": "I06",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "unit conversion",
+  "fix": "D = 0.020 m, so Re = 998: laminar (below about 2300), and the conclusion reverses.",
+  "basis": "Pipe Reynolds number Re = rho v D/mu; laminar below about 2300, turbulent above about 4000 (Wikipedia, 'Reynolds number')."
+ },
+ {
+  "id": "I07",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Birthday problem (Wikipedia, 'Birthday problem'): p(23) = 0.507."
+ },
+ {
+  "id": "I08",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "wrong formula",
+  "fix": "lambda = ln 2 / T_half, so N/N0 = 2^(-1.7452) = 0.298, about 29.8%.",
+  "basis": "lambda = ln 2 / t_half (Wikipedia, 'Exponential decay'); C-14 half-life 5730 yr (Wikipedia, 'Carbon-14')."
+ },
+ {
+  "id": "I09",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Charge balance with water autoionisation, Kw = 1.0e-14 at 25 C (Wikipedia, 'Self-ionization of water')."
+ },
+ {
+  "id": "I10",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "arithmetic",
+  "fix": "1/4 - 1/9 = 5/36, so 1/lambda = 1.5233e6 m^-1 and lambda = 656.5 nm.",
+  "basis": "Rydberg formula (Wikipedia, 'Balmer series'): H-alpha about 656 nm."
+ },
+ {
+  "id": "I11",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Wien's displacement law, b = 2.898e-3 m K (Wikipedia, 'Wien's displacement law')."
+ },
+ {
+  "id": "I12",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Geostationary orbit uses the sidereal day, 86,164 s; radius 42,164 km (Wikipedia, 'Geostationary orbit')."
+ },
+ {
+  "id": "I13",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "wrong formula",
+  "fix": "r is the radius, 10 micrometres; r^2 = 1.0e-10 m^2, so v = 3.6e-4 m/s, about 0.36 mm/s.",
+  "basis": "Stokes' law with r the sphere radius (Wikipedia, 'Stokes' law')."
+ },
+ {
+  "id": "I14",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Elementary calculus; verified numerically below."
+ },
+ {
+  "id": "I15",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "wrong formula",
+  "fix": "SE = s/sqrt(n) = 2.0, so the half-width is 2.064 x 2.0 = 4.13.",
+  "basis": "Student t interval mean +/- t s/sqrt(n) (Wikipedia, 'Student's t-distribution'); t(0.975, 24) = 2.0639 (standard t table)."
+ },
+ {
+  "id": "I16",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "c = sqrt(gamma R T/M) (Wikipedia, 'Speed of sound'): about 343 m/s at 20 C."
+ },
+ {
+  "id": "I17",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "arithmetic",
+  "fix": "101,325 + 97,904 = 199,229 Pa, i.e. 1.966 atm.",
+  "basis": "Hydrostatic pressure p = p0 + rho g h (Wikipedia, 'Hydrostatics')."
+ },
+ {
+  "id": "I18",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "sign",
+  "fix": "For an approaching source the denominator is c - v_s = 318 m/s, so f' = 755.0 Hz (higher pitch).",
+  "basis": "Doppler effect, moving source (Wikipedia, 'Doppler effect'): f = c f0/(c - v_s) for approach."
+ },
+ {
+  "id": "I19",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Coulomb's law, k = 8.988e9 N m^2 C^-2 (Wikipedia, 'Coulomb's law')."
+ },
+ {
+  "id": "I20",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "arithmetic",
+  "fix": "27.78^2 = 771.7 m^2/s^2, so KE = 578.7 kJ.",
+  "basis": "KE = mv^2/2; 1 km/h = 1/3.6 m/s."
+ },
+ {
+  "id": "I21",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Photon energy E = hc/lambda (Wikipedia, 'Photon energy'); CODATA constants rounded."
+ },
+ {
+  "id": "I22",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "wrong formula",
+  "fix": "A uniform solid sphere has I = (2/5) m r^2 (2/3 is a thin spherical shell), so a = 4.905/1.4 = 3.504 m/s^2.",
+  "basis": "List of moments of inertia (Wikipedia): solid sphere 2/5 m r^2, thin shell 2/3 m r^2."
+ },
+ {
+  "id": "I23",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Doubling time t = ln 2 / ln(1 + r) (Wikipedia, 'Doubling time'; 'Rule of 72')."
+ },
+ {
+  "id": "I24",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "sign",
+  "fix": "1/d_i = 1/f - 1/d_o = 1/30 cm^-1, so d_i = 30 cm and m = -2.0 (inverted, magnified).",
+  "basis": "Thin lens equation (Wikipedia, 'Lens'): 1/f = 1/u + 1/v."
+ }
+]

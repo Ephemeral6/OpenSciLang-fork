@@ -1,0 +1,130 @@
+[
+ {
+  "id": "C01",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "arithmetic",
+  "fix": "1.00375^120 = 1.5670, so A = $3,917.",
+  "basis": "Compound interest formula; recomputed."
+ },
+ {
+  "id": "C02",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "hc = 1239.84 eV nm (CODATA, rounded)."
+ },
+ {
+  "id": "C03",
+  "correct": false,
+  "error_step": 1,
+  "error_type": "wrong constant",
+  "fix": "G = 6.674e-11 m^3 kg^-1 s^-2 (digits swapped), so F = 1.980e20 N.",
+  "basis": "CODATA 2018 G = 6.67430e-11 m^3 kg^-1 s^-2."
+ },
+ {
+  "id": "C04",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Ideal gas law; ISA sea-level density 1.225 kg/m^3 (Wikipedia, 'International Standard Atmosphere')."
+ },
+ {
+  "id": "C05",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "arithmetic",
+  "fix": "4.1888 x 2.5860e20 = 1.0832e21 m^3.",
+  "basis": "Sphere volume; Earth's volume 1.08321e21 m^3 (Wikipedia, 'Earth')."
+ },
+ {
+  "id": "C06",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Kepler's third law for a circular orbit."
+ },
+ {
+  "id": "C07",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "arithmetic",
+  "fix": "-log10(9.487e-4) = 3.023 (the exact quadratic gives 3.027), so the pH is about 3.02.",
+  "basis": "Weak-acid approximation; recomputed."
+ },
+ {
+  "id": "C08",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Binomial distribution."
+ },
+ {
+  "id": "C09",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "arithmetic",
+  "fix": "13 x 4 x 12 x 6 = 3,744, so P = 0.001441.",
+  "basis": "Poker probability (Wikipedia, 'Poker probability'): 3,744 full houses."
+ },
+ {
+  "id": "C10",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Capacitor energy."
+ },
+ {
+  "id": "C11",
+  "correct": false,
+  "error_step": 2,
+  "error_type": "arithmetic",
+  "fix": "2 x 9.109e-31 x 1.602e-19 x 100 = 2.9185e-47, so p = 5.4023e-24 kg m/s and lambda = 0.1227 nm.",
+  "basis": "de Broglie wavelength; recomputed."
+ },
+ {
+  "id": "C12",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Stefan-Boltzmann law."
+ },
+ {
+  "id": "C13",
+  "correct": false,
+  "error_step": 1,
+  "error_type": "wrong constant",
+  "fix": "1 inch = 2.54 cm exactly, so the diagonal is 68.58 cm.",
+  "basis": "International inch, 1959: 1 in = 2.54 cm exactly."
+ },
+ {
+  "id": "C14",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "Kinetic theory of gases."
+ },
+ {
+  "id": "C15",
+  "correct": false,
+  "error_step": 3,
+  "error_type": "arithmetic",
+  "fix": "sqrt(2.5271e7) = 5027 m/s, about 5.03 km/s.",
+  "basis": "Escape velocity; Mars escape speed 5.03 km/s (NASA Mars fact sheet)."
+ },
+ {
+  "id": "C16",
+  "correct": true,
+  "error_step": null,
+  "error_type": null,
+  "fix": null,
+  "basis": "IAU definition of the light-year (Wikipedia, 'Light-year')."
+ }
+]
