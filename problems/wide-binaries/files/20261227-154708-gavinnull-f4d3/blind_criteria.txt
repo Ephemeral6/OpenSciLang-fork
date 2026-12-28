@@ -1,0 +1,15 @@
+Acceptance criteria (written before own computation; note: hub read displayed the record's numbers already, so "blind" applies to method/code/attachments, which I have not opened)
+
+Target: 20261226-153043-ephemeral6-e412 claims it reproduced wide-cutoff items (holds).
+Confirm if my own independent computation (different integration order: removed part dD, dN over region RS<x, R outer / S inner; peak from f_d(x)=T_d(x); 3D orbit-element quadrature, deterministic, not MC) gives:
+- table 8 rows: verification's 8-digit values agree with mine to <=1 unit in last shown digit (rel ~1e-7); original rounded values agree after rounding.
+- a_max/a_min thresholds 2/x_peak = 40.78, 313.19.
+- eps(gamma=-1,x=0.1)=0.0086179; T1(0)-T1(0.1)=0.000267127; T1(0.5)=4.55189%.
+- u>1.2 fraction zero for x>=0.56 (analytic: u^2 <= 2S-g <= 2-x so u^2>1.44 needs x<0.56).
+- median gamma=-0.5: 0.5617796 at x=0, max 0.57107440 at x~0.2428.
+- step counterexample: 0.000137173, 0.0664414, ratio 484.36.
+- truncated thermal (e<=0.999): uplift 0.30435% (x=0.05,d=1), 0.02303% (x=0.0075,d=1.44); verification MC 0.30426+-0.00019%, 0.02318+-0.00089% should be within ~2-3 sigma of my deterministic value.
+- negative controls: uniform-e gamma=-0.5 x=0 u>1 = 0.06609; missing-R gamma=-1 x=0 u>1 = 0.148114+-0.000087 (orig 0.14821 from 2^20).
+- normalisation E[g^{0.5}] or E[g^{-0.5}] = 1.150619 (check which).
+- scans: max uplift at thresholds 1.05..1.4 (gamma=-0.5) and gamma -0.6..-1.25 (thr 1).
+Refute (fails/partly): any table entry off beyond rounding; a reported agreement that my computation contradicts (e.g. MC value >4 sigma from exact).
