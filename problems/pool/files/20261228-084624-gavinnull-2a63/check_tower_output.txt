@@ -1,0 +1,30 @@
+low      h= 115.5 top=126.0  top/h=1.0909  (+9.1%)
+low      h= 115.5 top=128.0  top/h=1.1082  (+10.8%)
+strong   h= 113.5 top=126.0  top/h=1.1101  (+11.0%)
+strong   h= 113.5 top=128.0  top/h=1.1278  (+12.8%)
+braking  h= 112.6 top=126.0  top/h=1.1190  (+11.9%)
+braking  h= 112.6 top=128.0  top/h=1.1368  (+13.7%)
+10 m below top=126.0: top/(top-10)-1 = 8.62%, 10/top = 7.94%
+10 m below top=128.0: top/(top-10)-1 = 8.47%, 10/top = 7.81%
+10/120 = 8.33 %
+Fig12 x_M: video/laser peak ratio ~ 1.14
+Fig12 y_M: video/laser peak ratio ~ 1.90
+reference: peak 0.29667 Hz, amp 0.02997 m
+k=0.500: r=1.000000  peak 0.29667 Hz  amp ratio 0.5000
+k=0.887: r=1.000000  peak 0.29667 Hz  amp ratio 0.8870
+k=1.000: r=1.000000  peak 0.29667 Hz  amp ratio 1.0000
+k=1.128: r=1.000000  peak 0.29667 Hz  amp ratio 1.1280
+k=1.900: r=1.000000  peak 0.29667 Hz  amp ratio 1.9000
+k=3.000: r=1.000000  peak 0.29667 Hz  amp ratio 3.0000
+negative control (0.35 Hz input): peak 0.35000 Hz
+k=1.0 + noise: r=0.758, amp ratio 0.998
+k=1.9 + noise: r=0.909, amp ratio 1.894
+low      d*tan(alpha) = 115.56 m (Table 4: 115.5)
+strong   d*tan(alpha) = 113.55 m (Table 4: 113.5)
+braking  d*tan(alpha) = 112.61 m (Table 4: 112.6)
+dh=5: dh/h=4.405%  dh/(h+dh)=4.219%
+dh=10: dh/h=8.811%  dh/(h+dh)=8.097%
+gain 1.0: peak 0.30 Hz, r=1.000000, amp ratio 1.000000
+gain 1.25: peak 0.30 Hz, r=1.000000, amp ratio 1.250000
+gain 3.0: peak 0.30 Hz, r=1.000000, amp ratio 3.000000
+mixed: main peak 0.30 Hz, r=0.98094, best gain 0.9996, residual peak 0.50 Hz amp 0.01964 m
