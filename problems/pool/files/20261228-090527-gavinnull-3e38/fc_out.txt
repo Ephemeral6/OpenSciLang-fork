@@ -1,0 +1,12 @@
+n0=0 b=0.0 CL=0.90: [0.000, 2.435] contiguous=True
+n0=4 b=0.0 CL=0.90: [1.472, 8.597] contiguous=True
+n0=4 b=4.0 CL=0.90: [0.000, 4.597] contiguous=True
+n0=0 b=0.0 CL=0.95: [0.000, 3.092] contiguous=True
+n0=4 b=0.0 CL=0.95: [1.367, 9.761] contiguous=True
+n0=4 b=4.0 CL=0.95: [0.000, 5.761] contiguous=True
+n0=3 b=0.0 CL=0.95: [0.818, 8.251] contiguous=True
+n0=5 b=0.0 CL=0.95: [1.840, 11.259] contiguous=True
+n0=4 b=3.0 CL=0.95: [0.000, 6.761] contiguous=True
+n0=4 b=5.0 CL=0.95: [0.000, 4.842] contiguous=True
+fine n0=4 b=0.0 CL=0.95: [1.3664, 9.7612] contiguous=True
+fine n0=4 b=4.0 CL=0.95: [0.0000, 5.7612] contiguous=True
