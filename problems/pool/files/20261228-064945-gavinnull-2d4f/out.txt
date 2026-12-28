@@ -1,0 +1,44 @@
+== Part 1: scaling invariance, mpmath dps=40 ==
+f= 110.0 kHz  cg_S0= 5407.946  cg_A0= 1853.523  y=2.9176580959749
+f= 120.0 kHz  cg_S0= 5407.368  cg_A0= 1917.398  y=2.82015910173866
+f= 130.0 kHz  cg_S0= 5406.740  cg_A0= 1976.803  y=2.73509244216328
+f= 140.0 kHz  cg_S0= 5406.061  cg_A0= 2032.239  y=2.66015072699674
+f= 150.0 kHz  cg_S0= 5405.330  cg_A0= 2084.120  y=2.59357885742859
+f= 160.0 kHz  cg_S0= 5404.549  cg_A0= 2132.800  y=2.53401538563181
+f= 170.0 kHz  cg_S0= 5403.716  cg_A0= 2178.578  y=2.48038616560501
+f= 180.0 kHz  cg_S0= 5402.831  cg_A0= 2221.713  y=2.43183108736911
+f= 190.0 kHz  cg_S0= 5401.894  cg_A0= 2262.429  y=2.38765239003464
+f= 200.0 kHz  cg_S0= 5400.906  cg_A0= 2300.923  y=2.34727742947049
+positive control f=10 kHz: cg_S0=5410.9503 vs plate velocity 5410.9753; cg_A0=619.642 (should be ~2*sqrt(w)*(D/rho h)^(1/4) -> small)
+common scale s=0.5    : max |y'/y-1| over 10 freqs = 0.0
+common scale s=0.9    : max |y'/y-1| over 10 freqs = 3.44e-41
+common scale s=1.0005 : max |y'/y-1| over 10 freqs = 5.74e-41
+common scale s=1.1    : max |y'/y-1| over 10 freqs = 3.44e-41
+common scale s=3      : max |y'/y-1| over 10 freqs = 3.44e-41
+cg_S0 ratio at s=1.1, 110 kHz: 1.1 (expect 1.1)
+negative controls (not common scaling):
+  speeds x1.1, h fixed    : max |y'/y-1| = 0.03874
+  h x1.1, speeds fixed    : max |y'/y-1| = 0.03651
+  cL x1.1 only            : max |y'/y-1| = 0.01497
+  cL,h x1.1, cT fixed     : max |y'/y-1| = 0.02257
+== Part 1b: SCM (paper eqs 10-15, N=16) vs analytic at f=150 kHz ==
+  S0 s=1.0: analytic k=174.239415/s, SCM nearest w^2 rel.err = 9.80e-11
+  S0 s=1.1: analytic k=174.239415/s, SCM nearest w^2 rel.err = 5.81e-11
+  A0 s=1.0: analytic k=819.660345/s, SCM nearest w^2 rel.err = 2.90e-10
+  A0 s=1.1: analytic k=819.660345/s, SCM nearest w^2 rel.err = 2.43e-09
+== Part 2: bounded noiseless fits (scipy least_squares trf) ==
+  start=(6461,2744,1.0937mm) -> cL=6446.80 cT=3147.26 h=1.01524mm sumsq=1.38e-16 nfev=28 st=3  cL/h=6.350000 m/s/um  cT/h=3.100000  cL/cT=2.0483872
+  start=(5157,3063,1.0612mm) -> cL=6265.52 cT=3058.76 h=0.98670mm sumsq=1.26e-16 nfev=30 st=3  cL/h=6.350000 m/s/um  cT/h=3.100000  cL/cT=2.0483873
+  start=(5279,2571,0.9920mm) -> cL=6047.71 cT=2952.43 h=0.95240mm sumsq=6.32e-17 nfev=28 st=3  cL/h=6.350000 m/s/um  cT/h=3.100000  cL/cT=2.0483872
+  start=(6792,3138,0.9151mm) -> cL=6133.82 cT=2994.46 h=0.96596mm sumsq=1.20e-16 nfev=28 st=3  cL/h=6.350000 m/s/um  cT/h=3.100000  cL/cT=2.0483871
+  start=(6589,3163,1.0287mm) -> cL=6522.26 cT=3184.09 h=1.02713mm sumsq=1.53e-16 nfev=27 st=3  cL/h=6.350000 m/s/um  cT/h=3.100000  cL/cT=2.0483871
+  truth: cL/h=6.350000  cT/h=3.100000  cL/cT=2.0483871
+== Part 3: Table 1 arithmetic ==
+  reference                            cL/h=6350.00  cT/h=3100.00  cL/cT=2.04839
+  solution (printed)                   cL/h=6354.89  cT/h=3091.07  cL/cT=2.05589
+  solution, h=1.009 (from 0.90% err)   cL/h=6361.19  cT/h=3094.13  cL/cT=2.05589
+  dev cL/h printed: +0.0770%;  with h=1.009: +0.1762%
+  dev cT/h printed: -0.2881%;  dev cL/cT: +0.3662%
+Table1 solution vs reference: max|dy| = 1.53078e-03 at f = 110000.0
+cL/h with h in [1.005,1.015]: -0.416% +0.575%
+Table2 cL/h: 7088.79 dev +5.51% range +4.97%..+6.05%
