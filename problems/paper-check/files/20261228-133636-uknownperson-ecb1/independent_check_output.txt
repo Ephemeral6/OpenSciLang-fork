@@ -1,0 +1,42 @@
+﻿=== 1. CONTROL: ma15031002 Table 1 ===
+  thickness_mm: rep=11.05 exact=10.854000 ok_ulp=False
+  width_mm: rep=16.32 exact=16.362000 ok_ulp=False
+  failure_load_N: rep=1228.79 exact=1308.608000 ok_ulp=False
+
+=== 2. SYNTHETIC CONTROLS ===
+  syn=['77.32', '72.06', '94.79', '24.82', '90.12']
+  mean match: True
+  mean +0.05 error: False
+  sample sd: match (sample n-1)
+  pop sd: match (pop n)
+  12x(10/11) sd=0.5: undetermined (both sample & pop)
+
+=== 3. BUILDINGS 13:1117 TABLE 5 ===
+  trad_S1 mean: rep=162.4 exact=162.357143 [162.307143,162.407143] -> match
+  trad_S1 sd:   rep=0.55 exact_s=0.553345(0.55) exact_p=0.512298(0.51) s_box=[0.5080,0.5992] p_box=[0.4703,0.5548] -> undetermined (both sample & pop)
+  trad_S2 mean: rep=92.7 exact=92.742857 [92.692857,92.792857] -> match
+  trad_S2 sd:   rep=0.51 exact_s=0.512696(0.51) exact_p=0.474664(0.47) s_box=[0.4670,0.5598] p_box=[0.4324,0.5182] -> undetermined (both sample & pop)
+  prop_S1 mean: rep=162.1 exact=162.085714 [162.035714,162.135714] -> match
+  prop_S1 sd:   rep=0.76 exact_s=0.764697(0.76) exact_p=0.707972(0.71) s_box=[0.7185,0.8118] p_box=[0.6652,0.7516] -> match (sample n-1)
+  diff_S1 mean: rep=0.36 exact=0.360000 [0.355000,0.365000] -> match
+  prop_S2 mean: rep=92.1 exact=92.085714 [92.035714,92.135714] -> match
+  prop_S2 sd:   rep=0.50 exact_s=0.498092(0.50) exact_p=0.461143(0.46) s_box=[0.4573,0.5407] p_box=[0.4234,0.5006] -> undetermined (both sample & pop)
+  diff_S2 mean: rep=0.88 exact=0.767143 [0.762143,0.772143] -> mismatch
+  Buildings counts={'match': 6, 'mismatch': 1, 'undetermined': 3}, row-derived diff exact match=14/14
+  diff_S2 alt: rel_of_means=0.7086%, signed_mean=0.7066%, median=0.75, sum/6=0.8950
+  diff_S2 ULP-matching subsets: total=5, k>=5=[(5, [1, 3, 4, 5, 7], 0.8800000000000001), (5, [2, 3, 4, 6, 7], 0.8800000000000001), (6, [1, 3, 4, 5, 6, 7], 0.8766666666666666)]
+
+=== 4. APPL. SCI. 15:11347 TABLE 5 ===
+  RS: all3=3/9; best pair=['RS-1', 'RS-2'] ULP=9/9, strict=6/9
+  S-1: all3=4/11; best pair=['S-1-1', 'S-1-2'] ULP=10/11, strict=9/11
+  S-2: all3=3/11; best pair=['S-2-2', 'S-2-3'] ULP=11/11, strict=10/11
+  S-3: all3=2/11; best pair=['S-3-2', 'S-3-3'] ULP=11/11, strict=5/11
+  Appl. Sci. total: match=12, mismatch=30, total=42
+  Truncation-compatible mismatches: [('S-3', 'K2', ['31.1', '30.3', '31.4'], '30.8', 30.9333)]
+  Pcr % vs RS: printed_avg=[15.9, 27.3, 29.9]%, mean3=[16.1, 22.0, 24.1]%
+  Py % vs RS: printed_avg=[16.9, 27.8, 37.0]%, mean3=[18.0, 27.2, 36.2]%
+  Pu % vs RS: printed_avg=[6.8, 16.8, 26.3]%, mean3=[7.1, 13.5, 24.0]%
+
+=== 5. SENSORS 22:3425 SUPPLEMENTARY PDF (TABLES S4, S6) ===
+  S4: row_diff=4/4, mean=0.056000 vs 0.056 ok_ulp=True
+  S6: row_diff=9/9, mean=0.030167 vs 0.0302 ok_ulp=True
