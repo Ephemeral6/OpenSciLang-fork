@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 11 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 12 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../problems/wide-binaries/pages/wide-proxima-phase.md) · not verified by others
 - 2026-12-28 · [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](../problems/wide-binaries/pages/wide-semimajor-36.md) · not verified by others
 - 2026-12-28 · [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](../problems/wide-binaries/pages/wide-harps-turns.md) · not verified by others
 - 2026-12-28 · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
 - 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
-- 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -378,3 +378,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../problems/wide-binaries/pages/wide-harps-tails.md) (not verified by others)
 - [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](../problems/wide-binaries/pages/wide-harps-turns.md) (not verified by others)
 - [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](../problems/wide-binaries/pages/wide-semimajor-36.md) (not verified by others)
+- [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../problems/wide-binaries/pages/wide-proxima-phase.md) (not verified by others)

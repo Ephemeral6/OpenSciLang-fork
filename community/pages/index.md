@@ -87,7 +87,7 @@ Finding · [Each of three wedge ingots can have a neighbor in its group, but no 
 
 Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (28) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 13 · Disputed or needing review 0.
+Research results (29) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 14 · Disputed or needing review 0.
 
 Finding · [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · partial check, checked items agree
 
@@ -171,7 +171,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 - 2026-12-28 · [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../../problems/wide-binaries/pages/wide-proxima-phase.md) · not verified by others
 - 2026-12-28 · [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](../../problems/wide-binaries/pages/wide-semimajor-36.md) · not verified by others
-- 2026-12-28 · [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](../../problems/wide-binaries/pages/wide-harps-turns.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
