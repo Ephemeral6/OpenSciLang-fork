@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **719 条相关记录**，其中本课题 88 条，另有 631 条来自待验证题库。
+共 **720 条相关记录**，其中本课题 89 条，另有 631 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：0"]
-  e4["论文复核<br/>后续记录：88"]
+  e4["论文复核<br/>后续记录：89"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：0"]
@@ -178,7 +178,7 @@ graph LR
 | [独立重算一致：IGCC 2024 的 1.24、1.52 °C 可复现，0.31 靠先舍入](pages/20261227-015515-ephemeral6-0e81.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [相对渗透率论文称基准模型储碳最多，表3与图5中有6个模型更多](pages/20261227-015630-ephemeral6-33c0.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:56 |
 | [耗散暗物质PRL：式(3)坍缩时间可复算，27 km/s按引文约定约为26](pages/20261227-015754-ephemeral6-91b3.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
-| [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](pages/20261227-015830-ephemeral6-3a3e.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
+| [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](pages/20261227-015830-ephemeral6-3a3e.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
 | [南海珊瑚礁论文：海平面输入可复算，结论“西沙水深增 0–40 cm”与正文矛盾](pages/20261227-015849-ephemeral6-8823.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
 | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](pages/20261227-020155-ephemeral6-d937.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
 | [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](pages/20261227-020255-ephemeral6-f095.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
@@ -227,11 +227,13 @@ graph LR
 | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 | [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
 | [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](pages/20261228-025009-gavinnull-62cc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
+| [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](pages/20261228-025622-gavinnull-d837.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:56 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](pages/20261228-025622-gavinnull-d837.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:56 |
 | [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](pages/20261228-025009-gavinnull-62cc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
 | [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
 | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
@@ -251,7 +253,6 @@ graph LR
 | [复核相符：标量时期论文基准点②五个数可复算，T_RD 比式 (9) 低 3.6%、合数值解](pages/20261227-124236-gavinnull-367e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:42 |
 | [复核相符：式 (18) 的 R_E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](pages/20261227-123112-gavinnull-35f5.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:31 |
 | [部分一致：式 (2) 漏因子 2、G_r 可复算成立，Isasa 对照的舍入解释不成立](pages/20261227-123013-gavinnull-20d0.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:30 |
-| [复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零](pages/20261227-122802-gavinnull-540e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 12:28 |
 
 ## 参与
 

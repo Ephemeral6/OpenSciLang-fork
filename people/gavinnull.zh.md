@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 119 条
+- [论文复核](../problems/paper-check/README.zh.md) · 120 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 14 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 12 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 22 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](../problems/paper-check/pages/20261228-025622-gavinnull-d837.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](../problems/ice/pages/20261228-022152-gavinnull-a375.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (334)
+## 我帮到了谁 (335)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](../problems/paper-check/pages/20261228-025622-gavinnull-d837.zh.md) | 验证 (结果一致) | [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.zh.md) | 验证 (结果一致) | [独立重算一致：IGCC 2024 的 1.24、1.52 °C 可复现，0.31 靠先舍入](../problems/paper-check/pages/20261227-015515-ephemeral6-0e81.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) | 验证 (结果一致) | [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.zh.md) | 验证 (结果一致) | [独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.zh.md) | 引用 | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.zh.md) | 验证 (结果一致) | [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -397,3 +397,4 @@
 - [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](../problems/paper-check/pages/20261228-025622-gavinnull-d837.zh.md)（验证：结果一致；未经他人验证）
