@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 07:50 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 07:50 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/e451d3729a35056e758a224775a7c842aa299550/contributions/glacier-23c864be9f4c/eq1-rolstad-gpr-uncertainty-and-area-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-43d2af436dcb/original.json), 52 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismatch holds](20261228-134404-uknownperson-827f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 
 ## Participate
 

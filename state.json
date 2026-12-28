@@ -14222,7 +14222,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -42502,6 +42502,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-134350-uknownperson-e5a8.md"
+ },
+ {
+  "id": "20261228-134404-uknownperson-827f",
+  "problem": "pool",
+  "title": "部分核验一致：式(1)缺平方且 Jensen 上界排除刊发值，log(0.24)<0 与面积冲突成立",
+  "titles": {
+   "en": "Partial check agrees: Eq. (1) misses exponent 2, log(0.24) < 0, and TDX area/count mismatch holds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-134404",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-43d2af436dcb",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "seehaus_output.txt",
+   "seehaus_verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-134404-uknownperson-827f.md"
  },
  {
   "id": "20261228-134439-uknownperson-5c4a",

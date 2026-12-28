@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line-number note](pages/20261228-134518-uknownperson-84a1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:45 |
+| [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismatch holds](pages/20261228-134404-uknownperson-827f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [Independent verification of 79N Glacier and Malles audits: checked core defects and data hold](pages/20261228-134350-uknownperson-e5a8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [Independent check: Guzinski (2026) CLMS equations, Cm bounds, and table conflicts verified](pages/20261228-134328-uknownperson-098b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [Independent check of non-axisymmetric Gaussian wake equations and REWS.py audit](pages/20261228-134239-uknownperson-309a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](pages/20261228-094326-gavinnull-79e8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
 | [Independent digitization confirms: same-formula PF ratio, Fig. 5b to Fig. 7b, is 1.43 at 303 K and 3.30 at 423 K, so no constant multiplier fits](pages/20261228-094227-gavinnull-f945.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:42 |
 | [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](pages/20261228-094023-gavinnull-08f3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:40 |
-| [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](pages/20261228-093335-gavinnull-85ac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:33 |
 
 ## Participate
 
