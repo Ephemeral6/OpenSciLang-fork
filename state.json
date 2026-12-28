@@ -2211,7 +2211,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38040,6 +38040,34 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-075019-gavinnull-93e7.md"
+ },
+ {
+  "id": "20261228-075616-gavinnull-e9b4",
+  "problem": "pool",
+  "title": "复核相符：D2Q9 碰撞与界面重构精确守恒零阶和一阶矩，界面归侧改变二阶矩",
+  "titles": {
+   "en": "Check agrees: D2Q9 collision and interface reconstruction exactly conserve the zeroth and first moments; the interface side assignment changes the second moments"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-075616",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-f23ee50676c1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "compare_cases.out",
+   "compare_cases.py",
+   "lbfs_moments.out",
+   "lbfs_moments.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-075616-gavinnull-e9b4.md"
  },
  {
   "id": "20261228-075646-gavinnull-872c",

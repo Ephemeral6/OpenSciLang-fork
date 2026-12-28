@@ -98,7 +98,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Reproduced: the fracture mechanics editorial has only two inline stress notations and no reproducible rule; the disc Eq. (1) comes from its reference ［11］](../../../problems/pool/pages/20261228-075646-gavinnull-872c.md) · Verification: results agree; not verified by others
+- [Check agrees: D2Q9 collision and interface reconstruction exactly conserve the zeroth and first moments; the interface side assignment changes the second moments](../../../problems/pool/pages/20261228-075616-gavinnull-e9b4.md) · Verification: partial check, checked items agree; not verified by others
 - [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](../../../problems/pool/pages/20261228-075019-gavinnull-93e7.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification holds: at r=3/4 the minimum after one step from a central unit pulse is −1/2, and the mass and energy identities hold exactly](../../../problems/pool/pages/20261228-075000-gavinnull-2062.md) · Verification: results agree; not verified by others
 - [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](../../../problems/pool/pages/20261228-074422-gavinnull-61cf.md) · Verification: partial check, checked items agree; not verified by others
-- [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../../../problems/pool/pages/20261228-074340-gavinnull-189a.md) · Verification: partial check, checked items agree; not verified by others

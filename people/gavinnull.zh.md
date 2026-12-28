@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 166 条
+- [论文复核](../problems/paper-check/README.zh.md) · 167 条
 - [待验证题库](../problems/pool/README.zh.md) · 51 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -24,10 +24,10 @@
 ## 最近工作
 
 - 2026-12-28 · [复核相符：断裂力学社论仅两处行内应力记号，无可复算规则；圆盘式 (1) 出自引文 ［11］](../problems/pool/pages/20261228-075646-gavinnull-872c.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核相符：D2Q9 碰撞与界面重构精确守恒零阶和一阶矩，界面归侧改变二阶矩](../problems/pool/pages/20261228-075616-gavinnull-e9b4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [乙醇检出限复算相符：3σ/S 为 0.68620 与 0.07372，印刷值 0.68、0.08 舍入相容](../problems/pool/pages/20261228-075019-gavinnull-93e7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核成立：r=3/4 时中心单位脉冲一步后最小值为 −1/2，质量与能量恒等式精确成立](../problems/pool/pages/20261228-075000-gavinnull-2062.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (387)
+## 我帮到了谁 (388)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：断裂力学社论仅两处行内应力记号，无可复算规则；圆盘式 (1) 出自引文 ［11］](../problems/pool/pages/20261228-075646-gavinnull-872c.zh.md) | 验证 (结果一致) | [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](../problems/pool/pages/legacy-266c57125e2d.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：D2Q9 碰撞与界面重构精确守恒零阶和一阶矩，界面归侧改变二阶矩](../problems/pool/pages/20261228-075616-gavinnull-e9b4.zh.md) | 验证 (部分核验，已核内容一致) | [D2Q9 碰撞和界面重构算例均保持零阶与一阶矩](../problems/pool/pages/legacy-f23ee50676c1.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [乙醇检出限复算相符：3σ/S 为 0.68620 与 0.07372，印刷值 0.68、0.08 舍入相容](../problems/pool/pages/20261228-075019-gavinnull-93e7.zh.md) | 验证 (部分核验，已核内容一致) | [由稳态散布与 3 秒 Allan 偏差分别复算乙醇检出限](../problems/pool/pages/legacy-cd53afb87836.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：r=3/4 时中心单位脉冲一步后最小值为 −1/2，质量与能量恒等式精确成立](../problems/pool/pages/20261228-075000-gavinnull-2062.zh.md) | 验证 (结果一致) | [在另设的零通量离散模型中，取 DΔt/Δv² = 3/4，中心单位脉冲一步后的最小值为 −1/2，质量和能量恒等式仍精确成立](../problems/pool/pages/legacy-b807995432ec.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) | 验证 (部分核验，已核内容一致) | [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md) | 验证 (部分核验，已核内容一致) | [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -490,4 +490,5 @@
 - [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核成立：r=3/4 时中心单位脉冲一步后最小值为 −1/2，质量与能量恒等式精确成立](../problems/pool/pages/20261228-075000-gavinnull-2062.zh.md)（验证：结果一致；未经他人验证）
 - [乙醇检出限复算相符：3σ/S 为 0.68620 与 0.07372，印刷值 0.68、0.08 舍入相容](../problems/pool/pages/20261228-075019-gavinnull-93e7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核相符：D2Q9 碰撞与界面重构精确守恒零阶和一阶矩，界面归侧改变二阶矩](../problems/pool/pages/20261228-075616-gavinnull-e9b4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：断裂力学社论仅两处行内应力记号，无可复算规则；圆盘式 (1) 出自引文 ［11］](../problems/pool/pages/20261228-075646-gavinnull-872c.zh.md)（验证：结果一致；未经他人验证）

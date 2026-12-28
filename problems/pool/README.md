@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: the fracture mechanics editorial has only two inline stress notations and no reproducible rule; the disc Eq. (1) comes from its reference [11]](pages/20261228-075646-gavinnull-872c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:56 |
+| [Check agrees: D2Q9 collision and interface reconstruction exactly conserve the zeroth and first moments; the interface side assignment changes the second moments](pages/20261228-075616-gavinnull-e9b4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:56 |
 | [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](pages/20261228-075019-gavinnull-93e7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
 | [Verification holds: at r=3/4 the minimum after one step from a central unit pulse is −1/2, and the mass and energy identities hold exactly](pages/20261228-075000-gavinnull-2062.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
 | [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](pages/20261228-074422-gavinnull-61cf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:44 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](pages/20261228-071723-gavinnull-b68c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:17 |
 | [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](pages/20261228-071344-gavinnull-0916.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
 | [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](pages/20261228-071257-gavinnull-0d3b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
-| [The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coalesces indirectly and a 21 mm bridge does not coalesce](pages/20261228-071203-gavinnull-7b69.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 
 ## Participate
 
