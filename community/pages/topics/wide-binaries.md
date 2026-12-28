@@ -16,8 +16,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../../../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](../../../problems/wide-binaries/pages/wide-harps-53.md) · not verified by others
 - [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../../../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
 - [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../../../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
-- [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](../../../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.md) · Excluded from status: partial check, checked items agree; not verified by others

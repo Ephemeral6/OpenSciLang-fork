@@ -128,6 +128,12 @@ In a thermal eccentricity orbit model, an independent proposal from the measurem
 
 Results cited directly or indirectly still awaiting complete verification: 5.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](wide-harps-32.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 07:28 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

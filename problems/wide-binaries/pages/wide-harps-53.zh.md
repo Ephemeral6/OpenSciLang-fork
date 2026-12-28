@@ -145,6 +145,10 @@ python plot.py out sectors.png
 |---|---|---|---|---|
 | [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](wide-harps-starts.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 07:03 |
 
+## 被引用
+
+- [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](wide-harps-32.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 60. No lim
 
 ## Topics
 
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 7 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 8 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 60. No lim
 
 ## Recent work
 
+- 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - 2026-12-28 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 - 2026-12-28 · [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](../problems/wide-binaries/pages/wide-harps-53.md) · not verified by others
 - 2026-12-28 · [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
-- 2026-12-28 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -374,3 +374,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](../problems/wide-binaries/pages/wide-harps-53.md) (not verified by others)
 - [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../problems/crystals/pages/lj-lean-weighted.md) (not verified by others)
 - [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../problems/wide-binaries/pages/wide-harps-starts.md) (not verified by others)
+- [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../problems/wide-binaries/pages/wide-harps-32.md) (not verified by others)

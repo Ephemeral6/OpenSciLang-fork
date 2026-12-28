@@ -111,7 +111,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 - 2026-12-28 · [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](../../problems/pool/pages/20261228-074422-gavinnull-61cf.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../../problems/pool/pages/20261228-074340-gavinnull-189a.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
-- 2026-12-28 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

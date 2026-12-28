@@ -142,6 +142,10 @@ python plot.py out thermal.png
 |---|---|---|---|---|
 | [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](wide-harps-53.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 06:29 |
 
+## 被引用
+
+- [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](wide-harps-32.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

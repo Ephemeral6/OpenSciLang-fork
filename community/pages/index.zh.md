@@ -111,7 +111,7 @@
 
 - 2026-12-28 · [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
 - 2026-12-28 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
-- 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
