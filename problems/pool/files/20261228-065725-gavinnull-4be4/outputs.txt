@@ -1,0 +1,518 @@
+##### out_single_comp1.txt  (python judge.py MODE SEED 1.0 ROWMODE, seeds 1..10)
+mode=single seed=1 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=6.713e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.010e-11
+  ACCEPT q=20 B + dt2B                       ratio=4.702e-17
+  ACCEPT q=20 B + lapB                       ratio=2.267e-16
+  ACCEPT q=20 E + dt2E                       ratio=1.756e-16
+  ACCEPT q=20 E + lapE                       ratio=1.959e-16
+  ACCEPT q=38 lapB + dt2B                    ratio=9.009e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.900e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=2 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=2.897e-17
+  ACCEPT q=11 dtE + curlB                    ratio=2.882e-11
+  ACCEPT q=20 B + dt2B                       ratio=7.453e-17
+  ACCEPT q=20 B + lapB                       ratio=4.893e-17
+  ACCEPT q=20 E + dt2E                       ratio=5.271e-17
+  ACCEPT q=20 E + lapE                       ratio=1.619e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=9.553e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=3.578e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=3 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=4.865e-17
+  ACCEPT q=11 dtE + curlB                    ratio=1.216e-11
+  ACCEPT q=20 B + dt2B                       ratio=1.759e-16
+  ACCEPT q=20 B + lapB                       ratio=1.391e-16
+  ACCEPT q=20 E + dt2E                       ratio=1.124e-16
+  ACCEPT q=20 E + lapE                       ratio=4.189e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=9.458e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=4.023e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=4 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=4.266e-17
+  ACCEPT q=11 dtE + curlB                    ratio=7.857e-11
+  ACCEPT q=20 B + dt2B                       ratio=5.226e-17
+  ACCEPT q=20 B + lapB                       ratio=3.812e-17
+  ACCEPT q=20 E + dt2E                       ratio=1.097e-16
+  ACCEPT q=20 E + lapE                       ratio=2.001e-16
+  ACCEPT q=38 lapB + dt2B                    ratio=4.439e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=4.682e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=5 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=8.126e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.078e-11
+  ACCEPT q=20 B + dt2B                       ratio=6.110e-17
+  ACCEPT q=20 B + lapB                       ratio=3.059e-17
+  ACCEPT q=20 E + dt2E                       ratio=3.713e-17
+  ACCEPT q=20 E + lapE                       ratio=1.010e-16
+  ACCEPT q=38 lapB + dt2B                    ratio=7.646e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=2.165e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=6 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=9.916e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.013e-11
+  ACCEPT q=20 B + dt2B                       ratio=3.907e-17
+  ACCEPT q=20 B + lapB                       ratio=2.439e-16
+  ACCEPT q=20 E + dt2E                       ratio=4.957e-17
+  ACCEPT q=20 E + lapE                       ratio=1.388e-16
+  ACCEPT q=38 lapB + dt2B                    ratio=3.049e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=5.716e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=7 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=5.167e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.434e-11
+  ACCEPT q=20 B + dt2B                       ratio=1.605e-16
+  ACCEPT q=20 B + lapB                       ratio=5.067e-17
+  ACCEPT q=20 E + dt2E                       ratio=1.604e-16
+  ACCEPT q=20 E + lapE                       ratio=1.038e-16
+  ACCEPT q=38 lapB + dt2B                    ratio=1.759e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=1.120e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=8 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=9.515e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.312e-11
+  ACCEPT q=20 B + dt2B                       ratio=9.774e-17
+  ACCEPT q=20 B + lapB                       ratio=1.633e-16
+  ACCEPT q=20 E + dt2E                       ratio=5.503e-17
+  ACCEPT q=20 E + lapE                       ratio=6.200e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=4.653e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=9.128e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=9 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.209e-16
+  ACCEPT q=11 dtE + curlB                    ratio=2.432e-11
+  ACCEPT q=20 B + dt2B                       ratio=2.796e-17
+  ACCEPT q=20 B + lapB                       ratio=3.039e-17
+  ACCEPT q=20 E + dt2E                       ratio=1.902e-16
+  ACCEPT q=20 E + lapE                       ratio=3.246e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=1.488e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=1.642e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=10 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.893e-16
+  ACCEPT q=11 dtE + curlB                    ratio=2.180e-11
+  ACCEPT q=20 B + dt2B                       ratio=3.110e-16
+  ACCEPT q=20 B + lapB                       ratio=4.004e-17
+  ACCEPT q=20 E + dt2E                       ratio=5.693e-17
+  ACCEPT q=20 E + lapE                       ratio=1.997e-16
+  ACCEPT q=38 lapB + dt2B                    ratio=6.848e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=9.592e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+##### out_single_comp3.txt  (python judge.py MODE SEED 1.0 ROWMODE, seeds 1..10)
+mode=single seed=1 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.152e-16
+  ACCEPT q=11 dtE + curlB                    ratio=2.678e-11
+  ACCEPT q=20 B + dt2B                       ratio=1.363e-16
+  ACCEPT q=20 B + lapB                       ratio=1.085e-16
+  ACCEPT q=20 E + dt2E                       ratio=1.231e-16
+  ACCEPT q=20 E + lapE                       ratio=1.455e-16
+  ACCEPT q=38 lapB + dt2B                    ratio=4.709e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=7.502e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=2 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=3.859e-16
+  ACCEPT q=11 dtE + curlB                    ratio=2.945e-11
+  ACCEPT q=20 B + dt2B                       ratio=5.836e-17
+  ACCEPT q=20 B + lapB                       ratio=1.832e-16
+  ACCEPT q=20 E + dt2E                       ratio=4.294e-17
+  ACCEPT q=20 E + lapE                       ratio=3.938e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=5.025e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=2.966e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=3 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.019e-16
+  ACCEPT q=11 dtE + curlB                    ratio=1.647e-11
+  ACCEPT q=20 B + dt2B                       ratio=3.833e-17
+  ACCEPT q=20 B + lapB                       ratio=1.022e-16
+  ACCEPT q=20 E + dt2E                       ratio=6.792e-17
+  ACCEPT q=20 E + lapE                       ratio=4.556e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=3.152e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.114e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=4 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.034e-16
+  ACCEPT q=11 dtE + curlB                    ratio=6.071e-11
+  ACCEPT q=20 B + dt2B                       ratio=6.599e-17
+  ACCEPT q=20 B + lapB                       ratio=1.678e-16
+  ACCEPT q=20 E + dt2E                       ratio=1.248e-16
+  ACCEPT q=20 E + lapE                       ratio=6.928e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=1.184e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=1.005e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=5 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.291e-16
+  ACCEPT q=11 dtE + curlB                    ratio=3.148e-11
+  ACCEPT q=20 B + dt2B                       ratio=2.268e-16
+  ACCEPT q=20 B + lapB                       ratio=3.676e-17
+  ACCEPT q=20 E + dt2E                       ratio=7.936e-17
+  ACCEPT q=20 E + lapE                       ratio=7.747e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=1.274e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=1.109e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=6 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=7.957e-17
+  ACCEPT q=11 dtE + curlB                    ratio=2.797e-11
+  ACCEPT q=20 B + dt2B                       ratio=8.178e-17
+  ACCEPT q=20 B + lapB                       ratio=5.130e-17
+  ACCEPT q=20 E + dt2E                       ratio=5.011e-17
+  ACCEPT q=20 E + lapE                       ratio=6.895e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=1.114e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=9.069e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=7 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=5.130e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.201e-11
+  ACCEPT q=20 B + dt2B                       ratio=5.888e-17
+  ACCEPT q=20 B + lapB                       ratio=4.275e-17
+  ACCEPT q=20 E + dt2E                       ratio=6.583e-17
+  ACCEPT q=20 E + lapE                       ratio=4.563e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=8.325e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=6.156e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=8 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=2.335e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.498e-11
+  ACCEPT q=20 B + dt2B                       ratio=1.132e-16
+  ACCEPT q=20 B + lapB                       ratio=1.904e-16
+  ACCEPT q=20 E + dt2E                       ratio=7.331e-17
+  ACCEPT q=20 E + lapE                       ratio=3.007e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=8.157e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=2.706e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=9 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.187e-16
+  ACCEPT q=11 dtE + curlB                    ratio=2.605e-11
+  ACCEPT q=20 B + dt2B                       ratio=6.485e-17
+  ACCEPT q=20 B + lapB                       ratio=4.018e-17
+  ACCEPT q=20 E + dt2E                       ratio=1.469e-16
+  ACCEPT q=20 E + lapE                       ratio=6.283e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=6.764e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=5.212e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=single seed=10 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=5.867e-17
+  ACCEPT q=11 dtE + curlB                    ratio=2.673e-11
+  ACCEPT q=20 B + dt2B                       ratio=1.197e-16
+  ACCEPT q=20 B + lapB                       ratio=1.376e-16
+  ACCEPT q=20 E + dt2E                       ratio=1.878e-16
+  ACCEPT q=20 E + lapE                       ratio=1.239e-16
+  ACCEPT q=38 lapB + dt2B                    ratio=1.851e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=9.538e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+##### out_mixed_comp1.txt  (python judge.py MODE SEED 1.0 ROWMODE, seeds 1..10)
+mode=mixed seed=1 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=9.453e-17
+  ACCEPT q=11 dtE + curlB                    ratio=2.716e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=1.268e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=3.094e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=2 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=5.989e-17
+  ACCEPT q=11 dtE + curlB                    ratio=1.933e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=2.376e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=9.856e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=3 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=5.762e-17
+  ACCEPT q=11 dtE + curlB                    ratio=9.531e-12
+  ACCEPT q=38 lapB + dt2B                    ratio=8.394e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.948e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=4 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.654e-16
+  ACCEPT q=11 dtE + curlB                    ratio=1.385e-10
+  ACCEPT q=38 lapB + dt2B                    ratio=5.547e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.747e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=5 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=3.694e-17
+  ACCEPT q=11 dtE + curlB                    ratio=1.710e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=2.201e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=2.240e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=6 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=8.825e-17
+  ACCEPT q=11 dtE + curlB                    ratio=2.935e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=9.826e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.273e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=7 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=3.458e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.245e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=9.296e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.787e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=8 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.573e-16
+  ACCEPT q=11 dtE + curlB                    ratio=2.177e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=9.219e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.027e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=9 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=4.712e-17
+  ACCEPT q=11 dtE + curlB                    ratio=2.862e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=4.936e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=6.532e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=10 scaleE=1.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=3.550e-16
+  ACCEPT q=11 dtE + curlB                    ratio=1.228e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=1.757e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=3.006e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+##### out_mixed_comp3.txt  (python judge.py MODE SEED 1.0 ROWMODE, seeds 1..10)
+mode=mixed seed=1 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.083e-16
+  ACCEPT q=11 dtE + curlB                    ratio=2.885e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=8.555e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.683e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=2 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.316e-16
+  ACCEPT q=11 dtE + curlB                    ratio=1.985e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=1.106e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=1.620e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=3 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=2.619e-16
+  ACCEPT q=11 dtE + curlB                    ratio=1.401e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=2.828e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=2.474e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=4 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.517e-16
+  ACCEPT q=11 dtE + curlB                    ratio=8.577e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=4.365e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.275e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=5 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=5.619e-17
+  ACCEPT q=11 dtE + curlB                    ratio=1.949e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=1.125e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=8.908e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=6 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=4.304e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.015e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=7.486e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.564e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=7 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=6.864e-17
+  ACCEPT q=11 dtE + curlB                    ratio=3.111e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=1.131e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=1.832e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=8 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.277e-16
+  ACCEPT q=11 dtE + curlB                    ratio=2.196e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=2.627e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=1.461e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=9 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=4.531e-17
+  ACCEPT q=11 dtE + curlB                    ratio=2.769e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=1.210e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=8.395e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+mode=mixed seed=10 scaleE=1.0 rowmode=comp3
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=1.330e-16
+  ACCEPT q=11 dtE + curlB                    ratio=1.377e-11
+  ACCEPT q=38 lapB + dt2B                    ratio=1.374e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=5.303e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+  ACCEPT q= 4 divE                           ratio=0.000e+00
+##### out_single_x100.txt  (python judge.py MODE 2899 100.0 comp1)
+mode=single seed=2899 scaleE=100.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=7.671e-17
+  ACCEPT q=11 dtE + curlB                    ratio=8.484e-12
+  ACCEPT q=20 B + dt2B                       ratio=4.340e-17
+  ACCEPT q=20 B + lapB                       ratio=2.840e-17
+  ACCEPT q=20 E + dt2E                       ratio=1.279e-16
+  ACCEPT q=20 E + lapE                       ratio=8.162e-17
+  ACCEPT q=38 lapB + dt2B                    ratio=8.341e-17
+  ACCEPT q=38 lapE + dt2E                    ratio=1.486e-16
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+##### out_mixed_x100.txt  (python judge.py MODE 2899 100.0 comp1)
+mode=mixed seed=2899 scaleE=100.0 rowmode=comp1
+ vector alphabet (Table 1 costs), q<=40:
+  ACCEPT q=11 dtB + curlE                    ratio=4.977e-17
+  ACCEPT q=11 dtE + curlB                    ratio=2.192e-12
+  ACCEPT q=38 lapB + dt2B                    ratio=1.201e-16
+  ACCEPT q=38 lapE + dt2E                    ratio=9.855e-17
+ scalar alphabet:
+  ACCEPT q= 4 divB                           ratio=0.000e+00
+##### python extra.py
+divE 5-row column norm: median 2.177e-32, min 4.144e-33, max 3.853e-32
+fraction < 1e-30 (zeroed at scale 1): 1.0000
+fraction >= 1e-32 (x100 crosses 1e-30): 0.9590
+divE symbolic 2.63822597554e-33  analytic 2.63822597554e-33  rel diff 6.24e-51
+scaleE=1: divE singleton accepted in 200/200 seeds
+scaleE=100: divE singleton accepted in 5/200 seeds
+##### python extra2.py
+seed 2899 first-5 divE column norm = 1.595491544e-32 ; 1e-30/norm = 62.6766
+lam=    1 divE=0 accepted=True ; curlE+k dtB accepted=True ratio=1.16e-16 k=3.3356410e-09
+lam=   10 divE=0 accepted=True ; curlE+k dtB accepted=True ratio=3.24e-17 k=3.3356410e-08
+lam=   50 divE=0 accepted=True ; curlE+k dtB accepted=True ratio=1.16e-16 k=1.6678205e-07
+lam=   62 divE=0 accepted=True ; curlE+k dtB accepted=True ratio=3.26e-17 k=2.0680974e-07
+lam=   63 divE=0 accepted=False ; curlE+k dtB accepted=True ratio=3.26e-17 k=2.1014538e-07
+lam=  100 divE=0 accepted=False ; curlE+k dtB accepted=True ratio=1.16e-16 k=3.3356410e-07
+lam= 1000 divE=0 accepted=False ; curlE+k dtB accepted=True ratio=1.16e-16 k=3.3356410e-06
+supplement alphabet, single omega=100, seed 2899
+  ACCEPT q=11 dtB + curlE                    ratio=1.422e-16
+  ACCEPT q=11 dtE + curlB                    ratio=3.234e-11
+  ACCEPT q=26 dt2B + lapB                    ratio=6.764e-17
+  ACCEPT q=26 dt2E + lapE                    ratio=5.220e-17
+supplement alphabet, single omega=100, seed 1
+  ACCEPT q=11 dtB + curlE                    ratio=5.887e-17
+  ACCEPT q=11 dtE + curlB                    ratio=7.385e-11
+  ACCEPT q=26 dt2B + lapB                    ratio=6.535e-17
+  ACCEPT q=26 dt2E + lapE                    ratio=6.150e-17
+supplement alphabet, single omega=100, seed 7
+  ACCEPT q=11 dtB + curlE                    ratio=4.207e-17
+  ACCEPT q=11 dtE + curlB                    ratio=5.567e-11
+  ACCEPT q=26 dt2B + lapB                    ratio=2.106e-16
+  ACCEPT q=26 dt2E + lapE                    ratio=2.600e-17
+Table2 phi=0.905 th=0.997  E.th=8.09  B.ph=8.09  |E|/sin=9.632 |B|/sin=9.633
+Table2 phi=2.767 th=2.908  E.th=2.229  B.ph=2.229  |E|/sin=9.63 |B|/sin=9.629
+Table2 phi=4.631 th=0.291  E.th=2.764  B.ph=2.763  |E|/sin=9.633 |B|/sin=9.631
+Table2 phi=5.597 th=3.051  E.th=0.8647  B.ph=0.8648  |E|/sin=9.558 |B|/sin=9.559
+Table2 phi=0.468 th=2.369  E.th=6.722  B.ph=6.722  |E|/sin=9.631 |B|/sin=9.631
+##### python rescale.py
+no threshold crossing: max |r1-r0|/max(r0,1e-16) = 6.38e-01
+threshold crossed in: [('E+lapE', 'single', 0.001, '2.82e-17', '0.00e+00', np.True_), ('E+lapE', 'mixed', 0.001, '8.61e-02', '0.00e+00', np.True_), ('lapE+dt2E', 'single', 0.001, '4.29e-17', '0.00e+00', np.True_), ('lapE+dt2E', 'mixed', 0.001, '2.10e-16', '0.00e+00', np.True_), ('B+lapB', 'single', 0.001, '2.61e-17', '0.00e+00', np.True_), ('B+lapB', 'mixed', 0.001, '6.86e-02', '0.00e+00', np.True_)]
+no crossing, r0>1e-8: max rel change 2.23e-15 ; r0<=1e-8: max abs change 6.38e-17
+##### python extra3.py
+radial component of curl B' = -w**2*z*sqrt(x**2 + y**2 + z**2)*cos(w*(t - sqrt(x**2 + y**2 + z**2)/299792458))/(50*x**4 + 100*x**2*y**2 + 100*x**2*z**2 + 50*y**4 + 100*y**2*z**2 + 50*z**4)
+div B' = 0
+div E  = -w**2*z*cos(w*(t - sqrt(x**2 + y**2 + z**2)/299792458))/(50*(x**2 + y**2 + z**2)**(3/2))
+E + dt2E       coeffs = 1.0, 0.0001
+E + lapE       coeffs = 1.0, 8.98755179e+12
+B + dt2B       coeffs = 1.0, 0.0001
+B + lapB       coeffs = 1.0, 8.98755179e+12
+lapE + dt2E    coeffs = 1.0, -1.11265006e-17
+dt2B + lapB    coeffs = 1.0, -8.98755179e+16
+curlE + dtB    coeffs = 1.0, 3.33564095e-9
+dtE + curlB    coeffs = 1.0, -299792458.0
