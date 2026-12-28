@@ -1,0 +1,48 @@
+analytic: M_q(tau) >= 1e-15 in metres  <=>  tau >= 10^(6 - 30/q) s
+  q= 5.00  tau* =          1 s (m);      0.0001 s (cm)
+  q= 5.25  tau* =      1.931 s (m);   0.0001931 s (cm)
+  q= 5.50  tau* =      3.511 s (m);   0.0003511 s (cm)
+  q= 6.00  tau* =         10 s (m);       0.001 s (cm)
+  q= 8.00  tau* =      177.8 s (m);     0.01778 s (cm)
+  q=10.00  tau* =       1000 s (m);         0.1 s (cm)
+
+deterministic power law, A = 1e-3 m vs 0.1 cm
+ tau_max[s]  first undefined q (m)  #defined(m)  max|zeta-q/2| (m, defined)  #defined(cm)  max|zeta-q/2| (cm)
+         2                  5.25           20                    1.29e-14            40            9.77e-15
+         3                   5.5           21                    1.42e-14            40            1.07e-14
+         4                   5.5           21                    1.07e-14            40            7.11e-15
+         5                  5.75           22                    4.53e-14            40            5.33e-15
+        10                   6.0           23                    2.62e-14            40            3.55e-15
+        30                   6.5           25                    2.04e-14            40            2.66e-15
+       100                   7.5           29                    1.91e-14            40            3.55e-15
+      1000                  9.75           38                    4.35e-14            40            3.55e-15
+
+Brownian ensemble (m, tau_max = 4.0 s): first undefined q = 6.0, #defined = 23, zeta(2) = 1.004, zeta(4) = 2.037
+
+Brownian ensemble (cm, tau_max = 4.0 s): first undefined q = None, #defined = 40, zeta(2) = 1.004, zeta(4) = 2.037
+
+tau in [0.5, 2.2] s, 30 points, metres: valid points per q
+  q= 5.00: m 16/30 zeta=2.500000   cm 30/30 zeta=2.500000
+  q= 5.25: m  3/30 zeta=2.625000   cm 30/30 zeta=2.625000
+  q= 5.50: m  0/30 zeta=nan   cm 30/30 zeta=2.750000
+  q= 6.00: m  0/30 zeta=nan   cm 30/30 zeta=3.000000
+  q=10.00: m  0/30 zeta=nan   cm 30/30 zeta=5.000000
+
+Table A1 bounds as epicentral distance (h = 8.3 km):
+  82.62 km hypo -> 82.2020 km epi, gap 0.4180 km
+  175.66 km hypo -> 175.4638 km epi, gap 0.1962 km
+  d_epi=82203 m: d_hypo=82620.961 m, floor=82620 m, exceeds bound by squares: 158809 m^2
+  d_epi=175464 m: d_hypo=175660.198 m, floor=175660 m, exceeds bound by squares: 69696 m^2
+
+Arias D95 index m/s^2: 1628, cm/s^2: 1628, max diff 1.9e-15
+  |dx|=5 mm in cm: M_1=0.5, M_4=0.0625
+  |dx|=5 mm in mm: M_1=5.0, M_4=625
+
+Eq.18 ensemble, tau in [0.5, 2.2] s, no floor
+  equal H=0.5, r=10,100,400: q=0.25:0.1250  q=1:0.5000  q=2:1.0000  q=5:2.5000  q=10:5.0000
+  near H=0.8 r=10, far H=0.2 r=100: q=0.25:0.1462  q=1:0.7460  q=2:1.5878  q=5:4.0000  q=10:8.0000
+  near H=0.2 r=10, far H=0.8 r=100: q=0.25:0.1043  q=1:0.2569  q=2:0.4136  q=5:1.0001  q=10:2.0000
+  site x4 at 100 km vs 25 km, q=1: 0.630940367377 0.630940367377 diff 0.0e+00
+  site x4 at 100 km vs 25 km, q=2: 1.434061000399 1.434061000399 diff 0.0e+00
+  site x4 at 100 km vs 25 km, q=5: 3.957666554084 3.957666554084 diff 0.0e+00
+  site x4 at 100 km vs 25 km, q=10: 7.997412484229 7.997412484229 diff 0.0e+00
