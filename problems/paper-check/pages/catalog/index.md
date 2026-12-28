@@ -99,4 +99,4 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 |---|---:|---:|---:|
 | [Oscillators](oscillator.md) | 191 | 10 | [5](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
-| [Bifurcations](bifurcation.md) | 270 | 9 | [7](bifurcation.md#pending) |
+| [Bifurcations](bifurcation.md) | 270 | 9 | [6](bifurcation.md#pending) |

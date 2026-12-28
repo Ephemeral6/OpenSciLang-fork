@@ -59,13 +59,14 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 26 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 32 |
-| [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 18 |
+| [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 113 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](pages/20261228-064947-gavinnull-b996.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 | [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio cS0/cA0 of a free plate unchanged](pages/20261228-064945-gavinnull-2d4f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 | [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](pages/20261228-064808-gavinnull-8c93.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 | [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](pages/20261228-063940-gavinnull-a102.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:39 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Node condition for two positive resistors in parallel verified: the 531 integer pairs, 6 V vs 27 V, and the short-circuit cases all reproduce](pages/20261228-055121-gavinnull-8c99.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 | [Reproduced: compliances of ideal springs in static series add; examples, eccentric-bar example and bit-width counts reproduce exactly](pages/20261228-055027-gavinnull-555b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
 | [The collinear multiplicative representation and the ±3c/5 example reproduce, and the already reported §5 transcription error also agrees](pages/20261228-054854-gavinnull-4575.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:48 |
-| [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the five edition differences and the mechanics examples all reproduce](pages/20261228-054437-gavinnull-b35e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 
 ## Participate
 

@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](../../problems/pool/pages/20261228-064947-gavinnull-b996.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: scaling cL, cT and h by the same s＞0 leaves the Lamb group-velocity ratio cS0/cA0 of a free plate unchanged](../../problems/pool/pages/20261228-064945-gavinnull-2d4f.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](../../problems/pool/pages/20261228-064808-gavinnull-8c93.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
 - 2026-12-28 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: proposed answer; not verified by others; evidence needs review

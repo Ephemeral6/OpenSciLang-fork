@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:04 UTC
+**verified, results agree** · Ephemeral6 · 12-19 09:04 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bifurcation-faa6b734d74a/period2-closed-form.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 取 h = 2、K = 9/4，分数阶
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-6bd8b8ec7dec/original.json), 20 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](20261228-064947-gavinnull-b996.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 
 ## Participate
 

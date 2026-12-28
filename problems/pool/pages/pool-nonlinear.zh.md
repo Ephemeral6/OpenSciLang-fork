@@ -21,7 +21,7 @@
 | [A New Simple Chaotic System with One Nonlinear Term](https://doi.org/10.3390/math10224374) | [四维混沌系统的李雅普诺夫指数与方程是否相容](legacy-201c741d93f3.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [A saddle-node bifurcation may be causing the AMOC collapse in the Community Earth System Model](https://doi.org/10.5194/esd-16-2063-2025) | [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](legacy-8c016782657e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Approximate Analytic Frequency of Strong Nonlinear Oscillator](https://doi.org/10.3390/math12193040) | [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](legacy-02e6ececd765.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
-| [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231) | [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](legacy-6bd8b8ec7dec.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231) | [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](legacy-6bd8b8ec7dec.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000) | [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](legacy-ad25293dd0c8.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b) | [200 个振子的算例复得理论集体角频率 17/16](legacy-b8ab4a9460c8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Dominant Attractor in Coupled Non-Identical Chaotic Systems](https://doi.org/10.3390/e24121807) | [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](legacy-da7c4cdd94ab.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -51,6 +51,7 @@
 | [复核一致：旋摆 A = 1/2 的 Jacobi cn 闭式解精确成立，m = 21/85](20261227-023141-ephemeral6-ff09.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:31 |
 | [复核一致：车削 f=0.18 提速后 Ra 反序，0.22 保序，表 4 用两位小数振幅](20261227-024345-ephemeral6-91fe.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 | [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T_z=T_1/ω](20261228-063244-gavinnull-4127.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
+| [复核成立：h = 2、K = 9/4 时 2 周期解为 1/3 和 2/3，与 α 无关](20261228-064947-gavinnull-b996.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
 
 ## 参与
 
