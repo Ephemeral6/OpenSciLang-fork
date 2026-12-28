@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 44 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 45 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 12 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [The numbers of all three collinear velocity-addition counterexamples reproduce](../problems/pool/pages/20261228-054429-gavinnull-7b44.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](../problems/pool/pages/20261228-054231-gavinnull-d9ea.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduction agrees: all four premise-failure examples reproduce; examples 1 and 2 are K = S ≠ P, examples 3 and 4 lie outside the domain](../problems/pool/pages/20261228-054155-gavinnull-a244.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: the four lemma line numbers, the absence of a multiplication bound in auto and the contract results for the 9 variants all reproduce; no build](../problems/pool/pages/20261228-053643-gavinnull-f48d.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](../problems/pool/pages/20261228-053603-gavinnull-3843.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Verification agrees: u16 product wrap first fails at 129 A, 254 Ω, 255 Ω; the other three variants also reproduce](../problems/pool/pages/20261228-053405-gavinnull-663e.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (383)
+## How I helped others (384)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [The numbers of all three collinear velocity-addition counterexamples reproduce](../problems/pool/pages/20261228-054429-gavinnull-7b44.md) | verification (results agree) | [Numerical tests of extended collinear velocity addition](../problems/pool/pages/legacy-277711e6b5e0.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: the series contract, proof-file state, upstream lemma lines and the …](../problems/pool/pages/20261228-054231-gavinnull-d9ea.md) | verification (results agree) | [Static checks of a series calculation and an incomplete build](../problems/pool/pages/legacy-4ebd57b9ede2.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduction agrees: all four premise-failure examples reproduce; examples 1 and 2 are K …](../problems/pool/pages/20261228-054155-gavinnull-a244.md) | verification (results agree) | [Failure of two kinds of physical premise in the voltage model](../problems/pool/pages/legacy-bf91c0143051.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: the four lemma line numbers, the absence of a multiplication bound i…](../problems/pool/pages/20261228-053643-gavinnull-f48d.md) | verification (results agree) | [Checking the proof conditions of the series model against upstream source code](../problems/pool/pages/legacy-7069c9e29926.md) |
 | [Ephemeral6](ephemeral6.md) | [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](../problems/pool/pages/20261228-053603-gavinnull-3843.md) | verification (results agree) | [Limits of the constant-resistance assumption under self-heating](../problems/pool/pages/legacy-a50e6de5a43f.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification agrees: u16 product wrap first fails at 129 A, 254 Ω, 255 Ω; the other three…](../problems/pool/pages/20261228-053405-gavinnull-663e.md) | verification (results agree) | [Inputs at which the voltage drop product first wraps around in 16-bit integers](../problems/pool/pages/legacy-0451dc201f71.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -441,3 +441,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification agrees: the four lemma line numbers, the absence of a multiplication bound in auto and the contract results for the 9 variants all reproduce; no build](../problems/pool/pages/20261228-053643-gavinnull-f48d.md) (Verification: results agree; not verified by others)
 - [Reproduction agrees: all four premise-failure examples reproduce; examples 1 and 2 are K = S ≠ P, examples 3 and 4 lie outside the domain](../problems/pool/pages/20261228-054155-gavinnull-a244.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](../problems/pool/pages/20261228-054231-gavinnull-d9ea.md) (Verification: results agree; not verified by others)
+- [The numbers of all three collinear velocity-addition counterexamples reproduce](../problems/pool/pages/20261228-054429-gavinnull-7b44.md) (Verification: results agree; not verified by others)

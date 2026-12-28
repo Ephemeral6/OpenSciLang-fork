@@ -687,7 +687,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35830,5 +35830,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-054231-gavinnull-d9ea.md"
+ },
+ {
+  "id": "20261228-054429-gavinnull-7b44",
+  "problem": "pool",
+  "title": "三个共线速度合成反例的数值全部复现",
+  "titles": {
+   "en": "The numbers of all three collinear velocity-addition counterexamples reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-054429",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-277711e6b5e0",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_velocity.py",
+   "check_velocity_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-054429-gavinnull-7b44.md"
  }
 ]
