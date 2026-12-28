@@ -1,0 +1,58 @@
+C1 (u0+u1)/(A exp(-x^2/l^2)) = -2*kappa + 1 + 4*kappa*x**2/ell**2
+C1 dh/ds = -(4*kappa*s - 6*kappa + 1)*exp(-s) ; stationary s* = [(6*kappa - 1)/(4*kappa)]
+C1 h(0) = 1 - 2*kappa ; h(s*) = 4*kappa*exp((1 - 6*kappa)/(4*kappa)) ; lim s->oo = 0
+C1 kappa=    0: grid min=4.50617963592e-1564  predicted inf=               0  negative=False
+C1 kappa=  0.1: grid min=6.49250361944e-1561  predicted inf=               0  negative=False
+C1 kappa=  1/6: grid min=1.0817835246e-1560  predicted inf=               0  negative=False
+C1 kappa=  0.3: grid min=1.9468498499e-1560  predicted inf=               0  negative=False
+C1 kappa= 0.49: grid min=3.17956936347e-1560  predicted inf=               0  negative=False
+C1 kappa=  0.5: grid min=             0.0  predicted inf=             0.0  negative=False
+C1 kappa= 0.51: grid min=          -0.026  predicted inf=          -0.026  negative=True
+C1 kappa= 0.75: grid min=           -0.65  predicted inf=           -0.65  negative=True
+C1 kappa=    2: grid min=            -3.9  predicted inf=            -3.9  negative=True
+C1 kappa=3/4 symbolic value at x=0: -A/2
+C2 int_R u1 dx = 0
+C2 shifted Gaussian (A=l=1, x0=1): int_0^oo f'' dx = -2*exp(-1) = -0.735758882343 ; f'(0) = 2*exp(-1) = 0.735758882343
+C3 f^(2n)(0) check n=0..5: [1, -2, 12, -120, 1680, -30240] vs [1, -2, 12, -120, 1680, -30240]
+C3 alpha=1 t=0.2: |term_100|=1.14784e-11 |term_1000|=2.19461e-99 sum|terms| to n=4000=2.236068 sum=0.7453559925 closed form 1/sqrt(1+4t)=0.7453559925
+C3 alpha=1 t=0.25: |term_100|=0.0563485 |term_1000|=0.017839 sum|terms| to n=4000=71.371655 sum=0.707106781187 closed form 1/sqrt(1+4t)=0.707106781187
+C3 alpha=1 t=0.3: |term_100|=4.66667e+6 |term_1000|=2.7078e+77 sum|terms| to n=4000=2.8430784e+315 sum=n/a closed form 1/sqrt(1+4t)=0.674199862463
+C3 alpha=0.5 t=0.01: |term_n| n=10,50,200,1000: ['0.5587', '1.9783e+18', '8.7001e+135', '6.7546e+1033']
+C3 alpha=0.5 t=0.1: |term_n| n=10,50,200,1000: ['55870.0', '1.9783e+43', '8.7001e+235', '6.7546e+1533']
+C3 alpha=0.9 t=0.01: |term_n| n=10,50,200,1000: ['1.8476e-12', '2.5652e-53', '4.0416e-196', '1.2205e-902']
+C3 alpha=0.9 t=0.1: |term_n| n=10,50,200,1000: ['0.0018476', '2.5652e-8', '4.0416e-16', '0.012205']
+C3 alpha=0.5 t=0.01: asymptotic ratio=1 near n~3.125; log10|term_n| at n=1e3,1e6,1e9,1e12,1e16,1e20,1e24: ['1033.83', '2.53542e+6', '4.03543e+9', '5.53543e+12', '7.53543e+16', '9.53543e+20', '1.15354e+25']
+C3 alpha=0.9 t=0.01: asymptotic ratio=1 near n~3.695e+11; log10|term_n| at n=1e3,1e6,1e9,1e12,1e16,1e20,1e24: ['-901.913', '-600191.0', '-3.00188e+8', '-1.87715e+8', '3.99812e+15', '7.99812e+19', '1.19981e+24']
+C3 alpha=0.9 t=0.001: asymptotic ratio=1 near n~3.695e+20; log10|term_n| at n=1e3,1e6,1e9,1e12,1e16,1e20,1e24: ['-1801.91', '-1.50019e+6', '-1.20019e+9', '-9.00188e+11', '-5.00188e+15', '-1.00188e+19', '2.99812e+23']
+S-thresholds Gamma(1+a)/2 for a=0.5,0.75,1: ['0.4431135', '0.4595313', '0.5']
+S-D1 grid edge s=20, A=1: kappa=0 -> 2.061e-9 ; kappa=1/4 -> 4.225e-8
+S-A E_1(t) - exp(t) = 0
+S-A x=0 t=0.1: Eq25=0.105170918075648 Eq28=0.105170918075648
+S-A x=0.4 t=0.1: Eq25=0.648721270700128 Eq28=0.648721270700128
+S-A x=1 t=0.5: Eq25=3.48168907033806 Eq28=3.48168907033806
+S-A x=2 t=1: Eq25=19.0855369231877 Eq28=19.0855369231877
+S-B x=0: uexact=0.10517092 u0..u2=0.105 err=0.0001709 | u0..u3=0.10516667 err=4.251e-6
+S-B x=0.1: uexact=0.22140276 u0..u2=0.22121386 err=0.0001889 | u0..u3=0.22139806 err=4.699e-6
+S-B x=0.2: uexact=0.34985881 u0..u2=0.34965005 err=0.0002088 | u0..u3=0.34985361 err=5.193e-6
+S-B x=0.3: uexact=0.4918247 u0..u2=0.49159398 err=0.0002307 | u0..u3=0.49181896 err=5.739e-6
+S-B x=0.4: uexact=0.64872127 u0..u2=0.64846629 err=0.000255 | u0..u3=0.64871493 err=6.342e-6
+S-E logistic Taylor: [1/2, 1/4, 0, -1/48, 0, 1/480]
+S-E Eq(43)  Taylor: [1/2, 1/4, 1/8, 1/48, 1/96, 1/480]
+S-E logistic ODE residual: 0
+S-E t=0.1: Eq43=0.526272 logistic=0.524979
+S-E t=1: Eq43=0.908737 logistic=0.731059
+S-E t=3: Eq43=4.708884 logistic=0.952574
+S-E t=5: Eq43=34.749123 logistic=0.993307
+S-E Eq(42) t^3 coefficient at alpha=1: 1/12 (Eq 43 prints 1/48)
+S-E p^1 coefficient of u(1-u) with u=1/2+p*u1: 0 ; Eq (37) uses u1(1-u1)
+S-F w=0.4: Theta0+Theta1 = 3.2000 vs initial 2
+S-F w=0.8: Theta0+Theta1 = 2.4000 vs initial 2
+S-F w=1: Theta0+Theta1 = 2.0000 vs initial 2
+S-D3 alpha=0.5 tau=0.01: ['k=10:-10.2528', 'k=100:-47.5562', 'k=1000:33.8296', 'k=10000:5352.18', 'k=1000000:1.53542e+6']
+S-D3 alpha=0.9 tau=0.2: ['k=10:-0.723101', 'k=100:8.85795', 'k=1000:199.117', 'k=10000:3006.2', 'k=1000000:500839.0']
+S-D3 alpha=1.0 tau=0.2: ['k=10:-1.7231', 'k=100:-10.9401', 'k=1000:-98.6586', 'k=10000:-971.349', 'k=1000000:-96913.3']
+S-D3 alpha=1 t=1/5: S40=0.745361 exact=0.745356
+S-D3 alpha=1 t=3/10: S40=71.564 exact=0.674200
+C4 rho-Laplace alpha=0.5 rho=1.0 s=1.3000000000000000444: quad=0.674660014851561 s^(-1-alpha)=0.674660014851561
+C4 rho-Laplace alpha=0.69999999999999995559 rho=0.5999999999999999778 s=2.0: quad=0.307786103336229 s^(-1-alpha)=0.307786103336229
+C4 rho-Laplace alpha=0.2999999999999999889 rho=1.5 s=0.80000000000000004441: quad=1.33654324998898 s^(-1-alpha)=1.33654324998898
