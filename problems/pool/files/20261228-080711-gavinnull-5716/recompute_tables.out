@@ -1,0 +1,14 @@
+Re_lambda^2 from u'*lambda/nu: 20*k**2/(3*epsilon*nu)
+Re_lambda^2 from 2k sqrt(5/(3 nu eps)): 20*k**2/(3*epsilon*nu)
+lambda(15 nu u'^2/eps) - lambda(Eq.32): 0
+prefactor 4*5/3 = 20/3
+
+Table I recomputation
+DNS: eta=0.02426 (printed 0.024), tau_eta=0.04204 (0.042), lambda=0.39953 (0.399), Re=70.019 (70), L11/T11=2.4597 vs u'=2.4536
+ODT: eta=0.02429 (printed 0.024), tau_eta=0.04215 (0.042), lambda=0.39689 (0.397), Re=68.922 (68.9), L11/T11=2.4354 vs u'=2.4312
+
+Table II recomputation (tau_eta from DNS row unrounded and printed 0.042)
+ [unrounded] St=1.0: tau_p=0.0420 (0.042), dp/eta=0.1500 (0.15), m_p=2.0189e-05 [9pi sqrt2 form 2.0189e-05] (2e-05), n_p=19813.1 (19844)
+ [unrounded] St=5.0: tau_p=0.2102 (0.21), dp/eta=0.3354 (0.34), m_p=2.2572e-04 [9pi sqrt2 form 2.2572e-04] (0.00022), n_p=1772.1 (1818)
+ [printed] St=1.0: tau_p=0.0420 (0.042), dp/eta=0.1499 (0.15), m_p=2.0157e-05 [9pi sqrt2 form 2.0157e-05] (2e-05), n_p=19844.1 (19844)
+ [printed] St=5.0: tau_p=0.2100 (0.21), dp/eta=0.3352 (0.34), m_p=2.2536e-04 [9pi sqrt2 form 2.2536e-04] (0.00022), n_p=1774.9 (1818)
