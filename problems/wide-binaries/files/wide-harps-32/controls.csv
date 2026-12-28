@@ -1,0 +1,5 @@
+test,measured,target
+gaussian_product,0.028,0.028
+wrong_mixture,0.0142857266458,0.028
+gaussian_difference,0.2,0.2
+probability,0.0227503569104,0.0227501319482
