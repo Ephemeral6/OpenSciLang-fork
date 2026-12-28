@@ -1,0 +1,58 @@
+tok gap1-3 first: total=128 uncertain_spans=24 no_animal=23 lines=24 distinct_texts=24 positions_per_span=31 positions_per_hui=31
+    H15132 □𭆲□ | □卜□□叀□𭆲□用
+    H15378 □ | □叀□用
+    H15385 翌庚□ | □巳卜𤴨叀翌庚□用庚□允用
+    H15446 □□ | □子卜叀□□用□牛𠬝□晦
+    H15733 [ap74o]殷 | 叀[ap74o]殷用
+    H25632 祼[gx21n] | 貞叀祼[gx21n]用
+    H30398 □□ | 叀□□用王□佑
+    H30693 龢[unan8] | 眞叀龢[unan8]用
+    H30695 [vtg60] | 叀[vtg60]用大吉
+    H30841 三□ | 叀三□用
+    H31037 □[e33qe]□ | 叀□[e33qe]□用
+    H32934 [ptbmx]弘 | 丙寅貞行叀[ptbmx]弘用若
+    H35848 □茲 | 癸巳卜貞□叀□茲用
+    HD179 [yhwcw]祝 | 甲辰卜歲莧友祖甲彘叀[yhwcw]祝用
+    HD198 [nnkv7] | 中叀[nnkv7]用
+    HD198 [7b9lf]□ | 壬辰卜[yhwcw]𱀵宜叀[7b9lf]□用
+    HD203 巳[sjo5w]圭 | 丙卜叀巳[sjo5w]圭用眔聯爯丁用
+    HD237 □豕不 | 乙卯卜叀□豕不用
+    HD267 [yhwcw]祝 | 戊申卜叀[yhwcw]祝用
+    HD34 □不 | 辛卯卜巳𱀵宜叀□不用
+    HD372 巳[1vtfw] | 乙酉卜叀巳[1vtfw]用
+    HD372 [yhwcw]□不 | 乙酉卜叀[yhwcw]□不用
+    HD391 [yhwcw]舞不 | 丁丑卜叀[yhwcw]舞不用
+    HD416 [yhwcw]畫 | 庚寅卜[yhwcw]弜往祼叀[yhwcw]畫用
+tok gap1-3 all: total=128 uncertain_spans=24 no_animal=23 lines=24 distinct_texts=24 positions_per_span=31 positions_per_hui=31
+tok gap1-4 first: total=142 uncertain_spans=26 no_animal=25 lines=26 distinct_texts=26 positions_per_span=33 positions_per_hui=33
+    H15132 □𭆲□ | □卜□□叀□𭆲□用
+    H15378 □ | □叀□用
+    H15385 翌庚□ | □巳卜𤴨叀翌庚□用庚□允用
+    H15446 □□ | □子卜叀□□用□牛𠬝□晦
+    H15733 [ap74o]殷 | 叀[ap74o]殷用
+    H25632 祼[gx21n] | 貞叀祼[gx21n]用
+    H30398 □□ | 叀□□用王□佑
+    H30693 龢[unan8] | 眞叀龢[unan8]用
+    H30695 [vtg60] | 叀[vtg60]用大吉
+    H30841 三□ | 叀三□用
+    H31037 □[e33qe]□ | 叀□[e33qe]□用
+    H32934 [ptbmx]弘 | 丙寅貞行叀[ptbmx]弘用若
+    H35848 □茲 | 癸巳卜貞□叀□茲用
+    HD179 [yhwcw]祝 | 甲辰卜歲莧友祖甲彘叀[yhwcw]祝用
+    HD198 [nnkv7] | 中叀[nnkv7]用
+    HD198 [nnkv7]于左佑 | 壬辰卜巳亦𱀵宜叀[nnkv7]于左佑用
+    HD198 [7b9lf]□ | 壬辰卜[yhwcw]𱀵宜叀[7b9lf]□用
+    HD198 [i1xcc]肇丁不 | 癸巳叀[i1xcc]肇丁不用
+    HD203 巳[sjo5w]圭 | 丙卜叀巳[sjo5w]圭用眔聯爯丁用
+    HD237 □豕不 | 乙卯卜叀□豕不用
+    HD267 [yhwcw]祝 | 戊申卜叀[yhwcw]祝用
+    HD34 □不 | 辛卯卜巳𱀵宜叀□不用
+    HD372 巳[1vtfw] | 乙酉卜叀巳[1vtfw]用
+    HD372 [yhwcw]□不 | 乙酉卜叀[yhwcw]□不用
+    HD391 [yhwcw]舞不 | 丁丑卜叀[yhwcw]舞不用
+    HD416 [yhwcw]畫 | 庚寅卜[yhwcw]弜往祼叀[yhwcw]畫用
+tok gap1-4 all: total=144 uncertain_spans=26 no_animal=25 lines=26 distinct_texts=26 positions_per_span=33 positions_per_hui=33
+chr gap1-3 first: total=127 uncertain_spans=24 no_animal=23 lines=24 distinct_texts=24 positions_per_span=31 positions_per_hui=31
+chr gap1-3 all: total=127 uncertain_spans=24 no_animal=23 lines=24 distinct_texts=24 positions_per_span=31 positions_per_hui=31
+chr gap1-4 first: total=140 uncertain_spans=26 no_animal=25 lines=26 distinct_texts=26 positions_per_span=33 positions_per_hui=33
+chr gap1-4 all: total=142 uncertain_spans=26 no_animal=25 lines=26 distinct_texts=26 positions_per_span=33 positions_per_hui=33
