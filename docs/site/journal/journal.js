@@ -1013,6 +1013,7 @@ async function start() {
     return `<article class="read">${md(r.body, r)}${r.files.length ? `<h2>附件（${r.files.length}）</h2><p class="small">附件由投稿者提供，打开程序前请先核查内容。</p><div class="group">${r.files.map((file) => ex(src + `problems/${r.problem}/files/${r.id}/` + file.split('/').map(encodeURIComponent).join('/'), ESC(file), 'inline')).join('')}</div>` : ''}</article>`;
   }
   function verdict(r) {
+    if (r.answer) return '提交解答';
     if (r.result === 'holds' && r.coverage === 'partial') return '部分核验，已核内容一致';
     return { holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本',
       inconclusive: '无法判定' }[r.result] || '相关记录';
@@ -1022,10 +1023,13 @@ async function start() {
     const orig = map.get(r.about);
     if (!orig) return record(r);
     const result = verdict(r);
-    main.innerHTML = `<div class="wrap page">${crumb('研究记录', '#library')}<div class="paperHead"><h1 class="pageTitle">原记录与复核对照</h1>${bookmark(r)}</div>
- <div class="panel wash" style="margin-bottom:24px"><div class="group"><b>复核结论</b><span class="subject">${ESC(result)}</span>${by(r)}</div><p style="margin:10px 0 0">${ESC(r.scope || '核对范围见复核记录的研究过程和依据。')}</p></div>
+    const update = r.result === 'replaces';
+    const heading = r.answer ? '问题与解答对照' : update ? '版本对照' : '原记录与复核对照';
+    const label = r.answer ? '解答' : update ? '更新版本' : '复核记录';
+    main.innerHTML = `<div class="wrap page">${crumb('研究记录', '#library')}<div class="paperHead"><h1 class="pageTitle">${heading}</h1>${bookmark(r)}</div>
+ <div class="panel wash" style="margin-bottom:24px"><div class="group"><b>${r.answer || update ? '关系' : '复核结论'}</b><span class="subject">${ESC(result)}</span>${by(r)}</div><p style="margin:10px 0 0">${ESC(r.scope || (r.answer || update ? '' : '核对范围见复核记录的研究过程和依据。'))}</p></div>
  <div class="tabs" id="compareFilters"><button class="active" data-part="all">全文</button><button data-part="method">研究过程</button><button data-part="evidence">依据</button><button data-part="limits">不确定之处</button></div>
- <div class="compare">${[orig, r].map((item, i) => `<article class="panel"><div class="cardFoot" style="padding-top:0"><span class="subject">${i ? '复核记录' : '原记录'}</span>${go(link(item), '单独阅读')}</div><h2 style="margin:12px 0">${ESC(item.title)}</h2>${meta(item)}<div class="part">${readItem(item)}</div></article>`).join('')}</div></div>`;
+ <div class="compare">${[orig, r].map((item, i) => `<article class="panel"><div class="cardFoot" style="padding-top:0"><span class="subject">${i ? label : r.answer ? '问题' : '原记录'}</span>${go(link(item), '单独阅读')}</div><h2 style="margin:12px 0">${ESC(item.title)}</h2>${meta(item)}<div class="part">${readItem(item)}</div></article>`).join('')}</div></div>`;
     const patterns = {
       method: /研究过程|做了什么|method/i,
       evidence: /依据|evidence/i,
@@ -1056,7 +1060,7 @@ async function start() {
     );
   }
   function checkSummary(r) {
-    if (!r.coverage) return '';
+    if (!r.coverage && !r.reported_result) return '';
     return `<section class="panel wash"><strong>复核结论　${ESC(verdict(r))}</strong>
       <p class="small" style="margin-top:8px;overflow-wrap:anywhere">${ESC(r.scope)}</p></section>`;
   }

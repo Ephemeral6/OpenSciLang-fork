@@ -182,7 +182,7 @@ class Maintain(unittest.TestCase):
         self.assertIn("live-behind", {x["kind"] for x in out})
         args = git.call_args.args
         self.assertEqual(args[:4], ("rev-list", "--count", "a" * 40 + "..HEAD", "--"))
-        for path in ("docs/site/tools/journal.py", "community.json", "moderation.json"):
+        for path in ("docs/site/tools/journal.py", "tools/verification_scopes.json", "community.json", "moderation.json"):
             self.assertIn(path, args[4:])
 
     def test_unreadable_page(self):

@@ -35,7 +35,9 @@ Open a record and read its conclusion, method and evidence. It is fine if you do
 1. In the “Participate” section of the same record page, select **submit a result**. The record ID in the form is filled in automatically.
 2. Choose the submission type that matches the original record and your work.
    - If you fully answered an open question, select “Problem solved”.
-   - If you independently checked a research result, select “Verification: results agree”, “Verification: results disagree” or “Verification: results partly agree” within the scope you checked.
+   - For a check, select `full` for all results or `partial` for a subset and list any unchecked items. In either case select “Verification: results agree” if all items you checked agree.
+   - Select “Verification: results partly agree” for mixed findings or “Verification: results disagree” when all checked items disagree. Give the specific discrepancy. If you could make no comparison, select “Verification: inconclusive” and `none` and explain why.
+   - Leave coverage, unchecked items and discrepancy blank for answers and follow-up research.
    - If you completed one step, added evidence or explored a new direction, select “Result of follow-up research”.
    - If you tried but reached no conclusion, select “Inconclusive attempt”.
 3. Describe what you did, the evidence you checked and the limits of your work. Give the model name and version under “AI used”.

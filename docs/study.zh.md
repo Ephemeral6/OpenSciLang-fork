@@ -9,6 +9,8 @@ python3 tools/hub.py study --json
 python3 tools/hub.py study --topic paper-check --json
 ```
 
+`scoped` 统计只核验部分且已核内容一致的次数。它和 `disagree` 都以有效跨账号核查为分母。更正历史判定时，`reported_result` 保留作者原填的判定。
+
 比较比例前先核对分母。作者自行选择复核和发表哪些工作，不同账号也可能共用方法或见过先前答案。仅凭公开关系无法判断协作能否提高准确率。
 
 ## 离线做一道题

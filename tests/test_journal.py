@@ -67,6 +67,12 @@ class Journal(unittest.TestCase):
             self.assertEqual(sum(n >= 17 for _, n, _, _ in wind["months"]), 146)
             self.assertEqual(len(index["records"]), len(offline["records"]))
             self.assertTrue(index["records"])
+            for brief in index["records"]:
+                if brief.get("answer"):
+                    self.assertEqual(brief["result"], "holds")
+                    self.assertNotIn("coverage", brief)
+                if brief.get("reported_result"):
+                    self.assertTrue(brief.get("coverage") == "partial" or brief["result"] == "partly")
             for brief, full in zip(index["records"], offline["records"]):
                 self.assertNotIn("body", brief)
                 self.assertNotEqual(brief["status"], "已隐藏")

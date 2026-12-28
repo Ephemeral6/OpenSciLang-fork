@@ -374,7 +374,7 @@ def cmd_look(a):
         given = w.entries[w.latest(top)] if where else None
         if given and (not given.claim or given.gone or w.closed(given.id, today)):
             given = None
-        answers = lambda x: any(r.author == me for r in w.replies.get(x.id, []))
+        answers = lambda x: w.reviewed_by(x.id, me)
         changed = pick([x for x in live if w.shaken_at(x.id) and not answers(x)], lambda x: -w.leaning(x.id), seed, "c")
         fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) in (UNVERIFIED, PARTIAL) and not answers(x) and x is not given], lambda x: (-w.leaning(x.id), x.get("kind") in ("提案", "未得到结论")), seed, "r")
         # 等待验证的解答优先，验证后问题才标为已解决
