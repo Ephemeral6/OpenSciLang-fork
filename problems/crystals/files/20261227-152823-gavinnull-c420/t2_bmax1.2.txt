@@ -1,0 +1,14 @@
+Theorem 2 search, ratio<=1.1 : patterns 28
+  min E_opt(orig)-E_opt(alt) (1e-6) 1.840832e-02 n=5 eps=(1, -1, 1, -1, -1) x=[np.float64(1.2), np.float64(0.0), np.float64(0.05759), np.float64(0.0), np.float64(1.0), np.float64(1.0)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 1.842016e-02 n=5 eps=(1, 1, -1, 1, -1) x=[np.float64(1.2), np.float64(1.0), np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 2.995956e-02 n=6 eps=(1, 1, -1, 1, 1, -1) x=[np.float64(1.2), np.float64(1.0), np.float64(1.0), np.float64(0.7534), np.float64(1.0), np.float64(1.0), np.float64(0.55327)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 3.021198e-02 n=3 eps=(1, -1, -1) x=[np.float64(1.2), np.float64(0.15753), np.float64(1.0), np.float64(1.0)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 3.029987e-02 n=3 eps=(1, 1, -1) x=[np.float64(1.2), np.float64(1.0), np.float64(1.0), np.float64(0.0)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 3.029987e-02 n=6 eps=(1, -1, -1, 1, -1, -1) x=[np.float64(1.2), np.float64(0.0), np.float64(1.0), np.float64(1.0), np.float64(0.0), np.float64(1.0), np.float64(1.0)]
+Theorem 2 search, EXPLORATORY ratio<=2 : patterns 28
+  min E_opt(orig)-E_opt(alt) (1e-6) -4.440892e-10 n=4 eps=(1, 1, 1, -1) x=[np.float64(1.2), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(0.46667)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 0.000000e+00 n=3 eps=(1, -1, -1) x=[np.float64(1.2), np.float64(0.0), np.float64(1.0), np.float64(1.0)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 0.000000e+00 n=3 eps=(1, 1, -1) x=[np.float64(1.2), np.float64(1.0), np.float64(1.0), np.float64(0.0)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 0.000000e+00 n=3 eps=(1, 1, 1) x=[np.float64(1.2), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 0.000000e+00 n=4 eps=(1, -1, -1, -1) x=[np.float64(1.19999), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+  min E_opt(orig)-E_opt(alt) (1e-6) 0.000000e+00 n=4 eps=(1, 1, -1, -1) x=[np.float64(1.19999), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
