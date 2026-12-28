@@ -1,0 +1,15 @@
+series compliance c_eq = (k1 + k2)/(k1*k2) ; equals 1/k1+1/k2: True
+force in spring1 = F ; spring2 = F
+parallel compliance = 1/(k1 + k2) ; equals 1/k1+1/k2: False
+(k1+k2)^2/(k1k2) - 4 = (k1 - k2)**2/(k1*k2)
+ex1: c_eq(mm/N) 7 k_eq 1000/7 142.85714285714286 x 70 x1 50 x2 20
+ex1 energy J: total 7/20 sum 7/20
+ex1 parallel: k 700 x 100/7 14.285714285714286 F1 20/7 F2 50/7 sum 10 ratio xpar/xs 10/49
+ex2: c_eq(mm/N) 14 k_eq 500/7 x 140 wrong x 200/7 ratio 10/49 F*(k1+k2) 3500
+u8 fits: 100,250 -> True ; 500 fits u8: False ; 350<=65535: True
+bar a=1/2: (Fraction(5, 1), Fraction(5, 1), Fraction(25, 1), Fraction(10, 1), Fraction(35, 2))
+bar a=k2/(k1+k2)= 5/7 (Fraction(20, 7), Fraction(50, 7), Fraction(100, 7), Fraction(100, 7), Fraction(100, 7))
+pairs 65025 non-integer series stiffness 64494
+max u8 compliance sum 510 bits 9 max stretch 130050 >u16 True <u32 True
+k|1000 in 1..255: 14 [1, 2, 4, 5, 8, 10, 20, 25, 40, 50, 100, 125, 200, 250] ; with 1<=c<=255: 12 ; excluded [1, 2]
+min ratio on grid 4
