@@ -109,6 +109,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Check holds: the 12 TCP flat foams are indeed strict local minima in the full flat equal-volume class of fixed combinatorics (numerical)](20261227-113129-gavinnull-1f55.md)
 - [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](20261227-120149-gavinnull-343b.md)
 - [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](20261228-114457-gavinnull-0798.md)
+- [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](20261228-122015-uknownperson-55c4.md)
 
 ## Participate
 

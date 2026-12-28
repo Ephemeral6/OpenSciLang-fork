@@ -128,6 +128,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved)](20261227-032423-gavinnull-1c0f.md)
 - [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric](20261227-035100-gavinnull-bc6a.md)
 - [Confirmed: the flat optima of Z, σ, C14 and C36 are not periodic power diagrams, but each is an equal-volume power diagram under a uniaxial map](20261227-093827-gavinnull-e643.md)
+- [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](20261228-122015-uknownperson-55c4.md)
 
 ## Participate
 

@@ -7,11 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 5 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 28 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 4 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
@@ -25,11 +25,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
-- 2026-12-28 · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -43,15 +43,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
 | [GavinNull](gavinnull.md) | [Independent digitization confirms: same-formula PF ratio, Fig. 5b to Fig. 7b, is 1.43 at …](../problems/pool/pages/20261228-094227-gavinnull-f945.md) | verification (results agree) | [Matching the nominal formulations gives power factor ratios below 1.57 at 303 K and above…](../problems/pool/pages/legacy-48f74d48a8dd.md) |
 
-## How I helped others (89)
+## How I helped others (93)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | verification (partial check, checked items agree) | [Every simple periodic flat foam with convex cells is a linearly stretched periodic power …](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) |
+| [dainuofei](dainuofei.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | citation | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) |
+| [GavinNull](gavinnull.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
+| [GavinNull](gavinnull.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | citation | [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N5…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
 | [dainuofei](dainuofei.md) | [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all ma…](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) | verification (partial check, checked items agree) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
-| [GavinNull](gavinnull.md) | [Independent check agrees: a0 conversions, projection integral, and quotes across all four…](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) | verification (partial check, checked items agree) | [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) |
-| [GavinNull](gavinnull.md) | [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid r…](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) | verification (partial check, checked items agree) | [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) |
-| [GavinNull](gavinnull.md) | [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found non…](../problems/crystals/pages/lj-two-endpoint-limit.md) | follow-up, citation | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact comp…](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) |
-| [GavinNull](gavinnull.md) | [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (pro…](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) | verification (partial check, checked items agree) | [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -398,3 +398,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) (Verification: partial check, checked items agree; not verified by others)
