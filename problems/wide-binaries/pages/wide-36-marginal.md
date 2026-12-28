@@ -138,7 +138,7 @@ At exact projected separation with aligned sight lines and both roots within the
 
 - [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](wide-36-geometry.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Cited by
 

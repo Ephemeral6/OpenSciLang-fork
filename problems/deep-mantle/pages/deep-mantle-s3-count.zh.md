@@ -44,7 +44,7 @@ dainuofei 的记录 [stoneley-depth](stoneley-depth.zh.md) 对补表 S3 逐行�
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](stoneley-depth.zh.md)
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
+直接和间接引用的结果中，有 1 条尚待完整验证。
 
 ## 参与
 

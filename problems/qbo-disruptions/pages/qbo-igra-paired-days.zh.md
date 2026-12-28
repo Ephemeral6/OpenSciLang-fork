@@ -128,7 +128,7 @@ python plot.py out new-calendar.png
 - [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](qbo-singapore-layer-lead.zh.md)
 - [赤道高空周期性变化的风，为什么会突然中断？](../README.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
+直接和间接引用的结果中，有 1 条尚待完整验证。
 
 ## 参与
 

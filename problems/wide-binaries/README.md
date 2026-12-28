@@ -94,7 +94,7 @@ graph LR
 
 ## Verification needed most
 
-The following results are cited by other records but have not been verified by others.
+The following results are cited by other records and still need complete verification.
 
 - [Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights](pages/20261226-124416-gavinnull-0434.md) (citing records: 8)
 - [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](pages/20261226-142551-gavinnull-a8ee.md) (citing records: 7)

@@ -16,7 +16,6 @@
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中，依据待复查
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
-- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 已验证，结果一致，依据待复查
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧
 

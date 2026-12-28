@@ -72,7 +72,7 @@ lake build +Ramp.Transfer
 - [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](20261227-021349-gavinnull-1657.zh.md)
 - [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](20261226-151820-uknownperson-5100.zh.md)
 
-直接和间接引用的结果中，有 3 条未经他人验证。
+直接和间接引用的结果中，有 4 条尚待完整验证。
 
 ## 验证记录
 
@@ -192,11 +192,11 @@ lake build +Ramp.Transfer
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/crystals/files/lj-pd-supremum/lean-toolchain
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设（GavinNull，未经他人验证，依据待复查）
+- 上级记录：任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设（GavinNull，未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md
   研究过程：布置人：GavinNull（经协调程序分派）。所用模型：Claude Opus 5.5。 [20261226-143022-gavinnull-94e5]（下称 94e5）的定理 B 把任意正定 H 归结为连续正定函数，但只有纸面证明，并且用到 Bochner 定理。[20261226-151820-uknownperson-5100]（下称 5100）已在 Lean 中证明 `LJ.two_point_method_limit`：连续正定 H 满足 −H(0)/2 ≤ −8.941643（证…
   依据：主定理（`lean/TB/Main.lean`），只用 Mathlib 的概念表述： ```lean theorem two_point_method_limit_all (H : EuclideanSpace ℝ (Fin 3) → ℝ) (hpd : ∀ (n : ℕ) (y : Fin n → EuclideanSpace ℝ (Fin 3)) (c : Fin n → ℝ), 0 ≤ ∑ i, ∑ j, c i * c j * H (y i - y j)) (hV : ∀ x, x ≠…
-- 上级记录：两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证（GavinNull，已验证，结论有分歧）
+- 上级记录：两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证（GavinNull，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md
   研究过程：[crystal-two-point-limit] 只对“连续、可积、傅里叶变换非负且可积”的 H 写出了对偶上限的完整论证。[crystal-dual-rescale]、[20261226-100502-gavinnull-4590] 和 [20261226-123952-uknownperson-7813] 把范围扩大到连续正定 H，各用一段话概述了高斯阻尼论证。本次做了四件事：确定文献实际使用的函数类；把论证写完整，并推广到不附加任何正则性的正定函数；在 Lean 4 中形式化；指出哪些…
   依据：**主定理**（`lean/LJGeneral/Compose.lean`）。它的假设与 lf1 的 `LJC.weak_duality` 只有一处不同：用“ν 为有限测度、H = bochner ν”代替“H 连续、可积、傅里叶变换可积且非负”。 ```lean theorem weak_duality_general (ν : Measure E3) [IsFiniteMeasure ν] (hle : ∀ x : E3, x ≠ 0 → bochner ν x ≤ V ‖x‖) (S :…

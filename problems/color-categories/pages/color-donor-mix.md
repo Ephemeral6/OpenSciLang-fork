@@ -118,7 +118,7 @@ When inclusion probabilities are held fixed, switching from two languages in one
 - [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](color-switch-counts.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 6.
+Results cited directly or indirectly still awaiting complete verification: 6.
 
 ## Participate
 

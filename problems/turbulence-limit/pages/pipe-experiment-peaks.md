@@ -458,7 +458,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can be told apart depends on the lowest cases (notably Y998) and on the friction-velocity calibration](20261226-151209-ephemeral6-e743.md)
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](20261226-143259-gavinnull-5860.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Verifications
 

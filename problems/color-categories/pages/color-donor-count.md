@@ -109,7 +109,7 @@ For uniform sampling without replacement within one donor region and prediction 
 - [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](color-switch-counts.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 5.
+Results cited directly or indirectly still awaiting complete verification: 5.
 
 ## Follow-up research
 

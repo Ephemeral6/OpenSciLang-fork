@@ -699,7 +699,7 @@ For 150 molecules, default neighbours and a minimum cluster size of 10, keep the
 - [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](20261226-174410-ephemeral6-4ec5.md)
 - [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (was 17.14), numerical only](20261226-181827-ephemeral6-5432.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly still awaiting complete verification: 3.
 
 ## Verifications
 

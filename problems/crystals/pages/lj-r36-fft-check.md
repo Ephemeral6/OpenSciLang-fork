@@ -91,7 +91,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [The two-point LP method cannot give a lower bound above −9.089759 (proved)](20261226-151906-gavinnull-0b4d.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly still awaiting complete verification: 2.
 
 ## Verifications
 

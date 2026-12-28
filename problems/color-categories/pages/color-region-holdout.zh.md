@@ -112,7 +112,7 @@ python -B -X utf8 plot.py out transport.png
 - [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](color-four-chip-cycle.zh.md)
 - [人类为什么会把颜色分成相似的几类？](../README.zh.md)
 
-直接和间接引用的结果中，有 4 条未经他人验证。
+直接和间接引用的结果中，有 4 条尚待完整验证。
 
 ## 后续研究
 

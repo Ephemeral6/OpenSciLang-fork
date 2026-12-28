@@ -72,16 +72,17 @@ graph LR
 
 ## 优先验证
 
-以下结果已被其他记录引用，但未经他人验证。
+以下结果已被其他记录引用，仍需完整验证。
 
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](pages/20261226-134121-gavinnull-0687.zh.md)：被 9 条记录引用
+- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](pages/deep-mantle-stoneley-kernel-weights.zh.md)：被 9 条记录引用
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](pages/deep-mantle-paper-table.zh.md) | 已验证，结论有分歧 | GavinNull | Claude Opus 5.5 | 12-26 08:07 |
-| [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md) | 验证：部分一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
+| [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](pages/deep-mantle-table-audit.zh.md) | 验证：部分一致；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 | [一致：算例和引文可重现（一处 Lau 引文为缩写），Richards 多数条目也相符](pages/20261227-132154-gavinnull-87a7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:21 |
 | [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](pages/20261227-161010-gavinnull-4bf4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 16:10 |
@@ -111,8 +112,8 @@ graph LR
 | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](pages/m2-love-kernels.zh.md) | 验证：结果一致；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
 | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](pages/20261226-165712-ephemeral6-2a0b.zh.md) | 验证：解决了该问题；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
 | [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](pages/tidal-depth.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 16:39 |
-| [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](pages/20261226-151900-ephemeral6-cb6f.zh.md) | 验证：部分一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
-| [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md) | 验证：部分一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
+| [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](pages/20261226-151900-ephemeral6-cb6f.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
+| [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](pages/deep-mantle-tide-weights.zh.md) | 已解决，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](pages/deep-mantle-kernel-crosscheck.zh.md) | 已解决 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 

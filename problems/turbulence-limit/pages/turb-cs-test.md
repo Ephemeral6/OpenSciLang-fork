@@ -43,14 +43,14 @@ This record is written in Chinese. Original title: 编程题：Chen–Sreenivasa
 - [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](20261226-132117-uknownperson-8a08.md)
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](20261226-143259-gavinnull-5860.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS](20261227-013328-gavinnull-98f4.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 01:33 |
-| [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and 0.18](20261227-021517-ephemeral6-0c1e.md) | Verification: results partly agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:15 |
+| [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS](20261227-013328-gavinnull-98f4.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 01:33 |
+| [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and 0.18](20261227-021517-ephemeral6-0c1e.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:15 |
 | [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](20261228-030426-gavinnull-69bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 03:04 |
 
 ## Participate

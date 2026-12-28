@@ -128,7 +128,7 @@ For Singapore at 45 hPa in 2019-11, if the 14 missing times averaged 3 m/s above
 - [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](qbo-singapore-layer-lead.md)
 - [Why does the regular wind cycle high above the equator sometimes break down?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Participate
 

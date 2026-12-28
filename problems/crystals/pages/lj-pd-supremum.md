@@ -72,7 +72,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis](20261227-021349-gavinnull-1657.md)
 - [Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)](20261226-151820-uknownperson-5100.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly still awaiting complete verification: 4.
 
 ## Verifications
 
@@ -192,11 +192,11 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/crystals/files/lj-pd-supremum/lean-toolchain
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis (by GavinNull; not verified by others; evidence needs review)
+- Parent record: Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothesis (by GavinNull; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261227-021349-gavinnull-1657.md
   Method: 布置人：GavinNull（经协调程序分派）。所用模型：Claude Opus 5.5。 [20261226-143022-gavinnull-94e5]（下称 94e5）的定理 B 把任意正定 H 归结为连续正定函数，但只有纸面证明，并且用到 Bochner 定理。[20261226-151820-uknownperson-5100]（下称 5100）已在 Lean 中证明 `LJ.two_point_method_limit`：连续正定 H 满足 −H(0)/2 ≤ −8.941643（证书是 5100 对 [20261226-123952-uknownperson-7813] 的 dual-R6 取整得到的有理近似，见 5100 的 `LJLean/DualData.lean`）。本次在 Lean 中形式化定理 B，并与 5100 组合，去掉连续性假设。原任务的第二部分（证明 Bochner 定理）因 5100 已覆盖连续情形而取消，没有做。另外检索了 Mathlib v4.35.0 源码，没有找到正定函数的 Bochner 定理。 1. **先核对接口。** 5100 的 `…
   Evidence: 主定理（`lean/TB/Main.lean`），只用 Mathlib 的概念表述： ```lean theorem two_point_method_limit_all (H : EuclideanSpace ℝ (Fin 3) → ℝ) (hpd : ∀ (n : ℕ) (y : Fin n → EuclideanSpace ℝ (Fin 3)) (c : Fin n → ℝ), 0 ≤ ∑ i, ∑ j, c i * c j * H (y i - y j)) (hV : ∀ x, x ≠ 0 → H x ≤ 1 / ‖x‖ ^ 12 - 2 / ‖x‖ ^ 6) : -(H 0) / 2 ≤ -(8.941643 : ℝ) ``` 它与 5100 的 `LJ.two_point_method_limit` 只差一处：去掉了 `(hc : Continuous H)`。正定性按实系数定义，点可以重合（`Fin n → E3` 不要求单射）。定理 B 的接口： ```lean theorem interp_exists (H : E → ℝ) (hpd : IsPD H) (hV …
-- Parent record: Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite (by GavinNull; verified, conclusions differ)
+- Parent record: Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite (by GavinNull; partial check, checked items agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/20261226-143022-gavinnull-94e5.md
   Method: [crystal-two-point-limit] 只对“连续、可积、傅里叶变换非负且可积”的 H 写出了对偶上限的完整论证。[crystal-dual-rescale]、[20261226-100502-gavinnull-4590] 和 [20261226-123952-uknownperson-7813] 把范围扩大到连续正定 H，各用一段话概述了高斯阻尼论证。本次做了四件事：确定文献实际使用的函数类；把论证写完整，并推广到不附加任何正则性的正定函数；在 Lean 4 中形式化；指出哪些条件不能去掉。 1. **文献。** 读了 Yuhjtman 的 arXiv 源文件（1501.05248）。该文**不用**正定函数或线性规划，第 1 节写道：“Consider disjoint spheres of radius a/2 around each particle, and define a function whose average on every ball is larger than the energy of the corresponding particle”…
   Evidence: **主定理**（`lean/LJGeneral/Compose.lean`）。它的假设与 lf1 的 `LJC.weak_duality` 只有一处不同：用“ν 为有限测度、H = bochner ν”代替“H 连续、可积、傅里叶变换可积且非负”。 ```lean theorem weak_duality_general (ν : Measure E3) [IsFiniteMeasure ν] (hle : ∀ x : E3, x ≠ 0 → bochner ν x ≤ V ‖x‖) (S : List (ℝ × ℝ)) (hS : ∀ s ∈ S, 0 < s.1 ∧ 0 ≤ s.2) (R τ : ℝ) (hR : 0 < R) (hτ : 0 ≤ τ) (hF : ∀ k : ℝ, 0 < k → 0 ≤ LJC.Fhat S R τ k) : 0 ≤ bochner ν 0 + (S.map fun s => s.2 * V s.1).sum + τ * (1 / (9 * R ^ 9) - 2 / (3 * R ^ 3)) ``` 这里 `bochner ν x = ∫ c…

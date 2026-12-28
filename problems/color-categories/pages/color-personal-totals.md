@@ -98,7 +98,7 @@ Preserving every person's and every chip's counts for each term, a construction 
 - [Do group color boundaries match individual ones?](color-speakers.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly still awaiting complete verification: 2.
 
 ## Follow-up research
 

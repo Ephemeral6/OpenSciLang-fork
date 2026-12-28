@@ -194,7 +194,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with ch…](20261227-022948-gavinnull-305a.md)
 - [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the same-piece term is 0; with one example per group, the bag alone scores 25…](20261227-033022-gavinnull-f90b.md)
 
-Results cited directly or indirectly that have not been verified by others: 5.
+Results cited directly or indirectly still awaiting complete verification: 5.
 
 ## Participate
 

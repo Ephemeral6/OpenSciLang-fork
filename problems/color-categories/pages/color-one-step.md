@@ -129,7 +129,7 @@ Pooling 79 languages with personal term totals and chip frequencies fixed, restr
 - [Do group color boundaries match individual ones?](color-speakers.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly still awaiting complete verification: 3.
 
 ## Participate
 

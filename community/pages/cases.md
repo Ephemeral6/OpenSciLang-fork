@@ -33,22 +33,6 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 ### Open calls and disagreements
 
-- [Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low), no violation of the local bound found in small supercells (numerical only)](../../problems/crystals/pages/20261227-154610-gavinnull-0491.md) · Verification: results agree; not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
-- [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](../../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) · Verification: results agree; not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
-- [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../../problems/crystals/pages/lj-lean-separation.md) · verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
-- [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothes…](../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
-- [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
-- [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
-- [Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
-- [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../problems/crystals/pages/lj-hcp-waves.md) · verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
 - [Which results on this conjecture can be formally proved?](../../problems/crystals/pages/crystal-formal.md) · in progress
 - [For which periodic arrangements can the conjecture be proved?](../../problems/crystals/pages/crystal-cells.md) · in progress
   - Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms.
@@ -204,16 +188,10 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
-- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: problem solved; not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
-- [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
 - [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negli…](../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
 - [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: results agree; verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress
@@ -235,8 +213,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress; evidence needs review
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
 - [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
-- [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
-  - Compare the record and its verification. Where do the results first diverge?
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · verified, conclusions differ

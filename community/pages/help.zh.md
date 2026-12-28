@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) · GavinNull
-  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
+- [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · flaviomartil
+  - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [两点法给出的下界不可能高于 −9.089759（已证明）](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md) · GavinNull
+- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。
@@ -30,8 +30,8 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · Ephemeral6
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
-- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · GavinNull
-  - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
+- [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../problems/pool/pages/legacy-be0220429f34.zh.md) · Feynman724
+  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 

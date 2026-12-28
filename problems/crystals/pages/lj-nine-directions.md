@@ -446,7 +446,7 @@ Let the shell radii lie in [a,b] and admissible pair distances lie in [ℓ,u] or
 - [Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma](20261226-112017-gavinnull-d223.md)
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Verifications
 

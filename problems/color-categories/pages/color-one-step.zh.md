@@ -129,7 +129,7 @@ python -B -X utf8 stars.py WCS-Data-20110316.zip strong.csv --epochs 7 --steps 4
 - [群体的颜色分界也是每个人的分界吗？](color-speakers.zh.md)
 - [人类为什么会把颜色分成相似的几类？](../README.zh.md)
 
-直接和间接引用的结果中，有 3 条未经他人验证。
+直接和间接引用的结果中，有 3 条尚待完整验证。
 
 ## 参与
 

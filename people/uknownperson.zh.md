@@ -352,7 +352,7 @@
 - [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md)（已验证，结果一致）
 - [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md)（验证：结果一致；已验证，结果一致）
 - [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](../problems/crystals/pages/lj-pd-supremum.zh.md)（已验证，结果一致）；他人的后续研究：[两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](../problems/crystals/pages/20261227-132330-gavinnull-b202.zh.md)
-- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)（已验证，结论有分歧）
+- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)（部分核验，已核内容一致）
 - [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](../problems/color-categories/pages/color-four-chip-cycle.zh.md)（未经他人验证）
 - [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md)（未经他人验证）
 - [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md)（未经他人验证）

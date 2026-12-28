@@ -105,7 +105,7 @@ graph LR
 
 ## Verification needed most
 
-The following results are cited by other records but have not been verified by others.
+The following results are cited by other records and still need complete verification.
 
 - [Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fixe…](pages/kelvin-bloch-k.md) (citing records: 6)
 - [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive](pages/20261226-120839-gavinnull-66f3.md) (citing records: 5)

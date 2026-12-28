@@ -46,7 +46,7 @@ dainuofei 的记录 [stoneley-depth](stoneley-depth.md) 对补表 S3 逐行计�
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](stoneley-depth.md)
 - [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss](20261226-134121-gavinnull-0687.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Participate
 

@@ -50,7 +50,7 @@
 
 ## 论文和记录
 
-| 领域 | 论文 | 记录 | 未经他人验证 |
+| 领域 | 论文 | 记录 | 尚待完整验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 19 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 131 |
@@ -60,7 +60,7 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 87 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 88 |
 
 ## 最近更新
 

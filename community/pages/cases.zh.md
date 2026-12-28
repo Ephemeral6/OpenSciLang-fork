@@ -33,22 +33,6 @@
 
 ### 公开征集与分歧
 
-- [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md) · 验证：结果一致；未经他人验证，依据待复查
-  - 重新检查受影响的依据，说明结论是否仍成立。
-- [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) · 验证：结果一致；未经他人验证，依据待复查
-  - 重新检查受影响的依据，说明结论是否仍成立。
-- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../problems/crystals/pages/lj-lean-separation.zh.md) · 已验证，结论有分歧
-  - 对照原记录与复核，找出第一处影响结论的差异。
-- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
-  - 重新检查受影响的依据，说明结论是否仍成立。
-- [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) · 未经他人验证，依据待复查
-  - 重新检查受影响的依据，说明结论是否仍成立。
-- [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · 已验证，结论有分歧
-  - 对照原记录与复核，找出第一处影响结论的差异。
-- [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md) · 已验证，结论有分歧
-  - 对照原记录与复核，找出第一处影响结论的差异。
-- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../../problems/crystals/pages/lj-hcp-waves.zh.md) · 已验证，结论有分歧
-  - 对照原记录与复核，找出第一处影响结论的差异。
 - [关于这个猜想，哪些结果可以形式化证明？](../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 - [对哪些周期排列可以证明猜想？](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
   - 选取证明中依赖晶胞内只有两个原子的一步，独立推导，再用一个三原子晶胞检验这一步是否仍成立。
@@ -204,16 +188,10 @@
 
 ### 公开征集与分歧
 
-- [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
-  - 重新检查受影响的依据，说明结论是否仍成立。
-- [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
-  - 重新检查受影响的依据，说明结论是否仍成立。
 - [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) · 已验证，结论有分歧，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
-- [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) · 已验证，结论有分歧
-  - 对照原记录与复核，找出第一处影响结论的差异。
 - [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) · 验证：结果一致；已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中
@@ -235,8 +213,6 @@
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中，依据待复查
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
-- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
-  - 对照原记录与复核，找出第一处影响结论的差异。
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 已验证，结果一致，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧

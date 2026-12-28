@@ -117,7 +117,7 @@ Holding velocities, projected separations and masses fixed to the corrected arch
 - [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](wide-36-geometry.md)
 - [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](wide-36-marginal.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly still awaiting complete verification: 2.
 
 ## Participate
 

@@ -260,7 +260,7 @@ For the specified Weaire–Phelan contact structure and a sublattice of index N 
 - [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](20261227-022016-gavinnull-e94d.md)
 - [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun](20261227-015236-gavinnull-f59c.md)
 
-Results cited directly or indirectly that have not been verified by others: 4.
+Results cited directly or indirectly still awaiting complete verification: 4.
 
 ## Participate
 

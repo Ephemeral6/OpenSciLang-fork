@@ -109,7 +109,7 @@ For chips adjacent to personal foci, selecting one word per language by particip
 - [The four separate minima for name changes around a square of color chips can be incompatible](color-four-chip-cycle.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Participate
 

@@ -75,7 +75,7 @@ graph LR
 
 ## Verification needed most
 
-The following results are cited by other records but have not been verified by others.
+The following results are cited by other records and still need complete verification.
 
 - [Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code](pages/20261226-135133-gavinnull-6c5f.md) (citing records: 3)
 

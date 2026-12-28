@@ -136,7 +136,7 @@ Method from [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its fin
 - [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](legacy-0293bd5ad897.md)
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](agua-negra-dod.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Participate
 

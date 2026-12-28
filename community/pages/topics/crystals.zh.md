@@ -59,14 +59,6 @@
 
 - [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中
 - [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中
-- [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../../../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md) · 验证：结果一致；未经他人验证，依据待复查
-- [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../../../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) · 验证：结果一致；未经他人验证，依据待复查
-- [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../../problems/crystals/pages/lj-lean-separation.zh.md) · 已验证，结论有分歧
-- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
-- [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) · 未经他人验证，依据待复查
-- [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · 已验证，结论有分歧
-- [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md) · 已验证，结论有分歧
-- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../../../problems/crystals/pages/lj-hcp-waves.zh.md) · 已验证，结论有分歧
 - [关于这个猜想，哪些结果可以形式化证明？](../../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 - [对哪些周期排列可以证明猜想？](../../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
 - [一个原子及其周围的能量最低是多少？](../../../problems/crystals/pages/crystal-local.zh.md) · 研究中

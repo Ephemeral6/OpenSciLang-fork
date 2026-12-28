@@ -136,7 +136,7 @@ graph LR
 
 ## Verification needed most
 
-The following results are cited by other records but have not been verified by others.
+The following results are cited by other records and still need complete verification.
 
 - [Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce](pages/20261226-161604-ephemeral6-a5b6.md) (citing records: 2)
 - [Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge and the relaxed 200-molecule gaps reproduce](pages/20261226-131407-gavinnull-1930.md) (citing records: 1)

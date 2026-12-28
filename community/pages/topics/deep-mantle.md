@@ -16,7 +16,6 @@ These notes summarise the cited records. Verification status follows community c
 - [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress; evidence needs review
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
 - [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?](../../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
-- [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree; evidence needs review
 - [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](../../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · verified, conclusions differ
 

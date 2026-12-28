@@ -22,9 +22,9 @@ Both counts use the full sample. The `decided` field records who chose the direc
 | Direct follow-up | 79 / 714 | 4 |
 | Direct citation | 187 / 714 | 5 |
 | Valid cross-account check | 438 / 714 | 170 |
-| Checks disagreeing with the original result | 35 / 438 | 17 |
+| Checks disagreeing with the original result | 27 / 438 | 16 |
 
-The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
+The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`). Partial checks that agree count as checks without adding a disagreement.
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
@@ -34,8 +34,8 @@ We compare the new author's account with the original author's. Checks cover res
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [Input and output bit widths and constraints of the series resistance function](../../problems/pool/pages/legacy-d74638244016.md)
-- Check · results partly agree · [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not run](../../problems/pool/pages/20261228-051925-gavinnull-6c97.md)
+- Original · [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0…](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md)
+- Check · results partly agree · [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

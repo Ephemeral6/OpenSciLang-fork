@@ -111,7 +111,7 @@ graph LR
 
 ## Verification needed most
 
-The following results are cited by other records but have not been verified by others.
+The following results are cited by other records and still need complete verification.
 
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) (citing records: 5)
 - [Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute](pages/20261226-093845-gavinnull-4f70.md) (citing records: 1)

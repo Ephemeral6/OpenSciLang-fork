@@ -94,7 +94,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption & UG1 Cross-Paper Contract](legacy-71e3eaaafc0d.md)
 - [Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ~9.5x does not](20261226-092808-gavinnull-67d5.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Verifications
 

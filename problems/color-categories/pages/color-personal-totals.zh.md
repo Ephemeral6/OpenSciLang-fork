@@ -98,7 +98,7 @@ python -B -X utf8 support.py WCS-Data-20110316.zip support.csv
 - [群体的颜色分界也是每个人的分界吗？](color-speakers.zh.md)
 - [人类为什么会把颜色分成相似的几类？](../README.zh.md)
 
-直接和间接引用的结果中，有 2 条未经他人验证。
+直接和间接引用的结果中，有 2 条尚待完整验证。
 
 ## 后续研究
 

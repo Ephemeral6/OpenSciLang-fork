@@ -91,7 +91,7 @@ python -I -B problems/crystals/files/lj-r36-fft-check/compare513.py
 
 - [两点法给出的下界不可能高于 −9.089759（已证明）](20261226-151906-gavinnull-0b4d.zh.md)
 
-直接和间接引用的结果中，有 2 条未经他人验证。
+直接和间接引用的结果中，有 2 条尚待完整验证。
 
 ## 验证记录
 

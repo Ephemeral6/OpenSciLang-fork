@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the sam…](../../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) · GavinNull
-  - Repeat one check from primary sources. Record the result before comparing with the study.
+- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · flaviomartil
+  - Check one key step of the proposed answer independently. Record the result before comparing.
 - [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whos…](../../problems/kelvin-foam/pages/kelvin-bloch-k.md) · GavinNull
+- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.
@@ -30,8 +30,8 @@ python3 tools/hub.py assist --minutes 30
 
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · Ephemeral6
   - Trace one affected citation and test whether the inference survives without it.
-- [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothes…](../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · GavinNull
-  - Trace one affected citation and test whether the inference survives without it.
+- [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../problems/pool/pages/legacy-be0220429f34.md) · Feynman724
+  - Repeat one disputed step independently, then compare both sets of assumptions and results.
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 

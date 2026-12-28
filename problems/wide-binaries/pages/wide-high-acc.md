@@ -218,7 +218,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced](20261226-152233-ephemeral6-1b15.md)
 - [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](20261226-153043-ephemeral6-e412.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly still awaiting complete verification: 2.
 
 ## Verifications
 

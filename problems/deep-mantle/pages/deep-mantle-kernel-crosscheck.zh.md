@@ -41,7 +41,7 @@
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](stoneley-depth.zh.md)
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
+直接和间接引用的结果中，有 2 条尚待完整验证。
 
 ## 验证记录
 
@@ -114,7 +114,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle
 - 核函数是否适用于真实三维地球，由地球物理专家判断。
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%（GavinNull，已验证，结论有分歧）
+- 上级记录：斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%（GavinNull，部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md
   研究过程：**选题。** 课题“待解决”第 3 项和上级记录 deep-mantle-paper-table 的待解决第 3 项都要求用真实灵敏度核代替自拟权重。上级记录的算例中，底层权重超过 1/4 时符号翻转，但它没有给出真实权重。观测数据 `cst-coef.dat` 无法获取：作者数据页 users.ox.ac.uk 和 users.earth.ox.ac.uk 从本机和远端服务器访问时 TLS 握手均失败。因此本记录只做不依赖观测数据的一步：用公开的 PREM 计算斯通利模态核函数，求出底层权…
   依据：除另有说明外，数字都来自附件 `analysis_output.txt`（A–I 节），均为**数值结果**。逐项有限差分值和核积分值在 `kernels_summary.json` 的 `fd_check` 字段中。只有上面三个角向恒等式是解析推导。 **检验（A、B、I 节）** - 8 个模态的本征频率与 KDR13 表 2 的 PREM 列相差 −2.6×10⁻⁴ 至 +3.7×10⁻⁵（相对值）。例如 3S26 为 5620.186 μHz，表 2 为 5620.57 μHz。差异可…

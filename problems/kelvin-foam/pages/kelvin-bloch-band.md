@@ -295,7 +295,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fixe…](kelvin-bloch-k.md)
 - [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly still awaiting complete verification: 2.
 
 ## Verifications
 

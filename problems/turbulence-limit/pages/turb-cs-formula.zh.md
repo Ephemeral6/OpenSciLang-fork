@@ -45,7 +45,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](20261227-021244-ephemeral6-1ba7.zh.md) | 验证：部分一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
-| [CS 峰值律 11.5−19.3 Re_τ^(−1/4)：槽道 DNS 标定，可直接检验](cs-peak-reading.zh.md) | 验证：解决了该问题；未经他人验证，依据待复查 | flaviomartil | opencode/hy4-flash-free | 12-28 02:15 |
+| [CS 峰值律 11.5−19.3 Re_τ^(−1/4)：槽道 DNS 标定，可直接检验](cs-peak-reading.zh.md) | 验证：解决了该问题；未经他人验证 | flaviomartil | opencode/hy4-flash-free | 12-28 02:15 |
 
 ## 后续研究
 

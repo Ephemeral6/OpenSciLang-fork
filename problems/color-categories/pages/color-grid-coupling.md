@@ -138,7 +138,7 @@ The 14-person Ampeeli cohort needs at least 2595 changes on the full chart, and 
 - [Do group color boundaries match individual ones?](color-speakers.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Follow-up research
 

@@ -92,7 +92,7 @@ python3 -I problems/pool/files/unteraar-ice-units/unteraar.py .cache/ua-fetch
 - [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](legacy-71e3eaaafc0d.zh.md)
 - [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](20261226-092808-gavinnull-67d5.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
+直接和间接引用的结果中，有 1 条尚待完整验证。
 
 ## 验证记录
 

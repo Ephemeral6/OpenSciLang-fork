@@ -112,7 +112,7 @@ With a target region held out and no calibration pairs sharing a test chip, alig
 - [The four separate minima for name changes around a square of color chips can be incompatible](color-four-chip-cycle.md)
 - [Why do people group colors in similar ways across languages?](../README.md)
 
-Results cited directly or indirectly that have not been verified by others: 4.
+Results cited directly or indirectly still awaiting complete verification: 4.
 
 ## Follow-up research
 

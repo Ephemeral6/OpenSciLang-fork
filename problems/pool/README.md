@@ -50,7 +50,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Papers and records
 
-| Field | Papers | Records | Not verified by others |
+| Field | Papers | Records | Awaiting full verification |
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 44 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 19 |
@@ -60,7 +60,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 87 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 88 |
 
 ## Recent records
 
