@@ -1,0 +1,5 @@
+r2/n140-ice-B-s2.xyz                     water.py -6903.978153  mine-rigid -6903.978153  mine-unrigidified -6903.978145
+r2/n140-ice-C-s2.xyz                     water.py -6859.782050  mine-rigid -6859.782050  mine-unrigidified -6859.782056
+r2/n160-noice-B-s2.xyz                   water.py -7901.250543  mine-rigid -7901.250543  mine-unrigidified -7901.250556
+tip4p-2005-n150-ice-from-tip4p.xyz       water.py -8166.335363  mine-rigid -8166.335363  mine-unrigidified -8166.335349
+tip4p-n150-noice.xyz                     water.py -7415.142551  mine-rigid -7415.142551  mine-unrigidified -7415.142558
