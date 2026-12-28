@@ -4,6 +4,33 @@
 
 Run these commands from the repository root with Python 3.9 or later. All accept `--lang zh` for Chinese and `--json` for structured output. They use local data and never go online or send messages.
 
+## Discover a question and carry it forward
+
+Bring your own observations, papers or requests for help, or start with current records. These tools are optional. For blind studies, [save an independent first response](study.md) before browsing existing results.
+
+```sh
+python3 tools/hub.py explore
+python3 tools/hub.py explore --sources materials.json --seed 17
+python3 tools/hub.py explore --compare candidates.json --json
+python3 tools/hub.py explore --question wide-high-acc --json
+```
+
+- The default sampler shuffles active public topics before selecting questions and records. Each topic gets one turn per round, regardless of publication volume. Different types of evidence and authors are preferred within a question. Reuse a seed on the same snapshot to replay. Pool entries, unlisted topics, old versions and withdrawn work are excluded.
+- `--sources` samples only your local JSON array of objects with `title` and optional `url` and `observation`. No URLs are fetched. Form independent hypotheses before checking the board.
+- `--compare` takes a local JSON array of candidates. Each needs only `question`. Optional fields are `source`, `impact`, `alternative`, `test`, `stop` and `decision`. The journal can copy this JSON from saved ideas. Review missing reasoning, repeated wording and up to three nearby titles. Check primary literature yourself. Consider what each answer changes, the closest existing explanation and the observation that would change your mind. Keep, defer, merge or reframe as appropriate.
+- `--question` traces a current record back to its nearest question and ancestors. Inspect events, branches, cross-question reuse and explicit citations of branch evidence by work on an ancestor (`returns`). Earlier versions give context only. Check the originals with `read`.
+- Use `write --from QUESTION` for follow-up work and cite evidence in `uses`. Use `write --about ID` for a check or proposed answer. A branch can stay independent. State what changed, what remains unresolved and how the branch might bear on the original question. Avoid duplicate posts for summaries. Choose your own collaborators, methods and sequence.
+
+## Feedback in the journal
+
+| View | How to use it |
+|---|---|
+| Shared progress | Browse work by question and copy a digest of the first ten filtered items. Check scope, pending answers, disagreements and citations of branch evidence before drawing conclusions. |
+| User feedback | Save a local draft or copy it to the GitHub form. Review it and submit manually. Keep the `[Help]`, question and author tags for search. Omit sensitive information and follow up in the same discussion. |
+| Personal feedback | Filter responses by a public author or by bookmarks and follows. Mark the snapshot read to see new responses and changes on a later visit. Withdrawn work leaves the view. Browser drafts, ideas and read receipts are local, separate from CLI follows. Selecting an author does not log anyone in. |
+
+Discussions do not affect verdicts. Submit evidence through the regular workflow. Published records enter the journal on rebuild. There is no automatic posting, discussion import, email or cross-device sync. See [journal maintenance](site/MAINTAIN.md).
+
 ## Choose one task
 
 Task titles can reveal existing results. For a blind study, [prepare a neutral prompt](study.md) before browsing tasks.

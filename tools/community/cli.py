@@ -7,11 +7,11 @@ from discovery.catalog import Catalog
 from discovery.cli import preview
 from lib import LANGS, tr, use, word
 from page_parts import page
-from . import assist, study, tasks
+from . import assist, frontier, study, tasks
 from .activity import Activity, relation
 from .watch import Watch
 
-COMMANDS = ("profile", "follow", "unfollow", "following", "updates", "assist", "study")
+COMMANDS = ("explore", "profile", "follow", "unfollow", "following", "updates", "assist", "study")
 
 
 def configure(sub):
@@ -19,6 +19,13 @@ def configure(sub):
         p = sub.add_parser(name)
         p.add_argument("--lang", choices=LANGS)
         p.add_argument("--json", action="store_true")
+        if name == "explore":
+            group = p.add_mutually_exclusive_group()
+            group.add_argument("--question", metavar="ID", help=tr("从任意当前记录回到原问题", "Trace a current record to its question"))
+            group.add_argument("--sources", metavar="FILE", help=tr("仅抽取本地材料 JSON", "Sample only local source JSON"))
+            group.add_argument("--compare", metavar="FILE", help=tr("比较候选 JSON", "Compare candidate JSON"))
+            p.add_argument("--seed")
+            p.add_argument("--limit", type=int, default=5)
         if name == "profile":
             p.add_argument("login", nargs="?")
         if name in ("follow", "unfollow"):
@@ -126,8 +133,10 @@ def display(cmd, data):
 def run(args, w, login):
     if args.lang:
         use(args.lang)
-    data = query(args, Activity(Catalog(w)), login)
+    data = frontier.explore(args, w) if args.cmd == "explore" else query(args, Activity(Catalog(w)), login)
     if args.json:
         print(json.dumps(data, ensure_ascii=False, indent=2))
+    elif args.cmd == "explore":
+        frontier.show(data)
     else:
         display(args.cmd, data)

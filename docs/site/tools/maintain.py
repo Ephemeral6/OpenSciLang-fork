@@ -31,7 +31,7 @@ MAX_KB = 300
 MIN_WIDTH = 1200
 # Include the builder and the configuration used by lib.world() for visibility and verification.
 INPUTS = ["problems", "docs/site/journal", "docs/site/art/photo", "docs/start.zh.md", "docs/site/tools/journal.py",
-          "tools/lib.py", "tools/verification_scopes.json", "community.json", "moderation.json", "LICENSE", "NOTICE"]
+          "tools/lib.py", "tools/community/frontier.py", "tools/verification_scopes.json", "community.json", "moderation.json", "LICENSE", "NOTICE"]
 WIDTHS = (375, 768, 1280)
 BAD = ("undefined", "NaN", "[object Object]")
 
@@ -270,7 +270,8 @@ def page_errors(route, dom):
     """Check the rendered route, excluding the navigation, footer and dialogs."""
     match = re.search(r"<main\b[^>]*>(.*?)</main>", dom, re.S)
     body = match[1] if match else ""
-    markers = {"map": 'id="starInfo"', "tasks": 'id="work"', "ai": 'id="instruction"',
+    markers = {"progress": 'id="question-list"', "ideas": 'id="idea-form"', "inbox": 'id="feedback-view"',
+               "feedback": 'id="fp-note"', "map": 'id="starInfo"', "tasks": 'id="work"', "ai": 'id="instruction"',
                "reviews": 'id="reviewRows"', "community": 'id="contrib"', "person": 'id="profileMain"',
                "home": "<canvas", "topics": 'href="#topic/pool"', "library": 'id="items"',
                "lab": 'id="experiment"', "about": "<h2>", "topic": 'id="topicBody"'}
@@ -342,7 +343,7 @@ def browser_check(site, topics, shots):
         errors.extend(cover_errors(site, origin, flags))
         flags.append("--virtual-time-budget=8000")
         labs = ["lab/" + name for name in ("wind", "math", "ice", "oracle", "transit")]
-        routes = ["home", "topics", "library", "lab", "about", "tasks", "ai", "reviews", "community", "map"]
+        routes = ["home", "progress", "ideas", "inbox", "feedback", "topics", "library", "lab", "about", "tasks", "ai", "reviews", "community", "map"]
         index = json.loads((site / "research.json").read_text(encoding="utf-8"))
         author = next((r["by_id"] for r in index["records"] if r.get("by_id")), None)
         if author:
@@ -357,7 +358,7 @@ def browser_check(site, topics, shots):
         if shots:
             shots.mkdir(parents=True, exist_ok=True)
             for w in WIDTHS:
-                for route in ("home", "topics", "lab"):
+                for route in ("home", "progress", "ideas", "inbox", "topics", "lab"):
                     path = (shots / f"{route}-{w}.png").resolve()
                     if screenshot(site, origin, flags, route, w, path):
                         notes.append(str(path))

@@ -383,7 +383,7 @@ function createProfiles({
 
   function community() {
     main.innerHTML = `<div class="wrap page"><div class="row between"><h1 class="pageTitle">社区贡献者</h1>${go('#about', '关于 OpenSciLang')}</div><p class="lead">从一条记录认识它的作者，关注他们接下来的研究。</p>
-    <div class="flow communityLinks">${go('#saved', '我的关注')}${go('#participate', '新手指南')}${ex(repo + '/issues/new?template=zh-help.yml', '发起公开求助')}${ex(repo + '/issues/new?template=zh-topic.yml', '提议课题')}</div>
+    <div class="flow communityLinks">${go('#inbox', '个人反馈')}${go('#feedback', '反馈建议')}${go('#saved', '我的关注')}${go('#participate', '新手指南')}${ex(repo + '/issues/new?template=zh-help.yml', '发起公开求助')}${ex(repo + '/issues/new?template=zh-topic.yml', '提议课题')}</div>
     <div class="filter"><label class="search">${ico('search')}<input type="search" id="username" placeholder="搜索贡献者" aria-label="搜索贡献者"></label></div><div id="contrib"></div></div>`;
     const show = () => {
       const q = $('#username').value.trim().replace(/^@/, '').toLowerCase();

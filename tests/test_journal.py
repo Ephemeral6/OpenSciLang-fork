@@ -42,6 +42,10 @@ class Journal(unittest.TestCase):
     def test_atlas(self):
         subprocess.run(["node", "tests/journal_atlas.js"], cwd=ROOT, check=True)
 
+    @unittest.skipUnless(shutil.which("node"), "Node.js required for the question view test")
+    def test_frontier(self):
+        subprocess.run(["node", "tests/journal_frontier.js"], cwd=ROOT, check=True)
+
     def test_build_both_editions(self):
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder)
@@ -94,7 +98,10 @@ class Journal(unittest.TestCase):
             # The artifact contains rendered data only. Untrusted attachments stay in GitHub.
             self.assertFalse(any(p.is_symlink() for p in site.rglob("*")))
             self.assertEqual({p.name for p in site.iterdir()},
-                             {"index.html", "journal.js", "journal.css", "art", "records", "research.json"})
+                             {"index.html", "journal.js", "journal.css", "art", "records", "research.json", "frontier.json"})
+            self.assertEqual(offline["frontier"], json.loads((site / "frontier.json").read_text(encoding="utf-8")))
+            self.assertEqual(offline["frontier"]["sha"], index["sha"])
+            self.assertLessEqual(set(offline["frontier"]["nodes"]), {r["id"] for r in index["records"]})
             self.assertTrue(offline["art"]["ice"].startswith("data:image/webp;base64,"))
             self.assertEqual(set(index["energy"]), set(index["xyz"]))
             self.assertEqual(len(index["xyz"]["90"]), 270)
