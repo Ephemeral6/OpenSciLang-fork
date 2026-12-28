@@ -1,0 +1,15 @@
+== A. ground points z = 0, west wall (gW = 90 deg) ==
+A1 Eq.(12) L>0 vs ray, sun facing wall (sin gS>0): n=998904, truth_shaded=202027, pred_shaded=202027, mismatches=0
+A2 Eq.(12) L>0 vs ray, sun behind wall (sin gS<0): n=1001096, truth_shaded=0, pred_shaded=202806, mismatches=202806
+A3 signed L>0 vs ray, all azimuths: n=2000000, truth_shaded=202027, pred_shaded=202027, mismatches=0
+A4 [sin gS>0 and Eq.(12) L>0] vs ray, all azimuths: n=2000000, truth_shaded=202027, pred_shaded=202027, mismatches=0
+A5 grazing gS=0 deg: ray hits=0/1000, Eq.(12) L>0 count=0, max L=-1.261e-02
+A5 grazing gS=180 deg: ray hits=0/1000, Eq.(12) L>0 count=0, max L=-1.283e-02
+== B. elevated points z > 0, west wall ==
+B1 Eq.(12) L>0 vs ray, facing, z>0: n=998904, truth_shaded=117483, pred_shaded=202027, mismatches=84544
+B2 control: (Hw-z) sin gS/tan a - R > 0 vs ray, facing, z>0: n=998904, truth_shaded=117483, pred_shaded=117483, mismatches=0
+B3 all B1 mismatches are false 'shaded' by Eq.(12): True
+B4 example Hw=3 m, R=2 m, z=2.0 m, a=30 deg, gS=60 deg: Eq.(12) L = 2.5 m; (Hw-z) version = -0.5 m; ray hits wall: False
+== C. Eq.(20), general wall azimuth, ground points, R along east-west ==
+C1 [cos(gS-gW)>0 and Eq.(20) L>0] vs ray: n=2000000, truth_shaded=249753, pred_shaded=249753, mismatches=0
+C2 Eq.(20) L>0 alone vs ray (sun behind wall included): n=2000000, truth_shaded=249753, pred_shaded=499407, mismatches=249654
