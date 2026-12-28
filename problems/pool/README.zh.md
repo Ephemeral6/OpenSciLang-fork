@@ -54,7 +54,7 @@
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 28 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 154 |
-| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
+| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 50 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 28 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 21 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 56 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](pages/20261228-082936-gavinnull-8569.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:29 |
 | [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](pages/20261228-082327-gavinnull-f87e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
 | [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](pages/20261228-081858-gavinnull-b345.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:18 |
 | [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](pages/20261228-081702-gavinnull-0fc8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:17 |
@@ -85,7 +86,6 @@
 | [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](pages/20261228-074422-gavinnull-61cf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:44 |
 | [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](pages/20261228-074340-gavinnull-189a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 | [复核一致：双端衰减迫使 η 为奇，加原文偶对称则 η≡μ≡0](pages/20261228-074300-gavinnull-a892.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
-| [复算一致：首次速度为零时的位移与平均包络相差 7.48×10⁻⁶](pages/20261228-074136-gavinnull-f730.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:41 |
 
 ## 参与
 
