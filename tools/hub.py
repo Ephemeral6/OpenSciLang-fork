@@ -264,6 +264,11 @@ def at_work(issue, me):
     return [r for r in working.left(working.read(issue["body"])) if r["id"] != me]
 
 
+def prefer_free(items, busy):
+    """先排除有人在做的问题，再轮换候选。全部有人在做时仍可参与。"""
+    return [x for x in items if x.id not in busy] or items
+
+
 def starting_points(c, me, seed, limit=5, busy=()):
     """Sample topics first so a large collection cannot crowd out a small one."""
     roots = [c.w.entries[t] for t in c.topics if c.active(c.w.entries[t])]
@@ -278,7 +283,7 @@ def starting_points(c, me, seed, limit=5, busy=()):
             continue
         kind = turn(groups, seed, top.id, key=str)[0]
         # Questions that others are working on come last. Nothing is reserved.
-        free = [x for x in groups[kind] if x.id not in busy] or groups[kind]
+        free = prefer_free(groups[kind], busy)
         # Choose an account before a record, so that a prolific one does not crowd out the others.
         author = turn({x.author for x in free}, seed, top.id, key=str)[0]
         yield top, turn([x for x in free if x.author == author], seed, top.id)[0], kind
@@ -374,7 +379,8 @@ def cmd_look(a):
         fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) == UNVERIFIED and not answers(x) and x is not given], lambda x: (-w.leaning(x.id), x.get("kind") in ("提案", "未得到结论")), seed, "r")
         # 等待验证的解答优先，验证后问题才标为已解决
         solved = pick([s for x in live if not x.claim for s in w.pending(x.id) if s.author != me and not answers(s)], lambda x: x.at, seed, "s")
-        gap = pick([x for x in live if not x.claim and x.id != top and not x.get("pool") and w.mark(x.id) != "已解决"], lambda x: (x.id in busy, x.get("call") != "yes", len(w.children(x.id))), seed, "g")
+        gaps = [x for x in live if not x.claim and x.id != top and not x.get("pool") and w.mark(x.id) != "已解决"]
+        gap = pick(prefer_free(gaps, busy), lambda x: (x.get("call") != "yes", len(w.children(x.id))), seed, "g")
         onward = pick([x for x in live if x.claim and x.gap and not w.children(x.id) and not w.users.get(x.id) and w.mark(x.id) != "已验证，结果不一致"], lambda x: 0, seed, "n")
         opts = []
         if changed:

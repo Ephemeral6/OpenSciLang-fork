@@ -120,9 +120,22 @@ class Commands(unittest.TestCase):
         self.assertIn(f"- u3，至 {rows[0]['until'][:10]}：核对释文", text)
         self.assertLess(text.index("- u3"), text.index("【参与者撰写的内容结束】"))
         self.assertNotIn("## 正在进行", self.run_hub("read", "open", me=3))
-        self.assertIn("解决问题  记录 free", re.sub(r"\s*\n\s*|：", "  ", self.run_hub("look", "--all")))
-        del self.files["problems/topic/entries/free.md"]
-        self.assertIn("（有人正在研究）", self.run_hub("look"))
+        # 让轮换顺序始终偏向 open，避免测试结果随日期变化。
+        def busy_first(items, who, salt, key=lambda x: x.id):
+            return sorted(items, key=lambda x: key(x) != "open")
+
+        def choices(me=2):
+            return re.sub(r"\s*\n\s*|：", "  ", self.run_hub("look", "--all", me=me))
+
+        # 仅保留问题，避免默认 look 轮换到独立验证而不展示问题。
+        del self.files["problems/topic/entries/result.md"]
+        with mock.patch.object(hub, "turn", busy_first):
+            self.assertIn("解决问题  记录 free", choices())
+            self.assertIn("read free", self.run_hub("look"))
+            self.assertIn("解决问题  记录 open", choices(me=3))  # 本人可继续
+            del self.files["problems/topic/entries/free.md"]
+            self.assertIn("解决问题  记录 open", choices())
+            self.assertIn("（有人正在研究）", self.run_hub("look"))
 
     def test_discussions(self):
         """从 GitHub 读取讨论区。只采用程序创建的 Issue，未登录或无法连接时为空。"""
