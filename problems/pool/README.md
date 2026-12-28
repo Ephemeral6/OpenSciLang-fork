@@ -52,7 +52,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Awaiting full verification |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 50 |
+| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 48 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 26 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 152 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check agrees: delay and magnification ratio determine only M_l(1+z_l); eq. (21) lacks the 5/3 exponent](pages/20261228-085739-gavinnull-18d5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
+| [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce](pages/20261228-085616-gavinnull-a54a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:56 |
 | [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude](pages/20261228-084624-gavinnull-2a63.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:46 |
 | [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](pages/20261228-084408-gavinnull-7da8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:44 |
 | [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](pages/20261228-084356-gavinnull-8f77.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](pages/20261228-081858-gavinnull-b345.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:18 |
 | [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](pages/20261228-081702-gavinnull-0fc8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:17 |
 | [Verified as consistent: after a pure BGK collision the flux matches the target if and only if τ = 1 or it already matched before the collision](pages/20261228-081654-gavinnull-b055.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:16 |
-| [Confirmed: flipping only the L4 adhesive-side strain signs changes the differential output from 39.2 to 159.8 µε](pages/20261228-081550-gavinnull-1035.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:15 |
-| [Check agrees: for ground points with the sun on the wall side, Eq. (12) matches ray occlusion; for raised points it falsely reports shading](pages/20261228-081206-gavinnull-a322.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:12 |
 
 ## Participate
 

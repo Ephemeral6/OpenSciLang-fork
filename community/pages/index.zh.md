@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：时延与放大率比只定出 M＿l(1+z＿l)，式 (21) 缺 5/3 指数](../../problems/pool/pages/20261228-085739-gavinnull-18d5.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现](../../problems/pool/pages/20261228-085616-gavinnull-a54a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 - 2026-12-28 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

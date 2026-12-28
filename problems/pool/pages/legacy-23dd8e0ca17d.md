@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:30 UTC
+**verified, results agree** · Ephemeral6 · 12-19 13:30 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/gravity-0fe01f252f9d/lens-mass-redshift-degeneracy.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 观测者系的时延和放大�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-23dd8e0ca17d/original.json), 15 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: delay and magnification ratio determine only M_l(1+z_l); eq. (21) lacks the 5/3 exponent](20261228-085739-gavinnull-18d5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
 
 ## Participate
 

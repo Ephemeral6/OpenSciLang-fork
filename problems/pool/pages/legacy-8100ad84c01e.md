@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:30 UTC
+**verified, results agree** · Ephemeral6 · 12-19 13:30 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/blackhole-708fabefb185/spin-resolution-confound.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 在 DD2 模拟中，去掉零�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-8100ad84c01e/original.json), 28 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce](20261228-085616-gavinnull-a54a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:56 |
 
 ## Participate
 

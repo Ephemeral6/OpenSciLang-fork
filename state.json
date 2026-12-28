@@ -3157,7 +3157,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3179,7 +3179,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39188,5 +39188,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-084624-gavinnull-2a63.md"
+ },
+ {
+  "id": "20261228-085616-gavinnull-a54a",
+  "problem": "pool",
+  "title": "复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现",
+  "titles": {
+   "en": "Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-085616",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-8100ad84c01e",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_r2.py",
+   "check_r2_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-085616-gavinnull-a54a.md"
+ },
+ {
+  "id": "20261228-085739-gavinnull-18d5",
+  "problem": "pool",
+  "title": "复核一致：时延与放大率比只定出 M_l(1+z_l)，式 (21) 缺 5/3 指数",
+  "titles": {
+   "en": "Check agrees: delay and magnification ratio determine only M_l(1+z_l); eq. (21) lacks the 5/3 exponent"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-085739",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-23dd8e0ca17d",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_degeneracy.py",
+   "check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-085739-gavinnull-18d5.md"
  }
 ]

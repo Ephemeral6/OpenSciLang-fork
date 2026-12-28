@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Impact of black hole spin on low-mass black hole–neutron star mergers](https://doi.org/10.1093/mnras/stag652)  | `blackhole-708fabefb185` | [1](../../../pool/pages/legacy-8100ad84c01e.zh.md) |
+| 2026 | [Impact of black hole spin on low-mass black hole–neutron star mergers](https://doi.org/10.1093/mnras/stag652)  | `blackhole-708fabefb185` | [1](../../../pool/pages/20261228-085616-gavinnull-a54a.zh.md) [2](../../../pool/pages/legacy-8100ad84c01e.zh.md) |
 | 2025 | [Analytical perturbation of Schwarzschild AdS black hole quasinormal modes](https://doi.org/10.1088/1742-6596/2934/1/012035)  | `blackhole-1a9da1237490` | [1](../../../paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md) [2](../../../paper-check/pages/sads-qnm-table2-typo.zh.md) |
 | 2025 | [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440)  | `blackhole-460a93333574` | [1](../../../pool/pages/20261228-062428-gavinnull-4758.zh.md) [2](../../../pool/pages/legacy-66dbe6f7ce80.zh.md) |
 | 2025 | [Measuring Supermassive Black Hole Masses with H2O Megamasers: Observations, Methods, and Implications for Black Hole Demographics](https://doi.org/10.3390/universe11120415)  | `blackhole-577c4aad48d7` | [1](../../../pool/pages/20261227-020530-ephemeral6-f162.zh.md) [2](../../../pool/pages/legacy-880f4bd93f8f.zh.md) [3](../../../pool/pages/verify-5-maser-ratios.zh.md) |
