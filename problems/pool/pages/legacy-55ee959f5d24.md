@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:04 UTC
+**verified, results agree** · Ephemeral6 · 12-19 09:04 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/maxwell-ecc05c6f35b1/split-generator-judge.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 在重建的判定器中，交�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-55ee959f5d24/original.json), 18 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced independently: the four q=20 relations accepted at a single frequency are all rejected when ω alternates between 100 and 137](20261228-065725-gavinnull-4be4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:57 |
 
 ## Participate
 

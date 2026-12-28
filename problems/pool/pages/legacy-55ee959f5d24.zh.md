@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 09:04 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 09:04 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/maxwell-ecc05c6f35b1/split-generator-judge.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-55ee959f5d24/original.json)，18 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复现：单频下入选的四条 q=20 关系在 ω 交替取 100 和 137 后全部被拒绝](20261228-065725-gavinnull-4be4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:57 |
 
 ## 参与
 

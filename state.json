@@ -1395,7 +1395,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37153,6 +37153,36 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-lean-weighted.md"
+ },
+ {
+  "id": "20261228-065725-gavinnull-4be4",
+  "problem": "pool",
+  "title": "独立复现：单频下入选的四条 q=20 关系在 ω 交替取 100 和 137 后全部被拒绝",
+  "titles": {
+   "en": "Reproduced independently: the four q=20 relations accepted at a single frequency are all rejected when ω alternates between 100 and 137"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-065725",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-55ee959f5d24",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "extra.py",
+   "extra2.py",
+   "extra3.py",
+   "judge.py",
+   "outputs.txt",
+   "rescale.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-065725-gavinnull-4be4.md"
  },
  {
   "id": "20261228-065820-gavinnull-7ce4",

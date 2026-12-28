@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081)  | `maxwell-e3763479a481` | [1](../../../pool/pages/legacy-935976677abe.md) |
 | 2022 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641)  | `maxwell-42c9eb5f7486` | [1](../../../pool/pages/legacy-eb0363e24647.md) |
-| 2019 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899)  | `maxwell-ecc05c6f35b1` | [1](../../../pool/pages/legacy-55ee959f5d24.md) |
 | 2015 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459)  | `maxwell-241a90bc6d70` | [1](../../../pool/pages/legacy-5a0c37c5e919.md) |
 
 ## Other candidates
@@ -52,6 +51,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Maxwell Equations without a Polarization Field, Using a Paradigm from Biophysics](https://doi.org/10.3390/e23020172)  | `maxwell-79bd52e47a24` | — |
 | 2021 | [Noether Currents and Maxwell-Type Equations of Motion in Higher Derivative Gravity Theories](https://doi.org/10.3390/sym13081408)  | `maxwell-e075b1ea078e` | — |
 | 2020 | [Nonlinear duality-invariant conformal extension of Maxwell’s equations](https://doi.org/10.1103/physrevd.102.121703)  | `maxwell-ac973c85344a` | — |
+| 2019 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899)  | `maxwell-ecc05c6f35b1` | [1](../../../pool/pages/legacy-55ee959f5d24.md) |
 | 2019 | [Duality and μ separability of Maxwell equations in Kerr-NUT-(A)dS spacetimes](https://doi.org/10.1103/physrevd.99.044044)  | `maxwell-94e8cdcd52f4` | — |
 | 2019 | [Single and Multi-Soliton Solutions for a Spectrally Deformed Set of Maxwell-Bloch Equations](https://doi.org/10.3390/sym11030435)  | `maxwell-71960fc23652` | — |
 | 2019 | [The Helmholtzian Operator and Maxwell-Cassano Equations of an Electromagnetic-nuclear Field](https://doi.org/10.33805/2576.8484.161)  | `maxwell-2d3a29d5c145` | — |
