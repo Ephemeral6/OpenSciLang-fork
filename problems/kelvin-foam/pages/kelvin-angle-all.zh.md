@@ -143,7 +143,8 @@ $$
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](kelvin-angle-groups.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:10 |
+| [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](kelvin-angle-groups.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:10 |
+| [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t* 均一致](20261228-115811-uknownperson-17b3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 11:58 |
 
 ## 参与
 

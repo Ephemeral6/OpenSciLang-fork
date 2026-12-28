@@ -65,7 +65,7 @@ Finding · [Two color chips had identical name frequencies, yet 11 of 25 respond
 
 Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (23) · Full agreement 3 · Partial checks in agreement 13 · Unchecked 7 · Disputed or needing review 0.
+Research results (23) · Full agreement 3 · Partial checks in agreement 14 · Unchecked 6 · Disputed or needing review 0.
 
 Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t＊ all agree](../../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
-- 2026-12-28 · [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6-coloring reaches 0.9921 numerically](../../problems/plane-coloring/pages/hex-tiling-6color.md) · not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

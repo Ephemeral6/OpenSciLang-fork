@@ -145,7 +145,8 @@ Results cited directly or indirectly still awaiting complete verification: 7.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](kelvin-angle-groups.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:10 |
+| [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](kelvin-angle-groups.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:10 |
+| [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t* all agree](20261228-115811-uknownperson-17b3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 11:58 |
 
 ## Participate
 

@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 6 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 1 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 25 条
@@ -19,17 +20,16 @@
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 9 条
 - [论文复核](../problems/paper-check/README.zh.md) · 164 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 1 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
 
 ## 最近工作
 
+- 2026-12-28 · [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../problems/plane-coloring/pages/hex-tiling-6color.zh.md) · 未经他人验证
 - 2026-12-28 · [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -43,15 +43,15 @@
 | [GavinNull](gavinnull.zh.md) | [复核成立：两高度风相干不变，仅改海面相位配对，式 (9) 份额由 36% 变为 0](../problems/pool/pages/20261228-092704-gavinnull-aaae.zh.md) | 验证 (结果一致) | [在 0.125 Hz 处，两高度风相干均为 0.96](../problems/pool/pages/legacy-2b8a423b382e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](../problems/pool/pages/20261228-091225-gavinnull-0c67.zh.md) | 验证 (部分核验，已核内容一致) | [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](../problems/pool/pages/legacy-5c0ad26a07d9.zh.md) |
 
-## 我帮到了谁 (82)
+## 我帮到了谁 (83)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [dainuofei](dainuofei.zh.md) | [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) | 验证 (部分核验，已核内容一致) | [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) | 验证 (部分核验，已核内容一致) | [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 验证 (部分一致) | [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -388,3 +388,4 @@
 - [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../problems/turbulence-limit/pages/pipe-fit-errors.zh.md)（未经他人验证，依据待复查）
 - [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](../problems/plane-coloring/pages/hex-tiling-6color.zh.md)（未经他人验证）
 - [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md)（未经他人验证，依据待复查）
+- [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

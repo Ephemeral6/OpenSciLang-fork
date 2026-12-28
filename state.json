@@ -32509,7 +32509,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 9,
   "files": [
    "account.py",
@@ -40557,5 +40557,33 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-peak-ranking.md"
+ },
+ {
+  "id": "20261228-115811-uknownperson-17b3",
+  "problem": "kelvin-foam",
+  "title": "独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t* 均一致",
+  "titles": {
+   "en": "Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t* all agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-115811",
+  "up": "kelvin-angle-all",
+  "uses": [
+   "kelvin-angle-groups"
+  ],
+  "about": "kelvin-angle-groups",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_kelvin_angle_groups.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261228-115811-uknownperson-17b3.md"
  }
 ]

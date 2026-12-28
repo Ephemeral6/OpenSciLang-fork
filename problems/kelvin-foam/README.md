@@ -70,17 +70,17 @@ graph LR
   e0["Independent check: the flat equal-volume Weaire–Phelan A15 power di…<br/>Follow-up records: 2"]
   e1["Flat equal-volume optima of 12 more TCP topologies μ, δ, K7Cs6, Phys…<br/>Follow-up records: 4"]
   e2["Second-order test in the full flat class: all 12 flat TCP foams of 39…<br/>Follow-up records: 2"]
-  e3["Even all edge-angle tests together allow mean area to approach the sp…<br/>Follow-up records: 1"]
+  e3["Even all edge-angle tests together allow mean area to approach the sp…<br/>Follow-up records: 2"]
   e4["Under specified geometric bounds, the curved Weaire–Phelan foam has n…<br/>Follow-up records: 7"]
-  e5["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 13"]
+  e5["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 14"]
   e6["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ, …<br/>Follow-up records: 2"]
-  e7["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 10"]
+  e7["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 11"]
   e8["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 16"]
   e9["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 2"]
   e10["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 11"]
-  e11["What kind of foam uses the least material?<br/>Follow-up records: 50"]
+  e11["What kind of foam uses the least material?<br/>Follow-up records: 51"]
   e12["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 1"]
-  e13["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 7"]
+  e13["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 8"]
   e14["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 14"]
   e15["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 18"]
   e16["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
@@ -139,12 +139,13 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t* all agree](pages/20261228-115811-uknownperson-17b3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 11:58 |
 | [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce independently](pages/20261227-143315-gavinnull-8894.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:33 |
 | [Confirmed: flat A15 S = 5.296950417…, C15, Kelvin and the σ and Z geometries are all reproduced independently](pages/20261227-143148-gavinnull-ef8f.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:31 |
 | [Confirmed: S ≥ 5.0393 when every S_i ≤ 137.5, and the cell-count limit 652, both reproduce independently](pages/20261227-142506-gavinnull-c51f.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:25 |
 | [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](pages/20261227-132356-gavinnull-6ffb.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
 | [Results agree: flat equal-volume A15 has w* = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](pages/20261227-132351-gavinnull-81ad.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
-| [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](pages/kelvin-angle-groups.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:10 |
+| [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](pages/kelvin-angle-groups.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:10 |
 | [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](pages/20261227-120149-gavinnull-343b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:01 |
 | [Check holds: the 12 TCP flat foams are indeed strict local minima in the full flat equal-volume class of fixed combinatorics (numerical)](pages/20261227-113129-gavinnull-1f55.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:31 |
 | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](pages/kelvin-bv-lattice.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-27 10:56 |
@@ -158,7 +159,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key inertias recomputed exactly)](pages/20261227-024004-gavinnull-b15a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:40 |
 | [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](pages/20261227-022016-gavinnull-e94d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
 | [Independent check of kelvin-angle-limit: the constant 5a, the face-moment lemma, the reduction inequalities and the 5702 upper bound agree; the needle bound, the mesh construction and the 5663 lower bound were not checked](pages/20261227-020257-gavinnull-da63.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:02 |
-| [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun](pages/20261227-015236-gavinnull-f59c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
 
 ## Participate
 
