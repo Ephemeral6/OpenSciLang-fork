@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
-- 2026-12-28 · [Reproduced: the fracture mechanics editorial has only two inline stress notations and no reproducible rule; the disc Eq. (1) comes from its reference ［11］](../../problems/pool/pages/20261228-075646-gavinnull-872c.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Check agrees: D2Q9 collision and interface reconstruction exactly conserve the zeroth and first moments; the interface side assignment changes the second moments](../../problems/pool/pages/20261228-075616-gavinnull-e9b4.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](../../problems/pool/pages/20261228-075855-gavinnull-82b9.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and the middle expression of eq. (16) does disagree](../../problems/pool/pages/20261228-075750-gavinnull-411c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

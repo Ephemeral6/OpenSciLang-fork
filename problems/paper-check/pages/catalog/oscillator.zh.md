@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b)  | `oscillator-0d35531ed3f2` | [1](../../../pool/pages/legacy-b8ab4a9460c8.zh.md) |
+| 2026 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b)  | `oscillator-0d35531ed3f2` | [1](../../../pool/pages/20261228-075750-gavinnull-411c.zh.md) [2](../../../pool/pages/legacy-b8ab4a9460c8.zh.md) |
 | 2025 | [The Characterization of the Mechanical Harmonic Oscillator Extremum Envelope Shape According to Different Friction Types](https://doi.org/10.3390/axioms14080554)  | `oscillator-6fa9b3885587` | [1](../../../pool/pages/20261228-074136-gavinnull-f730.zh.md) [2](../../../pool/pages/legacy-2d3bcc4930e8.zh.md) |
 | 2025 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5)  | `oscillator-aff24904aa3c` | [1](../../../pool/pages/legacy-3d926482574d.zh.md) |
 | 2024 | [Approximate Analytic Frequency of Strong Nonlinear Oscillator](https://doi.org/10.3390/math12193040)  | `oscillator-f43b3bf8f2c5` | [1](../../../pool/pages/20261226-174459-ephemeral6-84f8.zh.md) [2](../../../pool/pages/legacy-02e6ececd765.zh.md) |

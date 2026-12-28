@@ -57,7 +57,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 154 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 40 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
-| [Materials science](pages/pool-materials.md) | 34 | 34 | 23 |
+| [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 29 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 116 |
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](pages/20261228-075855-gavinnull-82b9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:58 |
+| [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and the middle expression of eq. (16) does disagree](pages/20261228-075750-gavinnull-411c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
 | [Reproduced: the fracture mechanics editorial has only two inline stress notations and no reproducible rule; the disc Eq. (1) comes from its reference [11]](pages/20261228-075646-gavinnull-872c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:56 |
 | [Check agrees: D2Q9 collision and interface reconstruction exactly conserve the zeroth and first moments; the interface side assignment changes the second moments](pages/20261228-075616-gavinnull-e9b4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:56 |
 | [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](pages/20261228-075019-gavinnull-93e7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduce; two citation locators are slightly off](pages/20261228-072041-gavinnull-1a69.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:20 |
 | [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerical examples, reproduce](pages/20261228-071921-gavinnull-8e0c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:19 |
 | [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](pages/20261228-071723-gavinnull-b68c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:17 |
-| [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](pages/20261228-071344-gavinnull-0916.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
-| [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](pages/20261228-071257-gavinnull-0d3b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 
 ## Participate
 

@@ -56,7 +56,7 @@
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 154 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 29 |
-| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 23 |
+| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 22 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 40 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：固定泊松比时 K 与所设模量成正比，两结构模量不同比例改变则比值改变](pages/20261228-075855-gavinnull-82b9.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:58 |
+| [复核相符：200 个全同振子的集体角频率为 17/16，式 (16) 中间式确有不符](pages/20261228-075750-gavinnull-411c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
 | [复核相符：断裂力学社论仅两处行内应力记号，无可复算规则；圆盘式 (1) 出自引文 [11]](pages/20261228-075646-gavinnull-872c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:56 |
 | [复核相符：D2Q9 碰撞与界面重构精确守恒零阶和一阶矩，界面归侧改变二阶矩](pages/20261228-075616-gavinnull-e9b4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:56 |
 | [乙醇检出限复算相符：3σ/S 为 0.68620 与 0.07372，印刷值 0.68、0.08 舍入相容](pages/20261228-075019-gavinnull-93e7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
@@ -84,8 +86,6 @@
 | [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](pages/20261228-072041-gavinnull-1a69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:20 |
 | [静水 D2Q9 平衡分布的质量、动量和二阶矩及全部数值样例复算一致](pages/20261228-071921-gavinnull-8e0c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:19 |
 | [论文数据、Hermite 反例和镜像恒等式复算相符；拟议的壁距配对尚无数据](pages/20261228-071723-gavinnull-b68c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:17 |
-| [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](pages/20261228-071344-gavinnull-0916.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
-| [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](pages/20261228-071257-gavinnull-0d3b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 
 ## 参与
 
