@@ -1,0 +1,78 @@
+== Re-derivation of (9),(10) from (1) with u = psi(xi) e^{i theta}, X = x^be/be, T = t^al/al ==
+Re part : a*k**2*re(Derivative(psi(z), (z, 2))) - 2*a*k*r*im(Derivative(psi(z), z)) - a*r**2*psi(z) + b*psi(z)**3 - c*k**3*im(Derivative(psi(z), (z, 3))) - 3*c*k**2*r*re(Derivative(psi(z), (z, 2))) + 3*c*k*r**2*im(Derivative(psi(z), z)) + c*r**3*psi(z) - d*k*psi(z)**2*im(Derivative(psi(z), z)) - d*r*psi(z)**3 + v*im(Derivative(psi(z), z)) + w*psi(z)
+Im part : a*k**2*im(Derivative(psi(z), (z, 2))) + 2*a*k*r*re(Derivative(psi(z), z)) + c*k**3*re(Derivative(psi(z), (z, 3))) - 3*c*k**2*r*im(Derivative(psi(z), (z, 2))) - 3*c*k*r**2*re(Derivative(psi(z), z)) + d*k*psi(z)**2*re(Derivative(psi(z), z)) - v*re(Derivative(psi(z), z))
+
+== Eq.(13) velocity from (12) ==
+v from (12)           : -k*(2*a**2*r - 8*a*c*r**2 + 8*c**2*r**3 - c*w)/(-a + 3*c*r)
+v_from12 - v_fixed    : 0
+v_from12 - v_printed  : -8*c*k*r**3*(c - 1)/(-a + 3*c*r)
+d from (12)           : [3*B*c/a]
+
+== Fig.1 (u1, sech): coefficient conditions of (9),(11) ==
+  m1^2       = 6.0
+  (9) phi    = 0
+  (9) phi^3  = 0.0
+  (11) phi   = 0
+  (11) phi^3 = 0.0
+  PDE (1) residual, integer order alpha=beta=1; m1 = -sqrt(6)
+    x=1/2, t=1/3: |u|=1.945702, |res|=2.3278e-15
+    x=1, t=2: |u|=0.91819626, |res|=6.9126e-16
+    x=2, t=1: |u|=0.91819626, |res|=6.9126e-16
+    x=3, t=5: |u|=0.23559992, |res|=1.5805e-16
+    x=7/10, t=9/2: |u|=0.018541596, |res|=1.2352e-17
+    x=4, t=3: |u|=0.91819626, |res|=6.9126e-16
+  PDE (1) residual, paper order alpha=1/2, beta=1/3; m1 = -sqrt(6)
+    x=1/2, t=1/3: |u|=0.6846976, |res|=4.8653e-16
+    x=1, t=2: |u|=1.942536, |res|=2.32e-15
+    x=2, t=1: |u|=0.32072768, |res|=2.1648e-16
+    x=3, t=5: |u|=1.9584572, |res|=2.3595e-15
+    x=7/10, t=9/2: |u|=0.42397662, |res|=2.8912e-16
+    x=4, t=3: |u|=0.62212364, |res|=4.3679e-16
+
+== Fig.2 (u2, csch): coefficient conditions of (9),(11) ==
+  m1^2       = -2.0
+  (9) phi    = 0
+  (9) phi^3  = 0.0
+  (11) phi   = 0
+  (11) phi^3 = 0.0
+  PDE (1) residual, integer order alpha=beta=1; m1 = sqrt(2)*I
+    x=1/2, t=1/3: |u|=8.4072202, |res|=21916.0
+    x=1, t=2: |u|=1.033556, |res|=11.433
+    x=2, t=1: |u|=1.033556, |res|=11.433
+    x=3, t=5: |u|=0.23725182, |res|=0.126
+    x=7/10, t=9/2: |u|=0.018542392, |res|=5.9807e-5
+    x=4, t=3: |u|=1.033556, |res|=11.433
+  PDE (1) residual, paper order alpha=1/2, beta=1/3; m1 = sqrt(2)*I
+    x=1/2, t=1/3: |u|=0.72873279, |res|=3.8224
+    x=1, t=2: |u|=8.1623126, |res|=19510.0
+    x=2, t=1: |u|=0.32493297, |res|=0.32528
+    x=3, t=5: |u|=9.6590193, |res|=37884.0
+    x=7/10, t=9/2: |u|=0.43383678, |res|=0.78059
+    x=4, t=3: |u|=0.65459847, |res|=2.7442
+
+== c = 2 example: printed vs corrected (13) ==
+  c=2 set A: a=1, b=1, c=2, d=6, k=1, r=1, p2=2, p4=-3, w=9
+    v required by (11) = 0, corrected (13) = 0, printed (13) = 16/5
+    corrected: (11) phi coeff = 0; PDE residuals ['3.1399e-15', '1.3825e-15', '3.161e-16']
+    printed  : (11) phi coeff = -16/5; PDE residuals ['4.4949', '0.0087322', '3.0005']
+  c=2 set B: a=2, b=1, c=2, d=3, k=1/2, r=-1, p2=1, p4=-1, w=2
+    v required by (11) = -19/4, corrected (13) = -19/4, printed (13) = -15/4
+    corrected: (11) phi coeff = 0; PDE residuals ['3.9034e-41', '6.9006e-45', '5.381e-43']
+    printed  : (11) phi coeff = -1; PDE residuals ['0.38477', '0.00067093', '0.0173']
+
+== Section 4.3 parameter sets (exact): d=3bc/a, omega formula, v required by (11), m1^2 ==
+  Fig.3: 3bc/a=3.0 (d=3); omega formula=4 (w=4); v from (11)=sqrt(2) (v=sqrt(2)); m1^2=-4
+  Fig.4: 3bc/a=3.0 (d=3); omega formula=4 (w=4); v from (11)=1 (v=1); m1^2=2.00000000000000
+  Fig.5/6: 3bc/a=6.0 (d=6); omega formula=-2 (w=-2); v from (11)=-2 (v=-2); m1^2=-1.00000000000000
+
+== c = 2 example with p2=1, p4=-1 (exact) ==
+  w=4, corrected v=-2, printed v=6/5, (11) phi coeff with printed v = -16/5
+
+== Fig.2 reduced residual at xi=0.4 (alpha=beta=1, u = m1*phi*e^{i theta}, x - t = 0.4) ==
+  |u| = 3.35378175  |residual| = 642.9075961
+
+== Norm: full line vs half line (Fig.1 parameters, X = x^be/be) ==
+  T=0: full-line int|u1|^2 dX = 5.65685424949, half-line (X>0) = 2.82842712475, closed form = 2.82842712475
+  T=1: full-line int|u1|^2 dX = 5.65685424949, half-line (X>0) = 5.34116094437, closed form = 5.34116094437
+  T=2: full-line int|u1|^2 dX = 5.65685424949, half-line (X>0) = 5.63716088838, closed form = 5.63716088838
+  T=5: full-line int|u1|^2 dX = 5.65685424949, half-line (X>0) = 5.6568501689, closed form = 5.6568501689
