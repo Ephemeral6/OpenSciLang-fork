@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:17 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 14:17 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pulsar-225330b9e0b0/wideband-toa-units.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 预印本第 3 版中，按式�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-a65ae5aa799c/original.json), 30 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign to eq. (26b)](20261228-092510-gavinnull-57ec.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:25 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 14:17 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 14:17 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pulsar-225330b9e0b0/wideband-toa-units.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-a65ae5aa799c/original.json)，30 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核相符：arXiv v3 中式(2) 对 D 的导数与式(26b) 符号相反](20261228-092510-gavinnull-57ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:25 |
 
 ## 参与
 

@@ -53,11 +53,11 @@
 | 领域 | 论文 | 记录 | 尚待完整验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 151 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 150 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 46 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 19 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 54 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 113 |
@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核成立：两高度风相干不变，仅改海面相位配对，式 (9) 份额由 36% 变为 0](pages/20261228-092704-gavinnull-aaae.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:27 |
+| [复核成立：整段正仿射变换并重算极值后，式 (4)–(6) 的 SWI 不变，附件示例相符](pages/20261228-092657-gavinnull-763f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
+| [复核相符：arXiv v3 中式(2) 对 D 的导数与式(26b) 符号相反](pages/20261228-092510-gavinnull-57ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:25 |
 | [原文图 3 七站均满足地心速率 = 相对速率 + 地面运动，济州与仁川排名反转成立](pages/20261228-092145-gavinnull-ab53.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:21 |
 | [复核一致：Lee 等的估算中 E∝B_z²，反转极性 E 不变；±300 G 算例复现](pages/20261228-091928-gavinnull-0162.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:19 |
 | [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](pages/20261228-091609-gavinnull-80c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:16 |
@@ -83,9 +86,6 @@
 | [复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现](pages/20261228-085616-gavinnull-a54a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:56 |
 | [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](pages/20261228-084624-gavinnull-2a63.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:46 |
 | [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](pages/20261228-084408-gavinnull-7da8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:44 |
-| [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](pages/20261228-084356-gavinnull-8f77.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
-| [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](pages/20261228-084326-gavinnull-77e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
-| [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](pages/20261228-084240-gavinnull-1b3b.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
 
 ## 参与
 

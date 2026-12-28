@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:30 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:30 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/moisture-5499d9c53fb4/expf-swi-contract.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 对整段输入做正斜率仿�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-1fc986f87dd5/original.json), 20 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree](20261228-092657-gavinnull-763f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 
 ## Participate
 

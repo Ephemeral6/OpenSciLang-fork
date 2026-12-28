@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · UknownPerson · 12-19 14:22 UTC
+**verified, results agree** · UknownPerson · 12-19 14:22 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbulence-6e18154c1dec/coherence-control.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 在 0.125 Hz 处，两高度风
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-2b8a423b382e/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](20261228-092704-gavinnull-aaae.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:27 |
 
 ## Participate
 

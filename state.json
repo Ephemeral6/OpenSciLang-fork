@@ -3597,7 +3597,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3641,7 +3641,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3663,7 +3663,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39693,5 +39693,85 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-092145-gavinnull-ab53.md"
+ },
+ {
+  "id": "20261228-092510-gavinnull-57ec",
+  "problem": "pool",
+  "title": "复核相符：arXiv v3 中式(2) 对 D 的导数与式(26b) 符号相反",
+  "titles": {
+   "en": "Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign to eq. (26b)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-092510",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-a65ae5aa799c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "signcheck.py",
+   "signcheck_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-092510-gavinnull-57ec.md"
+ },
+ {
+  "id": "20261228-092657-gavinnull-763f",
+  "problem": "pool",
+  "title": "复核成立：整段正仿射变换并重算极值后，式 (4)–(6) 的 SWI 不变，附件示例相符",
+  "titles": {
+   "en": "Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-092657",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-1fc986f87dd5",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "examples_check.out",
+   "examples_check.py",
+   "swi_check.out",
+   "swi_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-092657-gavinnull-763f.md"
+ },
+ {
+  "id": "20261228-092704-gavinnull-aaae",
+  "problem": "pool",
+  "title": "复核成立：两高度风相干不变，仅改海面相位配对，式 (9) 份额由 36% 变为 0",
+  "titles": {
+   "en": "Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-092704",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-2b8a423b382e",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-092704-gavinnull-aaae.md"
  }
 ]

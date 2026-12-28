@@ -54,9 +54,9 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 46 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 151 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 150 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
-| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 55 |
+| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 54 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 19 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 26 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](pages/20261228-092704-gavinnull-aaae.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:27 |
+| [Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree](pages/20261228-092657-gavinnull-763f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
+| [Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign to eq. (26b)](pages/20261228-092510-gavinnull-57ec.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:25 |
 | [All seven stations in the paper's Figure 3 satisfy geocentric rate = relative rate + land motion; the Jeju–Incheon ranking reversal holds](pages/20261228-092145-gavinnull-ab53.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:21 |
 | [Agrees: in Lee et al.'s estimate E∝B_z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](pages/20261228-091928-gavinnull-0162.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:19 |
 | [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree](pages/20261228-091609-gavinnull-80c7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:16 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce](pages/20261228-085616-gavinnull-a54a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:56 |
 | [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak frequency cannot calibrate amplitude](pages/20261228-084624-gavinnull-2a63.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:46 |
 | [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](pages/20261228-084408-gavinnull-7da8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:44 |
-| [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](pages/20261228-084356-gavinnull-8f77.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
-| [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](pages/20261228-084326-gavinnull-77e1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
-| [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](pages/20261228-084240-gavinnull-1b3b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
 
 ## Participate
 
