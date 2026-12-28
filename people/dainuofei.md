@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (91)
+## How others responded to my work (92)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal…](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) | verification (partial check, checked items agree) | [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) |
+| [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | citation | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) |
 | [GavinNull](gavinnull.md) | [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley mode…](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.md) | citation | [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 3…](../problems/deep-mantle/pages/stoneley-woodhouse.md) |
 | [GavinNull](gavinnull.md) | [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages o…](../problems/oracle-bones/pages/20261228-031956-gavinnull-5423.md) | citation | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 | [GavinNull](gavinnull.md) | [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not…](../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) | citation | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
-| [GavinNull](gavinnull.md) | [An independent recount confirms the record under review. Every number in the 叀…用 summary …](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) | citation | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) |
 
 ## How I helped others (161)
 
@@ -68,7 +68,7 @@ Contributions are grouped by numeric GitHub account ID. Each directly related pa
 - [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) (partial check, checked items agree); follow-up research by others: [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../problems/wide-binaries/pages/wide-all-e-tail.md)
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) (partial check, checked items agree)
-- [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) (partial check, checked items agree)
+- [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) (partial check, checked items agree); follow-up research by others: [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md)
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) (partial check, checked items agree; evidence needs review)
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../problems/deep-mantle/pages/m2-love-kernels.md) (Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review); follow-up research by others: [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md)
 - [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../problems/pool/pages/mesa-age-steps.md) (Verification: results agree; not verified by others)

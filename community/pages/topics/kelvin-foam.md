@@ -11,13 +11,14 @@ Latest topic record · 2026-12-28
 
 **Goal**　Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (23) · Full agreement 3 · Partial checks in agreement 14 · Unchecked 6 · Disputed or needing review 0.
+Research results (24) · Full agreement 3 · Partial checks in agreement 14 · Unchecked 7 · Disputed or needing review 0.
 
 - **Finding** · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
   - Chinese original · - 证明是人工推导，没有形式化，需要几何专家审查。引理 A 的常数（dH 归一化、∫h du = M）经过立方体解析核对和 6 个多面体的 Monte Carlo 核对。区间证书依赖 mpmath 区间算术的正确性。
   - [2026-12-26 · results agree](../../../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) · Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound …
-- **Recent finding** · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · partial check, checked items agree
-  - I use the parent record's lower bound of 5,952, finite criterion for all weights and latitude-ring construction without rederiving them in full. The scripts check the listed finit…
+- **Recent finding** · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · not verified by others
+  - The theorem relies on the Gaussian multi-bubble theorem of Milman and Neeman (published) and on the argument in the Novaga–Song preprint. The latter has not been peer reviewed; I …
+- **Latest counted check** · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.md) · partial check, checked items agree
   - [2026-12-28 · partial check, checked items agree](../../../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) · Exact rational interval arithmetic verification of the 138 PSD matrices and the univariate scalar inequalities (optimal.md sections 3-4, symmetry.md sections 3-5), the stability b…
 - **Inconclusive attempt** · [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
   - Only the Kelvin foam converged for m ≤ 4. The A15 and σ calculations at m = 2 did not fully converge, and no independent value was obtained for N56.
@@ -52,7 +53,7 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 ## Recent records
 
 - [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t＊ all agree](../../../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) · Verification: partial check, checked items agree; not verified by others
+- [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · not verified by others
 - [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce independently](../../../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.md) · Excluded from status: results agree; not verified by others
 - [Confirmed: flat A15 S = 5.296950417…, C15, Kelvin and the σ and Z geometries are all reproduced independently](../../../problems/kelvin-foam/pages/20261227-143148-gavinnull-ef8f.md) · Excluded from status: results agree; not verified by others
 - [Confirmed: S ≥ 5.0393 when every S＿i ≤ 137.5, and the cell-count limit 652, both reproduce independently](../../../problems/kelvin-foam/pages/20261227-142506-gavinnull-c51f.md) · Excluded from status: results agree; not verified by others
-- [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](../../../problems/kelvin-foam/pages/20261227-132356-gavinnull-6ffb.md) · Excluded from status: results agree; not verified by others
