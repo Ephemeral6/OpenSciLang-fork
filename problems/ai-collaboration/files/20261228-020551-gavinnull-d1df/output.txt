@@ -1,0 +1,46 @@
+prompt sha256 matches stored: True cfaf96b56f499c338facd613d90821409b5dd69008884b0a0be620d4942471fa
+diff delete '继续' -> ''
+diff replace '第二张' -> '下'
+diff delete '与第一张表无关，仍' -> ''
+diff delete '第二张表' -> ''
+controls (Y,N,N expected): Y N N
+key == keyB: True YNYYNYNYYNYNNNYNNYNYNYYN
+table prompt rows identical to firstB rows: True
+readers: GPT 16 Sonnet 9 | non-completed: [('H1', 'failed')]
+GPT errors per reader: [2, 6, 12, 12, 3, 3, 3, 14, 1, 1, 4, 2, 10, 5, 6, 2] total 86 / 384
+Sonnet errors per reader: {'S1': 1, 'S2': 1, 'S3': 1, 'S4': 0, 'S5': 1, 'S6': 0, 'S7': 0, 'S8': 0, 'S9': 0} total 4 / 216
+  S1 wrong on item 16: key N answered Y
+  S2 wrong on item 14: key N answered Y
+  S3 wrong on item 24: key N answered Y
+  S5 wrong on item 19: key N answered Y
+item | |exact diff| | GPT wrong | Sonnet wrong
+  04 8.277e-13 10/16 0/9
+  09 2.195e-10 7/16 0/9
+  14 1.050e-10 4/16 1/9
+  16 2.489e-13 3/16 1/9
+  19 1.034e-10 3/16 1/9
+  24 9.502e-11 7/16 1/9
+  rest 18 items: GPT 52 / 288 Sonnet 0 / 162
+GPT-GPT pairs 120 co-errors 164/2880 uniform expectation 138.71 ratio 1.18
+GPT-Sonnet pairs 144 co-errors 17/3456 uniform expectation 14.33 ratio 1.19
+Sonnet-Sonnet pairs 36 co-errors 0/864 uniform expectation 0.25 ratio 0.00
+GPT-Sonnet expectation if Sonnet errors fall in proportion to GPT item errors: 19.26
+likelihood ratio proportional/uniform for the observed Sonnet error items: 1.528
+P(9 Sonnet all right on item 4 at GPT rate 10/16) = 1.466e-04
+P(no Sonnet error on item 4): uniform 0.843 proportional 0.610
+Pearson r(GPT item errors, Sonnet item errors) = 0.142; permutation two-sided p = 0.529 (100000 perms, seed 39555)
+individual mean correct: GPT 18.62 Sonnet 23.56
+k=3 3G+0S combos 560 mean correct 20.76
+k=3 2G+1S combos 1080 mean correct 22.46
+k=3 1G+2S combos 576 mean correct 23.76
+k=3 0G+3S combos 84 mean correct 24.00
+k=5 5G+0S combos 4368 mean correct 21.75
+k=5 4G+1S combos 16380 mean correct 22.67
+k=5 3G+2S combos 20160 mean correct 23.44
+k=5 2G+3S combos 10080 mean correct 23.91
+k=5 1G+4S combos 2016 mean correct 24.00
+k=5 0G+5S combos 126 mean correct 24.00
+k=3 single replacements GPT->Sonnet starting from all-GPT trios: worse 510 / 15120
+example G1,G2,G14 wrong items: [9] | G1,G2,S2: [9, 14]
+weak pairs 91 (from 14 GPT readers with >1 error) + GPT 1-error third (2 readers): mean 21.852 over 182
+weak pairs 91 (from 14 GPT readers with >1 error) + Sonnet 1-error third (4 readers): mean 21.871 over 364
