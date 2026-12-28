@@ -1,0 +1,25 @@
+dm/dt* = K*(-C + C0)/(C0*m(t))
+dsolve: Eq(mm(tstar), sqrt(2)*sqrt(-C*Kstar*tstar + C0*Kstar*tstar + C0*m0**2/2)/sqrt(C0))
+m^2 = -2*C*Kstar*tstar/C0 + 2*Kstar*tstar + m0**2
+m^2 - m0^2 - K* (1-C/C0) t* = Kstar*tstar*(-C + C0)/C0
+m^2 - m0^2 - 2 K* (1-C/C0) t* = 0
+Eq.(11) implies dm/dt* = K*(1-C/C0)/(2m); ratio to Eq.(10) RHS = 1/2
+const C=1, C0=2, K*=0.5, m0=1: (m^2-m0^2)/[K* int(1-C/C0)] min=1.999999999970 max=2.000000000103
+   max rel err vs 2*K*int: 5.13e-11 ; vs Eq.(11) K*int: 1.00e+00
+const C=0 (Lucas-Washburn), C0=2, K*=1, m0=1e-6: (m^2-m0^2)/[K* int(1-C/C0)] min=1.999999999955 max=2.000000000056
+   max rel err vs 2*K*int: 2.82e-11 ; vs Eq.(11) K*int: 1.00e+00
+C(t)=1.5(1-exp(-t)), C0=2, K*=0.3, m0=0.5: (m^2-m0^2)/[K* int(1-C/C0)] min=1.999999999963 max=2.000000000047
+   max rel err vs 2*K*int: 2.36e-11 ; vs Eq.(11) K*int: 1.00e+00
+tb*(C=2)/tb*(C=1) = (C0 - 1)/(C0 - 2)
+M=4,K*=1,m0->0+, C0=3/2: tb_opp(C=1)=24, tb_ali(C=2)=None, Eq.(11)-based tb_opp=48
+M=4,K*=1,m0->0+, C0=2: tb_opp(C=1)=16, tb_ali(C=2)=None, Eq.(11)-based tb_opp=32
+M=4,K*=1,m0->0+, C0=3: tb_opp(C=1)=12, tb_ali(C=2)=24, Eq.(11)-based tb_opp=24
+M=4,K*=1,m0->0+, C0=4: tb_opp(C=1)=32/3, tb_ali(C=2)=16, Eq.(11)-based tb_opp=64/3
+M=4,K*=1,m0->0+, C0=10: tb_opp(C=1)=80/9, tb_ali(C=2)=10, Eq.(11)-based tb_opp=160/9
+M=4,K*=1,C0=3,m0=1: tb(C=1)= 45/4  tb(C=2)= 45/2
+Random zeta=0.03 ld=9.3: 1/(zeta ld)=3.5842 (table 3.6)
+Random zeta=0.06 ld=7.6: 1/(zeta ld)=2.1930 (table 2.2)
+Random zeta=0.1 ld=6.9: 1/(zeta ld)=1.4493 (table 1.5)
+Crystal-like zeta=0.03 ld=16: 1/(zeta ld)=2.0833 (table 2)
+Crystal-like zeta=0.06 ld=8: 1/(zeta ld)=2.0833 (table 2)
+Crystal-like* zeta=0.06 ld=4: 1/(zeta ld)=4.1667 (table 4)
