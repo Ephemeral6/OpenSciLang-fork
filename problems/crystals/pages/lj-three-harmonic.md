@@ -339,7 +339,7 @@ The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md)
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](lj-neighbor-shell.md)
 
-Results cited directly or indirectly still awaiting complete verification: 2.
+Results cited directly or indirectly still awaiting complete verification: 3.
 
 ## Verifications
 
@@ -352,8 +352,8 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)](20261226-111958-gavinnull-627b.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
-| [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and K ≥ 12 is at most −8.644253, below every HCP energy for c/a in [1.60, 1.67]](20261226-151827-ephemeral6-0253.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
-| [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](20261228-022129-gavinnull-83ad.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
+| [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and K ≥ 12 is at most −8.644253, below every HCP energy for c/a in [1.60, 1.67]](20261226-151827-ephemeral6-0253.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
+| [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](20261228-022129-gavinnull-83ad.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 
 ## Cited by
 
@@ -735,7 +735,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-two-point-limit.md
   Method: 记号与 [`crystal.py`] 相同：V(r) = r⁻¹² − 2r⁻⁶，每对原子计一次；W(k) = e⁻ᵏ k² p(k)，H(r) = (1/r)∫₀^∞ k sin(rk) W(k) dk，条件 (A) p ≥ 0，(B) H(r) ≤ V(sr)，下界为 −H(0)/2。把 H(r/s) 记作 H̃，则 H̃ ≤ V，其三维傅里叶变换与 W(s|ξ|) 成正比，不为负。 1. **检索。** 阅读了 crystal-two-point、crystal-bound、crystal-baseline、crystals 四条记录，[Physics Commons 问题 #5741]（PC-90740），以及 Pérez-Sánchez 的 [paper.tex]。问题 #5741 第 3 节列出的唯一线性规划型下界是 −9.1773，没有给出两点方法的极限，本次查看时讨论区只有自动回复。paper.tex 的 “How the certificate was found” 一段写道：“Larger families did not go below about 9.13 …
   Evidence: **数值收敛（仅为数值结果）。** 运行 `python lp2.py --d 10 14 18 22 26 30 34 --s 1.0 1.25 1.5 1.75 2.0 2.5`，完整输出见附件 `scan.txt`。对每个 d，表中给出 s ∈ {1, 1.25, 1.5, 1.75, 2, 2.5} 中已收敛的最好值；“已收敛”指细网格上 (B) 缩放后的违反不超过 10⁻⁸，(A) 的违反不超过 10⁻¹²。 | 次数 d | 最好的 s | 最优值 −H(0)/2 | 与上一行之差 | 接触点 s·r（H = V 处） | |---|---|---|---|---| | 10 | 2 | −9.565575 | | 0.977, 1.725, 2.692, 4.410, 9.249 | | 14 | 1.75 | −9.265029 | 0.301 | 0.977, 1.668, 2.426, 3.576, 5.890, 13.03 | | 18 | 1.75 | −9.185628 | 0.079 | 0.976, 1.637, 2.225, 2.961, 4.181,…
-- Cited record: The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof (by UknownPerson; Verification: partial check, checked items agree; verified, results agree)
+- Cited record: The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof (by UknownPerson; Verification: partial check, checked items agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-dual-rescale.md
   Method: 独立复核 GavinNull 的 [crystal-two-point-limit]。这项研究给出一对数值。一个是两点线性规划已经能证明的能量下界，另一个是这种证明方法无论怎样优化也不能超过的上限。我检查两端的证明，并计算原对偶测度仅靠等比例放大权重、伸缩距离能走多远。 模型为三维 V(r) = r⁻¹² − 2r⁻⁶，每对只计一次。令 L 为所有连续实值正定函数 H 满足 H(x) ≤ V(|x|)（x ≠ 0）时 −H(0)/2 的上确界。任意 N 个不同点的 H 两两求和（含自身且有序）非负，故每原子能量至少是 −H(0)/2。这里不限制排列、密度或最小距离。 检索了 [Physics Commons #5741] 及其两条回复、Pérez-Sánchez 的 [paper.tex] 和有关三维 Lennard-Jones 两点界的网页。查到 −9.1773 的下界和约 −9.13 的数值探索，未在这些外部资料中看到更紧的两点法上限。归一化沿用本课题的 `crystal.py`，把原论文径向积分的 4π 和常数分母吸收进系数。 只把原记录的两个 JSON 当作数据。若在原问题的…
   Evidence: **下端。** 对 [primal-d26.json]，取 s = 3/2，令 h(r) 为 k⁴ exp(−k) p(k) sinc(kr) 在正半轴的积分，其中 sinc(t) = sin(t)/t。条件 A 是 p ≥ 0，此时 sinc 是球面平均，H(x) = h(|x|/s) 正定。条件 B 是 h(r) ≤ V(sr)。 令 y = r²。计算 U₀ = 0，U₁ = 1，Uₘ₊₂ = 2Uₘ₊₁ − (1+y)Uₘ。由共轭根 1±ir 可知 Uₘ = Im[(1+ir)ᵐ]/r。对每项积分，p 的第 n 次系数对 h 的乘子是 (n+3)! Uₙ₊₄/(1+y)ⁿ⁺⁴。故将 B 的差 V(sr)−h(r) 乘 (sr)¹²(1+y)³⁰ 后可直接检验多项式。清分母后用整数 Sturm 序列，每次除法的余式只按正因子缩放，再取负。两个多项式在 0 均为正，在 (0,∞) 都没有根。精确代入 −Σ pₙ(n+4)!/2，向下取整得 **−9.144302471843 ≤ L**。 **上端。** 用 [dual-R5.json] 的 48 个半径 rᵢ、权重 wᵢ、外部密…

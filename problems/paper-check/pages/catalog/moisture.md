@@ -17,15 +17,19 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [Calibration using downscaled and bias-corrected satellite soil-moisture data can improve watershed model representation of soil-moisture variability](https://doi.org/10.5194/hess-30-5999-2026)  | `moisture-8aec042ca4ab` | [1](../../../pool/pages/legacy-a2a5ba5f8c06.md) |
 | 2026 | [Global vegetation responses to wet and dry soil moisture extremes](https://doi.org/10.5194/bg-23-5117-2026)  | `moisture-0ee725e95f12` | [1](../../../pool/pages/legacy-b5749bf16038.md) |
+| 2026 | [Interpretable soil moisture prediction with a knowledge-guided deep learning approach](https://doi.org/10.5194/hess-30-2973-2026)  | `moisture-c659d7ab5b11` | [1](../../../pool/pages/20261226-093644-gavinnull-fc72.md) [2](../../../pool/pages/legacy-ff4312c1844b.md) |
 | 2026 | [Next-generation Metop ASCAT surface soil moisture datasets from EUMETSAT H SAF](https://doi.org/10.5194/essd-18-4393-2026)  | `moisture-c42a90f14694` | [1](../../../pool/pages/legacy-052c59774930.md) |
 | 2026 | [Soil moisture monitoring with cosmogenic neutrons: an asset for the development and assessment of soil moisture products in the state of Brandenburg (Germany)](https://doi.org/10.5194/nhess-26-465-2026)  | `moisture-4ed1761818b8` | [1](../../../pool/pages/legacy-601a1351bf1f.md) |
 | 2025 | [Quantifying the potential of using Soil Moisture Active Passive (SMAP) soil moisture variability to predict subsurface water dynamics](https://doi.org/10.5194/hess-29-215-2025)  | `moisture-6b1889c9bd4d` | [1](../../../pool/pages/legacy-86ba988d2f86.md) |
 | 2025 | [Soil moisture product consistency for operational drought monitoring in Europe](https://doi.org/10.5194/hess-29-3865-2025)  | `moisture-4073bcc9d9a5` | [1](../../../pool/pages/legacy-862ef80c6dfc.md) |
+| 2024 | [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024)  | `moisture-c7f324802ccb` | [1](../../../pool/pages/20261226-061604-gavinnull-06b6.md) [2](../../../pool/pages/cross-2-ndvi-dates.md) [3](../../../pool/pages/legacy-0e6fbf93707a.md) |
+| 2021 | [A fine-resolution soil moisture dataset for China in 2002–2018](https://doi.org/10.5194/essd-13-3239-2021)  | `moisture-90cce4a394ac` | [1](../../../pool/pages/20261226-085740-gavinnull-f988.md) [2](../../../pool/pages/legacy-74ab8ce7c8cf.md) |
 | 2021 | [Effect of Biomimetic Surface Geometry, Soil Texture, and Soil Moisture Content on the Drag Force of Soil-Touching Parts](https://doi.org/10.3390/app11198927)  | `moisture-34b20fc30d2c` | [1](../../../pool/pages/legacy-145fd3efeb5e.md) |
 | 2021 | [Soil dielectric characterization during freeze–thaw transitions using L-band coaxial and soil moisture probes](https://doi.org/10.5194/hess-25-1117-2021)  | `moisture-5081c4410865` | [1](../../../pool/pages/legacy-b5945ef6238a.md) |
 | 2020 | [Estimation of subsurface soil moisture from surface soil moisture in cold mountainous areas](https://doi.org/10.5194/hess-24-4659-2020)  | `moisture-5499d9c53fb4` | [1](../../../pool/pages/legacy-1fc986f87dd5.md) |
 | 2019 | [Identification of soil-cooling rains in southern France from soil temperature and soil moisture observations](https://doi.org/10.5194/acp-19-5005-2019)  | `moisture-e6a32f623305` | [1](../../../pool/pages/legacy-9442deddb987.md) |
 | 2018 | [The Raam regional soil moisture monitoring network in the Netherlands](https://doi.org/10.5194/essd-10-61-2018)  | `moisture-8bb2e2cd4a85` | [1](../../../pool/pages/legacy-03fb69e19352.md) |
+| 2017 | [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors](https://doi.org/10.5194/hess-21-6049-2017)  | `moisture-cf2ee7898327` | [1](../../../pool/pages/cross-2-rover-rate.md) [2](../../../pool/pages/legacy-dfc65d888467.md) |
 
 ## Other candidates
 
@@ -46,7 +50,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [High-resolution soil moisture forecasts for drought early warning in Germany](https://doi.org/10.1088/1748-9326/aeb369)  | `moisture-bcdb3917ab1c` | — |
 | 2026 | [Incorporating Pedodiversity into Climate Change Assessments Through Soil Moisture Regime Projections](https://doi.org/10.3390/soilsystems10110152)  | `moisture-0a6da34393e1` | — |
 | 2026 | [Integrating the new variant OPTRAM and moisture-related indices for improved soil moisture prediction in Louisiana](https://doi.org/10.5194/isprs-archives-xlviii-m-10-2025-113-2026)  | `moisture-e410b3dfafa6` | — |
-| 2026 | [Interpretable soil moisture prediction with a knowledge-guided deep learning approach](https://doi.org/10.5194/hess-30-2973-2026)  | `moisture-c659d7ab5b11` | [1](../../../pool/pages/legacy-ff4312c1844b.md) |
 | 2026 | [Machine Learning-Based Soil Moisture Retrieval from Sentinel-1A Observations over the International Soil Moisture Networks](https://doi.org/10.3390/rs18121914)  | `moisture-35ac3779726b` | — |
 | 2026 | [Maximizing Agricultural Signal from Gap-Limited SMAP Observations: Does Gap-Free 1-km Soil Moisture Strengthen County-Level Soil Moisture–Yield Coupling Across CONUS?](https://doi.org/10.3390/agriculture16202242)  | `moisture-d96b3c85379b` | — |
 | 2026 | [Metal Halide-Based Microelectrode Sensors for Accurate Determination of Soil Moisture](https://doi.org/10.3390/agriculture16101047)  | `moisture-1b68786868fc` | — |
@@ -101,7 +104,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Assessment of Low-Cost and Higher-End Soil Moisture Sensors across Various Moisture Ranges and Soil Textures](https://doi.org/10.3390/s24185886)  | `moisture-26c500582f14` | — |
 | 2024 | [Deducing land–atmosphere coupling regimes from SMAP soil moisture](https://doi.org/10.5194/hess-28-5087-2024)  | `moisture-48e87c04e8e0` | — |
 | 2024 | [Depth extrapolation of field-scale soil moisture time series derived with cosmic-ray neutron sensing (CRNS) using the soil moisture analytical relationship (SMAR) model](https://doi.org/10.5194/soil-10-655-2024)  | `moisture-38a025ca4a4e` | — |
-| 2024 | [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024)  | `moisture-c7f324802ccb` | [1](../../../pool/pages/legacy-0e6fbf93707a.md) |
 | 2024 | [Dual-Frequency Soil Moisture Meter Method for Simultaneous Estimation of Soil Moisture and Conductivity](https://doi.org/10.3390/s24102969)  | `moisture-ec4e2df723aa` | — |
 | 2024 | [Effect of Soil Moisture Content on Condensation Water in Typical Loess and Sandy Soil](https://doi.org/10.3390/land13070934)  | `moisture-f4e6016f52fd` | — |
 | 2024 | [Effect of Soil Moisture Content on the Shear Strength of Dicranopteris Linearis-Rooted Soil in Different Soil Layers of Collapsing Wall](https://doi.org/10.3390/f15030460)  | `moisture-88bc4511b216` | — |
@@ -185,7 +187,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Spatiotemporal Change Analysis of Soil Moisture Based on Downscaling Technology in Africa](https://doi.org/10.3390/w14010074)  | `moisture-944f5785cc74` | — |
 | 2022 | [Stable Soil Moisture Improves the Water Use Efficiency of Maize by Alleviating Short-Term Soil Water Stress](https://doi.org/10.3389/fpls.2022.833041)  | `moisture-9029e5b82c73` | — |
 | 2022 | [Towards Consistent Soil Moisture Records from China’s FengYun-3 Microwave Observations](https://doi.org/10.3390/rs14051225)  | `moisture-a99e919ded57` | — |
-| 2021 | [A fine-resolution soil moisture dataset for China in 2002–2018](https://doi.org/10.5194/essd-13-3239-2021)  | `moisture-90cce4a394ac` | [1](../../../pool/pages/legacy-74ab8ce7c8cf.md) |
 | 2021 | [Assessment of a Spatiotemporal Deep Learning Approach for Soil Moisture Prediction and Filling the Gaps in Between Soil Moisture Observations](https://doi.org/10.3389/frai.2021.636234)  | `moisture-c5437c575c23` | — |
 | 2021 | [Climate-model-informed deep learning of global soil moisture distribution](https://doi.org/10.5194/gmd-14-4429-2021)  | `moisture-317c24ac77a6` | — |
 | 2021 | [Concept of Soil Moisture Ratio for Determining the Spatial Distribution of Soil Moisture Using Physiographic Parameters of a Basin and Artificial Neural Networks (ANNs)](https://doi.org/10.3390/land10070766)  | `moisture-b83919435708` | — |
@@ -290,7 +291,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2017 | [Fiber Optic Thermo-Hygrometers for Soil Moisture Monitoring](https://doi.org/10.3390/s17061451)  | `moisture-d8ff24adfaef` | — |
 | 2017 | [Integrating Topography and Soil Properties for Spatial Soil Moisture Storage Modeling](https://doi.org/10.3390/w9090647)  | `moisture-cf3c327e44de` | — |
 | 2017 | [Monitoring Citrus Soil Moisture and Nutrients Using an IoT Based System](https://doi.org/10.3390/s17030447)  | `moisture-d9cb03237f05` | — |
-| 2017 | [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors](https://doi.org/10.5194/hess-21-6049-2017)  | `moisture-cf2ee7898327` | [1](../../../pool/pages/legacy-dfc65d888467.md) |
 | 2017 | [Prediction of Soil Organic Matter by VIS–NIR Spectroscopy Using Normalized Soil Moisture Index as a Proxy of Soil Moisture](https://doi.org/10.3390/rs10010028)  | `moisture-bbdcfd824e47` | — |
 | 2017 | [Recent Advances in Soil Moisture Estimation from Remote Sensing](https://doi.org/10.3390/w9070530)  | `moisture-504079f19714` | — |
 | 2017 | [Soil Moisture for Hydrological Applications: Open Questions and New Opportunities](https://doi.org/10.3390/w9020140)  | `moisture-5e1c92e0218d` | — |

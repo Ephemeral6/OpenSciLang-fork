@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%](planet-temperature-percent.md).
 
@@ -74,7 +74,7 @@ for T in (5772,5770,5778):
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](20261226-102204-gavinnull-5730.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
+| [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](20261226-102204-gavinnull-5730.md) | Excluded from status: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 
 ## Participate
 

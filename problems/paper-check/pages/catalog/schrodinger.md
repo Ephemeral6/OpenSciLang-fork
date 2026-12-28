@@ -16,7 +16,10 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [Solitary wave solutions for the nonlinear Schrodinger equation with power law nonlinearity](https://doi.org/10.1088/1742-6596/3027/1/012028)  | `schrodinger-15f3952b1adb` | [1](../../../pool/pages/legacy-05ad608040cf.md) |
+| 2025 | [The Time-Dependent Schrödinger Equation, Riccati Equation, and Airy Functions](https://doi.org/10.3390/physics7020019)  | `schrodinger-641d637d613b` | [1](../../../pool/pages/20261228-061638-gavinnull-f9bc.md) [2](../../../pool/pages/legacy-450b1224d4ce.md) |
 | 2024 | [Exact Solutions to Fractional Schrödinger–Hirota Equation Using Auxiliary Equation Method](https://doi.org/10.3390/axioms13100663)  | `schrodinger-493e69f969c9` | [1](../../../pool/pages/legacy-1941897bb0a7.md) [2](../../../pool/pages/legacy-4bfd0eb9eb6c.md) |
+| 2021 | [Hadron spectroscopy using the light-front holographic Schrödinger equation and the ’t Hooft equation](https://doi.org/10.1103/physrevd.104.074013)  | `schrodinger-6711c63b32f6` | [1](../../../pool/pages/20261227-023500-ephemeral6-0050.md) [2](../../../pool/pages/legacy-7daa7fbe2201.md) |
+| 2019 | [Exact Solutions for a Modified Schrödinger Equation](https://doi.org/10.3390/math7100908)  | `schrodinger-b6735e9e92c6` | [1](../../../pool/pages/20261226-152900-ephemeral6-8080.md) [2](../../../pool/pages/legacy-ef4de45b09a4.md) |
 
 ## Other candidates
 
@@ -34,7 +37,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Evaluation of Optical Receiver Modes Using a Schrödinger Equation](https://doi.org/10.3390/photonics13010025)  | `schrodinger-3c574d641867` | — |
 | 2025 | [Kink Soliton Solutions in the Logarithmic Schrödinger Equation](https://doi.org/10.3390/math13050827)  | `schrodinger-b3b11ada386c` | — |
 | 2025 | [Solutions to the Schrödinger Equation: Nonlocal Terms and Geometric Constraints](https://doi.org/10.3390/math13010137)  | `schrodinger-1f4672bbde4d` | — |
-| 2025 | [The Time-Dependent Schrödinger Equation, Riccati Equation, and Airy Functions](https://doi.org/10.3390/physics7020019)  | `schrodinger-641d637d613b` | [1](../../../pool/pages/legacy-450b1224d4ce.md) |
 | 2024 | [A ∂¯-Dressing Method for the Kundu-Nonlinear Schrödinger Equation](https://doi.org/10.3390/math12020278)  | `schrodinger-d11ebe65e5c9` | — |
 | 2024 | [Commentary: Solutions of the Schrodinger equation of the shifted screened Kratzer potential and its thermodynamic functions using the extended Nikiforov–Uvarov method](https://doi.org/10.3389/fphy.2024.1361070)  | `schrodinger-283a8918a317` | — |
 | 2024 | [Linearly Implicit Conservative Schemes for the Nonlocal Schrödinger Equation](https://doi.org/10.3390/math12213339)  | `schrodinger-56cc358dd8b5` | — |
@@ -51,12 +53,10 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Solutions of the Schrodinger equation of the shifted screened Kratzer potential and its thermodynamic functions using the extended Nikiforov–Uvarov method](https://doi.org/10.3389/fphy.2022.988279)  | `schrodinger-4e2ab6918c61` | — |
 | 2022 | [Solving the Schrödinger Equation with Genetic Algorithms: A Practical Approach](https://doi.org/10.3390/computers11120169)  | `schrodinger-339bc3a070f5` | — |
 | 2021 | [A New Constructive Method for Solving the Schrödinger Equation](https://doi.org/10.3390/sym13101879)  | `schrodinger-4a3b35e4ca78` | — |
-| 2021 | [Hadron spectroscopy using the light-front holographic Schrödinger equation and the ’t Hooft equation](https://doi.org/10.1103/physrevd.104.074013)  | `schrodinger-6711c63b32f6` | [1](../../../pool/pages/legacy-7daa7fbe2201.md) |
 | 2021 | [Instability of Double-Periodic Waves in the Nonlinear Schrödinger Equation](https://doi.org/10.3389/fphy.2021.599146)  | `schrodinger-6dcb3a6bdd76` | — |
 | 2021 | [Nonlinear Schrödinger equation solitons on quantum droplets](https://doi.org/10.1103/physrevresearch.3.033054)  | `schrodinger-264bb629ea9d` | — |
 | 2020 | [Optical Solutions of Schrödinger Equation Using Extended Sinh–Gordon Equation Expansion Method](https://doi.org/10.3389/fphy.2020.00073)  | `schrodinger-393ca39c31e8` | — |
 | 2020 | [Position Dependent Planck’s Constant in a Frequency-Conserving Schrödinger Equation](https://doi.org/10.3390/sym12040490)  | `schrodinger-aa993d03b8a4` | — |
-| 2019 | [Exact Solutions for a Modified Schrödinger Equation](https://doi.org/10.3390/math7100908)  | `schrodinger-b6735e9e92c6` | [1](../../../pool/pages/legacy-ef4de45b09a4.md) |
 | 2018 | [Gravity and the Spin-2 Planar Schrödinger Equation](https://doi.org/10.1103/physrevlett.120.141601)  | `schrodinger-698b804e87d7` | — |
 | 2016 | [Effective Potential from the Generalized Time-Dependent Schrödinger Equation](https://doi.org/10.3390/math4040059)  | `schrodinger-ef0e781cd421` | — |
 | 2016 | [Solution of the Master Equation for Quantum Brownian Motion Given by the Schrödinger Equation](https://doi.org/10.3390/math5010001)  | `schrodinger-f5afbc84a307` | — |

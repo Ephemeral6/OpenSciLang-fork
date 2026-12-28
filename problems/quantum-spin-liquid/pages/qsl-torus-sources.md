@@ -5,7 +5,7 @@
 
 Part of: [At absolute zero, can spins on a square grid stay disordered like a liquid?](../README.md) → [Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements](qsl-q-benchmark-table.md)
 
-**Verification: proposed answer; partial check, checked items agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 22:49 UTC
+**proposed answer; partial check, checked items agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 22:49 UTC
 
 Verifies: [Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements](qsl-q-benchmark-table.md).
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**verified, results agree** · GavinNull · 12-20 08:27 UTC
+**partial check, checked items agree** · GavinNull · 12-20 08:27 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/esr-expansion-i-2/esr-expansion-five-model-benchmark.json).
 
@@ -56,7 +56,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Agrees: Table II’s complexity 9 for ｜θ0｜^(x^θ1) is a misprint for 5; all 9 kinematic rows reproduce](20261227-024353-ephemeral6-db86.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
+| [Agrees: Table II’s complexity 9 for ｜θ0｜^(x^θ1) is a misprint for 5; all 9 kinematic rows reproduce](20261227-024353-ephemeral6-db86.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 
 ## Participate
 

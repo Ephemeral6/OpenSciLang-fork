@@ -107,7 +107,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
+| [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
 
 ## Follow-up research
 

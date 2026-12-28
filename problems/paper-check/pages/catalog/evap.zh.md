@@ -18,6 +18,7 @@
 | 2026 | [A novel classifier-guided ensemble framework for global terrestrial evapotranspiration estimates](https://doi.org/10.5194/hess-30-3283-2026)  | `evap-2ebc2594e9ca` | [1](../../../pool/pages/legacy-f151787dece9.zh.md) |
 | 2026 | [Agreement, opposition, and dataset influence in global evapotranspiration trends](https://doi.org/10.5194/essd-18-8989-2026)  | `evap-ef15bb74c35e` | [1](../../../pool/pages/legacy-763f2650e6f1.zh.md) |
 | 2026 | [Assessing deficiencies in remotely sensed actual evapotranspiration (AET): introducing AET signatures](https://doi.org/10.5194/hess-30-4057-2026)  | `evap-e2f05f7d39a9` | [1](../../../pool/pages/legacy-d1bd74829857.zh.md) |
+| 2026 | [Reviews and syntheses: Eddy covariance-based evapotranspiration partitioning](https://doi.org/10.5194/bg-23-5313-2026)  | `evap-99805f07deee` | [1](../../../pool/pages/20261227-020143-ephemeral6-7c3e.zh.md) [2](../../../pool/pages/legacy-016450d9c51c.zh.md) |
 | 2026 | [Towards a global actual evapotranspiration product for the Copernicus Land Monitoring Service](https://doi.org/10.5194/hess-30-5593-2026)  | `evap-0c4da0fcd8f7` | [1](../../../pool/pages/legacy-8ba7c56ca43d.zh.md) |
 | 2026 | [Tracking crop evapotranspiration and water stress across seasons using multi-sensor UAV observations](https://doi.org/10.5194/bg-23-7253-2026)  | `evap-7d3a683e050e` | [1](../../../pool/pages/legacy-8d39a9a736ca.zh.md) |
 | 2026 | [Triple collocation validates CONUS-wide evapotranspiration inferred from atmospheric conditions](https://doi.org/10.5194/hess-30-2417-2026)  | `evap-111c2c95f571` | [1](../../../pool/pages/legacy-c250a0755591.zh.md) |
@@ -25,10 +26,16 @@
 | 2026 | [Validation of SWAT+ Hydrological Model Using Remote Sensing-Based Evapotranspiration Data](https://doi.org/10.5194/agile-giss-7-37-2026)  | `evap-847804f9a8c3` | [1](../../../pool/pages/legacy-60d90f19e830.zh.md) |
 | 2025 | [Assessing evapotranspiration dynamics across central Europe in the context of land–atmosphere drivers](https://doi.org/10.5194/bg-22-3721-2025)  | `evap-1e4eb8293096` | [1](../../../pool/pages/legacy-77155c1aa0e9.zh.md) |
 | 2025 | [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025)  | `evap-936c9289335a` | [1](../../../pool/pages/legacy-1936f44365ff.zh.md) |
+| 2024 | [CAMELE: Collocation-Analyzed Multi-source Ensembled Land Evapotranspiration Data](https://doi.org/10.5194/essd-16-1811-2024)  | `evap-92d94f453c01` | [1](../../../pool/pages/20261226-073840-gavinnull-e8bc.zh.md) [2](../../../pool/pages/legacy-0863d3638fa9.zh.md) |
+| 2024 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465)  | `evap-133c0a1a956f` | [1](../../../pool/pages/20261227-015052-ephemeral6-0d8c.zh.md) [2](../../../pool/pages/legacy-12847fbf4f37.zh.md) |
 | 2024 | [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024)  | `evap-686229882f6c` | [1](../../../pool/pages/legacy-b4c689839523.zh.md) |
 | 2024 | [Satellite-based near-real-time global daily terrestrial evapotranspiration estimates](https://doi.org/10.5194/essd-16-3993-2024)  | `evap-21890994b9a8` | [1](../../../pool/pages/legacy-fa3ccb95e01c.zh.md) |
+| 2023 | [On the Sensitivity of Standardized-Precipitation-Evapotranspiration and Aridity Indexes Using Alternative Potential Evapotranspiration Models](https://doi.org/10.3390/hydrology10030064)  | `evap-c8070c7cd3dc` | [1](../../../pool/pages/legacy-e1295cec073b.zh.md) [2](../../../pool/pages/verify-4-aridity.zh.md) |
+| 2022 | [Attribution of global evapotranspiration trends based on the Budyko framework](https://doi.org/10.5194/hess-26-3691-2022)  | `evap-5e6de3645e9a` | [1](../../../pool/pages/20261227-020218-ephemeral6-fcb1.zh.md) [2](../../../pool/pages/legacy-699c1130c17f.zh.md) |
 | 2022 | [Correcting Thornthwaite potential evapotranspiration using a global grid of local coefficients to support temperature-based estimations of reference evapotranspiration and aridity indices](https://doi.org/10.5194/essd-14-163-2022)  | `evap-fbbcf040f820` | [1](../../../pool/pages/legacy-e356d06b5487.zh.md) |
+| 2021 | [Long-term variations in actual evapotranspiration over the Tibetan Plateau](https://doi.org/10.5194/essd-13-3513-2021)  | `evap-7f88abbb5369` | [1](../../../pool/pages/20261226-072815-gavinnull-43d4.zh.md) [2](../../../pool/pages/legacy-be0220429f34.zh.md) |
 | 2021 | [Synthesis of global actual evapotranspiration from 1982 to 2019](https://doi.org/10.5194/essd-13-447-2021)  | `evap-2a8a03a54c32` | [1](../../../pool/pages/legacy-7c8cc920e32e.zh.md) |
+| 2020 | [Evapotranspiration over agroforestry sites in Germany](https://doi.org/10.5194/bg-17-5183-2020)  | `evap-722823101c33` | [1](../../../pool/pages/20261226-060834-gavinnull-0d06.zh.md) [2](../../../pool/pages/legacy-bd2ed6ba47e8.zh.md) |
 | 2020 | [Irrigation Effect on Evapotranspiration (in Absheron)](https://doi.org/10.33619/2414-2948/60/21)  | `evap-590de83f895b` | [1](../../../pool/pages/legacy-bac4b15aad4d.zh.md) |
 | 2019 | [Spatio-Temporal Variability of Drought in Pakistan Using Standardized Precipitation Evapotranspiration Index](https://doi.org/10.3390/app9214588)  | `evap-cd854a462209` | [1](../../../paper-check/pages/20261227-121021-gavinnull-4683.zh.md) [2](../../../paper-check/pages/drought-pakistan-tau-typo.zh.md) |
 | 2018 | [Historical gridded reconstruction of potential evapotranspiration for the UK](https://doi.org/10.5194/essd-10-951-2018)  | `evap-5c95afc0f025` | [1](../../../pool/pages/legacy-98ef89078314.zh.md) |
@@ -56,7 +63,6 @@
 | 2026 | [Machine Learning-Based Estimation of Daily Reference Evapotranspiration in Vojvodina, Serbia](https://doi.org/10.3390/earth7030088)  | `evap-8d49cf9e07b1` | — |
 | 2026 | [Modeling Sugar Cane Evapotranspiration Using UAV Thermal and Multispectral Images in Northeast Brazil](https://doi.org/10.3390/agriengineering8040149)  | `evap-85fa2836475d` | — |
 | 2026 | [Observed sensitivity of evapotranspiration to tropical tree cover change](https://doi.org/10.1088/1748-9326/ae3faf)  | `evap-dd6857512418` | — |
-| 2026 | [Reviews and syntheses: Eddy covariance-based evapotranspiration partitioning](https://doi.org/10.5194/bg-23-5313-2026)  | `evap-99805f07deee` | [1](../../../pool/pages/legacy-016450d9c51c.zh.md) |
 | 2026 | [Systematic overestimation of evapotranspiration over irrigated areas by an offline land surface model](https://doi.org/10.5194/hess-30-5117-2026)  | `evap-a9333387ee2c` | — |
 | 2026 | [The influence of vapor pressure deficit changes on global terrestrial evapotranspiration](https://doi.org/10.5194/hess-30-6249-2026)  | `evap-6f8ad33af2fc` | — |
 | 2026 | [The role of evapotranspiration in green roofs: a review of modelling approaches](https://doi.org/10.3389/fenvs.2026.1914024)  | `evap-fa857a406c40` | — |
@@ -96,7 +102,6 @@
 | 2024 | [Applicability of Different Assimilation Algorithms in Crop Growth Model Simulation of Evapotranspiration](https://doi.org/10.3390/agronomy14112674)  | `evap-37f8acfb3ced` | — |
 | 2024 | [Artificial Neural Network for Forecasting Reference Evapotranspiration in Semi-Arid Bioclimatic Regions](https://doi.org/10.3390/w16040602)  | `evap-6b8d78fa713c` | — |
 | 2024 | [Assessing Evapotranspiration Changes in Response to Cropland Expansion in Tropical Climates](https://doi.org/10.3390/rs16183404)  | `evap-999882f33aef` | — |
-| 2024 | [CAMELE: Collocation-Analyzed Multi-source Ensembled Land Evapotranspiration Data](https://doi.org/10.5194/essd-16-1811-2024)  | `evap-92d94f453c01` | [1](../../../pool/pages/legacy-0863d3638fa9.zh.md) |
 | 2024 | [Changes in mean evapotranspiration dominate groundwater recharge in semi-arid regions](https://doi.org/10.5194/hess-28-4263-2024)  | `evap-eed3ce7ff26f` | — |
 | 2024 | [Climate Change Projections of Potential Evapotranspiration for the North American Monsoon Region](https://doi.org/10.3390/hydrology11060083)  | `evap-2f109d3251d5` | — |
 | 2024 | [Comparative Evaluation of Crop Evapotranspiration Estimation Methods in a Semi-Arid Region](https://doi.org/10.3390/su162411133)  | `evap-b7312146e232` | — |
@@ -108,7 +113,6 @@
 | 2024 | [Evaluation and Drivers of Four Evapotranspiration Products in the Yellow River Basin](https://doi.org/10.3390/rs16111829)  | `evap-7bbb5f2789de` | — |
 | 2024 | [Evapotranspiration Analysis in Central Italy: A Combined Trend and Clustering Approach](https://doi.org/10.3390/cli12050064)  | `evap-0e972122cbd0` | — |
 | 2024 | [Evapotranspiration Estimation with the Budyko Framework for Canadian Watersheds](https://doi.org/10.3390/hydrology11110191)  | `evap-33973b0618f4` | — |
-| 2024 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465)  | `evap-133c0a1a956f` | [1](../../../pool/pages/legacy-12847fbf4f37.zh.md) |
 | 2024 | [General dry trends according to the standardized precipitation evapotranspiration index in mainland Chile](https://doi.org/10.3389/feart.2024.1355443)  | `evap-7a8ae49a49d2` | — |
 | 2024 | [Investigation of Temperature, Precipitation, Evapotranspiration, and New Thornthwaite Climate Classification in Thailand](https://doi.org/10.3390/atmos15030379)  | `evap-70578613fb50` | — |
 | 2024 | [Machine Learning-Based Estimation of Daily Cropland Evapotranspiration in Diverse Climate Zones](https://doi.org/10.3390/rs16050730)  | `evap-25cdf964df22` | — |
@@ -147,7 +151,6 @@
 | 2023 | [IoT and Ensemble Long-Short-Term-Memory-Based Evapotranspiration Forecasting for Riyadh](https://doi.org/10.3390/s23177583)  | `evap-6a56ac3b5674` | — |
 | 2023 | [Meteorological Influences on Reference Evapotranspiration in Different Geographical Regions](https://doi.org/10.3390/w15030454)  | `evap-7c029b40742e` | — |
 | 2023 | [Modeling Potential Evapotranspiration by Improved Machine Learning Methods Using Limited Climatic Data](https://doi.org/10.3390/w15030486)  | `evap-96d52682ad7e` | — |
-| 2023 | [On the Sensitivity of Standardized-Precipitation-Evapotranspiration and Aridity Indexes Using Alternative Potential Evapotranspiration Models](https://doi.org/10.3390/hydrology10030064)  | `evap-c8070c7cd3dc` | [1](../../../pool/pages/legacy-e1295cec073b.zh.md) |
 | 2023 | [Quantification of Evapotranspiration by Calculations and Measurements Using a Lysimeter](https://doi.org/10.3390/w15020373)  | `evap-deef23b9fc24` | — |
 | 2023 | [Rainwater Retention Test of Various Green Roofs: Influence on Membrane Temperatures and Evapotranspiration](https://doi.org/10.3390/buildings13082058)  | `evap-bb67299a4808` | — |
 | 2023 | [Simulation of Irrigation Strategy Based on Stochastic Rainfall and Evapotranspiration](https://doi.org/10.3390/agronomy13112849)  | `evap-d11c3a1f70d7` | — |
@@ -164,7 +167,6 @@
 | 2022 | [A Drought Index: The Standardized Precipitation Evapotranspiration Irrigation Index](https://doi.org/10.3390/w14132133)  | `evap-350abb7fce8d` | — |
 | 2022 | [Advanced Hybrid Metaheuristic Machine Learning Models Application for Reference Crop Evapotranspiration Prediction](https://doi.org/10.3390/agronomy13010098)  | `evap-7b6c80950dff` | — |
 | 2022 | [Atmospheric recycling of agricultural evapotranspiration in the Tarim Basin](https://doi.org/10.3389/feart.2022.950299)  | `evap-d869c60faf11` | — |
-| 2022 | [Attribution of global evapotranspiration trends based on the Budyko framework](https://doi.org/10.5194/hess-26-3691-2022)  | `evap-5e6de3645e9a` | [1](../../../pool/pages/legacy-699c1130c17f.zh.md) |
 | 2022 | [China’s Greening Modulated the Reallocation of the Evapotranspiration Components during 2001–2020](https://doi.org/10.3390/rs14246327)  | `evap-5936f39fe768` | — |
 | 2022 | [Climate Normalized Spatial Patterns of Evapotranspiration Enhance the Calibration of a Hydrological Model](https://doi.org/10.3390/rs14020315)  | `evap-4f7237e75182` | — |
 | 2022 | [Comparison of SWAT and MODIS Evapotranspiration Data for Multiple Timescales](https://doi.org/10.3390/hydrology9060103)  | `evap-305894640eba` | — |
@@ -212,7 +214,6 @@
 | 2021 | [High-Precision Potential Evapotranspiration Model Using GNSS Observation](https://doi.org/10.3390/rs13234848)  | `evap-d11e4ecdeff4` | — |
 | 2021 | [Influence of Meteorological Factors on the Potential Evapotranspiration in Yanhe River Basin, China](https://doi.org/10.3390/w13091222)  | `evap-01b2cf494877` | — |
 | 2021 | [Long-term relative decline in evapotranspiration with increasing runoff on fractional land surfaces](https://doi.org/10.5194/hess-25-3805-2021)  | `evap-4cf703552426` | — |
-| 2021 | [Long-term variations in actual evapotranspiration over the Tibetan Plateau](https://doi.org/10.5194/essd-13-3513-2021)  | `evap-7f88abbb5369` | [1](../../../pool/pages/legacy-be0220429f34.zh.md) |
 | 2021 | [Optimal Alternative for Quantifying Reference Evapotranspiration in Northern Xinjiang](https://doi.org/10.3390/w14010001)  | `evap-1d7cb78ce699` | — |
 | 2021 | [Recent Advances in Remote Sensing of Evapotranspiration](https://doi.org/10.3390/rs13214260)  | `evap-1fafec2547a0` | — |
 | 2021 | [Regulation of Vegetation and Evapotranspiration by Water Level Fluctuation in Shallow Lakes](https://doi.org/10.3390/w13192651)  | `evap-8c77356b8ded` | — |
@@ -242,7 +243,6 @@
 | 2020 | [Evapotranspiration Estimation in the Sahel Using a New Ensemble-Contextual Method](https://doi.org/10.3390/rs12030380)  | `evap-2756fd2a4a40` | — |
 | 2020 | [Evapotranspiration Estimation with Small UAVs in Precision Agriculture](https://doi.org/10.3390/s20226427)  | `evap-5f89a9973091` | — |
 | 2020 | [Evapotranspiration Mapping for Forest Management in California's Sierra Nevada](https://doi.org/10.3389/ffgc.2020.00069)  | `evap-cede5282af44` | — |
-| 2020 | [Evapotranspiration over agroforestry sites in Germany](https://doi.org/10.5194/bg-17-5183-2020)  | `evap-722823101c33` | [1](../../../pool/pages/legacy-bd2ed6ba47e8.zh.md) |
 | 2020 | [Global assessment of how averaging over spatial heterogeneity in precipitation and potential evapotranspiration affects modeled evapotranspiration rates](https://doi.org/10.5194/hess-24-1927-2020)  | `evap-6082fee2b496` | — |
 | 2020 | [Global Trends in Evapotranspiration Dominated by Increases across Large Cropland Regions](https://doi.org/10.3390/rs12071221)  | `evap-156b3fbc9aea` | — |
 | 2020 | [High-Frequency Stable-Isotope Measurements of Evapotranspiration Partitioning in a Maize Field](https://doi.org/10.3390/w12113048)  | `evap-4e7794bc5501` | — |

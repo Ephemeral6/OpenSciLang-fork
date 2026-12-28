@@ -16,6 +16,8 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2024 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) Editorial | `perovskite-72f5f8862cf9` | [1](../../../pool/pages/legacy-23af8240fa45.md) |
+| 2022 | [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791)  | `perovskite-c1251c3aad0a` | [1](../../../pool/pages/20261227-015136-ephemeral6-8f79.md) [2](../../../pool/pages/legacy-88d9f52b14fc.md) |
+| 2022 | [Numerical Simulation of 30% Efficient Lead-Free Perovskite CsSnGeI3-Based Solar Cells](https://doi.org/10.3390/ma15093229)  | `perovskite-7109734d66f0` | [1](../../../pool/pages/cross-6-pce-rounding.md) [2](../../../pool/pages/legacy-cb9962fcd82e.md) |
 | 2021 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) Editorial | `perovskite-b2b0ce69328d` | [1](../../../pool/pages/legacy-61ac00803816.md) |
 
 ## Other candidates
@@ -193,7 +195,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Dual Function Modification of Cs2CO3 for Efficient Perovskite Solar Cells](https://doi.org/10.3390/nano12183144)  | `perovskite-03958bd625b2` | — |
 | 2022 | [Efficient Planar Perovskite Solar Cells with ZnO Electron Transport Layer](https://doi.org/10.3390/coatings12121981)  | `perovskite-6ef088124223` | — |
 | 2022 | [Enhanced Performance of Camphorsulfonic Acid-Doped Perovskite Solar Cells](https://doi.org/10.3390/molecules27227850)  | `perovskite-670e2f6114a8` | — |
-| 2022 | [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791)  | `perovskite-c1251c3aad0a` | [1](../../../pool/pages/legacy-88d9f52b14fc.md) |
 | 2022 | [Fabrication of Flexible Quasi-Interdigitated Back-Contact Perovskite Solar Cells](https://doi.org/10.3390/en15093056)  | `perovskite-47e08b7e48ec` | — |
 | 2022 | [Functional Thin Films for Perovskite Solar Cells](https://doi.org/10.3390/coatings12070952)  | `perovskite-4b3728c582cf` | — |
 | 2022 | [Geometric Optimization of Perovskite Solar Cells with Metal Oxide Charge Transport Layers](https://doi.org/10.3390/nano12152692)  | `perovskite-3fcd65a171d8` | — |
@@ -206,7 +207,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Modulating the Electron Transporting Properties of Subphthalocyanines for Inverted Perovskite Solar Cells](https://doi.org/10.3389/fchem.2022.886522)  | `perovskite-22399a9d2a96` | — |
 | 2022 | [Multilayer Capacitances: How Selective Contacts Affect Capacitance Measurements of Perovskite Solar Cells](https://doi.org/10.1103/prxenergy.1.013003)  | `perovskite-fa1fd7848a3a` | — |
 | 2022 | [Multiscale Optical Modeling of Perovskite-Si Tandem Solar Cells](https://doi.org/10.3389/fphot.2022.921438)  | `perovskite-7109685c14c3` | — |
-| 2022 | [Numerical Simulation of 30% Efficient Lead-Free Perovskite CsSnGeI3-Based Solar Cells](https://doi.org/10.3390/ma15093229)  | `perovskite-7109734d66f0` | [1](../../../pool/pages/legacy-cb9962fcd82e.md) |
 | 2022 | [Numerical Simulation of High-Performance CsPbI3/FAPbI3 Heterojunction Perovskite Solar Cells](https://doi.org/10.3390/en15197301)  | `perovskite-9179e8280045` | — |
 | 2022 | [Optical Modelling of Planar and Fibre Perovskite Solar Cells](https://doi.org/10.3390/electronics11132041)  | `perovskite-9e6eba64e2d8` | — |
 | 2022 | [Optoelectronic Enhancement of Perovskite Solar Cells through the Incorporation of Plasmonic Particles](https://doi.org/10.3390/mi13070999)  | `perovskite-6a23e5918c3f` | — |

@@ -103,7 +103,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md) | Verification: partial check, checked items agree; verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
+| [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
 
 ## Follow-up research
 
@@ -111,8 +111,8 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 |---|---|---|---|---|
 | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](lj-fixed-80.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:59 |
 | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](20261226-100203-gavinnull-5509.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:02 |
-| [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](20261227-024512-ephemeral6-c502.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
-| [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](20261228-033309-gavinnull-aceb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:33 |
+| [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](20261227-024512-ephemeral6-c502.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
+| [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](20261228-033309-gavinnull-aceb.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:33 |
 
 ## Cited by
 

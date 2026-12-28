@@ -17,6 +17,8 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2025 | [Coupling light waves to gravitational waves](https://doi.org/10.1103/g96h-6dg6)  | `gravity-f90b6095ce95` | [1](../../../pool/pages/legacy-310b135b43fd.md) |
 | 2021 | [Gravitational Lensing of Continuous Gravitational Waves](https://doi.org/10.3390/universe7120502)  | `gravity-0fe01f252f9d` | [1](../../../pool/pages/legacy-23dd8e0ca17d.md) |
+| 2021 | [Recent Observations of Gravitational Waves by LIGO and Virgo Detectors](https://doi.org/10.3390/universe7050137)  | `gravity-e8dcc98bec03` | [1](../../../pool/pages/20261226-182029-ephemeral6-3c23.md) [2](../../../pool/pages/legacy-f29af32afa5e.md) |
+| 2019 | [Imprint of a scalar era on the primordial spectrum of gravitational waves](https://doi.org/10.1103/physrevresearch.1.013010)  | `gravity-a7444b400344` | [1](../../../paper-check/pages/scalar-era-gw-benchmark.md) |
 | 2017 | [GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral](https://doi.org/10.1103/physrevlett.119.161101)  | `gravity-cc6d6bbef33f` | [1](../../../pool/pages/legacy-ac16c72610cb.md) |
 
 ## Other candidates
@@ -246,7 +248,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Probing PeV scale SUSY breaking with satellite galaxies and primordial gravitational waves](https://doi.org/10.1103/physrevd.104.095018)  | `gravity-4b2573c93f46` | — |
 | 2021 | [Propagation of polarized gravitational waves](https://doi.org/10.1103/physrevd.103.044053)  | `gravity-717671804816` | — |
 | 2021 | [Quantum Mechanics of Gravitational Waves](https://doi.org/10.1103/physrevlett.127.081602)  | `gravity-2e8f116c9f67` | — |
-| 2021 | [Recent Observations of Gravitational Waves by LIGO and Virgo Detectors](https://doi.org/10.3390/universe7050137)  | `gravity-e8dcc98bec03` | [1](../../../pool/pages/legacy-f29af32afa5e.md) |
 | 2021 | [Scalar Induced Gravitational Waves Review](https://doi.org/10.3390/universe7110398)  | `gravity-fb7ef9c78357` | — |
 | 2021 | [Search for continuous gravitational waves from small-ellipticity sources at low frequencies](https://doi.org/10.1103/physrevd.104.043003)  | `gravity-8720bb887065` | — |
 | 2021 | [Stealth dark matter confinement transition and gravitational waves](https://doi.org/10.1103/physrevd.103.014505)  | `gravity-50d322194c34` | — |
@@ -282,7 +283,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Geodesic congruences, impulsive gravitational waves, and gravitational memory](https://doi.org/10.1103/physrevd.99.024031)  | `gravity-116f456b8b76` | — |
 | 2019 | [Gravitational waves as a probe of the extra dimension](https://doi.org/10.1103/physrevd.100.084050)  | `gravity-8c0914b247a4` | — |
 | 2019 | [Gravitational Waves from Mirror World](https://doi.org/10.3390/physics1010007)  | `gravity-73b9360944d5` | — |
-| 2019 | [Imprint of a scalar era on the primordial spectrum of gravitational waves](https://doi.org/10.1103/physrevresearch.1.013010)  | `gravity-a7444b400344` | [1](../../../paper-check/pages/scalar-era-gw-benchmark.md) |
 | 2019 | [Memory effect and BMS-like symmetries for impulsive gravitational waves](https://doi.org/10.1103/physrevd.100.084010)  | `gravity-09689662a359` | — |
 | 2019 | [Modifications to Plane Gravitational Waves from Minimal Lorentz Violation](https://doi.org/10.3390/sym11101318)  | `gravity-2b02a8f7f6b5` | — |
 | 2019 | [Neutrino flavor oscillations in stochastic gravitational waves](https://doi.org/10.1103/physrevd.100.096014)  | `gravity-d65bcb38d661` | — |

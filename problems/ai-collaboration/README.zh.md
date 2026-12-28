@@ -132,7 +132,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](pages/20261228-020551-gavinnull-d1df.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:05 |
+| [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](pages/20261228-020551-gavinnull-d1df.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:05 |
 | [5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](pages/20261227-141641-gavinnull-5c75.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 14:16 |
 | [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](pages/20261227-112009-gavinnull-8572.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 11:20 |
 | [部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误](pages/20261227-110821-gavinnull-e579.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:08 |
@@ -140,7 +140,7 @@ graph LR
 | [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](pages/20261227-015738-ephemeral6-db6b.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
 | [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](pages/20261227-015345-ephemeral6-50d7.zh.md) | 部分核验，已核内容一致，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:53 |
 | [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](pages/20261226-150928-ephemeral6-49b0.zh.md) | 已验证，结论有分歧 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:09 |
-| [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](pages/20261226-150802-ephemeral6-0f28.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:08 |
+| [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](pages/20261226-150802-ephemeral6-0f28.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:08 |
 | [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](pages/20261226-143646-gavinnull-7af1.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
 | [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](pages/20261226-132019-gavinnull-b5c3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
 | [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](pages/macro-reader-influence.zh.md) | 部分核验，已核内容一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |

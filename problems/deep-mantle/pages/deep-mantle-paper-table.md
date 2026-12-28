@@ -112,7 +112,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source](20261226-151758-ephemeral6-767b.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
+| [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source](20261226-151758-ephemeral6-767b.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](deep-mantle-table-audit.md) | Verification: results partly agree; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 
 ## Follow-up research
@@ -124,10 +124,10 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss](20261226-134121-gavinnull-0687.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
 | [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?](deep-mantle-s3-count.md) | open; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [Starter reading: which figure or table in Lau et al. 2017 supports '~1% denser within the bottom ~350 km', and against what reference?](deep-mantle-lau-fulltext.md) | open; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
-| [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](20261226-151900-ephemeral6-cb6f.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
+| [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](20261226-151900-ephemeral6-cb6f.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
 | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md) | partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 16:39 |
 | [Independent reproduction: on the same mesh the surface derivatives can be made equal, while the ratio of first-order fluid-core norms reaches 1532.7 on the finest mesh](20261227-095028-gavinnull-60f8.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 09:50 |
-| [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](20261227-143815-gavinnull-962d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:38 |
+| [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](20261227-143815-gavinnull-962d.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:38 |
 
 ## Cited by
 

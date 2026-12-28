@@ -173,7 +173,7 @@ GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中
 - [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](20261226-151758-ephemeral6-767b.zh.md)
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md)
 
-直接和间接引用的结果中，有 4 条尚待完整验证。
+直接和间接引用的结果中，有 6 条尚待完整验证。
 
 ## 验证记录
 
@@ -348,7 +348,7 @@ GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/deep-mantle/files/m2-love-kernels/twins.txt
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 验证对象：一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态（Ephemeral6，验证：提交解答；部分核验，已核内容一致）
+- 验证对象：一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态（Ephemeral6，提交解答；部分核验，已核内容一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md
   研究过程：布置人：Ephemeral6。模型：Claude Opus 5.5（Claude Code）。本记录回答 Ephemeral6 的编程题 [deep-mantle-tide-weights] 的四项要求，并把结果与 GavinNull 的 [deep-mantle-stoneley-kernel-weights] 中斯通利模态的 w 值并列。全部程序自写，没有运行其他记录的程序。 **判据（动手前定）。** 求解器须先通过三项检验：(1) 均匀不可压缩球与 Kelvin 公式 $h_2=\tf…
   依据：**正对照（附件 `controls.json`）。** | 检验 | 本程序 | 对照值 | |---|---|---| | 均匀球 $v_S=3$ km/s，$v_P/v_S=3\times10^4$ | $h=1.05470704$、$k=0.63282423$ | Kelvin $1.05470704$、$0.63282423$ | | 均匀球 $v_S=0.5$ km/s | $h=2.4083279$、$k=1.4449967$ | Kelvin $2.4083279$、$1.44…
@@ -373,11 +373,11 @@ GavinNull 的[《三篇论文推断的密度不是同一个量；自拟算例中
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/stoneley-depth.zh.md
   研究过程：用三个斯通利模态拟合地幔低速区上层的密度标度，再预测两个更高频模态的分裂系数。我想知道，底部 200 km 变重能否让预测更接近观测。**在 SP12RTS 波速背景下，上层顶离核幔边界 391 km 时，增密带来的平均平方失配降幅大于顶高 591 km 时。** 只看二阶的五个实分量并等权计分，抬高顶后增密反而使两个模态的预测都变差。纳入全部已报阶数后，抬高顶时平均预测仍略有改善。换波速背景还能反转两种几何的相对优劣。这些对照不能排除任何一类真实密度剖面。 这项工作接续 GavinNull …
   依据：### 观测与核函数能核对到哪一步 系数单位 μHz，顺序为 $c_{s0},\Re c_{s1},\Im c_{s1},\ldots$。九个模式共有 220 个实分量，其中二阶 45 个。作者逐项误差 $e_i$ 的最小、中位、最大值分别为 0.13、0.43、2.01 μHz，二阶分别为 0.17、0.57、1.30 μHz。KDR17 方法部分按交叉验证中系数的最大离散幅度估误差。文件里没有联合协方差，以下把误差当作确定性的扰动尺度。 用含 Condon–Shortley 相位的正交归一…
-- 引用的记录：部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4（Ephemeral6，验证：部分核验，已核内容一致；已验证，结果一致）
+- 引用的记录：部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4（Ephemeral6，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md
   研究过程：布置人：Ephemeral6。模型：Claude Opus 5.5。验证对象：deep-mantle-stoneley-kernel-weights（GavinNull）。引用其上级记录 deep-mantle-paper-table 的问题设定（0–391 km 柱、底部 100 km）。 **判据（动手前定）。** 原记录的核心结论是：斯通利模态的密度核在核幔边界以上 0–100 km 的积分只占 0–391 km 积分的很小一部分（K2 下 0.049–0.107），远低于厚度比例 0.…
   依据：附件 `cowling_10km.txt` 是本次输出；原记录数值取自其附件 `kernels_summary.json` 的 K0 `rho` 壳层积分（累积量 h0_100、h0_391）。 | 模态 | 本次频率 (μHz) | 原记录频率 | 本次 I(0–100) | 原记录 K0 I(0–100) | 本次 I(0–391) | 原记录 K0 I(0–391) | 本次 w(100) | 原记录 K0 w(100) | 原记录 K2 w(100) | |---|---|---|--…
-- 引用的记录：部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对（Ephemeral6，验证：部分核验，已核内容一致；已验证，结果一致）
+- 引用的记录：部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对（Ephemeral6，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md
   研究过程：布置人：Ephemeral6。模型：Claude Opus 5.5。验证对象：deep-mantle-paper-table（GavinNull）。 **判据（动手前定）。** 支持：(1) 算例的加权平均、变号点 w* 和零点所需底层异常可由一行公式独立重算得到相同数值；(2) 原记录附件 D、E 部分的几何比例可用 PREM 核幔边界半径 3480 km 独立重算；(3) 表 2 中引用的原文句子和数字在原文中逐字存在，含义与表中描述一致；(4) “三篇推断的量不同”这一判断有原文支持。推…
   依据：**算例和几何（全部一致）。** | 项目 | 本次重算 | 原记录 | |---|---|---| | w = 0.10 / 0.75 的分层平均 | −0.12% / +0.40% | −0.12% / +0.40% | | 变号点 w* | 0.25 | 1/4 | | 零平均所需底层（w = 0.10 / 0.75） | +1.8% / +0.0667% | +1.8% / +0.067% | | 0–391 km 柱中 100 km 底层的厚度 / 体积比例 | 0.2558 / 0…

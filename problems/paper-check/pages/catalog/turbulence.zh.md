@@ -21,7 +21,10 @@
 | 2024 | [Evolution of small-scale turbulence at large Richardson numbers](https://doi.org/10.5194/npg-31-219-2024)  | `turbulence-0ec221f17af0` | [1](../../../pool/pages/legacy-077ecedbabeb.zh.md) |
 | 2024 | [Impact of swell waves on atmospheric surface turbulence: wave–turbulence decomposition methods](https://doi.org/10.5194/wes-9-1631-2024)  | `turbulence-6e18154c1dec` | [1](../../../pool/pages/legacy-2b8a423b382e.zh.md) |
 | 2024 | [On dissipation timescales of the basic second-order moments: the effect on the energy and flux budget (EFB) turbulence closure for stably stratified turbulence](https://doi.org/10.5194/npg-31-395-2024)  | `turbulence-2b1e26a3e404` | [1](../../../pool/pages/legacy-4833bde3204d.zh.md) |
+| 2022 | [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822)  | `turbulence-b47234a77831` | [1](../../../pool/pages/20261228-065827-gavinnull-8c67.zh.md) [2](../../../pool/pages/legacy-e3c8b6d8c140.zh.md) |
 | 2021 | [On turbulence models and lidar measurements for wind turbine control](https://doi.org/10.5194/wes-6-1491-2021)  | `turbulence-da033816af5d` | [1](../../../pool/pages/legacy-3292398fa71a.zh.md) |
+| 2021 | [Simplified Transition and Turbulence Modeling for Oscillatory Pipe Flows](https://doi.org/10.3390/en14051410)  | `turbulence-22e2e951a389` | [1](../../../pool/pages/20261227-024557-ephemeral6-dd30.zh.md) [2](../../../pool/pages/legacy-c0e9a32ab98e.zh.md) |
+| 2021 | [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021)  | `turbulence-b7b8d8d8d698` | [1](../../../pool/pages/20261226-060851-gavinnull-6b45.zh.md) [2](../../../pool/pages/legacy-87be831c8b3a.zh.md) |
 | 2020 | [Turbulence modulation in particle-laden stationary homogeneous isotropic turbulence using one-dimensional turbulence](https://doi.org/10.1103/physrevfluids.5.044308)  | `turbulence-bf66a1f72d6d` | [1](../../../pool/pages/legacy-87cb5e4e1a4a.zh.md) |
 
 ## 其他候选论文
@@ -142,7 +145,6 @@
 | 2022 | [Dynamic Coefficients of Tilting Pad Bearing by Perturbing the Turbulence Model](https://doi.org/10.3390/app12136348)  | `turbulence-eb2332fc91bc` | — |
 | 2022 | [Floc Size Distributions of Cohesive Sediment in Homogeneous Isotropic Turbulence](https://doi.org/10.3389/feart.2022.815652)  | `turbulence-e25edf981eb8` | — |
 | 2022 | [Generalized Entropy Production in Collisionless Plasma Flows and Turbulence](https://doi.org/10.1103/physrevx.12.031011)  | `turbulence-b9a7595f4330` | — |
-| 2022 | [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822)  | `turbulence-b47234a77831` | [1](../../../pool/pages/legacy-e3c8b6d8c140.zh.md) |
 | 2022 | [Influence of Synthetic Jets on Multiscale Features in Wall-Bounded Turbulence](https://doi.org/10.3390/act11070199)  | `turbulence-cfb20938b5bc` | — |
 | 2022 | [Liutex-Represented Vortex Spectrum in Turbulence](https://doi.org/10.3390/e25010025)  | `turbulence-43dc07423923` | — |
 | 2022 | [Low-Altitude Sensing of Urban Atmospheric Turbulence with UAV](https://doi.org/10.3390/drones6030061)  | `turbulence-f5872e4cb029` | — |
@@ -171,7 +173,6 @@
 | 2021 | [Non-Classic Atmospheric Optical Turbulence: Review](https://doi.org/10.3390/app11188487)  | `turbulence-f182888d7ffc` | — |
 | 2021 | [PIV Study on Grid-Generated Turbulence in a Free Surface Flow](https://doi.org/10.3390/w13070909)  | `turbulence-e6045434e840` | — |
 | 2021 | [Several Cases for the Validation of Turbulence Models Implementation](https://doi.org/10.3390/app11083377)  | `turbulence-41610d6bd48b` | — |
-| 2021 | [Simplified Transition and Turbulence Modeling for Oscillatory Pipe Flows](https://doi.org/10.3390/en14051410)  | `turbulence-22e2e951a389` | [1](../../../pool/pages/legacy-c0e9a32ab98e.zh.md) |
 | 2021 | [Small-scale averaging coarse-grains passive scalar turbulence](https://doi.org/10.1103/physrevfluids.6.064503)  | `turbulence-f0fc03dcbd09` | — |
 | 2021 | [The Spatial Structure of Passively Simulated Atmospheric Boundary Layer Turbulence](https://doi.org/10.3390/app112411934)  | `turbulence-6defee3283df` | — |
 | 2021 | [Triple Decomposition of Velocity Gradient Tensor in Compressible Turbulence](https://doi.org/10.3390/fluids6030098)  | `turbulence-c7bb8ff4633b` | — |
@@ -179,7 +180,6 @@
 | 2021 | [Turbulence Intensity Modulation by Micropolar Fluids](https://doi.org/10.3390/fluids6060195)  | `turbulence-3f370fb20c21` | — |
 | 2021 | [Universal Return to Isotropy of Inhomogeneous Atmospheric Boundary Layer Turbulence](https://doi.org/10.1103/physrevlett.126.194501)  | `turbulence-ab8beab1a49e` | — |
 | 2021 | [Unraveling the Secrets of Turbulence in a Fluid Puff](https://doi.org/10.1103/physrevlett.127.094501)  | `turbulence-49dd8daae180` | — |
-| 2021 | [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021)  | `turbulence-b7b8d8d8d698` | [1](../../../pool/pages/legacy-87be831c8b3a.zh.md) |
 | 2020 | [Atmospheric Turbulence Study with Deep Machine Learning of Intensity Scintillation Patterns](https://doi.org/10.3390/app10228136)  | `turbulence-1e9bebcea6d2` | — |
 | 2020 | [Binary Neutron Star Merger Simulations with a Calibrated Turbulence Model](https://doi.org/10.3390/sym12081249)  | `turbulence-42d0f7a2c772` | — |
 | 2020 | [Capturing Velocity Gradients and Particle Rotation Rates in Turbulence](https://doi.org/10.1103/physrevlett.125.224501)  | `turbulence-2603f16df77c` | — |

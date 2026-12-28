@@ -15,9 +15,12 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
+| 2026 | [A Massive and Eccentric Binary Millisecond Pulsar in the Globular Cluster M10](https://doi.org/10.3847/1538-4357/aea6af)  | `pulsar-ff6ea610fd04` | [1](../../../pool/pages/20261226-084327-gavinnull-e178.md) [2](../../../pool/pages/legacy-59448e00469e.md) |
 | 2026 | [Observations of Crab Pulsar Giant Pulses with the Murriyang Ultra-Wideband Low-Frequency (UWL) Receiver](https://doi.org/10.3390/universe12070209)  | `pulsar-310fb1461e77` | [1](../../../paper-check/pages/20261226-084343-gavinnull-74bb.md) [2](../../../paper-check/pages/20261227-020155-ephemeral6-d937.md) [3](../../../paper-check/pages/20261228-030253-gavinnull-309b.md) [4](../../../paper-check/pages/crab-pulses-swapped-columns.md) |
 | 2026 | [Revisiting wideband pulsar timing measurements](https://doi.org/10.1093/mnras/stag444)  | `pulsar-225330b9e0b0` | [1](../../../pool/pages/legacy-a65ae5aa799c.md) |
+| 2025 | [Identifying Companions in Pulsar Binary Systems via Gaia Data](https://doi.org/10.3390/universe11110358)  | `pulsar-89983e3da5f2` | [1](../../../pool/pages/20261226-084241-gavinnull-64c7.md) [2](../../../pool/pages/legacy-dc7f1bb922b0.md) |
 | 2025 | [Polarized Multiwavelength Emission from Pulsar Wind—Accretion Disk Interaction in a Transitional Millisecond Pulsar](https://doi.org/10.3847/2041-8213/add7d2)  | `pulsar-a3972f4a25b1` | [1](../../../pool/pages/legacy-f0af94331486.md) |
+| 2025 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897)  | `pulsar-79e9e045961b` | [1](../../../pool/pages/20261227-015943-ephemeral6-64ee.md) [2](../../../pool/pages/legacy-c2b674968557.md) |
 
 ## Other candidates
 
@@ -27,7 +30,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [A Comprehensive Framework for Phase-coherent Mapping of the Gravitational-wave Sky with Pulsar Timing Arrays](https://doi.org/10.3847/1538-4357/aea07e)  | `pulsar-1ca97ea84bba` | — |
 | 2026 | [A Generalized Template Matching Algorithm for Correcting Jitter Noise in Pulsar Timing](https://doi.org/10.3847/1538-4357/aeb261)  | `pulsar-df55aaf3ac17` | — |
 | 2026 | [A Long-Term Rotational Anomaly in the Crab Pulsar Following the 2011 November Glitch](https://doi.org/10.3390/universe12110326)  | `pulsar-d0bebe911c13` | — |
-| 2026 | [A Massive and Eccentric Binary Millisecond Pulsar in the Globular Cluster M10](https://doi.org/10.3847/1538-4357/aea6af)  | `pulsar-ff6ea610fd04` | [1](../../../pool/pages/legacy-59448e00469e.md) |
 | 2026 | [A Multimessenger Search for the Supermassive Black Hole Binary in 3C 66B with the Parkes Pulsar Timing Array](https://doi.org/10.3847/2041-8213/ae3c98)  | `pulsar-7e753a5c9df3` | — |
 | 2026 | [A Transdimensional Sampling Framework for Pulsar Timing Noise Modeling](https://doi.org/10.3847/1538-4357/ae927e)  | `pulsar-965ea99a090d` | — |
 | 2026 | [Accurate pulsar timing array residual variances and correlation of the stochastic gravitational-wave background](https://doi.org/10.1103/8cvw-fwx9)  | `pulsar-1c5802652b1b` | — |
@@ -146,7 +148,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Globular Clusters GMRT Pulsar Search (GCGPS). I. Survey Description, Discovery and Timing of the First Pulsar in NGC6093 (M80)](https://doi.org/10.3847/1538-4357/ade052)  | `pulsar-24982c7b45db` | — |
 | 2025 | [High-energy Neutrino Signatures from Pulsar Remnants of Binary Neutron-star Mergers: Coincident Detection Prospects with Gravitational Waves](https://doi.org/10.3847/1538-4357/adc913)  | `pulsar-71621a83ba02` | — |
 | 2025 | [High-resolution Radio Study of Pulsar Wind Nebula MSH 15–52 and Supernova Remnant RCW 89](https://doi.org/10.3847/1538-4357/adf333)  | `pulsar-14d53f20817a` | — |
-| 2025 | [Identifying Companions in Pulsar Binary Systems via Gaia Data](https://doi.org/10.3390/universe11110358)  | `pulsar-89983e3da5f2` | [1](../../../pool/pages/legacy-dc7f1bb922b0.md) |
 | 2025 | [Improving Pulsar Timing Precision with Single Pulse Fluence Clustering](https://doi.org/10.3847/1538-4357/adc1c2)  | `pulsar-1dd1452d98a6` | — |
 | 2025 | [Investigation of Interstellar Scintillation of the Millisecond Pulsar B1937+21 with the FAST](https://doi.org/10.3847/1538-4357/ae0452)  | `pulsar-a59f1d3162fa` | — |
 | 2025 | [Measuring scattering variations in pulsar timing observations: a test of the fidelity of current methods](https://doi.org/10.1093/mnras/staf1930)  | `pulsar-bf7f398d13a1` | — |
@@ -161,7 +162,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Plasma-astrophysical Mechanism as a Probe to Unravel the Nature of Polarized Pulsar Radio Emission](https://doi.org/10.3847/1538-4357/ae0990)  | `pulsar-95cde1c9ac40` | — |
 | 2025 | [Prediction of Radio-quiet Gamma-Ray Pulsar Distances Using the Fundamental Plane Relation](https://doi.org/10.3847/1538-4357/adc914)  | `pulsar-d6b165d9eba6` | — |
 | 2025 | [Probing the Accreting Millisecond X-Ray Pulsar SAX J1808.4–3658 Using the Evolution of Its Spectral and Aperiodic Timing Properties](https://doi.org/10.3847/1538-4357/ae0677)  | `pulsar-887b5904ba1b` | — |
-| 2025 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897)  | `pulsar-79e9e045961b` | [1](../../../pool/pages/legacy-c2b674968557.md) |
 | 2025 | [Pulsar Coherent Radio Emission from Solitons: Average Emission Properties](https://doi.org/10.3847/1538-4357/adce7a)  | `pulsar-e74cf8234c2b` | — |
 | 2025 | [Pulsar timing array sensitivity to anisotropies in the gravitational wave background](https://doi.org/10.1103/physrevd.111.083039)  | `pulsar-f93167f6fbfc` | — |
 | 2025 | [Pulsar timing arrays-challenges, and current status](https://doi.org/10.1088/1361-6382/ae19c2)  | `pulsar-34dc1d6573a0` | — |

@@ -17,6 +17,7 @@
 |---|---|---|---|
 | 2026 | [A multidimensional daily precipitation dataset (1998–2024) over the Third Pole with uncertainty estimates and precipitation phase information](https://doi.org/10.5194/essd-18-9095-2026)  | `rain-2b8b5185d1f2` | [1](../../../pool/pages/legacy-d13b4a6181f2.zh.md) |
 | 2026 | [Constraining the projections of tropical extreme precipitation with radiation–precipitation relationship](https://doi.org/10.1088/1748-9326/ae4117)  | `rain-a09638e696c5` | [1](../../../pool/pages/legacy-c979727c2344.zh.md) |
+| 2026 | [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of Extreme Precipitation Regimes: The Case of Ecuador](https://doi.org/10.3390/cli14120259)  | `rain-a33374363f62` | [1](../../../pool/pages/cross-8-wet-days.zh.md) [2](../../../pool/pages/legacy-fcd9eda19e53.zh.md) |
 | 2026 | [Large impact of extreme precipitation on projected blue–green water partitioning](https://doi.org/10.5194/esd-17-811-2026)  | `rain-8969dcf14cf8` | [1](../../../pool/pages/legacy-9c49150a7345.zh.md) |
 | 2026 | [The OpenSat4Weather dataset: Ku-band satellite link data for precipitation monitoring](https://doi.org/10.5194/essd-18-7455-2026)  | `rain-e79cd4737107` | [1](../../../pool/pages/legacy-55f06d2b898b.zh.md) |
 | 2025 | [Constraining uncertainty in projected precipitation over land with causal discovery](https://doi.org/10.5194/esd-16-607-2025)  | `rain-47ae436d6c51` | [1](../../../pool/pages/legacy-f0a483106e3d.zh.md) |
@@ -29,7 +30,9 @@
 | 2021 | [RainForest: a random forest algorithm for quantitative precipitation estimation over Switzerland](https://doi.org/10.5194/amt-14-3169-2021)  | `rain-9b28c44fdb17` | [1](../../../pool/pages/legacy-030a9a70dc6c.zh.md) |
 | 2020 | [High-resolution global atmospheric moisture connections from evaporation to precipitation](https://doi.org/10.5194/essd-12-3177-2020)  | `rain-c85cd9144c5c` | [1](../../../pool/pages/legacy-19e06a14e214.zh.md) |
 | 2020 | [Quality-Based Combination of Multi-Source Precipitation Data](https://doi.org/10.3390/rs12111709)  | `rain-8411702a82e6` | [1](../../../paper-check/pages/20261227-024612-ephemeral6-7074.zh.md) [2](../../../paper-check/pages/20261227-030041-gavinnull-8eb1.zh.md) |
+| 2019 | [Statistical Tests for Extreme Precipitation Volumes](https://doi.org/10.3390/math7070648)  | `rain-cb313194899c` | [1](../../../pool/pages/20261226-052903-uknownperson-2d92.zh.md) [2](../../../pool/pages/legacy-776d820d5a87.zh.md) |
 | 2017 | [ENSO Influence on Rainy Season Precipitation over the Yangtze River Basin](https://doi.org/10.3390/w9070469)  | `rain-3199a85b0a98` | [1](../../../pool/pages/legacy-de0b707e0ac0.zh.md) |
+| 2017 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitation at Fine Spatial Resolutions](https://doi.org/10.3390/rs9030255)  | `rain-8ac0af9224e7` | [1](../../../pool/pages/20261227-024734-ephemeral6-ab86.zh.md) [2](../../../pool/pages/legacy-826faadb87e1.zh.md) |
 
 ## 其他候选论文
 
@@ -47,7 +50,6 @@
 | 2026 | [Detection and attribution of extreme precipitation changes over India](https://doi.org/10.1088/1748-9326/ae5c23)  | `rain-b7d799e17765` | — |
 | 2026 | [Evaluating Rainfall Timing and Volume of Gridded Precipitation Products](https://doi.org/10.3390/w18182298)  | `rain-843f5136326e` | — |
 | 2026 | [Evaluation of Extreme Precipitation over East China in CMIP6 Models](https://doi.org/10.3390/atmos17020136)  | `rain-a75c1b4a371e` | — |
-| 2026 | [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of Extreme Precipitation Regimes: The Case of Ecuador](https://doi.org/10.3390/cli14120259)  | `rain-a33374363f62` | [1](../../../pool/pages/legacy-fcd9eda19e53.zh.md) |
 | 2026 | [Extreme Precipitation Variability and Soil Texture Controls on Water-Table Response](https://doi.org/10.3390/w18050587)  | `rain-de3688b8531e` | — |
 | 2026 | [Framework for global emulation of extreme precipitation along global warming trajectories](https://doi.org/10.1088/1748-9326/ae5fad)  | `rain-f673ad65e5c3` | — |
 | 2026 | [Hydro–Meteorological Coupled Runoff Forecasting Using Multi-Model Precipitation Forecasts](https://doi.org/10.3390/w18050638)  | `rain-3ec7baac307c` | — |
@@ -224,7 +226,6 @@
 | 2019 | [Precipitation Estimation Methods in Continuous, Distributed Urban Hydrologic Modeling](https://doi.org/10.3390/w11071340)  | `rain-de9d648492fa` | — |
 | 2019 | [Precipitation Forecast Contribution Assessment in the Coupled Meteo-Hydrological Models](https://doi.org/10.3390/atmos11010034)  | `rain-2e25ccf5f789` | — |
 | 2019 | [Soda Bottle Science—Citizen Science Monsoon Precipitation Monitoring in Nepal](https://doi.org/10.3389/feart.2019.00046)  | `rain-23fda9c70dc5` | — |
-| 2019 | [Statistical Tests for Extreme Precipitation Volumes](https://doi.org/10.3390/math7070648)  | `rain-cb313194899c` | [1](../../../pool/pages/legacy-776d820d5a87.zh.md) |
 | 2019 | [The response of precipitation characteristics to global warming from climate projections](https://doi.org/10.5194/esd-10-73-2019)  | `rain-edc3dcb9cb5e` | — |
 | 2018 | [A classification algorithm for selective dynamical downscaling of precipitation extremes](https://doi.org/10.5194/hess-22-4183-2018)  | `rain-6fc5b884bf0f` | — |
 | 2018 | [Assessing the Use of Satellite-Based Estimates and High-Resolution Precipitation Datasets for the Study of Extreme Precipitation Events over the Iberian Peninsula](https://doi.org/10.3390/w10111688)  | `rain-eeaca5dbbdd9` | — |
@@ -244,7 +245,6 @@
 | 2017 | [Characterizing Precipitation Variability and Trends in the World’s Mediterranean-Climate Areas](https://doi.org/10.3390/w9040259)  | `rain-ce244401d718` | — |
 | 2017 | [Evaluating the Applicability of Four Latest Satellite–Gauge Combined Precipitation Estimates for Extreme Precipitation and Streamflow Predictions over the Upper Yellow River Basins in China](https://doi.org/10.3390/rs9111176)  | `rain-bdd4eb7e9ebe` | — |
 | 2017 | [Evaluating the Hydrological Cycle over Land Using the Newly-Corrected Precipitation Climatology from the Global Precipitation Climatology Centre (GPCC)](https://doi.org/10.3390/atmos8030052)  | `rain-02d95c8e7723` | — |
-| 2017 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitation at Fine Spatial Resolutions](https://doi.org/10.3390/rs9030255)  | `rain-8ac0af9224e7` | [1](../../../pool/pages/legacy-826faadb87e1.zh.md) |
 | 2017 | [Hydrologic Evaluation of Six High Resolution Satellite Precipitation Products in Capturing Extreme Precipitation and Streamflow over a Medium-Sized Basin in China](https://doi.org/10.3390/w10010025)  | `rain-f905bee40871` | — |
 | 2017 | [Mapping Fine Spatial Resolution Precipitation from TRMM Precipitation Datasets Using an Ensemble Learning Method and MODIS Optical Products in China](https://doi.org/10.3390/su9101912)  | `rain-1875f3c5c1be` | — |
 | 2017 | [Observed and Projected Precipitation Changes over the Nine US Climate Regions](https://doi.org/10.3390/atmos8110207)  | `rain-9bcd060b9560` | — |

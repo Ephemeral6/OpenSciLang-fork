@@ -16,6 +16,8 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2023 | [Multilayer Graphene as an Endoreversible Otto Engine](https://doi.org/10.3390/nano13091548)  | `graphene-5c8b4aff90ba` | [1](../../../pool/pages/legacy-61737a0ab294.zh.md) |
+| 2022 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190)  | `graphene-57b405128a1e` | [1](../../../pool/pages/20261226-182855-ephemeral6-4959.zh.md) [2](../../../pool/pages/legacy-95602faa389d.zh.md) |
+| 2020 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945)  | `graphene-0047118e41fc` | [1](../../../pool/pages/cross-3-oxygen-normalization.zh.md) [2](../../../pool/pages/legacy-37fdecdbe3c1.zh.md) |
 | 2019 | [Perspective of graphene-based electronic devices: Graphene synthesis and diverse applications](https://doi.org/10.1063/1.5054823)  | `graphene-ecc31f93e6bf` | [1](../../../pool/pages/legacy-b42e1175eb23.zh.md) |
 
 ## 其他候选论文
@@ -102,7 +104,6 @@
 | 2022 | [Strong-Magnetic-Field Magnon Transport in Monolayer Graphene](https://doi.org/10.1103/physrevx.12.021060)  | `graphene-90e1f3185dab` | — |
 | 2022 | [Superconducting- and Graphene-Based Devices](https://doi.org/10.3390/nano12122055)  | `graphene-5aa5ec9993db` | — |
 | 2022 | [Synthesis of AAB‐Stacked Single‐Crystal Graphene/hBN/Graphene Trilayer van der Waals Heterostructures by In Situ CVD](https://doi.org/10.1002/advs.202201324)  | `graphene-5d5756c7310d` | — |
-| 2022 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190)  | `graphene-57b405128a1e` | [1](../../../pool/pages/legacy-95602faa389d.zh.md) |
 | 2022 | [Three-Dimensional MoS2/Reduced Graphene Oxide Nanosheets/Graphene Quantum Dots Hybrids for High-Performance Room-Temperature NO2 Gas Sensors](https://doi.org/10.3390/nano12060901)  | `graphene-9906478f408f` | — |
 | 2022 | [Unusual magnetotransport in twisted bilayer graphene](https://doi.org/10.1073/pnas.2118482119)  | `graphene-a97ccd4457e5` | — |
 | 2022 | [Viscosity-Controllable Graphene Oxide Colloids Using Electrophoretically Deposited Graphene Oxide Sheets](https://doi.org/10.3390/mi13122157)  | `graphene-3b26268da4a0` | — |
@@ -123,7 +124,6 @@
 | 2020 | [Disorder in twisted bilayer graphene](https://doi.org/10.1103/physrevresearch.2.023325)  | `graphene-f6e06be3e658` | — |
 | 2020 | [Electronic and Thermal Properties of Graphene](https://doi.org/10.3390/nano10050926)  | `graphene-bb0ea4509b97` | — |
 | 2020 | [Electronic Raman Scattering in Twistronic Few-Layer Graphene](https://doi.org/10.1103/physrevlett.125.197401)  | `graphene-44b51e1b7db8` | — |
-| 2020 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945)  | `graphene-0047118e41fc` | [1](../../../pool/pages/legacy-37fdecdbe3c1.zh.md) |
 | 2020 | [Floquet engineering of twisted double bilayer graphene](https://doi.org/10.1103/physrevresearch.2.033494)  | `graphene-6b70a92dec84` | — |
 | 2020 | [Graphene-Based Contacts for Optoelectronic Devices](https://doi.org/10.3390/mi11100919)  | `graphene-88541b9afe8f` | — |
 | 2020 | [Improving the Sensory Properties of Layered Phospholipid-Graphene Films Due to the Curvature of Graphene Layers](https://doi.org/10.3390/polym12081710)  | `graphene-ef7842fbb0f7` | — |

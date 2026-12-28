@@ -59,7 +59,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set or peak rule reproduces them](20261226-162157-ephemeral6-ced6.md) | Verification: proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:21 |
+| [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set or peak rule reproduces them](20261226-162157-ephemeral6-ced6.md) | proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:21 |
 
 ## Follow-up research
 

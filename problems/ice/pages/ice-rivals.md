@@ -30,8 +30,8 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchang…](20261226-124301-gavinnull-c2b0.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 12:43 |
-| [Independent recheck: all 21 attached structures reproduce their energies and ice cores and are true rigid-body minima; the TIP4P 175-molecule gap is -26.82 and the 150-molecule gap +25.12 kJ/mol; a small independent search found no lower s…](20261226-151936-ephemeral6-1e91.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
-| [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules and +25.12 at 150](20261227-150521-gavinnull-45ec.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:05 |
+| [Independent recheck: all 21 attached structures reproduce their energies and ice cores and are true rigid-body minima; the TIP4P 175-molecule gap is -26.82 and the 150-molecule gap +25.12 kJ/mol; a small independent search found no lower s…](20261226-151936-ephemeral6-1e91.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
+| [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules and +25.12 at 150](20261227-150521-gavinnull-45ec.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:05 |
 
 ## Participate
 

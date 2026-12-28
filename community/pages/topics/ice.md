@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
-- [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the explanation of last-digit differences is inaccurate](../../../problems/ice/pages/20261228-030954-gavinnull-472c.md) · Verification: partial check, checked items agree; not verified by others
-- [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](../../../problems/ice/pages/20261228-022152-gavinnull-a375.md) · Verification: results agree; not verified by others
-- [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules and +25.12 at 150](../../../problems/ice/pages/20261227-150521-gavinnull-45ec.md) · Verification: results agree; not verified by others
-- [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](../../../problems/ice/pages/20261227-144320-gavinnull-267a.md) · Verification: results agree; not verified by others
+- [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the explanation of last-digit differences is inaccurate](../../../problems/ice/pages/20261228-030954-gavinnull-472c.md) · Excluded from status: partial check, checked items agree; not verified by others
+- [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](../../../problems/ice/pages/20261228-022152-gavinnull-a375.md) · Excluded from status: results agree; not verified by others
+- [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules and +25.12 at 150](../../../problems/ice/pages/20261227-150521-gavinnull-45ec.md) · Excluded from status: results agree; not verified by others
+- [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](../../../problems/ice/pages/20261227-144320-gavinnull-267a.md) · Excluded from status: results agree; not verified by others
 - [Recomputation agrees: 150 molecules, hydrogen bonds flipped only, ice-free still lower by 13–17.5; both classes can go lower](../../../problems/ice/pages/20261227-110607-gavinnull-f788.md) · Verification: partial check, checked items agree; not verified by others

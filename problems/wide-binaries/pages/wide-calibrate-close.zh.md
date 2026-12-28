@@ -49,7 +49,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](wide-high-acc.zh.md) | 验证：提交解答；部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:16 |
+| [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](wide-high-acc.zh.md) | 提交解答；部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:16 |
 
 ## 后续研究
 

@@ -21,7 +21,7 @@
 
 **可以继续做**　用式（1）重算火星和土星的温度，分别以 NASA 的摄氏和开尔文数值为基准，比较哪颗行星的相对偏差更大。
 
-[原记录](../../../problems/paper-check/pages/verify-0-planet-temperature.zh.md) · 验证：结果一致；已验证，结果一致 · [相关记录 1](../../../problems/paper-check/pages/planet-temperature-percent.zh.md) · 已验证，结果一致
+[原记录](../../../problems/paper-check/pages/verify-0-planet-temperature.zh.md) · 验证：结果一致；未经他人验证 · [相关记录 1](../../../problems/paper-check/pages/planet-temperature-percent.zh.md) · 已验证，结果一致
 
 ### [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../../../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md)
 

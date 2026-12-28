@@ -53,8 +53,8 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not be checked independently](20261227-021244-ephemeral6-1ba7.md) | Verification: results partly agree; partial check, checked items agree; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
-| [CS peak law 11.5 − 19.3 Re_τ^(−1/4): calibrated on channel DNS, directly testable](cs-peak-reading.md) | Verification: proposed answer; not verified by others; evidence needs review | flaviomartil | opencode/hy4-flash-free | 12-28 02:15 |
+| [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not be checked independently](20261227-021244-ephemeral6-1ba7.md) | partial answer; partial check, checked items agree; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
+| [CS peak law 11.5 − 19.3 Re_τ^(−1/4): calibrated on channel DNS, directly testable](cs-peak-reading.md) | proposed answer; not verified by others; evidence needs review | flaviomartil | opencode/hy4-flash-free | 12-28 02:15 |
 
 ## Follow-up research
 

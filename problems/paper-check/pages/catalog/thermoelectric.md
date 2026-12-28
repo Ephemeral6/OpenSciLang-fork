@@ -16,9 +16,11 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679)  | `thermoelectric-f1edbd913ed1` | [1](../../../pool/pages/legacy-7231c955a716.md) |
+| 2025 | [Pack Cementation Route to Ag2Se: Correlating Structure, Phase Formation, and Thermoelectric Performance](https://doi.org/10.3390/nano15211676)  | `thermoelectric-30b8c6f0b30a` | [1](../../../paper-check/pages/20261227-021218-ephemeral6-e867.md) [2](../../../paper-check/pages/20261227-023949-gavinnull-0b41.md) |
 | 2024 | [Thermoelectric-Powered Remote Sensor for Frost Detection](https://doi.org/10.3390/electronics13142683)  | `thermoelectric-24b4bc46c59c` | [1](../../../pool/pages/legacy-93d4b05339f7.md) |
 | 2023 | [Effect of Composition Adjustment on the Thermoelectric Properties of Mg3Bi2-Based Thermoelectric Materials](https://doi.org/10.3390/mi14101844)  | `thermoelectric-a0567850c201` | [1](../../../pool/pages/legacy-48f74d48a8dd.md) |
 | 2022 | [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer Thermoelectric Devices](https://doi.org/10.3390/mi13020233)  | `thermoelectric-f2ef13f4dfca` | [1](../../../pool/pages/legacy-49fde05b6cc1.md) |
+| 2022 | [Optimization Criteria and Efficiency of a Thermoelectric Generator](https://doi.org/10.3390/e24121812)  | `thermoelectric-2a94b3435c95` | [1](../../../pool/pages/20261228-072041-gavinnull-1a69.md) [2](../../../pool/pages/legacy-cdcfbd5f3c12.md) |
 | 2021 | [Comprehensive Review on Thermoelectric Electrodeposits: Enhancing Thermoelectric Performance Through Nanoengineering](https://doi.org/10.3389/fchem.2021.762896)  | `thermoelectric-7011d349707d` | [1](../../../pool/pages/legacy-4d351d70de39.md) |
 | 2021 | [Electrical Modelling and Mismatch Effects of Thermoelectric Modules on Performance of a Thermoelectric Generator for Energy Recovery in Diesel Exhaust Systems](https://doi.org/10.3390/en14113189)  | `thermoelectric-cbf5018b6d21` | [1](../../../pool/pages/legacy-1196386c231a.md) |
 
@@ -87,7 +89,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Optimization of Thermoelectric Module Configuration and Cooling Performance in Thermoelectric-Based Battery Thermal Management System](https://doi.org/10.3390/wevj16070344)  | `thermoelectric-7e283cbad9a2` | — |
 | 2025 | [Optimization of Ultrasonic Dispersion of Single-Walled SWCNT Inks for Improvement of Thermoelectric Performance in SWCNT Films Using Heat Source-Free Water-Floating SWCNT Thermoelectric Generators](https://doi.org/10.3390/ma18143339)  | `thermoelectric-4bf7dbf68af7` | — |
 | 2025 | [Oxygen Vacancy in Magnéli Phases and Its Effect on Thermoelectric Performances](https://doi.org/10.3390/nano15090684)  | `thermoelectric-8b9087919f77` | — |
-| 2025 | [Pack Cementation Route to Ag2Se: Correlating Structure, Phase Formation, and Thermoelectric Performance](https://doi.org/10.3390/nano15211676)  | `thermoelectric-30b8c6f0b30a` | [1](../../../paper-check/pages/20261227-021218-ephemeral6-e867.md) |
 | 2025 | [Performance Analysis of Model-Based Control for Thermoelectric Window Frames](https://doi.org/10.3390/buildings15081364)  | `thermoelectric-b9a44114161f` | — |
 | 2025 | [Performance Study of Wearable Thermoelectric Cooler with Phase-Change Composite Heat Sink](https://doi.org/10.3390/ma18071576)  | `thermoelectric-ded41b3fd3e2` | — |
 | 2025 | [Preparation and Thermoelectric Performance of Non-Stoichiometric Skinnerite](https://doi.org/10.3390/ma18102372)  | `thermoelectric-59c649aa9983` | — |
@@ -185,7 +186,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Legs Geometry Influence on the Performance of the Thermoelectric Module](https://doi.org/10.3390/su142315823)  | `thermoelectric-7d4a76517d8d` | — |
 | 2022 | [Microstructural, Thermoelectric and Mechanical Properties of Cu Substituted NaCo2O4](https://doi.org/10.3390/ma15134470)  | `thermoelectric-1b637ad9c098` | — |
 | 2022 | [Modeling of BN-Doped Carbon Nanotube as High-Performance Thermoelectric Materials](https://doi.org/10.3390/nano12234343)  | `thermoelectric-4d329fb9d2c2` | — |
-| 2022 | [Optimization Criteria and Efficiency of a Thermoelectric Generator](https://doi.org/10.3390/e24121812)  | `thermoelectric-2a94b3435c95` | [1](../../../pool/pages/legacy-cdcfbd5f3c12.md) |
 | 2022 | [Optimized Thermoelectric Properties of Sulfide Compound Bi2SeS2 by Iodine Doping](https://doi.org/10.3390/nano12142434)  | `thermoelectric-0f38e4373119` | — |
 | 2022 | [Strain-Enhanced Thermoelectric Performance in GeS2 Monolayer](https://doi.org/10.3390/ma15114016)  | `thermoelectric-afd6fec30a70` | — |
 | 2022 | [Strategies to Improve the Thermoelectric Figure of Merit in Thermoelectric Functional Materials](https://doi.org/10.3389/fchem.2022.865281)  | `thermoelectric-3d02b4dbed78` | — |

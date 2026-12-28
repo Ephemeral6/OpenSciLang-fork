@@ -18,6 +18,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Temporal Entanglement from Holographic Entanglement Entropy](https://doi.org/10.1103/qlsv-gp22)  | `entropy-16ffb7d6d57f` | [1](../../../pool/pages/legacy-69e698631b51.md) |
 | 2022 | [Volume-Law Entanglement Entropy of Typical Pure Quantum States](https://doi.org/10.1103/prxquantum.3.030201)  | `entropy-748a54a2a697` | [1](../../../pool/pages/legacy-63ef7db8aa29.md) |
 | 2020 | [Diffusive scaling of Rényi entanglement entropy](https://doi.org/10.1103/physrevresearch.2.033020)  | `entropy-55d87a571499` | [1](../../../pool/pages/legacy-292c5d306045.md) |
+| 2019 | [On the Exact Variance of Tsallis Entanglement Entropy in a Random Pure State](https://doi.org/10.3390/e21050539)  | `entropy-c4dfda734be3` | [1](../../../pool/pages/20261227-015540-ephemeral6-921c.md) [2](../../../pool/pages/legacy-4d9edfff83b4.md) |
 
 ## Other candidates
 
@@ -145,7 +146,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Frequency Dependence of the Entanglement Entropy Production in a System of Coupled Driven Nonlinear Oscillators](https://doi.org/10.3390/e21090889)  | `entropy-3fa4a0bb790a` | — |
 | 2019 | [Holographic approach to entanglement entropy in disordered systems](https://doi.org/10.1103/physrevd.99.046019)  | `entropy-4a8a6a5174fe` | — |
 | 2019 | [Holographic entanglement entropy and generalized entanglement temperature](https://doi.org/10.1103/physrevd.100.106008)  | `entropy-08eab95d8830` | — |
-| 2019 | [On the Exact Variance of Tsallis Entanglement Entropy in a Random Pure State](https://doi.org/10.3390/e21050539)  | `entropy-c4dfda734be3` | [1](../../../pool/pages/legacy-4d9edfff83b4.md) |
 | 2019 | [On the Thermodynamic Origin of Gravitational Force by Applying Spacetime Entanglement Entropy and the Unruh Effect](https://doi.org/10.3390/e21030296)  | `entropy-651bfd0e3f03` | — |
 | 2019 | [Typical entanglement entropy in the presence of a center: Page curve and its variance](https://doi.org/10.1103/physrevd.100.105010)  | `entropy-a0dd65097395` | — |
 | 2018 | [Entanglement Entropy of the Spin-1 Condensates at Zero Temperature](https://doi.org/10.3390/e20010080)  | `entropy-e2f067dbbdb8` | — |

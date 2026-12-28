@@ -21,7 +21,7 @@
 
 每组只有一条卜辞时，结合邻字和全句用字，在五个选项中找出同一未释字的正确率为 38%。只出现一次的 300 个字无法配对，未纳入测试。
 
-[原记录](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；已验证，结果一致
+[原记录](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 未计入状态：结果一致；已验证，结果一致
 
 [研究要求和全部记录](../../problems/oracle-bones/README.zh.md) · [读综述，找下一步](topics/oracle-bones.zh.md)
 
@@ -113,5 +113,5 @@
 - 2026-12-28 · [静水 D2Q9 平衡分布的质量、动量和二阶矩及全部数值样例复算一致](../../problems/pool/pages/20261228-071921-gavinnull-8e0c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
 - 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
-- 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：提交解答；未经他人验证，依据待复查
+- 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

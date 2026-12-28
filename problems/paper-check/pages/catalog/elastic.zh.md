@@ -17,9 +17,17 @@
 |---|---|---|---|
 | 2026 | [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099)  | `elastic-0bddb4c8eeb6` | [1](../../../pool/pages/legacy-d300c91e308a.zh.md) |
 | 2025 | [An Investigation of the Indentation Elastic Modulus for Metal Films on Flexible Substrates Considering the Substrate Effect](https://doi.org/10.3390/ma18010154)  | `elastic-c3fd7a562e0c` | [1](../../../pool/pages/legacy-15dfbcacd6dc.zh.md) |
+| 2025 | [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081)  | `elastic-51ea60720e5b` | [1](../../../pool/pages/legacy-a776cc3ba140.zh.md) [2](../../../pool/pages/verify-8-p3ht-modulus.zh.md) |
+| 2025 | [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143)  | `elastic-ec4533608123` | [1](../../../pool/pages/20261227-023920-ephemeral6-24fc.zh.md) [2](../../../pool/pages/legacy-be06ff7cb6a8.zh.md) |
+| 2025 | [Mechanical Properties and Elastic Modulus Prediction of Mixed Coal Gangue Concrete](https://doi.org/10.3390/ma18061240)  | `elastic-6e2ded88bc43` | [1](../../../pool/pages/20261227-021210-ephemeral6-dae3.zh.md) [2](../../../pool/pages/legacy-19aafdc4dd24.zh.md) |
 | 2024 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995)  | `elastic-be57d8288664` | [1](../../../pool/pages/legacy-6c6bf4b81143.zh.md) |
+| 2024 | [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal Mechanical Analyzer](https://doi.org/10.3390/ma17184636)  | `elastic-c4abb76b6d5b` | [1](../../../pool/pages/20261227-020202-ephemeral6-6fea.zh.md) [2](../../../pool/pages/legacy-f6dd6df8ab8f.zh.md) |
+| 2022 | [Elastic Modulus and Flatwise (Through-Thickness) Tensile Strength of Continuous Carbon Fibre Reinforced 3D Printed Polymer Composites](https://doi.org/10.3390/ma15031002)  | `elastic-082678c8d759` | [1](../../../paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) [2](../../../paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) [3](../../../paper-check/pages/20261228-025622-gavinnull-d837.zh.md) [4](../../../paper-check/pages/five-specimen-average.zh.md) |
+| 2022 | [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051)  | `elastic-da776708bece` | [1](../../../pool/pages/20261226-083952-gavinnull-b107.zh.md) [2](../../../pool/pages/legacy-eb1bc260bf81.zh.md) |
 | 2022 | [High-Sensitivity Pressure Sensors Based on a Low Elastic Modulus Adhesive](https://doi.org/10.3390/s22093425)  | `elastic-aa2d51292269` | [1](../../../pool/pages/legacy-c9e2570824e7.zh.md) |
 | 2022 | [Influence of the Number of Parallel-Joints on Size Effect of Elastic Modulus and Characteristic Elastic Modulus](https://doi.org/10.3389/feart.2022.862850)  | `elastic-d6159b110969` | [1](../../../pool/pages/legacy-d295b7432616.zh.md) |
+| 2019 | [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010)  | `elastic-88988747ee18` | [1](../../../pool/pages/20261228-065959-gavinnull-b4d2.zh.md) [2](../../../pool/pages/legacy-a9bbd89dd563.zh.md) |
+| 2019 | [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005)  | `elastic-2549eed17857` | [1](../../../pool/pages/20261228-070844-gavinnull-abac.zh.md) [2](../../../pool/pages/legacy-cb66ed848f85.zh.md) |
 
 ## 其他候选论文
 
@@ -39,8 +47,6 @@
 | 2026 | [Relationships Between Ultrasonic-Based Elastic Modulus Loss, Mass Loss and Strength Loss in Two Hardwoods Commonly Used in Northern Chinese Timber Heritage](https://doi.org/10.3390/buildings16010237)  | `elastic-caf47f6962f2` | — |
 | 2026 | [The effect of ordering on the elastic modulus of metallic alloys](https://doi.org/10.3389/ftmal.2026.1919694)  | `elastic-4ec5d3f7ff00` | — |
 | 2025 | [Analysis Method for the Pouring Stage of Concrete-Filled Steel Tube (CFST) Arch Bridges Considering Time-Varying Heat of Hydration and Elastic Modulus](https://doi.org/10.3390/buildings15101711)  | `elastic-537574257fa1` | — |
-| 2025 | [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081)  | `elastic-51ea60720e5b` | [1](../../../pool/pages/legacy-a776cc3ba140.zh.md) |
-| 2025 | [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143)  | `elastic-ec4533608123` | [1](../../../pool/pages/legacy-be06ff7cb6a8.zh.md) |
 | 2025 | [Effect of Filler Type, Content, and Silanization on the Flexural Strength, Elastic Modulus, Shore D Hardness, and Two-Body Wear of PAEK Compounds](https://doi.org/10.3390/ma18122736)  | `elastic-064db520aea7` | — |
 | 2025 | [Effect of Matric Suction on Shear Strength and Elastic Modulus of Unsaturated Soil in Reconstituted and Undisturbed Samples](https://doi.org/10.3390/app15158309)  | `elastic-fa67e2803370` | — |
 | 2025 | [Elastic modulus characterization of high-speed permanent magnet motor rotor composite material based on micromechanics](https://doi.org/10.1088/1742-6596/3043/1/012086)  | `elastic-f5a5ff199483` | — |
@@ -56,7 +62,6 @@
 | 2025 | [Linear Dependence of Sublimation Enthalpy on Young’s Elastic Modulus: Implications for Thermodynamics of Solids](https://doi.org/10.3390/ma18153535)  | `elastic-37898d6d70f5` | — |
 | 2025 | [Machine Learning Approaches for Predicting the Elastic Modulus of Basalt Fibers Combined with SHapley Additive exPlanations Analysis](https://doi.org/10.3390/min15040387)  | `elastic-094db280e903` | — |
 | 2025 | [Machine Learning-Based Model for Prediction of Elastic Modulus of Calcium Hydroxide in Oil Well Cement Under High-Temperature High-Pressure Conditions](https://doi.org/10.3390/pr13020344)  | `elastic-3dff0bc72280` | — |
-| 2025 | [Mechanical Properties and Elastic Modulus Prediction of Mixed Coal Gangue Concrete](https://doi.org/10.3390/ma18061240)  | `elastic-6e2ded88bc43` | [1](../../../pool/pages/legacy-19aafdc4dd24.zh.md) |
 | 2025 | [More Trustworthy Prediction of Elastic Modulus of Recycled Aggregate Concrete Using MCBE and TabPFN](https://doi.org/10.3390/ma18225221)  | `elastic-296ffeae38f1` | — |
 | 2025 | [On the High Elastic Modulus Mechanism of Iron Matrix Composites](https://doi.org/10.3390/met15020129)  | `elastic-96c4041b5297` | — |
 | 2025 | [Optimization of the Elastic Modulus of the Filler in High-Rib Thin-Web Grid-Stiffened Panels with Bending Forming Process](https://doi.org/10.3390/ma18163782)  | `elastic-527faab6d92f` | — |
@@ -73,7 +78,6 @@
 | 2024 | [Analytical Solution for Predicting the Elastic Modulus of a Cement Slurry System with the Effect of Calcium Dissolution](https://doi.org/10.3390/ma17163927)  | `elastic-7e296e6ae52e` | — |
 | 2024 | [Assessment of strength and dynamic elastic modulus of roller compacted concrete with Metakaolin as supplementary cementitious material through ultrasonic pulse velocity method](https://doi.org/10.1088/1742-6596/2779/1/012056)  | `elastic-ba66b933fd23` | — |
 | 2024 | [Development patterns of the dynamic elastic modulus of saturated coral sand under different drainage conditions](https://doi.org/10.3389/fmars.2024.1474889)  | `elastic-65d0d8a48759` | — |
-| 2024 | [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal Mechanical Analyzer](https://doi.org/10.3390/ma17184636)  | `elastic-c4abb76b6d5b` | [1](../../../pool/pages/legacy-f6dd6df8ab8f.zh.md) |
 | 2024 | [Elastic modulus of cadaveric acetabular labrum correlates with ultrashort echo time (UTE) apparent spin-spin (T2\*) and spin-lattice (T1) relaxation times](https://doi.org/10.3389/fmscd.2024.1359296)  | `elastic-1e20e276c44d` | — |
 | 2024 | [Elastic Modulus Prediction of Ultra-High-Performance Concrete with Different Machine Learning Models](https://doi.org/10.3390/buildings14103184)  | `elastic-0f3d046468bf` | — |
 | 2024 | [Electrode Elastic Modulus as the Dominant Factor in the Capping Effect in Ferroelectric Hafnium Zirconium Oxide Thin Films](https://doi.org/10.1021/acsami.4c15934)  | `elastic-ec41646539b1` | — |
@@ -129,9 +133,7 @@
 | 2022 | [Effect of Borophene and Graphene on the Elastic Modulus of PEDOT:PSS Film—A Finite Element Study](https://doi.org/10.3390/condmat7010022)  | `elastic-141c9b24121c` | — |
 | 2022 | [Effect of Varying Ce Content on the Mechanical Properties and Corrosion Resistance of Low-Elastic-Modulus Mg-Zn-Ce Amorphous Alloys](https://doi.org/10.3390/met12101637)  | `elastic-95c6132287ef` | — |
 | 2022 | [Effect of water immersion on the AC-WC mixture utilizing elastomeric modified asphalt to compressive strength, elastic modulus and durability](https://doi.org/10.30772/qjes.v15i3.831)  | `elastic-8af8ffbb12f2` | — |
-| 2022 | [Elastic Modulus and Flatwise (Through-Thickness) Tensile Strength of Continuous Carbon Fibre Reinforced 3D Printed Polymer Composites](https://doi.org/10.3390/ma15031002)  | `elastic-082678c8d759` | [1](../../../paper-check/pages/five-specimen-average.zh.md) |
 | 2022 | [Elastic Modulus Prediction Model of Foamed Concrete Based on the Walsh Formula](https://doi.org/10.3390/app12105142)  | `elastic-be2044403882` | — |
-| 2022 | [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051)  | `elastic-da776708bece` | [1](../../../pool/pages/legacy-eb1bc260bf81.zh.md) |
 | 2022 | [Experimental Study on Matched Particle Size and Elastic Modulus of Preformed Particle Gel for Oil Reservoirs](https://doi.org/10.3390/gels8080506)  | `elastic-83b7e0cd5132` | — |
 | 2022 | [Experiments and Modeling of the Attenuation of the Dynamic Elastic Modulus of Saturated Red Clay under Cyclic Loading](https://doi.org/10.3390/su15010026)  | `elastic-d2bfaad0dfb2` | — |
 | 2022 | [Hydrogeotechnical Predictive Approach for Rockfall Mountain Hazard Using Elastic Modulus and Peak Shear Stress at Soil–Rock Interface in Dry and Wet Phases at KKH Pakistan](https://doi.org/10.3390/su142416740)  | `elastic-f941c8635344` | — |
@@ -180,11 +182,9 @@
 | 2020 | [Viscoelastic Finite Line Contact of Thin Bonded Layered Solids of Low Elastic Modulus](https://doi.org/10.3390/app10103363)  | `elastic-e86efdec4a94` | — |
 | 2019 | [Combined Effects of Color and Elastic Modulus on Antifouling Performance: A Study of Graphene Oxide/Silicone Rubber Composite Membranes](https://doi.org/10.3390/ma12162608)  | `elastic-62925cc18c05` | — |
 | 2019 | [Creep, Hardness, and Elastic Modulus of Lingual Fixed Retainer Adhesives](https://doi.org/10.3390/ma12040646)  | `elastic-14eb0ffa02a5` | — |
-| 2019 | [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010)  | `elastic-88988747ee18` | [1](../../../pool/pages/legacy-a9bbd89dd563.zh.md) |
 | 2019 | [Does group velocity always reflect elastic modulus in shear wave elastography?](https://doi.org/10.1117/1.jbo.24.7.076003)  | `elastic-385997b3f2a5` | — |
 | 2019 | [Durability Prediction of GFRP Rebar Based on Elastic Modulus Degradation](https://doi.org/10.3389/fmats.2019.00258)  | `elastic-459db778ea7e` | — |
 | 2019 | [Effect of Elastic Modulus on the Accuracy of the Finite Element Method in Simulating Precision Glass Molding](https://doi.org/10.3390/ma12223788)  | `elastic-b7b35d69d3db` | — |
-| 2019 | [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005)  | `elastic-2549eed17857` | [1](../../../pool/pages/legacy-cb66ed848f85.zh.md) |
 | 2019 | [Energy transfer speed of polymer network and its scaling-law of elastic modulus—New insights](https://doi.org/10.1063/1.5129621)  | `elastic-553298ab0dba` | — |
 | 2019 | [Improved method to measure the strength and elastic modulus of single aggregate particles](https://doi.org/10.1617/s11527-019-1380-7)  | `elastic-bdca628bd0c0` | — |
 | 2019 | [Influence of Porosity on the Elastic Modulus of Ti-Zr-Ta-Nb Foams with a Low Nb Content](https://doi.org/10.3390/met9020176)  | `elastic-16e04e02772d` | — |

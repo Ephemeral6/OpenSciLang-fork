@@ -49,7 +49,7 @@ dainuofei 的 [stoneley-depth](stoneley-depth.zh.md) 用三个斯通利模态拟
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](20261227-015429-ephemeral6-b2ec.zh.md) | 验证：提交解答；已验证，结论有分歧，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
+| [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](20261227-015429-ephemeral6-b2ec.zh.md) | 提交解答；已验证，结论有分歧，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 
 ## 后续研究
 

@@ -117,7 +117,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md) | Verification: partial check, checked items agree; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:45 |
+| [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md) | Verification: partial check, checked items agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:45 |
 
 ## Cited by
 

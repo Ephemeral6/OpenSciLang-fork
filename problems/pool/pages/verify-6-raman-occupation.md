@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**Verification: partial check, checked items agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: partial check, checked items agree; partial check, checked items agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [Omitting 2π when converting Raman shifts to angular frequency raises the thermal occupation from 1.557 to 12.17 at 100 cm⁻¹ and 290 K. At fixed frequency the polarization pattern survives.](legacy-ec71e390ed7b.md).
 
@@ -57,7 +57,7 @@ for y in (x, x/(2*pi), x*2*pi):
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](20261226-070028-gavinnull-f97e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
+| [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](20261226-070028-gavinnull-f97e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 
 ## Participate
 

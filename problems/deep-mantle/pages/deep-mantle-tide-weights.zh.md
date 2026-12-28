@@ -47,7 +47,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](20261226-165712-ephemeral6-2a0b.zh.md) | 验证：提交解答；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
+| [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](20261226-165712-ephemeral6-2a0b.zh.md) | 提交解答；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
 
 ## 后续研究
 

@@ -17,12 +17,14 @@
 |---|---|---|---|
 | 2026 | [Benchmarking photolysis rates with Socrates (24.11): species for Earth and exoplanets](https://doi.org/10.5194/gmd-19-5305-2026)  | `exoplanet-273b80c6426e` | [1](../../../pool/pages/legacy-4c48e64db1af.zh.md) |
 | 2026 | [Multimessenger Exoplanets: Combining Infrared Excess and Astrometry with Gravitational-wave Detections of Double White Dwarf Exoplanets](https://doi.org/10.3847/1538-4357/aea07d)  | `exoplanet-172563598668` | [1](../../../pool/pages/legacy-c4569d21f24b.zh.md) |
-| 2024 | [Analysis of Habitability and Stellar Habitable Zones from Observed Exoplanets](https://doi.org/10.3390/galaxies12060086)  | `exoplanet-9e1ae763050c` | [1](../../../paper-check/pages/20261226-102204-gavinnull-5730.zh.md) [2](../../../paper-check/pages/20261228-030308-gavinnull-3188.zh.md) [3](../../../paper-check/pages/planet-temperature-percent.zh.md) [4](../../../paper-check/pages/verify-0-planet-temperature.zh.md) |
+| 2024 | [Analysis of Habitability and Stellar Habitable Zones from Observed Exoplanets](https://doi.org/10.3390/galaxies12060086)  | `exoplanet-9e1ae763050c` | [1](../../../paper-check/pages/20261226-102204-gavinnull-5730.zh.md) [2](../../../paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) [3](../../../paper-check/pages/20261228-030308-gavinnull-3188.zh.md) [4](../../../paper-check/pages/planet-temperature-percent.zh.md) [5](../../../paper-check/pages/verify-0-planet-temperature.zh.md) |
 | 2024 | [Looking for timing variations in the transits of 16 exoplanets](https://doi.org/10.1093/mnras/stae854)  | `exoplanet-cb391d2f3a6e` | [1](../../../pool/pages/legacy-a7cd8d38fa0e.zh.md) |
-| 2023 | [One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets](https://doi.org/10.3390/axioms12040348)  | `exoplanet-c4f1b6670ac4` | [1](../../../paper-check/pages/20261227-144443-gavinnull-4526.zh.md) [2](../../../paper-check/pages/transit-figure-9.zh.md) [3](../../../paper-check/pages/verify-0-transit-tss.zh.md) [4](../../../pool/pages/legacy-99e16f9ce75f.zh.md) [5](../../../pool/pages/legacy-9e2e0258ddaf.zh.md) |
+| 2023 | [Exoplanets Catalogue Analysis: The Distribution of Exoplanets at FGK Stars by Mass and Orbital Period Accounting for the Observational Selection in the Radial Velocity Method](https://doi.org/10.3390/atmos14020353)  | `exoplanet-c7fec5f5751c` | [1](../../../pool/pages/20261226-084309-gavinnull-b245.zh.md) [2](../../../pool/pages/legacy-90b9d1af61bb.zh.md) |
+| 2023 | [One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets](https://doi.org/10.3390/axioms12040348)  | `exoplanet-c4f1b6670ac4` | [1](../../../paper-check/pages/20261227-144443-gavinnull-4526.zh.md) [2](../../../paper-check/pages/transit-figure-9.zh.md) [3](../../../paper-check/pages/verify-0-transit-tss.zh.md) [4](../../../pool/pages/20261228-061454-gavinnull-5dde.zh.md) [5](../../../pool/pages/legacy-99e16f9ce75f.zh.md) [6](../../../pool/pages/legacy-9e2e0258ddaf.zh.md) |
 | 2022 | [Rotational Shearing Interferometer in Detection of the Super-Earth Exoplanets](https://doi.org/10.3390/app12062840)  | `exoplanet-7fd1f91c2a4b` | [1](../../../pool/pages/legacy-56bdba7b9c75.zh.md) |
 | 2021 | [The Census of Exoplanets in Visual Binaries: Population Trends from a Volume-Limited Gaia DR2 and Literature Search](https://doi.org/10.3389/fspas.2021.625250)  | `exoplanet-69b1b1f76ab0` | [1](../../../pool/pages/legacy-85eb7d2d5f84.zh.md) |
 | 2021 | [The NASA High-Resolution Speckle Interferometric Imaging Program: Validation and Characterization of Exoplanets and Their Stellar Hosts](https://doi.org/10.3389/fspas.2021.635864)  | `exoplanet-8053e54cdcff` | [1](../../../pool/pages/legacy-309e9903273f.zh.md) |
+| 2020 | [The Grand Challenges of Exoplanets](https://doi.org/10.3389/fspas.2020.00010)  | `exoplanet-4f1f70f537d1` | [1](../../../pool/pages/cross-5-transit-radius.zh.md) [2](../../../pool/pages/legacy-600e61b35ea5.zh.md) |
 
 ## 其他候选论文
 
@@ -150,7 +152,6 @@
 | 2024 | [Transmission Spectroscopy Along the Transit of Venus: A Proxy for Exoplanets Atmospheric Characterization](https://doi.org/10.3390/atmos15121431)  | `exoplanet-fc0e77e39545` | — |
 | 2023 | [ATMOSPHERIX: I- an open source high-resolution transmission spectroscopy pipeline for exoplanets atmospheres with SPIRou](https://doi.org/10.1093/mnras/stad2607)  | `exoplanet-55feb0c4b510` | — |
 | 2023 | [Exoplanets around Red Giants: Distribution and Habitability](https://doi.org/10.3390/galaxies11060112)  | `exoplanet-401ce8ab120e` | — |
-| 2023 | [Exoplanets Catalogue Analysis: The Distribution of Exoplanets at FGK Stars by Mass and Orbital Period Accounting for the Observational Selection in the Radial Velocity Method](https://doi.org/10.3390/atmos14020353)  | `exoplanet-c7fec5f5751c` | [1](../../../pool/pages/legacy-90b9d1af61bb.zh.md) |
 | 2023 | [Modelling reflected polarized light from close-in giant exoplanet WASP-96b using PolHEx (Polarization of hot exoplanets)](https://doi.org/10.1093/mnras/stad3413)  | `exoplanet-9c9b8751601f` | — |
 | 2023 | [Orbital Regularity of Exoplanets and the Symmetries of the Kepler Problem](https://doi.org/10.3390/sym15122114)  | `exoplanet-b0466ffacfe6` | — |
 | 2023 | [Statistical and Radio Analysis of Exoplanets and Their Host Stars](https://doi.org/10.3390/universe9110475)  | `exoplanet-ff94caba4374` | — |
@@ -175,7 +176,6 @@
 | 2020 | [Indexing Exoplanets with Physical Conditions Potentially Suitable for Rock-Dependent Extremophiles](https://doi.org/10.3390/life10020010)  | `exoplanet-b916d515e2f9` | — |
 | 2020 | [Shaping of Planetary Nebulae by Exoplanets](https://doi.org/10.3390/galaxies8020041)  | `exoplanet-5917946e4944` | — |
 | 2020 | [Symmetries of Magnetic Fields Driven by Spherical Dynamos of Exoplanets and Their Host Stars](https://doi.org/10.3390/sym12122085)  | `exoplanet-f4a053524b74` | — |
-| 2020 | [The Grand Challenges of Exoplanets](https://doi.org/10.3389/fspas.2020.00010)  | `exoplanet-4f1f70f537d1` | [1](../../../pool/pages/legacy-600e61b35ea5.zh.md) |
 | 2019 | [The Effect of Clouds as an Additional Opacity Source on the Inferred Metallicity of Giant Exoplanets](https://doi.org/10.3390/atmos10110664)  | `exoplanet-4ece2fe66b12` | — |
 | 2019 | [Viroids-First—A Model for Life on Earth, Mars and Exoplanets](https://doi.org/10.3390/geosciences9050241)  | `exoplanet-547bcf547002` | — |
 | 2018 | [Exoplanets: Past, Present, and Future](https://doi.org/10.3390/galaxies6020051)  | `exoplanet-26dec00083aa` | — |

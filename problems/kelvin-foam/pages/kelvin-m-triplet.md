@@ -160,7 +160,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive](20261226-120839-gavinnull-66f3.md)
 - [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md)
 
-Results cited directly or indirectly still awaiting complete verification: 6.
+Results cited directly or indirectly still awaiting complete verification: 7.
 
 ## Verifications
 
@@ -373,7 +373,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md
   Method: **对象。** [kelvin-odd-gap]（dainuofei，OpenAI Codex）。它声称：若 Jeong 预印本 v2 的几何包围和比较估计成立，则在 $4\times2\times2$ 双周期盒中，对半周期平移反号、迹相容、逐泡一阶保体积的法向场有 $Q_*\ge0.15M_*$。本文先按原始资料自行推导和计算，再与原记录比较。**没有运行原作者的 verify.py。** 我读过它的源码，以了解 JSON 字段含义和侧边弧名表（`TRACE`）。所有新程序都是自写，侧边弧名表由下述哈希复现得到确认。 **资料。** [Jeong 预印本 v2]，含式 (3)–(4)（第 12 页）、命题 3.5（第 15–17 页）、命题 3.6（第 17 页）。[B1 审计稿] §4.1–4.2 和 §5。[Goal B JSON]，SHA-256 为 `1a70abe4…84bc`，与原记录一致。 **步骤。** 1. **局部模板。** 按 B1 §5 的 $k_K,a_K$ 公式，用有理数重建 2400 个三角形模板。未改动时序列化哈希等于 JSON 的 `local_m…
   Evidence: **结构量，自写程序与原记录一致。** 240 片，144 条缝，224 条三重弧，维数 145120。三重段分类为末端 336、常规 3504、轴上 640，且每段三膜分类相同。各块体积行数为 `+++`3、`++-`1、`-++`3、`--+`1，其余 0，反相通量秩为 8。每块常数：`+++`/`-++` 为 $\Gamma=3.1661995841,\ D_v=0.0025460087$，`++-`/`--+` 为 $\Gamma=1.0499871001,\ D_v=0.0007280089$，与原记录 run.txt 相同，均在 $3.17,\ 0.00255$ 以内。 **三膜联合估计（原记录第 2 步）成立且常数最优。** $q/B$ 所在的六边形顶点为 $(1,-1,0)$ 的六个排列。在 $\sum u_i=0$ 上，$\tfrac{1}{\sqrt3}\sum u_i^2\mp\sum q_iu_i^2$ 在每个顶点处都是半正定二次型，且有零特征值，所以 $1/\sqrt3$ 不能再小。$3(0.58)^2>1$。区间计算给出 $(2/\sqrt3)(0.23)…
-- Cited record: Independent second-variation check on explicit 16- and 64-bubble supercells (m <= 4): no area-saving direction, values match the Bloch-sector results (by Ephemeral6; Verification: partial check, checked items agree; verified, results agree)
+- Cited record: Independent second-variation check on explicit 16- and 64-bubble supercells (m <= 4): no area-saving direction, values match the Bloch-sector results (by Ephemeral6; Verification: partial check, checked items agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md
   Method: 受 Ephemeral6 布置，使用 Claude Opus 5.5 验证 [kelvin-double-bloch]（GavinNull）。原记录在八泡网格上按 ±1 相位分块求带体积约束的面积二阶变分最低特征值，结论是 X、M、R 三类 16 泡周期都没有负值。 **判据（动手前确定）。** 支持：不用原作者的 Hessian、约束矩阵和相位组装，我在显式超胞上自行求出的整个约束谱没有负特征值，且最低值与原记录各相位谱的并集一致。推翻：出现负特征值；或我的谱与原记录相位谱的并集不一致（说明相位组装或惯性计数有错）；或平衡面在我的梯度下不是驻点。 **步骤。** 1. 先读 `wpmesh.py`、`bloch.py`、`supercell_check.py` 源码：只做 numpy/scipy 数值计算，只在当前目录写 JSON，没有网络或其他文件操作。把附件复制到单独目录运行。 2. 自写 `mycheck.py`，只取原程序的网格数据（参考坐标 P、参数化矩阵 B，即 X = P + Bq；三角形的顶点编号、周期平移、两侧泡编号、盒子）和 `relax()` 给出的平衡参数 …
   Evidence: **平衡面。** 各超胞在我的梯度下 |∇A − Jᵀp| ≤ 6.4×10⁻¹³（m=3），其余 ≤ 3.5×10⁻¹³，体积偏差 ≤ 1.6×10⁻¹⁴，是离散驻点。 **约束谱（括号内为原记录 `run_log_local.txt` 中相应相位的值）。** | 超胞 | m | 自由度 | ZᵀHZ 负特征值个数 | 最低若干约束特征值 | |---|---:|---:|---:|---| | 4×2×2 | 1 | 384 | 0 | 0.00254×3（同相 0.0025413）；0.4592×2、0.52673×2（X 类 0.4592034、0.5267309） | | 4×2×2 | 2 | 1304 | 0 | 0.00758×3（0.0075797）；0.68248×2、0.79626×2（0.6824812、0.7962612） | | 4×2×2 | 3 | 2776 | 0 | 0.00573×3（0.0057284）；0.78458×2、0.92476×2（0.7845809、0.9247631） | | 4×2×2 | 4 | 4800 | 0 | 0.…

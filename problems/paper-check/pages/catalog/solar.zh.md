@@ -16,6 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [Solar wind driving of the auroral outflow during the 23–26 September 1998 storm](https://doi.org/10.5194/angeo-44-47-2026)  | `solar-738ce593b73e` | [1](../../../pool/pages/legacy-a0dd3e9acf7c.zh.md) |
+| 2025 | [Exploring complexity measures for analysis of solar wind structures and streams](https://doi.org/10.5194/npg-32-309-2025)  | `solar-d7825e5963fe` | [1](../../../pool/pages/20261226-081539-gavinnull-545c.zh.md) [2](../../../pool/pages/legacy-594ae19f61b6.zh.md) |
 | 2025 | [Occurrence of tornado outbreaks influenced by solar wind–magnetosphere–ionosphere–atmosphere coupling](https://doi.org/10.5194/asr-22-19-2025)  | `solar-13e907e8a8fa` | [1](../../../pool/pages/legacy-a3b23f76e499.zh.md) |
 | 2025 | [Solar Alfvénic Pulses and Mesoscale Solar Wind](https://doi.org/10.3847/2041-8213/adeb54)  | `solar-5d4c40b2d7b5` | [1](../../../pool/pages/legacy-928c6660a80a.zh.md) |
 | 2024 | [Permutation entropy and complexity analysis of large-scale solar wind structures and streams](https://doi.org/10.5194/angeo-42-163-2024)  | `solar-0b22ee090086` | [1](../../../pool/pages/legacy-98d0077434fc.zh.md) |
@@ -28,6 +29,7 @@
 | 2021 | [The Relationship Between Solar Wind Dynamic Pressure Pulses and Solar Wind Turbulence](https://doi.org/10.3389/fphy.2021.750410)  | `solar-066ee394c6e3` | [1](../../../pool/pages/legacy-184bd6ec5d36.zh.md) |
 | 2021 | [Venus's induced magnetosphere during active solar wind conditions at BepiColombo's Venus 1 flyby](https://doi.org/10.5194/angeo-39-811-2021)  | `solar-de4bbfac628f` | [1](../../../pool/pages/legacy-2f3a44ffb7b4.zh.md) |
 | 2020 | [Study of the fractality in a magnetohydrodynamic shell model forced by solar wind fluctuations](https://doi.org/10.5194/npg-27-175-2020)  | `solar-e4d6693451c2` | [1](../../../pool/pages/legacy-0c7cc53ccd58.zh.md) |
+| 2019 | [On the ion-inertial-range density-power spectra in solar wind turbulence](https://doi.org/10.5194/angeo-37-183-2019)  | `solar-b21780c6e45d` | [1](../../../pool/pages/legacy-01251d785481.zh.md) [2](../../../pool/pages/solarwind-sweeping.zh.md) |
 | 2019 | [Wavelet analysis of the magnetotail response to solar wind fluctuations during HILDCAA events](https://doi.org/10.5194/angeo-37-919-2019)  | `solar-100a6e3d2eb6` | [1](../../../pool/pages/legacy-192b6a21f413.zh.md) |
 | 2018 | [Three-dimensional density and compressible magnetic structure in solar wind turbulence](https://doi.org/10.5194/angeo-36-527-2018)  | `solar-e121a0795521` | [1](../../../pool/pages/legacy-6b2385b56a30.zh.md) |
 
@@ -146,7 +148,6 @@
 | 2025 | [Evolution of Alfvén Waves in the Solar Wind. II. Broadband Driver](https://doi.org/10.3847/1538-4357/adc8a0)  | `solar-db463f8cecf3` | — |
 | 2025 | [Evolution of Magnetohydrodynamic Turbulence in the Expanding Solar Wind: Residual Energy and Intermittency](https://doi.org/10.3847/1538-4357/ad9f38)  | `solar-d00d930e5b06` | — |
 | 2025 | [Evolution of Solar Wind Turbulence during Radial Alignment of Parker Solar Probe and Solar Orbiter in 2022 December](https://doi.org/10.3847/1538-4365/add011)  | `solar-cd81c3c76965` | — |
-| 2025 | [Exploring complexity measures for analysis of solar wind structures and streams](https://doi.org/10.5194/npg-32-309-2025)  | `solar-d7825e5963fe` | [1](../../../pool/pages/legacy-594ae19f61b6.zh.md) |
 | 2025 | [Extreme Heating of Minor Ions in Imbalanced Solar-wind Turbulence](https://doi.org/10.3847/1538-4357/ad95fc)  | `solar-32f3c1321180` | — |
 | 2025 | [Gaussian Mixtures in Solar Wind Plasma Turbulence](https://doi.org/10.3847/1538-4357/ade80b)  | `solar-3ba0cfce67f0` | — |
 | 2025 | [Hybrid Simulations of Interstellar Pickup Ions at the Solar Wind Termination Shock Revisited](https://doi.org/10.3847/1538-4357/ada89c)  | `solar-cc01d5301e30` | — |
@@ -301,7 +302,6 @@
 | 2019 | [Element Abundances of Solar Energetic Particles and the Photosphere, the Corona, and the Solar Wind](https://doi.org/10.3390/atoms7040104)  | `solar-789cd2e49dbe` | — |
 | 2019 | [How many solar wind data are sufficient for accurate fluxgate magnetometer offset determinations?](https://doi.org/10.5194/gi-8-285-2019)  | `solar-86cb76e80f3a` | — |
 | 2019 | [Maximizing the Economic Benefits of a Grid-Tied Microgrid Using Solar-Wind Complementarity](https://doi.org/10.3390/en12030395) 主题不符 | `solar-52544fd5a846` | — |
-| 2019 | [On the ion-inertial-range density-power spectra in solar wind turbulence](https://doi.org/10.5194/angeo-37-183-2019)  | `solar-b21780c6e45d` | [1](../../../pool/pages/legacy-01251d785481.zh.md) |
 | 2019 | [Turbulence and Microprocesses in Inhomogeneous Solar Wind Plasmas](https://doi.org/10.3390/fluids4020069)  | `solar-81b8e05128e0` | — |
 | 2018 | [Long-Term Independence of Solar Wind Polytropic Index on Plasma Flow Speed](https://doi.org/10.3390/e20100799)  | `solar-dddb6bee8fea` | — |
 | 2018 | [Multi-scale analysis of compressible fluctuations in the solar wind](https://doi.org/10.5194/angeo-36-47-2018)  | `solar-72aa27e8e337` | — |

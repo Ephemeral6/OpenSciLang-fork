@@ -33,8 +33,8 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](crystal-two-point-limit.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
-| [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md) | Verification: partial check, checked items agree; verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
-| [Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)](20261226-100502-gavinnull-4590.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
+| [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
+| [Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)](20261226-100502-gavinnull-4590.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 
 ## Participate
 

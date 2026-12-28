@@ -15,8 +15,14 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
+| 2026 | [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285)  | `diffusion-9357f7dc33a5` | [1](../../../pool/pages/20261226-080234-gavinnull-dde7.md) [2](../../../pool/pages/legacy-7daae22bd7c0.md) |
+| 2026 | [The Boundary Layer Dispersion and Footprint Model: a fast numerical solver of the Eulerian steady-state advection-diffusion equation](https://doi.org/10.5194/gmd-19-6259-2026)  | `diffusion-f15cb9009b49` | [1](../../../pool/pages/20261226-090619-gavinnull-fc7e.md) [2](../../../pool/pages/legacy-10a86f24f99b.md) |
+| 2023 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034)  | `diffusion-613d92747a35` | [1](../../../pool/pages/20261228-063003-gavinnull-f7cb.md) [2](../../../pool/pages/legacy-1d46be014109.md) |
+| 2023 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power series](https://doi.org/10.3389/fphy.2023.1229142)  | `diffusion-9c1c38bf4841` | [1](../../../pool/pages/20261227-015503-ephemeral6-0888.md) [2](../../../pool/pages/legacy-f3f16658bb67.md) |
 | 2023 | [The Secular Dressed Diffusion Equation](https://doi.org/10.3390/universe9020068)  | `diffusion-e5246c84eded` | [1](../../../pool/pages/legacy-b807995432ec.md) |
+| 2021 | [Sixth-Order Combined Compact Finite Difference Scheme for the Numerical Solution of One-Dimensional Advection-Diffusion Equation with Variable Parameters](https://doi.org/10.3390/math9091027)  | `diffusion-68954c70efe8` | [1](../../../pool/pages/20261227-022618-ephemeral6-5c7c.md) [2](../../../pool/pages/legacy-046f9274568e.md) |
 | 2019 | [Homotopy Perturbation ρ-Laplace Transform Method and Its Application to the Fractional Diffusion Equation and the Fractional Diffusion-Reaction Equation](https://doi.org/10.3390/fractalfract3020014)  | `diffusion-757d6be3f8de` | [1](../../../pool/pages/legacy-b85e435c9f43.md) |
+| 2019 | [Numerical Simulation of Feller’s Diffusion Equation](https://doi.org/10.3390/math7111067)  | `diffusion-d100adae32a7` | [1](../../../pool/pages/20261227-023250-ephemeral6-249c.md) [2](../../../pool/pages/legacy-3d665f36b6ef.md) |
 
 ## Other candidates
 
@@ -41,12 +47,10 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [GNADET: A geospatial neural advection–diffusion equation framework with graph transformer for surface temperature forecasting](https://doi.org/10.1088/2632-2153/ae2f8b)  | `diffusion-18b4f8a79892` | — |
 | 2026 | [INVERSE PROBLEM FOR FRACTIONAL ORDER SUBDIFFUSION EQUATION](https://doi.org/10.70413/yoitj-v03-i03-s86621)  | `diffusion-213fa5ad0d3a` | — |
 | 2026 | [Kalman Filter Method with Iterative Sparse Regularization and Its Application to the Retrieval of the Initial Field for the Convection–Diffusion Equation](https://doi.org/10.3390/math14091483)  | `diffusion-4b0a8c7581bf` | — |
-| 2026 | [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285)  | `diffusion-9357f7dc33a5` | [1](../../../pool/pages/legacy-7daae22bd7c0.md) |
 | 2026 | [NONLOCAL PROBLEMS FOR SUB-DIFFUSION EQUATION IN A RECTANGULAR DOMAIN](https://doi.org/10.56292/sjfsu/vol32_iss5/a631)  | `diffusion-b6048848f087` | — |
 | 2026 | [Observations on Recurrent Loss in the Neural Network Model of a Partial Differential Equation: The Advection–Diffusion Equation](https://doi.org/10.3390/math14142577)  | `diffusion-f85feebf878c` | — |
 | 2026 | [Symmetries and Self-Similar Solutions for a Generalized 2D Reaction–Diffusion Equation with Time-Dependent Coefficients](https://doi.org/10.3390/sym18071070)  | `diffusion-78e4ef098b36` | — |
 | 2026 | [Temporal Spectral Analysis of Late-Time Error in a Physics-Informed Neural Network Solution of the One-Dimensional Advection–Diffusion Equation](https://doi.org/10.3390/math14173208)  | `diffusion-1402cea8b82f` | — |
-| 2026 | [The Boundary Layer Dispersion and Footprint Model: a fast numerical solver of the Eulerian steady-state advection-diffusion equation](https://doi.org/10.5194/gmd-19-6259-2026)  | `diffusion-f15cb9009b49` | [1](../../../pool/pages/legacy-10a86f24f99b.md) |
 | 2026 | [Unconditional stability and convergence of a discontinuous Galerkin method on graded meshes for the tempered fractional advection-diffusion equation with initial weak singularity](https://doi.org/10.3934/nhm.2026088)  | `diffusion-c5fd9d82c226` | — |
 | 2025 | [A Fractional Time–Space Stochastic Advection–Diffusion Equation for Modeling Atmospheric Moisture Transport at Ocean–Atmosphere Interfaces](https://doi.org/10.3390/fractalfract9040211)  | `diffusion-e6bc2cd96c53` | — |
 | 2025 | [A New Double Fuzzy Integral Transform for Solving an Advection–Diffusion Equation](https://doi.org/10.3390/axioms14040240)  | `diffusion-25742599ddc7` | — |
@@ -101,10 +105,8 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [The Theory and Computation of the Semi-Linear Reaction–Diffusion Equation with Dirichlet Boundaries](https://doi.org/10.3390/computation12070142)  | `diffusion-855ed854f6b1` | — |
 | 2024 | [Two-Dimensional Time-Fractional Nonlinear Drift Reaction–Diffusion Equation Arising in Electrical Field](https://doi.org/10.3390/fractalfract8080456)  | `diffusion-0da684459861` | — |
 | 2023 | [A General Single-Node Second-Order Dirichlet Boundary Condition for the Convection–Diffusion Equation Based on the Lattice Boltzmann Method](https://doi.org/10.3390/sym15020265)  | `diffusion-722f4f8c7111` | — |
-| 2023 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034)  | `diffusion-613d92747a35` | [1](../../../pool/pages/legacy-1d46be014109.md) |
 | 2023 | [A Preconditioner for Galerkin–Legendre Spectral All-at-Once System from Time-Space Fractional Diffusion Equation](https://doi.org/10.3390/sym15122144)  | `diffusion-8ce4c49d0fd8` | — |
 | 2023 | [A Second-Order Accurate Numerical Approximation for a Two-Sided Space-Fractional Diffusion Equation](https://doi.org/10.3390/math11081838)  | `diffusion-0e107dd8531b` | — |
-| 2023 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power series](https://doi.org/10.3389/fphy.2023.1229142)  | `diffusion-9c1c38bf4841` | [1](../../../pool/pages/legacy-f3f16658bb67.md) |
 | 2023 | [An Algorithm for Construction of the Asymptotic Approximation of a Stable Stationary Solution to a Diffusion Equation System with a Discontinuous Source Function](https://doi.org/10.3390/a16080359)  | `diffusion-79d0712e8053` | — |
 | 2023 | [An Implicit Numerical Method for the Riemann–Liouville Distributed-Order Space Fractional Diffusion Equation](https://doi.org/10.3390/fractalfract7050382)  | `diffusion-2d1326fc0118` | — |
 | 2023 | [An Improved Acoustic Diffusion Equation Model for Long-Channel Underground Spaces](https://doi.org/10.3390/s23187738)  | `diffusion-663e8b1a255e` | — |
@@ -173,7 +175,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Modeling NO Biotransport in Brain Using a Space-Fractional Reaction-Diffusion Equation](https://doi.org/10.3389/fphys.2021.644149)  | `diffusion-e98886c287e8` | — |
 | 2021 | [Numerical Solution of Nonlinear Fractional Diffusion Equation in Framework of the Yang–Abdel–Cattani Derivative Operator](https://doi.org/10.3390/fractalfract5030064)  | `diffusion-2d6ee5d8f3d4` | — |
 | 2021 | [Reduced-Order Modelling Applied to the Multigroup Neutron Diffusion Equation Using a Nonlinear Interpolation Method for Control-Rod Movement](https://doi.org/10.3390/en14051350)  | `diffusion-d305319de57b` | — |
-| 2021 | [Sixth-Order Combined Compact Finite Difference Scheme for the Numerical Solution of One-Dimensional Advection-Diffusion Equation with Variable Parameters](https://doi.org/10.3390/math9091027)  | `diffusion-68954c70efe8` | [1](../../../pool/pages/legacy-046f9274568e.md) |
 | 2021 | [Slices of the Anomalous Phase Cube Depict Regions of Sub- and Super-Diffusion in the Fractional Diffusion Equation](https://doi.org/10.3390/math9131481)  | `diffusion-2d0627338ce4` | — |
 | 2021 | [Solving a Higher-Dimensional Time-Fractional Diffusion Equation via the Fractional Reduced Differential Transform Method](https://doi.org/10.3390/fractalfract5040168)  | `diffusion-21836a3a866c` | — |
 | 2021 | [Stable, Explicit, Leapfrog-Hopscotch Algorithms for the Diffusion Equation](https://doi.org/10.3390/computation9080092)  | `diffusion-90ae07ec5f52` | — |
@@ -199,7 +200,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Diffusion Equation-Assisted Markov Chain Monte Carlo Methods for the Inverse Radiative Transfer Equation](https://doi.org/10.3390/e21030291)  | `diffusion-7e514baf5527` | — |
 | 2019 | [Fractional Prabhakar Derivative in Diffusion Equation with Non-Static Stochastic Resetting](https://doi.org/10.3390/physics1010005)  | `diffusion-a4a42f1fef46` | — |
 | 2019 | [Lattice-Boltzmann Simulations of the Convection-Diffusion Equation with Different Reactive Boundary Conditions](https://doi.org/10.3390/math8010013)  | `diffusion-d5aec70fbd00` | — |
-| 2019 | [Numerical Simulation of Feller’s Diffusion Equation](https://doi.org/10.3390/math7111067)  | `diffusion-d100adae32a7` | [1](../../../pool/pages/legacy-3d665f36b6ef.md) |
 | 2018 | [Disjoining Pressure Derived from the Lennard–Jones Potential, Diffusion Equation, and Diffusion Coefficient for Submonolayer Liquid Film](https://doi.org/10.3390/surfaces1010010)  | `diffusion-01e65e391212` | — |
 | 2018 | [Numerical Solution of Stochastic Generalized Fractional Diffusion Equation by Finite Difference Method](https://doi.org/10.3390/mca23040053)  | `diffusion-625644af411f` | — |
 | 2017 | [Intermittent Motion, Nonlinear Diffusion Equation and Tsallis Formalism](https://doi.org/10.3390/e19010042)  | `diffusion-ea38abca04dd` | — |

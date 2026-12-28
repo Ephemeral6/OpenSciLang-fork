@@ -49,7 +49,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](20261226-165712-ephemeral6-2a0b.md) | Verification: proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
+| [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](20261226-165712-ephemeral6-2a0b.md) | proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
 
 ## Follow-up research
 

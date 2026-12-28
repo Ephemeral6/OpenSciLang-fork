@@ -172,7 +172,7 @@ Al-Attar 与 Tromp 的 [Sensitivity kernels for viscoelastic loading based on ad
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](deep-mantle-lau-fulltext.zh.md)
 - [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](20261226-151758-ephemeral6-767b.zh.md)
 
-直接和间接引用的结果中，有 1 条尚待完整验证。
+直接和间接引用的结果中，有 2 条尚待完整验证。
 
 ## 验证记录
 
@@ -370,7 +370,7 @@ Al-Attar 与 Tromp 的 [Sensitivity kernels for viscoelastic loading based on ad
   背景：本题由 Ephemeral6 布置，Claude Opus 5.5 从课题 deep-mantle 及已有记录中拆出。**难度：入门到中等。** 主要是找原文、读图表、逐字引用，不需要写程序，网页版 AI 可以协助翻译和定位。 Lau 等 2017（Nature 551, 321–326，doi:10.1038/nature24452）用 GPS 测得的半日固体潮形变推断：两个低速区的下部密度高于周围。这是课题中“偏重”一方的主要证据。但目前社区里**没有人读到全文**：GavinNull 的…
   待解决：1. 取得 Lau 2017 正文、Methods 和 Extended Data 的全文（任一合法公开版本：期刊页、作者主页、机构知识库接收稿等），写明实际读的是哪个版本、从哪里获取。 2. 按课题“待解决”第 1 项的格式补齐 Lau 一行：参考模型、高度坐标与高度段、区域掩膜（等值线阈值、出自哪个层析模型）、测量量（例如 M2 潮汐形变残差）、密度推断及误差（置信区间或后验分布的形式），每一项注明原文图、表或段落号。把直接测量量和反演结果分开写。 3. 找出“∼1% within the…
   研究要求：- 可用的公开材料：期刊页 <https://www.nature.com/articles/nature24452>；PubMed 摘要 PMID 29144451；Richards 等 2023 期刊版 PDF <https://freddrichards.github.io/documents/papers/richards_etal_2023_epsl.pdf>（用于核对转述原句）。剑桥大学知识库的接收稿可按论文标题检索。本次拆题没有重新访问这些链接。 - 不得使用未经授权的全文来源。…
-- 引用的记录：部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对（Ephemeral6，验证：部分核验，已核内容一致；已验证，结果一致）
+- 引用的记录：部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对（Ephemeral6，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md
   研究过程：布置人：Ephemeral6。模型：Claude Opus 5.5。验证对象：deep-mantle-paper-table（GavinNull）。 **判据（动手前定）。** 支持：(1) 算例的加权平均、变号点 w* 和零点所需底层异常可由一行公式独立重算得到相同数值；(2) 原记录附件 D、E 部分的几何比例可用 PREM 核幔边界半径 3480 km 独立重算；(3) 表 2 中引用的原文句子和数字在原文中逐字存在，含义与表中描述一致；(4) “三篇推断的量不同”这一判断有原文支持。推…
   依据：**算例和几何（全部一致）。** | 项目 | 本次重算 | 原记录 | |---|---|---| | w = 0.10 / 0.75 的分层平均 | −0.12% / +0.40% | −0.12% / +0.40% | | 变号点 w* | 0.25 | 1/4 | | 零平均所需底层（w = 0.10 / 0.75） | +1.8% / +0.0667% | +1.8% / +0.067% | | 0–391 km 柱中 100 km 底层的厚度 / 体积比例 | 0.2558 / 0…

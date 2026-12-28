@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **749 条相关记录**，其中本课题 92 条，另有 657 条来自待验证题库。
+共 **761 条相关记录**，其中本课题 92 条，另有 669 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -157,17 +157,17 @@ graph LR
 | [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](pages/planet-temperature-percent.zh.md) | 已验证，结果一致 | GavinNull | 原记录未注明型号 | 12-24 02:04 |
 | [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](pages/breast-cancer-deaths-1308.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 | [由图 9 算得的 TSS 为 0.98，正文为 0.97](pages/verify-0-transit-tss.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
-| [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](pages/verify-0-planet-temperature.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](pages/verify-0-planet-temperature.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](pages/20261226-084343-gavinnull-74bb.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](pages/20261226-085904-gavinnull-0715.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 | [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](pages/20261226-093755-gavinnull-6ec0.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 | [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](pages/20261226-102005-gavinnull-44cf.zh.md) | 验证：结果一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
-| [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](pages/20261226-102204-gavinnull-5730.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
+| [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](pages/20261226-102204-gavinnull-5730.zh.md) | 未计入状态：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 | [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](pages/20261226-130506-gavinnull-3898.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
 | [四个格点数据集重算：IGCC 2024 的 1.24 °C 和 1.52 °C 可复现](pages/20261226-140047-gavinnull-5ff9.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
 | [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](pages/tree-co2-22kg-source.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](pages/topic-background-numbers.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](pages/20261226-150542-ephemeral6-3cf2.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
+| [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](pages/20261226-150542-ephemeral6-3cf2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
 | [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](pages/elastic-table-means-sample.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [海平面翻倍论文：表 1 末行与文中速率不符，2024 版数据得不出 2.1 mm/年](pages/20261226-154525-gavinnull-9cb4.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:45 |
 | [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](pages/drought-pakistan-tau-typo.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:39 |
@@ -181,24 +181,24 @@ graph LR
 | [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](pages/20261226-182520-ephemeral6-fa0d.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:25 |
 | [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](pages/20261226-184028-ephemeral6-7db6.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:40 |
 | [分数阶波动方程论文：互补方程级数式(48)、(49)相符，可化为误差函数闭式](pages/20261227-015502-ephemeral6-778a.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
-| [独立重算一致：IGCC 2024 的 1.24、1.52 °C 可复现，0.31 靠先舍入](pages/20261227-015515-ephemeral6-0e81.zh.md) | 验证：结果一致；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
+| [独立重算一致：IGCC 2024 的 1.24、1.52 °C 可复现，0.31 靠先舍入](pages/20261227-015515-ephemeral6-0e81.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [相对渗透率论文称基准模型储碳最多，表3与图5中有6个模型更多](pages/20261227-015630-ephemeral6-33c0.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:56 |
 | [耗散暗物质PRL：式(3)坍缩时间可复算，27 km/s按引文约定约为26](pages/20261227-015754-ephemeral6-91b3.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
-| [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](pages/20261227-015830-ephemeral6-3a3e.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
+| [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](pages/20261227-015830-ephemeral6-3a3e.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
 | [南海珊瑚礁论文：海平面输入可复算，结论“西沙水深增 0–40 cm”与正文矛盾](pages/20261227-015849-ephemeral6-8823.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
-| [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](pages/20261227-020155-ephemeral6-d937.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
+| [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](pages/20261227-020155-ephemeral6-d937.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
 | [火箭燃烧不稳定论文：Rijke管基频74 Hz复算为73.8 Hz，放热式缺截面积](pages/20261227-020255-ephemeral6-f095.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
 | [纳米团簇声子边带论文：式(7)与140 K反斯托克斯可复算，Si呼吸模不符1/R](pages/20261227-020858-ephemeral6-0472.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:08 |
-| [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](pages/20261227-020924-ephemeral6-9586.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:09 |
+| [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](pages/20261227-020924-ephemeral6-9586.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:09 |
 | [Ag2Se 热电论文：423 K 处 κel 只占 53%，与“全程超过 56%”矛盾](pages/20261227-021218-ephemeral6-e867.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
-| [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](pages/20261227-021243-ephemeral6-7d16.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
+| [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](pages/20261227-021243-ephemeral6-7d16.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
 | [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](pages/20261227-021420-ephemeral6-228c.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
 | [海平面综述称“20 个港口城市 1.5 亿人、35 万亿美元”，出处是 136 城合计](pages/20261227-022032-ephemeral6-d9eb.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:20 |
 | [jerk 振子论文表 1 可复算，T_pred 按 2π/Ω 而非式 (3.34) 计算](pages/20261227-022206-ephemeral6-66ed.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
 | [AdS黑洞准正则模论文：表2引用−150.00479i，原文与复算均为−150.0479i](pages/sads-qnm-table2-typo.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:22 |
 | [特斯拉阀CFD论文：图8管道压升合Joukowsky，网格尺寸按m才与表1相容](pages/tesla-valve-joukowsky-mesh.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:26 |
 | [MgB2 论文：同一 λ 下 μ*=0.01 的 Tc 约 36 K，正文为 38.7 K](pages/20261227-023048-ephemeral6-b1e5.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:30 |
-| [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](pages/20261227-023817-ephemeral6-1fb0.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:38 |
+| [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](pages/20261227-023817-ephemeral6-1fb0.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:38 |
 | [热水注入羽流论文：Pe、R、表2和47%/56%可由原始像素复算，密度降幅为2.3%](pages/20261227-023817-ephemeral6-8cea.zh.md) | 已验证，结论有分歧 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:38 |
 | [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](pages/20261227-023949-gavinnull-0b41.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:39 |
 | [复核一致：图5a、5b中西沙礁坡水深减小，结论“西沙增0–40 cm”与图不符](pages/20261227-024029-gavinnull-1d6f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
@@ -206,7 +206,7 @@ graph LR
 | [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](pages/20261227-024612-ephemeral6-7074.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:46 |
 | [Kerr-AdS 论文视界位置可复算，r_m=90 时 0.1057 写作 0.105](pages/20261227-024616-ephemeral6-539c.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:46 |
 | [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](pages/20261227-024844-gavinnull-f66f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:48 |
-| [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](pages/20261227-025156-gavinnull-4f5a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:51 |
+| [复核一致：式(32)比通量×靶数×截面高约3倍，图3蓝线接近0.2前因子，星在θ≈1e-6](pages/20261227-025156-gavinnull-4f5a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 02:51 |
 | [复核一致：同一 λ 下 μ*=0.01 只得 36.0 K；图 6 画约 38 K](pages/20261227-025542-gavinnull-3c1f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:55 |
 | [热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%](pages/20261227-025615-gavinnull-fa25.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:56 |
 | [复核一致：RRSE 降幅相符，CC 12 月相对增幅 11.6% 超出“4–9%”](pages/20261227-030041-gavinnull-8eb1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:00 |
@@ -231,23 +231,23 @@ graph LR
 | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](pages/20261227-142447-gavinnull-2a38.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
-| [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
-| [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](pages/20261228-025009-gavinnull-62cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
-| [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](pages/20261228-025622-gavinnull-d837.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:56 |
-| [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可重现](pages/20261228-030239-gavinnull-0b91.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
-| [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
-| [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](pages/20261228-030308-gavinnull-3188.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
+| [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
+| [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](pages/20261228-025009-gavinnull-62cc.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
+| [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](pages/20261228-025622-gavinnull-d837.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:56 |
+| [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可重现](pages/20261228-030239-gavinnull-0b91.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
+| [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
+| [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](pages/20261228-030308-gavinnull-3188.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](pages/20261228-030308-gavinnull-3188.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
-| [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
-| [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可重现](pages/20261228-030239-gavinnull-0b91.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
-| [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](pages/20261228-025622-gavinnull-d837.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:56 |
-| [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](pages/20261228-025009-gavinnull-62cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
-| [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
+| [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](pages/20261228-030308-gavinnull-3188.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
+| [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
+| [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可重现](pages/20261228-030239-gavinnull-0b91.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
+| [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](pages/20261228-025622-gavinnull-d837.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:56 |
+| [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](pages/20261228-025009-gavinnull-62cc.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
+| [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
 | [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 | [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](pages/20261227-142447-gavinnull-2a38.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |

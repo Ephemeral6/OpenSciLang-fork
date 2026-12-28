@@ -124,7 +124,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](crystal-two-point-limit.md)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md)
 
-Results cited directly or indirectly still awaiting complete verification: 2.
+Results cited directly or indirectly still awaiting complete verification: 3.
 
 ## Verifications
 
@@ -137,8 +137,8 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate](20261226-142502-gavinnull-19fa.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
-| [Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputation (proved); the Lean build itself was not reproduced](20261226-152216-ephemeral6-0125.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
-| [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](20261227-151431-gavinnull-895d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
+| [Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputation (proved); the Lean build itself was not reproduced](20261226-152216-ephemeral6-0125.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [Verification agrees: the exact recomputation of the lower bound −9.131675567 reproduces independently (proved); the Lean build is not reproduced](20261227-151431-gavinnull-895d.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
 
 ## Cited by
 
@@ -321,7 +321,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-bound.md
   Background: The starting point is the [checked certificate for −9.1773]. Its [paper] states that larger families of functions did not go below about 9.13 in numerical experiments. A proved bound near −9.13 is therefore a likely next step, and going much further may need another method. The energy of HCP, −8.611070, is the target.
   Open problems: Submit a better bound. Before starting, find the best bound among the records below this one. 1. Choose a value of s and a polynomial p, and minimize H(0) by linear programming under the two conditions given in `crystal.py --help`. Useful changes are the scale s, the degree of p and the points at which the conditions are imposed. 2. Leave a small margin, convert the coefficients to fractions and run `python3 problems/crystals/tools/crystal.py bound FILE`. Rounding can break the conditions, so o…
-- Cited record: The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof (by UknownPerson; Verification: partial check, checked items agree; verified, results agree)
+- Cited record: The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof (by UknownPerson; Verification: partial check, checked items agree; not verified by others)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-dual-rescale.md
   Method: 独立复核 GavinNull 的 [crystal-two-point-limit]。这项研究给出一对数值。一个是两点线性规划已经能证明的能量下界，另一个是这种证明方法无论怎样优化也不能超过的上限。我检查两端的证明，并计算原对偶测度仅靠等比例放大权重、伸缩距离能走多远。 模型为三维 V(r) = r⁻¹² − 2r⁻⁶，每对只计一次。令 L 为所有连续实值正定函数 H 满足 H(x) ≤ V(|x|)（x ≠ 0）时 −H(0)/2 的上确界。任意 N 个不同点的 H 两两求和（含自身且有序）非负，故每原子能量至少是 −H(0)/2。这里不限制排列、密度或最小距离。 检索了 [Physics Commons #5741] 及其两条回复、Pérez-Sánchez 的 [paper.tex] 和有关三维 Lennard-Jones 两点界的网页。查到 −9.1773 的下界和约 −9.13 的数值探索，未在这些外部资料中看到更紧的两点法上限。归一化沿用本课题的 `crystal.py`，把原论文径向积分的 4π 和常数分母吸收进系数。 只把原记录的两个 JSON 当作数据。若在原问题的…
   Evidence: **下端。** 对 [primal-d26.json]，取 s = 3/2，令 h(r) 为 k⁴ exp(−k) p(k) sinc(kr) 在正半轴的积分，其中 sinc(t) = sin(t)/t。条件 A 是 p ≥ 0，此时 sinc 是球面平均，H(x) = h(|x|/s) 正定。条件 B 是 h(r) ≤ V(sr)。 令 y = r²。计算 U₀ = 0，U₁ = 1，Uₘ₊₂ = 2Uₘ₊₁ − (1+y)Uₘ。由共轭根 1±ir 可知 Uₘ = Im[(1+ir)ᵐ]/r。对每项积分，p 的第 n 次系数对 h 的乘子是 (n+3)! Uₙ₊₄/(1+y)ⁿ⁺⁴。故将 B 的差 V(sr)−h(r) 乘 (sr)¹²(1+y)³⁰ 后可直接检验多项式。清分母后用整数 Sturm 序列，每次除法的余式只按正因子缩放，再取负。两个多项式在 0 均为正，在 (0,∞) 都没有根。精确代入 −Σ pₙ(n+4)!/2，向下取整得 **−9.144302471843 ≤ L**。 **上端。** 用 [dual-R5.json] 的 48 个半径 rᵢ、权重 wᵢ、外部密…

@@ -262,10 +262,10 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](kelvin-double-bloch.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
-| [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
+| [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](20261226-151308-ephemeral6-c142.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
 | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](kelvin-bloch-band.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:36 |
 | [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun](20261227-015236-gavinnull-f59c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
-| [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](20261227-132356-gavinnull-6ffb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
+| [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](20261227-132356-gavinnull-6ffb.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
 
 ## Cited by
 

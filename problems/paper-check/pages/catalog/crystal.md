@@ -16,10 +16,12 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2023 | [Temperature-Compensated Solution Concentration Measurements Using Photonic Crystal Fiber-Tip Sensors](https://doi.org/10.3390/s23187703)  | `crystal-4c6d983f9e1a` | [1](../../../pool/pages/legacy-cd53afb87836.md) |
+| 2022 | [Sagnac Interferometric Temperature Sensor Based on Boron-Doped Polarization-Maintaining Photonic Crystal Fibers](https://doi.org/10.3390/opt3040034)  | `crystal-0c4e8ab031da` | [1](../../../pool/pages/20261227-023704-ephemeral6-729c.md) [2](../../../pool/pages/legacy-fbdf9c5a10a8.md) |
 | 2021 | [Photonic Band Gaps and Resonance Modes in 2D Twisted Moiré Photonic Crystal](https://doi.org/10.3390/photonics8100408)  | `crystal-8eece053d0db` | [1](../../../pool/pages/legacy-abb0a1c924eb.md) |
 | 2020 | [Helicity Enhanced Torsion Sensor Based on Liquid Filled Twisted Photonic Crystal Fibers](https://doi.org/10.3390/s20051490)  | `crystal-d6e6b2ac8d87` | [1](../../../pool/pages/legacy-591fa01ab7c2.md) |
 | 2020 | [Hollow-Core Photonic Crystal Fiber Mach–Zehnder Interferometer for Gas Sensing](https://doi.org/10.3390/s20102807)  | `crystal-fd821b106aaf` | [1](../../../pool/pages/legacy-ef16115206c0.md) |
 | 2020 | [Position Dependence of Emission Wavelength of a SiO2 Colloidal Photonic-Crystal Laser](https://doi.org/10.3390/polym12040802)  | `crystal-12e4b2e5c0b7` | [1](../../../pool/pages/legacy-bdbcf12dc24e.md) |
+| 2019 | [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal](https://doi.org/10.3390/cryst9030137)  | `crystal-97a908afe78b` | [1](../../../pool/pages/legacy-5fff9744ec2c.md) [2](../../../pool/pages/verify-6-lattice-scale.md) |
 | 2016 | [Integrated photonic crystal selective emitter for thermophotovoltaics](https://doi.org/10.1117/1.jnp.10.016014)  | `crystal-0bda82da1e92` | [1](../../../pool/pages/legacy-242da66d604a.md) |
 
 ## Other candidates
@@ -170,7 +172,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [POViT: Vision Transformer for Multi-Objective Design and Characterization of Photonic Crystal Nanocavities](https://doi.org/10.3390/nano12244401)  | `crystal-ac505dfc0449` | — |
 | 2022 | [Pressure Sensing Using a Two-Dimensional Photonic Crystal Sensor](https://doi.org/10.37391/ijeer.100402)  | `crystal-6b04671b225b` | — |
 | 2022 | [Progress of Photonic-Crystal Surface-Emitting Lasers: A Paradigm Shift in LiDAR Application](https://doi.org/10.3390/cryst12060800)  | `crystal-2c271eba1740` | — |
-| 2022 | [Sagnac Interferometric Temperature Sensor Based on Boron-Doped Polarization-Maintaining Photonic Crystal Fibers](https://doi.org/10.3390/opt3040034)  | `crystal-0c4e8ab031da` | [1](../../../pool/pages/legacy-fbdf9c5a10a8.md) |
 | 2022 | [Sapphire Photonic Crystal Waveguides with Integrated Bragg Grating Structure](https://doi.org/10.3390/photonics9040234)  | `crystal-cb72794ca6f8` | — |
 | 2022 | [Simulation of a Temperature-Compensated Voltage Sensor Based on Photonic Crystal Fiber Infiltrated with Liquid Crystal and Ethanol](https://doi.org/10.3390/s22176374)  | `crystal-fcd0f2dabcf2` | — |
 | 2022 | [Simulation of Amorphous Silicon Carbide Photonic Crystal Absorption Layer for Solar Cells](https://doi.org/10.3390/cryst12050665)  | `crystal-24be990d177e` | — |
@@ -260,7 +261,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Photonic Crystal Circular Defect (CirD) Laser](https://doi.org/10.3390/photonics6020054)  | `crystal-743b5b9e2f87` | — |
 | 2019 | [Photonic Crystal Fiber Plasmonic Sensor Based on Dual Optofluidic Channel](https://doi.org/10.3390/s19235150)  | `crystal-976c66f2d38d` | — |
 | 2019 | [Photonic crystal-based compact high-power vacuum electronic devices](https://doi.org/10.1103/physrevaccelbeams.22.044702)  | `crystal-f099bb4a26cf` | — |
-| 2019 | [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal](https://doi.org/10.3390/cryst9030137)  | `crystal-97a908afe78b` | [1](../../../pool/pages/legacy-5fff9744ec2c.md) |
 | 2019 | [Polarization Converter Based on Square Lattice Photonic Crystal Fiber with Double-Hole Units](https://doi.org/10.3390/cryst9020058)  | `crystal-9bf0d15b1cd5` | — |
 | 2019 | [Progress in Photonic-Crystal Surface-Emitting Lasers](https://doi.org/10.3390/photonics6030096)  | `crystal-de46855eab6a` | — |
 | 2019 | [Prospects of Photonic Crystal Fiber as Physical Sensor: An Overview](https://doi.org/10.3390/s19030464)  | `crystal-bad9a87397d1` | — |

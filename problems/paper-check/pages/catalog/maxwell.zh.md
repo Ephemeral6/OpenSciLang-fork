@@ -16,7 +16,10 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081)  | `maxwell-e3763479a481` | [1](../../../pool/pages/legacy-935976677abe.zh.md) |
+| 2024 | [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397)  | `maxwell-e764a00f9f6d` | [1](../../../pool/pages/20261226-180043-ephemeral6-688a.zh.md) [2](../../../pool/pages/legacy-6bc6b683131e.zh.md) |
+| 2022 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118)  | `maxwell-7993d46b8c7f` | [1](../../../pool/pages/20261227-021807-ephemeral6-9493.zh.md) [2](../../../pool/pages/legacy-d6cc05efe486.zh.md) |
 | 2022 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641)  | `maxwell-42c9eb5f7486` | [1](../../../pool/pages/legacy-eb0363e24647.zh.md) |
+| 2019 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899)  | `maxwell-ecc05c6f35b1` | [1](../../../pool/pages/20261228-065725-gavinnull-4be4.zh.md) [2](../../../pool/pages/legacy-55ee959f5d24.zh.md) |
 | 2015 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459)  | `maxwell-241a90bc6d70` | [1](../../../pool/pages/legacy-5a0c37c5e919.zh.md) |
 
 ## 其他候选论文
@@ -35,14 +38,12 @@
 | 2025 | [Kirchhoff’s Current Law: A Derivation from Maxwell’s Equations](https://doi.org/10.3390/computation13080200)  | `maxwell-0aa7933fcd6e` | — |
 | 2025 | [Lagrangian Field Approach to Einstein–Maxwell Equation for Brain Toroidal Topology](https://doi.org/10.3390/sym17091511)  | `maxwell-3aa02f34e24e` | — |
 | 2024 | [Explicit P1 Finite Element Solution of the Maxwell-Wave Equation Coupling Problem with Absorbing b. c.](https://doi.org/10.3390/math12070936)  | `maxwell-97efd7cf8ffa` | — |
-| 2024 | [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397)  | `maxwell-e764a00f9f6d` | [1](../../../pool/pages/legacy-6bc6b683131e.zh.md) |
 | 2024 | [On the Continuity Equation in Space–Time Algebra: Multivector Waves, Energy–Momentum Vectors, Diffusion, and a Derivation of Maxwell Equations](https://doi.org/10.3390/math12142270)  | `maxwell-1bc301af498f` | — |
 | 2024 | [Solving Maxwell’s Equations Using Polarimetry Alone](https://doi.org/10.1021/acs.nanolett.4c01976)  | `maxwell-384d92e8f6e2` | — |
 | 2023 | [Exact Solutions of Maxwell Equations in Homogeneous Spaces with the Group of Motions G3(IX)](https://doi.org/10.3390/axioms12020135)  | `maxwell-fd1cc1d8eb0f` | — |
 | 2023 | [Exact Solutions of Maxwell Equations in Homogeneous Spaces with the Group of Motions G3(VIII)](https://doi.org/10.3390/sym15030648)  | `maxwell-eae81800865a` | — |
 | 2023 | [Rendering Maxwell Equations into the Compressible Inviscid Fluid Dynamics Form](https://doi.org/10.3390/fluids8110284)  | `maxwell-3542b1dcc4e4` | — |
 | 2022 | [(2 + 1)-Maxwell Equations in Split Quaternions](https://doi.org/10.3390/physics4010023)  | `maxwell-d9c9ce101ddd` | — |
-| 2022 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118)  | `maxwell-7993d46b8c7f` | [1](../../../pool/pages/legacy-d6cc05efe486.zh.md) |
 | 2022 | [Charge-dependent directed flows in heavy-ion collisions by Boltzmann-Maxwell equations](https://doi.org/10.1103/physrevresearch.4.033138)  | `maxwell-14b2655b93c4` | — |
 | 2022 | [Maxwell Equations in Homogeneous Spaces with Solvable Groups of Motions](https://doi.org/10.3390/sym14122595)  | `maxwell-7d9c4bf39e22` | — |
 | 2022 | [On the High-Resolution Discretization of the Maxwell Equations in a Composite Tape and the Heating Effects Induced by the Dielectric Losses](https://doi.org/10.3390/computation10020024)  | `maxwell-9d8f485022e9` | — |
@@ -51,7 +52,6 @@
 | 2021 | [Maxwell Equations without a Polarization Field, Using a Paradigm from Biophysics](https://doi.org/10.3390/e23020172)  | `maxwell-79bd52e47a24` | — |
 | 2021 | [Noether Currents and Maxwell-Type Equations of Motion in Higher Derivative Gravity Theories](https://doi.org/10.3390/sym13081408)  | `maxwell-e075b1ea078e` | — |
 | 2020 | [Nonlinear duality-invariant conformal extension of Maxwell’s equations](https://doi.org/10.1103/physrevd.102.121703)  | `maxwell-ac973c85344a` | — |
-| 2019 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899)  | `maxwell-ecc05c6f35b1` | [1](../../../pool/pages/legacy-55ee959f5d24.zh.md) |
 | 2019 | [Duality and μ separability of Maxwell equations in Kerr-NUT-(A)dS spacetimes](https://doi.org/10.1103/physrevd.99.044044)  | `maxwell-94e8cdcd52f4` | — |
 | 2019 | [Single and Multi-Soliton Solutions for a Spectrally Deformed Set of Maxwell-Bloch Equations](https://doi.org/10.3390/sym11030435)  | `maxwell-71960fc23652` | — |
 | 2019 | [The Helmholtzian Operator and Maxwell-Cassano Equations of an Electromagnetic-nuclear Field](https://doi.org/10.33805/2576.8484.161)  | `maxwell-2d3a29d5c145` | — |

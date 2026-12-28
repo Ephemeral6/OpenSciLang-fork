@@ -16,6 +16,8 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [Determination of Magnetic Anisotropy Tensors in Actinide Complexes Using Torque Magnetometry: A U(IV) Case Study](https://doi.org/10.1021/jacs.5c16992)  | `magnetic-d84a3d99d24b` | [1](../../../paper-check/pages/20261226-184028-ephemeral6-7db6.md) [2](../../../paper-check/pages/20261227-140855-gavinnull-2dcf.md) |
+| 2020 | [Anatomy of Magnetic Anisotropy and Voltage-Controlled Magnetic Anisotropy in Metal Oxide Heterostructure from First Principles](https://doi.org/10.3390/cryst10121118)  | `magnetic-b9bff4ab22a7` | [1](../../../pool/pages/cross-3-mae-sums.md) [2](../../../pool/pages/legacy-22b65df61e03.md) |
+| 2020 | [Large Uniaxial Magnetic Anisotropy of Hexagonal Fe-Hf-Sb Alloys](https://doi.org/10.3390/cryst10060430)  | `magnetic-48f593b44581` | [1](../../../pool/pages/20261227-015443-ephemeral6-060b.md) [2](../../../pool/pages/legacy-b0867ae5aee7.md) |
 | 2018 | [Magnetic Anisotropy in Single Crystals: A Review](https://doi.org/10.3390/geosciences8080302)  | `magnetic-6b1ee5c456cc` | [1](../../../pool/pages/legacy-9a403026a657.md) |
 | 2017 | [Spin Hall magnetoresistance at the interface between platinum and cobalt ferrite thin films with large magnetic anisotropy](https://doi.org/10.1063/1.4978582)  | `magnetic-24446d1451ee` | [1](../../../paper-check/pages/20261227-123013-gavinnull-20d0.md) [2](../../../paper-check/pages/smr-cofe2o4-eq2-factor.md) |
 
@@ -156,11 +158,9 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Unusual Spin Exchanges Mediated by the Molecular Anion P2S64−: Theoretical Analyses of the Magnetic Ground States, Magnetic Anisotropy and Spin Exchanges of MPS3 (M = Mn, Fe, Co, Ni)](https://doi.org/10.3390/molecules26051410)  | `magnetic-f04c21f6e3c7` | — |
 | 2021 | [X-ray Photoemission Spectroscopy Study of Uniaxial Magnetic Anisotropy Induced in a Ni Layer Deposited on a LiNbO3 Substrate](https://doi.org/10.3390/nano11041024)  | `magnetic-718a8c7d1cf5` | — |
 | 2020 | [Analysis of Magnetic Anisotropy and Non-Homogeneity of S235 Ship Structure Steel after Plastic Straining by the Use of Barkhausen Noise](https://doi.org/10.3390/ma13204588)  | `magnetic-b3dee63c6e2a` | — |
-| 2020 | [Anatomy of Magnetic Anisotropy and Voltage-Controlled Magnetic Anisotropy in Metal Oxide Heterostructure from First Principles](https://doi.org/10.3390/cryst10121118)  | `magnetic-b9bff4ab22a7` | [1](../../../pool/pages/legacy-22b65df61e03.md) |
 | 2020 | [Anomalous magnetic anisotropy and magnetic nanostructure in pure Fe induced by high-pressure torsion straining](https://doi.org/10.1103/physrevresearch.2.033473)  | `magnetic-18d9953759c4` | — |
 | 2020 | [Coercivity and Magnetic Anisotropy of (Fe0.76Si0.09B0.10P0.05)97.5Nb2.0Cu0.5 Amorphous and Nanocrystalline Alloy Produced by Gas Atomization Process](https://doi.org/10.3390/nano10050884)  | `magnetic-45f52a15ccd6` | — |
 | 2020 | [Influence of structure and cation distribution on magnetic anisotropy and damping in Zn/Al doped nickel ferrites](https://doi.org/10.1103/physrevb.102.054402)  | `magnetic-ffd1e1dbf00e` | — |
-| 2020 | [Large Uniaxial Magnetic Anisotropy of Hexagonal Fe-Hf-Sb Alloys](https://doi.org/10.3390/cryst10060430)  | `magnetic-48f593b44581` | [1](../../../pool/pages/legacy-b0867ae5aee7.md) |
 | 2020 | [Magnetic Domain Transition of Adjacent Narrow Thin Film Strips with Inclined Uniaxial Magnetic Anisotropy](https://doi.org/10.3390/mi11030279)  | `magnetic-dbc5d9df0d90` | — |
 | 2020 | [Out-of-Plane Magnetic Anisotropy in Ordered Ensembles of FeyN Nanocrystals Embedded in GaN](https://doi.org/10.3390/ma13153294)  | `magnetic-e9e1e7a79bf5` | — |
 | 2020 | [Stress-Induced Magnetic Anisotropy Enabling Engineering of Magnetic Softness and GMI Effect of Amorphous Microwires](https://doi.org/10.3390/app10030981)  | `magnetic-adeba1d38c7d` | — |

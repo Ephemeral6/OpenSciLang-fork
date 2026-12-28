@@ -15,88 +15,88 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Wave equation](wave.md) | 180 | 6 | 0 |
-| [Heat equation](heat.md) | 53 | 6 | [3](heat.md#pending) |
-| [Schrödinger equation](schrodinger.md) | 41 | 5 | [2](schrodinger.md#pending) |
-| [Maxwell equations](maxwell.md) | 39 | 6 | [3](maxwell.md#pending) |
-| [Diffusion](diffusion.md) | 192 | 8 | [2](diffusion.md#pending) |
-| [Acoustics](acoustic.md) | 160 | 11 | [6](acoustic.md#pending) |
+| [Wave equation](wave.md) | 180 | 6 | [6](wave.md#pending) |
+| [Heat equation](heat.md) | 53 | 6 | [6](heat.md#pending) |
+| [Schrödinger equation](schrodinger.md) | 41 | 5 | [5](schrodinger.md#pending) |
+| [Maxwell equations](maxwell.md) | 39 | 6 | [6](maxwell.md#pending) |
+| [Diffusion](diffusion.md) | 192 | 8 | [8](diffusion.md#pending) |
+| [Acoustics](acoustic.md) | 160 | 11 | [11](acoustic.md#pending) |
 
 ## Fluid mechanics
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Navier–Stokes equations](ns.md) | 57 | 5 | [3](ns.md#pending) |
-| [Lattice Boltzmann](boltzmann.md) | 286 | 9 | [8](boltzmann.md#pending) |
-| [Turbulence](turbulence.md) | 201 | 11 | [8](turbulence.md#pending) |
-| [Natural convection](convection.md) | 226 | 6 | [3](convection.md#pending) |
-| [Porous media](porous.md) | 286 | 14 | [13](porous.md#pending) |
-| [Fluid dynamics](fluid.md) | 132 | 8 | [5](fluid.md#pending) |
-| [Shallow water](shallow.md) | 88 | 16 | [12](shallow.md#pending) |
+| [Navier–Stokes equations](ns.md) | 57 | 5 | [5](ns.md#pending) |
+| [Lattice Boltzmann](boltzmann.md) | 286 | 9 | [9](boltzmann.md#pending) |
+| [Turbulence](turbulence.md) | 201 | 11 | [11](turbulence.md#pending) |
+| [Natural convection](convection.md) | 226 | 6 | [6](convection.md#pending) |
+| [Porous media](porous.md) | 286 | 14 | [14](porous.md#pending) |
+| [Fluid dynamics](fluid.md) | 132 | 8 | [8](fluid.md#pending) |
+| [Shallow water](shallow.md) | 88 | 16 | [16](shallow.md#pending) |
 
 ## Astrophysics
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Black holes](blackhole.md) | 286 | 7 | [5](blackhole.md#pending) |
-| [Gravitational waves](gravity.md) | 286 | 5 | [3](gravity.md#pending) |
-| [Dark matter](dark.md) | 286 | 6 | [3](dark.md#pending) |
+| [Black holes](blackhole.md) | 286 | 7 | [7](blackhole.md#pending) |
+| [Gravitational waves](gravity.md) | 286 | 5 | [5](gravity.md#pending) |
+| [Dark matter](dark.md) | 286 | 6 | [6](dark.md#pending) |
 | [Galaxy formation](galaxy.md) | 63 | 3 | [3](galaxy.md#pending) |
-| [Exoplanets](exoplanet.md) | 164 | 10 | [8](exoplanet.md#pending) |
-| [Pulsars](pulsar.md) | 227 | 6 | [3](pulsar.md#pending) |
-| [Gravitational lensing](lensing.md) | 79 | 6 | [4](lensing.md#pending) |
-| [Solar wind](solar.md) | 286 | 17 | [15](solar.md#pending) |
-| [Stellar evolution](stellar.md) | 35 | 3 | [2](stellar.md#pending) |
+| [Exoplanets](exoplanet.md) | 164 | 10 | [10](exoplanet.md#pending) |
+| [Pulsars](pulsar.md) | 227 | 6 | [6](pulsar.md#pending) |
+| [Gravitational lensing](lensing.md) | 79 | 6 | [6](lensing.md#pending) |
+| [Solar wind](solar.md) | 286 | 17 | [17](solar.md#pending) |
+| [Stellar evolution](stellar.md) | 35 | 3 | [3](stellar.md#pending) |
 
 ## Condensed matter
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Superconductivity](superconductivity.md) | 210 | 6 | [2](superconductivity.md#pending) |
-| [Ferroelectricity](ferro.md) | 181 | 5 | [4](ferro.md#pending) |
-| [Phonons](phonon.md) | 286 | 7 | [4](phonon.md#pending) |
-| [Entanglement entropy](entropy.md) | 141 | 4 | [3](entropy.md#pending) |
-| [Photonic crystals](crystal.md) | 285 | 8 | [6](crystal.md#pending) |
-| [Magnetic anisotropy](magnetic.md) | 195 | 5 | [3](magnetic.md#pending) |
+| [Superconductivity](superconductivity.md) | 210 | 6 | [6](superconductivity.md#pending) |
+| [Ferroelectricity](ferro.md) | 181 | 5 | [5](ferro.md#pending) |
+| [Phonons](phonon.md) | 286 | 7 | [6](phonon.md#pending) |
+| [Entanglement entropy](entropy.md) | 141 | 4 | [4](entropy.md#pending) |
+| [Photonic crystals](crystal.md) | 285 | 8 | [8](crystal.md#pending) |
+| [Magnetic anisotropy](magnetic.md) | 195 | 5 | [5](magnetic.md#pending) |
 
 ## Materials science
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Fracture mechanics](fracture.md) | 66 | 11 | [9](fracture.md#pending) |
-| [Elastic modulus](elastic.md) | 180 | 13 | [5](elastic.md#pending) |
-| [Thermal conductivity](conductivity.md) | 286 | 7 | [2](conductivity.md#pending) |
-| [Graphene](graphene.md) | 148 | 4 | [2](graphene.md#pending) |
+| [Fracture mechanics](fracture.md) | 66 | 11 | [11](fracture.md#pending) |
+| [Elastic modulus](elastic.md) | 180 | 13 | [13](elastic.md#pending) |
+| [Thermal conductivity](conductivity.md) | 286 | 7 | [7](conductivity.md#pending) |
+| [Graphene](graphene.md) | 148 | 4 | [4](graphene.md#pending) |
 
 ## Energy science
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Perovskite photovoltaics](perovskite.md) | 286 | 4 | [2](perovskite.md#pending) |
-| [Thermoelectric transport](thermoelectric.md) | 286 | 8 | [6](thermoelectric.md#pending) |
-| [Wind turbines](turbine.md) | 285 | 19 | [16](turbine.md#pending) |
-| [Photovoltaics](photovoltaic.md) | 285 | 6 | [4](photovoltaic.md#pending) |
-| [Lithium-ion batteries](battery.md) | 268 | 4 | [2](battery.md#pending) |
-| [Heat storage](storage.md) | 285 | 5 | [4](storage.md#pending) |
+| [Perovskite photovoltaics](perovskite.md) | 286 | 4 | [4](perovskite.md#pending) |
+| [Thermoelectric transport](thermoelectric.md) | 286 | 8 | [8](thermoelectric.md#pending) |
+| [Wind turbines](turbine.md) | 285 | 19 | [19](turbine.md#pending) |
+| [Photovoltaics](photovoltaic.md) | 285 | 6 | [6](photovoltaic.md#pending) |
+| [Lithium-ion batteries](battery.md) | 268 | 4 | [4](battery.md#pending) |
+| [Heat storage](storage.md) | 285 | 5 | [5](storage.md#pending) |
 
 ## Earth and climate
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Sea level](sea.md) | 286 | 19 | [13](sea.md#pending) |
-| [Glaciers](glacier.md) | 286 | 37 | [26](glacier.md#pending) |
-| [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
-| [Precipitation](rain.md) | 238 | 18 | [15](rain.md#pending) |
-| [Evapotranspiration](evap.md) | 286 | 24 | [17](evap.md#pending) |
-| [Aerosol optical depth](aerosol.md) | 285 | 22 | [19](aerosol.md#pending) |
+| [Sea level](sea.md) | 286 | 19 | [19](sea.md#pending) |
+| [Glaciers](glacier.md) | 286 | 37 | [37](glacier.md#pending) |
+| [Soil moisture](moisture.md) | 286 | 15 | [15](moisture.md#pending) |
+| [Precipitation](rain.md) | 238 | 18 | [18](rain.md#pending) |
+| [Evapotranspiration](evap.md) | 286 | 24 | [24](evap.md#pending) |
+| [Aerosol optical depth](aerosol.md) | 285 | 22 | [22](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
-| [Sea surface temperature](ocean.md) | 285 | 16 | [10](ocean.md#pending) |
-| [Cloud radiation](cloud.md) | 45 | 22 | [17](cloud.md#pending) |
+| [Sea surface temperature](ocean.md) | 285 | 16 | [16](ocean.md#pending) |
+| [Cloud radiation](cloud.md) | 45 | 22 | [22](cloud.md#pending) |
 
 ## Nonlinear systems
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Oscillators](oscillator.md) | 191 | 10 | [4](oscillator.md#pending) |
+| [Oscillators](oscillator.md) | 191 | 10 | [10](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
-| [Bifurcations](bifurcation.md) | 270 | 9 | [6](bifurcation.md#pending) |
+| [Bifurcations](bifurcation.md) | 270 | 9 | [9](bifurcation.md#pending) |

@@ -15,8 +15,12 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
+| 2026 | [Electron Correlation and High-Temperature Superconductivity](https://doi.org/10.3390/condmat11010004)  | `superconductivity-9896ea659ee9` | [1](../../../pool/pages/cross-0-coulomb.md) [2](../../../pool/pages/legacy-d29da9063c3f.md) |
 | 2024 | [Multiband Superconductivity, Polarons, Jahn-Teller Polarons, Heterogeneity, and High-Temperature Superconductivity](https://doi.org/10.3390/condmat9040056)  | `superconductivity-10cd8e6dbfc2` | [1](../../../pool/pages/legacy-c21aa80b48ac.md) |
+| 2023 | [Prediction of Superconductivity in Clathrate Er Hydrides under High Pressure](https://doi.org/10.3390/cryst13050792)  | `superconductivity-54fc242bc299` | [1](../../../pool/pages/cross-0-er-hydrides.md) [2](../../../pool/pages/legacy-03d239f44abd.md) |
+| 2022 | [Pressure-Tuning Superconductivity in Noncentrosymmetric Topological Materials ZrRuAs](https://doi.org/10.3390/ma15217694)  | `superconductivity-875fc9f561ab` | [1](../../../pool/pages/cross-0-zrruas.md) [2](../../../pool/pages/legacy-1b62db3376a6.md) |
 | 2022 | [The effect of strain and pressure on the electron-phonon coupling and superconductivity in MgB2—Benchmark of theoretical methodologies and outlook for nanostructure design](https://doi.org/10.1063/5.0078765)  | `superconductivity-3b73ec818211` | [1](../../../paper-check/pages/20261227-023048-ephemeral6-b1e5.md) [2](../../../paper-check/pages/20261227-025542-gavinnull-3c1f.md) |
+| 2020 | [Self-Consistent Two-Gap Approach in Studying Multi-Band Superconductivity of NdFeAsO0.65F0.35](https://doi.org/10.3389/fphy.2020.00002)  | `superconductivity-9338d8f4ea26` | [1](../../../pool/pages/20261226-065549-gavinnull-2e1e.md) [2](../../../pool/pages/legacy-2d9fbccdeb54.md) |
 
 ## Other candidates
 
@@ -27,7 +31,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Another Look at the Origin of High-Temperature Superconductivity](https://doi.org/10.3390/condmat11040047)  | `superconductivity-c9b422e544ec` | — |
 | 2026 | [Designing Ambient Pressure Superconductivity in Li–Mg-Based Hydrides via Transition-Metal Modulation: From Quaternary to Quinary Systems](https://doi.org/10.3390/ma19163465)  | `superconductivity-7150145cce9d` | — |
 | 2026 | [Discovery of record-breaking high- T c superconductivity among 5 d transition-metal-oxides up to 17.8 K in ReO3](https://doi.org/10.1093/nsr/nwag425)  | `superconductivity-d5d5111077d5` | — |
-| 2026 | [Electron Correlation and High-Temperature Superconductivity](https://doi.org/10.3390/condmat11010004)  | `superconductivity-9896ea659ee9` | [1](../../../pool/pages/legacy-d29da9063c3f.md) |
 | 2026 | [Gap-ratio analysis of superconductivity at van Hove singularities in zigzag nanotubes](https://doi.org/10.1088/1402-4896/ae750c)  | `superconductivity-7c3ff306e018` | — |
 | 2026 | [High magnetic field response of superconductivity dome in quantum artificial high − T C superlattices with variable geometry](https://doi.org/10.1103/b858-n91p)  | `superconductivity-544bb5ec4abd` | — |
 | 2026 | [Holographic superconductivity of a critical Fermi surface](https://doi.org/10.1103/wkfp-fsd2)  | `superconductivity-5b9ea582de3b` | — |
@@ -133,7 +136,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [How pressure enhances the critical temperature of superconductivity in YBa 2 Cu 3 O 6+ y](https://doi.org/10.1073/pnas.2215458120)  | `superconductivity-c2fe57ac089e` | — |
 | 2023 | [Misfit Layer Compounds as Ultratunable Field Effect Transistors: From Charge Transfer Control to Emergent Superconductivity](https://doi.org/10.1021/acs.nanolett.3c01860)  | `superconductivity-b6967004bc45` | — |
 | 2023 | [Multiband Superconductivity in High-Pressure Sulfur Hydrides](https://doi.org/10.3390/condmat8030069)  | `superconductivity-19ded209072c` | — |
-| 2023 | [Prediction of Superconductivity in Clathrate Er Hydrides under High Pressure](https://doi.org/10.3390/cryst13050792)  | `superconductivity-54fc242bc299` | [1](../../../pool/pages/legacy-03d239f44abd.md) |
 | 2023 | [Proximity-Induced Superconductivity in Atomically Precise Nanographene on Ag/Nb(110)](https://doi.org/10.1021/acsmaterialslett.2c00955)  | `superconductivity-4cc5c23b9f9c` | — |
 | 2023 | [Superconductivity beyond the Conventional Pauli Limit in High-Pressure CeSb 2](https://doi.org/10.1103/physrevlett.131.026001)  | `superconductivity-8b32980a365b` | — |
 | 2023 | [Superconductivity in Bismuth Pyrochlore Lattice Compounds RbBi 2 and CsBi 2 : The Role of Relativistic Effects](https://doi.org/10.1021/acs.jpcc.3c02176)  | `superconductivity-696f77cad58e` | — |
@@ -163,7 +165,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Pressure-Induced Superconductivity in Iron-Based Spin-Ladder Compound BaFe2+δ(S1−xSex)3](https://doi.org/10.3390/ma15041401)  | `superconductivity-89ae5e4655b7` | — |
 | 2022 | [Pressure-Induced Superconductivity in PdTeI with Quasi-One-Dimensional PdTe Chains](https://doi.org/10.3390/cryst12121833)  | `superconductivity-958c5f3375fd` | — |
 | 2022 | [Pressure-Induced Superconductivity of the Quasi-One-Dimensional Organic Conductor (TMTTF)2TaF6](https://doi.org/10.3390/ma15134638)  | `superconductivity-8784582446ab` | — |
-| 2022 | [Pressure-Tuning Superconductivity in Noncentrosymmetric Topological Materials ZrRuAs](https://doi.org/10.3390/ma15217694)  | `superconductivity-875fc9f561ab` | [1](../../../pool/pages/legacy-1b62db3376a6.md) |
 | 2022 | [Pseudogap suppression by competition with superconductivity in La-based cuprates](https://doi.org/10.1103/physrevresearch.4.043015)  | `superconductivity-39f38643c20d` | — |
 | 2022 | [Reply: Faulty evidence for superconductivity in ac magnetic susceptibility of sulfur hydride under pressure](https://doi.org/10.1093/nsr/nwac087)  | `superconductivity-b007bceb3745` | — |
 | 2022 | [Robust superconductivity and fragile magnetism induced by the strong Cu impurity scattering in the high-pressure phase of FeSe](https://doi.org/10.1103/physrevresearch.4.043123)  | `superconductivity-e12b0bba23cf` | — |
@@ -206,7 +207,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Possible experimental test of the nonlinear phononics interpretation of light-induced superconductivity](https://doi.org/10.1103/physrevresearch.2.033384)  | `superconductivity-8c58dc848d2a` | — |
 | 2020 | [Proximity-Induced Odd-Frequency Superconductivity in a Topological Insulator](https://doi.org/10.1103/physrevlett.125.026802)  | `superconductivity-71842665b0f6` | — |
 | 2020 | [Pump Frequency Resonances for Light-Induced Incipient Superconductivity in YBa2Cu3O6.5](https://doi.org/10.1103/physrevx.10.011053)  | `superconductivity-a36221fa69d0` | — |
-| 2020 | [Self-Consistent Two-Gap Approach in Studying Multi-Band Superconductivity of NdFeAsO0.65F0.35](https://doi.org/10.3389/fphy.2020.00002)  | `superconductivity-9338d8f4ea26` | [1](../../../pool/pages/legacy-2d9fbccdeb54.md) |
 | 2020 | [Superconductivity and phonon self-energy effects in Fe1+yTe0.6Se0.4](https://doi.org/10.1103/physrevresearch.2.013373)  | `superconductivity-12fee7cfb04a` | — |
 | 2020 | [Superconductivity in La2O2M4S6 -Type Bi-based Compounds: A Review on Element Substitution Effects](https://doi.org/10.3390/condmat5020027)  | `superconductivity-41df2f7f755d` | — |
 | 2020 | [Superconductivity in Weyl semimetals in a strong pseudomagnetic field](https://doi.org/10.1103/physrevb.102.014513)  | `superconductivity-529929323110` | — |

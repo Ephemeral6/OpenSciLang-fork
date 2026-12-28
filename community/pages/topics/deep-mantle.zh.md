@@ -12,9 +12,9 @@
 - [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 未经他人验证，依据待复查
-- [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 验证：提交解答；已验证，结论有分歧，依据待复查
+- [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md) · 提交解答；已验证，结论有分歧，依据待复查
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 未经他人验证，依据待复查
-- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：提交解答；部分核验，已核内容一致，依据待复查
+- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：部分核验，已核内容一致；部分核验，已核内容一致，依据待复查
 - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../../problems/deep-mantle/pages/tidal-depth.zh.md) · 部分核验，已核内容一致，依据待复查
 - [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · 研究中，依据待复查
@@ -31,4 +31,4 @@
 - [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../../../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](../../../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../../../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md) · 验证：结果一致；未经他人验证
+- [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../../../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md) · 未计入状态：结果一致；未经他人验证

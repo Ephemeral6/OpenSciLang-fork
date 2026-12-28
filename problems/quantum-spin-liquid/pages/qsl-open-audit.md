@@ -5,7 +5,7 @@
 
 Part of: [At absolute zero, can spins on a square grid stay disordered like a liquid?](../README.md)
 
-**Verification: partial check, checked items agree; partial check, checked items agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 12:45 UTC
+**Verification: partial check, checked items agree; not verified by others** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 12:45 UTC
 
 Verifies: [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](qsl-ed-2x2-4x4-open.md).
 
@@ -169,7 +169,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code](20261226-135133-gavinnull-6c5f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
+| [Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code](20261226-135133-gavinnull-6c5f.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 
 ## Cited by
 

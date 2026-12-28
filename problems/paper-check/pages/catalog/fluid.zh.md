@@ -18,8 +18,11 @@
 | 2026 | [A consistent computational fluid dynamics surrogate model for wind turbine interaction including atmospheric stability](https://doi.org/10.5194/wes-11-2647-2026)  | `fluid-48b7bb6372bf` | [1](../../../pool/pages/legacy-d3c717982296.zh.md) |
 | 2025 | [Aero-servo simulations of an airborne wind energy system using geometry-resolved computational fluid dynamics](https://doi.org/10.5194/wes-10-2663-2025)  | `fluid-7a7311f380b7` | [1](../../../pool/pages/legacy-9f5b1de5bf0b.zh.md) |
 | 2025 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602)  | `fluid-0f05a069438c` | [1](../../../pool/pages/legacy-72a84cdb18cd.zh.md) |
+| 2024 | [Computational Fluid Dynamics Methodology to Estimate the Drag Coefficient of Balls in Rolling Element Bearings](https://doi.org/10.3390/dynamics4020018)  | `fluid-6d5c1bcd1012` | [1](../../../pool/pages/20261226-175357-ephemeral6-9105.zh.md) [2](../../../pool/pages/legacy-46d0d6cfc7f2.zh.md) |
 | 2024 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) 社论 | `fluid-2198b0a62795` | [1](../../../pool/pages/legacy-f45b4b35517f.zh.md) |
 | 2024 | [Transient Flow Dynamics in Tesla Valve Configurations: Insights from Computational Fluid Dynamics Simulations](https://doi.org/10.3390/w16233492)  | `fluid-38fdac69bccd` | [1](../../../paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md) [2](../../../paper-check/pages/tesla-valve-joukowsky-mesh.zh.md) |
+| 2022 | [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874)  | `fluid-b05ef02d4987` | [1](../../../pool/pages/20261228-071344-gavinnull-0916.zh.md) [2](../../../pool/pages/legacy-94c68bc9b552.zh.md) |
+| 2018 | [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014)  | `fluid-d8d2e1e98a38` | [1](../../../pool/pages/legacy-0025174118ef.zh.md) [2](../../../pool/pages/recheck-pump-power-units.zh.md) |
 
 ## 其他候选论文
 
@@ -70,7 +73,6 @@
 | 2024 | [Analysis of Mixing Efficiency in a Stirred Reactor Using Computational Fluid Dynamics](https://doi.org/10.3390/sym16020237)  | `fluid-6a01ee20a472` | — |
 | 2024 | [Case Study of Central Outlet Cap Used in Flow-Through Aquaculture Systems by Using Computational Fluid Dynamics](https://doi.org/10.3390/jmse12112006)  | `fluid-8eea5d614128` | — |
 | 2024 | [Computational Fluid Dynamics (CFD) Investigation of NREL Phase VI Wind Turbine Performance Using Various Turbulence Models](https://doi.org/10.3390/pr12091994)  | `fluid-9be47e82ad89` | — |
-| 2024 | [Computational Fluid Dynamics Methodology to Estimate the Drag Coefficient of Balls in Rolling Element Bearings](https://doi.org/10.3390/dynamics4020018)  | `fluid-6d5c1bcd1012` | [1](../../../pool/pages/legacy-46d0d6cfc7f2.zh.md) |
 | 2024 | [Computational Fluid Dynamics Modeling of Pressure-Retarded Osmosis: Towards a Virtual Lab for Osmotic-Driven Process Simulations](https://doi.org/10.3390/membranes14110236)  | `fluid-3cf0b455f3dd` | — |
 | 2024 | [Computational Fluid Dynamics Simulation and Analysis of Non-Newtonian Drilling Fluid Flow and Cuttings Transport in an Eccentric Annulus](https://doi.org/10.3390/math13010101)  | `fluid-902ca6850632` | — |
 | 2024 | [Computational Fluid Dynamics Simulation of Filling a Hydrogen Type 3 Tank at a Constant Mass Flow Rate](https://doi.org/10.3390/en17061375)  | `fluid-20c2e58e6dc1` | — |
@@ -115,7 +117,6 @@
 | 2022 | [Computational Fluid Dynamics Approach for Oscillating and Interacting Convective Flows](https://doi.org/10.3390/fluids7110339)  | `fluid-4c47fd5e4359` | — |
 | 2022 | [Computational Fluid Dynamics Model for Analysis of the Turbulent Limits of Hydrogen Combustion](https://doi.org/10.3390/fluids7110343)  | `fluid-855acfd52806` | — |
 | 2022 | [Computational Fluid Dynamics Simulation on Thermal Performance of Al/Al2O3/SWCNT Nanocoolants for Turning Operations](https://doi.org/10.3390/nano12193508)  | `fluid-39cef2fae407` | — |
-| 2022 | [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874)  | `fluid-b05ef02d4987` | [1](../../../pool/pages/legacy-94c68bc9b552.zh.md) |
 | 2022 | [Integration of Computational Fluid Dynamics and Artificial Neural Network for Optimization Design of Battery Thermal Management System](https://doi.org/10.3390/batteries8070069)  | `fluid-e8df1d7cace0` | — |
 | 2022 | [Pedestrian Wind Comfort Assessment Using Computational Fluid Dynamics Simulations With Varying Number of Wind Directions](https://doi.org/10.3389/fbuil.2022.858067)  | `fluid-7ba7854ff621` | — |
 | 2022 | [The Fluid-Structure-Thermal Performance Analysis of Gas Foil Thrust Bearing by Using Computational Fluid Dynamics](https://doi.org/10.3390/lubricants10110294)  | `fluid-dc4dbb121670` | — |
@@ -146,7 +147,6 @@
 | 2018 | [Computational Fluid Dynamics for Modeling Gravity Currents in the Presence of Oscillatory Ambient Flow](https://doi.org/10.3390/w10050635)  | `fluid-f59199b709b5` | — |
 | 2018 | [Computational Fluid Dynamics Modeling and Validating Experiments of Airflow in a Data Center](https://doi.org/10.3390/en11030644)  | `fluid-9c757fc268db` | — |
 | 2018 | [Contaminant Particle Motion in Lubricating Grease Flow: A Computational Fluid Dynamics Approach](https://doi.org/10.3390/lubricants6010010)  | `fluid-08389f88b147` | — |
-| 2018 | [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014)  | `fluid-d8d2e1e98a38` | [1](../../../pool/pages/legacy-0025174118ef.zh.md) |
 | 2016 | [A Comparative Computational Fluid Dynamics Study on an Innovative Exhaust Air Energy Recovery Wind Turbine Generator](https://doi.org/10.3390/en9050346)  | `fluid-aacdb952432f` | — |
 | 2016 | [How to Study Thermal Applications of Open-Cell Metal Foam: Experiments and Computational Fluid Dynamics](https://doi.org/10.3390/ma9020094)  | `fluid-df9cbda81a34` | — |
 | 2015 | [Computational Fluid Dynamics and Visualisation of Coastal Flows in Tidal Channels Supporting Ocean Energy Development](https://doi.org/10.3390/en8065997)  | `fluid-71c9a47fea3d` | — |

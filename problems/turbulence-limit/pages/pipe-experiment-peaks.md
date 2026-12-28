@@ -5,7 +5,7 @@
 
 Part of: [Is there a limit to the intensity of turbulence near a pipe wall?](../README.md) → [Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?](turb-exp-peaks.md)
 
-**Verification: proposed answer; partial check, checked items agree; evidence needs review** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 22:17 UTC
+**proposed answer; partial check, checked items agree; evidence needs review** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 22:17 UTC
 
 Verifies: [Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?](turb-exp-peaks.md).
 

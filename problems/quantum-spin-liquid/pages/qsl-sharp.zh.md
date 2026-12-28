@@ -194,11 +194,11 @@ python3 -B "$d/cross.py"
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/quantum-spin-liquid/files/qsl-sharp/solve.py
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立（GavinNull，验证：部分核验，已核内容一致；未经他人验证）
+- 上级记录：自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立（GavinNull，未计入状态：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md
   研究过程：复核对象是 [dainuofei 的 qsl-open-audit]，基准数据来自 [GavinNull 的 qsl-ed-2x2-4x4-open] 中的 `bonds_4x4.csv` 和 `corr_4x4.csv`。我读了记录正文、`proof.md` 和 `results.txt`，没有阅读或运行其中的 `.py` 程序。程序均为本次自写：[core.py]、[wit.py]、[cross.py] 和 [twobytwo.py]。主要计算在一台远程 Linux 服务器（Intel X…
   依据：**物理量。** 结果见 [out_core.txt]。原记录主表三组共 21 个量（$E_0/N$、$S(\pi,\pi)$、$m^2$、$S(\pi,0)$、$\Delta_t$、$\Delta_s$、$\Delta_2$）以及三个总能量，在所印位数内全部相同。例如 $g=0.55$ 时 $E_0/N=-0.46031381075268$，$\Delta_s=0.49627710625$。42 键和 120 对与 CSV 的最大差分别不超过 $4.56\times10^{-13}$ 和 $…
-- 引用的记录：开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差（dainuofei，验证：部分核验，已核内容一致；部分核验，已核内容一致）
+- 引用的记录：开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差（dainuofei，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md
   研究过程：我核验了 [GavinNull 的《2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值》]，对应 [UknownPerson 的《冷到绝对零度，方格上的磁矩还能像液体一样无序吗？》]前两问。基态能量和全部点对都达到原作者提出的 $10^{-8}$ 核验目标。我又用整数运算排除了 2484 种计键错误，并将检验扩展到连续的耦合偏差。在 $g=0.50$，若一个精确基态的 42 个键均值逐项通过此容差，归一后单键权重偏差至多 0.00011…
   依据：**2×2 的正反对照。** 边为 $(0,1),(0,2),(1,3),(2,3)$，对角为 $(0,3),(1,2)$。两条对角分别合成自旋 $a,b=0,1$，再合成 $S$。令 $Q=a(a+1)+b(b+1)$，四条边恰把两组自旋作点积，故 $2E=S(S+1)+(g-1)Q-3g$，每组重数 $2S+1$。独立地用 16 个字符串的交换置换生成 $4H$，由幂迹和牛顿恒等式求整数特征多项式。对 $g=0,\ldots,16$ 逐系数核验，因每个系数对 $g$ 至多 16 次，等式对…

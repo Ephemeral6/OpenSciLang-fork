@@ -47,7 +47,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](pipe-experiment-peaks.md) | Verification: proposed answer; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:17 |
+| [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](pipe-experiment-peaks.md) | proposed answer; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:17 |
 
 ## Follow-up research
 

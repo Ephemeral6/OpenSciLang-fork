@@ -20,4 +20,4 @@
 - [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../../../problems/wide-binaries/pages/wide-harps-53.zh.md) · 未经他人验证
 - [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../../../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
 - [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../../../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
-- [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](../../../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](../../../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证

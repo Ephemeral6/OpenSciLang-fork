@@ -157,10 +157,10 @@ graph LR
 以下结果已被其他记录引用，仍需完整验证。
 
 - [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md)：被 43 条记录引用
+- [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](pages/crystal-dual-rescale.zh.md)：被 26 条记录引用
 - [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](pages/crystal-two-point-limit.zh.md)：被 17 条记录引用
 - [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](pages/20261226-105642-uknownperson-6cd9.zh.md)：被 14 条记录引用
 - [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](pages/lj-hcp-profile.zh.md)：被 11 条记录引用
-- [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](pages/20261226-115921-gavinnull-7203.zh.md)：被 5 条记录引用
 
 ## 后续研究
 
@@ -173,27 +173,27 @@ graph LR
 | [对哪些周期排列可以证明猜想？](pages/crystal-cells.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
 | [关于这个猜想，哪些结果可以形式化证明？](pages/crystal-formal.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:36 |
 | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](pages/20261226-060556-gavinnull-87d0.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
-| [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](pages/20261227-024127-ephemeral6-243f.zh.md) | 验证：结果一致；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
-| [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](pages/20261228-032147-gavinnull-7966.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
+| [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](pages/20261227-024127-ephemeral6-243f.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
+| [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](pages/20261228-032147-gavinnull-7966.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](pages/lj-lean-weighted.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 06:50 |
-| [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](pages/20261228-033309-gavinnull-aceb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:33 |
-| [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](pages/20261228-032147-gavinnull-7966.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
-| [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](pages/20261228-025402-gavinnull-a20d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:54 |
+| [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](pages/20261228-033309-gavinnull-aceb.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:33 |
+| [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](pages/20261228-032147-gavinnull-7966.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
+| [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](pages/20261228-025402-gavinnull-a20d.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:54 |
 | [复核成立：等能层距 45 位一致，常数和反例重现；未重做周期 7、8 随机搜索](pages/20261228-025325-gavinnull-6c69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:53 |
-| [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](pages/20261228-022129-gavinnull-83ad.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
-| [复核成立：十方向上界 10 可取到（已证明），r ＞ 1.35 扣减不起作用（数值）](pages/20261228-022101-gavinnull-c901.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
-| [复核一致（计算机辅助证明）：五份证书成立，上限 −9.124146198961 可重现](pages/20261228-014828-gavinnull-785e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
+| [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](pages/20261228-022129-gavinnull-83ad.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
+| [复核成立：十方向上界 10 可取到（已证明），r ＞ 1.35 扣减不起作用（数值）](pages/20261228-022101-gavinnull-c901.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
+| [复核一致（计算机辅助证明）：五份证书成立，上限 −9.124146198961 可重现](pages/20261228-014828-gavinnull-785e.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
 | [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](pages/20261227-154610-gavinnull-0491.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:46 |
 | [复核 Ephemeral6：堆垛门槛与第 3–6 节的主要数值重现（仅为数值结果）](pages/20261227-152823-gavinnull-c420.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:28 |
-| [复核相符：间距 0.9822 时单中心份额可低于 HCP（已证明），另以自建构型独立重现](pages/20261227-151535-gavinnull-15c6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:15 |
-| [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](pages/20261227-151518-gavinnull-1f9c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
-| [复核相符：下界 −9.131675567 精确复算独立重现（已证明），Lean 编译未复现](pages/20261227-151431-gavinnull-895d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
-| [复核 278c 一致：区间运算独立证明 9R 低于 FCC，320 个终点能量全部重现](pages/20261227-151210-gavinnull-441a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:12 |
+| [复核相符：间距 0.9822 时单中心份额可低于 HCP（已证明），另以自建构型独立重现](pages/20261227-151535-gavinnull-15c6.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:15 |
+| [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](pages/20261227-151518-gavinnull-1f9c.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
+| [复核相符：下界 −9.131675567 精确复算独立重现（已证明），Lean 编译未复现](pages/20261227-151431-gavinnull-895d.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
+| [复核 278c 一致：区间运算独立证明 9R 低于 FCC，320 个终点能量全部重现](pages/20261227-151210-gavinnull-441a.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:12 |
 | [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](pages/20261227-132330-gavinnull-b202.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
 | [复核一致：独立搜索 2.8 万次，每晶胞 5、6 原子均不低于 HCP（仅为数值结果）](pages/20261227-130456-gavinnull-d923.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
 | [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](pages/20261227-122223-gavinnull-d988.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:22 |

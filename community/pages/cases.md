@@ -71,7 +71,7 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 - [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) · Verification: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Verification: results agree; verified, conclusions differ
+- [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Excluded from status: results agree; verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../problems/oracle-bones/pages/zhuan-yong-counts.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
@@ -198,11 +198,11 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
-- [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Verification: results agree; not verified by others; evidence needs review
+- [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Excluded from status: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: proposed answer; not verified by others; evidence needs review
+- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Verification: results agree; not verified by others; evidence needs review
+- [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Excluded from status: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
@@ -212,15 +212,17 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked](../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.md) · Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not …](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; partial check, checked items agree; evidence needs review
+- [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and …](../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not …](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · partial answer; partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · Verification: proposed answer; partial check, checked items agree; evidence needs review
+- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · proposed answer; partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: partial check, checked items agree; verified, conclusions differ; evidence needs review
+- [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Excluded from status: partial check, checked items agree; verified, conclusions differ; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
 - [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress; evidence needs review
@@ -248,11 +250,11 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: proposed answer; verified, conclusions differ; evidence needs review
+- [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · proposed answer; verified, conclusions differ; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thi…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: proposed answer; partial check, checked items agree; evidence needs review
+- [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md) · proposed answer; partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?

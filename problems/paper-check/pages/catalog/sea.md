@@ -19,13 +19,19 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Assessing sea level rise and extreme events along the China–Europe Sea Route](https://doi.org/10.5194/nhess-26-1767-2026)  | `sea-3ec376093386` | [1](../../../pool/pages/legacy-f757617442c7.md) |
 | 2026 | [Carbon sequestration along a gradient of tidal marsh degradation in response to sea level rise](https://doi.org/10.5194/bg-23-851-2026)  | `sea-e22c816e20bd` | [1](../../../pool/pages/legacy-2091fb45ea1e.md) |
 | 2026 | [Korean Peninsula—Updated Sea-Level Rise Assessment](https://doi.org/10.3390/geohazards7020051)  | `sea-b5e4ac3709a6` | [1](../../../pool/pages/legacy-8c022465a346.md) |
+| 2025 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level rise](https://doi.org/10.5194/os-21-2085-2025)  | `sea-d042a7cb6061` | [1](../../../pool/pages/20261226-061210-gavinnull-8b6e.md) [2](../../../pool/pages/legacy-77e96c1c5afc.md) |
 | 2025 | [Feedback-based sea level rise impact modelling for integrated assessment models with FRISIAv1.0](https://doi.org/10.5194/gmd-18-10017-2025)  | `sea-1508f6b838f6` | [1](../../../pool/pages/legacy-b3f1d256ff41.md) |
 | 2025 | [Reconstructing sea level rise from global 945 tide gauges since 1900](https://doi.org/10.5194/essd-17-5507-2025)  | `sea-35c7391114fc` | [1](../../../pool/pages/legacy-86b8edf4fd5b.md) |
+| 2024 | [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024)  | `sea-9b51ab679cd7` | [1](../../../pool/pages/20261226-072813-gavinnull-9f3b.md) [2](../../../pool/pages/legacy-3a38a5a41bf6.md) |
 | 2023 | [DSCIM-Coastal v1.1: an open-source modeling platform for global impacts of sea level rise](https://doi.org/10.5194/gmd-16-4331-2023)  | `sea-93842a747f46` | [1](../../../pool/pages/legacy-fbc70d004797.md) |
 | 2023 | [The acceleration of sea-level rise along the coast of the Netherlands started in the 1960s](https://doi.org/10.5194/os-19-991-2023)  | `sea-3fcb4fc4c165` | [1](../../../pool/pages/legacy-dc649a39965f.md) |
 | 2022 | [A newly reconciled dataset for identifying sea level rise and variability in Dublin Bay](https://doi.org/10.5194/os-18-511-2022)  | `sea-516dfcf328d6` | [1](../../../pool/pages/legacy-daa7d863c683.md) |
+| 2022 | [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964)  | `sea-84352bc0c559` | [1](../../../pool/pages/20261227-020456-ephemeral6-39bc.md) [2](../../../pool/pages/legacy-0234fa1bd666.md) |
+| 2021 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124)  | `sea-05ddfa9d8611` | [1](../../../pool/pages/20261228-062458-gavinnull-7916.md) [2](../../../pool/pages/legacy-fd2316203e34.md) |
 | 2021 | [Spatially Modeling the Synergistic Impacts of Global Warming and Sea-Level Rise on Coral Reefs in the South China Sea](https://doi.org/10.3390/rs13132626)  | `sea-886cad2ee649` | [1](../../../paper-check/pages/20261227-015849-ephemeral6-8823.md) [2](../../../paper-check/pages/20261227-024029-gavinnull-1d6f.md) |
+| 2021 | [The transient sensitivity of sea level rise](https://doi.org/10.5194/os-17-181-2021)  | `sea-28680c84c76a` | [1](../../../pool/pages/20261226-073153-gavinnull-05ee.md) [2](../../../pool/pages/legacy-631571febbb5.md) [3](../../../pool/pages/verify-2-expert-tsls.md) |
 | 2019 | [Simulating barrier island response to sea level rise with the barrier island and inlet environment (BRIE) model v1.0](https://doi.org/10.5194/gmd-12-4013-2019)  | `sea-b0ec741b8608` | [1](../../../pool/pages/legacy-d12837429092.md) |
+| 2019 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019)  | `sea-206035b0cc57` | [1](../../../pool/pages/20261227-022948-ephemeral6-f59a.md) [2](../../../pool/pages/legacy-024bb96b94fa.md) |
 | 2017 | [Land Subsidence in Chiayi, Taiwan, from Compaction Well, Leveling and ALOS/PALSAR: Aquaculture-Induced Relative Sea Level Rise](https://doi.org/10.3390/rs10010040)  | `sea-26434c290684` | [1](../../../pool/pages/legacy-25bced33bd62.md) |
 | 2016 | [Resilience of Infrastructure Systems to Sea-Level Rise in Coastal Areas: Impacts, Adaptation Measures, and Implementation Challenges](https://doi.org/10.3390/su8111115)  | `sea-0bf456208c81` | [1](../../../paper-check/pages/20261227-022032-ephemeral6-d9eb.md) [2](../../../paper-check/pages/20261227-142447-gavinnull-2a38.md) |
 
@@ -62,7 +68,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [A Model for Future Development Scenario Planning to Address Population Change and Sea Level Rise](https://doi.org/10.3390/land14081536)  | `sea-ff3bd36e3596` | — |
 | 2025 | [Adapting to sea level rise: is India on- or off-track?](https://doi.org/10.3389/fmars.2025.1516241)  | `sea-f72997a0a08f` | — |
 | 2025 | [Analysis of Abnormal Sea Level Rise in Offshore Waters of Bohai Sea in 2024](https://doi.org/10.3390/jmse13061134)  | `sea-b415cb018f39` | — |
-| 2025 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level rise](https://doi.org/10.5194/os-21-2085-2025)  | `sea-d042a7cb6061` | [1](../../../pool/pages/legacy-77e96c1c5afc.md) |
 | 2025 | [Assessing Coastal Vulnerability to Sea Level Rise in Qatar: An Index-Based Approach Using Analytic Hierarchy Process](https://doi.org/10.3390/cli13110236)  | `sea-be8f13e779bb` | — |
 | 2025 | [Assessment of Coastal Zone Vulnerability in Context of Sea-Level Rise and Inundation Risk in Qatar](https://doi.org/10.3390/atmos16050622)  | `sea-f02b6aaf1ffa` | — |
 | 2025 | [Assessment of Tidal and Wave Energy Resource Potential in Malaysia with Sea Level Rise Effects](https://doi.org/10.3390/jmse13010084)  | `sea-2136f15ad582` | — |
@@ -104,7 +109,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Modeling Sea Level Rise Using Ensemble Techniques: Impacts on Coastal Adaptation, Freshwater Ecosystems, Agriculture and Infrastructure](https://doi.org/10.3390/analytics3030016)  | `sea-03b5cb922241` | — |
 | 2024 | [Modeling the Impacts of Sea Level Rise Scenarios on the Amazon River Estuary](https://doi.org/10.3390/hydrology11060086)  | `sea-609c9f3172a2` | — |
 | 2024 | [Permafrost thaw subsidence, sea-level rise, and erosion are transforming Alaska’s Arctic coastal zone](https://doi.org/10.1073/pnas.2409411121)  | `sea-633da45849c3` | — |
-| 2024 | [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024)  | `sea-9b51ab679cd7` | [1](../../../pool/pages/legacy-3a38a5a41bf6.md) |
 | 2024 | [Salt Water Exposure Exacerbates the Negative Response of Phragmites australis Haplotypes to Sea-Level Rise](https://doi.org/10.3390/plants13060906)  | `sea-c55a5b941bb7` | — |
 | 2024 | [Sea Level Rise and the Future of Tombolos: The Case of Greece](https://doi.org/10.3390/jmse12091578)  | `sea-2be35e6f192c` | — |
 | 2024 | [Sea Level Rise in Europe: A knowledge hub at the ocean–climate nexus](https://doi.org/10.5194/sp-3-slre1-2-2024)  | `sea-d47e01befd2c` | — |
@@ -180,7 +184,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Controls of Submarine Canyons Connected to Shore during the LGM Sea-Level Rise: Examples from Taiwan](https://doi.org/10.3390/jmse10040494)  | `sea-7be3b906d8db` | — |
 | 2022 | [Determining Extreme Still Water Levels for Design and Planning Purposes Incorporating Sea Level Rise: Sydney, Australia](https://doi.org/10.3390/atmos13010095)  | `sea-994ef839ae27` | — |
 | 2022 | [Effects of Sea Level Rise on Land Use and Ecosystem Services in the Liaohe Delta](https://doi.org/10.3390/w14060841)  | `sea-cdcd73682949` | — |
-| 2022 | [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964)  | `sea-84352bc0c559` | [1](../../../pool/pages/legacy-0234fa1bd666.md) |
 | 2022 | [Epoch-Based Height Reference System for Sea Level Rise Impact Assessment on the Coast of Peninsular Malaysia](https://doi.org/10.3390/rs14236179)  | `sea-9291f2858d0f` | — |
 | 2022 | [Importance of non-stationary analysis for assessing extreme sea levels under sea level rise](https://doi.org/10.5194/nhess-22-3663-2022)  | `sea-30dfd698a047` | — |
 | 2022 | [Mitigating effects of sea-level rise on maritime features through the international law-making process in the Law of the Sea](https://doi.org/10.3389/fmars.2022.1072390)  | `sea-07db43a79434` | — |
@@ -212,7 +215,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Designing Coastal Adaptation Strategies to Tackle Sea Level Rise](https://doi.org/10.3389/fmars.2021.740602)  | `sea-a4bd9b912a1b` | — |
 | 2021 | [Economic evaluation of sea-level rise adaptation strongly influenced by hydrodynamic feedbacks](https://doi.org/10.1073/pnas.2025961118)  | `sea-a1b797445eb4` | — |
 | 2021 | [European Copernicus Services to Inform on Sea-Level Rise Adaptation: Current Status and Perspectives](https://doi.org/10.3389/fmars.2021.703425)  | `sea-51de588cbd42` | — |
-| 2021 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124)  | `sea-05ddfa9d8611` | [1](../../../pool/pages/legacy-fd2316203e34.md) |
 | 2021 | [Future Changes in the Global and Regional Sea Level Rise and Sea Surface Temperature Based on CMIP6 Models](https://doi.org/10.3390/atmos12010090)  | `sea-aa39096eb23c` | — |
 | 2021 | [High-End Scenarios of Sea-Level Rise for Coastal Risk-Averse Stakeholders](https://doi.org/10.3389/fmars.2021.569992)  | `sea-d541bebf8f17` | — |
 | 2021 | [Impact Assessment Analysis of Sea Level Rise in Denmark: A Case Study of Falster Island, Guldborgsund](https://doi.org/10.3390/su13137503)  | `sea-2ada57febf32` | — |
@@ -233,7 +235,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Status of Mean Sea Level Rise around the USA (2020)](https://doi.org/10.3390/geohazards2020005)  | `sea-c1585fdf32a2` | — |
 | 2021 | [The Comparative Study of Adaptation Measure to Sea Level Rise in Thailand](https://doi.org/10.3390/jmse9060588)  | `sea-a14bfa3b8bad` | — |
 | 2021 | [The Impact of Sea-Level Rise on Urban Properties in Tampa Due to Climate Change](https://doi.org/10.3390/w14010013)  | `sea-f044c324b05e` | — |
-| 2021 | [The transient sensitivity of sea level rise](https://doi.org/10.5194/os-17-181-2021)  | `sea-28680c84c76a` | [1](../../../pool/pages/legacy-631571febbb5.md) |
 | 2021 | [Threat Posed by Future Sea-Level Rise to Freshwater Resources in the Upper Pearl River Estuary](https://doi.org/10.3390/jmse9030291)  | `sea-0e03494c1d66` | — |
 | 2021 | [Threats to Cultural Heritage Caused by the Global Sea Level Rise as a Result of the Global Warming](https://doi.org/10.3390/w13182577)  | `sea-0e64a109f6e4` | — |
 | 2021 | [Unravelling the Importance of Uncertainties in Global-Scale Coastal Flood Risk Assessments under Sea Level Rise](https://doi.org/10.3390/w13060774)  | `sea-b81e7fa3030d` | — |
@@ -280,7 +281,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Removal of Positive Elevation Bias of Digital Elevation Models for Sea-Level Rise Planning](https://doi.org/10.3390/data4010046)  | `sea-0ef08a7544fc` | — |
 | 2019 | [Sea Level Rise and the Dynamics of the Marsh-Upland Boundary](https://doi.org/10.3389/fenvs.2019.00025)  | `sea-5c1f9e9d7f88` | — |
 | 2019 | [The impact of sea-level rise on tidal characteristics around Australia](https://doi.org/10.5194/os-15-147-2019)  | `sea-de5617cc03ae` | — |
-| 2019 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019)  | `sea-206035b0cc57` | [1](../../../pool/pages/legacy-024bb96b94fa.md) |
 | 2019 | [Treading Water: Tools to Help US Coastal Communities Plan for Sea Level Rise Impacts](https://doi.org/10.3389/fmars.2019.00300)  | `sea-86fd8267758a` | — |
 | 2019 | [Variations in Persistence and Regenerative Zones in Coastal Forests Triggered by Sea Level Rise and Storms](https://doi.org/10.3390/rs11172019)  | `sea-1045f1a62a3c` | — |
 | 2018 | [Analysis of Flood Risk Due to Sea Level Rise in the Menor Sea (Murcia, Spain)](https://doi.org/10.3390/su10030780)  | `sea-d543f8c0e06c` | — |

@@ -17,7 +17,10 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [A Phenomenological Interpretation of Laminar Natural Convection Correlations](https://doi.org/10.3390/app16042094)  | `convection-9451499727a7` | [1](../../../pool/pages/legacy-976043342f9f.md) |
 | 2026 | [Simulating the effect of natural convection in a tundra snow cover](https://doi.org/10.5194/tc-20-2439-2026)  | `convection-91e1b15b68db` | [1](../../../pool/pages/legacy-af5679a86b2d.md) |
+| 2020 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334)  | `convection-e948904b0d56` | [1](../../../pool/pages/20261228-071723-gavinnull-b68c.md) [2](../../../pool/pages/legacy-98675ba2e1b4.md) |
 | 2020 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242)  | `convection-9e7ad310b03a` | [1](../../../pool/pages/legacy-a8e20d975bf8.md) |
+| 2018 | [Experimental Study on Horizontal Cylinders with Triangular Fins under Natural Convection](https://doi.org/10.3390/en11040836)  | `convection-76f608fe1509` | [1](../../../pool/pages/20261227-021828-ephemeral6-b9a9.md) [2](../../../pool/pages/legacy-abc4c7e8d93e.md) |
+| 2017 | [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183)  | `convection-2524e206603a` | [1](../../../pool/pages/20261227-015246-ephemeral6-e1cc.md) [2](../../../pool/pages/legacy-03ef986e3e90.md) [3](../../../pool/pages/recheck-fin-tube-nusselt.md) |
 
 ## Other candidates
 
@@ -190,7 +193,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [An Analytical Model for Natural Convection in a Rectangular Enclosure with Differentially Heated Vertical Walls](https://doi.org/10.3390/en13123220)  | `convection-693cf5e2df42` | — |
 | 2020 | [Axisymmetric Natural Convection of Liquid Metal in an Annular Enclosure under the Influence of Azimuthal Magnetic Field](https://doi.org/10.3390/en13112896)  | `convection-e22bac6e9102` | — |
 | 2020 | [Comprehensive Review of Natural Convection Heat Transfer in Annulus Complex Enclosures](https://doi.org/10.30772/qjes.v13i2.633)  | `convection-95f6749b54ef` | — |
-| 2020 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334)  | `convection-e948904b0d56` | [1](../../../pool/pages/legacy-98675ba2e1b4.md) |
 | 2020 | [Effect of the Direction of Uniform Horizontal Magnetic Field on the Linear Stability of Natural Convection in a Long Vertical Rectangular Enclosure](https://doi.org/10.3390/sym12101689)  | `convection-28b12d8b7515` | — |
 | 2020 | [Entropy Generation and Natural Convection Flow of Hybrid Nanofluids in a Partially Divided Wavy Cavity Including Solid Blocks](https://doi.org/10.3390/en13112942)  | `convection-bd3d7c18c61d` | — |
 | 2020 | [Experimental Research and Development on the Natural Convection of Suspensions of Nanoparticles—A Comprehensive Review](https://doi.org/10.3390/nano10091855)  | `convection-22b727e90114` | — |
@@ -227,14 +229,12 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2018 | [A Gas-Kinetic BGK Scheme for Natural Convection in a Rotating Annulus](https://doi.org/10.3390/app8050733)  | `convection-9ee8cc9f8fdd` | — |
 | 2018 | [Effects of Non-Homogeneous Nanofluid Model on Natural Convection in a Square Cavity in the Presence of Conducting Solid Block and Corner Heater](https://doi.org/10.3390/en11102507)  | `convection-cadc677818f4` | — |
 | 2018 | [Entropy Generation Analysis and Natural Convection in a Nanofluid-Filled Square Cavity with a Concentric Solid Insert and Different Temperature Distributions](https://doi.org/10.3390/e20050336)  | `convection-41d15b3fd2f2` | — |
-| 2018 | [Experimental Study on Horizontal Cylinders with Triangular Fins under Natural Convection](https://doi.org/10.3390/en11040836)  | `convection-76f608fe1509` | [1](../../../pool/pages/legacy-abc4c7e8d93e.md) |
 | 2018 | [Magnetic Field Effect on the Double Diffusive Natural Convection in Three-Dimensional Cavity Filled with Micropolar Nanofluid](https://doi.org/10.3390/app8122342)  | `convection-23a34242a0d2` | — |
 | 2018 | [Magnetohydrodynamic Nanofluid Natural Convection in a Cavity under Thermal Radiation and Shape Factor of Nanoparticles Impacts: A Numerical Study Using CVFEM](https://doi.org/10.3390/app8122396)  | `convection-e82af3101d42` | — |
 | 2018 | [Study on Bifurcation and Dual Solutions in Natural Convection in a Horizontal Annulus with Rotating Inner Cylinder Using Thermal Immersed Boundary-Lattice Boltzmann Method](https://doi.org/10.3390/e20100733)  | `convection-d3c5f64ca629` | — |
 | 2017 | [A Numerical Study on Natural Convection Heat Transfer of Handheld Projectors with a Fin Array](https://doi.org/10.3390/en10030266)  | `convection-d72591c9d312` | — |
 | 2017 | [Natural Convection and Entropy Generation in a Square Cavity with Variable Temperature Side Walls Filled with a Nanofluid: Buongiorno’s Mathematical Model](https://doi.org/10.3390/e19070337)  | `convection-de0866f1ed74` | — |
 | 2017 | [Natural Convection Flow of Fractional Nanofluids Over an Isothermal Vertical Plate with Thermal Radiation](https://doi.org/10.3390/app7030247)  | `convection-e7253abdfeac` | — |
-| 2017 | [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183)  | `convection-2524e206603a` | [1](../../../pool/pages/legacy-03ef986e3e90.md) |
 | 2017 | [Three-Dimensional Lattice Boltzmann Modeling of Dendritic Solidification under Forced and Natural Convection](https://doi.org/10.3390/met7110474)  | `convection-7459045ff4bc` | — |
 | 2016 | [Entropy Generation and Natural Convection of CuO-Water Nanofluid in C-Shaped Cavity under Magnetic Field](https://doi.org/10.3390/e18020050)  | `convection-63e2d8c515ed` | — |
 | 2016 | [Experimental Study of Natural Convection Cooling of Vertical Cylinders with Inclined Plate Fins](https://doi.org/10.3390/en9060391)  | `convection-d74faa0fc056` | — |

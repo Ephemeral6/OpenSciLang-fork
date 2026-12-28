@@ -23,7 +23,7 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
-- [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Verification: results agree; not verified by others
+- [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Excluded from status: results agree; not verified by others
 - [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 times rather than 1–2](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) · Verification: partial check, checked items agree; not verified by others
 - [Partly agrees: 14/121 partly and 0 fails reproduce; three medians and one sure flag are wrong](../../../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.md) · Verification: results partly agree; not verified by others

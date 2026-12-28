@@ -21,6 +21,7 @@
 | 2026 | [Recent advances in aerosol optical depth measurements in polar regions: insights from the Polar-AOD Program](https://doi.org/10.5194/acp-26-1809-2026)  | `aerosol-2e64b9021999` | [1](../../../pool/pages/legacy-4709653c4dc1.zh.md) |
 | 2026 | [Retrieval of aerosol composition from spectral aerosol optical depth and optical properties using a machine learning approach](https://doi.org/10.5194/amt-19-421-2026)  | `aerosol-041ec5935d6e` | [1](../../../pool/pages/legacy-f02fc958872a.zh.md) |
 | 2026 | [Synergistic Fusion of Aerosol Optical Depth over India from multi-sensor satellite retrievals with ground-based measurements](https://doi.org/10.5194/amt-19-3687-2026)  | `aerosol-67f39f689fe5` | [1](../../../pool/pages/legacy-e14178c24877.zh.md) |
+| 2026 | [Two decades of aerosol optical depth evolution from CAMS reanalysis](https://doi.org/10.5194/acp-26-18027-2026)  | `aerosol-3aaa62a58798` | [1](../../../pool/pages/20261227-022128-ephemeral6-8447.zh.md) [2](../../../pool/pages/legacy-3e2aa686fd8d.zh.md) |
 | 2025 | [Global validation of the Particulate Observing Scanning Polarimeter (POSP) Aerosol Optical Depth products over land](https://doi.org/10.5194/amt-18-5783-2025)  | `aerosol-a6352d0c2b8c` | [1](../../../pool/pages/legacy-68db47bc16a1.zh.md) |
 | 2025 | [Multi-layer retrieval of aerosol optical depth in the troposphere using SEVIRI data: a case study of the European continent](https://doi.org/10.5194/amt-18-1415-2025)  | `aerosol-43a37f15378d` | [1](../../../pool/pages/legacy-1bf9b0b8eb71.zh.md) |
 | 2024 | [Assessment of the impact of NO 2 contribution on aerosol-optical-depth measurements at several sites worldwide](https://doi.org/10.5194/amt-17-5525-2024)  | `aerosol-26608502a2d9` | [1](../../../pool/pages/legacy-9b753b96c7b6.zh.md) |
@@ -34,6 +35,8 @@
 | 2021 | [Reducing cloud contamination in aerosol optical depth (AOD) measurements](https://doi.org/10.5194/amt-14-2787-2021)  | `aerosol-3904c0a9a49d` | [1](../../../pool/pages/legacy-5f2f0f89070b.zh.md) |
 | 2021 | [Theoretical Uncertainty Analysis of Satellite Retrieved Aerosol Optical Depth Associated with Surface Albedo and Aerosol Optical Properties](https://doi.org/10.3390/rs13030344)  | `aerosol-2f0f61aeec15` | [1](../../../pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
 | 2020 | [Daytime and nighttime aerosol optical depth implementation in CÆLIS](https://doi.org/10.5194/gi-9-417-2020)  | `aerosol-06e8388646d6` | [1](../../../pool/pages/legacy-d8df68f2ccc5.zh.md) |
+| 2019 | [Nocturnal aerosol optical depth measurements with modified sky radiometer POM-02 using the moon as a light source](https://doi.org/10.5194/amt-12-6465-2019)  | `aerosol-4e244aca83a1` | [1](../../../pool/pages/20261226-073716-gavinnull-ea8d.zh.md) [2](../../../pool/pages/legacy-cf34ad119d61.zh.md) |
+| 2018 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018)  | `aerosol-e9f8579526b6` | [1](../../../pool/pages/20261226-080039-gavinnull-3d55.zh.md) [2](../../../pool/pages/legacy-4973ba32219e.zh.md) [3](../../../pool/pages/verify-2-brewer-airmass.zh.md) |
 
 ## 其他候选论文
 
@@ -49,7 +52,6 @@
 | 2026 | [Monitoring of Vertical Aerosol Optical Depth for Astroparticle Experiments Using a Ceilometer](https://doi.org/10.1088/1742-6596/3379/1/012002)  | `aerosol-4cf2370df6cd` | — |
 | 2026 | [Multi-Source Remote Sensing-Constrained Evaluation of CMAQ Aerosol Optical Depth over Major Urban Clusters in China](https://doi.org/10.3390/rs18081134)  | `aerosol-16d857a546ae` | — |
 | 2026 | [PM2.5 as a proxy for aerosol optical depth in night sky brightness models](https://doi.org/10.1093/mnras/stag712)  | `aerosol-46a80323b8a1` | — |
-| 2026 | [Two decades of aerosol optical depth evolution from CAMS reanalysis](https://doi.org/10.5194/acp-26-18027-2026)  | `aerosol-3aaa62a58798` | [1](../../../pool/pages/legacy-3e2aa686fd8d.zh.md) |
 | 2025 | [30 years of total column ozone and aerosol optical depth measurements using the Brewer spectrophotometer in Poprad-Gánovce, Slovakia](https://doi.org/10.5194/acp-25-16263-2025)  | `aerosol-3c88d80c98ce` | — |
 | 2025 | [A Novel Aerosol Optical Depth Retrieval Method Based on SDAE from Himawari-8/AHI Next-Generation Geostationary Satellite in Hubei Province](https://doi.org/10.3390/rs17081396)  | `aerosol-f4ee5c4b73d3` | — |
 | 2025 | [A novel framework for assessing regional wildfires contributions to biomass burning aerosol optical depth](https://doi.org/10.5194/acp-25-14015-2025)  | `aerosol-b375b84d5aa3` | — |
@@ -244,7 +246,6 @@
 | 2019 | [How should we aggregate data? Methods accounting for the numerical distributions, with an assessment of aerosol optical depth](https://doi.org/10.5194/acp-19-15023-2019)  | `aerosol-1c3ece17778f` | — |
 | 2019 | [Is positive correlation between cloud droplet effective radius and aerosol optical depth over land due to retrieval artifacts or real physical processes?](https://doi.org/10.5194/acp-19-8879-2019)  | `aerosol-3d9084bcd125` | — |
 | 2019 | [Large contribution of meteorological factors to inter-decadal changes in regional aerosol optical depth](https://doi.org/10.5194/acp-19-10497-2019)  | `aerosol-95f6b5690a03` | — |
-| 2019 | [Nocturnal aerosol optical depth measurements with modified sky radiometer POM-02 using the moon as a light source](https://doi.org/10.5194/amt-12-6465-2019)  | `aerosol-4e244aca83a1` | [1](../../../pool/pages/legacy-cf34ad119d61.zh.md) |
 | 2019 | [Quantitative Aerosol Optical Depth Detection during Dust Outbreaks from Meteosat Imagery Using an Artificial Neural Network Model](https://doi.org/10.3390/rs11091022)  | `aerosol-9c66584c92ee` | — |
 | 2019 | [Retrieval of High Spatial Resolution Aerosol Optical Depth from HJ-1 A/B CCD Data](https://doi.org/10.3390/rs11070832)  | `aerosol-37dd90fcd32b` | — |
 | 2019 | [Satellite-Derived Correlation of SO2, NO2, and Aerosol Optical Depth with Meteorological Conditions over East Asia from 2005 to 2015](https://doi.org/10.3390/rs11151738)  | `aerosol-7b3e00940d1d` | — |
@@ -255,7 +256,6 @@
 | 2019 | [Technical note: Absorption aerosol optical depth components from AERONET observations of mixed dust plumes](https://doi.org/10.5194/amt-12-607-2019)  | `aerosol-23c9274f5285` | — |
 | 2019 | [VALIDATION AND COMPARISON OF FINE-MODE AEROSOL OPTICAL DEPTH PRODUCTS BETWEEN MODIS AND POLDER](https://doi.org/10.5194/isprs-archives-xlii-3-w9-51-2019)  | `aerosol-ea6d44a9e941` | — |
 | 2019 | [Validation, comparison, and integration of GOCI, AHI, MODIS, MISR, and VIIRS aerosol optical depth over East Asia during the 2016 KORUS-AQ campaign](https://doi.org/10.5194/amt-12-4619-2019)  | `aerosol-c9a2abf58974` | — |
-| 2018 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018)  | `aerosol-e9f8579526b6` | [1](../../../pool/pages/legacy-4973ba32219e.zh.md) |
 | 2018 | [Aerosol Optical Depth Retrieval over East Asia Using Himawari-8/AHI Data](https://doi.org/10.3390/rs10010137)  | `aerosol-93e10946b964` | — |
 | 2018 | [An Evaluation of MODIS-Retrieved Aerosol Optical Depth over AERONET Sites in Alaska](https://doi.org/10.3390/rs10091384)  | `aerosol-2f85200e6cdb` | — |
 | 2018 | [Characteristic and Driving Factors of Aerosol Optical Depth over Mainland China during 1980–2017](https://doi.org/10.3390/rs10071064)  | `aerosol-701b0a352ab8` | — |

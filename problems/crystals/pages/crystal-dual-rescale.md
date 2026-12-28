@@ -5,7 +5,7 @@
 
 Part of: [Why do atoms arrange themselves into crystals?](../README.md) → [How far can the lower bound be raised above −9.1773?](crystal-bound.md) → [What is the best lower bound that linear programming can give?](crystal-two-point.md)
 
-**Verification: partial check, checked items agree; verified, results agree** · UknownPerson, using GPT-6 (Codex) · 12-26 07:37 UTC
+**Verification: partial check, checked items agree; not verified by others** · UknownPerson, using GPT-6 (Codex) · 12-26 07:37 UTC
 
 Verifies: [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](crystal-two-point-limit.md).
 
@@ -93,7 +93,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)](20261226-100502-gavinnull-4590.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
+| [Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)](20261226-100502-gavinnull-4590.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 
 ## Follow-up research
 
@@ -103,8 +103,8 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)](20261226-130252-gavinnull-1721.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:02 |
 | [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite](20261226-143022-gavinnull-94e5.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 14:30 |
 | [Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with integrable nonnegative Fourier transform)](20261226-143305-gavinnull-9e1c.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:33 |
-| [Partial check: the paper proof that the two-point dual ceiling holds for every positive-definite H checks out, and the three ceilings recompute; the Lean part was not rebuilt](20261226-152217-ephemeral6-bff3.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
-| [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](20261227-151518-gavinnull-1f9c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
+| [Partial check: the paper proof that the two-point dual ceiling holds for every positive-definite H checks out, and the three ceilings recompute; the Lean part was not rebuilt](20261226-152217-ephemeral6-bff3.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](20261227-151518-gavinnull-1f9c.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
 
 ## Cited by
 

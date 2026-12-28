@@ -327,7 +327,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -807,7 +807,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1351,7 +1351,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1683,7 +1683,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1793,7 +1793,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7809,7 +7809,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13985,6 +13985,7 @@
   "uses": [],
   "about": "20261224-154938-uknownperson-5bd7",
   "result": "holds",
+  "review_state": "excluded",
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
@@ -14823,7 +14824,7 @@
   "uses": [],
   "about": "planet-temperature-percent",
   "result": "holds",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -14867,7 +14868,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -16590,6 +16591,8 @@
   "uses": [],
   "about": "verify-6-raman-occupation",
   "result": "holds",
+  "reported_result": "holds",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -16962,7 +16965,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "check_pair.py"
@@ -17126,7 +17129,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "lower.json",
    "refine.py",
@@ -17537,7 +17540,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "angles.cpp",
    "data.json",
@@ -17992,6 +17995,7 @@
   ],
   "about": "crystal-dual-rescale",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 2,
   "files": [
@@ -18021,7 +18025,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "audit.py",
    "certificate.json",
@@ -18168,6 +18172,7 @@
   "uses": [],
   "about": "verify-0-planet-temperature",
   "result": "holds",
+  "review_state": "excluded",
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
@@ -18251,7 +18256,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "check.py",
    "claim.json",
@@ -18439,7 +18444,7 @@
   "uses": [],
   "about": "20261226-083713-gavinnull-9aae",
   "result": "holds",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "audit.py",
@@ -18644,7 +18649,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "cap_K10_r1.044.json",
    "cap_K12_r1.05.json",
@@ -18890,7 +18895,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "check_ten.py",
    "limits.py",
@@ -18919,7 +18924,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "cartesian.py",
    "claim.json",
@@ -19208,6 +19213,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -19319,7 +19325,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "indep_check.py",
    "lemma_check.py",
@@ -19469,7 +19475,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "check_r6.py",
    "dual-R6.json"
@@ -19601,7 +19607,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "output.txt",
    "wc_geometry.py",
@@ -19630,7 +19636,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 1,
   "files": [
    "audit.py",
@@ -19665,7 +19671,7 @@
   ],
   "about": "20261226-111829-gavinnull-2c6a",
   "result": "holds",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 4,
   "files": [
    "audit.py",
@@ -20255,6 +20261,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 1,
   "files": [
@@ -20377,7 +20384,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "LICENSE-LJStability.txt",
    "LJ80.lean",
@@ -20502,7 +20509,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "lean/LJCeiling/Analytic.lean",
    "lean/LJCeiling/AnalyticA.lean",
@@ -20570,7 +20577,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "LICENSE-lennard-jones-stability-lean.txt",
    "build.log",
@@ -21260,6 +21267,7 @@
   ],
   "about": "20261224-151743-uknownperson-b1dc",
   "result": "holds",
+  "review_state": "excluded",
   "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
@@ -21541,7 +21549,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "output_global-v1.1_national-v1.0.txt",
@@ -21643,7 +21651,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "pool.py",
@@ -21696,7 +21704,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "output.txt",
@@ -21721,7 +21729,7 @@
   ],
   "about": "kelvin-n-cap",
   "result": "holds",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 1,
   "files": [
    "crofton_mc.py",
@@ -21913,7 +21921,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "fits.py",
@@ -21995,7 +22003,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "pfam.py",
@@ -22020,7 +22028,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "a15.py",
@@ -22082,7 +22090,7 @@
   "uses": [],
   "about": "kelvin-dihedral-bound",
   "result": "holds",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "dih.py",
@@ -22109,7 +22117,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "mycheck.log",
@@ -22267,7 +22275,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -22320,7 +22328,7 @@
   "result": "holds",
   "reported_result": "partly",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
   "leaning": 8,
@@ -22344,7 +22352,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "LICENSE-LJStability.txt",
    "LJLean.lean",
@@ -22451,7 +22459,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "fcc9r.py",
@@ -22483,7 +22491,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "capcheck-output.txt",
@@ -22511,7 +22519,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "limits-rerun.txt",
@@ -22537,7 +22545,7 @@
   "result": "holds",
   "reported_result": "partly",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "cowling_10km.txt",
@@ -22567,7 +22575,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "cert-R12.json",
    "cert-R14.json",
@@ -22598,7 +22606,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "bh-out.txt",
@@ -22630,7 +22638,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "myed.py",
@@ -22658,7 +22666,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "cmp-out.txt",
@@ -22724,8 +22732,8 @@
   "result": "holds",
   "reported_result": "partly",
   "coverage": "partial",
-  "status": "已验证，结果一致",
-  "unchecked": 2,
+  "status": "未经他人验证",
+  "unchecked": 3,
   "files": [
    "check80-output.txt",
    "check80.py"
@@ -22753,8 +22761,8 @@
   "result": "holds",
   "reported_result": "partly",
   "coverage": "partial",
-  "status": "已验证，结果一致",
-  "unchecked": 2,
+  "status": "未经他人验证",
+  "unchecked": 3,
   "files": [
    "dual_check-output.txt",
    "dual_check.py"
@@ -22807,7 +22815,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "out_full.txt",
@@ -22832,7 +22840,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "out_full.txt",
@@ -22885,7 +22893,7 @@
   ],
   "about": "20261226-125349-gavinnull-633b",
   "result": "holds",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 1,
   "files": [
    "lean_main.txt",
@@ -22913,7 +22921,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 6,
+  "unchecked": 7,
   "files": [
    "cartesian_rerun.txt",
    "ninecheck.py",
@@ -23045,7 +23053,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "exact2_log.txt",
@@ -23162,7 +23170,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 2,
   "files": [
    "analyze.py",
    "analyze_out.txt",
@@ -23221,7 +23229,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 2,
+  "unchecked": 5,
   "files": [
    "audit.py",
    "averages.md",
@@ -23386,7 +23394,9 @@
   "up": "qsl-q-lswt-mag",
   "uses": [],
   "about": "qsl-q-lswt-mag",
-  "result": "partly",
+  "result": null,
+  "progress": true,
+  "reported_result": "partly",
   "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
@@ -23505,6 +23515,7 @@
   "uses": [],
   "about": "turb-flowprop-gap",
   "result": "holds",
+  "answer": true,
   "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
@@ -23599,6 +23610,7 @@
   "uses": [],
   "about": "wide-perspective",
   "result": "holds",
+  "answer": true,
   "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
@@ -23634,7 +23646,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "c14_free.txt",
    "c14_s1.txt",
@@ -23710,7 +23722,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致，依据待复查",
-  "unchecked": 1,
+  "unchecked": 2,
   "files": [
    "README.md",
    "balance.md",
@@ -23795,6 +23807,7 @@
   ],
   "about": "deep-mantle-tide-weights",
   "result": "holds",
+  "answer": true,
   "status": "部分核验，已核内容一致",
   "unchecked": 1,
   "files": [
@@ -23929,7 +23942,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "部分核验，已核内容一致，依据待复查",
-  "unchecked": 4,
+  "unchecked": 6,
   "files": [
    "README.md",
    "curve.csv",
@@ -24039,7 +24052,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "controls.py",
    "controls_out.txt",
@@ -24353,6 +24366,8 @@
   "uses": [],
   "about": "legacy-46d0d6cfc7f2",
   "result": "holds",
+  "reported_result": "holds",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -24438,7 +24453,7 @@
   "about": "deep-mantle-paper-table",
   "result": "partly",
   "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "README.md",
    "direct_signs.py",
@@ -24471,7 +24486,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "big.py",
@@ -24583,6 +24598,7 @@
   ],
   "about": "wide-calibrate-close",
   "result": "holds",
+  "answer": true,
   "status": "部分核验，已核内容一致",
   "unchecked": 12,
   "files": [
@@ -24712,7 +24728,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "controls.py",
    "controls_out.txt",
@@ -24771,6 +24787,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "已验证，结论有分歧，依据待复查",
   "unchecked": 1,
   "files": [
@@ -24862,8 +24879,9 @@
   ],
   "about": "deep-mantle-kernel-crosscheck",
   "result": "holds",
+  "answer": true,
   "status": "部分核验，已核内容一致，依据待复查",
-  "unchecked": 4,
+  "unchecked": 6,
   "files": [
    "BLIND.sha256",
    "METHOD.md",
@@ -25093,7 +25111,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "12.jsonl.gz",
    "24.jsonl.gz",
@@ -25157,7 +25175,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 11,
+  "unchecked": 13,
   "files": [
    "README.md",
    "accepted.py",
@@ -25468,7 +25486,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "README.md",
    "bounds.md",
@@ -25574,7 +25592,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 9,
+  "unchecked": 13,
   "files": [
    "a15.py",
    "audit.py",
@@ -25624,7 +25642,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 3,
+  "unchecked": 6,
   "files": [
    "angles.md",
    "budget.py",
@@ -25673,7 +25691,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "README.md",
    "audit.txt",
@@ -25718,6 +25736,7 @@
   ],
   "about": "turb-exp-peaks",
   "result": "holds",
+  "answer": true,
   "status": "部分核验，已核内容一致，依据待复查",
   "unchecked": 4,
   "files": [
@@ -25770,7 +25789,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "unchecked": 7,
   "files": [
    "README.md",
    "bounds.py",
@@ -25875,6 +25894,7 @@
   ],
   "about": "qsl-q-benchmark-table",
   "result": "holds",
+  "answer": true,
   "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
@@ -25919,6 +25939,7 @@
   ],
   "about": "qsl-q-torus-4x4",
   "result": "holds",
+  "answer": true,
   "status": "部分核验，已核内容一致",
   "unchecked": 5,
   "files": [
@@ -25981,7 +26002,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 6,
+  "unchecked": 7,
   "files": [
    "README.md",
    "SHA256SUMS",
@@ -26198,7 +26219,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 7,
   "files": [
    "verify.py",
    "verify.txt"
@@ -26366,7 +26387,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致，依据待复查",
-  "unchecked": 25,
+  "unchecked": 30,
   "files": [
    "codes.json",
    "criteria.md",
@@ -26394,6 +26415,7 @@
   ],
   "about": "deep-mantle-vbg-crossover",
   "result": "holds",
+  "answer": true,
   "status": "已验证，结论有分歧，依据待复查",
   "unchecked": 2,
   "files": [
@@ -26548,7 +26570,7 @@
   "uses": [],
   "about": "20261226-140047-gavinnull-5ff9",
   "result": "holds",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "berkeley_side.py",
@@ -26821,7 +26843,7 @@
   "uses": [],
   "about": "20261226-093755-gavinnull-6ec0",
   "result": "holds",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "criteria.md",
@@ -26899,7 +26921,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "criteria.md",
@@ -27006,7 +27028,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "combo_check.py",
@@ -27030,7 +27052,7 @@
   "uses": [],
   "about": "20261226-084343-gavinnull-74bb",
   "result": "holds",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "check_a2_cols.py",
@@ -27202,7 +27224,7 @@
   "about": "20261226-151820-uknownperson-5100",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "NegControl.lean",
    "Strengthen.lean",
@@ -27356,6 +27378,8 @@
   "uses": [],
   "about": "legacy-088c445a756d",
   "result": "holds",
+  "reported_result": "holds",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -27489,7 +27513,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "check_44cf.py",
@@ -27649,7 +27673,7 @@
   "uses": [],
   "about": "20261226-102204-gavinnull-5730",
   "result": "holds",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "check_5730.py",
@@ -27674,7 +27698,9 @@
    "20261227-013328-gavinnull-98f4"
   ],
   "about": "turb-cs-formula",
-  "result": "partly",
+  "result": null,
+  "progress": true,
+  "reported_result": "partly",
   "status": "部分核验，已核内容一致，依据待复查",
   "unchecked": 4,
   "files": [
@@ -27702,7 +27728,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "lean/TB.lean",
    "lean/TB/Check.lean",
@@ -27851,7 +27877,7 @@
   "result": "holds",
   "reported_result": "partly",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证，依据待复查",
   "unchecked": 6,
   "files": [
    "criteria.md",
@@ -27930,7 +27956,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结论有分歧，依据待复查",
-  "unchecked": 26,
+  "unchecked": 31,
   "files": [
    "agree.py",
    "blind/I01.txt",
@@ -27993,7 +28019,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "verify.py",
    "verify.txt"
@@ -28069,7 +28095,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "all_out.txt",
@@ -28236,7 +28262,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "build.log",
    "cert_output.txt",
@@ -28494,7 +28520,7 @@
   ],
   "about": "20261226-103154-gavinnull-4b8e",
   "result": "holds",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "criteria.md",
@@ -28580,7 +28606,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "已验证，结果一致",
+  "status": "未经他人验证",
   "unchecked": 2,
   "files": [
    "boxes-output.txt",
@@ -28787,7 +28813,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "breakage.py",
    "criteria.md",
@@ -29131,7 +29157,7 @@
   "uses": [],
   "about": "20261226-102501-gavinnull-fbca",
   "result": "holds",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "criteria.md",
@@ -29180,7 +29206,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "blind-first-answer.txt",
@@ -29395,7 +29421,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "arith.py",
    "arith.txt",
@@ -29567,7 +29593,7 @@
   ],
   "about": "20261226-060556-gavinnull-87d0",
   "result": "holds",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 1,
   "files": [
    "criteria.md",
@@ -29757,6 +29783,8 @@
   "uses": [],
   "about": "legacy-fd79671a10be",
   "result": "holds",
+  "reported_result": "holds",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -29836,7 +29864,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "部分核验，已核内容一致",
+  "status": "未经他人验证",
   "unchecked": 0,
   "files": [
    "criteria.md",
@@ -29869,8 +29897,8 @@
   ],
   "about": "20261226-100203-gavinnull-5509",
   "result": "holds",
-  "status": "已验证，结果一致",
-  "unchecked": 2,
+  "status": "未经他人验证",
+  "unchecked": 3,
   "files": [
    "criteria.md",
    "lj80.py",
@@ -30096,6 +30124,8 @@
   "uses": [],
   "about": "20261227-023817-ephemeral6-1fb0",
   "result": "holds",
+  "reported_result": "holds",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -30297,7 +30327,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "cert-R20.json",
    "cert-R24.json",
@@ -30358,7 +30388,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证，依据待复查",
-  "unchecked": 7,
+  "unchecked": 9,
   "files": [
    "compare.py",
    "compare_out.txt",
@@ -30391,7 +30421,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 6,
+  "unchecked": 7,
   "files": [
    "lift_edges.py",
    "lift_out.txt"
@@ -30446,7 +30476,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "criteria.md",
    "output.json",
@@ -30520,7 +30550,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 4,
   "files": [
    "check.txt",
    "collect.py",
@@ -30697,7 +30727,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 10,
+  "unchecked": 14,
   "files": [
    "env.txt",
    "out_controls.jsonl",
@@ -30759,7 +30789,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "analysis-out.txt",
    "analyze.py",
@@ -31054,8 +31084,8 @@
   ],
   "about": "20261227-031208-gavinnull-13c8",
   "result": "holds",
-  "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "status": "未经他人验证",
+  "unchecked": 5,
   "files": [
    "compare513.py",
    "comparison.txt",
@@ -31085,7 +31115,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 6,
+  "unchecked": 7,
   "files": [
    "LICENSE-LJStability.txt",
    "LJLean/Cells.lean",
@@ -31129,7 +31159,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 12,
+  "unchecked": 13,
   "files": [
    "LICENSE-LJStability.txt",
    "LJLean.lean",
@@ -31390,7 +31420,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "extra.py",
    "extra_out.txt",
@@ -31537,7 +31567,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "fftab.py",
    "fftab.txt",
@@ -31769,7 +31799,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 8,
   "files": [
    "check.py",
    "check.txt",
@@ -32049,7 +32079,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 10,
+  "unchecked": 15,
   "files": [
    "output.txt",
    "prompt.md",
@@ -32082,7 +32112,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "diag.py",
    "diag_out.jsonl",
@@ -32480,7 +32510,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 6,
+  "unchecked": 9,
   "files": [
    "account.py",
    "account.txt",
@@ -32767,7 +32797,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 7,
+  "unchecked": 8,
   "files": [
    "checks.py",
    "evaluate.py",
@@ -33162,6 +33192,7 @@
   "uses": [],
   "about": "20261226-151758-ephemeral6-767b",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -33195,7 +33226,7 @@
   "reported_result": "partly",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 9,
+  "unchecked": 10,
   "files": [
    "dual_check.py",
    "lean_data_cmp.py",
@@ -33223,6 +33254,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -33250,6 +33282,7 @@
   "uses": [],
   "about": "20261226-151308-ephemeral6-c142",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -33568,7 +33601,7 @@
   "about": "20261227-021913-ephemeral6-1ac3",
   "result": "partly",
   "status": "未经他人验证，依据待复查",
-  "unchecked": 26,
+  "unchecked": 31,
   "files": [
    "blind2.py",
    "coder_prompt2.md",
@@ -33712,6 +33745,7 @@
   ],
   "about": "20261226-150822-ephemeral6-e57b",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 1,
   "files": [
@@ -33740,6 +33774,7 @@
   "uses": [],
   "about": "20261226-151253-ephemeral6-a2d5",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -33775,6 +33810,7 @@
   "uses": [],
   "about": "20261226-151307-ephemeral6-a731",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -33802,6 +33838,7 @@
   "uses": [],
   "about": "20261226-151900-ephemeral6-cb6f",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -33833,6 +33870,7 @@
   ],
   "about": "20261226-152059-ephemeral6-6d16",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 2,
   "files": [
@@ -33912,6 +33950,7 @@
   "uses": [],
   "about": "20261226-151936-ephemeral6-1e91",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -33980,6 +34019,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34007,6 +34047,7 @@
   "uses": [],
   "about": "20261226-152216-ephemeral6-0125",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34039,8 +34080,9 @@
   ],
   "about": "20261226-152217-ephemeral6-bff3",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "ceil_check-output.txt",
    "ceil_check.py"
@@ -34066,6 +34108,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34142,6 +34185,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34171,6 +34215,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34338,6 +34383,7 @@
   ],
   "about": "20261227-020145-ephemeral6-24dc",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [
@@ -34541,8 +34587,9 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 5,
   "files": [
    "controls.py",
    "lpcheck.py",
@@ -34645,6 +34692,7 @@
   "uses": [],
   "about": "20261226-150542-ephemeral6-3cf2",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34701,6 +34749,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 2,
   "files": [
@@ -34757,6 +34806,7 @@
   ],
   "about": "20261226-150802-ephemeral6-0f28",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 2,
   "files": [
@@ -34784,6 +34834,7 @@
   ],
   "about": "20261226-151003-ephemeral6-1a36",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证，依据待复查",
   "unchecked": 1,
   "files": [
@@ -34816,8 +34867,9 @@
   ],
   "about": "turb-cs-formula",
   "result": "holds",
+  "answer": true,
   "status": "未经他人验证，依据待复查",
-  "unchecked": 7,
+  "unchecked": 8,
   "files": [],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/cs-peak-reading.md"
@@ -34843,8 +34895,9 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "angles10-output.txt",
    "angles10.py",
@@ -34870,6 +34923,7 @@
   "uses": [],
   "about": "20261226-151210-ephemeral6-1027",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34897,8 +34951,9 @@
   ],
   "about": "20261226-151827-ephemeral6-0253",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 6,
   "files": [
    "fcheck.py",
    "fmin.py",
@@ -34925,6 +34980,7 @@
   "uses": [],
   "about": "20261226-151726-ephemeral6-1b62",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34954,6 +35010,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -34990,6 +35047,7 @@
   ],
   "about": "20261226-152006-ephemeral6-4960",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35046,6 +35104,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35108,6 +35167,7 @@
   ],
   "about": "20261226-152233-ephemeral6-93c6",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 1,
   "files": [
@@ -35133,6 +35193,7 @@
   "uses": [],
   "about": "20261227-015830-ephemeral6-3a3e",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35203,6 +35264,7 @@
   "uses": [],
   "about": "20261227-015931-ephemeral6-f0d2",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35230,6 +35292,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35257,6 +35320,7 @@
   "uses": [],
   "about": "20261227-020155-ephemeral6-d937",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35282,6 +35346,7 @@
   "uses": [],
   "about": "20261227-021243-ephemeral6-7d16",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35311,6 +35376,7 @@
   ],
   "about": "20261227-021517-ephemeral6-0c1e",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证，依据待复查",
   "unchecked": 1,
   "files": [
@@ -35340,6 +35406,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35374,6 +35441,7 @@
   ],
   "about": "20261227-022704-ephemeral6-751b",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35433,6 +35501,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35464,6 +35533,7 @@
   ],
   "about": "20261227-022801-ephemeral6-d28d",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [
@@ -35501,7 +35571,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证，依据待复查",
-  "unchecked": 5,
+  "unchecked": 7,
   "files": [
    "compare.py",
    "compare_iso.txt",
@@ -35536,6 +35606,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -35632,8 +35703,9 @@
   ],
   "about": "20261227-024512-ephemeral6-c502",
   "result": "holds",
+  "review_state": "excluded",
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 3,
   "files": [
    "chk80.py",
    "chk80.txt",
@@ -35660,6 +35732,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
+  "review_state": "excluded",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -36040,6 +36113,8 @@
   "uses": [],
   "about": "legacy-9e1247d50017",
   "result": "holds",
+  "reported_result": "holds",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -36564,6 +36639,8 @@
   "uses": [],
   "about": "legacy-af77ff534802",
   "result": "holds",
+  "reported_result": "holds",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -37077,7 +37154,9 @@
   "uses": [],
   "about": "legacy-f205647a7c32",
   "result": "holds",
-  "coverage": "full",
+  "reported_result": "holds",
+  "reported_coverage": "full",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -37140,7 +37219,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 15,
+  "unchecked": 16,
   "files": [
    "Angular.lean",
    "Assemble.lean",

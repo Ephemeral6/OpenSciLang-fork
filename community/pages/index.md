@@ -21,7 +21,7 @@ The examples and hand calculations for the nine-direction bound checked out. The
 
 With one example per group, the method used nearby signs and the full inscription to match an undeciphered sign to one of five choices. It scored 38% and could not test the 300 signs seen only once.
 
-[Record](../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/usage-clues.md) · in progress · [Source 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Verification: results agree; verified, results agree
+[Record](../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/usage-clues.md) · in progress · [Source 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Excluded from status: results agree; verified, results agree
 
 [Requirements and records](../../problems/oracle-bones/README.md) · [Read the guide and find a task](topics/oracle-bones.md)
 
@@ -113,5 +113,5 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 - 2026-12-28 · [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerical examples, reproduce](../../problems/pool/pages/20261228-071921-gavinnull-8e0c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - 2026-12-28 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
-- 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: proposed answer; not verified by others; evidence needs review
+- 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

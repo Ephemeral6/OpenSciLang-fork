@@ -17,7 +17,10 @@
 |---|---|---|---|
 | 2024 | [Inverse Boundary Conditions Interface Problems for the Heat Equation with Cylindrical Symmetry](https://doi.org/10.3390/sym16081065)  | `heat-7167d23c0b0f` | [1](../../../pool/pages/legacy-876e200079df.zh.md) |
 | 2022 | [Asymptotic Behavior for the Discrete in Time Heat Equation](https://doi.org/10.3390/math10173128)  | `heat-9615528a9196` | [1](../../../pool/pages/legacy-c2f48679db86.zh.md) |
+| 2022 | [Tychonoff Solutions of the Time-Fractional Heat Equation](https://doi.org/10.3390/fractalfract6060292)  | `heat-a4fd9e5fb755` | [1](../../../pool/pages/20261228-062836-gavinnull-9921.zh.md) [2](../../../pool/pages/legacy-fa2c55c522bc.zh.md) |
 | 2021 | [Boundary Stabilization of Heat Equation with Multi-Point Heat Source](https://doi.org/10.3390/math9080834)  | `heat-f22f227bf6b9` | [1](../../../pool/pages/legacy-02908cb50b6c.zh.md) |
+| 2021 | [New Stable, Explicit, Shifted-Hopscotch Algorithms for the Heat Equation](https://doi.org/10.3390/mca26030061)  | `heat-c79db889c7b4` | [1](../../../pool/pages/20261227-020513-ephemeral6-2d04.zh.md) [2](../../../pool/pages/legacy-088c445a756d.zh.md) |
+| 2020 | [Discrete Symmetry Group Approach for Numerical Solution of the Heat Equation](https://doi.org/10.3390/sym12030359)  | `heat-9a1cd4ae89b1` | [1](../../../pool/pages/20261227-022735-ephemeral6-c7f4.zh.md) [2](../../../pool/pages/legacy-cef2298627fa.zh.md) |
 
 ## 其他候选论文
 
@@ -57,16 +60,13 @@
 | 2022 | [Global Stabilization of Nonlinear Finite Dimensional System with Dynamic Controller Governed by 1 − d Heat Equation with Neumann Interconnection](https://doi.org/10.3390/math10020227)  | `heat-3e3cf5c8c27c` | — |
 | 2022 | [Heat Equation as a Tool for Outliers Mitigation in Run-Off Triangles for Valuing the Technical Provisions in Non-Life Insurance Business](https://doi.org/10.3390/risks10090171)  | `heat-de55896625fe` | — |
 | 2022 | [Multigrid Method for Solving Inverse Problems for Heat Equation](https://doi.org/10.3390/math10152802)  | `heat-a4164fdd9855` | — |
-| 2022 | [Tychonoff Solutions of the Time-Fractional Heat Equation](https://doi.org/10.3390/fractalfract6060292)  | `heat-a4fd9e5fb755` | [1](../../../pool/pages/legacy-fa2c55c522bc.zh.md) |
 | 2021 | [A Unified Analytical Approach to Fixed and Moving Boundary Problems for the Heat Equation](https://doi.org/10.3390/math9070749)  | `heat-77cd08779b0e` | — |
 | 2021 | [Convergency and Stability of Explicit and Implicit Schemes in the Simulation of the Heat Equation](https://doi.org/10.3390/app11104468)  | `heat-b99ce816351c` | — |
 | 2021 | [Hexagonal Grid Computation of the Derivatives of the Solution to the Heat Equation by Using Fourth-Order Accurate Two-Stage Implicit Methods](https://doi.org/10.3390/fractalfract5040203)  | `heat-2eef5ee06c67` | — |
-| 2021 | [New Stable, Explicit, Shifted-Hopscotch Algorithms for the Heat Equation](https://doi.org/10.3390/mca26030061)  | `heat-c79db889c7b4` | [1](../../../pool/pages/legacy-088c445a756d.zh.md) |
 | 2021 | [Semi-Analytical Solutions for Fuzzy Caputo–Fabrizio Fractional-Order Two-Dimensional Heat Equation](https://doi.org/10.3390/fractalfract5040139)  | `heat-4abf3f7cf475` | — |
 | 2021 | [Two Stage Implicit Method on Hexagonal Grids for Approximating the First Derivatives of the Solution to the Heat Equation](https://doi.org/10.3390/fractalfract5010019)  | `heat-02178f9c25d3` | — |
 | 2020 | [A Collocation Approach for Solving Time-Fractional Stochastic Heat Equation Driven by an Additive Noise](https://doi.org/10.3390/sym12060904)  | `heat-68723f56d917` | — |
 | 2020 | [A Discrete Grönwall Inequality and Energy Estimates in the Analysis of a Discrete Model for a Nonlinear Time-Fractional Heat Equation](https://doi.org/10.3390/math8091539)  | `heat-485c32363623` | — |
-| 2020 | [Discrete Symmetry Group Approach for Numerical Solution of the Heat Equation](https://doi.org/10.3390/sym12030359)  | `heat-9a1cd4ae89b1` | [1](../../../pool/pages/legacy-cef2298627fa.zh.md) |
 | 2020 | [Dynamic conceptual blending analysis to model student reasoning processes while integrating mathematics and physics: A case study in the context of the heat equation](https://doi.org/10.1103/physrevphyseducres.16.010114)  | `heat-dc3a30ccb7c2` | — |
 | 2020 | [Functionally Graded Piezoelectric Medium Exposed to a Movable Heat Flow Based on a Heat Equation with a Memory-Dependent Derivative](https://doi.org/10.3390/ma13183953)  | `heat-bf6dbc724d3d` | — |
 | 2020 | [On the Analytical and Numerical Study of a Two-Dimensional Nonlinear Heat Equation with a Source Term](https://doi.org/10.3390/sym12060921)  | `heat-7fcdf5810115` | — |

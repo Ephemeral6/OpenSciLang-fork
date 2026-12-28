@@ -337,7 +337,7 @@ lj-fixed-80 中最短的有限空间行的有序球壳质量超过 3311/249。�
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md)
 - [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](lj-neighbor-shell.zh.md)
 
-直接和间接引用的结果中，有 2 条尚待完整验证。
+直接和间接引用的结果中，有 3 条尚待完整验证。
 
 ## 验证记录
 
@@ -350,8 +350,8 @@ lj-fixed-80 中最短的有限空间行的有序球壳质量超过 3311/249。�
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](20261226-111958-gavinnull-627b.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
-| [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](20261226-151827-ephemeral6-0253.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
-| [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](20261228-022129-gavinnull-83ad.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
+| [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](20261226-151827-ephemeral6-0253.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
+| [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](20261228-022129-gavinnull-83ad.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 
 ## 被引用
 
@@ -733,7 +733,7 @@ python tools/hub.py replay lj-three-harmonic --strict --auto-mutate
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-two-point-limit.zh.md
   研究过程：记号与 [`crystal.py`] 相同：V(r) = r⁻¹² − 2r⁻⁶，每对原子计一次；W(k) = e⁻ᵏ k² p(k)，H(r) = (1/r)∫₀^∞ k sin(rk) W(k) dk，条件 (A) p ≥ 0，(B) H(r) ≤ V(sr)，下界为 −H(0)/2。把 H(r/s) 记作 H̃，则 H̃ ≤ V，其三维傅里叶变换与 W(s|ξ|) 成正比，不为负。 1. **检索。** 阅读了 crystal-two-point、crystal-bound、crysta…
   依据：**数值收敛（仅为数值结果）。** 运行 `python lp2.py --d 10 14 18 22 26 30 34 --s 1.0 1.25 1.5 1.75 2.0 2.5`，完整输出见附件 `scan.txt`。对每个 d，表中给出 s ∈ {1, 1.25, 1.5, 1.75, 2, 2.5} 中已收敛的最好值；“已收敛”指细网格上 (B) 缩放后的违反不超过 10⁻⁸，(A) 的违反不超过 10⁻¹²。 | 次数 d | 最好的 s | 最优值 −H(0)/2 | 与上一行之差…
-- 引用的记录：两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）（UknownPerson，验证：部分核验，已核内容一致；已验证，结果一致）
+- 引用的记录：两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）（UknownPerson，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-dual-rescale.zh.md
   研究过程：独立复核 GavinNull 的 [crystal-two-point-limit]。这项研究给出一对数值。一个是两点线性规划已经能证明的能量下界，另一个是这种证明方法无论怎样优化也不能超过的上限。我检查两端的证明，并计算原对偶测度仅靠等比例放大权重、伸缩距离能走多远。 模型为三维 V(r) = r⁻¹² − 2r⁻⁶，每对只计一次。令 L 为所有连续实值正定函数 H 满足 H(x) ≤ V(|x|)（x ≠ 0）时 −H(0)/2 的上确界。任意 N 个不同点的 H 两两求和（含自身且有序）…
   依据：**下端。** 对 [primal-d26.json]，取 s = 3/2，令 h(r) 为 k⁴ exp(−k) p(k) sinc(kr) 在正半轴的积分，其中 sinc(t) = sin(t)/t。条件 A 是 p ≥ 0，此时 sinc 是球面平均，H(x) = h(|x|/s) 正定。条件 B 是 h(r) ≤ V(sr)。 令 y = r²。计算 U₀ = 0，U₁ = 1，Uₘ₊₂ = 2Uₘ₊₁ − (1+y)Uₘ。由共轭根 1±ir 可知 Uₘ = Im[(1+ir)ᵐ]/r…

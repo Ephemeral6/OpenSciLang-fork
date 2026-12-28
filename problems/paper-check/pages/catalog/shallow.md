@@ -19,14 +19,18 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [SWEET – Shallow Water Equation Environment for Tests v1.0](https://doi.org/10.5194/gmd-19-11563-2026)  | `shallow-cde2c33bf918` | [1](../../../pool/pages/legacy-2192839b2af5.md) |
 | 2026 | [Two-Dimensional Shallow Water Equations: A Comparative Study of Modern Approaches](https://doi.org/10.5772/geet.20260020)  | `shallow-0e641e426151` | [1](../../../pool/pages/legacy-f86ca6245087.md) |
 | 2025 | [Numerical Simulation of Sloshing Tanks with Shallow Water Model Using Low Numerical Diffusion Schemes and Its Application to Tuned Liquid Dampers](https://doi.org/10.3390/w17182703)  | `shallow-e1ef7ac199be` | [1](../../../pool/pages/legacy-472b0f77a43a.md) |
+| 2025 | [One-Dimensional Shallow Water Equations Ill-Posedness](https://doi.org/10.3390/math13152476)  | `shallow-5711bd8215b5` | [1](../../../pool/pages/20261228-061902-gavinnull-b828.md) [2](../../../pool/pages/legacy-45cbeeb3a3bc.md) |
 | 2025 | [SERGHEI v2.1: a Lagrangian model for passive particle transport using a two-dimensional shallow water model (SERGHEI-LPT)](https://doi.org/10.5194/gmd-18-7399-2025)  | `shallow-0efe90b19088` | [1](../../../pool/pages/legacy-9da9117d1561.md) |
 | 2025 | [Use of simple analytical solutions in the calibration of shallow water equation debris flow models](https://doi.org/10.5194/esurf-13-665-2025)  | `shallow-baba3ce72be9` | [1](../../../pool/pages/legacy-58ff110f978e.md) |
 | 2024 | [Simulation of Sloped-Bed Tuned Liquid Dampers Using a Nonlinear Shallow Water Model](https://doi.org/10.3390/w16101394)  | `shallow-90387a107df8` | [1](../../../pool/pages/legacy-d3314cecd7dd.md) |
 | 2023 | [A mixed finite-element discretisation of the shallow-water equations](https://doi.org/10.5194/gmd-16-1265-2023)  | `shallow-56ce60d7fa5b` | [1](../../../pool/pages/legacy-8412a83c778f.md) |
 | 2022 | [Improved double Fourier series on a sphere and its application to a semi-implicit semi-Lagrangian shallow-water model](https://doi.org/10.5194/gmd-15-2561-2022)  | `shallow-0a774e016cc3` | [1](../../../pool/pages/legacy-b1e3a8366e91.md) |
+| 2022 | [Macroscopic Lattice Boltzmann Method for Shallow Water Equations](https://doi.org/10.3390/w14132065)  | `shallow-e384346c7a87` | [1](../../../pool/pages/20261228-071921-gavinnull-8e0c.md) [2](../../../pool/pages/legacy-251f347cf015.md) |
 | 2021 | [Shallow Water Equations in Hydraulics: Modeling, Numerics and Applications](https://doi.org/10.3390/w13243598) Editorial | `shallow-c83f79a2fad4` | [1](../../../pool/pages/legacy-017d7c5b42e0.md) |
 | 2020 | [Extending square conservation to arbitrarily structured C-grids with shallow water equations](https://doi.org/10.5194/gmd-13-581-2020)  | `shallow-ef8c73317dd1` | [1](../../../pool/pages/legacy-e5f48e0d6e03.md) |
 | 2020 | [Staggered Conservative Scheme for 2-Dimensional Shallow Water Flows](https://doi.org/10.3390/fluids5030149)  | `shallow-0bc8a663250c` | [1](../../../pool/pages/legacy-ec4a5875d4ac.md) |
+| 2018 | [Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow water model](https://doi.org/10.5194/hess-22-5299-2018)  | `shallow-deb5b62c1969` | [1](../../../pool/pages/20261227-024319-ephemeral6-6802.md) [2](../../../pool/pages/legacy-c00dd67f6249.md) |
+| 2017 | [Construction of Hamiltonian and Nambu Forms for the Shallow Water Equations](https://doi.org/10.3390/fluids2020024)  | `shallow-26d2c0cb0447` | [1](../../../pool/pages/20261227-023950-ephemeral6-a3a0.md) [2](../../../pool/pages/legacy-fc3999fd3d1a.md) |
 
 ## Other candidates
 
@@ -52,7 +56,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Backward Integration of Nonlinear Shallow Water Model: Part 2: Vortex Merger](https://doi.org/10.3390/atmos16040365)  | `shallow-3216500b0de7` | — |
 | 2025 | [Dynamic deep learning based super-resolution for the shallow water equations](https://doi.org/10.1088/2632-2153/ada19f)  | `shallow-fbcbd6d2673a` | — |
 | 2025 | [Finite Integration Method with Chebyshev Expansion for Shallow Water Equations over Variable Topography](https://doi.org/10.3390/math13152492)  | `shallow-da588b5c964a` | — |
-| 2025 | [One-Dimensional Shallow Water Equations Ill-Posedness](https://doi.org/10.3390/math13152476)  | `shallow-5711bd8215b5` | [1](../../../pool/pages/legacy-45cbeeb3a3bc.md) |
 | 2025 | [Tidal Current Modeling Using Shallow Water Equations Based on the Finite Element Method: Case Studies in the Qiongzhou Strait and Around Naozhou Island](https://doi.org/10.3390/su17031256)  | `shallow-393e643d3757` | — |
 | 2024 | [A Path-Conservative ADER Discontinuous Galerkin Method for Non-Conservative Hyperbolic Systems: Applications to Shallow Water Equations](https://doi.org/10.3390/math12162601)  | `shallow-60428875c48a` | — |
 | 2024 | [A study on analytical solutions of one of the important shallow water wave equations and its stability analysis](https://doi.org/10.1088/1402-4896/ad88b7)  | `shallow-5417655205c0` | — |
@@ -80,7 +83,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Boundary Feedback Stabilization of Two-Dimensional Shallow Water Equations with Viscosity Term](https://doi.org/10.3390/math10214036)  | `shallow-c5a5e920fa6d` | — |
 | 2022 | [Flood Prediction with Two-Dimensional Shallow Water Equations: A Case Study of Tongo-Bassa Watershed in Cameroon](https://doi.org/10.3390/app122211622)  | `shallow-4cd1b7ac8583` | — |
 | 2022 | [Lie Symmetry Analysis, Particular Solutions and Conservation Laws of a New Extended (3+1)-Dimensional Shallow Water Wave Equation](https://doi.org/10.3390/sym14091855)  | `shallow-dabc45630e08` | — |
-| 2022 | [Macroscopic Lattice Boltzmann Method for Shallow Water Equations](https://doi.org/10.3390/w14132065)  | `shallow-e384346c7a87` | [1](../../../pool/pages/legacy-251f347cf015.md) |
 | 2022 | [On the Efficiency of Staggered C-Grid Discretization for the Inviscid Shallow Water Equations from the Perspective of Nonstandard Calculus](https://doi.org/10.3390/math10091387)  | `shallow-28289cf757c4` | — |
 | 2022 | [Sawi Transform Based Homotopy Perturbation Method for Solving Shallow Water Wave Equations in Fuzzy Environment](https://doi.org/10.3390/math10162900)  | `shallow-62086872d3bf` | — |
 | 2022 | [Solution of Shallow-Water Equations by a Layer-Integrated Hydrostatic Least-Squares Finite-Element Method](https://doi.org/10.3390/w14040530)  | `shallow-7d6f89037b13` | — |
@@ -105,6 +107,4 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2018 | [A Novel Multislope MUSCL Scheme for Solving 2D Shallow Water Equations on Unstructured Grids](https://doi.org/10.3390/w10040524)  | `shallow-06328f24f996` | — |
 | 2018 | [Capturing Physical Dispersion Using a Nonlinear Shallow Water Model](https://doi.org/10.3390/jmse6030084)  | `shallow-e4ddd4d9b834` | — |
 | 2018 | [Comparative Analyses between the Zero-Inertia and Fully Dynamic Models of the Shallow Water Equations for Unsteady Overland Flow Propagation](https://doi.org/10.3390/w10010044)  | `shallow-9f6446892db2` | — |
-| 2018 | [Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow water model](https://doi.org/10.5194/hess-22-5299-2018)  | `shallow-deb5b62c1969` | [1](../../../pool/pages/legacy-c00dd67f6249.md) |
-| 2017 | [Construction of Hamiltonian and Nambu Forms for the Shallow Water Equations](https://doi.org/10.3390/fluids2020024)  | `shallow-26d2c0cb0447` | [1](../../../pool/pages/legacy-fc3999fd3d1a.md) |
 | 2016 | [Application of the Forward Sensitivity Method to a GWCE-Based Shallow Water Model](https://doi.org/10.3390/jmse4040073)  | `shallow-643b576905eb` | — |

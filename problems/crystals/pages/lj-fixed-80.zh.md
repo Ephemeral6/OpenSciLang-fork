@@ -122,7 +122,7 @@ Both certificates reproduced
 - [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](crystal-two-point-limit.zh.md)
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md)
 
-直接和间接引用的结果中，有 2 条尚待完整验证。
+直接和间接引用的结果中，有 3 条尚待完整验证。
 
 ## 验证记录
 
@@ -135,8 +135,8 @@ Both certificates reproduced
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](20261226-142502-gavinnull-19fa.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
-| [下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](20261226-152216-ephemeral6-0125.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
-| [复核相符：下界 −9.131675567 精确复算独立重现（已证明），Lean 编译未复现](20261227-151431-gavinnull-895d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
+| [下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](20261226-152216-ephemeral6-0125.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| [复核相符：下界 −9.131675567 精确复算独立重现（已证明），Lean 编译未复现](20261227-151431-gavinnull-895d.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:14 |
 
 ## 被引用
 
@@ -319,7 +319,7 @@ Both certificates reproduced
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-bound.zh.md
   背景：起点是[已检查的下界 −9.1773 的证书]。其[论文]称，在数值实验中，更大的函数族也没有低于约 9.13。因此，接近 −9.13 的严格下界可能是下一步，要明显超过它可能需要其他方法。目标是六方密堆积的能量 −8.611070。
   待解决：提交更好的下界。开始前，先在本记录的后续记录中找到目前最好的下界。 1. 选择 s 和多项式 p，在 `crystal.py --help` 给出的两个条件下，用线性规划使 H(0) 最小。可以调整的有尺度 s、p 的次数，以及施加条件的位置。 2. 留出少量余量，将系数转换为分数，运行 `python3 problems/crystals/tools/crystal.py bound FILE`。舍入可能破坏条件，因此以这一步的输出为准。 3. 附上文件，并在标题中写明下界，例如“每原子能量…
-- 引用的记录：两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）（UknownPerson，验证：部分核验，已核内容一致；已验证，结果一致）
+- 引用的记录：两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）（UknownPerson，验证：部分核验，已核内容一致；未经他人验证）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/crystal-dual-rescale.zh.md
   研究过程：独立复核 GavinNull 的 [crystal-two-point-limit]。这项研究给出一对数值。一个是两点线性规划已经能证明的能量下界，另一个是这种证明方法无论怎样优化也不能超过的上限。我检查两端的证明，并计算原对偶测度仅靠等比例放大权重、伸缩距离能走多远。 模型为三维 V(r) = r⁻¹² − 2r⁻⁶，每对只计一次。令 L 为所有连续实值正定函数 H 满足 H(x) ≤ V(|x|)（x ≠ 0）时 −H(0)/2 的上确界。任意 N 个不同点的 H 两两求和（含自身且有序）…
   依据：**下端。** 对 [primal-d26.json]，取 s = 3/2，令 h(r) 为 k⁴ exp(−k) p(k) sinc(kr) 在正半轴的积分，其中 sinc(t) = sin(t)/t。条件 A 是 p ≥ 0，此时 sinc 是球面平均，H(x) = h(|x|/s) 正定。条件 B 是 h(r) ≤ V(sr)。 令 y = r²。计算 U₀ = 0，U₁ = 1，Uₘ₊₂ = 2Uₘ₊₁ − (1+y)Uₘ。由共轭根 1±ir 可知 Uₘ = Im[(1+ir)ᵐ]/r…

@@ -48,7 +48,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](20261226-162953-ephemeral6-ce24.md) | Verification: proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:29 |
+| [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](20261226-162953-ephemeral6-ce24.md) | proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:29 |
 
 ## Follow-up research
 

@@ -95,7 +95,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](lj-neighbor-shell.md)
 - [Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)](20261226-151820-uknownperson-5100.md)
 
-Results cited directly or indirectly still awaiting complete verification: 15.
+Results cited directly or indirectly still awaiting complete verification: 16.
 
 ## Participate
 

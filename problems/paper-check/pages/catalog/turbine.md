@@ -25,9 +25,12 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Structural Testing by Torsion of Scalable Wind Turbine Blades](https://doi.org/10.3390/polym14193937)  | `turbine-554fe6d6a90b` | [1](../../../pool/pages/legacy-b8df453e94f8.md) |
 | 2021 | [Enhancing Wind Turbine Power Forecast via Convolutional Neural Network](https://doi.org/10.3390/electronics10030261)  | `turbine-d257a56927b7` | [1](../../../paper-check/pages/20261227-021420-ephemeral6-228c.md) [2](../../../paper-check/pages/20261227-141010-gavinnull-120d.md) |
 | 2021 | [Numerical Modelling of a Floating Wind Turbine Semi-Submersible Platform](https://doi.org/10.3390/app112311270)  | `turbine-8cb04dae93de` | [1](../../../pool/pages/legacy-36c413df6958.md) |
+| 2021 | [On the scaling of wind turbine rotors](https://doi.org/10.5194/wes-6-601-2021)  | `turbine-8e8b934866d5` | [1](../../../pool/pages/20261227-015842-ephemeral6-b079.md) [2](../../../pool/pages/legacy-4be4fbd73cf6.md) [3](../../../pool/pages/verify-7-rotor-stiffness.md) |
 | 2021 | [Wind turbine load validation in wakes using wind field reconstruction techniques and nacelle lidar wind retrievals](https://doi.org/10.5194/wes-6-841-2021)  | `turbine-ae551b7f523b` | [1](../../../pool/pages/legacy-ba1e05fc9bf2.md) |
 | 2021 | [Wind Turbine Tower Deformation Measurement Using Terrestrial Laser Scanning on a 3.4 MW Wind Turbine](https://doi.org/10.3390/en14113255)  | `turbine-c35a17ea6621` | [1](../../../pool/pages/legacy-36f4513e650a.md) |
+| 2020 | [Wind Turbine Performance in Very Large Wind Farms: Betz Analysis Revisited](https://doi.org/10.3390/en13051078)  | `turbine-b36098664f95` | [1](../../../pool/pages/20261227-020422-ephemeral6-8be5.md) [2](../../../pool/pages/legacy-d76ec0ac0cc9.md) |
 | 2019 | [Manufacturing of Advanced Composite Wind Turbine Blades for Counter Rotating Vertical Wind Turbine](https://doi.org/10.37358/mp.20.2.5350)  | `turbine-fbc828604bd3` | [1](../../../pool/pages/legacy-96c790ebebd3.md) |
+| 2019 | [Wake Effect of a Horizontal Axis Wind Turbine on the Performance of a Downstream Turbine](https://doi.org/10.3390/en12122395)  | `turbine-395ba838a551` | [1](../../../pool/pages/20261227-021142-ephemeral6-ce3a.md) [2](../../../pool/pages/legacy-71a28fa40767.md) |
 | 2018 | [Interannual variability of wind climates and wind turbine annual energy production](https://doi.org/10.5194/wes-3-651-2018)  | `turbine-fd757ad43aa5` | [1](../../../pool/pages/legacy-37798b870a64.md) |
 | 2018 | [Wind tunnel experiments on wind turbine wakes in yaw: redefining the wake width](https://doi.org/10.5194/wes-3-257-2018)  | `turbine-093d577e09a2` | [1](../../../pool/pages/legacy-d277551a780f.md) |
 | 2017 | [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908)  | `turbine-6d98952724df` | [1](../../../pool/pages/legacy-aa414a0469e8.md) |
@@ -212,7 +215,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Integrated Surrogate Optimization of a Vertical Axis Wind Turbine](https://doi.org/10.3390/en15010233)  | `turbine-77d1423b82f2` | — |
 | 2021 | [LVRT and Stability Enhancement of Grid-Tied Wind Farm Using DFIG-Based Wind Turbine](https://doi.org/10.3390/asi4020033)  | `turbine-e4095ca22b54` | — |
 | 2021 | [Machine Learning-Based Tools for Wind Turbine Acoustic Monitoring](https://doi.org/10.3390/app11146488)  | `turbine-85317631eb06` | — |
-| 2021 | [On the scaling of wind turbine rotors](https://doi.org/10.5194/wes-6-601-2021)  | `turbine-8e8b934866d5` | [1](../../../pool/pages/legacy-4be4fbd73cf6.md) |
 | 2021 | [On the Wind Turbine Wake and Forest Terrain Interaction](https://doi.org/10.3390/en14217204)  | `turbine-17b72ffc7ef4` | — |
 | 2021 | [Optical Methods for Measuring Icing of Wind Turbine Blades](https://doi.org/10.3390/en14206485)  | `turbine-6013ce51e2dd` | — |
 | 2021 | [Optimization of the Yaw Control Error of Wind Turbine](https://doi.org/10.3389/fenrg.2021.626681)  | `turbine-53dbdf29b167` | — |
@@ -247,7 +249,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Three-Dimensional Wind Field Construction and Wind Turbine Siting in an Urban Environment](https://doi.org/10.3390/fluids5030137)  | `turbine-647d7c0af25b` | — |
 | 2020 | [Video-Tachometer Methodology for Wind Turbine Rotor Speed Measurement](https://doi.org/10.3390/s20247314)  | `turbine-2040d29d1ee4` | — |
 | 2020 | [Wind Turbine Anomaly Detection Based on SCADA Data Mining](https://doi.org/10.3390/electronics9050751)  | `turbine-0f093a283a80` | — |
-| 2020 | [Wind Turbine Performance in Very Large Wind Farms: Betz Analysis Revisited](https://doi.org/10.3390/en13051078)  | `turbine-b36098664f95` | [1](../../../pool/pages/legacy-d76ec0ac0cc9.md) |
 | 2020 | [“Fast Track” Analysis of Small Wind Turbine Blade Performance](https://doi.org/10.3390/en13215767)  | `turbine-f90ca9de726c` | — |
 | 2019 | [A Review on the Meandering of Wind Turbine Wakes](https://doi.org/10.3390/en12244725)  | `turbine-e053da6989ab` | — |
 | 2019 | [Acoustic Emissions from Wind Turbine Blades](https://doi.org/10.5028/jatm.v11.1071)  | `turbine-d1ed34528814` | — |
@@ -267,7 +268,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Small Wind Turbine Blade Design and Optimization](https://doi.org/10.3390/sym12010018)  | `turbine-fc6168cfdce9` | — |
 | 2019 | [Strategies for Enhancing the Low Wind Speed Performance of H-Darrieus Wind Turbine—Part 1](https://doi.org/10.3390/cleantechnol1010013)  | `turbine-c5044ac53eb7` | — |
 | 2019 | [Variable Size Twin-Rotor Wind Turbine](https://doi.org/10.3390/en12132543)  | `turbine-1673efc9abc5` | — |
-| 2019 | [Wake Effect of a Horizontal Axis Wind Turbine on the Performance of a Downstream Turbine](https://doi.org/10.3390/en12122395)  | `turbine-395ba838a551` | [1](../../../pool/pages/legacy-71a28fa40767.md) |
 | 2019 | [Wind turbine load dynamics in the context of turbulence intermittency](https://doi.org/10.5194/wes-4-581-2019)  | `turbine-093ecc2d0ea3` | — |
 | 2019 | [Wind Turbine Noise Prediction Using Random Forest Regression](https://doi.org/10.3390/machines7040069)  | `turbine-2bc90b96a551` | — |
 | 2019 | [Wind Turbine Power Curve Upgrades: Part II](https://doi.org/10.3390/en12081503)  | `turbine-e625d7599e09` | — |

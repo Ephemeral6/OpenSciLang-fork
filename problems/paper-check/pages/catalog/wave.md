@@ -9,13 +9,27 @@ Select a title for the source or a number for a record. Save a first answer befo
 
 Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID`
 
+<a id="pending"></a>
+
+## Awaiting independent checks
+
+| Year | Paper | Task ID | Records |
+|---|---|---|---|
+| 2026 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensional Wave Equation](https://doi.org/10.3390/math14173124)  | `wave-5000d702a817` | [1](../../../pool/pages/20261226-095708-gavinnull-6def.md) [2](../../../pool/pages/legacy-ffbd2121f048.md) |
+| 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/20261228-063940-gavinnull-a102.md) [2](../../../pool/pages/legacy-20c01e9c2f1d.md) |
+| 2021 | [Spherical One-Way Wave Equation](https://doi.org/10.3390/acoustics3020021)  | `wave-06b1e978e6c8` | [1](../../../pool/pages/cross-1-spherical-impedance.md) [2](../../../pool/pages/legacy-2c70e51114c6.md) |
+| 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/20261228-065820-gavinnull-7ce4.md) [2](../../../pool/pages/legacy-cbfcd8035d93.md) |
+| 2020 | [One-Way Wave Equation Derived from Impedance Theorem](https://doi.org/10.3390/acoustics2010012)  | `wave-9ee2f9b9a2bb` | [1](../../../pool/pages/cross-1-wave-residual.md) [2](../../../pool/pages/legacy-50854689ef78.md) |
+| 2018 | [Transition from the Wave Equation to Either the Heat or the Transport Equations through Fractional Differential Expressions](https://doi.org/10.3390/sym10100524)  | `wave-d5e4134bece0` | [1](../../../paper-check/pages/20261227-015502-ephemeral6-778a.md) [2](../../../paper-check/pages/20261227-140919-gavinnull-c61a.md) |
+
+## Other candidates
+
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [A Closed-Form Master Element for the Fractal P-Wave Equation: Galerkin Formulation and Euclidean Limit](https://doi.org/10.3390/fractalfract10060364)  | `wave-09e1068f5e14` | — |
 | 2026 | [A New Method of Solving the Time-Fractional Mixed Nonlinear Diffusion and Diffusion-Wave Equation](https://doi.org/10.3390/fractalfract10090614)  | `wave-29401e62d49d` | — |
 | 2026 | [A new shifted Laplacian preconditioner for solving the Helmholtz wave equation](https://doi.org/10.3389/feart.2026.1831702)  | `wave-57f3ebc1442d` | — |
 | 2026 | [An L1–Extended Cubic B-Spline Collocation Method for the Time-Fractional Regularized Long-Wave Equation: Accuracy and Stability](https://doi.org/10.3390/math14244660)  | `wave-f87596e1e050` | — |
-| 2026 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensional Wave Equation](https://doi.org/10.3390/math14173124)  | `wave-5000d702a817` | [1](../../../pool/pages/legacy-ffbd2121f048.md) |
 | 2026 | [Benchmark Problems for the One-Dimensional Wave Equation Under Mixed Boundary Conditions: Initial-Value and Two-Time Specifications](https://doi.org/10.3390/app16083755)  | `wave-c14a3a3f4641` | — |
 | 2026 | [Bifurcation, chaotic behavior, sensitivity analysis, and optical soliton solutions to the time-fractional symmetric regularised-long-wave equation](https://doi.org/10.3389/fphy.2026.1941838)  | `wave-61a323a536e0` | — |
 | 2026 | [Conservation Laws, Symmetry Reduction and Solutions for the 2D Nonlinear Wave Equation](https://doi.org/10.3390/sym18101598)  | `wave-bd3a1c820385` | — |
@@ -135,7 +149,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [An Envelope Travel-Time Objective Function for Reducing Source–Velocity Trade-Offs in Wave-Equation Tomography](https://doi.org/10.3390/rs14205223)  | `wave-08331a0e80a2` | — |
 | 2022 | [Computational Analysis of PDE-Based Shape Analysis Models by Exploring the Damped Wave Equation](https://doi.org/10.3390/a15090304)  | `wave-a71d6f5376de` | — |
 | 2022 | [Determination of the viscoelastic parameters for the generalized viscoelastic wave equation](https://doi.org/10.1093/gji/ggac488)  | `wave-0e3d600111e7` | — |
-| 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/legacy-20c01e9c2f1d.md) |
 | 2022 | [Finite Difference Pre-Stack Depth Migration of One-Way Wave Equation in Isotropic Visco-Acoustic Media of a Ray-Centered Coordinate System](https://doi.org/10.3390/en15124302)  | `wave-776a5a39be55` | — |
 | 2022 | [Finite Time Blowup in a Fourth-Order Dispersive Wave Equation with Nonlinear Damping and a Non-Local Source](https://doi.org/10.3390/axioms11050212)  | `wave-a7e2ecf94208` | — |
 | 2022 | [Fractional Nonlinearity for the Wave Equation with Friction and Viscoelastic Damping](https://doi.org/10.3390/axioms11100524)  | `wave-d4703204e1d2` | — |
@@ -160,7 +173,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Rapid Exponential Stabilization of Nonlinear Wave Equation Derived from Brain Activity via Event-Triggered Impulsive Control](https://doi.org/10.3390/math9050516)  | `wave-5b6b00c498cb` | — |
 | 2021 | [Reverse Time Migration Based on the Pseudo-Space-Domain First-Order Velocity-Stress Acoustic Wave Equation](https://doi.org/10.3389/feart.2021.690513)  | `wave-c756c3c2eb6a` | — |
 | 2021 | [Solving the frequency-domain acoustic VTI wave equation using physics-informed neural networks](https://doi.org/10.1093/gji/ggab010)  | `wave-3e961ca666d1` | — |
-| 2021 | [Spherical One-Way Wave Equation](https://doi.org/10.3390/acoustics3020021)  | `wave-06b1e978e6c8` | [1](../../../pool/pages/legacy-2c70e51114c6.md) |
 | 2021 | [Symmetry Breaking of a Time-2D Space Fractional Wave Equation in a Complex Domain](https://doi.org/10.3390/axioms10030141)  | `wave-ebff821a434c` | — |
 | 2021 | [The Approximate and Analytic Solutions of the Time-Fractional Intermediate Diffusion Wave Equation Associated with the Fokker–Planck Operator and Applications](https://doi.org/10.3390/axioms10030230)  | `wave-884f10f64da6` | — |
 | 2020 | [Existence of a Unique Weak Solution to a Nonlinear Non-Autonomous Time-Fractional Wave Equation (of Distributed-Order)](https://doi.org/10.3390/math8081283)  | `wave-210bb9639a4a` | — |
@@ -170,8 +182,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Logarithmic Decay of Wave Equation with Kelvin-Voigt Damping](https://doi.org/10.3390/math8050715)  | `wave-fe54733acd06` | — |
 | 2020 | [Modeling of Strength Characteristics of Polymer Concrete Via the Wave Equation with a Fractional Derivative](https://doi.org/10.3390/math8101843)  | `wave-ff4a0633b85d` | — |
 | 2020 | [Nonchiral intermediate long-wave equation and interedge effects in narrow quantum Hall systems](https://doi.org/10.1103/physrevb.102.155308)  | `wave-29c088320cd8` | — |
-| 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/legacy-cbfcd8035d93.md) |
-| 2020 | [One-Way Wave Equation Derived from Impedance Theorem](https://doi.org/10.3390/acoustics2010012)  | `wave-9ee2f9b9a2bb` | [1](../../../pool/pages/legacy-50854689ef78.md) |
 | 2020 | [Stable Symmetric Matrix Form Framework for the Elastic Wave Equation Combined with Perfectly Matched Layer and Discretized in the Curve Domain](https://doi.org/10.3390/sym12020202)  | `wave-f5acd94c3e24` | — |
 | 2019 | [A Deformed Wave Equation and Huygens’ Principle](https://doi.org/10.3390/math8010010)  | `wave-cee84739f57d` | — |
 | 2019 | [A Modified PML Acoustic Wave Equation](https://doi.org/10.3390/sym11020177)  | `wave-3dcae7e66781` | — |
@@ -184,7 +194,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2018 | [Invariant Solutions of the Wave Equation on Static Spherically Symmetric Spacetimes Admitting G7 Isometry Algebra](https://doi.org/10.3390/sym10120665)  | `wave-c2979c3cc015` | — |
 | 2018 | [Modeling Microseism Generation by Inhomogeneous Ocean Surface Waves in Hurricane Bonnie Using the Non-Linear Wave Equation](https://doi.org/10.3390/rs10101624)  | `wave-69c18ef311d6` | — |
 | 2018 | [Numerical Solution of Fractional Diffusion Wave Equation and Fractional Klein–Gordon Equation via Two-Dimensional Genocchi Polynomials with a Ritz–Galerkin Method](https://doi.org/10.3390/computation6030040)  | `wave-66b401a7c2db` | — |
-| 2018 | [Transition from the Wave Equation to Either the Heat or the Transport Equations through Fractional Differential Expressions](https://doi.org/10.3390/sym10100524)  | `wave-d5e4134bece0` | [1](../../../paper-check/pages/20261227-015502-ephemeral6-778a.md) |
 | 2017 | [On Some New Properties of the Fundamental Solution to the Multi-Dimensional Space- and Time-Fractional Diffusion-Wave Equation](https://doi.org/10.3390/math5040076)  | `wave-dc908ccf33a3` | — |
 | 2017 | [Quantum-Wave Equation and Heisenberg Inequalities of Covariant Quantum Gravity](https://doi.org/10.3390/e19070339)  | `wave-50b77c6e4a6e` | — |
 | 2017 | [Wave Equation Datuming Applied to Seismic Data in Shallow Water Environment and Post-Critical Water Bottom Reflection](https://doi.org/10.3390/en10091414)  | `wave-19f62351d3e2` | — |

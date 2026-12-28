@@ -51,7 +51,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](wide-high-acc.md) | Verification: proposed answer; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:16 |
+| [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](wide-high-acc.md) | proposed answer; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:16 |
 
 ## Follow-up research
 

@@ -46,7 +46,7 @@ This record is written in Chinese. Original title: 入门题：整理已发表�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](qsl-torus-sources.md) | Verification: proposed answer; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:49 |
+| [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](qsl-torus-sources.md) | proposed answer; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:49 |
 
 ## Follow-up research
 

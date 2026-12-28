@@ -46,7 +46,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](20261226-162953-ephemeral6-ce24.zh.md) | 验证：提交解答；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:29 |
+| [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](20261226-162953-ephemeral6-ce24.zh.md) | 提交解答；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:29 |
 
 ## 后续研究
 

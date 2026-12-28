@@ -15,6 +15,11 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
+| 2025 | [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744)  | `conductivity-a1f5d35a2c88` | [1](../../../pool/pages/20261227-022912-ephemeral6-27a4.zh.md) [2](../../../pool/pages/legacy-7c50ecf24786.zh.md) |
+| 2024 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673)  | `conductivity-f1e400c3a910` | [1](../../../pool/pages/20261226-181357-ephemeral6-48cb.zh.md) [2](../../../pool/pages/legacy-1a3be4525251.zh.md) |
+| 2024 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Thermoreflectance](https://doi.org/10.1021/acsaelm.4c00691)  | `conductivity-bf6779cee717` | [1](../../../pool/pages/20261227-023518-ephemeral6-ece1.zh.md) [2](../../../pool/pages/legacy-bf3218bc7638.zh.md) |
+| 2023 | [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280)  | `conductivity-deed1c4559cd` | [1](../../../pool/pages/cross-7-gas-gap.zh.md) [2](../../../pool/pages/legacy-1e6d6120e980.zh.md) |
+| 2022 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152)  | `conductivity-512cf6e67c89` | [1](../../../pool/pages/20261226-091848-gavinnull-18ab.zh.md) [2](../../../pool/pages/legacy-a79afc9cf9e2.zh.md) |
 | 2021 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286)  | `conductivity-adae9d56b16b` | [1](../../../pool/pages/legacy-09c6683c66eb.zh.md) |
 | 2019 | [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101)  | `conductivity-10fd672745ca` | [1](../../../pool/pages/legacy-282f4b716f1b.zh.md) |
 
@@ -81,7 +86,6 @@
 | 2025 | [Manufacturing and Application of Low-Cost Potting Adhesive with High Thermal Conductivity](https://doi.org/10.3390/ma18215011)  | `conductivity-cfdb931536e8` | — |
 | 2025 | [Multi-dimensional fillers collaborative optimization of thermal conductivity of PVDF-based composites](https://doi.org/10.1063/5.0304427)  | `conductivity-19308e924cd8` | — |
 | 2025 | [Nanofluids for Sustainable Heat Transfer Enhancement: Beyond Thermal Conductivity](https://doi.org/10.3390/su17178006)  | `conductivity-e04a9cf979ff` | — |
-| 2025 | [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744)  | `conductivity-a1f5d35a2c88` | [1](../../../pool/pages/legacy-7c50ecf24786.zh.md) |
 | 2025 | [Periodic hot-wire method for continuous thermal conductivity measurement](https://doi.org/10.1088/2631-8695/ae2bc5)  | `conductivity-d2eb349e6294` | — |
 | 2025 | [Phonon-confinement theory of thermal conductivity in ultrathin silicon films](https://doi.org/10.1063/5.0304896)  | `conductivity-9c1ca2c9cb1c` | — |
 | 2025 | [Possibilities of regression analysis in processing thermal conductivity measurement data](https://doi.org/10.12913/22998624/200381)  | `conductivity-2807b241973d` | — |
@@ -108,7 +112,6 @@
 | 2024 | [Direct Growth of Low Thermal Conductivity WTe2 Nanocrystalline Films on W Films](https://doi.org/10.3390/nano14050401)  | `conductivity-eb8e9038af5b` | — |
 | 2024 | [Elastic moduli and thermal conductivity of quantum materials at finite temperature](https://doi.org/10.1063/5.0238723)  | `conductivity-af7afa075c94` | — |
 | 2024 | [Enhanced Thermal Conductivity of Thermoplastic Polyimide Nanocomposites: Effect of Using Hexagonal Nanoparticles](https://doi.org/10.3390/polym16233231)  | `conductivity-c450448d5004` | — |
-| 2024 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673)  | `conductivity-f1e400c3a910` | [1](../../../pool/pages/legacy-1a3be4525251.zh.md) |
 | 2024 | [Experimental Study of Thermal Conductivity in Soil Stabilization for Sustainable Construction Applications](https://doi.org/10.3390/su16030946)  | `conductivity-63d3bf093c4e` | — |
 | 2024 | [Geopolymer Foam with Low Thermal Conductivity Based on Industrial Waste](https://doi.org/10.3390/ma17246143)  | `conductivity-5d31efc916dc` | — |
 | 2024 | [In-plane thermal conductivity of hexagonal boron nitride from 2D to 3D](https://doi.org/10.1063/5.0206028)  | `conductivity-c7bdc7878cb7` | — |
@@ -123,7 +126,6 @@
 | 2024 | [Reference Materials for Thermal Conductivity Measurements: European Situation](https://doi.org/10.3390/buildings14092795)  | `conductivity-2a14c7e14cb0` | — |
 | 2024 | [Research Progress on Thermal Conductivity of High-Pressure Die-Cast Aluminum Alloys](https://doi.org/10.3390/met14040370)  | `conductivity-a42fd95e86a8` | — |
 | 2024 | [Room Temperature Lattice Thermal Conductivity of GeSn Alloys](https://doi.org/10.1021/acsaem.4c00275)  | `conductivity-42fa4ff18529` | — |
-| 2024 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Thermoreflectance](https://doi.org/10.1021/acsaelm.4c00691)  | `conductivity-bf6779cee717` | [1](../../../pool/pages/legacy-bf3218bc7638.zh.md) |
 | 2024 | [Spatiotemporal Distribution of Soil Thermal Conductivity in Chinese Loess Plateau](https://doi.org/10.3390/agriculture14122190)  | `conductivity-3ff53a9da3da` | — |
 | 2024 | [Structural effects on thermal conductivity of micro-thick Li4Ti5O12-based anode](https://doi.org/10.1063/5.0189753)  | `conductivity-88aea031a0d0` | — |
 | 2024 | [Structured illumination with infrared imaging for measuring thermal conductivity](https://doi.org/10.1088/1742-6596/2766/1/012010)  | `conductivity-c4b131c7f5f9` | — |
@@ -172,7 +174,6 @@
 | 2023 | [Thermal Conductivity of Polyvinylidene Fluoride Films with a Multi-Scale Framework](https://doi.org/10.3390/polym15102331)  | `conductivity-f16eccce8a0d` | — |
 | 2023 | [Thermal Conductivity of Water at Extreme Conditions](https://doi.org/10.1021/acs.jpcb.3c02972)  | `conductivity-6719e45cbe42` | — |
 | 2023 | [Thermal Expansion and Thermal Conductivity of Ni/Graphene Composite: Molecular Dynamics Simulation](https://doi.org/10.3390/ma16103747)  | `conductivity-d1e5ce72415c` | — |
-| 2023 | [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280)  | `conductivity-deed1c4559cd` | [1](../../../pool/pages/legacy-1e6d6120e980.zh.md) |
 | 2022 | [A Fractal Model for Effective Thermal Conductivity in Complex Geothermal Media](https://doi.org/10.3389/feart.2022.786290)  | `conductivity-13c5da5095ea` | — |
 | 2022 | [A Fractal Model of Effective Thermal Conductivity of Porous Materials Considering Tortuosity](https://doi.org/10.3390/en16010271)  | `conductivity-3db7ea181431` | — |
 | 2022 | [An Efficient Method to Determine the Thermal Behavior of Composite Material with Loading High Thermal Conductivity Fillers](https://doi.org/10.3390/jcs6070214)  | `conductivity-fb4dc8cbad6d` | — |
@@ -180,7 +181,6 @@
 | 2022 | [Cadmium-Rich Plant Powder/PAN/PU Foams with Low Thermal Conductivity](https://doi.org/10.3390/polym14142893)  | `conductivity-761c631d322e` | — |
 | 2022 | [Controlling the Thermal Conductivity of Monolayer Graphene with Kirigami Structure](https://doi.org/10.3390/membranes12111128)  | `conductivity-b65f718a401a` | — |
 | 2022 | [Effect of Variable Thermal Conductivity and Magnetic Field for the Generated Photo-Thermal Waves on Microelongated Semiconductor](https://doi.org/10.3390/math10224270)  | `conductivity-8159a1df91c7` | — |
-| 2022 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152)  | `conductivity-512cf6e67c89` | [1](../../../pool/pages/legacy-a79afc9cf9e2.zh.md) |
 | 2022 | [Enhancing the Thermal Conductivity of Amorphous Carbon with Nanowires and Nanotubes](https://doi.org/10.3390/nano12162835)  | `conductivity-f504527ea731` | — |
 | 2022 | [Experimental Assessment of the Thermal Conductivity of Basalt Fibres at High Temperatures](https://doi.org/10.3390/en15082784)  | `conductivity-d219af317d47` | — |
 | 2022 | [Experimental Study on the Thermal Conductivity of Compacted SPV200 Bentonite](https://doi.org/10.3390/min12080932)  | `conductivity-d3d0402d356e` | — |

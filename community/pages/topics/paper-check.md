@@ -21,7 +21,7 @@ The estimate for Earth’s mean temperature differed from NASA’s value by abou
 
 **Try next**　Recalculate temperatures for Mars and Saturn with equation (1). Check which planet has the larger relative error against NASA’s values in Celsius, then repeat in kelvins.
 
-[Record](../../../problems/paper-check/pages/verify-0-planet-temperature.md) · Verification: results agree; verified, results agree · [Source 1](../../../problems/paper-check/pages/planet-temperature-percent.md) · verified, results agree
+[Record](../../../problems/paper-check/pages/verify-0-planet-temperature.md) · Verification: results agree; not verified by others · [Source 1](../../../problems/paper-check/pages/planet-temperature-percent.md) · verified, results agree
 
 ### [“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died](../../../problems/paper-check/pages/breast-cancer-deaths-1308.md)
 

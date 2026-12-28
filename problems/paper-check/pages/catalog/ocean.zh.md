@@ -19,11 +19,17 @@
 | 2026 | [Long-term sea surface temperature time series from Malin Head, Ireland](https://doi.org/10.5194/essd-18-333-2026)  | `ocean-bc8ace115cb4` | [1](../../../pool/pages/legacy-b3c3cda62ce2.zh.md) |
 | 2026 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026)  | `ocean-0707e3bbbd16` | [1](../../../pool/pages/legacy-47b4a255eb46.zh.md) |
 | 2025 | [A climate data record of atmospheric moisture and sea surface temperature from satellite observations](https://doi.org/10.5194/essd-17-4651-2025)  | `ocean-c771fb765472` | [1](../../../pool/pages/legacy-16d86ac46e95.zh.md) |
+| 2024 | [Intensified upwelling: normalized sea surface temperature trends expose climate change in coastal areas](https://doi.org/10.5194/os-20-1291-2024)  | `ocean-a0b190d88b56` | [1](../../../pool/pages/20261227-022848-ephemeral6-9ff9.zh.md) [2](../../../pool/pages/legacy-7e0c56b0e87b.zh.md) |
+| 2023 | [Improving sea surface temperature in a regional ocean model through refined sea surface temperature assimilation](https://doi.org/10.5194/os-19-729-2023)  | `ocean-729b16a85cbd` | [1](../../../pool/pages/cross-4-sst-shift.zh.md) [2](../../../pool/pages/legacy-f08598874b88.zh.md) |
+| 2023 | [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023)  | `ocean-6602a725e289` | [1](../../../pool/pages/20261226-092155-gavinnull-f04d.zh.md) [2](../../../pool/pages/legacy-6fca9b24ab07.zh.md) |
 | 2022 | [The bulk parameterizations of turbulent air–sea fluxes in NEMO4: the origin of sea surface temperature differences in a global model study](https://doi.org/10.5194/gmd-15-6873-2022)  | `ocean-a57f7363aa72` | [1](../../../pool/pages/legacy-f5ce607196e0.zh.md) |
 | 2021 | [A new global gridded sea surface temperature data product based on multisource data](https://doi.org/10.5194/essd-13-2111-2021)  | `ocean-0328b862d50d` | [1](../../../pool/pages/legacy-058b8b1951b5.zh.md) |
+| 2021 | [CMIP5-Based Projection of Decadal and Seasonal Sea Surface Temperature Variations in East China Shelf Seas](https://doi.org/10.3390/jmse9040367)  | `ocean-480923cb88ad` | [1](../../../paper-check/pages/jmse-sst-2100-horizon.zh.md) |
+| 2021 | [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841)  | `ocean-acb564184b85` | [1](../../../pool/pages/20261226-184131-ephemeral6-fe82.zh.md) [2](../../../pool/pages/legacy-4508aae3f680.zh.md) |
 | 2021 | [Sea Surface Temperature: From Observation to Applications](https://doi.org/10.3390/jmse9111284)  | `ocean-788785281568` | [1](../../../paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md) [2](../../../paper-check/pages/jmse-sst-2100-horizon.zh.md) |
 | 2020 | [DINCAE 1.0: a convolutional neural network with error estimates to reconstruct sea surface temperature satellite observations](https://doi.org/10.5194/gmd-13-1609-2020)  | `ocean-53e7ecb0da3b` | [1](../../../pool/pages/legacy-495b0761e3ad.zh.md) |
 | 2019 | [Field investigations of coastal sea surface temperature drop after typhoon passages](https://doi.org/10.5194/essd-11-323-2019)  | `ocean-d63f18cdb8d1` | [1](../../../pool/pages/legacy-772512430d46.zh.md) |
+| 2019 | [Observational Needs of Sea Surface Temperature](https://doi.org/10.3389/fmars.2019.00420)  | `ocean-8a67eb087efe` | [1](../../../pool/pages/cross-8-sst-reference.zh.md) [2](../../../pool/pages/legacy-f7559f30ae6a.zh.md) |
 | 2018 | [Tidal Mixing Signatures in the Hong Kong Coastal Waters from Satellite-Derived Sea Surface Temperature](https://doi.org/10.3390/rs11010005)  | `ocean-fffa0725e8b6` | [1](../../../pool/pages/legacy-03aafa93ba5a.zh.md) |
 
 ## 其他候选论文
@@ -124,7 +130,6 @@
 | 2024 | [Himawari-8 Sea Surface Temperature Products from the Australian Bureau of Meteorology](https://doi.org/10.3390/rs16183381)  | `ocean-b38c1e6373fb` | — |
 | 2024 | [Improved Surface Currents from Altimeter-Derived and Sea Surface Temperature Observations: Application to the North Atlantic Ocean](https://doi.org/10.3390/rs16040640)  | `ocean-50eeca5b16e0` | — |
 | 2024 | [Influence of mesoscale sea surface temperature anomaly on polar lows](https://doi.org/10.1088/1748-9326/ad9ec6)  | `ocean-285ba6db1232` | — |
-| 2024 | [Intensified upwelling: normalized sea surface temperature trends expose climate change in coastal areas](https://doi.org/10.5194/os-20-1291-2024)  | `ocean-a0b190d88b56` | [1](../../../pool/pages/legacy-7e0c56b0e87b.zh.md) |
 | 2024 | [Intrinsic Mode-Based Network Approach to Examining Multiscale Characteristics of Sea Surface Temperature Variability](https://doi.org/10.3390/app14051752)  | `ocean-ff79a74fd55e` | — |
 | 2024 | [Machine learning methods to predict sea surface temperature and marine heatwave occurrence: a case study of the Mediterranean Sea](https://doi.org/10.5194/os-20-417-2024)  | `ocean-37a68e2c5971` | — |
 | 2024 | [MAESSTRO: Masked Autoencoders for Sea Surface Temperature Reconstruction under Occlusion](https://doi.org/10.5194/os-20-1309-2024)  | `ocean-c061fcb6947c` | — |
@@ -165,7 +170,6 @@
 | 2023 | [Examining the Consistency of Sea Surface Temperature and Sea Ice Concentration in Arctic Satellite Products](https://doi.org/10.3390/rs15112908)  | `ocean-f5959e510672` | — |
 | 2023 | [Extreme Rainfall in Southern Burkina Faso, West Africa: Trends and Links to Atlantic Sea Surface Temperature](https://doi.org/10.3390/atmos14020284)  | `ocean-8203bd2e805d` | — |
 | 2023 | [Impact of Stratospheric Geoengineering on Sea Surface Temperature in the Northern Gulf of Guinea](https://doi.org/10.3390/cli11040087)  | `ocean-ff88df6f5858` | — |
-| 2023 | [Improving sea surface temperature in a regional ocean model through refined sea surface temperature assimilation](https://doi.org/10.5194/os-19-729-2023)  | `ocean-729b16a85cbd` | [1](../../../pool/pages/legacy-f08598874b88.zh.md) |
 | 2023 | [Interannual variation of summer sea surface temperature in the Amundsen Sea, Antarctica](https://doi.org/10.3389/fmars.2023.1050955)  | `ocean-1396ec02f897` | — |
 | 2023 | [Late Cenozoic sea-surface-temperature evolution of the South Atlantic Ocean](https://doi.org/10.5194/cp-19-1931-2023)  | `ocean-53875910d577` | — |
 | 2023 | [Long-Term Observations of Sea Surface Temperature Variability in the Gulf of Mannar](https://doi.org/10.3390/jmse11010102)  | `ocean-d7f69d04bf44` | — |
@@ -177,7 +181,6 @@
 | 2023 | [Prediction of Sea Surface Temperature in the South China Sea Based on Deep Learning](https://doi.org/10.3390/rs15061656)  | `ocean-fd32568a635f` | — |
 | 2023 | [Quantifying Multifrequency Ocean Altimeter Wind Speed Error Due to Sea Surface Temperature and Resulting Impacts on Satellite Sea Level Measurements](https://doi.org/10.3390/rs15133235)  | `ocean-cfd47eb65cbb` | — |
 | 2023 | [Reconstruction of Continuous High-Resolution Sea Surface Temperature Data Using Time-Aware Implicit Neural Representation](https://doi.org/10.3390/rs15245646)  | `ocean-f1b6dd3f729d` | — |
-| 2023 | [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023)  | `ocean-6602a725e289` | [1](../../../pool/pages/legacy-6fca9b24ab07.zh.md) |
 | 2023 | [Sea surface temperature evolution of the North Atlantic Ocean across the Eocene–Oligocene transition](https://doi.org/10.5194/cp-19-123-2023)  | `ocean-a6fdffaea38c` | — |
 | 2023 | [Seasonal cycle of sea surface temperature in the tropical Angolan Upwelling System](https://doi.org/10.5194/os-19-121-2023)  | `ocean-3e8806f3cf78` | — |
 | 2023 | [Short-Term Prediction of Global Sea Surface Temperature Using Deep Learning Networks](https://doi.org/10.3390/jmse11071352)  | `ocean-9ee46f4f4a39` | — |
@@ -232,8 +235,6 @@
 | 2021 | [A Study of Wave-Induced Effects on Sea Surface Temperature Simulations during Typhoon Events](https://doi.org/10.3390/jmse9060622)  | `ocean-bb47d95e2c7c` | — |
 | 2021 | [Assessment of Global FY-3C/VIRR Sea Surface Temperature](https://doi.org/10.3390/rs13163249)  | `ocean-49c000e01609` | — |
 | 2021 | [Can the Structure Similarity of Training Patches Affect the Sea Surface Temperature Deep Learning Super-Resolution?](https://doi.org/10.3390/rs13183568)  | `ocean-04d59cfcd9e8` | — |
-| 2021 | [CMIP5-Based Projection of Decadal and Seasonal Sea Surface Temperature Variations in East China Shelf Seas](https://doi.org/10.3390/jmse9040367)  | `ocean-480923cb88ad` | [1](../../../paper-check/pages/jmse-sst-2100-horizon.zh.md) |
-| 2021 | [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841)  | `ocean-acb564184b85` | [1](../../../pool/pages/legacy-4508aae3f680.zh.md) |
 | 2021 | [Deep Learning of Sea Surface Temperature Patterns to Identify Ocean Extremes](https://doi.org/10.3390/rs13040744)  | `ocean-c1554d14e5fa` | — |
 | 2021 | [Distinct Evolution of Sea Surface Temperature over the Cold Tongue Region in South China Sea during Various El Niño Events](https://doi.org/10.3390/atmos12121689)  | `ocean-301e3c9afa45` | — |
 | 2021 | [High-Resolution Ocean Currents from Sea Surface Temperature Observations: The Catalan Sea (Western Mediterranean)](https://doi.org/10.3390/rs13183635)  | `ocean-ea52e9cefad6` | — |
@@ -279,7 +280,6 @@
 | 2019 | [High-Resolution Sea Surface Temperature Retrieval from Landsat 8 OLI/TIRS Data at Coastal Regions](https://doi.org/10.3390/rs11222687)  | `ocean-64372b85643c` | — |
 | 2019 | [Long Island Sound temperature variability and its associations with the ridge–trough dipole and tropical modes of sea surface temperature variability](https://doi.org/10.5194/os-15-161-2019)  | `ocean-3c0c44855e6c` | — |
 | 2019 | [North Pacific subtropical sea surface temperature frontogenesis and its connection with the atmosphere above](https://doi.org/10.5194/esd-10-261-2019)  | `ocean-4713bde53715` | — |
-| 2019 | [Observational Needs of Sea Surface Temperature](https://doi.org/10.3389/fmars.2019.00420)  | `ocean-8a67eb087efe` | [1](../../../pool/pages/legacy-f7559f30ae6a.zh.md) |
 | 2019 | [Observed Multi-Timescale Differences between Summertime Near-Surface Equivalent Temperature and Temperature for China and Their Linkage with Global Sea Surface Temperatures](https://doi.org/10.3390/atmos10080447)  | `ocean-45ce216ee360` | — |
 | 2019 | [Sea Surface Temperature in Global Analyses: Gains from the Copernicus Imaging Microwave Radiometer](https://doi.org/10.3390/rs11202362)  | `ocean-712963a5022f` | — |
 | 2019 | [Short-Term Variation of the Surface Flow Pattern South of Lombok Strait Observed from the Himawari-8 Sea Surface Temperature](https://doi.org/10.3390/rs11121491)  | `ocean-17ff8a916cb6` | — |
