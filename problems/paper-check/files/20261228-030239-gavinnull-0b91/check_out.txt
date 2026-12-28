@@ -1,0 +1,42 @@
+Gender: 2 rows, sum = 708
+  Female: 696/708 = 98.3051% -> 98.31 reported 98.31 OK
+  Male: 12/708 = 1.6949% -> 1.69 reported 1.69 OK
+Extent: 3 rows, sum = 708
+  Distant Metastasis: 318/708 = 44.9153% -> 44.92 reported 44.92 OK
+  Localised: 86/708 = 12.1469% -> 12.15 reported 12.15 OK
+  Regional: 304/708 = 42.9379% -> 42.94 reported 42.94 OK
+Marital status: 4 rows, sum = 708
+  Divorced: 27/708 = 3.8136% -> 3.81 reported 3.81 OK
+  Married: 582/708 = 82.2034% -> 82.20 reported 82.20 OK
+  Single: 37/708 = 5.2260% -> 5.23 reported 5.23 OK
+  Widowed: 62/708 = 8.7571% -> 8.76 reported 8.76 OK
+Laterality: 4 rows, sum = 708
+  Bilateral Involve: 12/708 = 1.6949% -> 1.69 reported 1.69 OK
+  Left: 353/708 = 49.8588% -> 49.86 reported 49.86 OK
+  Paired site, late: 5/708 = 0.7062% -> 0.71 reported 0.71 OK
+  Right: 338/708 = 47.7401% -> 47.74 reported 47.74 OK
+Topography: 9 rows, sum = 708
+  Nipple: 28/708 = 3.9548% -> 3.95 reported 3.95 OK
+  Central portion of breast: 22/708 = 3.1073% -> 3.11 reported 3.11 OK
+  Upper-inner quadrant of breast: 36/708 = 5.0847% -> 5.08 reported 5.08 OK
+  Lower-inner quadrant of breast: 24/708 = 3.3898% -> 3.39 reported 3.39 OK
+  Upper-outer quadrant of breast: 142/708 = 20.0565% -> 20.06 reported 20.06 OK
+  Lower-outer quadrant of breast: 22/708 = 3.1073% -> 3.11 reported 3.11 OK
+  Axillary tail of breast: 4/708 = 0.5650% -> 0.56 reported 0.56 OK
+  Overl. lesion of breast: 139/708 = 19.6328% -> 19.63 reported 19.63 OK
+  Breast, NOS: 291/708 = 41.1017% -> 41.10 reported 41.10 OK
+Grade: 4 rows, sum = 708
+  Grade I (Well diff): 26/708 = 3.6723% -> 3.67 reported 3.67 OK
+  Grade II (Mod diff): 277/708 = 39.1243% -> 39.12 reported 39.12 OK
+  Grade III (Poor diff): 382/708 = 53.9548% -> 53.95 reported 53.95 OK
+  Grade IV (Undiff Anaplastic): 23/708 = 3.2486% -> 3.25 reported 3.24 MISMATCH
+data rows: 26
+mismatches (half-up rounding to 2 dp): [('Grade', 'Grade IV (Undiff Anaplastic)', 23, '3.24', '3.2486')]
+8312 - 2901 = 5411
+708/5411 = 13.0845%
+1432/5411 = 26.4646% -> 26.46 reported 26.46
+1101/5411 = 20.3474% -> 20.35 reported 20.35
+9/5411 = 0.1663% -> 0.17 reported 0.17
+1528/5411 = 28.2388% -> 28.24 reported None
+8172/8312 = 98.3157%  140/8312 = 1.6843%
+696+12 = 708  12/708 = 1.6949%

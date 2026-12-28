@@ -1,0 +1,128 @@
+==================== raw/p18_ncbi.xml
+SENT: Out of 5,411 patients, 708 (13.08%) deaths occurred that were attributable to breast cancer.
+SENT: SCR collects all data related to cancer registration from all 13 administrative regions in the Kingdom: Riyadh, Makkah, Madinah, Qassim, Hail, Jouf, Tabouk, Najran, Baha, Asir, Jezan, International and the eastern and northern regions.
+SENT: The data set contains information on 8,312 patients with cancer, including 8,172 females (98%) and 140 males (1.68%) who were diagnosed with advanced breast cancer with some covariates.
+SENT: Participants who did not provide responses for all study variables were deleted, eliminating 2,901 patients records.
+SENT: The remaining 5,411 patient records were used for the data analysis.
+SENT: Those who dropped out of the study, did not die within the period, or died from other diseases were censored and assigned the number 0.
+SENT: Address code: We have used the value ″1‶for ″Eastern‶, ″2‶for ″Riyadh‶, ″3‶for ″Asir‶‶, ″4‶for ″Tabuk‶, ″5‶for ″Qassim‶, ″6‶for ″Madinah‶, ″7‶‶for ″Makkah‶, ″8‶for ″Hail‶, ″9‶for ″Jouf‶, ″10‶for ″Baha‶, ″11‶for ″Northern‶, ″12‶for ″Jazan‶, ″13‶for ″International‶and ″14‶for ″Najran‶.
+SENT: Out of 5,411 deaths, 708 (13.08%) were attributable to breast cancer.
+SENT: Of the 5,411 patients in the dataset, 1,528 were from the capital of Saudi Arabia, Riyadh, followed by 1,432 (26.46%) from Makkah and 1,101 (20.35%) from the eastern region, with only 9 (0.17%) from the international region.
+SENT: Riyadh accounted for 280 breast cancer deaths, including 129 categorized as distant metastasis and 19 as regional.
+SENT: Of the 708 deaths attributable to breast cancer in our sample, about 98% were women.
+SENT: Most of these deaths occurred in Riyadh, Makkah, and the eastern region of the Kingdom of Saudi Arabia.
+SENT: The likelihood function (h0|(.), β) for the breast cancer (right censored) data on the n subjects is L(D|h0(t),β)=∏i=1n{h0(ti)exp(Xi′β)}δi(S0(ti)exp(Xi′β))(3)
+TABLE1 caption: Frequency distribution of cancer deaths according to the independent variables.
+ROW	variable	Freq(%)	variable	Freq(%)
+ROW	Gender		Extent	
+ROW	Female	696(98.31)	Distant Metastasis	318(44.92)
+ROW	Male	12(1.69)	Localised	86(12.15)
+ROW			Regional	304(42.94)
+ROW	Marital status		Laterality	
+ROW	Divorced	27(3.81)	Bilateral Involve	12(1.69)
+ROW	Married	582(82.20)	Left	353(49.86)
+ROW	Single	37(5.23)	Paired site, late	5(0.71)
+ROW	Widowed	62(8.76)	Right	338(47.74)
+ROW	Topography		Grade	
+ROW	Nipple	28(3.95)	Grade I (Well diff)	26(3.67)
+ROW	Central portion of breast	22(3.11)	Grade II (Mod diff)	277(39.12)
+ROW	Upper-inner quadrant of breast	36(5.08)	Grade III (Poor diff)	382(53.95)
+ROW	Lower-inner quadrant of breast	24(3.39)	Grade IV (Undiff Anaplastic)	23(3.24)
+ROW	Upper-outer quadrant of breast	142(20.06)		
+ROW	Lower-outer quadrant of breast	22(3.11)		
+ROW	Axillary tail of breast	4(0.56)		
+ROW	Overl. lesion of breast	139(19.63)		
+ROW	Breast, NOS	291(41.10)	Age	48.48 (12.59)
+REF 3 | 3Bartonsville. Reasons Behind Racial Differences in Breast Cancer Mortality. Women in Academic Report, Bru Con Publishing Company; 2018.
+REF 4 | 4 MarSJ C, WilsonC. Breast cancer screening in British Columbia: A guide to discussion with patients. BRITISH COLUMBIA MEDICAL JOURNAL. 2018;60:20–26.
+REF 7 | 7 MokdadAH, JaberS, AzizMI, AlBuhairanF, AlGhaithiA, AlHamadNM. The state of health in the Arab world, 1990010: an analysis of the burden of diseases, injuries, and risk factors. Lancet. 2014;383:309–320. 10.1016/S0140-6736(13)62189-3 24452042
+==================== raw/PMC6806575.xml
+SENT: The KSA health council 2014 cancer registry reported breast cancer to be the most common cancer in women accounting to 28.7% of all cancers while another study attributed 13.08% of all deaths to breast cancer 98% of which occurred in women and 12% in men [3, 4].
+SENT: A cross-sectional study was conducted on female healthcare workers (with at least 1 year of clinical experience) in 2018, including physicians, nurses, and allied health staff, at King Fahad Medical City (KFMC), Riyadh, Saudi Arabia.
+TABLE1 caption: Participants’ Socio-Demographic Characteristics
+ROW	Variables	Mean (SD)/ Median (IQR)a
+ROW	Agec	34.7 (8.3)
+ROW	Experience in yearsc	10 (6–16)
+ROW	Age at marriagec(n = 252)	26.2 (4.4)
+ROW	Number of pregnanciesc (n = 252)	2 (1–3)
+ROW	Designation:	n (%)b
+ROW	Physician	63 (16.0)
+ROW	Nurse	261 (66.1)
+ROW	Pharmacist	5 (1.3)
+ROW	Dietician	3 (0.8)
+ROW	Technician	23 (5.8)
+ROW	Health educator	1 (0.3)
+ROW	Physiotherapists	7 (1.8)
+ROW	Therapist	21 (5.3)
+ROW	Others	11 (2.8)
+ROW	Hospital/Center/departmentc:
+ROW	Comprehensive Cancer Center	16 (4.1)
+ROW	National Neurosciences Institute	9 (2.3)
+ROW	King Salman Heart Center	19 (4.8)
+ROW	Obesity Endocrine and Metabolic Center	1 (0.3)
+ROW	Women’s Specialized Hospital	49 (12.4)
+ROW	Children’s Specialized Hospital	135 (34.2)
+ROW	Rehabilitation Hospital	33 (8.4)
+ROW	Main Hospital	101 (25.6)
+ROW	Others	28 (7.1)
+ROW	Level of Educationc:
+ROW	High School or Diploma	69 (17.5)
+ROW	Bachelor	272 (68.9)
+ROW	Master or PhD	52 (13.2)
+ROW	Marital Statusc:
+ROW	Single	143 (36.2)
+ROW	Married	239 (60.5)
+ROW	Divorced	11 (2.8)
+ROW	Widow	1 (0.3)
+ROW	Single marriage (monogamy)c (n = 252)	223 (88.5)
+ROW	Number of children (Parity, n = 252)c
+ROW	0	41 (16.3)
+ROW	1–3	166 (65..9)
+ROW	> 3	31 (12.3)
+ROW	Any history of self-breast cancerc	9 (2.3)
+ROW	First-degree relatives’ history of breast cancerc	40 (10.1)
+ROW	Second degree relatives or friend’s history of breast cancerc	64 (16.2)
+==================== raw/PMC12752881.xml
+SENT: The aim of this study is to assess the awareness, attitudes, and barriers to breast cancer screening among breast cancer screening health education week attendees at King Saud Medical City, Riyadh.
+SENT: The study was conducted during breast cancer screening health education week at King Saud Medical City in Riyadh, from October 13 to 17, 2024.
+SENT: Alturki, Atheer , Elnasieh, AbdulRahman M. , Alhadlaq, Razan , Al Saluly, Firas , Hawidi, Faisal Bin , Alzuwaidi, Ahoud S. , Alaidarous, Taghreed Mohammed , Ajarim, Khalid M. , Alharabi, Meshari K. , Awareness, Attitudes, and Barriers to Breast Cancer Screening Among Breast Screening Health Education Week Attendees at King Saud Medical City, Riyadh, International Journal of Breast Cancer, 2025, 7289188, 11 pages, 2025. 10.1155/ijbc/7289188 PMC1275288141476664
+SENT: Additionally, breast cancer contributes to an estimated 13.08% of all cancer‐related deaths in the Kingdom [7].
+SENT: This cross‐sectional research was carried out at King Saud Medical City (KSMC) in Riyadh during a health education campaign for breast cancer screening, which took place from October 13 to 17, 2024.
+SENT: The attendees selected for the breast cancer screening education campaign at KSMC in Riyadh were chosen based on their potential impact in spreading awareness about the importance of early detection initiatives.
+SENT: Third, the use of a convenience sampling method may restrict the generalizability of the findings due to potential selection bias, as the sample may not adequately represent all women in Riyadh or across Saudi Arabia.
+SENT: Findings demonstrate a relatively high level of awareness and favorable attitudes toward breast cancer screening among attendees at KSMC′s breast cancer screening health education week in Riyadh.
+SENT: The study was conducted after the approval of the Institutional Review Board of King Saud Medical City, Riyadh, Research and Innovation Center (Protocol Code H1RI‐01‐Oct24‐01, and the date of approval was October 15, 2024).
+TABLE1 caption: Sociodemographic characteristics of the study participants (n = 277).
+ROW	Variable	Categories	N (%)
+ROW	Nationality	Saudi	255 (92.1)
+ROW	Non‐Saudi	22 (7.9)
+ROW	
+ROW	Age (in years)	18–25	157 (56.7)
+ROW	26–35	57 (20.6)
+ROW	36–45	46 (16.6)
+ROW	46 or more	17 (6.1)
+ROW	
+ROW	Marital status	Single	180 (65)
+ROW	Married	87 (31.4)
+ROW	Divorced	10 (3.6)
+ROW	
+ROW	Highest educational level	Primary	2 (0.7)
+ROW	Intermediate	3 (1.1)
+ROW	Secondary	44 (15.9)
+ROW	University	203 (73.3)
+ROW	Postgraduate	25 (9)
+ROW	
+ROW	Occupation	Housewife	23 (8.3)
+ROW	Working	147 (53.1)
+ROW	Not working	107 (38.6)
+ROW	
+ROW	Smoking	Yes	14 (5.1)
+ROW	No	261 (94.2)
+ROW	Ex smoker	2 (0.7)
+ROW	
+ROW	Family history of breast cancer	Yes	40 (14.4)
+ROW	No	219 (79.1)
+ROW	Do not know	18 (6.5)
+REF 3 | 3 Łukasiewicz S. , Czeczelewski M. , Forma A. , Baj J. , Sitarz R. , and Stanisławek A. , Breast Cancer-Epidemiology, Risk Factors, Classification, Prognostic Markers, and Current Treatment Strategies-An Updated Review, Cancers (Basel). (2021) 13, no. 17, 10.3390/cancers13174287, 34503097.PMC8428369
+REF 4 | 4 Lim Y. X. , Lim Z. L. , Ho P. J. , and Li J. , Breast Cancer in Asia: Incidence, Mortality, Early Detection, Mammography Programs, and Risk-Based Screening Initiatives, Cancers (Basel). (2022) 14, no. 17, 10.3390/cancers14174218, 36077752.PMC945499836077752
+REF 7 | 7 Alotaibi R. M. , Rezk H. R. , Juliana C. I. , and Guure C. , Breast Cancer Mortality in Saudi Arabia: Modelling Observed and Unobserved Factors, PLoS One. (2018) 13, no. 10, e0206148, 10.1371/journal.pone.0206148, 2-s2.0-85055154843.30347002 PMC6197663
