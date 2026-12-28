@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "statement": "把位置和速度的点积记为 D，只反转第二个速度分量后，点积变成 D−2YV。两向量的第二分量一起反转会保留 D。",
+  "source": {
+    "url": "https://arxiv.org/pdf/1611.03495v3",
+    "version": "v3",
+    "locator": "第 7 页表 B.1 最后一列。本文对表值引入符号对照。"
+  },
+  "assumptions": [
+    "两个三维向量用共同的正交基，位置单位为 pc，速度单位为 km/s。"
+  ],
+  "falsifier": "若只变更 V 后的新点积不同于逐项重算的 XU−YV+ZW，结论即被推翻。",
+  "limitations": [
+    "只检验点积的代数变换，不能据此确定任何原程序用了哪一种坐标。"
+  ],
+  "method": {
+    "name": "反转一个速度分量后的点积",
+    "description": "从原点积 D 减去两倍的 YV，以 pc km/s 输出。",
+    "variables": {
+      "d": {
+        "type": "rational",
+        "unit": "pc km/s",
+        "description": "原点积 D"
+      },
+      "y": {
+        "type": "rational",
+        "unit": "pc",
+        "description": "第二个位置分量 Y"
+      },
+      "v": {
+        "type": "rational",
+        "unit": "km/s",
+        "description": "第二个速度分量 V"
+      }
+    },
+    "domain": "True",
+    "expression": "d-2*y*v",
+    "output": {
+      "type": "rational",
+      "unit": "pc km/s"
+    }
+  },
+  "cases": [
+    {
+      "name": "Table B.1",
+      "kind": "positive",
+      "inputs": {
+        "d": "1529/100000000",
+        "y": "-198/100000",
+        "v": "173/1000"
+      },
+      "expected": "70037/100000000"
+    },
+    {
+      "name": "involution",
+      "kind": "example",
+      "inputs": {
+        "d": "70037/100000000",
+        "y": "-198/100000",
+        "v": "-173/1000"
+      },
+      "expected": "1529/100000000"
+    },
+    {
+      "name": "joint reflection",
+      "kind": "example",
+      "inputs": {
+        "d": "1529/100000000",
+        "y": "198/100000",
+        "v": "-173/1000"
+      },
+      "expected": "70037/100000000"
+    },
+    {
+      "name": "parallel part",
+      "kind": "negative",
+      "inputs": {
+        "d": 1,
+        "y": 1,
+        "v": 1
+      },
+      "expected": -1
+    },
+    {
+      "name": "balanced",
+      "kind": "example",
+      "inputs": {
+        "d": 6,
+        "y": "3/2",
+        "v": 2
+      },
+      "expected": 0
+    },
+    {
+      "name": "opposite",
+      "kind": "example",
+      "inputs": {
+        "d": -2,
+        "y": 2,
+        "v": -3
+      },
+      "expected": 10
+    }
+  ],
+  "mutations": [
+    {
+      "name": "符号不变",
+      "expression": "d"
+    },
+    {
+      "name": "漏去一项",
+      "expression": "d-y*v"
+    },
+    {
+      "name": "反转其余两项",
+      "expression": "2*y*v-d"
+    }
+  ]
+}
