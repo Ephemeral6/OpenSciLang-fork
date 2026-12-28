@@ -1,0 +1,20 @@
+== C1: exact j/f with Nu=10, f=2 ==
+Re=1000 Pr=1: j=1/100  j/f via (7)/f=1/200  via (9)=1/200  equal=True
+Re=1000 Pr=8: j=1/200  j/f via (7)/f=1/400  via (9)=1/400  equal=True
+Re=1000 Pr=27/1000: j=1/30  j/f via (7)/f=1/60  via (9)=1/60  equal=True
+Re=4000 Pr=1: j=1/400  j/f via (7)/f=1/800  via (9)=1/800  equal=True
+Re=4000 Pr=8: j=1/800  j/f via (7)/f=1/1600  via (9)=1/1600  equal=True
+Re=4000 Pr=27/1000: j=1/120  j/f via (7)/f=1/240  via (9)=1/240  equal=True
+negative control: Pr=2 has rational cube root? None
+== C1b: symbolic identity (9) == (7)/(8) ==
+simplify((7)/(8) - (9)) = 0
+== C2: units of eq (6) with h_V from eq (2) ==
+h_V units: watt/(kelvin*meter**3)
+Nu = h_V d_h / lambda units: 1/meter
+control Nu = h d_h / lambda units: 1
+alt Nu = h_V d_h^2 / lambda units: 1
+== C3: percentages from sec. 3.2 / Conclusions / Fig. 3 ==
+heat: EKCHE lower than KCHE by 4.6030 %  (paper: 4.61 %)  rounding range of inputs (2 dp): (4.5961, 4.61)
+dP: EKCHE lower than KCHE by 47.6898 %  (paper: 47.7 %)  rounding range (1 dp): (47.6718, 47.7077)
+dP: EKCHE lower than BCCHE (Fig.3b 176.8 %) by 19.8338 %  (paper: 19.84 % abstract, 19.8 % text)  range: (19.8013, 19.8664)
+control: EKCHE vs BCCHE heat 'lower by' -2.1716 % (negative = EKCHE higher)
