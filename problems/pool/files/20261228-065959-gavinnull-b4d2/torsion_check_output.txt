@@ -1,0 +1,29 @@
+Navier residual coefficient: -r*(pi**2*G - L**2*omega**2*rho)*cos(pi*z/L)/L**2
+omega solution: [pi*sqrt(G)/(L*sqrt(rho))]
+sigma_r_theta (any r): 0
+sigma_z_theta at z=0, z=L: 0 0
+
+Control vs Table 2 (exact torsional, Hz):
+  E=25.0 GPa nu=0.1: mine=3626.617832  paper=3626.66  rel diff=-1.16e-5
+  E=25.0 GPa nu=0.15: mine=3546.902211  paper=3546.943  rel diff=-1.15e-5
+  E=25.0 GPa nu=0.2: mine=3472.222222  paper=3472.262  rel diff=-1.15e-5
+  E=10.0 GPa nu=0.2: mine=2196.026153  paper=2195.749  rel diff=0.000126
+  E=20.0 GPa nu=0.2: mine=3105.649969  paper=3105.793  rel diff=-4.61e-5
+  E=30.0 GPa nu=0.2: mine=3803.628872  paper=3803.585  rel diff=1.15e-5
+
+Counterexample (L=0.3 m, nu=0.3, any diameter):
+  rod A: E=70 GPa, rho=2700 -> f = 5262.94963017412 Hz
+  rod B: rho=7800 -> E = 202.222222222222 GPa, f = 5262.94963017412 Hz
+  |fA-fB|/fA = 0.0 ; E_B/E_A = 2.88888888888889 = rho_B/rho_A = 2.88888888888889
+  rod C: rho=2700, nu=0.2 -> E = 64.6153846153846 GPa, f = 5262.94963017412 Hz
+
+Negative control: E=80 GPa, rho=2700 -> f = 5626.32981713148 Hz (differs from rod A)
+
+Record pair (L=1 m, nu=1/4):
+  rho=2500: G=10 GPa, f^2=1000000, E from Eq.(10)=25 GPa
+  rho=5000: G=20 GPa, f^2=1000000, E from Eq.(10)=50 GPa
+Table 7/8 rods, Method 1 E via Eq.(10) from printed inputs (GPa):
+  Aluminum: 75.0968495421  reported 75.12  rel diff -3.082e-04
+  Steel: 219.0787518604  reported 219.10  rel diff -9.698e-05
+  Concrete: 35.3797574404  reported 35.38  rel diff -6.856e-06
+Integer bound: max num = 15200000000000000000 < 2^64 = 18446744073709551616 : True ; max den = 64000000
