@@ -1,0 +1,383 @@
+Python 3.11.9
+ma15031002         T1  all                    thickness_mm    mean n=5 reported 11.05    recomputed 10.8540  range [10.8490, 10.8590]  -> MISMATCH
+ma15031002         T1  all                    width_mm        mean n=5 reported 16.32    recomputed 16.3620  range [16.3570, 16.3670]  -> MISMATCH
+ma15031002         T1  all                    failure_load_N  mean n=5 reported 1228.79  recomputed 1308.6080  range [1308.6030, 1308.6130]  -> MISMATCH
+buildings13051117  T5  traditional_Specimen1  frequency_Hz    mean n=7 reported 162.4    recomputed 162.3571  range [162.3071, 162.4071]  -> MATCH
+buildings13051117  T5  traditional_Specimen1  frequency_Hz    sd   n=7 reported 0.55     sample 0.5533 [0.5080, 0.5992] population 0.5123 [0.4703, 0.5548] -> UNDECIDABLE (sample and population SD both fit)
+                                                                                 printed values taken as exact: sample SD rounds to 0.55, population SD rounds to 0.51
+buildings13051117  T5  traditional_Specimen2  frequency_Hz    mean n=7 reported 92.7     recomputed 92.7429  range [92.6929, 92.7929]  -> MATCH
+buildings13051117  T5  traditional_Specimen2  frequency_Hz    sd   n=7 reported 0.51     sample 0.5127 [0.4670, 0.5598] population 0.4747 [0.4324, 0.5182] -> UNDECIDABLE (sample and population SD both fit)
+                                                                                 printed values taken as exact: sample SD rounds to 0.51, population SD rounds to 0.47
+buildings13051117  T5  proposed_Specimen1     frequency_Hz    mean n=7 reported 162.1    recomputed 162.0857  range [162.0357, 162.1357]  -> MATCH
+buildings13051117  T5  proposed_Specimen1     frequency_Hz    sd   n=7 reported 0.76     sample 0.7647 [0.7185, 0.8118] population 0.7080 [0.6652, 0.7516] -> MATCH (sample SD, n-1)
+                                                                                 printed values taken as exact: sample SD rounds to 0.76, population SD rounds to 0.71
+buildings13051117  T5  difference_Specimen1   difference_pct  mean n=7 reported 0.36     recomputed 0.3600  range [0.3550, 0.3650]  -> MATCH
+buildings13051117  T5  proposed_Specimen2     frequency_Hz    mean n=7 reported 92.1     recomputed 92.0857  range [92.0357, 92.1357]  -> MATCH
+buildings13051117  T5  proposed_Specimen2     frequency_Hz    sd   n=7 reported 0.50     sample 0.4981 [0.4573, 0.5407] population 0.4611 [0.4234, 0.5006] -> UNDECIDABLE (sample and population SD both fit)
+                                                                                 printed values taken as exact: sample SD rounds to 0.50, population SD rounds to 0.46
+buildings13051117  T5  difference_Specimen2   difference_pct  mean n=7 reported 0.88     recomputed 0.7671  range [0.7621, 0.7721]  -> MISMATCH
+app152111347       T5  RS                     Pcr_kN          mean n=3 reported 30.8     recomputed 32.1000  range [32.0500, 32.1500]  -> MISMATCH
+app152111347       T5  RS                     dcr_mm          mean n=3 reported 0.7      recomputed 0.8000  range [0.7500, 0.8500]  -> MATCH
+app152111347       T5  RS                     Py_kN           mean n=3 reported 99.9     recomputed 100.0667  range [100.0167, 100.1167]  -> MISMATCH
+app152111347       T5  RS                     dy_mm           mean n=3 reported 4.1      recomputed 4.0667  range [4.0167, 4.1167]  -> MATCH
+app152111347       T5  RS                     Pu_kN           mean n=3 reported 132.9    recomputed 132.5667  range [132.5167, 132.6167]  -> MISMATCH
+app152111347       T5  RS                     du_mm           mean n=3 reported 13.8     recomputed 12.8667  range [12.8167, 12.9167]  -> MISMATCH
+app152111347       T5  RS                     K1_kN_per_mm    mean n=3 reported 41.8     recomputed 41.2000  range [41.1500, 41.2500]  -> MISMATCH
+app152111347       T5  RS                     K2_kN_per_mm    mean n=3 reported 20.6     recomputed 20.6667  range [20.6167, 20.7167]  -> MATCH
+app152111347       T5  RS                     K3_kN_per_mm    mean n=3 reported 3.5      recomputed 3.8333  range [3.7833, 3.8833]  -> MISMATCH
+app152111347       T5  S-1                    Pcr_kN          mean n=3 reported 35.7     recomputed 37.2667  range [37.2167, 37.3167]  -> MISMATCH
+app152111347       T5  S-1                    dcr_mm          mean n=3 reported 0.8      recomputed 0.8333  range [0.7833, 0.8833]  -> MATCH
+app152111347       T5  S-1                    Py_kN           mean n=3 reported 116.8    recomputed 118.1000  range [118.0500, 118.1500]  -> MISMATCH
+app152111347       T5  S-1                    dy_mm           mean n=3 reported 3.9      recomputed 3.8667  range [3.8167, 3.9167]  -> MATCH
+app152111347       T5  S-1                    Pu_kN           mean n=3 reported 141.9    recomputed 141.9667  range [141.9167, 142.0167]  -> MATCH
+app152111347       T5  S-1                    du_mm           mean n=3 reported 11.2     recomputed 15.2667  range [15.2167, 15.3167]  -> MISMATCH
+app152111347       T5  S-1                    Pr_kN           mean n=3 reported 133.0    recomputed 134.1667  range [134.1167, 134.2167]  -> MISMATCH
+app152111347       T5  S-1                    dr_mm           mean n=3 reported 7.0      recomputed 7.0333  range [6.9833, 7.0833]  -> MATCH
+app152111347       T5  S-1                    K1_kN_per_mm    mean n=3 reported 44.1     recomputed 43.7000  range [43.6500, 43.7500]  -> MISMATCH
+app152111347       T5  S-1                    K2_kN_per_mm    mean n=3 reported 26.5     recomputed 26.7667  range [26.7167, 26.8167]  -> MISMATCH
+app152111347       T5  S-1                    K3_kN_per_mm    mean n=3 reported 5.5      recomputed 5.3000  range [5.2500, 5.3500]  -> MISMATCH
+app152111347       T5  S-2                    Pcr_kN          mean n=3 reported 39.2     recomputed 39.1667  range [39.1167, 39.2167]  -> MATCH
+app152111347       T5  S-2                    dcr_mm          mean n=3 reported 0.9      recomputed 0.8667  range [0.8167, 0.9167]  -> MATCH
+app152111347       T5  S-2                    Py_kN           mean n=3 reported 127.7    recomputed 127.3333  range [127.2833, 127.3833]  -> MISMATCH
+app152111347       T5  S-2                    dy_mm           mean n=3 reported 3.9      recomputed 3.9333  range [3.8833, 3.9833]  -> MATCH
+app152111347       T5  S-2                    Pu_kN           mean n=3 reported 155.2    recomputed 150.5000  range [150.4500, 150.5500]  -> MISMATCH
+app152111347       T5  S-2                    du_mm           mean n=3 reported 8.5      recomputed 13.9667  range [13.9167, 14.0167]  -> MISMATCH
+app152111347       T5  S-2                    Pr_kN           mean n=3 reported 155.2    recomputed 148.4333  range [148.3833, 148.4833]  -> MISMATCH
+app152111347       T5  S-2                    dr_mm           mean n=3 reported 8.5      recomputed 7.6667  range [7.6167, 7.7167]  -> MISMATCH
+app152111347       T5  S-2                    K1_kN_per_mm    mean n=3 reported 45.2     recomputed 45.7333  range [45.6833, 45.7833]  -> MISMATCH
+app152111347       T5  S-2                    K2_kN_per_mm    mean n=3 reported 28.8     recomputed 28.5333  range [28.4833, 28.5833]  -> MISMATCH
+app152111347       T5  S-2                    K3_kN_per_mm    mean n=3 reported 6.1      recomputed 5.4000  range [5.3500, 5.4500]  -> MISMATCH
+app152111347       T5  S-3                    Pcr_kN          mean n=3 reported 40.0     recomputed 39.8333  range [39.7833, 39.8833]  -> MISMATCH
+app152111347       T5  S-3                    dcr_mm          mean n=3 reported 0.9      recomputed 0.8667  range [0.8167, 0.9167]  -> MATCH
+app152111347       T5  S-3                    Py_kN           mean n=3 reported 136.9    recomputed 136.3000  range [136.2500, 136.3500]  -> MISMATCH
+app152111347       T5  S-3                    dy_mm           mean n=3 reported 4.0      recomputed 4.0000  range [3.9500, 4.0500]  -> MATCH
+app152111347       T5  S-3                    Pu_kN           mean n=3 reported 167.8    recomputed 164.4333  range [164.3833, 164.4833]  -> MISMATCH
+app152111347       T5  S-3                    du_mm           mean n=3 reported 8.8      recomputed 8.0667  range [8.0167, 8.1167]  -> MISMATCH
+app152111347       T5  S-3                    Pr_kN           mean n=3 reported 166.7    recomputed 163.7000  range [163.6500, 163.7500]  -> MISMATCH
+app152111347       T5  S-3                    dr_mm           mean n=3 reported 8.1      recomputed 7.5667  range [7.5167, 7.6167]  -> MISMATCH
+app152111347       T5  S-3                    K1_kN_per_mm    mean n=3 reported 45.8     recomputed 46.7333  range [46.6833, 46.7833]  -> MISMATCH
+app152111347       T5  S-3                    K2_kN_per_mm    mean n=3 reported 30.8     recomputed 30.9333  range [30.8833, 30.9833]  -> MISMATCH
+app152111347       T5  S-3                    K3_kN_per_mm    mean n=3 reported 7.3      recomputed 7.7333  range [7.6833, 7.7833]  -> MISMATCH
+s22093425          S4  3M                     adhesive_mm     mean n=4 reported 0.056    recomputed 0.0560  range [0.0555, 0.0565]  -> MATCH
+s22093425          S6  Loctite401             adhesive_mm     mean n=9 reported 0.0302   recomputed 0.0302  range [0.0299, 0.0304]  -> MATCH
+
+Tally per paper:
+   ma15031002 {'MISMATCH': 3}
+   buildings13051117 {'MATCH': 6, 'UNDECIDABLE': 3, 'MISMATCH': 1}
+   app152111347 {'MISMATCH': 30, 'MATCH': 12}
+   s22093425 {'MATCH': 2}
+
+Specimen-subset test per group (app152111347 T5): loose = +-0.5 digit rule, strict = round-half-up of printed values
+   RS   subset RS-1,RS-2,RS-3           loose  3/9  strict  1/9
+   RS   subset RS-1,RS-2                loose  9/9  strict  6/9
+   RS   subset RS-1,RS-3                loose  1/9  strict  0/9
+   RS   subset RS-2,RS-3                loose  2/9  strict  0/9
+   RS   subset RS-1                     loose  1/9  strict  1/9
+   RS   subset RS-2                     loose  1/9  strict  0/9
+   RS   subset RS-3                     loose  1/9  strict  0/9
+   S-1  subset S-1-1,S-1-2,S-1-3        loose  4/11  strict  3/11
+   S-1  subset S-1-1,S-1-2              loose 10/11  strict  9/11
+   S-1  subset S-1-1,S-1-3              loose  3/11  strict  2/11
+   S-1  subset S-1-2,S-1-3              loose  2/11  strict  1/11
+   S-1  subset S-1-1                    loose  3/11  strict  1/11
+   S-1  subset S-1-2                    loose  3/11  strict  3/11
+   S-1  subset S-1-3                    loose  3/11  strict  1/11
+   S-2  subset S-2-1,S-2-2,S-2-3        loose  3/11  strict  3/11
+   S-2  subset S-2-1,S-2-2              loose  2/11  strict  2/11
+   S-2  subset S-2-1,S-2-3              loose  2/11  strict  1/11
+   S-2  subset S-2-2,S-2-3              loose 11/11  strict 10/11
+   S-2  subset S-2-1                    loose  3/11  strict  2/11
+   S-2  subset S-2-2                    loose  4/11  strict  3/11
+   S-2  subset S-2-3                    loose  3/11  strict  1/11
+   S-3  subset S-3-1,S-3-2,S-3-3        loose  2/11  strict  2/11
+   S-3  subset S-3-1,S-3-2              loose  3/11  strict  1/11
+   S-3  subset S-3-1,S-3-3              loose  2/11  strict  1/11
+   S-3  subset S-3-2,S-3-3              loose 11/11  strict  5/11
+   S-3  subset S-3-1                    loose  2/11  strict  0/11
+   S-3  subset S-3-2                    loose  2/11  strict  2/11
+   S-3  subset S-3-3                    loose  4/11  strict  2/11
+
+app152111347 text percentages (increase over RS), printed averages vs 3-specimen means:
+   Pcr_kN  printed averages: 15.9%, 27.3%, 29.9%   3-specimen means: 16.1%, 22.0%, 24.1%
+   Py_kN   printed averages: 16.9%, 27.8%, 37.0%   3-specimen means: 18.0%, 27.2%, 36.2%
+   Pu_kN   printed averages: 6.8%, 16.8%, 26.3%   3-specimen means: 7.1%, 13.5%, 24.0%
+
+Explanations tried for mean mismatches:
+   ('ma15031002', 'T1', 'all', 'thickness_mm') reported 11.05
+       consistent subsets                 [('S1', 'S2', 'S3', 'S4'), ('S1', 'S2', 'S3'), ('S1', 'S2', 'S4'), ('S1', 'S3', 'S4'), ('S2', 'S3', 'S4'), ('S1', 'S2'), ('S1', 'S3'), ('S1', 'S4'), ('S2', 'S3'), ('S2', 'S4'), ('S3', 'S4'), ('S1',), ('S2',), ('S3',), ('S4',)]
+       median                             11.05
+       truncation instead of rounding     False
+       sum/(n-1)                          13.57
+       one-digit typo in an input         ['S1:11.05->12.05', 'S2:11.06->12.06', 'S3:11.04->12.04', 'S4:11.06->12.06', 'S5:10.06->11.06']
+       one-digit typo in reported value   []
+   ('ma15031002', 'T1', 'all', 'width_mm') reported 16.32
+       consistent subsets                 [('S2', 'S3', 'S5'), ('S2', 'S3'), ('S2', 'S4'), ('S2', 'S5')]
+       median                             16.37
+       truncation instead of rounding     False
+       sum/(n-1)                          20.45
+       one-digit typo in an input         ['S1:16.43->16.23', 'S2:16.27->16.07', 'S3:16.35->16.15', 'S4:16.39->16.19', 'S5:16.37->16.17']
+       one-digit typo in reported value   ['16.36', '16.37']
+   ('ma15031002', 'T1', 'all', 'failure_load_N') reported 1228.79
+       consistent subsets                 []
+       median                             1209.40
+       truncation instead of rounding     False
+       sum/(n-1)                          1635.76
+       one-digit typo in an input         []
+       one-digit typo in reported value   []
+   ('buildings13051117', 'T5', 'difference_Specimen2', 'difference_pct') reported 0.88
+       consistent subsets                 [('run1', 'run3', 'run4', 'run5', 'run6', 'run7'), ('run1', 'run3', 'run4', 'run5', 'run7'), ('run2', 'run3', 'run4', 'run6', 'run7'), ('run1', 'run3', 'run5', 'run6'), ('run2', 'run3', 'run4', 'run7')]
+       median                             0.75
+       truncation instead of rounding     False
+       sum/(n-1)                          0.90
+       one-digit typo in an input         ['run2:0.11->0.91']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'RS', 'Pcr_kN') reported 30.8
+       consistent subsets                 [('RS-1', 'RS-2')]
+       median                             31.7
+       truncation instead of rounding     False
+       sum/(n-1)                          48.2
+       one-digit typo in an input         ['RS-1:29.9->25.9', 'RS-3:34.7->30.7']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'RS', 'Py_kN') reported 99.9
+       consistent subsets                 [('RS-1', 'RS-2')]
+       median                             100.5
+       truncation instead of rounding     False
+       sum/(n-1)                          150.1
+       one-digit typo in an input         ['RS-1:98.7->98.0', 'RS-1:98.7->98.1', 'RS-1:98.7->98.2', 'RS-1:98.7->98.3', 'RS-1:98.7->98.4', 'RS-1:98.7->98.5', 'RS-3:100.5->100.0', 'RS-3:100.5->100.1', 'RS-3:100.5->100.2', 'RS-3:100.5->100.3']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'RS', 'Pu_kN') reported 132.9
+       consistent subsets                 [('RS-1', 'RS-2'), ('RS-2', 'RS-3')]
+       median                             131.8
+       truncation instead of rounding     False
+       sum/(n-1)                          198.9
+       one-digit typo in an input         ['RS-1:131.7->132.7', 'RS-2:134.2->134.9', 'RS-2:134.2->135.2', 'RS-3:131.8->132.8']
+       one-digit typo in reported value   ['132.5', '132.6']
+   ('app152111347', 'T5', 'RS', 'du_mm') reported 13.8
+       consistent subsets                 [('RS-1', 'RS-2')]
+       median                             12.0
+       truncation instead of rounding     False
+       sum/(n-1)                          19.3
+       one-digit typo in an input         ['RS-1:12.0->15.0', 'RS-2:15.7->18.7', 'RS-3:10.9->13.9']
+       one-digit typo in reported value   ['12.8']
+   ('app152111347', 'T5', 'RS', 'K1_kN_per_mm') reported 41.8
+       consistent subsets                 [('RS-1', 'RS-2')]
+       median                             41.5
+       truncation instead of rounding     False
+       sum/(n-1)                          61.8
+       one-digit typo in an input         ['RS-1:41.5->43.5', 'RS-2:42.0->44.0', 'RS-3:40.1->42.1']
+       one-digit typo in reported value   ['41.1', '41.2', '41.3']
+   ('app152111347', 'T5', 'RS', 'K3_kN_per_mm') reported 3.5
+       consistent subsets                 [('RS-1', 'RS-2')]
+       median                             4.1
+       truncation instead of rounding     False
+       sum/(n-1)                          5.8
+       one-digit typo in an input         ['RS-1:4.1->3.1', 'RS-2:2.9->1.9', 'RS-2:2.9->2.0', 'RS-2:2.9->2.1', 'RS-2:2.9->2.2', 'RS-3:4.5->3.5']
+       one-digit typo in reported value   ['3.8', '3.9']
+   ('app152111347', 'T5', 'S-1', 'Pcr_kN') reported 35.7
+       consistent subsets                 [('S-1-1', 'S-1-2')]
+       median                             35.9
+       truncation instead of rounding     False
+       sum/(n-1)                          55.9
+       one-digit typo in an input         ['S-1-1:35.9->30.9', 'S-1-2:35.5->30.5']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-1', 'Py_kN') reported 116.8
+       consistent subsets                 [('S-1-1', 'S-1-2')]
+       median                             118.6
+       truncation instead of rounding     False
+       sum/(n-1)                          177.2
+       one-digit typo in an input         ['S-1-1:115.1->111.1', 'S-1-2:118.6->114.6']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-1', 'du_mm') reported 11.2
+       consistent subsets                 [('S-1-1', 'S-1-2')]
+       median                             13.4
+       truncation instead of rounding     False
+       sum/(n-1)                          22.9
+       one-digit typo in an input         []
+       one-digit typo in reported value   ['15.2']
+   ('app152111347', 'T5', 'S-1', 'Pr_kN') reported 133.0
+       consistent subsets                 [('S-1-1', 'S-1-2')]
+       median                             136.5
+       truncation instead of rounding     False
+       sum/(n-1)                          201.3
+       one-digit typo in an input         []
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-1', 'K1_kN_per_mm') reported 44.1
+       consistent subsets                 [('S-1-1', 'S-1-2'), ('S-1-1',), ('S-1-2',)]
+       median                             44.0
+       truncation instead of rounding     False
+       sum/(n-1)                          65.6
+       one-digit typo in an input         ['S-1-1:44.0->44.9', 'S-1-1:44.0->45.0', 'S-1-2:44.1->45.1', 'S-1-3:43.0->43.9', 'S-1-3:43.0->44.0']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-1', 'K2_kN_per_mm') reported 26.5
+       consistent subsets                 [('S-1-1', 'S-1-2')]
+       median                             26.8
+       truncation instead of rounding     False
+       sum/(n-1)                          40.2
+       one-digit typo in an input         ['S-1-1:26.1->25.1', 'S-1-2:26.8->25.8', 'S-1-2:26.8->26.0', 'S-1-2:26.8->26.1', 'S-1-2:26.8->26.2', 'S-1-2:26.8->26.3', 'S-1-3:27.4->26.4']
+       one-digit typo in reported value   ['26.7', '26.8']
+   ('app152111347', 'T5', 'S-1', 'K3_kN_per_mm') reported 5.5
+       consistent subsets                 [('S-1-1', 'S-1-2'), ('S-1-1', 'S-1-3')]
+       median                             5.0
+       truncation instead of rounding     False
+       sum/(n-1)                          8.0
+       one-digit typo in an input         ['S-1-1:6.0->6.3', 'S-1-1:6.0->6.4', 'S-1-1:6.0->6.5', 'S-1-1:6.0->6.6', 'S-1-1:6.0->6.7', 'S-1-1:6.0->6.8', 'S-1-1:6.0->6.9', 'S-1-3:5.0->5.3', 'S-1-3:5.0->5.4', 'S-1-3:5.0->5.5', 'S-1-3:5.0->5.6', 'S-1-3:5.0->5.7', 'S-1-3:5.0->5.8', 'S-1-3:5.0->5.9']
+       one-digit typo in reported value   ['5.2', '5.3', '5.4']
+   ('app152111347', 'T5', 'S-2', 'Py_kN') reported 127.7
+       consistent subsets                 [('S-2-2', 'S-2-3')]
+       median                             127.5
+       truncation instead of rounding     False
+       sum/(n-1)                          191.0
+       one-digit typo in an input         ['S-2-1:126.6->127.6', 'S-2-2:127.9->128.9', 'S-2-3:127.5->128.5']
+       one-digit typo in reported value   ['127.3', '127.4']
+   ('app152111347', 'T5', 'S-2', 'Pu_kN') reported 155.2
+       consistent subsets                 [('S-2-2', 'S-2-3')]
+       median                             154.7
+       truncation instead of rounding     False
+       sum/(n-1)                          225.8
+       one-digit typo in an input         []
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-2', 'du_mm') reported 8.5
+       consistent subsets                 [('S-2-2', 'S-2-3'), ('S-2-2',), ('S-2-3',)]
+       median                             8.5
+       truncation instead of rounding     False
+       sum/(n-1)                          21.0
+       one-digit typo in an input         []
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-2', 'Pr_kN') reported 155.2
+       consistent subsets                 [('S-2-2', 'S-2-3')]
+       median                             154.7
+       truncation instead of rounding     False
+       sum/(n-1)                          222.7
+       one-digit typo in an input         ['S-2-1:135.0->155.0', 'S-2-2:154.7->174.7', 'S-2-3:155.6->175.6']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-2', 'dr_mm') reported 8.5
+       consistent subsets                 [('S-2-2', 'S-2-3'), ('S-2-2',), ('S-2-3',)]
+       median                             8.4
+       truncation instead of rounding     False
+       sum/(n-1)                          11.5
+       one-digit typo in an input         []
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-2', 'K1_kN_per_mm') reported 45.2
+       consistent subsets                 [('S-2-2', 'S-2-3')]
+       median                             45.8
+       truncation instead of rounding     False
+       sum/(n-1)                          68.6
+       one-digit typo in an input         []
+       one-digit typo in reported value   ['45.7', '45.8']
+   ('app152111347', 'T5', 'S-2', 'K2_kN_per_mm') reported 28.8
+       consistent subsets                 [('S-2-2', 'S-2-3')]
+       median                             28.1
+       truncation instead of rounding     False
+       sum/(n-1)                          42.8
+       one-digit typo in an input         ['S-2-1:28.1->28.6', 'S-2-1:28.1->28.7', 'S-2-1:28.1->28.8', 'S-2-1:28.1->28.9', 'S-2-1:28.1->29.1', 'S-2-3:27.7->28.7']
+       one-digit typo in reported value   ['28.5', '28.6']
+   ('app152111347', 'T5', 'S-2', 'K3_kN_per_mm') reported 6.1
+       consistent subsets                 [('S-2-2', 'S-2-3')]
+       median                             5.7
+       truncation instead of rounding     False
+       sum/(n-1)                          8.1
+       one-digit typo in an input         ['S-2-1:4.0->6.0', 'S-2-2:5.7->7.7', 'S-2-3:6.5->8.5']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-3', 'Pcr_kN') reported 40.0
+       consistent subsets                 [('S-3-2', 'S-3-3'), ('S-3-3',)]
+       median                             39.8
+       truncation instead of rounding     False
+       sum/(n-1)                          59.8
+       one-digit typo in an input         ['S-3-1:39.6->39.8', 'S-3-1:39.6->39.9', 'S-3-3:40.1->40.3', 'S-3-3:40.1->40.4', 'S-3-3:40.1->40.5', 'S-3-3:40.1->40.6', 'S-3-3:40.1->40.7', 'S-3-3:40.1->40.8', 'S-3-3:40.1->40.9']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-3', 'Py_kN') reported 136.9
+       consistent subsets                 [('S-3-2', 'S-3-3')]
+       median                             135.0
+       truncation instead of rounding     False
+       sum/(n-1)                          204.5
+       one-digit typo in an input         ['S-3-1:135.0->137.0', 'S-3-3:134.8->136.8']
+       one-digit typo in reported value   ['136.2', '136.3', '136.4']
+   ('app152111347', 'T5', 'S-3', 'Pu_kN') reported 167.8
+       consistent subsets                 [('S-3-2', 'S-3-3')]
+       median                             161.9
+       truncation instead of rounding     False
+       sum/(n-1)                          246.7
+       one-digit typo in an input         ['S-3-1:157.6->167.6', 'S-3-2:173.8->183.8', 'S-3-3:161.9->171.9']
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-3', 'du_mm') reported 8.8
+       consistent subsets                 [('S-3-2', 'S-3-3')]
+       median                             7.6
+       truncation instead of rounding     False
+       sum/(n-1)                          12.1
+       one-digit typo in an input         ['S-3-1:6.5->8.5', 'S-3-2:10.1->12.1', 'S-3-3:7.6->9.6']
+       one-digit typo in reported value   ['8.0', '8.1']
+   ('app152111347', 'T5', 'S-3', 'Pr_kN') reported 166.7
+       consistent subsets                 [('S-3-2', 'S-3-3')]
+       median                             161.9
+       truncation instead of rounding     False
+       sum/(n-1)                          245.6
+       one-digit typo in an input         []
+       one-digit typo in reported value   ['163.7']
+   ('app152111347', 'T5', 'S-3', 'dr_mm') reported 8.1
+       consistent subsets                 [('S-3-2', 'S-3-3')]
+       median                             7.6
+       truncation instead of rounding     False
+       sum/(n-1)                          11.4
+       one-digit typo in an input         []
+       one-digit typo in reported value   []
+   ('app152111347', 'T5', 'S-3', 'K1_kN_per_mm') reported 45.8
+       consistent subsets                 [('S-3-2', 'S-3-3')]
+       median                             46.3
+       truncation instead of rounding     False
+       sum/(n-1)                          70.1
+       one-digit typo in an input         ['S-3-1:48.7->45.7', 'S-3-2:45.2->42.2', 'S-3-3:46.3->43.3']
+       one-digit typo in reported value   ['46.8']
+   ('app152111347', 'T5', 'S-3', 'K2_kN_per_mm') reported 30.8
+       consistent subsets                 [('S-3-1', 'S-3-2'), ('S-3-2', 'S-3-3')]
+       median                             31.1
+       truncation instead of rounding     True
+       sum/(n-1)                          46.4
+       one-digit typo in an input         ['S-3-1:31.1->31.0', 'S-3-2:30.3->30.0', 'S-3-2:30.3->30.1', 'S-3-2:30.3->30.2', 'S-3-3:31.4->31.0', 'S-3-3:31.4->31.1', 'S-3-3:31.4->31.2', 'S-3-3:31.4->31.3']
+       one-digit typo in reported value   ['30.9']
+   ('app152111347', 'T5', 'S-3', 'K3_kN_per_mm') reported 7.3
+       consistent subsets                 [('S-3-2', 'S-3-3'), ('S-3-2',), ('S-3-3',)]
+       median                             7.3
+       truncation instead of rounding     False
+       sum/(n-1)                          11.6
+       one-digit typo in an input         ['S-3-1:8.6->7.6', 'S-3-2:7.3->6.3', 'S-3-3:7.3->6.3']
+       one-digit typo in reported value   ['7.7', '7.8']
+
+Derived per-item values (not summary statistics; interval arithmetic on printed inputs):
+   buildings T5 Specimen1 run1: |162.8-161.8|/162.8 = 0.614% printed 0.61 -> MATCH
+   buildings T5 Specimen1 run2: |161.8-161.2|/161.8 = 0.371% printed 0.37 -> MATCH
+   buildings T5 Specimen1 run3: |162.6-161.4|/162.6 = 0.738% printed 0.74 -> MATCH
+   buildings T5 Specimen1 run4: |161.4-161.8|/161.4 = 0.248% printed 0.25 -> MATCH
+   buildings T5 Specimen1 run5: |162.4-162.6|/162.4 = 0.123% printed 0.12 -> MATCH
+   buildings T5 Specimen1 run6: |162.6-162.4|/162.6 = 0.123% printed 0.12 -> MATCH
+   buildings T5 Specimen1 run7: |162.9-163.4|/162.9 = 0.307% printed 0.31 -> MATCH
+   buildings T5 Specimen1: difference of the 7-run means = 0.167%; mean of signed differences = 0.167%
+   buildings T5 Specimen2 run1: |92.1-92.3|/92.1 = 0.217% printed 0.22 -> MATCH
+   buildings T5 Specimen2 run2: |93.2-93.1|/93.2 = 0.107% printed 0.11 -> MATCH
+   buildings T5 Specimen2 run3: |93.5-91.9|/93.5 = 1.711% printed 1.71 -> MATCH
+   buildings T5 Specimen2 run4: |92.2-91.8|/92.2 = 0.434% printed 0.43 -> MATCH
+   buildings T5 Specimen2 run5: |92.8-92.1|/92.8 = 0.754% printed 0.75 -> MATCH
+   buildings T5 Specimen2 run6: |92.5-91.7|/92.5 = 0.865% printed 0.86 -> MATCH
+   buildings T5 Specimen2 run7: |92.9-91.7|/92.9 = 1.292% printed 1.29 -> MATCH
+   buildings T5 Specimen2: difference of the 7-run means = 0.709%; mean of signed differences = 0.707%
+   sensors S4 1#: 0.262-0.102-0.104 = 0.056 printed 0.056 -> MATCH
+   sensors S4 2#: 0.259-0.099-0.103 = 0.057 printed 0.057 -> MATCH
+   sensors S4 3#: 0.262-0.102-0.105 = 0.055 printed 0.055 -> MATCH
+   sensors S4 4#: 0.264-0.103-0.105 = 0.056 printed 0.056 -> MATCH
+   sensors S6 21#: 1.003-0.7195-0.252 = 0.0315 printed 0.0315 -> MATCH
+   sensors S6 22#: 0.994-0.7195-0.244 = 0.0305 printed 0.0305 -> MATCH
+   sensors S6 23#: 0.998-0.7195-0.246 = 0.0325 printed 0.0325 -> MATCH
+   sensors S6 24#: 0.995-0.7195-0.249 = 0.0265 printed 0.0265 -> MATCH
+   sensors S6 25#: 1.000-0.7195-0.249 = 0.0315 printed 0.0315 -> MATCH
+   sensors S6 26#: 0.998-0.72-0.244 = 0.034 printed 0.034 -> MATCH
+   sensors S6 27#: 0.994-0.72-0.245 = 0.029 printed 0.029 -> MATCH
+   sensors S6 28#: 0.997-0.72-0.248 = 0.029 printed 0.029 -> MATCH
+   sensors S6 29#: 0.991-0.72-0.244 = 0.027 printed 0.027 -> MATCH
+   derived values checked: 27, mismatches: 0
+
+Controls:
+   constructed values ['27.95', '31.28', '31.95', '31.25', '25.67'] mean 29.62 sample SD 2.70 population SD 2.42
+   constructed mean        -> MATCH (expected MATCH)
+   constructed sample SD   -> MATCH (sample SD, n-1) (expected MATCH (sample SD, n-1))
+   constructed pop. SD     -> MATCH (population SD, n) (expected MATCH (population SD, n))
+   mean + 0.05 injected    -> MISMATCH (expected MISMATCH)
+   12 values of 10/11, SD reported 0.5 -> UNDECIDABLE (sample and population SD both fit) (expected UNDECIDABLE)
