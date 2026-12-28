@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "statement": "在牛顿椭圆轨道上，若偏心率为 e，偏近点角的余弦为 x，则真近点角的余弦为 (x−e)/(1−ex)。在同一半圈内可用它比较角度的大小。",
+  "source": {
+    "url": "https://arxiv.org/pdf/1611.03495v3",
+    "version": "v3",
+    "locator": "第 7 页图 C.1 的 e 和 E 两幅直方图。这里将 E 解释为偏近点角，余弦换算由本文推导。"
+  },
+  "assumptions": [
+    "0≤e<1，−1≤x≤1，圆轨道用指定参考方向的极限。",
+    "角度使用同一近星点与运动方向。"
+  ],
+  "falsifier": "若从椭圆焦点量到的极角余弦与这个值不同，则换算失效。",
+  "limitations": [
+    "余弦本身无法区分近星点前后。这个检查不验证图的标签、分箱或原文的抽样。"
+  ],
+  "method": {
+    "name": "从偏近点角换算真近点角的余弦",
+    "description": "以焦点为原点，将长轴方向上的无量纲坐标 x−e 除以无量纲半径 1−ex。",
+    "variables": {
+      "e": {
+        "type": "rational",
+        "unit": "1",
+        "description": "偏心率"
+      },
+      "x": {
+        "type": "rational",
+        "unit": "1",
+        "description": "偏近点角的余弦"
+      }
+    },
+    "domain": "e >= 0 and e < 1 and x >= -1 and x <= 1",
+    "expression": "(x-e)/(1-e*x)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "before quadrature",
+      "kind": "positive",
+      "inputs": {
+        "e": "1/3",
+        "x": "1/2"
+      },
+      "expected": "1/5"
+    },
+    {
+      "name": "after quadrature",
+      "kind": "negative",
+      "inputs": {
+        "e": "1/2",
+        "x": "-1/2"
+      },
+      "expected": "-4/5"
+    },
+    {
+      "name": "peri",
+      "kind": "example",
+      "inputs": {
+        "e": "1/2",
+        "x": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "apo",
+      "kind": "example",
+      "inputs": {
+        "e": "2/3",
+        "x": -1
+      },
+      "expected": -1
+    },
+    {
+      "name": "circle",
+      "kind": "example",
+      "inputs": {
+        "e": 0,
+        "x": "3/5"
+      },
+      "expected": "3/5"
+    },
+    {
+      "name": "interior",
+      "kind": "example",
+      "inputs": {
+        "e": "1/2",
+        "x": "1/4"
+      },
+      "expected": "-2/7"
+    },
+    {
+      "name": "parabolic",
+      "kind": "invalid",
+      "inputs": {
+        "e": 1,
+        "x": "1/2"
+      }
+    },
+    {
+      "name": "noncosine",
+      "kind": "invalid",
+      "inputs": {
+        "e": "1/3",
+        "x": "3/2"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏掉半径修正",
+      "expression": "x-e"
+    },
+    {
+      "name": "换角方向相反",
+      "expression": "(x+e)/(1+e*x)"
+    },
+    {
+      "name": "错用圆轨道",
+      "expression": "x"
+    }
+  ]
+}
