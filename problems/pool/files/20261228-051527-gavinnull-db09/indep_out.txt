@@ -1,0 +1,20 @@
+1. dx/dt = V**2*(v + w_xi)/(V**2 + v*w_xi) ; check vs Einstein: True
+   dy/dt = V**2*w_eta*sqrt(1 - v**2/V**2)/(V**2 + v*w_xi) ; check vs Einstein: True
+2. printed (cos denom) == derived: True
+   de.wikisource variant (sin denom) == derived: False
+   alpha = 0  derived U^2 = 1225/1369  sin-variant U^2 = 49/25
+   alpha = pi/3  derived U^2 = 817/961  sin-variant U^2 = 598861/267289 - 245100*sqrt(3)/267289
+   alpha = pi/2  derived U^2 = 481/625  sin-variant U^2 = 13/37
+3. perpendicular |U|^2 = 481/625  |U| = sqrt(481)/25 = 0.877268487978452
+4. G - E - abE simplifies to 0
+   (G-E)/E = a*b  (undefined when a+b=0); (G-E)/G = a*b/(a*b + 1)
+   a=1/2,b=-1/2: G = 0 E = 0
+   a=b=3/5: E = 15/17  G-E = 27/85  ab*E = 27/85
+5. kappa-lambda form (kl/V) matches: True
+   Saha printed form (kl/V^2) matches: False
+   V - U = V*kappa*lambda/(2*V**2 - V*kappa - V*lambda + kappa*lambda) (denominator = (V-kappa)(V-lambda) + V^2 > 0, so U < V)
+   (V+w)/(1+w/V) = V ; de.wikisource variant (V+w)/(1+w/v) = v*(V + w)/(v + w)
+6. (3/5 x) (+) (4/5 y) = [3/5, 16/25, 0]  |.|^2 = 481/625
+   (4/5 y) (+) (3/5 x) = [9/25, 4/5, 0]  |.|^2 = 481/625
+   cos(angle between) = 35/37  angle(deg) = 18.9246444161
+   Sec.5 formulas v=3/5, w_xi=0, w_eta=4/5: dx/dt = 3/5  dy/dt = 16/25
