@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (97)
+## 别人如何回应我的工作 (99)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) | 验证 (部分核验，已核内容一致) | [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 引用 | [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 引用 | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 引用 | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) | 验证 (部分核验，已核内容一致) | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) | 验证 (部分核验，已核内容一致) | [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) |
 
 ## 我帮到了谁 (161)
 

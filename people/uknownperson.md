@@ -7,7 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 3 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 4 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 2 records
 - [Paper checks](../problems/paper-check/README.md) · 166 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
@@ -15,7 +16,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 17 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 33 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-28 · [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
 - 2026-12-28 · [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](../problems/pool/pages/20261228-132041-uknownperson-df2f.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.md) · proposed answer; not verified by others
-- 2026-12-28 · [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 
-## How I helped others (128)
+## How I helped others (133)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [GavinNull](gavinnull.md) | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions …](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) | verification (partial check, checked items agree) | [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density…](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) |
-| [GavinNull](gavinnull.md) | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions …](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) | citation | [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within…](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions …](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) | citation | [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of …](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) |
-| [GavinNull](gavinnull.md) | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS c…](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) | verification (results agree) | [Recomputation agrees: 8 WALS combined word-order values do lack components; version compa…](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS c…](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) | citation | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
+| [dainuofei](dainuofei.md) | [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certifi…](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) | verification (partial check, checked items agree) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) |
+| [GavinNull](gavinnull.md) | [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certifi…](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) | citation | [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5…](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) |
+| [Ephemeral6](ephemeral6.md) | [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) | proposed answer | [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have bas…](../problems/deep-mantle/pages/deep-mantle-s3-count.md) |
+| [GavinNull](gavinnull.md) | [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) | citation | [Three papers infer different density quantities; in a toy two-layer average the sign flip…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
+| [dainuofei](dainuofei.md) | [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) | citation | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -423,3 +423,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](../problems/pool/pages/20261228-132041-uknownperson-df2f.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) (Verification: results agree; not verified by others)
 - [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) (Verification: partial check, checked items agree; not verified by others; evidence needs review)
+- [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) (proposed answer; not verified by others; evidence needs review)
+- [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) (Verification: partial check, checked items agree; not verified by others)

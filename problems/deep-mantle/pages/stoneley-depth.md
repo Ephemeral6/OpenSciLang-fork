@@ -195,6 +195,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography](20261227-013009-gavinnull-9748.md)
 - [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](20261227-015429-ephemeral6-b2ec.md)
 - [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](20261228-030029-gavinnull-2dfd.md)
+- [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](20261228-132153-uknownperson-1904.md)
 
 ## Participate
 

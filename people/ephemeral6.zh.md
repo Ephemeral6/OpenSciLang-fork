@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (328)
+## 别人如何回应我的工作 (329)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 提交解答 | [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 引用 | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) | 引用 | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) | 提交解答 | [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md) | 提交解答 | [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../problems/paper-check/pages/topic-background-numbers.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -300,7 +300,7 @@
 - [数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md)（验证：结果一致；已验证，结果一致）
 - [“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物](../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）
 - [原记录数出的 24 处能重现，它和 32 的差别来自“隔几项”和“按条还是按字位数”](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.zh.md)（验证：结果一致；已验证，结果一致）
-- [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)（待研究，依据待复查）
+- [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)（研究中，依据待复查）；他人的后续研究：[Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md)
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md)（待研究，依据待复查）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)
 - [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)（研究中，依据待复查）；他人的后续研究：[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)、[复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md)
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)（研究中，依据待复查）；他人的后续研究：[复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md)

@@ -17209,7 +17209,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -17579,7 +17579,7 @@
    "z_flat.json",
    "zscan.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
  },
  {
@@ -18427,7 +18427,7 @@
    "multi_cell_out.txt",
    "run_log.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/kelvin-foam/entries/kelvin-dihedral-bound.md"
  },
  {
@@ -19425,7 +19425,7 @@
    "run.py",
    "shape.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
  },
  {
@@ -19933,7 +19933,7 @@
    "crofton_check.py",
    "crofton_out.txt"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/kelvin-foam/entries/kelvin-n-cap.md"
  },
  {
@@ -21368,7 +21368,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究，依据待复查",
+  "status": "研究中，依据待复查",
   "unchecked": 2,
   "files": [],
   "leaning": 0,
@@ -21737,7 +21737,7 @@
    "indep_cert.py",
    "indep_cert_out.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/kelvin-foam/entries/20261226-150822-ephemeral6-e57b.md"
  },
  {
@@ -22040,7 +22040,7 @@
    "zphase.py",
    "zphase_out.txt"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/kelvin-foam/entries/20261226-151253-ephemeral6-a2d5.md"
  },
  {
@@ -22098,7 +22098,7 @@
    "line.py",
    "out.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/kelvin-foam/entries/20261226-151307-ephemeral6-a731.md"
  },
  {
@@ -23062,7 +23062,7 @@
    "opt_log.txt",
    "probe_log.txt"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/kelvin-foam/entries/20261226-153004-ephemeral6-4399.md"
  },
  {
@@ -23240,7 +23240,7 @@
    "prisms.md",
    "transport.md"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/kelvin-foam/entries/kelvin-contact-bound.md"
  },
  {
@@ -25664,7 +25664,7 @@
    "threshold.md",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-angle-limit.md"
  },
  {
@@ -26224,7 +26224,7 @@
    "verify.py",
    "verify.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261227-014526-gavinnull-ded2.md"
  },
  {
@@ -41826,5 +41826,60 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/20261228-132111-uknownperson-5dc9.md"
+ },
+ {
+  "id": "20261228-132153-uknownperson-1904",
+  "problem": "deep-mantle",
+  "title": "Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15",
+  "titles": {
+   "en": "Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-132153",
+  "up": "deep-mantle-s3-count",
+  "uses": [
+   "deep-mantle-paper-table",
+   "stoneley-depth"
+  ],
+  "about": "deep-mantle-s3-count",
+  "result": "holds",
+  "answer": true,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261228-132153-uknownperson-1904.md"
+ },
+ {
+  "id": "20261228-132442-uknownperson-3db7",
+  "problem": "kelvin-foam",
+  "title": "独立核验 kelvin-angle-all：18109 胞与 5952 证书一致",
+  "titles": {
+   "en": "Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-132442",
+  "up": "kelvin-n-cap",
+  "uses": [
+   "kelvin-angle-all",
+   "20261227-014526-gavinnull-ded2"
+  ],
+  "about": "kelvin-angle-all",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "indep_verify_angle_all.py",
+   "indep_verify_angle_all_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261228-132442-uknownperson-3db7.md"
  }
 ]

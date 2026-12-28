@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (97)
+## How others responded to my work (99)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certifi…](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) | verification (partial check, checked items agree) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) |
+| [UknownPerson](uknownperson.md) | [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) | citation | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
 | [UknownPerson](uknownperson.md) | [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept jo…](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) | citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial …](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.md) | citation | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | citation | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all ma…](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) | verification (partial check, checked items agree) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
-| [UknownPerson](uknownperson.md) | [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal…](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) | verification (partial check, checked items agree) | [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) |
 
 ## How I helped others (161)
 

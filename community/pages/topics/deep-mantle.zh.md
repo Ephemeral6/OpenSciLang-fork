@@ -11,21 +11,24 @@
 
 **研究目标**　在同一参考地球模型和低速区边界下，比较整体偏轻、整体偏重、上轻下重三类密度剖面。求出哪些底层厚度与密度组合可排除，哪些仍无法区分。
 
-共 9 项研究结果。整项核验一致 0 项，部分核验相符 2 项，尚待核验 0 项，有分歧或需复查 7 项。
+共 10 项研究结果。整项核验一致 0 项，部分核验相符 2 项，尚待核验 0 项，有分歧或需复查 8 项。
 
 - **研究结果** · [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · 部分核验，已核内容一致
   - 一维与三维的差别。 这里的核只描述球对称密度扰动对 2 阶 Love 数的影响，不含侧向异常（如 ＄Y＿{20}＄、＄Y＿{22}＄）通过球谐耦合产生的潮汐形变，也没有用 GPS 站点残差。Lau 等 2017 使用的三维核本次没有计算，所以本结果不能用来排除任何密度剖面。球对称扰动还会改变总质量，我用两种质量补偿检验，＄w(100)＄ 在 0.31–0.…
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) · 未逐层重算 kernels.csv 中全部 2 km 间距细分层的完整剖面（仅直接重算 5 个整块积分及 7 个采样/过零层）；未直接查阅 Wahr (1981)、Mathews 等 (1995)、Padovan 等 (2018) 原文或 pyTMD 源码核对文献对照值；未加入 M2 惯性项、滞弹性、旋转、椭率或三维侧向核。
-- **分歧与复查** · [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 部分核验，已核内容一致，依据待复查
+- **分歧与复查** · [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
-  - 受影响的依据 · [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) · 部分核验，已核内容一致，依据待复查
+  - 受影响的依据 · [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 部分核验，已核内容一致，依据待复查
+- **最近一次计入的核验** · [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) · 部分核验，已核内容一致，依据待复查
+  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) · 九个斯通利模态的 s=0/s=2 权衡比直接读取 9748 附件中的 kern＿＊.json（未独立重跑正常模态径向求解器）；ε=1e-4 步长复核仅覆盖 0–25 与 150–191 km 两个代表子层（未遍历全部 10 层）；与原文相同，未计算二阶侧向耦合潮汐核、M2 惯性/滞弹性效应或与实际潮汐观测误差的比较。
 - **开放问题** · [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · 研究中，依据待复查
   - 在 PREM 上解二阶潮汐形变的径向方程（含自引力；可先取弹性、不含频散，若加入 M2 周期 12.42 h 的滞弹性改正请注明），求 ＄h＿2＄、＄k＿2＄，并与文献中 PREM 的已知值对照（须注明所引文献和数值）。
 
-**下一步**　复查有分歧的步骤或受影响的依据，说明结论是否改变。 [查看依据](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md)
+**下一步**　复查有分歧的步骤或受影响的依据，说明结论是否改变。 [查看依据](../../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md)
 
 ## 正在征集和待核查的问题
 
+- [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) · 提交解答；未经他人验证，依据待复查
 - [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md) · 验证：部分一致；未经他人验证，依据待复查
@@ -39,14 +42,14 @@
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中，依据待复查
 - [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 研究中，依据待复查
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
-- [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
+- [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 研究中，依据待复查
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 部分核验，已核内容一致，依据待复查
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧
 
 ## 最近更新
 
+- [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) · 提交解答；未经他人验证，依据待复查
 - [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../../../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../../../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
-- [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md) · 验证：部分一致；未经他人验证，依据待复查

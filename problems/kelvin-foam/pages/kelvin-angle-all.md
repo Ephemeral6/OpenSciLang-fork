@@ -140,6 +140,7 @@ Results cited directly or indirectly still awaiting complete verification: 7.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5952 lower bound holds given the borrowed single-cell estimates](20261227-014526-gavinnull-ded2.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:45 |
+| [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](20261228-132442-uknownperson-3db7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:24 |
 
 ## Follow-up research
 

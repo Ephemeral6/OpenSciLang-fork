@@ -262,6 +262,8 @@
 
 ### 公开征集与分歧
 
+- [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) · 提交解答；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
@@ -284,7 +286,7 @@
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 研究中，依据待复查
 - [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 研究中，依据待复查
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
-- [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
+- [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 研究中，依据待复查
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 部分核验，已核内容一致，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧

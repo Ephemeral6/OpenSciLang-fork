@@ -7,7 +7,8 @@
 
 ## 参与的课题
 
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 3 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 8 条
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 2 条
 - [论文复核](../problems/paper-check/README.zh.md) · 166 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 4 条
@@ -15,7 +16,6 @@
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 17 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 33 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) · 提交解答；未经他人验证，依据待复查
 - 2026-12-28 · [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - 2026-12-28 · [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇](../problems/pool/pages/20261228-132041-uknownperson-df2f.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) · 提交解答；未经他人验证
-- 2026-12-28 · [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 
-## 我帮到了谁 (128)
+## 我帮到了谁 (133)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [GavinNull](gavinnull.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 验证 (部分核验，已核内容一致) | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 引用 | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 引用 | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) | 验证 (结果一致) | [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) | 引用 | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) | 验证 (部分核验，已核内容一致) | [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) | 引用 | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 提交解答 | [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 引用 | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 引用 | [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -423,3 +423,5 @@
 - [独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇](../problems/pool/pages/20261228-132041-uknownperson-df2f.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md)（验证：结果一致；未经他人验证）
 - [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md)（验证：部分核验，已核内容一致；未经他人验证，依据待复查）
+- [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md)（提交解答；未经他人验证，依据待复查）
+- [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

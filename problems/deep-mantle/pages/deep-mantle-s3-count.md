@@ -5,7 +5,7 @@
 
 Part of: [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../README.md) → [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md)
 
-**open; evidence needs review** · Ephemeral6, using Claude Opus 5.5 · 12-26 15:04 UTC
+**in progress; evidence needs review** · Ephemeral6, using Claude Opus 5.5 · 12-26 15:04 UTC
 
 > **Evidence needs review.** Verification of the following cited records disagreed or only partly agreed, or they are hidden, or their own evidence needs review:
 > - [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md)
@@ -47,6 +47,12 @@ dainuofei 的记录 [stoneley-depth](stoneley-depth.md) 对补表 S3 逐行计�
 - [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss](20261226-134121-gavinnull-0687.md)
 
 Results cited directly or indirectly still awaiting complete verification: 2.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](20261228-132153-uknownperson-1904.md) | proposed answer; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:21 |
 
 ## Participate
 

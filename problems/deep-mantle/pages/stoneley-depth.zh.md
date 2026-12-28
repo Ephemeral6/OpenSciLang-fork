@@ -193,6 +193,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](20261227-013009-gavinnull-9748.zh.md)
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](20261227-015429-ephemeral6-b2ec.zh.md)
 - [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](20261228-030029-gavinnull-2dfd.zh.md)
+- [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](20261228-132153-uknownperson-1904.zh.md)
 
 ## 参与
 

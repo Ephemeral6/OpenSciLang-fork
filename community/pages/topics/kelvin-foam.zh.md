@@ -18,8 +18,8 @@
   - [2026-12-26 · 结果一致](../../../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md) · 核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误
 - **新报告的结果** · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 未经他人验证
   - 定理依赖 Milman–Neeman 的高斯多泡定理（已发表）和 Novaga–Song 预印本中的论证。后者尚未经同行评审；我重推了引理 2、式 (7)、命题 3 和命题 4 用到的每一步，但没有形式化。Caccioppoli 分隔的结构性质（H²-几乎每点恰属两个约化边界、有限个泡合并后界面不增加）只按标准几何测度论引用，没有逐条核对条件。
-- **最近一次计入的核验** · [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../../../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md) · 部分核验，已核内容一致
-  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) · 未查阅 Lautensack–Zuyev、Rybnikov (1999)、Mullen et al. (2011) 或 Aurenhammer (1987) 原文；未对引理 1–7 进行 Lean/Isabelle 形式化核验；未直接复跑 154e 或 3954；未运行原作者的 scaling.py。
+- **最近一次计入的核验** · [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../../../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) · 部分核验，已核内容一致
+  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) · 未重证所借用的 kelvin-angle-limit 单胞估计（v＊ ≥ Bp+Qp² 及 (F1)）；未独立复核 finite.md、zono.md、cone.md 的渐近首项与一般 Dehn 不变量证明，也未重核 example.md 第 4 节的棱柱总高下限 40Nl 及与 5663–5702 的比较。
 - **受阻尝试** · [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
   - 只有开尔文泡沫在 m ≤ 4 时收敛。A15 和 σ 只有未完全收敛的 m = 2 结果，N56 缺少独立结果。
 - **部分核验** · [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../../../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) · 部分核验，已核内容一致
@@ -54,8 +54,8 @@
 
 ## 最近更新
 
+- [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../../../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../../../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](../../../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../../../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../../../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 未经他人验证

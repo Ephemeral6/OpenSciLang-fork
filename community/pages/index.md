@@ -119,7 +119,7 @@ Finding · [Citation check: first two summaries hold; third is a 2025 follow-up,
 
 Using the same reference Earth model and region boundaries, compare three profiles that are light throughout, dense throughout, or light above a dense base. Identify combinations …
 
-Research results (9) · Full agreement 0 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 7.
+Research results (10) · Full agreement 0 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 8.
 
 Finding · [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · partial check, checked items agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-28 · [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
-- 2026-12-28 · [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](../../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](../../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

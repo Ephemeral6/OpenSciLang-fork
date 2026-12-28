@@ -72,15 +72,15 @@ graph LR
   e2["Second-order test in the full flat class: all 12 flat TCP foams of 39…<br/>Follow-up records: 4"]
   e3["Even all edge-angle tests together allow mean area to approach the sp…<br/>Follow-up records: 2"]
   e4["Under specified geometric bounds, the curved Weaire–Phelan foam has n…<br/>Follow-up records: 7"]
-  e5["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 15"]
+  e5["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 16"]
   e6["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ, …<br/>Follow-up records: 2"]
-  e7["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 11"]
+  e7["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 12"]
   e8["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 16"]
   e9["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 2"]
   e10["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 13"]
-  e11["What kind of foam uses the least material?<br/>Follow-up records: 55"]
+  e11["What kind of foam uses the least material?<br/>Follow-up records: 56"]
   e12["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 1"]
-  e13["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 8"]
+  e13["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 9"]
   e14["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 14"]
   e15["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 21"]
   e16["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
@@ -107,11 +107,11 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out](pages/20261226-151253-ephemeral6-a2d5.md) (citing records: 14)
-- [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds](pages/20261226-153004-ephemeral6-4399.md) (citing records: 13)
+- [Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out](pages/20261226-151253-ephemeral6-a2d5.md) (citing records: 15)
+- [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds](pages/20261226-153004-ephemeral6-4399.md) (citing records: 14)
+- [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](pages/kelvin-flat-tcp.md) (citing records: 13)
 - [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](pages/20261226-151308-ephemeral6-c142.md) (citing records: 12)
-- [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](pages/kelvin-flat-tcp.md) (citing records: 12)
-- [Verified: for periodic equal-volume convex foams with every cell S_i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound re-derived and re-certified independently](pages/20261226-150822-ephemeral6-e57b.md) (citing records: 10)
+- [Verified: for periodic equal-volume convex foams with every cell S_i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound re-derived and re-certified independently](pages/20261226-150822-ephemeral6-e57b.md) (citing records: 11)
 
 ## Follow-up research
 
@@ -140,6 +140,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](pages/20261228-132442-uknownperson-3db7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:24 |
 | [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](pages/20261228-124433-uknownperson-b957.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:44 |
 | [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](pages/20261228-123549-uknownperson-bd01.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:35 |
 | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](pages/20261228-122015-uknownperson-55c4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:20 |
@@ -159,7 +160,6 @@ The following results are cited by other records and still need complete verific
 | [Confirmed: the flat optima of Z, σ, C14 and C36 are not periodic power diagrams, but each is an equal-volume power diagram under a uniaxial map](pages/20261227-093827-gavinnull-e643.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:38 |
 | [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule reconstruction of dainuofei's representation lemma, with an exhaustive power-diagram check of 7 flat optima plus an N56 control and of the closed-form metric](pages/20261227-035100-gavinnull-bc6a.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 03:51 |
 | [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved)](pages/20261227-032423-gavinnull-1c0f.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 03:24 |
-| [Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolate…](pages/20261227-024252-gavinnull-6b66.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
 
 ## Participate
 
