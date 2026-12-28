@@ -1,0 +1,40 @@
+skeleton 1: 2 minima
+  new150-tip4p                               E  -7474.0306  HB 278  donor->acceptor shared with first 278  O rmsd 0.000  ZPE  10245.44  F_vib(150 K) 10010.93
+  tip4p-n150-i                               E  -7469.9139  HB 279  donor->acceptor shared with first 276  O rmsd 0.163  ZPE  10243.60  F_vib(150 K) 10008.66
+  spread on this skeleton: ZPE 1.84, F_vib(150 K) 2.27, E 4.12
+skeleton 2: 3 minima
+  tip4p-n150-noice-seed1                     E  -7454.1327  HB 281  donor->acceptor shared with first 281  O rmsd 0.000  ZPE  10244.55  F_vib(150 K) 10014.95
+  tip4p-n150-noice-seed3                     E  -7449.9171  HB 280  donor->acceptor shared with first 254  O rmsd 0.101  ZPE  10245.84  F_vib(150 K) 10016.82
+  tip4p-n150-noice-seed2                     E  -7449.4243  HB 282  donor->acceptor shared with first 256  O rmsd 0.074  ZPE  10245.46  F_vib(150 K) 10015.77
+  spread on this skeleton: ZPE 1.30, F_vib(150 K) 1.86, E 4.71
+skeleton 3: 3 minima
+  tip4p-n150-flip-u                          E  -7449.7060  HB 281  donor->acceptor shared with first 281  O rmsd 0.000  ZPE  10250.27  F_vib(150 K) 10020.17
+  tip4p-ice-n150-u                           E  -7446.0899  HB 281  donor->acceptor shared with first 269  O rmsd 0.192  ZPE  10247.87  F_vib(150 K) 10017.95
+  tip4p-n150-u                               E  -7444.0452  HB 281  donor->acceptor shared with first 262  O rmsd 0.199  ZPE  10247.28  F_vib(150 K) 10017.27
+  spread on this skeleton: ZPE 2.99, F_vib(150 K) 2.90, E 5.66
+skeleton 4: 2 minima
+  tip4p-n150-ice-seed1                       E  -7439.2930  HB 279  donor->acceptor shared with first 279  O rmsd 0.000  ZPE  10234.98  F_vib(150 K)  9998.01
+  tip4p-n150-ice-seed3                       E  -7433.1664  HB 279  donor->acceptor shared with first 272  O rmsd 0.048  ZPE  10235.67  F_vib(150 K)  9998.68
+  spread on this skeleton: ZPE 0.68, F_vib(150 K) 0.67, E 6.13
+skeleton 5: 4 minima
+  mbbh-n150-free-s31                         E  -7428.1941  HB 280  donor->acceptor shared with first 280  O rmsd 0.000  ZPE  10244.95  F_vib(150 K) 10015.87
+  mbbh-n150-free-s34                         E  -7426.6360  HB 281  donor->acceptor shared with first 265  O rmsd 0.067  ZPE  10244.16  F_vib(150 K) 10015.07
+  mbbh-n150-free-s33                         E  -7422.0194  HB 280  donor->acceptor shared with first 255  O rmsd 0.095  ZPE  10243.06  F_vib(150 K) 10013.65
+  from-bh-f150-t1                            E  -7419.1568  HB 279  donor->acceptor shared with first 266  O rmsd 0.067  ZPE  10244.52  F_vib(150 K) 10015.50
+  spread on this skeleton: ZPE 1.88, F_vib(150 K) 2.22, E 9.04
+skeleton 6: 4 minima
+  mbbh-n150-ice-s44                          E  -7421.0284  HB 278  donor->acceptor shared with first 278  O rmsd 0.000  ZPE  10240.21  F_vib(150 K) 10004.27
+  mbbh-n150-ice-s41                          E  -7420.3900  HB 278  donor->acceptor shared with first 266  O rmsd 0.059  ZPE  10240.16  F_vib(150 K) 10004.32
+  from-c2b0-tip4p-n150-ice                   E  -7419.2885  HB 278  donor->acceptor shared with first 272  O rmsd 0.043  ZPE  10239.05  F_vib(150 K) 10003.13
+  n150-ice                                   E  -7417.4369  HB 277  donor->acceptor shared with first 264  O rmsd 0.093  ZPE  10237.30  F_vib(150 K) 10000.03
+  spread on this skeleton: ZPE 2.90, F_vib(150 K) 4.30, E 3.59
+skeleton 7: 1 minima
+  from-baseline-tip4p-n150-ice               E  -7416.7863  HB 277  donor->acceptor shared with first 277  O rmsd 0.000  ZPE  10232.71  F_vib(150 K)  9992.62
+skeleton 8: 1 minima
+  from-c2b0-tip4p-n150                       E  -7414.8265  HB 278  donor->acceptor shared with first 278  O rmsd 0.000  ZPE  10243.94  F_vib(150 K) 10014.64
+skeleton 9: 1 minima
+  n150                                       E  -7413.8845  HB 278  donor->acceptor shared with first 278  O rmsd 0.000  ZPE  10236.61  F_vib(150 K) 10006.11
+skeleton 10: 1 minima
+  from-check-tip4p-n150-from-tip4p-ice       E  -7410.7263  HB 279  donor->acceptor shared with first 279  O rmsd 0.000  ZPE  10246.85  F_vib(150 K) 10018.27
+
+all 22 minima: ZPE spread 17.56, F_vib(150 K) spread 27.55 kJ/mol

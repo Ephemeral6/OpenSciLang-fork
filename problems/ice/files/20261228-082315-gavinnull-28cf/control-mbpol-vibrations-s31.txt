@@ -1,0 +1,2 @@
+out/a/mb-pol-mbbh-n150-free-s31.xyz: mb-pol  n = 150  E = -7428.1941 kJ/mol  per molecule -49.5213  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.000946
+  1344 vibrations, 0 imaginary, highest 3906 1/cm. Energy with vibrations: 0 K 2816.75, 50 K 2801.20, 100 K 2725.06, 150 K 2587.67

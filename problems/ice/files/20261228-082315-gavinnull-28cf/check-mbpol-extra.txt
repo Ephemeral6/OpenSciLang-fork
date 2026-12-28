@@ -1,0 +1,4 @@
+mb-pol-extra-from-baseline-tip4p-n150.xyz: mb-pol  n = 150  E = -7402.5690 kJ/mol  per molecule -49.3505  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.000956
+mb-pol-extra-from-c2b0-tip4p-n150-from-n175.xyz: mb-pol  n = 150  E = -7341.1597 kJ/mol  per molecule -48.9411  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.000842
+mb-pol-extra-from-c2b0-tip4p-n150-from-si-hydrate.xyz: mb-pol  n = 150  E = -7304.7742 kJ/mol  per molecule -48.6985  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.000862
+mb-pol-extra-from-c2b0-tip4p-n150-from-sii-hydrate.xyz: mb-pol  n = 150  E = -7283.1545 kJ/mol  per molecule -48.5544  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.00088
