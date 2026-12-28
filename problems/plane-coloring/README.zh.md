@@ -44,9 +44,11 @@
 
 ```mermaid
 graph LR
-  e0["任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.99…<br/>后续记录：2"]
-  e1["给无限平面涂色，六种颜色够吗？<br/>后续记录：4"]
+  e0["无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）<br/>后续记录：1"]
+  e1["任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.99…<br/>后续记录：3"]
+  e2["给无限平面涂色，六种颜色够吗？<br/>后续记录：5"]
   e1 --> e0
+  e2 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -65,6 +67,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](pages/hex-below-seventh.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:51 |
 | [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](pages/hex-gap-chromatic.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:14 |
 | [Q(√3,√11)精确坐标下五类单位距离小图的色数与四色约束证明](pages/udg-exact-gadgets.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:08 |
 | [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](pages/voronoi-6color-exact.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:01 |

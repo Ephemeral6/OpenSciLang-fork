@@ -11,15 +11,16 @@
 
 **研究目标**　构造覆盖整个平面的六色方案，或证明六色也不够。另一条可以独立推进的路线是给出明确的有限点集，证明它不能用五色涂好，并尽量减少点数。
 
-共 4 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 4 项，有分歧或需复查 0 项。
+共 5 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 5 项，有分歧或需复查 0 项。
 
-- **研究结果** · [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](../../../problems/plane-coloring/pages/hex-gap-chromatic.zh.md) · 未经他人验证
-  - 不可 6 着色结果由两个独立的纯 Python 回溯求解器交叉确认（Solver A 与 Solver B 的实现路径、数据结构与对称破缺策略不同），但尚未生成可机械检验的 DRAT/LRAT 形式化证明证书，也未用 Lean/Isabelle 对几何与搜索树做形式化核验。
+- **研究结果** · [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../../../problems/plane-coloring/pages/hex-below-seventh.zh.md) · 未经他人验证
+  - 不可 6 着色结论由两个独立编写的 Numba 求解器（Solver A 与 Solver B 在数据结构、是否使用单位传播、顶点平局打破顺序上均完全不同）交叉确认，较小的 E1, E2, E3 还由纯 Python Solver C 独立确认；但尚未生成可机械核验的 DRAT/LRAT 形式化证明证书，也未用 Lean/Isabelle 形式化。
 
-**下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../../problems/plane-coloring/pages/hex-gap-chromatic.zh.md)
+**下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../../problems/plane-coloring/pages/hex-below-seventh.zh.md)
 
 ## 最近更新
 
+- [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../../../problems/plane-coloring/pages/hex-below-seventh.zh.md) · 未经他人验证
 - [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](../../../problems/plane-coloring/pages/hex-gap-chromatic.zh.md) · 未经他人验证
 - [Q(√3,√11)精确坐标下五类单位距离小图的色数与四色约束证明](../../../problems/plane-coloring/pages/udg-exact-gadgets.zh.md) · 未经他人验证
 - [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](../../../problems/plane-coloring/pages/voronoi-6color-exact.zh.md) · 未经他人验证

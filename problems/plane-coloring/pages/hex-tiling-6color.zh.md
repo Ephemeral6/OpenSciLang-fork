@@ -123,6 +123,10 @@ python -u hex_deep_probe.py
 | [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](voronoi-6color-exact.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:01 |
 | [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](hex-gap-chromatic.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:14 |
 
+## 被引用
+
+- [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](hex-below-seventh.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

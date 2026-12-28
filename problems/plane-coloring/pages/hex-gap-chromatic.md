@@ -124,6 +124,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 1.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](hex-below-seventh.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:51 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

@@ -35,9 +35,9 @@ Earlier note · With one example per group, the method used nearby signs and the
 
 Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
 
-Research results (4) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 0.
+Research results (5) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 5 · Disputed or needing review 0.
 
-Finding · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
+Finding · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../../problems/plane-coloring/pages/hex-below-seventh.md) · not verified by others
 
 [Requirements and records](../../problems/plane-coloring/README.md) · [Read the guide and find a task](topics/plane-coloring.md)
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../../problems/plane-coloring/pages/hex-below-seventh.md) · not verified by others
 - 2026-12-28 · [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](../../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](../../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

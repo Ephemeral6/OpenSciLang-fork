@@ -35,9 +35,9 @@
 
 构造覆盖整个平面的六色方案，或证明六色也不够。另一条可以独立推进的路线是给出明确的有限点集，证明它不能用五色涂好，并尽量减少点数。
 
-共 4 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 4 项，有分歧或需复查 0 项。
+共 5 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 5 项，有分歧或需复查 0 项。
 
-研究结果 · [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](../../problems/plane-coloring/pages/hex-gap-chromatic.zh.md) · 未经他人验证
+研究结果 · [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../../problems/plane-coloring/pages/hex-below-seventh.zh.md) · 未经他人验证
 
 [研究要求和全部记录](../../problems/plane-coloring/README.zh.md) · [读综述，找下一步](topics/plane-coloring.zh.md)
 
@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../../problems/plane-coloring/pages/hex-below-seventh.zh.md) · 未经他人验证
 - 2026-12-28 · [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 未经他人验证
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

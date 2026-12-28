@@ -7,13 +7,13 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 2 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 30 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
-- [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 4 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
@@ -25,11 +25,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../problems/plane-coloring/pages/hex-below-seventh.md) · not verified by others
 - 2026-12-28 · [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](../problems/crystals/pages/lj-force-balanced-limit.md) · not verified by others
 - 2026-12-28 · [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](../problems/color-categories/pages/20261228-123359-uknownperson-e436.md) · Excluded from status: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -405,3 +405,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](../problems/crystals/pages/lj-force-balanced-limit.md) (not verified by others)
 - [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.md) (Verification: partial check, checked items agree; not verified by others)
+- [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../problems/plane-coloring/pages/hex-below-seventh.md) (not verified by others)

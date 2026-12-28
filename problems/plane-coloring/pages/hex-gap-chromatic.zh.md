@@ -124,6 +124,12 @@ python -u hex_gap_chromatic.py
 
 直接和间接引用的结果中，有 1 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](hex-below-seventh.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:51 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

@@ -41325,5 +41325,34 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261228-124541-uknownperson-341c.md"
+ },
+ {
+  "id": "hex-below-seventh",
+  "problem": "plane-coloring",
+  "title": "无周期开正六边形铺砌在 R > 1/√97 均不可六着色（精确证明）",
+  "titles": {
+   "en": "No aperiodic open regular hexagon tiling is 6-colorable for R > 1/sqrt(97) (exact proof)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-125133",
+  "up": "hex-gap-chromatic",
+  "uses": [
+   "hex-gap-chromatic",
+   "hex-tiling-6color"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "hex_below_out.txt",
+   "hex_below_seventh.py",
+   "hex_below_witnesses.json"
+  ],
+  "leaning": 0,
+  "path": "problems/plane-coloring/entries/hex-below-seventh.md"
  }
 ]

@@ -7,13 +7,13 @@
 
 ## 参与的课题
 
+- [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 2 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 30 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 15 条
-- [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 4 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 1 条
@@ -25,11 +25,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../problems/plane-coloring/pages/hex-below-seventh.zh.md) · 未经他人验证
 - 2026-12-28 · [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../problems/crystals/pages/lj-force-balanced-limit.zh.md) · 未经他人验证
 - 2026-12-28 · [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS 全表全部精确复现](../problems/color-categories/pages/20261228-123359-uknownperson-e436.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -405,3 +405,4 @@
 - [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../problems/crystals/pages/lj-force-balanced-limit.zh.md)（未经他人验证）
 - [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../problems/plane-coloring/pages/hex-below-seventh.zh.md)（未经他人验证）

@@ -11,15 +11,16 @@ Latest topic record · 2026-12-28
 
 **Goal**　Construct a six-coloring of the entire plane or prove that six colors also fail. An independent direction is to exhibit a finite point set that has no five-coloring and reduce its…
 
-Research results (4) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 0.
+Research results (5) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 5 · Disputed or needing review 0.
 
-- **Finding** · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../../../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
-  - The UNSAT conclusions are cross-checked by two independently implemented pure Python backtracking solvers (Solver A and Solver B differ in data structures and symmetry breaking), …
+- **Finding** · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../../../problems/plane-coloring/pages/hex-below-seventh.md) · not verified by others
+  - The UNSAT conclusions are cross-checked by two independently written Numba solvers (Solvers A and B differ in data structures, use of unit propagation, and vertex tie-breaking), a…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/plane-coloring/pages/hex-gap-chromatic.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/plane-coloring/pages/hex-below-seventh.md)
 
 ## Recent records
 
+- [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../../../problems/plane-coloring/pages/hex-below-seventh.md) · not verified by others
 - [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../../../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
 - [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five unit-distance gadgets](../../../problems/plane-coloring/pages/udg-exact-gadgets.md) · not verified by others
 - [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-coloring (proved)](../../../problems/plane-coloring/pages/voronoi-6color-exact.md) · not verified by others
