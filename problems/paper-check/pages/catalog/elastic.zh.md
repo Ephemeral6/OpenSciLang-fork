@@ -20,7 +20,6 @@
 | 2024 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995)  | `elastic-be57d8288664` | [1](../../../pool/pages/legacy-6c6bf4b81143.zh.md) |
 | 2022 | [High-Sensitivity Pressure Sensors Based on a Low Elastic Modulus Adhesive](https://doi.org/10.3390/s22093425)  | `elastic-aa2d51292269` | [1](../../../pool/pages/legacy-c9e2570824e7.zh.md) |
 | 2022 | [Influence of the Number of Parallel-Joints on Size Effect of Elastic Modulus and Characteristic Elastic Modulus](https://doi.org/10.3389/feart.2022.862850)  | `elastic-d6159b110969` | [1](../../../pool/pages/legacy-d295b7432616.zh.md) |
-| 2019 | [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005)  | `elastic-2549eed17857` | [1](../../../pool/pages/legacy-cb66ed848f85.zh.md) |
 
 ## 其他候选论文
 
@@ -185,6 +184,7 @@
 | 2019 | [Does group velocity always reflect elastic modulus in shear wave elastography?](https://doi.org/10.1117/1.jbo.24.7.076003)  | `elastic-385997b3f2a5` | — |
 | 2019 | [Durability Prediction of GFRP Rebar Based on Elastic Modulus Degradation](https://doi.org/10.3389/fmats.2019.00258)  | `elastic-459db778ea7e` | — |
 | 2019 | [Effect of Elastic Modulus on the Accuracy of the Finite Element Method in Simulating Precision Glass Molding](https://doi.org/10.3390/ma12223788)  | `elastic-b7b35d69d3db` | — |
+| 2019 | [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005)  | `elastic-2549eed17857` | [1](../../../pool/pages/legacy-cb66ed848f85.zh.md) |
 | 2019 | [Energy transfer speed of polymer network and its scaling-law of elastic modulus—New insights](https://doi.org/10.1063/1.5129621)  | `elastic-553298ab0dba` | — |
 | 2019 | [Improved method to measure the strength and elastic modulus of single aggregate particles](https://doi.org/10.1617/s11527-019-1380-7)  | `elastic-bdca628bd0c0` | — |
 | 2019 | [Influence of Porosity on the Elastic Modulus of Ti-Zr-Ta-Nb Foams with a Low Nb Content](https://doi.org/10.3390/met9020176)  | `elastic-16e04e02772d` | — |

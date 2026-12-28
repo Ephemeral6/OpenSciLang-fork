@@ -57,7 +57,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 154 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 40 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
-| [Materials science](pages/pool-materials.md) | 34 | 34 | 26 |
+| [Materials science](pages/pool-materials.md) | 34 | 34 | 25 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 31 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 113 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 GPa lower at 15% and 20%](pages/20261228-070844-gavinnull-abac.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:08 |
 | [The composed circuit contract's source, digests, arithmetic facts and cited line numbers all check out; the Rattle build itself was not reproduced](pages/20261228-070354-gavinnull-429d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:03 |
 | [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](pages/20261228-065959-gavinnull-b4d2.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:59 |
 | [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternating history stays bounded, and C1–C4 reproduce](pages/20261228-065820-gavinnull-7ce4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:58 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)](pages/20261228-061740-gavinnull-bc8a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
 | [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](pages/20261228-061638-gavinnull-f9bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
 | [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](pages/20261228-061454-gavinnull-5dde.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
-| [The A×D deviation range of Boyle's 1662 condensation table, its 5 inconsistent rows and the signs of the rarefaction residuals all reproduce](pages/20261228-055807-gavinnull-cddb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
 
 ## Participate
 

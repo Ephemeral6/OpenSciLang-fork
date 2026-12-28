@@ -56,7 +56,7 @@
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 154 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 31 |
-| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 26 |
+| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 25 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 40 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](pages/20261228-070844-gavinnull-abac.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:08 |
 | [电路组合契约的源码、摘要、算术事实与引用行号均复核相符，Rattle 构建本身未复现](pages/20261228-070354-gavinnull-429d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:03 |
 | [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](pages/20261228-065959-gavinnull-b4d2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:59 |
 | [复核相符：1＜ν＜2 时固定窗口的最坏误差界发散，交错历史有界，C1–C4 均重现](pages/20261228-065820-gavinnull-7ce4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:58 |
@@ -85,7 +86,6 @@
 | [复现成立：周期裂纹修正能量模型中固定几何比和 K_Ic 时破坏应力按 λ^(−1/2) 缩放](pages/20261228-061740-gavinnull-bc8a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
 | [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](pages/20261228-061638-gavinnull-f9bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
 | [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](pages/20261228-061454-gavinnull-5dde.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
-| [波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现](pages/20261228-055807-gavinnull-cddb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
 
 ## 参与
 

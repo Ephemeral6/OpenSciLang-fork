@@ -27,7 +27,7 @@
 | [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010) | [两根自由端圆杆可以具有相同的一阶扭转频率和不同的动态弹性模量](legacy-a9bbd89dd563.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
 | [Effect of Rod-like Structure on Fatigue Life, Short Surface Crack Initiation and Growth Characteristics of Extruded Alu…](https://doi.org/10.3390/ma14247538) | [核对图 10 中挤压 A2024-T3 试件的疲劳数据](legacy-48f7a42c5454.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152) | [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](legacy-a79afc9cf9e2.zh.md) | 提案 | 已验证，结论有分歧 | UknownPerson |
-| [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](legacy-cb66ed848f85.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](legacy-cb66ed848f85.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal …](https://doi.org/10.3390/ma17184636) | [从探针边缘位移推算中心挠度和模量时，只改加载几何即可复现所报模量比](legacy-f6dd6df8ab8f.zh.md) | 复核 | 部分核验，已核内容一致 | UknownPerson |
 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](legacy-1a3be4525251.zh.md) | 提案 | 已验证，结论有分歧 | GavinNull |
@@ -70,6 +70,7 @@
 | [复核一致：D13–25 °C 第 3、4 对超出 ±5 GPa、方向相反，均值 −2.08](20261227-023920-ephemeral6-24fc.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:39 |
 | [复现成立：周期裂纹修正能量模型中固定几何比和 K_Ic 时破坏应力按 λ^(−1/2) 缩放](20261228-061740-gavinnull-bc8a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
 | [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](20261228-065959-gavinnull-b4d2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:59 |
+| [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](20261228-070844-gavinnull-abac.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:08 |
 
 ## 参与
 

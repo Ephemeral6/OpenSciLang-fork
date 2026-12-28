@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-19 10:00 UTC
+**verified, results agree** · UknownPerson · 12-19 10:00 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-2549eed17857/roll-forming-fit-boundary.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 两条正值单调曲线在已�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-cb66ed848f85/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 GPa lower at 15% and 20%](20261228-070844-gavinnull-abac.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:08 |
 
 ## Participate
 
