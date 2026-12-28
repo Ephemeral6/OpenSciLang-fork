@@ -57,7 +57,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 152 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 36 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 55 |
-| [Materials science](pages/pool-materials.md) | 34 | 34 | 20 |
+| [Materials science](pages/pool-materials.md) | 34 | 34 | 19 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 26 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 116 |
@@ -67,8 +67,10 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](pages/20261228-084408-gavinnull-7da8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:44 |
+| [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](pages/20261228-084356-gavinnull-8f77.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](pages/20261228-084326-gavinnull-77e1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](pages/20261228-084240-gavinnull-1b3b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
+| [Verification holds: neither review states a quantity with both a layer number and a normalization, and the source of 350 000 is confirmed](pages/20261228-083719-gavinnull-0025.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:37 |
 | [Check agrees: at 100 mW/cm², photovoltaic parameter sets [51] and [52] are self-consistent, [47] and [32] are not](pages/20261228-083307-gavinnull-08bd.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
 | [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](pages/20261228-083234-gavinnull-658f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:32 |
 | [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](pages/20261228-083020-gavinnull-a9df.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:30 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at intermediate pressure drops](pages/20261228-081012-gavinnull-45b6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:10 |
 | [Recomputation agrees: with modulation parameter 20 and ψ₀=0.3, the phase error at t=2000 is 33.5283 rad](pages/20261228-080805-gavinnull-61c4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:08 |
 | [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](pages/20261228-080644-gavinnull-0ac6.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:06 |
-| [Recomputation agrees: both synthetic spectra have slope −3.708448, and 100 Hz maps to 11.2–16.6 Hz](pages/20261228-080436-gavinnull-73dd.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:04 |
-| [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](pages/20261228-075855-gavinnull-82b9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:58 |
 
 ## Participate
 

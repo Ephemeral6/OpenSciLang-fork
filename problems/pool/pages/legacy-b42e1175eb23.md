@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:00 UTC
+**verified, results agree** · Ephemeral6 · 12-19 13:00 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/graphene-ecc31f93e6bf/normalization-gap.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 两篇石墨烯综述缺乏可�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b42e1175eb23/original.json), 21 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification holds: neither review states a quantity with both a layer number and a normalization, and the source of 350 000 is confirmed](20261228-083719-gavinnull-0025.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:37 |
 
 ## Participate
 

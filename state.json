@@ -2827,7 +2827,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3047,7 +3047,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38735,6 +38735,32 @@
   "path": "problems/pool/entries/20261228-083307-gavinnull-08bd.md"
  },
  {
+  "id": "20261228-083719-gavinnull-0025",
+  "problem": "pool",
+  "title": "复核相符：两篇综述都没有同时写明层数与归一化的量，350 000 的出处也已核实",
+  "titles": {
+   "en": "Verification holds: neither review states a quantity with both a layer number and a normalization, and the source of 350 000 is confirmed"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-083719",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-b42e1175eb23",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "areal_density.out",
+   "areal_density.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-083719-gavinnull-0025.md"
+ },
+ {
   "id": "20261228-084240-gavinnull-1b3b",
   "problem": "pool",
   "title": "部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同",
@@ -38787,6 +38813,34 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-084326-gavinnull-77e1.md"
+ },
+ {
+  "id": "20261228-084356-gavinnull-8f77",
+  "problem": "pool",
+  "title": "复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)",
+  "titles": {
+   "en": "Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-084356",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-7252d5ca454e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_part2.out.txt",
+   "check_part2.py",
+   "check_phonon_2pi.out.txt",
+   "check_phonon_2pi.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-084356-gavinnull-8f77.md"
  },
  {
   "id": "20261228-084408-gavinnull-7da8",
