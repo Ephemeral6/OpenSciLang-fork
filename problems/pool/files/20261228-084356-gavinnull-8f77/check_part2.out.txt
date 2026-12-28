@@ -1,0 +1,17 @@
+G. fa = 74.6/9.86e-4 = 75659.2292089  2pi*fa = 475380.957318 rad/s
+H. m=0.92 ng, N=1e10: x_rms(Omega)=1.55283 nm  x_rms(f)=3.89236 nm  ratio=2.5066283
+I. T=300 K thermal baseline
+   f=        10.0 Hz  kT/(hbar Om)=6.251e+11  BE=6.251e+11  kT/(hbar f)=3.9276e+12
+   f=      1000.0 Hz  kT/(hbar Om)=6.251e+9  BE=6.251e+9  kT/(hbar f)=3.9276e+10
+   f=    75659.23 Hz  kT/(hbar Om)=8.262e+7  BE=8.262e+7  kT/(hbar f)=5.1912e+8
+   f=    100000.0 Hz  kT/(hbar Om)=6.251e+7  BE=6.251e+7  kT/(hbar f)=3.9276e+8
+   f=      1.4e+7 Hz  kT/(hbar Om)=4.465e+5  BE=4.465e+5  kT/(hbar f)=2.8054e+6
+J. integer products P=m_pg*omega*x2_pm2, N=P*1e-39/hbar
+   positive           omega=475381 P=1054539573824000 N=9.999694e+9
+   Hz in omega slot   omega=75659 P=167834662336000 N=1.591496e+9
+   tiny               omega=1 P=1 N=9.482522e-6
+   positive/Hz ratio of N: 6.2832049  tiny N - 1/2 = -0.49999052
+K. 6000 teeth: intervals=5999, 5999*10 Hz= 59990  14e6/5999= 2333.72  (k+1)/k at k=200: 1.005
+L. Eq.(1)-(2)-style estimator adapted from original.json test 7, on synthetic signals (not paper data)
+   coherent  <N>=5.025000e+09 g2=1.000012 | c=1/2pi: <N> ratio=0.159154943 g2=1.000012, g2 shift=-1.051e-09, predicted (1-2pi)/<N>=-1.051e-09
+   thermal   <N>=1.004969e+10 g2=1.804799 | c=1/2pi: <N> ratio=0.159154943 g2=1.804799, g2 shift=-5.257e-10, predicted (1-2pi)/<N>=-5.257e-10

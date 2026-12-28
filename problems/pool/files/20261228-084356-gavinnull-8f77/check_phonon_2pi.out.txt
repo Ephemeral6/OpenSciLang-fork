@@ -1,0 +1,23 @@
+A. Thermal-state <x^2> by Fock sum vs closed form; m*Om*<x^2>/hbar - (N+1/2)
+  N=     0.5  m*Om*<x2>/hbar=                 1.0  minus(N+1/2)=0.0
+  N=     1.0  m*Om*<x2>/hbar=                 1.5  minus(N+1/2)=0.0
+  N=    10.0  m*Om*<x2>/hbar=                10.5  minus(N+1/2)=0.0
+  N=  1000.0  m*Om*<x2>/hbar=              1000.5  minus(N+1/2)=5.3955e-36
+  N=  1.0e+6  m*Om*<x2>/hbar=           1000000.5  minus(N+1/2)=4.7568e-30
+B. Plug f (Hz number) where Om belongs, same measured <x^2>
+   ratio1 = (m f x2/hbar)/(m Om x2/hbar)   [formula <N>=m Om <x2>/hbar as written]
+   ratio2 = (m f x2/hbar - 1/2)/(m Om x2/hbar - 1/2) [with zero-point subtraction]
+  N=     1.0  ratio1=0.159154943092  ratio2=-0.261267585362  ratio2*2pi=-1.64159265359
+  N=    10.0  ratio1=0.159154943092  ratio2=0.117112690246  ratio2*2pi=0.735840734641
+  N=   100.0  ratio1=0.159154943092  ratio2=0.154950717807  ratio2*2pi=0.973584073464
+  N= 10000.0  ratio1=0.159154943092  ratio2=0.159112900839  ratio2*2pi=0.999735840735
+  N=  1.0e+6  ratio1=0.159154943092  ratio2=0.159154522669  ratio2*2pi=0.999997358407
+  1/(2pi) = 0.159154943092
+C. Invert for displacement at fixed <N>: x_rms(f)/x_rms(Om) = sqrt(Om/f) = 2.50662827463  sqrt(2pi)= 2.50662827463
+D. g2(0) under N -> c N (c=1/(2pi))
+  thermal <N>=1e+06: g2 from <N(N-1)>/<N>^2 true=2.000000000 after scaling=1.999994717 diff=-5.283e-06
+  thermal <N>=5: g2 from <N(N-1)>/<N>^2 true=2.000000000 after scaling=0.943362939 diff=-1.057e+00
+  time-trace <I^2>/<I>^2: unscaled=1.514839812494 scaled-by-2pi=1.514839812494
+E. Thermal baseline (classical limit) n=kT/(hbar*Om) vs Bose-Einstein; f in place of Om
+  T=300K f=75.66kHz: n_BE=82619425.1 kT/(hbar Om)=82619425.6 rel diff=-6.052e-9; kT/(hbar f)/(kT/(hbar Om))=6.283185307
+F. Arithmetic: 74.6 Hz / 9.86e-4 = 75659.229 Hz;  bounds from 3-sig-fig rounding: 75570.2 - 75748.35
