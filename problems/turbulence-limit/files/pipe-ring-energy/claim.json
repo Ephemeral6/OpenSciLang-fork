@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "statement": "单个实余弦载波的振幅为根号 2 乘 (1+e cos(kx))，滤波后下边带、载波和上边带的振幅增益为 l、c、h。在无混叠且载波充分远离调制波数时，平方场第 k 个归一化复系数为 e c(l+h)/2。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-shell-response.md",
+    "version": "pipe-shell-response",
+    "locator": "能量权重的讨论。单载波的滤波对照由本记录推导。"
+  },
+  "assumptions": [
+    "载波与调制均为零相位，载波波数大于两倍调制波数，平方场不混叠。",
+    "滤波器增益非负且实偶，不含额外低频成分。"
+  ],
+  "falsifier": "满足条件的合成信号经振幅滤波再平方，若其归一化复系数与该值不同，恒等式失败。",
+  "limitations": [
+    "本式不适用于同频混叠或多载波交叉项。"
+  ],
+  "method": {
+    "name": "调幅载波滤波后平方的低频系数",
+    "description": "两侧振幅增益相加，乘以载波增益与调制系数，再除以 2。",
+    "variables": {
+      "e": {
+        "type": "rational",
+        "unit": "1",
+        "description": "有符号调制系数"
+      },
+      "l": {
+        "type": "rational",
+        "unit": "1",
+        "description": "下边带振幅增益"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "载波振幅增益"
+      },
+      "h": {
+        "type": "rational",
+        "unit": "1",
+        "description": "上边带振幅增益"
+      }
+    },
+    "domain": "l >= 0 and c >= 0 and h >= 0",
+    "expression": "e*c*(l+h)/2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "positive modulation",
+      "kind": "positive",
+      "inputs": {
+        "e": "1/2",
+        "l": 1,
+        "c": 1,
+        "h": 1
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "negative modulation",
+      "kind": "negative",
+      "inputs": {
+        "e": "-1/2",
+        "l": 1,
+        "c": 1,
+        "h": 1
+      },
+      "expected": "-1/2"
+    },
+    {
+      "name": "unequal sidebands",
+      "kind": "example",
+      "inputs": {
+        "e": "3/4",
+        "l": "1/3",
+        "c": "2/3",
+        "h": "1/2"
+      },
+      "expected": "5/24"
+    },
+    {
+      "name": "carrier attenuated",
+      "kind": "example",
+      "inputs": {
+        "e": 1,
+        "l": 1,
+        "c": "1/4",
+        "h": 3
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "invalid weight",
+      "kind": "invalid",
+      "inputs": {
+        "e": 1,
+        "l": -1,
+        "c": 2,
+        "h": 3
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏掉下边带",
+      "expression": "e*c*h/2"
+    },
+    {
+      "name": "忘记归一化",
+      "expression": "e*c*(l+h)"
+    },
+    {
+      "name": "功率当振幅",
+      "expression": "e*c**2*(l**2+h**2)/2"
+    }
+  ]
+}
