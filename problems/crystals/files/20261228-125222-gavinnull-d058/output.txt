@@ -1,0 +1,65 @@
+== python3 forcebound.py run certs.json 11049/15625  (construction log)
+  [0.707136, 0.732313]  R=25001/50000  m=114471/2500000  int psi-F0-F(a) <= 56.700581   V(b)+m|V'(b)|+1 = 56.746935   margin = 0.046354  depth 0  pieces 558
+  [0.732313, 0.737537]  R=517823/1000000  m=231089/5000000  int psi-F0-F(a) <= 51.456381   V(b)+m|V'(b)|+1 = 51.529647   margin = 0.073267  depth 0  pieces 556
+  [0.737537, 0.738597]  R=521517/1000000  m=231187/5000000  int psi-F0-F(a) <= 50.418013   V(b)+m|V'(b)|+1 = 50.496649   margin = 0.078636  depth 0  pieces 557
+  [0.738597, 0.738811]  R=261133/500000  m=462753/10000000  int psi-F0-F(a) <= 50.228216   V(b)+m|V'(b)|+1 = 50.308101   margin = 0.079885  depth 0  pieces 556
+  [0.738811, 0.738854]  R=261209/500000  m=462733/10000000  int psi-F0-F(a) <= 50.184833   V(b)+m|V'(b)|+1 = 50.265360   margin = 0.080527  depth 0  pieces 556
+  [0.738854, 0.738863]  R=32653/62500  m=462729/10000000  int psi-F0-F(a) <= 50.176274   V(b)+m|V'(b)|+1 = 50.256428   margin = 0.080154  depth 0  pieces 556
+final beta 0.738863
+
+== python3 forcebound.py check certs.json
+  [0.707136, 0.732313]  R=25001/50000  m=114471/2500000  int psi-F0-F(a) <= 56.700581   V(b)+m|V'(b)|+1 = 56.746935   margin = 0.046354  depth 0  pieces 558
+  [0.732313, 0.737537]  R=517823/1000000  m=231089/5000000  int psi-F0-F(a) <= 51.456381   V(b)+m|V'(b)|+1 = 51.529647   margin = 0.073267  depth 0  pieces 556
+  [0.737537, 0.738597]  R=521517/1000000  m=231187/5000000  int psi-F0-F(a) <= 50.418013   V(b)+m|V'(b)|+1 = 50.496649   margin = 0.078636  depth 0  pieces 557
+  [0.738597, 0.738811]  R=261133/500000  m=462753/10000000  int psi-F0-F(a) <= 50.228216   V(b)+m|V'(b)|+1 = 50.308101   margin = 0.079885  depth 0  pieces 556
+  [0.738811, 0.738854]  R=261209/500000  m=462733/10000000  int psi-F0-F(a) <= 50.184833   V(b)+m|V'(b)|+1 = 50.265360   margin = 0.080527  depth 0  pieces 556
+  [0.738854, 0.738863]  R=32653/62500  m=462729/10000000  int psi-F0-F(a) <= 50.176274   V(b)+m|V'(b)|+1 = 50.256428   margin = 0.080154  depth 0  pieces 556
+PROVED: (H1)+(H2) exclude every a in [11049/15625, 738863/1000000] = [0.707136, 0.738863]
+
+== python3 forcebound.py controls certs.json
+control 1: all certificates with m = 0 (no force balance)
+  [0.707136, 0.732313]  R=25001/50000  m=0  int psi-F0-F(a) <= 56.700581   V(b)+m|V'(b)|+1 = 30.070413   margin = -26.630168  depth 0  pieces 558
+  [0.732313, 0.737537]  R=517823/1000000  m=0  int psi-F0-F(a) <= 51.456381   V(b)+m|V'(b)|+1 = 27.174738   margin = -24.281642  depth 0  pieces 556
+  [0.737537, 0.738597]  R=521517/1000000  m=0  int psi-F0-F(a) <= 50.418013   V(b)+m|V'(b)|+1 = 26.621802   margin = -23.796211  depth 0  pieces 557
+  [0.738597, 0.738811]  R=261133/500000  m=0  int psi-F0-F(a) <= 50.228216   V(b)+m|V'(b)|+1 = 26.511529   margin = -23.716688  depth 0  pieces 556
+  [0.738811, 0.738854]  R=261209/500000  m=0  int psi-F0-F(a) <= 50.184833   V(b)+m|V'(b)|+1 = 26.489426   margin = -23.695407  depth 0  pieces 556
+  [0.738854, 0.738863]  R=32653/62500  m=0  int psi-F0-F(a) <= 50.176274   V(b)+m|V'(b)|+1 = 26.484802   margin = -23.691472  depth 0  pieces 556
+control 2: last certificate with beta raised to 0.7400
+  [0.738854, 0.740000]  R=32653/62500  m=462729/10000000  int psi-F0-F(a) <= 50.178015   V(b)+m|V'(b)|+1 = 49.166204   margin = -1.011810  depth 0  pieces 556
+control 3: last certificate with m doubled (tail constant doubled too)
+  constraint fails on [0.738854, 0.742448]
+control 4: last certificate with the largest psi weight halved
+  constraint fails on [0.822448, 0.837552]
+control 5: last certificate with tail constant times 0.99
+  rejected: tail constant
+all controls rejected: True
+
+== python3 witness.py check w-0.7675-4.json
+points 481  pairs 115440  a = 307/400 = 0.7675
+violations (d^2 < a^2): 0   min d^2/a^2 = 1.0 at pair (0, 1)
+central symmetry about x1 exact: True
+E_1 = -1.013907556528   E_1 <= -1 : True
+E_2 (other endpoint) = 119.728049 ;  e-component of grad_{x2} E (float) = 202.311155
+WITNESS VALID
+
+== python3 witness.py check w-0.77-1.json  (earlier witness.py version without the x2 diagnostics; file not attached)
+points 443  pairs 97903  a = 77/100 = 0.77
+violations (d^2 < a^2): 0   min d^2/a^2 = 1.0 at pair (0, 1)
+central symmetry about x1 exact: True
+E_1 = -1.809451159636   E_1 <= -1 : True
+WITNESS VALID
+
+== python3 witness.py search A SEED OUT  (one line per run)
+a=0.7400 seed=1  half=253  E1=17.964249  min d/a=1.000000000
+a=0.7450 seed=1  half=248  E1=13.623158  min d/a=1.000000000
+a=0.7500 seed=1  half=242  E1=9.828530  min d/a=1.000000000
+a=0.7550 seed=1  half=234  E1=6.408611  min d/a=1.000000000
+a=0.7600 seed=1  half=231  E1=3.322821  min d/a=1.000000000
+a=0.7650 seed=1  half=225  E1=0.638233  min d/a=1.000000000
+a=0.7650 seed=2  half=233  E1=0.705500  min d/a=1.000000000
+a=0.7650 seed=3  half=236  E1=0.469438  min d/a=1.000000000
+a=0.7650 seed=4  half=243  E1=0.357118  min d/a=1.000000000
+a=0.7675 seed=2  half=229  E1=-0.481064  min d/a=1.000000000
+a=0.7675 seed=3  half=233  E1=-0.627175  min d/a=1.000000000
+a=0.7675 seed=4  half=239  E1=-1.013908  min d/a=1.000000000
+a=0.7700 seed=1  half=220  E1=-1.809451  min d/a=1.000000000
