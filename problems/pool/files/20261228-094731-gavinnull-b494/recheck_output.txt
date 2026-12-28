@@ -1,0 +1,39 @@
+1. recall implied by text MR (row-normalised) vs Fig.10 diagonal vs Table 2
+  Method   I G2: 100-MR =  90.00  Fig10 diag =  90.00  Table2 recall =  90.0  -> consistent
+  Method   I G4: 100-MR =  92.50  Fig10 diag =  92.50  Table2 recall = 100.0  -> INCONSISTENT
+  Method  II G2: 100-MR =  98.33  Fig10 diag =  98.33  Table2 recall = 100.0  -> INCONSISTENT
+  Method III G2: 100-MR =  87.50  Fig10 diag =  87.50  Table2 recall = 100.0  -> INCONSISTENT
+  Method III G4: 100-MR =  75.00  Fig10 diag =  75.00  Table2 recall = 100.0  -> INCONSISTENT
+2. Eq.(16) AE = sum MR x |PM-AM| vs Table 3
+  text  Method   I G2: AE =  87.5000  Table3 = 87.5
+  text  Method   I G4: AE =  75.0000  Table3 = 75.0
+  text  Method  II G2: AE =  14.6125  Table3 = 14.6
+  text  Method III G2: AE = 109.3750  Table3 = 109.4
+  text  Method III G4: AE = 531.2500  Table3 = 531.3
+  fig10 Method   I G2: AE =  87.5000  Table3 = 87.5
+  fig10 Method   I G4: AE = 140.6250  Table3 = 75.0
+  fig10 Method  II G2: AE =  14.6125  Table3 = 14.6
+  fig10 Method III G2: AE = 109.3750  Table3 = 109.4
+  fig10 Method III G4: AE = 531.2500  Table3 = 531.3
+3. Table 2 arithmetic on non-trivial rows
+  Method   I G2: 2PR/(P+R) =  94.74 (F1 94.7);  (P+R)/2 =  95.00 (Accuracy 95.0)
+  Method   I G4: 2PR/(P+R) =  96.32 (F1 96.3);  (P+R)/2 =  96.45 (Accuracy 96.5)
+  Method  II G2: 2PR/(P+R) =  99.50 (F1 99.5);  (P+R)/2 =  99.50 (Accuracy 99.5)
+  Method III G2: 2PR/(P+R) =  93.56 (F1 93.5);  (P+R)/2 =  93.95 (Accuracy 94.0)
+  Method III G4: 2PR/(P+R) =  85.71 (F1 85.7);  (P+R)/2 =  87.50 (Accuracy 87.5)
+4. correctly classified samples: Eq.(16) charges 0; |cycle - midpoint| range
+  G1 cycles 1-250: max |c-125| = 125
+  G2 cycles 251-1000: max |c-625| = 375
+  G3 cycles 1001-2000: max |c-1500| = 500
+  G4 cycles 2001-3000: max |c-2500| = 500
+5. durations quoted in the record's attachment (Sec. 3 currents)
+  40 mAh at 0.5 mA = 80.0 h; x3000 = 27.40 years
+  10 mAh at 0.5 mA = 20.0 h; x3000 = 6.85 years
+  40 mAh charge + discharge at 35 mA = 2.2857 h; x3000 = 285.7 days
+6. Eq.(12) one-vs-rest accuracy, ASSUMING validation counts = 20% of 8 x group length
+  text  Method   I: G1 100.00, G2 97.50, G3 95.00, G4 97.50
+  text  Method  II: G1 100.00, G2 99.58, G3 99.58, G4 100.00
+  text  Method III: G1 95.83, G2 92.71, G3 96.88, G4 91.67
+  fig10 Method   I: G1 100.00, G2 95.00, G3 97.50, G4 97.50
+  fig10 Method  II: G1 100.00, G2 99.58, G3 99.58, G4 100.00
+  fig10 Method III: G1 95.83, G2 92.71, G3 96.88, G4 91.67
