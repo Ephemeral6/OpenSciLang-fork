@@ -1,0 +1,18 @@
+A. same population, thresholds only
+ (0.3,0.4): n_high=11 n_low=5 gap=11/25
+ (0.7,0.9): n_high=1 n_low=13 gap=12/25
+ change: 1/25
+B. monotone relabel kappa'=(1+kappa)/2
+ fixed (0.7,0.9), original: n_high=1 n_low=13 gap=12/25
+ fixed (0.7,0.9), relabelled: n_high=3 n_low=7 gap=14/25
+ change: 2/25
+ rank-matched (bottom 6, top 7), original: n_high=7 n_low=6 gap=1/2
+ rank-matched (bottom 6, top 7), relabelled: n_high=7 n_low=6 gap=1/2
+ change: 0
+ kappa^3: rank-matched change = 0
+ 1-kappa (decreasing, negative control): rank-matched change = -1
+C. exact two-sample KS, n=m, P(D >= 3/5) by lattice-path counting
+ n= 5 D=3/5 p=0.357143 (3.571429e-01)
+ n=10 D=3/5 p=0.052448 (5.244755e-02)
+ n=20 D=3/5 p=0.001116 (1.115802e-03)
+ n=35 D=3/5 p=0.000003 (3.445230e-06)
