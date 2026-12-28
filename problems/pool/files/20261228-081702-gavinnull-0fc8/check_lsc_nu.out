@@ -1,0 +1,8 @@
+Nu gain exact = 6565/2359 = 2.7829588808817296
+rounding interval = [2.78187, 2.78405]
+normal matrix = [[4.0, 0.0], [0.0, 4.0]] sum sin, cos = 0.0 -0.0
+time  theta_table  arctg(A/B)  arctg mod 2pi  atan2 mod 2pi  delta_fit  psi_m_fit  max|fit-data|
+500.0  6.141  -0.1422  6.1410  6.1410  1.0370e-01  5.0190e-01  1.7e-16
+521.8  2.942  -0.1996  6.0836  2.9420  5.4040e-02  4.5470e-01  5.6e-17
+530.0  4.124  +0.9824  0.9824  4.1240  6.9100e-03  4.9600e-01  1.1e-16
+control theta=0.7: arctg = 0.7 atan2 = 0.7
