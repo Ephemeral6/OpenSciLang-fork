@@ -1,0 +1,8 @@
+﻿anagram letters equal: True ceiiinosssttuu
+A m^2 = 1.96350e-07  k N/m = 6441.91
+extensions mm: ['1.5223', '3.0446', '4.5670', '6.0893'] ratios: ['1.000000', '2.000000', '3.000000', '4.000000']
+stress at 4 kg MPa = 199.78
+total-length ratio = 1.090909, extension ratio = 2.000000
+pan-not-zeroed ratio = 1.666667
+Fp N = 49.087  xp mm = 7.620  F N = 73.631
+linear mm = 11.430  bilinear mm = 388.620  ratio = 34.000  set after elastic unload mm = 377.190
