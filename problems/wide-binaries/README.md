@@ -52,6 +52,7 @@ Specify the catalog version, pair IDs, mass source, distance and velocity units,
 - Line-of-sight component of the eccentricity vector · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](pages/wide-harps-tails.md)
 - Stretch proposal inside a common half turn · [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](pages/wide-harps-turns.md)
 - Joint feasibility of two velocities and their difference · [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](pages/wide-rv-epochs.md)
+- Upper bound on the squared speed ratio from projected separation · [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](pages/wide-semimajor-36.md)
 - Squared thermal velocity density ratio at fixed separation · [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](pages/wide-thermal-36.md)
 
 ## Progress
@@ -66,10 +67,10 @@ graph LR
   e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 6"]
   e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 4"]
   e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 2"]
-  e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 8"]
-  e7["Two lists of 36 wide binaries share only 32 pairs and differ by two t…<br/>Follow-up records: 6"]
+  e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 9"]
+  e7["Two lists of 36 wide binaries share only 32 pairs and differ by two t…<br/>Follow-up records: 7"]
   e8["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 0"]
-  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 54"]
+  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 55"]
   e10["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 13"]
   e11["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 0"]
   e12["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
@@ -83,7 +84,7 @@ graph LR
   e20["With separate distances and bounded errors 35 of 4762 Gaia pairs admi…<br/>Follow-up records: 8"]
   e21["Programming task: how large is the perspective effect relative to the…<br/>Follow-up records: 8"]
   e22["With bounded errors Gaia radial velocity differences rule out binding…<br/>Follow-up records: 2"]
-  e23["With a single thermal eccentricity model, switching lists of 36 binar…<br/>Follow-up records: 5"]
+  e23["With a single thermal eccentricity model, switching lists of 36 binar…<br/>Follow-up records: 6"]
   e9 --> e0
   e9 --> e1
   e0 --> e2
@@ -147,6 +148,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](pages/wide-semimajor-36.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 09:12 |
 | [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](pages/wide-harps-turns.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 08:13 |
 | [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](pages/wide-harps-tails.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 07:55 |
 | [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](pages/wide-harps-32.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 07:28 |
@@ -166,7 +168,6 @@ The following results are cited by other records and still need complete verific
 | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](pages/wide-all-e-tail.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 13:13 |
 | [Rerun agrees: with n=3 the parallax cut lowers the depth term by 5% or more only for η≳1, and raises the true u](pages/20261227-111111-gavinnull-5869.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 11:11 |
 | [Recomputation agrees: the depth term is 0.72–0.91 times the equal-distance term and radial velocities do not remove it; the "about 40%" share depends on the orbit distribution](pages/20261227-093931-gavinnull-add9.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:39 |
-| [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc](pages/20261227-041144-gavinnull-432f.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 04:11 |
 
 ## Participate
 

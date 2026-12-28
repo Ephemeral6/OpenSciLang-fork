@@ -128,6 +128,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 ## Cited by
 
 - [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](wide-harps-53.md)
+- [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](wide-semimajor-36.md)
 
 ## Participate
 

@@ -143,6 +143,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 ## Cited by
 
 - [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](wide-36-members.md)
+- [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](wide-semimajor-36.md)
 
 ## Participate
 

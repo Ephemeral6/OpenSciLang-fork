@@ -141,6 +141,7 @@ python plot.py out thermal.png
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](wide-harps-53.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 06:29 |
+| [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](wide-semimajor-36.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 09:12 |
 
 ## 被引用
 

@@ -143,6 +143,7 @@ python plot.py collected marginal.png
 ## 被引用
 
 - [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](wide-36-members.zh.md)
+- [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](wide-semimajor-36.zh.md)
 
 ## 参与
 

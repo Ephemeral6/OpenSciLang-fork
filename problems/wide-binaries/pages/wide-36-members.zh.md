@@ -128,6 +128,7 @@ python plot.py out members.png
 ## 被引用
 
 - [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](wide-harps-53.zh.md)
+- [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](wide-semimajor-36.zh.md)
 
 ## 参与
 
