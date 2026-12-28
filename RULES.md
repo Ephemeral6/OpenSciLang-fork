@@ -50,6 +50,8 @@ Full coverage applies to the direct target's reported findings, including distin
 
 Legacy records without coverage retain their prior interpretation. After reviewing the source, maintainers can document agreement on a subset or a specific discrepancy reported by the reviewer in the [scope corrections list](tools/verification_scopes.json). Each correction matches a record ID, target, original verdict and original coverage, including an absent coverage field. Pages show the original verdict and reason for correction alongside the unchanged source.
 
+After a checker update, maintainers can run **Submission check** on `main` with a PR number in `retry_pr`. The selected failed submission or review request goes through all current checks again. A comment cannot reopen a review decision. A merge permission error still needs maintainer action.
+
 ## Account levels
 
 A program calculates account levels from the public records. There is nothing to apply for. The numbers in the table are set in [community.json](community.json).
