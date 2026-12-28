@@ -1,0 +1,25 @@
+# python wells.py
+z-*: z = -30.3368 mm, U'' = 1384.661 N/m, f = 11.6146 Hz
+z0*: z = +4.5480 mm, U'' = -490.201 N/m, f = nan Hz
+z+*: z = +23.6664 mm, U'' =  758.851 N/m, f = 8.5983 Hz
+U(z+*) - U(z-*) [mJ]: 152.08962838618413
+rounding box: f- in [11.480, 11.753] Hz, f+ in [8.469, 8.731] Hz
+control k2=k0=0 (symmetric Duffing): f = [10.35213198 10.35213198] expected 10.35213198064922
+negative control (sign of k0 flipped): f(z-*), f(z+*) = [ 9.17545909 11.29634437]
+9 Hz vs wells: f-/9 = 1.2905, f+/9 = 0.9554, 9-f+ = 0.4017 Hz, f- - 9 = 2.6146 Hz
+
+# python edc_checks.py
+f = 11.6146 Hz -> period 86.10 ms
+f = 8.5983 Hz -> period 116.30 ms
+D(z-*, v=+0.015) = 0.3831786689 N, D(z+*, v=+0.015) = 0.7360573378 N, difference = 0.3528786689 N
+closed form 0.33*(tanh 4 + 0.07) = 0.35287866891389214
+continuous: pi f0 A = 0.008168140899 J; B sin(th/2) windows: 0.006434807566, 0.009901474233 J
+512 Hz sampled, 2 windows, A cos th: 0.008151556, 0.008151560 J
+512 Hz sampled, 2 windows, A cos th + 0.5A sin 2th + 0.3A cos 3th: 0.008151588, 0.008151603 J
+512 Hz sampled, 2 windows, A cos th + B sin(th/2): 0.006420424, 0.009882692 J
+512 Hz sampled, 2 windows, A cos th + B cos(th/2): 0.008151561, 0.008151559 J
+512 Hz sampled, 2 windows, negative control A sin th: 0.000000002, 0.000000000 J
+
+# environment
+Python 3.12.3
+numpy 2.5.5
