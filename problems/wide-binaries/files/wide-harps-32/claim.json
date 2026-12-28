@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "statement": "在一组归一化的密度乘积中，固定其他各对，仅把一对在两个点的密度从 a、b 换为 u、v，第一点相对第二点的联合密度比就乘以 ub/(va)。",
+  "source": {
+    "url": "https://doi.org/10.3847/1538-4357/adce09",
+    "version": "ApJ 985, 210 (2025)",
+    "locator": "Chae 第 30 式的归一化乘积。替换因子的消去为本文推导。"
+  },
+  "assumptions": [
+    "两个点都在所有密度的共同正支持上，乘积可归一化。",
+    "两个点用相同变量和测度。每条曲线的两个值可同时乘以任一正常数。"
+  ],
+  "falsifier": "若同样的共同正因子分别乘在两点，再求出新旧密度比之比，结果不等于表达式，则该式不成立。",
+  "limitations": [
+    "只验相对密度的改变量，不验整条曲线的中位数。两个档案例子用四舍五入的整数。"
+  ],
+  "method": {
+    "name": "替换一条密度后的比值变化",
+    "description": "对两点取新密度比除以原密度比。其他曲线在对应点的值以及两次归一化常数均相消。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第一点原密度"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第二点原密度"
+      },
+      "u": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第一点新密度"
+      },
+      "v": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第二点新密度"
+      }
+    },
+    "domain": "a > 0 and b > 0 and u > 0 and v > 0",
+    "expression": "(u*b)/(v*a)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "proportional",
+      "kind": "negative",
+      "inputs": {
+        "a": 2,
+        "b": 5,
+        "u": 6,
+        "v": 15
+      },
+      "expected": 1
+    },
+    {
+      "name": "change",
+      "kind": "positive",
+      "inputs": {
+        "a": 2,
+        "b": 7,
+        "u": 3,
+        "v": 5
+      },
+      "expected": "21/10"
+    },
+    {
+      "name": "reverse",
+      "kind": "example",
+      "inputs": {
+        "a": 3,
+        "b": 5,
+        "u": 2,
+        "v": 7
+      },
+      "expected": "10/21"
+    },
+    {
+      "name": "pilot 17",
+      "kind": "example",
+      "inputs": {
+        "a": 569,
+        "b": 3122,
+        "u": 22044,
+        "v": 23012
+      },
+      "expected": "1564122/297587"
+    },
+    {
+      "name": "pilot 22",
+      "kind": "example",
+      "inputs": {
+        "a": 304,
+        "b": 540,
+        "u": 529,
+        "v": 602
+      },
+      "expected": "71415/45752"
+    },
+    {
+      "name": "empty",
+      "kind": "invalid",
+      "inputs": {
+        "a": 0,
+        "b": 7,
+        "u": 3,
+        "v": 5
+      }
+    },
+    {
+      "name": "missing",
+      "kind": "invalid",
+      "inputs": {
+        "a": 8,
+        "b": 5,
+        "u": 3,
+        "v": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "方向颠倒",
+      "expression": "(a*v)/(b*u)"
+    },
+    {
+      "name": "只用新曲线",
+      "expression": "u/v"
+    },
+    {
+      "name": "只比较第一点",
+      "expression": "u/a"
+    }
+  ]
+}
