@@ -1,0 +1,9 @@
+Table 3 header: ['α /(°) 2b /mm', '0', '30', '45', '60', '90']
+2b = 7 mm | alpha = 45 deg | Rock bridge directly through
+2b = 7 mm | alpha = 45 deg | Pull-shear mixed failure
+2b = 14 mm | alpha = 45 deg | The rock bridge is indirectly connected
+2b = 14 mm | alpha = 45 deg | Pull-shear mixed failure
+2b = 21 mm | alpha = 45 deg | The rock bridge is not connected
+2b = 21 mm | alpha = 45 deg | More tension failure, less shear failure
+2b = 28 mm | alpha = 45 deg | The rock bridge is not connected
+2b = 28 mm | alpha = 45 deg | More tension failure, less shear failure
