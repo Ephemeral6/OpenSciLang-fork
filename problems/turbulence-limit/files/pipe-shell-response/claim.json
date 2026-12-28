@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "statement": "设 H 是滤波方差，Y 是壁距导数贡献，J 是波数尺度贡献，U 与 V 是平均速度及其壁距导数贡献。局部摩擦速度缩放下，一阶响应斜率为 (2H+Y+J)/(U+V)。",
+  "source": {
+    "url": "https://arxiv.org/pdf/1203.3714",
+    "version": "arXiv:1203.3714",
+    "locator": "第 3 节式 (12) 的速度展开及式 (10) 后的尺度讨论。滤波谱的斜率由本记录在附加假设下推导。"
+  },
+  "assumptions": [
+    "局部缩放 a 下方差乘 a 的平方，壁距与波数自变量都乘 a。",
+    "导数在 a 为 1 处存在，U+V 为正。"
+  ],
+  "falsifier": "有限和谱与光滑剖面的直接求导若与此式不同，则推导失败。数据不吻合时还需检查局部缩放假设。",
+  "limitations": [
+    "公式算例只检查一阶项合并，未测定真实摩擦速度。"
+  ],
+  "method": {
+    "name": "滤波方差缩放下的局部响应斜率",
+    "description": "方差的 2 倍加上壁距和波数两项响应，再除以平均速度与其壁距响应之和。",
+    "variables": {
+      "h": {
+        "type": "rational",
+        "unit": "1",
+        "description": "滤波方差"
+      },
+      "y": {
+        "type": "rational",
+        "unit": "1",
+        "description": "方差壁距响应"
+      },
+      "j": {
+        "type": "rational",
+        "unit": "1",
+        "description": "波数缩放响应"
+      },
+      "u": {
+        "type": "rational",
+        "unit": "1",
+        "description": "无量纲平均速度"
+      },
+      "v": {
+        "type": "rational",
+        "unit": "1",
+        "description": "平均速度壁距响应"
+      }
+    },
+    "domain": "h >= 0 and u+v > 0",
+    "expression": "(2*h+y+j)/(u+v)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "rescaled",
+      "kind": "positive",
+      "inputs": {
+        "h": 1,
+        "y": 1,
+        "j": 2,
+        "u": 2,
+        "v": 1
+      },
+      "expected": "5/3"
+    },
+    {
+      "name": "reversed",
+      "kind": "negative",
+      "inputs": {
+        "h": 1,
+        "y": 1,
+        "j": -2,
+        "u": 2,
+        "v": 1
+      },
+      "expected": "1/3"
+    },
+    {
+      "name": "descending",
+      "kind": "example",
+      "inputs": {
+        "h": 2,
+        "y": -7,
+        "j": 1,
+        "u": 7,
+        "v": -1
+      },
+      "expected": "-1/3"
+    },
+    {
+      "name": "mixed",
+      "kind": "example",
+      "inputs": {
+        "h": "3/2",
+        "y": "1/3",
+        "j": "2/3",
+        "u": 9,
+        "v": -1
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "zero derivative",
+      "kind": "invalid",
+      "inputs": {
+        "h": 1,
+        "y": 1,
+        "j": 2,
+        "u": 2,
+        "v": -2
+      }
+    },
+    {
+      "name": "negative variance",
+      "kind": "invalid",
+      "inputs": {
+        "h": -1,
+        "y": 1,
+        "j": 2,
+        "u": 2,
+        "v": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略波数",
+      "expression": "(2*h+y)/(u+v)"
+    },
+    {
+      "name": "偏移方向相反",
+      "expression": "(2*h+y-j)/(u+v)"
+    },
+    {
+      "name": "忽略速度梯度",
+      "expression": "(2*h+y+j)/u"
+    }
+  ]
+}
