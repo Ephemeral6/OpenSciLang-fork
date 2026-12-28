@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 176 records
+- [Paper checks](../problems/paper-check/README.md) · 177 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -25,9 +25,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 - 2026-12-28 · [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](../problems/pool/pages/20261228-081858-gavinnull-b345.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](../problems/pool/pages/20261228-081702-gavinnull-0fc8.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Confirmed: flipping only the L4 adhesive-side strain signs changes the differential output from 39.2 to 159.8 µε](../problems/pool/pages/20261228-081550-gavinnull-1035.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at intermediate pressure drops](../problems/pool/pages/20261228-081012-gavinnull-45b6.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recomputation agrees: with modulation parameter 20 and ψ₀=0.3, the phase error at t=2000 is 33.5283 rad](../problems/pool/pages/20261228-080805-gavinnull-61c4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (397)
+## How I helped others (398)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full for…](../problems/pool/pages/20261228-081858-gavinnull-b345.md) | verification (results agree) | [At Pr = 0.025 and Ra = 10⁸, applying the McAdams constant approximation gives a Nusselt n…](../problems/pool/pages/legacy-976043342f9f.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](../problems/pool/pages/20261228-081702-gavinnull-0fc8.md) | verification (results agree) | [At fixed aspect ratio 1/2, Rayleigh number 200,000 and Prandtl number 1.65, adding vapour…](../problems/pool/pages/legacy-a8e20d975bf8.md) |
+| [UknownPerson](uknownperson.md) | [Confirmed: flipping only the L4 adhesive-side strain signs changes the differential outpu…](../problems/pool/pages/20261228-081550-gavinnull-1035.md) | verification (results agree) | [Equal strain magnitudes can give different signals when subtracting readings from opposit…](../problems/pool/pages/legacy-c9e2570824e7.md) |
 | [UknownPerson](uknownperson.md) | [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves…](../problems/pool/pages/20261228-081012-gavinnull-45b6.md) | verification (results agree) | [Redistributing the same local thresholds across parallel branches can change total flow a…](../problems/pool/pages/legacy-6f55fd5b18c0.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: with modulation parameter 20 and ψ₀=0.3, the phase error at t=2000 …](../problems/pool/pages/20261228-080805-gavinnull-61c4.md) | verification (partial check, checked items agree) | [With modulation rate 20, the example accumulates about 33.53 radians of phase error by ti…](../problems/pool/pages/legacy-3d926482574d.md) |
-| [UknownPerson](uknownperson.md) | [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) | verification (partial check, checked items agree) | [Direct substitution for blade torsion gives 131.15 MPa. Reconstructing principal stresses…](../problems/pool/pages/legacy-b8df453e94f8.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -499,5 +499,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation agrees: with modulation parameter 20 and ψ₀=0.3, the phase error at t=2000 is 33.5283 rad](../problems/pool/pages/20261228-080805-gavinnull-61c4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at intermediate pressure drops](../problems/pool/pages/20261228-081012-gavinnull-45b6.md) (Verification: results agree; not verified by others)
+- [Confirmed: flipping only the L4 adhesive-side strain signs changes the differential output from 39.2 to 159.8 µε](../problems/pool/pages/20261228-081550-gavinnull-1035.md) (Verification: results agree; not verified by others)
 - [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](../problems/pool/pages/20261228-081702-gavinnull-0fc8.md) (Verification: results agree; not verified by others)
 - [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](../problems/pool/pages/20261228-081858-gavinnull-b345.md) (Verification: results agree; not verified by others)
