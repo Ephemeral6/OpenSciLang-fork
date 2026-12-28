@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "statement": "若对数预测 l 和幂律预测 q 满足 l ≥ p ≥ q，观测峰值为 p，则对数律减幂律的绝对误差差为 l+q−2p。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-figure-seven.md",
+    "version": "pipe-figure-seven",
+    "locator": "图 7 的峰高范围。绝对误差差的恒等式由本记录推导。"
+  },
+  "assumptions": [
+    "三者都是同一归一化下的非负轴向方差峰。",
+    "对数律预测不低于观测，幂律预测不高于观测。"
+  ],
+  "falsifier": "若在上述次序下，直接相减的两个绝对误差与表达式不同，恒等式不成立。",
+  "limitations": [
+    "该式本身不检验图形数据和拟合误差的符号。"
+  ],
+  "method": {
+    "name": "两预测夹住观测时的绝对误差差",
+    "description": "两预测相加，减去观测值的两倍。",
+    "variables": {
+      "l": {
+        "type": "rational",
+        "unit": "1",
+        "description": "对数律预测"
+      },
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "幂律预测"
+      },
+      "p": {
+        "type": "rational",
+        "unit": "1",
+        "description": "观测值"
+      }
+    },
+    "domain": "l >= p and p >= q and q >= 0",
+    "expression": "l+q-2*p",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "power closer",
+      "kind": "positive",
+      "inputs": {
+        "l": 12,
+        "q": 7,
+        "p": 8
+      },
+      "expected": 3
+    },
+    {
+      "name": "log closer",
+      "kind": "negative",
+      "inputs": {
+        "l": 11,
+        "q": 5,
+        "p": 9
+      },
+      "expected": -2
+    },
+    {
+      "name": "tie",
+      "kind": "example",
+      "inputs": {
+        "l": 10,
+        "q": 6,
+        "p": 8
+      },
+      "expected": 0
+    },
+    {
+      "name": "decimal scale",
+      "kind": "example",
+      "inputs": {
+        "l": "95/10",
+        "q": "44/5",
+        "p": "91/10"
+      },
+      "expected": "1/10"
+    },
+    {
+      "name": "outside",
+      "kind": "invalid",
+      "inputs": {
+        "l": 8,
+        "q": 7,
+        "p": 9
+      }
+    },
+    {
+      "name": "reversed",
+      "kind": "invalid",
+      "inputs": {
+        "l": 7,
+        "q": 10,
+        "p": 8
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "遗漏因子",
+      "expression": "l+q-p"
+    },
+    {
+      "name": "次序相反",
+      "expression": "2*p-l-q"
+    },
+    {
+      "name": "只看预测差",
+      "expression": "l-q"
+    }
+  ]
+}
