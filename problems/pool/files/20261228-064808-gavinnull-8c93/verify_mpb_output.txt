@@ -1,0 +1,24 @@
+A. Eq.(1) as printed, DoD = 80, Table 1 inputs; Sec. 3.1.1 reports LIB 3.94, LIPB 5.76 kWh
+  LIB  3.949 kWh (+0.23%)
+  LIPB 5.961 kWh (+3.49%)
+B. Fig.9a gridlines [88.5, 178.0, 267.5, 359.0, 448.5, 537.5, 629.5, 718.5, 807.5] max fit resid 0.27 pt
+  LIB half  gross  152.9 use  43.6 prod 109.3 rec  -3.5 net  149.5
+  LIPB half gross  133.6 use  62.5 prod  71.1 rec  -3.5 net  130.1
+  LIB init  gross   98.1 use  43.6 prod  54.4 rec  -1.5 net   96.6
+  LIPB init gross   98.1 use  62.5 prod  35.6 rec  -2.2 net   95.9
+  LIB dbl   gross   70.5 use  43.6 prod  26.9 rec  -1.0 net   69.5
+  LIPB dbl  gross   45.2 use  35.0 prod  10.2 rec  -0.6 net   44.6
+  model: use per FU fixed, production + recycling scale with T0/T (initial bars calibrate)
+  LIB  half read net  149.5 model  149.5 diff   -0.1 | read/init 1.548 model/init 1.548
+  LIB  dbl  read net   69.5 model   70.1 diff   -0.6 | read/init 0.719 model/init 0.726
+  LIPB half read net  130.1 model  129.3 diff   +0.8 | read/init 1.357 model/init 1.348
+  LIPB dbl  read net   44.6 model   79.2 diff  -34.6 | read/init 0.465 model/init 0.826
+C. Fig.9b endpoints (eta_d +/-10 percentage points); model per Wh delivered = Cn*0.8*T*eta_d
+  LIB  read 1.502/1.185/0.946 ratios 1.267 0.799 | model 1.268 0.794 | diff -0.001 +0.005
+  LIPB read 0.869/0.663/0.505 ratios 1.309 0.761 | model 1.312 0.752 | diff -0.003 +0.009
+D. Fig.5 gridlines (a) [32.0, 65.0, 206.5, 344.5, 486.0, 623.5, 765.0] (b) [921.0, 959.5, 1117.0, 1274.0, 1428.0, 1585.0, 1743.0, 1900.0, 2057.0]
+  GWP LIPB/LIB total 0.558 ; use share LIB 43.3% LIPB 62.2% ; LIPB/LIB use-phase GWP 0.802
+  Eq.(1) loss per Wh delivered LIB 0.5734 LIPB 0.4618 ratio 0.805
+E. Hou 2022 Table 2: cycle at 80 % of reference capacity (linear interpolation)
+  30Q first-cycle ref 2.6272 Ah -> 382.56 ; nominal 3.0 Ah -> 150.00
+  50G first-cycle ref 4.2679 Ah -> 397.41 ; nominal 4.8 Ah -> 272.59
