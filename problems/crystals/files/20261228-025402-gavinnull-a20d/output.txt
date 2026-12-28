@@ -1,0 +1,122 @@
+== platform ==
+Model name:                              INTEL(R) XEON(R) GOLD 6530
+python 3.12.3 numpy 2.5.5
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+== sha256 of inputs (633b attachments) ==
+666dff76915753c90e2b18243ba65e3ce525307197dec60cbd678a0c13aa4344  LJWitness.lean
+993737fcf076013281d3e9d1eea63d4f3b2b0b3235a962fb8ec2534b53bdac12  Neg.lean
+
+== python -I shells.py ==
+W1: Q=15 d0=243/250 h=21/1000 shells=14 neighbours=368
+  m_1..m_6 = ['1', '0', '1/3', '1/2', '1/9', '1/6']
+  S/2 = -8.622577232131084 (floor 1e-18)
+  S/2 < -8.617: True; S/2 < -8.6226: False
+  D=600000 points=369 near_pairs=24 min_d2=59049/62500=0.944784 ties_at_d0=24 centre_min_d2=986049/1000000=0.986049
+  min_d2 == d0^2: True
+W2: Q=220 d0=981/1000 h=13/1000 shells=204 neighbours=19380
+  m_1..m_6 = ['1', '0', '1/3', '1/2', '1/9', '1/6']
+  S/2 = -8.617099928940922 (floor 1e-18)
+  S/2 < -8.617: True; S/2 < -8.6226: False
+  D=16891200347232044553307782552566208000000000 points=19381 near_pairs=5700 min_d2=962361/1000000=0.962361 ties_at_d0=156 centre_min_d2=247009/250000=0.988036
+  min_d2 == d0^2: True
+W3: Q=220 d0=97/100 h=23/1000 shells=204 neighbours=19380
+  m_1..m_6 = ['1', '0', '1/3', '1/2', '1/9', '1/6']
+  S/2 = -8.756451134697782 (floor 1e-18)
+  S/2 < -8.617: True; S/2 < -8.6226: True
+  D=9547200196261590399695703181885248000000000 points=19381 near_pairs=1068 min_d2=9409/10000=0.9409 ties_at_d0=156 centre_min_d2=986049/1000000=0.986049
+  min_d2 == d0^2: True
+W2,h=0: Q=220 d0=981/1000 h=0 shells=204 neighbours=19380
+  m_1..m_6 = ['1', '0', '1/3', '1/2', '1/9', '1/6']
+  S/2 = -8.578937972956144 (floor 1e-18)
+  S/2 < -8.617: False; S/2 < -8.6226: False
+
+== python -I shells.py --lean LJWitness.lean ==
+W1: Lean D=600000 entries=14 table==D*lambda_q: True thr==2D^2d0^2: True
+W2: Lean D=16891200347232044553307782552566208000000000 entries=204 table==D*lambda_q: True thr==2D^2d0^2: True
+W3: Lean D=9547200196261590399695703181885248000000000 entries=204 table==D*lambda_q: True thr==2D^2d0^2: True
+
+== lean -j1 --tstack=200000 -o LJWitness.olean LJWitness.lean ==
+'LJWitness.w1_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_pairs_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.labels220_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "timeout 3600 lean-4.37.1-linux/bin/lean -j1 --tstack=200000 -o LJWitness.olean LJWitness.lean"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:13.48
+	Maximum resident set size (kbytes): 5549364
+	Exit status: 0
+EXIT=0
+
+== negative controls: head -n 533 LJWitness.lean + Neg.lean ==
+NegCat.lean:543:2: error: Tactic `decide` proved that the proposition
+NegCat.lean:546:60: error: Tactic `decide` failed to reduce
+NegCat.lean:552:2: error: Tactic `decide` failed to reduce
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:32.90
+	Maximum resident set size (kbytes): 4139572
+EXIT=1
+
+== leanchecker LJWitness (LEAN_PATH=lib/lean:.) ==
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:50.30
+	Maximum resident set size (kbytes): 5399904
+EXIT=0
+-- control: leanchecker NoSuchModule --
+uncaught exception: Could not find any oleans for: NoSuchModule
+EXIT=1
+
+== leanexport LJWitness > ljw.ndjson; nanoda_bin nanoda.json ==
+{
+  "export_file_path": "ljw.ndjson",
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound", "Lean.trustCompiler"],
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 4,
+  "stack_size_bytes": 4294967296,
+  "print_success_message": true
+}
+Checked 62678 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+	Command being timed: "timeout 2700 nanoda_bin nanoda.json"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:26.18
+	Maximum resident set size (kbytes): 11036172
+	Exit status: 0
+EXIT=0
+-- names found in export (grep -c) --
+w2_energy: 1
+w2_spacing: 1
+w2_centre: 1
+labels220_nodup: 1
+w2_table: 1
+w2_Bsum: 1
+w2_sp4: 1
+thr2: 1
+kL2: 1
+-- negative control: thr2 literal +1 in export (occurrences before/after: 1/1) --
+
+thread 'thread_2' (1644676) panicked at src/tc.rs:985:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'thread_3' (1644677) panicked at src/tc.rs:985:71:
+assertion failed: self.def_eq(u, v)
+
+thread 'thread_1' (1644675) panicked at src/tc.rs:985:71:
+assertion failed: self.def_eq(u, v)
+
+thread 'thread_0' (1644674) panicked at src/tc.rs:985:71:
+assertion failed: self.def_eq(u, v)
+Command exited with non-zero status 101
+wall=69.30 maxrss_kb=4714316
+EXIT=101
