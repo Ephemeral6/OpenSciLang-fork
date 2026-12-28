@@ -1,0 +1,22 @@
+Molybdenum    correct=15.7671 with_Eq15_typo=15.7554 diff=-0.0117
+8YSZ          correct=1.1786 with_Eq15_typo=1.1782 diff=-0.0004
+8YSZ (H.T)    correct=1.5963 with_Eq15_typo=1.5962 diff=-0.0001
+22MSZ         correct=1.1416 with_Eq15_typo=1.1415 diff=-0.0001
+22MSZ (H.T)   correct=1.3492 with_Eq15_typo=1.3494 diff=+0.0002
+25CSZ         correct=1.1755 with_Eq15_typo=1.1752 diff=-0.0003
+25CSZ (H.T)   correct=1.9327 with_Eq15_typo=1.9328 diff=+0.0001
+HOSP          correct=1.1197 with_Eq15_typo=1.1197 diff=+0.0000
+HOSP (H.T)    correct=1.3565 with_Eq15_typo=1.3565 diff=-0.0000
+FC            correct=1.1969 with_Eq15_typo=1.1970 diff=+0.0002
+FC (H.T)      correct=1.7982 with_Eq15_typo=1.7983 diff=+0.0001
+AS            correct=1.3350 with_Eq15_typo=1.3350 diff=+0.0000
+AS (H.T)      correct=1.5680 with_Eq15_typo=1.5679 diff=-0.0001
+max |typo effect| = 0.0117 W/(m K)
+equal X=2 dilution: 1/4 expected 1/4 literal: 59049/70000
+two-phase reduction: 5536414499/20480000000 5536414499/20480000000 True
+series k_app L = 0.0005 m: 2.2913256955810146
+series k_app L = 0.001 m: 2.5202520252025202
+k0=2800 mW, f=0.5, X=2: 700 mW/(m K)
+q(500um), q(1000um) for 0.7 W/(m K), dT=100 K: 140000.0 70000.0
+bit widths: 113 94 64 30
+X=7 p=2455bp k0=2800: 389.73798918362166 floor uW: 389737
