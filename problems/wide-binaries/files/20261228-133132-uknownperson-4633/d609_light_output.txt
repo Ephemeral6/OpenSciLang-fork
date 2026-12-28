@@ -1,0 +1,43 @@
+﻿=== INDEPENDENT LIGHTWEIGHT VERIFICATION: 20261227-022452-gavinnull-d609 ===
+[1. Chevalier et al. (2023) arXiv:2307.16719 Table 4 & monotonicity]
+  Table 4 caption: Table 4: Coefficient values of the polynomial fit log 10 ⁡ ( ℳ ) = C 0 + C 1 ​ M G + C 2 ​ M G 2 + C 3 ​ M G 3 + C 4 ​ M G 4 , to be used within 6 < M G < 13.5 which corresponds to the 0.12 < ℳ < 0.77 mass range. The coefficients are provided for the best fit as well as the upper and lower curves at 1 σ obtained through a bootstrap.
+  Row:  | best fit | upper | lower
+  Row: C 0 | 3.129 | 3.798 | 2.534
+  Row: C 1 | -1.5406 | -1.8377 | -1.2672
+  Row: C 2 | 0.275\,13 | 0.323\,73 | 0.229\,54
+  Row: C 3 | -0.021\,661 | -0.025\,067 | -0.018\,413
+  Row: C 4 | 0.000\,599\,1 | 0.000\,685\,5 | 0.000\,514\,8
+  P'(g) max upper bound on [6, 13.5] (4000 segments, 50-digit iv): -0.048473 (< 0 strictly monotone!)
+
+[2. Count table & decisions.csv audit] loaded 4762 sample rows
+  Infeasible counts (N) by setting and bin:
+    r3     : 54 + 46 + 15 = 115
+    r3plus : 53 + 41 + 14 = 108
+    r5     :  2 + 22 + 13 =  37
+    main   :  2 + 20 + 13 =  35
+    r8     :  2 + 15 + 10 =  27
+    r8plus :  2 + 14 +  7 =  23
+    free   :  2 +  7 +  3 =  12
+  Main-setting infeasible row1 list (35 rows):
+    count=35: [58246, 62714, 105973, 162224, 287439, 404945, 445339, 586888, 601555, 640597, 649133, 666066, 707805, 746428, 763086, 801024, 830606, 847158, 934046, 937769, 978223, 988587, 1023834, 1074142, 1135005, 1137693, 1246508, 1249737, 1437312, 1499073, 1547834, 1560981, 1629490, 1681434, 1795532]
+
+[3. Four wide-separation witnesses vs original lower bounds]
+  row 205511: r=1115053 au > orig lb 870244 au (margin=244809 au, OK=True)
+  row 733730: r=882206 au > orig lb 854453 au (margin=27753 au, OK=True)
+  row 771672: r=403566 au > orig lb 356998 au (margin=46568 au, OK=True)
+  row 911596: r=870695 au > orig lb 630960 au (margin=239735 au, OK=True)
+  Equal-parallax witnesses: 4723 / 4727, max close r: 1497.7 au (ref: 4723, 1497.7 au)
+
+[4. Independent exact Fraction + 50-digit mpmath.iv verification of ALL 4,727 witnesses]
+  Verified witnesses OK:   4727 / 4727
+  Exact cost > 25 fails:   0, max exact cost = 24.999999995695 (<=25: True)
+  Strict iv ineq fails:    0, max L = 1.058727286615
+  Max close r (recomp):    1497.742118 au (ref: 1497.7 au)
+  Max |L - csv.main_L|:    3.306e-06 at row 1778011 (recomp=1.015153306, csv=1.01515)
+  Max |r - csv.main_r_au|: 5.000e-02 au at row 606469 (recomp=927.450000, csv=927.5)
+  Max rel |r - csv|:       1.970e-04 (CSV rounds main_r_au to 0.1 au / 6 sig figs)
+  M_G range across all:    [6.2011, 10.7997] (domain [6, 13.5], oob=0)
+  Neg control (1-1e-6)*L:  4727 / 4727 rejected
+  Neg control 1.0001*R^2:  4727 / 4727 rejected (rescaled cost > 25)
+
+ALL DONE in 16.82s
