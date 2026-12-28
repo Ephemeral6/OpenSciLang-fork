@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../../problems/plane-coloring/pages/hex-below-seventh.zh.md) · 未经他人验证
-- 2026-12-28 · [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 未经他人验证
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

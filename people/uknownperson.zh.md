@@ -7,10 +7,10 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 31 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 2 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 30 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 15 条
@@ -25,11 +25,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../problems/plane-coloring/pages/hex-below-seventh.zh.md) · 未经他人验证
 - 2026-12-28 · [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../problems/crystals/pages/lj-force-balanced-limit.zh.md) · 未经他人验证
-- 2026-12-28 · [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -43,15 +43,15 @@
 | [GavinNull](gavinnull.zh.md) | [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md) | 验证 (部分核验，已核内容一致) | [哪些瑞士冰川消失了？按新旧轮廓有无交叠和按现代编号有无缺失筛选，101 个旧轮廓的归属不同](../problems/pool/pages/legacy-1e8edd650e40.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) | 验证 (结果一致) | [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md) |
 
-## 我帮到了谁 (101)
+## 我帮到了谁 (103)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) | 验证 (部分核验，已核内容一致) | [两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) | 验证 (部分核验，已核内容一致) | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 验证 (部分核验，已核内容一致) | [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -406,3 +406,4 @@
 - [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](../problems/plane-coloring/pages/hex-below-seventh.zh.md)（未经他人验证）
+- [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

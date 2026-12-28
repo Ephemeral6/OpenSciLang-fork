@@ -117,8 +117,8 @@
 
 ## 最近更新
 
+- [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../../../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../../../problems/crystals/pages/lj-force-balanced-limit.zh.md) · 未经他人验证
 - [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../../../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../../../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../../../problems/crystals/pages/lj-two-endpoint-limit.zh.md) · 未经他人验证
-- [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -20576,7 +20576,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 3,
   "files": [
    "LICENSE-lennard-jones-stability-lean.txt",
@@ -41354,5 +41354,35 @@
   ],
   "leaning": 0,
   "path": "problems/plane-coloring/entries/hex-below-seventh.md"
+ },
+ {
+  "id": "20261228-125643-uknownperson-82b6",
+  "problem": "crystals",
+  "title": "独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）",
+  "titles": {
+   "en": "Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-125643",
+  "up": "crystal-dual-rescale",
+  "uses": [
+   "20261226-143305-gavinnull-9e1c",
+   "crystal-two-point-limit",
+   "crystal-dual-rescale"
+  ],
+  "about": "20261226-143305-gavinnull-9e1c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "indep_verify_9e1c.py",
+   "indep_verify_9e1c_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-125643-uknownperson-82b6.md"
  }
 ]
