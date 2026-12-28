@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (526) · Full agreement 91 · Partial checks in agreement 138 · Unchecked 276 · Disputed or needing review 21.
+Research results (526) · Full agreement 91 · Partial checks in agreement 139 · Unchecked 275 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
@@ -20,8 +20,8 @@ Research results (526) · Full agreement 91 · Partial checks in agreement 138 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](../../../problems/paper-check/pages/20261228-083943-gavinnull-a541.md) · not verified by others
   - Capture times are not publication times. "Had appeared by 2001" and "Arbor Day cited EEA by 2014" are only the latest bounds given by the captures. I found no earlier readable ver…
-- **Latest counted check** · [In a synthetic power law, a fixed cutoff removes high-order displacement moments measured in metres and retains them in centimetres. Its impact on the earthquake records…](../../../problems/pool/pages/legacy-4c1f0f4b1fb7.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-093335-gavinnull-85ac.md) · Not checked: the error behaviour of the unit-label wrapper in Section A' of the original record. This demonstrates the author's own interface design; I did not run that code and c…
+- **Latest counted check** · [In a synthetic June, warming only the last day by 0.1 K pushes the first allocation to −19 m³. Clipping negative allocations to zero adds 19 m³ to the monthly total.](../../../problems/pool/pages/legacy-950b492fb018.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-094023-gavinnull-08f3.md) · Archive lines 819, 843–846 and 951 (out-of-bounds transfer and NaN handling) were not read; "no clipping of negative values anywhere in the pipeline" was checked only by keyword s…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](../../../problems/pool/pages/20261228-094023-gavinnull-08f3.md) · Verification: partial check, checked items agree; not verified by others
 - [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](../../../problems/pool/pages/20261228-093335-gavinnull-85ac.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](../../../problems/pool/pages/20261228-093158-gavinnull-d137.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response](../../../problems/pool/pages/20261228-092828-gavinnull-74c4.md) · Verification: partial check, checked items agree; not verified by others
 - [Reproduced: the AOD paper gives neither wavelength nor hold-out grouping, and 42.167% is the validation-set reduction](../../../problems/pool/pages/20261228-092810-gavinnull-27da.md) · Verification: results agree; not verified by others
-- [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](../../../problems/pool/pages/20261228-092704-gavinnull-aaae.md) · Verification: results agree; not verified by others
