@@ -1,0 +1,8 @@
+[removed 2 lines: scipy UserWarning, rtol raised to 2.22e-14]
+floquet-propagated eta=0.5 alpha=20 psi0=0.3 t=2000.0: R=1.0001112580
+floquet-propagated eta=0.5 alpha=20 psi0=0.3 t=20000.0: R=1.0001562199
+floquet-propagated eta=0.5 alpha=20 psi0=1.0 t=2000.0: R=1.0001815634
+floquet-propagated eta=0.5 alpha=20 psi0=1.0 t=20000.0: R=1.0001575923
+alpha=0.02 eta=0.5 t=6283.185307: R_psi=0.9833406460 R_phi=0.9833426508 psi-phi=-0.012596
+alpha=0.02 eta=0.5 t=6283.190000: R_psi=0.9833406566 R_phi=0.9833426632 psi-phi=-0.012608
+square tau=1.03 ncyc=19417: rate=1.525041

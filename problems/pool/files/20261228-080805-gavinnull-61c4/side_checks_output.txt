@@ -1,0 +1,30 @@
+[removed 6 lines: numpy overflow RuntimeWarnings from the unstable square-wave case tau=1.03, see followup]
+== B ==
+eta=0.1: <omega>=0.9993735287
+  alpha=0.02 T=6283.1853 psi0=0.3: R_psi=0.9993734766 R_phi=0.9993735287 psi-phi=-0.000327
+  alpha=20.0 T=2000.0000 psi0=0.3: R_psi=0.9999948855 R_phi=0.9993743808 psi-phi=+1.241009
+  alpha=20.0 monodromy: mu=0.95105590341 rate=1.0000063131 det=1.000000000000  1+eta^2/(4 alpha^2)=1.00000625
+  alpha=40.0 monodromy: mu=0.98768830210 rate=1.0000015664 det=1.000000000000  1+eta^2/(4 alpha^2)=1.00000156
+eta=0.5: <omega>=0.9833426508
+  alpha=0.02 T=6283.1853 psi0=0.3: R_psi=0.9833406460 R_phi=0.9833426508 psi-phi=-0.012596
+  alpha=20.0 T=2000.0000 psi0=0.3: R_psi=1.0001112518 R_phi=0.9833470916 psi-phi=+33.528320
+  alpha=20.0 monodromy: mu=0.95104119424 rate=1.0001578162 det=1.000000000000  1+eta^2/(4 alpha^2)=1.00015625
+  alpha=40.0 monodromy: mu=0.98768737832 rate=1.0000391596 det=1.000000000000  1+eta^2/(4 alpha^2)=1.00003906
+  eta=0.5 alpha=20 psi0=0.3 T=2000.0: R_psi=1.0001112518 psi-phi=+33.528320
+  eta=0.5 alpha=20 psi0=0.3 T=20000.0: R_psi=1.0001561663 psi-phi=+336.270323
+  eta=0.5 alpha=20 psi0=1.0 T=2000.0: R_psi=1.0001815620 psi-phi=+33.668940
+  eta=0.5 alpha=20 psi0=1.0 T=20000.0: R_psi=1.0001575365 psi-phi=+336.297726
+== A (square wave w1=1, w2=2) ==
+<w>=1.5 sqrt<w^2>=1.581139  max jump atan((k-1)/(2 sqrt k)), k=2: 0.339837
+  tau=100.3: |mu|=0.7439 rate(t=401200.0)=1.499805 floquet(principal)=0.0036486
+  tau=10.3: |mu|=1.0587 rate(t=41200.0)=1.525033 floquet(principal)=nan
+  tau=1.03: |mu|=1.1879 rate(t=39999.0)=nan floquet(principal)=nan
+  tau=0.103: |mu|=0.9474 rate(t=39999.8)=1.581783 floquet(principal)=1.5817745
+  tau=0.0103: |mu|=0.9995 rate(t=40000.0)=1.581152 floquet(principal)=1.5811451
+  tau=0.00103: |mu|=1.0000 rate(t=4120.0)=1.581232 floquet(principal)=1.5811389
+== C (gamma=0.5, w0=1, Om=1.3) ==
+  F0=0.0: zeros=[2.418, 6.046, 9.674, 13.301, 16.929, 20.556, 24.184, 27.812, 31.439, 35.067, 38.694]
+          spacings=[3.6276, 3.6276, 3.6276, 3.6276, 3.6276, 3.6276, 3.6276, 3.6276, 3.6276, 3.6276]
+  F0=0.001: zeros=[2.419, 6.033, 9.63, 14.021, 17.23, 19.751, 22.145, 24.543, 26.957, 29.374, 31.791, 34.208, 36.625, 39.041]
+          spacings=[3.6144, 3.597, 4.3908, 3.2094, 2.5211, 2.3934, 2.3986, 2.4135, 2.4173, 2.4171, 2.4167, 2.4166, 2.4166]
+  pi/sqrt(w0^2-gamma^2)=3.6276  pi/Om=2.4166
