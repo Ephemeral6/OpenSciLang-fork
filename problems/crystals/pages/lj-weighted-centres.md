@@ -324,7 +324,8 @@ Under the same ten-direction counting assumption, the exact costs of two certifi
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)](20261226-114750-gavinnull-dece.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:47 |
-| [Independently confirmed with interval arithmetic that the ten-direction bound 10 is attained; the numerical claim that dropping conflict charges beyond r = 1.35 leaves the degree-80 bound unchanged was reproduced only by rerunning the orig…](20261226-151828-ephemeral6-56fe.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
+| [Independently confirmed with interval arithmetic that the ten-direction bound 10 is attained; the numerical claim that dropping conflict charges beyond r = 1.35 leaves the degree-80 bound unchanged was reproduced only by rerunning the orig…](20261226-151828-ephemeral6-56fe.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
+| [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges are inactive (numerical)](20261228-022101-gavinnull-c901.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 
 ## Cited by
 

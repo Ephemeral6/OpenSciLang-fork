@@ -322,7 +322,8 @@ python tools/hub.py replay lj-weighted-centres --strict --auto-mutate
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](20261226-114750-gavinnull-dece.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 11:47 |
-| [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](20261226-151828-ephemeral6-56fe.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
+| [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](20261226-151828-ephemeral6-56fe.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
+| [复核成立：十方向上界 10 可取到（已证明），r ＞ 1.35 扣减不起作用（数值）](20261228-022101-gavinnull-c901.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 
 ## 被引用
 

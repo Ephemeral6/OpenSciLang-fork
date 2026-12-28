@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (86)
+## 别人如何回应我的工作 (87)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) | 引用 | [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md) | 验证 (结果一致) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.zh.md) | 验证 (结果一致) | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 接续、引用 | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 
 ## 我帮到了谁 (161)
 
@@ -63,7 +63,7 @@
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md)（已验证，结果一致，依据待复查）；他人的后续研究：[入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)、[编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)、[编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)、[九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md)、[独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md)
 - [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)、[独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同](../problems/quantum-spin-liquid/pages/20261226-155505-gavinnull-15ea.zh.md)
 - [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../problems/wide-binaries/pages/wide-continuous.zh.md)（已验证，结果一致）
-- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)（已验证，结论有分歧）；他人的后续研究：[加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)
+- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)（已验证，结论有分歧）；他人的后续研究：[加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)、[数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md)
 - [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)（已验证，结果一致）
 - [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)（已验证，结果一致）；他人的后续研究：[不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md)
 - [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](../problems/pool/pages/bowdoin-timing.zh.md)（验证：结果一致；未经他人验证）

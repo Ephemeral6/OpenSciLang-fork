@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 40,
+  "leaning": 42,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16887,7 +16887,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 24,
+  "leaning": 25,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17053,7 +17053,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 22,
+  "leaning": 23,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17450,7 +17450,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -17925,7 +17925,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18151,7 +18151,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18341,7 +18341,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18693,7 +18693,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18761,7 +18761,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -19985,7 +19985,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -22330,7 +22330,7 @@
   "uses": [],
   "about": "20261226-114750-gavinnull-dece",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "limits-rerun.txt",
@@ -22583,7 +22583,7 @@
   "uses": [],
   "about": "lj-hcp-waves",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "hcp_harm-output.txt",
@@ -26133,7 +26133,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 18,
+  "unchecked": 17,
   "files": [
    "codes.json",
    "criteria.md",
@@ -27657,7 +27657,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结论有分歧",
-  "unchecked": 18,
+  "unchecked": 17,
   "files": [
    "agree.py",
    "blind/I01.txt",
@@ -31694,7 +31694,7 @@
   "about": "20261227-015345-ephemeral6-50d7",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "output.txt",
    "prompt.md",
@@ -33120,7 +33120,7 @@
   "about": "20261227-021913-ephemeral6-1ac3",
   "result": "partly",
   "status": "未经他人验证",
-  "unchecked": 18,
+  "unchecked": 17,
   "files": [
    "blind2.py",
    "coder_prompt2.md",
@@ -33717,6 +33717,43 @@
   "path": "problems/wide-binaries/entries/20261227-153539-gavinnull-558e.md"
  },
  {
+  "id": "20261227-154610-gavinnull-0491",
+  "problem": "crystals",
+  "title": "数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）",
+  "titles": {
+   "en": "Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low), no violation of the local bound found in small supercells (numerical only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-154610",
+  "up": "lj-four",
+  "uses": [
+   "lj-hcp-waves"
+  ],
+  "about": "20261226-152218-ephemeral6-abff",
+  "result": "holds",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 2,
+  "files": [
+   "ah.out",
+   "extra.out",
+   "harm.out",
+   "hcpv.py",
+   "nonlin.out",
+   "ref.out",
+   "run_ah.py",
+   "run_extra.py",
+   "run_harm.py",
+   "run_nonlin.py",
+   "run_ref.py",
+   "sharp.out"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261227-154610-gavinnull-0491.md"
+ },
+ {
   "id": "20261227-154950-gavinnull-d6ac",
   "problem": "quantum-spin-liquid",
   "title": "复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现",
@@ -34213,6 +34250,36 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261228-021339-gavinnull-f313.md"
+ },
+ {
+  "id": "20261228-022101-gavinnull-c901",
+  "problem": "crystals",
+  "title": "复核成立：十方向上界 10 可取到（已证明），r > 1.35 扣减不起作用（数值）",
+  "titles": {
+   "en": "Verification holds: the ten-direction bound 10 is attained (proved); the r > 1.35 charges are inactive (numerical)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-022101",
+  "up": "lj-weighted-centres",
+  "uses": [
+   "20261226-114750-gavinnull-dece",
+   "lj-weighted-centres"
+  ],
+  "about": "20261226-151828-ephemeral6-56fe",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "angles10-output.txt",
+   "angles10.py",
+   "slack-output.txt",
+   "slack.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-022101-gavinnull-c901.md"
  },
  {
   "id": "20261228-022121-gavinnull-e6bc",

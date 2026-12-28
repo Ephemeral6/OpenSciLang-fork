@@ -106,24 +106,24 @@ graph LR
   e5["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 pr…<br/>Follow-up records: 1"]
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]:::changed
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
-  e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 42"]
+  e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 43"]
   e9["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 15"]
-  e10["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 9"]
+  e10["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 10"]
   e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 16"]
   e12["Which results on this conjecture can be formally proved?<br/>Follow-up records: 4"]
   e13["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 8"]
-  e14["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 15"]
+  e14["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 16"]
   e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 25"]
   e16["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 6"]
-  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 86"]
+  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 88"]
   e18["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
-  e19["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 4"]
+  e19["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 5"]
   e20["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
-  e21["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 8"]
+  e21["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 9"]
   e22["A sharp nine-direction bound in three dimensions for angles in 57.99…<br/>Follow-up records: 2"]
   e23["The sharp gap threshold for alternating triangular stacks at ideal ho…<br/>Follow-up records: 2"]
   e24["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 3"]
-  e25["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 2"]
+  e25["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 3"]
   e13 --> e0
   e9 --> e1
   e11 --> e2
@@ -180,7 +180,9 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](pages/20261228-022129-gavinnull-83ad.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
+| [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges are inactive (numerical)](pages/20261228-022101-gavinnull-c901.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 | [Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces](pages/20261228-014828-gavinnull-785e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
+| [Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low), no violation of the local bound found in small supercells (numerical only)](pages/20261227-154610-gavinnull-0491.md) | Verification: results agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 15:46 |
 | [Check of Ephemeral6: the stacking threshold and the main Section 3–6 values reproduce (numerical only)](pages/20261227-152823-gavinnull-c420.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:28 |
 | [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](pages/20261227-151535-gavinnull-15c6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:15 |
 | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](pages/20261227-151518-gavinnull-1f9c.md) | Verification: results agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
@@ -197,8 +199,6 @@ The following results are cited by other records but have not been verified by o
 | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoint cannot pass 0.725 (proved)](pages/20261227-035722-gavinnull-7632.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:57 |
 | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](pages/20261227-031208-gavinnull-13c8.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 | [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](pages/20261227-024512-ephemeral6-c502.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
-| [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](pages/20261227-024127-ephemeral6-243f.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
-| [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-point ceiling -8.878496 (proved)](pages/20261227-022428-gavinnull-dc6d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
 
 ## Participate
 

@@ -59,6 +59,7 @@
 
 - [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中
 - [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中
+- [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../../../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../../../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../../../problems/crystals/pages/lj-lean-separation.zh.md) · 已验证，结论有分歧
 - [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · 未经他人验证，依据待复查
@@ -80,7 +81,7 @@
 ## 最近更新
 
 - [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](../../../problems/crystals/pages/20261228-022129-gavinnull-83ad.zh.md) · 验证：结果一致；未经他人验证
+- [复核成立：十方向上界 10 可取到（已证明），r ＞ 1.35 扣减不起作用（数值）](../../../problems/crystals/pages/20261228-022101-gavinnull-c901.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致（计算机辅助证明）：五份证书成立，上限 −9.124146198961 可重现](../../../problems/crystals/pages/20261228-014828-gavinnull-785e.zh.md) · 验证：结果一致；未经他人验证
+- [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../../../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - [复核 Ephemeral6：堆垛门槛与第 3–6 节的主要数值重现（仅为数值结果）](../../../problems/crystals/pages/20261227-152823-gavinnull-c420.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：间距 0.9822 时单中心份额可低于 HCP（已证明），另以自建构型独立重现](../../../problems/crystals/pages/20261227-151535-gavinnull-15c6.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](../../../problems/crystals/pages/20261227-151518-gavinnull-1f9c.zh.md) · 验证：结果一致；未经他人验证，依据待复查
