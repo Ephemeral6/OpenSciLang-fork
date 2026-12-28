@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (242)
+## 别人如何回应我的工作 (243)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) | 验证 (部分核验，已核内容一致) | [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 验证 (部分核验，已核内容一致) | [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 引用 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) | 验证 (部分核验，已核内容一致) | [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md) | 验证 (部分核验，已核内容一致) | [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) |
 
 ## 我帮到了谁 (471)
 
@@ -196,7 +196,7 @@
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)（验证：结果一致；未经他人验证）
 - [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md)
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（已验证，结果一致）；他人的后续研究：[核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)、[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)
-- [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md)（部分核验，已核内容一致）
+- [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md)
 - [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)
 - [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](../problems/kelvin-foam/pages/kelvin-double-bloch.zh.md)（部分核验，已核内容一致）；他人的后续研究：[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)、[给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md)、[给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md)
 - [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)（部分核验，已核内容一致）
@@ -258,7 +258,7 @@
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md)（未经他人验证，依据待复查）
 - [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)（部分核验，已核内容一致，依据待复查）；他人的后续研究：[开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md)、[CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md)
 - [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)
-- [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md)（未经他人验证）
+- [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md)（部分核验，已核内容一致）
 - [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md)
 - [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](../problems/ice/pages/20261227-015656-gavinnull-0fbb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核首项 7.690771…：常数、面矩引理与 5702 上界一致，其余未核](../problems/kelvin-foam/pages/20261227-020257-gavinnull-da63.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

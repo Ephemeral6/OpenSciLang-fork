@@ -26243,7 +26243,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 1,
   "files": [
    "output.txt",
@@ -41154,5 +41154,33 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261228-122015-uknownperson-55c4.md"
+ },
+ {
+  "id": "20261228-122610-uknownperson-a8f5",
+  "problem": "crystals",
+  "title": "独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）",
+  "titles": {
+   "en": "Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-122610",
+  "up": "20261226-111737-gavinnull-0022",
+  "uses": [
+   "20261227-014946-gavinnull-156d"
+  ],
+  "about": "20261227-014946-gavinnull-156d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_p3cert.py",
+   "p3cert_verify_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-122610-uknownperson-a8f5.md"
  }
 ]

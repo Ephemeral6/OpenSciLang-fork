@@ -7,10 +7,10 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 29 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 5 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 15 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 28 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 4 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
@@ -25,11 +25,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](../problems/plane-coloring/pages/hex-gap-chromatic.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -43,15 +43,15 @@
 | [GavinNull](gavinnull.zh.md) | [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md) | 验证 (部分核验，已核内容一致) | [哪些瑞士冰川消失了？按新旧轮廓有无交叠和按现代编号有无缺失筛选，101 个旧轮廓的归属不同](../problems/pool/pages/legacy-1e8edd650e40.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) | 验证 (结果一致) | [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md) |
 
-## 我帮到了谁 (93)
+## 我帮到了谁 (94)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) | 验证 (部分核验，已核内容一致) | [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 验证 (部分核验，已核内容一致) | [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 引用 | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 引用 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) | 验证 (部分核验，已核内容一致) | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -399,3 +399,4 @@
 - [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
