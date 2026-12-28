@@ -1492,5 +1492,19 @@
     "reported_coverage": "full",
     "zh": "未复核原记录关于式 (3) 闭合围道与式 (5) 局部换元关系的解析说明。",
     "en": "The analysis relating the closed contour in equation (3) to the local substitution in equation (5) was not checked."
+  },
+  "20261228-063244-gavinnull-4127": {
+    "about": "legacy-214a55b2adf8",
+    "reported_result": "holds",
+    "reported_coverage": "full",
+    "zh": "周期结果相符，未复核原稿中的 k 扫描、J1 零点对照及外层环的极限讨论。",
+    "en": "The periods agreed. The k sweep, comparison with J1 zeros and limiting behaviour of the outer cycles were not checked."
+  },
+  "20261228-063003-gavinnull-f7cb": {
+    "about": "legacy-1d46be014109",
+    "reported_result": "holds",
+    "reported_coverage": "full",
+    "zh": "第 4 项显式格式只手算了 η=1/2 的边缘值和系数比，未覆盖同一探针的 η=0 基线和更新前后的质量对照。",
+    "en": "For the explicit scheme in item 4, the review checked the edge value and coefficient ratio at η=1/2 by hand. It omitted the η=0 baseline and the before-and-after mass checks for that probe."
   }
 }
