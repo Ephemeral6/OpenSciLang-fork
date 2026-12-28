@@ -57,13 +57,14 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](20261226-162157-ephemeral6-ced6.zh.md) | 提交解答；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:21 |
+| [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](20261226-162157-ephemeral6-ced6.zh.md) | 提交解答；已验证，结论有分歧 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:21 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](20261228-023739-gavinnull-1eab.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 02:37 |
+| [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](pipe-grid-check.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 10:31 |
 
 ## 参与
 

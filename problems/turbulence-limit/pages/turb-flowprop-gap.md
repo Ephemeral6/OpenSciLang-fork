@@ -59,13 +59,14 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set or peak rule reproduces them](20261226-162157-ephemeral6-ced6.md) | proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:21 |
+| [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set or peak rule reproduces them](20261226-162157-ephemeral6-ced6.md) | proposed answer; verified, conclusions differ | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:21 |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](20261228-023739-gavinnull-1eab.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 02:37 |
+| [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](pipe-grid-check.md) | Verification: results partly agree; not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 10:31 |
 
 ## Participate
 

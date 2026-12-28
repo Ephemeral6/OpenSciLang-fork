@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
+- [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
 
 **What to share**　Independent steps, comparison and untested scope.

@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
+- [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。

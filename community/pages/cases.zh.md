@@ -202,6 +202,8 @@
 
 ### 公开征集与分歧
 
+- [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
@@ -228,6 +230,8 @@
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) · 未计入状态：部分核验，已核内容一致；已验证，结论有分歧，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
+- [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · 提交解答；已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 研究中，依据待复查
 - [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 研究中，依据待复查

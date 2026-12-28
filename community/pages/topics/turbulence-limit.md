@@ -11,14 +11,13 @@ Latest topic record · 2026-12-28
 
 **Goal**　Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 0 · Disputed or needing review 10.
+Research results (11) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 11.
 
-- **Finding** · [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · partial check, checked items agree
-  - Chinese original · - 只排除了公开文件和简单规则能给出的解释，没有读到写汇总表的 statistics.f，也没有向维护者确认，所以“另一套统计量”是推断，不是已核实的事实。
-  - [2026-12-28 · partial check, checked items agree](../../../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) · The review did not cover the centreline velocity and local discrepancy in the C TKE file.
 - **Dispute or recheck** · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
   - Affected evidence · [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and …](../../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.md) · not verified by others; evidence needs review
+- **Latest counted check** · [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · verified, conclusions differ
+  - [2026-12-28 · results partly agree](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · The five column discrepancies and three exclusions hold. The target infers about 1132.92 and 6019.48 for the C and F budget grids, conflicting with their headers. The profiles and…
 - **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
   - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -26,6 +25,7 @@ Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Un
 
 ## Open calls and checks
 
+- [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Excluded from status: results agree; not verified by others; evidence needs review
 - [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Excluded from status: results agree; not verified by others; evidence needs review
@@ -39,6 +39,7 @@ Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Un
 - [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G…](../../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · partial check, checked items agree; evidence needs review
 - [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · proposed answer; partial check, checked items agree; evidence needs review
 - [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Excluded from status: partial check, checked items agree; verified, conclusions differ; evidence needs review
+- [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · proposed answer; verified, conclusions differ
 - [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
 - [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress; evidence needs review
 - [Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?](../../../problems/turbulence-limit/pages/turb-exp-peaks.md) · in progress; evidence needs review
@@ -52,8 +53,8 @@ Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Un
 
 ## Recent records
 
+- [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Recheck agrees: 6425's Rome gaps, the peaks of the two archives and the arithmetic reproduce; the negative difference at y+=15 depends on the interpolation stencil](../../../problems/turbulence-limit/pages/20261228-031527-gavinnull-d65f.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Excluded from status: results agree; not verified by others; evidence needs review
 - [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction vari…](../../../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../../../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) · Excluded from status: results agree; not verified by others
-- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

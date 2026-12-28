@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -23516,7 +23516,7 @@
   "about": "turb-flowprop-gap",
   "result": "holds",
   "answer": true,
-  "status": "部分核验，已核内容一致",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "control.log",
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -40226,5 +40226,63 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-proxima-vector.md"
+ },
+ {
+  "id": "pipe-grid-check",
+  "problem": "turbulence-limit",
+  "title": "圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符",
+  "titles": {
+   "en": "Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-103121",
+  "up": "turb-flowprop-gap",
+  "uses": [
+   "20261228-023739-gavinnull-1eab",
+   "20261226-075019-gavinnull-36cb",
+   "20261226-084215-gavinnull-793e",
+   "20261226-132117-uknownperson-8a08",
+   "20261226-143259-gavinnull-5860"
+  ],
+  "about": "20261226-162157-ephemeral6-ced6",
+  "result": "partly",
+  "coverage": "full",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 4,
+  "files": [
+   "alternatives.py",
+   "anchor.png",
+   "anchors.csv",
+   "assignments.csv",
+   "audited.csv",
+   "budgets.csv",
+   "claim.json",
+   "comparison.csv",
+   "diagnostics.csv",
+   "edges.csv",
+   "edges.py",
+   "extraction.csv",
+   "guards.py",
+   "ledger.py",
+   "listings.csv",
+   "listings.py",
+   "moments.csv",
+   "normalized.csv",
+   "plot.py",
+   "profiles.py",
+   "relative.csv",
+   "rounding.csv",
+   "scale.csv",
+   "scale.py",
+   "source.py",
+   "sources.csv",
+   "variants.csv",
+   "wall.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-grid-check.md"
  }
 ]

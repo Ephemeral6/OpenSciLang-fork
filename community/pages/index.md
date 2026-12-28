@@ -107,9 +107,9 @@ Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triple
 
 Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 0 · Disputed or needing review 10.
+Research results (11) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 11.
 
-Finding · [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · partial check, checked items agree
+Dispute or recheck · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · not verified by others; evidence needs review
 
 [Requirements and records](../../problems/turbulence-limit/README.md) · [Read the guide and find a task](topics/turbulence-limit.md)
 
@@ -169,9 +169,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 - 2026-12-28 · [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](../../problems/wide-binaries/pages/wide-proxima-vector.md) · not verified by others
 - 2026-12-28 · [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../../problems/wide-binaries/pages/wide-proxima-phase.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

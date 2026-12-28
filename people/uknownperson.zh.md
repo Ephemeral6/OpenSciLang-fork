@@ -7,13 +7,13 @@
 
 ## 参与的课题
 
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 2 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 24 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 1 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 1 条
 - [待验证题库](../problems/pool/README.zh.md) · 2 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 9 条
 - [论文复核](../problems/paper-check/README.zh.md) · 164 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - 2026-12-28 · [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](../problems/wide-binaries/pages/wide-proxima-vector.zh.md) · 未经他人验证
 - 2026-12-28 · [从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？](../problems/wide-binaries/pages/wide-proxima-phase.zh.md) · 未经他人验证
 - 2026-12-28 · [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](../problems/wide-binaries/pages/wide-semimajor-36.zh.md) · 未经他人验证
 - 2026-12-28 · [同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.19](../problems/wide-binaries/pages/wide-harps-turns.zh.md) · 未经他人验证
-- 2026-12-28 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -42,15 +42,15 @@
 | [GavinNull](gavinnull.zh.md) | [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) | 验证 (结果一致) | [两套仪器均测得约 0.30 Hz 的振动](../problems/pool/pages/legacy-36f4513e650a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) | 验证 (结果一致) | [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](../problems/pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
 
-## 我帮到了谁 (74)
+## 我帮到了谁 (79)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [dainuofei](dainuofei.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 接续、引用 | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 接续、引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 验证 (部分一致) | [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -380,3 +380,4 @@
 - [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](../problems/wide-binaries/pages/wide-semimajor-36.zh.md)（未经他人验证）
 - [从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？](../problems/wide-binaries/pages/wide-proxima-phase.zh.md)（未经他人验证）
 - [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](../problems/wide-binaries/pages/wide-proxima-vector.zh.md)（未经他人验证）
+- [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md)（验证：部分一致；未经他人验证，依据待复查）
