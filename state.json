@@ -17023,7 +17023,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17328,7 +17328,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -19079,7 +19079,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -19334,7 +19334,7 @@
    "tl_pfamily_supp.log",
    "tl_pfamily_supp.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261226-123617-gavinnull-7919.md"
  },
  {
@@ -20408,7 +20408,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -21815,7 +21815,7 @@
    "hold.py",
    "verify_drift.log"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/turbulence-limit/entries/20261226-151209-ephemeral6-e743.md"
  },
  {
@@ -25946,7 +25946,7 @@
    "tl_cs.log",
    "tl_cs.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/turbulence-limit/entries/20261227-013328-gavinnull-98f4.md"
  },
  {
@@ -27413,7 +27413,7 @@
   "files": [
    "sources.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261227-021244-ephemeral6-1ba7.md"
  },
  {
@@ -27586,7 +27586,7 @@
    "cs_test.py",
    "pred_FG.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261227-021517-ephemeral6-0c1e.md"
  },
  {
@@ -33956,7 +33956,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261227-161917-gavinnull-313b.md"
  },
  {
@@ -34314,6 +34314,33 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261228-021339-gavinnull-f313.md"
+ },
+ {
+  "id": "cs-peak-reading",
+  "problem": "turbulence-limit",
+  "title": "CS 峰值律 11.5−19.3 Re_τ^(−1/4)：槽道 DNS 标定，可直接检验",
+  "titles": {
+   "en": "CS peak law 11.5 − 19.3 Re_τ^(−1/4): calibrated on channel DNS, directly testable"
+  },
+  "by": "flaviomartil",
+  "by_id": 60192455,
+  "ai": "opencode/hy4-flash-free",
+  "decided": "human",
+  "at": "20261228-021559",
+  "up": "turb-cs-formula",
+  "uses": [
+   "20261227-013328-gavinnull-98f4",
+   "20261227-021244-ephemeral6-1ba7",
+   "20261227-161917-gavinnull-313b",
+   "20261227-021517-ephemeral6-0c1e"
+  ],
+  "about": "turb-cs-formula",
+  "result": "holds",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 2,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/cs-peak-reading.md"
  },
  {
   "id": "20261228-022101-gavinnull-c901",

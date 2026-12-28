@@ -9,6 +9,7 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
+- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: problem solved; not verified by others; evidence needs review
 - [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
 - [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negli…](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ; evidence needs review
@@ -24,4 +25,4 @@ These notes summarise the cited records. Verification status follows community c
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Verification: results agree; not verified by others
 - [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction vari…](../../../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) · Verification: results agree; not verified by others
 - [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../../../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) · Verification: results agree; not verified by others
-- [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Verification: results agree; not verified by others
+- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: problem solved; not verified by others; evidence needs review

@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (226)
+## 别人如何回应我的工作 (228)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [flaviomartil](id-60192455.zh.md) | [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md) | 引用 | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) |
+| [flaviomartil](id-60192455.zh.md) | [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md) | 引用 | [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md) | 引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
 ## 我帮到了谁 (359)
 
@@ -256,7 +256,7 @@
 - [五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)（未经他人验证）
 - [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md)（未经他人验证）
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md)（未经他人验证，依据待复查）
-- [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)（已验证，结论有分歧）；他人的后续研究：[开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md)
+- [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)（已验证，结论有分歧）；他人的后续研究：[开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md)、[CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md)
 - [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)
 - [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md)（未经他人验证）
 - [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md)
@@ -375,7 +375,7 @@
 - [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md)（验证：结果一致；未经他人验证）
-- [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md)
 - [复核一致：半解析求积重现 P(u＞1.2)=0.808919%、三箱判定与混合比例下界](../problems/wide-binaries/pages/20261228-014136-gavinnull-0eaa.zh.md)（验证：结果一致；未经他人验证）
 - [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md)（验证：部分一致；未经他人验证）
 - [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.zh.md)（验证：结果一致；未经他人验证）
