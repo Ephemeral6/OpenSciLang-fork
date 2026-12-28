@@ -1,0 +1,19 @@
+numerator   : A**2*(n_i - n_j)
+denominator : eps_ik - eps_jk - omega0
+numerator at i=j   : 0
+denominator at i=j : -omega0
+term at i=j        : 0
+w0=0 at i=j (0/0?) : 0 / 0
+diagonal cases: 10000, max |term| = 0.0
+off-diagonal controls: 10000/10000 nonzero
+1 meV = 8.065544 cm^-1
+harmonic                   w^2 =     198025.000 (cm^-1)^2  w = 445.000 cm^-1
+m=0 R=-2.23 epi=0.5        w^2 =     194435.833 (cm^-1)^2  w = 440.949 cm^-1
+m=1 R=-2.23                w^2 =     214032.685 (cm^-1)^2  w = 462.637 cm^-1
+m=1 R=-1.67                w^2 =     210012.818 (cm^-1)^2  w = 458.272 cm^-1
+m=1 R=+2.23                w^2 =     182017.315 (cm^-1)^2  w = 426.635 cm^-1
+m=0.8 R=-2.23 epi=0.5      w^2 =     204680.751 (cm^-1)^2  w = 452.417 cm^-1
+EuSe w0=153 m=1 R=+2.23    w^2 =      17905.234 (cm^-1)^2  w = 133.810 cm^-1
+EuSe raw M=3.5, R=+2.23: w^2 = -44012.132 (cm^-1)^2
+meV mislabelled as cm^-1, m=1 R=-2.23: w = 447.224 cm^-1
+445 cm^-1 -> nu = 13.3408 THz, omega = 83.8225 1e12 rad/s
