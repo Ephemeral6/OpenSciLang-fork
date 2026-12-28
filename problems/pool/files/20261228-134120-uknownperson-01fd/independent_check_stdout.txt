@@ -1,0 +1,22 @@
+== 1. Zenodo 13768032 vs ACP XML Table 4 Occurrence (55 cells) ==
+  Table 4 system occurr.: 55/55 match (max rounding diff 0.47 pp)
+  Sec. 4 prose occ. (6/6): exact integer match
+
+== 2. ACP XML Table 6 (0-24 UTC) vs Raw Zenodo Hours ==
+  CONTRADICTION #2 2021-11-09 (50 mm, 1% liq): printed=('AR', 'CY', 'FR') vs zenodo=('none',) (AR=0h, CY=0h, FR=0h)
+  CONTRADICTION #3 2020-11-28 (43 mm, 0% liq): printed=('none',) vs zenodo=('AR', 'CY') (AR=4h, CY=16h, FR=0h)
+  Table 6 vs Zenodo: 8/10 match; #2 and #3 contradict Zenodo
+  Nov 2021 (720 h): AR=0 h, CY=48 h, FR=84 h (2021-11-04..09 all 0 h; 2021-11-10 CY=12 h [02-13 UTC])
+  2020-11-28: AR=[0,1,2,3] (4 h), CY=[0..15] (16 h), FR=[] (0 h)
+
+== 3. Purely Tabular XML Bounds (Tables 1, 4, 5 vs Table 6; Sec. 4 prose) ==
+  2021 all-AR solid: pt=37.70 mm, upper=39.15 mm; AR-CY-FR upper=13.01 mm
+  9 Nov 2021 solid: pt=49.50 mm, lower=48.76 mm (gap >= 9.60 mm)
+  Sec. 4 Nov 2020 prose (~80% AR+CY of ~155 mm): non-AR/CY <= 31.0 mm < 43 mm
+
+== 4. XML Negative Controls (Tables 1, 3, 4, 5) ==
+  Table 3 vs Table 1: 12/12 pass | Table 4x5 composite liquid: 15/15 pass | Table 6 sum: 412 mm
+  Implied annual liquid % (disjoint T4xT5): 2018=51.80%, 2019=33.97%, 2020=32.40%, 2021=29.16% (Table 3: 52/34/33/29%)
+  MET_corr - Pluvio_corr: 2018=189 mm, 2021=119 mm
+  2% of 1614 calendar days = 32.3 d (vs Table 6 '10 d')
+ALL CHECKS PASSED
