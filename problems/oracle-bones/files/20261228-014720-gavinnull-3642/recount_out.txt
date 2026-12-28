@@ -1,0 +1,96 @@
+== rows/pieces containing token ==
+光 rows 10 pieces 10
+羴 rows 8 pieces 8
+[7b9lf] rows 9 pieces 9
+
+== every row with 光 ==
+H182 貞光獲羌 | 獲羌
+H183 光不其獲羌 | 獲羌
+H184 光不其獲羌 | 獲羌
+H4484 貞光□其工 
+H4487 貞□光□ 
+H7008 □王貞[7b9lf]弗戎于光 
+H20227 丙申□[7b9lf]□光□ 
+H2811 □品帚光 
+H4482 貞光□ 
+H4485 己卯王□光乎□ 
+
+== every row with 羴; marks 戎/翦 on the row and on the piece ==
+H6997 癸□戎羴二月 row: ['戎'] piece: ['戎']
+H7002 [5js6z]弗翦羴一月 row: ['翦'] piece: ['翦']
+H7003 羴戎不 row: ['戎'] piece: ['戎']
+H7005 □辰卜羴□戎[7b9lf] row: ['戎'] piece: ['戎']
+H7006 □卜王羴□帚允其戎 row: ['戎'] piece: ['戎']
+H17176 己卯卜貞𢏂比□葬羴 row: [] piece: []
+H6996 沚弗戎羴 row: ['戎'] piece: ['戎']
+H8298 □羴□ row: [] piece: []
+
+== X獲羌: subject = nearest token before 獲 after skipping negation/modal tokens ==
+  H165 乙酉卜[n52ss]貞射臿獲羌 -> 臿
+  H166 己酉卜殻貞臿獲羌 -> 臿
+  H167 臿獲羌 -> 臿
+  H171 □□卜殻貞戉獲羌 -> 戉
+  H172 戉獲羌 -> 戉
+  H173 戉獲羌 -> 戉
+  H175 其獲羌 -> ^
+  H176 貞戉獲羌 -> 戉
+  H176 不其獲羌 -> ^
+  H176 貞戉不其獲羌 -> 戉
+  H177 貞戉不其獲羌 -> 戉
+  H177 戉獲羌 -> 戉
+  H181 貞師不其獲羌一 -> 師
+  H182 貞光獲羌 -> 光
+  H183 光不其獲羌 -> 光
+  H184 光不其獲羌 -> 光
+  H192 □戌卜賓貞疋獲羌 -> 疋
+  H198 [gs24s]㞢獲羌 -> 㞢
+  H199 己卯卜爭貞今早令兔田从[5sgod]至于𪷾獲羌王占曰艱 -> 𪷾
+  H202 貞兔不其多獲羌 -> 多
+  H205 貞□登獲羌 -> 登
+  H206 □獲羌 -> □
+  H207 貞先獲羌 -> 先
+  H208 獲羌十二月 -> ^
+  H211 獲羌 -> ^
+  H214 □曰吉隹己辛允獲羌 -> 辛
+  H215 □卜殻貞□翌乙未□獲羌 -> □
+  H218 □不其獲羌月 -> □
+  H220 不其獲羌 -> ^
+  H221 貞□不其獲羌 -> □
+  H222 □不□獲羌 -> □
+  H193 □疋獲羌 -> 疋
+  H194 □寅卜□效□田□其獲羌 -> □
+  H213 □獲羌 -> □
+subjects: [('戉', 7), ('□', 7), ('^', 5), ('臿', 3), ('光', 3), ('疋', 2), ('師', 1), ('㞢', 1), ('𪷾', 1), ('多', 1), ('登', 1), ('先', 1), ('辛', 1)]
+
+== 戉/臿/光/7b9lf right after 翦 or 戎 (object side), and right before (subject side) ==
+戉 after: 3 before: 9
+   after  H6372 □允翦戉十月
+   after  H6373 □卜殻貞𢀛方允翦戉
+   after  H6375 丁亥卜亘貞□翦戉二月
+   before H7685 丙午卜殻貞戉其㞢翦
+   before H7686 貞戉既翦
+   before H7688 戉翦
+   before H7689 貞戉翦
+   before H7698 貞戉其翦
+   before H7704 戉弗其翦
+   before H7708 □午卜殻貞戉亡其翦
+   before H7748 戉其戎
+   before H7749 戉其戎
+臿 after: 0 before: 0
+光 after: 1 before: 0
+   after  H7008 □王貞[7b9lf]弗戎于光
+[7b9lf] after: 2 before: 2
+   after  H7005 □辰卜羴□戎[7b9lf]
+   after  H7007 辛巳卜□帚不戎于[7b9lf]
+   before H7008 □王貞[7b9lf]弗戎于光
+   before H7009 □卜[7b9lf]其翦䖵□𰇩
+
+== 7b9lf with 光: same row / same piece ==
+H7008 same-row: ['□王貞[7b9lf]弗戎于光'] | piece rows with 光: ['□王貞[7b9lf]弗戎于光']
+H20227 same-row: ['丙申□[7b9lf]□光□'] | piece rows with 光: ['丙申□[7b9lf]□光□']
+
+== quoted rows ==
+H184 光不其獲羌 exact ['光不其獲羌', '不[crck6]鼄', '一一']
+H20227 丙申□[7b9lf]□光□ exact ['丙申□[7b9lf]□光□', '一']
+H7008 □王貞[7b9lf]弗戎于光 exact ['□王貞[7b9lf]弗戎于光']
+H6373 □卜殻貞𢀛方允翦戉 exact ['□卜殻貞𢀛方允翦戉']
