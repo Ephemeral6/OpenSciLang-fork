@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (331)
+## 别人如何回应我的工作 (332)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](../problems/pool/pages/20261228-133806-uknownperson-e267.zh.md) | 验证 (部分核验，已核内容一致) | [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](../problems/pool/pages/20261227-015458-ephemeral6-74fb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) | 提交解答 | [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md) | 接续 | [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../problems/paper-check/pages/tree-co2-22kg-source.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 提交解答 | [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 引用 | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) | 引用 | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -393,7 +393,7 @@
 - [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md)（部分核验，已核内容一致，依据待复查）；他人的后续研究：[5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.zh.md)
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md)（提交解答；已验证，结论有分歧，依据待复查）
 - [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](../problems/pool/pages/20261227-015458-ephemeral6-74fb.zh.md)（未经他人验证）
+- [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](../problems/pool/pages/20261227-015458-ephemeral6-74fb.zh.md)（部分核验，已核内容一致）
 - [分数阶波动方程论文：互补方程级数式(48)、(49)相符，可化为误差函数闭式](../problems/paper-check/pages/20261227-015502-ephemeral6-778a.zh.md)（部分核验，已核内容一致）
 - [复核一致：按 a+2D 规则球的外推半径应为 6.7439 cm，表 5 印 6.9138](../problems/pool/pages/20261227-015503-ephemeral6-0888.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算一致：IGCC 2024 的 1.24、1.52 °C 可复现，0.31 靠先舍入](../problems/paper-check/pages/20261227-015515-ephemeral6-0e81.zh.md)（验证：结果一致；未经他人验证）

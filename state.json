@@ -26491,7 +26491,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "archived_audit_output.json",
@@ -42127,5 +42127,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-133649-uknownperson-cc52.md"
+ },
+ {
+  "id": "20261228-133806-uknownperson-e267",
+  "problem": "pool",
+  "title": "独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致",
+  "titles": {
+   "en": "Independent exact re-check: all r=1/4 integer heat-rounding claims C1–C6 hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-133806",
+  "up": "pool-math",
+  "uses": [],
+  "about": "20261227-015458-ephemeral6-74fb",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verification_output.txt",
+   "verify_heat_rounding.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-133806-uknownperson-e267.md"
  }
 ]

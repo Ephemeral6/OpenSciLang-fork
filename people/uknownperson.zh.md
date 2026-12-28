@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [待验证题库](../problems/pool/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 171 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 19 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
@@ -19,18 +20,17 @@
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
-- [待验证题库](../problems/pool/README.zh.md) · 2 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 9 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
 
 ## 最近工作
 
+- 2026-12-28 · [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](../problems/pool/pages/20261228-133806-uknownperson-e267.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](../problems/pool/pages/20261228-133649-uknownperson-cc52.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](../problems/paper-check/pages/20261228-133021-uknownperson-8556.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 
-## 我帮到了谁 (148)
+## 我帮到了谁 (149)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](../problems/pool/pages/20261228-133806-uknownperson-e267.zh.md) | 验证 (部分核验，已核内容一致) | [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](../problems/pool/pages/20261227-015458-ephemeral6-74fb.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](../problems/pool/pages/20261228-133649-uknownperson-cc52.zh.md) | 验证 (部分核验，已核内容一致) | [格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾](../problems/pool/pages/legacy-6e175fa0fef7.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.zh.md) | 验证 (部分核验，已核内容一致) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) | 验证 (部分核验，已核内容一致) | [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -434,3 +434,4 @@
 - [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](../problems/pool/pages/20261228-133649-uknownperson-cc52.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](../problems/pool/pages/20261228-133806-uknownperson-e267.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

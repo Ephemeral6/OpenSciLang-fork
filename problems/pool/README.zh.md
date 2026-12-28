@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](pages/20261228-133806-uknownperson-e267.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:38 |
 | [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](pages/20261228-133649-uknownperson-cc52.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 | [独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇](pages/20261228-132041-uknownperson-df2f.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:20 |
 | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](pages/20261228-114755-gavinnull-4a08.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:47 |
@@ -85,7 +86,6 @@
 | [复核成立：整段正仿射变换并重算极值后，式 (4)–(6) 的 SWI 不变，附件示例相符](pages/20261228-092657-gavinnull-763f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 | [复核一致：冰厚 500 m 与 2800 m 处 N_E/p_i 为 1/4 与 1/25](pages/20261228-092615-gavinnull-4604.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 | [复核相符：arXiv v3 中式(2) 对 D 的导数与式(26b) 符号相反](pages/20261228-092510-gavinnull-57ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:25 |
-| [原文图 3 七站均满足地心速率 = 相对速率 + 地面运动，济州与仁川排名反转成立](pages/20261228-092145-gavinnull-ab53.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:21 |
 
 ## 参与
 

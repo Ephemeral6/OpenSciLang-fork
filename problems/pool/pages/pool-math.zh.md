@@ -74,7 +74,7 @@
 | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:29 |
 | [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](20261226-173413-ephemeral6-83f5.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:34 |
 | [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](20261226-180043-ephemeral6-688a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:00 |
-| [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](20261227-015458-ephemeral6-74fb.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
+| [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](20261227-015458-ephemeral6-74fb.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 | [复核一致：按 a+2D 规则球的外推半径应为 6.7439 cm，表 5 印 6.9138](20261227-015503-ephemeral6-0888.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [复核一致：S3 一步使绝热双节点热量变 +1376/1615 J，固定终时随 h² 收敛](20261227-020513-ephemeral6-2d04.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:05 |
 | [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](20261227-021221-ephemeral6-d33b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
@@ -98,6 +98,7 @@
 | [复核一致：双端衰减迫使 η 为奇，加原文偶对称则 η≡μ≡0](20261228-074300-gavinnull-a892.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 | [复核成立：r=3/4 时中心单位脉冲一步后最小值为 −1/2，质量与能量恒等式精确成立](20261228-075000-gavinnull-2062.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
 | [复核一致：高斯脉冲经 HPM 一步后恰在 κ＞1/2 时变负，κ=3/4 时为 −A/2](20261228-075727-gavinnull-7937.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
+| [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](20261228-133806-uknownperson-e267.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:38 |
 
 ## 参与
 
