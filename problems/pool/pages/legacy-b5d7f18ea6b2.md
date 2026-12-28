@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · UknownPerson · 12-19 12:09 UTC
+**verified, results agree** · UknownPerson · 12-19 12:09 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/photovoltaic-14958c63016d/direct-beam-wall-shadow.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 西墙直射遮挡判据在相�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b5d7f18ea6b2/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: for ground points with the sun on the wall side, Eq. (12) matches ray occlusion; for raised points it falsely reports shading](20261228-081206-gavinnull-a322.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:12 |
 
 ## Participate
 

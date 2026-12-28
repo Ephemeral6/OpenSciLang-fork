@@ -2431,7 +2431,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38335,6 +38335,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-081012-gavinnull-45b6.md"
+ },
+ {
+  "id": "20261228-081206-gavinnull-a322",
+  "problem": "pool",
+  "title": "复核一致：太阳在墙侧时地面点遮挡与式 (12) 等价，抬高测点后误报遮挡",
+  "titles": {
+   "en": "Check agrees: for ground points with the sun on the wall side, Eq. (12) matches ray occlusion; for raised points it falsely reports shading"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-081206",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-b5d7f18ea6b2",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "wall_ray_check.py",
+   "wall_ray_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-081206-gavinnull-a322.md"
  },
  {
   "id": "20261228-081550-gavinnull-1035",

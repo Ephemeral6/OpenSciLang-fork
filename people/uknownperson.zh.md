@@ -3,7 +3,7 @@
 
 [English](uknownperson.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：62 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：63 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (234)
+## 别人如何回应我的工作 (235)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [复核相符：只翻转 L4 胶侧应变符号，差分输出由 39.2 变为 159.8 µε](../problems/pool/pages/20261228-081550-gavinnull-1035.zh.md) | 验证 (结果一致) | [应变绝对值相同，双面应变差输出仍可能不同](../problems/pool/pages/legacy-c9e2570824e7.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：太阳在墙侧时地面点遮挡与式 (12) 等价，抬高测点后误报遮挡](../problems/pool/pages/20261228-081206-gavinnull-a322.zh.md) | 验证 (结果一致) | [西墙直射遮挡判据在相同几何条件下与地面正影长等价，抬高测点后等价性失效](../problems/pool/pages/legacy-b5d7f18ea6b2.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](../problems/pool/pages/20261228-081012-gavinnull-45b6.zh.md) | 验证 (结果一致) | [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](../problems/pool/pages/legacy-6f55fd5b18c0.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](../problems/pool/pages/20261228-080644-gavinnull-0ac6.zh.md) | 验证 (部分核验，已核内容一致) | [叶片扭转算例直接代入得 131.15 MPa](../problems/pool/pages/legacy-b8df453e94f8.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乙醇检出限复算相符：3σ/S 为 0.68620 与 0.07372，印刷值 0.68、0.08 舍入相容](../problems/pool/pages/20261228-075019-gavinnull-93e7.zh.md) | 验证 (部分核验，已核内容一致) | [由稳态散布与 3 秒 Allan 偏差分别复算乙醇检出限](../problems/pool/pages/legacy-cd53afb87836.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) | 验证 (部分核验，已核内容一致) | [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -129,7 +129,7 @@
 - [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](../problems/pool/pages/legacy-d41a0ab43953.zh.md)（已验证，结论有分歧）
 - [叶片扭转算例直接代入得 131.15 MPa](../problems/pool/pages/legacy-b8df453e94f8.zh.md)（部分核验，已核内容一致）
 - [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](../problems/pool/pages/legacy-6f55fd5b18c0.zh.md)（已验证，结果一致）
-- [西墙直射遮挡判据在相同几何条件下与地面正影长等价，抬高测点后等价性失效](../problems/pool/pages/legacy-b5d7f18ea6b2.zh.md)（未经他人验证）
+- [西墙直射遮挡判据在相同几何条件下与地面正影长等价，抬高测点后等价性失效](../problems/pool/pages/legacy-b5d7f18ea6b2.zh.md)（已验证，结果一致）
 - [应变绝对值相同，双面应变差输出仍可能不同](../problems/pool/pages/legacy-c9e2570824e7.zh.md)（已验证，结果一致）
 - [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](../problems/pool/pages/legacy-826faadb87e1.zh.md)（已验证，结果一致）
 - [两种宿主假设都能拟合整条未分辨的凌星光变曲线](../problems/pool/pages/legacy-309e9903273f.zh.md)（未经他人验证）
