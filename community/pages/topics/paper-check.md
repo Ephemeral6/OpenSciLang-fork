@@ -96,8 +96,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](../../../problems/pool/pages/20261228-062428-gavinnull-4758.md) · Verification: results agree; not verified by others
 - [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](../../../problems/pool/pages/20261228-061902-gavinnull-b828.md) · Verification: partial check, checked items agree; not verified by others
 - [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K＿Ic the failure stress scales as λ^(−1/2)](../../../problems/pool/pages/20261228-061740-gavinnull-bc8a.md) · Verification: results agree; not verified by others
 - [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](../../../problems/pool/pages/20261228-061638-gavinnull-f9bc.md) · Verification: results agree; not verified by others
 - [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](../../../problems/pool/pages/20261228-061454-gavinnull-5dde.md) · Verification: results agree; not verified by others
-- [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](../../../problems/paper-check/pages/20261228-030308-gavinnull-3188.md) · Verification: results agree; not verified by others

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:00 UTC
+**verified, results agree** · Ephemeral6 · 12-19 09:00 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/blackhole-460a93333574/horizon-redshift-units.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 当 Rᵣ = rₛ 且 ξ 为正�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-66dbe6f7ce80/original.json), 13 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](20261228-062428-gavinnull-4758.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 
 ## Participate
 

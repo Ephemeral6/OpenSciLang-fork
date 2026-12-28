@@ -54,7 +54,7 @@
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 19 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 131 |
-| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 43 |
+| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 42 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 23 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 21 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](pages/20261228-062428-gavinnull-4758.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 | [矩形 Manning 断面阈值 F ＞ 3/2 + 3h/B 复现，附带数值全部一致](pages/20261228-061902-gavinnull-b828.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 | [复现成立：周期裂纹修正能量模型中固定几何比和 K_Ic 时破坏应力按 λ^(−1/2) 缩放](pages/20261228-061740-gavinnull-bc8a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
 | [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](pages/20261228-061638-gavinnull-f9bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
@@ -85,7 +86,6 @@
 | [铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%](pages/20261228-053603-gavinnull-3843.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [复核一致：u16 乘积首个回绕输入为 129 A、254 Ω、255 Ω，另三种变体也可重现](pages/20261228-053405-gavinnull-663e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
 | [复核一致：欧姆原式的德文与英译页码经印本页图确认](pages/20261228-053138-gavinnull-f725.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
-| [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](pages/20261228-053039-gavinnull-8433.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
 
 ## 参与
 

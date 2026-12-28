@@ -52,7 +52,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Awaiting full verification |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 43 |
+| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 42 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 19 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 131 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](pages/20261228-062428-gavinnull-4758.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 | [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](pages/20261228-061902-gavinnull-b828.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 | [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)](pages/20261228-061740-gavinnull-bc8a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
 | [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](pages/20261228-061638-gavinnull-f9bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](pages/20261228-053603-gavinnull-3843.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 | [Verification agrees: u16 product wrap first fails at 129 A, 254 Ω, 255 Ω; the other three variants also reproduce](pages/20261228-053405-gavinnull-663e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
 | [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](pages/20261228-053138-gavinnull-f725.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
-| [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](pages/20261228-053039-gavinnull-8433.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
 
 ## Participate
 

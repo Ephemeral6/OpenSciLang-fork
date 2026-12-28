@@ -1109,7 +1109,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36278,5 +36278,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-061902-gavinnull-b828.md"
+ },
+ {
+  "id": "20261228-062428-gavinnull-4758",
+  "problem": "pool",
+  "title": "复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实",
+  "titles": {
+   "en": "Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-062428",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-66dbe6f7ce80",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-062428-gavinnull-4758.md"
  }
 ]

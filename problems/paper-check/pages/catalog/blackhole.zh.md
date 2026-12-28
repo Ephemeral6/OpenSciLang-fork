@@ -17,7 +17,6 @@
 |---|---|---|---|
 | 2026 | [Impact of black hole spin on low-mass black hole–neutron star mergers](https://doi.org/10.1093/mnras/stag652)  | `blackhole-708fabefb185` | [1](../../../pool/pages/legacy-8100ad84c01e.zh.md) |
 | 2025 | [Analytical perturbation of Schwarzschild AdS black hole quasinormal modes](https://doi.org/10.1088/1742-6596/2934/1/012035)  | `blackhole-1a9da1237490` | [1](../../../paper-check/pages/20261227-142328-gavinnull-0bf6.zh.md) [2](../../../paper-check/pages/sads-qnm-table2-typo.zh.md) |
-| 2025 | [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440)  | `blackhole-460a93333574` | [1](../../../pool/pages/legacy-66dbe6f7ce80.zh.md) |
 | 2025 | [Transition between Schwarzschild black hole and string black hole](https://doi.org/10.1103/mxdb-2j39)  | `blackhole-90ca75ace4d7` | [1](../../../pool/pages/legacy-babadd8a25fd.zh.md) |
 | 2020 | [Strong cosmic censorship in the BTZ black hole](https://doi.org/10.1007/jhep06%282020%29038)  | `blackhole-463fb71c4d4b` | [1](../../../pool/pages/legacy-21c664200896.zh.md) |
 | 2019 | [Interface in Kerr-AdS black hole spacetime](https://doi.org/10.1103/physrevd.100.066032)  | `blackhole-e5d2352994b4` | [1](../../../paper-check/pages/20261227-024616-ephemeral6-539c.zh.md) [2](../../../paper-check/pages/20261227-030328-gavinnull-4179.zh.md) |
@@ -100,6 +99,7 @@
 | 2025 | [Channels of Stellar-mass Black Hole Formation](https://doi.org/10.3847/1538-4357/addd04)  | `blackhole-53b9366d1c9a` | — |
 | 2025 | [Charged Static AdS Black Hole Binaries](https://doi.org/10.1103/physrevlett.134.211405)  | `blackhole-5c9ae842ec90` | — |
 | 2025 | [Charges in general relativity and black hole thermodynamics](https://doi.org/10.1103/physrevd.111.044011)  | `blackhole-a86e173d463c` | — |
+| 2025 | [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440)  | `blackhole-460a93333574` | [1](../../../pool/pages/legacy-66dbe6f7ce80.zh.md) |
 | 2025 | [Deep in the knotted black hole](https://doi.org/10.1103/physrevd.111.065013)  | `blackhole-0f9edaaea2b3` | — |
 | 2025 | [Detecting gravitational wave anisotropies from supermassive black hole binaries](https://doi.org/10.1103/physrevd.111.063068)  | `blackhole-9efb90e3a4f3` | — |
 | 2025 | [Diverse Pathways for Supermassive Black Hole–Galaxy Coevolution](https://doi.org/10.3847/1538-4357/ae061d)  | `blackhole-73341a778ba6` | — |
