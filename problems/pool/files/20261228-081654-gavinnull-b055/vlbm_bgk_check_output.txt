@@ -1,0 +1,38 @@
+factored M1x* - Phi_x = (tau - 1)*(-Phi_x + f1 - f2)/tau
+record example: m0(f_rho) = 1  m1(f_rho) = (Fraction(1, 20), Fraction(1, 20))
+  tau=1/2: post m0=1, post m1=(Fraction(1, 4), Fraction(3, 100))
+  tau=1: post m0=1, post m1=(Fraction(3, 20), Fraction(1, 25))
+  tau=3/5: post m0=1, post m1=(Fraction(13, 60), Fraction(1, 30))
+  tau=2: post m0=1, post m1=(Fraction(1, 10), Fraction(9, 200))
+  feq*600 = [Fraction(200, 1), Fraction(145, 1), Fraction(55, 1), Fraction(112, 1), Fraction(88, 1)]
+  alt: m0, m1 = 1 (Fraction(3, 20), Fraction(1, 25)) ; after tau=3/5 m1 = (Fraction(3, 20), Fraction(1, 25)) changed dist: True
+  Powell: m0(f_mx) = 3/20 -> after S=-3/40: 3/40
+  HLBM: Qhat = 3/40  m0 after = 1/40
+  3x3: cell(1,1) m0 237/200 -> 139/120 ; global (Fraction(2133, 200), (Fraction(9, 20), Fraction(27, 200))) -> (Fraction(2133, 200), (Fraction(9, 20), Fraction(27, 200)))
+[PASS] D2Q5: feq: sum=Q, first moment=Phi (200 random rational cases)
+[PASS] D2Q5: M0 conserved exactly (500 cases, tau random rational != 0)
+[PASS] D2Q5: M1*-Phi == (1-1/tau)(M1-Phi) exactly (500 cases)
+[PASS] D2Q5: tau=1, M1!=Phi -> post M1 == Phi
+[PASS] D2Q5: tau=0.51, M1!=Phi -> post M1 != Phi in every component
+[PASS] D2Q5: tau=0.51, f!=feq but M1==Phi -> post M1 == Phi
+[PASS] D2Q5: tau=3/2, only x-component matched before -> only x matched after
+[PASS] D2Q5: NEG: homogenized zeroth target Bhat!=M0 -> M0 changes by (Bhat-M0)/tau
+[PASS] D2Q5: NEG: direct source injection sum S=3/7 -> M0 changes by 3/7
+[PASS] D2Q5: NEG: inconsistent cs2 (x2) -> feq first moment = Phi/2 != Phi
+[PASS] D3Q7: feq: sum=Q, first moment=Phi (200 random rational cases)
+[PASS] D3Q7: M0 conserved exactly (500 cases, tau random rational != 0)
+[PASS] D3Q7: M1*-Phi == (1-1/tau)(M1-Phi) exactly (500 cases)
+[PASS] D3Q7: tau=1, M1!=Phi -> post M1 == Phi
+[PASS] D3Q7: tau=0.51, M1!=Phi -> post M1 != Phi in every component
+[PASS] D3Q7: tau=0.51, f!=feq but M1==Phi -> post M1 == Phi
+[PASS] D3Q7: tau=3/2, only x-component matched before -> only x matched after
+[PASS] D3Q7: NEG: homogenized zeroth target Bhat!=M0 -> M0 changes by (Bhat-M0)/tau
+[PASS] D3Q7: NEG: direct source injection sum S=3/7 -> M0 changes by 3/7
+[PASS] D3Q7: NEG: inconsistent cs2 (x2) -> feq first moment = Phi/2 != Phi
+[PASS] D2Q5: periodic streaming keeps global M0 and M1 exactly
+[PASS] D2Q5: NEG: open streaming (populations leave domain) changes global M0
+[PASS] D2Q5: periodic streaming generally changes local M0 (expected)
+[PASS] D2Q5 symbolic: sum post - sum f == 0
+[PASS] D2Q5 symbolic: M1x* - Phi_x factors to (tau-1)(M1x-Phi_x)/tau
+ALL PASS
+EXIT=0
