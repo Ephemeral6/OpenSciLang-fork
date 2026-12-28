@@ -114,7 +114,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](wide-shift-audit.md)
 - [Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights](20261226-124416-gavinnull-0434.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Verifications
 

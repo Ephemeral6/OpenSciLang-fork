@@ -22864,7 +22864,7 @@
   "uses": [],
   "about": "wide-cutoff",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "compare.out",
@@ -24361,7 +24361,7 @@
   "about": "wide-calibrate-close",
   "result": "holds",
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "README.md",
    "R_rejected.csv",
@@ -24762,7 +24762,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "README.md",
    "box.md",
@@ -24808,7 +24808,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "README.md",
    "audit.py",
@@ -25281,7 +25281,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "README.md",
    "cases.py",
@@ -25584,7 +25584,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "README.md",
    "agis_rv.csv",
@@ -25808,7 +25808,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "README.md",
    "amplitude.png",
@@ -28062,7 +28062,7 @@
   "about": "wide-orbit-feasibility",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "decisions.csv",
    "extract_mine.py",
@@ -28095,7 +28095,7 @@
   "about": "wide-dr4-paired",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "analyze.py",
    "fetch.py",
@@ -28124,7 +28124,7 @@
   "about": "wide-rv-bounds",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "fetch.py",
    "mc.py",
@@ -29221,7 +29221,7 @@
   "about": "wide-rv-epochs",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "common.py",
    "out_12pairs.json",
@@ -30144,7 +30144,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "apply.py",
    "criteria.md",
@@ -30325,7 +30325,7 @@
   "about": "wide-dr4-energy",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "claimed.py",
    "compare.py",
@@ -30467,7 +30467,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "check_dvarpi.py",
    "dvarpi.json",
@@ -32714,7 +32714,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "certificate.csv",
    "claim.json",
@@ -33754,6 +33754,38 @@
   "path": "problems/crystals/entries/20261227-154610-gavinnull-0491.md"
  },
  {
+  "id": "20261227-154708-gavinnull-f4d3",
+  "problem": "wide-binaries",
+  "title": "复核相符：表格 8 行、中位数、台阶反例和截断热分布升幅均独立重现",
+  "titles": {
+   "en": "Verification agrees: the 8 table rows, medians, step counterexample and truncated-thermal rises all reproduce independently"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-154708",
+  "up": "20261226-124422-gavinnull-6d11",
+  "uses": [],
+  "about": "20261226-153043-ephemeral6-e412",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "blind_criteria.txt",
+   "cut.py",
+   "edge.py",
+   "extras.py",
+   "orbit3d.py",
+   "runs.out",
+   "scanrow.py",
+   "slice.py",
+   "trunc.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261227-154708-gavinnull-f4d3.md"
+ },
+ {
   "id": "20261227-154950-gavinnull-d6ac",
   "problem": "quantum-spin-liquid",
   "title": "复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现",
@@ -33947,7 +33979,7 @@
   "about": "20261227-021447-ephemeral6-78cc",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "bands.py",
    "brute.py",
