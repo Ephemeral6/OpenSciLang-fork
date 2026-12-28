@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:34 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:34 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ohm-source/page-map.json).
 
@@ -63,6 +63,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Local law and sign direction in Ohm's original text](legacy-a643f79eb26a.md)
 - Historical check to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d1500b2a7e39/original.json)
   - [Scope of the steady-state circuits discussed in Section 24 of Ohm's work](legacy-1eb6c4e0628e.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](20261228-053138-gavinnull-f725.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
 
 ## Participate
 

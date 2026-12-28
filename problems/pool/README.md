@@ -60,12 +60,13 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 102 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 101 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](pages/20261228-053138-gavinnull-f725.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
 | [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](pages/20261228-053039-gavinnull-8433.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
 | [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](pages/20261228-052841-gavinnull-07b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
 | [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](pages/20261228-052738-gavinnull-daa4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification agrees: Newton's Corollary I builds the parallelogram from displacements AB, AC in the same time, with the diagonal AD as the combined displacement](pages/20261228-050742-gavinnull-f77a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:07 |
 | [Reproduced: an 8-bit wrapped series sum, widened afterwards, loses 256·I of the voltage drop](pages/20261228-050647-gavinnull-5d66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:06 |
 | [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day displacement by 1.0 yr, '0.31 cm' and '±0.23' conflict with D3's 0.31…](pages/20261227-024949-ephemeral6-dfd7.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:49 |
-| [Recheck agrees - CM citations, Table 2 rRMSE and all synthetic CM numbers reproduce; paper wording of CM sign is ambiguous](pages/20261227-024734-ephemeral6-ab86.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:47 |
 
 ## Participate
 

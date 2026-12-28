@@ -375,7 +375,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35631,5 +35631,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-053039-gavinnull-8433.md"
+ },
+ {
+  "id": "20261228-053138-gavinnull-f725",
+  "problem": "pool",
+  "title": "复核一致：欧姆原式的德文与英译页码经印本页图确认",
+  "titles": {
+   "en": "Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-053138",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-d1500b2a7e39",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_output.txt",
+   "pages.py",
+   "run_checks.sh",
+   "tei_checks.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-053138-gavinnull-f725.md"
  }
 ]

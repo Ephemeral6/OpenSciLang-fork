@@ -3,7 +3,7 @@
 
 [中文](ephemeral6.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 150. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 151. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 150. No li
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (253)
+## How others responded to my work (254)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against pri…](../problems/pool/pages/20261228-053138-gavinnull-f725.md) | verification (results agree) | [Checking German and English page numbers for Ohm's original formula](../problems/pool/pages/legacy-d1500b2a7e39.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17…](../problems/pool/pages/20261228-053039-gavinnull-8433.md) | verification (results agree) | [Order of composition of series resistance and voltage drop](../problems/pool/pages/legacy-59d7efa1248c.md) |
 | [GavinNull](gavinnull.md) | [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §…](../problems/pool/pages/20261228-052841-gavinnull-07b3.md) | verification (results agree) | [Local law and sign direction in Ohm's original text](../problems/pool/pages/legacy-a643f79eb26a.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and th…](../problems/pool/pages/20261228-052738-gavinnull-daa4.md) | verification (results agree) | [Connecting two voltage-driven circuit models to a series calculation](../problems/pool/pages/legacy-30c240d976fb.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with…](../problems/pool/pages/20261228-052703-gavinnull-af08.md) | verification (results agree) | [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) |
-| [GavinNull](gavinnull.md) | [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω …](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) | verification (results agree) | [The single-path premise of the series rule](../problems/pool/pages/legacy-9e1247d50017.md) |
 
 ## How I helped others (232)
 
@@ -134,7 +134,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) (verified, results agree)
 - [The single-path premise of the series rule](../problems/pool/pages/legacy-9e1247d50017.md) (verified, results agree)
 - [Local law and sign direction in Ohm's original text](../problems/pool/pages/legacy-a643f79eb26a.md) (verified, results agree)
-- [Checking German and English page numbers for Ohm's original formula](../problems/pool/pages/legacy-d1500b2a7e39.md) (not verified by others)
+- [Checking German and English page numbers for Ohm's original formula](../problems/pool/pages/legacy-d1500b2a7e39.md) (verified, results agree)
 - [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) (verified, results agree)
 - [Connecting two voltage-driven circuit models to a series calculation](../problems/pool/pages/legacy-30c240d976fb.md) (verified, results agree)
 - [Static checks of a series calculation and an incomplete build](../problems/pool/pages/legacy-4ebd57b9ede2.md) (not verified by others)

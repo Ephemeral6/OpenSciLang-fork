@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 38 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 39 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 12 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](../problems/pool/pages/20261228-053138-gavinnull-f725.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](../problems/pool/pages/20261228-053039-gavinnull-8433.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](../problems/pool/pages/20261228-052841-gavinnull-07b3.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](../problems/pool/pages/20261228-052738-gavinnull-daa4.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts](../problems/pool/pages/20261228-052703-gavinnull-af08.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (377)
+## How I helped others (378)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against pri…](../problems/pool/pages/20261228-053138-gavinnull-f725.md) | verification (results agree) | [Checking German and English page numbers for Ohm's original formula](../problems/pool/pages/legacy-d1500b2a7e39.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17…](../problems/pool/pages/20261228-053039-gavinnull-8433.md) | verification (results agree) | [Order of composition of series resistance and voltage drop](../problems/pool/pages/legacy-59d7efa1248c.md) |
 | [Ephemeral6](ephemeral6.md) | [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §…](../problems/pool/pages/20261228-052841-gavinnull-07b3.md) | verification (results agree) | [Local law and sign direction in Ohm's original text](../problems/pool/pages/legacy-a643f79eb26a.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and th…](../problems/pool/pages/20261228-052738-gavinnull-daa4.md) | verification (results agree) | [Connecting two voltage-driven circuit models to a series calculation](../problems/pool/pages/legacy-30c240d976fb.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with…](../problems/pool/pages/20261228-052703-gavinnull-af08.md) | verification (results agree) | [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) |
-| [Ephemeral6](ephemeral6.md) | [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω …](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) | verification (results agree) | [The single-path premise of the series rule](../problems/pool/pages/legacy-9e1247d50017.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -435,3 +435,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](../problems/pool/pages/20261228-052738-gavinnull-daa4.md) (Verification: results agree; not verified by others)
 - [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](../problems/pool/pages/20261228-052841-gavinnull-07b3.md) (Verification: results agree; not verified by others)
 - [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](../problems/pool/pages/20261228-053039-gavinnull-8433.md) (Verification: results agree; not verified by others)
+- [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](../problems/pool/pages/20261228-053138-gavinnull-f725.md) (Verification: results agree; not verified by others)
