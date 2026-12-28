@@ -3509,7 +3509,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39667,5 +39667,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-091928-gavinnull-0162.md"
+ },
+ {
+  "id": "20261228-092145-gavinnull-ab53",
+  "problem": "pool",
+  "title": "原文图 3 七站均满足地心速率 = 相对速率 + 地面运动，济州与仁川排名反转成立",
+  "titles": {
+   "en": "All seven stations in the paper's Figure 3 satisfy geocentric rate = relative rate + land motion; the Jeju–Incheon ranking reversal holds"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-092145",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-8c022465a346",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fig3_check.py",
+   "fig3_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-092145-gavinnull-ab53.md"
  }
 ]

@@ -53,7 +53,7 @@
 | 领域 | 论文 | 记录 | 尚待完整验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 152 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 151 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 46 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 19 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [原文图 3 七站均满足地心速率 = 相对速率 + 地面运动，济州与仁川排名反转成立](pages/20261228-092145-gavinnull-ab53.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:21 |
 | [复核一致：Lee 等的估算中 E∝B_z²，反转极性 E 不变；±300 G 算例复现](pages/20261228-091928-gavinnull-0162.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:19 |
 | [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](pages/20261228-091609-gavinnull-80c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:16 |
 | [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](pages/20261228-091525-gavinnull-41e0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:15 |
@@ -85,7 +86,6 @@
 | [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](pages/20261228-084356-gavinnull-8f77.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](pages/20261228-084326-gavinnull-77e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](pages/20261228-084240-gavinnull-1b3b.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
-| [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](pages/20261228-083822-gavinnull-3a52.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
 
 ## 参与
 

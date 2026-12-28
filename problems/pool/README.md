@@ -54,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 46 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 152 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 151 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 55 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 19 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [All seven stations in the paper's Figure 3 satisfy geocentric rate = relative rate + land motion; the Jeju–Incheon ranking reversal holds](pages/20261228-092145-gavinnull-ab53.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:21 |
 | [Agrees: in Lee et al.'s estimate E∝B_z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](pages/20261228-091928-gavinnull-0162.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:19 |
 | [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree](pages/20261228-091609-gavinnull-80c7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:16 |
 | [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coefficients reproduce](pages/20261228-091525-gavinnull-41e0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:15 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](pages/20261228-084356-gavinnull-8f77.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](pages/20261228-084326-gavinnull-77e1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](pages/20261228-084240-gavinnull-1b3b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
-| [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a difference of 0.12 percentage points](pages/20261228-083822-gavinnull-3a52.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
 
 ## Participate
 

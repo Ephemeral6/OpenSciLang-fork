@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 213 条
+- [论文复核](../problems/paper-check/README.zh.md) · 214 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [原文图 3 七站均满足地心速率 = 相对速率 + 地面运动，济州与仁川排名反转成立](../problems/pool/pages/20261228-092145-gavinnull-ab53.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：Lee 等的估算中 E∝B＿z²，反转极性 E 不变；±300 G 算例复现](../problems/pool/pages/20261228-091928-gavinnull-0162.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](../problems/pool/pages/20261228-091609-gavinnull-80c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](../problems/pool/pages/20261228-091525-gavinnull-41e0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复算一致：J1023+0038 自转频率与 J16、B20 预测相差 1.777σ 和 0.089σ](../problems/pool/pages/20261228-091409-gavinnull-8dac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [按论文式 (6) 复算，M＿A 增 5% 时行星质量阈值降 2.42%，与原记录一致](../problems/pool/pages/20261228-091359-gavinnull-9132.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (442)
+## 我帮到了谁 (443)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [原文图 3 七站均满足地心速率 = 相对速率 + 地面运动，济州与仁川排名反转成立](../problems/pool/pages/20261228-092145-gavinnull-ab53.zh.md) | 验证 (结果一致) | [假设近海和验潮站海面趋势一致，取抬升为正，把地面运动加到相对海面速率上，可复现济州与仁川两站的升速排名反转](../problems/pool/pages/legacy-8c022465a346.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Lee 等的估算中 E∝B＿z²，反转极性 E 不变；±300 G 算例复现](../problems/pool/pages/20261228-091928-gavinnull-0162.zh.md) | 验证 (部分核验，已核内容一致) | [均匀磁场近似下，反转极性会使两个带符号因子同时变号，估算能量不变](../problems/pool/pages/legacy-928c6660a80a.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](../problems/pool/pages/20261228-091609-gavinnull-80c7.zh.md) | 验证 (部分核验，已核内容一致) | [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](../problems/pool/pages/20261228-091525-gavinnull-41e0.zh.md) | 验证 (部分核验，已核内容一致) | [取 b₀ = 4m、a＿T = ma＿K 时，Teo 与 Kerr 的弱偏折截断式重合](../problems/pool/pages/legacy-41667c019caa.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：J1023+0038 自转频率与 J16、B20 预测相差 1.777σ 和 0.089σ](../problems/pool/pages/20261228-091409-gavinnull-8dac.zh.md) | 验证 (部分核验，已核内容一致) | [同历元且误差独立时，J1023+0038 实测自转频率与 J16、B20 预测分别相差 1.777σ 和 0.089σ，均在 3σ 内](../problems/pool/pages/legacy-f0af94331486.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [按论文式 (6) 复算，M＿A 增 5% 时行星质量阈值降 2.42%，与原记录一致](../problems/pool/pages/20261228-091359-gavinnull-9132.zh.md) | 验证 (部分核验，已核内容一致) | [假定双白矮星距离为 150 秒差距并固定引力波频率，其中一颗星的质量增大 5% 时，模型的行星探测质量下限约降 2.4%](../problems/pool/pages/legacy-c4569d21f24b.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -546,3 +546,4 @@
 - [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](../problems/pool/pages/20261228-091525-gavinnull-41e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](../problems/pool/pages/20261228-091609-gavinnull-80c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：Lee 等的估算中 E∝B＿z²，反转极性 E 不变；±300 G 算例复现](../problems/pool/pages/20261228-091928-gavinnull-0162.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [原文图 3 七站均满足地心速率 = 相对速率 + 地面运动，济州与仁川排名反转成立](../problems/pool/pages/20261228-092145-gavinnull-ab53.zh.md)（验证：结果一致；未经他人验证）
