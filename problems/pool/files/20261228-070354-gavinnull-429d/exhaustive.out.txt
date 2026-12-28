@@ -1,0 +1,6 @@
+series max 510 <=65535: True u16==Nat: True
+voltage max 16711425 255*65535= 16711425 <2^32: True u32==Nat: True
+product_bound holds on full u8 x u16: True
+circuit machine==i*(r1+r2) for all 256^3: True  split_voltage: True
+circuit max 130050
+u16 would overflow for voltage: True ; i*(r1+r2) max 130050 > 65535: True
