@@ -1,0 +1,7 @@
+s*Qh-qh: 0  s*Qc-qc: 0  s*P-p: 0
+qh-qc-p: 0
+Th*qc-(Tc*qh+s*K*D^2+R*a^2*(Th+Tc)): 0
+max numerators: {'qh': '3.0060e+15', 'qc': '1.3387e+15', 'p': '1.9960e+15', 's': '8.0000e+06'}  <6e15: True  <2^64: True
+(400, 300, 10, 1000, 1000, 10) I= 1/2 A Qh= 2875 Qc= 2625 P= 250 mW  I^2 RL= 250 eta= 2/23
+(400, 300, 10, 1000, 500, 10) I= 2/3 A Qh= 31000/9 Qc= 29000/9 P= 2000/9 mW  I^2 RL= 2000/9 eta= 2/31
+extreme K=0 case P= 249500250 >0: True  P/Qh < Carnot: True
