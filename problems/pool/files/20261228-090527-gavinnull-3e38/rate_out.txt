@@ -1,0 +1,16 @@
+4 counts / 180 h = 6.1728e-06 s^-1; 6e-6 s^-1 x 180 h = 3.888 counts
+kinematic min m_chi on W: 89.2763 MeV
+kinematic min m_chi on Si: 34.9247 MeV
+heavy m= 20 MeV: N(sigma=1e-30 cm2) = 0.00000e+00
+heavy m= 50 MeV: N(sigma=1e-30 cm2) = 2.44968e-02
+heavy m=100 MeV: N(sigma=1e-30 cm2) = 4.09529e-01
+light4 m= 20 MeV: N(sigma=1e-30 cm2) = 0.00000e+00
+light4 m= 50 MeV: N(sigma=1e-30 cm2) = 2.73951e-05
+light4 m=100 MeV: N(sigma=1e-30 cm2) = 3.91724e-03
+light2 m= 20 MeV: N(sigma=1e-30 cm2) = 0.00000e+00
+light2 m= 50 MeV: N(sigma=1e-30 cm2) = 8.13464e-04
+light2 m=100 MeV: N(sigma=1e-30 cm2) = 3.75234e-02
+heavy 50 MeV x_W=0.5 b=0 mu_up=9.76: sigma_UL = 3.9842e-28 cm2
+heavy 50 MeV x_W=0.5 b=4 mu_up=5.76: sigma_UL = 2.3513e-28 cm2
+x_W=0.3 heavy 50 MeV ratio to x_W=0.5: 1.9829
+x_W=0.7 heavy 50 MeV ratio to x_W=0.5: 0.4637
