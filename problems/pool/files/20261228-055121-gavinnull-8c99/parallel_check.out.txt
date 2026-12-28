@@ -1,0 +1,9 @@
+total ordered pairs: 65025
+integer count (Fraction): 531
+integer count (divisibility): 531
+integer count (parametrisation): 531
+diagonal r1=r2 even (r/2 integer): 127
+unordered pairs incl. diagonal: 329
+control 1||2 = 2/3 ; 3||6 = 2
+V parallel = 6 V ; V if series = 27 V
+branch currents 3 ohm, 6 ohm: 2 1

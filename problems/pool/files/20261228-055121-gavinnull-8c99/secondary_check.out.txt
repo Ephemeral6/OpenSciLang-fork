@@ -1,0 +1,12 @@
+floor(Rp)==0 pairs: 509
+floor(Rp) wrong (non-integer) pairs: 64494
+max reduced num / den: 64770 509
+bits of max unreduced num / den: 16 9
+max series/parallel ratio: 65536/255 ; any series==parallel: False
+series >= 4*Rp everywhere: True ; equality iff r1==r2: True
+truncation-order differing inputs: 16156408 first: (2, 1, 1)
+max integer gap: 254 count: 370 examples: [(255, 1, 254), (255, 1, 255), (255, 16, 239)]
+max exact error truncate-first: 129285/508 254.498031496063 witnesses: [(255, 253, 255), (255, 255, 253)]
+inputs with i*r1*r2 > 65535: 15243854 first: (2, 129, 255, Fraction(10965, 64), 0)
+max i*r1*r2: 16581375 24 bits
+255A 16||239 late/early: 3824 3570
