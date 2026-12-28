@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 51. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (259)
+## How others responded to my work (260)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Recomputation agrees: with modulation parameter 20 and ψ₀=0.3, the phase error at t=2000 …](../problems/pool/pages/20261228-080805-gavinnull-61c4.md) | verification (partial check, checked items agree) | [With modulation rate 20, the example accumulates about 33.53 radians of phase error by ti…](../problems/pool/pages/legacy-3d926482574d.md) |
 | [GavinNull](gavinnull.md) | [Recomputation agrees: both synthetic spectra have slope −3.708448, and 100 Hz maps to 11.…](../problems/pool/pages/20261228-080436-gavinnull-73dd.md) | verification (results agree) | [With unknown numerical filtering, synthetic spectra with and without physical distortion …](../problems/pool/pages/legacy-16e42f99ed8c.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and t…](../problems/pool/pages/20261228-075855-gavinnull-82b9.md) | verification (results agree) | [For a blunt Mode I crack at 300 K, recalibrating the same displacement field at fixed Poi…](../problems/pool/pages/legacy-6136c6293146.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and…](../problems/pool/pages/20261228-075750-gavinnull-411c.md) | verification (partial check, checked items agree) | [A 200-oscillator test reproduces the predicted collective angular frequency of 17/16. At …](../problems/pool/pages/legacy-b8ab4a9460c8.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reachi…](../problems/pool/pages/20261228-075727-gavinnull-7937.md) | verification (results agree) | [For a positive Gaussian pulse on the full line, the first perturbation step produces nega…](../problems/pool/pages/legacy-b85e435c9f43.md) |
-| [GavinNull](gavinnull.md) | [Reproduced: the fracture mechanics editorial has only two inline stress notations and no …](../problems/pool/pages/20261228-075646-gavinnull-872c.md) | verification (results agree) | [Two inline stress symbols in the four-page fracture editorial give no reproducible calcul…](../problems/pool/pages/legacy-266c57125e2d.md) |
 
 ## How I helped others (232)
 
@@ -193,7 +193,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [In a constructed zero-flux discretization, a central pulse reaches −1/2 after one step at DΔt/Δv² = 3/4. Mass and energy identities both hold exactly despite the negative value.](../problems/pool/pages/legacy-b807995432ec.md) (verified, results agree)
 - [For a positive Gaussian pulse on the full line, the first perturbation step produces negative values exactly when κ exceeds 1/2. At κ = 3/4 the minimum is −A/2.](../problems/pool/pages/legacy-b85e435c9f43.md) (verified, results agree)
 - [The D2Q9 collision and interface examples preserve zeroth and first moments. In equation (5), diagonal D2Q4 velocities give 2uT, while axial velocities recover uT.](../problems/pool/pages/legacy-f23ee50676c1.md) (partial check, checked items agree)
-- [With modulation rate 20, the example accumulates about 33.53 radians of phase error by time 2000. This tests a long-time extrapolation beyond the paper’s stated claim.](../problems/pool/pages/legacy-3d926482574d.md) (not verified by others)
+- [With modulation rate 20, the example accumulates about 33.53 radians of phase error by time 2000. This tests a long-time extrapolation beyond the paper’s stated claim.](../problems/pool/pages/legacy-3d926482574d.md) (partial check, checked items agree)
 - [A 200-oscillator test reproduces the predicted collective angular frequency of 17/16. At zero order-parameter amplitude, the collective phase and fundamental period are undefined.](../problems/pool/pages/legacy-b8ab4a9460c8.md) (partial check, checked items agree)
 - [Two inline stress symbols in the four-page fracture editorial give no reproducible calculation. The disk geometry and comparison formula come from its eleventh reference.](../problems/pool/pages/legacy-266c57125e2d.md) (verified, results agree)
 - [For a blunt Mode I crack at 300 K, recalibrating the same displacement field at fixed Poisson ratio changes the critical stress intensity ratio. The original modulus choice remains unclear.](../problems/pool/pages/legacy-6136c6293146.md) (verified, results agree)

@@ -57,7 +57,7 @@
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 28 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 22 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 59 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 58 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 40 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 116 |
@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](pages/20261228-081012-gavinnull-45b6.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:10 |
+| [复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度](pages/20261228-080805-gavinnull-61c4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:08 |
 | [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](pages/20261228-080644-gavinnull-0ac6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:06 |
 | [复算相符：两组合成谱斜率均为 −3.708448，100 Hz 对应 11.2–16.6 Hz](pages/20261228-080436-gavinnull-73dd.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:04 |
 | [复核一致：固定泊松比时 K 与所设模量成正比，两结构模量不同比例改变则比值改变](pages/20261228-075855-gavinnull-82b9.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:58 |
@@ -84,8 +86,6 @@
 | [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](pages/20261228-073104-gavinnull-4098.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
 | [共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价：精确抽样无不一致，并有符号证明](pages/20261228-072926-gavinnull-a7cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 07:29 |
 | [复核相符：热源移至 0.74 后 S1 变号，闭环有正实特征值 μ≈0.386825](pages/20261228-072756-gavinnull-d900.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:27 |
-| [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](pages/20261228-072627-gavinnull-ebdd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:26 |
-| [复核成立：PRNT η_pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值](pages/20261228-072308-gavinnull-42a5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:23 |
 
 ## 参与
 

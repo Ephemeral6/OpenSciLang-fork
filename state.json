@@ -2233,7 +2233,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -2409,7 +2409,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38279,5 +38279,61 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-080644-gavinnull-0ac6.md"
+ },
+ {
+  "id": "20261228-080805-gavinnull-61c4",
+  "problem": "pool",
+  "title": "复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度",
+  "titles": {
+   "en": "Recomputation agrees: with modulation parameter 20 and ψ₀=0.3, the phase error at t=2000 is 33.5283 rad"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-080805",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-3d926482574d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "followup.py",
+   "followup_output.txt",
+   "phase_check.py",
+   "phase_check_output.txt",
+   "side_checks.py",
+   "side_checks_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-080805-gavinnull-61c4.md"
+ },
+ {
+  "id": "20261228-081012-gavinnull-45b6",
+  "problem": "pool",
+  "title": "复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量",
+  "titles": {
+   "en": "Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at intermediate pressure drops"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-081012",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-6f55fd5b18c0",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "biviscous_check.py",
+   "biviscous_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-081012-gavinnull-45b6.md"
  }
 ]

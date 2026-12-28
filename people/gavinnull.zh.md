@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 172 条
+- [论文复核](../problems/paper-check/README.zh.md) · 174 条
 - [待验证题库](../problems/pool/README.zh.md) · 51 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](../problems/pool/pages/20261228-081012-gavinnull-45b6.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度](../problems/pool/pages/20261228-080805-gavinnull-61c4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](../problems/pool/pages/20261228-080644-gavinnull-0ac6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复算相符：两组合成谱斜率均为 −3.708448，100 Hz 对应 11.2–16.6 Hz](../problems/pool/pages/20261228-080436-gavinnull-73dd.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：固定泊松比时 K 与所设模量成正比，两结构模量不同比例改变则比值改变](../problems/pool/pages/20261228-075855-gavinnull-82b9.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核相符：200 个全同振子的集体角频率为 17/16，式 (16) 中间式确有不符](../problems/pool/pages/20261228-075750-gavinnull-411c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核一致：高斯脉冲经 HPM 一步后恰在 κ＞1/2 时变负，κ=3/4 时为 −A/2](../problems/pool/pages/20261228-075727-gavinnull-7937.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (393)
+## 我帮到了谁 (395)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](../problems/pool/pages/20261228-081012-gavinnull-45b6.zh.md) | 验证 (结果一致) | [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](../problems/pool/pages/legacy-6f55fd5b18c0.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度](../problems/pool/pages/20261228-080805-gavinnull-61c4.zh.md) | 验证 (部分核验，已核内容一致) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](../problems/pool/pages/legacy-3d926482574d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](../problems/pool/pages/20261228-080644-gavinnull-0ac6.zh.md) | 验证 (部分核验，已核内容一致) | [叶片扭转算例直接代入得 131.15 MPa](../problems/pool/pages/legacy-b8df453e94f8.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算相符：两组合成谱斜率均为 −3.708448，100 Hz 对应 11.2–16.6 Hz](../problems/pool/pages/20261228-080436-gavinnull-73dd.zh.md) | 验证 (结果一致) | [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](../problems/pool/pages/legacy-16e42f99ed8c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：固定泊松比时 K 与所设模量成正比，两结构模量不同比例改变则比值改变](../problems/pool/pages/20261228-075855-gavinnull-82b9.zh.md) | 验证 (结果一致) | [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](../problems/pool/pages/legacy-6136c6293146.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核相符：200 个全同振子的集体角频率为 17/16，式 (16) 中间式确有不符](../problems/pool/pages/20261228-075750-gavinnull-411c.zh.md) | 验证 (部分核验，已核内容一致) | [200 个振子的算例复得理论集体角频率 17/16](../problems/pool/pages/legacy-b8ab4a9460c8.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：高斯脉冲经 HPM 一步后恰在 κ＞1/2 时变负，κ=3/4 时为 −A/2](../problems/pool/pages/20261228-075727-gavinnull-7937.zh.md) | 验证 (结果一致) | [全直线上取正振幅 A 的高斯脉冲，一阶摄动后恰在 κ 大于 1/2 时出现负值](../problems/pool/pages/legacy-b85e435c9f43.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -497,3 +497,5 @@
 - [复核一致：固定泊松比时 K 与所设模量成正比，两结构模量不同比例改变则比值改变](../problems/pool/pages/20261228-075855-gavinnull-82b9.zh.md)（验证：结果一致；未经他人验证）
 - [复算相符：两组合成谱斜率均为 −3.708448，100 Hz 对应 11.2–16.6 Hz](../problems/pool/pages/20261228-080436-gavinnull-73dd.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](../problems/pool/pages/20261228-080644-gavinnull-0ac6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度](../problems/pool/pages/20261228-080805-gavinnull-61c4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核成立：双黏性串并联网络支路内换序不改变流量，跨支路重排阈值改变中间压差总流量](../problems/pool/pages/20261228-081012-gavinnull-45b6.zh.md)（验证：结果一致；未经他人验证）

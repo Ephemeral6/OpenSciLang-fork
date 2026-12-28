@@ -27,7 +27,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411)  | `porous-2adf13e29d5e` | [1](../../../pool/pages/legacy-c2f83264f1dd.md) |
 | 2021 | [Relative Permeability: A Critical Parameter in Numerical Simulations of Multiphase Flow in Porous Media](https://doi.org/10.3390/en14092370)  | `porous-d590170a5039` | [1](../../../paper-check/pages/20261227-015630-ephemeral6-33c0.md) [2](../../../paper-check/pages/20261227-140437-gavinnull-dabb.md) |
 | 2020 | [An Elongational and Shear Evaluation of Polymer Viscoelasticity during Flow in Porous Media](https://doi.org/10.3390/app10124152)  | `porous-fd953112eceb` | [1](../../../pool/pages/legacy-1213cc5f3396.md) |
-| 2020 | [Effective Rheology of Bi-viscous Non-newtonian Fluids in Porous Media](https://doi.org/10.3389/fphy.2019.00225)  | `porous-1ab3b1dae579` | [1](../../../pool/pages/legacy-6f55fd5b18c0.md) |
+| 2020 | [Effective Rheology of Bi-viscous Non-newtonian Fluids in Porous Media](https://doi.org/10.3389/fphy.2019.00225)  | `porous-1ab3b1dae579` | [1](../../../pool/pages/20261228-081012-gavinnull-45b6.md) [2](../../../pool/pages/legacy-6f55fd5b18c0.md) |
 | 2018 | [Experimental study of forced convection heat transport in porous media](https://doi.org/10.5194/npg-25-279-2018)  | `porous-7d68c544c72b` | [1](../../../pool/pages/legacy-ce0160b0539f.md) |
 
 ## Other candidates

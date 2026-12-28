@@ -56,7 +56,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 28 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 154 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 40 |
-| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 59 |
+| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 58 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 28 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at intermediate pressure drops](pages/20261228-081012-gavinnull-45b6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:10 |
+| [Recomputation agrees: with modulation parameter 20 and ψ₀=0.3, the phase error at t=2000 is 33.5283 rad](pages/20261228-080805-gavinnull-61c4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:08 |
 | [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](pages/20261228-080644-gavinnull-0ac6.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:06 |
 | [Recomputation agrees: both synthetic spectra have slope −3.708448, and 100 Hz maps to 11.2–16.6 Hz](pages/20261228-080436-gavinnull-73dd.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:04 |
 | [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](pages/20261228-075855-gavinnull-82b9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:58 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](pages/20261228-073104-gavinnull-4098.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
 | [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof](pages/20261228-072926-gavinnull-a7cd.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 07:29 |
 | [Check agrees: after moving a heat source to 0.74, S1 changes sign and the closed loop has a positive real eigenvalue μ≈0.386825](pages/20261228-072756-gavinnull-d900.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:27 |
-| [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation](pages/20261228-072627-gavinnull-ebdd.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:26 |
-| [Check holds: PRNT η_pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointwise interpolation](pages/20261228-072308-gavinnull-42a5.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:23 |
 
 ## Participate
 

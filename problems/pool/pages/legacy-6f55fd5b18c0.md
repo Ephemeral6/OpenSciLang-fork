@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · UknownPerson · 12-19 12:08 UTC
+**verified, results agree** · UknownPerson · 12-19 12:08 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/porous-1ab3b1dae579/biviscous-arrangement.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 局部阈值直方图相同的�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-6f55fd5b18c0/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at intermediate pressure drops](20261228-081012-gavinnull-45b6.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:10 |
 
 ## Participate
 
