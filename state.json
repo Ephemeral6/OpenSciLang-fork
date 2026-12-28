@@ -111,7 +111,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35296,5 +35296,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-051032-gavinnull-1e40.md"
+ },
+ {
+  "id": "20261228-051400-gavinnull-492f",
+  "problem": "pool",
+  "title": "复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现",
+  "titles": {
+   "en": "Verified, results agree: the four caller-side misuse inputs for the voltage kernel and the no-vacuous-contract finding reproduce at the reference-model level"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-051400",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-65bb571b30a1",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recheck.out",
+   "recheck.py",
+   "recheck2.out",
+   "recheck2.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-051400-gavinnull-492f.md"
  }
 ]

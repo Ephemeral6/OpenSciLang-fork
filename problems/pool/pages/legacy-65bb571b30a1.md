@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:16 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:16 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/voltage-attack/interface-and-premise.json).
 
@@ -63,6 +63,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Do contracts still cover all premises after circuits are composed?](legacy-b2df096e9c48.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d003d73a2e6f/original.json)
   - [Multi-regime non-Ohmic counterexamples and circuit_io runtime audit](legacy-d003d73a2e6f.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified, results agree: the four caller-side misuse inputs for the voltage kernel and the no-vacuous-contract finding reproduce at the reference-model level](20261228-051400-gavinnull-492f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
 
 ## Participate
 
