@@ -21139,7 +21139,7 @@
   ],
   "about": "20261224-154630-uknownperson-aeb7",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "guang_count.py"
@@ -33917,5 +33917,30 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-014431-gavinnull-a348.md"
+ },
+ {
+  "id": "20261228-014720-gavinnull-3642",
+  "problem": "oracle-bones",
+  "title": "复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片",
+  "titles": {
+   "en": "Check holds: the numbers for 光, 羴 and the 獲羌 subjects all reproduce, and the big-mouthed monster shares a row with 光 on only two pieces"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-014720",
+  "up": "oracle-bones",
+  "uses": [],
+  "about": "20261226-150429-ephemeral6-5f94",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recount.py",
+   "recount_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261228-014720-gavinnull-3642.md"
  }
 ]
