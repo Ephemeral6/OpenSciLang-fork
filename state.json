@@ -15,7 +15,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35221,6 +35221,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-050742-gavinnull-f77a.md"
+ },
+ {
+  "id": "20261228-050833-gavinnull-f290",
+  "problem": "pool",
+  "title": "核对一致：欧姆第 24 节的 S = A/L 见英译第 478 页、德文版第 178 页",
+  "titles": {
+   "en": "Check agrees: S = A/L of Ohm's section 24 is on p. 478 of the English translation and p. 178 of the German edition"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-050833",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-1eb6c4e0628e",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "ohm1827_s24_textgrid.txt",
+   "ohm_section_text.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-050833-gavinnull-f290.md"
  },
  {
   "id": "20261228-050838-gavinnull-4189",
