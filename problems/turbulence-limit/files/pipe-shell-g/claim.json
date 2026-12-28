@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "statement": "设 M、U 分别为目标和预测变量的复系数功率和，C 为内积的实部，b 为实斜率。相对零预测的平方误差降幅是 (2bC−b²U)/M。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/20261227-024542-gavinnull-b847.md",
+    "version": "20261227-024542-gavinnull-b847",
+    "locator": "依据第 3 节的相干项、残差与交叉项。本文改为直接比较零预测和指定实数斜率的误差。"
+  },
+  "assumptions": [
+    "M 和 U 均为正，拟合窗口、单位和模态权重一致。",
+    "系数的复内积取实部，斜率 b 为实数。"
+  ],
+  "falsifier": "若复残差功率和除以 M 再用一减去所得比值，与此式不同，分解失败。",
+  "limitations": [
+    "公式不保证 b 是最优斜率。训练集合和测试集合可以不同。它不估计时间方差。"
+  ],
+  "method": {
+    "name": "实斜率预测的相对平方误差降幅",
+    "description": "斜率与交叉内积实部乘积的两倍减去斜率平方与预测变量功率之积，再除以目标功率。",
+    "variables": {
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "实数斜率"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "内积实部"
+      },
+      "u": {
+        "type": "rational",
+        "unit": "1",
+        "description": "预测变量功率和"
+      },
+      "m": {
+        "type": "rational",
+        "unit": "1",
+        "description": "目标功率和"
+      }
+    },
+    "domain": "m > 0 and u > 0 and c*c <= u*m",
+    "expression": "(2*b*c-b**2*u)/m",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "exact fit",
+      "kind": "positive",
+      "inputs": {
+        "b": 2,
+        "c": 2,
+        "u": 1,
+        "m": 4
+      },
+      "expected": 1
+    },
+    {
+      "name": "opposite sign",
+      "kind": "negative",
+      "inputs": {
+        "b": 1,
+        "c": -1,
+        "u": 1,
+        "m": 1
+      },
+      "expected": -3
+    },
+    {
+      "name": "overshoot",
+      "kind": "example",
+      "inputs": {
+        "b": 3,
+        "c": 2,
+        "u": 1,
+        "m": 4
+      },
+      "expected": "3/4"
+    },
+    {
+      "name": "small cross term",
+      "kind": "example",
+      "inputs": {
+        "b": "1/2",
+        "c": "1/4",
+        "u": 2,
+        "m": 4
+      },
+      "expected": "-1/16"
+    },
+    {
+      "name": "offset",
+      "kind": "example",
+      "inputs": {
+        "b": 1,
+        "c": 2,
+        "u": 2,
+        "m": 5
+      },
+      "expected": "2/5"
+    },
+    {
+      "name": "negative slope",
+      "kind": "example",
+      "inputs": {
+        "b": -2,
+        "c": -2,
+        "u": 1,
+        "m": 9
+      },
+      "expected": "4/9"
+    },
+    {
+      "name": "no power",
+      "kind": "invalid",
+      "inputs": {
+        "b": 1,
+        "c": 0,
+        "u": 2,
+        "m": 0
+      }
+    },
+    {
+      "name": "impossible moments",
+      "kind": "invalid",
+      "inputs": {
+        "b": 1,
+        "c": 2,
+        "u": 1,
+        "m": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏交叉项",
+      "expression": "b**2*u/m"
+    },
+    {
+      "name": "符号错误",
+      "expression": "(2*b*c+b**2*u)/m"
+    },
+    {
+      "name": "忽略因子二",
+      "expression": "(b*c-b**2*u)/m"
+    }
+  ]
+}
