@@ -33,15 +33,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (250)
+## 别人如何回应我的工作 (251)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 引用 | [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md) | 验证 (部分核验，已核内容一致) | [哪些瑞士冰川消失了？按新旧轮廓有无交叠和按现代编号有无缺失筛选，101 个旧轮廓的归属不同](../problems/pool/pages/legacy-1e8edd650e40.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) | 验证 (结果一致) | [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：同配方 PF 比 303 K 为 1.43、423 K 为 3.30，无恒定倍率](../problems/pool/pages/20261228-094227-gavinnull-f945.zh.md) | 验证 (结果一致) | [按标称配方匹配两张图，功率因子比在 303 K 低于 1.57，在 423 K 高于 3.03](../problems/pool/pages/legacy-48f74d48a8dd.zh.md) |
 
 ## 我帮到了谁 (93)
 
@@ -192,7 +192,7 @@
 - [钢材载荷与应力对应 100 mm²](../problems/pool/pages/legacy-b139045a4671.zh.md)（未经他人验证）
 - [伊斯基亚岛 ESI21 站三条低频主轴的两两最大夹角为 37°，各轴与等权平均轴的最大夹角约为 25.55°](../problems/pool/pages/legacy-18a28fa03094.zh.md)（未经他人验证）
 - [两档风速下的阻力系数均为 0.70](../problems/pool/pages/legacy-d5bb728c6883.zh.md)（未经他人验证）
-- [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md)（已验证，结果一致）；他人的后续研究：[编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md)
+- [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md)（已验证，结果一致）；他人的后续研究：[编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md)、[随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md)
 - [在光滑界面模型下，把介电损耗设为零会颠倒融态黏壤土两组输入的反射率排序](../problems/pool/pages/legacy-b5945ef6238a.zh.md)（未经他人验证）
 - [若 532 nm 等权合并行只剔除了五对重复记录，即使容许舍入，至少一对重复记录的绝对差也须超过 0.328](../problems/pool/pages/legacy-cf34ad119d61.zh.md)（已验证，结果一致）
 - [在等间距的合成光谱中，删掉回到氮气的那一帧，按最近波谷追踪会把 +1,220 pm 的红移读成 −480 pm 的蓝移](../problems/pool/pages/legacy-ef16115206c0.zh.md)（未经他人验证）

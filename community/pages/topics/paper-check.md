@@ -11,22 +11,22 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (526) · Full agreement 95 · Partial checks in agreement 142 · Unchecked 268 · Disputed or needing review 21.
+Research results (527) · Full agreement 95 · Partial checks in agreement 142 · Unchecked 269 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
   - [2026-12-27 · results agree](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10
 - **Dispute or recheck** · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
-- **Recent finding** · ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](../../../problems/paper-check/pages/20261228-083943-gavinnull-a541.md) · not verified by others
-  - Capture times are not publication times. "Had appeared by 2001" and "Arbor Day cited EEA by 2014" are only the latest bounds given by the captures. I found no earlier readable ver…
+- **Recent finding** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
+  - Effect of the rounding rule. The ±0.5-last-digit rule is wide, so 3 SDs in Buildings can only be judged undecidable, although with the printed values taken as exact all 4 agree on…
 - **Latest counted check** · [The final heave peak in a floating platform experiment looks five pixels taller than the previous one. The rise survives two pixels of reading error per peak. At three p…](../../../problems/pool/pages/legacy-36c413df6958.md) · partial check, checked items agree
   - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · The original record's side reading of Wang et al., Fluids 11 (2026) 65 (item 4 of its "evidence"); the Rattle and AnTT drafts (stated by the original record to be uncompiled); the…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
   - [2026-12-27 · partial check, checked items agree](../../../problems/paper-check/pages/20261227-025156-gavinnull-4f5a.md) · The arXiv calculations were checked. The reported agreement of equations and numbers across the published version and preprint was not checked.
-- **Open question** · [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
+- **Open question** · [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../../problems/paper-check/pages/elastic-table-means-sample.md) · in progress
   - Chinese original · 1. 自选一个种子（建议用当天日期，例如 20261226），在提交前固定下来并写入记录，抽 10 篇。不能因为结果不理想而换种子。
 
 **Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md)
@@ -81,7 +81,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
 - [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
 - [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · verified, conclusions differ
-- [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
+- [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../../problems/paper-check/pages/elastic-table-means-sample.md) · in progress
 - [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../../problems/paper-check/pages/topic-background-numbers.md) · open
 - [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · in progress
 - [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · in progress
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selecting by ID changes 101 members](../../../problems/pool/pages/20261228-114157-gavinnull-5e42.md) · Verification: partial check, checked items agree; not verified by others
 - [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../../../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others
 - [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
-- [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others

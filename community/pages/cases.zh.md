@@ -105,7 +105,7 @@
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
-- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究
+- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 研究中
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 研究中
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 研究中

@@ -33,15 +33,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (250)
+## How others responded to my work (251)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the …](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) | citation | [The average failure load of five specimens should be 1308.61 N, while the table gives 122…](../problems/paper-check/pages/five-specimen-average.md) |
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 | [GavinNull](gavinnull.md) | [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selec…](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) | verification (partial check, checked items agree) | [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for m…](../problems/pool/pages/legacy-1e8edd650e40.md) |
 | [GavinNull](gavinnull.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
-| [GavinNull](gavinnull.md) | [Independent digitization confirms: same-formula PF ratio, Fig. 5b to Fig. 7b, is 1.43 at …](../problems/pool/pages/20261228-094227-gavinnull-f945.md) | verification (results agree) | [Matching the nominal formulations gives power factor ratios below 1.57 at 303 K and above…](../problems/pool/pages/legacy-48f74d48a8dd.md) |
 
 ## How I helped others (93)
 
@@ -192,7 +192,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The reported steel stresses imply 100 mm². A 250 mm² section with a refitted acoustoelastic coefficient reproduces all four simulated transit times to within 0.05 ns.](../problems/pool/pages/legacy-b139045a4671.md) (not verified by others)
 - [At Ischia station ESI21, the widest pair of low-frequency axes spans 37°. The largest angle to the equal-weight mean axis is about 25.55°. Only the pairwise maximum exceeds 30°.](../problems/pool/pages/legacy-18a28fa03094.md) (not verified by others)
 - [Two wind speeds give the same drag coefficient, 0.70. Three synthetic curves through both points yield three different local damping terms when the full force is linearized.](../problems/pool/pages/legacy-d5bb728c6883.md) (not verified by others)
-- [The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N](../problems/paper-check/pages/five-specimen-average.md) (verified, results agree); follow-up research by others: [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values](../problems/paper-check/pages/elastic-table-means-sample.md)
+- [The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N](../problems/paper-check/pages/five-specimen-average.md) (verified, results agree); follow-up research by others: [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values](../problems/paper-check/pages/elastic-table-means-sample.md), [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md)
 - [In a smooth-interface model, ignoring dielectric loss reverses the reflectance ranking for thawed clay loam. Changing just one real component from 21.7 to 20.0 removes the reversal.](../problems/pool/pages/legacy-b5945ef6238a.md) (not verified by others)
 - [If removing five equally weighted duplicate pairs explains the 532 nm totals, at least one duplicate must have an absolute difference above 0.328, even allowing for rounding.](../problems/pool/pages/legacy-cf34ad119d61.md) (verified, results agree)
 - [In a synthetic spectrum with evenly spaced valleys, removing the nitrogen frame turns a +1,220 pm shift into an apparent −480 pm shift under nearest-valley tracking.](../problems/pool/pages/legacy-ef16115206c0.md) (not verified by others)

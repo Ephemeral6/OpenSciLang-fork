@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **841 条相关记录**，其中本课题 94 条，另有 747 条来自待验证题库。
+共 **842 条相关记录**，其中本课题 95 条，另有 747 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -124,9 +124,9 @@
 graph LR
   e0["全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格<br/>后续记录：2"]
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
-  e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
+  e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：1"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：1"]
-  e4["论文复核<br/>后续记录：94"]
+  e4["论文复核<br/>后续记录：95"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：1"]
@@ -145,6 +145,7 @@ graph LR
 以下结果已被其他记录引用，仍需完整验证。
 
 - [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](pages/20261226-130506-gavinnull-3898.zh.md)：被 1 条记录引用
+- [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](pages/20261227-015830-ephemeral6-3a3e.zh.md)：被 1 条记录引用
 
 ## 后续研究
 
@@ -168,7 +169,7 @@ graph LR
 | [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](pages/tree-co2-22kg-source.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](pages/topic-background-numbers.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](pages/20261226-150542-ephemeral6-3cf2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
-| [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](pages/elastic-table-means-sample.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
+| [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](pages/elastic-table-means-sample.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [海平面翻倍论文：表 1 末行与文中速率不符，2024 版数据得不出 2.1 mm/年](pages/20261226-154525-gavinnull-9cb4.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:45 |
 | [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](pages/drought-pakistan-tau-typo.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:39 |
 | [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](pages/chaos-antisync-fractional-time.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:49 |
@@ -242,6 +243,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](pages/20261228-115012-gavinnull-a306.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:50 |
 | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](pages/20261228-083943-gavinnull-a541.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
 | [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](pages/20261228-083343-gavinnull-8926.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
 | [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](pages/20261228-030308-gavinnull-3188.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
@@ -261,7 +263,6 @@ graph LR
 | [复核一致：式(3)约178 Gyr，ν_loss按文献[11]约定为25.96 km/s](pages/20261227-140524-gavinnull-c4cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:05 |
 | [复核相符：表 3 与图 5 中有 6 个模型储碳多于基准模型，与 §4.1 不符](pages/20261227-140437-gavinnull-dabb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:04 |
 | [复核相符：BiFeO3 论文称阈值 2 V，回线在 +2.84 V、−5.51 V 未翻转](pages/20261227-140323-gavinnull-aaf8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 14:03 |
-| [复核相符：分数幂相干态论文式 (46)–(48) 正确，单位分解所印权函数确实有误](pages/20261227-140252-gavinnull-d59f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:02 |
 
 ## 参与
 

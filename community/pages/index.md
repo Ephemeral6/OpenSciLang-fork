@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (526) · Full agreement 95 · Partial checks in agreement 142 · Unchecked 268 · Disputed or needing review 21.
+Research results (527) · Full agreement 95 · Partial checks in agreement 142 · Unchecked 269 · Disputed or needing review 21.
 
 Finding · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
 
@@ -173,7 +173,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 - 2026-12-28 · [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

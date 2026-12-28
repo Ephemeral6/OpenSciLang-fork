@@ -6644,7 +6644,7 @@
    "check.py",
    "original.md"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/paper-check/entries/five-specimen-average.md"
  },
  {
@@ -21599,7 +21599,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -26850,7 +26850,7 @@
    "output.txt",
    "table1_check.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/paper-check/entries/20261227-015830-ephemeral6-3a3e.md"
  },
  {
@@ -40776,6 +40776,39 @@
   ],
   "leaning": 0,
   "path": "problems/plane-coloring/entries/hex-tiling-6color.md"
+ },
+ {
+  "id": "20261228-115012-gavinnull-a306",
+  "problem": "paper-check",
+  "title": "随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表",
+  "titles": {
+   "en": "Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-115012",
+  "up": "elastic-table-means-sample",
+  "uses": [
+   "five-specimen-average",
+   "20261226-093755-gavinnull-6ec0",
+   "20261227-015830-ephemeral6-3a3e"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "dump_tables.py",
+   "make_csv.py",
+   "output.txt",
+   "recheck.py",
+   "summaries.csv",
+   "values.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-115012-gavinnull-a306.md"
  },
  {
   "id": "pipe-peak-ranking",
