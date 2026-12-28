@@ -1,0 +1,32 @@
+groups {'MP-ASC': 335, 'MP-broadband': 17, 'IP-ASC': 18, 'IP-broadband': 2} total 372
+MP-ASC {'A': '4/156/4', 'B': '335/335/335', 'C': '335/156/156'}
+MP-broadband {'A': '0/17/0', 'B': '17/17/17', 'C': '17/17/17'}
+IP-ASC {'A': '0/13/0', 'B': '18/18/18', 'C': '18/13/13'}
+IP-broadband {'A': '0/2/0', 'B': '2/2/2', 'C': '2/2/2'}
+total {'A': '4/188/4', 'B': '372/372/372', 'C': '372/188/188'}
+header reading: L<704 180  H>4032 4
+rows passing both tests under A and B: ['1804', '2679', '5420', '15274']
+Fig.3 relation nu_c > 704 + BW/2: header 192  reading B 372
+reading B MP-ASC L 894.06 - 1045.10  H 1436.22 - 3816.93
+reading B MP-broadband L 924.07 - 1114.13  H 2883.655 - 3788.93
+reading B IP-ASC L 896.055 - 937.075  H 1534.245 - 3822.94
+reading B IP-broadband L 908.065 - 910.06  H 3468.835 - 3569.86
+r MP-ASC median 0.89 n(r>=1) 129 / 335  median 1/r 1.124
+r MP-broadband median 1.12 n(r>=1) 17 / 17  median 1/r 0.893
+r IP-ASC median 1.10 n(r>=1) 11 / 18  median 1/r 0.910
+r IP-broadband median 1.18 n(r>=1) 2 / 2  median 1/r 0.848
+r bb range 1.03 1.19 median 1.13 | ASC range 0.46 1.23 median 0.89 | ASC>=bb_min 119 ASC>bb_max 14 ASC in [bb_min,bb_max] 105
+   min misclassified: up(all t)=19 dn(all t)=19 up(non-trivial)=21 dn(non-trivial)=20
+BW=x bb range 1954.59 2720.82 median 2540.76 | ASC range 541.16 2917.88 median 1462.44 | ASC>=bb_min 119 ASC>bb_max 17 ASC in [bb_min,bb_max] 102
+   min misclassified: up(all t)=19 dn(all t)=19 up(non-trivial)=20 dn(non-trivial)=20
+nu_c=y bb range 1906.36 2451.53 median 2228.96 | ASC range 1165.64 2380.50 median 1652.28 | ASC>=bb_min 119 ASC>bb_max 0 ASC in [bb_min,bb_max] 119
+   min misclassified: up(all t)=18 dn(all t)=19 up(non-trivial)=18 dn(non-trivial)=20
+H=y+x/2 bb range 2883.655 3788.93 median 3496.84 | ASC range 1436.22 3822.94 median 2394.505 | ASC>=bb_min 118 ASC>bb_max 3 ASC in [bb_min,bb_max] 115
+   min misclassified: up(all t)=19 dn(all t)=19 up(non-trivial)=20 dn(non-trivial)=20
+alpha MP-ASC min -4.56 max 1.45 mean -1.554 sd 1.044
+IDs listed twice: [('23330', ['MP-ASC', 'IP-ASC'])]
+Fig.2 control: BW 1272 nu_c 1548.0 f 0.8217  B-order (1272,1548,0.82) B: True  A: False False
+injection (seed 7, swap x,y back in 10 rows): ['MP-ASC:1890', 'MP-ASC:2689', 'MP-ASC:4125', 'MP-ASC:6515', 'MP-ASC:15333', 'MP-ASC:17555', 'MP-ASC:19237', 'MP-ASC:27209', 'MP-ASC:29344', 'MP-ASC:33168'] detected 10 false positives 0
+quote "substantially larger" is under heading: 3.1.2. Apparent Spectral-Concentration and Broadband Classification
+quote "span a wide range" is under heading: 3.2.2. Statistical Distribution of Spectral Indices
+quote "larger relative bandwidth values" is under heading: 4. Discussion
