@@ -97,8 +97,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](../../../problems/pool/pages/20261228-071723-gavinnull-b68c.md) · Verification: partial check, checked items agree; not verified by others
 - [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](../../../problems/pool/pages/20261228-071344-gavinnull-0916.md) · Verification: results agree; not verified by others
 - [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](../../../problems/pool/pages/20261228-071257-gavinnull-0d3b.md) · Verification: partial check, checked items agree; not verified by others
 - [The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coalesces indirectly and a 21 mm bridge does not coalesce](../../../problems/pool/pages/20261228-071203-gavinnull-7b69.md) · Verification: results agree; not verified by others
 - [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 GPa lower at 15% and 20%](../../../problems/pool/pages/20261228-070844-gavinnull-abac.md) · Verification: results agree; not verified by others
-- [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](../../../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) · Verification: partial check, checked items agree; not verified by others

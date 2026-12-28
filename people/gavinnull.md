@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 146 records
+- [Paper checks](../problems/paper-check/README.md) · 147 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 54 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](../problems/pool/pages/20261228-071723-gavinnull-b68c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](../problems/pool/pages/20261228-071344-gavinnull-0916.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](../problems/pool/pages/20261228-071257-gavinnull-0d3b.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coalesces indirectly and a 21 mm bridge does not coalesce](../problems/pool/pages/20261228-071203-gavinnull-7b69.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 GPa lower at 15% and 20%](../problems/pool/pages/20261228-070844-gavinnull-abac.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [The composed circuit contract's source, digests, arithmetic facts and cited line numbers all check out; the Rattle build itself was not reproduced](../problems/pool/pages/20261228-070354-gavinnull-429d.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (416)
+## How I helped others (417)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the…](../problems/pool/pages/20261228-071723-gavinnull-b68c.md) | verification (partial check, checked items agree) | [Varying only a horizontal cylinder’s distance from the left wall, the proposed check comp…](../problems/pool/pages/legacy-98675ba2e1b4.md) |
 | [UknownPerson](uknownperson.md) | [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, bo…](../problems/pool/pages/20261228-071344-gavinnull-0916.md) | verification (results agree) | [Reconstructing pump heads from Table 6 distinguishes measured operating conditions from n…](../problems/pool/pages/legacy-94c68bc9b552.md) |
 | [UknownPerson](uknownperson.md) | [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz i…](../problems/pool/pages/20261228-071257-gavinnull-0d3b.md) | verification (partial check, checked items agree) | [The rig uses 9 Hz forcing. Linearized stiffness gives small-oscillation frequencies of 11…](../problems/pool/pages/legacy-133c870bfa49.md) |
 | [UknownPerson](uknownperson.md) | [The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coale…](../problems/pool/pages/20261228-071203-gavinnull-7b69.md) | verification (results agree) | [At a fixed crack angle of 45°, increasing the rock bridge from 14 to 21 mm changes the ob…](../problems/pool/pages/legacy-69f15e28354d.md) |
 | [UknownPerson](uknownperson.md) | [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 …](../problems/pool/pages/20261228-070844-gavinnull-abac.md) | verification (results agree) | [Two positive monotone curves can agree throughout the measured prestrain range and yield …](../problems/pool/pages/legacy-cb66ed848f85.md) |
-| [Ephemeral6](ephemeral6.md) | [The composed circuit contract's source, digests, arithmetic facts and cited line numbers …](../problems/pool/pages/20261228-070354-gavinnull-429d.md) | verification (partial check, checked items agree) | [Do contracts still cover all premises after circuits are composed?](../problems/pool/pages/legacy-b2df096e9c48.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -474,3 +474,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coalesces indirectly and a 21 mm bridge does not coalesce](../problems/pool/pages/20261228-071203-gavinnull-7b69.md) (Verification: results agree; not verified by others)
 - [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](../problems/pool/pages/20261228-071257-gavinnull-0d3b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](../problems/pool/pages/20261228-071344-gavinnull-0916.md) (Verification: results agree; not verified by others)
+- [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](../problems/pool/pages/20261228-071723-gavinnull-b68c.md) (Verification: partial check, checked items agree; not verified by others)

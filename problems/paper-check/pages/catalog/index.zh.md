@@ -29,7 +29,7 @@
 | [纳维–斯托克斯方程](ns.zh.md) | 57 | 5 | [3](ns.zh.md#pending) |
 | [格子玻尔兹曼](boltzmann.zh.md) | 286 | 9 | [8](boltzmann.zh.md#pending) |
 | [湍流](turbulence.zh.md) | 201 | 11 | [8](turbulence.zh.md#pending) |
-| [自然对流](convection.zh.md) | 226 | 6 | [4](convection.zh.md#pending) |
+| [自然对流](convection.zh.md) | 226 | 6 | [3](convection.zh.md#pending) |
 | [多孔介质](porous.zh.md) | 286 | 14 | [13](porous.zh.md#pending) |
 | [流体动力学](fluid.zh.md) | 132 | 8 | [5](fluid.zh.md#pending) |
 | [浅水方程](shallow.zh.md) | 88 | 16 | [13](shallow.zh.md#pending) |

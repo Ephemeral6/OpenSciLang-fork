@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 146 条
+- [论文复核](../problems/paper-check/README.zh.md) · 147 条
 - [待验证题库](../problems/pool/README.zh.md) · 54 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [论文数据、Hermite 反例和镜像恒等式复算相符；拟议的壁距配对尚无数据](../problems/pool/pages/20261228-071723-gavinnull-b68c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](../problems/pool/pages/20261228-071344-gavinnull-0916.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](../problems/pool/pages/20261228-071257-gavinnull-0d3b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](../problems/pool/pages/20261228-071203-gavinnull-7b69.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](../problems/pool/pages/20261228-070844-gavinnull-abac.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [电路组合契约的源码、摘要、算术事实与引用行号均复核相符，Rattle 构建本身未复现](../problems/pool/pages/20261228-070354-gavinnull-429d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (416)
+## 我帮到了谁 (417)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [论文数据、Hermite 反例和镜像恒等式复算相符；拟议的壁距配对尚无数据](../problems/pool/pages/20261228-071723-gavinnull-b68c.zh.md) | 验证 (部分核验，已核内容一致) | [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](../problems/pool/pages/legacy-98675ba2e1b4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](../problems/pool/pages/20261228-071344-gavinnull-0916.zh.md) | 验证 (结果一致) | [从表 6 反推水头，区分实测轴工况与单位化数值](../problems/pool/pages/legacy-94c68bc9b552.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](../problems/pool/pages/20261228-071257-gavinnull-0d3b.zh.md) | 验证 (部分核验，已核内容一致) | [台架强迫频率 9 Hz 与两势阱小振动频率的比较](../problems/pool/pages/legacy-133c870bfa49.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](../problems/pool/pages/20261228-071203-gavinnull-7b69.zh.md) | 验证 (结果一致) | [人工类岩试件的裂隙角同为 45°，岩桥从 14 毫米增至 21 毫米时，裂隙由间接连接变为未连接](../problems/pool/pages/legacy-69f15e28354d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](../problems/pool/pages/20261228-070844-gavinnull-abac.zh.md) | 验证 (结果一致) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](../problems/pool/pages/legacy-cb66ed848f85.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [电路组合契约的源码、摘要、算术事实与引用行号均复核相符，Rattle 构建本身未复现](../problems/pool/pages/20261228-070354-gavinnull-429d.zh.md) | 验证 (部分核验，已核内容一致) | [电路组合后的契约能否覆盖各项前提](../problems/pool/pages/legacy-b2df096e9c48.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -474,3 +474,4 @@
 - [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](../problems/pool/pages/20261228-071203-gavinnull-7b69.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](../problems/pool/pages/20261228-071257-gavinnull-0d3b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](../problems/pool/pages/20261228-071344-gavinnull-0916.zh.md)（验证：结果一致；未经他人验证）
+- [论文数据、Hermite 反例和镜像恒等式复算相符；拟议的壁距配对尚无数据](../problems/pool/pages/20261228-071723-gavinnull-b68c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

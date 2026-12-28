@@ -17,7 +17,6 @@
 |---|---|---|---|
 | 2026 | [A Phenomenological Interpretation of Laminar Natural Convection Correlations](https://doi.org/10.3390/app16042094)  | `convection-9451499727a7` | [1](../../../pool/pages/legacy-976043342f9f.zh.md) |
 | 2026 | [Simulating the effect of natural convection in a tundra snow cover](https://doi.org/10.5194/tc-20-2439-2026)  | `convection-91e1b15b68db` | [1](../../../pool/pages/legacy-af5679a86b2d.zh.md) |
-| 2020 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334)  | `convection-e948904b0d56` | [1](../../../pool/pages/legacy-98675ba2e1b4.zh.md) |
 | 2020 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242)  | `convection-9e7ad310b03a` | [1](../../../pool/pages/legacy-a8e20d975bf8.zh.md) |
 
 ## 其他候选论文
@@ -191,6 +190,7 @@
 | 2020 | [An Analytical Model for Natural Convection in a Rectangular Enclosure with Differentially Heated Vertical Walls](https://doi.org/10.3390/en13123220)  | `convection-693cf5e2df42` | — |
 | 2020 | [Axisymmetric Natural Convection of Liquid Metal in an Annular Enclosure under the Influence of Azimuthal Magnetic Field](https://doi.org/10.3390/en13112896)  | `convection-e22bac6e9102` | — |
 | 2020 | [Comprehensive Review of Natural Convection Heat Transfer in Annulus Complex Enclosures](https://doi.org/10.30772/qjes.v13i2.633)  | `convection-95f6749b54ef` | — |
+| 2020 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334)  | `convection-e948904b0d56` | [1](../../../pool/pages/legacy-98675ba2e1b4.zh.md) |
 | 2020 | [Effect of the Direction of Uniform Horizontal Magnetic Field on the Linear Stability of Natural Convection in a Long Vertical Rectangular Enclosure](https://doi.org/10.3390/sym12101689)  | `convection-28b12d8b7515` | — |
 | 2020 | [Entropy Generation and Natural Convection Flow of Hybrid Nanofluids in a Partially Divided Wavy Cavity Including Solid Blocks](https://doi.org/10.3390/en13112942)  | `convection-bd3d7c18c61d` | — |
 | 2020 | [Experimental Research and Development on the Natural Convection of Suspensions of Nanoparticles—A Comprehensive Review](https://doi.org/10.3390/nano10091855)  | `convection-22b727e90114` | — |

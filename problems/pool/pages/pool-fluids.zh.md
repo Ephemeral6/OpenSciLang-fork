@@ -32,7 +32,7 @@
 | [Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow …](https://doi.org/10.5194/hess-22-5299-2018) | [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](legacy-c00dd67f6249.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Dual-lidar profilers for measuring atmospheric turbulence](https://doi.org/10.5194/wes-11-825-2026) | [两台五束激光雷达偏航 45° 时如何分辨水平速度协方差的正负](legacy-b62a93dbab74.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Eddy-driven effects on solute transport in porous media](https://doi.org/10.5194/hess-30-2557-2026) | [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ_m 与表 2](legacy-dfe8746052bd.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334) | [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](legacy-98675ba2e1b4.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334) | [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](legacy-98675ba2e1b4.zh.md) | 反例 | 部分核验，已核内容一致 | UknownPerson |
 | [Effective Rheology of Bi-viscous Non-newtonian Fluids in Porous Media](https://doi.org/10.3389/fphy.2019.00225) | [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](legacy-6f55fd5b18c0.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](legacy-c2f83264f1dd.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Evaluation of the lattice Boltzmann method for wind modelling in complex terrain](https://doi.org/10.5194/wes-5-1507-2020) | [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](legacy-c2d096867e2a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -104,6 +104,7 @@
 | [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](20261228-063515-gavinnull-3b15.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
 | [确认原文未拟合指数、5/3 为预设；2.6% 阈值波纹复现，但图 9 对应约 1% 阈值](20261228-065827-gavinnull-8c67.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:58 |
 | [复核一致：表 6 两行转速相同但反推水头不同，均远低于额定 59.8 m](20261228-071344-gavinnull-0916.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
+| [论文数据、Hermite 反例和镜像恒等式复算相符；拟议的壁距配对尚无数据](20261228-071723-gavinnull-b68c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:17 |
 
 ## 参与
 

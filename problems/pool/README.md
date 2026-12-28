@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](pages/20261228-071723-gavinnull-b68c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:17 |
 | [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](pages/20261228-071344-gavinnull-0916.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:13 |
 | [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](pages/20261228-071257-gavinnull-0d3b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
 | [The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coalesces indirectly and a 21 mm bridge does not coalesce](pages/20261228-071203-gavinnull-7b69.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:12 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: at t=0.6 the interval heat content Q≈0.2013888109441](pages/20261228-062836-gavinnull-9921.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:28 |
 | [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](pages/20261228-062703-gavinnull-4ce0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:27 |
 | [Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per year; the paper gives no base year or reference surface](pages/20261228-062458-gavinnull-7916.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
-| [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](pages/20261228-062428-gavinnull-4758.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 
 ## Participate
 
