@@ -3553,7 +3553,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3707,7 +3707,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39721,6 +39721,32 @@
   "path": "problems/pool/entries/20261228-092510-gavinnull-57ec.md"
  },
  {
+  "id": "20261228-092615-gavinnull-4604",
+  "problem": "pool",
+  "title": "复核一致：冰厚 500 m 与 2800 m 处 N_E/p_i 为 1/4 与 1/25",
+  "titles": {
+   "en": "Check agrees: N_E/p_i is 1/4 at 500 m and 1/25 at 2800 m ice thickness"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-092615",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-e5676b67a67b",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "ne_check.py",
+   "ne_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-092615-gavinnull-4604.md"
+ },
+ {
   "id": "20261228-092657-gavinnull-763f",
   "problem": "pool",
   "title": "复核成立：整段正仿射变换并重算极值后，式 (4)–(6) 的 SWI 不变，附件示例相符",
@@ -39773,5 +39799,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-092704-gavinnull-aaae.md"
+ },
+ {
+  "id": "20261228-092828-gavinnull-74c4",
+  "problem": "pool",
+  "title": "复核成立：三天各 10 mm 改为一天 30 mm，饱和响应下 γ 由 3/40 降至 3/80",
+  "titles": {
+   "en": "Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-092828",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-c979727c2344",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "gamma_toy.out.txt",
+   "gamma_toy.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-092828-gavinnull-74c4.md"
  }
 ]

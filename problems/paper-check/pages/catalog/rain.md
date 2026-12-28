@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [A multidimensional daily precipitation dataset (1998–2024) over the Third Pole with uncertainty estimates and precipitation phase information](https://doi.org/10.5194/essd-18-9095-2026)  | `rain-2b8b5185d1f2` | [1](../../../pool/pages/legacy-d13b4a6181f2.md) |
-| 2026 | [Constraining the projections of tropical extreme precipitation with radiation–precipitation relationship](https://doi.org/10.1088/1748-9326/ae4117)  | `rain-a09638e696c5` | [1](../../../pool/pages/legacy-c979727c2344.md) |
+| 2026 | [Constraining the projections of tropical extreme precipitation with radiation–precipitation relationship](https://doi.org/10.1088/1748-9326/ae4117)  | `rain-a09638e696c5` | [1](../../../pool/pages/20261228-092828-gavinnull-74c4.md) [2](../../../pool/pages/legacy-c979727c2344.md) |
 | 2026 | [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of Extreme Precipitation Regimes: The Case of Ecuador](https://doi.org/10.3390/cli14120259)  | `rain-a33374363f62` | [1](../../../pool/pages/cross-8-wet-days.md) [2](../../../pool/pages/legacy-fcd9eda19e53.md) |
 | 2026 | [Large impact of extreme precipitation on projected blue–green water partitioning](https://doi.org/10.5194/esd-17-811-2026)  | `rain-8969dcf14cf8` | [1](../../../pool/pages/legacy-9c49150a7345.md) |
 | 2026 | [The OpenSat4Weather dataset: Ku-band satellite link data for precipitation monitoring](https://doi.org/10.5194/essd-18-7455-2026)  | `rain-e79cd4737107` | [1](../../../pool/pages/legacy-55f06d2b898b.md) |

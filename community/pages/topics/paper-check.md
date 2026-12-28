@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (525) · Full agreement 89 · Partial checks in agreement 135 · Unchecked 280 · Disputed or needing review 21.
+Research results (525) · Full agreement 90 · Partial checks in agreement 136 · Unchecked 278 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
@@ -20,8 +20,8 @@ Research results (525) · Full agreement 89 · Partial checks in agreement 135 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](../../../problems/paper-check/pages/20261228-083343-gavinnull-8926.md) · not verified by others
   - The window is inferred from the number of matching cells. I did not obtain GCP's computation code and did not ask the data maintainers.
-- **Latest counted check** · [At 0.125 Hz, wind coherence between two heights stays at 0.96. Changing only the sea surface phase pairing drops the wave-coherent fraction of the 15 m spectrum from 36%…](../../../problems/pool/pages/legacy-2b8a423b382e.md) · verified, results agree
-  - [2026-12-28 · results agree](../../../problems/pool/pages/20261228-092704-gavinnull-aaae.md) · Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0
+- **Latest counted check** · [Shortening a 30 mm rainfall event from three days to one halves γ in a synthetic saturation model. With a linear response, γ stays fixed.](../../../problems/pool/pages/legacy-c979727c2344.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-092828-gavinnull-74c4.md) · The PDF page numbers cited by the original record (p.2–p.8) were not checked; I only read the IOP web version, which has no page numbers. The Rattle function-signature drafts (unb…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response](../../../problems/pool/pages/20261228-092828-gavinnull-74c4.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](../../../problems/pool/pages/20261228-092704-gavinnull-aaae.md) · Verification: results agree; not verified by others
 - [Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree](../../../problems/pool/pages/20261228-092657-gavinnull-763f.md) · Verification: results agree; not verified by others
+- [Check agrees: N＿E/p＿i is 1/4 at 500 m and 1/25 at 2800 m ice thickness](../../../problems/pool/pages/20261228-092615-gavinnull-4604.md) · Verification: results agree; not verified by others
 - [Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign to eq. (26b)](../../../problems/pool/pages/20261228-092510-gavinnull-57ec.md) · Verification: partial check, checked items agree; not verified by others
-- [All seven stations in the paper's Figure 3 satisfy geocentric rate = relative rate + land motion; the Jeju–Incheon ranking reversal holds](../../../problems/pool/pages/20261228-092145-gavinnull-ab53.md) · Verification: results agree; not verified by others
-- [Agrees: in Lee et al.'s estimate E∝B＿z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](../../../problems/pool/pages/20261228-091928-gavinnull-0162.md) · Verification: partial check, checked items agree; not verified by others

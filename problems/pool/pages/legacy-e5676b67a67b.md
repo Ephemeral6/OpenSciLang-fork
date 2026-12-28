@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:04 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:04 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/glacier-2fb14347318d/empirical-effective-pressure.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 冰厚从 500 米增至 2800 �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e5676b67a67b/original.json), 18 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: N_E/p_i is 1/4 at 500 m and 1/25 at 2800 m ice thickness](20261228-092615-gavinnull-4604.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 
 ## Participate
 

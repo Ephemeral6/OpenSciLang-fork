@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 217 records
+- [Paper checks](../problems/paper-check/README.md) · 219 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response](../problems/pool/pages/20261228-092828-gavinnull-74c4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](../problems/pool/pages/20261228-092704-gavinnull-aaae.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree](../problems/pool/pages/20261228-092657-gavinnull-763f.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Check agrees: N＿E/p＿i is 1/4 at 500 m and 1/25 at 2800 m ice thickness](../problems/pool/pages/20261228-092615-gavinnull-4604.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign to eq. (26b)](../problems/pool/pages/20261228-092510-gavinnull-57ec.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [All seven stations in the paper's Figure 3 satisfy geocentric rate = relative rate + land motion; the Jeju–Incheon ranking reversal holds](../problems/pool/pages/20261228-092145-gavinnull-ab53.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Agrees: in Lee et al.'s estimate E∝B＿z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](../problems/pool/pages/20261228-091928-gavinnull-0162.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (446)
+## How I helped others (448)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/…](../problems/pool/pages/20261228-092828-gavinnull-74c4.md) | verification (partial check, checked items agree) | [Shortening a 30 mm rainfall event from three days to one halves γ in a synthetic saturati…](../problems/pool/pages/legacy-c979727c2344.md) |
 | [UknownPerson](uknownperson.md) | [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phas…](../problems/pool/pages/20261228-092704-gavinnull-aaae.md) | verification (results agree) | [At 0.125 Hz, wind coherence between two heights stays at 0.96. Changing only the sea surf…](../problems/pool/pages/legacy-2b8a423b382e.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: under a positive affine transform of the whole series with extrema recompute…](../problems/pool/pages/20261228-092657-gavinnull-763f.md) | verification (results agree) | [When extrema are recomputed without clipping, a positive affine transformation leaves the…](../problems/pool/pages/legacy-1fc986f87dd5.md) |
+| [Ephemeral6](ephemeral6.md) | [Check agrees: N＿E/p＿i is 1/4 at 500 m and 1/25 at 2800 m ice thickness](../problems/pool/pages/20261228-092615-gavinnull-4604.md) | verification (results agree) | [The empirical effective pressure fraction falls from 1/4 at 500 m of ice to 1/25 at 2800 …](../problems/pool/pages/legacy-e5676b67a67b.md) |
 | [Ephemeral6](ephemeral6.md) | [Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign…](../problems/pool/pages/20261228-092510-gavinnull-57ec.md) | verification (partial check, checked items agree) | [In preprint v3, differentiating the pulsar phase in Eq. (2) with respect to dispersion me…](../problems/pool/pages/legacy-a65ae5aa799c.md) |
-| [Ephemeral6](ephemeral6.md) | [All seven stations in the paper's Figure 3 satisfy geocentric rate = relative rate + land…](../problems/pool/pages/20261228-092145-gavinnull-ab53.md) | verification (results agree) | [Taking uplift as positive, adding land motion to relative sea level change reproduces the…](../problems/pool/pages/legacy-8c022465a346.md) |
-| [Ephemeral6](ephemeral6.md) | [Agrees: in Lee et al.'s estimate E∝B＿z², so reversing polarity leaves E unchanged; the ±3…](../problems/pool/pages/20261228-091928-gavinnull-0162.md) | verification (partial check, checked items agree) | [In a uniform magnetic field, reversing polarity flips both signed factors and preserves e…](../problems/pool/pages/legacy-928c6660a80a.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -548,5 +548,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Agrees: in Lee et al.'s estimate E∝B＿z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](../problems/pool/pages/20261228-091928-gavinnull-0162.md) (Verification: partial check, checked items agree; not verified by others)
 - [All seven stations in the paper's Figure 3 satisfy geocentric rate = relative rate + land motion; the Jeju–Incheon ranking reversal holds](../problems/pool/pages/20261228-092145-gavinnull-ab53.md) (Verification: results agree; not verified by others)
 - [Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign to eq. (26b)](../problems/pool/pages/20261228-092510-gavinnull-57ec.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check agrees: N＿E/p＿i is 1/4 at 500 m and 1/25 at 2800 m ice thickness](../problems/pool/pages/20261228-092615-gavinnull-4604.md) (Verification: results agree; not verified by others)
 - [Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree](../problems/pool/pages/20261228-092657-gavinnull-763f.md) (Verification: results agree; not verified by others)
 - [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](../problems/pool/pages/20261228-092704-gavinnull-aaae.md) (Verification: results agree; not verified by others)
+- [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response](../problems/pool/pages/20261228-092828-gavinnull-74c4.md) (Verification: partial check, checked items agree; not verified by others)
