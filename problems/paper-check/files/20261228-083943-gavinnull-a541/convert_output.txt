@@ -1,0 +1,23 @@
+48 lb CO2 in kg                                                              21.772 kg
+22 kg CO2 in lb                                                              48.502 lb
+relative gap (22 kg - 48 lb)/48 lb                                            1.045 %
+C->CO2 factor 44.0095/12.011                                                  3.664 -
+13 lb C/yr (Colorado page, adjacent paragraph) as CO2                        47.633 lb CO2
+48 lb read as carbon -> CO2                                                 175.877 lb CO2
+48 lb read as carbon -> CO2                                                  79.776 kg CO2
+22 kg read as carbon -> CO2                                                  80.610 kg CO2
+1 short ton / 40 yr                                                          50.000 lb CO2/yr
+1 short ton / 40 yr                                                          22.680 kg CO2/yr
+1 metric tonne / 40 yr                                                       25.000 kg CO2/yr
+large yard tree, yr 20, sequestered 109 lb                                   49.442 kg CO2/yr
+ratio 109 lb / 48 lb                                                          2.271 -
+large tree 40-yr mean NET CO2 (incl. avoided emissions) low 665 lb          301.639 kg/yr
+large tree 40-yr mean NET CO2 (incl. avoided emissions) high 911 lb         413.223 kg/yr
+small tree 40-yr mean NET CO2 low 226 lb                                    102.512 kg/yr
+Chicago: 155,000 short tons C/yr / 51 million trees                           6.078 lb C/tree/yr
+Chicago: same, as CO2                                                        22.272 lb CO2/tree/yr
+Chicago: same, as CO2 in kg                                                  10.102 kg CO2/tree/yr
+ratio 109 lb CO2 (yard tree) / Chicago mean CO2                               4.894 -
+control: 109 lb -> kg (guide prints 49 kg)                                   49.442 kg
+control: 665 lb -> kg (guide prints 302 kg)                                 301.639 kg
+control: 155,000 short tons -> t (guide prints 140,600 t)                140613.635 t
