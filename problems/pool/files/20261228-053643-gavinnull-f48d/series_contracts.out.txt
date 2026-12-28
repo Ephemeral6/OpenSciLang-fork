@@ -1,0 +1,37 @@
+== A (verifier's own set): 12 variants
+  correct     wrong_pairs=    0 first=None f(255,255)=510
+  const_510   wrong_pairs=65535 first=(0, 0) f(255,255)=510
+  two_max     wrong_pairs=65280 first=(0, 1) f(255,255)=510
+  two_min     wrong_pairs=65280 first=(0, 1) f(255,255)=510
+  max_only    wrong_pairs=65025 first=(1, 1) f(255,255)=255
+  r1_twice    wrong_pairs=65280 first=(0, 1) f(255,255)=510
+  wrap_u8     wrong_pairs=32640 first=(1, 255) f(255,255)=254
+  sat_255     wrong_pairs=32640 first=(1, 255) f(255,255)=255
+  abs_diff    wrong_pairs=65025 first=(1, 1) f(255,255)=0
+  zero        wrong_pairs=65535 first=(0, 1) f(255,255)=0
+  off_by_one  wrong_pairs=65536 first=(0, 0) f(255,255)=511
+  product     wrong_pairs=65534 first=(0, 1) f(255,255)=65025
+  spec eq      accepts 1: ['correct']
+  spec le510   accepts 10: ['correct', 'const_510', 'two_max', 'two_min', 'max_only', 'r1_twice', 'wrap_u8', 'sat_255', 'abs_diff', 'zero']
+  spec max_le  accepts 5: ['correct', 'const_510', 'two_max', 'max_only', 'sat_255']
+  spec le_sym  accepts 9: ['correct', 'const_510', 'two_max', 'two_min', 'max_only', 'wrap_u8', 'sat_255', 'abs_diff', 'zero']
+  spec point   accepts 5: ['correct', 'const_510', 'two_max', 'two_min', 'r1_twice']
+== B (record's nine variants): 9 variants
+  correct     wrong_pairs=    0 first=None f(255,255)=510
+  wrap_u8     wrong_pairs=32640 first=(1, 255) f(255,255)=254
+  sat_u8      wrong_pairs=32640 first=(1, 255) f(255,255)=255
+  max         wrong_pairs=65025 first=(1, 1) f(255,255)=255
+  or          wrong_pairs=58975 first=(1, 1) f(255,255)=255
+  xor         wrong_pairs=58975 first=(1, 1) f(255,255)=0
+  two_max     wrong_pairs=65280 first=(0, 1) f(255,255)=510
+  const_510   wrong_pairs=65535 first=(0, 0) f(255,255)=510
+  drop_r2     wrong_pairs=65280 first=(0, 1) f(255,255)=255
+  spec eq      accepts 1: ['correct']
+  spec le510   accepts 9: ['correct', 'wrap_u8', 'sat_u8', 'max', 'or', 'xor', 'two_max', 'const_510', 'drop_r2']
+  spec max_le  accepts 6: ['correct', 'sat_u8', 'max', 'or', 'two_max', 'const_510']
+  spec le_sym  accepts 8: ['correct', 'wrap_u8', 'sat_u8', 'max', 'or', 'xor', 'two_max', 'const_510']
+  spec point   accepts 3: ['correct', 'two_max', 'const_510']
+split_all True
+mutant voltage(i, series(r1, r1)) wrong 16646400 first (1, 0, 1)
+product_bound rhs 16711425 bits 24 u32 max 4294967295 u16 margin 65025
+Python 3.12.3
