@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "statement": "不等距三点横坐标为 −r、0、1，左右两点比中点分别低 d、e，则通过三点的抛物线顶点横坐标是 (d−er²)/(2(d+er))。",
+  "source": {
+    "url": "https://arxiv.org/pdf/2407.14104v1",
+    "version": "v1",
+    "locator": "第 11 页图 7 近壁峰附近的符号，三点顶点公式为本文推导。"
+  },
+  "assumptions": [
+    "中点高于左右点，两段间距为正。横坐标是线性的物理坐标，经平移并以右间距为单位。"
+  ],
+  "falsifier": "若用满足条件的三点解二次多项式，其导数零点不同于公式输出，则关系不成立。",
+  "limitations": [
+    "公式只检验三点拟合的顶点位置，不验证坐标标定或作者用的数据。"
+  ],
+  "method": {
+    "name": "不等距三点的归一化顶点位置",
+    "description": "把左高差减右高差乘间距比平方所得的差，除以两倍的左高差与右高差乘间距比之和。",
+    "variables": {
+      "r": {
+        "type": "rational",
+        "unit": "1",
+        "description": "左间距除以右间距"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "1",
+        "description": "中点减左点的高度差"
+      },
+      "e": {
+        "type": "rational",
+        "unit": "1",
+        "description": "中点减右点的高度差"
+      }
+    },
+    "domain": "r > 0 and d > 0 and e > 0",
+    "expression": "(d-e*r**2)/(2*(d+e*r))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "right",
+      "kind": "positive",
+      "inputs": {
+        "r": 1,
+        "d": 3,
+        "e": 1
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "left",
+      "kind": "negative",
+      "inputs": {
+        "r": 2,
+        "d": 1,
+        "e": 1
+      },
+      "expected": "-1/2"
+    },
+    {
+      "name": "middle",
+      "kind": "example",
+      "inputs": {
+        "r": 2,
+        "d": 4,
+        "e": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "short left",
+      "kind": "example",
+      "inputs": {
+        "r": "1/2",
+        "d": 2,
+        "e": 1
+      },
+      "expected": "7/20"
+    },
+    {
+      "name": "one side",
+      "kind": "invalid",
+      "inputs": {
+        "r": 0,
+        "d": 3,
+        "e": 2
+      }
+    },
+    {
+      "name": "lower center",
+      "kind": "invalid",
+      "inputs": {
+        "r": 1,
+        "d": -2,
+        "e": 3
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略间距",
+      "expression": "(d-e)/(2*(d+e))"
+    },
+    {
+      "name": "漏掉平方",
+      "expression": "(d-e*r)/(2*(d+e*r))"
+    },
+    {
+      "name": "顶点左右反向",
+      "expression": "(e*r**2-d)/(2*(d+e*r))"
+    }
+  ]
+}
