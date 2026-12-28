@@ -195,7 +195,7 @@
 
 - [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 研究中
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md) · 研究中
-- [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 待研究
+- [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 研究中
 - [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) · 研究中
 
 ## [管壁附近的湍流强度有没有上限？](topics/turbulence-limit.zh.md)
@@ -216,7 +216,7 @@
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
-- [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
+- [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。

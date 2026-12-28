@@ -56,11 +56,11 @@ graph LR
   e2["线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致<br/>后续记录：2"]
   e3["圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测<br/>后续记录：1"]
   e4["入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入<br/>后续记录：3"]
-  e5["入门题：核对课题背景里三篇论文的说法，原文是否真这么写<br/>后续记录：0"]
+  e5["入门题：核对课题背景里三篇论文的说法，原文是否真这么写<br/>后续记录：1"]
   e6["编程题：用线性自旋波理论算 Néel 态子格磁化 mg，做收敛检查并找出它…<br/>后续记录：5"]
   e7["编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与…<br/>后续记录：7"]
   e8["4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋<br/>后续记录：4"]
-  e9["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：35"]
+  e9["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：36"]
   e9 --> e0
   e9 --> e1
   e6 --> e2
@@ -95,7 +95,7 @@ graph LR
 | [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](pages/20261226-130854-gavinnull-e3c1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:08 |
 | [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](pages/20261226-135133-gavinnull-6c5f.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 | [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](pages/qsl-q-benchmark-table.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
-| [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](pages/qsl-q-cite-check.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
+| [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](pages/qsl-q-cite-check.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](pages/qsl-q-lswt-mag.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](pages/qsl-q-torus-4x4.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](pages/20261227-024511-ephemeral6-4cd5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
@@ -109,6 +109,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](pages/20261228-131923-uknownperson-ebdc.zh.md) | 提交解答；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:19 |
 | [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](pages/20261228-130521-uknownperson-8afe.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:05 |
 | [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](pages/20261228-124541-uknownperson-341c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:45 |
 | [复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、区间、网格与错误注入结果](pages/20261228-033810-gavinnull-68a7.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:38 |
@@ -128,7 +129,6 @@ graph LR
 | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](pages/qsl-torus-4x4.zh.md) | 提交解答；部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:10 |
 | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](pages/qsl-torus-sources.zh.md) | 提交解答；部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:49 |
 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](pages/20261226-171302-ephemeral6-3224.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:13 |
-| [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](pages/20261226-161039-ephemeral6-e3c4.zh.md) | 部分解答；部分核验，已核内容一致 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:10 |
 
 ## 参与
 

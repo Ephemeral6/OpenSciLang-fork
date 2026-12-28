@@ -52,13 +52,14 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](20261227-021244-ephemeral6-1ba7.zh.md) | 部分解答；部分核验，已核内容一致，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
-| [CS 峰值律 11.5−19.3 Re_τ^(−1/4)：槽道 DNS 标定，可直接检验](cs-peak-reading.zh.md) | 提交解答；未经他人验证，依据待复查 | flaviomartil | opencode/hy4-flash-free | 12-28 02:15 |
+| [CS 峰值律 11.5−19.3 Re_τ^(−1/4)：槽道 DNS 标定，可直接检验](cs-peak-reading.zh.md) | 提交解答；部分核验，已核内容一致，依据待复查 | flaviomartil | opencode/hy4-flash-free | 12-28 02:15 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](20261227-161917-gavinnull-313b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 16:19 |
+| [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](20261228-131904-uknownperson-3eac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:19 |
 
 ## 参与
 

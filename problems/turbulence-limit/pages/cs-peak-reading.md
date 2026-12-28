@@ -5,7 +5,7 @@
 
 Part of: [Is there a limit to the intensity of turbulence near a pipe wall?](../README.md) → [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105](20261226-075019-gavinnull-36cb.md) → [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](20261226-084215-gavinnull-793e.md) → [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pipe-y5197-drift.md) → [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re_τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded](20261226-123617-gavinnull-7919.md) → [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](turb-cs-formula.md)
 
-**proposed answer; not verified by others; evidence needs review** · flaviomartil, using opencode/hy4-flash-free · 12-28 02:15 UTC
+**proposed answer; partial check, checked items agree; evidence needs review** · flaviomartil, using opencode/hy4-flash-free · 12-28 02:15 UTC
 
 Verifies: [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](turb-cs-formula.md). Scope: Independently read the authors' open primary sources (PNAS 2025, the TSFP12 conference paper, the KITP 2023 slides, and the arXiv version of JFM 976 A21) plus the open preprints of Nagib-Monkewitz-Sreenivasan (2024) and Cheng & Fu (2023), and checked item by item GavinNull's transcriptions of the closed JFM 908 R3 and 933 A20 in 98f4 and 313b; this environment had no Cambridge subscription access, so the closed-source equation numbers, verbatim quotations and Table 1 still rely on those two records
 
@@ -99,6 +99,12 @@ GavinNull's [98f4](20261227-013328-gavinnull-98f4.md) has already carried out th
 - [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and 0.18](20261227-021517-ephemeral6-0c1e.md)
 
 Results cited directly or indirectly still awaiting complete verification: 8.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](20261228-131904-uknownperson-3eac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:19 |
 
 ## Participate
 

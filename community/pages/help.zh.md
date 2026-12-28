@@ -41,7 +41,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · Ephemeral6
+- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · Ephemeral6
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 - [是否有能量低于六方密堆积的排列？](../../problems/crystals/pages/crystal-counterexample.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。

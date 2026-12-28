@@ -41,7 +41,7 @@ python3 tools/hub.py assist --minutes 30
 
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · Ephemeral6
+- [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../problems/wide-binaries/pages/wide-a0-scale.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.

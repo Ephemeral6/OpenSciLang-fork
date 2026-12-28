@@ -21019,7 +21019,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -34868,7 +34868,7 @@
   "about": "turb-cs-formula",
   "result": "holds",
   "answer": true,
-  "status": "未经他人验证，依据待复查",
+  "status": "部分核验，已核内容一致，依据待复查",
   "unchecked": 8,
   "files": [],
   "leaning": 0,
@@ -41692,5 +41692,51 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/20261228-131747-uknownperson-4054.md"
+ },
+ {
+  "id": "20261228-131904-uknownperson-3eac",
+  "problem": "turbulence-limit",
+  "title": "独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致",
+  "titles": {
+   "en": "Independent check: CS peak-law constants 11.5, 19.3 and open citations agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-131904",
+  "up": "turb-cs-formula",
+  "uses": [],
+  "about": "cs-peak-reading",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261228-131904-uknownperson-3eac.md"
+ },
+ {
+  "id": "20261228-131923-uknownperson-ebdc",
+  "problem": "quantum-spin-liquid",
+  "title": "核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56",
+  "titles": {
+   "en": "Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-131923",
+  "up": "qsl-q-cite-check",
+  "uses": [],
+  "about": "qsl-q-cite-check",
+  "result": "holds",
+  "answer": true,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261228-131923-uknownperson-ebdc.md"
  }
 ]

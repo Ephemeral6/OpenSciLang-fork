@@ -18,8 +18,8 @@
 - **分歧与复查** · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
-- **最近一次计入的核验** · [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) · 部分核验，已核内容一致，依据待复查
-  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) · 未重新下载 Zenodo 22769112 的四个 Yao DNS 压缩包（合计约 415 MB，超出轻量核查范围），Yao 峰值与文件标准差沿用 pipe-y5197-drift 与 20261226-151209-ephemeral6-e743 已复核的数值；未直接访问 JFM 908 R3 原文全文（式 4.2、5.8、5.9a/b、图 2 及“19…
+- **最近一次计入的核验** · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 部分核验，已核内容一致，依据待复查
+  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md) · (1) JFM 908 R3（10.1017/jfm.2020.991）与 JFM 933 A20（10.1017/jfm.2021.1052）的 Cambridge 页面均为订阅墙（Get access，仅读到摘要），故闭源正文中的式 (4.2) 编号/逐字引文、§3–§5 细节及 933 A20 表 1 仍未能直接核对；(2) KITP 2023 幻灯…
 - **开放问题** · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
   - 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -34,7 +34,7 @@
 - [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
 - [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查
-- [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
+- [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查
 - [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
@@ -60,8 +60,8 @@
 
 ## 最近更新
 
+- [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](../../../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md) · 提交解答；未经他人验证
 - [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
-- [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../../../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查

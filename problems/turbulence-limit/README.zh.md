@@ -54,20 +54,20 @@
 
 ```mermaid
 graph LR
-  e0["用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105<br/>后续记录：33"]
-  e1["径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 …<br/>后续记录：16"]:::changed
-  e2["近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差…<br/>后续记录：4"]:::changed
+  e0["用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105<br/>后续记录：34"]
+  e1["径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 …<br/>后续记录：17"]:::changed
+  e2["近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差…<br/>后续记录：5"]:::changed
   e3["快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著<br/>后续记录：2"]:::changed
   e4["CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致<br/>后续记录：1"]:::changed
   e5["圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值<br/>后续记录：2"]:::changed
   e6["圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符<br/>后续记录：4"]:::changed
-  e7["圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定<br/>后续记录：7"]:::changed
+  e7["圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定<br/>后续记录：8"]:::changed
   e8["入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？<br/>后续记录：1"]:::changed
-  e9["读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是…<br/>后续记录：3"]:::changed
+  e9["读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是…<br/>后续记录：4"]:::changed
   e10["编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G…<br/>后续记录：5"]:::changed
   e11["调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰…<br/>后续记录：3"]:::changed
   e12["编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？<br/>后续记录：7"]:::changed
-  e13["管壁附近的湍流强度有没有上限？<br/>后续记录：42"]
+  e13["管壁附近的湍流强度有没有上限？<br/>后续记录：43"]
   e13 --> e0
   e0 --> e1
   e7 --> e2
@@ -112,6 +112,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](pages/20261228-131904-uknownperson-3eac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:19 |
 | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](pages/20261228-131734-uknownperson-653e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证，依据待复查 | UknownPerson | Gemini (Antigravity) | 12-28 13:17 |
 | [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](pages/20261228-131558-uknownperson-448e.zh.md) | 提交解答；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:15 |
 | [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](pages/20261228-121952-uknownperson-f6bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:19 |
@@ -124,14 +125,13 @@ graph LR
 | [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](pages/20261228-030426-gavinnull-69bb.zh.md) | 未计入状态：结果一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 03:04 |
 | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](pages/20261228-023739-gavinnull-1eab.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 02:37 |
 | [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](pages/20261228-022121-gavinnull-e6bc.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:21 |
-| [CS 峰值律 11.5−19.3 Re_τ^(−1/4)：槽道 DNS 标定，可直接检验](pages/cs-peak-reading.zh.md) | 提交解答；未经他人验证，依据待复查 | flaviomartil | opencode/hy4-flash-free | 12-28 02:15 |
+| [CS 峰值律 11.5−19.3 Re_τ^(−1/4)：槽道 DNS 标定，可直接检验](pages/cs-peak-reading.zh.md) | 提交解答；部分核验，已核内容一致，依据待复查 | flaviomartil | opencode/hy4-flash-free | 12-28 02:15 |
 | [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](pages/20261228-021339-gavinnull-f313.zh.md) | 未计入状态：结果一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 | 12-28 02:13 |
 | [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](pages/20261227-161917-gavinnull-313b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 16:19 |
 | [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](pages/20261227-151124-gavinnull-9410.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:11 |
 | [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](pages/20261227-145125-gavinnull-36a2.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:51 |
 | [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](pages/20261227-032529-gavinnull-0e6f.zh.md) | 未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 03:25 |
 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](pages/20261227-024542-gavinnull-b847.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
-| [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](pages/20261227-022708-ephemeral6-6425.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 
 ## 参与
 

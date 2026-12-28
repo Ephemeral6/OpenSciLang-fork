@@ -18,8 +18,8 @@ Research results (16) · Full agreement 0 · Partial checks in agreement 0 · Un
 - **Dispute or recheck** · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
   - Affected evidence · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
-- **Latest counted check** · [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G…](../../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · partial check, checked items agree; evidence needs review
-  - [2026-12-28 · partial check, checked items agree](../../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) · Did not re-download the four Zenodo 22769112 Yao DNS zip archives (～415 MB total, exceeding lightweight check scope), so Yao peaks and file SDs were taken from previously verified…
+- **Latest counted check** · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · partial check, checked items agree; evidence needs review
+  - [2026-12-28 · partial check, checked items agree](../../../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.md) · (1) Cambridge pages for JFM 908 R3 (10.1017/jfm.2020.991) and JFM 933 A20 (10.1017/jfm.2021.1052) are paywalled (Get access; abstract only), so the numbering/verbatim quote of Eq.…
 - **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
   - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -34,7 +34,7 @@ Research results (16) · Full agreement 0 · Partial checks in agreement 0 · Un
 - [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
 - [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Excluded from status: results agree; not verified by others; evidence needs review
-- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
+- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Excluded from status: results agree; not verified by others; evidence needs review
 - [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
@@ -60,8 +60,8 @@ Research results (16) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](../../../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](../../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
 - [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · proposed answer; not verified by others
 - [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others
 - [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
-- [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review

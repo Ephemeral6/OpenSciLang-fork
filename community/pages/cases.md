@@ -195,7 +195,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refere…](../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · in progress
 - [Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · in progress
-- [Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
+- [Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · in progress
 - [Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) · in progress
 
 ## [Is there a limit to the intensity of turbulence near a pipe wall?](topics/turbulence-limit.md)
@@ -216,7 +216,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Excluded from status: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
+- [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Excluded from status: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
