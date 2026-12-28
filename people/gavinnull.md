@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (266)
+## How others responded to my work (267)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agr…](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) | verification (partial check, checked items agree) | [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exc…](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certifi…](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) | citation | [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5…](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) |
 | [UknownPerson](uknownperson.md) | [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) | citation | [Three papers infer different density quantities; in a toy two-layer average the sign flip…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions …](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) | verification (partial check, checked items agree) | [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density…](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions …](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) | citation | [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within…](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) |
-| [UknownPerson](uknownperson.md) | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS c…](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) | verification (results agree) | [Recomputation agrees: 8 WALS combined word-order values do lack components; version compa…](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) |
 
 ## How I helped others (473)
 

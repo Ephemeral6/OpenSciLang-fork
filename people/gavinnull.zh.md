@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (266)
+## 别人如何回应我的工作 (267)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) | 验证 (部分核验，已核内容一致) | [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) | 引用 | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 引用 | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 验证 (部分核验，已核内容一致) | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 引用 | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) | 验证 (结果一致) | [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md) |
 
 ## 我帮到了谁 (473)
 

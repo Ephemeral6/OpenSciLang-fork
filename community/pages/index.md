@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agree](../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](../../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

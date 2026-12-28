@@ -18,8 +18,8 @@
 - **分歧与复查** · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
-- **最近一次计入的核验** · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 部分核验，已核内容一致，依据待复查
-  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md) · (1) JFM 908 R3（10.1017/jfm.2020.991）与 JFM 933 A20（10.1017/jfm.2021.1052）的 Cambridge 页面均为订阅墙（Get access，仅读到摘要），故闭源正文中的式 (4.2) 编号/逐字引文、§3–§5 细节及 933 A20 表 1 仍未能直接核对；(2) KITP 2023 幻灯…
+- **最近一次计入的核验** · [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 部分核验，已核内容一致，依据待复查
+  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) · (1) Y 系列峰值仍取自 pipe-y5197-drift 附件 profiles.csv（SHA-256 吻合），未从 Zenodo 22769112 重新下载原始数据；(2) 蒙特卡洛覆盖率使用步长 0.005 的 p 网格（601 点）而非 0.001 步长；(3) 未重跑 793e 的 tlim＿errors.py 来逐项解释其与 7919 在 …
 - **开放问题** · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
   - 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -60,8 +60,8 @@
 
 ## 最近更新
 
+- [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](../../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](../../../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md) · 提交解答；未经他人验证
 - [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
