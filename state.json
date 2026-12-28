@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 47,
+  "leaning": 48,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -20120,7 +20120,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -43042,6 +43042,47 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-ring-energy.md"
+ },
+ {
+  "id": "20261228-144232-gavinnull-25d8",
+  "problem": "crystals",
+  "title": "每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）",
+  "titles": {
+   "en": "Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-144232",
+  "up": "crystal-local",
+  "uses": [
+   "lj-hcp-waves",
+   "lj-hcp-profile",
+   "20261226-151726-gavinnull-4efb"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "admiss.py",
+   "bz.py",
+   "check_float.py",
+   "common.py",
+   "fam_0.08.json",
+   "fam_0.085.json",
+   "inner.py",
+   "output.txt",
+   "post.py",
+   "rig.py",
+   "sdp2.py",
+   "shrink.py",
+   "tail.py",
+   "test_group.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-144232-gavinnull-25d8.md"
  },
  {
   "id": "pipe-ring-coverage",

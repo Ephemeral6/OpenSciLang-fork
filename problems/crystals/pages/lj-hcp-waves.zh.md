@@ -138,6 +138,7 @@ python3 problems/crystals/tools/crystal.py upper "$d/example.json" --radius 20
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](20261226-151302-gavinnull-b63b.zh.md)
 - [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](20261227-154610-gavinnull-0491.zh.md)
 - [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](20261228-132358-gavinnull-99cb.zh.md)
+- [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](20261228-144232-gavinnull-25d8.zh.md)
 
 ## 参与
 

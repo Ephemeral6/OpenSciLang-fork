@@ -112,11 +112,11 @@ graph LR
   e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 11"]
   e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 20"]
   e13["Which results on this conjecture can be formally proved?<br/>Follow-up records: 5"]
-  e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 15"]
+  e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 16"]
   e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 17"]
   e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 30"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 7"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 108"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 109"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 6"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -160,11 +160,11 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 47)
+- [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 48)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 28)
 - [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 20)
-- [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 17)
-- [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 13)
+- [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 18)
+- [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 14)
 
 ## Follow-up research
 
@@ -184,6 +184,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](pages/20261228-144232-gavinnull-25d8.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 14:42 |
 | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](pages/20261228-134459-gavinnull-e3ce.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 13:44 |
 | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](pages/20261228-134257-gavinnull-f18c.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 13:42 |
 | [Partial verification holds: the rational 5-atom arrangement lies strictly below FCC by at least 6.12×10⁻⁴ (proved)](pages/20261228-134112-uknownperson-d978.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
@@ -203,7 +204,6 @@ The following results are cited by other records and still need complete verific
 | [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](pages/20261228-033309-gavinnull-aceb.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:33 |
 | [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](pages/20261228-032147-gavinnull-7966.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
 | [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](pages/20261228-025402-gavinnull-a20d.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:54 |
-| [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](pages/20261228-025325-gavinnull-6c69.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:53 |
 
 ## Participate
 

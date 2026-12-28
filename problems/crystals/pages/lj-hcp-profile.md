@@ -358,6 +358,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](lj-hcp-waves.md)
 - [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](20261226-151302-gavinnull-b63b.md)
 - [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](20261228-134257-gavinnull-f18c.md)
+- [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](20261228-144232-gavinnull-25d8.md)
 
 ## Participate
 
