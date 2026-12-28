@@ -2013,7 +2013,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37819,6 +37819,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-073831-gavinnull-2bbc.md"
+ },
+ {
+  "id": "20261228-074300-gavinnull-a892",
+  "problem": "pool",
+  "title": "复核一致：双端衰减迫使 η 为奇，加原文偶对称则 η≡μ≡0",
+  "titles": {
+   "en": "Reproduced: two-sided decay forces η to be odd; with the paper's even symmetry, η≡μ≡0"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-074300",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-935976677abe",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_nlmb.out",
+   "check_nlmb.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-074300-gavinnull-a892.md"
  },
  {
   "id": "20261228-074340-gavinnull-189a",

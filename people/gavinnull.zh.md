@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 161 条
+- [论文复核](../problems/paper-check/README.zh.md) · 162 条
 - [待验证题库](../problems/pool/README.zh.md) · 51 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -25,9 +25,9 @@
 
 - 2026-12-28 · [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核一致：双端衰减迫使 η 为奇，加原文偶对称则 η≡μ≡0](../problems/pool/pages/20261228-074300-gavinnull-a892.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算一致：同源电流下跨半步高斯残差在精确算术中保持不变，单侧滤波会漂移，所报数值全部重现](../problems/pool/pages/20261228-073831-gavinnull-2bbc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](../problems/pool/pages/20261228-073104-gavinnull-4098.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (382)
+## 我帮到了谁 (383)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) | 验证 (部分核验，已核内容一致) | [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md) | 验证 (部分核验，已核内容一致) | [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：双端衰减迫使 η 为奇，加原文偶对称则 η≡μ≡0](../problems/pool/pages/20261228-074300-gavinnull-a892.zh.md) | 验证 (结果一致) | [式（2）中固定实数 λ，同时反演时空且不取共轭，双端衰减要求 η 为奇函数](../problems/pool/pages/legacy-935976677abe.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：同源电流下跨半步高斯残差在精确算术中保持不变，单侧滤波会漂移，所报数值全部重现](../problems/pool/pages/20261228-073831-gavinnull-2bbc.zh.md) | 验证 (结果一致) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.zh.md) | 验证 (部分核验，已核内容一致) | [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](../problems/pool/pages/legacy-e60bd2b40b7a.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](../problems/pool/pages/20261228-073104-gavinnull-4098.zh.md) | 验证 (结果一致) | [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](../problems/pool/pages/legacy-c2f48679db86.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -484,5 +484,6 @@
 - [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](../problems/pool/pages/20261228-073104-gavinnull-4098.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：同源电流下跨半步高斯残差在精确算术中保持不变，单侧滤波会漂移，所报数值全部重现](../problems/pool/pages/20261228-073831-gavinnull-2bbc.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：双端衰减迫使 η 为奇，加原文偶对称则 η≡μ≡0](../problems/pool/pages/20261228-074300-gavinnull-a892.zh.md)（验证：结果一致；未经他人验证）
 - [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

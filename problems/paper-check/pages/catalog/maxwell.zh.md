@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081)  | `maxwell-e3763479a481` | [1](../../../pool/pages/legacy-935976677abe.zh.md) |
+| 2026 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081)  | `maxwell-e3763479a481` | [1](../../../pool/pages/20261228-074300-gavinnull-a892.zh.md) [2](../../../pool/pages/legacy-935976677abe.zh.md) |
 | 2024 | [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397)  | `maxwell-e764a00f9f6d` | [1](../../../pool/pages/20261226-180043-ephemeral6-688a.zh.md) [2](../../../pool/pages/legacy-6bc6b683131e.zh.md) |
 | 2022 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118)  | `maxwell-7993d46b8c7f` | [1](../../../pool/pages/20261227-021807-ephemeral6-9493.zh.md) [2](../../../pool/pages/legacy-d6cc05efe486.zh.md) |
 | 2022 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641)  | `maxwell-42c9eb5f7486` | [1](../../../pool/pages/legacy-eb0363e24647.zh.md) |
