@@ -1,0 +1,16 @@
+pieces in data: 10077 lines aligned: 21941 misaligned: 0 []
+distinct labels: 1731 labels mapped to >1 token: 0 []
+labels that align with 帚: {'qe26dg343r': {'帚': 178}}
+aligned lines whose OrderNumbers are not 0..n-1: 1433
+rebuilt rows: 62 Counter({'帚好': 60, '帚不': 2})
+boxes.tsv rows: 62 Counter({'帚好': 60, '帚不': 2})
+keys only in mine: []
+keys only in boxes.tsv: []
+rows with different coordinates: 0 []
+boxes.tsv category counts (帚好): Counter({'其他': 26, '下方横向有重合': 25, '左上': 5, '上方横向有重合': 2, '右上': 2})
+my category counts (帚好): Counter({'below-overlap': 30, 'upper-left': 14, 'upper-right': 7, 'other': 7, 'above-overlap': 2})
+my vs their category cross-tab: Counter({('below-overlap', '下方横向有重合'): 26, ('upper-left', '其他'): 9, ('other', '其他'): 7, ('upper-left', '左上'): 5, ('upper-right', '其他'): 5, ('below-overlap', '其他'): 5, ('upper-right', '右上'): 3, ('above-overlap', '上方横向有重合'): 2})
+row ('H2642', 1, 6, '帚好', (152, 276, 55, 138), (209, 33, 49, 96), 'upper-right')
+row ('H2835', 1, 2, '帚不', (142, 200, 57, 136), (201, 18, 68, 120), 'upper-right')
+row ('H7007', 1, 5, '帚不', (175, 103, 41, 119), (174, 229, 45, 102), 'below-overlap')
+row ('H17380', 1, 4, '帚好', (38, 87, 26, 68), (73, 17, 36, 59), 'upper-right')
