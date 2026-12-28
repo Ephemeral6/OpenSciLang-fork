@@ -1,0 +1,11 @@
+M3 total = 44.0 printed 44.0 match True | sum|eps| = 44.0 | V/Vin (mV/V) = 0.101 | K=4S/total = 9.182 | K from V = 9.182
+L4 total = 39.2 printed 39.2 match True | sum|eps| = 159.8 | V/Vin (mV/V) = 0.08566666666666667 | K=4S/total = 8.735 | K from V = 8.741
+FE total-strain change %: 12.245
+Table 3 sensitivity change %: 17.991
+text voltage ratio: 1.179 change %: 17.899
+M3 adhesive signs flipped: total 44.0 -> 2.0
+L4 adhesive signs flipped: total 39.2 -> 159.8
+synthetic b=(10,10): a=(-5,-5) -> 30 ; a=(5,5) -> 10
+common mode c = -20 : 30 ; all-c: 0
+common mode c = 0 : 30 ; all-c: 0
+common mode c = 20 : 30 ; all-c: 0
