@@ -1266,7 +1266,8 @@ class Web(unittest.TestCase):
             self.assertTrue(self.form(相关记录编号=self.first, 提交类型="验证：结果一致", 核验范围="partial", 未核内容=text)[1])
 
     def test_full_with_explicit_limit_needs_review(self):
-        for method in ("只核验了其中两行", "Only checked the first two rows."):
+        for method in ("只核验了其中两行", "Only checked the first two rows.",
+                       "未复核原稿中 k 扫描和零点对照", "原记录第 4 项显式格式探针只做了手算核对"):
             x, review = self.form(相关记录编号=self.first, 提交类型="验证：结果一致", 核验范围="full", 研究过程=method)
             self.assertEqual(x.get("coverage"), "full")
             self.assertIn("partial", "".join(review))

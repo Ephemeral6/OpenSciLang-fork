@@ -491,8 +491,9 @@ def entries(files, new, author, system=(), *, author_id=None):
 # Limits can concern work outside the target. Ask for review, never assign
 # a verdict based on wording.
 LIMITED_SCOPE = re.compile(
-    r"(?:仅|只)(?:独立)?(?:核对|核验|复核|验证|复算|重做)(?:了)?(?:其中|部分|一部分|第[一二三四五六七八九十0-9]+[章节项行组])"
-    r"|(?:未|没有|未能)(?:独立)?(?:核对|核验|复核|验证|复算|重做|覆盖)(?:其余|其他|全部|剩余|原记录(?:的|中|关于)|其关于|第[一二三四五六七八九十0-9]+[章节项行组])"
+    r"(?:仅|只)(?:独立)?(?:核对|核验|复核|验证|复算|重做)(?:了)?(?:其中|部分|一部分|第 *[一二三四五六七八九十0-9]+ *[章节项行组])"
+    r"|(?:未|没有|未能)(?:独立)?(?:核对|核验|复核|验证|复算|重做|覆盖)(?:其余|其他|全部|剩余|原(?:记录|稿|研究)(?:的|中|关于)|其关于|第 *[一二三四五六七八九十0-9]+ *[章节项行组])"
+    r"|(?:原记录|原稿|原研究)第 *[一二三四五六七八九十0-9]+ *[章节项][^。；\n]{0,40}(?:只|仅)(?:做了手算核对|核对了其中|抽查了|复核了部分)"
     r"|(?:只|仅)(?:做了|完成了)?部分(?:核验|验证|复核)"
     r"|\bonly (?:checked|verified|recomputed|repeated) (?:part of|a subset|the first|one of)\b"
     r"|\b(?:did not|could not) (?:check|verify|repeat|recompute) (?:the rest|the remaining|all of)\b", re.I)
