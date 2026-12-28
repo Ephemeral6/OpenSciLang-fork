@@ -64,8 +64,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [Verification holds: all of b806's numbers reproduce; computed exactly, the probability that 盾 reaches 15/20 is about 63%](../../../problems/oracle-bones/pages/20261228-020239-gavinnull-9eb8.md) · Verification: results agree; not verified by others
 - [The check holds: 76/439 reproduces fully, and over 13 redraws the balanced drop is 1.8 to 3.1 points, which includes 1.9 points](../../../problems/oracle-bones/pages/20261228-020025-gavinnull-b86f.md) · Verification: results agree; not verified by others
 - [Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while two places in the main text have it; read as in the main text, there is no same-order pair…](../../../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.md) · Verification: results agree; not verified by others
 - [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../../../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) · Verification: results agree; not verified by others
 - [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](../../../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.md) · Verification: results agree; not verified by others
-- [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every reported count reproduces](../../../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.md) · Verification: results agree; not verified by others

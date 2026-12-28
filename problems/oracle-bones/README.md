@@ -76,7 +76,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 7"]
-  e1["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 2"]
+  e1["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 3"]
   e2["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 6"]
   e3["All numbers reproduce independent question sets differ by at most 3.…<br/>Follow-up records: 8"]
   e4["Independent recount holds - the spiked circle tq26t follows 在/于/往 a…<br/>Follow-up records: 2"]
@@ -86,8 +86,8 @@ graph LR
   e8["\Man with open hands\ 2lep3 mostly sits where officials' names si…<br/>Follow-up records: 4"]
   e9["Breakage as a reliability condition: with one example per group and t…<br/>Follow-up records: 1"]
   e10["Adding a 比 ally-with frame lifts the 沚 control from 75th to 8th tw…<br/>Follow-up records: 2"]
-  e11["Which method identifies characters by usage most accurately?<br/>Follow-up records: 9"]
-  e12["Undeciphered oracle bone characters<br/>Follow-up records: 64"]
+  e11["Which method identifies characters by usage most accurately?<br/>Follow-up records: 10"]
+  e12["Undeciphered oracle bone characters<br/>Follow-up records: 65"]
   e13["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 3"]
   e14["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
   e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 13"]
@@ -151,6 +151,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification holds: all of b806's numbers reproduce; computed exactly, the probability that 盾 reaches 15/20 is about 63%](pages/20261228-020239-gavinnull-9eb8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:02 |
 | [The check holds: 76/439 reproduces fully, and over 13 redraws the balanced drop is 1.8 to 3.1 points, which includes 1.9 points](pages/20261228-020025-gavinnull-b86f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:00 |
 | [Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while two places in the main text have it; read as in the main text, there is no same-order pair differing only in 眔](pages/20261228-015910-gavinnull-d753.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:59 |
 | [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](pages/20261228-015646-gavinnull-ff2b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:56 |
@@ -170,7 +171,6 @@ The following results are cited by other records but have not been verified by o
 | [Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at most)](pages/20261227-023105-ephemeral6-df00.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:31 |
 | [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with ch…](pages/20261227-022948-gavinnull-305a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:29 |
 | [Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated](pages/20261227-022801-ephemeral6-d28d.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
-| [Re-check of 4b8e holds: every count and ranking reproduces (tq26t 23/26, first of 358; 11/14 after deduplication; HD-only 21/21 of 84); shuffle and deletion controls drop it far from first](pages/20261227-022704-ephemeral6-751b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 
 ## Participate
 

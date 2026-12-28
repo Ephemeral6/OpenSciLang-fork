@@ -21328,7 +21328,7 @@
   ],
   "about": "20261224-161052-uknownperson-f68a",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "recheck.py"
@@ -34131,6 +34131,31 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-020025-gavinnull-b86f.md"
+ },
+ {
+  "id": "20261228-020239-gavinnull-9eb8",
+  "problem": "oracle-bones",
+  "title": "复核成立：b806 的数字全部重现；精确算“盾”过 15/20 的概率约 63%",
+  "titles": {
+   "en": "Verification holds: all of b806's numbers reproduce; computed exactly, the probability that 盾 reaches 15/20 is about 63%"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-020239",
+  "up": "20261224-154938-uknownperson-5bd7",
+  "uses": [],
+  "about": "20261226-150504-ephemeral6-b806",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep.py",
+   "indep_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261228-020239-gavinnull-9eb8.md"
  },
  {
   "id": "20261228-020551-gavinnull-d1df",
