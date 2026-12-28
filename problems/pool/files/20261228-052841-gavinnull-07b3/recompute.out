@@ -1,0 +1,13 @@
+A 3/2 L 3 S 1/2 du_liquid 1/4 du_wire 5/4 S*lam [Fraction(1, 4), Fraction(5, 4)]
+closure after jump 0
+A read as terminal voltage: overestimate of wire du = 1/5
+gap 10 S 0.1153846154 S*gap 1.153846154 wire_du 2.885e-01
+gap 1000 S 0.00149551346 S*gap 1.49551346 wire_du 3.739e-03
+gap 1e+06 S 1.4999955e-06 S*gap 1.4999955 wire_du 3.750e-06
+gap 1e+09 S 1.499999995e-09 S*gap 1.499999995 wire_du 3.750e-09
+Cu 10 m, 1 mm^2: 0.168000 ohm
+frustum exact 7.130141e-03
+ends_mean 4.278085e-03 ratio 0.600000
+mid 5.347606e-03 ratio 0.750000
+len_mean 4.936252e-03 ratio 0.692308
+min 2.139042e-02 ratio 3.000000
