@@ -1,0 +1,56 @@
+== C0: telescoping check sum_{k=M}^{n-1} a_k vs closed form (mpmath) ==
+nu=1.1 M=10 n=2000 direct=964.169379604944 closed=964.169379604944
+nu=1.5 M=10 n=2000 direct=46.8944022080977 closed=46.8944022080977
+nu=1.9 M=10 n=2000 direct=0.924521024260365 closed=0.924521024260365
+
+== C1: worst-case tail (|u''|<=1, tau=1) grows like n^(2-nu)/Gamma(3-nu) ==
+nu=1.1 M=10: n=1e4,1e6,1e8,1e12 -> ['4131.0767', '261166.17', '16478984.0', '6.5604051e+10']
+nu=1.1 M=100: n=1e4,1e6,1e8,1e12 -> ['4073.7317', '261108.83', '16478927.0', '6.5604051e+10']
+nu=1.1 M=1000: n=1e4,1e6,1e8,1e12 -> ['3618.2243', '260653.32', '16478471.0', '6.560405e+10']
+nu=1.5 M=10: n=1e4,1e6,1e8,1e12 -> ['109.26967', '1124.8109', '11280.223', '1128375.6']
+nu=1.5 M=100: n=1e4,1e6,1e8,1e12 -> ['101.55413', '1117.0954', '11272.508', '1128367.9']
+nu=1.5 M=1000: n=1e4,1e6,1e8,1e12 -> ['77.155434', '1092.6967', '11248.109', '1128343.5']
+nu=1.9 M=10: n=1e4,1e6,1e8,1e12 -> ['1.3170337', '2.8613487', '5.3089231', '15.336096']
+nu=1.9 M=100: n=1e4,1e6,1e8,1e12 -> ['0.9743969', '2.5187119', '4.9662863', '14.993459']
+nu=1.9 M=1000: n=1e4,1e6,1e8,1e12 -> ['0.54304273', '2.0873577', '4.5349321', '14.562105']
+u=t^2/2, nu=1.5, n=1e6: exact=1128.3791671 window M=100 keeps 11.283791671
+
+== Alternating history g_j=(-1)^j: |tail| <= a_M/Gamma(3-nu), bounded in n ==
+nu=1.1 M=10 bound a_M/G=7.397284e-01 tails=['-1.371237e-01', '6.061006e-01', '-2.236643e-01', '5.195833e-01', '-2.782669e-01', '4.649793e-01'] max<=bound:True
+nu=1.1 M=100 bound a_M/G=5.901423e-01 tails=['-6.071779e-02', '5.296947e-01', '-1.472584e-01', '4.431774e-01', '-2.018610e-01', '3.885734e-01'] max<=bound:True
+nu=1.5 M=10 bound a_M/G=1.741621e-01 tails=['-8.023031e-02', '9.806709e-02', '-8.825887e-02', '9.004299e-02', '-8.906172e-02', '8.924013e-02'] max<=bound:True
+nu=1.5 M=100 bound a_M/G=5.627861e-02 tails=['-1.928868e-02', '3.712547e-02', '-2.731724e-02', '2.910136e-02', '-2.812010e-02', '2.829851e-02'] max<=bound:True
+nu=1.9 M=10 bound a_M/G=1.267272e-02 tails=['-6.502326e-03', '6.711961e-03', '-6.605529e-03', '6.608853e-03', '-6.607164e-03', '6.607217e-03'] max<=bound:True
+nu=1.9 M=100 bound a_M/G=1.658490e-03 tails=['-7.280934e-04', '9.377285e-04', '-8.312961e-04', '8.346201e-04', '-8.329317e-04', '8.329844e-04'] max<=bound:True
+
+== Boundary controls ==
+nu=2: a_0=1, a_k=0 (k>=1) -> tail 0: [mpf('0.0'), mpf('0.0'), mpf('0.0'), mpf('0.0')]
+nu=1: a_k=1 -> worst tail n-M (linear): 999990.0
+
+== C2: pulse outside window: g_j=1 only at j=n-1-K, K>=M ==
+K=49: full=0.08019143836 windowed=0.08019143836
+K=50: full=0.07939345404 windowed=0
+K=500: full=0.02521872216 windowed=0
+
+== C3: weights floored to F fractional bits; tail of floored weights ==
+nu=1.5 F=16: floor(a_k*2^F)=0 for all k>1073741823; true tail beyond that to n=1e12: 967232.0 (in units tau^(2-nu)*G, before 1/Gamma)
+nu=1.5 F=24: floor(a_k*2^F)=0 only for k>70368744177663 (beyond n=1e12)
+nu=1.9 F=16: floor(a_k*2^F)=0 for all k>17398; true tail beyond that to n=1e12: 13.194006 (in units tau^(2-nu)*G, before 1/Gamma)
+nu=1.9 F=24: floor(a_k*2^F)=0 for all k>8248128; true tail beyond that to n=1e12: 10.932664 (in units tau^(2-nu)*G, before 1/Gamma)
+
+== C4: u=t^3, g_j = u'' at midpoint 6(t_j+tau/2), vs exact Caputo 6 t^(3-nu)/Gamma(4-nu) ==
+nu=1.5 tau=1 n=1: discrete=3.38513750128654 exact=4.51351666838205 diff=-1.12838
+nu=1.5 tau=1 n=10: discrete=141.411677457999 exact=142.729929292222 diff=-1.31825
+nu=1.5 tau=1 n=100: discrete=4512.13743091362 exact=4513.51666838205 diff=-1.37924
+
+== Specific cases, nu=3/2, h=1 ==
+C1 n=16 M=4: full 4.51351666838205 trunc 2.256758334191025 rel 0.5
+C1 n=10000 M=100: full 112.83791670955126 trunc 11.283791670955126 worst tail 101.55412503859613 rel 0.9
+alt n=10000 M=100: |tail| = 0.025388354967590464  Leibniz a_M/G = 0.056278611818761518
+C2 n=5 M=4 D2_1=1: full = 0.2663741878291349 (2(sqrt5-2)/sqrt(pi))
+C3 S_w=100: floor(100 b_2499) = 1  floor(100 b_2500) = 0  sum_{k=2500}^{9999} floor = 0  exact scaled tail = 5000.0
+C4 right-endpoint n=4: discrete 6.935316670503948 exact 6.0180222245094 gap 0.917294445994548 rel 0.152425
+stress: c_hat 12 w0 1000 actual scaled err 7162.083290448743 bound w/o last term 120 full bound 10120
+u16^6 max: 562928478846975 < 2^64-1: True
+isqrt criterion mismatches: 0
+ceil/floor isqrt mismatches: 0
