@@ -1,0 +1,48 @@
+alpha_r (general)  = (-2*GM*R_r + R_r**2 + xi**2)/(R_r**2 + xi**2)  | Eq.(66) diff: 0
+alpha_i (general)  = 2*GM*xi/(R_r**2 + xi**2)  | Eq.(67) diff: 0
+at R_r=2GM: alpha_r = xi**2/(4*GM**2 + xi**2) (Eq.(79) states 0)
+at R_r=2GM: alpha_i = 2*GM*xi/(4*GM**2 + xi**2)
+|alpha| = xi/sqrt(4*GM**2 + xi**2)  | Eq.(79) final diff: 0
+|alpha| if alpha_r=0 taken literally = 2*GM*xi/(4*GM**2 + xi**2)
+(1+z)^4 - (1+(rs/xi)^2) = 0
+(1+z) - ((4GM^2+xi^2)/xi^2)^(1/4) = 0
+
+Numeric cases (GM, xi in a chosen length unit):
+GM=0.5 xi=0.1 r_s/xi=10: alpha=(0.009900990099 + 0.09900990099j) |alpha|=0.09950371902
+   z_scalar=2.17015387972 (1+z)^4=101.0 1+(rs/xi)^2=101.0
+   |z_tot| complex=2.5196901336  z_tot=(1.350518626 - 2.127190121j)  Eq80 literal=9.049875621  Eq82 literal=2.178049716
+GM=0.5 xi=0.01 r_s/xi=100: alpha=(9.9990001e-5 + 0.0099990001j) |alpha|=0.009999500037
+   z_scalar=9.00024999063 (1+z)^4=10001.0 1+(rs/xi)^2=10001.0
+   |z_tot| complex=9.3162212128  z_tot=(6.106511095 - 7.0358013j)  Eq80 literal=99.00499988  Eq82 literal=9.000499988
+GM=0.5 xi=1 r_s/xi=1: alpha=(0.5 + 0.5j) |alpha|=0.7071067812
+   z_scalar=0.189207115003 (1+z)^4=2.0 1+(rs/xi)^2=2.0
+   |z_tot| complex=0.465666549623  z_tot=(0.09868411347 - 0.4550898606j)  Eq80 literal=0.4142135624  Eq82 literal=0.4142135624
+GM=0.5 xi=10 r_s/xi=0.1: alpha=(0.9900990099 + 0.09900990099j) |alpha|=0.9950371902
+   z_scalar=0.00249067931432 (1+z)^4=1.01 1+(rs/xi)^2=1.01
+   |z_tot| complex=0.0499533167714  z_tot=(0.001246114128 - 0.04993777184j)  Eq80 literal=0.004987562112  Eq82 literal=2.178049716
+GM=1 xi=0.2 r_s/xi=10: alpha=(0.009900990099 + 0.09900990099j) |alpha|=0.09950371902
+   z_scalar=2.17015387972 (1+z)^4=101.0 1+(rs/xi)^2=101.0
+   |z_tot| complex=2.5196901336  z_tot=(1.350518626 - 2.127190121j)  Eq80 literal=9.049875621  Eq82 literal=3.494441011
+GM=1000 xi=200 r_s/xi=10: alpha=(0.009900990099 + 0.09900990099j) |alpha|=0.09950371902
+   z_scalar=2.17015387972 (1+z)^4=101.0 1+(rs/xi)^2=101.0
+   |z_tot| complex=2.5196901336  z_tot=(1.350518626 - 2.127190121j)  Eq80 literal=9.049875621  Eq82 literal=141.126704
+xi/r_s=0.01: arg(alpha)=1.5607967 atan(r_s/xi)=1.5607967  |z_tot|-z_scalar=0.31597122
+xi/r_s=0.1: arg(alpha)=1.4711277 atan(r_s/xi)=1.4711277  |z_tot|-z_scalar=0.34953625
+xi/r_s=1.0: arg(alpha)=0.78539816 atan(r_s/xi)=0.78539816  |z_tot|-z_scalar=0.27645943
+xi/r_s=10.0: arg(alpha)=0.099668652 atan(r_s/xi)=0.099668652  |z_tot|-z_scalar=0.047462637
+
+M=10 Msun r_s = 29532.501 m
+  unit=m: scalar=30.622785 Eq80=999.0005 Eq82=5433.3841
+  unit=km: scalar=30.622785 Eq80=999.0005 Eq82=170.85031
+  unit=cm: scalar=30.622785 Eq80=999.0005 Eq82=54342.841
+  r_s(1 Msun) = 2953.2501 m;  pi*GM/c^3 (10 Msun) = 0.00015473886 s
+  integer examples: 2953^2+1 = 8720210  z = 53.341514 ;  2*65535^2 = 8589672450 ; u32 max 4294967295
+
+Eq.(4): max |dR/dzeta - 1/sqrt(f)| over test points = 1.2326e-32
+Eq.(4): R(2GM) = (0.0 + 0.0j) ; log-term at zeta=2GM = 0.0
+Eq.(4): R(1e-12 i) = (4.714045208e-19 + 1.570796327j) ; i*pi*GM = 1.570796327 i
+Eq.(13) r=1.5 (2GM=1): F_def=0.59501376 F_std=0.59501376 F_Eq13=1.1900275
+Eq.(13) r=3.0 (2GM=1): F_def=0.066382758 F_std=0.066382758 F_Eq13=0.53106206
+
+neg. control real alpha=0.25: scalar 1.0  |z_tot| 1.0
+unit test r_s/xi=10: Eq82 literal with GM=0.5,xi=0.1 -> 2.1780497 ; with GM=1000,xi=200 -> 141.1267 ; scalar -> 2.17015388 2.17015388
