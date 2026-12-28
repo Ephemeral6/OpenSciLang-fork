@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**verified, results agree** · Ephemeral6 · 12-19 13:01 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 13:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ferro-e425fe618ff7/zero-field-remanent-strain.json).
 
@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a difference of 0.12 percentage points](20261228-083822-gavinnull-3a52.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
+| [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a difference of 0.12 percentage points](20261228-083822-gavinnull-3a52.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
 
 ## Participate
 

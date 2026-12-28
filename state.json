@@ -2915,7 +2915,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39045,7 +39045,9 @@
   "uses": [],
   "about": "legacy-2d8bccab471a",
   "result": "holds",
-  "coverage": "full",
+  "reported_result": "holds",
+  "reported_coverage": "full",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [

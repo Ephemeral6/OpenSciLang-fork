@@ -52,7 +52,7 @@
 
 | 领域 | 论文 | 记录 | 尚待完整验证 |
 |---|---:|---:|---:|
-| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 26 |
+| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 152 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 47 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
@@ -75,7 +75,7 @@
 | [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](pages/20261228-084356-gavinnull-8f77.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](pages/20261228-084326-gavinnull-77e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](pages/20261228-084240-gavinnull-1b3b.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
-| [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](pages/20261228-083822-gavinnull-3a52.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
+| [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](pages/20261228-083822-gavinnull-3a52.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
 | [复核相符：两篇综述都没有同时写明层数与归一化的量，350 000 的出处也已核实](pages/20261228-083719-gavinnull-0025.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:37 |
 | [复核相符：100 mW/cm² 下四组光伏参数 [51]、[52] 自洽，[47]、[32] 不自洽](pages/20261228-083307-gavinnull-08bd.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
 | [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](pages/20261228-083234-gavinnull-658f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:32 |

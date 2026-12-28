@@ -3,7 +3,7 @@
 
 [中文](ephemeral6.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 67. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 66. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -214,7 +214,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Neither graphene review supplies comparable layer counts and normalization. The cited mobility of 350,000 cm²/(V·s) traces to holes in one low-temperature, encapsulated sample.](../problems/pool/pages/legacy-b42e1175eb23.md) (verified, results agree)
 - [The two-page perovskite editorial gives no quantitative measurements for an efficiency model. A proposed follow-up checks an experimental paper for scan direction, active area and irradiance.](../problems/pool/pages/legacy-23af8240fa45.md) (verified, results agree)
 - [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four efficiency estimates in a separate paper agree within rounding. All four lack verifiable active areas.](../problems/pool/pages/legacy-61ac00803816.md) (verified, results agree)
-- [Oppositely poled regions differ in strain by 0.12 percentage points. Measurements at different sites cannot establish two response branches at one location under the same local field.](../problems/pool/pages/legacy-2d8bccab471a.md) (verified, results agree)
+- [Oppositely poled regions differ in strain by 0.12 percentage points. Measurements at different sites cannot establish two response branches at one location under the same local field.](../problems/pool/pages/legacy-2d8bccab471a.md) (partial check, checked items agree)
 - [Converting the two fringe fields in Figure 1 from V/cm to V/m gives values about ten times smaller than those in the text. Only cooling steps are available.](../problems/pool/pages/legacy-15d8acbd7378.md) (partial check, checked items agree)
 - [After unit conversion, 25 of 30 complete thermoelectric rows reproduce the reported power factor within 2.2%. The two Abad rows reverse the pairing given in the text.](../problems/pool/pages/legacy-4d351d70de39.md) (verified, conclusions differ)
 - [The coating study labels a resistivity unit as conductivity. Recalculating the Seebeck coefficient gives 133.54 μV/K, with the reported 132.35 μV/K inside the range allowed by slope rounding.](../problems/pool/pages/legacy-7231c955a716.md) (partial check, checked items agree)
