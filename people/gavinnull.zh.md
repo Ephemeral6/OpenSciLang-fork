@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (233)
+## 别人如何回应我的工作 (235)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) | 验证 (部分核验，已核内容一致) | [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) |
 
 ## 我帮到了谁 (458)
 

@@ -134,6 +134,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](pipe-fit-errors.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:36 |
+| [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](pipe-peak-ranking.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:52 |
 
 ## Participate
 

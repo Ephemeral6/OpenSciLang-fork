@@ -177,6 +177,7 @@ python plot.py out anchor.png
 ## 被引用
 
 - [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](pipe-fit-errors.zh.md)
+- [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](pipe-peak-ranking.zh.md)
 
 ## 参与
 

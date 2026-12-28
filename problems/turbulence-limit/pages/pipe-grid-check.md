@@ -177,6 +177,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 ## Cited by
 
 - [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](pipe-fit-errors.md)
+- [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](pipe-peak-ranking.md)
 
 ## Participate
 

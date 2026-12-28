@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (233)
+## How others responded to my work (235)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still fav…](../problems/turbulence-limit/pages/pipe-peak-ranking.md) | citation | [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law under…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
+| [UknownPerson](uknownperson.md) | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still fav…](../problems/turbulence-limit/pages/pipe-peak-ranking.md) | citation | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) |
 | [UknownPerson](uknownperson.md) | [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion prov…](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) | verification (partial check, checked items agree) | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact comp…](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) |
 | [UknownPerson](uknownperson.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Verification holds: the fluctuation columns of the C and F summary-table rows disagree wi…](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) |
 | [UknownPerson](uknownperson.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law under…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
-| [UknownPerson](uknownperson.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolve…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
-| [UknownPerson](uknownperson.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) |
 
 ## How I helped others (458)
 

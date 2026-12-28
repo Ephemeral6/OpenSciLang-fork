@@ -134,6 +134,7 @@ python plot.py out match.png
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](pipe-fit-errors.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 11:36 |
+| [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](pipe-peak-ranking.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 11:52 |
 
 ## 参与
 

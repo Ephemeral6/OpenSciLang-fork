@@ -202,6 +202,8 @@
 
 ### 公开征集与分歧
 
+- [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查

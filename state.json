@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -40495,5 +40495,40 @@
   ],
   "leaning": 0,
   "path": "problems/plane-coloring/entries/hex-tiling-6color.md"
+ },
+ {
+  "id": "pipe-peak-ranking",
+  "problem": "turbulence-limit",
+  "title": "圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律",
+  "titles": {
+   "en": "Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-115214",
+  "up": "pipe-figure-seven",
+  "uses": [
+   "pipe-figure-seven",
+   "pipe-grid-check",
+   "20261226-132117-uknownperson-8a08",
+   "20261226-075019-gavinnull-36cb",
+   "20261226-143259-gavinnull-5860"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 6,
+  "files": [
+   "bounds.csv",
+   "claim.json",
+   "extremes.csv",
+   "rank.py",
+   "scores.csv",
+   "witness.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-peak-ranking.md"
  }
 ]
