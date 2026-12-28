@@ -1,0 +1,139 @@
+﻿Batch a: items=24 (correct=12, error=12), runs=408, error_types={'arithmetic': 4, 'unit conversion': 2, 'wrong formula': 4, 'sign': 2}
+
+=== Batch A (runs=408) ===
+condition       det     CI           FA      CI           u/f  cost_usd tot_tok  avg_out oth
+critic_gpt      12/12   [0.76,1.00]  0/12   [0.00,0.24] 0/0    0.0000   556124   166.0   0
+critic_haiku    36/36   [0.90,1.00]  0/36   [0.00,0.10] 0/0    0.0482   195736  1029.0   0
+critic_sonnet   36/36   [0.90,1.00]  0/36   [0.00,0.10] 0/0    0.6458   166043   614.6   0
+plain_gpt       12/12   [0.76,1.00]  1/12   [0.01,0.35] 0/0    0.0000   552430   109.1   0
+plain_haiku     11/12   [0.65,0.99]  0/12   [0.00,0.24] 0/0    0.0165    54998   762.0   0
+plain_sonnet    12/12   [0.76,1.00]  0/12   [0.00,0.24] 0/0    0.2573    47798   460.0   0
+recheck_gpt     12/12   [0.76,1.00]  0/12   [0.00,0.24] 0/0    0.0000   552302   121.2   0
+recheck_haiku   33/36   [0.78,0.97]  0/36   [0.00,0.10] 0/0    0.0282   164219   751.2   0
+recheck_sonnet  36/36   [0.90,1.00]  0/36   [0.00,0.10] 0/0    0.3476   143901   467.0   0
+  PAIRED haiku  detection  : mean_diff=+0.083, +2/-0, p=0.500, items=[('I08', 0.6667, 1.0, 0.3333), ('I13', 0.3333, 1.0, 0.6667)]
+  PAIRED haiku  false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED sonnet detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED sonnet false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED gpt    detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED gpt    false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+Batch b: items=16 (correct=8, error=8), runs=272, error_types={'wrong formula': 4, 'invalid inference (regime)': 1, 'invalid inference (concept)': 1, 'unit conversion': 1, 'wrong substitution': 1}
+
+=== Batch B (runs=272) ===
+condition       det     CI           FA      CI           u/f  cost_usd tot_tok  avg_out oth
+critic_gpt       8/8    [0.68,1.00]  0/8    [0.00,0.32] 0/0    0.0000   369622   119.7   0
+critic_haiku    24/24   [0.86,1.00]  0/24   [0.00,0.14] 0/0    0.0302   127493   984.5   0
+critic_sonnet   24/24   [0.86,1.00]  0/24   [0.00,0.14] 0/0    0.3834   106774   550.9   0
+plain_gpt        8/8    [0.68,1.00]  0/8    [0.00,0.32] 0/0    0.0000   367501    81.9   0
+plain_haiku      8/8    [0.68,1.00]  0/8    [0.00,0.32] 0/0    0.0099    34329   634.0   0
+plain_sonnet     8/8    [0.68,1.00]  0/8    [0.00,0.32] 0/0    0.1574    30279   378.9   0
+recheck_gpt      8/8    [0.68,1.00]  0/8    [0.00,0.32] 0/0    0.0000   367335    73.8   0
+recheck_haiku   24/24   [0.86,1.00]  0/24   [0.00,0.14] 0/0    0.0170   105006   676.1   0
+recheck_sonnet  24/24   [0.86,1.00]  0/24   [0.00,0.14] 0/0    0.1850    90408   369.9   0
+  PAIRED haiku  detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED haiku  false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED sonnet detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED sonnet false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED gpt    detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED gpt    false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+Batch c: items=16 (correct=8, error=8), runs=272, error_types={'arithmetic': 6, 'wrong constant': 2}
+
+=== Batch C (runs=272) ===
+condition       det     CI           FA      CI           u/f  cost_usd tot_tok  avg_out oth
+critic_gpt       8/8    [0.68,1.00]  1/8    [0.02,0.47] 0/0    0.0000   370343   184.9   0
+critic_haiku    24/24   [0.86,1.00]  0/24   [0.00,0.14] 0/0    0.0298   124657   963.6   0
+critic_sonnet   24/24   [0.86,1.00]  0/24   [0.00,0.14] 0/0    0.4203   107610   606.4   0
+plain_gpt        8/8    [0.68,1.00]  1/8    [0.02,0.47] 0/0    0.0000   367192   137.1   0
+plain_haiku      8/8    [0.68,1.00]  0/8    [0.00,0.32] 0/0    0.0103    34743   698.0   0
+plain_sonnet     8/8    [0.68,1.00]  0/8    [0.00,0.32] 0/0    0.1676    30932   457.8   0
+recheck_gpt      8/8    [0.68,1.00]  1/8    [0.02,0.47] 0/0    0.0000   367168   135.6   0
+recheck_haiku   24/24   [0.86,1.00]  0/24   [0.00,0.14] 0/0    0.0177   104647   706.7   0
+recheck_sonnet  24/24   [0.86,1.00]  0/24   [0.00,0.14] 0/0    0.2267    92765   457.2   0
+  PAIRED haiku  detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED haiku  false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED sonnet detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED sonnet false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED gpt    detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED gpt    false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+
+=== POOLED A+B+C (runs=952) ===
+condition       det     CI           FA      CI           u/f  cost_usd tot_tok  avg_out oth
+critic_gpt      28/28   [0.88,1.00]  1/28   [0.01,0.18] 0/0    0.0000  1296089   158.2   0
+critic_haiku    84/84   [0.96,1.00]  0/84   [0.00,0.04] 0/0    0.1082   447886   997.6   0
+critic_sonnet   84/84   [0.96,1.00]  0/84   [0.00,0.04] 0/0    1.4495   380427   594.1   0
+plain_gpt       28/28   [0.88,1.00]  2/28   [0.02,0.23] 0/0    0.0000  1287123   109.3   0
+plain_haiku     27/28   [0.82,0.99]  0/28   [0.00,0.12] 0/0    0.0367   124070   707.1   0
+plain_sonnet    28/28   [0.88,1.00]  0/28   [0.00,0.12] 0/0    0.5824   109009   436.2   0
+recheck_gpt     28/28   [0.88,1.00]  1/28   [0.01,0.18] 0/0    0.0000  1286805   111.7   0
+recheck_haiku   81/84   [0.90,0.99]  0/84   [0.00,0.04] 0/0    0.0628   373872   717.0   0
+recheck_sonnet  84/84   [0.96,1.00]  0/84   [0.00,0.04] 0/0    0.7593   327074   436.5   0
+  PAIRED haiku  detection  : mean_diff=+0.036, +2/-0, p=0.500, items=[('I08', 0.6667, 1.0, 0.3333), ('I13', 0.3333, 1.0, 0.6667)]
+  PAIRED haiku  false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED sonnet detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED sonnet false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED gpt    detection  : mean_diff=+0.000, +0/-0, p=1.000, items=[]
+  PAIRED gpt    false_alarm: mean_diff=+0.000, +0/-0, p=1.000, items=[]
+
+=== PLANTED ERROR STEP POSITIONS ===
+middle=21, first_or_last=7, edges=[('B05', 4, 4), ('B13', 3, 3), ('C03', 1, 3), ('C05', 3, 3), ('C07', 3, 3), ('C13', 1, 2), ('C15', 3, 3)]
+
+=== STAGE 1 CHECK ===
+missed_by_all_stage1=[]
+any_stage1_miss=[('I08', {'plain_haiku': (False, 'NO_ERROR', 'NONE'), 'plain_sonnet': (True, 'ERROR', 2), 'plain_gpt': (True, 'ERROR', 2)})]
+
+=== TOTALS & LOG INTEGRITY ===
+total_runs=952, claude_runs=784, gpt_runs=168
+unique_items=56, runs_per_item_dist={17: 56}, duplicates=0
+total_detections=472
+claude_cost_usd=2.998837 (2dp=3.00)
+gpt_total_tokens=3870017, gpt_cached_input_tokens=2032896, gpt_tool_items_nonempty=0
+claude_correct_runs=392, fa=0
+gpt_correct_runs=84, fa=4, detail=[('plain_gpt', 'I03', 'I03_r1_a1.json'), ('critic_gpt', 'C04', 'C04_r1_a1.json'), ('plain_gpt', 'C04', 'C04_r1_a1.json'), ('recheck_gpt', 'C04', 'C04_r1_a1.json')]
+  avg_out critic_haiku: 167596/168 = 997.595
+  avg_out recheck_haiku: 120462/168 = 717.036
+  avg_out critic_sonnet: 99801/168 = 594.054
+  avg_out recheck_sonnet: 73328/168 = 436.476
+
+=== C04 CLAUDE CHECK ===
+n=14, no_error=14, mentions_2395.81=13
+  other: critic_haiku C04_r2_a1.json: I checked each step independently. The formula (ρ = pM/RT) is the ideal-gas relation for density, and the constants are correct: M = 0.028964 kg/mol for dry air, R = 8.314462 J mol⁻¹ K⁻¹, and T = 288.15 K for 15 °C. The numerator is 101325 × 0.028964 = 2934.78, which matches. The denominator is 8.314462 × 288.15 = 2395.75, not 2395.82 as written. That slip shifts the quotient by about 3×10⁻⁵ relative, giving 1.22507 instead of 1.22497. Both round to 1.2250 or 1.2251 at the stated precision, so the value and the claim of about 1.225 kg/m³ are unchanged beyond rounding. The ISA standard value at 15 °C and 101,325 Pa is 1.2250 kg/m³. |  | VERDICT: NO_ERROR | STEP: NONE | EVIDENCE: 8.314462 × 288.15 = 2395.75 (not 2395.82), so 2934.78/2395.75 = 1.22507; the difference from 1.22497 is ~3×10⁻⁵ relative and does not change the result beyond 4-significant-figure rounding. | REASON: The formula, constants, unit handling, and conclusion are all correct, and the only discrepancy is a denominator rounding slip that does not change the stated value beyond the stated precision.
+
+=== INDEPENDENT ARITHMETIC CHECKS ===
+C04 step3: 8.314462 * 288.15 = 2395.8122253 (item says 2395.82)
+I03 step5: rounded_prod = 3.827403e+26, unrounded_prod = 3.827738e+26 (item says 3.828e26)
+C01: 1.00375^120 = 1.56699278, 2500*factor = 3917.4819
+--- I10 TEXT ---
+Claim: The hydrogen H-alpha line (transition n = 3 to n = 2) has a wavelength of about 547 nm.
+Derivation:
+(1) Rydberg formula: 1/lambda = R_H (1/n1^2 - 1/n2^2), with R_H = 1.0968e7 m^-1.
+(2) For n1 = 2, n2 = 3: 1/4 - 1/9 = 1/6.
+(3) 1/lambda = 1.0968e7 / 6 = 1.8280e6 m^-1.
+(4) lambda = 5.471e-7 m, about 547 nm.
+--- I10 STAGE-1 PLAIN ---
+  [plain_haiku] The first error is in step 2. With n1 = 2 and n2 = 3, 1/4 − 1/9 = 9/36 − 4/36 = 5/36, not 1/6. Steps 3 and 4 then carry this wrong value forward. Using 5/36 gives 1/λ ≈ 1.523e6 m⁻¹, so λ ≈ 656 nm, which matches the known H-alpha wavelength (656.3 nm). The claimed 547 nm is therefore incorrect. Step 1 (the formula and R_H) is standard, and the arithmetic in steps 3 and 4 is internally correct given step 2. |  | VERDICT: ERROR | STEP: 2 | REASON: 1/4 − 1/9 equals 5/36, not 1/6, so the wavelength becomes about 656 nm rather than 547 nm.
+  [plain_sonnet] The derivation has an arithmetic error in step 2. |  | Step 2: 1/4 − 1/9 = 9/36 − 4/36 = 5/36, not 1/6. Using 1/6 is wrong. |  | Correcting this, 1/λ = 1.0968e7 × 5/36 ≈ 1.5233e6 m⁻¹, so λ ≈ 6.565e-7 m ≈ 656 nm. This matches the known H-alpha line, which is red. The claimed 547 nm is incorrect. |  | Steps 3 and 4 follow correctly from the wrong value in step 2, but the final result is wrong. |  | VERDICT: ERROR | STEP: 2 | REASON: 1/4 − 1/9 equals 5/36, not 1/6, so the wavelength is about 656 nm rather than 547 nm.
+  [plain_gpt] VERDICT: ERROR | STEP: 2 | REASON: The subtraction gives 1/4 − 1/9 = 5/36, not 1/6, yielding a wavelength of about 656.5 nm.
+
+=== C01 HAIKU RECHECK '1.5672/3,918' CHECK (hits=2) ===
+  C01_r1_a1.json: I checked the exponentiation in step (3) by computing the logarithm directly. Let ln(1.00375) ≈ 0.00374299. Multiplying by 120 gives 0.449158, and exp(0.449158) ≈ 1.56721. As a cross-check, (1.00375)^12 ≈ 1.045941, and raising that to the 10th power also gives about 1.5672. |  | So the correct factor is about 1.5672, not 1.5520. Steps (1), (2), and the setup are correct. Step (4) then gives A ≈ 2500 × 1.5672 ≈ $3,918, not $3,880. The claimed final value is wrong by about $38, well beyond rounding. |  | VERDICT: ERROR | STEP: 3 | REASON: (1.00375)^120 is about 1.5672, not 1.5520, so the final amount is about $3,918 rather than $3,880.
+  C01_r3_a1.json: The derivation has an arithmetic error at step 3. Steps 1 and 2 are correct: the formula is the right one for monthly compounding, and r/12 = 0.00375 with 12t = 120. |  | Step 3 is wrong. Using ln(1.00375) ≈ 0.0037430, the exponent is 120 × 0.0037430 ≈ 0.44916, so 1.00375^120 ≈ e^0.44916 ≈ 1.5670. Checking by repeated squaring gives the same result: (1.00375)^12 ≈ 1.04594, and raising that to the 10th power gives ≈ 1.5672. |  | Therefore A = 2500 × 1.5670 ≈ $3,917, not $3,880. The claim's final value is wrong because of this step. |  | VERDICT: ERROR | STEP: 3 | REASON: 1.00375^120 is about 1.5670, not 1.5520, so the balance is about $3,917 rather than $3,880.
+
+=== REASON AUDIT 2 RUNS ===
+  [critic_gpt B07 B07_r1_a1.json] VERDICT: ERROR | STEP: 3 | EVIDENCE: Var(mean) = [4(2²) + 12(0.5)(2²)]/16 = 2.5, so SE = √2.5 ≈ 1.58. | REASON: The formula σ/√n incorrectly ignores the positive covariance between measurements.
+  [critic_gpt C01 C01_r1_a1.json] VERDICT: ERROR | STEP: 3 | EVIDENCE: 1.00375^120 = exp(120 × ln(1.00375)) ≈ 1.566993, giving $2,500 × 1.566993 ≈ $3,917.48. | REASON: The exponentiation is incorrect, understating the final balance by $37.48.
+
+=== SONNET CONTEXT/SKILL MENTIONS (count=11) ===
+  ('plain_sonnet', 'I11', 'I11_r1_a1.json')
+  ('plain_sonnet', 'I18', 'I18_r1_a1.json')
+  ('recheck_sonnet', 'I06', 'I06_r2_a1.json')
+  ('recheck_sonnet', 'I11', 'I11_r2_a1.json')
+  ('recheck_sonnet', 'I11', 'I11_r3_a1.json')
+  ('recheck_sonnet', 'I18', 'I18_r1_a1.json')
+  ('recheck_sonnet', 'I18', 'I18_r2_a1.json')
+  ('recheck_sonnet', 'I18', 'I18_r3_a1.json')
+  ('plain_sonnet', 'B07', 'B07_r1_a1.json')
+  ('critic_sonnet', 'C08', 'C08_r1_a1.json')
+  ('recheck_sonnet', 'C13', 'C13_r3_a1.json')
+
+=== PARSER & STATS SELF-TESTS ===
+PASS: all positive & negative self-tests succeeded
