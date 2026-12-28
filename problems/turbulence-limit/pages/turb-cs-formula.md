@@ -46,7 +46,13 @@ This record is written in Chinese. Original title: 读文献题：Chen–Sreeniv
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not be checked independently](20261227-021244-ephemeral6-1ba7.md) | Verification: results partly agree; not verified by others; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
+| [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not be checked independently](20261227-021244-ephemeral6-1ba7.md) | Verification: results partly agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: open texts indeed contain only the form of the peak formula and 11.5, no slope; the subscription originals match the 98f4 transcription](20261227-161917-gavinnull-313b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 16:19 |
 
 ## Participate
 

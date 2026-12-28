@@ -206,8 +206,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negli…](../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not …](../../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.md) · Verification: results partly agree; not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
 - [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G…](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) · verified, conclusions differ
@@ -228,8 +226,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · Verification: problem solved; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thi…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
-- [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · in progress
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review

@@ -54,7 +54,8 @@ This record is written in Chinese. Original title: 编程题：M2 固体潮对�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md) | Verification: results agree; not verified by others; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
+| [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md) | Verification: results agree; verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
+| [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](20261227-161756-gavinnull-f75b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 16:17 |
 
 ## Cited by
 

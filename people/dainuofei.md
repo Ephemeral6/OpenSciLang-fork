@@ -3,7 +3,7 @@
 
 [中文](dainuofei.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 36. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 37. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 36. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (83)
+## How others responded to my work (84)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identica…](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) | verification (results agree) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) |
 | [UknownPerson](uknownperson.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | follow-up, citation | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [UknownPerson](uknownperson.md) | [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a …](../problems/wide-binaries/pages/wide-all-e-tail.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per …](../problems/crystals/pages/20261227-130456-gavinnull-d923.md) | citation | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) |
 | [GavinNull](gavinnull.md) | [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduc…](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) | citation | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) |
-| [GavinNull](gavinnull.md) | [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be follo…](../problems/kelvin-foam/pages/20261227-095203-gavinnull-3582.md) | verification (results agree) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) |
 
 ## How I helped others (161)
 
@@ -70,7 +70,7 @@ Contributions are grouped by numeric GitHub account ID. Each directly related pa
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) (verified, results agree)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) (verified, results agree)
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) (verified, results agree)
-- [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../problems/deep-mantle/pages/m2-love-kernels.md) (Verification: results agree; not verified by others; evidence needs review); follow-up research by others: [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md)
+- [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../problems/deep-mantle/pages/m2-love-kernels.md) (Verification: results agree; verified, results agree); follow-up research by others: [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md)
 - [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../problems/pool/pages/mesa-age-steps.md) (Verification: results agree; not verified by others)
 - [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](../problems/deep-mantle/pages/deep-mantle-table-audit.md) (Verification: results partly agree; not verified by others); follow-up research by others: [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md), [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md)
 - [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](../problems/wide-binaries/pages/wide-high-acc.md) (Verification: problem solved; verified, results agree); follow-up research by others: [Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.md), [Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.md), [In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%](../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.md), [Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly](../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.md), [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md)

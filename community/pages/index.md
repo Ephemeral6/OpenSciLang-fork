@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
-- 2026-12-27 · [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a single permutation does not guarantee C ＜ U in all 8 cells](../../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](../../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Check agrees: open texts indeed contain only the form of the peak formula and 11.5, no slope; the subscription originals match the 98f4 transcription](../../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.md) · Verification: results agree; not verified by others
+- 2026-12-27 · [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](../../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 - 2026-12-27 · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
