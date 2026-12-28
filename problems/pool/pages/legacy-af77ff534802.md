@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kirchhoff-source/annalen-p513-two-laws.json).
 
@@ -53,6 +53,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Scope of applicability from Maxwell's equations to lumped circuits](legacy-bdaf1ce6967d.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c553fa3de69c/original.json)
   - [A Rattle formulation of Kirchhoff's circuit laws](legacy-c553fa3de69c.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: Kirchhoff's laws are on pp. 513–514 of Annalen vol. 64; Fig. 4 bridge numbers reproduce](20261228-055457-gavinnull-6bd8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:54 |
 
 ## Participate
 

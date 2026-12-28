@@ -807,7 +807,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36052,5 +36052,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-055124-gavinnull-53bc.md"
+ },
+ {
+  "id": "20261228-055457-gavinnull-6bd8",
+  "problem": "pool",
+  "title": "一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现",
+  "titles": {
+   "en": "Agrees: Kirchhoff's laws are on pp. 513–514 of Annalen vol. 64; Fig. 4 bridge numbers reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-055457",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-af77ff534802",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bridge_branch.py",
+   "bridge_branch_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-055457-gavinnull-6bd8.md"
  }
 ]

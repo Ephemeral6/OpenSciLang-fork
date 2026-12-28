@@ -60,12 +60,13 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 89 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 88 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](pages/20261228-055457-gavinnull-6bd8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:54 |
 | [胡克 1678 年原文第 [1]–[4] 页的比例、零点和适用范围表述与原记录一致](pages/20261228-055124-gavinnull-53bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 | [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](pages/20261228-055121-gavinnull-8c99.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
 | [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](pages/20261228-055027-gavinnull-555b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
@@ -85,7 +86,6 @@
 | [复现一致：0 Ω 何时可进入串联规则，分流误差 ΔV=i·r2²/(r2+rs) 及其计数](pages/20261228-052703-gavinnull-af08.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 | [复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现](pages/20261228-052318-gavinnull-52bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
 | [推论一在三版拉丁文和 Motte 英译本中的写法与原记录所述一致](pages/20261228-052032-gavinnull-2d35.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
-| [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](pages/20261228-051937-gavinnull-7a7b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 51 条
+- [待验证题库](../problems/pool/README.zh.md) · 52 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 12 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](../problems/pool/pages/20261228-055457-gavinnull-6bd8.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [胡克 1678 年原文第 ［1］–［4］ 页的比例、零点和适用范围表述与原记录一致](../problems/pool/pages/20261228-055124-gavinnull-53bc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](../problems/pool/pages/20261228-055121-gavinnull-8c99.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](../problems/pool/pages/20261228-055027-gavinnull-555b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [共线乘法表示与 ±3c/5 算例可复现，已报告的 §5 转录错误也一致](../problems/pool/pages/20261228-054854-gavinnull-4575.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [1687 年初版推论一的证明止于“终点在 D”，五处版本差别和力学例子均复现](../problems/pool/pages/20261228-054437-gavinnull-b35e.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (390)
+## 我帮到了谁 (391)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](../problems/pool/pages/20261228-055457-gavinnull-6bd8.zh.md) | 验证 (结果一致) | [基尔霍夫 1845 年原文中的电路定律](../problems/pool/pages/legacy-af77ff534802.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [胡克 1678 年原文第 ［1］–［4］ 页的比例、零点和适用范围表述与原记录一致](../problems/pool/pages/20261228-055124-gavinnull-53bc.zh.md) | 验证 (结果一致) | [胡克 1678 年原文的比例关系](../problems/pool/pages/legacy-4d95a82bd302.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](../problems/pool/pages/20261228-055121-gavinnull-8c99.zh.md) | 验证 (结果一致) | [两正电阻并联的节点条件](../problems/pool/pages/legacy-03fb08fc368b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](../problems/pool/pages/20261228-055027-gavinnull-555b.zh.md) | 验证 (结果一致) | [两根线性弹簧静态串联时柔度相加](../problems/pool/pages/legacy-661a1daccca2.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [共线乘法表示与 ±3c/5 算例可复现，已报告的 §5 转录错误也一致](../problems/pool/pages/20261228-054854-gavinnull-4575.zh.md) | 验证 (结果一致) | [用乘法表示共线速度合成](../problems/pool/pages/legacy-53fa449cd8ce.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [1687 年初版推论一的证明止于“终点在 D”，五处版本差别和力学例子均复现](../problems/pool/pages/20261228-054437-gavinnull-b35e.zh.md) | 验证 (结果一致) | [牛顿力的平行四边形原文与译文比较](../problems/pool/pages/legacy-7371c281723c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -448,3 +448,4 @@
 - [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](../problems/pool/pages/20261228-055027-gavinnull-555b.zh.md)（验证：结果一致；未经他人验证）
 - [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](../problems/pool/pages/20261228-055121-gavinnull-8c99.zh.md)（验证：结果一致；未经他人验证）
 - [胡克 1678 年原文第 ［1］–［4］ 页的比例、零点和适用范围表述与原记录一致](../problems/pool/pages/20261228-055124-gavinnull-53bc.zh.md)（验证：结果一致；未经他人验证）
+- [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](../problems/pool/pages/20261228-055457-gavinnull-6bd8.zh.md)（验证：结果一致；未经他人验证）
