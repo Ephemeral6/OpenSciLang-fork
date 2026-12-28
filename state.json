@@ -22574,7 +22574,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 4,
   "files": [
    "cert-R12.json",
@@ -40628,7 +40628,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "a0_scale.py",
@@ -40982,5 +40982,59 @@
   ],
   "leaning": 0,
   "path": "problems/plane-coloring/entries/hex-gap-chromatic.md"
+ },
+ {
+  "id": "20261228-121754-uknownperson-1cb6",
+  "problem": "crystals",
+  "title": "独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）",
+  "titles": {
+   "en": "Independent check: two-point LP ceiling certs cert-R12/R14 hold (L <= -9.089759, hybrid rigorous)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-121754",
+  "up": "20261226-123952-uknownperson-7813",
+  "uses": [
+   "20261226-151906-gavinnull-0b4d"
+  ],
+  "about": "20261226-151906-gavinnull-0b4d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "dual_lp_fast_out.txt",
+   "indep_verify_dual_lp_fast.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-121754-uknownperson-1cb6.md"
+ },
+ {
+  "id": "20261228-121831-uknownperson-5a2e",
+  "problem": "wide-binaries",
+  "title": "复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现",
+  "titles": {
+   "en": "Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-121831",
+  "up": "wide-a0-scale",
+  "uses": [],
+  "about": "20261228-114058-gavinnull-255b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_255b.py",
+   "verify_255b_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261228-121831-uknownperson-5a2e.md"
  }
 ]

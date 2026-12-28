@@ -116,8 +116,8 @@
 
 ## 最近更新
 
+- [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../../../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../../../problems/crystals/pages/lj-two-endpoint-limit.zh.md) · 未经他人验证
 - [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../../../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
-- [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](../../../problems/crystals/pages/20261228-033309-gavinnull-aceb.zh.md) · 未计入状态：结果一致；未经他人验证

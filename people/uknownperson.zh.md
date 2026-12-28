@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 15 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 28 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 4 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 27 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 14 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
@@ -25,11 +25,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](../problems/plane-coloring/pages/hex-gap-chromatic.zh.md) · 未经他人验证
 - 2026-12-28 · [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../problems/crystals/pages/lj-two-endpoint-limit.zh.md) · 未经他人验证
 - 2026-12-28 · [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [Q(√3,√11)精确坐标下五类单位距离小图的色数与四色约束证明](../problems/plane-coloring/pages/udg-exact-gadgets.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -43,15 +43,15 @@
 | [GavinNull](gavinnull.zh.md) | [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) | 验证 (结果一致) | [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：末日升温 0.1 K 使首日分配从 0 变为 −19 m³，截零多出 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.zh.md) | 验证 (部分核验，已核内容一致) | [合成六月中，仅将月末最后一天升温 0.1 K，首日分配量就从零降到 −19 立方米](../problems/pool/pages/legacy-950b492fb018.zh.md) |
 
-## 我帮到了谁 (86)
+## 我帮到了谁 (88)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) | 验证 (部分核验，已核内容一致) | [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md) | 验证 (部分核验，已核内容一致) | [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../problems/crystals/pages/lj-two-endpoint-limit.zh.md) | 接续、引用 | [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) | 验证 (部分核验，已核内容一致) | [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) | 验证 (部分核验，已核内容一致) | [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.zh.md) | 验证 (部分核验，已核内容一致) | [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -395,3 +395,5 @@
 - [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../problems/crystals/pages/lj-two-endpoint-limit.zh.md)（未经他人验证）
 - [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](../problems/plane-coloring/pages/hex-gap-chromatic.zh.md)（未经他人验证）
+- [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

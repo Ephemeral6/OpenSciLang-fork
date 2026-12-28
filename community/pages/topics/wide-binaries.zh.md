@@ -11,19 +11,15 @@
 
 **研究目标**　测出选样、质量估计、未分辨伴星和测量误差各能改变多少相对速度。找出在这些变化下仍能区分引力模型的观测量，或给出目前无法分辨的效应范围。
 
-共 31 项研究结果。整项核验一致 0 项，部分核验相符 15 项，尚待核验 16 项，有分歧或需复查 0 项。
+共 31 项研究结果。整项核验一致 0 项，部分核验相符 16 项，尚待核验 15 项，有分歧或需复查 0 项。
 
-- **研究结果** · [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) · 部分核验，已核内容一致
-  - 全部是模拟。两星视差误差相同且独立，没有视差零点、星等相关误差和误差低估。自行不加噪声。真实样本的距离分布、天区分布和其他选样（如自行差门槛、RUWE）都没有模拟。
-  - [2026-12-27 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.zh.md) · 未复核错误注入对照 C4–C6。
-- **新报告的结果** · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 未经他人验证
+- **研究结果** · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 部分核验，已核内容一致
   - 原文文字由 pypdf 提取，引文按提取文本照录。公式排版会被打乱：Chae 式 (23) 的提取文本不完整，我用第 20 页的“gN ≈ a0(1.2s/rM)−2”确认含义。只有 Banik 式 (8) 和 Yoon 图 6 渲染成图片看过。
-- **最近一次计入的核验** · [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · 部分核验，已核内容一致
-  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) · 未安装或运行 astropy，因此未复核原记录与 astropy 8.0.3 SkyCoord 的 10^-14 km/s 级交叉对照；未亲自重新查阅 El-Badry 2019（arXiv:1810.13397v2）及 Bensby 等 2014（arXiv:1309.2631v2）原文或期刊排版表号（仅按原记录所述参数复算；该两项原文此前已由 Gavi…
+  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 未下载或渲染四篇论文的 PDF 排版页，因此未核对原记录所注的 PDF 页码（如第 2、3、7、10、20 页等），也未目视复核 Yoon 等图 6 的 7 个数据点位置（目测 −11.2、−10.4）或 Chae（2023a）等二级引文原篇。
 - **开放问题** · [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
   - 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿align 的门槛、速度统计量（中位数和 ＄…
 
-**下一步**　对照原文和局部核验，补查未覆盖的条件或对照。 [查看依据](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md)
+**下一步**　对照原文和局部核验，补查未覆盖的条件或对照。 [查看依据](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md)
 
 ## 正在征集和待核查的问题
 
@@ -34,8 +30,8 @@
 
 ## 最近更新
 
+- [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 未经他人验证
+- [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 部分核验，已核内容一致
 - [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](../../../problems/wide-binaries/pages/wide-proxima-vector.zh.md) · 未经他人验证
 - [从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？](../../../problems/wide-binaries/pages/wide-proxima-phase.zh.md) · 未经他人验证
-- [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](../../../problems/wide-binaries/pages/wide-semimajor-36.zh.md) · 未经他人验证

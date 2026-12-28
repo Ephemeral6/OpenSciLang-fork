@@ -26,20 +26,20 @@
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 未经他人验证
 - 2026-12-28 · [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 未经他人验证
+- 2026-12-28 · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (237)
+## 别人如何回应我的工作 (239)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) | 验证 (部分核验，已核内容一致) | [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md) | 验证 (部分核验，已核内容一致) | [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../problems/crystals/pages/lj-two-endpoint-limit.zh.md) | 接续、引用 | [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.zh.md) | 验证 (部分核验，已核内容一致) | [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) | 引用 | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) | 验证 (部分核验，已核内容一致) | [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) |
 
 ## 我帮到了谁 (467)
 
@@ -246,7 +246,7 @@
 - [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md)（部分核验，已核内容一致）
 - [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md)（未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 5.46≤γ＜5.47 均已证明](../problems/crystals/pages/20261226-151726-gavinnull-4efb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md)（未经他人验证）；他人的后续研究：[复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md)、[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
+- [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md)（部分核验，已核内容一致）；他人的后续研究：[复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md)、[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
 - [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md)（未经他人验证）
 - [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md)（部分核验，已核内容一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
 - [海平面翻倍论文：表 1 末行与文中速率不符，2024 版数据得不出 2.1 mm/年](../problems/paper-check/pages/20261226-154525-gavinnull-9cb4.zh.md)（未经他人验证）
@@ -563,7 +563,7 @@
 - [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md)（验证：结果一致；未经他人验证）
 - [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md)（验证：结果一致；未经他人验证）
-- [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md)（未经他人验证）
+- [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md)（部分核验，已核内容一致）
 - [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md)（未经他人验证）
 - [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

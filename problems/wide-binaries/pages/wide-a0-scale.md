@@ -38,7 +38,8 @@ This record is written in Chinese. Original title: 入门题：投影间距多�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Four papers share a₀; at 1.5 M⊙, s/r_M≳0.7 and g_N≲10⁻¹⁰ differ by a factor of 1.7](20261228-114058-gavinnull-255b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:40 |
+| [Four papers share a₀; at 1.5 M⊙, s/r_M≳0.7 and g_N≲10⁻¹⁰ differ by a factor of 1.7](20261228-114058-gavinnull-255b.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 11:40 |
+| [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](20261228-121831-uknownperson-5a2e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:18 |
 
 ## Participate
 

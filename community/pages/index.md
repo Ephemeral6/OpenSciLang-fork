@@ -89,9 +89,9 @@ Finding · [Each of three wedge ingots can have a neighbor in its group, but no 
 
 Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (31) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 16 · Disputed or needing review 0.
+Research results (31) · Full agreement 0 · Partial checks in agreement 16 · Unchecked 15 · Disputed or needing review 0.
 
-Finding · [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · partial check, checked items agree
+Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
 
 [Requirements and records](../../problems/wide-binaries/README.md) · [Read the guide and find a task](topics/wide-binaries.md)
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
-- 2026-12-28 · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
+- 2026-12-28 · [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](../../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

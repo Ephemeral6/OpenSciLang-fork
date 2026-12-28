@@ -11,19 +11,15 @@ Latest topic record · 2026-12-28
 
 **Goal**　Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (31) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 16 · Disputed or needing review 0.
+Research results (31) · Full agreement 0 · Partial checks in agreement 16 · Unchecked 15 · Disputed or needing review 0.
 
-- **Finding** · [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · partial check, checked items agree
-  - Chinese original · - 全部是模拟。两星视差误差相同且独立，没有视差零点、星等相关误差和误差低估。自行不加噪声。真实样本的距离分布、天区分布和其他选样（如自行差门槛、RUWE）都没有模拟。
-  - [2026-12-27 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261227-111111-gavinnull-5869.md) · The review did not cover the error injection controls C4–C6.
-- **Recent finding** · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · not verified by others
+- **Finding** · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
   - The text of the originals was extracted with pypdf, and quotations follow the extracted text. Formula layout gets scrambled: the extracted text of Chae Eq. (23) is incomplete, and…
-- **Latest counted check** · [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · astropy is not installed in this environment, so the 10^-14 km/s cross-check against astropy 8.0.3 SkyCoord was not repeated; primary-source texts and journal-typeset table number…
+  - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Did not download or render the PDF pages of the four papers, so PDF page numbers cited in the original record (e.g., pages 2, 3, 7, 10, 20) were not verified, nor were the 7 plott…
 - **Open question** · [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
   - Chinese original · 1. 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿…
 
-**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md)
+**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md)
 
 ## Open calls and checks
 
@@ -34,8 +30,8 @@ Research results (31) · Full agreement 0 · Partial checks in agreement 15 · U
 
 ## Recent records
 
+- [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · Verification: partial check, checked items agree; not verified by others
-- [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · not verified by others
+- [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
 - [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](../../../problems/wide-binaries/pages/wide-proxima-vector.md) · not verified by others
 - [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../../../problems/wide-binaries/pages/wide-proxima-phase.md) · not verified by others
-- [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](../../../problems/wide-binaries/pages/wide-semimajor-36.md) · not verified by others

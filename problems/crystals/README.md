@@ -100,23 +100,23 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-o…<br/>Follow-up records: 8"]
   e1["Three atoms per cell: 9R lies below FCC proved the lowest search r…<br/>Follow-up records: 1"]
-  e2["The two-point method cannot give a lower bound above −8.941643 prove…<br/>Follow-up records: 6"]
+  e2["The two-point method cannot give a lower bound above −8.941643 prove…<br/>Follow-up records: 7"]
   e3["Radial shift verified. At spacing 0.9822 one central share can still …<br/>Follow-up records: 2"]
   e4["Two-point dual ceilings hold for every positive-definite H paper pro…<br/>Follow-up records: 3"]
   e5["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 pr…<br/>Follow-up records: 1"]
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
   e8["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136…<br/>Follow-up records: 1"]
-  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 45"]
+  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 46"]
   e10["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 16"]
   e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 10"]
-  e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 16"]
+  e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 17"]
   e13["Which results on this conjecture can be formally proved?<br/>Follow-up records: 5"]
   e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 11"]
   e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 17"]
-  e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 26"]
+  e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 27"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 7"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 96"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 97"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 5"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -182,6 +182,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](pages/20261228-121754-uknownperson-1cb6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:17 |
 | [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](pages/lj-two-endpoint-limit.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:13 |
 | [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](pages/20261228-121125-uknownperson-aa4d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:11 |
 | [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](pages/20261228-113555-uknownperson-4458.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 11:35 |
@@ -201,7 +202,6 @@ The following results are cited by other records and still need complete verific
 | [Check of 278c agrees: 9R below FCC independently proved with interval arithmetic, energies of all 320 endpoints reproduced](pages/20261227-151210-gavinnull-441a.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:12 |
 | [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](pages/20261227-132330-gavinnull-b202.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
 | [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](pages/20261227-130456-gavinnull-d923.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
-| [Check agrees: with cap 0.050 the largest quadratic coefficient is 19.54906443043… (proved)](pages/20261227-122223-gavinnull-d988.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:22 |
 
 ## Participate
 

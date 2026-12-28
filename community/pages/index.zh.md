@@ -89,9 +89,9 @@
 
 测出选样、质量估计、未分辨伴星和测量误差各能改变多少相对速度。找出在这些变化下仍能区分引力模型的观测量，或给出目前无法分辨的效应范围。
 
-共 31 项研究结果。整项核验一致 0 项，部分核验相符 15 项，尚待核验 16 项，有分歧或需复查 0 项。
+共 31 项研究结果。整项核验一致 0 项，部分核验相符 16 项，尚待核验 15 项，有分歧或需复查 0 项。
 
-研究结果 · [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) · 部分核验，已核内容一致
+研究结果 · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 部分核验，已核内容一致
 
 [研究要求和全部记录](../../problems/wide-binaries/README.zh.md) · [读综述，找下一步](topics/wide-binaries.zh.md)
 
@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](../../problems/plane-coloring/pages/hex-gap-chromatic.zh.md) · 未经他人验证
-- 2026-12-28 · [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../../problems/crystals/pages/lj-two-endpoint-limit.zh.md) · 未经他人验证
+- 2026-12-28 · [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [独立复核：两点法上限 cert-R12/R14 均成立（L≤−9.089759，混合严格已核）](../../problems/crystals/pages/20261228-121754-uknownperson-1cb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
