@@ -231,7 +231,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35403,6 +35403,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-051911-gavinnull-1487.md"
+ },
+ {
+  "id": "20261228-051925-gavinnull-6c97",
+  "problem": "pool",
+  "title": "静态复核一致：series 有两个 cast、一个溢出和一个 returns 目标，未运行编译器",
+  "titles": {
+   "en": "Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not run"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-051925",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-d74638244016",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-051925-gavinnull-6c97.md"
  },
  {
   "id": "20261228-051937-gavinnull-7a7b",

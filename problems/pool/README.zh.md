@@ -60,13 +60,14 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 110 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 109 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](pages/20261228-051937-gavinnull-7a7b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
+| [静态复核一致：series 有两个 cast、一个溢出和一个 returns 目标，未运行编译器](pages/20261228-051925-gavinnull-6c97.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [欧姆 1827 年德文版的公式及符号与原记录所列页码一致](pages/20261228-051911-gavinnull-1487.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [复核一致：欧姆第 20 节在第 467 页；先取整误差达 254.0 V，先乘后除不足 1 V](pages/20261228-051800-gavinnull-e83f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
 | [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](pages/20261228-051527-gavinnull-db09.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
@@ -85,7 +86,6 @@
 | [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](pages/20261227-024319-ephemeral6-6802.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 | [复核一致：冰川 PINN 速度界对负分量为空，0.58 % 应为 58 %](pages/20261227-024147-ephemeral6-49f4.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
 | [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](pages/20261227-024101-ephemeral6-173c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
-| [复核一致：交换相反涡度后粗格观测不变，细格势涡拟能由 2 变为 14/3](pages/20261227-023950-ephemeral6-a3a0.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:39 |
 
 ## 参与
 

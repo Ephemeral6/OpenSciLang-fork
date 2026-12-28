@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (245)
+## 别人如何回应我的工作 (246)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](../problems/pool/pages/20261228-051937-gavinnull-7a7b.zh.md) | 验证 (结果一致) | [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [静态复核一致：series 有两个 cast、一个溢出和一个 returns 目标，未运行编译器](../problems/pool/pages/20261228-051925-gavinnull-6c97.zh.md) | 验证 (部分一致) | [串联电阻函数的输入输出位宽与约束](../problems/pool/pages/legacy-d74638244016.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [欧姆 1827 年德文版的公式及符号与原记录所列页码一致](../problems/pool/pages/20261228-051911-gavinnull-1487.zh.md) | 验证 (结果一致) | [由德文版页图复核欧姆公式及符号](../problems/pool/pages/legacy-0565884b247e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：欧姆第 20 节在第 467 页；先取整误差达 254.0 V，先乘后除不足 1 V](../problems/pool/pages/20261228-051800-gavinnull-e83f.zh.md) | 验证 (结果一致) | [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：§5 十个速度合成算例和所指转录、译本问题均可重现，原刊角定义下标引述略有出入](../problems/pool/pages/20261228-051527-gavinnull-db09.zh.md) | 验证 (结果一致) | [爱因斯坦第 5 节的十个速度合成算例](../problems/pool/pages/legacy-b375f2f67f3f.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：电压内核的四类调用方误用输入及契约无空洞的结论在参考模型层面重现](../problems/pool/pages/20261228-051400-gavinnull-492f.zh.md) | 验证 (结果一致) | [电压降计算中另外四组边界输入](../problems/pool/pages/legacy-65bb571b30a1.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -128,7 +128,7 @@
 - [爱因斯坦第 5 节的十个速度合成算例](../problems/pool/pages/legacy-b375f2f67f3f.zh.md)（已验证，结果一致）
 - [由德文版页图复核欧姆公式及符号](../problems/pool/pages/legacy-0565884b247e.zh.md)（已验证，结果一致）
 - [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.zh.md)（未经他人验证）
-- [串联电阻函数的输入输出位宽与约束](../problems/pool/pages/legacy-d74638244016.zh.md)（未经他人验证）
+- [串联电阻函数的输入输出位宽与约束](../problems/pool/pages/legacy-d74638244016.zh.md)（已验证，结论有分歧）
 - [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.zh.md)（未经他人验证）
 - [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.zh.md)（已验证，结果一致）
 - [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md)（已验证，结果一致）
