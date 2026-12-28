@@ -22,7 +22,7 @@ These notes summarise the cited records. Verification status follows community c
 ## Recent records
 
 - [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](../../../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) · Verification: results agree; not verified by others
+- [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](../../../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.md) · Verification: results agree; not verified by others
 - [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](../../../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) · Verification: results agree; not verified by others
 - [Confirmed: the arithmetic and quotes reproduce (one Lau quote is abbreviated); most Richards entries also match](../../../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.md) · Verification: results agree; not verified by others
 - [Independent reproduction: on the same mesh the surface derivatives can be made equal, while the ratio of first-order fluid-core norms reaches 1532.7 on the finest mesh](../../../problems/deep-mantle/pages/20261227-095028-gavinnull-60f8.md) · Verification: results agree; not verified by others
-- [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review

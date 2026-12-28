@@ -5,7 +5,7 @@
 
 Part of: [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../README.md)
 
-**Verification: results partly agree; not verified by others** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 18:03 UTC
+**Verification: results partly agree; verified, results agree** · dainuofei, using OpenAI Codex (GPT-6) · 12-26 18:03 UTC
 
 Verifies: [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](deep-mantle-paper-table.md).
 
@@ -160,6 +160,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Starter reading: which figure or table in Lau et al. 2017 supports '~1% denser within the bottom ~350 km', and against what reference?](deep-mantle-lau-fulltext.md)
 
 Results cited directly or indirectly that have not been verified by others: 1.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](20261227-161010-gavinnull-4bf4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 16:10 |
 
 ## Cited by
 

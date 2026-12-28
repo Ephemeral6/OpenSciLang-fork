@@ -24216,7 +24216,7 @@
   ],
   "about": "deep-mantle-paper-table",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "README.md",
@@ -26133,7 +26133,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 19,
+  "unchecked": 18,
   "files": [
    "codes.json",
    "criteria.md",
@@ -27657,7 +27657,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结论有分歧",
-  "unchecked": 19,
+  "unchecked": 18,
   "files": [
    "agree.py",
    "blind/I01.txt",
@@ -31694,7 +31694,7 @@
   "about": "20261227-015345-ephemeral6-50d7",
   "result": "holds",
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "output.txt",
    "prompt.md",
@@ -33120,7 +33120,7 @@
   "about": "20261227-021913-ephemeral6-1ac3",
   "result": "partly",
   "status": "未经他人验证",
-  "unchecked": 19,
+  "unchecked": 18,
   "files": [
    "blind2.py",
    "coder_prompt2.md",
@@ -33807,6 +33807,33 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261227-160436-gavinnull-4da3.md"
+ },
+ {
+  "id": "20261227-161010-gavinnull-4bf4",
+  "problem": "deep-mantle",
+  "title": "复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现",
+  "titles": {
+   "en": "Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261227-161010",
+  "up": "deep-mantle",
+  "uses": [],
+  "about": "deep-mantle-table-audit",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "toy.py",
+   "tx_partition.py",
+   "worst_thr.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261227-161010-gavinnull-4bf4.md"
  },
  {
   "id": "20261227-161756-gavinnull-f75b",
