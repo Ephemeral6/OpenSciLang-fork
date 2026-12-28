@@ -216,7 +216,6 @@
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 研究中
-- [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究
 
 ## [地球深处那两片大陆大小的岩石，比周围轻还是重？](topics/deep-mantle.zh.md)

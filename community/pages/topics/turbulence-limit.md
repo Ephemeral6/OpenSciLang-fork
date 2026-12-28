@@ -16,13 +16,12 @@ These notes summarise the cited records. Verification status follows community c
 - [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: results agree; verified, conclusions differ
 - [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress
 - [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress
-- [Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?](../../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress
 - [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../../problems/turbulence-limit/pages/turb-cite-check.md) · open
 
 ## Recent records
 
+- [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction vari…](../../../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) · Verification: results agree; not verified by others
 - [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../../../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) · Verification: results agree; not verified by others
 - [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Verification: results agree; not verified by others
 - [Check agrees: open texts indeed contain only the form of the peak formula and 11.5, no slope; the subscription originals match the 98f4 transcription](../../../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.md) · Verification: results agree; not verified by others
 - [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) · Verification: results partly agree; not verified by others
-- [Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximati…](../../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.md) · Verification: results agree; not verified by others

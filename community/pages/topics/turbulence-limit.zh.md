@@ -16,13 +16,12 @@
 - [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) · 验证：结果一致；已验证，结论有分歧
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 研究中
-- [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究
 
 ## 最近更新
 
+- [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../../../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](../../../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.zh.md) · 验证：结果一致；未经他人验证
 - [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../../../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md) · 验证：结果一致；未经他人验证
 - [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证
-- [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) · 验证：结果一致；未经他人验证

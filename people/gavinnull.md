@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 17 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 48 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 13 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 27 records
 - [Paper checks](../problems/paper-check/README.md) · 118 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](../problems/ice/pages/20261228-022152-gavinnull-a375.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](../problems/crystals/pages/20261228-022129-gavinnull-83ad.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges are inactive (numerical)](../problems/crystals/pages/20261228-022101-gavinnull-c901.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (328)
+## How I helped others (329)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Verification holds: the fluctuation columns of the C and F summary-table rows disagree wi…](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) | verification (results agree) | [The C and F rows of the summary table differ from the profile files in every fluctuation …](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search abo…](../problems/ice/pages/20261228-022152-gavinnull-a375.md) | verification (results agree) | [Independent check: abstracts, the CCD control and a counterexample search agree that publ…](../problems/ice/pages/20261226-151726-ephemeral6-1b62.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.64425…](../problems/crystals/pages/20261228-022129-gavinnull-83ad.md) | verification (results agree) | [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and…](../problems/crystals/pages/20261226-151827-ephemeral6-0253.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and …](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) | verification (results agree) | [Independent recomputation reproduces 7919 - with a free exponent, data above Re＿tau about…](../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges…](../problems/crystals/pages/20261228-022101-gavinnull-c901.md) | verification (results agree) | [Independently confirmed with interval arithmetic that the ten-direction bound 10 is attai…](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.md) |
-| [UknownPerson](uknownperson.md) | [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges…](../problems/crystals/pages/20261228-022101-gavinnull-c901.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -392,3 +392,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) (Verification: results agree; not verified by others)
 - [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](../problems/crystals/pages/20261228-022129-gavinnull-83ad.md) (Verification: results agree; not verified by others)
 - [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](../problems/ice/pages/20261228-022152-gavinnull-a375.md) (Verification: results agree; not verified by others)
+- [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) (Verification: results agree; not verified by others)

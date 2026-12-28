@@ -20974,7 +20974,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "研究中",
+  "status": "已解决",
   "unchecked": 1,
   "files": [],
   "leaning": 0,
@@ -23290,7 +23290,7 @@
   "uses": [],
   "about": "turb-flowprop-gap",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "control.log",
@@ -34394,5 +34394,31 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261228-022152-gavinnull-a375.md"
+ },
+ {
+  "id": "20261228-023739-gavinnull-1eab",
+  "problem": "turbulence-limit",
+  "title": "复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了",
+  "titles": {
+   "en": "Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-023739",
+  "up": "turb-flowprop-gap",
+  "uses": [],
+  "about": "20261226-162157-ephemeral6-ced6",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_out.txt",
+   "sha256.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  }
 ]
