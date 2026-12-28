@@ -1,0 +1,9 @@
+control  dlnL/dphi0  FD = -9.408804e+02   chain(dphi/dphi0=1) = -9.408804e+02
+dlnL/dD     FD = -3.142382e+03
+   chain with eq(26b) sign (+kF x) = 3.142382e+03
+   chain with d(eq 2)/dD   (-kF x) = -3.142382e+03
+d2lnL/dDdphi0 FD = 3.344076e+06
+   eq (29) as printed (+kF sum h x) = -3.344046e+06
+   sign from eq (2)   (-kF sum h x) = 3.344046e+06
+d2lnL/dD2 FD = -1.229637e+07   kF^2 sum h x^2 (sign-independent) = -1.227489e+07
+eq (30) nuref_bar = 351.4743 MHz ; FD cross derivative there = -4.547e+01 (vs 3.344e+06 at 400 MHz)
