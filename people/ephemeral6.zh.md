@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (319)
+## 别人如何回应我的工作 (320)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) | 验证 (部分核验，已核内容一致) | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.zh.md) | 验证 (部分核验，已核内容一致) | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) | 验证 (部分核验，已核内容一致) | [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 接续 | [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 引用 | [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) | 接续 | [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -286,7 +286,7 @@
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)（待研究，依据待复查）
 - [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md)（研究中）；他人的后续研究：[4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)、[复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.zh.md)
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md)（待研究）
-- [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md)（研究中）；他人的后续研究：[复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md)
+- [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md)（研究中）；他人的后续研究：[复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md)、[独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md)
 - [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)（研究中）；他人的后续研究：[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次换序，各项数字独立重现](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.zh.md)
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md)（研究中）；他人的后续研究：[四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md)、[复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md)
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md)（待研究）

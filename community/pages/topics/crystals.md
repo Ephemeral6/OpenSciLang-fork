@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](../../../problems/crystals/pages/lj-force-balanced-limit.md) · not verified by others
 - Check the claim and its scope · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../../../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
 
 **Next step**　Check the assumptions and scope of the pending records before revising the comparison.
@@ -116,8 +117,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](../../../problems/crystals/pages/lj-force-balanced-limit.md) · not verified by others
 - [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../../../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](../../../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) · Verification: partial check, checked items agree; not verified by others
 - [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../../../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
 - [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../../../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../../../problems/crystals/pages/20261228-113555-uknownperson-4458.md) · Verification: partial check, checked items agree; not verified by others

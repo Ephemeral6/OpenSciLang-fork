@@ -36,8 +36,8 @@ Research results (11) · Full agreement 1 · Partial checks in agreement 8 · Un
 
 ## Recent records
 
+- [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](../../../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](../../../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently …](../../../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag all reproduce; only one high-precision value has a slip](../../../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.md) · Verification: results agree; not verified by others
 - [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift ratios and class-resolved sensitivities match that verification digit for digit](../../../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.md) · Excluded from status: results agree; not verified by others
-- [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232137, reproduced with three integration methods](../../../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) · Verification: partial check, checked items agree; not verified by others

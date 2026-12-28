@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -30766,7 +30766,7 @@
    "mindist.py",
    "output.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
  },
  {
@@ -41239,6 +41239,37 @@
   "path": "problems/kelvin-foam/entries/20261228-123549-uknownperson-bd01.md"
  },
  {
+  "id": "lj-force-balanced-limit",
+  "problem": "crystals",
+  "title": "双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）",
+  "titles": {
+   "en": "Force-balanced two-endpoint LJ argument capped at <= 0.784 (proved); <= 0.780 unattained (numerical)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-124421",
+  "up": "lj-two-endpoint-limit",
+  "uses": [
+   "lj-two-endpoint-limit",
+   "20261227-035722-gavinnull-7632"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "lj_fb_d2h_out.txt",
+   "lj_force_balance_d2h.py",
+   "verify_fb_d2h_ivt.py",
+   "verify_fb_d2h_out.txt",
+   "witness_fb_d2h_0.784.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-force-balanced-limit.md"
+ },
+ {
   "id": "20261228-124433-uknownperson-b957",
   "problem": "kelvin-foam",
   "title": "独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）",
@@ -41268,5 +41299,31 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261228-124433-uknownperson-b957.md"
+ },
+ {
+  "id": "20261228-124541-uknownperson-341c",
+  "problem": "quantum-spin-liquid",
+  "title": "独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致",
+  "titles": {
+   "en": "Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-124541",
+  "up": "qsl-q-lswt-mag",
+  "uses": [],
+  "about": "20261226-161039-ephemeral6-e3c4",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "lswt_full_results.json",
+   "lswt_neel_full.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261228-124541-uknownperson-341c.md"
  }
 ]

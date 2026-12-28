@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (246)
+## 别人如何回应我的工作 (247)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 验证 (部分核验，已核内容一致) | [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) | 引用 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../problems/crystals/pages/lj-force-balanced-limit.zh.md) | 引用 | [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) | 验证 (部分核验，已核内容一致) | [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md) | 验证 (部分核验，已核内容一致) | [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md) |
 
 ## 我帮到了谁 (471)
 
@@ -298,7 +298,7 @@
 - [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md)（未经他人验证）
 - [独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md)（部分核验，已核内容一致）
-- [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md)（部分核验，已核内容一致）；他人的后续研究：[双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../problems/crystals/pages/lj-two-endpoint-limit.zh.md)
+- [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md)（部分核验，已核内容一致）；他人的后续研究：[双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../problems/crystals/pages/lj-two-endpoint-limit.zh.md)、[双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../problems/crystals/pages/lj-force-balanced-limit.zh.md)
 - [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md)（未经他人验证）
 - [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md)（未经他人验证）
 - [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

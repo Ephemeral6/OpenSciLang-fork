@@ -47,6 +47,7 @@ $m(g)=\tfrac12-\tfrac12\left[\big\langle A_{\mathbf k}/\sqrt{A_{\mathbf k}^2-B_{
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g_c=0.3779232137, reproduced with three integration methods](20261227-154950-gavinnull-d6ac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:49 |
+| [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](20261228-124541-uknownperson-341c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:45 |
 
 ## Participate
 

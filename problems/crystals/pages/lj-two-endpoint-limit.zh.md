@@ -102,6 +102,12 @@ python -u lj_two_endpoint_fast.py lj_two_end
 
 直接和间接引用的结果中，有 3 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](lj-force-balanced-limit.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:44 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
