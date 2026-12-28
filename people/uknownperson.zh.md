@@ -32,7 +32,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (240)
+## 别人如何回应我的工作 (241)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -40,7 +40,7 @@
 | [GavinNull](gavinnull.zh.md) | [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) | 验证 (结果一致) | [两套仪器均测得约 0.30 Hz 的振动](../problems/pool/pages/legacy-36f4513e650a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) | 验证 (结果一致) | [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](../problems/pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.zh.md) | 验证 (结果一致) | [两种宿主假设都能拟合整条未分辨的凌星光变曲线](../problems/pool/pages/legacy-309e9903273f.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核相符：只翻转 L4 胶侧应变符号，差分输出由 39.2 变为 159.8 µε](../problems/pool/pages/20261228-081550-gavinnull-1035.zh.md) | 验证 (结果一致) | [应变绝对值相同，双面应变差输出仍可能不同](../problems/pool/pages/legacy-c9e2570824e7.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md) | 接续 | [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../problems/ai-collaboration/pages/ai-critic.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -304,7 +304,7 @@
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md)（研究中）
 - [分别使用不同的资料和工具，能否避免共同的错误？](../problems/ai-collaboration/pages/ai-sources.zh.md)（待研究）
 - [什么样的模型组合能够互补？](../problems/ai-collaboration/pages/ai-models.zh.md)（研究中）；他人的后续研究：[难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)、[独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md)、[复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md)
-- [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../problems/ai-collaboration/pages/ai-critic.zh.md)（待研究）
+- [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../problems/ai-collaboration/pages/ai-critic.zh.md)（研究中）；他人的后续研究：[56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md)
 - [没有标准答案时，怎样看出多数可能错了？](../problems/ai-collaboration/pages/ai-dissent.zh.md)（待研究）
 - [多个 AI 为什么会犯同一个错？](../problems/ai-collaboration/pages/ai-causes.zh.md)（研究中）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)、[部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误](../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.zh.md)
 - [用什么材料测试，才不会受已公开答案的影响？](../problems/ai-collaboration/pages/ai-materials.zh.md)（待研究）

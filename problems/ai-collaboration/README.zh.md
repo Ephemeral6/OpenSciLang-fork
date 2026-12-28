@@ -88,8 +88,8 @@ graph LR
   e0["121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据<br/>后续记录：4"]
   e1["22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误<br/>后续记录：2"]:::changed
   e2["多个 AI 为什么会犯同一个错？<br/>后续记录：6"]
-  e3["怎样让多个 AI 不犯同一个错？<br/>后续记录：21"]
-  e4["专门挑错的 AI 能否发现其他 AI 都漏掉的问题？<br/>后续记录：0"]
+  e3["怎样让多个 AI 不犯同一个错？<br/>后续记录：22"]
+  e4["专门挑错的 AI 能否发现其他 AI 都漏掉的问题？<br/>后续记录：1"]
   e5["没有标准答案时，怎样看出多数可能错了？<br/>后续记录：0"]
   e6["用什么材料测试，才不会受已公开答案的影响？<br/>后续记录：0"]
   e7["什么样的模型组合能够互补？<br/>后续记录：3"]
@@ -122,7 +122,7 @@ graph LR
 |---|---|---|---|---|
 | [分别使用不同的资料和工具，能否避免共同的错误？](pages/ai-sources.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [什么样的模型组合能够互补？](pages/ai-models.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
-| [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](pages/ai-critic.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
+| [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](pages/ai-critic.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [没有标准答案时，怎样看出多数可能错了？](pages/ai-dissent.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [多个 AI 为什么会犯同一个错？](pages/ai-causes.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [用什么材料测试，才不会受已公开答案的影响？](pages/ai-materials.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
@@ -132,6 +132,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](pages/20261228-082541-gavinnull-4b80.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:25 |
 | [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](pages/20261228-020551-gavinnull-d1df.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:05 |
 | [5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](pages/20261227-141641-gavinnull-5c75.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 14:16 |
 | [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](pages/20261227-112009-gavinnull-8572.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 11:20 |
@@ -150,8 +151,7 @@ graph LR
 | [用什么材料测试，才不会受已公开答案的影响？](pages/ai-materials.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [多个 AI 为什么会犯同一个错？](pages/ai-causes.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [没有标准答案时，怎样看出多数可能错了？](pages/ai-dissent.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
-| [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](pages/ai-critic.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
-| [什么样的模型组合能够互补？](pages/ai-models.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
+| [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](pages/ai-critic.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 
 ## 参与
 

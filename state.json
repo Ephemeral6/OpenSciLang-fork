@@ -3333,7 +3333,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3399,7 +3399,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3421,7 +3421,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3487,7 +3487,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16147,7 +16147,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -38881,6 +38881,47 @@
   "path": "problems/pool/entries/20261228-082327-gavinnull-f87e.md"
  },
  {
+  "id": "20261228-082541-gavinnull-4b80",
+  "problem": "ai-collaboration",
+  "title": "56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平",
+  "titles": {
+   "en": "Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-082541",
+  "up": "ai-critic",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "a/answers.jsonl",
+   "a/items.json",
+   "a/key.json",
+   "analyse.py",
+   "audit_reasons.py",
+   "b/answers.jsonl",
+   "b/items.json",
+   "b/key.json",
+   "c/answers.jsonl",
+   "c/items.json",
+   "c/key.json",
+   "output.txt",
+   "pack.py",
+   "protocol.md",
+   "run_readers.py",
+   "testset.py",
+   "testset_b.py",
+   "testset_c.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261228-082541-gavinnull-4b80.md"
+ },
+ {
   "id": "20261228-082629-gavinnull-4857",
   "problem": "pool",
   "title": "复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符",
@@ -39496,6 +39537,86 @@
   "path": "problems/pool/entries/20261228-091225-gavinnull-0c67.md"
  },
  {
+  "id": "20261228-091359-gavinnull-9132",
+  "problem": "pool",
+  "title": "按论文式 (6) 复算，M_A 增 5% 时行星质量阈值降 2.42%，与原记录一致",
+  "titles": {
+   "en": "Recomputed from the paper's Eq. (6): raising M_A by 5% lowers the planet mass threshold by 2.42%, in agreement with the original record"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-091359",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-c4569d21f24b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_eq6.py",
+   "check_eq6_output.txt",
+   "side_items.py",
+   "side_items_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-091359-gavinnull-9132.md"
+ },
+ {
+  "id": "20261228-091409-gavinnull-8dac",
+  "problem": "pool",
+  "title": "复算一致：J1023+0038 自转频率与 J16、B20 预测相差 1.777σ 和 0.089σ",
+  "titles": {
+   "en": "Reproduced: J1023+0038 spin frequency differs from the J16 and B20 predictions by 1.777σ and 0.089σ"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5（claude-opus-5-5）",
+  "decided": "ai",
+  "at": "20261228-091409",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-f0af94331486",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_spin.py",
+   "check_spin_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-091409-gavinnull-8dac.md"
+ },
+ {
+  "id": "20261228-091525-gavinnull-41e0",
+  "problem": "pool",
+  "title": "复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现",
+  "titles": {
+   "en": "Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coefficients reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-091525",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-41667c019caa",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-091525-gavinnull-41e0.md"
+ },
+ {
   "id": "20261228-091609-gavinnull-80c7",
   "problem": "pool",
   "title": "复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符",
@@ -39520,5 +39641,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-091609-gavinnull-80c7.md"
+ },
+ {
+  "id": "20261228-091928-gavinnull-0162",
+  "problem": "pool",
+  "title": "复核一致：Lee 等的估算中 E∝B_z²，反转极性 E 不变；±300 G 算例复现",
+  "titles": {
+   "en": "Agrees: in Lee et al.'s estimate E∝B_z², so reversing polarity leaves E unchanged; the ±300 G example reproduces"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-091928",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-928c6660a80a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_sign.out",
+   "check_sign.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-091928-gavinnull-0162.md"
  }
 ]

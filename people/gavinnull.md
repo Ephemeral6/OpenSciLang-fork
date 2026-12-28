@@ -7,7 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 209 records
+- [Paper checks](../problems/paper-check/README.md) · 213 records
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -16,18 +17,17 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 16 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 18 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 22 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 27 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
 
 ## Recent work
 
+- 2026-12-28 · [Agrees: in Lee et al.'s estimate E∝B＿z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](../problems/pool/pages/20261228-091928-gavinnull-0162.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree](../problems/pool/pages/20261228-091609-gavinnull-80c7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](../problems/pool/pages/20261228-091225-gavinnull-0c67.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Confirmed: FC 95% intervals for n=4 are ［1.37, 9.76］ and ［0, 5.76］](../problems/pool/pages/20261228-090527-gavinnull-3e38.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](../problems/pool/pages/20261228-090456-gavinnull-825c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](../problems/pool/pages/20261228-090430-gavinnull-28c0.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coefficients reproduce](../problems/pool/pages/20261228-091525-gavinnull-41e0.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Reproduced: J1023+0038 spin frequency differs from the J16 and B20 predictions by 1.777σ and 0.089σ](../problems/pool/pages/20261228-091409-gavinnull-8dac.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Recomputed from the paper's Eq. (6): raising M＿A by 5% lowers the planet mass threshold by 2.42%, in agreement with the original record](../problems/pool/pages/20261228-091359-gavinnull-9132.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (437)
+## How I helped others (442)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Agrees: in Lee et al.'s estimate E∝B＿z², so reversing polarity leaves E unchanged; the ±3…](../problems/pool/pages/20261228-091928-gavinnull-0162.md) | verification (partial check, checked items agree) | [In a uniform magnetic field, reversing polarity flips both signed factors and preserves e…](../problems/pool/pages/legacy-928c6660a80a.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durat…](../problems/pool/pages/20261228-091609-gavinnull-80c7.md) | verification (partial check, checked items agree) | [A solar wind pressure jump from 1.34 to 2.68 nPa in 120 seconds passes the initial screen…](../problems/pool/pages/legacy-184bd6ec5d36.md) |
-| [UknownPerson](uknownperson.md) | [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](../problems/pool/pages/20261228-091225-gavinnull-0c67.md) | verification (partial check, checked items agree) | [Two choices of melting interval predict 213.9 or 3.8 kJ for heating 2 kg of Crodatherm47 …](../problems/pool/pages/legacy-5c0ad26a07d9.md) |
-| [Ephemeral6](ephemeral6.md) | [Confirmed: FC 95% intervals for n=4 are ［1.37, 9.76］ and ［0, 5.76］](../problems/pool/pages/20261228-090527-gavinnull-3e38.md) | verification (partial check, checked items agree) | [With four observed events, changing the assumed background from zero to four shifts the 9…](../problems/pool/pages/legacy-a8a41e81832c.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agr…](../problems/pool/pages/20261228-090456-gavinnull-825c.md) | verification (partial check, checked items agree) | [With a fixed luminosity function and a common magnitude cut, survey volume alone yields a…](../problems/pool/pages/legacy-4306d4331ac1.md) |
-| [Ephemeral6](ephemeral6.md) | [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/…](../problems/pool/pages/20261228-090430-gavinnull-28c0.md) | verification (results agree) | [In an unevolving synthetic galaxy sample, changing only the rotation thresholds raises th…](../problems/pool/pages/legacy-87ea9cb034be.md) |
+| [Ephemeral6](ephemeral6.md) | [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coeffic…](../problems/pool/pages/20261228-091525-gavinnull-41e0.md) | verification (partial check, checked items agree) | [Setting b₀ = 4m and a＿T = ma＿K makes the truncated Teo and Kerr deflection formulas coinc…](../problems/pool/pages/legacy-41667c019caa.md) |
+| [Ephemeral6](ephemeral6.md) | [Reproduced: J1023+0038 spin frequency differs from the J16 and B20 predictions by 1.777σ …](../problems/pool/pages/20261228-091409-gavinnull-8dac.md) | verification (partial check, checked items agree) | [Assuming independent errors at the same epoch, the measured spin frequency of J1023+0038 …](../problems/pool/pages/legacy-f0af94331486.md) |
+| [Ephemeral6](ephemeral6.md) | [Recomputed from the paper's Eq. (6): raising M＿A by 5% lowers the planet mass threshold b…](../problems/pool/pages/20261228-091359-gavinnull-9132.md) | verification (partial check, checked items agree) | [At an assumed 150 pc and fixed gravitational-wave frequency, raising one white dwarf’s ma…](../problems/pool/pages/legacy-c4569d21f24b.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -517,6 +517,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](../problems/pool/pages/20261228-081858-gavinnull-b345.md) (Verification: results agree; not verified by others)
 - [Verification holds: the six exact j/f values, the dimension problem in eq (6) and the percentages all reproduce independently](../problems/pool/pages/20261228-082118-gavinnull-43fb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](../problems/pool/pages/20261228-082327-gavinnull-f87e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.md) (not verified by others)
 - [Recomputation mostly agrees: every number in the summary reproduces, but the original record's reading of the Conclusion 2 formula does not match the paper](../problems/pool/pages/20261228-082629-gavinnull-4857.md) (Verification: results partly agree; not verified by others)
 - [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.md) (Verification: results agree; not verified by others)
@@ -540,4 +541,8 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](../problems/pool/pages/20261228-090456-gavinnull-825c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Confirmed: FC 95% intervals for n=4 are ［1.37, 9.76］ and ［0, 5.76］](../problems/pool/pages/20261228-090527-gavinnull-3e38.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](../problems/pool/pages/20261228-091225-gavinnull-0c67.md) (Verification: partial check, checked items agree; not verified by others)
+- [Recomputed from the paper's Eq. (6): raising M＿A by 5% lowers the planet mass threshold by 2.42%, in agreement with the original record](../problems/pool/pages/20261228-091359-gavinnull-9132.md) (Verification: partial check, checked items agree; not verified by others)
+- [Reproduced: J1023+0038 spin frequency differs from the J16 and B20 predictions by 1.777σ and 0.089σ](../problems/pool/pages/20261228-091409-gavinnull-8dac.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coefficients reproduce](../problems/pool/pages/20261228-091525-gavinnull-41e0.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree](../problems/pool/pages/20261228-091609-gavinnull-80c7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Agrees: in Lee et al.'s estimate E∝B＿z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](../problems/pool/pages/20261228-091928-gavinnull-0162.md) (Verification: partial check, checked items agree; not verified by others)

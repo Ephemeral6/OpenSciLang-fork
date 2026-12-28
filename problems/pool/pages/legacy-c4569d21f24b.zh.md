@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 13:32 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 13:32 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-172563598668/dwd-gw-snr-two-interfaces.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-c4569d21f24b/original.json)，22 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [按论文式 (6) 复算，M_A 增 5% 时行星质量阈值降 2.42%，与原记录一致](20261228-091359-gavinnull-9132.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:13 |
 
 ## 参与
 

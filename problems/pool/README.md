@@ -66,7 +66,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Agrees: in Lee et al.'s estimate E∝B_z², so reversing polarity leaves E unchanged; the ±300 G example reproduces](pages/20261228-091928-gavinnull-0162.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:19 |
 | [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree](pages/20261228-091609-gavinnull-80c7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:16 |
+| [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coefficients reproduce](pages/20261228-091525-gavinnull-41e0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:15 |
+| [Reproduced: J1023+0038 spin frequency differs from the J16 and B20 predictions by 1.777σ and 0.089σ](pages/20261228-091409-gavinnull-8dac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-28 09:14 |
+| [Recomputed from the paper's Eq. (6): raising M_A by 5% lowers the planet mass threshold by 2.42%, in agreement with the original record](pages/20261228-091359-gavinnull-9132.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:13 |
 | [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](pages/20261228-091225-gavinnull-0c67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:12 |
 | [Confirmed: FC 95% intervals for n=4 are [1.37, 9.76] and [0, 5.76]](pages/20261228-090527-gavinnull-3e38.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:05 |
 | [Recomputed with Planck parameters, the volume ratio of redshift 1–2 to 0–1 is 2.8095, agreeing with the original record](pages/20261228-090456-gavinnull-825c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
@@ -82,10 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](pages/20261228-084326-gavinnull-77e1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](pages/20261228-084240-gavinnull-1b3b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
 | [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a difference of 0.12 percentage points](pages/20261228-083822-gavinnull-3a52.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
-| [Verification holds: neither review states a quantity with both a layer number and a normalization, and the source of 350 000 is confirmed](pages/20261228-083719-gavinnull-0025.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:37 |
-| [Check agrees: at 100 mW/cm², photovoltaic parameter sets [51] and [52] are self-consistent, [47] and [32] are not](pages/20261228-083307-gavinnull-08bd.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
-| [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](pages/20261228-083234-gavinnull-658f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:32 |
-| [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](pages/20261228-083020-gavinnull-a9df.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:30 |
 
 ## Participate
 

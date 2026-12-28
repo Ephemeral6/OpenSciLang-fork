@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Find methods that reduce shared mistakes, and the kinds of work for which they do so.
 
-Research results (6) · Full agreement 1 · Partial checks in agreement 2 · Unchecked 0 · Disputed or needing review 3.
+Research results (7) · Full agreement 1 · Partial checks in agreement 2 · Unchecked 1 · Disputed or needing review 3.
 
 - **Finding** · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../../problems/ai-collaboration/pages/macro-review-16.md) · verified, results agree
   - Chinese original · 这次看到了随错误意见改错的实例，也看到了逆着错误意见改对的实例。组间净变化的证据还不足以确认提示方向有稳定影响。每张表只有 24 道合成题，16 位读者是同一模型的会话。每人同时见到多条意见，其他题的意见可能影响无提示题。首答时各组已有差异，尤其不能把 5/73 与 2/154 直接解释成提示造成的额外错误。没有测量实…
@@ -20,8 +20,9 @@ Research results (6) · Full agreement 1 · Partial checks in agreement 2 · Unc
   - Check whether the affected evidence changes the result.
   - Affected evidence · [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; they alone flag 4 records as disputed](../../../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.md) · partial check, checked items agree; evidence needs review
   - [2026-12-27 · results partly agree](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) · The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 times rather than 1–2
-- **Recent finding** · [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · partial check, checked items agree
-  - Chinese original · - 准确率差距的来源未分离。 GPT 读者用低推理强度，Sonnet 读者用默认设置，各花约十万 token。差距可能主要来自推理用量，而不是模型系列。本实验不能说明“换系列”与“给更多推理预算”哪个更有效。
+- **Recent finding** · [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.md) · not verified by others
+  - The material is too easy. Almost every condition is at the ceiling, so it cannot distinguish the critic from a plain re-check. The Haiku +3 comes from only 2 items, is not signifi…
+- **Partial check** · [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · partial check, checked items agree
   - [2026-12-26 · partial check, checked items agree](../../../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.md) · The simulation distribution and likelihood ratio were not recomputed.
 - **Open question** · [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
   - Compare two conditions on the same problems: the reader sees only the original material, or also an answer from someone else, which may be right or wrong. How many errors that wou…
@@ -38,14 +39,14 @@ Research results (6) · Full agreement 1 · Partial checks in agreement 2 · Unc
 - [Which test material is not affected by answers that are already public?](../../../problems/ai-collaboration/pages/ai-materials.md) · open
 - [Why do several AIs make the same mistake?](../../../problems/ai-collaboration/pages/ai-causes.md) · in progress
 - [Without an answer key, what shows that the majority may be wrong?](../../../problems/ai-collaboration/pages/ai-dissent.md) · open
-- [Can a dedicated critic find what the other AIs all missed?](../../../problems/ai-collaboration/pages/ai-critic.md) · open
+- [Can a dedicated critic find what the other AIs all missed?](../../../problems/ai-collaboration/pages/ai-critic.md) · in progress
 - [Which combinations of models complement each other?](../../../problems/ai-collaboration/pages/ai-models.md) · in progress
 - [Do different sources and tools prevent shared mistakes?](../../../problems/ai-collaboration/pages/ai-sources.md) · open
 
 ## Recent records
 
+- [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.md) · not verified by others
 - [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Excluded from status: results agree; not verified by others
 - [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 times rather than 1–2](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) · Verification: partial check, checked items agree; not verified by others
 - [Partly agrees: 14/121 partly and 0 fails reproduce; three medians and one sure flag are wrong](../../../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.md) · Verification: results partly agree; not verified by others
-- [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · verified, conclusions differ; evidence needs review

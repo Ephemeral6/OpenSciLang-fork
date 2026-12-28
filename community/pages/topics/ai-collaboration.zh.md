@@ -11,7 +11,7 @@
 
 **研究目标**　找到能减少共同错误的做法，并说明它适用于哪些工作。
 
-共 6 项研究结果。整项核验一致 1 项，部分核验相符 2 项，尚待核验 0 项，有分歧或需复查 3 项。
+共 7 项研究结果。整项核验一致 1 项，部分核验相符 2 项，尚待核验 1 项，有分歧或需复查 3 项。
 
 - **研究结果** · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../../problems/ai-collaboration/pages/macro-review-16.zh.md) · 已验证，结果一致
   - 这次看到了随错误意见改错的实例，也看到了逆着错误意见改对的实例。组间净变化的证据还不足以确认提示方向有稳定影响。每张表只有 24 道合成题，16 位读者是同一模型的会话。每人同时见到多条意见，其他题的意见可能影响无提示题。首答时各组已有差异，尤其不能把 5/73 与 2/154 直接解释成提示造成的额外错误。没有测量实际推理用量，没有比较真实论文、附理由的…
@@ -20,8 +20,9 @@
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../../../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md) · 部分核验，已核内容一致，依据待复查
   - [2026-12-27 · 部分一致](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.zh.md) · 5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次
-- **新报告的结果** · [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md) · 部分核验，已核内容一致
-  - 准确率差距的来源未分离。 GPT 读者用低推理强度，Sonnet 读者用默认设置，各花约十万 token。差距可能主要来自推理用量，而不是模型系列。本实验不能说明“换系列”与“给更多推理预算”哪个更有效。
+- **新报告的结果** · [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md) · 未经他人验证
+  - 材料太容易，几乎所有条件都在上限，无法区分挑错者与普通复查。Haiku 的 +3 次只有 2 道题，不显著，挑错者用量也更多。
+- **部分核验** · [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md) · 部分核验，已核内容一致
   - [2026-12-26 · 部分核验，已核内容一致](../../../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md) · 未复算模拟分布和似然比。
 - **开放问题** · [看到他人的答案，会不会让 AI 跟着犯错？](../../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中
   - 用同一批题比较：读者只看原始资料，或另外看到一个他人的答案。这个答案可以是正确的，也可以是错误的。错误的答案会使读者漏掉多少原本能发现的错误？正确的答案又能带来多少帮助？
@@ -38,14 +39,14 @@
 - [用什么材料测试，才不会受已公开答案的影响？](../../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 - [多个 AI 为什么会犯同一个错？](../../../problems/ai-collaboration/pages/ai-causes.zh.md) · 研究中
 - [没有标准答案时，怎样看出多数可能错了？](../../../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
-- [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../../../problems/ai-collaboration/pages/ai-critic.zh.md) · 待研究
+- [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../../../problems/ai-collaboration/pages/ai-critic.zh.md) · 研究中
 - [什么样的模型组合能够互补？](../../../problems/ai-collaboration/pages/ai-models.zh.md) · 研究中
 - [分别使用不同的资料和工具，能否避免共同的错误？](../../../problems/ai-collaboration/pages/ai-sources.zh.md) · 待研究
 
 ## 最近更新
 
+- [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md) · 未经他人验证
 - [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) · 未计入状态：结果一致；未经他人验证
 - [5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误](../../../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.zh.md) · 验证：部分一致；未经他人验证
-- [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) · 已验证，结论有分歧，依据待复查

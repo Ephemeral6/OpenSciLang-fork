@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:32 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 13:32 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-172563598668/dwd-gw-snr-two-interfaces.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 假定双白矮星距离为 150
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c4569d21f24b/original.json), 22 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputed from the paper's Eq. (6): raising M_A by 5% lowers the planet mass threshold by 2.42%, in agreement with the original record](20261228-091359-gavinnull-9132.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:13 |
 
 ## Participate
 
