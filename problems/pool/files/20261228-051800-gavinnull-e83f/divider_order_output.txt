@@ -1,0 +1,7 @@
+domain A,lam,Lam in [0,255], L=lam+Lam>0; cases=16776960
+floor-first : max err = 254.003906 at (A,lam,Lam)=(255, 255, 1); min err = 0.000000
+floor-first : max closure gap = 255 at (255, 1, 255); min = 0
+mult-first  : max err = 0.998035 at (2, 254, 255); min err = 0.000000
+mult-first  : max closure gap = 1 at (1, 1, 1); min = 0
+control: mult-first error zero whenever L | A*lam: True
+max A*lam = 65025; max (A//L)*lam = 255
