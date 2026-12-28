@@ -1,0 +1,15 @@
+closest subset (1, 5) 5.835
+neg-control single-digit fixes [(1, '1709.12'), (2, '1919.30'), (4, '1609.40'), (5, '1536.79')]
+boundary 1308.60 diff 0.008 1308.62 diff 0.012
+crossref updates filter total 0
+article-id pmcid PMC8840265
+article-id pmcid-ver PMC8840265.1
+article-id pmcaid 8840265
+article-id pmcaiid 8840265
+article-id pmid 35160944
+article-id doi 10.3390/ma15031002
+article-id publisher-id materials-15-01002
+pub-date {'pub-type': 'epub'} ['2712022']
+pub-date {'pub-type': 'collection'} ['22022']
+7.8 MPa in sec: 3. Results and Discussion
+7.8 MPa in sec: 6. Conclusions and Future Work
