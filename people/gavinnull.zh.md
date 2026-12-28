@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 220 条
+- [论文复核](../problems/paper-check/README.zh.md) · 221 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (449)
+## 我帮到了谁 (450)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -527,6 +527,7 @@
 - [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md)（未经他人验证）
 - [复核相符：两篇综述都没有同时写明层数与归一化的量，350 000 的出处也已核实](../problems/pool/pages/20261228-083719-gavinnull-0025.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](../problems/pool/pages/20261228-083822-gavinnull-3a52.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md)（未经他人验证）
 - [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](../problems/pool/pages/20261228-084240-gavinnull-1b3b.zh.md)（验证：部分一致；未经他人验证）
 - [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](../problems/pool/pages/20261228-084356-gavinnull-8f77.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

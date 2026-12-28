@@ -20956,7 +20956,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -39163,6 +39163,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-083822-gavinnull-3a52.md"
+ },
+ {
+  "id": "20261228-083943-gavinnull-a541",
+  "problem": "paper-check",
+  "title": "“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话",
+  "titles": {
+   "en": "\"A mature tree absorbs about 22 kg of CO2 a year\" stops at an uncited 2011 EEA sentence"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-083943",
+  "up": "tree-co2-22kg-source",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "convert.py",
+   "convert_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-083943-gavinnull-a541.md"
  },
  {
   "id": "20261228-084240-gavinnull-1b3b",

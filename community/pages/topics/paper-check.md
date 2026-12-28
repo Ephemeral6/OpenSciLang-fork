@@ -11,15 +11,15 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (525) · Full agreement 91 · Partial checks in agreement 136 · Unchecked 277 · Disputed or needing review 21.
+Research results (526) · Full agreement 91 · Partial checks in agreement 136 · Unchecked 278 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
   - [2026-12-27 · results agree](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10
 - **Dispute or recheck** · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
-- **Recent finding** · [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](../../../problems/paper-check/pages/20261228-083343-gavinnull-8926.md) · not verified by others
-  - The window is inferred from the number of matching cells. I did not obtain GCP's computation code and did not ask the data maintainers.
+- **Recent finding** · ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](../../../problems/paper-check/pages/20261228-083943-gavinnull-a541.md) · not verified by others
+  - Capture times are not publication times. "Had appeared by 2001" and "Arbor Day cited EEA by 2014" are only the latest bounds given by the captures. I found no earlier readable ver…
 - **Latest counted check** · [Shortening a 30 mm rainfall event from three days to one halves γ in a synthetic saturation model. With a linear response, γ stays fixed.](../../../problems/pool/pages/legacy-c979727c2344.md) · partial check, checked items agree
   - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-092828-gavinnull-74c4.md) · The PDF page numbers cited by the original record (p.2–p.8) were not checked; I only read the IOP web version, which has no page numbers. The Rattle function-signature drafts (unb…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
@@ -84,7 +84,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
 - [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../../problems/paper-check/pages/topic-background-numbers.md) · open
 - [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · in progress
-- [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
+- [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · in progress
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../../problems/pool/pages/unteraar-ice-units.md) · partial check, checked items agree; evidence needs review
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
