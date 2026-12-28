@@ -1,0 +1,111 @@
+== 0. SHA-256 of input files
+B     96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e  stat_new/Pipe_profiles_Retau500.dat
+C     20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c  stat_new/Pipe_profiles_Retau1140.dat
+D     c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1  stat_new/Pipe_profiles_Retau2000.dat
+E     25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320  stat_new/Pipe_profiles_Retau3000.dat
+F     4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2  stat_new/Pipe_profiles_Retau6000.dat
+G     959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef  stat_new/Pipe_profiles_Retau12000.dat
+CFY   e90fe0c0f8d5686335307dbe5beabf97e846b599ceabbb2d24be99d3fbec01cc  stat_2025/Retau1140_FY/Pipe_profile_Retau1140_FY.dat
+CL    20654e7e917876fefbc54048c97e1b4f5e1bccb0827059986b4d749f7aab1be7  stat_2025/Retau1140_L/Pipe_profile_Retau1140_L.dat
+CLL   80cd60e4ad8abc7a50c7c2be7754cca954b7ce2372140dc28196ce884706508c  stat_2025/Retau1140_LL/Pipe_profile_Retau1140_LL.dat
+B21   c686dbf3d6188ef86260e3e0115cb74d18bf0f8cfb1cb1e80413fff13180d0e2  stat/Pipe_profiles_Retau500.dat
+C21   1d4cf492dff1b303b07e7895c30854d9e90a7f92d1e657fbfa5bcebdfcd84289  stat/Pipe_profiles_Retau1140.dat
+D21   b0a1b0935a02b3b81917fabc2adad0ba2b8c759de1cdb4b20921950eafbbab8c  stat/Pipe_profiles_Retau2000.dat
+E21   3ab4b2a9c1aa1bc81b40cddf38fa3208f5813ac56fd5799dadd29817dcb7f5f2  stat/Pipe_profiles_Retau3000.dat
+F21   36182c31eb81fd25e4d9d890d2c621662849d0fba4c2f238ef5d329932175867  stat/Pipe_profiles_Retau6000.dat
+TKEB  2210a6cba5163e5418a9898c8fbc7f43e11c71bc7540de4702b63fd759eeb4fb  tke_2024/pipe_tke_budget_Retau500.dat
+TKEC  f1525380f7b561944f2aaf8f2f89e0cfe490578e80545dbeaf11b3ab29e8ccbd  tke_2024/pipe_tke_budget_Retau1140.dat
+TKED  1ac2c1243ae958b1df19bac80a42cf2878062cb521a963d02d70854e7a2cece7  tke_2024/pipe_tke_budget_Retau2000.dat
+TKEE  a50e033d6cc4876f102fee3ae9c379aa60f28db8677e533b39fbd2d61f1d594b  tke_2024/pipe_tke_budget_Retau3000.dat
+TKEF  0d3b0eb5889283a8ca5a270d48303342023866be439b0f0cbd80caee015c8e63  tke_2024/pipe_tke_budget_Retau6000.dat
+TKEG  aad93942738fcfd93513a803b0b803d5b46a44d25220d59ef350849d9a25add3  tke_2024/pipe_tke_budget_Retau12000.dat
+specG 92ed50e5a6e125fcc2226da6b6cec968dd547f98e6d04b66b76e116298c663af  spectra_1d/Retau12000/specth_Retau12000_yp15.dat
+cospG 21f1e005aed53ab70bcc36475d2268c9afabfaf85a0dc4c63136f8f01fc5fab3  cospectra_1d/Retau12000/cospec_Retau12000_yp15.dat
+
+== 1. peaks of <uz uz>+ (col 4), window 5<=y+<=40, 3-point parabola
+B     P=7.42343  y+pk=14.48  grid max=7.41957  dy+ near peak=2.04  first y+=0.0248
+C     P=7.97278  y+pk=14.64  grid max=7.96877  dy+ near peak=2.06  first y+=0.0250
+D     P=8.38672  y+pk=14.78  grid max=8.37940  dy+ near peak=2.06  first y+=0.0250
+E     P=8.69968  y+pk=14.92  grid max=8.69657  dy+ near peak=2.10  first y+=0.0256
+F     P=9.09203  y+pk=15.06  grid max=9.08264  dy+ near peak=2.09  first y+=0.0254
+G     P=9.40401  y+pk=15.13  grid max=9.38869  dy+ near peak=1.96  first y+=0.0219
+CFY   P=7.89608  y+pk=14.43  grid max=7.88824  dy+ near peak=1.33  first y+=0.0095
+CL    P=7.98423  y+pk=14.63  grid max=7.98061  dy+ near peak=2.06  first y+=0.0250
+CLL   P=7.97252  y+pk=14.62  grid max=7.96893  dy+ near peak=2.06  first y+=0.0250
+B21   P=7.39865  y+pk=14.34  grid max=7.36527  dy+ near peak=1.97  first y+=0.0266
+C21   P=7.99514  y+pk=14.66  grid max=7.99482  dy+ near peak=1.97  first y+=0.0252
+D21   P=8.39713  y+pk=14.79  grid max=8.39619  dy+ near peak=2.03  first y+=0.0259
+E21   P=8.68498  y+pk=14.87  grid max=8.68070  dy+ near peak=2.08  first y+=0.0265
+F21   P=9.10984  y+pk=15.14  grid max=9.10977  dy+ near peak=2.06  first y+=0.0263
+C-FY - C = -0.0767
+C-L  - C = +0.0115
+C-LL - C = -0.0003
+C-LL - C-L = -0.0117
+current - 2021: B +0.0248, C -0.0224, D -0.0104, E +0.0147, F -0.0178
+
+   grid in wall units (current B-G): R dtheta+, dz+ (Lz=15R)
+   B Rdth+=4.05  dz+=9.68
+   C Rdth+=3.97  dz+=9.48
+   D Rdth+=4.03  dz+=9.63
+   E Rdth+=4.13  dz+=9.85
+   F Rdth+=4.09  dz+=9.78
+   G Rdth+=4.11  dz+=9.81
+
+   pointwise C-FY - C on C grid points
+   y+=  5.00  cubic +0.0193  linear +0.0165
+   y+=  6.13  cubic +0.0115  linear +0.0072
+   y+=  7.42  cubic -0.0041  linear -0.0191
+   y+=  8.87  cubic -0.0248  linear -0.0395
+   y+= 10.49  cubic -0.0460  linear -0.0604
+   y+= 12.28  cubic -0.0635  linear -0.0762
+   y+= 14.25  cubic -0.0750  linear -0.0835
+   y+= 16.40  cubic -0.0801  linear -0.0849
+   y+= 18.73  cubic -0.0797  linear -0.0826
+   y+= 21.24  cubic -0.0750  linear -0.0753
+   y+= 23.94  cubic -0.0675  linear -0.0667
+   y+= 26.81  cubic -0.0583  linear -0.0573
+   y+= 29.87  cubic -0.0485  linear -0.0472
+   y+= 33.10  cubic -0.0391  linear -0.0369
+   y+= 36.50  cubic -0.0305  linear -0.0294
+
+== 2. time-averaging error estimates
+B: profile trace peak 9.1159, TKE 2k+ peak 9.1170, delta=+0.0011
+C: profile trace peak 10.0070, TKE 2k+ peak 10.0010, delta=-0.0060
+D: profile trace peak 10.5958, TKE 2k+ peak 10.6078, delta=+0.0120  f=0.235  sigma_full=0.0067  s=0.0448
+E: profile trace peak 11.0356, TKE 2k+ peak 11.0639, delta=+0.0283  f=0.398  sigma_full=0.0230  s=0.1193
+F: profile trace peak 11.6104, TKE 2k+ peak 11.5920, delta=-0.0184  f=0.203  sigma_full=0.0093  s=0.0397
+G: profile trace peak 12.0740, TKE 2k+ peak 12.0750, delta=+0.0009
+G: sum nEzz/n spectra=9.3899 (rows 9216, n 1-9216); cospectra=9.3523 (rows 9216, n 1-9216); diff=+0.0375
+   profile window = fields 1379-1611: s=0.0335
+   profile window = spectra window: s=0.0375
+CL: s=0.0669
+CLL: s=0.0016
+estimates: D=0.0448, E=0.1193, F=0.0397, G=0.0335, CL=0.0669, CLL=0.0016
+pooled rms s=0.0625; rho=0.703; 5% quantile mixed=1.5101 (chi2_6: 1.6374); 95% upper s=0.1245
+(a)(b) only: s=0.0688
+pipe-length 1-sigma S1/S2: CL 0.0107/0.0213, CLL 0.0103/0.0205, CFY 0.0127/0.0254
+
+== 3. fits
+sigma_i:
+  S1: 0.0060 0.0097 0.0101 0.0127 0.0152 0.0240
+  S2: 0.0098 0.0180 0.0190 0.0243 0.0295 0.0473
+  S2b: 0.0269 0.0308 0.0314 0.0349 0.0386 0.0535
+  S3: 0.0776 0.0791 0.0793 0.0808 0.0824 0.0904
+-- S1
+  log  B-E: b=0.6993 zF=-3.62 zG=-8.43 | inc obs 0.3120+-0.0284 pred 0.4871 z=-6.10 (meas-only -6.17) | B-G chi2=79.66 inc pred 0.4657 z=-5.45
+  inv4 B-E: b=15.8682 zF=+6.45 zG=+5.27 | inc obs 0.3120+-0.0284 pred 0.2881 z=+0.84 (meas-only +0.84) | B-G chi2=131.56 inc pred 0.3001 z=+0.42
+-- S2
+  log  B-E: b=0.6982 zF=-1.85 zG=-4.33 | inc obs 0.3120+-0.0557 pred 0.4864 z=-3.10 (meas-only -3.13) | B-G chi2=21.26 inc pred 0.4671 z=-2.80
+  inv4 B-E: b=15.7982 zF=+3.48 zG=+2.81 | inc obs 0.3120+-0.0557 pred 0.2868 z=+0.45 (meas-only +0.45) | B-G chi2=38.01 inc pred 0.2982 z=+0.25
+-- S2b
+  log  B-E: b=0.7035 zF=-1.41 zG=-3.38 | inc obs 0.3120+-0.0660 pred 0.4901 z=-2.63 (meas-only -2.70) | B-G chi2=12.31 inc pred 0.4566 z=-2.22
+  inv4 B-E: b=16.1758 zF=+2.01 zG=+1.78 | inc obs 0.3120+-0.0660 pred 0.2937 z=+0.27 (meas-only +0.28) | B-G chi2=13.07 inc pred 0.3083 z=+0.06
+-- S3
+  log  B-E: b=0.7059 zF=-0.64 zG=-1.61 | inc obs 0.3120+-0.1223 pred 0.4917 z=-1.39 (meas-only -1.47) | B-G chi2=2.93 inc pred 0.4448 z=-1.10
+  inv4 B-E: b=16.3615 zF=+0.79 zG=+0.77 | inc obs 0.3120+-0.1223 pred 0.2971 z=+0.12 (meas-only +0.12) | B-G chi2=2.03 inc pred 0.3137 z=-0.01
+S3 with 0.0767 instead of 0.077:
+  log B-G chi2=2.949
+  inv4 B-G chi2=2.043
+control: shift all P by -0.0767 under S2:
+  log chi2=21.262  log chi2=21.262
+  inv4 chi2=38.015  inv4 chi2=38.015

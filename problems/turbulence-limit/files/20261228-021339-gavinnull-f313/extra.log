@@ -1,0 +1,8 @@
+rho=0.7027  exact 5% quantile=1.5099  (chi2_6: 1.6354)
+pooled s with G=0.03348: 0.06248
+pooled s with G=0.034: 0.06252
+s=0.06248: chi2 log=79.66 inv4=131.57
+s=0.0625: chi2 log=79.61 inv4=131.50
+s=0.06253: chi2 log=79.54 inv4=131.40
+s=0.125: chi2 log=21.11 inv4=37.75
+s=0.1246: chi2 log=21.24 inv4=37.99
