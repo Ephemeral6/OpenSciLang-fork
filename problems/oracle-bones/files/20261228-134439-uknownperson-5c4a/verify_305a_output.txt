@@ -1,0 +1,36 @@
+﻿=== INDEPENDENT VERIFICATION: 20261227-022948-gavinnull-305a ===
+
+[1. Positive control: built-in combined() first-max correct counts]
+  deciphered   size=1: set1=234, set2=207, sum=441
+  deciphered   size=2: set1=297, set2=304, sum=601
+  undeciphered size=1: set1=223, set2=233, sum=456
+  undeciphered size=2: set1=397, set2=398, sum=795
+
+[2. Main size=1 pooled I1 stratification (tie-split U) & cluster bootstrap]
+
+  DECIPHERED (N=1200, overall U=36.71%):
+    I1=0: n=161 ( 50 chars), tie-split=20.6% (set1=21.3%, set2=19.8%), first-max=21.7%
+    I1=1: n=322 ( 90 chars), tie-split=37.6% (set1=42.3%, set2=33.4%), first-max=38.5%
+    I1=2: n=717 (156 chars), tie-split=39.9% (set1=40.8%, set2=39.0%), first-max=39.3%
+    I1=0 - I1=2 = -19.4 pp (95% cluster CI [-28.8, -9.5])
+    I1=0 95% cluster CI: [12.9%, 29.1%]
+    Correct-group I1=0: 28.2% (n=164) vs I1=2: 40.2% (n=708)
+    Error injections: inj1=29.79%, inj2=26.47%, injall=22.97%, injzero=20.00%
+      inj1 blanked=0 chars (n=246): 23.5% -> 23.5% (+0.0 pp)
+      inj1 blanked=1 chars (n=479): 41.1% -> 31.6% (-9.4 pp)
+      inj1 blanked=2 chars (n=475): 39.2% -> 31.2% (-8.0 pp)
+
+  UNDECIPHERED (N=1200, overall U=38.43%):
+    I1=0: n=113 ( 22 chars), tie-split=18.1% (set1=17.9%, set2=18.4%), first-max=17.7%
+    I1=1: n=248 ( 48 chars), tie-split=33.5% (set1=33.6%, set2=33.3%), first-max=31.0%
+    I1=2: n=839 (104 chars), tie-split=42.6% (set1=40.7%, set2=44.6%), first-max=42.8%
+    I1=0 - I1=2 = -24.5 pp (95% cluster CI [-39.4, -8.5])
+    I1=0 95% cluster CI: [6.2%, 32.1%]
+    Correct-group I1=0: 10.7% (n=118) vs I1=2: 44.3% (n=823)
+    Error injections: inj1=31.55%, inj2=28.21%, injall=21.38%, injzero=20.00%
+      inj1 blanked=0 chars (n=174): 22.1% -> 22.1% (+0.0 pp)
+      inj1 blanked=1 chars (n=444): 37.3% -> 31.8% (-5.5 pp)
+      inj1 blanked=2 chars (n=582): 44.2% -> 34.2% (-10.0 pp)
+
+[3. Undeciphered single-occurrence characters (raw corpus counts)]
+  Total undeciphered singletons: 300, I1 counts: I1=0:32, I1=1:64, I1=2:204
