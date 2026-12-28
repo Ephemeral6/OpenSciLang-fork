@@ -17,7 +17,7 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
-| [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](legacy-1d46be014109.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
+| [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](legacy-1d46be014109.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power seri…](https://doi.org/10.3389/fphy.2023.1229142) | [球形扩散模型的外推边界与表 5 的数值核对](legacy-f3f16658bb67.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Acoustic Waves in Piezoelectric Layered Structure for Selective Detection of Liquid Viscosity](https://doi.org/10.3390/s23177329) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](legacy-6a6e2e92988d.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensiona…](https://doi.org/10.3390/math14173124) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](legacy-ffbd2121f048.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
@@ -84,7 +84,7 @@
 | [复核一致：γ=0 时每步加权和增 ηΔt(P_N−P₀)，算例 ηΔt=3/5 首次撞点](20261227-023250-ephemeral6-249c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:32 |
 | [复核一致：σ 势三张表 121 行中仅 Ξb(5790)、Υ(2S) 不合，各错一列](20261227-023500-ephemeral6-0050.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 | [Airy 闭式解复现结果：P0–P2 范数守恒，P3、P4 下降，P5 在 t≈1.96036 失效](20261228-061638-gavinnull-f9bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
-| [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](20261228-063003-gavinnull-f7cb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:30 |
+| [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](20261228-063003-gavinnull-f7cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:30 |
 | [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](20261228-063940-gavinnull-a102.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:39 |
 
 ## 参与

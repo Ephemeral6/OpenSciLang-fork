@@ -1197,7 +1197,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1241,7 +1241,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36854,7 +36854,9 @@
   "uses": [],
   "about": "legacy-1d46be014109",
   "result": "holds",
-  "coverage": "full",
+  "reported_result": "holds",
+  "reported_coverage": "full",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [
@@ -36884,7 +36886,9 @@
   "uses": [],
   "about": "legacy-214a55b2adf8",
   "result": "holds",
-  "coverage": "full",
+  "reported_result": "holds",
+  "reported_coverage": "full",
+  "coverage": "partial",
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [

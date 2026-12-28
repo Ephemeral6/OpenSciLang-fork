@@ -25,8 +25,8 @@
 
 - 2026-12-28 · [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](../problems/pool/pages/20261228-063515-gavinnull-3b15.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
@@ -47,8 +47,8 @@
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md) | 验证 (部分核验，已核内容一致) | [另设显式三点波动格式可得 CFL 必要条件](../problems/pool/pages/legacy-20c01e9c2f1d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](../problems/pool/pages/20261228-063515-gavinnull-3b15.zh.md) | 验证 (部分核验，已核内容一致) | [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](../problems/pool/pages/legacy-17327be20b3d.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.zh.md) | 验证 (结果一致) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md) | 验证 (结果一致) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](../problems/pool/pages/legacy-1d46be014109.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.zh.md) | 验证 (部分核验，已核内容一致) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md) | 验证 (部分核验，已核内容一致) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](../problems/pool/pages/legacy-1d46be014109.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md) | 验证 (部分核验，已核内容一致) | [式（10）严格取 i = j 且 ω₀ ＆gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
@@ -457,7 +457,7 @@
 - [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](../problems/pool/pages/20261228-062428-gavinnull-4758.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：佛罗里达淹没地图按每年半英寸（12.7 mm）解释，原文无基准年和参考面](../problems/pool/pages/20261228-062458-gavinnull-7916.zh.md)（验证：结果一致；未经他人验证）
 - [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md)（验证：结果一致；未经他人验证）
-- [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](../problems/pool/pages/20261228-063003-gavinnull-f7cb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](../problems/pool/pages/20261228-063515-gavinnull-3b15.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

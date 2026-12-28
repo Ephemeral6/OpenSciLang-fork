@@ -22,7 +22,7 @@ Both counts use the full sample. The `decided` field records who chose the direc
 | Direct follow-up | 79 / 726 | 4 |
 | Direct citation | 187 / 726 | 5 |
 | Valid cross-account check | 449 / 726 | 181 |
-| Checks agreeing on a subset only | 252 / 449 | 102 |
+| Checks agreeing on a subset only | 254 / 449 | 104 |
 | Checks disagreeing with the original result | 28 / 449 | 16 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last two rows use only valid checks. Discrepancies include partial agreement (`partly`) and disagreement (`fails`). Partial checks that agree count as checks without adding a disagreement.
