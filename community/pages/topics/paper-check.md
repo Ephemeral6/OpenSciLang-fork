@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](../../../problems/pool/pages/20261228-132041-uknownperson-df2f.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meani…](../../../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · proposed answer; not verified by others
 - [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selecting by ID changes 101 members](../../../problems/pool/pages/20261228-114157-gavinnull-5e42.md) · Verification: partial check, checked items agree; not verified by others
-- [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../../../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others

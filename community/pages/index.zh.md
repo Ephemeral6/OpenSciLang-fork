@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) · 提交解答；未经他人验证
-- 2026-12-28 · [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](../../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
+- 2026-12-28 · [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 未经他人验证
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

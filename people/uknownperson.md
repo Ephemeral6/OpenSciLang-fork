@@ -7,10 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 3 records
+- [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 2 records
+- [Paper checks](../problems/paper-check/README.md) · 166 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 10 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 2 records
-- [Paper checks](../problems/paper-check/README.md) · 165 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 17 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 33 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
@@ -18,7 +19,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
-- [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 2 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 9 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
+- 2026-12-28 · [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](../problems/pool/pages/20261228-132041-uknownperson-df2f.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.md) · proposed answer; not verified by others
 - 2026-12-28 · [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of 9748: Stoneley minimax LP tradeoffs, thresholds, and controls agree](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
-- 2026-12-28 · [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meaning](../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · proposed answer; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 
-## How I helped others (123)
+## How I helped others (128)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56…](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.md) | proposed answer | [Starter task: check whether the three papers cited in the topic background really say wha…](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) |
-| [flaviomartil](id-60192455.md) | [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.md) | verification (partial check, checked items agree) | [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../problems/turbulence-limit/pages/cs-peak-reading.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 9748: Stoneley minimax LP tradeoffs, thresholds, and controls agree](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.md) | verification (partial check, checked items agree) | [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within…](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 9748: Stoneley minimax LP tradeoffs, thresholds, and controls agree](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.md) | citation | [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-ou…](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) |
-| [GavinNull](gavinnull.md) | [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept jo…](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) | verification (partial check, checked items agree) | [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks …](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.md) |
+| [GavinNull](gavinnull.md) | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions …](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) | verification (partial check, checked items agree) | [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density…](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) |
+| [GavinNull](gavinnull.md) | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions …](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) | citation | [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within…](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions …](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) | citation | [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of …](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) |
+| [GavinNull](gavinnull.md) | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS c…](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) | verification (results agree) | [Recomputation agrees: 8 WALS combined word-order values do lack components; version compa…](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.md) |
+| [Ephemeral6](ephemeral6.md) | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS c…](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) | citation | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -420,3 +420,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of 9748: Stoneley minimax LP tradeoffs, thresholds, and controls agree](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.md) (Verification: partial check, checked items agree; not verified by others)
 - [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.md) (proposed answer; not verified by others)
+- [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](../problems/pool/pages/20261228-132041-uknownperson-df2f.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) (Verification: results agree; not verified by others)
+- [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) (Verification: partial check, checked items agree; not verified by others; evidence needs review)

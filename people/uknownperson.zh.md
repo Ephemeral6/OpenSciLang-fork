@@ -7,10 +7,11 @@
 
 ## 参与的课题
 
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 3 条
+- [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 2 条
+- [论文复核](../problems/paper-check/README.zh.md) · 166 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 2 条
-- [论文复核](../problems/paper-check/README.zh.md) · 165 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 17 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 33 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
@@ -18,7 +19,6 @@
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
-- [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 1 条
 - [待验证题库](../problems/pool/README.zh.md) · 2 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 9 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
+- 2026-12-28 · [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇](../problems/pool/pages/20261228-132041-uknownperson-df2f.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) · 提交解答；未经他人验证
 - 2026-12-28 · [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
-- 2026-12-28 · [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md) · 提交解答；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 
-## 我帮到了谁 (123)
+## 我帮到了谁 (128)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) | 提交解答 | [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) |
-| [flaviomartil](id-60192455.zh.md) | [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md) | 验证 (部分核验，已核内容一致) | [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) | 验证 (部分核验，已核内容一致) | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) | 引用 | [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 验证 (部分核验，已核内容一致) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 验证 (部分核验，已核内容一致) | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 引用 | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 引用 | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) | 验证 (结果一致) | [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) | 引用 | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -420,3 +420,6 @@
 - [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](../problems/turbulence-limit/pages/20261228-131904-uknownperson-3eac.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md)（提交解答；未经他人验证）
+- [独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇](../problems/pool/pages/20261228-132041-uknownperson-df2f.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md)（验证：结果一致；未经他人验证）
+- [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md)（验证：部分核验，已核内容一致；未经他人验证，依据待复查）

@@ -262,11 +262,13 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley modes within 0.05%](../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · not verified by others; evidence needs review
+- [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · proposed answer; verified, conclusions differ; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?

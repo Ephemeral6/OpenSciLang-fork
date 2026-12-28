@@ -17209,7 +17209,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -19425,7 +19425,7 @@
    "run.py",
    "shape.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
  },
  {
@@ -19788,7 +19788,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -20168,7 +20168,7 @@
    "sp12.py",
    "xfer_q.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md"
  },
  {
@@ -21902,7 +21902,7 @@
   "files": [
    "wals_derived_check.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/public-data-errors/entries/20261226-150935-ephemeral6-3808.md"
  },
  {
@@ -23828,7 +23828,7 @@
    "kernels_moduli_fixed.csv",
    "love.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/20261226-165712-ephemeral6-2a0b.md"
  },
  {
@@ -26165,7 +26165,7 @@
    "trade.py",
    "trade_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/20261227-013009-gavinnull-9748.md"
  },
  {
@@ -30387,7 +30387,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证，依据待复查",
+  "status": "部分核验，已核内容一致，依据待复查",
   "unchecked": 9,
   "files": [
    "compare.py",
@@ -32011,7 +32011,7 @@
   "uses": [],
   "about": "20261226-150935-ephemeral6-3808",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "out_v2014.txt",
@@ -41738,5 +41738,93 @@
   "files": [],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261228-131923-uknownperson-ebdc.md"
+ },
+ {
+  "id": "20261228-132041-uknownperson-df2f",
+  "problem": "pool",
+  "title": "独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇",
+  "titles": {
+   "en": "Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-132041",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "20261228-094227-gavinnull-f945",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_digitize.py",
+   "indep_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-132041-uknownperson-df2f.md"
+ },
+ {
+  "id": "20261228-132104-uknownperson-b5c6",
+  "problem": "public-data-errors",
+  "title": "复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化",
+  "titles": {
+   "en": "Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-132104",
+  "up": "public-data-errors",
+  "uses": [
+   "20261226-150935-ephemeral6-3808"
+  ],
+  "about": "20261227-111801-gavinnull-f6c6",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_f6c6.log",
+   "verify_f6c6.py"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261228-132104-uknownperson-b5c6.md"
+ },
+ {
+  "id": "20261228-132111-uknownperson-5dc9",
+  "problem": "deep-mantle",
+  "title": "独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致",
+  "titles": {
+   "en": "Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-132111",
+  "up": "20261227-013009-gavinnull-9748",
+  "uses": [
+   "20261227-032006-gavinnull-c055",
+   "20261227-013009-gavinnull-9748",
+   "20261228-131747-uknownperson-4054",
+   "20261226-165712-ephemeral6-2a0b",
+   "20261228-131020-uknownperson-f2f5"
+  ],
+  "about": "20261227-032006-gavinnull-c055",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 7,
+  "files": [
+   "indep_verify_2a0b.py",
+   "indep_verify_c055.py",
+   "indep_verify_c055_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261228-132111-uknownperson-5dc9.md"
  }
 ]
