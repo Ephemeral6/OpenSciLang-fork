@@ -22,8 +22,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley modes within 0.05%](../../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.md) · Verification: results agree; not verified by others
 - [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](../../../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.md) · Verification: results agree; not verified by others
 - [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](../../../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.md) · Verification: results agree; not verified by others
 - [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](../../../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.md) · Verification: results agree; not verified by others
-- [Confirmed: the arithmetic and quotes reproduce (one Lau quote is abbreviated); most Richards entries also match](../../../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.md) · Verification: results agree; not verified by others

@@ -22,8 +22,8 @@
 
 ## 最近更新
 
+- [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) · 验证：结果一致；未经他人验证
 - [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../../../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](../../../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](../../../problems/deep-mantle/pages/20261227-143815-gavinnull-962d.zh.md) · 验证：结果一致；未经他人验证
-- [一致：算例和引文可重现（一处 Lau 引文为缩写），Richards 多数条目也相符](../../../problems/deep-mantle/pages/20261227-132154-gavinnull-87a7.zh.md) · 验证：结果一致；未经他人验证

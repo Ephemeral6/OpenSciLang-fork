@@ -48,12 +48,12 @@
 graph LR
   e0["独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为…<br/>后续记录：2"]
   e1["九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在…<br/>后续记录：1"]:::changed
-  e2["地球深处那两片大陆大小的岩石，比周围轻还是重？<br/>后续记录：26"]
-  e3["编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–1…<br/>后续记录：2"]
+  e2["地球深处那两片大陆大小的岩石，比周围轻还是重？<br/>后续记录：27"]
+  e3["编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–1…<br/>后续记录：3"]
   e4["入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？<br/>后续记录：0"]:::changed
-  e5["三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号<br/>后续记录：21"]
+  e5["三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号<br/>后续记录：22"]
   e6["入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还…<br/>后续记录：0"]:::changed
-  e7["斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5…<br/>后续记录：7"]
+  e7["斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5…<br/>后续记录：8"]
   e8["编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？<br/>后续记录：3"]:::changed
   e9["编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？<br/>后续记录：2"]:::changed
   e10["在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善<br/>后续记录：3"]:::changed
@@ -95,6 +95,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](pages/20261228-032004-gavinnull-bfa7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:20 |
 | [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](pages/20261228-030029-gavinnull-2dfd.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 | 12-28 03:00 |
 | [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](pages/20261227-161756-gavinnull-f75b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 16:17 |
 | [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](pages/20261227-161010-gavinnull-4bf4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 16:10 |
@@ -102,7 +103,7 @@ graph LR
 | [一致：算例和引文可重现（一处 Lau 引文为缩写），Richards 多数条目也相符](pages/20261227-132154-gavinnull-87a7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:21 |
 | [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](pages/20261227-095028-gavinnull-60f8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 09:50 |
 | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](pages/20261227-032006-gavinnull-c055.zh.md) | 未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 | 12-27 03:20 |
-| [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](pages/20261227-022448-ephemeral6-7346.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
+| [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](pages/20261227-022448-ephemeral6-7346.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
 | [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](pages/20261227-015429-ephemeral6-b2ec.zh.md) | 验证：解决了该问题；已验证，结论有分歧 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](pages/20261227-013009-gavinnull-9748.zh.md) | 未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
 | [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](pages/stoneley-woodhouse.zh.md) | 验证：解决了该问题；已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
@@ -114,7 +115,6 @@ graph LR
 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md) | 验证：部分一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](pages/deep-mantle-tide-weights.zh.md) | 已解决，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](pages/deep-mantle-kernel-crosscheck.zh.md) | 已解决 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](pages/deep-mantle-vbg-crossover.zh.md) | 研究中，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## 参与
 

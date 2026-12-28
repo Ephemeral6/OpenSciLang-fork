@@ -16606,7 +16606,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
  },
  {
@@ -19305,7 +19305,7 @@
    "run.py",
    "shape.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
  },
  {
@@ -21238,7 +21238,7 @@
   "status": "待研究，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/deep-mantle/entries/deep-mantle-lau-fulltext.md"
  },
  {
@@ -21308,7 +21308,7 @@
   "status": "已解决，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/deep-mantle/entries/deep-mantle-tide-weights.md"
  },
  {
@@ -22148,7 +22148,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md"
  },
  {
@@ -22362,7 +22362,7 @@
    "fe.py",
    "run.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/20261226-151900-ephemeral6-cb6f.md"
  },
  {
@@ -23535,7 +23535,7 @@
    "stations.csv",
    "witness.json"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/tidal-depth.md"
  },
  {
@@ -24686,7 +24686,7 @@
    "waves.py",
    "woodhouse.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/stoneley-woodhouse.md"
  },
  {
@@ -28024,7 +28024,7 @@
   ],
   "about": "stoneley-woodhouse",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "compare.py",
@@ -34893,5 +34893,41 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-031929-gavinnull-8911.md"
+ },
+ {
+  "id": "20261228-032004-gavinnull-bfa7",
+  "problem": "deep-mantle",
+  "title": "复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%",
+  "titles": {
+   "en": "Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley modes within 0.05%"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-032004",
+  "up": "deep-mantle-kernel-crosscheck",
+  "uses": [
+   "stoneley-woodhouse"
+  ],
+  "about": "20261227-022448-ephemeral6-7346",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "compare.py",
+   "compare_iso.txt",
+   "compare_ti.txt",
+   "criteria.md",
+   "fd_ctrl.txt",
+   "kern.py",
+   "main_iso.json",
+   "main_ti.json",
+   "main_ti_fine.json",
+   "nm.py",
+   "run.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261228-032004-gavinnull-bfa7.md"
  }
 ]

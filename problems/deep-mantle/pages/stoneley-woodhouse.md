@@ -216,7 +216,11 @@ Results cited directly or indirectly that have not been verified by others: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Agrees: direct angular quadrature of a 3-D energy integrand gives the same degree-2 density weights for all nine Stoneley modes (w(100) within 0.03%)](20261227-022448-ephemeral6-7346.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
+| [Agrees: direct angular quadrature of a 3-D energy integrand gives the same degree-2 density weights for all nine Stoneley modes (w(100) within 0.03%)](20261227-022448-ephemeral6-7346.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
+
+## Cited by
+
+- [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley modes within 0.05%](20261228-032004-gavinnull-bfa7.md)
 
 ## Participate
 
