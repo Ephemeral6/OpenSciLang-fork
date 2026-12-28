@@ -1,0 +1,26 @@
+D [K] per planet (baseline):
+  Mercury  21.238
+  Venus    399.623
+  Earth    1.087
+  Mars     24.406
+  Jupiter  37.299
+  Saturn   40.194
+  Uranus   12.619
+  Neptune  20.801
+k making Earth model = 288.15 K: 1.1343
+
+8-case grid (excl. Venus): T, R, %C lo-hi (rounded ints), %K lo-hi (argmin planet)
+  T=5770 R=6.957e+08  C 6.4827-37.4230 (Uranus; round 6-37, trunc 6-37)  K 0.4117-30.2109
+  T=5770 R=6.960e+08  C 6.4754-37.5001 (Uranus; round 6-38, trunc 6-37)  K 0.3903-30.1958
+  T=5772 R=6.957e+08  C 6.4710-37.5470 (Uranus; round 6-38, trunc 6-37)  K 0.3772-30.1867
+  T=5772 R=6.960e+08  C 6.4638-37.6241 (Uranus; round 6-38, trunc 6-37)  K 0.3557-30.1716
+  T=5778 R=6.957e+08  C 5.2567-37.9189 (Earth; round 5-38, trunc 5-37)  K 0.2736-30.1141
+  T=5778 R=6.960e+08  C 4.8437-37.9961 (Earth; round 5-38, trunc 4-37)  K 0.2521-30.0990
+  T=5780 R=6.957e+08  C 4.5936-38.0429 (Earth; round 5-38, trunc 4-38)  K 0.2391-30.0899
+  T=5780 R=6.960e+08  C 4.1804-38.1201 (Earth; round 4-38, trunc 4-38)  K 0.2176-30.0749
+  K lower end over grid: 0.2176 .. 0.4117 ; K upper end over grid: 30.0749 .. 30.2109
+
+Venus k: A=0.306 2.4679 ; A=0.75 3.1855 ; A=0.76 3.2182 ; A=0.77 3.2526
+A giving k=3.17: 0.7451
+A=0.75, Venus 462 C: k=3.1769 ; A=0.745, T=5778: k=3.1665
+offset 273 control: %C 6.246-37.778
