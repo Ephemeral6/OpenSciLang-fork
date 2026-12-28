@@ -260,7 +260,7 @@ python3 -B "$d/rounding.py"
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](20261227-022943-ephemeral6-785a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](20261227-022943-ephemeral6-785a.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
 
 ## 后续研究
 

@@ -14,8 +14,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently …](../../../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) · Verification: results agree; not verified by others
 - [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag all reproduce; only one high-precision value has a slip](../../../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.md) · Verification: results agree; not verified by others
 - [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift ratios and class-resolved sensitivities match that verification digit for digit](../../../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.md) · Verification: results agree; not verified by others
 - [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232137, reproduced with three integration methods](../../../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) · Verification: results agree; not verified by others
 - [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](../../../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) · Verification: results agree; not verified by others
-- [Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on 16-, 18- and 20-site tori, and the hold-out test, all agree](../../../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.md) · Verification: results agree; not verified by others

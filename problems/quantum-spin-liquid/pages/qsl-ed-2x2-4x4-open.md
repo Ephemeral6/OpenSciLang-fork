@@ -127,6 +127,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent check of qsl-sharp holds — own exact-arithmetic code finds the same maximising bond class, extremal values inside the 32-digit intervals and the same 41-face patterns; the sharp global bound and uniqueness were only rerun](20261226-155505-gavinnull-15ea.md)
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
 - [Double-precision re-check of qsl-sharp: the six models are feasible; independent SLP finds the same extremal bond class, values within 1e-10 and 41 active faces; every other class stays below its bound](20261227-022140-ephemeral6-26bf.md)
+- [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently reproduced](20261228-032506-gavinnull-baac.md)
 
 ## Participate
 

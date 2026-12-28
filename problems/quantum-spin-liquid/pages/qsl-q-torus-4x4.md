@@ -56,7 +56,8 @@ This record is written in Chinese. Original title: 编程题：4×4 环面精确
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice](20261227-022943-ephemeral6-785a.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice](20261227-022943-ephemeral6-785a.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently reproduced](20261228-032506-gavinnull-baac.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 03:25 |
 
 ## Participate
 
