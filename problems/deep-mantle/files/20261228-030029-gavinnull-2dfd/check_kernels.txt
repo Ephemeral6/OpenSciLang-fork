@@ -1,0 +1,27 @@
+conv 2 25 {} 5 f=5398.4052 B100,191,391= [np.float64(0.7347), np.float64(3.2425), np.float64(8.3208)]
+conv 2 25 {'h_far': 10.0, 'h_near': 4.0} 6 f=5398.4052 B100,191,391= [np.float64(0.7347), np.float64(3.2425), np.float64(8.3208)]
+conv 3 26 {} 5 f=5620.5966 B100,191,391= [np.float64(0.9305), np.float64(4.0276), np.float64(9.8776)]
+conv 3 26 {'h_far': 10.0, 'h_near': 4.0} 6 f=5620.5966 B100,191,391= [np.float64(0.9305), np.float64(4.0276), np.float64(9.8776)]
+conv 1 12 {} 5 f=2555.1077 B100,191,391= [np.float64(0.1091), np.float64(0.2221), np.float64(1.1256)]
+conv 1 12 {'h_far': 10.0, 'h_near': 4.0} 6 f=2555.1077 B100,191,391= [np.float64(0.1091), np.float64(0.2221), np.float64(1.1256)]
+fd 2 25 rho 0 200 FD=359.272946 kernel=359.270379 ratio=0.999993
+fd 2 25 rho 391 591 FD=186.073774 kernel=186.076504 ratio=1.000015
+fd 2 25 vs 0 200 FD=1048.189381 kernel=1048.196532 ratio=1.000007
+fd 2 25 vs 391 591 FD=528.788551 kernel=528.780587 ratio=0.999985
+fd 2 25 vp 0 200 FD=892.817955 kernel=892.822820 ratio=1.000005
+fd 2 25 vp 391 591 FD=4.076958 kernel=4.083225 ratio=1.001537
+fd 1 12 rho 0 200 FD=31.578540 kernel=31.591963 ratio=1.000425
+fd 1 12 rho 391 591 FD=110.900400 kernel=110.894635 ratio=0.999948
+fd 1 12 vs 0 200 FD=118.267534 kernel=118.270685 ratio=1.000027
+fd 1 12 vs 391 591 FD=388.061993 kernel=388.076585 ratio=1.000038
+fd 1 12 vp 0 200 FD=278.484816 kernel=278.488998 ratio=1.000015
+fd 1 12 vp 391 591 FD=16.951561 kernel=16.947422 ratio=0.999756
+btab 1 11 f=2347.586 mine [np.float64(0.0858), np.float64(0.144), np.float64(0.8027)] tab (0.086, 0.144, 0.803) ratio [np.float64(0.998), np.float64(0.9999), np.float64(0.9997)]
+btab 1 12 f=2555.108 mine [np.float64(0.1091), np.float64(0.2221), np.float64(1.1256)] tab (0.109, 0.222, 1.125) ratio [np.float64(1.0007), np.float64(1.0002), np.float64(1.0005)]
+btab 1 13 f=2766.311 mine [np.float64(0.125), np.float64(0.2993), np.float64(1.4289)] tab (0.125, 0.299, 1.428) ratio [np.float64(0.9997), np.float64(1.0011), np.float64(1.0006)]
+btab 1 14 f=2975.928 mine [np.float64(0.1269), np.float64(0.3438), np.float64(1.5372)] tab (0.127, 0.343, 1.533) ratio [np.float64(0.9992), np.float64(1.0023), np.float64(1.0027)]
+btab 2 15 f=3241.164 mine [np.float64(0.083), np.float64(0.3509), np.float64(1.7064)] tab (0.084, 0.353, 1.717) ratio [np.float64(0.9883), np.float64(0.9939), np.float64(0.9938)]
+btab 2 16 f=3443.588 mine [np.float64(0.1607), np.float64(0.6659), np.float64(2.897)] tab (0.161, 0.667, 2.9) ratio [np.float64(0.9979), np.float64(0.9984), np.float64(0.999)]
+btab 2 17 f=3657.501 mine [np.float64(0.2084), np.float64(0.9057), np.float64(3.6588)] tab (0.209, 0.906, 3.659) ratio [np.float64(0.9972), np.float64(0.9997), np.float64(1.0)]
+btab 2 25 f=5398.405 mine [np.float64(0.7347), np.float64(3.2425), np.float64(8.3208)] tab (0.728, 3.213, 8.244) ratio [np.float64(1.0091), np.float64(1.0092), np.float64(1.0093)]
+btab 3 26 f=5620.597 mine [np.float64(0.9305), np.float64(4.0276), np.float64(9.8776)] tab (0.933, 4.036, 9.899) ratio [np.float64(0.9973), np.float64(0.9979), np.float64(0.9978)]

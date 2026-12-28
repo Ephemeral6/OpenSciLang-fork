@@ -1,0 +1,6 @@
+TI Q slope total -0.02347 = S -0.01661 + P -0.00686; raised slope S -0.04691 P -0.00032
+  intercepts stoneley-depth  alpha*(Q=0)=0.2460 alpha(raised=0)=0.0801
+  intercepts GavinNull       alpha*(Q=0)=0.2456 alpha(raised=0)=0.0787
+iso Q slope total -0.02159 = S -0.01525 + P -0.00634; raised slope S -0.04325 P -0.00044
+  intercepts stoneley-depth  alpha*(Q=0)=0.2674 alpha(raised=0)=0.0865
+  intercepts GavinNull       alpha*(Q=0)=0.2670 alpha(raised=0)=0.0851
