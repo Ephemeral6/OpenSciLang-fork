@@ -1,0 +1,16 @@
+R=28.0 w=4.0 sharp=False
+own optimum a=0.9712738606 h=0.7929301589 e*=-8.61107045937
+at lj-hcp-waves a,h: e=-8.61107045937 (record -8.611070459371386)
+p=0.01 e_x: ratio 5.469497
+p=0.001 e_x: ratio 5.469162
+zero class min: 6.3118
+R=22.0 w=3.5 sharp=False
+own optimum a=0.9712738606 h=0.7929301589 e*=-8.61107045937
+at lj-hcp-waves a,h: e=-8.61107045937 (record -8.611070459371386)
+p=0.01 e_x: ratio 5.469497
+p=0.001 e_x: ratio 5.469161
+zero class min: 6.3118
+R=14.0 w=0.001 sharp=True
+p=0.01 e_x: ratio 5.469752
+p=0.001 e_x: ratio 5.469415
+zero class min: 6.3121

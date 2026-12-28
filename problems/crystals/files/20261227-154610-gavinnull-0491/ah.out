@@ -1,0 +1,6 @@
+R=28.0 sharp=False  lj-hcp-waves reference: a=0.9712738593601201 h=0.7929301583042164  p=1e-2 e_x 5.469497  p=1e-3 e_x 5.469162
+R=28.0 sharp=False  rc=28 values quoted in the record text: a=0.9712754 h=0.7929312  p=1e-2 e_x 5.469366  p=1e-3 e_x 5.469031
+R=28.0 sharp=False  rc=14 optimum printed in hcp_harm-output.txt: a=0.971284928 h=0.792939097  p=1e-2 e_x 5.468508  p=1e-3 e_x 5.468174
+R=14.0 sharp=True  lj-hcp-waves reference: a=0.9712738593601201 h=0.7929301583042164  p=1e-2 e_x 5.469752  p=1e-3 e_x 5.469415
+R=14.0 sharp=True  rc=28 values quoted in the record text: a=0.9712754 h=0.7929312  p=1e-2 e_x 5.469620  p=1e-3 e_x 5.469283
+R=14.0 sharp=True  rc=14 optimum printed in hcp_harm-output.txt: a=0.971284928 h=0.792939097  p=1e-2 e_x 5.468763  p=1e-3 e_x 5.468426

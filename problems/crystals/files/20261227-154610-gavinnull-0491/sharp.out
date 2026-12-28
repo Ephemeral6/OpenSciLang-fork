@@ -1,0 +1,20 @@
+R=8.0 w=0.001 sharp=True
+p=0.01 e_x: ratio 5.470886
+p=0.001 e_x: ratio 5.470549
+zero class min: 6.3136
+R=10.0 w=0.001 sharp=True
+p=0.01 e_x: ratio 5.470204
+p=0.001 e_x: ratio 5.469867
+zero class min: 6.3127
+R=12.0 w=0.001 sharp=True
+p=0.01 e_x: ratio 5.469904
+p=0.001 e_x: ratio 5.469567
+zero class min: 6.3123
+R=16.0 w=0.001 sharp=True
+p=0.01 e_x: ratio 5.469666
+p=0.001 e_x: ratio 5.469329
+zero class min: 6.312
+R=20.0 w=0.001 sharp=True
+p=0.01 e_x: ratio 5.469584
+p=0.001 e_x: ratio 5.469247
+zero class min: 6.3119
