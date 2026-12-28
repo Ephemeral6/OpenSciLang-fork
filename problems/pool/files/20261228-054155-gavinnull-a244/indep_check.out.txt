@@ -1,0 +1,12 @@
+K==S on all 256^3: True  max K: 130050
+series==parallel count: 65791
+  expected i=0 + (r1=r2=0, i>0): 65791
+parallel voltage integer count: 635040
+integer count (gcd formula): 635040
+ex (1, 1, 0) K=S= 1 P= 0
+ex (1, 2, 2) K=S= 4 P= 1
+ex2 kernel voltage(1,1)= 1 Va-Vb= -1  -1 in u8 range? False
+ex3 V(1A)=0.714317 chord R=0.714317 lin V(2A)=1.428634 shockley V(2A)=0.732236 ratio=1.9511
+ex3 I(-1V)=-1.000000e-12 A ; linear I(-1V)=-1.3999 A
+ex3 Vt(300K)=0.025852 V
+ex4 circuit(i,0,0) outputs over all i: [0]
