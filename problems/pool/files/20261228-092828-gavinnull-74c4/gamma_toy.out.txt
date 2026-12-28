@@ -1,0 +1,30 @@
+5-day sums A, B: [Fraction(30, 1), Fraction(0, 1)] [Fraction(30, 1), Fraction(0, 1)]
+linear      A, B: 3/40 3/40
+sat cap 15  A, B: 3/80 3/40
+daily-sat then 5-day mean A: P=[Fraction(6, 1), Fraction(0, 1)] OLR/G0=[Fraction(-3, 1), Fraction(0, 1)] gamma=3/80
+daily-sat then 5-day mean B: P=[Fraction(6, 1), Fraction(0, 1)] OLR/G0=[Fraction(-6, 1), Fraction(0, 1)] gamma=3/40
+5-day mean then sat A, B: 3/40 3/40
+cap  5: A 1/80  B 3/80
+cap 10: A 1/40  B 3/40
+cap 15: A 3/80  B 3/40
+cap 20: A 1/20  B 3/40
+cap 30: A 3/40  B 3/40
+cap 40: A 3/40  B 3/40
+linear random series: 3/40
+HIST: Pe(0.075) = 81.76875  paper centre 81.92  diff -0.15125
+SSP2-4.5: Pe(0.075) = 92.84900  paper centre 92.74  diff +0.10900
+SSP5-8.5: Pe(0.075) = 101.51000  paper centre 101.36  diff +0.15000
+ratio of centres: SSP2-4.5 13.208 % (paper 13.02), SSP5-8.5 23.730 % (paper 23.75)
+13.02/1.96 = 6.6429 %/K (paper 6.73)
+ratio2/1.96 = 6.7388 %/K (paper 6.73)
+23.75/3.73 = 6.3673 %/K (paper 6.36)
+14.86/1.96 = 7.5816 %/K (paper 7.58)
+28.85/3.73 = 7.7346 %/K (paper 7.66)
+Lv factor 28.9352; 0.075*Lv = 2.1701
+HIST: Pe with gamma=0.075*Lv: -974.50; with 0.075/Lv: 118.273
+SSP2-4.5: Pe with gamma=0.075*Lv: -1051.68; with 0.075/Lv: 132.404
+SSP5-8.5: Pe with gamma=0.075*Lv: -1044.95; with 0.075/Lv: 141.132
+fixed point HIST: (11958*1000 - 50415*75) // 1000 = 8176
+basis points floor: H=3,F=2 -> -3334 ; H=1,F=2**32-1 -> 42949672940000
+95% nearest-rank A: 30
+95% nearest-rank B: 10
