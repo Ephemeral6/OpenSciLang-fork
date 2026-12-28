@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 229 条
+- [论文复核](../problems/paper-check/README.zh.md) · 230 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：［120］ 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](../problems/pool/pages/20261228-094359-gavinnull-da67.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核一致：表 1 得 R1=0.42 m、R2=27/70 m，NACA 0021 周长约 94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [UknownPerson](uknownperson.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 
-## 我帮到了谁 (458)
+## 我帮到了谁 (459)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) | 验证 (结果一致) | [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md) | 验证 (结果一致) | [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md) | 验证 (结果一致) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：［120］ 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](../problems/pool/pages/20261228-094359-gavinnull-da67.zh.md) | 验证 (部分核验，已核内容一致) | [引文中最高 30% 的增益指最优条件下的发电量](../problems/pool/pages/legacy-65c586723242.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 1 得 R1=0.42 m、R2=27/70 m，NACA 0021 周长约 94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.zh.md) | 验证 (结果一致) | [由实度和弦长反推两组风洞试验的叶片半径](../problems/pool/pages/legacy-96c790ebebd3.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -562,3 +562,4 @@
 - [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md)（验证：结果一致；未经他人验证）
 - [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md)（验证：结果一致；未经他人验证）
+- [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

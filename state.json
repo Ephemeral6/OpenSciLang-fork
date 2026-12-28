@@ -6948,7 +6948,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -40466,6 +40466,33 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-fit-errors.md"
+ },
+ {
+  "id": "20261228-114755-gavinnull-4a08",
+  "problem": "pool",
+  "title": "读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16",
+  "titles": {
+   "en": "Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-114755",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-36c413df6958",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "digitize.py",
+   "digitize_output.txt",
+   "digitize_output_pdf_fig6.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-114755-gavinnull-4a08.md"
  },
  {
   "id": "hex-tiling-6color",

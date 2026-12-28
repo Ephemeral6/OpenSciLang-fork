@@ -33,15 +33,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (244)
+## How others responded to my work (245)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
 | [GavinNull](gavinnull.md) | [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m…](../problems/pool/pages/20261228-094023-gavinnull-08f3.md) | verification (partial check, checked items agree) | [In a synthetic June, warming only the last day by 0.1 K pushes the first allocation to −1…](../problems/pool/pages/legacy-950b492fb018.md) |
 | [GavinNull](gavinnull.md) | [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phas…](../problems/pool/pages/20261228-092704-gavinnull-aaae.md) | verification (results agree) | [At 0.125 Hz, wind coherence between two heights stays at 0.96. Changing only the sea surf…](../problems/pool/pages/legacy-2b8a423b382e.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](../problems/pool/pages/20261228-091225-gavinnull-0c67.md) | verification (partial check, checked items agree) | [Two choices of melting interval predict 213.9 or 3.8 kJ for heating 2 kg of Crodatherm47 …](../problems/pool/pages/legacy-5c0ad26a07d9.md) |
-| [GavinNull](gavinnull.md) | [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak…](../problems/pool/pages/20261228-084624-gavinnull-2a63.md) | verification (results agree) | [Two instruments detect vibration near 0.30 Hz. Matching spectral peaks and high correlati…](../problems/pool/pages/legacy-36f4513e650a.md) |
 
 ## How I helped others (82)
 
@@ -206,7 +206,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Two readings at a displayed 37.8 °C differ by 5.20 μs. A path fitted to three other readings predicts 4.52 μs. The microphone spacing predicts 1.67 μs. A constant delay cancels in this comparison.](../problems/pool/pages/legacy-7881d1c4c9aa.md) (partial check, checked items agree)
 - [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for missing IDs disagree on 101 old outlines. Both groups account for 3.6% of net ice loss after rounding.](../problems/pool/pages/legacy-1e8edd650e40.md) (not verified by others)
 - [Adjust the projected mass and two orbits can give the same radial velocity amplitude for HD 80606 b. Their predicted times between extrema differ by weeks.](../problems/pool/pages/legacy-90b9d1af61bb.md) (partial check, checked items agree)
-- [The final heave peak in a floating platform experiment looks five pixels taller than the previous one. The rise survives two pixels of reading error per peak. At three pixels even its sign is uncertain.](../problems/pool/pages/legacy-36c413df6958.md) (not verified by others)
+- [The final heave peak in a floating platform experiment looks five pixels taller than the previous one. The rise survives two pixels of reading error per peak. At three pixels even its sign is uncertain.](../problems/pool/pages/legacy-36c413df6958.md) (partial check, checked items agree)
 - [Checking fatigue data for extruded A2024-T3 specimens in Figure 10](../problems/pool/pages/legacy-48f7a42c5454.md) (not verified by others)
 - [When can series and parallel thermoelectric modules reach the total power of individually matched elements?](../problems/pool/pages/legacy-1196386c231a.md) (not verified by others)
 - [Checking Figure 12 against soil moisture and temperature series from two Raam stations](../problems/pool/pages/legacy-03fb69e19352.md) (not verified by others)

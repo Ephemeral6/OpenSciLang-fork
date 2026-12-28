@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](pages/20261228-114755-gavinnull-4a08.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:47 |
 | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](pages/20261228-113539-gavinnull-934f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:35 |
 | [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](pages/20261228-094731-gavinnull-b494.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:47 |
 | [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](pages/20261228-094522-gavinnull-ec16.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:45 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: the 1.34→2.68 nPa jump passes only the pre-screen, and 11 of 36 Table 2 durations disagree](pages/20261228-091609-gavinnull-80c7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:16 |
 | [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coefficients reproduce](pages/20261228-091525-gavinnull-41e0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:15 |
 | [Reproduced: J1023+0038 spin frequency differs from the J16 and B20 predictions by 1.777σ and 0.089σ](pages/20261228-091409-gavinnull-8dac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-28 09:14 |
-| [Recomputed from the paper's Eq. (6): raising M_A by 5% lowers the planet mass threshold by 2.42%, in agreement with the original record](pages/20261228-091359-gavinnull-9132.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:13 |
 
 ## Participate
 

@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 229 records
+- [Paper checks](../problems/paper-check/README.md) · 230 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](../problems/pool/pages/20261228-094359-gavinnull-da67.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Verification holds: the fluctuation columns of the C and F summary-table rows disagree wi…](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) |
 | [UknownPerson](uknownperson.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law under…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 
-## How I helped others (458)
+## How I helped others (459)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [UknownPerson](uknownperson.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.md) | verification (results agree) | [If the battery results share one evaluation set, the reported class error rates imply rec…](../problems/pool/pages/legacy-ba268beb11e6.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given…](../problems/pool/pages/20261228-094522-gavinnull-ec16.md) | verification (results agree) | [Across nine wind speed bins, averaging individual delay reductions gives 69.2%. Comparing…](../problems/pool/pages/legacy-5c50814b3e31.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review cal…](../problems/pool/pages/20261228-094359-gavinnull-da67.md) | verification (partial check, checked items agree) | [The cited 30% gain refers to energy under optimal conditions. A bifacial solar example yi…](../problems/pool/pages/legacy-65c586723242.md) |
-| [Ephemeral6](ephemeral6.md) | [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.md) | verification (results agree) | [The wind tunnel study reports rotational speed without power measurements. Treating print…](../problems/pool/pages/legacy-96c790ebebd3.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -562,3 +562,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../problems/pool/pages/20261228-094522-gavinnull-ec16.md) (Verification: results agree; not verified by others)
 - [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.md) (Verification: results agree; not verified by others)
 - [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../problems/pool/pages/20261228-113539-gavinnull-934f.md) (Verification: results agree; not verified by others)
+- [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) (Verification: partial check, checked items agree; not verified by others)
