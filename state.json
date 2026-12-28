@@ -1219,7 +1219,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36837,6 +36837,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-062703-gavinnull-4ce0.md"
+ },
+ {
+  "id": "20261228-062836-gavinnull-9921",
+  "problem": "pool",
+  "title": "复现成立：t=0.6 时区间热量 Q≈0.2013888109441",
+  "titles": {
+   "en": "Reproduced: at t=0.6 the interval heat content Q≈0.2013888109441"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-062836",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-fa2c55c522bc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_q.out",
+   "verify_q.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-062836-gavinnull-9921.md"
  },
  {
   "id": "wide-harps-53",

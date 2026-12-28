@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2024 | [Inverse Boundary Conditions Interface Problems for the Heat Equation with Cylindrical Symmetry](https://doi.org/10.3390/sym16081065)  | `heat-7167d23c0b0f` | [1](../../../pool/pages/legacy-876e200079df.md) |
 | 2022 | [Asymptotic Behavior for the Discrete in Time Heat Equation](https://doi.org/10.3390/math10173128)  | `heat-9615528a9196` | [1](../../../pool/pages/legacy-c2f48679db86.md) |
-| 2022 | [Tychonoff Solutions of the Time-Fractional Heat Equation](https://doi.org/10.3390/fractalfract6060292)  | `heat-a4fd9e5fb755` | [1](../../../pool/pages/legacy-fa2c55c522bc.md) |
 | 2021 | [Boundary Stabilization of Heat Equation with Multi-Point Heat Source](https://doi.org/10.3390/math9080834)  | `heat-f22f227bf6b9` | [1](../../../pool/pages/legacy-02908cb50b6c.md) |
 
 ## Other candidates
@@ -58,6 +57,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Global Stabilization of Nonlinear Finite Dimensional System with Dynamic Controller Governed by 1 − d Heat Equation with Neumann Interconnection](https://doi.org/10.3390/math10020227)  | `heat-3e3cf5c8c27c` | — |
 | 2022 | [Heat Equation as a Tool for Outliers Mitigation in Run-Off Triangles for Valuing the Technical Provisions in Non-Life Insurance Business](https://doi.org/10.3390/risks10090171)  | `heat-de55896625fe` | — |
 | 2022 | [Multigrid Method for Solving Inverse Problems for Heat Equation](https://doi.org/10.3390/math10152802)  | `heat-a4164fdd9855` | — |
+| 2022 | [Tychonoff Solutions of the Time-Fractional Heat Equation](https://doi.org/10.3390/fractalfract6060292)  | `heat-a4fd9e5fb755` | [1](../../../pool/pages/legacy-fa2c55c522bc.md) |
 | 2021 | [A Unified Analytical Approach to Fixed and Moving Boundary Problems for the Heat Equation](https://doi.org/10.3390/math9070749)  | `heat-77cd08779b0e` | — |
 | 2021 | [Convergency and Stability of Explicit and Implicit Schemes in the Simulation of the Heat Equation](https://doi.org/10.3390/app11104468)  | `heat-b99ce816351c` | — |
 | 2021 | [Hexagonal Grid Computation of the Derivatives of the Solution to the Heat Equation by Using Fourth-Order Accurate Two-Stage Implicit Methods](https://doi.org/10.3390/fractalfract5040203)  | `heat-2eef5ee06c67` | — |

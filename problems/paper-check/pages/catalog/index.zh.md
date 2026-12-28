@@ -16,7 +16,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [波动方程](wave.zh.md) | 180 | 6 | 0 |
-| [热方程](heat.zh.md) | 53 | 6 | [4](heat.zh.md#pending) |
+| [热方程](heat.zh.md) | 53 | 6 | [3](heat.zh.md#pending) |
 | [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [2](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [3](maxwell.zh.md#pending) |
 | [扩散方程](diffusion.zh.md) | 192 | 8 | [2](diffusion.zh.md#pending) |

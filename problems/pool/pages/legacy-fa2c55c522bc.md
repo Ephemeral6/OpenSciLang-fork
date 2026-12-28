@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:01 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 09:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/heat-a4fd9e5fb755/no-boundary-budget.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 无源、零初值的分数阶�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-fa2c55c522bc/original.json), 13 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: at t=0.6 the interval heat content Q≈0.2013888109441](20261228-062836-gavinnull-9921.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:28 |
 
 ## Participate
 
