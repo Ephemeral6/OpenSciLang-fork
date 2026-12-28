@@ -1,0 +1,14 @@
+tau_max - (smax-smin)/2 = 0
+(smax-center)^2 - R^2 = 0
+tmax^2 - R^2 = 0
+Eq5 direct sqrt(80^2+3*60^2) = 131.148770 MPa (paper prints 131.14)
+sigma_min = -40.0 MPa; von Mises from principals = 105.830052 MPa
+sqrt(11200) = 105.830052
+FEA 139.66 vs direct: rel diff 6.09%; vs principal: 24.22%
+(s^2+3t^2) - J = t*(2*s - t) ; numeric: 6000.0
+45deg rotated: sx=sy= 20.0  txy= 60.0  J= 11200.0
+3-4-5 rotation: 256/5 144/5 192/5  J= 6400
+Table 1 torque [N*m] = 59.385816000000005 (Table 1 prints 59,385.82 N*mm)
+Energies T4 14 m/s 6deg-15deg = 4.062 MPa
+control pure shear: 103.92304845413264 103.92304845413264
+control uniaxial 80: Eq5 with (smax,tau_max) = 105.83005244258362  true = 80.0
