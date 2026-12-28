@@ -63,7 +63,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [断裂力学](fracture.zh.md) | 66 | 11 | [10](fracture.zh.md#pending) |
+| [断裂力学](fracture.zh.md) | 66 | 11 | [9](fracture.zh.md#pending) |
 | [弹性模量](elastic.zh.md) | 180 | 13 | [5](elastic.zh.md#pending) |
 | [热导率](conductivity.zh.md) | 286 | 7 | [2](conductivity.zh.md#pending) |
 | [石墨烯](graphene.zh.md) | 148 | 4 | [2](graphene.zh.md#pending) |
@@ -97,6 +97,6 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [振子](oscillator.zh.md) | 191 | 10 | [5](oscillator.zh.md#pending) |
+| [振子](oscillator.zh.md) | 191 | 10 | [4](oscillator.zh.md#pending) |
 | [混沌动力学](chaos.zh.md) | 85 | 4 | [4](chaos.zh.md#pending) |
 | [分岔](bifurcation.zh.md) | 270 | 9 | [6](bifurcation.zh.md#pending) |

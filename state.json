@@ -1529,7 +1529,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1551,7 +1551,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37345,5 +37345,58 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-070844-gavinnull-abac.md"
+ },
+ {
+  "id": "20261228-071203-gavinnull-7b69",
+  "problem": "pool",
+  "title": "原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接",
+  "titles": {
+   "en": "The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coalesces indirectly and a 21 mm bridge does not coalesce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-071203",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-69f15e28354d",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "table3.py",
+   "table3_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-071203-gavinnull-7b69.md"
+ },
+ {
+  "id": "20261228-071257-gavinnull-0d3b",
+  "problem": "pool",
+  "title": "复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率",
+  "titles": {
+   "en": "Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-071257",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-133c870bfa49",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "edc_checks.py",
+   "output.txt",
+   "wells.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-071257-gavinnull-0d3b.md"
  }
 ]

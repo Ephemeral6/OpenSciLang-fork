@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [弦模量反例成立：10% 内逐点相同的曲线在 15% 和 20% 处低 2 与 5 GPa](../../problems/pool/pages/20261228-070844-gavinnull-abac.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核相符：密度未知时，自由–自由圆杆的一阶扭转频率不能唯一确定动态弹性模量](../../problems/pool/pages/20261228-065959-gavinnull-b4d2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核相符：两井小振频率 11.6/8.6 Hz 可由表 1 重现，9 Hz 为另设强迫频率](../../problems/pool/pages/20261228-071257-gavinnull-0d3b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [原文表 3 与正文一致：45° 类岩试件岩桥 14 mm 间接连接，21 mm 未连接](../../problems/pool/pages/20261228-071203-gavinnull-7b69.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 - 2026-12-28 · [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../../problems/wide-binaries/pages/wide-harps-53.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：提交解答；未经他人验证，依据待复查

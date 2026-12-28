@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
-- 2026-12-28 · [The chord-modulus counterexample holds: a curve identical up to 10% prestrain is 2 and 5 GPa lower at 15% and 20%](../../problems/pool/pages/20261228-070844-gavinnull-abac.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Reproduced: when density is unknown, the first torsional frequency of a free-free circular rod cannot uniquely determine the dynamic elastic modulus](../../problems/pool/pages/20261228-065959-gavinnull-b4d2.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](../../problems/pool/pages/20261228-071257-gavinnull-0d3b.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [The paper's Table 3 and text agree: in 45° rock-like specimens, a 14 mm rock bridge coalesces indirectly and a 21 mm bridge does not coalesce](../../problems/pool/pages/20261228-071203-gavinnull-7b69.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 - 2026-12-28 · [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](../../problems/wide-binaries/pages/wide-harps-53.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: proposed answer; not verified by others; evidence needs review

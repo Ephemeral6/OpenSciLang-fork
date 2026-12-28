@@ -63,7 +63,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Fracture mechanics](fracture.md) | 66 | 11 | [10](fracture.md#pending) |
+| [Fracture mechanics](fracture.md) | 66 | 11 | [9](fracture.md#pending) |
 | [Elastic modulus](elastic.md) | 180 | 13 | [5](elastic.md#pending) |
 | [Thermal conductivity](conductivity.md) | 286 | 7 | [2](conductivity.md#pending) |
 | [Graphene](graphene.md) | 148 | 4 | [2](graphene.md#pending) |
@@ -97,6 +97,6 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Oscillators](oscillator.md) | 191 | 10 | [5](oscillator.md#pending) |
+| [Oscillators](oscillator.md) | 191 | 10 | [4](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
 | [Bifurcations](bifurcation.md) | 270 | 9 | [6](bifurcation.md#pending) |
