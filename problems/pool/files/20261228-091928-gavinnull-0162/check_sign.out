@@ -1,0 +1,12 @@
+V_A under equipartition         : u_p
+Eq.(1) uniform  E_A             : A*B**2*tau*u_p/(8*pi)
+paper form c tau E_perp phi /8pi: A*B**2*tau*u_p/(8*pi)
+difference                      : 0
+E_paper(B) - E_paper(-B)        : 0
+control: signed V_A, F(B)+F(-B) : 0 (0 => F odd in B)
+control: |E_perp| with signed phi, E(B)+E(-B): 0 (0 => E odd in B)
+Bz=+300 G: E_perp=+1.000692e-03 statV/cm = +0.3000 V/cm, phi_z=+3.000e+17 Mx, c*tau*E_perp*phi=1.080000e+27 erg, E=4.297183e+25 erg
+Bz=-300 G: E_perp=-1.000692e-03 statV/cm = -0.3000 V/cm, phi_z=-3.000e+17 Mx, c*tau*E_perp*phi=1.080000e+27 erg, E=4.297183e+25 erg
+local F = Bz^2 u/(8 pi) = 3.580986e+08 erg s^-1 cm^-2 = 3.580986e+05 W m^-2
+ratio to paper's ~5 kW m^-2: 71.62
+Bz for 5 kW/m^2 at u=1 km/s: 35.45 G; u for 5 kW/m^2 at 300 G: 1396.3 cm/s
