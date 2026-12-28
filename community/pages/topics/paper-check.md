@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (526) · Full agreement 94 · Partial checks in agreement 141 · Unchecked 270 · Disputed or needing review 21.
+Research results (526) · Full agreement 94 · Partial checks in agreement 142 · Unchecked 269 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
@@ -128,7 +128,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
+- [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selecting by ID changes 101 members](../../../problems/pool/pages/20261228-114157-gavinnull-5e42.md) · Verification: partial check, checked items agree; not verified by others
 - [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../../../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others
 - [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 - [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others
-- [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](../../../problems/pool/pages/20261228-094359-gavinnull-da67.md) · Verification: partial check, checked items agree; not verified by others

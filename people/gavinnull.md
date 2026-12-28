@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 230 records
+- [Paper checks](../problems/paper-check/README.md) · 231 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
@@ -25,9 +25,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · not verified by others
+- 2026-12-28 · [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selecting by ID changes 101 members](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · not verified by others
 - 2026-12-28 · [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion prov…](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) | verification (partial check, checked items agree) | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact comp…](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) |
 | [UknownPerson](uknownperson.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Verification holds: the fluctuation columns of the C and F summary-table rows disagree wi…](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) |
 
-## How I helped others (462)
+## How I helped others (463)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [UknownPerson](uknownperson.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 | [dainuofei](dainuofei.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | citation | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) |
+| [UknownPerson](uknownperson.md) | [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selec…](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) | verification (partial check, checked items agree) | [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for m…](../problems/pool/pages/legacy-1e8edd650e40.md) |
 | [Ephemeral6](ephemeral6.md) | [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) | follow-up | [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and …](../problems/wide-binaries/pages/wide-a0-scale.md) |
-| [UknownPerson](uknownperson.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -563,5 +563,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../problems/pool/pages/20261228-094731-gavinnull-b494.md) (Verification: results agree; not verified by others)
 - [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../problems/pool/pages/20261228-113539-gavinnull-934f.md) (Verification: results agree; not verified by others)
 - [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) (not verified by others)
+- [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selecting by ID changes 101 members](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) (Verification: partial check, checked items agree; not verified by others)
 - [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) (not verified by others)
 - [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) (Verification: partial check, checked items agree; not verified by others)
