@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:34 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:34 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/voltage-model/local-law.json).
 
@@ -57,6 +57,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Failure of two kinds of physical premise in the voltage model](legacy-bf91c0143051.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7ede1a428765/original.json)
   - [Checking German and English page numbers for Ohm's original formula](legacy-d1500b2a7e39.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The single-segment relation is indeed on page 416 of the English translation, and the error bounds 32,895.25 V and 300% reproduce; the link to the original text actually points to page 478](20261228-051937-gavinnull-7a7b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 
 ## Participate
 
