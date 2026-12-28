@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:20 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:20 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/newton-source/latin-editions.json).
 
@@ -57,6 +57,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](legacy-a4896355ffe0.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fe8e5f3f3f5b/original.json)
   - [A Rattle formulation of Newton's Corollary I](legacy-fe8e5f3f3f5b.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Corollary I in three Latin editions and Motte's translation reads as the original record says](20261228-052032-gavinnull-2d35.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
 
 ## Participate
 

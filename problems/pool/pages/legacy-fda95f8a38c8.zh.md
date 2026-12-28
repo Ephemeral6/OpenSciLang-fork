@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:28 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:28 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/voltage-model/local-drop.json)。
 
@@ -57,6 +57,12 @@
   - [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fda95f8a38c8/original.json)
   - [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：欧姆德文版第 35–36、148 页的单段关系与 300% 取整误差界](20261228-051850-gavinnull-53e7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
 
 ## 参与
 

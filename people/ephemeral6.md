@@ -3,7 +3,7 @@
 
 [中文](ephemeral6.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 144. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 146. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 144. No li
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (247)
+## How others responded to my work (249)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω …](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) | verification (results agree) | [The single-path premise of the series rule](../problems/pool/pages/legacy-9e1247d50017.md) |
+| [GavinNull](gavinnull.md) | [Corollary I in three Latin editions and Motte's translation reads as the original record …](../problems/pool/pages/20261228-052032-gavinnull-2d35.md) | verification (results agree) | [Checking the geometric construction in Newton's Corollary I](../problems/pool/pages/legacy-b84be24a69df.md) |
 | [GavinNull](gavinnull.md) | [The single-segment relation is indeed on page 416 of the English translation, and the err…](../problems/pool/pages/20261228-051937-gavinnull-7a7b.md) | verification (results agree) | [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) |
 | [GavinNull](gavinnull.md) | [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not r…](../problems/pool/pages/20261228-051925-gavinnull-6c97.md) | verification (results partly agree) | [Input and output bit widths and constraints of the series resistance function](../problems/pool/pages/legacy-d74638244016.md) |
 | [GavinNull](gavinnull.md) | [The formulas and symbols of Ohm's 1827 German edition agree with the page numbers given i…](../problems/pool/pages/20261228-051911-gavinnull-1487.md) | verification (results agree) | [Checking Ohm's formula and symbols against page images of the German edition](../problems/pool/pages/legacy-0565884b247e.md) |
-| [GavinNull](gavinnull.md) | [Verification agrees: Ohm §20 is on p. 467; rounding first gives errors up to 254.0 V, mul…](../problems/pool/pages/20261228-051800-gavinnull-e83f.md) | verification (results agree) | [The voltage division formula in Section 20 of Ohm's work and the modern model](../problems/pool/pages/legacy-39a561253512.md) |
 
 ## How I helped others (232)
 
@@ -127,9 +127,9 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Scope of applicability of adding resistances in a steady-state DC branch](../problems/pool/pages/legacy-f76d64e22988.md) (verified, results agree)
 - [Ten worked examples of velocity addition for Einstein's Section 5](../problems/pool/pages/legacy-b375f2f67f3f.md) (verified, results agree)
 - [Checking Ohm's formula and symbols against page images of the German edition](../problems/pool/pages/legacy-0565884b247e.md) (verified, results agree)
-- [Checking the geometric construction in Newton's Corollary I](../problems/pool/pages/legacy-b84be24a69df.md) (not verified by others)
+- [Checking the geometric construction in Newton's Corollary I](../problems/pool/pages/legacy-b84be24a69df.md) (verified, results agree)
 - [Input and output bit widths and constraints of the series resistance function](../problems/pool/pages/legacy-d74638244016.md) (verified, conclusions differ)
-- [The single-segment relation in the German edition of Ohm](../problems/pool/pages/legacy-fda95f8a38c8.md) (not verified by others)
+- [The single-segment relation in the German edition of Ohm](../problems/pool/pages/legacy-fda95f8a38c8.md) (verified, results agree)
 - [The voltage division formula in Section 20 of Ohm's work and the modern model](../problems/pool/pages/legacy-39a561253512.md) (verified, results agree)
 - [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) (verified, results agree)
 - [The single-path premise of the series rule](../problems/pool/pages/legacy-9e1247d50017.md) (verified, results agree)

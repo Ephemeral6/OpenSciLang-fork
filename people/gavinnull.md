@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 32 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 34 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 12 records
@@ -24,10 +24,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Recent work
 
 - 2026-12-28 · [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Corollary I in three Latin editions and Motte's translation reads as the original record says](../problems/pool/pages/20261228-052032-gavinnull-2d35.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [The single-segment relation is indeed on page 416 of the English translation, and the error bounds 32,895.25 V and 300% reproduce; the link to the original text actually points to page 478](../problems/pool/pages/20261228-051937-gavinnull-7a7b.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not run](../problems/pool/pages/20261228-051925-gavinnull-6c97.md) · Verification: results partly agree; not verified by others
 - 2026-12-28 · [The formulas and symbols of Ohm's 1827 German edition agree with the page numbers given in the original record](../problems/pool/pages/20261228-051911-gavinnull-1487.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Verification agrees: Ohm §20 is on p. 467; rounding first gives errors up to 254.0 V, multiplying first below 1 V](../problems/pool/pages/20261228-051800-gavinnull-e83f.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (371)
+## How I helped others (373)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω …](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) | verification (results agree) | [The single-path premise of the series rule](../problems/pool/pages/legacy-9e1247d50017.md) |
+| [Ephemeral6](ephemeral6.md) | [Corollary I in three Latin editions and Motte's translation reads as the original record …](../problems/pool/pages/20261228-052032-gavinnull-2d35.md) | verification (results agree) | [Checking the geometric construction in Newton's Corollary I](../problems/pool/pages/legacy-b84be24a69df.md) |
 | [Ephemeral6](ephemeral6.md) | [The single-segment relation is indeed on page 416 of the English translation, and the err…](../problems/pool/pages/20261228-051937-gavinnull-7a7b.md) | verification (results agree) | [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) |
 | [Ephemeral6](ephemeral6.md) | [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not r…](../problems/pool/pages/20261228-051925-gavinnull-6c97.md) | verification (results partly agree) | [Input and output bit widths and constraints of the series resistance function](../problems/pool/pages/legacy-d74638244016.md) |
 | [Ephemeral6](ephemeral6.md) | [The formulas and symbols of Ohm's 1827 German edition agree with the page numbers given i…](../problems/pool/pages/20261228-051911-gavinnull-1487.md) | verification (results agree) | [Checking Ohm's formula and symbols against page images of the German edition](../problems/pool/pages/legacy-0565884b247e.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification agrees: Ohm §20 is on p. 467; rounding first gives errors up to 254.0 V, mul…](../problems/pool/pages/20261228-051800-gavinnull-e83f.md) | verification (results agree) | [The voltage division formula in Section 20 of Ohm's work and the modern model](../problems/pool/pages/legacy-39a561253512.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -425,7 +425,9 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verified, results agree: the four caller-side misuse inputs for the voltage kernel and the no-vacuous-contract finding reproduce at the reference-model level](../problems/pool/pages/20261228-051400-gavinnull-492f.md) (Verification: results agree; not verified by others)
 - [Recheck agrees: the ten §5 velocity-composition examples and the transcription and translation problems they cite all reproduce; the quoted subscripts of the original's angle definition differ slightly](../problems/pool/pages/20261228-051527-gavinnull-db09.md) (Verification: results agree; not verified by others)
 - [Verification agrees: Ohm §20 is on p. 467; rounding first gives errors up to 254.0 V, multiplying first below 1 V](../problems/pool/pages/20261228-051800-gavinnull-e83f.md) (Verification: results agree; not verified by others)
+- [Recheck agrees: the single-segment relation on pp. 35–36 and 148 of Ohm's German edition and the 300% rounding error bound](../problems/pool/pages/20261228-051850-gavinnull-53e7.md) (Verification: results agree; not verified by others)
 - [The formulas and symbols of Ohm's 1827 German edition agree with the page numbers given in the original record](../problems/pool/pages/20261228-051911-gavinnull-1487.md) (Verification: results agree; not verified by others)
 - [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not run](../problems/pool/pages/20261228-051925-gavinnull-6c97.md) (Verification: results partly agree; not verified by others)
 - [The single-segment relation is indeed on page 416 of the English translation, and the error bounds 32,895.25 V and 300% reproduce; the link to the original text actually points to page 478](../problems/pool/pages/20261228-051937-gavinnull-7a7b.md) (Verification: results agree; not verified by others)
+- [Corollary I in three Latin editions and Motte's translation reads as the original record says](../problems/pool/pages/20261228-052032-gavinnull-2d35.md) (Verification: results agree; not verified by others)
 - [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) (Verification: results agree; not verified by others)
