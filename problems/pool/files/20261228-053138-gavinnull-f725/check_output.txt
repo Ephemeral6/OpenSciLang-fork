@@ -1,0 +1,35 @@
+## tei_checks.py dl/ohm_tg.xml
+sha256 8e7b5eb9a235644328fa70ebda91b3117eaa1873c018a73d66baafa85c0667d4
+md5 638b564e3e04559a33eae56027b148c2
+pb_tags 263
+facs-minus-n histogram {10: 245}
+pb n=35 -> ['<pb facs="#f0045" n="35"/>']
+pb n=36 -> ['<pb facs="#f0046" n="36"/>']
+pb n=177 -> ['<pb facs="#f0187" n="177"/>']
+pb n=178 -> ['<pb facs="#f0188" n="178"/>']
+formula elements 375 empty 375
+
+## pages.py dl/ohm_tg.xml grep (page label | context)
+35 | stellt also S diese Gröſse des Stromes vor, so hat man oder wenn man für IH′ seinen Werth set
+35 | und ändert dieser Beschränkung gemäſs den Sinn des Ausdruckes »reduzirte Länge« von hier an ab, so verwandelt sich die erste der beiden vorstehenden Gleichun- gen in diese
+36 | gemein gültige Regel ausgesprochen wird: Die Gröſse des Stromes in irgend einem homogenen Theile der Kette wird durch den Quotienten bestimmt, den man aus dem Unterschiede der
+44 | sselben Theils multipli- zirt. Stellt also (λ) die reduzirte Länge irgend eines homogenen Theiles der Kette und ( l ) seine wirkliche Länge vor, so ist die Gröſse des Gefäl- le
+45 | ich dieselben bleiben, so fällt in die Augen, daſs die Gefälle in den einzelnen homogenen Theilen einer Kette sich zu einander verhalten, wie die Produkte aus dem Leitungsvermö
+48 | Kette hergebende Ausdruck wird null, wenn L unendlich groſs ist, während A und endliche Werthe behalten. Wenn mithin L einen unendlich gr
+48 | nendlich groſs ist, während A und endliche Werthe behalten. Wenn mithin L einen unendlich groſsen Werth annimmt, wäh- rend A endlich bleibt, so ist das Gefälle der die Elekt
+70 | die Regel aufgefunden worden ist, daſs die Gröſse des Stro- mes in irgend einem homogenen Theile der gal- vanischen Kette durch den Quotienten aus dem Unterschiede der an den E
+72 | Verbindung, daſs nämlich durch die Gröſse des Stromes und die Natur eines jeden homogenen Theiles der Kette das Gefälle der ihm entsprechenden, die Elektri- zitätsvertheilung d
+78 |  der Na- tur dieser zersetzenden Kraft der Kette, welche an allen Stellen eines homogenen Theiles von gleicher Stärke ist, geht nun sogleich hervor, daſs wenn sie fähig ist, de
+147 | hen Theil derselben, der selbst wieder eine Zu- sammensetzung aus verschiedenen homogenen Theilen ist, so verstehen wir unter seiner redu- zirten Länge die Summe der reduzirten
+154 | Leitungsvermögen null ist, so erhält die reduzirte Länge der ganzen Kette einen unendlich groſsen Werth. Macht man es sich nun zum Gesetze, die Abscissen nie in den nichtlei
+155 |  besondere Berücksichtigung verdient. Zu diesem Zwecke fassen wir einen von den homogenen Theilen der Kette ausschlieſslich ins Auge, und denken uns der Einfachheit halber den
+160 | rn alles nur von ihrer räumlichen Gröſse. Nehmen die angehäng- ten Massen einen unendlich groſsen Raum ein, welcher Fall eintritt, wenn die Kette irgendwo eine vollkommene A
+177 | r für jede Stelle desselben im Allgemeinen durch folgende Gleichung ausgedrückt wo S die Gröſse des Stromes und u die elektro- skopische Kraft an der Stelle der Kette,
+178 | regungsstellen befindliche Stelle gül- tig sind, dann erhalten wir ganz einfach wo L die ganze reduzirte Länge der Kette und A die Summe aller ihrer Spannungen bezeichn
+179 | er Strom gänz- lich auf, denn in diesem Falle nimmt die reduzirte Länge L einen unendlich groſsen Werth an. II. Die Gröſse des Stromes in einer galvani- schen Kette bleibt u
+
+## sha256 of Wikisource action=raw pages (djvu index = printed page + 12)
+ff50a81459d30099b664d01d451691d43c69a1205aaa161624faa7de8ae78d3c  en_427.txt
+fac1c6fbd5a9e448d63b63ca3e21db3a5666dbf521a44f5e123e0cb23c50bdf2  en_428.txt
+7517b2044cbeaa3cc98b530d41f3699475aec37de22c0adaa84875fb86531710  en_489.txt
+f92c3720cf9dc1ef95fdda6b6fdbbbae21d04c821b4bd5098a8a5b9b50b3fba7  en_490.txt
