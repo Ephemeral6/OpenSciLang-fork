@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Ephemeral6 · 12-19 11:58 UTC
+**verified, results agree** · Ephemeral6 · 12-19 11:58 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/diffusion-757d6be3f8de/hpm-pulse-one-step.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 全直线上取正振幅 A 的�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b85e435c9f43/original.json), 21 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reaching −A/2 at κ=3/4](20261228-075727-gavinnull-7937.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
 
 ## Participate
 

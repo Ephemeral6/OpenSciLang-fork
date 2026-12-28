@@ -2189,7 +2189,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38094,6 +38094,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-075646-gavinnull-872c.md"
+ },
+ {
+  "id": "20261228-075727-gavinnull-7937",
+  "problem": "pool",
+  "title": "复核一致：高斯脉冲经 HPM 一步后恰在 κ>1/2 时变负，κ=3/4 时为 −A/2",
+  "titles": {
+   "en": "Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ>1/2, reaching −A/2 at κ=3/4"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-075727",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-b85e435c9f43",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_hpm_pulse.out.txt",
+   "check_hpm_pulse.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-075727-gavinnull-7937.md"
  },
  {
   "id": "20261228-075750-gavinnull-411c",
