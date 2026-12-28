@@ -1,0 +1,20 @@
+smooth split R=28.0 w=4.0
+own optimum   a=0.9712738606 h=0.7929301589 e*=-8.6110704594 grad=[-8.8817842e-11  0.0000000e+00]
+at lj-hcp-waves a,h: e=-8.6110704594  (record value -8.611070459371386)
+1500 random wave vectors: min 5.827901 at p=[0.00982506 0.68784787 3.9362677 ]
+1500 near-origin wave vectors: min 5.469159; overall best 5.469159 at p=[-1.50376489e-04  1.28444305e-03  2.82561863e-07]
+|p|=1e-01: ratio along x 5.503122  y 5.477178  z 8.528169
+|p|=3e-02: ratio along x 5.472221  y 5.469880  z 8.528153
+|p|=1e-02: ratio along x 5.469497  y 5.469237  z 8.528152
+|p|=3e-03: ratio along x 5.469187  y 5.469164  z 8.528152
+|p|=1e-03: ratio along x 5.469159  y 5.469159  z 8.528152
+|p|=3e-04: ratio along x 5.469151  y 5.469169  z 8.528152
+polar scan |p|=1e-3 (deg: ratio): 0:8.52815 5:8.16856 10:7.82803 15:7.51274 20:7.22303 25:6.95878 30:6.71951 35:6.50449 40:6.31282 45:6.14346 50:5.99538 55:5.86753 60:5.75892 65:5.66864 70:5.59591 75:5.54005 80:5.50054 85:5.47698 90:5.46916
+Nelder-Mead refine from best: 5.469159 at p=[-1.55375075e-04  1.14431479e-03  3.07633280e-07] |p|=1.15e-03
+eigvec at p=1e-3 e_x (U_A, U_B normalised by |U_A|): [-0.+0.0006j  1.+0.j      0.+0.j     -0.-0.0006j  1.+0.j      0.+0.j    ]
+zero class (sym strain + sublattice shift) generalised eigenvalues: [ 6.3118  6.3118 17.0755 17.0755 25.324  25.324  29.1796 41.7077 54.7729]
+control mode 0: Bloch ratio 7.955678; supercell (E-E0)/G at t=0.001: 7.955685
+control mode 0: Bloch ratio 7.955678; supercell (E-E0)/G at t=0.0001: 7.955685
+control mode 3: Bloch ratio 22.212689; supercell (E-E0)/G at t=0.001: 22.212805
+control mode 3: Bloch ratio 22.212689; supercell (E-E0)/G at t=0.0001: 22.212700
+time 940s

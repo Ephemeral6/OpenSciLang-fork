@@ -1,0 +1,5 @@
+p = b3 - 0.0003 e_z: min Q/G 8.528152; p = -0.0003 e_z: 8.528152; Rayleigh U_A=e_x, U_B=-e_x at b3 - 0.0003 e_z: 8.538980
+   same mode as U_A=U_B=e_x at -0.0003 e_z: 8.538980
+p = b3 - 0.001 e_z: min Q/G 8.528152; p = -0.001 e_z: 8.528152; Rayleigh U_A=e_x, U_B=-e_x at b3 - 0.001 e_z: 8.538957
+   same mode as U_A=U_B=e_x at -0.001 e_z: 8.538957
+r_c=28 sharp + continuum tail at lj-hcp-waves a,h: box +-30: e = -8.6110634888 (139134 bonds from one site); complete: e = -8.6110706207 (142018 bonds); difference -7.132e-06; bonds missing 2884
