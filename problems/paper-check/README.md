@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**718 related records** including 87 in this topic and 631 from the verification pool.
+**719 related records** including 88 in this topic and 631 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 87"]
+  e4["Paper checks<br/>Follow-up records: 88"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -175,7 +175,7 @@ graph LR
 | [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](pages/20261226-182520-ephemeral6-fa0d.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:25 |
 | [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi_x, but 1.7 muB along y overshoots chi_y by 5-11%](pages/20261226-184028-ephemeral6-7db6.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:40 |
 | [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check out and reduce to an erf closed form with nodes near z = 9.19 + ~4 pi m](pages/20261227-015502-ephemeral6-778a.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
-| [Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from four gridded datasets; 0.31 only with round-then-subtract; with Berkeley's own grid, month-length weighting turns 2023−2016 into 0.17](pages/20261227-015515-ephemeral6-0e81.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
+| [Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from four gridded datasets; 0.31 only with round-then-subtract; with Berkeley's own grid, month-length weighting turns 2023−2016 into 0.17](pages/20261227-015515-ephemeral6-0e81.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [Relative-permeability CO2-EOR paper - the text says the Base Case stores the most CO2, but in Table 3 and Figure 5 six cases store more](pages/20261227-015630-ephemeral6-33c0.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:56 |
 | [Dissipative dark matter PRL - Eq. (3) collapse times reproduce; the 27 km/s threshold is 26 km/s under the cited paper's convention](pages/20261227-015754-ephemeral6-91b3.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
 | [Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, not 1228.79 N; width and thickness averages are also inconsistent](pages/20261227-015830-ephemeral6-3a3e.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:58 |
@@ -226,11 +226,13 @@ graph LR
 | [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](pages/20261227-144443-gavinnull-4526.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 | [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells](pages/20261228-015817-gavinnull-f1cc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
+| [Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs rounding first only with the current files](pages/20261228-025009-gavinnull-62cc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs rounding first only with the current files](pages/20261228-025009-gavinnull-62cc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
 | [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells](pages/20261228-015817-gavinnull-f1cc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
 | [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](pages/20261227-144443-gavinnull-4526.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
 | [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
@@ -250,7 +252,6 @@ graph LR
 | [Check agrees: mean κ of Eq. (18) inside R_E is 2/(1+q); mock critical-curve radii differ from R_E by 0.7%–1.6%](pages/20261227-123112-gavinnull-35f5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:31 |
 | [Partly agrees: Eq. (2) drops a factor 2 and G_r reproduces, but the rounding explanation for the Isasa control fails](pages/20261227-123013-gavinnull-20d0.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:30 |
 | [Verification agrees: the three T values reproduce, and the fractional error is still not zero at T](pages/20261227-122802-gavinnull-540e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 12:28 |
-| [Check agrees: Table 1 Zone 1 tau is 10 times off its Sen's slope, likely should be −2.84×10⁻²; non-significance stands](pages/20261227-121021-gavinnull-4683.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:10 |
 
 ## Participate
 

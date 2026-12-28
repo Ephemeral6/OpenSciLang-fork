@@ -24248,7 +24248,7 @@
   "uses": [],
   "about": "20261226-151710-gavinnull-02e1",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "big.py",
@@ -26313,7 +26313,7 @@
   "uses": [],
   "about": "20261226-140047-gavinnull-5ff9",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "berkeley_side.py",
@@ -34396,6 +34396,40 @@
   "path": "problems/ice/entries/20261228-022152-gavinnull-a375.md"
  },
  {
+  "id": "20261228-023421-gavinnull-c497",
+  "problem": "wide-binaries",
+  "title": "复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致",
+  "titles": {
+   "en": "Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-023421",
+  "up": "20261226-124422-gavinnull-6d11",
+  "uses": [],
+  "about": "20261226-180329-ephemeral6-e267",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_exact.py",
+   "check_exact.txt",
+   "criteria.txt",
+   "direct3.py",
+   "direct3.txt",
+   "eps_nu.csv",
+   "eps_nu.py",
+   "mc_a132.txt",
+   "mc_thermal.txt",
+   "mc_uniform.txt",
+   "u_mc2.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261228-023421-gavinnull-c497.md"
+ },
+ {
   "id": "20261228-023739-gavinnull-1eab",
   "problem": "turbulence-limit",
   "title": "复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了",
@@ -34420,5 +34454,36 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
+ },
+ {
+  "id": "20261228-025009-gavinnull-62cc",
+  "problem": "paper-check",
+  "title": "复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入",
+  "titles": {
+   "en": "Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs rounding first only with the current files"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-025009",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261227-015515-ephemeral6-0e81",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cmp.py",
+   "cmp_output.txt",
+   "coverage.py",
+   "coverage_output.txt",
+   "criteria.md",
+   "gmst_output.txt",
+   "gmst_v5fae36.py",
+   "inputs_sha256.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-025009-gavinnull-62cc.md"
  }
 ]

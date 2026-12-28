@@ -52,14 +52,14 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass …<br/>Follow-up records: 11"]
+  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass …<br/>Follow-up records: 12"]
   e1["Independent recount confirms wide-shift-audit: 2.287% shifted-control…<br/>Follow-up records: 2"]
-  e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distri…<br/>Follow-up records: 8"]
+  e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distri…<br/>Follow-up records: 9"]
   e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 6"]
   e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 4"]
   e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 2"]
   e6["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 0"]
-  e7["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 44"]
+  e7["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 45"]
   e8["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 13"]
   e9["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 0"]
   e10["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
@@ -123,6 +123,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](pages/20261228-023421-gavinnull-c497.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:34 |
 | [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin verdicts and the mixture lower bound](pages/20261228-014136-gavinnull-0eaa.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 01:41 |
 | [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](pages/20261227-155114-gavinnull-9533.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:51 |
 | [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](pages/20261227-153539-gavinnull-558e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:35 |
@@ -142,7 +143,6 @@ The following results are cited by other records but have not been verified by o
 | [The projection-only comparison in wide-high-acc reproduces independently: P(u＞1.2)=0.80892%, same bands and verdicts, and the same eta infimum](pages/20261227-021447-ephemeral6-78cc.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:14 |
 | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](pages/20261227-015556-ephemeral6-a3a9.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
 | [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](pages/wide-rv-epochs.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
-| [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](pages/wide-rv-bounds.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:39 |
 
 ## Participate
 
