@@ -1,0 +1,23 @@
+1) m_DM = 3 GeV, g* = g*S = 10.75
+   alpha = 1/137.035999084  kappa_II = 1.0127680631e-12
+   alpha = 1/137            kappa_II = 1.01263502828e-12
+2) grid scan, g*, g*S in [10.75, 120], m_DM = 3 GeV, alpha = CODATA
+   min kappa_II = 1.0127680631e-12 at (g*, g*S) = (10.75, 10.75)
+   exponents: kappa ~ g*^(1/8) g*S^(1/4) (both > 0, so min at the corner)
+3) illustrative SM values near T = 3 GeV (not from the paper)
+   g* = g*S = 61.75  kappa_II = 1.95084e-12
+   g* = g*S = 75.75  kappa_II = 2.1062e-12
+4) positive example: m = 9 GeV, g* = g*S = 81, alpha = 1/137
+   kappa_II^2 = 1.399054275e-23
+5) factor F = (sqrt(g*) g*S)^(1/2) needed to reproduce a target kappa_II
+   target 1e-13: F = 0.057881  (equal g would be 0.02239)
+   target 3e-13: F = 0.520929  (equal g would be 0.4192)
+   F at g* = g*S = 10.75: 5.93685
+6) negative control: g* = g*S = 1 (below domain) gives kappa_II = 4.15654e-13 < 1e-12
+7) further scan points, m_DM = 3 GeV, alpha = CODATA
+   g = 86.25  kappa_II = 2.211e-12  /1e-13 = 22.11  /3e-13 = 7.37
+   g = 106.75 kappa_II = 2.395e-12  /1e-13 = 23.95  /3e-13 = 7.98
+   m_DM = 100 GeV, g = 86.25: kappa_II = 1.277e-11
+8) alpha 1/137.035999084 -> 1/128: kappa ratio = 0.9664683797
+   eps_th ratio, Eq.(4.3)/Eq.(3.10) = 6/41 = 0.146341; quoted 3.6e-14/3e-13 = 0.12
+9) integer encoding: 42025*9*27*137 = 1399054275; 42025*65535^3 = 11828444416525884375 < 2^64: True
