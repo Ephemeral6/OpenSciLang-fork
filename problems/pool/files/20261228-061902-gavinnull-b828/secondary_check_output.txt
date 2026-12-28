@@ -1,0 +1,19 @@
+integer predicate 4 u^2 B^2 > 9*9810*h*(B+2h)^2 (u mm/s; h,B mm)
+  u=0 h=1000 B=10000 int=False V=0.000000 (V>1: False)
+  u=1000 h=1000 B=10000 int=False V=0.177375 (V>1: False)
+  u=12000 h=1000 B=10000 int=True V=2.128503 (V>1: True)
+  u=3654 h=500 B=10000 int=False V=0.999920 (V>1: False)
+  u=3655 h=500 B=10000 int=True V=1.000193 (V>1: True)
+  u=148 h=1 B=10000 int=False V=0.995977 (V>1: False)
+  u=149 h=1 B=10000 int=True V=1.002706 (V>1: True)
+  bits of 9*9810*M*(3M)^2: 116  bits of 4*65535^2*M^2: 98
+alpha=1.801384801 beta=0.270207720 V=2.128503
+beta/2 - (alpha/2)sqrt(D/g) = -0.152465092
+  w=1: min Re lambda = -0.151532955, ||exp||_2(t=1) = 1.420275
+  w=100: min Re lambda = -0.152464998, ||exp||_2(t=1) = 2.490076
+  w=10000: min Re lambda = -0.152465092, ||exp||_2(t=1) = 2.246126
+  w=1e+06: min Re lambda = -0.152465094, ||exp||_2(t=1) = 1.911920
+  w=1e+08: min Re lambda = -0.152465820, ||exp||_2(t=1) = 2.471128
+H M0 symmetric: True
+energy bound const ||H^1/2 N0 H^-1/2|| = 0.635449; max_w,t ||H^1/2 e^(.) H^-1/2|| / e^(ct) = 0.955723 (<=1 expected)
+h'(0)=0, u^'(0)=1, w=1, t=0.1: |h^'(t)| = 0.097056 (>0, so literal ||h'(t)|| <= K1 e^(a1 t)||h'(0)||=0 fails)
