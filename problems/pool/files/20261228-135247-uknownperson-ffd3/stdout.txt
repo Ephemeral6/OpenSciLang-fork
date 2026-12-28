@@ -1,0 +1,23 @@
+PDF bytes=3787454, SHA-256=046d26e080add3a593904e07f7f1e52b4c6d8214afd747e8f30b86fa0578cf8b
+Obj 249 (Fig. 6) shape=(2254, 2067, 3), raw RGB SHA-256=9b6bb7aad00b83901d019d7d4bb05bb5398778921fe79b87ca9c2caf202604c4
+Obj 243 (Fig. 5) shape=(852, 2067, 3), raw RGB SHA-256=43363d176474dfd5cbbec936d8784786f35b86fffa94b6a376a9cc068a826726
+
+=== 1. Fig. 6 Native-Pixel Verification ===
+6a CV_monthly (control): TRI=+0.5888 (SSE=0.2392, SStot=0.5818, +/-0.01=[+0.4111,+0.7140]) vs printed +0.59
+                        SQ=+0.1837 (SSE=0.4775, SStot=0.5849, +/-0.01=[-0.0992,+0.3951]) vs printed +0.18
+6b WS: TRI=+0.6251 (SSE=0.2315, SStot=0.6173, +/-0.01=[+0.4645,+0.7377]) vs printed +0.10
+                        SQ=+0.4871 (SSE=0.3168, SStot=0.6176, +/-0.01=[+0.2753,+0.6418]) vs printed -5.29
+  6b MODIS implied SSE(-5.29)=3.8845 vs pixel SSE=0.3168 (12.26x); max|dx|=0.2660
+6c AAP: TRI=+0.2423 (SSE=0.2089, SStot=0.2757, +/-0.01=[-0.1784,+0.5156]) vs printed +0.49
+                        SQ=+0.2085 (SSE=0.2161, SStot=0.2731, +/-0.01=[-0.2323,+0.4971]) vs printed -0.02
+  6c +/-0.005 bounds: CMR=[+0.0542,+0.3938], MOD=[+0.0112,+0.3678]; gap=+0.0337 vs printed +0.51
+
+=== 2. Fig. 5b TSP Exact Rational NSE & Circularity ===
+May=1..Apr=12 exact: CMR=43/94=+0.4574 (SSE=27, SStot=846/17) vs +0.52; MOD=-11/6=-1.8333 (SSE=141) vs -1.44
+Jan=1..Dec=12 exact: CMR=-0.6195, MOD=-0.6012 (reversed=True)
+12-rotation span: CMR=[-0.700, +0.457], MOD=[-3.406, -0.509]
+Circular chord NSE: CMR=+0.3008, MOD=-0.9615
+
+=== 3. Eq. (4) AAP Synthetic Crossing Witness ===
+E=[0,2], A=[2,0]: Eq.(4)=1.0000, exact=0.6667, bias=+50.00%
+ALL CHECKS PASSED
