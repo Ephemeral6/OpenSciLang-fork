@@ -1,0 +1,9 @@
+Blind acceptance criteria for legacy-b375f2f67f3f (written after reading only title+summary, before original.json)
+Source: Einstein 1905, Ann. Phys. 17, 891-921, Sec. 5 (Additionstheorem der Geschwindigkeiten), plus 1920 English transl. on Wikisource, de.wikisource transcription.
+Confirm: (1) Sec.5 formula U^2 = [(v^2+w^2+2vw cos a) - (vw sin a / V)^2] / (1+vw cos a/V^2)^2 matches source text and Lorentz-derived composition (my own derivation);
+(2) every numeric case reproduces exactly (rational) or to rel 1e-12; perpendicular v=3/5,w=4/5 (c=1) gives 481/625;
+(3) G-E = abE identity holds symbolically; relative deviation (G-E)/E = ab iff E!=0 i.e. a+b!=0 (and 1+ab!=0);
+(4) order non-commutativity: u(+)v vs v(+)u same magnitude, different direction for noncollinear;
+(5) translation/transcription remarks: quoted passages exist as claimed at locators.
+Refute: any case numerically wrong beyond tolerance, misquoted formula, false identity, transcription claim not found in source.
+Tolerance: exact rationals; floats 1e-12 relative.
