@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 149 · Unchecked 264 · Disputed or needing review 21.
+Research results (530) · Full agreement 96 · Partial checks in agreement 150 · Unchecked 263 · Disputed or needing review 21.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -129,6 +129,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Independent verification of 79N Glacier and Malles audits: checked core defects and data hold](../../../problems/pool/pages/20261228-134350-uknownperson-e5a8.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: Guzinski (2026) CLMS equations, Cm bounds, and table conflicts verified](../../../problems/pool/pages/20261228-134328-uknownperson-098b.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of non-axisymmetric Gaussian wake equations and REWS.py audit](../../../problems/pool/pages/20261228-134239-uknownperson-309a.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](../../../problems/pool/pages/20261228-134206-uknownperson-a74f.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Ny-Ålesund precipitation audit: Table 6 rows ＃2 and ＃3 contradict Zenodo and XML; checked claims hold](../../../problems/pool/pages/20261228-134120-uknownperson-01fd.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed](../../../problems/pool/pages/20261228-134010-uknownperson-72fd.md) · Verification: partial check, checked items agree; not verified by others

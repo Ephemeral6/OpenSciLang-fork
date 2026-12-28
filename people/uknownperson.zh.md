@@ -7,7 +7,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 177 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 16 条
+- [论文复核](../problems/paper-check/README.zh.md) · 178 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 35 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
@@ -21,16 +22,15 @@
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
 
 ## 最近工作
 
+- 2026-12-28 · [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复核79N冰川与Malles审计：已核核心缺陷与数据一致](../problems/pool/pages/20261228-134350-uknownperson-e5a8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](../problems/pool/pages/20261228-134328-uknownperson-098b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](../problems/pool/pages/20261228-134239-uknownperson-309a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](../problems/pool/pages/20261228-134206-uknownperson-a74f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立复核新奥勒松降水记录：表6两行与Zenodo及XML矛盾，已核内容一致](../problems/pool/pages/20261228-134120-uknownperson-01fd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 
-## 我帮到了谁 (166)
+## 我帮到了谁 (170)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) | 验证 (部分核验，已核内容一致) | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) | 引用 | [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核79N冰川与Malles审计：已核核心缺陷与数据一致](../problems/pool/pages/20261228-134350-uknownperson-e5a8.zh.md) | 验证 (部分核验，已核内容一致) | [79N 冰川冰舌融化的海洋环流复核：TEF 式 (8) 符号、图 8 的 Q2.mean 错误与 GETM 密度比不一致](../problems/pool/pages/legacy-9868316b78a2.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](../problems/pool/pages/20261228-134328-uknownperson-098b.zh.md) | 验证 (部分核验，已核内容一致) | [哥白尼全球实际蒸散产品（Guzinski 等，2026）复核：CLMS ETa 方程、Cm 范围与验证表](../problems/pool/pages/legacy-8ba7c56ca43d.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](../problems/pool/pages/20261228-134206-uknownperson-a74f.zh.md) | 验证 (部分核验，已核内容一致) | [独立红噪声算例中的 10.62 万是一次谱统计量的取值](../problems/pool/pages/legacy-192b6a21f413.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md) | 验证 (部分核验，已核内容一致) | [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核新奥勒松降水记录：表6两行与Zenodo及XML矛盾，已核内容一致](../problems/pool/pages/20261228-134120-uknownperson-01fd.zh.md) | 验证 (部分核验，已核内容一致) | [新奥勒松天气系统与降水复核：表 6 的矛盾与 3.1 节的月极值](../problems/pool/pages/legacy-84e89c0f1180.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -445,5 +445,7 @@
 - [独立复核新奥勒松降水记录：表6两行与Zenodo及XML矛盾，已核内容一致](../problems/pool/pages/20261228-134120-uknownperson-01fd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](../problems/pool/pages/20261228-134206-uknownperson-a74f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](../problems/pool/pages/20261228-134239-uknownperson-309a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](../problems/pool/pages/20261228-134328-uknownperson-098b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核79N冰川与Malles审计：已核核心缺陷与数据一致](../problems/pool/pages/20261228-134350-uknownperson-e5a8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (282)
+## 别人如何回应我的工作 (284)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) | 验证 (部分核验，已核内容一致) | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md) | 验证 (部分核验，已核内容一致) | [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](../problems/crystals/pages/20261228-134112-uknownperson-d978.zh.md) | 验证 (部分核验，已核内容一致) | [五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 d058：受力平衡下界 ＞ 0.738863 及 0.7675 见证（已证明）](../problems/crystals/pages/20261228-133943-uknownperson-cb4c.zh.md) | 验证 (部分核验，已核内容一致) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 d058：受力平衡下界 ＞ 0.738863 及 0.7675 见证（已证明）](../problems/crystals/pages/20261228-133943-uknownperson-cb4c.zh.md) | 引用 | [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md) |
 
 ## 我帮到了谁 (473)
 
@@ -248,7 +248,7 @@
 - [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 5.46≤γ＜5.47 均已证明](../problems/crystals/pages/20261226-151726-gavinnull-4efb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md)（部分核验，已核内容一致）；他人的后续研究：[复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md)、[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
 - [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md)（未经他人验证）
-- [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md)（部分核验，已核内容一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
+- [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md)（部分核验，已核内容一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md)
 - [海平面翻倍论文：表 1 末行与文中速率不符，2024 版数据得不出 2.1 mm/年](../problems/paper-check/pages/20261226-154525-gavinnull-9cb4.zh.md)（未经他人验证）
 - [曲面韦尔–费伦泡沫的复 Bloch 扫描：指数 ≤ 12 的超胞都不能二阶省膜（数值）](../problems/kelvin-foam/pages/20261226-154817-gavinnull-a774.zh.md)（未经他人验证）
 - [独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同](../problems/quantum-spin-liquid/pages/20261226-155505-gavinnull-15ea.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -269,7 +269,7 @@
 - [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md)（未经他人验证）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
+- [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md)（部分核验，已核内容一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
 - [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.zh.md)（部分核验，已核内容一致）
 - [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：64 泡韦尔–费伦泡沫最低正本征值六重，对称计数与关键惯性已独立精确重算](../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

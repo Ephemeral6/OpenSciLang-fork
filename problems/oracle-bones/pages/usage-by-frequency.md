@@ -91,6 +91,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with ch…](20261227-022948-gavinnull-305a.md)
 - [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the same-piece term is 0; with one example per group, the bag alone scores 25…](20261227-033022-gavinnull-f90b.md)
 - [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](usage-odds.md)
+- [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](20261228-134439-uknownperson-5c4a.md)
 
 ## Participate
 

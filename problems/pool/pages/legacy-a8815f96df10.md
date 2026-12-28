@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Feynman724 · 12-25 08:34 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 08:34 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/e43519dfc7efb6d1d5af971bddabbf9567201d4f/contributions/turbine-9e33551bd8a5/gaussian-wake-integration-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-a8815f96df10/original.json), 70 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of non-axisymmetric Gaussian wake equations and REWS.py audit](20261228-134239-uknownperson-309a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
 
 ## Participate
 

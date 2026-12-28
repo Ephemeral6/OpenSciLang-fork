@@ -14318,7 +14318,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -18155,7 +18155,7 @@
    "output.txt",
    "recheck.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261226-102148-gavinnull-63e4.md"
  },
  {
@@ -20087,7 +20087,7 @@
    "output.json",
    "period.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261226-133417-gavinnull-443b.md"
  },
  {
@@ -23126,7 +23126,7 @@
    "combo.py",
    "output.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261226-153126-gavinnull-2999.md"
  },
  {
@@ -27035,7 +27035,7 @@
    "criteria.md",
    "output.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/oracle-bones/entries/20261227-020145-ephemeral6-24dc.md"
  },
  {
@@ -28812,7 +28812,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 4,
   "files": [
    "breakage.py",
@@ -42426,6 +42426,32 @@
   "path": "problems/pool/entries/20261228-134206-uknownperson-a74f.md"
  },
  {
+  "id": "20261228-134239-uknownperson-309a",
+  "problem": "pool",
+  "title": "独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计",
+  "titles": {
+   "en": "Independent check of non-axisymmetric Gaussian wake equations and REWS.py audit"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-134239",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-a8815f96df10",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_stdout.txt",
+   "verify_wake_indep.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-134239-uknownperson-309a.md"
+ },
+ {
   "id": "20261228-134328-uknownperson-098b",
   "problem": "pool",
   "title": "独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实",
@@ -42476,5 +42502,35 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-134350-uknownperson-e5a8.md"
+ },
+ {
+  "id": "20261228-134439-uknownperson-5c4a",
+  "problem": "oracle-bones",
+  "title": "独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入",
+  "titles": {
+   "en": "Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-134439",
+  "up": "20261226-153126-gavinnull-2999",
+  "uses": [
+   "20261226-153126-gavinnull-2999",
+   "usage-by-frequency",
+   "20261227-020145-ephemeral6-24dc"
+  ],
+  "about": "20261227-022948-gavinnull-305a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "indep_verify_305a.py",
+   "verify_305a_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261228-134439-uknownperson-5c4a.md"
  }
 ]

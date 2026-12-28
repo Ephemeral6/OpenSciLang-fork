@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [能源科学](pool-energy.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 08:34 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 08:34 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/e43519dfc7efb6d1d5af971bddabbf9567201d4f/contributions/turbine-9e33551bd8a5/gaussian-wake-integration-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-a8815f96df10/original.json)，70 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](20261228-134239-uknownperson-309a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
 
 ## 参与
 
