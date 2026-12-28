@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 195 records
+- [Paper checks](../problems/paper-check/README.md) · 196 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -27,7 +27,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 - 2026-12-28 · [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](../problems/pool/pages/20261228-084356-gavinnull-8f77.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) · Verification: results partly agree; not verified by others
-- 2026-12-28 · [Verification holds: neither review states a quantity with both a layer number and a normalization, and the source of 350 000 is confirmed](../problems/pool/pages/20261228-083719-gavinnull-0025.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a difference of 0.12 percentage points](../problems/pool/pages/20261228-083822-gavinnull-3a52.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,7 +41,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (416)
+## How I helped others (417)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of…](../problems/pool/pages/20261228-084356-gavinnull-8f77.md) | verification (partial check, checked items agree) | [Substituting ordinary frequency for angular frequency would underestimate the classical p…](../problems/pool/pages/legacy-7252d5ca454e.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a…](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) | verification (partial check, checked items agree) | [The coating study labels a resistivity unit as conductivity. Recalculating the Seebeck co…](../problems/pool/pages/legacy-7231c955a716.md) |
 | [Ephemeral6](ephemeral6.md) | [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq…](../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) | verification (results partly agree) | [After unit conversion, 25 of 30 complete thermoelectric rows reproduce the reported power…](../problems/pool/pages/legacy-4d351d70de39.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification holds: neither review states a quantity with both a layer number and a norma…](../problems/pool/pages/20261228-083719-gavinnull-0025.md) | verification (results agree) | [Neither graphene review supplies comparable layer counts and normalization. The cited mob…](../problems/pool/pages/legacy-b42e1175eb23.md) |
+| [Ephemeral6](ephemeral6.md) | [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a diff…](../problems/pool/pages/20261228-083822-gavinnull-3a52.md) | verification (results agree) | [Oppositely poled regions differ in strain by 0.12 percentage points. Measurements at diff…](../problems/pool/pages/legacy-2d8bccab471a.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -516,6 +516,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consistent, ［47］ and ［32］ are not](../problems/pool/pages/20261228-083307-gavinnull-08bd.md) (Verification: results agree; not verified by others)
 - [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](../problems/paper-check/pages/20261228-083343-gavinnull-8926.md) (not verified by others)
 - [Verification holds: neither review states a quantity with both a layer number and a normalization, and the source of 350 000 is confirmed](../problems/pool/pages/20261228-083719-gavinnull-0025.md) (Verification: results agree; not verified by others)
+- [Verification holds: the paper gives −0.06% and +0.06% for the PFM-written regions, a difference of 0.12 percentage points](../problems/pool/pages/20261228-083822-gavinnull-3a52.md) (Verification: results agree; not verified by others)
 - [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](../problems/pool/pages/20261228-084240-gavinnull-1b3b.md) (Verification: results partly agree; not verified by others)
 - [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../problems/pool/pages/20261228-084326-gavinnull-77e1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](../problems/pool/pages/20261228-084356-gavinnull-8f77.md) (Verification: partial check, checked items agree; not verified by others)

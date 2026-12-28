@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [凝聚态物理](pool-matter.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 13:01 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 13:01 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ferro-e425fe618ff7/zero-field-remanent-strain.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-2d8bccab471a/original.json)，14 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](20261228-083822-gavinnull-3a52.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
 
 ## 参与
 
