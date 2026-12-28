@@ -1,0 +1,8 @@
+Eq5 P(SNR=5, 1 MJup) = 0.046127 yr
+2425/1756 = 1.381  2425/150 = 16.17  1756/150 = 11.71
+R_A +5%: dF/F = 0.06337  dlnF/dlnRA = 1.2593
+Mp=1 P=1: eps=0.014973 carrier=0.010587 full=0.010588 eps/sqrt2=0.010588 rel vs carrier=2.1e-5 vs full=7.01e-6
+Mp=1 P=10: eps=0.069499 carrier=0.049121 full=0.049136 eps/sqrt2=0.049144 rel vs carrier=0.000453 vs full=0.000151
+Mp=13 P=10: eps=0.89317 carrier=0.58603 full=0.61597 eps/sqrt2=0.63157 rel vs carrier=0.0777 vs full=0.0253
+Mp=5 P=3: eps=0.15513 carrier=0.10945 full=0.10961 eps/sqrt2=0.10969 rel vs carrier=0.00226 vs full=0.000752
+L(0.012 Rsun,5000 K) = 8.1084e-5 Lsun; a(S=1361.27) = 0.009418 au; P = 0.43832 d; P(0.01 au) = 0.4796 d; R(L=8.87e-5) = 0.012551
