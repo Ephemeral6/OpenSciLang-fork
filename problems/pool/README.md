@@ -60,12 +60,13 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 109 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 108 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](pages/20261228-052318-gavinnull-52bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
 | [The single-segment relation is indeed on page 416 of the English translation, and the error bounds 32,895.25 V and 300% reproduce; the link to the original text actually points to page 478](pages/20261228-051937-gavinnull-7a7b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not run](pages/20261228-051925-gavinnull-6c97.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [The formulas and symbols of Ohm's 1827 German edition agree with the page numbers given in the original record](pages/20261228-051911-gavinnull-1487.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Recheck agrees - f=0.18 reverses Ra order at 280 to 400 m/min, f=0.22 keeps it; Table 4 ratios use 2-decimal amplitudes](pages/20261227-024345-ephemeral6-91fe.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 | [Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce](pages/20261227-024319-ephemeral6-6802.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 | [Independent check agrees - Eq. (3) is empty for negative velocity components, the PINN losses use partial coordinate derivatives only, zero-net SMB minus dh/dt leaves a +mean(-dh/dt) source, '0.58 %' should be 58 %, and Fourier B has varia…](pages/20261227-024147-ephemeral6-49f4.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
-| [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42 Halo 02 numbers match](pages/20261227-024101-ephemeral6-173c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
 
 ## Participate
 

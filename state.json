@@ -327,7 +327,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -35451,5 +35451,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-051937-gavinnull-7a7b.md"
+ },
+ {
+  "id": "20261228-052318-gavinnull-52bb",
+  "problem": "pool",
+  "title": "复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现",
+  "titles": {
+   "en": "Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-052318",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-9e1247d50017",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-052318-gavinnull-52bb.md"
  }
 ]
