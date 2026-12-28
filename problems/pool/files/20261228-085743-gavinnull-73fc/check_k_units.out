@@ -1,0 +1,26 @@
+(2.14) g_rho_rho in large-n limit : 1
+(2.14) g_rho_rho at finite n       : cosh(lambda*rho)**(4/n) -> n=10,lam*rho=0.3: 1.017894530, n=10,lam*rho=1.0: 1.189475356, n=10,lam*rho=2.5: 2.065613480, n=1000,lam*rho=0.3: 1.000177379, n=1000,lam*rho=1.0: 1.001736630, n=1000,lam*rho=2.5: 1.007280649, n=100000,lam*rho=0.3: 1.000001774, n=100000,lam*rho=1.0: 1.000017351, n=100000,lam*rho=2.5: 1.000072545
+(2.14) -g_tt Schwarz, String       : 0 0 (differences from tanh^2, coth^2)
+Schwarz rho>0: H = 2*lambda/sinh(2*lambda*rho); Pi_beta = -lambda; Pi_Phi/(lambda cosh(2 lambda rho)) = -1; constraint (3.13) residual = 0
+   H numeric vs +-2 lambda csch(2 lambda rho): 0.4659031524270802 0.4659031524270802
+String  rho>0 (mirror of rho<0): H = -2*lambda/sinh(2*lambda*rho); Pi_beta = lambda; Pi_Phi/(lambda cosh(2 lambda rho)) = -1; constraint (3.13) residual = 0
+   H numeric vs +-2 lambda csch(2 lambda rho): -0.4659031524270802 0.4659031524270802
+dimension: lambda = n/(2 r0) is [1/length]; Pi_beta = -lambda => k = lambda is [1/length] under (3.10)/(3.16)
+
+(3.38) numeric |Psi_-|^2/|Psi_+|^2 vs exp(-2 pi k)   [k dimensionless]
+  k=0.00  numeric=1.0000000000e+00  exp(-2pi k)=1.0000000000e+00  rel.diff=0.00e+00
+  k=0.10  numeric=5.3348809109e-01  exp(-2pi k)=5.3348809109e-01  rel.diff=1.30e-12
+  k=0.30  numeric=1.5183580198e-01  exp(-2pi k)=1.5183580198e-01  rel.diff=3.33e-12
+  k=0.50  numeric=4.3213918264e-02  exp(-2pi k)=4.3213918264e-02  rel.diff=6.02e-12
+  k=1.00  numeric=1.8674427317e-03  exp(-2pi k)=1.8674427317e-03  rel.diff=2.03e-11
+  k=1.50  numeric=8.0699517594e-05  exp(-2pi k)=8.0699517570e-05  rel.diff=2.94e-10
+  k=0.5, lambda-in-z=  0.01: numeric=4.3213918264e-02 (lambda inside z does not change P)
+  k=0.5, lambda-in-z=  1.00: numeric=4.3213918264e-02 (lambda inside z does not change P)
+  k=0.5, lambda-in-z= 50.00: numeric=4.3213918264e-02 (lambda inside z does not change P)
+  control, opposite boundary condition (J_+ik), k=0.5: 2.314069e+01  vs exp(+pi)=2.314069e+01
+
+Unit dependence of P = exp(-2 pi lambda), lambda = n/(2 r0), same black hole n=100, r0=3 km:
+  lambda = 0.0166667 per m            -> 2 pi k = 0.10472, P = 9.005769e-01
+  lambda = 16.6667 per km           -> 2 pi k = 104.72, P = 3.317326e-46
+  lambda = 0.000166667 per cm           -> 2 pi k = 0.0010472, P = 9.989534e-01
+  lambda = 50 per units of r0  -> 2 pi k = 314.159, P = 3.650603e-137
