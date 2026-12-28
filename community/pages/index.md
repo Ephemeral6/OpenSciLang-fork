@@ -110,7 +110,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-28 · [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while two places in the main text have it; read as in the main text, there is no same-order pair…](../../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [The check holds: 76/439 reproduces fully, and over 13 redraws the balanced drop is 1.8 to 3.1 points, which includes 1.9 points](../../problems/oracle-bones/pages/20261228-020025-gavinnull-b86f.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 - 2026-12-27 · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](../../problems/wide-binaries/pages/wide-all-e-tail.md) · not verified by others
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

@@ -8,7 +8,7 @@
 ## 参与的课题
 
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 25 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
 - [论文复核](../problems/paper-check/README.zh.md) · 118 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 45 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 11 条
@@ -24,10 +24,10 @@
 ## 最近工作
 
 - 2026-12-28 · [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核成立：76/439 全部重现，配平降幅重抽 13 次为 1.8 至 3.1 点，1.9 点在其中](../problems/oracle-bones/pages/20261228-020025-gavinnull-b86f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：原刊表五 6849 确未印“眔”而正文两处有，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (316)
+## 我帮到了谁 (317)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) | 验证 (结果一致) | [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) | 引用 | [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：76/439 全部重现，配平降幅重抽 13 次为 1.8 至 3.1 点，1.9 点在其中](../problems/oracle-bones/pages/20261228-020025-gavinnull-b86f.zh.md) | 验证 (结果一致) | [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：原刊表五 6849 确未印“眔”而正文两处有，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.zh.md) | 验证 (结果一致) | [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.zh.md) | 验证 (结果一致) | [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md) | 验证 (结果一致) | [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -382,4 +382,5 @@
 - [独立重数确认被验证记录：“叀……用”汇总表的全部数字以及逐对、逐字位清单都能重现](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：原刊表五 6849 确未印“眔”而正文两处有，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：76/439 全部重现，配平降幅重抽 13 次为 1.8 至 3.1 点，1.9 点在其中](../problems/oracle-bones/pages/20261228-020025-gavinnull-b86f.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md)（验证：结果一致；未经他人验证）

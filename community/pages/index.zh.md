@@ -110,7 +110,7 @@
 ## 最近的研究记录
 
 - 2026-12-28 · [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：原刊表五 6849 确未印“眔”而正文两处有，按正文读就没有同序只差“眔”的一对](../../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核成立：76/439 全部重现，配平降幅重抽 13 次为 1.8 至 3.1 点，1.9 点在其中](../../problems/oracle-bones/pages/20261228-020025-gavinnull-b86f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
