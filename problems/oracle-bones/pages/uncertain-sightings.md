@@ -43,7 +43,7 @@ This record is written in Chinese. Original title: 没做完：32 处中间有�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The 24 in uncertain-sightings reproduces under the rule of 用 within four units after 叀; the gap to 32 comes from counting sign slots and allowing four intervening units](20261226-150433-ephemeral6-10c9.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
+| [The 24 in uncertain-sightings reproduces under the rule of 用 within four units after 叀; the gap to 32 comes from counting sign slots and allowing four intervening units](20261226-150433-ephemeral6-10c9.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 
 ## Follow-up research
 

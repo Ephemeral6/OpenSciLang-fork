@@ -65,8 +65,8 @@
 
 ## 最近更新
 
+- [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../../../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md) · 验证：结果一致；未经他人验证
+- [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](../../../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](../../../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.zh.md) · 验证：结果一致；未经他人验证
 - [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../../../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) · 验证：部分一致；未经他人验证
 - [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../../../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md) · 验证：结果一致；未经他人验证
-- [复核相符：各种单位规则下 2lep3 都第一，“般”“乘”在前 6，“占曰”删不掉](../../../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.zh.md) · 验证：结果一致；未经他人验证
-- [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

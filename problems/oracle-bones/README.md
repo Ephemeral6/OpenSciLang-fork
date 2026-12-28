@@ -77,7 +77,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 6"]
   e1["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 2"]
-  e2["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 4"]
+  e2["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 5"]
   e3["All numbers reproduce independent question sets differ by at most 3.…<br/>Follow-up records: 7"]
   e4["Independent recount holds - the spiked circle tq26t follows 在/于/往 a…<br/>Follow-up records: 2"]
   e5["Independent check of zhou-bu-rong: all corpus counts reproduce, and Z…<br/>Follow-up records: 3"]
@@ -87,7 +87,7 @@ graph LR
   e9["Breakage as a reliability condition: with one example per group and t…<br/>Follow-up records: 1"]
   e10["Adding a 比 ally-with frame lifts the 沚 control from 75th to 8th tw…<br/>Follow-up records: 2"]
   e11["Which method identifies characters by usage most accurately?<br/>Follow-up records: 9"]
-  e12["Undeciphered oracle bone characters<br/>Follow-up records: 59"]
+  e12["Undeciphered oracle bone characters<br/>Follow-up records: 61"]
   e13["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 2"]
   e14["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
   e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 12"]
@@ -137,7 +137,7 @@ The following results are cited by other records but have not been verified by o
 | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](pages/20261226-103154-gavinnull-4b8e.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:31 |
 | [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](pages/20261226-150418-ephemeral6-306e.md) | Verification: results agree; verified, conclusions differ | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [Counts in aeb7 reproduce; 7b9lf and 光 share an inscription only on H7008 and H20227, and being attacked does not contradict being on the Shang side](pages/20261226-150429-ephemeral6-5f94.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
-| [The 叀…用 slot also holds dates, ancestors, prayers, music and jade, so position alone cannot make 7b9lf an animal; the count 112 was not reproduced](pages/20261226-150431-ephemeral6-c545.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
+| [The 叀…用 slot also holds dates, ancestors, prayers, music and jade, so position alone cannot make 7b9lf an animal; the count 112 was not reproduced](pages/20261226-150431-ephemeral6-c545.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [\"Man with open hands\" (2lep3) mostly sits where officials' names sit (ordered by the king, \"assisting the king's affairs\", bringing tribute): 32 of 66 pieces, first among 334 characters; its 3 HD uses follow 于/自](pages/20261227-015712-ephemeral6-e772.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
 | [Re-check of 7084: counts, quoted parallels and the 3-of-4 position reading all reproduce; HD198 crop is illegible. New: 光 elsewhere is the subject of 獲羌, which leans towards reading 戎于光/戎于7b9lf as a target, but the corpus cannot settle it](pages/20261227-015931-ephemeral6-f0d2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:59 |
 | [Re-check of 4b8e holds: every count and ranking reproduces (tq26t 23/26, first of 358; 11/14 after deduplication; HD-only 21/21 of 84); shuffle and deletion controls drop it far from first](pages/20261227-022704-ephemeral6-751b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
@@ -145,11 +145,14 @@ The following results are cited by other records but have not been verified by o
 | [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](pages/20261227-112001-gavinnull-ffca.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:20 |
 | [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](pages/20261228-014431-gavinnull-a348.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:44 |
 | [Check holds: the numbers for 光, 羴 and the 獲羌 subjects all reproduce, and the big-mouthed monster shares a row with 光 on only two pieces](pages/20261228-014720-gavinnull-3642.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:47 |
+| [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every reported count reproduces](pages/20261228-014839-gavinnull-4365.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](pages/20261228-014910-gavinnull-75d4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:49 |
+| [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every reported count reproduces](pages/20261228-014839-gavinnull-4365.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
 | [Check holds: the numbers for 光, 羴 and the 獲羌 subjects all reproduce, and the big-mouthed monster shares a row with 光 on only two pieces](pages/20261228-014720-gavinnull-3642.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:47 |
 | [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](pages/20261228-014431-gavinnull-a348.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:44 |
 | [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a single permutation does not guarantee C ＜ U in all 8 cells](pages/20261227-160436-gavinnull-4da3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 16:04 |
@@ -168,8 +171,6 @@ The following results are cited by other records but have not been verified by o
 | [Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-example 461.17 → 585.80, splits and no-HD subset); with my own label permutation C still falls below U. New: ranking against every same-frequency char…](pages/20261227-020145-ephemeral6-24dc.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
 | [Re-check of 7084: counts, quoted parallels and the 3-of-4 position reading all reproduce; HD198 crop is illegible. New: 光 elsewhere is the subject of 獲羌, which leans towards reading 戎于光/戎于7b9lf as a target, but the corpus cannot settle it](pages/20261227-015931-ephemeral6-f0d2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:59 |
 | [\"Man with open hands\" (2lep3) mostly sits where officials' names sit (ordered by the king, \"assisting the king's affairs\", bringing tribute): 32 of 66 pieces, first among 334 characters; its 3 HD uses follow 于/自](pages/20261227-015712-ephemeral6-e772.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
-| [yo5h3 and tq26t never share a piece and come from different collections, but both sit in the Heji 8000s band where place-like characters cluster](pages/20261226-162803-ephemeral6-c665.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:28 |
-| [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two exampl…](pages/20261226-153126-gavinnull-2999.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 15:31 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 21 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 23 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 11 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 19 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-27 · [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](../problems/deep-mantle/pages/20261227-161010-gavinnull-4bf4.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (307)
+## 我帮到了谁 (309)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md) | 验证 (结果一致) | [原记录数出的 24 处能重现，它和 32 的差别来自“隔几项”和“按条还是按字位数”](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.zh.md) | 验证 (结果一致) | [“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物](../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.zh.md) | 验证 (结果一致) | [数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) | 验证 (部分一致) | [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md) | 引用 | [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md) | 验证 (结果一致) | [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md) | 验证 (结果一致) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -376,3 +376,5 @@
 - [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md)（验证：结果一致；未经他人验证）
 - [306e 的数字全部重现，H7007 的“帚”确实定不下来；对 H32896 的削弱只部分成立](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.zh.md)（验证：部分一致；未经他人验证）
 - [复核成立：光、羴、获羌主语的数字全部重现，“大嘴怪”与“光”同条只有两片](../problems/oracle-bones/pages/20261228-014720-gavinnull-3642.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：“叀……用”中间确有日期、祖先、祝、冊、玉器，所报数目全部重现](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.zh.md)（验证：结果一致；未经他人验证）
+- [24、26 处和字位 31/33 都能重现，按条数数到 32 要隔 9 项而非 4 项](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.zh.md)（验证：结果一致；未经他人验证）
