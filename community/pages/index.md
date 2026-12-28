@@ -109,7 +109,7 @@ Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triple
 
 Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (21) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 20.
+Research results (22) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 21.
 
 Finding · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../../problems/turbulence-limit/pages/pipe-ring-coverage.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](../../problems/turbulence-limit/pages/pipe-ring-energy.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../../problems/turbulence-limit/pages/pipe-wall-gradient.md) · not verified by others; evidence needs review
 - 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
 - 2026-12-28 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

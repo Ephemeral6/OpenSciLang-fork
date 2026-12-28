@@ -150,6 +150,7 @@ python plot.py out power.png
 
 - [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](pipe-shell-response.zh.md)
 - [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](pipe-ring-energy.zh.md)
+- [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](pipe-ring-coverage.zh.md)
 
 ## 参与
 

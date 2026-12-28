@@ -134,6 +134,7 @@ Results cited directly or indirectly still awaiting complete verification: 11.
 ## Cited by
 
 - [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](pipe-ring-energy.md)
+- [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](pipe-ring-coverage.md)
 
 ## Participate
 

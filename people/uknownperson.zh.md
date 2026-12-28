@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 16 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
 - [论文复核](../problems/paper-check/README.zh.md) · 184 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 16 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](../problems/turbulence-limit/pages/pipe-ring-coverage.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../problems/turbulence-limit/pages/pipe-ring-energy.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../problems/turbulence-limit/pages/pipe-shell-response.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) · 未经他人验证，依据待复查
-- 2026-12-28 · [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](../problems/pool/pages/20261228-135259-uknownperson-9628.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -460,3 +460,4 @@
 - [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../problems/turbulence-limit/pages/pipe-shell-response.zh.md)（未经他人验证，依据待复查）
 - [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md)（未经他人验证，依据待复查）
 - [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../problems/turbulence-limit/pages/pipe-ring-energy.zh.md)（未经他人验证，依据待复查）
+- [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](../problems/turbulence-limit/pages/pipe-ring-coverage.zh.md)（未经他人验证，依据待复查）

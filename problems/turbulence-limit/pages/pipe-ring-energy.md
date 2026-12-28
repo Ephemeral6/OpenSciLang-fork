@@ -114,6 +114,12 @@ A real carrier of amplitude square root of 2 times (1+e cos(kx)) has lower sideb
 
 Results cited directly or indirectly still awaiting complete verification: 13.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](pipe-ring-coverage.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 14:43 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
