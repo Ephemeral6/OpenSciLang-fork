@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:35 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:35 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/circuit-compose/two-paths.json)。
 
@@ -75,6 +75,12 @@
   - [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](legacy-cdf4ad9020a1.zh.md)
 - 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f887be0e03f5/original.json)
   - [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](legacy-f887be0e03f5.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](20261228-053039-gavinnull-8433.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
 
 ## 参与
 

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/circuit-compose/two-paths.json).
 
@@ -77,6 +77,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](legacy-cdf4ad9020a1.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f887be0e03f5/original.json)
   - [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](legacy-f887be0e03f5.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](20261228-053039-gavinnull-8433.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
 
 ## Participate
 

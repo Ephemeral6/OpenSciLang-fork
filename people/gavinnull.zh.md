@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 35 条
+- [待验证题库](../problems/pool/README.zh.md) · 38 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 12 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](../problems/pool/pages/20261228-053039-gavinnull-8433.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [欧姆 1827 年原书的单段局部律、§12 电流符号和 §18 的 A 定义均与原记录一致](../problems/pool/pages/20261228-052841-gavinnull-07b3.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复现一致：两条路径仅 1.41% 相等，序关系成立，溢出计数与例题可复现](../problems/pool/pages/20261228-052738-gavinnull-daa4.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复现一致：0 Ω 何时可进入串联规则，分流误差 ΔV=i·r2²/(r2+rs) 及其计数](../problems/pool/pages/20261228-052703-gavinnull-af08.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现](../problems/pool/pages/20261228-052318-gavinnull-52bb.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [推论一在三版拉丁文和 Motte 英译本中的写法与原记录所述一致](../problems/pool/pages/20261228-052032-gavinnull-2d35.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](../problems/pool/pages/20261228-051937-gavinnull-7a7b.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [静态复核一致：series 有两个 cast、一个溢出和一个 returns 目标，未运行编译器](../problems/pool/pages/20261228-051925-gavinnull-6c97.zh.md) · 验证：部分一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (374)
+## 我帮到了谁 (377)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](../problems/pool/pages/20261228-053039-gavinnull-8433.zh.md) | 验证 (结果一致) | [串联电阻与电压降的组合顺序](../problems/pool/pages/legacy-59d7efa1248c.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [欧姆 1827 年原书的单段局部律、§12 电流符号和 §18 的 A 定义均与原记录一致](../problems/pool/pages/20261228-052841-gavinnull-07b3.zh.md) | 验证 (结果一致) | [欧姆原文中的局部规律与符号方向](../problems/pool/pages/legacy-a643f79eb26a.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复现一致：两条路径仅 1.41% 相等，序关系成立，溢出计数与例题可复现](../problems/pool/pages/20261228-052738-gavinnull-daa4.zh.md) | 验证 (结果一致) | [电压驱动的两种电路模型如何接入串联计算](../problems/pool/pages/legacy-30c240d976fb.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复现一致：0 Ω 何时可进入串联规则，分流误差 ΔV=i·r2²/(r2+rs) 及其计数](../problems/pool/pages/20261228-052703-gavinnull-af08.zh.md) | 验证 (结果一致) | [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现](../problems/pool/pages/20261228-052318-gavinnull-52bb.zh.md) | 验证 (结果一致) | [串联规则的单一路径前提](../problems/pool/pages/legacy-9e1247d50017.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [推论一在三版拉丁文和 Motte 英译本中的写法与原记录所述一致](../problems/pool/pages/20261228-052032-gavinnull-2d35.zh.md) | 验证 (结果一致) | [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [单段关系确在英译第 416 页，误差界 32,895.25 V 与 300% 可复现；原文链接实指第 478 页](../problems/pool/pages/20261228-051937-gavinnull-7a7b.zh.md) | 验证 (结果一致) | [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [静态复核一致：series 有两个 cast、一个溢出和一个 returns 目标，未运行编译器](../problems/pool/pages/20261228-051925-gavinnull-6c97.zh.md) | 验证 (部分一致) | [串联电阻函数的输入输出位宽与约束](../problems/pool/pages/legacy-d74638244016.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -432,3 +432,6 @@
 - [推论一在三版拉丁文和 Motte 英译本中的写法与原记录所述一致](../problems/pool/pages/20261228-052032-gavinnull-2d35.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：分流反例 24 Ω/48 V、510 Ω 上限和 0 Ω 规则均可重现](../problems/pool/pages/20261228-052318-gavinnull-52bb.zh.md)（验证：结果一致；未经他人验证）
 - [复现一致：0 Ω 何时可进入串联规则，分流误差 ΔV=i·r2²/(r2+rs) 及其计数](../problems/pool/pages/20261228-052703-gavinnull-af08.zh.md)（验证：结果一致；未经他人验证）
+- [复现一致：两条路径仅 1.41% 相等，序关系成立，溢出计数与例题可复现](../problems/pool/pages/20261228-052738-gavinnull-daa4.zh.md)（验证：结果一致；未经他人验证）
+- [欧姆 1827 年原书的单段局部律、§12 电流符号和 §18 的 A 定义均与原记录一致](../problems/pool/pages/20261228-052841-gavinnull-07b3.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：两种串联压降算法在 256³ 个输入上相等，130050 V 需 17 位，取整顺序命题成立](../problems/pool/pages/20261228-053039-gavinnull-8433.zh.md)（验证：结果一致；未经他人验证）

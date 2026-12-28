@@ -60,12 +60,15 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 105 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 102 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](pages/20261228-053039-gavinnull-8433.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
+| [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](pages/20261228-052841-gavinnull-07b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
+| [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](pages/20261228-052738-gavinnull-daa4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 | [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts](pages/20261228-052703-gavinnull-af08.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 | [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](pages/20261228-052318-gavinnull-52bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
 | [Corollary I in three Latin editions and Motte's translation reads as the original record says](pages/20261228-052032-gavinnull-2d35.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: an 8-bit wrapped series sum, widened afterwards, loses 256·I of the voltage drop](pages/20261228-050647-gavinnull-5d66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:06 |
 | [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day displacement by 1.0 yr, '0.31 cm' and '±0.23' conflict with D3's 0.31…](pages/20261227-024949-ephemeral6-dfd7.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:49 |
 | [Recheck agrees - CM citations, Table 2 rRMSE and all synthetic CM numbers reproduce; paper wording of CM sign is ambiguous](pages/20261227-024734-ephemeral6-ab86.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:47 |
-| [Verified: piecewise-linear area average N_k/(3a²), parabola error 1/(6n²) and phase-flip zero hold; Eq. (6) carries an extra π](pages/20261227-024557-ephemeral6-dd30.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
-| [Reproduced: Eq. (11) gives 8 negative disk masses (all q = 1) and diverges as 1/C1; its Table 1 MSE and R^2 are mutually inconsistent](pages/20261227-024458-ephemeral6-1e3c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:44 |
-| [Agrees: Table II’s complexity 9 for ｜θ0｜^(x^θ1) is a misprint for 5; all 9 kinematic rows reproduce](pages/20261227-024353-ephemeral6-db86.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
 
 ## Participate
 

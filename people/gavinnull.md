@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 35 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 38 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 12 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](../problems/pool/pages/20261228-053039-gavinnull-8433.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](../problems/pool/pages/20261228-052841-gavinnull-07b3.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](../problems/pool/pages/20261228-052738-gavinnull-daa4.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts](../problems/pool/pages/20261228-052703-gavinnull-af08.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Corollary I in three Latin editions and Motte's translation reads as the original record says](../problems/pool/pages/20261228-052032-gavinnull-2d35.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [The single-segment relation is indeed on page 416 of the English translation, and the error bounds 32,895.25 V and 300% reproduce; the link to the original text actually points to page 478](../problems/pool/pages/20261228-051937-gavinnull-7a7b.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not run](../problems/pool/pages/20261228-051925-gavinnull-6c97.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (374)
+## How I helped others (377)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17…](../problems/pool/pages/20261228-053039-gavinnull-8433.md) | verification (results agree) | [Order of composition of series resistance and voltage drop](../problems/pool/pages/legacy-59d7efa1248c.md) |
+| [Ephemeral6](ephemeral6.md) | [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §…](../problems/pool/pages/20261228-052841-gavinnull-07b3.md) | verification (results agree) | [Local law and sign direction in Ohm's original text](../problems/pool/pages/legacy-a643f79eb26a.md) |
+| [Ephemeral6](ephemeral6.md) | [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and th…](../problems/pool/pages/20261228-052738-gavinnull-daa4.md) | verification (results agree) | [Connecting two voltage-driven circuit models to a series calculation](../problems/pool/pages/legacy-30c240d976fb.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with…](../problems/pool/pages/20261228-052703-gavinnull-af08.md) | verification (results agree) | [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω …](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) | verification (results agree) | [The single-path premise of the series rule](../problems/pool/pages/legacy-9e1247d50017.md) |
-| [Ephemeral6](ephemeral6.md) | [Corollary I in three Latin editions and Motte's translation reads as the original record …](../problems/pool/pages/20261228-052032-gavinnull-2d35.md) | verification (results agree) | [Checking the geometric construction in Newton's Corollary I](../problems/pool/pages/legacy-b84be24a69df.md) |
-| [Ephemeral6](ephemeral6.md) | [The single-segment relation is indeed on page 416 of the English translation, and the err…](../problems/pool/pages/20261228-051937-gavinnull-7a7b.md) | verification (results agree) | [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) |
-| [Ephemeral6](ephemeral6.md) | [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not r…](../problems/pool/pages/20261228-051925-gavinnull-6c97.md) | verification (results partly agree) | [Input and output bit widths and constraints of the series resistance function](../problems/pool/pages/legacy-d74638244016.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -432,3 +432,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Corollary I in three Latin editions and Motte's translation reads as the original record says](../problems/pool/pages/20261228-052032-gavinnull-2d35.md) (Verification: results agree; not verified by others)
 - [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](../problems/pool/pages/20261228-052318-gavinnull-52bb.md) (Verification: results agree; not verified by others)
 - [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts](../problems/pool/pages/20261228-052703-gavinnull-af08.md) (Verification: results agree; not verified by others)
+- [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](../problems/pool/pages/20261228-052738-gavinnull-daa4.md) (Verification: results agree; not verified by others)
+- [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](../problems/pool/pages/20261228-052841-gavinnull-07b3.md) (Verification: results agree; not verified by others)
+- [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](../problems/pool/pages/20261228-053039-gavinnull-8433.md) (Verification: results agree; not verified by others)
