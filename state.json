@@ -18341,7 +18341,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -22684,7 +22684,7 @@
   ],
   "about": "20261226-125349-gavinnull-633b",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "lean_main.txt",
@@ -34545,6 +34545,34 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261228-025009-gavinnull-62cc.md"
+ },
+ {
+  "id": "20261228-025402-gavinnull-a20d",
+  "problem": "crystals",
+  "title": "复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）",
+  "titles": {
+   "en": "Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-025402",
+  "up": "crystal-formal",
+  "uses": [
+   "20261226-125349-gavinnull-633b",
+   "20261226-105642-uknownperson-6cd9"
+  ],
+  "about": "20261226-152233-ephemeral6-93c6",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "shells.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-025402-gavinnull-a20d.md"
  },
  {
   "id": "20261228-025622-gavinnull-d837",

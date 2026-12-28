@@ -8,11 +8,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Topics
 
 - [Paper checks](../problems/paper-check/README.md) · 120 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 49 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 14 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 12 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 22 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 17 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 48 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 27 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 10 records
@@ -24,10 +24,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 ## Recent work
 
 - 2026-12-28 · [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; thickness and width average rows also do not match](../problems/paper-check/pages/20261228-025622-gavinnull-d837.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs rounding first only with the current files](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift ratios and class-resolved sensitivities match that verification digit for digit](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](../problems/wide-binaries/pages/20261228-023421-gavinnull-c497.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (335)
+## How I helped others (337)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; thickness a…](../problems/paper-check/pages/20261228-025622-gavinnull-d837.md) | verification (results agree) | [Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, no…](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.md) |
+| [Ephemeral6](ephemeral6.md) | [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the inde…](../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) | verification (results agree) | [Verified - the Lean file passes the kernel check again on Windows, and an independent exa…](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.md) |
+| [UknownPerson](uknownperson.md) | [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the inde…](../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) | citation | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the …](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs ro…](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.md) | verification (results agree) | [Independent recomputation agrees: IGCC 2024's 1.24, 1.09, 1.44 and 1.52 °C reproduce from…](../problems/paper-check/pages/20261227-015515-ephemeral6-0e81.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification holds: the fluctuation columns of the C and F summary-table rows disagree wi…](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) | verification (results agree) | [The C and F rows of the summary table differ from the profile files in every fluctuation …](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) |
-| [Ephemeral6](ephemeral6.md) | [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift r…](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.md) | verification (results agree) | [Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level …](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.md) |
-| [UknownPerson](uknownperson.md) | [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift r…](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.md) | citation | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -397,4 +397,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift ratios and class-resolved sensitivities match that verification digit for digit](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.md) (Verification: results agree; not verified by others)
 - [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) (Verification: results agree; not verified by others)
 - [Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs rounding first only with the current files](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.md) (Verification: results agree; not verified by others)
+- [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; thickness and width average rows also do not match](../problems/paper-check/pages/20261228-025622-gavinnull-d837.md) (Verification: results agree; not verified by others)
