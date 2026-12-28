@@ -8,11 +8,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Topics
 
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 29 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 4 records
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
@@ -26,10 +26,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Recent work
 
 - 2026-12-28 · [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](../problems/color-categories/pages/20261228-123359-uknownperson-e436.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -400,4 +400,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](../problems/color-categories/pages/20261228-123359-uknownperson-e436.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) (Verification: partial check, checked items agree; not verified by others)

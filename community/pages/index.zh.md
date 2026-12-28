@@ -172,7 +172,7 @@
 ## 最近的研究记录
 
 - 2026-12-28 · [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](../../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS 全表全部精确复现](../../problems/color-categories/pages/20261228-123359-uknownperson-e436.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 未经他人验证
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

@@ -148,6 +148,12 @@ The same m respondents each give one answer at each of four chips on a cycle. Gi
 
 Results cited directly or indirectly still awaiting complete verification: 1.
 
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](20261228-123359-uknownperson-e436.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:33 |
+
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |

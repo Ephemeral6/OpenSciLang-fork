@@ -41184,6 +41184,33 @@
   "path": "problems/crystals/entries/20261228-122610-uknownperson-a8f5.md"
  },
  {
+  "id": "20261228-123359-uknownperson-e436",
+  "problem": "color-categories",
+  "title": "复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS 全表全部精确复现",
+  "titles": {
+   "en": "Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-123359",
+  "up": "color-switch-counts",
+  "uses": [],
+  "about": "color-four-chip-cycle",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_four_chip.py",
+   "verify_four_chip_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/20261228-123359-uknownperson-e436.md"
+ },
+ {
   "id": "20261228-123549-uknownperson-bd01",
   "problem": "kelvin-foam",
   "title": "独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立",

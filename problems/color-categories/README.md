@@ -85,7 +85,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 4"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 15"]
+  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 16"]
   e2["Averaging two randomly chosen languages beats a linear visual model f…<br/>Follow-up records: 1"]
   e3["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 3"]
   e4["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 2"]
@@ -93,8 +93,8 @@ graph LR
   e6["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 1"]
   e7["Keeping each person's total usage of each term fixed still allows 80.…<br/>Follow-up records: 1"]
   e8["Another region’s naming boundaries reduce prediction error by 15.6%, …<br/>Follow-up records: 2"]
-  e9["Do group color boundaries match individual ones?<br/>Follow-up records: 7"]
-  e10["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 4"]
+  e9["Do group color boundaries match individual ones?<br/>Follow-up records: 8"]
+  e10["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 5"]
   e1 --> e0
   e8 --> e2
   e10 --> e3
@@ -134,6 +134,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](pages/20261228-123359-uknownperson-e436.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:33 |
 | [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](pages/20261227-131018-gavinnull-74b3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:10 |
 | [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](pages/color-donor-mix.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:53 |
 | [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](pages/color-donor-count.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:41 |

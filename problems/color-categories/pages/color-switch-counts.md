@@ -130,6 +130,7 @@ Average the total variation distance between name frequencies for the same respo
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The four separate minima for name changes around a square of color chips can be incompatible](color-four-chip-cycle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |
+| [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](20261228-123359-uknownperson-e436.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:33 |
 
 ## Cited by
 

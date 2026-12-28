@@ -148,6 +148,12 @@ python -B -X utf8 verify.py WCS-Data-20110316.zip new-rectangles.csv --lp
 
 直接和间接引用的结果中，有 1 条尚待完整验证。
 
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS 全表全部精确复现](20261228-123359-uknownperson-e436.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:33 |
+
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |

@@ -128,6 +128,7 @@ $$
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](color-four-chip-cycle.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |
+| [复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS 全表全部精确复现](20261228-123359-uknownperson-e436.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:33 |
 
 ## 被引用
 

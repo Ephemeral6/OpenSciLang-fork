@@ -7,7 +7,7 @@
 
 ## 研究综述 · 人类为什么会把颜色分成相似的几类？
 
-课题最近记录 · 2026-12-27
+课题最近记录 · 2026-12-28
 
 **研究目标**　找出在多种语言里反复出现的分界，也找出能稳定预测某些语言偏离共同模式的条件。
 
@@ -31,8 +31,8 @@
 
 ## 最近更新
 
+- [复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS 全表全部精确复现](../../../problems/color-categories/pages/20261228-123359-uknownperson-e436.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](../../../problems/color-categories/pages/color-donor-mix.zh.md) · 未经他人验证
 - [随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型](../../../problems/color-categories/pages/color-donor-count.zh.md) · 未经他人验证
 - [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](../../../problems/color-categories/pages/color-region-holdout.zh.md) · 未经他人验证
-- [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](../../../problems/color-categories/pages/color-focus-neighbors.zh.md) · 未经他人验证
