@@ -54,6 +54,12 @@ This record is written in Chinese. Original title: 编程题：用其他年份�
 
 Results cited directly or indirectly still awaiting complete verification: 1.
 
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](20261228-132807-uknownperson-69f0.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:28 |
+
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |

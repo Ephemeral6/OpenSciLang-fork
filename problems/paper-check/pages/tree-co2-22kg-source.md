@@ -46,6 +46,7 @@ This record is written in Chinese. Original title: 入门题：逐级追查“�
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](20261228-083943-gavinnull-a541.md) | not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
+| [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](20261228-132657-uknownperson-c7bf.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:26 |
 
 ## Participate
 

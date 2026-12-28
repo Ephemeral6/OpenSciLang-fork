@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (267)
+## 别人如何回应我的工作 (269)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) | 引用 | [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md) | 引用 | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) | 验证 (部分核验，已核内容一致) | [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) | 引用 | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 引用 | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 验证 (部分核验，已核内容一致) | [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md) | 引用 | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) |
 
 ## 我帮到了谁 (473)
 
@@ -218,7 +218,7 @@
 - [Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md)（已验证，结果一致）
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md)（部分核验，已核内容一致）；他人的后续研究：[编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)、[编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)、[一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)
 - [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md)（验证：结果一致；未经他人验证）
-- [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md)（部分核验，已核内容一致）；他人的后续研究：[编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)
+- [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md)（部分核验，已核内容一致）；他人的后续研究：[编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)、[GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md)
 - [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md)（已验证，结果一致）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)、[通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)、[独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md)
 - [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
@@ -528,7 +528,7 @@
 - [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md)（未经他人验证）
 - [复核相符：两篇综述都没有同时写明层数与归一化的量，350 000 的出处也已核实](../problems/pool/pages/20261228-083719-gavinnull-0025.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](../problems/pool/pages/20261228-083822-gavinnull-3a52.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md)（未经他人验证）
+- [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md)（未经他人验证）；他人的后续研究：[通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md)
 - [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](../problems/pool/pages/20261228-084240-gavinnull-1b3b.zh.md)（验证：部分一致；未经他人验证）
 - [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](../problems/pool/pages/20261228-084356-gavinnull-8f77.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

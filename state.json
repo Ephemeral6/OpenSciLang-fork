@@ -19875,7 +19875,7 @@
    "output_v1.1_v1.01.txt",
    "recompute_gcb2024.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/paper-check/entries/20261226-130506-gavinnull-3898.md"
  },
  {
@@ -39331,7 +39331,7 @@
    "convert.py",
    "convert_output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/paper-check/entries/20261228-083943-gavinnull-a541.md"
  },
  {
@@ -41907,5 +41907,60 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261228-132524-uknownperson-3091.md"
+ },
+ {
+  "id": "20261228-132657-uknownperson-c7bf",
+  "problem": "paper-check",
+  "title": "通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到",
+  "titles": {
+   "en": "Full reading of McPherson 2005 and all nine Appendix B tables: \"22 kg CO₂/yr per mature tree\" is not found in the source"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-132657",
+  "up": "tree-co2-22kg-source",
+  "uses": [
+   "20261228-083943-gavinnull-a541"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "mcpherson_co2_check.py",
+   "mcpherson_co2_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-132657-uknownperson-c7bf.md"
+ },
+ {
+  "id": "20261228-132807-uknownperson-69f0",
+  "problem": "paper-check",
+  "title": "GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优",
+  "titles": {
+   "en": "GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-132807",
+  "up": "gcb-growth-window-other-editions",
+  "uses": [
+   "20261226-130506-gavinnull-3898"
+  ],
+  "about": "gcb-growth-window-other-editions",
+  "result": "holds",
+  "answer": true,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "gcb_growth_window.py",
+   "gcb_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-132807-uknownperson-69f0.md"
  }
 ]

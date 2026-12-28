@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**844 related records** including 96 in this topic and 748 from the verification pool.
+**846 related records** including 98 in this topic and 748 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -122,14 +122,14 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Global Carbon Budget 2024: historical central values of Tables 7 and …<br/>Follow-up records: 2"]
+  e0["Global Carbon Budget 2024: historical central values of Tables 7 and …<br/>Follow-up records: 3"]
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 1"]
-  e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 1"]
-  e4["Paper checks<br/>Follow-up records: 96"]
+  e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 2"]
+  e4["Paper checks<br/>Follow-up records: 98"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 1"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
-  e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 1"]
+  e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 2"]
   e4 --> e0
   e4 --> e1
   e4 --> e2
@@ -144,8 +144,9 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells](pages/20261226-130506-gavinnull-3898.md) (citing records: 1)
+- [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells](pages/20261226-130506-gavinnull-3898.md) (citing records: 2)
 - [Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, not 1228.79 N; width and thickness averages are also inconsistent](pages/20261227-015830-ephemeral6-3a3e.md) (citing records: 1)
+- ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](pages/20261228-083943-gavinnull-a541.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -243,6 +244,8 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](pages/20261228-132807-uknownperson-69f0.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:28 |
+| [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](pages/20261228-132657-uknownperson-c7bf.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:26 |
 | [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meaning](pages/20261228-131645-uknownperson-e410.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:16 |
 | [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](pages/20261228-115012-gavinnull-a306.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:50 |
 | ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](pages/20261228-083943-gavinnull-a541.md) | not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
@@ -261,8 +264,6 @@ The following results are cited by other records and still need complete verific
 | [Verification: complementary-equation Eqs. (48), (49) reproduce independently; the record's erf closed form matches mine](pages/20261227-140919-gavinnull-c61a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:09 |
 | [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](pages/20261227-140855-gavinnull-2dcf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:08 |
 | [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cross-section area](pages/20261227-140733-gavinnull-5c36.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:07 |
-| [Check agrees: Eq. (3) gives about 178 Gyr; ν_loss is 25.96 km/s under Ref. [11]'s convention](pages/20261227-140524-gavinnull-c4cb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:05 |
-| [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](pages/20261227-140437-gavinnull-dabb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:04 |
 
 ## Participate
 

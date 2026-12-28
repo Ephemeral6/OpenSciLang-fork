@@ -11,15 +11,15 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (528) · Full agreement 95 · Partial checks in agreement 142 · Unchecked 270 · Disputed or needing review 21.
+Research results (530) · Full agreement 95 · Partial checks in agreement 142 · Unchecked 272 · Disputed or needing review 21.
 
 - **Finding** · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
   - Chinese original · - “0.105”与精确值的差别可能来自截断、近似式 r＿m^(−1/2) 或抄写，文本无法区分，我不推断成因。
   - [2026-12-27 · results agree](../../../problems/paper-check/pages/20261227-030328-gavinnull-4179.md) · Kerr-AdS paper: horizon values and the 0.105 finding hold; arXiv v1 printed 0.32/0.10
 - **Dispute or recheck** · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
-- **Recent finding** · [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meani…](../../../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · not verified by others
-  - Supplementary Material 1 of PMC12285159 (eFigure 1 PRISMA flowchart, eTable 2 search strings, eTable 4 per-study characteristics, eTable 5 sensitivity analyses) was not downloaded…
+- **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
+  - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
 - **Latest counted check** · [The final heave peak in a floating platform experiment looks five pixels taller than the previous one. The rise survives two pixels of reading error per peak. At three p…](../../../problems/pool/pages/legacy-36c413df6958.md) · partial check, checked items agree
   - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · The original record's side reading of Wang et al., Fluids 11 (2026) 65 (item 4 of its "evidence"); the Rattle and AnTT drafts (stated by the original record to be uncompiled); the…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · proposed answer; not verified by others
+- [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](../../../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) · not verified by others
 - [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](../../../problems/pool/pages/20261228-132041-uknownperson-df2f.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meani…](../../../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · proposed answer; not verified by others
 - [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
-- [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
-- [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selecting by ID changes 101 members](../../../problems/pool/pages/20261228-114157-gavinnull-5e42.md) · Verification: partial check, checked items agree; not verified by others

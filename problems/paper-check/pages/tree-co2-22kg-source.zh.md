@@ -44,6 +44,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](20261228-083943-gavinnull-a541.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
+| [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](20261228-132657-uknownperson-c7bf.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:26 |
 
 ## 参与
 
