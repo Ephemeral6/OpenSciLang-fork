@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [能源科学](pool-energy.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 07:50 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 07:50 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/9bcdffcbf0ac13cc9d5da65f43ba2d1220f412ed/contributions/turbine-e4fa8cb6537f/fowt-wake-blockage-kinematics-re-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-447be93e1a20/original.json)，65 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](20261228-135259-uknownperson-9628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 
 ## 参与
 

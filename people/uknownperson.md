@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 182 records
+- [Paper checks](../problems/paper-check/README.md) · 184 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 35 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line-number note](../problems/pool/pages/20261228-134518-uknownperson-84a1.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](../problems/pool/pages/20261228-134455-uknownperson-04ac.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismatch holds](../problems/pool/pages/20261228-134404-uknownperson-827f.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent verification of 79N Glacier and Malles audits: checked core defects and data hold](../problems/pool/pages/20261228-134350-uknownperson-e5a8.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 
-## How I helped others (174)
+## How I helped others (176)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) | verification (partial check, checked items agree) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral…](../problems/pool/pages/legacy-447be93e1a20.md) |
+| [Feynman724](feynman724.md) | [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) | verification (partial check, checked items agree) | [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-mon…](../problems/pool/pages/legacy-d1bd74829857.md) |
 | [Feynman724](feynman724.md) | [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line…](../problems/pool/pages/20261228-134518-uknownperson-84a1.md) | verification (partial check, checked items agree) | [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flota…](../problems/pool/pages/legacy-21ea86e28c83.md) |
 | [Feynman724](feynman724.md) | [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](../problems/pool/pages/20261228-134455-uknownperson-04ac.md) | verification (partial check, checked items agree) | [scale-mapping formula defects, training-R misread, Table 1 circularity, and global/region…](../problems/pool/pages/legacy-95bb45e73b0b.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 305a: single-example usage accuracy with both neighbours broken matc…](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) | verification (partial check, checked items agree) | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 305a: single-example usage accuracy with both neighbours broken matc…](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of 305a: single-example usage accuracy with both neighbours broken matc…](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) | citation | [Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-…](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -453,3 +453,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](../problems/pool/pages/20261228-134455-uknownperson-04ac.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line-number note](../problems/pool/pages/20261228-134518-uknownperson-84a1.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) (Verification: partial check, checked items agree; not verified by others)

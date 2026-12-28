@@ -17,7 +17,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [Adaptive economic wind turbine control](https://doi.org/10.5194/wes-11-1989-2026)  | `turbine-fd978282e0ea` | [1](../../../pool/pages/legacy-d0e55e9efb8c.md) |
 | 2026 | [Comparative Experimental Performance of an Ayanz Screw-Blade Wind Turbine and a Conventional Three-Blade Turbine Under Urban Gusty Wind Conditions](https://doi.org/10.3390/smartcities9010011)  | `turbine-854c86140401` | [1](../../../pool/pages/legacy-ee98121739c3.md) |
-| 2026 | [Dynamics of floating-wind-turbine wakes in a wind tunnel setup](https://doi.org/10.5194/wes-11-3401-2026)  | `turbine-e4fa8cb6537f` | [1](../../../pool/pages/legacy-447be93e1a20.md) |
+| 2026 | [Dynamics of floating-wind-turbine wakes in a wind tunnel setup](https://doi.org/10.5194/wes-11-3401-2026)  | `turbine-e4fa8cb6537f` | [1](../../../pool/pages/20261228-135259-uknownperson-9628.md) [2](../../../pool/pages/legacy-447be93e1a20.md) |
 | 2026 | [Neural Network Wind Speed Estimator for Wind Turbine](https://doi.org/10.1088/1742-6596/3224/5/052029)  | `turbine-69c06cf3b1d0` | [1](../../../pool/pages/20261228-094522-gavinnull-ec16.md) [2](../../../pool/pages/legacy-5c50814b3e31.md) |
 | 2026 | [Offshore wind profile characteristics and their impact on floating wind turbine power production](https://doi.org/10.5194/wes-11-3745-2026)  | `turbine-197a4dffb103` | [1](../../../pool/pages/legacy-101ef731f430.md) |
 | 2025 | [Direct integration of non-axisymmetric Gaussian wind-turbine wake including yaw and wind-veer effects](https://doi.org/10.5194/wes-10-511-2025)  | `turbine-9e33551bd8a5` | [1](../../../pool/pages/20261228-134239-uknownperson-309a.md) [2](../../../pool/pages/legacy-a8815f96df10.md) |

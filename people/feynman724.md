@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (46)
+## How others responded to my work (48)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) | verification (partial check, checked items agree) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral…](../problems/pool/pages/legacy-447be93e1a20.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) | verification (partial check, checked items agree) | [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-mon…](../problems/pool/pages/legacy-d1bd74829857.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line…](../problems/pool/pages/20261228-134518-uknownperson-84a1.md) | verification (partial check, checked items agree) | [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flota…](../problems/pool/pages/legacy-21ea86e28c83.md) |
 | [UknownPerson](uknownperson.md) | [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](../problems/pool/pages/20261228-134455-uknownperson-04ac.md) | verification (partial check, checked items agree) | [scale-mapping formula defects, training-R misread, Table 1 circularity, and global/region…](../problems/pool/pages/legacy-95bb45e73b0b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismat…](../problems/pool/pages/20261228-134404-uknownperson-827f.md) | verification (partial check, checked items agree) | [audit(glacier-23c864be9f4c): Eq. (1) Rolstad/GPR uncertainty, log(0.24) noise variance, g…](../problems/pool/pages/legacy-43d2af436dcb.md) |
-| [UknownPerson](uknownperson.md) | [Independent verification of 79N Glacier and Malles audits: checked core defects and data …](../problems/pool/pages/20261228-134350-uknownperson-e5a8.md) | verification (partial check, checked items agree) | [TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho＿0/rho＿ice melt mismatch, and ESD…](../problems/pool/pages/legacy-9868316b78a2.md) |
-| [UknownPerson](uknownperson.md) | [Independent check: Zhao 2026 indexing bug, radiation inflation, and equation errors confi…](../problems/pool/pages/20261228-134349-uknownperson-8265.md) | verification (partial check, checked items agree) | [centerline indexing bug, ERA5-Land radiation inflation, Table 2 mass/uncertainty errors, …](../problems/pool/pages/legacy-305484891462.md) |
 
 ## How I helped others (0)
 
@@ -237,9 +237,9 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](../problems/pool/pages/legacy-3292398fa71a.md) (not verified by others)
 - [catchment area, fresh-snow albedo, mass-budget, and geodetic window contradictions](../problems/pool/pages/legacy-6e175fa0fef7.md) (partial check, checked items agree)
 - [centerline indexing bug, ERA5-Land radiation inflation, Table 2 mass/uncertainty errors, and altimetry equations (Zhao et al., 2026)](../problems/pool/pages/legacy-305484891462.md) (partial check, checked items agree)
-- [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-month KGE bias, and CMRSET cross-paper contract](../problems/pool/pages/legacy-d1bd74829857.md) (not verified by others)
+- [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-month KGE bias, and CMRSET cross-paper contract](../problems/pool/pages/legacy-d1bd74829857.md) (partial check, checked items agree)
 - [The value 106,200 is a single spectral statistic in the independent red-noise example](../problems/pool/pages/legacy-192b6a21f413.md) (partial check, checked items agree)
-- [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral et al. 2026)](../problems/pool/pages/legacy-447be93e1a20.md) (not verified by others)
+- [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral et al. 2026)](../problems/pool/pages/legacy-447be93e1a20.md) (partial check, checked items agree)
 - [audit(glacier-23c864be9f4c): Eq. (1) Rolstad/GPR uncertainty, log(0.24) noise variance, glacier-ID leakage ＆ TDX area audit](../problems/pool/pages/legacy-43d2af436dcb.md) (partial check, checked items agree)
 - [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flotation counterexamples](../problems/pool/pages/legacy-21ea86e28c83.md) (partial check, checked items agree)
 - [Guzinski et al. (2026) CLMS ETa equations, Cm bounds ＆ validation tables](../problems/pool/pages/legacy-8ba7c56ca43d.md) (partial check, checked items agree)

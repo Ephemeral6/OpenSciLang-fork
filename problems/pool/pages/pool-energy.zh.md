@@ -31,7 +31,7 @@
 | [Control Strategy of a Hybrid Energy Storage System to Smooth Photovoltaic Power Fluctuations Considering Photovoltaic O…](https://doi.org/10.3390/su11051324) | [光伏可发 500 kW 且电池已达充电上限时，仅将超级电容初始荷电状态从 98% 提至 99%，一分钟并网约束下最低限发功率就从零升至 2.6 kW](legacy-92abf21355eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](legacy-ba6378bed973.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Direct integration of non-axisymmetric Gaussian wind-turbine wake including yaw and wind-veer effects](https://doi.org/10.5194/wes-10-511-2025) | [非轴对称高斯风机尾流的直接积分：积分方程与 REWS.py 的反例](legacy-a8815f96df10.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [Dynamics of floating-wind-turbine wakes in a wind tunnel setup](https://doi.org/10.5194/wes-11-3401-2026) | [漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k_y 假象、阻塞与叶尖速比](legacy-447be93e1a20.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Dynamics of floating-wind-turbine wakes in a wind tunnel setup](https://doi.org/10.5194/wes-11-3401-2026) | [漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k_y 假象、阻塞与叶尖速比](legacy-447be93e1a20.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Effect of Composition Adjustment on the Thermoelectric Properties of Mg3Bi2-Based Thermoelectric Materials](https://doi.org/10.3390/mi14101844) | [按标称配方匹配两张图，功率因子比在 303 K 低于 1.57，在 423 K 高于 3.03](legacy-48f74d48a8dd.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Effectiveness of Thermal Properties in Thermal Energy Storage Modeling](https://doi.org/10.3389/fmech.2021.690793) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](legacy-7b04ae243188.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551) | [表 4 各光伏配置与基准日发电量的回归方向](legacy-1bf947d3cd92.zh.md) | 提案 | 已验证，结论有分歧 | GavinNull |
@@ -96,6 +96,7 @@
 | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](20261228-114755-gavinnull-4a08.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:47 |
 | [独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇](20261228-132041-uknownperson-df2f.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:20 |
 | [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](20261228-134239-uknownperson-309a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
+| [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](20261228-135259-uknownperson-9628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 
 ## 参与
 

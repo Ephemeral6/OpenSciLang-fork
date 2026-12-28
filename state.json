@@ -14152,7 +14152,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -14198,7 +14198,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -42633,5 +42633,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-134518-uknownperson-84a1.md"
+ },
+ {
+  "id": "20261228-135247-uknownperson-ffd3",
+  "problem": "pool",
+  "title": "独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒",
+  "titles": {
+   "en": "Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261228-135247",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-d1bd74829857",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "stdout.txt",
+   "verify_fig5_fig6.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-135247-uknownperson-ffd3.md"
+ },
+ {
+  "id": "20261228-135259-uknownperson-9628",
+  "problem": "pool",
+  "title": "部分核验一致：图 C1 载荷 |RE| 实按 |Sim−Exp|/Sim 计算，堵塞比与臂长比成立",
+  "titles": {
+   "en": "Partial check agrees: Fig. C1 load |RE| uses |Sim−Exp|/Sim, and blockage/arm ratios hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-135259",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-447be93e1a20",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "amaral_indep_output.txt",
+   "amaral_indep_verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-135259-uknownperson-9628.md"
  }
 ]

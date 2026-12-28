@@ -33,7 +33,7 @@
 | [Airborne observations of the surface cloud radiative effect during different seasons over sea ice and open ocean in the…](https://doi.org/10.5194/acp-23-7015-2023) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](legacy-99b828807539.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [An AI-based algorithm for retrieving aerosol optical depth and single scattering albedo using All-Sky Imager observatio…](https://doi.org/10.5194/amt-19-5871-2026) | [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](legacy-ed35ed5e46b9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level r…](https://doi.org/10.5194/os-21-2085-2025) | [海平面收支、垂直地表运动与质量控制计数](legacy-77e96c1c5afc.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
-| [Assessing deficiencies in remotely sensed actual evapotranspiration (AET): introducing AET signatures](https://doi.org/10.5194/hess-30-4057-2026) | [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](legacy-d1bd74829857.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Assessing deficiencies in remotely sensed actual evapotranspiration (AET): introducing AET signatures](https://doi.org/10.5194/hess-30-4057-2026) | [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](legacy-d1bd74829857.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Assessing evapotranspiration dynamics across central Europe in the context of land–atmosphere drivers](https://doi.org/10.5194/bg-22-3721-2025) | [中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾](legacy-77155c1aa0e9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Assessing sea level rise and extreme events along the China–Europe Sea Route](https://doi.org/10.5194/nhess-26-1767-2026) | [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](legacy-f757617442c7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Assessing the cloud radiative bias at Macquarie Island in the ACCESS-AM2 model](https://doi.org/10.5194/acp-23-14691-2023) | [云层重叠假设会改变模型与相机年均云量差的符号](legacy-f94ebe7d162a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -266,6 +266,7 @@
 | [部分核验一致：式(1)缺平方且 Jensen 上界排除刊发值，log(0.24)＜0 与面积冲突成立](20261228-134404-uknownperson-827f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [核验 95bb45e7：ESSD 2024 公式、表1、训练集R与趋势矛盾相符](20261228-134455-uknownperson-04ac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](20261228-134518-uknownperson-84a1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:45 |
+| [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](20261228-135247-uknownperson-ffd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 
 ## 参与
 

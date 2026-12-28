@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Feynman724 · 12-25 07:50 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 07:50 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/9bcdffcbf0ac13cc9d5da65f43ba2d1220f412ed/contributions/turbine-e4fa8cb6537f/fowt-wake-blockage-kinematics-re-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-447be93e1a20/original.json), 65 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](20261228-135259-uknownperson-9628.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 
 ## Participate
 

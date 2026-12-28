@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](pages/20261228-135259-uknownperson-9628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
+| [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](pages/20261228-135247-uknownperson-ffd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 | [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](pages/20261228-134518-uknownperson-84a1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:45 |
 | [核验 95bb45e7：ESSD 2024 公式、表1、训练集R与趋势矛盾相符](pages/20261228-134455-uknownperson-04ac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [部分核验一致：式(1)缺平方且 Jensen 上界排除刊发值，log(0.24)＜0 与面积冲突成立](pages/20261228-134404-uknownperson-827f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
@@ -84,8 +86,6 @@
 | [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](pages/20261228-113539-gavinnull-934f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:35 |
 | [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](pages/20261228-094731-gavinnull-b494.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:47 |
 | [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](pages/20261228-094522-gavinnull-ec16.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:45 |
-| [复核一致：[120] 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](pages/20261228-094359-gavinnull-da67.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
-| [复核一致：表 1 得 R1=0.42 m、R2=27/70 m，NACA 0021 周长约 94.4 mm](pages/20261228-094326-gavinnull-79e8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
 
 ## 参与
 
