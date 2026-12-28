@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 180 records
+- [Paper checks](../problems/paper-check/README.md) · 181 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 35 records
@@ -30,7 +30,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - 2026-12-28 · [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismatch holds](../problems/pool/pages/20261228-134404-uknownperson-827f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent verification of 79N Glacier and Malles audits: checked core defects and data hold](../problems/pool/pages/20261228-134350-uknownperson-e5a8.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check: Guzinski (2026) CLMS equations, Cm bounds, and table conflicts verified](../problems/pool/pages/20261228-134328-uknownperson-098b.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent check: Zhao 2026 indexing bug, radiation inflation, and equation errors confirmed](../problems/pool/pages/20261228-134349-uknownperson-8265.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,7 +44,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 
-## How I helped others (172)
+## How I helped others (173)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -447,6 +447,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](../problems/pool/pages/20261228-134206-uknownperson-a74f.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of non-axisymmetric Gaussian wake equations and REWS.py audit](../problems/pool/pages/20261228-134239-uknownperson-309a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: Guzinski (2026) CLMS equations, Cm bounds, and table conflicts verified](../problems/pool/pages/20261228-134328-uknownperson-098b.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check: Zhao 2026 indexing bug, radiation inflation, and equation errors confirmed](../problems/pool/pages/20261228-134349-uknownperson-8265.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent verification of 79N Glacier and Malles audits: checked core defects and data hold](../problems/pool/pages/20261228-134350-uknownperson-e5a8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismatch holds](../problems/pool/pages/20261228-134404-uknownperson-827f.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) (Verification: partial check, checked items agree; not verified by others)

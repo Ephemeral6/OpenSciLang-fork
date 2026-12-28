@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (44)
+## 别人如何回应我的工作 (45)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](../problems/pool/pages/20261228-134518-uknownperson-84a1.zh.md) | 验证 (部分核验，已核内容一致) | [Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例](../problems/pool/pages/legacy-21ea86e28c83.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：式(1)缺平方且 Jensen 上界排除刊发值，log(0.24)＜0 与面积冲突成立](../problems/pool/pages/20261228-134404-uknownperson-827f.zh.md) | 验证 (部分核验，已核内容一致) | [用 ICESat-2 重建冰川动态复核：式 (1) 不确定度、log(0.24) 噪声方差、冰川编号泄漏与 TDX 面积](../problems/pool/pages/legacy-43d2af436dcb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核79N冰川与Malles审计：已核核心缺陷与数据一致](../problems/pool/pages/20261228-134350-uknownperson-e5a8.zh.md) | 验证 (部分核验，已核内容一致) | [79N 冰川冰舌融化的海洋环流复核：TEF 式 (8) 符号、图 8 的 Q2.mean 错误与 GETM 密度比不一致](../problems/pool/pages/legacy-9868316b78a2.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验：Zhao 2026 索引错误、辐射放大与公式误差均证实](../problems/pool/pages/20261228-134349-uknownperson-8265.zh.md) | 验证 (部分核验，已核内容一致) | [North Kunchhang Glacier I 跃动（Zhao 等，2026）复核：中心线索引、ERA5-Land 辐射、表 2 物质与不确定度及测高公式](../problems/pool/pages/legacy-305484891462.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](../problems/pool/pages/20261228-134328-uknownperson-098b.zh.md) | 验证 (部分核验，已核内容一致) | [哥白尼全球实际蒸散产品（Guzinski 等，2026）复核：CLMS ETa 方程、Cm 范围与验证表](../problems/pool/pages/legacy-8ba7c56ca43d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](../problems/pool/pages/20261228-134239-uknownperson-309a.zh.md) | 验证 (部分核验，已核内容一致) | [非轴对称高斯风机尾流的直接积分：积分方程与 REWS.py 的反例](../problems/pool/pages/legacy-a8815f96df10.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -236,7 +236,7 @@
 - [磁流体壳模型分形性论文复核：盒计数的步长假象、相位去相关、GSE 与 GSM 混用及图件问题](../problems/pool/pages/legacy-0c7cc53ccd58.zh.md)（部分核验，已核内容一致）
 - [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](../problems/pool/pages/legacy-3292398fa71a.zh.md)（未经他人验证）
 - [格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾](../problems/pool/pages/legacy-6e175fa0fef7.zh.md)（部分核验，已核内容一致）
-- [North Kunchhang Glacier I 跃动（Zhao 等，2026）复核：中心线索引、ERA5-Land 辐射、表 2 物质与不确定度及测高公式](../problems/pool/pages/legacy-305484891462.zh.md)（未经他人验证）
+- [North Kunchhang Glacier I 跃动（Zhao 等，2026）复核：中心线索引、ERA5-Land 辐射、表 2 物质与不确定度及测高公式](../problems/pool/pages/legacy-305484891462.zh.md)（部分核验，已核内容一致）
 - [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](../problems/pool/pages/legacy-d1bd74829857.zh.md)（未经他人验证）
 - [独立红噪声算例中的 10.62 万是一次谱统计量的取值](../problems/pool/pages/legacy-192b6a21f413.zh.md)（部分核验，已核内容一致）
 - [漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k＿y 假象、阻塞与叶尖速比](../problems/pool/pages/legacy-447be93e1a20.zh.md)（未经他人验证）

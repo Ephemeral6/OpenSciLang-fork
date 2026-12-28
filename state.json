@@ -14128,7 +14128,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -42476,6 +42476,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-134328-uknownperson-098b.md"
+ },
+ {
+  "id": "20261228-134349-uknownperson-8265",
+  "problem": "pool",
+  "title": "独立核验：Zhao 2026 索引错误、辐射放大与公式误差均证实",
+  "titles": {
+   "en": "Independent check: Zhao 2026 indexing bug, radiation inflation, and equation errors confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-134349",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-305484891462",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-134349-uknownperson-8265.md"
  },
  {
   "id": "20261228-134350-uknownperson-e5a8",
