@@ -1,0 +1,58 @@
+candidates 490 target uses 9
+
+== context only (should equal usage.py near) (per_line=False, mask_self=True, mode=ctx, pool=490)
+seed0: 盾 0.360 13/20  羴 0.302 10/20  徏 0.257 10/20  光 0.210 8/20  我 0.186 11/20  𰀒 0.182 8/20  晦 0.176 10/20  唐 0.169 8/20  戉 0.167 7/20  洹 0.165 5/20
+盾 stability over seeds 0-49: [9, 10, 10, 10, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 18]
+  seeds with 盾>=15: 21/50; mean 14.10; seed2: 16; seeds where any seed0-top10 char >=15: 24
+
+== words only (per_line=False, mask_self=True, mode=words, pool=490)
+seed0: 戎 0.308 15/20  春 0.286 9/20  徏 0.282 18/20  羴 0.260 13/20  盾 0.252 11/20  𰀒 0.245 8/20  䖵 0.244 8/20  弗 0.243 4/20  𰇩 0.243 8/20  獲 0.242 9/20
+戎 stability over seeds 0-0: [15]
+  seeds with 戎>=15: 1/1; mean 15.00; seeds where any seed0-top10 char >=15: 1
+
+== SUM primary (per_line=False, mask_self=True, mode=sum, pool=490)
+seed0: 盾 0.612 13/20  羴 0.562 13/20  徏 0.539 12/20  光 0.431 10/20  𰀒 0.428 13/20  戎 0.413 13/20  我 0.399 8/20  雀 0.387 10/20  戉 0.382 6/20  弗 0.375 6/20
+盾 stability over seeds 0-49: [10, 10, 11, 12, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 18, 18, 18]
+  seeds with 盾>=15: 26/50; mean 14.66; seed2: 16; seeds where any seed0-top10 char >=15: 34
+  exact over all 126 half-subsets: 盾 in top10 p=95/126=0.754; E[stab]=15.08; P(stab>=15)=0.633
+  exact over all 126 half-subsets: 羴 in top10 p=84/126=0.667; E[stab]=13.33; P(stab>=15)=0.297
+  exact over all 126 half-subsets: 徏 in top10 p=74/126=0.587; E[stab]=11.75; P(stab>=15)=0.103
+  exact over all 126 half-subsets: 光 in top10 p=66/126=0.524; E[stab]=10.48; P(stab>=15)=0.034
+  exact over all 126 half-subsets: 𰀒 in top10 p=79/126=0.627; E[stab]=12.54; P(stab>=15)=0.184
+
+== SUM per-line word bags (per_line=True, mask_self=True, mode=sum, pool=490)
+seed0: 盾 0.612 13/20  羴 0.562 13/20  徏 0.539 12/20  光 0.434 11/20  𰀒 0.428 13/20  戎 0.414 14/20  我 0.401 10/20  雀 0.387 10/20  弗 0.376 6/20  戉 0.376 6/20
+盾 stability over seeds 0-49: [10, 10, 11, 12, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 18, 18, 18]
+  seeds with 盾>=15: 26/50; mean 14.66; seed2: 16; seeds where any seed0-top10 char >=15: 35
+
+== SUM word bags keep candidate itself (per_line=False, mask_self=False, mode=sum, pool=490)
+seed0: 光 0.710 16/20  羴 0.700 11/20  戎 0.526 17/20  盾 0.513 13/20  徏 0.493 10/20  䖵 0.452 8/20  𰇩 0.412 8/20  弗 0.397 10/20  我 0.387 8/20  𰀒 0.371 8/20
+光 stability over seeds 0-49: [14, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 20, 20, 20]
+  seeds with 光>=15: 49/50; mean 17.78; seed2: 19; seeds where any seed0-top10 char >=15: 50
+
+== SUM, co-occurring chars removed from candidates (per_line=False, mask_self=True, mode=sum, pool=460)
+seed0: 盾 0.612 13/20  徏 0.539 13/20  𰀒 0.428 13/20  我 0.399 11/20  雀 0.387 13/20  戉 0.382 8/20  今 0.371 9/20  晦 0.362 10/20  翌 0.345 9/20  唐 0.340 5/20
+盾 stability over seeds 0-49: [10, 11, 12, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18]
+  seeds with 盾>=15: 35/50; mean 15.38; seed2: 16; seeds where any seed0-top10 char >=15: 38
+
+== words only, drop-position-only bags (per_line=False, mask_self=pos, mode=words, pool=490)
+seed0: 戎 0.308 15/20  春 0.286 9/20  徏 0.282 18/20  羴 0.259 14/20  盾 0.252 11/20  弗 0.248 4/20  𰀒 0.245 8/20  䖵 0.244 8/20  𰇩 0.243 8/20  壬 0.238 5/20
+戎 stability over seeds 0-0: [15]
+  seeds with 戎>=15: 1/1; mean 15.00; seeds where any seed0-top10 char >=15: 1
+
+== SUM, drop-position-only bags (per_line=False, mask_self=pos, mode=sum, pool=490)
+seed0: 盾 0.612 13/20  羴 0.562 13/20  徏 0.539 12/20  光 0.430 10/20  𰀒 0.427 13/20  戎 0.413 13/20  我 0.398 8/20  雀 0.387 10/20  戉 0.381 6/20  弗 0.380 7/20
+盾 stability over seeds 0-49: [10, 10, 11, 12, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 18, 18, 18]
+  seeds with 盾>=15: 26/50; mean 14.66; seed2: 16; seeds where any seed0-top10 char >=15: 34
+  exact over all 126 half-subsets: 盾 in top10 p=95/126=0.754; E[stab]=15.08; P(stab>=15)=0.633
+  exact over all 126 half-subsets: 羴 in top10 p=84/126=0.667; E[stab]=13.33; P(stab>=15)=0.297
+  exact over all 126 half-subsets: 徏 in top10 p=73/126=0.579; E[stab]=11.59; P(stab>=15)=0.091
+  exact over all 126 half-subsets: 光 in top10 p=65/126=0.516; E[stab]=10.32; P(stab>=15)=0.029
+  exact over all 126 half-subsets: 𰀒 in top10 p=80/126=0.635; E[stab]=12.70; P(stab>=15)=0.204
+
+== SUM, drop-position-only bags, co-occurring removed (per_line=False, mask_self=pos, mode=sum, pool=460)
+seed0: 盾 0.612 13/20  徏 0.539 13/20  𰀒 0.427 13/20  我 0.398 12/20  雀 0.387 13/20  戉 0.381 8/20  今 0.371 9/20  晦 0.361 10/20  翌 0.344 9/20  唐 0.339 5/20
+盾 stability over seeds 0-49: [10, 11, 12, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18]
+  seeds with 盾>=15: 35/50; mean 15.38; seed2: 16; seeds where any seed0-top10 char >=15: 38
+
+co-occurring candidates removed: 㞢䖵不丙于光其卜叀圍壬宅宜寅己巳帚弗戎王用申羴翦貞辛辰𢀛𰇩𱀵
