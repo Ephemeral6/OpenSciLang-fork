@@ -1,0 +1,61 @@
+target occurrences 26 pieces 14 HD 21 prev {'在': 13, '□': 3, '于': 6, '往': 4}
+   H8121 0 5 在 □鑿□九月在[tq26t]
+   H18451 1 1 □ □[tq26t]
+   H8122 1 5 □ 壬午□日□[tq26t]
+   H8123 1 3 □ □宿□[tq26t]□
+   H33176 0 4 于 壬子卜于[tq26t]止昷[yhwcw]
+   HD109 0 8 于 □卜巳乎佑□先于[tq26t]用
+   HD146 1 7 往 己酉卜今月丁往[tq26t]
+   HD146 2 5 往 今月丁不往[tq26t]
+   HD173 3 6 往 丙申卜巳其往[tq26t]殺妣庚用羊
+   HD173 4 5 往 丙申卜[yhwcw]往[tq26t]歲妣庚羊一在[tq26t]
+   HD173 4 11 在 丙申卜[yhwcw]往[tq26t]歲妣庚羊一在[tq26t]
+   HD173 5 7 于 丙申卜巳其往于[tq26t]侃用
+   HD217 1 7 在 丁未歲[a675c]彘一在[tq26t]
+   HD217 2 7 在 丁未歲[a675c]彘一在[tq26t]
+   HD264 2 4 在 己未卜在[tq26t]其[dciu8]佑疒
+   HD264 3 4 在 己未卜在[tq26t]巳其乎射告眔我南正隹夨若
+   HD363 3 10 在 丁卯卜巳勞□□黹圭在[tq26t]狩□[97dgg]
+   HD363 4 14 在 丁卯卜爯于丁厀在庭廼爯若用在[tq26t]
+   HD437 1 10 于 庚申月卜[yhwcw]其乎刵[3jzel]于[tq26t]若用
+   HD451 5 7 于 丙戌卜[yhwcw]其往于[tq26t]若用[yhwcw]不宿雨
+   HD480 0 14 在 丙寅卜丁卯[yhwcw]勞丁爯黹圭一聯九在[tq26t]來狩自[97dgg]
+   HD480 1 4 在 癸酉卜在[tq26t]丁弗賓祖乙彡巳占曰弗其賓用
+   HD480 2 5 在 癸酉巳[4a613]在[tq26t]巳乎大[yhwcw]御丁宜丁丑王入用來狩自[97dgg]
+   HD480 3 4 在 甲戌卜在[tq26t]巳佑令□巳佑丁告于[tq26t]用
+   HD480 3 14 于 甲戌卜在[tq26t]巳佑令□巳佑丁告于[tq26t]用
+   HD480 4 11 在 甲戌卜巳乎[3jzel]𰋶帚好用在[tq26t]
+base >=20 在于往: chars=358 target 23/26=0.885 rank=1 ties=[] | top: [tq26t] 23/26  𫻨 23/33  兇 20/30  河 66/123
+base >=20 Wilson LB: chars=358 target 23/26=0.885 rank=1 ties=[] | top: [tq26t] 23/26  𫻨 23/33  兇 20/30  河 66/123
+   target Wilson LB 0.710
+excl damaged prev: chars=358 target 23/23=1.000 rank=1 ties=[] | top: [tq26t] 23/23  誖 12/16  兇 20/27  𫻨 23/32
+base >=20 在往: chars=358 target 17/26=0.654 rank=1 ties=[] | top: [tq26t] 17/26  𫻨 12/33  師 30/117  誖 5/23
+threshold 10: chars=525 target 23/26=0.885 rank=1 ties=[] | top: [tq26t] 23/26  [yo5h3] 15/19  [xdimp] 11/14  䖵 7/10
+threshold 15: chars=422 target 23/26=0.885 rank=1 ties=[] | top: [tq26t] 23/26  [yo5h3] 15/19  𫻨 23/33  兇 20/30
+threshold 25: chars=313 target 23/26=0.885 rank=1 ties=[] | top: [tq26t] 23/26  𫻨 23/33  兇 20/30  河 66/123
+threshold 30: chars=281 target absent
+threshold 50: chars=210 target absent
+identical-dedup (piece) recount >=20: chars=356 target 22/25=0.880 rank=1 ties=[] | top: [tq26t] 22/25  𫻨 22/32  兇 20/30  河 65/122
+identical-dedup (piece) same 358: chars=358 target 22/25=0.880 rank=1 ties=[] | top: [tq26t] 22/25  𫻨 22/32  兇 20/30  河 65/122
+identical-dedup (global) recount >=20: chars=346 target 22/25=0.880 rank=1 ties=[] | top: [tq26t] 22/25  𫻨 22/32  兇 20/30  河 63/120
+identical-dedup (global) same 358: chars=358 target 22/25=0.880 rank=1 ties=[] | top: [tq26t] 22/25  𫻨 22/32  兇 20/30  河 63/120
+target dedup rows [('H8121', '在'), ('H18451', '□'), ('H8122', '□'), ('H8123', '□'), ('H33176', '于'), ('HD109', '于'), ('HD146', '往'), ('HD173', '往'), ('HD217', '在'), ('HD264', '在'), ('HD363', '在'), ('HD437', '于'), ('HD451', '于'), ('HD480', '在')]
+dedup within 358 在于往: chars=358 target 11/14=0.786 rank=1 ties=[] | top: [tq26t] 11/14  兇 16/26  𫻨 10/18  河 52/104
+dedup within 358 在往: chars=358 target 7/14=0.500 rank=1 ties=[] | top: [tq26t] 7/14  𫻨 6/18  師 21/90  十一月 11/54
+dedup >=8 rows 在于往: chars=544 target 11/14=0.786 rank=1 ties=['[yo5h3]'] | top: [tq26t] 11/14  [yo5h3] 11/14  兮 5/8  休 8/13
+dedup >=8 rows 在往: chars=544 target 7/14=0.500 rank=2 ties=['[yo5h3]', '兮'] | top: 休 8/13  [tq26t] 7/14  [yo5h3] 7/14  兮 4/8
+HD only >=20: chars=84 target 21/21=1.000 rank=1 ties=[] | top: [tq26t] 21/21  𫻨 23/27  帚 12/23  妣己 8/21
+H only >=20: chars=336 target absent
+control 河: 在于往 66/123 在往 0/123 dedup (52, 104) (0, 104)
+control 岳: 在于往 53/113 在往 0/113 dedup (35, 83) (0, 83)
+control 父: 在于往 79/161 在往 0/161 dedup (65, 136) (0, 136)
+control 商: 在于往 24/118 在往 1/118 dedup (17, 98) (1, 98)
+control 田: 在于往 28/133 在往 14/133 dedup (20, 113) (9, 113)
+control 王: 在于往 21/2708 在往 0/2708 dedup (14, 1645) (0, 1645)
+control 牛: 在于往 1/526 在往 0/526 dedup (1, 355) (0, 355)
+control 伐: 在于往 6/367 在往 6/367 dedup (2, 285) (2, 285)
+control [yo5h3]: 在于往 15/19 在往 11/19 dedup (11, 14) (7, 14)
+control 𫻨: 在于往 23/33 在往 12/33 dedup (10, 18) (6, 18)
+control 兇: 在于往 20/30 在往 0/30 dedup (16, 26) (0, 26)
+control 休: 在于往 10/17 在往 10/17 dedup (8, 13) (8, 13)
+control 兮: 在于往 5/11 在往 4/11 dedup (5, 8) (4, 8)
