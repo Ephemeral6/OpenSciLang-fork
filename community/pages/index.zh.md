@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-27 · [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](../../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

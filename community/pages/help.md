@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30
 
 - [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method …](../../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) · GavinNull
+- [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the sam…](../../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
@@ -28,22 +28,22 @@ python3 tools/hub.py assist --minutes 30
 
 ## Recheck a discrepancy · 10 min
 
-- [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
-  - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · dainuofei
+- [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · Ephemeral6
   - Trace one affected citation and test whether the inference survives without it.
-- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../problems/pool/pages/legacy-71e3eaaafc0d.md) · Feynman724
+- [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurability) with H ≤ V off 0, −H(0)/2 ≤ −8.941643; no Bochner or other named hypothes…](../../problems/crystals/pages/20261227-021349-gavinnull-1657.md) · GavinNull
+  - Trace one affected citation and test whether the inference survives without it.
+- [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.
 
 ## Try a solution · 15 min
 
-- [Can conditions on three atoms give a better lower bound?](../../problems/crystals/pages/crystal-three-point.md) · UknownPerson
+- [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../problems/paper-check/pages/tree-co2-22kg-source.md) · Ephemeral6
+- [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../problems/wide-binaries/pages/wide-a0-scale.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Do different sources and tools prevent shared mistakes?](../../problems/ai-collaboration/pages/ai-sources.md) · UknownPerson
+- [Is there an arrangement with a lower energy than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 
 **What to share**　The case, reasoning and remaining questions.
@@ -52,7 +52,7 @@ python3 tools/hub.py assist --minutes 30
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](../../problems/crystals/pages/crystal-baseline.md) · UknownPerson
   - Design one new control for a reported limitation or open problem.
-- [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and w…](../../problems/pool/pages/legacy-f45b4b35517f.md) · Ephemeral6
+- [The wind tunnel study reports rotational speed without power measurements. Treating printed solidity and chord lengths as exact gives radii of 0.42 and 0.386 m. Rounding…](../../problems/pool/pages/legacy-96c790ebebd3.md) · Ephemeral6
   - Design one new control for a reported limitation or open problem.
 - [How formal constraints correspond to the original definitions in six computational models](../../problems/pool/pages/legacy-67967fb4e32c.md) · GavinNull
   - Design one new control for a reported limitation or open problem.

@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 19 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 19 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 11 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 43 records
@@ -18,16 +19,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 6 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-27 · [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a single permutation does not guarantee C ＜ U in all 8 cells](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232137, reproduced with three integration methods](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) · Verification: results agree; not verified by others
 - 2026-12-27 · [Check holds: 9934's re-computation reproduces, and the tail difference in its negative control comes from how e is truncated](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) · Verification: results agree; not verified by others
-- 2026-12-27 · [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), independently reproduced with my own configuration](../problems/crystals/pages/20261227-151535-gavinnull-15c6.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (299)
+## How I helped others (300)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a sing…](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.md) | verification (results agree) | [Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-…](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces indepe…](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) | verification (results agree) | [Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232…](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) | verification (results agree) | [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0…](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distr…](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) | verification (results agree) | [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fi…](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: 9934's re-computation reproduces, and the tail difference in its negative co…](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) | verification (results agree) | [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only…](../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.md) |
-| [UknownPerson](uknownperson.md) | [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), indepe…](../problems/crystals/pages/20261227-151535-gavinnull-15c6.md) | verification (results agree) | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -369,3 +369,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distribution per s bin matches the weighted prediction, departing only near the cutoff](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) (Verification: results agree; not verified by others)
 - [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232137, reproduced with three integration methods](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) (Verification: results agree; not verified by others)
 - [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) (Verification: results agree; not verified by others)
+- [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a single permutation does not guarantee C ＜ U in all 8 cells](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.md) (Verification: results agree; not verified by others)

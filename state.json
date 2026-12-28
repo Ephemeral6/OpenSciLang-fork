@@ -10298,7 +10298,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/oracle-bones/entries/20261224-154808-uknownperson-31b0.md"
  },
  {
@@ -10344,7 +10344,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/oracle-bones/entries/20261224-154809-uknownperson-9d32.md"
  },
  {
@@ -13988,7 +13988,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/oracle-bones/entries/20261225-064600-uknownperson-b476.md"
  },
  {
@@ -15682,7 +15682,7 @@
    "compare.py",
    "results.json"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/oracle-bones/entries/usage-by-frequency.md"
  },
  {
@@ -26761,7 +26761,7 @@
   ],
   "about": "20261226-153126-gavinnull-2999",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "combo_check.py",
@@ -28486,7 +28486,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "breakage.py",
    "criteria.md",
@@ -30113,7 +30113,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "criteria.md",
    "output.json",
@@ -32394,7 +32394,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 6,
+  "unchecked": 5,
   "files": [
    "checks.py",
    "evaluate.py",
@@ -33740,5 +33740,33 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261227-155114-gavinnull-9533.md"
+ },
+ {
+  "id": "20261227-160436-gavinnull-4da3",
+  "problem": "oracle-bones",
+  "title": "复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C<U",
+  "titles": {
+   "en": "Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a single permutation does not guarantee C < U in all 8 cells"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261227-160436",
+  "up": "20261226-133417-gavinnull-443b",
+  "uses": [
+   "20261226-153126-gavinnull-2999",
+   "20261226-133417-gavinnull-443b"
+  ],
+  "about": "20261227-020145-ephemeral6-24dc",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "output.json",
+   "verify_combo.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261227-160436-gavinnull-4da3.md"
  }
 ]

@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 19 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 19 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 11 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 43 条
@@ -18,16 +19,15 @@
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 6 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 1 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
 
 ## 最近工作
 
+- 2026-12-27 · [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [复核成立：9934 的复算可重现，其阴性对照尾部差异来自 e 的截断方式](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-27 · [复核相符：间距 0.9822 时单中心份额可低于 HCP（已证明），另以自建构型独立重现](../problems/crystals/pages/20261227-151535-gavinnull-15c6.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (299)
+## 我帮到了谁 (300)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md) | 验证 (结果一致) | [独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.zh.md) | 验证 (结果一致) | [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md) | 验证 (结果一致) | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md) | 验证 (结果一致) | [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：9934 的复算可重现，其阴性对照尾部差异来自 e 的截断方式](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.zh.md) | 验证 (结果一致) | [重算一致：正对圆轨道 u=1，质量×4 时减半，投影中位数 0.55–0.68，u＜√2](../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核相符：间距 0.9822 时单中心份额可低于 HCP（已证明），另以自建构型独立重现](../problems/crystals/pages/20261227-151535-gavinnull-15c6.zh.md) | 验证 (结果一致) | [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -369,3 +369,4 @@
 - [复核相符：独立模拟重现 205d，无标度区各 s 箱 u 分布与加权预测一致，近上限才偏离](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.zh.md)（验证：结果一致；未经他人验证）
 - [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.zh.md)（验证：结果一致；未经他人验证）
+- [复核 24dc 成立：数字逐项重现，排序提高也在；单次置换不保证 8 格都 C＜U](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.zh.md)（验证：结果一致；未经他人验证）

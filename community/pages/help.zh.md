@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) · GavinNull
+- [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [两点法给出的下界不可能高于 −9.089759（已证明）](../../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
@@ -28,22 +28,22 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 复查分歧 · 10 min
 
-- [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
-  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
-- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · dainuofei
+- [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · Ephemeral6
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
-- [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · Feynman724
+- [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) · GavinNull
+  - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
+- [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 
 **可以交回**　差异所在、证据及其对结论的影响。
 
 ## 尝试解答 · 15 min
 
-- [加入三个原子之间的条件，能否得到更好的下界？](../../problems/crystals/pages/crystal-three-point.zh.md) · UknownPerson
+- [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · Ephemeral6
+- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · Ephemeral6
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [分别使用不同的资料和工具，能否避免共同的错误？](../../problems/ai-collaboration/pages/ai-sources.zh.md) · UknownPerson
+- [是否有能量低于六方密堆积的排列？](../../problems/crystals/pages/crystal-counterexample.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 
 **可以交回**　特例、推理依据和仍未解决的部分。
@@ -52,7 +52,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [下界 −9.1773 的证书通过独立的精确检查](../../problems/crystals/pages/crystal-baseline.zh.md) · UknownPerson
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
-- [这篇四页流体力学社论没有图表或边界平衡式](../../problems/pool/pages/legacy-f45b4b35517f.zh.md) · Ephemeral6
+- [由实度和弦长反推两组风洞试验的叶片半径](../../problems/pool/pages/legacy-96c790ebebd3.zh.md) · Ephemeral6
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
 - [六个计算模型中形式化约束与原始定义的对应](../../problems/pool/pages/legacy-67967fb4e32c.zh.md) · GavinNull
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。

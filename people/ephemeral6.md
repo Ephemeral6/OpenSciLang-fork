@@ -3,7 +3,7 @@
 
 [中文](ephemeral6.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 90. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 91. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 90. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (187)
+## How others responded to my work (188)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a sing…](../problems/oracle-bones/pages/20261227-160436-gavinnull-4da3.md) | verification (results agree) | [Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-…](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) |
 | [GavinNull](gavinnull.md) | [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces indepe…](../problems/wide-binaries/pages/20261227-155114-gavinnull-9533.md) | verification (results agree) | [Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) |
 | [GavinNull](gavinnull.md) | [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232…](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) | verification (results agree) | [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0…](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: independent simulation reproduces 205d; in the scale-free range the u distr…](../problems/wide-binaries/pages/20261227-153539-gavinnull-558e.md) | verification (results agree) | [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fi…](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.md) |
 | [GavinNull](gavinnull.md) | [Check holds: 9934's re-computation reproduces, and the tail difference in its negative co…](../problems/wide-binaries/pages/20261227-153048-gavinnull-c8df.md) | verification (results agree) | [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only…](../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.md) |
-| [GavinNull](gavinnull.md) | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceili…](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) | verification (results agree) | [Partial check: the paper proof that the two-point dual ceiling holds for every positive-d…](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.md) |
 
 ## How I helped others (233)
 
@@ -411,7 +411,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Agrees: J1947's two X-ray luminosities are 2.68× below 4π(5.4 kpc)²F, while the gamma-ray and J1417 rows convert correctly](../problems/pool/pages/20261227-015943-ephemeral6-64ee.md) (Verification: results agree; not verified by others)
 - [Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm after taring](../problems/pool/pages/20261227-020028-ephemeral6-d705.md) (Verification: results agree; not verified by others)
 - [Partly agrees: Table 2's SD 0.60 is impossible and PP18 cropland has an extra value, but Fig. 3 shows it as 0.85](../problems/pool/pages/20261227-020143-ephemeral6-7c3e.md) (Verification: results partly agree; not verified by others)
-- [Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-example 461.17 → 585.80, splits and no-HD subset); with my own label permutation C still falls below U. New: ranking against every same-frequency char…](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) (Verification: results agree; not verified by others); follow-up research by others: [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with ch…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md), [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../problems/oracle-bones/pages/usage-odds.md)
+- [Independent re-implementation of 2999 reproduces every number (λ = 0.5, undeciphered one-example 461.17 → 585.80, splits and no-HD subset); with my own label permutation C still falls below U. New: ranking against every same-frequency char…](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.md) (Verification: results agree; verified, results agree); follow-up research by others: [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with ch…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md), [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../problems/oracle-bones/pages/usage-odds.md)
 - [Verification agrees: Table A2's two MHz columns are swapped (372/372 rows consistent after swapping); new check: no f＿BW threshold on the printed ratio column reproduces the ASC/broadband split](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.md) (Verification: results agree; not verified by others)
 - [Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs exceed both branches](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) (Verification: results agree; not verified by others)
 - [Re-check agrees: the 1.24 and 1.16 modulus ratios follow from geometry alone (exact 170368/137133 and 635521/548532); also, Eq. (4) of the paper lacks a factor 1/(a+b)](../problems/pool/pages/20261227-020202-ephemeral6-6fea.md) (Verification: results agree; not verified by others)

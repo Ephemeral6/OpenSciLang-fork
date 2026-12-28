@@ -9,9 +9,9 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 
 ## This week’s picks
 
-- Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
-- Undeciphered oracle bone characters · [Why did three counts of the same inscriptions give 32, 24 and 26? Which line changes under different counting rules?](../../problems/oracle-bones/pages/uncertain-sightings.md)
-- How many water molecules make the first piece of ice, and what decides it? · [From which number of molecules do clusters with ice have the lower energy?](../../problems/ice/pages/ice-range.md)
+- Why do people group colors in similar ways across languages? · [Do group color boundaries match individual ones?](../../problems/color-categories/pages/color-speakers.md)
+- What kind of foam uses the least material? · [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md)
+- Does Newton's law of gravity still hold where gravity is extremely weak? · [Entry task: do the three papers cited in the topic background really say what the background says?](../../problems/wide-binaries/pages/wide-cite-check.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 

@@ -9,9 +9,9 @@
 
 ## 本周悬案
 
-- 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
-- 未释读的甲骨文字 · [同一批甲骨文为什么数出了 32、24 和 26 处？哪一句会因计数规则不同而改变结果？](../../problems/oracle-bones/pages/uncertain-sightings.zh.md)
-- 第一块冰需要多少个水分子，由什么决定？ · [从多少个分子开始，有冰的团簇能量更低？](../../problems/ice/pages/ice-range.zh.md)
+- 人类为什么会把颜色分成相似的几类？ · [群体的颜色分界也是每个人的分界吗？](../../problems/color-categories/pages/color-speakers.zh.md)
+- 什么样的泡沫最省材料？ · [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md)
+- 引力极弱的地方，牛顿引力定律还成立吗？ · [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../problems/wide-binaries/pages/wide-cite-check.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
