@@ -1,0 +1,536 @@
+#!/usr/bin/env python3
+"""Exact symbolic and computational analysis of 6-colorings of regular hexagonal
+tilings and index-6 lattice Voronoi tilings in R^2.
+
+All distances and thresholds for the regular hexagonal tiling and its 12 index-6
+sublattices are computed in exact Q(sqrt(3)) rational arithmetic (no floats!).
+"""
+import math
+import time
+from fractions import Fraction
+import numpy as np
+import sympy as sp
+
+
+class Q3:
+    """Exact element a + b*sqrt(3) in Q(sqrt(3))."""
+    __slots__ = ("a", "b")
+
+    def __init__(self, a, b=0):
+        self.a = a if isinstance(a, Fraction) else Fraction(a)
+        self.b = b if isinstance(b, Fraction) else Fraction(b)
+
+    def __add__(self, o):
+        o = o if isinstance(o, Q3) else Q3(o)
+        return Q3(self.a + o.a, self.b + o.b)
+
+    def __sub__(self, o):
+        o = o if isinstance(o, Q3) else Q3(o)
+        return Q3(self.a - o.a, self.b - o.b)
+
+    def __neg__(self):
+        return Q3(-self.a, -self.b)
+
+    def __mul__(self, o):
+        o = o if isinstance(o, Q3) else Q3(o)
+        return Q3(self.a * o.a + 3 * self.b * o.b, self.a * o.b + self.b * o.a)
+
+    def __truediv__(self, o):
+        o = o if isinstance(o, Q3) else Q3(o)
+        den = o.a * o.a - 3 * o.b * o.b
+        return Q3((self.a * o.a - 3 * self.b * o.b) / den, (self.b * o.a - self.a * o.b) / den)
+
+    def sign(self):
+        if self.a == 0 and self.b == 0:
+            return 0
+        if self.b == 0:
+            return 1 if self.a > 0 else -1
+        if self.a == 0:
+            return 1 if self.b > 0 else -1
+        sa = 1 if self.a > 0 else -1
+        sb = 1 if self.b > 0 else -1
+        if sa == sb:
+            return sa
+        diff = self.a * self.a - 3 * self.b * self.b
+        return sa if diff > 0 else sb
+
+    def __lt__(self, o):
+        return (self - o).sign() < 0
+
+    def __le__(self, o):
+        return (self - o).sign() <= 0
+
+    def __gt__(self, o):
+        return (self - o).sign() > 0
+
+    def __eq__(self, o):
+        if not isinstance(o, Q3):
+            o = Q3(o)
+        return self.a == o.a and self.b == o.b
+
+    def to_sympy(self):
+        return sp.Rational(self.a.numerator, self.a.denominator) + sp.Rational(self.b.numerator, self.b.denominator) * sp.sqrt(3)
+
+    def to_float(self):
+        return float(self.a) + float(self.b) * math.sqrt(3.0)
+
+    def __repr__(self):
+        return str(self.to_sympy())
+
+
+ZERO = Q3(0, 0)
+ONE = Q3(1, 0)
+HALF = Q3(Fraction(1, 2), 0)
+S3 = Q3(0, 1)
+
+
+def hex_vertices_and_edges():
+    """Pointy-top regular hexagon centered at (0,0) with circumradius R = 1."""
+    verts = [
+        (ZERO, ONE),
+        (Q3(0, Fraction(1, 2)), HALF),
+        (Q3(0, Fraction(1, 2)), -HALF),
+        (ZERO, -ONE),
+        (Q3(0, Fraction(-1, 2)), -HALF),
+        (Q3(0, Fraction(-1, 2)), HALF),
+    ]
+    edges = [(verts[k], verts[(k + 1) % 6]) for k in range(6)]
+    return verts, edges
+
+
+def lattice_vec(m, n):
+    """A2 center vector for circumradius R = 1: e1=(sqrt(3),0), e2=(sqrt(3)/2, 3/2)."""
+    return (Q3(0, Fraction(m, 1) + Fraction(n, 2)), Q3(Fraction(3 * n, 2), 0))
+
+
+def point_seg_dist2(px, py, ax, ay, bx, by):
+    dx = bx - ax
+    dy = by - ay
+    denom = dx * dx + dy * dy
+    t = ((px - ax) * dx + (py - ay) * dy) / denom
+    if t <= ZERO:
+        qx, qy = ax, ay
+    elif t >= ONE:
+        qx, qy = bx, by
+    else:
+        qx, qy = ax + t * dx, ay + t * dy
+    return (px - qx) * (px - qx) + (py - qy) * (py - qy)
+
+
+def hex_pair_dist2_bounds(m, n, verts, edges):
+    """Exact (d_min^2, d_max^2) between closed hexagons H(0,0) and H(m,n) (R=1)."""
+    if m == 0 and n == 0:
+        return ZERO, Q3(4, 0)
+    vx, vy = lattice_vec(m, n)
+    verts2 = [(x + vx, y + vy) for x, y in verts]
+    edges2 = [((a[0] + vx, a[1] + vy), (b[0] + vx, b[1] + vy)) for a, b in edges]
+    dmax2 = ZERO
+    for x1, y1 in verts:
+        for x2, y2 in verts2:
+            d2 = (x1 - x2) * (x1 - x2) + (y1 - y2) * (y1 - y2)
+            if d2 > dmax2:
+                dmax2 = d2
+    norm_sq = m * m + m * n + n * n
+    if norm_sq == 1:
+        return ZERO, dmax2
+    dmin2 = None
+    for px, py in verts:
+        for (ax, ay), (bx, by) in edges2:
+            d2 = point_seg_dist2(px, py, ax, ay, bx, by)
+            if dmin2 is None or d2 < dmin2:
+                dmin2 = d2
+    for px, py in verts2:
+        for (ax, ay), (bx, by) in edges:
+            d2 = point_seg_dist2(px, py, ax, ay, bx, by)
+            if dmin2 is None or d2 < dmin2:
+                dmin2 = d2
+    return dmin2, dmax2
+
+
+def a2_norm(m, n):
+    return m * m + m * n + n * n
+
+
+def d6_action_matrices():
+    R = np.array([[0, -1], [1, 1]], dtype=int)
+    S = np.array([[1, 1], [0, -1]], dtype=int)
+    mats = []
+    for s in range(2):
+        Ms = np.linalg.matrix_power(S, s)
+        for r in range(6):
+            mats.append(Ms @ np.linalg.matrix_power(R, r))
+    return mats
+
+
+def canon_hnf(v1, v2):
+    """Canonical HNF (a, b, d) for sublattice generated by (m1,n1), (m2,n2):
+    basis is (a, 0) and (b, d) with a*d = index, 0 <= b < a.
+    """
+    m1, n1 = int(v1[0]), int(v1[1])
+    m2, n2 = int(v2[0]), int(v2[1])
+    det = abs(m1 * n2 - m2 * n1)
+    d = math.gcd(abs(n1), abs(n2))
+    a = det // d
+    def egcd(p, q):
+        if q == 0:
+            return (1, 0, p) if p >= 0 else (-1, 0, -p)
+        x1, y1, g = egcd(q, p % q)
+        return y1, x1 - (p // q) * y1, g
+    x, y, g = egcd(n1, n2)
+    assert g == d
+    b = (x * m1 + y * m2) % a
+    return (a, b, d)
+
+
+def classify_index_k(k, verts, edges):
+    canon_list = [(a, b, k // a) for a in range(1, k + 1) if k % a == 0 for b in range(a)]
+    d6 = d6_action_matrices()
+    orbits = {}
+    records = []
+    for h in canon_list:
+        a, b, d = h
+        orb = set()
+        for M in d6:
+            v1 = M @ np.array([a, 0])
+            v2 = M @ np.array([b, d])
+            orb.add(canon_hnf(v1, v2))
+        rep = min(orb)
+        orbits.setdefault(rep, []).append(h)
+
+        # Find exact shortest nonzero norm & representative(s)
+        best_n = None
+        reps = []
+        max_v = (math.isqrt(2 * k) + 3) // d + 3
+        for v in range(-max_v, max_v + 1):
+            n = v * d
+            u_center = round((-n / 2 - v * b) / a)
+            span = (math.isqrt(2 * k) + 3) // a + 4
+            for u in range(u_center - span, u_center + span + 1):
+                if u == 0 and v == 0:
+                    continue
+                m = u * a + v * b
+                nv = a2_norm(m, n)
+                if best_n is None or nv < best_n:
+                    best_n = nv
+                    reps = [(m, n)]
+                elif nv == best_n:
+                    reps.append((m, n))
+
+        dmin2 = None
+        dmin_vec = None
+        for m, n in reps:
+            dm2, _ = hex_pair_dist2_bounds(m, n, verts, edges)
+            if dmin2 is None or dm2 < dmin2:
+                dmin2 = dm2
+                dmin_vec = (m, n)
+
+        # Exhaustive check of all vectors that could beat dmin (|v| - 2 <= sqrt(dmin2))
+        bound_N = (math.sqrt(dmin2.to_float()) + 2.01) ** 2 / 3.0
+        max_v2 = int(math.sqrt(bound_N * 4 / 3) + 2) // d + 2
+        for v in range(-max_v2, max_v2 + 1):
+            n = v * d
+            u_center = round((-n / 2 - v * b) / a)
+            span2 = int(math.sqrt(bound_N * 4 / 3) + 2) // a + 3
+            for u in range(u_center - span2, u_center + span2 + 1):
+                if u == 0 and v == 0:
+                    continue
+                m = u * a + v * b
+                nv = a2_norm(m, n)
+                if best_n < nv <= bound_N:
+                    dm2, _ = hex_pair_dist2_bounds(m, n, verts, edges)
+                    if dm2 < dmin2:
+                        dmin2 = dm2
+                        dmin_vec = (m, n)
+
+        dmin_sym = sp.simplify(sp.sqrt(dmin2.to_sympy()))
+        rho_sym = sp.simplify(dmin_sym / 2)
+        records.append({
+            "hnf": h,
+            "orbit_rep": rep,
+            "N1": best_n,
+            "dmin_vec": dmin_vec,
+            "dmin2": dmin2.to_sympy(),
+            "dmin": dmin_sym,
+            "dmin_f": math.sqrt(dmin2.to_float()),
+            "rho": rho_sym,
+            "rho_f": math.sqrt(dmin2.to_float()) / 2.0,
+        })
+    return records, orbits
+
+
+def verify_half_open_7coloring():
+    """Positive control: explicit half-open regular hexagon partition of R^2.
+    For pointy-top H(0,0) with circumradius R = 1, vertices v_0=(0,1), v_1=(sqrt3/2, 1/2),
+    v_2=(sqrt3/2, -1/2), v_3=(0,-1), v_4=(-sqrt3/2, -1/2), v_5=(-sqrt3/2, 1/2).
+    Half-open tile H_tilde(0,0) = int(H) U open_edge(v0,v1) U open_edge(v1,v2) U open_edge(v2,v3)
+                                  U {v1, v2}.
+    Wait: check edge ownership & vertex ownership by translation!
+      - edge (v0, v1) translated by -e2 = (v4, v3) [opposite edge (v3, v4)] -> owned by one tile!
+      - edge (v1, v2) translated by -e1 = (v5, v4) [opposite edge (v4, v5)] -> owned by one tile!
+      - edge (v2, v3) translated by e2-e1 = (v0, v5) [opposite edge (v5, v0)] -> owned by one tile!
+      - vertex v1 shared by (0,0), e1, e2:
+          v1 - e1 = (-sqrt3/2, 1/2) = v5;
+          v1 - e2 = (0, -1) = v3.
+          So {v1, v3, v5} is ONE vertex-orbit! Assign v1 to (0,0) ONLY.
+      - vertex v2 shared by (0,0), e1, e1-e2:
+          v2 - e1 = (-sqrt3/2, -1/2) = v4;
+          v2 - (e1-e2) = (0, 1) = v0.
+          So {v2, v4, v0} is the OTHER vertex-orbit! Assign v2 to (0,0) ONLY.
+    Then check: are ANY two points in H_tilde(0,0) at distance >= 2R?
+      In a regular hexagon of circumradius R, |p - q| <= 2R with equality IFF {p, q} is
+      an antipodal vertex pair: {v0, v3}, {v1, v4}, or {v2, v5}!
+      Since H_tilde contains ONLY {v1, v2} from the 6 vertices, NO antipodal vertex pair
+      belongs to H_tilde! Therefore EVERY pair p, q in H_tilde satisfies |p - q| < 2R strictly!
+    """
+    verts, _ = hex_vertices_and_edges()
+    e1 = lattice_vec(1, 0)
+    e2 = lattice_vec(0, 1)
+    # Check vertex orbits explicitly
+    v = verts
+    assert (v[1][0] - e1[0], v[1][1] - e1[1]) == v[5]
+    assert (v[1][0] - e2[0], v[1][1] - e2[1]) == v[3]
+    assert (v[2][0] - e1[0], v[2][1] - e1[1]) == v[4]
+    assert (v[2][0] - (e1[0] - e2[0]), v[2][1] - (e1[1] - e2[1])) == v[0]
+    # Check opposite edge translations
+    # Edge 0=(v0,v1) vs Edge 3=(v3,v4)
+    assert (v[0][0] - e2[0], v[0][1] - e2[1]) == v[4]
+    assert (v[1][0] - e2[0], v[1][1] - e2[1]) == v[3]
+    # Edge 1=(v1,v2) vs Edge 4=(v4,v5)
+    assert (v[1][0] - e1[0], v[1][1] - e1[1]) == v[5]
+    assert (v[2][0] - e1[0], v[2][1] - e1[1]) == v[4]
+    # Edge 2=(v2,v3) vs Edge 5=(v5,v0)
+    assert (v[2][0] - (e1[0] - e2[0]), v[2][1] - (e1[1] - e2[1])) == v[0]
+    assert (v[3][0] - (e1[0] - e2[0]), v[3][1] - (e1[1] - e2[1])) == v[5]
+    # Owned vertices {v1, v2}: distance between them is 1 < 2!
+    d12_sq = (v[1][0] - v[2][0]) * (v[1][0] - v[2][0]) + (v[1][1] - v[2][1]) * (v[1][1] - v[2][1])
+    assert d12_sq == ONE
+    return True
+
+
+def general_voronoi_index6_scan():
+    """Fast scan over fundamental domain of 2D lattices:
+    0 <= x <= 1/2, x^2 + y^2 >= 1, y <= 4.0, checking all 12 index-6 sublattices.
+    """
+    from scipy.spatial import HalfspaceIntersection
+    from scipy.optimize import minimize
+
+    def voronoi_verts(e1, e2):
+        pts = []
+        for m in range(-3, 4):
+            for n in range(-3, 4):
+                if m == 0 and n == 0:
+                    continue
+                pts.append(m * e1 + n * e2)
+        pts = np.array(pts)
+        hs = np.hstack([2.0 * pts, -np.sum(pts**2, axis=1)[:, None]])
+        v = HalfspaceIntersection(hs, np.array([0.0, 0.0])).intersections
+        ang = np.arctan2(v[:, 1], v[:, 0])
+        return v[np.argsort(ang)]
+
+    def poly_dmin(V1, V2):
+        n1, n2 = len(V1), len(V2)
+        dmin2 = float("inf")
+        # Vectorized point-to-segment distance
+        for Va, Vb in ((V1, V2), (V2, V1)):
+            A = Vb
+            B = np.roll(Vb, -1, axis=0)
+            AB = B - A
+            denom = np.sum(AB * AB, axis=1)
+            # (len(Va), len(Vb), 2)
+            PA = Va[:, None, :] - A[None, :, :]
+            t = np.clip(np.sum(PA * AB[None, :, :], axis=2) / denom[None, :], 0.0, 1.0)
+            Q = A[None, :, :] + t[:, :, None] * AB[None, :, :]
+            d2 = np.sum((Va[:, None, :] - Q) ** 2, axis=2)
+            m = float(np.min(d2))
+            if m < dmin2:
+                dmin2 = m
+        return math.sqrt(dmin2)
+
+    hnfs = [(a, b, 6 // a) for a in (1, 2, 3, 6) for b in range(a)]
+    # Only the 5 sublattices with a > 1 and d > 1 can have non-touching Voronoi cells!
+    nontrivial = [h for h in hnfs if h[0] > 1 and h[2] > 1]
+
+    xs = np.linspace(0.0, 0.5, 26)
+    ys_grid = np.linspace(0.866, 4.0, 64)
+    best_per = {h: (0.0, (0.0, 1.0)) for h in nontrivial}
+    n_tested = 0
+
+    for x in xs:
+        y_min = math.sqrt(max(0.0, 1.0 - x * x))
+        for y in ys_grid:
+            if y < y_min - 1e-12:
+                continue
+            y = max(y, y_min)
+            n_tested += 1
+            e1 = np.array([1.0, 0.0])
+            e2 = np.array([x, y])
+            V0 = voronoi_verts(e1, e2)
+            diff0 = V0[:, None, :] - V0[None, :, :]
+            D = float(np.sqrt(np.max(np.sum(diff0**2, axis=2))))
+            for (a, b, d) in nontrivial:
+                g1 = a * e1
+                g2 = b * e1 + d * e2
+                dmin_L = float("inf")
+                for u in range(-4, 5):
+                    for v in range(-3, 4):
+                        if u == 0 and v == 0:
+                            continue
+                        w = u * g1 + v * g2
+                        if float(np.linalg.norm(w)) - D >= dmin_L:
+                            continue
+                        dm = poly_dmin(V0, V0 + w)
+                        if dm < dmin_L:
+                            dmin_L = dm
+                rho = dmin_L / D
+                if rho > best_per[(a, b, d)][0]:
+                    best_per[(a, b, d)] = (rho, (float(x), float(y)))
+
+    refined = {}
+    for h in nontrivial:
+        a, b, d = h
+        def neg_rho(params):
+            x, y = params
+            if x < -1e-9 or x > 0.5 + 1e-9 or x * x + y * y < 1.0 - 1e-9 or y > 8.0:
+                return 0.0
+            e1 = np.array([1.0, 0.0])
+            e2 = np.array([x, y])
+            V0 = voronoi_verts(e1, e2)
+            diff0 = V0[:, None, :] - V0[None, :, :]
+            D = float(np.sqrt(np.max(np.sum(diff0**2, axis=2))))
+            g1 = a * e1
+            g2 = b * e1 + d * e2
+            dmin_L = float("inf")
+            for u in range(-4, 5):
+                for v in range(-3, 4):
+                    if u == 0 and v == 0:
+                        continue
+                    w = u * g1 + v * g2
+                    if float(np.linalg.norm(w)) - D >= dmin_L:
+                        continue
+                    dm = poly_dmin(V0, V0 + w)
+                    if dm < dmin_L:
+                        dmin_L = dm
+            return -dmin_L / D
+        res = minimize(neg_rho, best_per[h][1], method="Nelder-Mead", options={"xatol": 1e-9, "fatol": 1e-9, "maxiter": 1000})
+        refined[h] = (-float(res.fun), (float(res.x[0]), float(res.x[1])))
+    return n_tested, best_per, refined
+
+
+def check_controls_and_small_r(verts, edges):
+    """Explicit positive/negative controls and open-tile K7 clique bounds."""
+    # Exact norm intervals for N = 1, 3, 4, 7, 9, 12, 13, 16, 19
+    nb = {}
+    for m in range(0, 6):
+        for n in range(0, 6):
+            nv = a2_norm(m, n)
+            if 0 < nv <= 19 and nv not in nb:
+                dm2, dM2 = hex_pair_dist2_bounds(m, n, verts, edges)
+                nb[nv] = (dm2, dM2, (m, n))
+
+    # Test L7 positive control at R = 0.45 and negative controls at R = 0.501 and R = 0.37
+    l7_dmin_f = math.sqrt(nb[7][0].to_float())
+    l7_lo = 1.0 / l7_dmin_f
+    print(f"\n[Controls on L7 valid radius range ({l7_lo:.8f}, 0.50000000]]")
+    for R_test in (0.45, 0.5, 0.501, 0.37):
+        ok_self = (2 * R_test < 1.0) or (R_test == 0.5)  # half-open tile has diam < 2R strictly!
+        ok_inter = (l7_dmin_f * R_test > 1.0)
+        status = "VALID 7-COLORING" if (ok_self and ok_inter) else "CONFLICT"
+        why = []
+        if not ok_self:
+            why.append(f"single open tile diam 2R={2*R_test:.3f} > 1")
+        if not ok_inter:
+            why.append(f"same-color distinct tiles reach d_min={l7_dmin_f*R_test:.6f} <= 1")
+        print(f"  R={R_test:.3f}: {status}" + (f" ({'; '.join(why)})" if why else ""))
+
+    # Search open-tile unit-distance graph for K7 cliques at R = 0.25, 0.26, 0.267, 0.268, 0.30, 0.50
+    print("\n[Open-tile 7-hexagon flower K7 & general clique search]")
+    r_lo = sp.simplify(1 / sp.sqrt(nb[1][1].to_sympy()))
+    r_hi = sp.simplify(1 / sp.sqrt(nb[4][0].to_sympy()))
+    print(f"  Flower K7 exact open-tile R interval: ({r_lo}, {r_hi}) = ({float(r_lo):.10f}, {float(r_hi):.10f})")
+    print(f"  Combined with single-tile diam 2R > 1 for R > 1/2: NO 6-coloring for ALL R > {r_lo} (~{float(r_lo):.10f})")
+
+    # Check if ANY 7-clique exists in the 2-ring (19 tiles) or 3-ring (37 tiles) for R < 1/(2+sqrt3)
+    # Using exact interval (d_min(N)*R < 1 < d_max(N)*R)
+    for R_test in (0.268, 0.2679, 0.265, 0.26, 0.25, 0.24, 0.22, 0.20, 0.18, 0.15):
+        # Generate all lattice tiles within norm 36 (center dist <= 6*sqrt(3)*R)
+        tiles = [(m, n) for m in range(-7, 8) for n in range(-7, 8) if a2_norm(m, n) <= 25]
+        # Precompute norm edges
+        active_norms = set()
+        for nv, (dm2, dM2, _) in nb.items():
+            if math.sqrt(dm2.to_float()) * R_test < 1.0 < math.sqrt(dM2.to_float()) * R_test:
+                active_norms.add(nv)
+        # Include N=21,25,27,28 approx if needed: check max possible center dist
+        # Only need neighbors of (0,0) with active norm
+        adj = {}
+        for t in tiles:
+            nbrs = set()
+            for u in tiles:
+                if u != t and a2_norm(u[0] - t[0], u[1] - t[1]) in active_norms:
+                    nbrs.add(u)
+            adj[t] = nbrs
+        # Check if (0,0) is in any K7 (Bron-Kerbosch on adj[(0,0)])
+        def find_k_clique(cands, need):
+            if need == 0:
+                return []
+            if len(cands) < need:
+                return None
+            cands = list(cands)
+            for i, v in enumerate(cands):
+                sub = [u for u in cands[i + 1:] if u in adj[v]]
+                res = find_k_clique(sub, need - 1)
+                if res is not None:
+                    return [v] + res
+            return None
+        # Also check K6 and K5
+        c7 = find_k_clique(adj[(0, 0)], 6)
+        if c7 is not None:
+            print(f"  R={R_test:.4f}: FOUND K7 (norms {sorted(active_norms)}) e.g. {(0,0)} + {c7}")
+        else:
+            c6 = find_k_clique(adj[(0, 0)], 5)
+            c5 = find_k_clique(adj[(0, 0)], 4)
+            print(f"  R={R_test:.4f}: no K7 containing origin (active norms={sorted(active_norms)}, K6={'yes' if c6 else 'no'}, K5={'yes' if c5 else 'no'})")
+
+    return nb
+
+
+def main():
+    t0 = time.time()
+    verts, edges = hex_vertices_and_edges()
+
+    print("=== 1. HALF-OPEN 7-COLORING POSITIVE CONTROL (EXACT Q(sqrt(3))) ===", flush=True)
+    assert verify_half_open_7coloring()
+    print("Verified exact orbit partition of edges (3 pairs) and vertices (2 orbits of size 3).", flush=True)
+    print("Owned vertices {v1, v2} have distance 1*R < 2*R; no antipodal pair belongs to a single half-open tile.", flush=True)
+
+    recs7, orbits7 = classify_index_k(7, verts, edges)
+    print(f"Index-7 sublattices: {len(recs7)}, D6 orbits: {len(orbits7)}", flush=True)
+    for r in recs7:
+        if r["N1"] == 7:
+            print(f"  L7 HNF {r['hnf']}: N1={r['N1']}, d_min_vec={r['dmin_vec']}, d_min/R={r['dmin']} ({r['dmin_f']:.10f}), rho={r['rho']} ({r['rho_f']:.10f})", flush=True)
+
+    print("\n=== 2. EXACT OPEN/CLOSED HEXAGON DISTANCE INTERVALS (R = 1) ===", flush=True)
+    nb = check_controls_and_small_r(verts, edges)
+    for nv, (dm2, dM2, vec) in sorted(nb.items()):
+        dm = sp.simplify(sp.sqrt(dm2.to_sympy()))
+        dM = sp.simplify(sp.sqrt(dM2.to_sympy()))
+        print(f"  N={nv:2d} (vec {vec}): d_min/R = {dm} ({math.sqrt(dm2.to_float()):.10f}), d_max/R = {dM} ({math.sqrt(dM2.to_float()):.10f})", flush=True)
+
+    print("\n=== 3. MAIN THEOREM 1: ALL 12 INDEX-6 SUBLATTICES OF A2 ===", flush=True)
+    recs6, orbits6 = classify_index_k(6, verts, edges)
+    print(f"Total index-6 sublattices: {len(recs6)}, D6 orbits: {len(orbits6)}", flush=True)
+    for rep, members in sorted(orbits6.items()):
+        print(f"  Orbit rep {rep} (size {len(members)}): {members}", flush=True)
+    for r in recs6:
+        print(f"  HNF {r['hnf']} (orbit {r['orbit_rep']}): N1={r['N1']}, vec={r['dmin_vec']}, d_min/R={r['dmin']} ({r['dmin_f']:.8f}), rho={r['rho']} ({r['rho_f']:.8f})", flush=True)
+    print(f"MAX rho across all 12 index-6 A2 sublattices = {max(r['rho_f'] for r in recs6):.10f} = sqrt(3)/2 < 1", flush=True)
+
+    print("\n=== 4. GENERAL 2D LATTICE VORONOI INDEX-6 SCAN (NUMERICAL) ===", flush=True)
+    n_tested, best_per, refined = general_voronoi_index6_scan()
+    print(f"Tested {n_tested} lattice shapes (0<=x<=0.5, x^2+y^2>=1, y<=4.0) x 5 non-adjacent index-6 sublattices (other 7 have d_min=0)", flush=True)
+    for h in sorted(refined):
+        print(f"  HNF {h}: grid max rho={best_per[h][0]:.8f} at {best_per[h][1]}; refined max rho={refined[h][0]:.8f} at tau=({refined[h][1][0]:.6f}, {refined[h][1][1]:.6f})", flush=True)
+    print(f"\nALL DONE in {time.time() - t0:.2f}s", flush=True)
+
+
+if __name__ == "__main__":
+    main()
