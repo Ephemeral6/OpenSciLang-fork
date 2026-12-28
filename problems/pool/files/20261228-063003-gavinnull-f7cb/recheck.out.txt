@@ -1,0 +1,4 @@
+dps=40: G24(2.96, -0.3, eta=-0.9, chit=0.01) = 0.0
+dps=80: G24(2.96, -0.3, eta=-0.9, chit=0.01) = 0.0
+dps=200: G24(2.96, -0.3, eta=-0.9, chit=0.01) = 1.0076911e-195
+K-form rescan of x x' < 0 points: nonpositive count = 0  min = 2.1416e-2690350128252
