@@ -1,0 +1,263 @@
+chars 221888 229156
+24) Nach dem, was in No. 12. dargethan
+
+worden ist, wird die Gröſse des elektrischen Stro-
+
+mes in einem prismatischen Körper für jede
+
+Stelle desselben im Allgemeinen durch folgende
+
+Gleichung ausgedrückt
+ wo S die Gröſse des Stromes und u die elektro-
+
+skopische Kraft an der Stelle der Kette, deren Ab-
+
+scisse x ist, bezeichnen, und ω den Querschnitt des
+
+prismatischen Körpers, κ aber dessen Leitungs-
+
+vermögen an derselben Stelle vorstellt. Um nun
+
+diese Gleichung mit der in No. 18. für jede aus
+
+einer beliebigen Anzahl von Theilen zusammenge-
+
+setzte Kette gefundenen allgemeinen Gleichung in
+
+Verbindung zu bringen, schreiben wir sie so:
+ und setzen für  den aus jener allgemeinen Glei-
+
+chung sich ergebenden Werth  und für  den
+M
+ [p.178] 
+aus derselben Nummer leicht zu entnehmenden
+
+Werth , welche beiden Werthe für jede zwi-
+
+schen zwei Erregungsstellen befindliche Stelle gül-
+
+tig sind, dann erhalten wir ganz einfach
+
+
+wo L die ganze reduzirte Länge der Kette und
+A die Summe aller ihrer Spannungen bezeichnet.
+
+Mittelst dieser Gleichung erhält man die Gröſse
+
+des elektrischen Stromes einer aus irgend wie viel
+
+prismatischen Theilen zusammen gesetzten galva-
+
+nischen Kette, die ihren bleibenden Zustand an-
+
+genommen hat, von der umgebenden Luft keinen
+
+Einfluſs erleidet und deren einzelne Querschnitte
+
+in allen ihren Punkten einerlei elektroskopische
+
+Kraft besitzen, worin gerade die am öftesten vor-
+
+kommenden Fälle enthalten sind, weswegen wir
+
+dieses Resultat am sorgfältigsten zergliedern werden.
+Weil A die Summe aller in der Kette be-
+
+findlichen Spannungen und L die Summe der
+
+reduzirten Längen aller einzelnen Theile vorstellt,
+
+so ergeben sich zunächst aus der aufgefundenen
+
+Gleichung folgende allgemeine den elektrischen
+ [p.179] 
+Strom angehende Eigenschaften der galvanischen
+
+Kette:
+I. Der elektrische Strom ist an allen Stellen
+
+einer galvanischen Kette durchaus von glei-
+
+cher Gröſse und unabhängig von dem Wer-
+
+the der Konstante c, welche, wie wir gese-
+
+hen haben, die Stärke der elektroskopischen
+
+Kraft an einer bestimmten Stelle festsetzt.
+
+In der offenen Kette hört aller Strom gänz-
+
+lich auf, denn in diesem Falle nimmt die
+
+reduzirte Länge L einen unendlich groſsen
+
+Werth an.
+II. Die Gröſse des Stromes in einer galvani-
+
+schen Kette bleibt ungeändert, wenn die
+
+Summe aller ihrer Spannungen und ihre
+
+ganze reduzirte Länge entweder gar nicht
+
+oder nach einerlei Verhältniſs abgeändert
+
+werden; sie steigt aber bei gleicher reduzir-
+
+ter Länge in dem Maaſse, als die Summe
+
+der Spannungen zunimmt, und bei gleicher
+
+Summe der Spannungen in dem Maaſse, als
+
+die reduzirte Länge der Kette abnimmt.
+
+Aus diesem allgemeinen Gesetze wollen wir
+
+noch folgende besondere herausheben.
+M 2
+ [p.180] 1) Eine Verschiedenheit in der Anordnung
+
+und Vertheilung der einzelnen Erregungs-
+
+stellen durch eine Versetzung der Theile,
+
+woraus die Kette besteht, hat auf die
+
+Gröſse des Stromes keinen Einfluſs, wenn
+
+nur die Summe aller Spannungen dieselbe
+
+bleibt. So z. B. würde in einer der Ord-
+
+nung nach aus Kupfer, Silber, Blei, Zink
+
+und einer Flüssigkeit gebildeten Kette der
+
+Strom ungeändert bleiben, wenn auch Silber
+
+und Blei ihre Stellen mit einander vertausch-
+
+ten, weil, nach dem an Metallen beobach-
+
+teten Spannungsgesetze, durch diese Ver-
+
+wechselung zwar die einzelnen Spannungen,
+
+aber nicht ihre Summe, geändert würden.
+2) Die Stärke des galvanischen Stromes
+
+bleibt dieselbe, wenn gleich ein Theil der
+
+Kette aus ihr entfernt und ein anderer
+
+prismatischer Leiter an dessen Stelle ge-
+
+setzt wird, nur müssen beide einerlei re-
+
+duzirte Länge haben und die Summe der
+
+Spannungen muſs in beiden Fällen die-
+
+selbe bleiben. Umgekehrt, wenn der Strom
+
+einer Kette durch das Vertauschen eines
+ [p.181] 
+Theils derselben mit einem fremden pris-
+
+matischen Leiter sich nicht ändert, und
+
+man überzeugt sein kann, daſs die Summe
+
+der Spannungen dieselbe geblieben ist, so
+
+sind die reduzirten Längen der beiden mit
+
+einander vertauschten Leiter gleich groſs.
+3) Wenn man’ sich eine galvanische
+
+Kette immer aus gleich vielen Theilen,
+
+von demselben Stoffe und in derselben
+
+Ordnung gebildet, vorstellt, damit die ein-
+
+zelnen Spannungen als unveränderlich an-
+
+gesehen werden können, so wächst der
+
+Strom dieser Kette bei unveränderter
+
+Länge ihrer Theile in demselben Verhält-
+
+nisse, in welchem die Querschnitte aller
+
+ihrer Theile auf gleiche Weise zunehmen,
+
+und bei unverändertem Querschnitte in
+
+demselben Verhältnisse, in welchem die
+
+Länge aller ihrer Theile gleichmäſsig ab-
+
+nimmt. Wenn die reduzirte Länge eines
+
+Theils der Kette die der übrigen Theile
+
+bei weitem übertrifft, so wird die Gröſse
+
+des Stromes von den Dimensionen dieses
+
+einen Theiles vorzugsweise abhängen und
+ [p.182] 
+das hier ausgesprochene Gesetz wird eine
+
+viel einfachere Gestalt annehmen, wenn
+
+man bei der Vergleichung blos auf diesen
+
+einen Theil Rücksicht nimmt.
+Die in II. 2. aufgestellte Folgerung bietet
+
+ein bequemes Mittel zur Bestimmung des Lei-
+
+tungsvermögens verschiedener Körper dar. Den-
+
+ken wir uns nämlich zwei prismatische Körper,
+
+deren Längen l und l′, deren Querschnitte be-
+
+ziehlich ω und ω′ und deren Leitungsvermögen
+κ und κ′ sein mögen, und besitzen beide Körper
+
+die Eigenschaft, den Strom einer galvanischen
+
+Kette nicht abzuändern, wenn sie abwechselnd
+
+einen Theil derselben ausmachen, und lassen
+
+beide die einzelnen Spannungen der Kette unge-
+
+ändert, so ist
+ mithin
+ es stehen also die Leitungsfähigkeiten beider
+
+Körper in geradem Verhältnisse ihrer Längen
+
+und im umgekehrten ihrer Querschnitte. Soll
+ [p.183] 
+diese Relation zur Bestimmung des Leitungsver-
+
+mögens der verschiedenen Körper benutzt wer-
+
+den und wählt man zu den Versuchen, was die
+
+gröſsere Genauigkeit ohnedieſs schon fordert,
+
+prismatische Körper von demselben Querschnitte,
+
+so geben ihre Längen geradezu ihre relativen
+
+Leitungsfähigkeiten zu erkennen.
+
