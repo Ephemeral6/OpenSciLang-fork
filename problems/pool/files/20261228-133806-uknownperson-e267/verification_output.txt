@@ -1,0 +1,79 @@
+﻿=== MAIN RUN ===
+PASS [POS-SINE] max_abs_diff=1.943e-16
+PASS [C1-EXACT] profile=['0', '1/2', '1/2', '1/2', '0'], sum=3/2, sumsq=3/4
+PASS [C1-TIES-UP] profile=[0, 1, 1, 1, 0], fixed=True, sum=3, sumsq=3
+PASS [C1-FLOOR-HE] floor=[0, 0, 0, 0, 0], half_even=[0, 0, 0, 0, 0]
+PASS [C1-BOUNDS-GROWTH] max_dev=1/2, minmax=True, sum_growth=1/2, sumsq_growth=1/2
+PASS [C2-EVEN-SWEEP] count=254, fixed=254, num_4u_minus_2=True
+PASS [C2-PEAKS] peak_510=65025 (expected 65025), peak_512=65536
+PASS [C2-ODD-NOTE] odd_count=255, fixed=255, peak_511=65280
+PASS [C3-FRAC-N4-64] Fraction cross-check on N in {4,8,16,32,64} k=1..h+1
+PASS [C3-EXACT-SWEEP] N=2..128 even + 510: formula_ok=True, max_at_mid_mono=True, N64_k32=16, N510_k255=255/2, N510_k256=429049853758163107186368799942587076079339706258956588087153966199096448962353503257659977541340909686081019461967553627320124249982290238285876768194691071/3351951982485649274893506249551461531869841455148098344430890360930441007518386744200468574541725856922507964546621512713438470702986642486608412251521024
+PASS [C4-INIT] profile=[0, 7, 12, 15, 16, 15, 12, 7, 0], sum=84, peak=16
+PASS [C4-TIES-UP] result=(0, 84, Fraction(1, 2))
+PASS [C4-FLOOR] result=(22, 0, Fraction(3, 4)) (expected freeze=22)
+PASS [C4-HALF-EVEN] result=(7, 68, Fraction(1, 2)), step1_sum=80, fixed=[0, 6, 10, 12, 12, 12, 10, 6, 0]
+PASS [C5-ODD-PARITY] count=255, all_even=True, fixed=255, N5=[0, 4, 6, 6, 4, 0]
+PASS [C6-BOUND-KERNEL] max_u32=4261445887 (comment=4261445887, <2^32=True), argmax_dx_rnum=(255, 0), pairs=2780031, ach_val=4261445887, kernel=all snippets matched
+SUMMARY: passed=16, failed=0, status=ALL PASS
+EXIT_CODE=0
+
+=== NEGATIVE CONTROL: --mutant plus1 ===
+PASS [POS-SINE] max_abs_diff=1.943e-16
+PASS [C1-EXACT] profile=['0', '1/2', '1/2', '1/2', '0'], sum=3/2, sumsq=3/4
+FAIL [C1-TIES-UP] profile=[0, 0, 0, 0, 0], fixed=True, sum=0, sumsq=0
+PASS [C1-FLOOR-HE] floor=[0, 0, 0, 0, 0], half_even=[0, 0, 0, 0, 0]
+FAIL [C1-BOUNDS-GROWTH] max_dev=1/2, minmax=True, sum_growth=-1, sumsq_growth=-1
+FAIL [C2-EVEN-SWEEP] count=254, fixed=0, num_4u_minus_2=True
+PASS [C2-PEAKS] peak_510=65025 (expected 65025), peak_512=65536
+FAIL [C2-ODD-NOTE] odd_count=255, fixed=0, peak_511=65280
+PASS [C3-FRAC-N4-64] Fraction cross-check on N in {4,8,16,32,64} k=1..h+1
+FAIL [C3-EXACT-SWEEP] N=2..128 even + 510: formula_ok=False, max_at_mid_mono=True, N64_k32=16, N510_k255=255/2, N510_k256=429049853758163107186368799942587076079339706258956588087153966199096448962353503257659977541340909686081019461967553627320124249982290238285876768194691071/3351951982485649274893506249551461531869841455148098344430890360930441007518386744200468574541725856922507964546621512713438470702986642486608412251521024
+PASS [C4-INIT] profile=[0, 7, 12, 15, 16, 15, 12, 7, 0], sum=84, peak=16
+FAIL [C4-TIES-UP] result=(16, 34, Fraction(1, 2))
+PASS [C4-FLOOR] result=(22, 0, Fraction(3, 4)) (expected freeze=22)
+PASS [C4-HALF-EVEN] result=(7, 68, Fraction(1, 2)), step1_sum=80, fixed=[0, 6, 10, 12, 12, 12, 10, 6, 0]
+PASS [C5-ODD-PARITY] count=255, all_even=True, fixed=255, N5=[0, 4, 6, 6, 4, 0]
+PASS [C6-BOUND-KERNEL] max_u32=4261445887 (comment=4261445887, <2^32=True), argmax_dx_rnum=(255, 0), pairs=2780031, ach_val=4261445887, kernel=all snippets matched
+SUMMARY: passed=10, failed=6, status=6 FAILED
+EXIT_CODE=1
+
+=== NEGATIVE CONTROL: --mutant neighbor ===
+FAIL [POS-SINE] max_abs_diff=2.724e-01
+PASS [C1-EXACT] profile=['0', '1/2', '1/2', '1/2', '0'], sum=3/2, sumsq=3/4
+FAIL [C1-TIES-UP] profile=[0, 1, 0, 1, 0], fixed=True, sum=2, sumsq=2
+FAIL [C1-FLOOR-HE] floor=[0, 0, 0, 0, 0], half_even=[0, 1, 0, 0, 0]
+FAIL [C1-BOUNDS-GROWTH] max_dev=1/2, minmax=True, sum_growth=0, sumsq_growth=0
+FAIL [C2-EVEN-SWEEP] count=254, fixed=0, num_4u_minus_2=True
+PASS [C2-PEAKS] peak_510=65025 (expected 65025), peak_512=65536
+FAIL [C2-ODD-NOTE] odd_count=255, fixed=0, peak_511=65280
+PASS [C3-FRAC-N4-64] Fraction cross-check on N in {4,8,16,32,64} k=1..h+1
+FAIL [C3-EXACT-SWEEP] N=2..128 even + 510: formula_ok=False, max_at_mid_mono=True, N64_k32=16, N510_k255=255/2, N510_k256=429049853758163107186368799942587076079339706258956588087153966199096448962353503257659977541340909686081019461967553627320124249982290238285876768194691071/3351951982485649274893506249551461531869841455148098344430890360930441007518386744200468574541725856922507964546621512713438470702986642486608412251521024
+PASS [C4-INIT] profile=[0, 7, 12, 15, 16, 15, 12, 7, 0], sum=84, peak=16
+FAIL [C4-TIES-UP] result=(17, 27, Fraction(2, 1))
+FAIL [C4-FLOOR] result=(15, 0, Fraction(5, 2)) (expected freeze=22)
+FAIL [C4-HALF-EVEN] result=(16, 22, Fraction(7, 4)), step1_sum=77, fixed=[0, 2, 4, 4, 4, 4, 2, 2, 0]
+FAIL [C5-ODD-PARITY] count=255, all_even=True, fixed=0, N5=[0, 4, 6, 6, 4, 0]
+PASS [C6-BOUND-KERNEL] max_u32=4261445887 (comment=4261445887, <2^32=True), argmax_dx_rnum=(255, 0), pairs=2780031, ach_val=4261445887, kernel=all snippets matched
+SUMMARY: passed=5, failed=11, status=11 FAILED
+EXIT_CODE=1
+
+=== NEGATIVE CONTROL: --mutant claims ===
+PASS [POS-SINE] max_abs_diff=1.943e-16
+PASS [C1-EXACT] profile=['0', '1/2', '1/2', '1/2', '0'], sum=3/2, sumsq=3/4
+PASS [C1-TIES-UP] profile=[0, 1, 1, 1, 0], fixed=True, sum=3, sumsq=3
+PASS [C1-FLOOR-HE] floor=[0, 0, 0, 0, 0], half_even=[0, 0, 0, 0, 0]
+PASS [C1-BOUNDS-GROWTH] max_dev=1/2, minmax=True, sum_growth=1/2, sumsq_growth=1/2
+PASS [C2-EVEN-SWEEP] count=254, fixed=254, num_4u_minus_2=True
+FAIL [C2-PEAKS] peak_510=65025 (expected 65026), peak_512=65536
+PASS [C2-ODD-NOTE] odd_count=255, fixed=255, peak_511=65280
+FAIL [C3-FRAC-N4-64] Fraction cross-check on N in {4,8,16,32,64} k=1..h+1
+FAIL [C3-EXACT-SWEEP] N=2..128 even + 510: formula_ok=False, max_at_mid_mono=True, N64_k32=16, N510_k255=255/2, N510_k256=429049853758163107186368799942587076079339706258956588087153966199096448962353503257659977541340909686081019461967553627320124249982290238285876768194691071/3351951982485649274893506249551461531869841455148098344430890360930441007518386744200468574541725856922507964546621512713438470702986642486608412251521024
+PASS [C4-INIT] profile=[0, 7, 12, 15, 16, 15, 12, 7, 0], sum=84, peak=16
+PASS [C4-TIES-UP] result=(0, 84, Fraction(1, 2))
+FAIL [C4-FLOOR] result=(22, 0, Fraction(3, 4)) (expected freeze=21)
+PASS [C4-HALF-EVEN] result=(7, 68, Fraction(1, 2)), step1_sum=80, fixed=[0, 6, 10, 12, 12, 12, 10, 6, 0]
+PASS [C5-ODD-PARITY] count=255, all_even=True, fixed=255, N5=[0, 4, 6, 6, 4, 0]
+FAIL [C6-BOUND-KERNEL] max_u32=4261445887 (comment=0, <2^32=True), argmax_dx_rnum=(255, 0), pairs=2780031, ach_val=4261445887, kernel=all snippets matched
+SUMMARY: passed=11, failed=5, status=5 FAILED
+EXIT_CODE=1
