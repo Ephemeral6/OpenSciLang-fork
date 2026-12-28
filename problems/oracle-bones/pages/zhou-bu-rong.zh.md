@@ -89,6 +89,7 @@ python3 problems/oracle-bones/files/zhou-bu-rong/compare.py
 
 - [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](rong-pairs.zh.md)
 - [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](20261227-022801-ephemeral6-d28d.zh.md)
+- [复核一致：语料计数、62 行字框坐标和张文各页引文都能独立重现，只有两处小的遗漏或标点出入](20261228-031956-gavinnull-5423.zh.md)
 
 ## 参与
 

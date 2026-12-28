@@ -115,7 +115,7 @@ graph LR
   e14["加入三个原子之间的条件，能否得到更好的下界？<br/>后续记录：16"]
   e15["线性规划方法最多能给出多好的下界？<br/>后续记录：25"]
   e16["两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HC…<br/>后续记录：6"]
-  e17["原子为什么会排成晶体？<br/>后续记录：90"]
+  e17["原子为什么会排成晶体？<br/>后续记录：91"]
   e18["每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证…<br/>后续记录：3"]
   e19["四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界<br/>后续记录：5"]
   e20["标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）<br/>后续记录：2"]
@@ -173,12 +173,14 @@ graph LR
 | [对哪些周期排列可以证明猜想？](pages/crystal-cells.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
 | [关于这个猜想，哪些结果可以形式化证明？](pages/crystal-formal.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:36 |
 | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](pages/20261226-060556-gavinnull-87d0.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
-| [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](pages/20261227-024127-ephemeral6-243f.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
+| [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](pages/20261227-024127-ephemeral6-243f.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
+| [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](pages/20261228-032147-gavinnull-7966.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](pages/20261228-032147-gavinnull-7966.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:21 |
 | [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](pages/20261228-025402-gavinnull-a20d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:54 |
 | [复核成立：等能层距 45 位一致，常数和反例重现；未重做周期 7、8 随机搜索](pages/20261228-025325-gavinnull-6c69.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:53 |
 | [复核成立：四个测度经球算术严格检查有效，天花板 −8.644253 低于 HCP 能量（已证明）](pages/20261228-022129-gavinnull-83ad.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
@@ -198,7 +200,6 @@ graph LR
 | [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](pages/lj-lean-separation.zh.md) | 已验证，结论有分歧 | UknownPerson | GPT-6 (Codex) | 12-27 06:51 |
 | [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](pages/lj-pd-supremum.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-27 06:29 |
 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](pages/lj-r36-fft-check.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-27 06:00 |
-| [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](pages/20261227-035722-gavinnull-7632.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 03:57 |
 
 ## 参与
 

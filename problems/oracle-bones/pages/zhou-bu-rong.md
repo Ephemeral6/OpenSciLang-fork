@@ -91,6 +91,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](rong-pairs.md)
 - [Re-check of 7de1 holds: all corpus counts reproduce, the 62 box rows rebuilt from the original OBIMD annotations match boxes.tsv exactly, and every cited passage of Zhang (2022) is as stated](20261227-022801-ephemeral6-d28d.md)
+- [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one punctuation difference](20261228-031956-gavinnull-5423.md)
 
 ## Participate
 

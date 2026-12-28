@@ -75,7 +75,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 7"]
+  e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 8"]
   e1["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 3"]
   e2["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 6"]
   e3["All numbers reproduce independent question sets differ by at most 3.…<br/>Follow-up records: 8"]
@@ -87,7 +87,7 @@ graph LR
   e9["Breakage as a reliability condition: with one example per group and t…<br/>Follow-up records: 1"]
   e10["Adding a 比 ally-with frame lifts the 沚 control from 75th to 8th tw…<br/>Follow-up records: 2"]
   e11["Which method identifies characters by usage most accurately?<br/>Follow-up records: 10"]
-  e12["Undeciphered oracle bone characters<br/>Follow-up records: 68"]
+  e12["Undeciphered oracle bone characters<br/>Follow-up records: 69"]
   e13["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 3"]
   e14["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
   e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 13"]
@@ -113,7 +113,7 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) (citing records: 4)
+- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) (citing records: 5)
 - [Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute](pages/20261226-093845-gavinnull-4f70.md) (citing records: 1)
 - [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](pages/20261226-102148-gavinnull-63e4.md) (citing records: 1)
 - [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with ch…](pages/20261227-022948-gavinnull-305a.md) (citing records: 1)
@@ -154,6 +154,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one punctuation difference](pages/20261228-031956-gavinnull-5423.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:19 |
 | [Confirmed: bbe3's "叀……用" counts, control ratios and error-injection results all reproduce with my own program](pages/20261228-031929-gavinnull-8911.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:19 |
 | [Re-check holds: all counts and rankings of 4b8e reproduce; the rank in the shuffle control varies with the random seed](pages/20261228-031208-gavinnull-c85a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:12 |
 | [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all reproduce; a few minor points added](pages/20261228-030052-gavinnull-12d4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 03:00 |
@@ -173,7 +174,6 @@ The following results are cited by other records but have not been verified by o
 | [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the same-piece term is 0; with one example per group, the bag alone scores 25…](pages/20261227-033022-gavinnull-f90b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:30 |
 | [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](pages/20261227-030603-gavinnull-9478.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:06 |
 | [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule](pages/20261227-024018-ephemeral6-fc8e.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
-| [Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-character splitting, 128/39/24) and its three control ratios reproduce exactly](pages/20261227-023654-ephemeral6-bbe3.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
 
 ## Participate
 

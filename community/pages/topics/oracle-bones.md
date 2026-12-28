@@ -64,8 +64,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one pun…](../../../problems/oracle-bones/pages/20261228-031956-gavinnull-5423.md) · Verification: results agree; not verified by others
 - [Confirmed: bbe3's "叀……用" counts, control ratios and error-injection results all reproduce with my own program](../../../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.md) · Verification: results agree; not verified by others
 - [Re-check holds: all counts and rankings of 4b8e reproduce; the rank in the shuffle control varies with the random seed](../../../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.md) · Verification: results agree; not verified by others
 - [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all reproduce; a few minor points added](../../../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.md) · Verification: results agree; not verified by others
 - [Verification holds: all of b806's numbers reproduce; computed exactly, the probability that 盾 reaches 15/20 is about 63%](../../../problems/oracle-bones/pages/20261228-020239-gavinnull-9eb8.md) · Verification: results agree; not verified by others
-- [The check holds: 76/439 reproduces fully, and over 13 redraws the balanced drop is 1.8 to 3.1 points, which includes 1.9 points](../../../problems/oracle-bones/pages/20261228-020025-gavinnull-b86f.md) · Verification: results agree; not verified by others

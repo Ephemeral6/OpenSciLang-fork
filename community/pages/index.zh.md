@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](../../problems/crystals/pages/20261228-032147-gavinnull-7966.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致：bbe3 列出的“叀……用”计数、对照比例和错误注入结果，自写程序全部重现](../../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
