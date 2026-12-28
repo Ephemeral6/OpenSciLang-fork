@@ -46,6 +46,7 @@ Specify the catalog version, pair IDs, mass source, distance and velocity units,
 - Prior weight ratio for two orbits after eliminating semimajor axis · [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](pages/wide-36-marginal.md)
 - Squared ratio of relative speed to Newtonian escape speed at projected separation · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](pages/wide-36-members.md)
 - Tail bound with a limited outward rise in log-axis density · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](pages/wide-all-e-tail.md)
+- Signed inclination sector criterion · [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](pages/wide-harps-53.md)
 - Joint feasibility of two velocities and their difference · [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](pages/wide-rv-epochs.md)
 - Squared thermal velocity density ratio at fixed separation · [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](pages/wide-thermal-36.md)
 
@@ -61,10 +62,10 @@ graph LR
   e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 6"]
   e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 4"]
   e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 2"]
-  e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 3"]
-  e7["Two lists of 36 wide binaries share only 32 pairs and differ by two t…<br/>Follow-up records: 1"]
+  e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 4"]
+  e7["Two lists of 36 wide binaries share only 32 pairs and differ by two t…<br/>Follow-up records: 2"]
   e8["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 0"]
-  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 49"]
+  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 50"]
   e10["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 13"]
   e11["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 0"]
   e12["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
@@ -74,6 +75,7 @@ graph LR
   e16["With separate distances and bounded errors 35 of 4762 Gaia pairs admi…<br/>Follow-up records: 8"]
   e17["Programming task: how large is the perspective effect relative to the…<br/>Follow-up records: 8"]
   e18["With bounded errors Gaia radial velocity differences rule out binding…<br/>Follow-up records: 2"]
+  e19["With a single thermal eccentricity model, switching lists of 36 binar…<br/>Follow-up records: 1"]
   e9 --> e0
   e9 --> e1
   e0 --> e2
@@ -92,6 +94,7 @@ graph LR
   e15 --> e16
   e9 --> e17
   e13 --> e18
+  e7 --> e19
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -132,6 +135,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](pages/wide-harps-53.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 06:29 |
 | [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](pages/wide-thermal-36.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 05:58 |
 | [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](pages/wide-36-members.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 05:45 |
 | [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](pages/20261228-023421-gavinnull-c497.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:34 |
@@ -151,7 +155,6 @@ The following results are cited by other records and still need complete verific
 | [In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%](pages/20261227-034002-gavinnull-beb9.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:40 |
 | [Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked](pages/20261227-024118-gavinnull-bc9e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:41 |
 | [Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold](pages/20261227-022550-gavinnull-00f2.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
-| [Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)](pages/20261227-022517-gavinnull-12c9.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
 
 ## Participate
 
