@@ -1,0 +1,26 @@
+pdf pages: 4
+sigma: 3
+   ... maximum and minimum principal stress space, i.e., σ1 − σ3. The study was also co ...
+   ... um and minimum principal stress space, i.e., σ1 − σ3. The study was also complem ...
+   ...  are also de- pendent on the intermediate stress, σ2, which is well represented  ...
+tau: 0
+epsilon: 0
+Delta: 0
+'=' count: 0
+numbered-equation lines '(n)' at line end: 0
+dimensioned numbers: []
+p1 keyword hits: {'length': 1}
+p2 keyword hits: {'length': 1}
+p3 keyword hits: {}
+p4 keyword hits: {}
+   length context: anning different temporal and length scales. Depen
+   length context:  damage modeling within large length scale codes,
+xml <disp-formula>: 0
+xml <inline-formula>: 2
+xml <table-wrap>: 0
+xml <fig>: 0
+xml <mml:math>: 2
+   inline formula: σ1−σ3
+   inline formula: σ2
+Eq.(1) exact 0.6366197724 MPa, 0.636-coefficient 0.6360000000 MPa, diff 0.00061977 MPa
+D,t doubled, P fixed ratio: 0.25 ; P x4 ratio: 1.0
