@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/spring-compose/compliance-sum.json).
 
@@ -60,6 +60,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Effects of spring self-weight, preload and quantization](legacy-a3ac7fb28f0f.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f8f73423ead5/original.json)
   - [A Rattle formulation of the parallel resistance formula](legacy-f8f73423ead5.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: compliances of ideal springs in static series add; examples, eccentric-bar example and bit-width counts reproduce exactly](20261228-055027-gavinnull-555b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
 
 ## Participate
 

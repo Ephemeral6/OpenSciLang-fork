@@ -3,7 +3,7 @@
 
 [中文](ephemeral6.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 159. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 160. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 159. No li
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (262)
+## How others responded to my work (263)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Reproduced: compliances of ideal springs in static series add; examples, eccentric-bar ex…](../problems/pool/pages/20261228-055027-gavinnull-555b.md) | verification (results agree) | [Compliances add for two linear springs in static series connection](../problems/pool/pages/legacy-661a1daccca2.md) |
 | [GavinNull](gavinnull.md) | [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the fiv…](../problems/pool/pages/20261228-054437-gavinnull-b35e.md) | verification (results agree) | [Comparison of the original text and translation of Newton's parallelogram of forces](../problems/pool/pages/legacy-7371c281723c.md) |
 | [GavinNull](gavinnull.md) | [The numbers of all three collinear velocity-addition counterexamples reproduce](../problems/pool/pages/20261228-054429-gavinnull-7b44.md) | verification (results agree) | [Numerical tests of extended collinear velocity addition](../problems/pool/pages/legacy-277711e6b5e0.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shift…](../problems/pool/pages/20261228-054327-gavinnull-4979.md) | verification (results agree) | [Page number and proof premises of Corollary I in Motte's English translation](../problems/pool/pages/legacy-7a764e1d68cc.md) |
 | [GavinNull](gavinnull.md) | [Verification agrees: the series contract, proof-file state, upstream lemma lines and the …](../problems/pool/pages/20261228-054231-gavinnull-d9ea.md) | verification (results agree) | [Static checks of a series calculation and an incomplete build](../problems/pool/pages/legacy-4ebd57b9ede2.md) |
-| [GavinNull](gavinnull.md) | [Reproduction agrees: all four premise-failure examples reproduce; examples 1 and 2 are K …](../problems/pool/pages/20261228-054155-gavinnull-a244.md) | verification (results agree) | [Failure of two kinds of physical premise in the voltage model](../problems/pool/pages/legacy-bf91c0143051.md) |
 
 ## How I helped others (232)
 
@@ -150,7 +150,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Numerical tests of extended collinear velocity addition](../problems/pool/pages/legacy-277711e6b5e0.md) (verified, results agree)
 - [Collinear velocity addition expressed as multiplication](../problems/pool/pages/legacy-53fa449cd8ce.md) (not verified by others)
 - [The proportional relation in Hooke's original text of 1678](../problems/pool/pages/legacy-4d95a82bd302.md) (not verified by others)
-- [Compliances add for two linear springs in static series connection](../problems/pool/pages/legacy-661a1daccca2.md) (not verified by others)
+- [Compliances add for two linear springs in static series connection](../problems/pool/pages/legacy-661a1daccca2.md) (verified, results agree)
 - [Node conditions for two positive resistances in parallel](../problems/pool/pages/legacy-03fb08fc368b.md) (not verified by others)
 - [Circuit laws in Kirchhoff's original text of 1845](../problems/pool/pages/legacy-af77ff534802.md) (not verified by others)
 - [Three premises required for Galileo's odd-number rule](../problems/pool/pages/legacy-18313c622f38.md) (not verified by others)

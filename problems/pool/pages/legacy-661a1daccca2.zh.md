@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:35 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:35 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/spring-compose/compliance-sum.json)。
 
@@ -58,6 +58,12 @@
   - [弹簧自重、预载与量化的影响](legacy-a3ac7fb28f0f.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f8f73423ead5/original.json)
   - [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](20261228-055027-gavinnull-555b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
 
 ## 参与
 

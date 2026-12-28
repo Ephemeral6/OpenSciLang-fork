@@ -60,12 +60,13 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 22 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 24 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 93 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 92 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: compliances of ideal springs in static series add; examples, eccentric-bar example and bit-width counts reproduce exactly](pages/20261228-055027-gavinnull-555b.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:50 |
 | [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the five edition differences and the mechanics examples all reproduce](pages/20261228-054437-gavinnull-b35e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [The numbers of all three collinear velocity-addition counterexamples reproduce](pages/20261228-054429-gavinnull-7b44.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](pages/20261228-054327-gavinnull-4979.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Static check agrees: series has 2 cast goals, 1 overflow goal and returns; compiler not run](pages/20261228-051925-gavinnull-6c97.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [The formulas and symbols of Ohm's 1827 German edition agree with the page numbers given in the original record](pages/20261228-051911-gavinnull-1487.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
 | [Recheck agrees: the single-segment relation on pp. 35–36 and 148 of Ohm's German edition and the 300% rounding error bound](pages/20261228-051850-gavinnull-53e7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
-| [Verification agrees: Ohm §20 is on p. 467; rounding first gives errors up to 254.0 V, multiplying first below 1 V](pages/20261228-051800-gavinnull-e83f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
 
 ## Participate
 
