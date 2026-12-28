@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "statement": "固定校正版档案的速度、投影间距和质量，表 2 的 4、6 号测得速度超过按投影间距计算的牛顿逃逸速度，25、38 号低于此值。",
+  "source": {
+    "url": "https://doi.org/10.5281/zenodo.22803893",
+    "version": "2026-09-17",
+    "locator": "gaia_purewb_3D_valueadded_basic75_corrected.csv 数据行 4、6、25、38，按 Gaia 有序标识与 arXiv:2601.21728v5 表 2 连接。"
+  },
+  "assumptions": [
+    "视向与天球面速度正交。采用投影间距，忽略测量误差。",
+    "天文单位为 149597870700 m，名义太阳质量参数为 1.3271244 × 10^20 m^3/s^2。"
+  ],
+  "falsifier": "采用相同常数、编号与表列，在任一指定系统重建的速度平方除以逃逸速度平方未落在所述阈值一侧。",
+  "limitations": [
+    "仅检验四行的速度比，名单、数据连接、误差传播与全表统计用独立程序核对。无法据此判定真实束缚状态。"
+  ],
+  "method": {
+    "name": "按投影间距计算相对速度与牛顿逃逸速度之比的平方",
+    "description": "天球面速度 p 与视向速度 r 的平方和乘投影间距 s，除以总质量 m 对应的两倍引力参数。按给定单位换算。",
+    "variables": {
+      "p": {
+        "type": "rational",
+        "unit": "km/s",
+        "description": "天球面相对速率"
+      },
+      "r": {
+        "type": "rational",
+        "unit": "km/s",
+        "description": "视向速度差"
+      },
+      "s": {
+        "type": "rational",
+        "unit": "kau",
+        "description": "投影间距"
+      },
+      "m": {
+        "type": "rational",
+        "unit": "Msun",
+        "description": "两星总质量"
+      }
+    },
+    "domain": "p >= 0 and s > 0 and m > 0",
+    "expression": "(p*p+r*r)*s*1495978707/(2654248800*m)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "pair 4",
+      "kind": "positive",
+      "inputs": {
+        "p": "6/25",
+        "r": "-251/250",
+        "s": "1673/500",
+        "m": "1119/1000"
+      },
+      "expected": "7937483003237591/4419798225000000"
+    },
+    {
+      "name": "pair 6",
+      "kind": "example",
+      "inputs": {
+        "p": "207/500",
+        "r": "-37/250",
+        "s": "9921/500",
+        "m": "607/500"
+      },
+      "expected": "9562940661966717/5370430072000000"
+    },
+    {
+      "name": "pair 25",
+      "kind": "negative",
+      "inputs": {
+        "p": "577/1000",
+        "r": "-69/200",
+        "s": "1631/250",
+        "m": "99/50"
+      },
+      "expected": "26255743267771729/31282218000000000"
+    },
+    {
+      "name": "pair 38",
+      "kind": "example",
+      "inputs": {
+        "p": "203/1000",
+        "r": "3/125",
+        "s": "1371/125",
+        "m": "83/50"
+      },
+      "expected": "5713365582860343/36717108400000000"
+    },
+    {
+      "name": "below unit speed",
+      "kind": "example",
+      "inputs": {
+        "p": "3/10",
+        "r": "-2/5",
+        "s": "2654248800/1495978707",
+        "m": 1
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "unit ratio",
+      "kind": "boundary",
+      "inputs": {
+        "p": "3/5",
+        "r": "4/5",
+        "s": "2654248800/1495978707",
+        "m": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "missing mass",
+      "kind": "invalid",
+      "inputs": {
+        "p": 1,
+        "r": 0,
+        "s": 1,
+        "m": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "遗漏视向速度",
+      "expression": "(p*p)*s*1495978707/(2654248800*m)"
+    },
+    {
+      "name": "使用圆轨道速度",
+      "expression": "(p*p+r*r)*s*1495978707/(1327124400*m)"
+    },
+    {
+      "name": "误用距离的倒数",
+      "expression": "(p*p+r*r)*1495978707/(2654248800*m*s)"
+    }
+  ]
+}
