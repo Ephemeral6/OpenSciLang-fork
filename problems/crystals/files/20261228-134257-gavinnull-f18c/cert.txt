@@ -1,0 +1,91 @@
+=== certified checks, V(r) = r^-12 - 2 r^-6 (mpmath iv, 40 digits) ===
+shell counts (unit NN):
+  FCC first shells (|x|^2, count): [(Fraction(1, 1), 12), (Fraction(2, 1), 6), (Fraction(3, 1), 24), (Fraction(4, 1), 12)]
+  HCP first shells (|x|^2, count): [(Fraction(1, 1), 12), (Fraction(2, 1), 6), (Fraction(8, 3), 2), (Fraction(3, 1), 18), (Fraction(11, 3), 12), (Fraction(4, 1), 6)]
+  TRI first shells (|x|^2, count): [(Fraction(1, 1), 6), (Fraction(3, 1), 6), (Fraction(4, 1), 6)]
+  points enumerated: FCC 1279284, HCP 1279566 (R=60), TRI 81624 (R=150)
+
+[control] FCC sums S12, S6 = [12.1318801965, 12.1318801966] [14.4539187448, 14.4539236088]
+[control] FCC optimum: NN = [0.9712336622, 0.9712337168]  energy/atom = [-8.6102032127, -8.6101974177] (literature -8.610200)
+[control] ideal-c/a HCP optimum energy/atom = [-8.6110727954, -8.6110670002] (relaxed HCP -8.611070)
+[FT] |V(lam_F)| = [0.9633651894, 0.9633669467]
+[FT vtwo] certified Vt''(1+a2) < 1 at a2 <= 0.13650165 : Vt''(1+a2) = [0.99995122, 1.00000000] ; hence (vtwo) fails for every alpha >= a2
+[FT vone] at a = a2: a*Vt(1-a) = [0.35591896, 0.35592068]  (needs >= 1)  -> INCOMPATIBLE
+[FT vone] (vone) fails for every alpha <= a1, a1 >= 0.16809880 ; physical hard-core radius (1-a1)*lam_F = [0.80797044, 0.80797049]
+   inflection of V: r = (13/7)^(1/6) = [1.1086834, 1.1086835] ; V'' minimum at r = (13/4)^(1/6) = [1.2170653, 1.2170654]
+[FT (2.7)] |Vt''| at r_m = (13/4)^(1/6)/lam_F = [1.2531127, 1.2531129] : [7.3222770, 7.3223219] ; condition needs <= alpha^(1/4) < 1 for alpha < 1 -> FAILS for every alpha with 1+alpha <= r_m
+   r_m - 1 = [0.25311273, 0.25311281] > a2, so every alpha allowed by (vtwo) has r_m in [1+alpha, sqrt(7/2)]
+[FT (2.8)] r = [2.0, 2.0]: r^10 |Vt''(r)| = [401.16674, 401.16772]
+[FT (2.8)] r = [10.0, 10.0]: r^10 |Vt''(r)| = [10388.289, 10388.314]
+[FT (2.8)] r = [100.0, 100.0]: r^10 |Vt''(r)| = [1038831.2, 1038833.7]
+[FT (2.8)] r = [1000.0, 1000.0]: r^10 |Vt''(r)| = [103883120, 103883370]
+[FT (2.3)] Vt(sqrt(8/3)) - 3 Vt(sqrt3) = [0.14242321, 0.14242409]  (holds iff alpha <= this^2 = [0.020284372, 0.020284619] )
+[FT (2.6)] V'(sqrt3) > 0 : True
+
+[control] triangular-lattice optimum NN = [0.9901936362, 0.9901936363]  energy/atom = [-3.3821234788, -3.3821234784]
+[Theil] window where (i) and (iii) are not trivially violated: alpha in [0.10027828, 0.10027829] .. [0.11966324, 0.11966325]
+[Theil iv] sup_{r>4/3} r^7 lam_T^2 |V''(lam_T r)| >= 49.32585437 (max over r in {4/3, 1.4, 1.5, 13^(1/6)/lam_T}; the last is the maximiser)
+[Theil] certified: for every alpha in the window, max(lower c) / min(upper c) > 1; smallest certified ratio >= 5578.32 on alpha in [0.11928, 0.119285]
+        there: c >= 13.4566 (i), 13.4901 (iii);  c <= 0.151380 (ii), 0.00241832 (iv)
+        dropping (iv): smallest certified ratio max((i),(iii)) / (ii) >= 89.1147 on alpha in [0.11928, 0.119285]
+
+[Goel gauge] a^6 = 129/136 exactly; u = 129/68; a = [0.9912315884, 0.9912315885]
+[Goel pruning] W(t) > 0 iff t < (68/129)^(1/6) = [0.8987795874, 0.8987795875] (normalised);  physical [0.8908987181, 0.8908987182]
+   H_s > 0 on (0, t0] with t0 = 1/(1+eta) needs eta > [0.11261983, 0.11261984] ; then (1+delta)/(1+eta) > 1+delta/2 needs delta > 2 eta/(1-eta) = [0.25382546, 0.25382547]
+   with delta < 1/10 (contacts = distances < 1.1): eta < 1/21, t0 > 21/22; W(21/22) = -0.760253089133938 (exact rational: True < 0); physical r = [0.94617560, 0.94617561]
+[Goel exceptional] W(1) = -61/68 = -0.8970588235294118 ; inf W = -(u/2)^2 = -0.899708044982699 ; present-contact loss W(1)-inf W = 0.002649221453287197
+   3 W(sqrt2) = -723/1088 = -0.6645220588235294 ; ratio to one missing contact |W(1)|: 0.7407786885245902
+[Goel stiffness] W''(1) = 76.32352941176471 >= b(b-1)s^2 = 72 : True
+[Goel stacking] W(T) = -0.0972592970904182 ; FCC-extra sqrt3 shell, (1/2)(24-18) W(sqrt3) = 3 W(sqrt3) = -0.20666908738804163 ; ratio 3W(sqrt3)/W(T) = 2.124928861000398 (exact rational, >1: True )
+   unrelaxed e_H - e_F (unit NN, normalised) = [-0.00072381974, -0.00071459254] ; kappa = (e_H-e_F)/W(T) = [0.0073472929, 0.0074421650]  (Goel's asymptotics need kappa -> 1)
+   A(sqrt3)/A(T) = 0.6966776480098609 ; B = A(T) = 0.10282112570369945 ; B^2 = 0.010572183890975964
+   shell-by-shell (1/2) sum (c_H - c_F) W(r), cumulative:
+     r^2 = 8/3     c_H - c_F =  +2  term = -0.097259  cumulative = -0.097259
+     r^2 = 3       c_H - c_F =  -6  term = +0.206669  cumulative = +0.109410
+     r^2 = 11/3    c_H - c_F = +12  term = -0.228428  cumulative = -0.119018
+     r^2 = 4       c_H - c_F =  -6  term = +0.088192  cumulative = -0.030826
+     r^2 = 5       c_H - c_F = -12  term = +0.090675  cumulative = +0.059849
+     r^2 = 17/3    c_H - c_F = +12  term = -0.062372  cumulative = -0.002523
+     r^2 = 6       c_H - c_F =  -2  term = +0.008761  cumulative = +0.006238
+     r^2 = 19/3    c_H - c_F =  +6  term = -0.022356  cumulative = -0.016118
+     r^2 = 20/3    c_H - c_F = +12  term = -0.038347  cumulative = -0.054465
+     r^2 = 7       c_H - c_F = -24  term = +0.066267  cumulative = +0.011802
+     r^2 = 22/3    c_H - c_F =  +6  term = -0.014412  cumulative = -0.002609
+     r^2 = 8       c_H - c_F =  -6  term = +0.011104  cumulative = +0.008495
+     r^2 = 25/3    c_H - c_F = +12  term = -0.019651  cumulative = -0.011156
+     r^2 = 9       c_H - c_F = -24  term = +0.031205  cumulative = +0.020049
+     cumulative over all shells with r <= 4   : -0.0019717273 (exact rational, printed rounded)
+     cumulative over all shells with r <= 5   : -0.0006755355 (exact rational, printed rounded)
+     cumulative over all shells with r <= 6   : -0.0002049080 (exact rational, printed rounded)
+     cumulative over all shells with r <= 8   : -0.0008032818 (exact rational, printed rounded)
+     cumulative over all shells with r <= 10  : -0.0006905838 (exact rational, printed rounded)
+     cumulative over all shells with r <= 15  : -0.0007184895 (exact rational, printed rounded)
+     cumulative over all shells with r <= 20  : -0.0007190256 (exact rational, printed rounded)
+   sign changes of the partial sum for r <= 20: 36 in total, 25 with r > 3
+   sign changes with r > 3 (r^2, partial sum after that shell):
+     r^2 = 29/3    r = 3.1091  cumulative = -0.0051384929
+     r^2 = 10      r = 3.1623  cumulative = +0.0062378601
+     r^2 = 31/3    r = 3.2146  cumulative = -0.0040731972
+     r^2 = 11      r = 3.3166  cumulative = +0.0029126968
+     r^2 = 34/3    r = 3.3665  cumulative = -0.0009954581
+     r^2 = 13      r = 3.6056  cumulative = +0.0092039563
+     r^2 = 44/3    r = 3.8297  cumulative = -0.0044008454
+     r^2 = 15      r = 3.8730  cumulative = +0.0057152214
+     r^2 = 47/3    r = 3.9581  cumulative = -0.0033609959
+     r^2 = 17      r = 4.1231  cumulative = +0.0000494498
+     r^2 = 53/3    r = 4.2032  cumulative = -0.0040787116
+     r^2 = 19      r = 4.3589  cumulative = +0.0009133681
+     r^2 = 59/3    r = 4.4347  cumulative = -0.0005829009
+     r^2 = 20      r = 4.4721  cumulative = +0.0022624998
+     r^2 = 65/3    r = 4.6547  cumulative = -0.0001003999
+     r^2 = 22      r = 4.6904  cumulative = +0.0009685135
+     r^2 = 67/3    r = 4.7258  cumulative = -0.0005641334
+     r^2 = 23      r = 4.7958  cumulative = +0.0003294576
+     r^2 = 70/3    r = 4.8305  cumulative = -0.0005664922
+     r^2 = 27      r = 5.1962  cumulative = +0.0007031387
+     r^2 = 83/3    r = 5.2599  cumulative = -0.0001130116
+     r^2 = 28      r = 5.2915  cumulative = +0.0009239854
+     r^2 = 89/3    r = 5.4467  cumulative = -0.0004175286
+     r^2 = 37      r = 6.0828  cumulative = +0.0002193168
+     r^2 = 115/3   r = 6.1914  cumulative = -0.0001957400
+   last sign change within r <= 20 at r^2 = 115/3 (r = 6.1914)
