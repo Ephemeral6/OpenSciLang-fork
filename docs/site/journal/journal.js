@@ -1331,8 +1331,41 @@ async function start() {
     show();
   }
   // A short scientific synthesis. The progress view owns question threads.
+  function reviewLinks(id) {
+    const target = map.get(id);
+    if (!target) return '';
+    const shared = typeof progressLinks === 'function' && progressLinks(target);
+    if (shared) return shared;
+    return roots(target) ? go('#tasks/' + target.id, '查看课题任务') : go(link(target), '查看原记录');
+  }
+  function evidenceReview(s) {
+    function evidence(row) {
+      const r = map.get(row.id);
+      if (!r) return '';
+      const check = row.check && map.get(row.check.id);
+      const basis = row.evidence && map.get(row.evidence.id);
+      return `<div class="synthNote">
+        <div class="reviewMeta">${ESC(row.label)} · ${date(r.at)}　${badge(r)}</div>
+        <a class="reviewTitle" href="${ESC(link(r))}">${ESC(r.title)}</a>
+        ${row.detail ? `<p>${ESC(row.detail)}</p>` : ''}
+        ${basis ? `<div class="reviewCheck">受影响的依据 · <a href="${ESC(link(basis))}">${ESC(basis.title)}</a>${badge(basis)}</div>` : ''}
+        ${check ? `<div class="reviewCheck"><a href="${ESC(link(check))}">${date(check.at)} · ${ESC(row.check.verdict)} ↗</a>
+          ${ESC(row.check.note)}</div>` : ''}
+      </div>`;
+    }
+    const rest = s.rows.slice(1);
+    return `<section class="synthesis" aria-label="研究综述">
+      <div class="synthMeta"><h2>研究综述</h2><span>课题最近记录 · ${date(s.at)}</span></div>
+      <p class="synthLead">${ESC(s.goal)}</p>
+      <p class="reviewCounts">${ESC(s.summary)}</p>
+      ${s.rows.length ? evidence(s.rows[0]) : ''}
+      ${rest.length ? `<details><summary>更多证据与问题 · ${rest.length}</summary>${rest.map(evidence).join('')}</details>` : ''}
+      <div class="synthNext"><b>下一步</b>　${ESC(s.next)} ${reviewLinks(s.focus)}</div>
+    </section>`;
+  }
   function synthesis(s) {
     if (!s) return '';
+    if (!s.bounds) return evidenceReview(s);
     function source(row) {
       const r = map.get(row.id);
       if (!r) return '';
@@ -1344,9 +1377,7 @@ async function start() {
     function notes(rows, field) {
       return rows.map(r => `<div class="synthNote"><p>${ESC(r[field])}</p>${source(r)}</div>`).join('');
     }
-    const question = map.get('crystal-bound');
-    const progress = !question ? '' : typeof progressLinks === 'function'
-      ? progressLinks(question) : go(link(question), '追踪下界问题');
+    const progress = reviewLinks(s.focus || 'crystal-bound');
     return `<section class="synthesis" aria-label="晶体研究综述">
       <div class="synthMeta"><h2>晶体研究综述</h2><span>课题最近记录 · ${date(s.at)}</span></div>
       ${s.summary ? `<p class="synthLead">${ESC(s.summary)}</p>` : ''}
