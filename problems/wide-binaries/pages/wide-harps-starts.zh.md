@@ -137,6 +137,7 @@ python plot.py out starts.png
 ## 被引用
 
 - [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](wide-harps-tails.zh.md)
+- [同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.19](wide-harps-turns.zh.md)
 
 ## 参与
 

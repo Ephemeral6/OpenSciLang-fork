@@ -87,7 +87,7 @@ Finding · [Each of three wedge ingots can have a neighbor in its group, but no 
 
 Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (26) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 11 · Disputed or needing review 0.
+Research results (27) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 12 · Disputed or needing review 0.
 
 Finding · [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · partial check, checked items agree
 
@@ -171,7 +171,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 - 2026-12-28 · [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ＿II at 3 GeV is 1.0128×10⁻¹²](../../problems/pool/pages/20261228-090051-gavinnull-0e01.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit](../../problems/pool/pages/20261228-085743-gavinnull-73fc.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](../../problems/wide-binaries/pages/wide-harps-turns.md) · not verified by others
 - 2026-12-28 · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
-- 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

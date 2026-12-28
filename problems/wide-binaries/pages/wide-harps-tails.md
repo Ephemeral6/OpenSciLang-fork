@@ -141,6 +141,12 @@ Let F be speed squared divided by local circular speed squared, z and q the line
 
 Results cited directly or indirectly still awaiting complete verification: 7.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](wide-harps-turns.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 08:13 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

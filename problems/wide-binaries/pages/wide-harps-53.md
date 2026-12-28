@@ -149,6 +149,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 
 - [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](wide-harps-32.md)
 - [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](wide-harps-tails.md)
+- [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](wide-harps-turns.md)
 
 ## Participate
 

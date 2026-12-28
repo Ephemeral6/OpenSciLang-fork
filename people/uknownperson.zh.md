@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 24 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.19](../problems/wide-binaries/pages/wide-harps-turns.zh.md) · 未经他人验证
 - 2026-12-28 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 - 2026-12-28 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
 - 2026-12-28 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
 - 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
-- 2026-12-28 · [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../problems/wide-binaries/pages/wide-harps-53.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -376,3 +376,4 @@
 - [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../problems/wide-binaries/pages/wide-harps-starts.zh.md)（未经他人验证）
 - [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../problems/wide-binaries/pages/wide-harps-32.zh.md)（未经他人验证）
 - [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../problems/wide-binaries/pages/wide-harps-tails.zh.md)（未经他人验证）
+- [同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.19](../problems/wide-binaries/pages/wide-harps-turns.zh.md)（未经他人验证）

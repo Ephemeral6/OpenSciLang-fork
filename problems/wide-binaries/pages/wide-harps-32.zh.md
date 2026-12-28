@@ -158,6 +158,10 @@ python plot.py out pilot.png
 |---|---|---|---|---|
 | [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](wide-harps-tails.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 07:55 |
 
+## 被引用
+
+- [同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.19](wide-harps-turns.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
