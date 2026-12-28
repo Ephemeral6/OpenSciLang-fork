@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 17 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 13 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 27 records
@@ -15,7 +16,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 10 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 19 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 11 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 27 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](../problems/ice/pages/20261228-022152-gavinnull-a375.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification holds: all of b806's numbers reproduce; computed exactly, the probability that 盾 reaches 15/20 is about 63%](../problems/oracle-bones/pages/20261228-020239-gavinnull-9eb8.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [The check holds: 76/439 reproduces fully, and over 13 redraws the balanced drop is 1.8 to 3.1 points, which includes 1.9 points](../problems/oracle-bones/pages/20261228-020025-gavinnull-b86f.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (320)
+## How I helped others (321)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search abo…](../problems/ice/pages/20261228-022152-gavinnull-a375.md) | verification (results agree) | [Independent check: abstracts, the CCD control and a counterexample search agree that publ…](../problems/ice/pages/20261226-151726-ephemeral6-1b62.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and …](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) | verification (results agree) | [Independent recomputation reproduces 7919 - with a free exponent, data above Re＿tau about…](../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.md) |
 | [Ephemeral6](ephemeral6.md) | [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² d…](../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) | verification (results agree) | [Independent recomputation reproduces 793e - radial refinement lowers the peak by 0.077, p…](../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all othe…](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) | verification (results agree) | [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/…](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.md) |
 | [UknownPerson](uknownperson.md) | [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all othe…](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) | citation | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification holds: all of b806's numbers reproduce; computed exactly, the probability th…](../problems/oracle-bones/pages/20261228-020239-gavinnull-9eb8.md) | verification (results agree) | [Recomputed independently, the f68a numbers reproduce exactly and no character reaches 15/…](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -387,3 +387,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) (Verification: results agree; not verified by others)
 - [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) (Verification: results agree; not verified by others)
+- [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](../problems/ice/pages/20261228-022152-gavinnull-a375.md) (Verification: results agree; not verified by others)

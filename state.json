@@ -22096,7 +22096,7 @@
   "uses": [],
   "about": "20261226-082525-gavinnull-4894",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -34238,5 +34238,32 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261228-022121-gavinnull-e6bc.md"
+ },
+ {
+  "id": "20261228-022152-gavinnull-a375",
+  "problem": "ice",
+  "title": "复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索",
+  "titles": {
+   "en": "Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-022152",
+  "up": "ice-published",
+  "uses": [],
+  "about": "20261226-151726-ephemeral6-1b62",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "abstracts.py",
+   "ccd-check.txt",
+   "citers.py",
+   "citers.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261228-022152-gavinnull-a375.md"
  }
 ]
