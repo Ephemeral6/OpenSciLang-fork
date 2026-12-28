@@ -78,11 +78,11 @@ graph LR
   e8["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 16"]
   e9["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 2"]
   e10["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 12"]
-  e11["What kind of foam uses the least material?<br/>Follow-up records: 53"]
+  e11["What kind of foam uses the least material?<br/>Follow-up records: 54"]
   e12["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 1"]
   e13["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 8"]
   e14["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 14"]
-  e15["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 19"]
+  e15["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 20"]
   e16["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
   e15 --> e0
   e10 --> e1
@@ -140,6 +140,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](pages/20261228-123549-uknownperson-bd01.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:35 |
 | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](pages/20261228-122015-uknownperson-55c4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:20 |
 | [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t* all agree](pages/20261228-115811-uknownperson-17b3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 11:58 |
 | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](pages/20261228-114457-gavinnull-0798.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:44 |
@@ -159,7 +160,6 @@ The following results are cited by other records and still need complete verific
 | [Every simple periodic flat foam with convex cells is a linearly stretched periodic power diagram with the same lattice; the metric Q is positive definite and unique up to scale, and the equal-volume local dimension is exactly 3n+7 (proved)](pages/20261227-032423-gavinnull-1c0f.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 03:24 |
 | [Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolate…](pages/20261227-024252-gavinnull-6b66.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
 | [Independent check: the single-cell certificates of flat A15, including all five finite-radius rows up to radius 0.05, rebuilt with my own interval code and all pass; Bloch spectra and finite-deformation searches find no counterexample](pages/20261227-024058-gavinnull-8c10.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
-| [Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key inertias recomputed exactly)](pages/20261227-024004-gavinnull-b15a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:40 |
 
 ## Participate
 

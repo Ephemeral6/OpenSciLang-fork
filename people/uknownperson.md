@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 29 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 5 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 4 records
@@ -25,11 +25,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -43,15 +43,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selec…](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) | verification (partial check, checked items agree) | [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for m…](../problems/pool/pages/legacy-1e8edd650e40.md) |
 | [GavinNull](gavinnull.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
 
-## How I helped others (94)
+## How I helped others (95)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both ho…](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) | verification (partial check, checked items agree) | [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.2969…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) |
 | [GavinNull](gavinnull.md) | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) | verification (partial check, checked items agree) | [Three atoms per cell: energy above HCP throughout explicit neighbourhoods of 9R and FCC (…](../problems/crystals/pages/20261227-014946-gavinnull-156d.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | verification (partial check, checked items agree) | [Every simple periodic flat foam with convex cells is a linearly stretched periodic power …](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.md) |
 | [dainuofei](dainuofei.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | citation | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) | citation | [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N5…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -400,3 +400,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) (Verification: partial check, checked items agree; not verified by others)

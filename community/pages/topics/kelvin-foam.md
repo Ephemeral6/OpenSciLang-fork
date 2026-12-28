@@ -54,8 +54,8 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 ## Recent records
 
+- [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../../../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../../../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t＊ all agree](../../../problems/kelvin-foam/pages/20261228-115811-uknownperson-17b3.md) · Verification: partial check, checked items agree; not verified by others
 - [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · not verified by others
 - [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce independently](../../../problems/kelvin-foam/pages/20261227-143315-gavinnull-8894.md) · Excluded from status: results agree; not verified by others
-- [Confirmed: flat A15 S = 5.296950417…, C15, Kelvin and the σ and Z geometries are all reproduced independently](../../../problems/kelvin-foam/pages/20261227-143148-gavinnull-ef8f.md) · Excluded from status: results agree; not verified by others

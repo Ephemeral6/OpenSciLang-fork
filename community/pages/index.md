@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-28 · [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

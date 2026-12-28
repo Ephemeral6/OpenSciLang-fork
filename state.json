@@ -23053,7 +23053,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "exact2_log.txt",
@@ -41182,5 +41182,33 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261228-122610-uknownperson-a8f5.md"
+ },
+ {
+  "id": "20261228-123549-uknownperson-bd01",
+  "problem": "kelvin-foam",
+  "title": "独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立",
+  "titles": {
+   "en": "Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-123549",
+  "up": "kelvin-search",
+  "uses": [
+   "20261226-153004-ephemeral6-4399"
+  ],
+  "about": "20261226-153004-ephemeral6-4399",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_4399.py",
+   "verify_4399_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261228-123549-uknownperson-bd01.md"
  }
 ]
