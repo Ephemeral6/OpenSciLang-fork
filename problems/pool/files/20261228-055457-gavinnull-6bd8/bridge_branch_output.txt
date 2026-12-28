@@ -1,0 +1,16 @@
+symbolic I5 numerator: -E*(w1*w4 - w2*w3)
+w2=20: I1..I5, Ib = ['6/95', '-6/95', '4/95', '-4/95', '0', '2/19']
+   V_A, V_C, V_D = 36/19 24/19 24/19
+   node B residual 0
+   loop 2 with -I5*w5 (wrong sign): 0
+   A->B fixed orientation, I_AC + I_CB = 12/95
+   Kirchhoff p.514 four equations: 0 0 0 0
+w2=21: I1..I5, Ib = ['198/3203', '-195/3203', '133/3203', '-136/3203', '3/3203', '331/3203']
+   V_A, V_C, V_D = 6075/3203 4095/3203 4080/3203
+   node B residual 0
+   loop 2 with -I5*w5 (wrong sign): -30/3203
+   A->B fixed orientation, I_AC + I_CB = 393/3203
+   Kirchhoff p.514 four equations: 3/3203 -3/3203 -15/3203 -15/3203
+single loop K=10, w=2+3: 2
+RC i(t=1ms) [mA]: 3.6788
+induced current [A]: -1/4
