@@ -1,0 +1,9 @@
+﻿candidate | split_voltage | product_bound | v(i,0)=0 | v(i,1)=i | equals i*r
+i*r (original spec) | True | True | True | True | True
+r (record's mutant) | True | True | True | False | False
+0 | True | True | True | False | False
+2*i*r | True | True | True | False | False
+i | False | True | False | True | False
+i*r+1 | False | True | False | False | False
+circuit(2 A, 12 ohm, 18 ohm): spec i*r -> 60 V; mutant r -> 30 V
+width: max series 510 <= u16 max 65535 ; max product 16711425 <= u32 max 4294967295

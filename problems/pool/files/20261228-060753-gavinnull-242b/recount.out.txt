@@ -1,0 +1,18 @@
+A: name eq_viol bound_viol
+ignore_i 16711425 0
+zero 16711425 0
+double 16711425 2580455
+mod128 8388480 0
+u16wrap 16310434 0
+half 16711425 0
+B: name v(1,1) add_i_viol add_r_viol circuit(2,12,18) split_sum
+ignore_i 1 16711680 0 30 30
+zero 0 0 0 0 0
+double 2 0 0 120 120
+mod128 1 8290560 0 60 60
+u16wrap 1 1869936 1869936 60 60
+half 0 2097152 2097152 30 30
+i_r2 1 0 16581375 1800 936
+true 1 0 0 60 60
+D diff 16711425 coincidences outside i=1 or r1+r2=0: 0
+widths: series max 510 9 voltage max 16711425 24 circuit max 130050 17
