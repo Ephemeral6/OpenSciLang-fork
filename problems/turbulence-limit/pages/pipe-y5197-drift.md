@@ -153,6 +153,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can be told apart depends on the lowest cases (notably Y998) and on the friction-velocity calibration](20261226-151209-ephemeral6-e743.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
+| [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](20261228-121952-uknownperson-f6bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:19 |
 
 ## Follow-up research
 

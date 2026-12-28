@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 231 records
+- [Paper checks](../problems/paper-check/README.md) · 232 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
@@ -41,7 +41,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (pro…](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) | verification (partial check, checked items agree) | [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) |
 | [UknownPerson](uknownperson.md) | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still fav…](../problems/turbulence-limit/pages/pipe-peak-ranking.md) | citation | [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law under…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 
-## How I helped others (467)
+## How I helped others (468)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -558,6 +558,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](../problems/pool/pages/20261228-093158-gavinnull-d137.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check agrees: for P-window lags, the 1e-15 floor of Eq. 19 leaves q ≥ 5.5 undefined in metres; in centimetres all q are kept with ζ = q/2](../problems/pool/pages/20261228-093335-gavinnull-85ac.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m³; clipping at zero adds 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent digitization confirms: same-formula PF ratio, Fig. 5b to Fig. 7b, is 1.43 at 303 K and 3.30 at 423 K, so no constant multiplier fits](../problems/pool/pages/20261228-094227-gavinnull-f945.md) (Verification: results agree; not verified by others)
 - [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](../problems/pool/pages/20261228-094326-gavinnull-79e8.md) (Verification: results agree; not verified by others)
 - [Reproduced: the 30% from ［120］ is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](../problems/pool/pages/20261228-094359-gavinnull-da67.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../problems/pool/pages/20261228-094522-gavinnull-ec16.md) (Verification: results agree; not verified by others)

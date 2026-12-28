@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · UknownPerson · 12-19 14:56 UTC
+**verified, results agree** · UknownPerson · 12-19 14:56 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/thermoelectric-a0567850c201/matched-series.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 按标称配方匹配两张图�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-48f74d48a8dd/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent digitization confirms: same-formula PF ratio, Fig. 5b to Fig. 7b, is 1.43 at 303 K and 3.30 at 423 K, so no constant multiplier fits](20261228-094227-gavinnull-f945.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:42 |
 
 ## Participate
 

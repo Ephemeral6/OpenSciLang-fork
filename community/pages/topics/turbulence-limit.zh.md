@@ -16,8 +16,8 @@
 - **分歧与复查** · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
-- **最近一次计入的核验** · [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · 已验证，结论有分歧
-  - [2026-12-28 · 部分一致](../../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 五列差异和三类排除成立。原记录将 C、F 收支网格分别解释为约 1132.92、6019.48，认为与文件头不符。剖面与汇总表尺度有别。由收支坐标直接得到约 1132.222、6023.858，与文件头 1132.2、6023.9 相符。
+- **最近一次计入的核验** · [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · 部分核验，已核内容一致，依据待复查
+  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) · 未在线重新下载罗马 B–G 与 Zenodo v1 原始压缩包校验哈希；未复核 audit＿y998.py 的黏性输运反算与能谱核查；未复核 quad-S2/quad-gradient/fixed15/file-Re/locked/共同误差倍数变体、20000/24000 临界重叠 K 值、收紧半宽敏感性，以及 126/144/90 项全量 LP 逐项比对。
 - **开放问题** · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
   - 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -57,8 +57,8 @@
 
 ## 最近更新
 
+- [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
 - [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../../../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
 - [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
 - [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
-- [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查

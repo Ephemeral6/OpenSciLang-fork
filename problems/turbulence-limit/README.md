@@ -54,8 +54,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 31"]
-  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 15"]:::changed
+  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 32"]
+  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 16"]:::changed
   e2["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data…<br/>Follow-up records: 4"]:::changed
   e3["Snapshot shell numbers reproduce exactly azimuthal low modes are 2.5…<br/>Follow-up records: 2"]:::changed
   e4["Chen–Sreenivasan peak law with published constants sits about 0.21 ab…<br/>Follow-up records: 1"]:::changed
@@ -67,7 +67,7 @@ graph LR
   e10["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 4"]:::changed
   e11["Survey task: which public pipe-flow experiments report the near-wall …<br/>Follow-up records: 3"]:::changed
   e12["Programming task: why do the database summary table and the profile f…<br/>Follow-up records: 7"]:::changed
-  e13["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 39"]
+  e13["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 40"]
   e13 --> e0
   e0 --> e1
   e7 --> e2
@@ -112,6 +112,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](pages/20261228-121952-uknownperson-f6bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:19 |
 | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](pages/pipe-peak-ranking.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:52 |
 | [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](pages/pipe-fit-errors.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:36 |
 | [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](pages/pipe-figure-seven.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:03 |
@@ -131,7 +132,6 @@ The following results are cited by other records and still need complete verific
 | [Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked](pages/20261227-022708-ephemeral6-6425.md) | Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 | [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and 0.18](pages/20261227-021517-ephemeral6-0c1e.md) | Verification: partial check, checked items agree; not verified by others; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:15 |
 | [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-hand) its limit 11.5, consistent with the transcription in 98f4; the slope 19.32 could not be checked independently](pages/20261227-021244-ephemeral6-1ba7.md) | partial answer; partial check, checked items agree; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
-| [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](pages/20261227-020439-ephemeral6-33ca.md) | verified, conclusions differ; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
 
 ## Participate
 

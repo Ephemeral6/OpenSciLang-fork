@@ -3,15 +3,15 @@
 
 [中文](uknownperson.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 69. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 70. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 28 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 4 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
@@ -25,15 +25,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 69. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../problems/plane-coloring/pages/hex-gap-chromatic.md) · not verified by others
 - 2026-12-28 · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](../problems/crystals/pages/lj-two-endpoint-limit.md) · not verified by others
-- 2026-12-28 · [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (249)
+## How others responded to my work (250)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -41,17 +41,17 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 | [GavinNull](gavinnull.md) | [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selec…](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) | verification (partial check, checked items agree) | [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for m…](../problems/pool/pages/legacy-1e8edd650e40.md) |
 | [GavinNull](gavinnull.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
-| [GavinNull](gavinnull.md) | [Check holds: warming the last day by 0.1 K moves the first-day allocation from 0 to −19 m…](../problems/pool/pages/20261228-094023-gavinnull-08f3.md) | verification (partial check, checked items agree) | [In a synthetic June, warming only the last day by 0.1 K pushes the first allocation to −1…](../problems/pool/pages/legacy-950b492fb018.md) |
+| [GavinNull](gavinnull.md) | [Independent digitization confirms: same-formula PF ratio, Fig. 5b to Fig. 7b, is 1.43 at …](../problems/pool/pages/20261228-094227-gavinnull-f945.md) | verification (results agree) | [Matching the nominal formulations gives power factor ratios below 1.57 at 303 K and above…](../problems/pool/pages/legacy-48f74d48a8dd.md) |
 
-## How I helped others (88)
+## How I helped others (89)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all ma…](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) | verification (partial check, checked items agree) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [GavinNull](gavinnull.md) | [Independent check agrees: a0 conversions, projection integral, and quotes across all four…](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) | verification (partial check, checked items agree) | [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) |
 | [GavinNull](gavinnull.md) | [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid r…](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) | verification (partial check, checked items agree) | [The two-point LP method cannot give a lower bound above −9.089759 (proved)](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.md) |
 | [GavinNull](gavinnull.md) | [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found non…](../problems/crystals/pages/lj-two-endpoint-limit.md) | follow-up, citation | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact comp…](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) |
 | [GavinNull](gavinnull.md) | [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (pro…](../problems/crystals/pages/20261228-121125-uknownperson-aa4d.md) | verification (partial check, checked items agree) | [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign t…](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) | verification (partial check, checked items agree) | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -148,7 +148,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [For c = −1, d = 2 and negative μ₁, roots cross the imaginary axis at μ₂ = 0. A period integral excludes nonconstant periodic orbits on both sides.](../problems/pool/pages/legacy-984b3196d945.md) (verified, results agree)
 - [In a synthetic June, warming only the last day by 0.1 K pushes the first allocation to −19 m³. Clipping negative allocations to zero adds 19 m³ to the monthly total.](../problems/pool/pages/legacy-950b492fb018.md) (partial check, checked items agree)
 - [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes only at α = 3. Direct calculation with equation (9) also matches at α = 4.](../problems/pool/pages/legacy-02e6ececd765.md) (partial check, checked items agree)
-- [Matching the nominal formulations gives power factor ratios below 1.57 at 303 K and above 3.03 at 423 K. A single multiplier cannot fit both temperatures.](../problems/pool/pages/legacy-48f74d48a8dd.md) (not verified by others)
+- [Matching the nominal formulations gives power factor ratios below 1.57 at 303 K and above 3.03 at 423 K. A single multiplier cannot fit both temperatures.](../problems/pool/pages/legacy-48f74d48a8dd.md) (verified, results agree)
 - [Exchanging opposite relative vorticities can change integrated squared potential vorticity while preserving coarse measurements.](../problems/pool/pages/legacy-fc3999fd3d1a.md) (verified, results agree)
 - [In the laboratory frame, a spreading flow’s left edge reverses at x = −2 when t = 1. Omitting translation preserves the integral and violates the local equation.](../problems/pool/pages/legacy-d725221dc91f.md) (not verified by others)
 - [Extending the moisture increase measured at 5 cm uniformly across the top 10 cm makes 12-minute water storage gains exceed total rainfall by 3.5 mm in two cases.](../problems/pool/pages/legacy-9442deddb987.md) (not verified by others)
@@ -397,3 +397,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proof)](../problems/plane-coloring/pages/hex-gap-chromatic.md) (not verified by others)
 - [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](../problems/crystals/pages/20261228-121754-uknownperson-1cb6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) (Verification: partial check, checked items agree; not verified by others)

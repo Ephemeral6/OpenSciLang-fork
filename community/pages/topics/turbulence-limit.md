@@ -16,8 +16,8 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 0 · Un
 - **Dispute or recheck** · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
   - Affected evidence · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
-- **Latest counted check** · [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · verified, conclusions differ
-  - [2026-12-28 · results partly agree](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · The five column discrepancies and three exclusions hold. The target infers about 1132.92 and 6019.48 for the C and F budget grids, conflicting with their headers. The profiles and…
+- **Latest counted check** · [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · partial check, checked items agree; evidence needs review
+  - [2026-12-28 · partial check, checked items agree](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Did not re-download the raw Rome B-G files or Zenodo v1 ZIP archives online to verify SHA-256 hashes; did not rerun audit＿y998.py viscous-transport inversion or spectra checks; di…
 - **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
   - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -57,8 +57,8 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others
 - [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
 - [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
 - [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
 - [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
-- [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
