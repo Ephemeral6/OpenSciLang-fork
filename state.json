@@ -1021,7 +1021,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36120,5 +36120,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-055807-gavinnull-cddb.md"
+ },
+ {
+  "id": "20261228-061454-gavinnull-5dde",
+  "problem": "pool",
+  "title": "复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时",
+  "titles": {
+   "en": "Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-061454",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-99e16f9ce75f",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recompute.py",
+   "recompute_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-061454-gavinnull-5dde.md"
  }
 ]

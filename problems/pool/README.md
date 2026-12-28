@@ -52,7 +52,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Awaiting full verification |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 44 |
+| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 43 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 19 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 131 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](pages/20261228-061454-gavinnull-5dde.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
 | [The A×D deviation range of Boyle's 1662 condensation table, its 5 inconsistent rows and the signs of the rarefaction residuals all reproduce](pages/20261228-055807-gavinnull-cddb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
 | [Agrees: Kirchhoff's laws are on pp. 513–514 of Annalen vol. 64; Fig. 4 bridge numbers reproduce](pages/20261228-055457-gavinnull-6bd8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:54 |
 | [Hooke's 1678 text on pp. [1]–[4] on the proportion, the zero and the scope agrees with the original record](pages/20261228-055124-gavinnull-53bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](pages/20261228-052841-gavinnull-07b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
 | [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](pages/20261228-052738-gavinnull-daa4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
 | [Reproduced: when 0 Ω may enter the series rule, and the shunt error ΔV=i·r2²/(r2+rs) with its counts](pages/20261228-052703-gavinnull-af08.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
-| [Verified, results agree: the shunt counterexample 24 Ω/48 V, the 510 Ω limit and the 0 Ω rule all reproduce](pages/20261228-052318-gavinnull-52bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:23 |
 
 ## Participate
 

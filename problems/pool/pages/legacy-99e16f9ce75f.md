@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:59 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:59 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-c4f1b6670ac4/table1-radius-mismatch.json).
 
@@ -50,6 +50,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](../../paper-check/pages/transit-figure-9.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e2e0258ddaf/original.json)
   - [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](legacy-9e2e0258ddaf.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](20261228-061454-gavinnull-5dde.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
 
 ## Participate
 

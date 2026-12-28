@@ -96,8 +96,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](../../../problems/pool/pages/20261228-061454-gavinnull-5dde.md) · Verification: results agree; not verified by others
 - [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](../../../problems/paper-check/pages/20261228-030308-gavinnull-3188.md) · Verification: results agree; not verified by others
 - [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce independently; three minor locator/definition issues](../../../problems/paper-check/pages/20261228-030253-gavinnull-309b.md) · Verification: results agree; not verified by others
 - [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade IV is printed as 3.24, and the new findings reproduce](../../../problems/paper-check/pages/20261228-030239-gavinnull-0b91.md) · Verification: results agree; not verified by others
 - [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; thickness and width average rows also do not match](../../../problems/paper-check/pages/20261228-025622-gavinnull-d837.md) · Verification: results agree; not verified by others
-- [Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs rounding first only with the current files](../../../problems/paper-check/pages/20261228-025009-gavinnull-62cc.md) · Verification: results agree; not verified by others

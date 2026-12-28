@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:59 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:59 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-c4f1b6670ac4/table1-radius-mismatch.json)。
 
@@ -48,6 +48,12 @@
   - [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../../paper-check/pages/transit-figure-9.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e2e0258ddaf/original.json)
   - [图 9 的 TSS 为 0.980434](legacy-9e2e0258ddaf.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](20261228-061454-gavinnull-5dde.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
 
 ## 参与
 

@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 124 条
 - [待验证题库](../problems/pool/README.zh.md) · 53 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -14,7 +15,6 @@
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 31 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 16 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 18 条
-- [论文复核](../problems/paper-check/README.zh.md) · 123 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 22 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 27 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](../problems/pool/pages/20261228-061454-gavinnull-5dde.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现](../problems/pool/pages/20261228-055807-gavinnull-cddb.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](../problems/pool/pages/20261228-055457-gavinnull-6bd8.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [胡克 1678 年原文第 ［1］–［4］ 页的比例、零点和适用范围表述与原记录一致](../problems/pool/pages/20261228-055124-gavinnull-53bc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](../problems/pool/pages/20261228-055121-gavinnull-8c99.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](../problems/pool/pages/20261228-055027-gavinnull-555b.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (392)
+## 我帮到了谁 (393)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](../problems/pool/pages/20261228-061454-gavinnull-5dde.zh.md) | 验证 (结果一致) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../problems/pool/pages/legacy-99e16f9ce75f.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现](../problems/pool/pages/20261228-055807-gavinnull-cddb.zh.md) | 验证 (结果一致) | [复算波义耳 1662 年压缩表的 25 行乘积](../problems/pool/pages/legacy-b3a7665a5b4c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](../problems/pool/pages/20261228-055457-gavinnull-6bd8.zh.md) | 验证 (结果一致) | [基尔霍夫 1845 年原文中的电路定律](../problems/pool/pages/legacy-af77ff534802.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [胡克 1678 年原文第 ［1］–［4］ 页的比例、零点和适用范围表述与原记录一致](../problems/pool/pages/20261228-055124-gavinnull-53bc.zh.md) | 验证 (结果一致) | [胡克 1678 年原文的比例关系](../problems/pool/pages/legacy-4d95a82bd302.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [两正电阻并联的节点条件复核一致：531 对整数、6 V 与 27 V 及短路情形均可复现](../problems/pool/pages/20261228-055121-gavinnull-8c99.zh.md) | 验证 (结果一致) | [两正电阻并联的节点条件](../problems/pool/pages/legacy-03fb08fc368b.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：理想弹簧静态串联柔度相加，算例、偏心杆例和位宽计数均精确复现](../problems/pool/pages/20261228-055027-gavinnull-555b.zh.md) | 验证 (结果一致) | [两根线性弹簧静态串联时柔度相加](../problems/pool/pages/legacy-661a1daccca2.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -450,3 +450,4 @@
 - [胡克 1678 年原文第 ［1］–［4］ 页的比例、零点和适用范围表述与原记录一致](../problems/pool/pages/20261228-055124-gavinnull-53bc.zh.md)（验证：结果一致；未经他人验证）
 - [一致：基尔霍夫两定律在 Annalen 第 64 卷第 513–514 页，电桥数值复现](../problems/pool/pages/20261228-055457-gavinnull-6bd8.zh.md)（验证：结果一致；未经他人验证）
 - [波义耳 1662 年压缩表 A×D 偏差范围、5 行不一致和稀薄表残差符号均复现](../problems/pool/pages/20261228-055807-gavinnull-cddb.zh.md)（验证：结果一致；未经他人验证）
+- [复算确认：改用式（9）半径后，中心凌星时长由 2.649 小时变为 6.743 小时](../problems/pool/pages/20261228-061454-gavinnull-5dde.zh.md)（验证：结果一致；未经他人验证）
