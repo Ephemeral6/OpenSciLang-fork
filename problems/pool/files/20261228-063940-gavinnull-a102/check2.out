@@ -1,0 +1,8 @@
+(a) r=0.5 N=32 T=2.45437: |A_forced-A_free|=9.99e-16  k0 mean=0.059160 exact=0.058734
+(a) r=0.5 N=64 T=2.50346: |A_forced-A_free|=3.11e-15  k0 mean=0.073812 exact=0.073679
+(a) r=0.9 N=32 T=2.47400: |A_forced-A_free|=0.00e+00  k0 mean=0.066128 exact=0.064593
+(a) r=0.9 N=64 T=2.47400: |A_forced-A_free|=2.22e-16  k0 mean=0.064973 exact=0.064593
+(a) r=1.0 N=32 T=2.55254: |A_forced-A_free|=2.22e-16  k0 mean=0.092066 exact=0.089434
+(a) r=1.0 N=64 T=2.45437: |A_forced-A_free|=2.22e-16  k0 mean=0.059160 exact=0.058734
+(b) r=1.05 N=64 T=39.9964 no seeded noise: |A_k1|=3.534e+72
+(b) max|G| at theta=pi for r=1.05: 1.877328; steps=388
