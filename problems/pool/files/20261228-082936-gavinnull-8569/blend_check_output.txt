@@ -1,0 +1,16 @@
+intrinsic depths: d_A = 1/10  d_B = 1/5
+200 random templates: total curves identical, resolved channels differ
+H_A channels at s=1: [Fraction(9, 10), Fraction(1, 1)]
+H_B channels at s=1: [Fraction(1, 1), Fraction(4, 5)]
+max resolved-channel difference: 1/10 1/5
+D=      0: A feasible=True (d_A=0), B feasible=True (d_B=0)
+D=   3/50: A feasible=True (d_A=1/10), B feasible=True (d_B=1/5)
+D=   3/10: A feasible=True (d_A=1/2), B feasible=True (d_B=1)
+D= 31/100: A feasible=True (d_A=31/60), B feasible=False (d_B=31/30)
+D=    2/5: A feasible=True (d_A=2/3), B feasible=False (d_B=4/3)
+D=    3/5: A feasible=True (d_A=1), B feasible=False (d_B=2)
+D= 61/100: A feasible=False (d_A=61/60), B feasible=False (d_B=61/30)
+negative control (different shapes): total-curve differences = [Fraction(0, 1), Fraction(3, 100), Fraction(0, 1), Fraction(3, 100), Fraction(0, 1)]
+832 nm aperture: 0.0126 mag -> 1-10^(-dm/2.5) = 0.01154
+832 nm speckle: 0.018 mag -> 1-10^(-dm/2.5) = 0.01644
+562 nm aperture: 0.0231 mag -> 1-10^(-dm/2.5) = 0.02105
