@@ -11,9 +11,9 @@ Latest topic record · 2026-12-28
 
 **Goal**　Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (12) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 12.
+Research results (13) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 13.
 
-- **Dispute or recheck** · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
+- **Dispute or recheck** · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
   - Affected evidence · [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · not verified by others; evidence needs review
 - **Latest counted check** · [The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set …](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · verified, conclusions differ
@@ -21,10 +21,11 @@ Research results (12) · Full agreement 0 · Partial checks in agreement 0 · Un
 - **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
   - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/pipe-spectral-scale.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/pipe-figure-seven.md)
 
 ## Open calls and checks
 
+- [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
 - [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
 - [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Excluded from status: results agree; not verified by others; evidence needs review
@@ -54,8 +55,8 @@ Research results (12) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
 - [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
 - [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Recheck agrees: 6425's Rome gaps, the peaks of the two archives and the arithmetic reproduce; the negative difference at y+=15 depends on the interpolation stencil](../../../problems/turbulence-limit/pages/20261228-031527-gavinnull-d65f.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Excluded from status: results agree; not verified by others; evidence needs review
-- [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction vari…](../../../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) · Verification: partial check, checked items agree; not verified by others

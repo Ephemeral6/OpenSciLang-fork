@@ -172,6 +172,7 @@ python plot.py out anchor.png
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](pipe-spectral-scale.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 10:44 |
+| [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](pipe-figure-seven.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 11:03 |
 
 ## 参与
 

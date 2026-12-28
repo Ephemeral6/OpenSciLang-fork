@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 3 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 4 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 24 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - 2026-12-28 · [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](../problems/wide-binaries/pages/wide-proxima-vector.zh.md) · 未经他人验证
 - 2026-12-28 · [从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？](../problems/wide-binaries/pages/wide-proxima-phase.zh.md) · 未经他人验证
-- 2026-12-28 · [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](../problems/wide-binaries/pages/wide-semimajor-36.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -382,3 +382,4 @@
 - [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](../problems/wide-binaries/pages/wide-proxima-vector.zh.md)（未经他人验证）
 - [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md)（验证：部分一致；未经他人验证，依据待复查）
 - [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md)（未经他人验证，依据待复查）
+- [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../problems/turbulence-limit/pages/pipe-figure-seven.zh.md)（未经他人验证，依据待复查）

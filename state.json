@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -40327,5 +40327,50 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-spectral-scale.md"
+ },
+ {
+  "id": "pipe-figure-seven",
+  "problem": "turbulence-limit",
+  "title": "圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值",
+  "titles": {
+   "en": "Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-110300",
+  "up": "pipe-grid-check",
+  "uses": [
+   "pipe-grid-check"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 5,
+  "files": [
+   "agreement.csv",
+   "axis_bounds.csv",
+   "calibrate.py",
+   "claim.json",
+   "digitize.py",
+   "dual.csv",
+   "editions.csv",
+   "eleven.csv",
+   "eleven.py",
+   "eleven_fits.csv",
+   "eleven_heights.csv",
+   "height.csv",
+   "intersection.csv",
+   "match.png",
+   "paired.csv",
+   "peaks.py",
+   "plot.py",
+   "second.py",
+   "shift.csv",
+   "triple.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-figure-seven.md"
  }
 ]

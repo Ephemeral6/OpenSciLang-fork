@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 3 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 4 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 13 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 - 2026-12-28 · [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](../problems/wide-binaries/pages/wide-proxima-vector.md) · not verified by others
 - 2026-12-28 · [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../problems/wide-binaries/pages/wide-proxima-phase.md) · not verified by others
-- 2026-12-28 · [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](../problems/wide-binaries/pages/wide-semimajor-36.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -382,3 +382,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](../problems/wide-binaries/pages/wide-proxima-vector.md) (not verified by others)
 - [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) (Verification: results partly agree; not verified by others; evidence needs review)
 - [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../problems/turbulence-limit/pages/pipe-spectral-scale.md) (not verified by others; evidence needs review)
+- [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../problems/turbulence-limit/pages/pipe-figure-seven.md) (not verified by others; evidence needs review)

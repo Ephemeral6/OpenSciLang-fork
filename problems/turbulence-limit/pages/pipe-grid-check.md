@@ -172,6 +172,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](pipe-spectral-scale.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 10:44 |
+| [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](pipe-figure-seven.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:03 |
 
 ## Participate
 

@@ -11,9 +11,9 @@
 
 **研究目标**　只研究充分发展、不可压缩的光滑圆管流。用相同的近壁峰定义比较外推，找出已有数据能区分哪些增长规律，以及下一次测量需要达到什么精度。
 
-共 12 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 0 项，有分歧或需复查 12 项。
+共 13 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 0 项，有分歧或需复查 13 项。
 
-- **分歧与复查** · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
+- **分歧与复查** · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 未经他人验证，依据待复查
 - **最近一次计入的核验** · [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · 已验证，结论有分歧
@@ -21,10 +21,11 @@
 - **开放问题** · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
   - 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
-**下一步**　复查有分歧的步骤或受影响的依据，说明结论是否改变。 [查看依据](../../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md)
+**下一步**　复查有分歧的步骤或受影响的依据，说明结论是否改变。 [查看依据](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md)
 
 ## 正在征集和待核查的问题
 
+- [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
 - [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
 - [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查
@@ -54,8 +55,8 @@
 
 ## 最近更新
 
+- [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
 - [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
 - [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [复核一致：6425 的罗马间距、两档案峰和算术可重现；y+=15 负差额随插值模板而变](../../../problems/turbulence-limit/pages/20261228-031527-gavinnull-d65f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查
-- [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../../../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

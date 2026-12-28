@@ -202,6 +202,8 @@
 
 ### 公开征集与分歧
 
+- [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
