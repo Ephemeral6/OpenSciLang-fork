@@ -30755,7 +30755,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 1,
   "files": [
    "certs.json",
@@ -40372,5 +40372,33 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-figure-seven.md"
+ },
+ {
+  "id": "20261228-113555-uknownperson-4458",
+  "problem": "crystals",
+  "title": "独立精确核验通过：最小间距 > 0.707136 等三项已证明结果均一致",
+  "titles": {
+   "en": "Independent exact verification passes: minimal distance > 0.707136 and two companion proved results agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-113555",
+  "up": "20261226-083713-gavinnull-9aae",
+  "uses": [
+   "20261227-035722-gavinnull-7632"
+  ],
+  "about": "20261227-035722-gavinnull-7632",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_lj_mindist.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  }
 ]

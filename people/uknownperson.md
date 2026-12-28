@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 25 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 4 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 13 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
 - 2026-12-28 · [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](../problems/wide-binaries/pages/wide-proxima-vector.md) · not verified by others
-- 2026-12-28 · [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](../problems/wide-binaries/pages/wide-proxima-phase.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -42,15 +42,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Reproduced: in Figure 12 both instruments peak at about 0.30 Hz, and correlation and peak…](../problems/pool/pages/20261228-084624-gavinnull-2a63.md) | verification (results agree) | [Two instruments detect vibration near 0.30 Hz. Matching spectral peaks and high correlati…](../problems/pool/pages/legacy-36f4513e650a.md) |
 | [GavinNull](gavinnull.md) | [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../problems/pool/pages/20261228-084408-gavinnull-7da8.md) | verification (results agree) | [Changing surface albedo from 1/5 to 8/25 raises the worst aerosol optical depth error fro…](../problems/pool/pages/legacy-d3ebb1a9c2b9.md) |
 
-## How I helped others (79)
+## How I helped others (80)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion prov…](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) | verification (partial check, checked items agree) | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact comp…](../problems/crystals/pages/20261227-035722-gavinnull-7632.md) |
 | [Ephemeral6](ephemeral6.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | verification (results partly agree) | [The C and F rows of the summary table differ from the profile files in every fluctuation …](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) |
 | [GavinNull](gavinnull.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Verification holds: the fluctuation columns of the C and F summary-table rows disagree wi…](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.md) |
 | [GavinNull](gavinnull.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law under…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 | [GavinNull](gavinnull.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolve…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
-| [GavinNull](gavinnull.md) | [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) | citation | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -383,3 +383,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../problems/turbulence-limit/pages/pipe-grid-check.md) (Verification: results partly agree; not verified by others; evidence needs review)
 - [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../problems/turbulence-limit/pages/pipe-spectral-scale.md) (not verified by others; evidence needs review)
 - [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../problems/turbulence-limit/pages/pipe-figure-seven.md) (not verified by others; evidence needs review)
+- [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) (Verification: partial check, checked items agree; not verified by others)

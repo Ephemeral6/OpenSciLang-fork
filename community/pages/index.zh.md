@@ -169,8 +169,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
-- 2026-12-28 · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
