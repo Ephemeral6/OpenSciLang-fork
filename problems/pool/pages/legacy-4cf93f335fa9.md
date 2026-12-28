@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:03 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:03 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/newton-source/motte-corollary-i.json).
 
@@ -55,6 +55,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Comparison of the original text and translation of Newton's parallelogram of forces](legacy-7371c281723c.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a4896355ffe0/original.json)
   - [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](legacy-a4896355ffe0.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification agrees: Newton's Corollary I builds the parallelogram from displacements AB, AC in the same time, with the diagonal AD as the combined displacement](20261228-050742-gavinnull-f77a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:07 |
 
 ## Participate
 

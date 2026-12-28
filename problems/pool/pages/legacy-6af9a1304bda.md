@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:03 UTC
+**verified, results agree** · Ephemeral6 · 12-19 08:03 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/voltage-attack/narrow-sum.json).
 
@@ -67,6 +67,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](legacy-cdf4ad9020a1.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d003d73a2e6f/original.json)
   - [Multi-regime non-Ohmic counterexamples and circuit_io runtime audit](legacy-d003d73a2e6f.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: an 8-bit wrapped series sum, widened afterwards, loses 256·I of the voltage drop](20261228-050647-gavinnull-5d66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:06 |
 
 ## Participate
 

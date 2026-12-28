@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:03 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:03 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/newton-source/motte-corollary-i.json)。
 
@@ -53,6 +53,12 @@
   - [牛顿力的平行四边形原文与译文比较](legacy-7371c281723c.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a4896355ffe0/original.json)
   - [牛顿推论一的反例：物理、几何与形式化内核](legacy-a4896355ffe0.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：牛顿推论一用同一时段的位移 AB、AC 构造平行四边形，对角线 AD 为合成位移](20261228-050742-gavinnull-f77a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:07 |
 
 ## 参与
 

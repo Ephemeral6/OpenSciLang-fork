@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:03 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 08:03 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/voltage-attack/narrow-sum.json)。
 
@@ -65,6 +65,12 @@
   - [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](legacy-cdf4ad9020a1.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d003d73a2e6f/original.json)
   - [非欧姆情形的反例与 circuit_io 运行时复核](legacy-d003d73a2e6f.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：串联电阻八位回绕求和后再扩位，电压降少掉 256·I](20261228-050647-gavinnull-5d66.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:06 |
 
 ## 参与
 

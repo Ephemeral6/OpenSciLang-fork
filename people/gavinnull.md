@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [Records awaiting independent verification](../problems/pool/README.md) · 23 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 12 records
@@ -19,15 +20,14 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 27 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
-- [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-28 · [Verification agrees: two codirectional 3c/5 compose to 15c/17 under Einstein's §5, not 6c/5](../problems/pool/pages/20261228-050838-gavinnull-4189.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Verification agrees: Newton's Corollary I builds the parallelogram from displacements AB, AC in the same time, with the diagonal AD as the combined displacement](../problems/pool/pages/20261228-050742-gavinnull-f77a.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Reproduced: an 8-bit wrapped series sum, widened afterwards, loses 256·I of the voltage drop](../problems/pool/pages/20261228-050647-gavinnull-5d66.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently reproduced](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag all reproduce; only one high-precision value has a slip](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Recheck agrees: the −9.1773 certificate still holds under Bernstein bisection, and the hcp upper bound is reproduced (proved)](../problems/crystals/pages/20261228-032147-gavinnull-7966.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (359)
+## How I helped others (362)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Verification agrees: two codirectional 3c/5 compose to 15c/17 under Einstein's §5, not 6c…](../problems/pool/pages/20261228-050838-gavinnull-4189.md) | verification (results agree) | [How do two velocities of 3c/5 combine in different inertial frames?](../problems/pool/pages/legacy-ef80c2367068.md) |
+| [Ephemeral6](ephemeral6.md) | [Verification agrees: Newton's Corollary I builds the parallelogram from displacements AB,…](../problems/pool/pages/20261228-050742-gavinnull-f77a.md) | verification (results agree) | [Reconstructing a parallelogram from directed displacements](../problems/pool/pages/legacy-4cf93f335fa9.md) |
+| [Ephemeral6](ephemeral6.md) | [Reproduced: an 8-bit wrapped series sum, widened afterwards, loses 256·I of the voltage d…](../problems/pool/pages/20261228-050647-gavinnull-5d66.md) | verification (results agree) | [Loss of voltage drop caused by wraparound in 8-bit addition](../problems/pool/pages/legacy-6af9a1304bda.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: a third program reproduces the values, intervals, grid checks and er…](../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.md) | verification (results agree) | [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in …](../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) …](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) | verification (results agree) | [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root count…](../problems/crystals/pages/20261227-024512-ephemeral6-c502.md) |
-| [UknownPerson](uknownperson.md) | [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) …](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, s…](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) | verification (results agree) | [Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singl…](../problems/quantum-spin-liquid/pages/20261227-022943-ephemeral6-785a.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag all reprodu…](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.md) | verification (results agree) | [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithm…](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -417,3 +417,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently reproduced](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) (Verification: results agree; not verified by others)
 - [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](../problems/crystals/pages/20261228-033309-gavinnull-aceb.md) (Verification: results agree; not verified by others)
 - [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.md) (Verification: results agree; not verified by others)
+- [Reproduced: an 8-bit wrapped series sum, widened afterwards, loses 256·I of the voltage drop](../problems/pool/pages/20261228-050647-gavinnull-5d66.md) (Verification: results agree; not verified by others)
+- [Verification agrees: Newton's Corollary I builds the parallelogram from displacements AB, AC in the same time, with the diagonal AD as the combined displacement](../problems/pool/pages/20261228-050742-gavinnull-f77a.md) (Verification: results agree; not verified by others)
+- [Verification agrees: two codirectional 3c/5 compose to 15c/17 under Einstein's §5, not 6c/5](../problems/pool/pages/20261228-050838-gavinnull-4189.md) (Verification: results agree; not verified by others)
