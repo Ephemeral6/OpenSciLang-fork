@@ -1,0 +1,19 @@
+1 impulses, no resistance (control)    rel|r(T)-D|=1.594e-16  rel max dist to AD=1.782e-16  A=True  B=True
+2 linear drag k=1.7                    rel|r(T)-D|=2.206e-14  rel max dist to AD=2.206e-14  A=True  B=True
+3 quadratic drag k=1.7                 rel|r(T)-D|=2.299e-01  rel max dist to AD=4.868e-02  A=False  B=False
+   closed form: D=[1.20225292 0.5512014 ], r(T)=[0.95898595 0.36884075], rel diff=0.2299
+3b quadratic drag, |u|=|w| (orthogonal) rel|r(T)-D|=1.279e-01  rel max dist to AD=1.900e-16  A=False  B=False
+4 impulse + constant force             rel|r(T)-D|=3.972e-16  rel max dist to AD=1.000e-01  A=True  B=False
+5 anisotropic linear drag              rel|r(T)-D|=6.444e-14  rel max dist to AD=4.257e-02  A=True  B=False
+   overshoot profile: h(T)=1.000000000000, max h=1.4434
+6 common profile with overshoot        rel|r(T)-D|=0.000e+00  rel max dist to AD=4.434e-01  A=True  B=False
+6b common profile in [0,1] (control)   rel|r(T)-D|=0.000e+00  rel max dist to AD=1.110e-16  A=True  B=True
+
+-- parameter points of the reviewed record (my own integration) --
+linear a=-v          B=[1.896362 0.      ] C=[0.       2.528482] end=[1.896362 2.528482] |end-(B+C)|=0.000000 max dist to line AD=0.000000
+quad a=-|v|v         B=[1.386294 0.      ] C=[0.       1.609438] end=[1.075056 1.433408] |end-(B+C)|=0.357570 max dist to line AD=0.120936
+aniso a=(-vx,-3vy)   B=[1.896362 0.      ] C=[0.       1.266951] end=[1.896362 1.266951] |end-(B+C)|=0.000000 max dist to line AD=0.228570
+quad, v0=(3,3): end=[1.171552 1.171552] ratio to ln4=0.845096 max dist to diagonal=0.00e+00
+mixed T=2: end=[2. 2.] pos(t=1)=[0.5 1. ] dist(t=1) to AD=0.353553
+psi(t) = -5*t**3 + 6*t**2  psi(1) = 1  psi(4/5) = 32/25  argmax on [0,1]: [0, 4/5]
+rotated aniso: B=[1.423287 0.473074] max dist to line AB=0.130335
