@@ -1,0 +1,70 @@
+== Roma peaks (col1 y+, col4 <uz^2>+ variance)
+B Pipe_profiles_Retau500.dat     sha256=96381405b310161e Re=495.6 T=192.90 P=7.42343 y+=14.48 gridmax=7.41957@14.11
+C Pipe_profiles_Retau1140.dat    sha256=20025e3b78119a1d Re=1132.2 T=50.40 P=7.97278 y+=14.64 gridmax=7.96877@14.25
+D Pipe_profiles_Retau2000.dat    sha256=c001aacb9b92e0b7 Re=1972.0 T=45.10 P=8.38672 y+=14.78 gridmax=8.37940@14.26
+E Pipe_profiles_Retau3000.dat    sha256=25c9971cdf7bdb00 Re=3026.8 T=26.90 P=8.69968 y+=14.92 gridmax=8.69657@14.56
+F Pipe_profiles_Retau6000.dat    sha256=4c5839cb5d8628be Re=6006.4 T=18.20 P=9.09203 y+=15.06 gridmax=9.08264@14.46
+G Pipe_profiles_Retau12000.dat   sha256=959fc0658232b929 Re=12054.5 T=6.99 P=9.40401 y+=15.13 gridmax=9.38869@14.37
+== Y peaks (RMS.dat col3 y+, col6 uzuz; RMS_stdev.dat col6)
+Y549 sha256(RMS)=31861fba9a0f56a6 sha256(stdev)=4132a4feecca0f42 P=7.59121 y+=14.65 gridmax=7.58689@15.10 s_file=0.02168
+Y998 sha256(RMS)=789f2bc3ab002c14 sha256(stdev)=83684a37ea16813f P=7.96943 y+=14.86 gridmax=7.96887@15.02 s_file=0.01841
+Y2001 sha256(RMS)=96507aee28acf78a sha256(stdev)=986ac92defe311ef P=8.52247 y+=15.17 gridmax=8.52203@15.03 s_file=0.02162
+Y5197 sha256(RMS)=31457019a25e3aed sha256(stdev)=92d02e037fef9f5c P=9.11501 y+=15.55 gridmax=9.11494@15.50 s_file=0.01969
+== profile chi2, s(S2,S2b,S3)=0.125; p grid -1..2 step 0.001; CI: dchi2<=3.841
+B-G S1                             pbest=0.097 chi2min=36.21/3 chi2(0)=79.62 chi2(1/4)=131.51 d0=43.40 dq=95.29 CI=[0.068, 0.126] B=0.698
+B-G S2                             pbest=0.092 chi2min=9.98/3 chi2(0)=21.11 chi2(1/4)=37.75 d0=11.13 dq=27.77 CI=[0.038, 0.149] B=0.696
+B-G S2b                            pbest=0.119 chi2min=4.43/3 chi2(0)=12.25 chi2(1/4)=13.04 d0=7.82 dq=8.61 CI=[0.036, 0.205] B=0.707
+B-G S3                             pbest=0.141 chi2min=0.82/3 chi2(0)=2.93 chi2(1/4)=2.03 d0=2.10 dq=1.20 CI=[-0.049, 0.337] B=0.715
+C-G S1                             pbest=0.278 chi2min=2.95/2 chi2(0)=67.42 chi2(1/4)=3.57 d0=64.47 dq=0.62 CI=[0.209, 0.348] B=0.865
+C-G S2                             pbest=0.276 chi2min=0.81/2 chi2(0)=18.04 chi2(1/4)=0.95 d0=17.23 dq=0.14 CI=[0.144, 0.413] B=0.863
+C-G S2b                            pbest=0.289 chi2min=0.36/2 chi2(0)=9.80 chi2(1/4)=0.52 d0=9.44 dq=0.17 CI=[0.104, 0.482] B=0.874
+C-G S3                             pbest=0.299 chi2min=0.06/2 chi2(0)=2.18 chi2(1/4)=0.12 d0=2.12 dq=0.06 CI=[-0.104, 0.723] B=0.883
+D-G S1                             pbest=0.401 chi2min=0.08/1 chi2(0)=25.95 chi2(1/4)=3.56 d0=25.86 dq=3.48 CI=[0.243, 0.566] B=1.034
+D-G S2                             pbest=0.401 chi2min=0.02/1 chi2(0)=6.92 chi2(1/4)=0.95 d0=6.89 dq=0.93 CI=[0.099, 0.730] B=1.034
+D-G S2b                            pbest=0.397 chi2min=0.01/1 chi2(0)=3.81 chi2(1/4)=0.52 d0=3.80 dq=0.50 CI=[-0.002, 0.833] B=1.029
+D-G S3                             pbest=0.393 chi2min=0.00/1 chi2(0)=0.84 chi2(1/4)=0.11 d0=0.83 dq=0.11 CI=[-0.455, 1.349] B=1.023
+C-G+Y998-Y5197 S1                  pbest=0.280 chi2min=2.99/4 chi2(0)=81.26 chi2(1/4)=3.83 d0=78.27 dq=0.85 CI=[0.217, 0.345] B=0.867
+C-G+Y998-Y5197 S2                  pbest=0.283 chi2min=0.85/4 chi2(0)=29.20 chi2(1/4)=1.20 d0=28.35 dq=0.35 CI=[0.176, 0.393] B=0.869
+C-G+Y998-Y5197 S2b                 pbest=0.290 chi2min=0.36/4 chi2(0)=15.93 chi2(1/4)=0.64 d0=15.57 dq=0.28 CI=[0.144, 0.443] B=0.874
+C-G+Y998-Y5197 S3                  pbest=0.297 chi2min=0.06/4 chi2(0)=3.63 chi2(1/4)=0.15 d0=3.56 dq=0.08 CI=[-0.011, 0.629] B=0.880
+B-G+Yall S1                        pbest=0.091 chi2min=47.19/6 chi2(0)=89.14 chi2(1/4)=161.66 d0=41.95 dq=114.47 CI=[0.063, 0.118] B=0.700
+B-G+Yall S2                        pbest=0.076 chi2min=19.81/6 chi2(0)=29.86 chi2(1/4)=67.68 d0=10.06 dq=47.87 CI=[0.029, 0.123] B=0.700
+C-F S2                             pbest=0.233 chi2min=0.50/1 chi2(0)=5.77 chi2(1/4)=0.53 d0=5.27 dq=0.03 CI=[0.034, 0.439] B=0.838
+C-F S1                             pbest=0.235 chi2min=1.83/1 chi2(0)=21.22 chi2(1/4)=1.91 d0=19.39 dq=0.08 CI=[0.130, 0.341] B=0.840
+B-E S1                             pbest=-0.105 chi2min=1.06/1 chi2(0)=8.16 chi2(1/4)=77.05 d0=7.09 dq=75.99 CI=[-0.180, -0.028] B=0.692
+B-E S2                             pbest=-0.106 chi2min=0.30/1 chi2(0)=2.35 chi2(1/4)=21.94 d0=2.05 dq=21.64 CI=[-0.246, 0.039] B=0.692
+== profile chi2, s(S2,S2b,S3)=0.1246; p grid -1..2 step 0.001; CI: dchi2<=3.841
+B-G S1                             pbest=0.097 chi2min=36.21/3 chi2(0)=79.62 chi2(1/4)=131.51 d0=43.40 dq=95.29 CI=[0.068, 0.126] B=0.698
+B-G S2                             pbest=0.092 chi2min=10.04/3 chi2(0)=21.24 chi2(1/4)=37.99 d0=11.20 dq=27.94 CI=[0.038, 0.148] B=0.696
+B-G S2b                            pbest=0.119 chi2min=4.45/3 chi2(0)=12.30 chi2(1/4)=13.07 d0=7.86 dq=8.63 CI=[0.036, 0.205] B=0.707
+B-G S3                             pbest=0.141 chi2min=0.82/3 chi2(0)=2.93 chi2(1/4)=2.03 d0=2.11 dq=1.20 CI=[-0.049, 0.337] B=0.715
+C-G S1                             pbest=0.278 chi2min=2.95/2 chi2(0)=67.42 chi2(1/4)=3.57 d0=64.47 dq=0.62 CI=[0.209, 0.348] B=0.865
+C-G S2                             pbest=0.276 chi2min=0.81/2 chi2(0)=18.15 chi2(1/4)=0.96 d0=17.34 dq=0.15 CI=[0.145, 0.413] B=0.863
+C-G S2b                            pbest=0.289 chi2min=0.36/2 chi2(0)=9.83 chi2(1/4)=0.52 d0=9.48 dq=0.17 CI=[0.104, 0.481] B=0.874
+C-G S3                             pbest=0.299 chi2min=0.06/2 chi2(0)=2.18 chi2(1/4)=0.12 d0=2.12 dq=0.06 CI=[-0.104, 0.723] B=0.883
+D-G S1                             pbest=0.401 chi2min=0.08/1 chi2(0)=25.95 chi2(1/4)=3.56 d0=25.86 dq=3.48 CI=[0.243, 0.566] B=1.034
+D-G S2                             pbest=0.401 chi2min=0.02/1 chi2(0)=6.96 chi2(1/4)=0.96 d0=6.94 dq=0.94 CI=[0.100, 0.729] B=1.034
+D-G S2b                            pbest=0.397 chi2min=0.01/1 chi2(0)=3.82 chi2(1/4)=0.52 d0=3.81 dq=0.50 CI=[-0.001, 0.832] B=1.029
+D-G S3                             pbest=0.393 chi2min=0.00/1 chi2(0)=0.84 chi2(1/4)=0.11 d0=0.84 dq=0.11 CI=[-0.454, 1.348] B=1.023
+C-G+Y998-Y5197 S1                  pbest=0.280 chi2min=2.99/4 chi2(0)=81.26 chi2(1/4)=3.83 d0=78.27 dq=0.85 CI=[0.217, 0.345] B=0.867
+C-G+Y998-Y5197 S2                  pbest=0.283 chi2min=0.85/4 chi2(0)=29.33 chi2(1/4)=1.21 d0=28.48 dq=0.35 CI=[0.177, 0.392] B=0.869
+C-G+Y998-Y5197 S2b                 pbest=0.290 chi2min=0.37/4 chi2(0)=15.98 chi2(1/4)=0.64 d0=15.61 dq=0.28 CI=[0.144, 0.443] B=0.874
+C-G+Y998-Y5197 S3                  pbest=0.297 chi2min=0.06/4 chi2(0)=3.63 chi2(1/4)=0.15 d0=3.57 dq=0.08 CI=[-0.010, 0.629] B=0.880
+B-G+Yall S1                        pbest=0.091 chi2min=47.19/6 chi2(0)=89.14 chi2(1/4)=161.66 d0=41.95 dq=114.47 CI=[0.063, 0.118] B=0.700
+B-G+Yall S2                        pbest=0.076 chi2min=19.87/6 chi2(0)=30.00 chi2(1/4)=67.92 d0=10.13 dq=48.04 CI=[0.029, 0.123] B=0.700
+C-F S2                             pbest=0.233 chi2min=0.51/1 chi2(0)=5.81 chi2(1/4)=0.53 d0=5.30 dq=0.03 CI=[0.035, 0.438] B=0.838
+C-F S1                             pbest=0.235 chi2min=1.83/1 chi2(0)=21.22 chi2(1/4)=1.91 d0=19.39 dq=0.08 CI=[0.130, 0.341] B=0.840
+B-E S1                             pbest=-0.105 chi2min=1.06/1 chi2(0)=8.16 chi2(1/4)=77.05 d0=7.09 dq=75.99 CI=[-0.180, -0.028] B=0.692
+B-E S2                             pbest=-0.106 chi2min=0.30/1 chi2(0)=2.37 chi2(1/4)=22.07 d0=2.07 dq=21.77 CI=[-0.245, 0.039] B=0.692
+Y only, file s                     pbest=0.049 chi2min=6.62/1 chi2(0)=7.46 chi2(1/4)=21.05 d0=0.84 dq=14.43 CI=[-0.056, 0.153] B=0.707
+== local exponents (exact 3-point solve)
+B-C-D -0.167
+C-D-E 0.043
+D-E-F 0.442
+E-F-G 0.355
+Y549-Y998-Y2001 -0.352
+Y998-Y2001-Y5197 0.302
+== sensitivity: Re_tau from file headers (E 3027.3, F 6007.9, G 12054.6), S2 s=0.125
+C-G S2 (header Re)                 pbest=0.276 chi2min=0.80/2 chi2(0)=18.02 chi2(1/4)=0.95 d0=17.22 dq=0.14 CI=[0.144, 0.413] B=0.863
+B-G S2 (header Re)                 pbest=0.092 chi2min=9.96/3 chi2(0)=21.10 chi2(1/4)=37.73 d0=11.13 dq=27.76 CI=[0.038, 0.149] B=0.696
+C-G S3 (header Re)                 pbest=0.299 chi2min=0.06/2 chi2(0)=2.18 chi2(1/4)=0.12 d0=2.11 dq=0.06 CI=[-0.104, 0.723] B=0.883
