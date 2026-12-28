@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "statement": "在投影间距精确、视线一致、两解均在先验区间内时，公开脚本的平滑半长轴权重在消元后仍会改变两种轨道的相对权重。本文给出该相对权重五次方的有理数检查。",
+  "source": {
+    "url": "https://github.com/seratsaad/wb3d-gamma/blob/4333e9fbb437142ce14e01b9451719a79a0113e7/run_gamma_analysis.py#L194-L206",
+    "version": "4333e9fbb437142ce14e01b9451719a79a0113e7",
+    "locator": "第 194–206 行的对数半长轴先验和第 249–257、345–357 行的几何式。五次方关系为本文推导。"
+  },
+  "assumptions": [
+    "半长轴 a 的先验按 d ln a 计，正比于 (1+a/b)^(-3/5)，b 在公开脚本中为 5000 au。",
+    "两轨道的 g 和 h 分别为投影间距 s 除以半长轴。取 0.1 ≤ g,h < 2，使两解都严格落在公开脚本的半长轴支持区间内。"
+  ],
+  "falsifier": "用积分变量 ln a 对精确间距约束消元后，若出现依赖 g 或 h 的额外雅可比而改变结果，则公式不成立。",
+  "limitations": [
+    "仅检查精确间距极限下的先验比。有限误差、数据配对和后验积分另用程序检验。"
+  ],
+  "method": {
+    "name": "两种轨道在消去半长轴后的先验权重比",
+    "description": "分别代入 a=s/g 和 a=s/h，返回前一项与后一项之比的五次方。",
+    "variables": {
+      "s": {
+        "description": "投影间距",
+        "unit": "au",
+        "type": "rational"
+      },
+      "b": {
+        "description": "先验转折尺度",
+        "unit": "au",
+        "type": "rational"
+      },
+      "g": {
+        "description": "第一轨道 s/a",
+        "unit": "1",
+        "type": "rational"
+      },
+      "h": {
+        "description": "第二轨道 s/a",
+        "unit": "1",
+        "type": "rational"
+      }
+    },
+    "domain": "s > 0 and b > 0 and 0.1 <= g < 2 and 0.1 <= h < 2",
+    "expression": "((b + s / h) / (b + s / g))**3",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "equal projection",
+      "kind": "negative",
+      "inputs": {
+        "s": 5000,
+        "b": 5000,
+        "g": "1/2",
+        "h": "1/2"
+      },
+      "expected": 1
+    },
+    {
+      "name": "orientation A",
+      "kind": "positive",
+      "inputs": {
+        "s": 2500,
+        "b": 5000,
+        "g": "3/4",
+        "h": "1/4"
+      },
+      "expected": "729/125"
+    },
+    {
+      "name": "orientation B",
+      "kind": "example",
+      "inputs": {
+        "s": 2500,
+        "b": 5000,
+        "g": "1/4",
+        "h": "3/4"
+      },
+      "expected": "125/729"
+    },
+    {
+      "name": "unequal scales",
+      "kind": "example",
+      "inputs": {
+        "s": 1000,
+        "b": 5000,
+        "g": "1/2",
+        "h": 1
+      },
+      "expected": "216/343"
+    },
+    {
+      "name": "low edge",
+      "kind": "boundary",
+      "inputs": {
+        "s": 5000,
+        "b": 5000,
+        "g": "1/10",
+        "h": 1
+      },
+      "expected": "8/1331"
+    },
+    {
+      "name": "large g",
+      "kind": "example",
+      "inputs": {
+        "s": 2500,
+        "b": 5000,
+        "g": "3/2",
+        "h": 1
+      },
+      "expected": "729/512"
+    },
+    {
+      "name": "bad axis",
+      "kind": "invalid",
+      "inputs": {
+        "s": 5000,
+        "b": 5000,
+        "g": 0,
+        "h": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略转折",
+      "expression": "1"
+    },
+    {
+      "name": "倒置权重",
+      "expression": "((b+s/g)/(b+s/h))**3"
+    },
+    {
+      "name": "遗漏指数",
+      "expression": "(b+s/h)/(b+s/g)"
+    }
+  ]
+}
