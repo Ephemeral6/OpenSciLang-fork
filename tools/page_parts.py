@@ -142,7 +142,11 @@ def state_of(w, x):
         return word(s)
     if x.get("result") == "replaces":
         return word(w.result(x)) + tr("；", "; ") + word(s)
-    kind = tr("新账号验证", "Verification by a new account") if x in w.unconfirmed(x.get("about")) else tr("验证", "Verification")
+    data = w.response_data(x)
+    if data.get("answer") or data.get("progress"):
+        return word(w.result(x)) + tr("；", "; ") + word(s)
+    kind = {"excluded": tr("未计入状态", "Excluded from status"),
+            "pending": tr("新账号验证", "Verification by a new account")}.get(data.get("review_state"), tr("验证", "Verification"))
     return tr(f"{kind}：{w.result(x)}；{s}", f"{kind}: {word(w.result(x))}; {word(s)}")
 
 

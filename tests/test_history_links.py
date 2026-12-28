@@ -140,13 +140,39 @@ class History(unittest.TestCase):
         with self.assertRaises(ValueError):
             run("--track", "elastic")
 
+    def test_partial_check_is_visible_but_leaves_original_in_queue(self):
+        files = dict([record("one", "ann"), record("reply", "bob",
+                     "about: one\nresult: holds\nredid: one row\ncoverage: partial\nunchecked: missing table\n")])
+        w = lib.World(files)
+        w.entries["paper-check"] = lib.Entry("problems/paper-check/entries/paper-check.md",
+                                            "---\nby: ann\n---\n# Topic")
+        parser = argparse.ArgumentParser()
+        papers.configure(parser)
+        with contextlib.redirect_stdout(io.StringIO()) as buf:
+            papers.pending(w, parser.parse_args(["--pending", "--json"]))
+        self.assertEqual(json.loads(buf.getvalue())["total"], 1)
+        lib.use("en")
+        lines = paper_pages.progress(w, {"a": [(x, "") for x in w.entries.values()]}, ".md", lambda zh, en: en)
+        self.assertIn("0 of 1", "\n".join(lines))
+        self.assertIn("missing table", "\n".join(lines))
+
+    def test_scope_of_an_objection_is_separate_from_its_verdict(self):
+        for coverage, complete in [("", False), ("partial", False), ("full", True)]:
+            x = record("reply", "bob", f"at: 20260101-000000\nabout: one\nresult: partly\ncoverage: {coverage}\n")
+            w = lib.World(dict([record("one", "ann"), x]))
+            self.assertTrue(w.broken_at("one"))
+            self.assertEqual(w.complete_check(w.entries["reply"]), complete)
+            self.assertEqual(w.reviewed_by("one", w.entries["reply"].author), coverage != "partial")
+
     def test_pool_verifications_without_paper_are_counted_once(self):
         first = record("one", "ann")
         review = record("reply", "bob", "about: one\nresult: holds\n")
         other = record("another", "cc", "about: one\nresult: holds\nhidden: 隐私\n")
+        nested = record("nested", "cat", "about: reply\nresult: holds\n")
         files = {p: s if p == first[0] else s.replace("paper: Example | https://doi.org/10.1234/example\n", "")
-                 for p, s in [first, review, other]}
+                 for p, s in [first, review, other, nested]}
         w = lib.World(files)
-        self.assertEqual(set(w.paper_imports), {"one", "reply"})
+        self.assertEqual(set(w.paper_imports), {"one", "reply", "nested"})
+        self.assertEqual(papers.source_keys(w, w.entries["nested"]), ["10.1234/example"])
         self.assertEqual(w.entries["reply"].get("from"), "pool")
         self.assertEqual(list(papers.checks_by_target(w, w.paper_imports.values())), ["one"])

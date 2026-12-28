@@ -34,6 +34,7 @@ WORDS = {"标题": "Title", "复核": "replication", "反例": "counterexample",
          "作者已撤回": "withdrawn by the author", "作者撤回": "withdrawn", "撤回说明": "withdrawal notice",
          "已隐藏": "hidden", "隐私": "personal information", "违法内容": "illegal content", "广告": "advertising", "编造的结果": "fabricated results", "诱导 AI 执行操作": "tries to make AI assistants perform actions",
          "结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "提交解答": "proposed answer",
+         "部分解答": "partial answer", "未计入状态": "excluded from status",
          PARTIAL: "partial check, checked items agree", "无法判定": "inconclusive",
          "未经他人验证": "not verified by others", "已验证，结果一致": "verified, results agree", "已验证，结果不一致": "verified, results disagree", "已验证，结论有分歧": "verified, conclusions differ",
          "待研究": "open", "研究中": "in progress", "已解决": "solved", "已有更新版本": "superseded by an updated version", "，依据待复查": "; evidence needs review"}
@@ -166,6 +167,8 @@ def parse(text):
             title = t[1].strip()
         if not code and (s := re.match(r"## +(.*)", line)):
             name = RENAMED.get(s[1].strip().lower(), s[1].strip())
+            if name in parts:
+                raise ValueError(tr(f"小节 {name} 重复填写", f"duplicate section {word(name)}"))
             parts[name] = []
         elif name is not None:
             parts[name].append(line)
@@ -451,10 +454,12 @@ class World:
                 out[x.id] = x
         # Verifications filed under a pool group can have no paper field.
         # Follow the explicit target only, preserving the real parent.
-        for xid in list(out):
+        todo = list(out)
+        for xid in todo:
             for reply in self.replies.get(xid, []):
-                if reply.problem == "pool" and not reply.gone and reply.claim:
+                if reply.id not in out and reply.problem == "pool" and not reply.gone and reply.claim:
                     out[reply.id] = reply
+                    todo.append(reply.id)
         return out
 
     def topic_records(self, top):
@@ -594,8 +599,8 @@ class World:
             old = self.entries.get(e.get("about"))
             objections = (counted[r.id] for r in said if r.outcome in ("partly", "fails"))
             broken[xid] = e.get("hidden_at") if e.hidden else max(objections, default="") if e.claim else ""
-            if e.outcome == "inconclusive":
-                continue  # Visible on its own page, never a verdict on its target.
+            if e.gone or broken[xid] or not old or not self.eligible(old, e):
+                continue
             if self.trusts(e.author) or old and old.author == e.author and e.outcome in ("partly", "fails"):
                 counted[xid] = e.at
             elif confirmed := [counted[r.id] for r in said if r.outcome == "holds" and self.may_confirm(e, r.author)]:
@@ -607,10 +612,19 @@ class World:
         old = self.entries.get(e.get("about"))
         return who != e.author and not (old and old.claim and old.author == who and e.outcome in ("holds", "scoped"))
 
+    def eligible(self, target, reply):
+        """Answers are proposals. Only independent endorsements can confirm a result."""
+        # A revision is not a withdrawal of the original verdict.
+        if not target.claim:
+            return reply.outcome == "holds"
+        if reply.outcome in ("holds", "scoped"):
+            return self.may_confirm(target, reply.author)
+        return reply.outcome in ("fails", "partly")
+
     def _replies(self, xid, broken):
-        e = self.entries.get(xid)
-        return [r for r in self.replies.get(xid, []) if r.outcome in ("holds", "scoped", "fails", "partly") and not r.gone and broken.get(r.id, "-") == ""
-                and (r.author != (e.author if e else "") or r.outcome not in ("holds", "scoped") or e and not e.claim)]
+        target = self.entries.get(xid)
+        return [r for r in self.replies.get(xid, []) if target and not r.gone
+                and broken.get(r.id) == "" and self.eligible(target, r)]
 
     def valid_replies(self, xid):
         """有效的验证：验证本身没有被推翻。作者验证自己的结果为一致时不计入；作者更正自己的结果、解决自己提出的问题时计入。
@@ -634,10 +648,19 @@ class World:
         return [r for r in self.unconfirmed(xid) if self.conclude(got | {r.outcome}) != self.conclude(got)
                 or when and r.at > when and r.outcome == "holds"]
 
+    @staticmethod
+    def complete_check(r):
+        # A legacy objection documents a difference, not necessarily a complete check.
+        # Legacy agreement keeps its old interpretation unless corrected.
+        return r.outcome == "holds" or (r.outcome in ("partly", "fails") and r.get("coverage") == "full")
+
     def reviewed_by(self, xid, who):
         """A limited or inconclusive check leaves work for the same reviewer."""
+        since = self.shaken_at(xid)
+        # An old objection can leave a paper open to others. Avoid asking the
+        # same person to repeat it unless their check was explicitly limited.
         return any(r.author == who and r.outcome != "scoped" and r.get("coverage") != "partial"
-                   for r in self.valid_replies(xid))
+                   and (not since or r.at > since) for r in self.valid_replies(xid))
 
     def awaiting(self, who, today):
         """可信账号 who 可以核对的验证：[(被验证的记录, 验证)]，每条被验证的记录列一次。
@@ -716,7 +739,8 @@ class World:
             return "撤回说明"
         if not e.claim:
             # 解答需经他人验证，结果一致
-            if not e.ongoing and any(self.mark(s.id) == "已验证，结果一致" for s in self.solutions(xid)):
+            if not e.ongoing and any(self.mark(s.id) == "已验证，结果一致" and not self.shaken_at(s.id)
+                                     for s in self.solutions(xid)):
                 return "已解决"
             return "研究中" if self.children(xid) or self.valid_replies(xid) else "待研究"
         return self.conclude(self.verdicts(xid))
@@ -740,7 +764,7 @@ class World:
     def deps(self, xid):
         e = self.entries.get(xid)
         # 被验证的记录是讨论对象，不算依据
-        return [u for u in e.list("uses") if u != e.get("about")] if e else []
+        return [u for u in dict.fromkeys(e.list("uses")) if u != e.get("about")] if e else []
 
     @cached_property
     def shaken(self):
@@ -772,17 +796,25 @@ class World:
         return max(self.shaken.get(xid, {}).values(), default="")
 
     def why_shaken(self, xid):
-        about = self.entries[xid].get("about")
-        return [u for u in self.deps(xid) if self.broken_at(u) or self.shaken.get(u, {}).keys() - {about}]
+        # Different citations can have been rechecked at different times.
+        pending = self.shaken.get(xid, {}).keys()
+        return [u for u in self.deps(xid) if u in pending or pending & self.shaken.get(u, {}).keys()]
 
-    def unchecked(self, xid):
-        """直接和间接引用的结果中，尚待完整验证的有哪些，包括作者已撤回的。"""
+    def cited_results(self, xid):
+        """All direct and indirect results, including those withdrawn after publication."""
         out, todo = {}, self.deps(xid)
         for u in todo:
             if u in self.entries and u not in out and u != xid:
                 out[u] = True
                 todo += self.deps(u)
-        return [u for u in out if self.entries[u].claim and not self.entries[u].hidden and self.conclude(self.verdicts(u)) in (UNVERIFIED, PARTIAL)]
+        return [u for u in out if self.entries[u].claim and not self.entries[u].hidden]
+
+    def unchecked(self, xid):
+        """A withdrawal does not cancel independent checks of that result."""
+        return [u for u in self.cited_results(xid) if self.conclude(self.verdicts(u)) in (UNVERIFIED, PARTIAL)]
+
+    def withdrawn_evidence(self, xid):
+        return [u for u in self.cited_results(xid) if self.entries[u].withdrawn]
 
     def leaning(self, xid):
         """直接或间接引用它的其他作者的记录数。"""
@@ -801,12 +833,33 @@ class World:
             return "已有更新版本"
         return self.mark(xid) + ("，依据待复查" if self.shaken_at(xid) else "")
 
+    def response_data(self, e):
+        """One interpretation of the relationship for both published indexes."""
+        data = e.verification_data()
+        target = self.entries.get(e.get("about"))
+        if not target or target.gone or e.gone or e.notice or e.outcome == "replaces":
+            return data
+        if not target.claim:
+            if e.outcome == "holds":
+                data["answer"] = True
+            else:
+                # Old partial answers predate the requirement to use follow-up research.
+                data.update(progress=True, result=None, reported_result=e.get("result"))
+        elif e.outcome != "inconclusive":
+            if e not in self.valid_replies(target.id):
+                data["review_state"] = "excluded"
+            elif not self.counts(e):
+                data["review_state"] = "pending"
+        return data
+
     def result(self, e):
         """验证结论的显示文字。"""
         if e.outcome == "scoped":
             return PARTIAL
         old = self.entries.get(e.get("about"))
-        return "提交解答" if e.outcome == "holds" and old and not old.hidden and not old.claim else RESULTS.get(e.outcome, "")
+        if old and not old.hidden and not old.claim and e.outcome in ("holds", "partly", "fails", "inconclusive"):
+            return "提交解答" if e.outcome == "holds" else "部分解答"
+        return RESULTS.get(e.outcome, "")
 
     def closed(self, xid, today):
         """这条记录或上级记录已过的截止日期。"""

@@ -123,6 +123,12 @@ def notify(added, number):
                 said = u == x.get("about")
                 zh = f"有新的验证记录，结论为“{w.result(x)}”" if said else "被新的记录引用"
                 en = f"has been verified, with the conclusion “{word(w.result(x))}”" if said else "has been cited by a new record"
+                if said and x.outcome == "replaces":
+                    zh, en = "有了更新版本", "has an updated version"
+                elif said and not old.claim:
+                    zh, en = "收到一条解答，仍需单独验证", "received a proposed answer that requires independent verification"
+                elif said and w.response_data(x).get("review_state") == "excluded":
+                    zh, en = "收到一条不计入状态的回评", "received a response excluded from its verification status"
                 if x in w.unconfirmed(u):
                     zh += "（由新账号提交，经可信账号确认后计入状态）"
                     en += " (by a new account; it counts toward the status once a trusted account has confirmed it)"

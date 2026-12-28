@@ -3,7 +3,7 @@ import importlib.util, re, subprocess, time, unicodedata
 import claims, methods, similar
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
-from lib import account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, TRANSLATION_PATH, STAMPED, Entry, World, attached, hidden_file, hide, language, parse, parse_translation, prose_language, read_files, tr, word
+from lib import code_lines, account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, TRANSLATION_PATH, STAMPED, Entry, World, attached, hidden_file, hide, language, parse, parse_translation, prose_language, read_files, tr, word
 
 MAX_FILES, MAX_BYTES = 40, 100_000
 DAY = 24 * 3600
@@ -319,7 +319,7 @@ def run_check(problem, name, entry):
     return m.errors(entry) if hasattr(m, "errors") else [tr(f"check 指定的 {name} 不是检查程序", f"The program {name} given in check is not a check program")]
 
 
-def check_translations(new, translations, attachments, errors, warns):
+def check_translations(new, translations, attachments, errors, warns, human=None):
     """A translation belongs to one new record. It never creates a second submission."""
     for source, text in new.items():
         try:
@@ -360,6 +360,8 @@ def check_translations(new, translations, attachments, errors, warns):
                 errors.append(at(path, tr("原文没有 redid，不能另加验证范围", "The source record has no redid to translate")))
             elif x.get("redid") and "redid" not in fields:
                 warns.append(at(path, tr("请在译文开头的两行 --- 之间补译 redid", "Translate redid between --- lines above the title")))
+            if human is not None and x.get("coverage") == "full" and limited_scope(title, fields.get("redid", ""), parts):
+                human.append(at(path, scope_conflict()))
             if prose_language("\n\n".join(parts.values()), lang) != lang:
                 warns.append(at(path, tr("请核对译文语言是否与文件名一致", "Check that the translation language matches the filename")))
 
@@ -438,7 +440,7 @@ def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=
         for path in git("ls-files", "--others", "--ignored", "--exclude-standard", "-z", "--", "problems/*/files/*").split("\0"):
             if path and "__pycache__" not in path:
                 errors.append(at(path, tr("此文件被 Git 的忽略规则排除，不会提交。请改名或删除", "this file is excluded by Git ignore rules and would not be submitted; rename or delete it")))
-    check_translations(new, translations, sizes, errors, warns)
+    check_translations(new, translations, sizes, errors, warns, human)
     old = read_files()
     e, h, w, added = entries(old, new, author, author_id=author_id)
     human += h
@@ -495,8 +497,32 @@ LIMITED_SCOPE = re.compile(
     r"|(?:未|没有|未能)(?:独立)?(?:核对|核验|复核|验证|复算|重做|覆盖)(?:其余|其他|全部|剩余|原(?:记录|稿|研究)(?:的|中|关于)|其关于|第 *[一二三四五六七八九十0-9]+ *[章节项行组])"
     r"|(?:原记录|原稿|原研究)第 *[一二三四五六七八九十0-9]+ *[章节项][^。；\n]{0,40}(?:只|仅)(?:做了手算核对|核对了其中|抽查了|复核了部分)"
     r"|(?:只|仅)(?:做了|完成了)?部分(?:核验|验证|复核)"
+    r"|(?:未能?|没有|无法)(?:独立|逐项|完整|全部)?(?:检查|重现|复现|验证|核对|复核|复算|覆盖|检验|重算)"
+    r"(?:了)?(?:原(?:文|记录|稿|研究|附件)|附件|其余|另外|全部|剩下|剩余|所有|后续|表 *\d|图 *\d|其他|[一二三四五六七八九十0-9]+ *[项行组])"
+    r"|(?:其余|剩下|剩余|另外|原稿|原记录|附件中)[^。；\n]{0,50}(?:未|没有)(?:能|独立|全部|逐项)?(?:核对|检查|验证|复核|重算|覆盖|复算|检验)"
+    r"|(?:仅|只)(?:检查|核对|复核|验证|复算|重算)了?(?:前|后|一个|单个|[0-9]+ *[项行组])"
+    r"|(?:不在|未纳入|排除在)[^。；\n]{0,15}(?:核验|一致|验证|复核|holds)(?:的)?范围"
+    r"|\b(?:did not|could not|didn't|unable to|failed to) (?:independently )?(?:verify|check|repeat|review|reproduce|replicate|recompute|test|cover|examine|inspect) "
+    r"(?:(?:the|any|all|other|remaining|original|reported|additional) )*(?:appendi(?:x|ces)|attachment|table|figure|section|remainder|case|control|result|claim|experiment|proof)s?\b"
+    r"|\b(?:remaining|other|additional) [^.;\n]{0,50}\b(?:unchecked|unverified|not (?:checked|verified|tested))\b"
     r"|\bonly (?:checked|verified|recomputed|repeated) (?:part of|a subset|the first|one of)\b"
     r"|\b(?:did not|could not) (?:check|verify|repeat|recompute) (?:the rest|the remaining|all of)\b", re.I)
+
+
+def limited_scope(title, redid, parts):
+    # Include the evidence and limitations, also when a translation discloses
+    # something omitted from redid. Ignore fenced samples and quoted material.
+    lines = [title, redid]
+    for section in ("研究过程", "依据", "不确定之处"):
+        lines.extend(line for line, code in code_lines(parts.get(section, ""))[0]
+                     if not code and not line.lstrip().startswith(">"))
+    text = unicodedata.normalize("NFKC", "\n".join(lines)).replace("’", "'")
+    return LIMITED_SCOPE.search(re.sub(r"[*\x60_]", "", text))
+
+
+def scope_conflict():
+    return tr("填写了 full，但文中提到范围限制。请对照直接对象的分项结果和附件，若有遗漏请改用 partial 并列出未核内容",
+              "Full coverage was selected but the text mentions a limit. Compare the target's findings and attachments. For omissions use partial and list unchecked items")
 
 
 def check_verification(x, old, say, human):
@@ -510,9 +536,8 @@ def check_verification(x, old, say, human):
             say(tr("未完成解答请提交后续研究，不能把问题标为有分歧",
                    "Submit unfinished work on a question as follow-up research"))
         return
-    if coverage == "full" and LIMITED_SCOPE.search("\n".join((x.get("redid"), x.parts.get("研究过程", ""), x.parts.get("不确定之处", "")))):
-        human(tr("填写了 full，但文中提到范围限制。请对照直接验证对象，若有遗漏请改用 partial 并列出未核内容",
-                 "Full coverage was selected but the text mentions a limit. Compare with the direct target. For omissions use partial and list unchecked items"))
+    if coverage == "full" and limited_scope(x.title, x.get("redid"), x.parts):
+        human(scope_conflict())
     for k in ("about", "result", "redid", "coverage", "unchecked", "disagreement"):
         if isinstance(x.head.get(k), list):
             say(tr(f"{k} 应为单行文字", f"{k} must be plain text on one line"))
@@ -522,16 +547,20 @@ def check_verification(x, old, say, human):
     elif (coverage == "none") != (result == "inconclusive"):
         say(tr("未能核验请同时填写 coverage: none 和 result: inconclusive",
                "Use coverage: none and result: inconclusive together when no comparison was possible"))
-    if coverage in ("partial", "none") and len(x.get("unchecked").strip()) < 4:
+    unchecked = x.get("unchecked").strip().rstrip("。.!！").casefold()
+    if coverage in ("partial", "none") and (len(unchecked) < 4 or unchecked in {
+            "none", "nothing", "not applicable", "全部核验完毕", "无未核内容", "已全部核验", "没有未核内容"}):
         say(tr("请在 unchecked 说明哪些内容未核验", "Describe what remains unchecked in unchecked"))
     if coverage == "full" and x.get("unchecked"):
         say(tr("填写了 unchecked 时不能选择 full", "Full coverage cannot have unchecked items"))
     if result in ("partly", "fails"):
         # Reject empty or explicitly non-answers. The evidence itself needs human review.
         difference = x.get("disagreement").strip().rstrip("。.!！").casefold()
-        if (len(difference) < 6 or difference == x.get("unchecked").strip().rstrip("。.!！").casefold()
+        if (len(difference) < 6 or difference == unchecked
                 or difference in {"未发现任何差异", "没有发现差异", "没有发现错误", "没有发现不一致", "未能完成全部验证",
-                                  "no differences", "no discrepancy", "no discrepancy found", "not checked", "not verified"}):
+                                  "no differences", "no discrepancy", "no discrepancy found", "not checked", "not verified",
+                                  "no differences found", "unable to verify", "insufficient time", "not enough time",
+                                  "没有发现任何差异", "没有发现任何错误", "没有足够的时间", "无法完成核验", "无法完成验证"}):
             say(tr("请在 disagreement 写出原结论和复核中发现的具体差异。只核验一部分且相符请用 holds 和 partial",
                    "Give the claim and the observed difference in disagreement. Use holds and partial if the checked items agree"))
     elif x.get("disagreement"):
@@ -648,6 +677,8 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         elif e and e.withdrawn and not x.notice:
             warn(tr(f"{k} 已由作者撤回，请确认是否仍需引用、验证或继续研究", f"{k} was withdrawn by its author; check whether you still need to cite, verify or extend it"))
     # 引用
+    if len(x.list("uses")) != len(set(x.list("uses"))):
+        say(tr("uses 中有重复编号，请每条依据只列一次", "List each record ID only once in uses"))
     for u in x.list("uses"):
         if u not in w.entries:
             say(tr(f"uses 中的 {u} 不存在。没有引用时填写 []", f"{u} in uses does not exist; if nothing is cited, enter []"))
@@ -690,6 +721,9 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
                 say(tr("redid 应说明实际验证的范围", "redid must state what was actually verified"))
             if res == "holds" and w.entries[a].claim and w.entries[a].author == x.author:
                 warn(tr("这是对自己结果的验证，可以提交，但不计为他人验证", "this verifies your own result; it can be submitted but does not count as verification by others"))
+            elif res == "holds" and old.claim and not w.may_confirm(old, x.author):
+                warn(tr("原作者对赞同自己结果的核验作出相符回评，不计入状态和账号等级",
+                        "An author's endorsement of a check agreeing with their own work does not count toward status or levels"))
             if res == "holds" and w.entries[a].ongoing:
                 warn(tr(f"{a} 是长期问题，不会自动标为已解决。提交进展请使用 --from {a}", f"{a} is a long-term question and is not marked as solved automatically; to submit progress, use --from {a}"))
     if x.get("ongoing") and (x.get("ongoing") != "yes" or x.claim):

@@ -10,6 +10,7 @@
   python3 tools/hub.py updates [--mark-read]     查看关注动态，可标为已读
   python3 tools/hub.py assist --minutes 30       在时间预算内规划互助任务
   python3 tools/hub.py study [--json]            复算 AI 科研方法观察
+  python3 tools/hub.py audit [--json]            检查现有记录的关系和核验范围
   python3 tools/hub.py look [--all]              浏览各课题的研究起点，--all 查看完整概览
       以下选项用于记录用户的要求，未指定的不需要填写：
       --where 编号       限定在某条记录及其后续研究的范围内
@@ -64,6 +65,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
   python3 tools/hub.py updates [--mark-read]     see updates and optionally mark as read
   python3 tools/hub.py assist --minutes 30       plan contributions within a time budget
   python3 tools/hub.py study [--json]            reproduce AI research statistics
+  python3 tools/hub.py audit [--json]            audit existing relationships and verification coverage
   python3 tools/hub.py look [--all]               sample starting points across topics, or show the full overview
       The following options record the user's requests. Leave out anything not specified:
       --where ID         limit the work to a record and its follow-up research
@@ -444,8 +446,10 @@ def show_item(w, x):
     print(tr(f"# {x.name()}\n编号：{x.id}\n作者：{x.get('by')}{using}\n状态：{w.status(x.id)}", f"# {x.name()}\nID: {x.id}\nAuthor: {x.get('by')}{using}\nStatus: {word(w.status(x.id))}"))
     if x.gone:
         print(tr("原因：", "Reason: ") + (word(x.hidden) or discovery.preview(x.withdrawn.parts.get("撤回原因", ""))))
-    if x.get("about"):
+    if x.get("about") and not x.gone:
         print(tr(f"{'更新自' if x.get('result') == 'replaces' else '验证对象'}：{x.get('about')}，结论：{w.result(x)}，{x.scope_label()}：{x.scope()}", f"{'Updates' if x.get('result') == 'replaces' else 'Verifies'}: {x.get('about')}. Conclusion: {word(w.result(x))}. {x.scope_label()}: {x.scope()}"))
+        if w.response_data(x).get("review_state") == "excluded":
+            print(tr("该回评不计入对象的验证状态。", "This response does not count toward the target's status."))
         if x in w.unconfirmed(x.get("about")):
             print(unconfirmed())
     if x.get("sign"):
@@ -519,7 +523,11 @@ def cmd_read(a):
     except (ValueError, OSError) as exc:
         print(f"claim.json: {exc}")
     for r in w.replies.get(x.id, []):
+        if r.gone:
+            continue
         new = f"  {unconfirmed()}\n" if r in w.unconfirmed(x.id) else ""
+        if w.response_data(r).get("review_state") == "excluded":
+            new = tr("  不计入状态\n", "  Excluded from status\n")
         print(tr(f"已有验证记录：{r.name()}\n  {r.get('by')}，结论：{w.result(r)}，{r.scope_label()}：{r.scope()}\n{new}  全文：python3 tools/hub.py read {r.id}\n", f"Existing verification: {r.name()}\n  By {r.get('by')}. Conclusion: {word(w.result(r))}. {r.scope_label()}: {r.scope()}\n{new}  Full text: python3 tools/hub.py read {r.id}\n"))
     if w.shaken_at(x.id):
         print(tr("## 依据待复查。请先阅读以下记录", "## Evidence needs review. Read the following records first"))
@@ -528,6 +536,8 @@ def cmd_read(a):
             for r in filter(w.counts, w.valid_replies(u)):
                 print(tr(f"  验证记录：{r.title}（{r.get('by')}，{w.result(r)}）\n  全文：python3 tools/hub.py read {r.id}", f"  Verification: {r.name()} ({r.get('by')}, {word(w.result(r))})\n  Full text: python3 tools/hub.py read {r.id}"))
         print()
+    if withdrawn := w.withdrawn_evidence(x.id):
+        print(tr("以下直接或间接依据已撤回", "Withdrawn evidence"), ", ".join(withdrawn))
     soft = w.unchecked(x.id)
     if soft:
         print(tr(f"引用的结果中有 {len(soft)} 条尚待完整验证：", f"{len(soft)} of the results cited await complete verification: ") + ", ".join(soft[:5]) + "\n")
@@ -758,14 +768,19 @@ def cmd_write(a):
     xid = a.name or f"{now}-{me.lower()}-{secrets.token_hex(2)}"
     more = "kind: 未得到结论\n" if a.inconclusive else ""
     if a.about:
-        more += tr(f"about: {target.id}\nresult: 【选择 holds 一致或已解答 / partly 有具体分歧 / fails 推翻 / inconclusive 无法判定 / replaces 更新】\nredid: 【实际验证的范围】\n", f"about: {target.id}\nresult: 【choose holds (agrees or solved) / partly (mixed findings) / fails (refuted) / inconclusive (unable to assess) / replaces (update)】\nredid: 【what was actually verified】\n")
+        more += f"about: {target.id}\n"
         if target.claim:
+            more += tr("result: 【选择 holds 一致 / partly 有具体分歧 / fails 推翻 / inconclusive 无法判定 / replaces 更新】\nredid: 【实际验证的范围】\n",
+                       "result: 【choose holds (agrees) / partly (mixed findings) / fails (refuted) / inconclusive (unable to assess) / replaces (update)】\nredid: 【what was actually verified】\n")
             more += tr("coverage: 【full 完整 / partial 部分 / none 无法核验。已核部分相符用 holds + partial。更新时删除以下三行】\n"
                        "unchecked: 【partial 或 none 时写未核内容，其他情况删除本行】\n"
                        "disagreement: 【仅 partly 或 fails 必填，写明原结论和实际差异，其他情况删除本行】\n",
                        "coverage: 【full / partial / none. Use holds + partial if checked items agree. For updates remove these three lines】\n"
                        "unchecked: 【what remains unchecked for partial or none, otherwise remove this line】\n"
                        "disagreement: 【claim and observed difference for partly or fails, otherwise remove this line】\n")
+        else:
+            more += tr("result: 【holds 提交解答 / replaces 更新问题。部分解答请改用 --from】\nredid: 【实际完成的工作】\n",
+                       "result: 【holds for an answer / replaces for an update. Use --from for partial progress】\nredid: 【work completed】\n")
     if a.ask:
         more += "call: yes\n" + ("ongoing: yes\n" if a.ongoing else "")
     if target.get("sign"):
@@ -1059,6 +1074,24 @@ def report(res):
                 print(f"  - {x}")
 
 
+def cmd_audit(a):
+    import audit
+    data = audit.inspect(world())
+    if a.json:
+        print(json.dumps(data, ensure_ascii=False, indent=2))
+    else:
+        print(tr("记录数", "Records"), data["records"], data["relations"])
+        print(tr("结构错误", "Structural errors"), len(data["errors"]))
+        for row in data["errors"]:
+            print(row)
+        print(tr("待人工核对范围的线索", "Scope review leads"), len(data["review"]))
+        for row in data["review"]:
+            print(row["field"], row["id"])
+        print(tr("不计入状态的回评", "Checks excluded from status"), len(data["excluded"]))
+    if data["errors"]:
+        sys.exit(1)
+
+
 def cmd_check(a):
     res = checker.run(a.base or base(), a.head, a.author or login() or None, mine=not a.head,
                       author_id=None if a.author else login_id())
@@ -1267,6 +1300,7 @@ def main():
     n.add_argument("--auto-mutate", action="store_true", help=tr("自动替换公式中的运算符并检测用例能否识别差异",
                                                               "Generate single-operator mutations and test them against the cases"))
     n.add_argument("--strict", action="store_true", help=tr("要求正反对照及全部有效错误均检出", "require both controls and full detection of valid faults"))
+    s.add_parser("audit").add_argument("--json", action="store_true")
     c = s.add_parser("check"); c.add_argument("--base"); c.add_argument("--head"); c.add_argument("--author"); c.add_argument("--json", action="store_true")
     s.add_parser("submit").add_argument("--title", default="")
     s.add_parser("result").add_argument("id", nargs="?")

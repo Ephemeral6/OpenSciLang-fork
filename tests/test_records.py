@@ -106,6 +106,45 @@ class Records(unittest.TestCase):
             with self.subTest(key=key), self.assertRaisesRegex(ValueError, key):
                 lib.parse(f"---\n{key}: first\n {key} : second\n---\n# test\n")
 
+    def test_full_check_limit_in_evidence_or_translation(self):
+        for value in ("也未检查原记录附件中其余的叙述（如 Jacobian 奇异值）",
+                      "未复核第 2 节", "其余对照没有逐项验证",
+                      "The remaining tables were not checked.",
+                      "I didn’t inspect the original attachment."):
+            self.assertTrue(check.limited_scope("", "", {"依据": value}), value)
+        self.assertFalse(check.limited_scope("复核相符", "未运行作者的程序，用另一方法全部复现",
+                                            {"依据": "> 未核对原记录的第一项\n~~~\n仅检查了前两行\n~~~"}))
+        path, source = next(iter(self.record().items()))
+        source = source.replace("uses: []", "coverage: full")
+        english = ("# Results\n## Method\nCalculated the result.\n## Evidence\nAll values match.\n"
+                   "## Uncertainties\nWe did not check the remaining tables.\n")
+        review = []
+        check.check_translations({path: source}, {"problems/topic/translations/record.en.md": english},
+                                 {}, [], [], review)
+        self.assertEqual(len(review), 1)
+        self.assertIn("partial", review[0])
+
+    def test_duplicate_sections_and_citations(self):
+        path, text = next(iter(self.record().items()))
+        with self.assertRaisesRegex(ValueError, "重复"):
+            lib.Entry(path, text + "\n## Evidence\nother")
+        errors = check.entries(self.TOP, {path: text.replace("uses: []", "uses: [topic, topic]")},
+                               "u9", author_id=9)[0]
+        self.assertIn("uses 中有重复", "".join(errors))
+
+    def test_audit_keeps_review_leads_separate_from_graph_errors(self):
+        import audit
+        base = {**self.TOP, **self.record()}
+        path, source = next(iter(self.record("response", proof="未检查原记录的附表").items()))
+        base[path] = source.replace("uses: []", "about: record\nresult: holds\ncoverage: full")
+        with mock.patch.dict(lib.SCOPE_CORRECTIONS, {}, clear=True):
+            data = audit.inspect(lib.World(base))
+            self.assertEqual(data["errors"], [])
+            self.assertEqual(data["review"], [dict(id="response", field="source")])
+            base[path] = source.replace("uses: []", "uses: [missing, response]")
+            data = audit.inspect(lib.World(base))
+            self.assertEqual({e["problem"] for e in data["errors"]}, {"cycle", "missing"})
+
     def test_many_commits(self):
         """提交过多时提示合并为一个提交，不再逐个检查。"""
         with mock.patch.object(check, "git", return_value="a\n" * (check.MAX_COMMITS + 1)) as git:

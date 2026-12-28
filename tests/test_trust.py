@@ -182,6 +182,67 @@ class Trust(unittest.TestCase):
         self.assertTrue(self.w.reviewed_by(review, "id:2"))
         self.assertEqual(self.w.status(study), AGREED)
 
+    def test_originator_response_is_visible_but_cannot_validate_a_review(self):
+        ref = self.add(3)
+        original = self.add(1)
+        review = self.add(2, about=original, result="holds", uses=[ref])
+        self.add(1, about=ref, result="fails")
+        circular = self.add(1, about=review, result="holds")
+        w = self.w
+        self.assertEqual(w.mark(review), UNVERIFIED)
+        self.assertTrue(w.shaken_at(review))
+        self.assertEqual(w.response_data(w.entries[circular])["review_state"], "excluded")
+        self.assertFalse(w.counts(w.entries[circular]))
+        self.assertIn("未计入状态", state_of(w, w.entries[circular]))
+        self.assertEqual(w.valid_replies(review), [])
+        self.assertEqual(w.unconfirmed(review), [])
+        self.assertIn(w.entries[circular], w.replies[review])
+        self.add(3, about=review, result="holds")
+        self.assertEqual(self.w.status(review), AGREED)
+
+    def test_question_progress_never_looks_like_a_disagreement(self):
+        q = self.add(1, question=True)
+        progress = self.add(2, about=q, result="partly")
+        w = self.w
+        self.assertEqual(w.result(w.entries[progress]), "部分解答")
+        self.assertEqual(w.response_data(w.entries[progress]),
+                         dict(progress=True, result=None, reported_result="partly"))
+        self.assertEqual((w.verdicts(q), w.solutions(q)), (set(), []))
+        answer = self.add(1, about=q, result="holds")
+        self.assertTrue(self.w.response_data(self.w.entries[answer])["answer"])
+        self.add(2, about=answer, result="holds")
+        self.assertEqual(self.w.mark(q), "已解决")
+
+    def test_later_evidence_failure_reopens_question_and_review_tasks(self):
+        q = self.add(1, question=True)
+        left, right = self.add(1), self.add(1)
+        s = self.add(2, about=q, result="holds", uses=[left, right])
+        self.add(3, about=left, result="fails")
+        self.add(3, about=s, result="holds")
+        self.assertEqual(self.w.why_shaken(s), [])
+        self.assertEqual(self.w.mark(q), "已解决")
+        self.add(3, about=right, result="partly")
+        w = self.w
+        self.assertEqual(w.why_shaken(s), [right])
+        self.assertFalse(w.reviewed_by(s, "id:3"))
+        self.assertEqual(w.mark(q), "研究中")
+        self.assertEqual([x.id for x in w.pending(q)], [s])
+        self.add(3, about=s, result="holds")
+        self.assertEqual(self.w.mark(q), "已解决")
+
+    def test_withdrawn_evidence_has_a_separate_notice(self):
+        ref = self.add(1)
+        self.add(2, about=ref, result="holds")
+        user = self.add(3, uses=[ref, ref])
+        self.assertEqual(self.w.deps(user), [ref])
+        self.assertFalse(self.w.unchecked(user))
+        notice = self.add(1, about=ref, result="withdrawn")
+        self.assertEqual(self.w.withdrawn_evidence(user), [ref])
+        self.assertFalse(self.w.unchecked(user))
+        self.assertFalse(self.w.shaken_at(user))
+        self.add(1, about=notice, result="withdrawn")
+        self.assertFalse(self.w.withdrawn_evidence(user))
+
     def test_author_corrects_own_result(self):
         x = self.add(10)
         self.add(10, about=x, result="holds")

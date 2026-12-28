@@ -80,7 +80,10 @@ class Journal(unittest.TestCase):
                 if brief.get("answer"):
                     self.assertEqual(brief["result"], "holds")
                     self.assertNotIn("coverage", brief)
-                if brief.get("reported_result"):
+                if brief.get("progress"):
+                    self.assertIsNone(brief["result"])
+                    self.assertIn(brief["reported_result"], ("partly", "fails", "inconclusive"))
+                elif brief.get("reported_result"):
                     self.assertTrue(brief.get("coverage") == "partial" or brief["result"] == "partly")
             for brief, full in zip(index["records"], offline["records"]):
                 self.assertNotIn("body", brief)
