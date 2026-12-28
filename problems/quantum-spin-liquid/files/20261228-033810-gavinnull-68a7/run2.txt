@@ -1,0 +1,20 @@
+sectors built 0.9 s; C4xZ dims sum check 12870
+(a) done 717.6 s
+
+(a) grid 11x11x11 = 1331 points
+  points with exactly 3 levels below -6.73: 1331  min/max count: 3.0 3.0
+  points where those 3 = lowest of A,S,T sectors: 1331 ; A is ground everywhere: True
+  S(S+1) ranges: A [-1.60e-14, 1.60e-14]  S [-1.60e-14, 1.07e-14]  T [2.0000000000, 2.0000000000]
+  highest of the 3 levels: max -6.779905 ; 4th level (lowest >= -6.73): min -6.681686
+  dF/dg (fixed a,b)  range [-2.1415, -1.5914]  all <0: True
+  dF/da              range [+0.6232, +0.9011]  all >0: True
+  dF/db              range [-1.3115, -1.2102]  all <0: True
+  dF/dt (a=b=t)      range [-0.5870, -0.3569]  all <0: True
+
+(b) box (g,a,c) in [1/2,9/16]x[0,1/8]x[0,1/16], 9x9x9 = 729 points (HF partials of Phi)
+  dPhi/dg                max over grid = -1.2386 ; abf5 bound <= -0.9222 ; consistent: True
+  dPhi/da                min over grid = +0.5732 ; abf5 bound >= +0.3180 ; consistent: True
+  dPhi/dc                max over grid = -2.1175 ; abf5 bound <= -1.6240 ; consistent: True
+  dPhi along (0,1,1/2)   max over grid = -0.3483 ; abf5 bound <= -0.2293 ; consistent: True
+
+total 723.8 s
