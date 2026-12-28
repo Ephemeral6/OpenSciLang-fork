@@ -1,0 +1,25 @@
+== 1. prefactors (SI) ==
+N*a = 10.1824 1/m ; solid fraction N*pi*a^2/4 = 0.02559
+drag prefactor 0.5*rho*CD*N*a = 8655.04 kg/m^4
+inertia prefactor rho*(Cm+1)*N*pi*a^2/4 = 51.182 kg/m^3
+== 2. phase-averaged power for u = U cos(wt) ==
+U=0.05 m/s: |F_drag|max=21.638 N/m^3, <P_drag> quad=0.459164 closed=0.459164 W/m^3 (rel diff 2.4e-16), <P_in>=-5.2e-18 W/m^3
+U=0.10 m/s: |F_drag|max=86.550 N/m^3, <P_drag> quad=3.673313 closed=3.673313 W/m^3 (rel diff 2.4e-16), <P_in>=-2.1e-17 W/m^3
+U=0.20 m/s: |F_drag|max=346.202 N/m^3, <P_drag> quad=29.386505 closed=29.386505 W/m^3 (rel diff 2.4e-16), <P_in>=-8.4e-17 W/m^3
+== 3. negative controls (factor relative to correct <P_drag>) ==
+a entered in mm instead of m          : x1000
+N entered per cm^2 (0.3182) instead of per m^2: x1.0e-04
+N counted twice (lambda=N*a then *N)   : x3182
+radius used instead of diameter        : x0.5
+== 4. identifiability toy (linear theory, constant depth) ==
+case 2: kh=0.491, H(end)/H0=0.3314, max|ODE-closed form|/H0=7.6e-11
+   extra damping kappa=0.0187 1/m with C_D=1.606: max|dH|=0.158 mm (0.30% of H0)
+   extra damping kappa=0.0605 1/m with C_D=1.396: max|dH|=0.515 mm (0.97% of H0)
+case 4: kh=0.362, H(end)/H0=0.2529, max|ODE-closed form|/H0=6.6e-11
+   extra damping kappa=0.0210 1/m with C_D=1.619: max|dH|=0.259 mm (0.33% of H0)
+   extra damping kappa=0.0686 1/m with C_D=1.438: max|dH|=0.854 mm (1.09% of H0)
+== 5. recomputation of further numbers stated in the record under review ==
+u=0.10cos+0.03cos2, T=1.2 s: <P_drag>=4.378066 W/m^3, <P_in>=-1.6e-17 W/m^3
+column <(h+eta) u du/dt> = -A*U1*U2*omega*sin(theta)/4 ; with A=0.04 m, theta=pi/2, times inertia prefactor: -8.039701e-03 W/m^2
+linear oscillator, 100 steps/period, energy factor per period: implicit Euler 0.67434937, BDF2 0.99922864, Crank-Nicolson 1.000000000000
+N counted twice: 11688.482 W/m^3 ; solid fraction with a=3.2 m: 25591.2
