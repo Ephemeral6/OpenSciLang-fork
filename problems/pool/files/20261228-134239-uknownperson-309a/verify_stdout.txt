@@ -1,0 +1,42 @@
+﻿=== [1] Eq. (24) Omega(h,a,b) sign & Eq. (28)-(29) edge/swap ===
+  (0.5,0.5,1.0): direct=0.1346216193 fix=0.1346216200 diff=+6.97e-10 paper=0.1653416926 err=+22.82%
+  (0.5,1.5,1.0): direct=0.1510239413 fix=0.1510239441 diff=+2.78e-09 paper=DOMAIN(1-a^2=-1.25)
+  (-0.5,0.5,-1.0): direct=-0.1798316960 fix=-0.1798316952 diff=+7.57e-10 paper=-0.2105517679 err=+17.08%
+  Table 2 |a|>=1: Small-Moderate=10/128 (7.81%), Moderate-High=124/128 (96.88%)
+  h=0 edge: exact=0.5381514482 safe=0.5381514481 diff=-1.60e-10
+  ly/lz swap (0.6,1.2): exact=0.254726 swap=0.336442 diff=+0.081716 (+32.08%)
+  Omega*(0,0.5,1.0): exact_lim=-0.0258346669 clamp_0.001=-0.0260773819 diff=-2.43e-04
+=== [2] Eq. (16)-(17) & REWS.py Psi(20, 0.001) ===
+  axisym n=2 rho=3.5: kap=10.12 cond=3.14e+04 exact=0.023000 REWS20=NaN(neg) it=16 raw=-1.00e-04
+  axisym n=3 rho=2.0: kap=8.67 cond=1.48e+04 exact=0.344936 REWS20=0.266586 it=17 raw=+1.89e-02
+  axisym n=3 rho=2.5: kap=10.84 cond=1.40e+05 exact=0.196887 REWS20=NaN(neg) it=18 raw=-5.56e-02
+  axisym n=3 rho=4.0: kap=17.35 cond=9.89e+07 exact=0.009638 REWS20=NaN(neg) it=20 raw=-4.19e-02
+  Table 2 Psi(200) (gam=30,da=7,xD=4,n=3,rho=4,d=pi/4): kap=32.75 cond=1.44e+15 rel_err=-32.6%
+  Table 2 Small-Moderate (13,824): REWS neg/NaN=553/13824, max_real=61.83
+=== [3] Eq. (10), Eq. (18) offset instability, and negative control Eq. (D7) ===
+  singularity (d=3pi/4,w=1.0): exact_ss2=1.414214 REWS_ss2=2.449471 Eq18=0.485840 REWS=0.461571 (-5.00%)
+  sign bug (d=3pi/4,w=0.999999): REWS_ss2=-1.414215
+  Fig2d atan vs atan2: exact=0.341764 atan2=0.333570 atan=0.077783 (-77.2%)
+  instability n=2,rho=7: kap2=0.2218 Pns=-17.02 M=-18.46 raw=-1.232e-11
+  instability n=1,rho=11: kap1=0.1109 Pns=-35.45 M=-2.51 Wc/C=-1.974e-15
+  Appendix D Eq.(D7) neg control: max_err=5.50e-10
+=== [4] Eq. (32)-(34) asymptotics ===
+  s=  0.1: Eq32=0.886227 Eq33=0.997278 (+12.53%) Eq34=0.886227 ( +0.00%)
+  s=  0.5: Eq32=0.877534 Eq33=0.939068 ( +7.01%) Eq34=0.886227 ( +0.99%)
+  s=  1.0: Eq32=0.869464 Eq33=0.886728 ( +1.99%) Eq34=0.886227 ( +1.93%)
+  s= 10.0: Eq32=0.866061 Eq33=0.886227 ( +2.33%) Eq34=0.886227 ( +2.33%)
+  s=100.0: Eq32=0.866026 Eq33=0.886227 ( +2.33%) Eq34=0.886227 ( +2.33%)
+=== [5] Fig 2 half-ULP & S2000 bias ===
+  <r^2/R^2>: S16=0.673913, S2000=0.511498, Q16=0.500000
+  axisym rho=0: exact=0.620389 S2000=0.614251 (-0.006137) Q16=0.620223 (-0.000165) S2000_b0=0.620321 (-0.000067)
+  Eq.(5) literal x=400m: xi=0.0670
+  Fig2 vs S2000: Circle mean=7.20e-3 max=22.52e-3; Rect mean=2.74e-3 max=7.21e-3
+  Fig2 vs EXACT: Circle mean=8.80e-3 max=27.58e-3; Rect mean=2.80e-3 max=7.57e-3
+=== [6] Appendix F ===
+  2-wake (0.2,0.3): exact=0.4400 lit_F2=0.3800
+  n=2: num=0.400000 anl=0.485685 diff=+0.085685
+=== [7] Closed-form axisymmetric zero-offset ===
+  n=1: cf=0.6203885803 exact=0.6203885890 eq18=0.6203885809 max_diff=8.64e-09
+  n=2: cf=0.6475231471 exact=0.6475231570 eq18=0.6475231478 max_diff=9.88e-09
+  n=3: cf=0.6732064150 exact=0.6732064261 eq18=0.6732064157 max_diff=1.11e-08
+DONE
