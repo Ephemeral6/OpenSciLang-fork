@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "statement": "在一个满足 0 < 2k < N 的谐波，三个独立均匀循环平移的复贡献功率分别为 a、b、c。合成后功率的方差为 2(ab+ac+bc)。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-shell-g.md",
+    "version": "pipe-shell-g",
+    "locator": "待解决问题。独立平移的功率方差由本记录的正交性推导。"
+  },
+  "assumptions": [
+    "三个功率均非负，各组平移在 N 个离散位移上独立均匀。",
+    "k 为同一个正整数谐波，不是零或奈奎斯特频率。"
+  ],
+  "falsifier": "若在有效谐波上枚举所有相对平移所得总体方差不等于 2(ab+ac+bc)，恒等式失败。",
+  "limitations": [
+    "表达式仅检验功率代数，不检查谐波和独立性。它不代表新的湍流实现的方差。"
+  ],
+  "method": {
+    "name": "三个独立平移项合成功率的方差",
+    "description": "三个功率之和的平方减去各自的平方之和，等于两两乘积之和的 2 倍。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第一项功率"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第二项功率"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第三项功率"
+      }
+    },
+    "domain": "a >= 0 and b >= 0 and c >= 0",
+    "expression": "(a+b+c)**2-a**2-b**2-c**2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "unequal",
+      "kind": "positive",
+      "inputs": {
+        "a": 1,
+        "b": 4,
+        "c": 9
+      },
+      "expected": 98
+    },
+    {
+      "name": "not squared sum",
+      "kind": "negative",
+      "inputs": {
+        "a": 1,
+        "b": 2,
+        "c": 3
+      },
+      "expected": 22
+    },
+    {
+      "name": "fractions",
+      "kind": "example",
+      "inputs": {
+        "a": "1/2",
+        "b": "1/3",
+        "c": "1/4"
+      },
+      "expected": "3/4"
+    },
+    {
+      "name": "single",
+      "kind": "example",
+      "inputs": {
+        "a": 2,
+        "b": 0,
+        "c": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "two",
+      "kind": "example",
+      "inputs": {
+        "a": 4,
+        "b": 3,
+        "c": 0
+      },
+      "expected": 24
+    },
+    {
+      "name": "negative",
+      "kind": "invalid",
+      "inputs": {
+        "a": -2,
+        "b": 1,
+        "c": 2
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏掉一对",
+      "expression": "2*(a*b+a*c)"
+    },
+    {
+      "name": "错将功率和平方",
+      "expression": "(a+b+c)**2"
+    },
+    {
+      "name": "顺序只算一次",
+      "expression": "a*b+a*c+b*c"
+    }
+  ]
+}
