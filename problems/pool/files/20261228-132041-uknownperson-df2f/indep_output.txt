@@ -1,0 +1,73 @@
+=== CALIBRATION ===
+fig4a: box=(316.0,2057.0,46.0,1377.5) | x_res=0.097 K | y_res=0.71043 | dy/px=0.788953
+  black (7/7): 303K:483.7083, 333K:436.6945, 363K:364.3735, 393K:319.2658, 423K:257.6732, 453K:194.1625, 483K:134.5209
+  red   (7/7): 303K:782.5253, 333K:718.9390, 363K:654.8776, 393K:585.0822, 423K:524.6808, 453K:470.3465, 483K:425.1954
+fig4b: box=(2445.0,4231.0,46.0,1359.0) | x_res=0.047 K | y_res=0.26434 | dy/px=0.220554
+  black (5/7): 333K:-129.3683, 393K:-149.8650, 423K:-152.9268, 453K:-133.3821, 483K:-138.6319
+  red   (6/7): 333K:-145.8201, 363K:-169.9125, 393K:-180.4327, 423K:-194.1030, 453K:-201.7229, 483K:-208.8143
+fig5b: box=(2110.0,3667.0,18.0,1210.0) | x_res=0.081 K | y_res=0.00037 | dy/px=0.001844
+  black (6/7): 303K:0.8222, 363K:0.7328, 393K:0.7291, 423K:0.6037, 453K:0.3445, 483K:0.2588
+  red   (6/7): 303K:1.1752, 363K:1.8912, 393K:1.9058, 423K:1.9766, 453K:1.9150, 483K:1.8531
+fig6a: box=(274.5,1997.5,57.5,1373.5) | x_res=0.018 K | y_res=0.09120 | dy/px=0.455944
+  black (7/7): 303K:483.2326, 333K:436.9301, 363K:364.0032, 393K:318.6153, 423K:257.5402, 453K:193.4800, 483K:134.6632
+  red   (7/7): 303K:296.2955, 333K:279.9644, 363K:260.6739, 393K:239.3352, 423K:220.6372, 453K:206.8924, 483K:201.2459
+fig6b: box=(2397.5,4160.5,40.0,1394.5) | x_res=0.083 K | y_res=0.11532 | dy/px=0.177336
+  black (5/7): 363K:-143.6779, 393K:-150.8650, 423K:-153.6890, 453K:-134.2791, 483K:-138.1805
+  red   (6/7): 303K:-129.5331, 363K:-138.9439, 393K:-143.9446, 423K:-148.9474, 453K:-150.4513, 483K:-155.4748
+fig7b: box=(2452.0,4300.0,84.5,1444.0) | x_res=0.074 K | y_res=0.00039 | dy/px=0.001288
+  black (7/7): 303K:0.8199, 333K:0.7349, 363K:0.7285, 393K:0.7265, 423K:0.6001, 453K:0.3433, 483K:0.2562
+  red   (7/7): 303K:0.4901, 333K:0.4977, 363K:0.5019, 393K:0.4945, 423K:0.4894, 453K:0.4668, 483K:0.4861
+
+=== NOMINAL COMPOSITION PF RATIO: Fig 5b red / Fig 7b black (Mg3.55Bi1.27Sb0.7Te0.03) ===
+T=303K: fig5b_red=1.1752, fig7b_black=0.8199, ratio=1.4334
+  +/-10px: [1.3891, 1.4791] (fig5b+/-0.0184, fig7b+/-0.0129)
+  +/-20px: [1.3461, 1.5263] (fig5b+/-0.0369, fig7b+/-0.0258)
+T=423K: fig5b_red=1.9766, fig7b_black=0.6001, ratio=3.2938
+  +/-10px: [3.1945, 3.3975] (fig5b+/-0.0184, fig7b+/-0.0129)
+  +/-20px: [3.0993, 3.5058] (fig5b+/-0.0369, fig7b+/-0.0258)
+T=483K: fig5b_red=1.8531, fig7b_black=0.2562, ratio=7.2328
+  +/-10px: [6.8180, 7.6915] (fig5b+/-0.0184, fig7b+/-0.0129)
+  +/-20px: [6.4412, 8.2014] (fig5b+/-0.0369, fig7b+/-0.0258)
+
+=== SAME COLOR/SYMBOL: Fig 5b black (Mg3.45...) vs Fig 7b black (Mg3.55...) ===
+PF 303K: fig5b_blk=0.8222, fig7b_blk=0.8199, ratio=1.00284
+PF 333K: fig5b_blk=False, fig7b_blk=True
+PF 363K: fig5b_blk=0.7328, fig7b_blk=0.7285, ratio=1.00590
+PF 393K: fig5b_blk=0.7291, fig7b_blk=0.7265, ratio=1.00359
+PF 423K: fig5b_blk=0.6037, fig7b_blk=0.6001, ratio=1.00590
+PF 453K: fig5b_blk=0.3445, fig7b_blk=0.3433, ratio=1.00362
+PF 483K: fig5b_blk=0.2588, fig7b_blk=0.2562, ratio=1.00996
+
+=== SIGMA (Fig 6a blk / Fig 4a blk) ===
+sigma 303K: fig4a_blk=483.71, fig6a_blk=483.23, ratio=0.99902
+sigma 333K: fig4a_blk=436.69, fig6a_blk=436.93, ratio=1.00054
+sigma 363K: fig4a_blk=364.37, fig6a_blk=364.00, ratio=0.99898
+sigma 393K: fig4a_blk=319.27, fig6a_blk=318.62, ratio=0.99796
+sigma 423K: fig4a_blk=257.67, fig6a_blk=257.54, ratio=0.99948
+sigma 453K: fig4a_blk=194.16, fig6a_blk=193.48, ratio=0.99648
+sigma 483K: fig4a_blk=134.52, fig6a_blk=134.66, ratio=1.00106
+
+=== SEEBECK (Fig 6b blk - Fig 4b blk, uV/K) ===
+S 303K: fig4b_blk=False, fig6b_blk=False
+S 333K: fig4b_blk=True, fig6b_blk=False
+S 363K: fig4b_blk=False, fig6b_blk=True
+S 393K: fig4b_blk=-149.86, fig6b_blk=-150.86, diff=-1.00
+S 423K: fig4b_blk=-152.93, fig6b_blk=-153.69, diff=-0.76
+S 453K: fig4b_blk=-133.38, fig6b_blk=-134.28, diff=-0.90
+S 483K: fig4b_blk=-138.63, fig6b_blk=-138.18, diff=+0.45
+
+=== FORMULA CROSS-CHECK PF = sigma(S/cm) * S(uV/K)^2 * 1e-7 (mW m^-1 K^-2) ===
+Mg3.55 red (Fig4/5b) 363K: sigma=654.88, S=-169.91, PF_calc=1.8906, PF_plot=1.8912, diff=-0.0005
+Mg3.55 red (Fig4/5b) 393K: sigma=585.08, S=-180.43, PF_calc=1.9048, PF_plot=1.9058, diff=-0.0010
+Mg3.55 red (Fig4/5b) 423K: sigma=524.68, S=-194.10, PF_calc=1.9768, PF_plot=1.9766, diff=+0.0001
+Mg3.55 red (Fig4/5b) 453K: sigma=470.35, S=-201.72, PF_calc=1.9139, PF_plot=1.9150, diff=-0.0011
+Mg3.55 red (Fig4/5b) 483K: sigma=425.20, S=-208.81, PF_calc=1.8540, PF_plot=1.8531, diff=+0.0009
+Mg3.45 blk (Fig4/5b) 393K: sigma=319.27, S=-149.86, PF_calc=0.7171, PF_plot=0.7291, diff=-0.0120
+Mg3.45 blk (Fig4/5b) 423K: sigma=257.67, S=-152.93, PF_calc=0.6026, PF_plot=0.6037, diff=-0.0010
+Mg3.45 blk (Fig4/5b) 453K: sigma=194.16, S=-133.38, PF_calc=0.3454, PF_plot=0.3445, diff=+0.0009
+Mg3.45 blk (Fig4/5b) 483K: sigma=134.52, S=-138.63, PF_calc=0.2585, PF_plot=0.2588, diff=-0.0002
+Mg3.55 blk (Fig6/7b) 363K: sigma=364.00, S=-143.68, PF_calc=0.7514, PF_plot=0.7285, diff=+0.0230
+Mg3.55 blk (Fig6/7b) 393K: sigma=318.62, S=-150.86, PF_calc=0.7252, PF_plot=0.7265, diff=-0.0013
+Mg3.55 blk (Fig6/7b) 423K: sigma=257.54, S=-153.69, PF_calc=0.6083, PF_plot=0.6001, diff=+0.0082
+Mg3.55 blk (Fig6/7b) 453K: sigma=193.48, S=-134.28, PF_calc=0.3489, PF_plot=0.3433, diff=+0.0056
+Mg3.55 blk (Fig6/7b) 483K: sigma=134.66, S=-138.18, PF_calc=0.2571, PF_plot=0.2562, diff=+0.0009
