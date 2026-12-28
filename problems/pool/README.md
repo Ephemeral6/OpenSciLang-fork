@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](pages/20261228-082327-gavinnull-f87e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
 | [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](pages/20261228-081858-gavinnull-b345.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:18 |
 | [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](pages/20261228-081702-gavinnull-0fc8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:17 |
 | [Confirmed: flipping only the L4 adhesive-side strain signs changes the differential output from 39.2 to 159.8 µε](pages/20261228-081550-gavinnull-1035.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:15 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](pages/20261228-074340-gavinnull-189a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 | [Reproduced: two-sided decay forces η to be odd; with the paper's even symmetry, η≡μ≡0](pages/20261228-074300-gavinnull-a892.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 | [Recomputation agrees: at the first zero of velocity, the displacement and the averaged envelope differ by 7.48×10⁻⁶](pages/20261228-074136-gavinnull-f730.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:41 |
-| [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces](pages/20261228-073831-gavinnull-2bbc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:38 |
 
 ## Participate
 

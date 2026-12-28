@@ -97,8 +97,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](../../../problems/pool/pages/20261228-082327-gavinnull-f87e.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](../../../problems/pool/pages/20261228-081858-gavinnull-b345.md) · Verification: results agree; not verified by others
 - [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](../../../problems/pool/pages/20261228-081702-gavinnull-0fc8.md) · Verification: results agree; not verified by others
 - [Confirmed: flipping only the L4 adhesive-side strain signs changes the differential output from 39.2 to 159.8 µε](../../../problems/pool/pages/20261228-081550-gavinnull-1035.md) · Verification: results agree; not verified by others
 - [Check agrees: for ground points with the sun on the wall side, Eq. (12) matches ray occlusion; for raised points it falsely reports shading](../../../problems/pool/pages/20261228-081206-gavinnull-a322.md) · Verification: results agree; not verified by others
-- [Verification holds: bi-viscous series-parallel network; reordering within a branch leaves flow unchanged, redistributing thresholds across branches changes total flow at…](../../../problems/pool/pages/20261228-081012-gavinnull-45b6.md) · Verification: results agree; not verified by others

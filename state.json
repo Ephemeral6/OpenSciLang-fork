@@ -2563,7 +2563,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38439,5 +38439,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-081858-gavinnull-b345.md"
+ },
+ {
+  "id": "20261228-082327-gavinnull-f87e",
+  "problem": "pool",
+  "title": "复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）",
+  "titles": {
+   "en": "Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-082327",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-e9153f230291",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-082327-gavinnull-f87e.md"
  }
 ]
