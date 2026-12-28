@@ -1,7 +1,7 @@
 """Suggest bounded, independent contributions from a local activity snapshot."""
 from collections import Counter
 
-from lib import UNVERIFIED, tr, turn
+from lib import PARTIAL, UNVERIFIED, tr, turn
 from page_parts import plain
 
 
@@ -53,7 +53,7 @@ def _tasks(a, login, topic):
                 "独立检验待复核解答的一个关键步骤，先记录结果再对照。",
                 "Check one key step of the proposed answer independently. Record the result before comparing.")
         elif x.id not in replies:
-            if x.get("kind") != "未得到结论" and w.mark(x.id) == UNVERIFIED:
+            if x.get("kind") != "未得到结论" and w.mark(x.id) in (UNVERIFIED, PARTIAL):
                 yield x, "verify", (3 if impact else 5, -impact), tr(
                     "从原始资料独立重做一项检验，先记录结果再与原记录对照。",
                     "Repeat one check from primary sources. Record the result before comparing with the study.")

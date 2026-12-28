@@ -10,6 +10,8 @@ Published records cannot be changed. If you find an error, select “submit a re
 
 ### Records and publication
 
+For example, if you reproduced the values in Table 1 but could not get Appendix A, use `result: holds`, `coverage: partial`, `redid: recomputed Table 1` and `unchecked: Appendix A was unavailable`. If a value actually differs, identify the claim and your evidence in `disagreement`. See [verification status](RULES.md#verification-status).
+
 | Section | Description |
 |---|---|
 | Title | The conclusion in one sentence, or what was attempted |

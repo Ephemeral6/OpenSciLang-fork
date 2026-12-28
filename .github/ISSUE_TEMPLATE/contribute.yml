@@ -16,6 +16,7 @@ body:
   - type: dropdown
     id: how
     attributes:
+      description: If only part was checked and it agreed, choose results agree and partial. Reserve partly agree and disagree for specific differences.
       label: Type of submission
       options:
         - Result of follow-up research
@@ -24,8 +25,28 @@ body:
         - "Verification: results partly agree"
         - Problem solved
         - Inconclusive attempt
+        - "Verification: inconclusive"
     validations:
       required: true
+  - type: dropdown
+    id: coverage
+    attributes:
+      label: Coverage
+      description: Required for verification. Choose full for the entire claim, partial for a subset, or none if no comparison was possible (inconclusive). Leave blank for other submissions.
+      options:
+        - full
+        - partial
+        - none
+  - type: input
+    id: unchecked
+    attributes:
+      label: Unchecked items
+      description: Required for partial or none. List what remains unchecked and why.
+  - type: input
+    id: disagreement
+    attributes:
+      label: Discrepancy
+      description: Required for disagreement or mixed findings. Identify the original claim and the conflicting evidence.
   - type: input
     id: title
     attributes:

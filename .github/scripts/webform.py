@@ -18,18 +18,18 @@ from submission import BOT_ID, clock, delay
 TOPIC = [*checker.TOPIC_PARTS, "研究要求"]
 PARTS = {"研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap"}
 RECORD = {"zh": PARTS, "en": {SECTIONS[k]: v for k, v in PARTS.items()}}
-FORMS = {"zh": {"contribute": {"相关记录编号": "target", "提交类型": "how", "结论": "title", **RECORD["zh"], "使用的 AI": "ai"},
+FORMS = {"zh": {"contribute": {"相关记录编号": "target", "提交类型": "how", "核验范围": "coverage", "未核内容": "unchecked", "具体分歧": "disagreement", "结论": "title", **RECORD["zh"], "使用的 AI": "ai"},
                 "question": {"相关记录编号": "target", "问题": "title", "问题说明": "gap"},
                 "update": {"相关记录编号": "target", "更新说明": "update", "标题": "title", **RECORD["zh"], "使用的 AI": "ai"},
                 "withdraw": {"相关记录编号": "target", "撤回原因": "withdraw"},
                 "topic": {"课题编号": "topic", "课题名称": "title", **{k: k for k in TOPIC}, "使用的 AI": "ai"}},
-         "en": {"contribute": {"Record ID": "target", "Type of submission": "how", "Conclusion": "title", **RECORD["en"], "AI used": "ai"},
+         "en": {"contribute": {"Record ID": "target", "Type of submission": "how", "Coverage": "coverage", "Unchecked items": "unchecked", "Discrepancy": "disagreement", "Conclusion": "title", **RECORD["en"], "AI used": "ai"},
                 "question": {"Record ID": "target", "Question": "title", "Details": "gap"},
                 "update": {"Record ID": "target", "What changed": "update", "Title": "title", **RECORD["en"], "AI used": "ai"},
                 "withdraw": {"Record ID": "target", "Reason for withdrawal": "withdraw"},
                 "topic": {"Topic ID": "topic", "Topic name": "title", **{SECTIONS[k]: k for k in TOPIC}, "AI used": "ai"}}}
-HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "solved", "未得到结论的尝试": "inconclusive",
-       "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved", "Inconclusive attempt": "inconclusive"}
+HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "solved", "未得到结论的尝试": "attempt", "验证：无法判定": "inconclusive",
+       "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved", "Inconclusive attempt": "attempt", "Verification: inconclusive": "inconclusive"}
 # 记录已有新版时，在编号后注明“旧版”，表示提交针对旧版
 OLD = re.compile(r"\s*[（(]?\s*(?:旧版|old version)\s*[）)]?$", re.I)
 QUEUED, MAX = "queued", 20  # 等待自动发布的表单使用的标签，以及每轮最多发布的数量
@@ -121,12 +121,12 @@ def to_entry(form, issue, w):
     if update:
         return to_update(form, issue, w, x, path, at)
     how = "" if question else HOW[form["how"]]
-    inconclusive = how == "inconclusive"
+    inconclusive = how == "attempt"
     if inconclusive:
         how = ""
     if how == "solved" and x.claim:
         return "", "", [tr("所选记录是研究结果，不是问题。请将“提交类型”改为“验证”或“后续研究的结果”", "The record is a result, not a question. Change “Type of submission” to one of the verifications or to “Result of follow-up research”")]
-    if how in ("holds", "fails", "partly") and not x.claim:
+    if how in ("holds", "fails", "partly", "inconclusive") and not x.claim:
         return "", "", [tr("所选记录是问题，不是研究结果。请将“提交类型”改为“解决了该问题”或“后续研究的结果”", "The record is a question, not a result. Change “Type of submission” to “Problem solved” or “Result of follow-up research”")]
     how = "holds" if how == "solved" else how
     up, uses = w.place(x.id, "about" if how else "from")
@@ -135,6 +135,10 @@ def to_entry(form, issue, w):
         head.append(("kind", "未得到结论"))
     if how:
         head += [("about", x.id), ("result", how), ("redid", tr("见“研究过程”", "see “Method”"))]
+        if x.claim:
+            for key in ("coverage", "unchecked", "disagreement"):
+                if value := one(form.get(key, ""), 500):
+                    head.append((key, value))
     if question:
         head.append(("call", "yes"))
     if x.get("sign"):

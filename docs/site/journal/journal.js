@@ -1012,11 +1012,16 @@ async function start() {
   function readItem(r) {
     return `<article class="read">${md(r.body, r)}${r.files.length ? `<h2>附件（${r.files.length}）</h2><p class="small">附件由投稿者提供，打开程序前请先核查内容。</p><div class="group">${r.files.map((file) => ex(src + `problems/${r.problem}/files/${r.id}/` + file.split('/').map(encodeURIComponent).join('/'), ESC(file), 'inline')).join('')}</div>` : ''}</article>`;
   }
+  function verdict(r) {
+    if (r.result === 'holds' && r.coverage === 'partial') return '部分核验，已核内容一致';
+    return { holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本',
+      inconclusive: '无法判定' }[r.result] || '相关记录';
+  }
+  const needsCheck = (r) => /^(未经|部分核验)/.test(r.status);
   function comparison(r) {
     const orig = map.get(r.about);
     if (!orig) return record(r);
-    const result =
-      { holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本' }[r.result] || r.result;
+    const result = verdict(r);
     main.innerHTML = `<div class="wrap page">${crumb('研究记录', '#library')}<div class="paperHead"><h1 class="pageTitle">原记录与复核对照</h1>${bookmark(r)}</div>
  <div class="panel wash" style="margin-bottom:24px"><div class="group"><b>复核结论</b><span class="subject">${ESC(result)}</span>${by(r)}</div><p style="margin:10px 0 0">${ESC(r.scope || '核对范围见复核记录的研究过程和依据。')}</p></div>
  <div class="tabs" id="compareFilters"><button class="active" data-part="all">全文</button><button data-part="method">研究过程</button><button data-part="evidence">依据</button><button data-part="limits">不确定之处</button></div>
@@ -1050,6 +1055,11 @@ async function start() {
         })
     );
   }
+  function checkSummary(r) {
+    if (!r.coverage) return '';
+    return `<section class="panel wash"><strong>复核结论　${ESC(verdict(r))}</strong>
+      <p class="small" style="margin-top:8px;overflow-wrap:anywhere">${ESC(r.scope)}</p></section>`;
+  }
   function record(r) {
     let original = map.get(r.about),
       reviews = related(r.id),
@@ -1058,8 +1068,8 @@ async function start() {
         .filter((x) => x && !roots(x) && x !== original);
     const join = `<div class="panel"><div class="group">${action(r)}${bookmark(r)}</div><p class="small" style="margin:14px 0 0">${ex(src + `problems/${r.problem}/entries/${r.id}.md`, '查看仓库原文')}</p></div>`;
     const compare = (x) =>
-      `<div class="panel"><span class="subject">${ESC({ holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本' }[x.result] || '相关记录')}</span><h3 style="font-size:16px">${ESC(x.id === r.id ? original.title : x.title)}</h3>${go('#compare/' + x.id, '并排对照')}</div>`;
-    main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
+      `<div class="panel"><span class="subject">${ESC(verdict(x))}</span><h3 style="font-size:16px">${ESC(x.id === r.id ? original.title : x.title)}</h3>${go('#compare/' + x.id, '并排对照')}</div>`;
+    main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${checkSummary(r)}${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
  <aside class="aside">${join}${original ? compare(r) : ''}${reviews.map(compare).join('')}${labLink(r)}</aside></div></div>`;
   }
   function topic(t) {
@@ -1076,7 +1086,7 @@ async function start() {
         $('#topicBody').innerHTML =
           readItem(r) +
           `<div class="more">${ex(src + `problems/${t}/README.zh.md`, '在 GitHub 查看课题页')}</div>`;
-      else paginate($('#topicBody'), mode === 'check' ? items.filter((x) => x.status.startsWith('未经')) : items);
+      else paginate($('#topicBody'), mode === 'check' ? items.filter(needsCheck) : items);
     }
     $$('[data-tab]').forEach((b) => (b.onclick = () => switchTo(b.dataset.tab)));
     switchTo('brief');
@@ -1197,7 +1207,7 @@ async function start() {
     researchDesk.open(id, { D, map, ids: labIds, main, stage, model, go, ex, link, badge, by, row, src, ico, notify });
   }
   function help() {
-    const candidates = active.filter((x) => x.status === '未经他人验证' && !x.about).slice(0, 4);
+    const candidates = active.filter((x) => needsCheck(x) && !x.about).slice(0, 4);
     main.innerHTML = `<div class="wrap page narrow">${crumb('参与研究')}<h1 class="pageTitle">从一个可核对的问题开始</h1><p class="lead">查一处引文，重算一组数字，或尝试解答一个问题。写下你实际检查的范围和仍然无法确定的部分。</p><div class="actions" style="margin-top:24px"><a class="btn" href="#lab">动手研究 ${ico('arrow')}</a>${go('#topics', '选择课题')}${ex(repo + '/issues/new?template=zh-topic.yml', '开设课题')}</div><section class="section">${head('等待独立复核')}${candidates.map((x) => row(x)).join('')}</section><section class="section">${head('方法与工具')}<div class="actions">${ex(src + 'docs/science.zh.md', '科学计算工具')}${ex(src + 'docs/replay.zh.md', '命题复算')}${ex(src + 'problems/paper-check/READING.zh.md', '独立盲读')}${ex(src + 'docs/community.zh.md', '社区互助')}</div></section><section class="section">${head('投稿指南')}<div class="read">${md(D.guide.split('## 第一步').pop().replace(/^：/, '## 第一步　'))}</div></section></div>`;
   }
   function about() {

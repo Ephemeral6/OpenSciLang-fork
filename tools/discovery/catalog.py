@@ -89,7 +89,7 @@ class Catalog:
 
     def directions(self, topic, login):
         """Classify possible next steps by the evidence missing from this topic."""
-        from lib import UNVERIFIED
+        from lib import PARTIAL, UNVERIFIED
 
         w = self.w
         login = w.resolve_account(login)
@@ -108,7 +108,7 @@ class Catalog:
             elif "case" in self.notes.get(x.id, {}) or (x.gap and not w.children(x.id)):
                 yield x, "extend"
             elif (not x.get("about") and x.author != login
-                  and w.mark(x.id) == UNVERIFIED):
+                  and w.mark(x.id) in (UNVERIFIED, PARTIAL)):
                 cited = any(self.current(u.id) and not w.closed(u.id, self.today) for u in w.users.get(x.id, []))
                 yield x, "dependency" if cited else "verify"
 

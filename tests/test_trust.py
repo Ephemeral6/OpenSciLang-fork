@@ -45,6 +45,62 @@ class Trust(unittest.TestCase):
         """author 的若干条结果，各由一个账号验证一致。"""
         return [self.add(who, about=self.add(author), result="holds") for who in by]
 
+    def test_partial_match_cannot_confirm_solve_or_erase_a_warning(self):
+        q = self.add(1, question=True)
+        ref = self.add(1)
+        answer = self.add(10, about=q, result="holds", uses=[ref])
+        self.add(2, about=ref, result="fails")
+        partial = self.add(3, about=answer, result="holds", more="coverage: partial\nunchecked: 第二个算例\n")
+        user = self.add(2, uses=[answer])
+        w = self.w
+        self.assertEqual(w.mark(answer), lib.PARTIAL)
+        self.assertEqual(w.mark(q), "研究中")
+        self.assertEqual(w.level("id:10"), "new")
+        self.assertFalse(w.broken_at(answer))
+        self.assertTrue(w.shaken_at(answer))
+        self.assertIn(answer, w.unchecked(user))
+        self.assertEqual(w.result(w.entries[partial]), lib.PARTIAL)
+        self.add(2, about=answer, result="holds", more="coverage: full\n")
+        self.assertEqual(self.w.status(answer), AGREED)
+        self.assertEqual(self.w.mark(q), "已解决")
+
+    def test_partial_match_cannot_confirm_a_new_account_review(self):
+        x = self.add(1)
+        check = self.add(10, about=x, result="fails")
+        self.add(2, about=check, result="holds", more="coverage: partial\nunchecked: 计算未完成\n")
+        self.assertEqual(self.w.mark(x), UNVERIFIED)
+        self.add(3, about=check, result="holds", more="coverage: full\n")
+        self.assertEqual(self.w.mark(x), "已验证，结果不一致")
+
+    def test_scoped_agreement_and_real_discrepancy(self):
+        x = self.add(1)
+        user = self.add(2, uses=[x])
+        self.add(2, about=x, result="inconclusive", more="coverage: none\nunchecked: 数据无法获取\n")
+        self.assertEqual(self.w.mark(x), UNVERIFIED)
+        self.add(2, about=x, result="holds", more="coverage: partial\nunchecked: 未核对附录\n")
+        self.add(3, about=x, result="holds", more="coverage: partial\nunchecked: 未核对正文\n")
+        self.assertEqual(self.w.mark(x), lib.PARTIAL)
+        self.assertFalse(self.w.shaken_at(user))
+        bad = self.add(3, about=x, result="partly", more="coverage: partial\nunchecked: 未核对附录\ndisagreement: 第二行是三，不是四\n")
+        self.assertTrue(self.w.shaken_at(user))
+        self.assertEqual(self.w.mark(x), "已验证，结论有分歧")
+        self.add(2, about=bad, result="fails")
+        self.assertEqual(self.w.mark(x), lib.PARTIAL)
+        self.assertFalse(self.w.shaken_at(user))
+
+    def test_scoped_check_in_statistics(self):
+        from community.study import snapshot
+        x = self.add(1)
+        scoped = self.add(2, about=x, result="holds", more="coverage: partial\nunchecked: 未获取附录\n")
+        skipped = self.add(3, about=x, result="inconclusive", more="coverage: none\nunchecked: 原文不可用\n")
+        w = self.w
+        stats = snapshot(Activity(Catalog(w)))
+        self.assertEqual(stats["metrics"]["verify"]["ids"], [scoped])
+        self.assertEqual(stats["metrics"]["disagree"]["ids"], [])
+        self.assertEqual(stats["edges"][0]["coverage"], "partial")
+        self.assertFalse(w.counts(w.entries[skipped]))
+        self.assertEqual(w.broken_at(x), "")
+
     def test_new_account_only_shows(self):
         """新账号的验证公开显示，但不改变原记录和引用它的记录；其他新账号附和也不起作用。"""
         x = self.add(1)

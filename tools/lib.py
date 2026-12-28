@@ -13,7 +13,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "community.json").read_text(encoding="utf-8"))
 # Frozen attribution for records published before by_id. Never refresh from current logins.
 LEGACY_IDS = {name.lower(): uid for name, uid in CONFIG["legacy_github_ids"].items()}
-RESULTS = {"holds": "结果一致", "fails": "结果不一致", "partly": "部分一致", "replaces": "更新版本", "withdrawn": "作者撤回"}
+RESULTS = {"holds": "结果一致", "fails": "结果不一致", "partly": "部分一致", "inconclusive": "无法判定", "replaces": "更新版本", "withdrawn": "作者撤回"}
+PARTIAL = "部分核验，已核内容一致"
+# Reviewed corrections to old classifications. The authors' front matter stays intact.
+SCOPE_CORRECTIONS = json.loads((Path(__file__).with_name("verification_scopes.json")).read_text(encoding="utf-8"))
 DECIDED = {"human", "ai"}
 UNVERIFIED = "未经他人验证"
 # 小节的旧名称，读取时统一换成现在的名称
@@ -31,6 +34,7 @@ WORDS = {"标题": "Title", "复核": "replication", "反例": "counterexample",
          "作者已撤回": "withdrawn by the author", "作者撤回": "withdrawn", "撤回说明": "withdrawal notice",
          "已隐藏": "hidden", "隐私": "personal information", "违法内容": "illegal content", "广告": "advertising", "编造的结果": "fabricated results", "诱导 AI 执行操作": "tries to make AI assistants perform actions",
          "结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "解决了该问题": "problem solved",
+         PARTIAL: "partial check, checked items agree", "无法判定": "inconclusive",
          "未经他人验证": "not verified by others", "已验证，结果一致": "verified, results agree", "已验证，结果不一致": "verified, results disagree", "已验证，结论有分歧": "verified, conclusions differ",
          "待研究": "open", "研究中": "in progress", "已解决": "solved", "已有更新版本": "superseded by an updated version", "，依据待复查": "; evidence needs review"}
 LANGS = ("zh", "en")
@@ -265,8 +269,42 @@ class Entry:
             return tr("（非中文原文）", "(Chinese original) ") + original
         return original
 
+    @property
+    def correction(self):
+        note = SCOPE_CORRECTIONS.get(self.id)
+        if (note and not self.gone and self.get("about") == note["about"]
+                and self.get("result") == note.get("reported_result", "partly") and not self.get("coverage")):
+            return note
+
+    @property
+    def outcome(self):
+        """Internal verdict. A scoped match cannot endorse or refute the whole claim."""
+        result = self.get("result")
+        if self.correction or (result == "holds" and self.get("coverage") == "partial"):
+            return "scoped"
+        return result
+
+    def verification_data(self):
+        """Public metadata retains both the effective and originally reported verdict."""
+        data = dict(result=self.get("result") or None)
+        if self.correction:
+            data.update(result="holds", reported_result=self.get("result"), coverage="partial")
+        elif self.get("coverage"):
+            data.update(coverage=self.get("coverage"))
+        return data
+
     def scope(self):
-        return self.field("redid", self.get("redid"))
+        if self.gone:
+            return ""
+        parts = [self.field("redid", self.get("redid"))]
+        if note := self.correction:
+            reported = self.get("result")
+            parts.append(tr(f"原填 {reported}，按部分核验展示。", f"Originally filed as {reported}. Classified as a partial check."))
+            parts.append(tr(note["zh"], note["en"]))
+        for field, label in (("unchecked", tr("未核内容", "Not checked")), ("disagreement", tr("具体分歧", "Discrepancy"))):
+            if value := self.get(field):
+                parts.append(label + tr("：", ": ") + self.field(field, value))
+        return " ".join(parts)
 
     def scope_fallback(self):
         return self.missing_field("redid", self.get("redid"))
@@ -448,7 +486,7 @@ class World:
             if e.hidden in DISHONEST:
                 again[e.author] = max(again.get(e.author, ""), e.get("hidden_at"))
         pairs = [(e, r.author) for e in self.entries.values() if e.claim and not e.gone and (e.author not in again or e.at > again[e.author])
-                 for r in self.replies.get(e.id, []) if r.get("result") == "holds" and not r.gone and r.author != e.author]
+                 for r in self.replies.get(e.id, []) if r.outcome == "holds" and not r.gone and r.author != e.author]
         trusted, need = core() - out, CONFIG["levels"]["trusted"]
         while True:
             got = {}
@@ -536,22 +574,25 @@ class World:
             e = self.entries[xid]
             said = [r for r in self._replies(xid, broken) if r.id in counted]
             old = self.entries.get(e.get("about"))
-            if self.trusts(e.author) or old and old.author == e.author and e.get("result") != "holds":
+            objections = (counted[r.id] for r in said if r.outcome in ("partly", "fails"))
+            broken[xid] = e.get("hidden_at") if e.hidden else max(objections, default="") if e.claim else ""
+            if e.outcome == "inconclusive":
+                continue  # Visible on its own page, never a verdict on its target.
+            if self.trusts(e.author) or old and old.author == e.author and e.outcome in ("partly", "fails"):
                 counted[xid] = e.at
-            elif confirmed := [counted[r.id] for r in said if r.get("result") == "holds" and self.may_confirm(e, r.author)]:
+            elif confirmed := [counted[r.id] for r in said if r.outcome == "holds" and self.may_confirm(e, r.author)]:
                 counted[xid] = min(confirmed)
-            broken[xid] = e.get("hidden_at") if e.hidden else max((counted[r.id] for r in said if r.get("result") != "holds"), default="") if e.claim else ""
         return broken, counted
 
     def may_confirm(self, e, who):
         """who 能否确认验证记录 e：不能确认自己的验证，也不能确认与自己的结果一致的验证。"""
         old = self.entries.get(e.get("about"))
-        return who != e.author and not (old and old.claim and old.author == who and e.get("result") == "holds")
+        return who != e.author and not (old and old.claim and old.author == who and e.outcome in ("holds", "scoped"))
 
     def _replies(self, xid, broken):
         e = self.entries.get(xid)
-        return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.gone and broken.get(r.id, "-") == ""
-                and (r.author != (e.author if e else "") or r.get("result") != "holds" or e and not e.claim)]
+        return [r for r in self.replies.get(xid, []) if r.outcome in ("holds", "scoped", "fails", "partly") and not r.gone and broken.get(r.id, "-") == ""
+                and (r.author != (e.author if e else "") or r.outcome not in ("holds", "scoped") or e and not e.claim)]
 
     def valid_replies(self, xid):
         """有效的验证：验证本身没有被推翻。作者验证自己的结果为一致时不计入；作者更正自己的结果、解决自己提出的问题时计入。
@@ -572,7 +613,8 @@ class World:
         if self.entries[xid].gone or self.latest(xid) != xid:
             return []
         got, when = self.verdicts(xid), self.shaken_at(xid)
-        return [r for r in self.unconfirmed(xid) if self.conclude(got | {r.get("result")}) != self.conclude(got) or when and r.at > when]
+        return [r for r in self.unconfirmed(xid) if self.conclude(got | {r.outcome}) != self.conclude(got)
+                or when and r.at > when and r.get("coverage") != "partial" and r.outcome != "scoped"]
 
     def awaiting(self, who, today):
         """可信账号 who 可以核对的验证：[(被验证的记录, 验证)]，每条被验证的记录列一次。
@@ -613,7 +655,7 @@ class World:
 
     def solutions(self, xid):
         """对问题提交的解答，取最新版本。已隐藏、已撤回的和验证后不成立的不计入。"""
-        got = [self.latest(r.id) for r in self.replies.get(xid, []) if r.get("result") == "holds" and not r.gone]
+        got = [self.latest(r.id) for r in self.replies.get(xid, []) if r.outcome == "holds" and not r.gone]
         return [self.entries[u] for u in dict.fromkeys(got) if not self.broken_at(u) and not self.entries[u].gone]
 
     def pending(self, xid):
@@ -658,10 +700,13 @@ class World:
 
     def verdicts(self, xid):
         """计入状态的各种验证结果。"""
-        return {r.get("result") for r in self.valid_replies(xid) if self.counts(r)}
+        return {r.outcome for r in self.valid_replies(xid) if self.counts(r)}
 
     @staticmethod
     def conclude(got):
+        if got == {"scoped"}:
+            return PARTIAL
+        got = got - {"scoped"}
         if not got:
             return UNVERIFIED
         if got == {"holds"}:
@@ -689,7 +734,7 @@ class World:
                     found[u] = broken[u]
                 found.update(out.get(u, {}))
             found.pop(self.entries[xid].get("about"), None)  # 这条记录验证的对象不影响它自己
-            looked = max((r.at for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.gone
+            looked = max((r.at for r in self.replies.get(xid, []) if r.outcome in ("holds", "fails", "partly") and r.get("coverage") != "partial" and not r.gone
                           and self.counts(r) and not broken.get(r.id)), default="")
             out[xid] = {u: t for u, t in found.items() if t >= looked}
             for e in self.users.get(xid, []):
@@ -707,13 +752,13 @@ class World:
         return [u for u in self.deps(xid) if self.broken_at(u) or self.shaken.get(u, {}).keys() - {about}]
 
     def unchecked(self, xid):
-        """直接和间接引用的结果中，未经他人验证的有哪些，包括作者已撤回的。"""
+        """直接和间接引用的结果中，尚待完整验证的有哪些，包括作者已撤回的。"""
         out, todo = {}, self.deps(xid)
         for u in todo:
             if u in self.entries and u not in out and u != xid:
                 out[u] = True
                 todo += self.deps(u)
-        return [u for u in out if self.entries[u].claim and not self.entries[u].hidden and self.conclude(self.verdicts(u)) == UNVERIFIED]
+        return [u for u in out if self.entries[u].claim and not self.entries[u].hidden and self.conclude(self.verdicts(u)) in (UNVERIFIED, PARTIAL)]
 
     def leaning(self, xid):
         """直接或间接引用它的其他作者的记录数。"""
@@ -734,6 +779,8 @@ class World:
 
     def result(self, e):
         """验证结论的显示文字。"""
+        if e.outcome == "scoped":
+            return PARTIAL
         old = self.entries.get(e.get("about"))
         return "解决了该问题" if e.get("result") == "holds" and old and not old.hidden and not old.claim else RESULTS.get(e.get("result"), "")
 
@@ -783,7 +830,7 @@ def read_files(root=ROOT):
     return out
 
 
-DISPLAY_FIELDS = {"redid", "method_name", "method_description", "statement", "formal_goal"}
+DISPLAY_FIELDS = {"redid", "unchecked", "disagreement", "method_name", "method_description", "statement", "formal_goal"}
 
 
 def parse_translation(text):
