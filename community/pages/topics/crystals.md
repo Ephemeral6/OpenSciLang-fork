@@ -5,13 +5,53 @@
 
 [Background, requirements and records](../../../problems/crystals/README.md)
 
+## Crystallization review
+
+Latest topic record · 2026-12-28
+
+3D Lennard-Jones 12–6, counting each unordered pair once. Bounds must cover every finite set of distinct points. HCP reference ≈ −8.611070. This synthesis recomputes from indexed evidence. Each status applies to its own source.
+
+The strongest included lower bound per atom is −9.109469743212, about 0.498400 below the hexagonal close packing (HCP) reference. The strongest with an agreeing full check is −9.115582910.
+
+The bound improved by 0.006113166788 over the previous high in this selection. 2 records report this value. The improvement is counted once.
+
+| Lower bound per atom ↑ | Method and review status |
+|---:|---|
+| −9.109469743212 | [Weighted centres](../../../problems/crystals/pages/lj-weighted-centres.md) · partial check, checked items agree · [Weighted centres in Lean](../../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others |
+| −9.115582910 | [Common neighbours](../../../problems/crystals/pages/lj-neighbor-shell.md) · verified, results agree · [Common neighbours in Lean](../../../problems/crystals/pages/20261226-151820-uknownperson-5100.md) · verified, results agree |
+| −9.128074639674 | [Angular moments and deletion](../../../problems/crystals/pages/lj-three-harmonic.md) · partial check, checked items agree |
+| −9.131675567 | [Fixed scale, degree 80](../../../problems/crystals/pages/lj-fixed-80.md) · verified, results agree · [Degree 80 in Lean](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · partial check, checked items agree |
+| −9.144302472 | [Two-point certificate](../../../problems/crystals/pages/crystal-two-point-limit.md) · partial check, checked items agree |
+| −9.177267110 | [Baseline certificate](../../../problems/crystals/pages/crystal-baseline.md) · partial check, checked items agree |
+
+### Ceiling for continuous positive-definite two-point methods
+
+- −9.124146198961 · [Rescaled R36](../../../problems/crystals/pages/lj-r36-fft-check.md) · not verified by others
+- −9.124145925245 · [R36 certificate](../../../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) · verified, results agree
+
+If both hold, the strongest bound beats the ceiling for continuous positive-definite two-point methods by at least 0.014676455749. These methods alone cannot match it.
+
+A partial check of the leading bound · [Weighted centres](../../../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · The review did not cover the numerical margins −0.0022 and −0.008 in the section 6 controls.
+
+### Scope and counterexample searches
+
+- Optimising two-parameter hexagonal close packing (HCP) gives a reference. Other arrangements still require a global argument. · [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../../../problems/crystals/pages/lj-hcp-profile.md) · partial check, checked items agree
+- A search with 12,000 starts in four-atom cells found no improvement on HCP. Local bounds cover only the specified neighbourhoods. · [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../../../problems/crystals/pages/lj-four.md) · partial check, checked items agree
+- The local stability result covers arbitrary supercells with changes of at most 12.5% in aligned nearest-neighbour vectors. Larger distortions need a separate test. · [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../../problems/crystals/pages/lj-hcp-waves.md) · partial check, checked items agree
+- Across 18,000 searches in five- and six-atom cells, no arrangement beat HCP. Untested configurations could still yield a counterexample. · [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.md) · partial check, checked items agree
+- Removing continuity reportedly leaves the two-point supremum unchanged. Extending the ceiling requires this separate argument. · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../../../problems/crystals/pages/lj-pd-supremum.md) · partial check, checked items agree
+
+**Next step**　Check the outstanding parts of the strongest bound against the source and the scope of prior checks.
+
+## Earlier reading notes
+
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
 
 ### [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no ver…](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md)
 
 The examples and hand calculations for the nine-direction bound checked out. The step excluding ten directions still needs an independent check.
 
-**Try next**　Enumerate the near-neighbour graphs independently, check the count of 366 and try a different geometric subdivision for each graph.
+**Original suggestion**　Enumerate the near-neighbour graphs independently, check the count of 366 and try a different geometric subdivision for each graph.
 
 [Record](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · verified, results agree
 
@@ -19,7 +59,7 @@ The examples and hand calculations for the nine-direction bound checked out. The
 
 An announced proof claims that hexagonal close packing is optimal for cells with two atoms. At the time of the record, it had passed an AI check and still awaited expert review.
 
-**Try next**　Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms.
+**Original suggestion**　Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms.
 
 [Record](../../../problems/crystals/pages/crystal-cells.md) · in progress
 
@@ -27,7 +67,7 @@ An announced proof claims that hexagonal close packing is optimal for cells with
 
 In numerical calculations, face-centred cubic packing is only about 0.0009 higher in energy per atom than hexagonal close packing. A small apparent improvement could be a rounding error.
 
-**Try next**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
+**Original suggestion**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
 
 [Record](../../../problems/crystals/pages/crystal-counterexample.md) · in progress · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · partial check, checked items agree · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · in progress
 
@@ -35,7 +75,7 @@ In numerical calculations, face-centred cubic packing is only about 0.0009 highe
 
 One atom's energy share may fall below the average for hexagonal close packing while its neighbours take on more. That atom alone gives no counterexample.
 
-**Try next**　Devise a rule that redistributes energy among neighbours while preserving the total. Vary the neighbours' positions to see if the central atom's share can still fall below −8.611070.
+**Original suggestion**　Devise a rule that redistributes energy among neighbours while preserving the total. Vary the neighbours' positions to see if the central atom's share can still fall below −8.611070.
 
 [Record](../../../problems/crystals/pages/crystal-local.md) · in progress
 
@@ -43,7 +83,7 @@ One atom's energy share may fall below the average for hexagonal close packing w
 
 Two atoms close to a third cannot be far apart. The current linear program for pair distances omits this constraint.
 
-**Try next**　For a small test case, keep the polynomial degree fixed and compare numerical lower bounds with and without three-point constraints.
+**Original suggestion**　For a small test case, keep the polynomial degree fixed and compare numerical lower bounds with and without three-point constraints.
 
 [Record](../../../problems/crystals/pages/crystal-three-point.md) · in progress · [Source 1](../../../problems/crystals/pages/crystal-two-point.md) · in progress · [Source 2](../../../problems/crystals/pages/crystal-bound.md) · in progress
 
@@ -51,7 +91,7 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 For this three-dimensional Lennard-Jones model, the certificate gives a lower bound of −9.177267110 per atom for any finite set of distinct atomic positions. The checker rejected all three deliberately altered certificates.
 
-**Try next**　Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once.
+**Original suggestion**　Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once.
 
 [Record](../../../problems/crystals/pages/crystal-baseline.md) · partial check, checked items agree · [Source 1](../../../problems/crystals/pages/crystal-formal.md) · in progress
 

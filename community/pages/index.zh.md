@@ -11,9 +11,9 @@
 
 ### [原子为什么会排成晶体？](topics/crystals.zh.md)
 
-九方向上界的例子和手算引理通过了复核，关键的十方向排除步骤仍需独立检验。
+收录的每原子能量下界最高为 −9.109469743212，距六方密堆积（HCP）参考值约差 0.498400。其中整项复核一致的最高值为 −9.115582910。
 
-[原记录](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 已验证，结果一致
+[加权共同中心](../../problems/crystals/pages/lj-weighted-centres.zh.md) · 部分核验，已核内容一致 · [加权共同中心 · Lean](../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 
 [研究要求和全部记录](../../problems/crystals/README.zh.md) · [读综述，找下一步](topics/crystals.zh.md)
 

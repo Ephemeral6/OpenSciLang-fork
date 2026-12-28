@@ -11,9 +11,9 @@ Requests are public discussions. Tell the person who helped what worked. To publ
 
 ### [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
-The examples and hand calculations for the nine-direction bound checked out. The step excluding ten directions still needs an independent check.
+The strongest included lower bound per atom is −9.109469743212, about 0.498400 below the hexagonal close packing (HCP) reference. The strongest with an agreeing full check is −9.115582910.
 
-[Record](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · verified, results agree
+[Weighted centres](../../problems/crystals/pages/lj-weighted-centres.md) · partial check, checked items agree · [Weighted centres in Lean](../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 
 [Requirements and records](../../problems/crystals/README.md) · [Read the guide and find a task](topics/crystals.md)
 
