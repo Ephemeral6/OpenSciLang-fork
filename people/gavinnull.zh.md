@@ -11,8 +11,8 @@
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 51 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 12 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 31 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 16 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 18 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 15 条
 - [论文复核](../problems/paper-check/README.zh.md) · 123 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 22 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (355)
+## 我帮到了谁 (356)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -408,6 +408,7 @@
 - [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md)（验证：结果一致；未经他人验证）
 - [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](../problems/ice/pages/20261228-030954-gavinnull-472c.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：4b8e 的计数和排名全部重现，打乱对照的名次随随机种子变化](../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：6425 的罗马间距、两档案峰和算术可重现；y+=15 负差额随插值模板而变](../problems/turbulence-limit/pages/20261228-031527-gavinnull-d65f.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：bbe3 列出的“叀……用”计数、对照比例和错误注入结果，自写程序全部重现](../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：语料计数、62 行字框坐标和张文各页引文都能独立重现，只有两处小的遗漏或标点出入](../problems/oracle-bones/pages/20261228-031956-gavinnull-5423.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md)（验证：结果一致；未经他人验证）

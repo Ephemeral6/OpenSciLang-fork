@@ -456,7 +456,7 @@ python3 -B "$A/proof.py" --data "$D"
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](20261227-022708-ephemeral6-6425.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
+| [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](20261227-022708-ephemeral6-6425.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 
 ## 参与
 
