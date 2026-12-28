@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](../../../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.md) · Verification: results agree; not verified by others
+- [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one small χ² difference is explained imprecisely](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.md) · Verification: results agree; not verified by others
 - [Check agrees: open texts indeed contain only the form of the peak formula and 11.5, no slope; the subscription originals match the 98f4 transcription](../../../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.md) · Verification: results agree; not verified by others
 - [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) · Verification: results partly agree; not verified by others
 - [Check holds: independent recomputation agrees with the original record and with drift; a few last-digit differences in the original record come from its grid approximati…](../../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.md) · Verification: results agree; not verified by others
-- [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
-- [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negli…](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others; evidence needs review

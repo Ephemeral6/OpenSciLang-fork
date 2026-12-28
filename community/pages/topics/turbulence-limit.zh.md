@@ -21,8 +21,8 @@
 
 ## 最近更新
 
+- [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](../../../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.zh.md) · 验证：结果一致；未经他人验证
+- [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](../../../problems/turbulence-limit/pages/20261227-161917-gavinnull-313b.zh.md) · 验证：结果一致；未经他人验证
 - [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证
 - [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](../../../problems/turbulence-limit/pages/20261227-145125-gavinnull-36a2.zh.md) · 验证：结果一致；未经他人验证
-- [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
-- [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证，依据待复查

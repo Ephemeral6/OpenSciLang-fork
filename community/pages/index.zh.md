@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：b806 的数字全部重现；精确算“盾”过 15/20 的概率约 63%](../../problems/oracle-bones/pages/20261228-020239-gavinnull-9eb8.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](../../problems/turbulence-limit/pages/20261228-022121-gavinnull-e6bc.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

@@ -153,7 +153,8 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re_τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded](20261226-123617-gavinnull-7919.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:36 |
-| [Independent recomputation reproduces 7919 - with a free exponent, data above Re_tau about 1000 exclude the log law and accept the -1/4 law under S1/S2, but not under S3](20261226-151210-ephemeral6-1027.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
+| [Independent recomputation reproduces 7919 - with a free exponent, data above Re_tau about 1000 exclude the log law and accept the -1/4 law under S1/S2, but not under S3](20261226-151210-ephemeral6-1027.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
+| [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local exponents and the Y peaks all reproduce from the original data](20261228-022121-gavinnull-e6bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:21 |
 
 ## Cited by
 
