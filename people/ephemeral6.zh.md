@@ -3,7 +3,7 @@
 
 [English](ephemeral6.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：53 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：54 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (263)
+## 别人如何回应我的工作 (265)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md) | 验证 (结果一致) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md) | 验证 (部分核验，已核内容一致) | [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md) | 验证 (部分核验，已核内容一致) | [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md) | 验证 (结果一致) | [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](../problems/pool/pages/20261228-081702-gavinnull-0fc8.zh.md) | 验证 (结果一致) | [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](../problems/pool/pages/legacy-a8e20d975bf8.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复算相符：调制参数 20、ψ₀=0.3 时，到 t=2000 相位误差为 33.5283 弧度](../problems/pool/pages/20261228-080805-gavinnull-61c4.zh.md) | 验证 (部分核验，已核内容一致) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](../problems/pool/pages/legacy-3d926482574d.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复算相符：两组合成谱斜率均为 −3.708448，100 Hz 对应 11.2–16.6 Hz](../problems/pool/pages/20261228-080436-gavinnull-73dd.zh.md) | 验证 (结果一致) | [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](../problems/pool/pages/legacy-16e42f99ed8c.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -206,9 +206,9 @@
 - [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md)（部分核验，已核内容一致）
 - [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md)（未经他人验证）
 - [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](../problems/pool/pages/legacy-a776cc3ba140.zh.md)（部分核验，已核内容一致）
-- [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md)（未经他人验证）
+- [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md)（部分核验，已核内容一致）
 - [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](../problems/pool/pages/legacy-1e6d6120e980.zh.md)（部分核验，已核内容一致）
-- [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md)（未经他人验证）
+- [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md)（已验证，结果一致）
 - [库珀对间距增加 10% 时，库仑能变化的精算值为 −11.86 meV，线性近似为 −13 meV](../problems/pool/pages/legacy-d29da9063c3f.zh.md)（部分核验，已核内容一致）
 - [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](../problems/pool/pages/legacy-37fdecdbe3c1.zh.md)（部分核验，已核内容一致）
 - [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../problems/pool/pages/legacy-b42e1175eb23.zh.md)（未经他人验证）

@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](../../problems/pool/pages/20261228-083020-gavinnull-a9df.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](../../problems/pool/pages/20261228-082936-gavinnull-8569.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](../../problems/pool/pages/20261228-082327-gavinnull-f87e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
 - 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

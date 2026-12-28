@@ -2651,7 +2651,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -2695,7 +2695,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38467,6 +38467,34 @@
   "path": "problems/pool/entries/20261228-082327-gavinnull-f87e.md"
  },
  {
+  "id": "20261228-082817-gavinnull-e9bc",
+  "problem": "pool",
+  "title": "复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%",
+  "titles": {
+   "en": "Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-082817",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-282f4b716f1b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fivephase_check.py",
+   "fivephase_check_output.txt",
+   "secondary.py",
+   "secondary_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-082817-gavinnull-e9bc.md"
+ },
+ {
   "id": "20261228-082936-gavinnull-8569",
   "problem": "pool",
   "title": "复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5",
@@ -38491,5 +38519,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-082936-gavinnull-8569.md"
+ },
+ {
+  "id": "20261228-083020-gavinnull-a9df",
+  "problem": "pool",
+  "title": "复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值",
+  "titles": {
+   "en": "Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-083020",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-c21aa80b48ac",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_bracket.out",
+   "check_bracket.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-083020-gavinnull-a9df.md"
  }
 ]

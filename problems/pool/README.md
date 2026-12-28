@@ -53,7 +53,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Field | Papers | Records | Awaiting full verification |
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 50 |
-| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 28 |
+| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 154 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 39 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 56 |
@@ -66,7 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](pages/20261228-083020-gavinnull-a9df.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:30 |
 | [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](pages/20261228-082936-gavinnull-8569.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:29 |
+| [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](pages/20261228-082817-gavinnull-e9bc.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:28 |
 | [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](pages/20261228-082327-gavinnull-f87e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
 | [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](pages/20261228-081858-gavinnull-b345.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:18 |
 | [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](pages/20261228-081702-gavinnull-0fc8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:17 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed values 0.68 and 0.08 are rounding-compatible](pages/20261228-075019-gavinnull-93e7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
 | [Verification holds: at r=3/4 the minimum after one step from a central unit pulse is −1/2, and the mass and energy identities hold exactly](pages/20261228-075000-gavinnull-2062.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:50 |
 | [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a single measurement cannot determine both](pages/20261228-074422-gavinnull-61cf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:44 |
-| [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](pages/20261228-074340-gavinnull-189a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
-| [Reproduced: two-sided decay forces η to be odd; with the paper's even symmetry, η≡μ≡0](pages/20261228-074300-gavinnull-a892.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:43 |
 
 ## Participate
 

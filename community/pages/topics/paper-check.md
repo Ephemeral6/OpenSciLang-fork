@@ -97,8 +97,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](../../../problems/pool/pages/20261228-083020-gavinnull-a9df.md) · Verification: results agree; not verified by others
 - [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](../../../problems/pool/pages/20261228-082936-gavinnull-8569.md) · Verification: results agree; not verified by others
+- [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](../../../problems/pool/pages/20261228-082817-gavinnull-e9bc.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](../../../problems/pool/pages/20261228-082327-gavinnull-f87e.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](../../../problems/pool/pages/20261228-081858-gavinnull-b345.md) · Verification: results agree; not verified by others
-- [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](../../../problems/pool/pages/20261228-081702-gavinnull-0fc8.md) · Verification: results agree; not verified by others
-- [Confirmed: flipping only the L4 adhesive-side strain signs changes the differential output from 39.2 to 159.8 µε](../../../problems/pool/pages/20261228-081550-gavinnull-1035.md) · Verification: results agree; not verified by others

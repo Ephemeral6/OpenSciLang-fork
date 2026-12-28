@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](../../problems/pool/pages/20261228-082936-gavinnull-8569.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 - 2026-12-28 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

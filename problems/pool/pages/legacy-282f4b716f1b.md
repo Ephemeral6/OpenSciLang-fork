@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · Ephemeral6 · 12-19 12:25 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 12:25 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/conductivity-10fd672745ca/fivephase-iterative-dilution.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 按 24 种加入顺序迭代并
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-282f4b716f1b/original.json), 23 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](20261228-082817-gavinnull-e9bc.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:28 |
 
 ## Participate
 

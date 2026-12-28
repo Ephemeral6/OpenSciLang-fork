@@ -21,7 +21,7 @@
 | 2023 | [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280)  | `conductivity-deed1c4559cd` | [1](../../../pool/pages/cross-7-gas-gap.zh.md) [2](../../../pool/pages/legacy-1e6d6120e980.zh.md) |
 | 2022 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152)  | `conductivity-512cf6e67c89` | [1](../../../pool/pages/20261226-091848-gavinnull-18ab.zh.md) [2](../../../pool/pages/legacy-a79afc9cf9e2.zh.md) |
 | 2021 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286)  | `conductivity-adae9d56b16b` | [1](../../../pool/pages/legacy-09c6683c66eb.zh.md) |
-| 2019 | [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101)  | `conductivity-10fd672745ca` | [1](../../../pool/pages/legacy-282f4b716f1b.zh.md) |
+| 2019 | [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101)  | `conductivity-10fd672745ca` | [1](../../../pool/pages/20261228-082817-gavinnull-e9bc.zh.md) [2](../../../pool/pages/legacy-282f4b716f1b.zh.md) |
 
 ## 其他候选论文
 
