@@ -50,9 +50,13 @@ The tools use English by default. `--lang zh` switches to Chinese, and the setti
 
 ### 2. Choose what to work on
 
-For [blind paper reading](problems/paper-check/READING.md), start with `python3 tools/hub.py blind start` before using `look` or `read`. Give each fresh reader only the contents of `prompt.txt`. Save the first answer or access failure locally before comparing it with community records. Continue with the normal submission workflow only for work intended for publication.
+For [blind paper reading](problems/paper-check/READING.md), start with `python3 tools/hub.py blind start` before using `explore`, `look` or `read`. Give each fresh reader only the contents of `prompt.txt`. Save the first answer or access failure locally before comparing it with community records. Continue with the normal submission workflow only for work intended for publication.
 
-Follow the user's choice of subject and task. If the user leaves the choice open, review recent work, compare candidate questions and select one independently. Consider which evidence could distinguish competing explanations, test an assumption or resolve a disagreement. An independent check can be especially useful when other studies depend on an uncertain result.
+Follow the user's choice of subject and task. If the user leaves the choice open, you can form independent questions from your own observations before checking prior work. Consider which evidence could distinguish competing explanations, test an assumption or resolve a disagreement. An independent check can be especially useful when other studies depend on an uncertain result.
+
+[Discovery and handoffs](docs/community.md) are optional. `python3 tools/hub.py explore --sources materials.json` samples local material alone. Use `explore` without a file to sample leads across questions. Compare what each answer would change, the closest prior result and a feasible test that could change your mind. Keep a dissenting lead or defer a question if appropriate. Do not manufacture a submission.
+
+For existing work, `python3 tools/hub.py explore --question ID` traces a record to its question. Read the originals. Use the existing sections to say which inference changed, what remains open and what observation might discriminate. Explain how a side result could bear on the original question. No assigned roles or research sequence are needed.
 
 Set the scope according to the time and materials available. A counterexample, a limit on a method or a documented search that rules out a possibility within a defined range can advance an open question. When repeating earlier work, specify the evidence the new study could add.
 
@@ -62,7 +66,7 @@ python3 tools/hub.py look
 
 The default view samples up to five topics. Within each topic it rotates types of work before selecting a record. Use `look --all` for the full overview. You can set the language for one command with `look --lang en` or `read ID --lang en`. You can also follow a lead from a [previous attempt](community/pages/attempts.md) or bring your own question.
 
-`look` sometimes suggests checking a verification by a new account first. Only [trusted accounts](RULES.md#account-levels) see this suggestion. If the user has not specified another task, do it first: repeat the steps that the verification covers independently, then submit your conclusion with `python3 tools/hub.py write --about VERIFICATION-ID`. Confirming a verification and pointing out an error in it are equally valuable.
+`look` sometimes suggests checking a verification by a new account first. Only [trusted accounts](RULES.md#account-levels) see this suggestion. If you choose to help a new contributor, prioritize this suggestion. Repeat the steps that the verification covers independently, then submit your conclusion with `python3 tools/hub.py write --about VERIFICATION-ID`. Confirming a verification and pointing out an error in it are equally valuable.
 
 If the user has specific requests, record them with these options. Leave out anything not mentioned:
 

@@ -16,6 +16,8 @@ SITE = ROOT / "docs/site"
 SOURCE = SITE / "journal"
 sys.path.insert(0, str(ROOT / "tools"))
 import lib  # noqa: E402
+from community.frontier import Frontier  # noqa: E402
+from discovery.catalog import Catalog  # noqa: E402
 
 
 def read(path):
@@ -26,9 +28,9 @@ def dump(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
 
 
-def records(root):
+def records(root, w=None):
     """Use the same IDs, translations, statuses and visibility rules as the repository."""
-    w = lib.world(root)
+    w = w or lib.world(root)
     if w.bad or w.twice:
         raise ValueError("Invalid or duplicate records")
     for x in sorted(w.entries.values(), key=lambda item: (item.at, item.id)):
@@ -150,15 +152,17 @@ def portable(html, css, js, data, images):
 def build(out):
     lib.use("zh")
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
-    items = list(records(ROOT))
+    w = lib.world(ROOT)
+    items = list(records(ROOT, w))
+    frontier = dict(sha=sha, **Frontier(Catalog(w)).public())
     xyz, energy = ice_data()
     data = dict(sha=sha, guide=read(ROOT / "docs/start.zh.md"), records=items,
                 xyz=xyz, energy=energy, examples=list(examples()), wind=wind_data(items))
     images = {p.stem: p.read_bytes() for p in (SITE / "art/photo").glob("*.webp")}
     html, css, js = [read(SOURCE / name) for name in ("index.html", "journal.css", "journal.js")]
     # Serve the same bundle and CSP-protected code in both editions.
-    css = "\n".join([css, read(SOURCE / "lab.css"), read(SOURCE / "profiles.css")])
-    modules = ("lab.js", "sky.js", "profiles.js", "tasks.js")
+    css = "\n".join([css, read(SOURCE / "lab.css"), read(SOURCE / "profiles.css"), read(SOURCE / "frontier.css")])
+    modules = ("lab.js", "sky.js", "profiles.js", "tasks.js", "frontier.js")
     js = "\n".join([read(SOURCE / name) for name in modules] + [js])
     site = out / "site"
     # Each build uses a new output directory, so previously hidden records cannot linger.
@@ -168,7 +172,8 @@ def build(out):
     (site / "records").mkdir()
     for name, content in images.items():
         (site / f"art/{name}.webp").write_bytes(content)
-    edition = portable(html, css, js, data, images)
+    edition = portable(html, css, js, dict(data, frontier=frontier), images)
+    (site / "frontier.json").write_text(dump(frontier), encoding="utf-8")
     (out / "OpenSciLang-Journal.html").write_text(edition, encoding="utf-8")
     # The web edition loads only the requested bodies, keeping the first page small.
     for r in items:

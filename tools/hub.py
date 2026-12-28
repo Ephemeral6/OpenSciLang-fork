@@ -4,6 +4,7 @@
   python3 tools/hub.py demo --lang zh            离线复算凌星论文图 9 和分组实验
   python3 tools/hub.py start --lang zh           配置账号，创建分叉和分支
   python3 tools/hub.py discover [cases|attempts] 查找研究求助、悬案或受阻的尝试
+  python3 tools/hub.py explore [--question ID]  发现问题、比较候选或追溯原问题
   python3 tools/hub.py profile [账号]           查看个人研究和贡献反馈
   python3 tools/hub.py follow 编号或@账号         本地关注，unfollow 取消
   python3 tools/hub.py following                 列出关注对象
@@ -59,6 +60,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
   python3 tools/hub.py demo                      replay the transit paper and follow-up offline
   python3 tools/hub.py start                     set up the account, create a fork and a branch
   python3 tools/hub.py discover [cases|attempts] explore open questions or past attempts
+  python3 tools/hub.py explore [--question ID]   find leads, compare candidates or trace a question
   python3 tools/hub.py profile [LOGIN]           view research and feedback
   python3 tools/hub.py follow ID_OR_@LOGIN       follow locally, or use unfollow to stop
   python3 tools/hub.py following                 list subscriptions
@@ -1312,7 +1314,7 @@ def main():
         if a.cmd in ("look", "read", "methods", "translations") and a.lang:
             use(a.lang)
         if a.cmd in community.COMMANDS:
-            return community.run(a, world(), current_account())
+            return community.run(a, world(), "" if a.cmd == "explore" else current_account())
         globals()["cmd_" + a.cmd](a)
     except (ValueError, OSError) as e:
         if getattr(a, "json", False):

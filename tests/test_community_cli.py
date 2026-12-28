@@ -58,6 +58,19 @@ class CommunityCLI(unittest.TestCase):
         self.assertEqual(self.call("profile", "ann")["incoming"], self.call("profile")["outgoing"])
         self.assertEqual(self.call("study", "--topic", "sky")["metrics"]["verify"]["ids"], ["review"])
 
+    def test_exploration_offline(self):
+        src = lib.ROOT / "input.json"
+        src.write_text('[{"title":"Signal?"},{"title":"Signal"},{"title":"Noise","url":"example"}]')
+        with patch.object(hub, "current_account", side_effect=AssertionError):
+            data = self.call("explore", "--sources", str(src), "--seed", "12")
+            self.assertEqual(len(data["materials"]), 2)
+            self.assertNotIn("sky", json.dumps(data))
+            self.assertEqual(self.call("explore", "--question", "star")["question"]["id"], "sky")
+            src.write_text('[{"question":"Sky?"}]')
+            self.assertEqual(self.call("explore", "--compare", str(src))["candidates"][0]["inspect"][0]["id"], "sky")
+            self.assertIn("error", self.call("explore", "--sources", str(src), fail=True))
+            self.assertIn("error", self.call("explore", "--question", "absent", fail=True))
+
     def test_invalid_options(self):
         for args in [("assist", "--minutes", "-1"), ("study", "--topic", "absent"), ("follow", "../bad")]:
             self.assertIn("error", self.call(*args, fail=True))

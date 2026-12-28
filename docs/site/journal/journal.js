@@ -828,6 +828,7 @@ async function start() {
     const nav = [
       ['home', '首页'],
       ['topics', '探索课题'],
+      ['progress', '共同进展'],
       ['tasks', '任务大厅'],
       ['library', '研究成果'],
       ['lab', '实验室'],
@@ -902,6 +903,7 @@ async function start() {
       <a class="btn glass" href="#ai">${ico('spark', 19)}让我的 AI 参与</a></div>
       </div><div class="skyBox">${skyView()}<a href="#map" class="allSky">${ico('full', 16)}打开研究星图</a></div></div>
       <div class="census">${stats.map(([i, n, t, to]) => `<a href="#${to}">${ico(i, 25)}<strong>${n.toLocaleString('en-US')}</strong><span>${t}</span></a>`).join('')}</div></div></section>
+      <div class="fp-home"><div class="wrap"><b>参与开放研究</b>${go('#ideas', '发现新问题')}${go('#progress', '看共同进展')}${go('#inbox', '看个人反馈')}</div></div>
       <div class="wrap"><section class="picks"><div class="row between"><h2>精选科学问题</h2>
       <div class="flow pager">${go('#topics', '全部课题')}<button class="round" data-step="-1" aria-label="上一组课题">${ico('left')}</button><button class="round" data-step="1" aria-label="下一组课题">${ico('right')}</button></div></div>
       <div class="grid" id="picks" aria-live="polite"></div></section></div>
@@ -1284,6 +1286,10 @@ async function start() {
     return `<section class="panel wash"><strong>复核结论　${ESC(verdict(r))}</strong>
       <p class="small" style="margin-top:8px;overflow-wrap:anywhere">${ESC(r.scope)}</p></section>`;
   }
+  function progressLinks(r) {
+    if (r.problem === 'pool' || r.status === '已有更新版本') return '';
+    return go('#progress/' + r.id, '原问题与共同进展') + go('#feedback/' + r.id, '使用反馈');
+  }
   function record(r) {
     let original = map.get(r.about),
       reviews = related(r.id),
@@ -1293,7 +1299,7 @@ async function start() {
     const join = `<div class="panel"><div class="group">${action(r)}${bookmark(r)}</div><p class="small" style="margin:14px 0 0">${ex(src + `problems/${r.problem}/entries/${r.id}.md`, '查看仓库原文')}</p></div>`;
     const compare = (x) =>
       `<div class="panel"><span class="subject">${ESC(verdict(x))}</span><h3 style="font-size:16px">${ESC(x.id === r.id ? original.title : x.title)}</h3>${go('#compare/' + x.id, '并排对照')}</div>`;
-    main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${checkSummary(r)}${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
+    main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${progressLinks(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${checkSummary(r)}${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
  <aside class="aside">${join}${original ? compare(r) : ''}${reviews.map(compare).join('')}${labLink(r)}</aside></div></div>`;
   }
   function explore() {
@@ -1338,7 +1344,7 @@ async function start() {
     ];
     main.innerHTML = `<div class="wrap page">${crumb('探索课题', '#topics')}<div class="topicBanner"><div><div class="subject">${ESC(fieldName(t))}　/　${items.length} 条研究记录</div>
       <h1 class="pageTitle">${ESC(r.title)}</h1><p>${ESC(summaries[t])}</p>
-      <div class="flow">${action(r)}${labLink(r)}${bookmark(r, true)}</div></div><img alt="" src="${cover(t)}"></div>
+      <div class="flow">${action(r)}${labLink(r)}${bookmark(r, true)}${progressLinks(r)}</div></div><img alt="" src="${cover(t)}"></div>
       <div class="article"><div><div class="tabs">${options.map(([v, k]) => `<button data-tab="${v}">${k}</button>`).join('')}</div><div id="topicBody"></div></div>
       <aside class="aside topicSide"><div class="panel wash"><h3>下一步可以做什么？</h3><p>${ESC(jobs.find((j) => j.r.problem === t)?.title || '核对一条证据，提出一个具体问题。')}</p>${go('#tasks/' + t, '挑选课题任务')}</div>
       <div class="panel"><h3>复核与分歧</h3><p>共 ${checks.length} 条复核记录，其中 ${checks.filter((x) => reviewFilter(x) === 'other').length} 条计入分歧。</p>${go('#reviews/' + t, '对照复核记录')}</div>
@@ -1534,7 +1540,7 @@ async function start() {
         (saved.has(x.about) || saved.has(x.up) || saved.has(x.problem) || x.uses.some((y) => saved.has(y)))
     );
     const authors = [...follows].map((id) => people.find((r) => key(r) === id)).filter(Boolean);
-    main.innerHTML = `<div class="wrap page narrow">${crumb('我的关注')}<h1 class="pageTitle">我的关注</h1><p class="lead">${persistent ? '收藏和关注保存在本机浏览器中，按当前资料展示。' : '浏览器限制了本地存储，收藏仅在本次打开时有效。'}</p><section class="section">${head('已收藏', '共 ' + saved.size + ' 项')}${
+    main.innerHTML = `<div class="wrap page narrow">${crumb('我的关注')}<h1 class="pageTitle">我的关注</h1><div class="fp-links">${go('#inbox', '查看回应、引用和反馈草稿')}</div><p class="lead">${persistent ? '收藏和关注保存在本机浏览器中，按当前资料展示。' : '浏览器限制了本地存储，收藏仅在本次打开时有效。'}</p><section class="section">${head('已收藏', '共 ' + saved.size + ' 项')}${
       [...saved]
         .reverse()
         .map((k) => map.get(k))
@@ -1582,8 +1588,10 @@ async function start() {
   }
 
   function help() {
-    const candidates = active.filter((x) => needsCheck(x) && !x.about).slice(0, 4);
-    main.innerHTML = `<div class="wrap page narrow">${crumb('参与研究')}<h1 class="pageTitle">从一个可核对的问题开始</h1><p class="lead">查一处引文，重算一组数字，或尝试解答一个问题。写下你实际检查的范围和仍然无法确定的部分。</p><div class="actions" style="margin-top:24px"><a class="btn" href="#lab">动手研究 ${ico('arrow')}</a>${go('#topics', '选择课题')}${ex(repo + '/issues/new?template=zh-topic.yml', '开设课题')}</div><section class="section">${head('等待独立复核')}${candidates.map((x) => row(x)).join('')}</section><section class="section">${head('方法与工具')}<div class="actions">${ex(src + 'docs/science.zh.md', '科学计算工具')}${ex(src + 'docs/replay.zh.md', '命题复算')}${ex(src + 'problems/paper-check/READING.zh.md', '独立盲读')}${ex(src + 'docs/community.zh.md', '社区互助')}</div></section><section class="section">${head('投稿指南')}<div class="read">${md(D.guide.split('## 第一步').pop().replace(/^：/, '## 第一步　'))}</div></section></div>`;
+    const areas = new Set();
+    const candidates = active.filter((x) => needsCheck(x) && (!x.about || x.answer || x.progress) &&
+      !areas.has(x.problem) && areas.add(x.problem)).slice(0, 4);
+    main.innerHTML = `<div class="wrap page narrow">${crumb('参与研究')}<h1 class="pageTitle">从一个可核对的问题开始</h1><p class="lead">查一处引文，重算一组数字，或尝试解答一个问题。写下你实际检查的范围和仍然无法确定的部分。</p><div class="actions" style="margin-top:24px"><a class="btn" href="#lab">动手研究 ${ico('arrow')}</a>${go('#ideas', '自己发现问题')}${go('#progress', '接续原问题')}${go('#feedback', '反馈建议')}${go('#topics', '选择课题')}${ex(repo + '/issues/new?template=zh-topic.yml', '开设课题')}</div><section class="section">${head('等待独立复核')}${candidates.map((x) => row(x)).join('')}</section><section class="section">${head('方法与工具')}<div class="actions">${ex(src + 'docs/science.zh.md', '科学计算工具')}${ex(src + 'docs/replay.zh.md', '命题复算')}${ex(src + 'problems/paper-check/READING.zh.md', '独立盲读')}${ex(src + 'docs/community.zh.md', '社区互助')}</div></section><section class="section">${head('投稿指南')}<div class="read">${md(D.guide.split('## 第一步').pop().replace(/^：/, '## 第一步　'))}</div></section></div>`;
   }
   function about() {
     main.innerHTML = `<div class="wrap page narrow">${crumb('关于社区')}<h1 class="pageTitle">OpenSciLang 开放科研社区</h1><p class="lead">我们把问题、研究过程和复核记录一起公开。任何人都可以从一处证据开始，独立复核或继续研究。</p>
@@ -1651,7 +1659,7 @@ async function start() {
       }
     };
   }
-  let routeVersion = 0;
+  let frontierView, routeVersion = 0;
   async function loadRecord(r) {
     if (!r || r.body !== undefined) return;
     const doc = await readJSON('./records/r-' + r.id + '.json?v=' + D.sha);
@@ -1667,7 +1675,7 @@ async function start() {
     const [path, query] = location.hash.slice(1).split('?');
     const [mode, id] = path.split('/');
     const nav =
-      { person: 'community', map: 'topics', reviews: 'library', ai: 'tasks', participate: 'tasks', topic: 'topics', compare: 'library', record: 'library' }[mode] || mode || 'home';
+      { ideas: 'progress', feedback: 'progress', inbox: 'saved', person: 'community', map: 'topics', reviews: 'library', ai: 'tasks', participate: 'tasks', topic: 'topics', compare: 'library', record: 'library' }[mode] || mode || 'home';
     chrome(nav);
     let r = map.get(id);
     if (['topic', 'record', 'compare'].includes(mode)) {
@@ -1687,7 +1695,22 @@ async function start() {
         if (version !== routeVersion) return;
       }
     }
-    if (mode === 'topics') explore();
+    if (['progress', 'ideas', 'inbox', 'feedback'].includes(mode)) {
+      if (!frontierView) {
+        main.innerHTML = '<div class="wrap page" role="status">正在整理研究进展…</div>';
+        try {
+          const data = D.frontier || await readJSON('./frontier.json?v=' + D.sha);
+          if (version !== routeVersion) return;
+          if (data.sha !== D.sha) throw new Error('Different editions');
+          frontierView = communityView({ main, map, field, link, ex, go, repo, src, by, date, day, key, badge,
+            bookmark, saved, follows, notify, ico, verdict, modal, crumb, sha: D.sha, data });
+        } catch {
+          if (version === routeVersion) unavailable();
+          return;
+        }
+      }
+      frontierView(mode, id, query);
+    } else if (mode === 'topics') explore();
     else if (mode === 'tasks') tasks(id);
     else if (mode === 'map') atlas();
     else if (mode === 'community') community();
