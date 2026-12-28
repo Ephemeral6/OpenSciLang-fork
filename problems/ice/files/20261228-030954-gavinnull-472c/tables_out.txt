@@ -1,0 +1,102 @@
+structures: 69 mine, 69 water.py; models: {'tip4p': 45, 'tip4p-2005': 12, 'tip4p-ice': 12}
+max |E_mine - E_water.py(4 dp)| = 4.99e-05; default core/Ih/Ic mismatches: []
+max shift to rigid 1.6e-08 A
+TIP4P (45): max force 1.14e-05, max torque 1.00e-05
+TIP4P/2005+Ice (24): max force 9.39e-04, max torque 9.82e-04
+
+per structure: file, n, E, core default, core strict
+  tip4p-2005-n140-ice-from-tip4p.xyz          140 -7612.156911  10   4
+  tip4p-2005-n140-noice-from-tip4p.xyz        140 -7618.444820   0   1
+  tip4p-2005-n150-ice-from-tip4p.xyz          150 -8166.335363  13  19
+  tip4p-2005-n150-noice-from-tip4p.xyz        150 -8190.878187   1   0
+  tip4p-2005-n155-ice-from-tip4p.xyz          155 -8446.302374  12   9
+  tip4p-2005-n155-noice-from-tip4p.xyz        155 -8476.011442   0   0
+  tip4p-2005-n160-ice-from-tip4p.xyz          160 -8761.837564  13   5
+  tip4p-2005-n160-noice-from-tip4p.xyz        160 -8769.150316   0   0
+  tip4p-2005-n165-ice-from-tip4p.xyz          165 -9022.156631  11   4
+  tip4p-2005-n165-noice-from-tip4p.xyz        165 -9016.719575   0   0
+  tip4p-2005-n170-ice-from-tip4p.xyz          170 -9318.391207  15   7
+  tip4p-2005-n170-noice-from-tip4p.xyz        170 -9300.607275   0   0
+  tip4p-ice-n140-ice-from-tip4p.xyz           140 -8323.439880  10   8
+  tip4p-ice-n140-noice-from-tip4p.xyz         140 -8330.564794   0   1
+  tip4p-ice-n150-ice-from-tip4p.xyz           150 -8927.907275  13  19
+  tip4p-ice-n150-noice-from-tip4p.xyz         150 -8957.357124   1   0
+  tip4p-ice-n155-ice-from-tip4p.xyz           155 -9234.552121  12   9
+  tip4p-ice-n155-noice-from-tip4p.xyz         155 -9269.644699   0   0
+  tip4p-ice-n160-ice-from-tip4p.xyz           160 -9579.137771  13   5
+  tip4p-ice-n160-noice-from-tip4p.xyz         160 -9590.491028   0   0
+  tip4p-ice-n165-ice-from-tip4p.xyz           165 -9864.882016  11   4
+  tip4p-ice-n165-noice-from-tip4p.xyz         165 -9860.720592   0   0
+  tip4p-ice-n170-ice-from-tip4p.xyz           170 -10188.363931  18  13
+  tip4p-ice-n170-noice-from-tip4p.xyz         170 -10172.645926   0   0
+  tip4p-n140-ice-strict.xyz                   140 -6875.742038  12  11
+  tip4p-n140-ice.xyz                          140 -6892.942538  10   4
+  tip4p-n140-noice.xyz                        140 -6898.260371   0   1
+  tip4p-n150-ice.xyz                          150 -7397.066433  13  18
+  tip4p-n150-noice.xyz                        150 -7415.142551   1   0
+  tip4p-n155-ice-strict.xyz                   155 -7649.692111  11  12
+  tip4p-n155-ice.xyz                          155 -7649.783435  12   9
+  tip4p-n155-noice.xyz                        155 -7672.566097   0   0
+  tip4p-n160-ice.xyz                          160 -7936.161836  13   5
+  tip4p-n160-noice.xyz                        160 -7937.645920   0   0
+  tip4p-n165-ice.xyz                          165 -8170.222998  11   4
+  tip4p-n165-noice.xyz                        165 -8162.448486   0   0
+  tip4p-n170-ice-strict.xyz                   170 -8438.876925  24  19
+  tip4p-n170-ice.xyz                          170 -8439.041558  15   5
+  tip4p-n170-noice.xyz                        170 -8417.205916   0   0
+  r2/n140-ice-A-s2.xyz                        140 -6852.788402  11   4
+  r2/n140-ice-B-s2.xyz                        140 -6903.978153  11   9
+  r2/n140-ice-C-s2.xyz                        140 -6859.782050  11   4
+  r2/n140-ice-D-s2.xyz                        140 -6889.814175  10  10
+  r2/n140-noice-A-s2.xyz                      140 -6863.813443   0   0
+  r2/n140-noice-B-s2.xyz                      140 -6877.000535   0   0
+  r2/n140-noice-C-s2.xyz                      140 -6882.455930   0   0
+  r2/n140-noice-D-s2.xyz                      140 -6907.287474   0   1
+  r2/n150-ice-A-s2.xyz                        150 -7397.725200  13  10
+  r2/n150-ice-B-s2.xyz                        150 -7406.611417  11   4
+  r2/n150-ice-C-s2.xyz                        150 -7399.161284  10   7
+  r2/n150-ice-D-s2.xyz                        150 -7393.674257  13   8
+  r2/n150-noice-A-s2.xyz                      150 -7423.749787   1   0
+  r2/n150-noice-B-s2.xyz                      150 -7404.491788   1   1
+  r2/n150-noice-C-s2.xyz                      150 -7408.721503   0   0
+  r2/n150-noice-D-s2.xyz                      150 -7368.024532   0   0
+  r2/n155-ice-B-s2.xyz                        155 -7661.439091  14  13
+  r2/n155-ice-C-s2.xyz                        155 -7647.345000  10   7
+  r2/n155-ice-D-s2.xyz                        155 -7675.730454  10  12
+  r2/n155-noice-B-s2.xyz                      155 -7647.962160   0   0
+  r2/n155-noice-C-s2.xyz                      155 -7662.869986   0   0
+  r2/n155-noice-D-s2.xyz                      155 -7620.841342   1   1
+  r2/n160-ice-A-s2.xyz                        160 -7907.811377  15  11
+  r2/n160-ice-B-s2.xyz                        160 -7911.052168  20  15
+  r2/n160-ice-C-s2.xyz                        160 -7911.757742  10  10
+  r2/n160-ice-D-s2.xyz                        160 -7902.072608  20   9
+  r2/n160-noice-A-s2.xyz                      160 -7907.896209   1   0
+  r2/n160-noice-B-s2.xyz                      160 -7901.250543   0   1
+  r2/n160-noice-C-s2.xyz                      160 -7894.030252   1   1
+  r2/n160-noice-D-s2.xyz                      160 -7889.585988   1   0
+
+TIP4P table (ice - noice, each structure classified by its own core >= 10)
+n | default: noice min | ice min (core d/s) | diff | r2 A/C | r2 B/D | strict: noice min | ice min | diff
+140 | -6907.2875 (r2/n140-noice-D-s2.xyz) | -6903.9782 (r2/n140-ice-B-s2.xyz, 11/9) | +3.31 | +22.67 | +3.31 | -6907.2875 (r2/n140-noice-D-s2.xyz) | -6889.8142 (r2/n140-ice-D-s2.xyz, 10) | +17.47
+150 | -7423.7498 (r2/n150-noice-A-s2.xyz) | -7406.6114 (r2/n150-ice-B-s2.xyz, 11/4) | +17.14 | +24.59 | -2.12 | -7423.7498 (r2/n150-noice-A-s2.xyz) | -7397.7252 (r2/n150-ice-A-s2.xyz, 10) | +26.02
+155 | -7672.5661 (tip4p-n155-noice.xyz) | -7675.7305 (r2/n155-ice-D-s2.xyz, 10/12) | -3.16 | +15.52 | -27.77 | -7672.5661 (tip4p-n155-noice.xyz) | -7675.7305 (r2/n155-ice-D-s2.xyz, 12) | -3.16
+160 | -7937.6459 (tip4p-n160-noice.xyz) | -7936.1618 (tip4p-n160-ice.xyz, 13/5) | +1.48 | -3.86 | -9.80 | -7937.6459 (tip4p-n160-noice.xyz) | -7911.7577 (r2/n160-ice-C-s2.xyz, 10) | +25.89
+165 | -8162.4485 (tip4p-n165-noice.xyz) | -8170.2230 (tip4p-n165-ice.xyz, 11/4) | -7.77 | — | — | -8170.2230 (tip4p-n165-ice.xyz) | none | —
+170 | -8417.2059 (tip4p-n170-noice.xyz) | -8439.0416 (tip4p-n170-ice.xyz, 15/5) | -21.84 | — | — | -8439.0416 (tip4p-n170-ice.xyz) | -8438.8769 (tip4p-n170-ice-strict.xyz, 19) | +0.16
+
+r2 spread (max - min over chains, per search label)
+  noice: 140: 43.5 (4 chains), 150: 55.7 (4 chains), 155: 42.0 (3 chains), 160: 18.3 (4 chains)
+  ice: 140: 51.2 (4 chains), 150: 12.9 (4 chains), 155: 28.4 (3 chains), 160: 9.7 (4 chains)
+r2 same-letter pair diffs (ice search - noice search)
+  140: A:+11.0/B:-27.0/C:+22.7/D:+17.5
+  150: A:+26.0/B:-2.1/C:+9.6/D:-25.6
+  155: A:—/B:-13.5/C:+15.5/D:-54.9
+  160: A:+0.1/B:-9.8/C:-17.7/D:-12.5
+
+other models (r1 pair relaxed, ice-file - noice-file)
+  tip4p-2005: 140: +6.3 (cores 10/0), 150: +24.5 (cores 13/1), 155: +29.7 (cores 12/0), 160: +7.3 (cores 13/0), 165: -5.4 (cores 11/0), 170: -17.8 (cores 15/0)
+  tip4p-ice: 140: +7.1 (cores 10/0), 150: +29.4 (cores 13/1), 155: +35.1 (cores 12/0), 160: +11.4 (cores 13/0), 165: -4.2 (cores 11/0), 170: -15.7 (cores 18/0)
+
+threshold variants (default convention)
+  core >= 15: 140: —, 150: —, 155: —, 160: +26.59, 165: —, 170: -21.84
+  core >= 20: 140: —, 150: —, 155: —, 160: +26.59, 165: —, 170: +0.16

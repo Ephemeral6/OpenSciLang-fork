@@ -1,0 +1,2 @@
+f546 analysis.txt: 45 structures; max |dE| (mine rigidified vs printed 4 dp) = 4.99e-05; >5e-5: []; core mismatches: []; strict compared: 45
+reviewed all_out.txt: 69 structures; max |dE| (mine rigidified vs printed 4 dp) = 6.25e-05; >5e-5: [('tip4p-2005-n150-ice-from-tip4p.xyz', 6.3e-05), ('r2/n160-noice-B-s2.xyz', 5.7e-05), ('r2/n140-ice-B-s2.xyz', 5.3e-05), ('r2/n140-ice-C-s2.xyz', 5e-05)]; core mismatches: []; strict compared: 45
