@@ -1,0 +1,21 @@
+symbolic corrected residual (2*kappa*nu): 0
+symbolic printed residual (kappa*nu):    -a0**2*kappa*nu/(kappa*nu + 1)**2
+div u = 0
+(u.grad)u = [0, 0, 0]
+-Lap u - u = [0, 0, 0]
+||u||^2/(|T3|/2) = a**2  ||grad u||^2/(|T3|/2) = a**2
+n=4 kappa=1/4 kappa*nu=1/40
+  m=1: corrected=0  printed=-40/1681 (-2.379536e-02)
+  m=2: corrected=0  printed=-64000/2825761 (-2.264877e-02)
+  m=3: corrected=0  printed=-102400000/4750104241 (-2.155742e-02)
+  m=4: corrected=0  printed=-163840000000/7984925229121 (-2.051866e-02)
+  (36),(37),(38) hold: True True True
+  (42) lhs at t_m: ['1680/1681', '2822480/2825761', '4742028880/4750104241', '7967254547280/7984925229121'] <= E0: True
+  energy split at t_n: E0 - ||u^n||^2 = 1431325229121/7984925229121 = viscous 1413654547280/7984925229121 + numerical 17670681841/7984925229121
+n=   4 numerical dissipation=2.213005e-03
+n=   8 numerical dissipation=1.119588e-03 ratio prev/this=1.9766
+n=  16 numerical dissipation=5.631137e-04 ratio prev/this=1.9882
+n=  32 numerical dissipation=2.823930e-04 ratio prev/this=1.9941
+n=  64 numerical dissipation=1.414063e-04 ratio prev/this=1.9970
+n= 128 numerical dissipation=7.075569e-05 ratio prev/this=1.9985
+kappa*nu solving s/(1+s)^2 = 40/1681 (a=1): [1/40, 40]
