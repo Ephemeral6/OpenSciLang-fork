@@ -1197,7 +1197,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1241,7 +1241,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36356,5 +36356,63 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-062703-gavinnull-4ce0.md"
+ },
+ {
+  "id": "20261228-063003-gavinnull-f7cb",
+  "problem": "pool",
+  "title": "复核成立：η>−1、χt>0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误",
+  "titles": {
+   "en": "Check holds: for η>−1 and χt>0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-063003",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-1d46be014109",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_eq24_29.out.txt",
+   "check_eq24_29.py",
+   "eq29_params.out.txt",
+   "eq29_params.py",
+   "recheck.out.txt",
+   "recheck.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-063003-gavinnull-f7cb.md"
+ },
+ {
+  "id": "20261228-063244-gavinnull-4127",
+  "problem": "pool",
+  "title": "复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T_z=T_1/ω",
+  "titles": {
+   "en": "Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T_z=T_1/ω"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-063244",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-214a55b2adf8",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "drive_check.py",
+   "drive_check_output.txt",
+   "period_check.py",
+   "period_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-063244-gavinnull-4127.md"
  }
 ]

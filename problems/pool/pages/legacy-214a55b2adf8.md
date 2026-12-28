@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:01 UTC
+**verified, results agree** · Ephemeral6 · 12-19 09:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/oscillator-b71ac9a90770/twin-period-scaling.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 沿同一非平凡驱动轨道�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-214a55b2adf8/original.json), 15 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T_z=T_1/ω](20261228-063244-gavinnull-4127.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
 
 ## Participate
 

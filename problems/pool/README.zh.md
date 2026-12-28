@@ -55,17 +55,19 @@
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 19 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 130 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 42 |
-| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 23 |
+| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 22 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 21 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 55 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 35 |
-| [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 16 |
+| [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 15 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 88 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复现成立：内层周期 24.0086114，ω=2.77 时 8.6673687，T_z=T_1/ω](pages/20261228-063244-gavinnull-4127.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
+| [复核成立：η＞−1、χt＞0 时式 (24) 的核非负，全线积分为 2，式 (29) 两行有误](pages/20261228-063003-gavinnull-f7cb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:30 |
 | [复算确认：所印式（10）取 i = j 且 ω₀ ＞ 0 时，电子项分子为零，该项等于 0](pages/20261228-062703-gavinnull-4ce0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:27 |
 | [复核相符：佛罗里达淹没地图按每年半英寸（12.7 mm）解释，原文无基准年和参考面](pages/20261228-062458-gavinnull-7916.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 | [复现成立：视界处 (1+z)⁴ = 1 + (rₛ/ξ)²，Moffat 式 (79)、(80)、(82) 的问题属实](pages/20261228-062428-gavinnull-4758.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
@@ -84,8 +86,6 @@
 | [复核一致：推论一在 Motte 译本第 21 页，引第二、第一定律，有初速度时顶点偏移 u·t](pages/20261228-054327-gavinnull-4979.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
 | [复核一致：series 契约、证明文件、上游引理行号与 510/9 位/65025 可复现](pages/20261228-054231-gavinnull-d9ea.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
 | [复核一致：四个前提失效例子均可复现，例 1、2 为 K=S≠P，例 3、4 超出定义域](pages/20261228-054155-gavinnull-a244.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
-| [复核一致：四条引理行号、auto 无乘法界和 9 个变体的契约结果均可重现，未构建](pages/20261228-053643-gavinnull-f48d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
-| [铜电阻自热反例可以复现：1 A、1 Ω 偏高 4.06%，5 Ω 偏高 24.22%](pages/20261228-053603-gavinnull-3843.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 
 ## 参与
 

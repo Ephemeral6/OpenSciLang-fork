@@ -58,14 +58,16 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 55 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 21 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 23 |
-| [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 16 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 22 |
+| [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 15 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 88 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T_z=T_1/ω](pages/20261228-063244-gavinnull-4127.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
+| [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](pages/20261228-063003-gavinnull-f7cb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:30 |
 | [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](pages/20261228-062703-gavinnull-4ce0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:27 |
 | [Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per year; the paper gives no base year or reference surface](pages/20261228-062458-gavinnull-7916.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
 | [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](pages/20261228-062428-gavinnull-4758.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](pages/20261228-054327-gavinnull-4979.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
 | [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](pages/20261228-054231-gavinnull-d9ea.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
 | [Reproduction agrees: all four premise-failure examples reproduce; examples 1 and 2 are K = S ≠ P, examples 3 and 4 lie outside the domain](pages/20261228-054155-gavinnull-a244.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:41 |
-| [Verification agrees: the four lemma line numbers, the absence of a multiplication bound in auto and the contract results for the 9 variants all reproduce; no build](pages/20261228-053643-gavinnull-f48d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
-| [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](pages/20261228-053603-gavinnull-3843.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
 
 ## Participate
 

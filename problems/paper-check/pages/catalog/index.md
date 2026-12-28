@@ -19,7 +19,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 | [Heat equation](heat.md) | 53 | 6 | [4](heat.md#pending) |
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [2](schrodinger.md#pending) |
 | [Maxwell equations](maxwell.md) | 39 | 6 | [4](maxwell.md#pending) |
-| [Diffusion](diffusion.md) | 192 | 8 | [3](diffusion.md#pending) |
+| [Diffusion](diffusion.md) | 192 | 8 | [2](diffusion.md#pending) |
 | [Acoustics](acoustic.md) | 160 | 11 | [7](acoustic.md#pending) |
 
 ## Fluid mechanics
@@ -97,6 +97,6 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Oscillators](oscillator.md) | 191 | 10 | [6](oscillator.md#pending) |
+| [Oscillators](oscillator.md) | 191 | 10 | [5](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
 | [Bifurcations](bifurcation.md) | 270 | 9 | [7](bifurcation.md#pending) |

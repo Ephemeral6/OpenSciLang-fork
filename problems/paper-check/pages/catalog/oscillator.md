@@ -20,7 +20,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5)  | `oscillator-aff24904aa3c` | [1](../../../pool/pages/legacy-3d926482574d.md) |
 | 2021 | [Coherent States for Fractional Powers of the Harmonic Oscillator Hamiltonian](https://doi.org/10.3390/universe7110442)  | `oscillator-3de6bf3d3b05` | [1](../../../paper-check/pages/20261226-182520-ephemeral6-fa0d.md) [2](../../../paper-check/pages/20261227-140252-gavinnull-d59f.md) |
 | 2020 | [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011)  | `oscillator-64d64c4a9598` | [1](../../../pool/pages/legacy-133c870bfa49.md) |
-| 2019 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535)  | `oscillator-b71ac9a90770` | [1](../../../pool/pages/legacy-214a55b2adf8.md) |
 
 ## Other candidates
 
@@ -192,6 +191,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [The Optomechanical Response of a Cubic Anharmonic Oscillator](https://doi.org/10.3390/app10165719)  | `oscillator-024b694aad7a` | — |
 | 2020 | [Thermalization in a Quantum Harmonic Oscillator with Random Disorder](https://doi.org/10.3390/e22080855)  | `oscillator-42985a1c8b21` | — |
 | 2020 | [Wind-Forced Delayed Action Oscillator in Tropical Oceans with Satellite Multi-Sensor Observations](https://doi.org/10.3390/rs12060933)  | `oscillator-248f659e12cd` | — |
+| 2019 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535)  | `oscillator-b71ac9a90770` | [1](../../../pool/pages/legacy-214a55b2adf8.md) |
 | 2019 | [A Millimeter-Wave Fundamental Frequency CMOS-Based Oscillator with High Output Power](https://doi.org/10.3390/electronics8111228)  | `oscillator-ba5e2d0343e0` | — |
 | 2019 | [Coupled Dual-Loop Optoelectronic Oscillator Based on Stimulated Brillouin Scattering](https://doi.org/10.3390/app9102077)  | `oscillator-33f0ca6d327c` | — |
 | 2019 | [Multifaceted Dynamics of Janus Oscillator Networks](https://doi.org/10.1103/physrevx.9.011017)  | `oscillator-72fc1099a25a` | — |

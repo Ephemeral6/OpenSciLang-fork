@@ -96,8 +96,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../../../problems/pool/pages/20261228-063244-gavinnull-4127.md) · Verification: results agree; not verified by others
+- [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](../../../problems/pool/pages/20261228-063003-gavinnull-f7cb.md) · Verification: results agree; not verified by others
 - [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../../../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) · Verification: partial check, checked items agree; not verified by others
 - [Check agrees: the Florida inundation maps were explained as half an inch (12.7 mm) per year; the paper gives no base year or reference surface](../../../problems/pool/pages/20261228-062458-gavinnull-7916.md) · Verification: results agree; not verified by others
 - [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](../../../problems/pool/pages/20261228-062428-gavinnull-4758.md) · Verification: results agree; not verified by others
-- [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](../../../problems/pool/pages/20261228-061902-gavinnull-b828.md) · Verification: partial check, checked items agree; not verified by others
-- [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K＿Ic the failure stress scales as λ^(−1/2)](../../../problems/pool/pages/20261228-061740-gavinnull-bc8a.md) · Verification: results agree; not verified by others
