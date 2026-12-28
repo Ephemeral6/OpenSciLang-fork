@@ -18,8 +18,8 @@ Research results (32) · Full agreement 0 · Partial checks in agreement 17 · U
   - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Did not download or render the PDF pages of the four papers, so PDF page numbers cited in the original record (e.g., pages 2, 3, 7, 10, 20) were not verified, nor were the 7 plott…
 - **Recent finding** · [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · not verified by others
   - Only the current arXiv HTML versions (2402.05720v4, 2311.03436v4, 2504.07569v2) were read; journal-typeset PDFs and page numbers were not checked.
-- **Latest counted check** · [In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%](../../../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.md) · Stopped the loop over all 8 ALL separation bins to reduce system load (only ALL 250–500 and ALL 500–1000 finished; all 12 core main-table rows completed); did not personally downl…
+- **Latest counted check** · [If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)](../../../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · (1) Did not re-run the original large-sample main runs (4e6 / 1.6e7) or tail＿refine.py (2.56e8 systems, 64-block jackknife tail ratios), using lightweight samples (2.5e5-4e5) and …
 - **Open question** · [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
   - Chinese original · 1. 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿…
 
@@ -34,8 +34,8 @@ Research results (32) · Full agreement 0 · Partial checks in agreement 17 · U
 
 ## Recent records
 
+- [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · Verification: partial check, checked items agree; not verified by others
 - [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · proposed answer; not verified by others
 - [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shifts, and sensitivities reproduce](../../../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · Verification: partial check, checked items agree; not verified by others
-- [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree

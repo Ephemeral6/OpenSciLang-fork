@@ -7,13 +7,13 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 18 records
 - [Paper checks](../problems/paper-check/README.md) · 168 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 11 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 4 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 17 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 33 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · proposed answer; not verified by others
 - 2026-12-28 · [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) · not verified by others
 - 2026-12-28 · [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agree](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) · proposed answer; not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 
-## How I helped others (138)
+## How I helped others (139)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) | verification (partial check, checked items agree) | [If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed…](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) |
 | [Ephemeral6](ephemeral6.md) | [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) | proposed answer | [Programming task: test on other Global Carbon Budget editions whether decadal growth rate…](../problems/paper-check/pages/gcb-growth-window-other-editions.md) |
 | [GavinNull](gavinnull.md) | [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) | citation | [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9…](../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) |
 | [Ephemeral6](ephemeral6.md) | [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature t…](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) | follow-up | [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through …](../problems/paper-check/pages/tree-co2-22kg-source.md) |
 | [GavinNull](gavinnull.md) | [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature t…](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) | citation | ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](../problems/paper-check/pages/20261228-083943-gavinnull-a541.md) |
-| [GavinNull](gavinnull.md) | [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agr…](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) | verification (partial check, checked items agree) | [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exc…](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -428,3 +428,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agree](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) (Verification: partial check, checked items agree; not verified by others)
 - [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) (not verified by others)
 - [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) (proposed answer; not verified by others)
+- [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) (Verification: partial check, checked items agree; not verified by others)

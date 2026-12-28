@@ -41962,5 +41962,31 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261228-132807-uknownperson-69f0.md"
+ },
+ {
+  "id": "20261228-133016-uknownperson-3164",
+  "problem": "wide-binaries",
+  "title": "独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致",
+  "titles": {
+   "en": "Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-133016",
+  "up": "20261226-075016-gavinnull-2d28",
+  "uses": [],
+  "about": "20261226-124422-gavinnull-6d11",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "results_6d11.json",
+   "verify_6d11.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261228-133016-uknownperson-3164.md"
  }
 ]

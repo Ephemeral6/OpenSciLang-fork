@@ -7,13 +7,13 @@
 
 ## 参与的课题
 
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 18 条
 - [论文复核](../problems/paper-check/README.zh.md) · 168 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 11 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 8 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 2 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 4 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 17 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 33 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 提交解答；未经他人验证
 - 2026-12-28 · [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md) · 未经他人验证
 - 2026-12-28 · [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) · 提交解答；未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 
-## 我帮到了谁 (138)
+## 我帮到了谁 (139)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md) | 验证 (部分核验，已核内容一致) | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) | 提交解答 | [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) | 引用 | [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md) | 接续 | [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../problems/paper-check/pages/tree-co2-22kg-source.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md) | 引用 | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) | 验证 (部分核验，已核内容一致) | [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -428,3 +428,4 @@
 - [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md)（未经他人验证）
 - [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md)（提交解答；未经他人验证）
+- [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
