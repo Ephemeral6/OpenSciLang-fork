@@ -1,0 +1,40 @@
+A = 0.418842224744608
+omega nominal = 0.00354355753446 1/s ; T = 1773.129192 s
+omega rounded = 0.0035 1/s ; T = 1795.195802 s
+analytic d0 a^2/2 = 3125000.0 m^3
+nominal t=0/8 T  R=2000.0 m  H(R)=0.0  V/pi=3125000.0  rel.err=0.0
+nominal t=1/8 T  R=2200.98983 m  H(R)=1.97e-31  V/pi=3125000.0  rel.err=0.0
+nominal t=2/8 T  R=2623.511483 m  H(R)=4.93e-32  V/pi=3125000.0  rel.err=0.0
+nominal t=3/8 T  R=2986.849304 m  H(R)=-9.86e-32  V/pi=3125000.0  rel.err=0.0
+nominal t=4/8 T  R=3125.0 m  H(R)=0.0  V/pi=3125000.0  rel.err=0.0
+nominal t=5/8 T  R=2986.849304 m  H(R)=-9.86e-32  V/pi=3125000.0  rel.err=0.0
+nominal t=6/8 T  R=2623.511483 m  H(R)=1.73e-31  V/pi=3125000.0  rel.err=0.0
+nominal t=7/8 T  R=2200.98983 m  H(R)=-9.86e-32  V/pi=3125000.0  rel.err=0.0
+nominal t=8/8 T  R=2000.0 m  H(R)=0.0  V/pi=3125000.0  rel.err=0.0
+nominal t=123.456 s V/pi=3125000.0 H(0)=1.463189985
+rounded t=0/8 T  R=2000.0 m  H(R)=0.0  V/pi=3125000.0  rel.err=0.0
+rounded t=1/8 T  R=2200.98983 m  H(R)=1.97e-31  V/pi=3125000.0  rel.err=0.0
+rounded t=2/8 T  R=2623.511483 m  H(R)=4.93e-32  V/pi=3125000.0  rel.err=0.0
+rounded t=3/8 T  R=2986.849304 m  H(R)=-9.86e-32  V/pi=3125000.0  rel.err=0.0
+rounded t=4/8 T  R=3125.0 m  H(R)=0.0  V/pi=3125000.0  rel.err=0.0
+rounded t=5/8 T  R=2986.849304 m  H(R)=-9.86e-32  V/pi=3125000.0  rel.err=0.0
+rounded t=6/8 T  R=2623.511483 m  H(R)=2.47e-31  V/pi=3125000.0  rel.err=0.0
+rounded t=7/8 T  R=2200.98983 m  H(R)=-9.86e-32  V/pi=3125000.0  rel.err=0.0
+rounded t=8/8 T  R=2000.0 m  H(R)=0.0  V/pi=3125000.0  rel.err=0.0
+rounded t=123.456 s V/pi=3125000.0 H(0)=1.465430156
+control: integrate H over fixed r<a instead of wet disc
+  t=0/8 T V/pi=2136230.46875
+  t=2/8 T V/pi=3098583.92782
+  t=4/8 T V/pi=2720000.0
+control: a=2400 m -> 2880000.0 ; d0=1.1 -> 3437500.0
+t=0/8 T centre depth H(0)=1.5625  R^2=4000000.0
+t=4/8 T centre depth H(0)=0.64  R^2=9765625.0
+frozen initial wet disc (r<r0) at T/2: V/pi = 2035712.0  ratio = 0.65142784
+midpoint n=4096 bias = 0.0931322574615  (V/pi)/(2n^2) = 0.0931322574615
+omega^2 nominal = 1.25568e-5  981/78125000 = 1.25568e-5
+R^2 - [(1+c) r0^2 + (1-c) a^4/r0^2]/2 = 0
+example a=2,r0=4: R^2 at c=1,0,-1 = [16, 17/2, 1]
+N/Z - 1/S with q=u/v, c=2P/D-1: 0
+max N = 1099511627776  max Z = 1099511627776  2^40 = 1099511627776
+max a^2 Z = 18437737973966438400  < 2^64: True
+max cross product d0 N a^2 Z bits = 112
