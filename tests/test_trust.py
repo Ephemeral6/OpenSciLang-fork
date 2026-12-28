@@ -97,6 +97,8 @@ class Trust(unittest.TestCase):
         stats = snapshot(Activity(Catalog(w)))
         self.assertEqual(stats["metrics"]["verify"]["ids"], [scoped])
         self.assertEqual(stats["metrics"]["disagree"]["ids"], [])
+        self.assertEqual(stats["metrics"]["scoped"]["ids"], [scoped])
+        self.assertEqual(stats["metrics"]["scoped"]["denominator"], 1)
         self.assertEqual(stats["edges"][0]["coverage"], "partial")
         self.assertFalse(w.counts(w.entries[skipped]))
         self.assertEqual(w.broken_at(x), "")
@@ -144,6 +146,41 @@ class Trust(unittest.TestCase):
         y = self.add(1)
         self.add(1, about=self.add(10, about=y, result="fails"), result="holds")
         self.assertEqual(self.w.status(y), "已验证，结果不一致")
+
+    def test_original_author_cannot_promote_reviewers_who_agree(self):
+        for i, author in enumerate((1, 1, 2)):
+            extra = "coverage: partial\nunchecked: 其余条件未核验\n" if i else ""
+            review = self.add(10, about=self.add(author), result="holds", more=extra)
+            self.add(author, about=review, result="holds")
+        self.assertEqual(self.w.level("id:10"), "new")
+        self.add(3, about=review, result="holds")
+        self.assertEqual(self.w.level("id:10"), "contributor")
+
+    def test_only_a_valid_full_match_can_clear_evidence_warnings(self):
+        ref = self.add(1)
+        study = self.add(2, uses=[ref])
+        follower = self.add(1, uses=[study])
+        self.add(3, about=ref, result="fails")
+        for result, by in (("partly", 1), ("fails", 3), ("holds", 2)):
+            self.add(by, about=study, result=result)
+            self.assertTrue(self.w.shaken_at(study))
+        full = self.add(1, about=study, result="holds")
+        self.assertFalse(self.w.shaken_at(study))
+        self.add(3, about=full, result="fails")
+        self.assertTrue(self.w.shaken_at(study))
+        self.assertIn(ref, self.w.shaken[follower])
+
+    def test_unfinished_work_can_be_offered_to_the_same_reviewer(self):
+        study = self.add(1)
+        review = self.add(10, about=study, result="holds")
+        for result, coverage in (("inconclusive", "none"), ("holds", "partial")):
+            self.add(2, about=review, result=result, more=f"coverage: {coverage}\nunchecked: 另一组未重算\n")
+            w = self.w
+            self.assertFalse(w.reviewed_by(review, "id:2"))
+            self.assertIn(review, [r.id for _, r in w.awaiting("id:2", "2026-01-03")])
+        self.add(2, about=review, result="holds", more="coverage: full\n")
+        self.assertTrue(self.w.reviewed_by(review, "id:2"))
+        self.assertEqual(self.w.status(study), AGREED)
 
     def test_author_corrects_own_result(self):
         x = self.add(10)

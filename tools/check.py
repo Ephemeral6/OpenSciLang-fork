@@ -488,7 +488,17 @@ def entries(files, new, author, system=(), *, author_id=None):
     return errors, human, warns, added
 
 
-def check_verification(x, old, say):
+# Limits can concern work outside the target. Ask for review, never assign
+# a verdict based on wording.
+LIMITED_SCOPE = re.compile(
+    r"(?:仅|只)(?:独立)?(?:核对|核验|复核|验证|复算|重做)(?:了)?(?:其中|部分|一部分|第[一二三四五六七八九十0-9]+[章节项行组])"
+    r"|(?:未|没有|未能)(?:独立)?(?:核对|核验|复核|验证|复算|重做|覆盖)(?:其余|其他|全部|剩余|原记录(?:的|中|关于)|其关于|第[一二三四五六七八九十0-9]+[章节项行组])"
+    r"|(?:只|仅)(?:做了|完成了)?部分(?:核验|验证|复核)"
+    r"|\bonly (?:checked|verified|recomputed|repeated) (?:part of|a subset|the first|one of)\b"
+    r"|\b(?:did not|could not) (?:check|verify|repeat|recompute) (?:the rest|the remaining|all of)\b", re.I)
+
+
+def check_verification(x, old, say, human):
     """Only new records pass through this gate. Older sources retain their reported fields."""
     result, coverage = x.get("result"), x.get("coverage")
     if not old or not old.claim or result not in ("holds", "partly", "fails", "inconclusive"):
@@ -499,7 +509,10 @@ def check_verification(x, old, say):
             say(tr("未完成解答请提交后续研究，不能把问题标为有分歧",
                    "Submit unfinished work on a question as follow-up research"))
         return
-    for k in ("coverage", "unchecked", "disagreement"):
+    if coverage == "full" and LIMITED_SCOPE.search("\n".join((x.get("redid"), x.parts.get("研究过程", ""), x.parts.get("不确定之处", "")))):
+        human(tr("填写了 full，但文中提到范围限制。请对照直接验证对象，若有遗漏请改用 partial 并列出未核内容",
+                 "Full coverage was selected but the text mentions a limit. Compare with the direct target. For omissions use partial and list unchecked items"))
+    for k in ("about", "result", "redid", "coverage", "unchecked", "disagreement"):
         if isinstance(x.head.get(k), list):
             say(tr(f"{k} 应为单行文字", f"{k} must be plain text on one line"))
     if coverage not in ("full", "partial", "none"):
@@ -648,7 +661,7 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
         say(tr("uses 形成了循环", "uses forms a loop"))
     # 验证
     a, res = x.get("about"), x.get("result")
-    check_verification(x, old, say)
+    check_verification(x, old, say, human)
     if bool(a) != bool(res):
         say(tr("about 和 result 必须同时填写，或同时留空", "about and result must both be filled in or both be empty"))
     elif a:

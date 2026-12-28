@@ -31,7 +31,7 @@ MAX_KB = 300
 MIN_WIDTH = 1200
 # Include the builder and the configuration used by lib.world() for visibility and verification.
 INPUTS = ["problems", "docs/site/journal", "docs/site/art/photo", "docs/start.zh.md", "docs/site/tools/journal.py",
-          "tools/lib.py", "community.json", "moderation.json", "LICENSE", "NOTICE"]
+          "tools/lib.py", "tools/verification_scopes.json", "community.json", "moderation.json", "LICENSE", "NOTICE"]
 WIDTHS = (375, 768, 1280)
 BAD = ("undefined", "NaN", "[object Object]")
 

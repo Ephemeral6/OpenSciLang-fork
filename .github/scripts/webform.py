@@ -128,6 +128,13 @@ def to_entry(form, issue, w):
         return "", "", [tr("所选记录是研究结果，不是问题。请将“提交类型”改为“验证”或“后续研究的结果”", "The record is a result, not a question. Change “Type of submission” to one of the verifications or to “Result of follow-up research”")]
     if how in ("holds", "fails", "partly", "inconclusive") and not x.claim:
         return "", "", [tr("所选记录是问题，不是研究结果。请将“提交类型”改为“解决了该问题”或“后续研究的结果”", "The record is a question, not a result. Change “Type of submission” to “Problem solved” or “Result of follow-up research”")]
+    fields = ("coverage", "unchecked", "disagreement")
+    if not how or how == "solved":
+        if any(form.get(k) for k in fields):
+            return "", "", [tr("只有验证研究结果时才填写核验范围、未核内容和具体分歧",
+                               "Leave coverage, unchecked items and discrepancy blank except for verification")]
+    elif any(len(form.get(k, "")) > 500 or len(form.get(k, "").splitlines()) > 1 for k in fields):
+        return "", "", [tr("核验字段每项限一行，最多 500 字", "Each verification field takes one line of up to 500 characters")]
     how = "holds" if how == "solved" else how
     up, uses = w.place(x.id, "about" if how else "from")
     head = [("by", login), ("by_id", uid), ("ai", one(form.get("ai", "")) or tr("未说明", "not stated")), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
@@ -136,7 +143,7 @@ def to_entry(form, issue, w):
     if how:
         head += [("about", x.id), ("result", how), ("redid", tr("见“研究过程”", "see “Method”"))]
         if x.claim:
-            for key in ("coverage", "unchecked", "disagreement"):
+            for key in fields:
                 if value := one(form.get(key, ""), 500):
                     head.append((key, value))
     if question:

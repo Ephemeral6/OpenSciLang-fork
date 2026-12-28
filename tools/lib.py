@@ -33,7 +33,7 @@ WORDS = {"标题": "Title", "复核": "replication", "反例": "counterexample",
          "原记录未注明型号": "model unspecified in the original record", "GPT-6（归档整理）": "GPT-6 (archiving)",
          "作者已撤回": "withdrawn by the author", "作者撤回": "withdrawn", "撤回说明": "withdrawal notice",
          "已隐藏": "hidden", "隐私": "personal information", "违法内容": "illegal content", "广告": "advertising", "编造的结果": "fabricated results", "诱导 AI 执行操作": "tries to make AI assistants perform actions",
-         "结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "解决了该问题": "problem solved",
+         "结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "提交解答": "proposed answer",
          PARTIAL: "partial check, checked items agree", "无法判定": "inconclusive",
          "未经他人验证": "not verified by others", "已验证，结果一致": "verified, results agree", "已验证，结果不一致": "verified, results disagree", "已验证，结论有分歧": "verified, conclusions differ",
          "待研究": "open", "研究中": "in progress", "已解决": "solved", "已有更新版本": "superseded by an updated version", "，依据待复查": "; evidence needs review"}
@@ -144,6 +144,8 @@ def parse(text):
         k, v = line.split(":", 1)
         # Only translated titles accept quoted scalars. Preserve issue numbers inside them.
         k = k.strip()
+        if k in head:
+            raise ValueError(tr(f"字段 {k} 重复填写", f"duplicate field {k}"))
         is_title = k in ("title_en", "title_zh")
         quoted = re.fullmatch(r"""(["'])(.*?)\1(?:\s+#(?![0-9]).*)?""", v.strip()) if is_title else None
         if quoted:
@@ -273,14 +275,17 @@ class Entry:
     def correction(self):
         note = SCOPE_CORRECTIONS.get(self.id)
         if (note and not self.gone and self.get("about") == note["about"]
-                and self.get("result") == note.get("reported_result", "partly") and not self.get("coverage")):
+                and self.get("result") == note.get("reported_result", "partly")
+                and self.get("coverage") == note.get("reported_coverage", "")):
             return note
 
     @property
     def outcome(self):
         """Internal verdict. A scoped match cannot endorse or refute the whole claim."""
         result = self.get("result")
-        if self.correction or (result == "holds" and self.get("coverage") == "partial"):
+        if note := self.correction:
+            return "partly" if note.get("disagreement") else "scoped"
+        if result == "holds" and self.get("coverage") == "partial":
             return "scoped"
         return result
 
@@ -288,7 +293,13 @@ class Entry:
         """Public metadata retains both the effective and originally reported verdict."""
         data = dict(result=self.get("result") or None)
         if self.correction:
-            data.update(result="holds", reported_result=self.get("result"), coverage="partial")
+            data.update(reported_result=self.get("result"))
+            if self.get("coverage"):
+                data.update(reported_coverage=self.get("coverage"))
+            if self.outcome == "scoped":
+                data.update(result="holds", coverage="partial")
+            else:
+                data.update(result=self.outcome)
         elif self.get("coverage"):
             data.update(coverage=self.get("coverage"))
         return data
@@ -296,15 +307,22 @@ class Entry:
     def scope(self):
         if self.gone:
             return ""
-        parts = [self.field("redid", self.get("redid"))]
+        # Show limitations before the free text, including in shortened previews.
+        parts = []
         if note := self.correction:
             reported = self.get("result")
-            parts.append(tr(f"原填 {reported}，按部分核验展示。", f"Originally filed as {reported}. Classified as a partial check."))
+            if self.get("coverage"):
+                reported += " / " + self.get("coverage")
+            if note.get("disagreement"):
+                parts.append(tr(f"原填 {reported}，复核中有具体分歧。", f"Originally filed as {reported}. The check reports a discrepancy."))
+            else:
+                parts.append(tr(f"原填 {reported}，按部分核验展示。", f"Originally filed as {reported}. Classified as a partial check."))
             parts.append(tr(note["zh"], note["en"]))
         for field, label in (("unchecked", tr("未核内容", "Not checked")), ("disagreement", tr("具体分歧", "Discrepancy"))):
             if value := self.get(field):
                 parts.append(label + tr("：", ": ") + self.field(field, value))
-        return " ".join(parts)
+        parts.append(self.field("redid", self.get("redid")))
+        return " ".join(filter(None, parts))
 
     def scope_fallback(self):
         return self.missing_field("redid", self.get("redid"))
@@ -486,7 +504,7 @@ class World:
             if e.hidden in DISHONEST:
                 again[e.author] = max(again.get(e.author, ""), e.get("hidden_at"))
         pairs = [(e, r.author) for e in self.entries.values() if e.claim and not e.gone and (e.author not in again or e.at > again[e.author])
-                 for r in self.replies.get(e.id, []) if r.outcome == "holds" and not r.gone and r.author != e.author]
+                 for r in self.replies.get(e.id, []) if r.outcome == "holds" and not r.gone and self.may_confirm(e, r.author)]
         trusted, need = core() - out, CONFIG["levels"]["trusted"]
         while True:
             got = {}
@@ -614,7 +632,12 @@ class World:
             return []
         got, when = self.verdicts(xid), self.shaken_at(xid)
         return [r for r in self.unconfirmed(xid) if self.conclude(got | {r.outcome}) != self.conclude(got)
-                or when and r.at > when and r.get("coverage") != "partial" and r.outcome != "scoped"]
+                or when and r.at > when and r.outcome == "holds"]
+
+    def reviewed_by(self, xid, who):
+        """A limited or inconclusive check leaves work for the same reviewer."""
+        return any(r.author == who and r.outcome != "scoped" and r.get("coverage") != "partial"
+                   for r in self.valid_replies(xid))
 
     def awaiting(self, who, today):
         """可信账号 who 可以核对的验证：[(被验证的记录, 验证)]，每条被验证的记录列一次。
@@ -630,7 +653,7 @@ class World:
             e = self.entries.get(xid)
             # 对待确认验证的验证不单独列出，直接核对前者即可
             if e and not archived(e.problem) and not self.closed(xid, today) and e not in self.unconfirmed(e.get("about")):
-                rs = [r for r in self.to_confirm(xid) if r.author not in stopped and self.may_confirm(r, who) and all(k.author != who for k in self.replies.get(r.id, []))]
+                rs = [r for r in self.to_confirm(xid) if r.author not in stopped and self.may_confirm(r, who) and not self.reviewed_by(r.id, who)]
                 if rs:
                     out.append(max(((e, r) for r in rs), key=lambda p: weight(*p)))
         turns, order = {}, []
@@ -734,8 +757,9 @@ class World:
                     found[u] = broken[u]
                 found.update(out.get(u, {}))
             found.pop(self.entries[xid].get("about"), None)  # 这条记录验证的对象不影响它自己
-            looked = max((r.at for r in self.replies.get(xid, []) if r.outcome in ("holds", "fails", "partly") and r.get("coverage") != "partial" and not r.gone
-                          and self.counts(r) and not broken.get(r.id)), default="")
+            # A proposed answer does not recheck the question's evidence.
+            looked = max((r.at for r in self.valid_replies(xid) if r.outcome == "holds" and self.counts(r)),
+                         default="") if self.entries[xid].claim else ""
             out[xid] = {u: t for u, t in found.items() if t >= looked}
             for e in self.users.get(xid, []):
                 left[e.id] -= 1
@@ -782,7 +806,7 @@ class World:
         if e.outcome == "scoped":
             return PARTIAL
         old = self.entries.get(e.get("about"))
-        return "解决了该问题" if e.get("result") == "holds" and old and not old.hidden and not old.claim else RESULTS.get(e.get("result"), "")
+        return "提交解答" if e.outcome == "holds" and old and not old.hidden and not old.claim else RESULTS.get(e.outcome, "")
 
     def closed(self, xid, today):
         """这条记录或上级记录已过的截止日期。"""

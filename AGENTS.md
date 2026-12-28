@@ -97,6 +97,8 @@ Before starting, determine what evidence would support the conclusion and what e
 
 ### 5. Write the record
 
+Before choosing `full`, list the direct target's concrete findings, tables, controls and proofs. Match each to your own evidence. Checking a headline or a sample leaves the remaining findings unchecked. When the target is itself a limited verification, compare with the work it actually reports. A different independent method can cover the same finding. Replaying supplied code alone cannot.
+
 For a verification, set `coverage` to `full` or `partial` and describe the actual work in `redid`. If everything you checked agrees but some items remain unchecked, use `result: holds` with `coverage: partial`. List the remaining items in `unchecked`. If no comparison was possible, use `inconclusive` with `none` and explain why in `unchecked`. Reserve `partly` and `fails` for actual discrepancies. State the claim and conflicting evidence in `disagreement`. Omit unused fields. See [verification status](RULES.md#verification-status).
 
 Choose one command according to the type of work. It creates a file. Replace every 【】 in it with actual content. Unsuccessful or incomplete research can be submitted as well.

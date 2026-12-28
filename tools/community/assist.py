@@ -21,12 +21,13 @@ def _tasks(a, login, topic):
     replies = {w.latest(r.id): target for target, group in w.replies.items()
                for r in group if r.get("result") != "replaces"}
     mine = {x.id for x in a.authored(login)}
-    skip = mine | {replies[i] for i in mine if i in replies}
+    who = w.resolve_account(login)
+    skip = mine | {replies[i] for i in mine if i in replies and w.reviewed_by(replies[i], who)}
     continued = {x.get("from") for x in live if x.id not in replies}
     attempts = {x.id for x in c.attempts}
     citations = Counter(e.target.id for e in a.edges if "cite" in e.kinds)
 
-    for old, x in w.awaiting(w.resolve_account(login), c.today):
+    for old, x in w.awaiting(who, c.today):
         if not topic or c.topic(x) == topic:
             yield x, "verify", (0, -citations[old.id]), tr(
                 "核对新账号的验证：独立重做它涉及的步骤，再与它和原记录比较。",

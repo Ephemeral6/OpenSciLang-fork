@@ -9,6 +9,8 @@ python3 tools/hub.py study --json
 python3 tools/hub.py study --topic paper-check --json
 ```
 
+The `scoped` metric counts checks agreeing on a subset. Both `scoped` and `disagree` use valid cross-account checks as their denominator. A historical correction preserves the submitted verdict in `reported_result`.
+
 Check the denominator before comparing proportions. Authors choose what to check and publish. Different accounts can share a method or see earlier answers. Public relationships alone cannot show whether collaboration improves accuracy.
 
 ## Try one problem offline

@@ -76,10 +76,35 @@ class Records(unittest.TestCase):
         self.assertEqual(x.get("result"), "partly")
         self.assertEqual(x.verification_data(), dict(result="holds", coverage="partial", reported_result="partly"))
         self.assertIn("Lean", x.scope())
+        long = lib.Entry(path, text.replace("检查数值", "检查数值" * 1000))
+        self.assertIn("Lean", long.scope()[:160])
         self.assertEqual(lib.Entry(path, text.replace("lj-lean-separation", "other")).outcome, "partly")
         self.assertEqual(lib.Entry(path.replace("b202", "bbbb"), text).outcome, "partly")
         x.withdrawn = True
         self.assertFalse(x.scope())
+
+    def test_correction_to_explicit_coverage_requires_an_exact_match(self):
+        path = "problems/pool/entries/20261228-062428-gavinnull-4758.md"
+        text = "---\nabout: legacy-66dbe6f7ce80\nresult: holds\ncoverage: full\n---\n# test\n"
+        x = lib.Entry(path, text)
+        self.assertEqual(x.verification_data(), dict(result="holds", reported_result="holds",
+                                                     coverage="partial", reported_coverage="full"))
+        self.assertIn("holds / full", x.scope())
+        self.assertFalse(lib.Entry(path, text.replace("coverage: full\n", "")).correction)
+        self.assertFalse(lib.Entry(path, text.replace("full", "partial")).correction)
+
+    def test_legacy_agreement_with_counterevidence(self):
+        xid = "20261226-132117-uknownperson-8a08"
+        path = f"problems/turbulence-limit/entries/{xid}.md"
+        text = "---\nabout: 20261226-075019-gavinnull-36cb\nresult: holds\n---\n# test\n"
+        x = lib.Entry(path, text)
+        self.assertEqual(x.outcome, "partly")
+        self.assertEqual(lib.World({}).result(x), "部分一致")
+        self.assertEqual(x.verification_data(), dict(result="partly", reported_result="holds"))
+        self.assertIn("0.15185231", x.scope())
+        for key in ("about", "result", "coverage", "redid", "uses", "unchecked", "disagreement"):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, key):
+                lib.parse(f"---\n{key}: first\n {key} : second\n---\n# test\n")
 
     def test_many_commits(self):
         """提交过多时提示合并为一个提交，不再逐个检查。"""

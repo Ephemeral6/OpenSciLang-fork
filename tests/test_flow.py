@@ -275,13 +275,14 @@ class Flow(unittest.TestCase):
         claim(8, by="cat", about=no, result="fails")
         self.assertEqual(lib.world().shaken_at("right"), "")
 
-    def test_looked_again(self):
-        """依据待复查的问题经他人复查后，不再标记。"""
+    def test_question_replies_cannot_clear_evidence_warnings(self):
+        """An answer or an old objection on a question is not verification of its evidence."""
         ask("left", uses=self.first, up="way")
         claim(2, by="bob", about=self.first, result="fails")
         self.assertTrue(lib.world().shaken_at("left"))
         claim(3, by="cat", about="left", result="partly")
-        self.assertEqual(lib.world().shaken_at("left"), "")
+        claim(4, by="bob", about="left", result="holds")
+        self.assertTrue(lib.world().shaken_at("left"))
 
     def test_unchecked_and_leaning(self):
         """提示所有未经验证的依据，被引用较多的结果优先。"""
@@ -544,10 +545,10 @@ class Flow(unittest.TestCase):
         f.write_bytes(data)
         return f
 
-    def move(self, name, by="ann", mover="bob", more="", committer=None, extra=()):
+    def move(self, name, by="ann", mover="bob", more="", committer=None, extra=(), source="https://example.com/1"):
         """代为搬入一条记录，返回检查结果。"""
         git("checkout", "-q", "-B", "pr", "main")
-        put(f"{E}/{name}.md", f"---\nby: {by}\nai: 未注明\ndecided: human\nat: 20260101-000000\nfrom: way\nuses: []\nmoved_by: {mover}\nsource: https://example.com/1\n{more}---\n\n# 结果 {name}\n\n## 研究过程\n统计了全部用例\n\n## 依据\n{GOOD}\n\n## 不确定之处\n用例较少\n")
+        put(f"{E}/{name}.md", f"---\nby: {by}\nai: 未注明\ndecided: human\nat: 20260101-000000\nfrom: way\nuses: []\nmoved_by: {mover}\nsource: {source}\n{more}---\n\n# 结果 {name}\n\n## 研究过程\n统计了全部用例\n\n## 依据\n{GOOD}\n\n## 不确定之处\n用例较少\n")
         for path in extra:
             put(path, "x")
         git("add", "-A")
@@ -564,7 +565,7 @@ class Flow(unittest.TestCase):
         self.assertEqual(r["errors"], [])
         self.assertIn("需要维护者审核", r["human"][0])
         for kw, words in [(dict(mover="cat"), "moved_by 必须是提交账号"), (dict(committer="cat"), "有提交使用了其他账号"), (dict(extra=["README.md"]), "有提交使用了其他账号"),
-                          (dict(more="source: javascript:1\n"), "以 https:// 开头"), (dict(more="paper: 论文 | https://a.b/(1)\n"), "paper 的格式"), (dict(more="kind: 其他\n"), "kind 只能是")]:
+                          (dict(source="javascript:1"), "以 https:// 开头"), (dict(more="paper: 论文 | https://a.b/(1)\n"), "paper 的格式"), (dict(more="kind: 其他\n"), "kind 只能是")]:
             self.assertIn(words, "\n".join(self.move("old", **kw)["errors"]), kw)
         git("branch", "-D", "pr")
         put(f"{E}/plain.md", (ROOT / f"{E}/{self.first}.md").read_text(encoding="utf-8").replace("by: ann", "by: cat"))
@@ -858,10 +859,10 @@ class DailyLimit(unittest.TestCase):
                 self.assertAlmostEqual(late(size)[1], time.time() + hours * 3600, delta=60)
 
 
-FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "核验范围": "full", "未核内容": "", "具体分歧": "", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
+FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "核验范围": "", "未核内容": "", "具体分歧": "", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
 QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞", "问题说明": "列出重复的卜辞，并说明判断方法"}
 
-FORM_EN = {"Record ID": "way", "Type of submission": "Result of follow-up research", "Coverage": "full", "Unchecked items": "", "Discrepancy": "", "Conclusion": "Usage of [7b9lf]", "Method": "Counted every example", "Evidence": GOOD, "Uncertainties": "_No response_", "Open problems": "_No response_", "AI used": "_No response_"}
+FORM_EN = {"Record ID": "way", "Type of submission": "Result of follow-up research", "Coverage": "", "Unchecked items": "", "Discrepancy": "", "Conclusion": "Usage of [7b9lf]", "Method": "Counted every example", "Evidence": GOOD, "Uncertainties": "_No response_", "Open problems": "_No response_", "AI used": "_No response_"}
 QUESTION_EN = {"Record ID": "way", "Question": "How can duplicates be excluded?", "Details": "List them"}
 
 
@@ -1255,8 +1256,22 @@ class Web(unittest.TestCase):
         x, errors = self.form()
         self.assertEqual(x.by_id, 9)
         self.assertEqual((errors, x.get("by"), x.get("from"), x.get("decided")), ([], "Eve", "way", "human"))
-        x, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果不一致", 具体分歧="表中漏掉了两个用例")
+        x, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果不一致", 核验范围="full", 具体分歧="表中漏掉了两个用例")
         self.assertEqual((errors, x.get("about"), x.get("result"), x.get("from")), ([], self.first, "fails", "way"))
+
+    def test_web_does_not_drop_verification_fields(self):
+        self.assertTrue(self.form(未核内容="第二行未核对")[1])
+        self.assertTrue(self.form(提交类型="解决了该问题", 核验范围="partial")[1])
+        for text in ("x" * 501, "first line\nsecond line"):
+            self.assertTrue(self.form(相关记录编号=self.first, 提交类型="验证：结果一致", 核验范围="partial", 未核内容=text)[1])
+
+    def test_full_with_explicit_limit_needs_review(self):
+        for method in ("只核验了其中两行", "Only checked the first two rows."):
+            x, review = self.form(相关记录编号=self.first, 提交类型="验证：结果一致", 核验范围="full", 研究过程=method)
+            self.assertEqual(x.get("coverage"), "full")
+            self.assertIn("partial", "".join(review))
+        _, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果一致", 核验范围="full", 研究过程="未运行作者的程序，独立重算所有结果")
+        self.assertEqual(errors, [])
 
     def test_web_coverage(self):
         x, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果一致", 核验范围="partial", 未核内容="未复核第二组")
@@ -1286,7 +1301,7 @@ class Web(unittest.TestCase):
             self.assertIsNone(x)
             self.assertIn(new, "".join(errors))
             for given, about in [(new, new), (f"{self.first} {mark}", self.first), (f"`{self.first}`（{mark}）", self.first)]:
-                x, errors = self.form(form, **{record: given, kind: value})
+                x, errors = self.form(form, **{record: given, kind: value, ("核验范围" if form is FORM else "Coverage"): "full"})
                 self.assertEqual((errors, x.get("about")), ([], about))
         self.assertIsNone(self.form(相关记录编号=self.first)[0])
         x, errors = self.form(相关记录编号=f"{self.first} 旧版")
@@ -1319,7 +1334,7 @@ class Web(unittest.TestCase):
         """英文表单生成英文小节，错误说明也使用英文。"""
         x, errors = self.form(FORM_EN)
         self.assertEqual((errors, list(x.parts), x.get("redid")), ([], ["研究过程", "依据", "不确定之处"], ""))
-        x, errors = self.form(FORM_EN, **{"Record ID": self.first, "Type of submission": "Verification: results agree"})
+        x, errors = self.form(FORM_EN, **{"Record ID": self.first, "Type of submission": "Verification: results agree", "Coverage": "full"})
         self.assertEqual((errors, x.get("about"), x.get("result")), ([], self.first, "holds"))
         self.assertEqual(self.form(QUESTION_EN)[0].gap, "List them")
         for change in ({"Record ID": "none"}, {"Type of submission": "Verification: results agree"}, {"Evidence": "_No response_"}, {"Evidence": "- H99999「王」: x"}):

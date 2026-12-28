@@ -44,5 +44,1453 @@
     "about": "legacy-d74638244016",
     "zh": "静态核对相符，未构建或运行 Rattle 编译器。",
     "en": "Static checks agreed. The Rattle compiler was neither built nor run."
+  },
+  "20261226-132019-gavinnull-b5c3": {
+    "about": "macro-reader-influence",
+    "reported_result": "holds",
+    "zh": "未复核两表宏平均绝对差范围、逐块卷积和 64 个算例的内容。",
+    "en": "The review did not cover the macro-average difference range, blockwise convolution and contents of the 64 cases."
+  },
+  "20261226-150802-ephemeral6-0f28": {
+    "about": "20261226-143646-gavinnull-7af1",
+    "reported_result": "holds",
+    "zh": "未复算模拟分布和似然比。",
+    "en": "The simulation distribution and likelihood ratio were not recomputed."
+  },
+  "20261227-112009-gavinnull-8572": {
+    "about": "20261227-015345-ephemeral6-50d7",
+    "reported_result": "holds",
+    "zh": "重做了 22 条分类，未重复对 20 条 holds 的人工抽查。",
+    "en": "The 22 classifications were repeated, but the manual sample of 20 holds reports was not checked."
+  },
+  "20261227-131018-gavinnull-74b3": {
+    "about": "color-switch-counts",
+    "reported_result": "holds",
+    "zh": "未复算三项转写对照、均方根误差列和多项 Brier 分数。",
+    "en": "Three transcription controls, RMSE values and several Brier scores remain unchecked."
+  },
+  "20261226-060556-gavinnull-87d0": {
+    "about": "crystal-baseline",
+    "reported_result": "holds",
+    "zh": "未核验原表中五种结构的最优尺度能量。",
+    "en": "The five optimal-scale energies in the original table were not checked."
+  },
+  "crystal-dual-rescale": {
+    "about": "crystal-two-point-limit",
+    "reported_result": "holds",
+    "zh": "核验了两份证书，未复算浮点收敛表。",
+    "en": "Both certificates were checked. The floating-point convergence table was not recomputed."
+  },
+  "20261226-115921-gavinnull-7203": {
+    "about": "lj-hcp-profile",
+    "reported_result": "holds",
+    "zh": "未复核半径 40 对照中的能量差，只核对了点数。",
+    "en": "The review did not cover the energy difference in the radius-40 control beyond checking point counts."
+  },
+  "20261226-120643-gavinnull-052a": {
+    "about": "20261226-105642-uknownperson-6cd9",
+    "reported_result": "holds",
+    "zh": "未复核 FCC 尾和对照及 24 个远场值中的 21 个。",
+    "en": "The FCC tail control and 21 of 24 far-field values were not checked."
+  },
+  "20261226-121853-gavinnull-395a": {
+    "about": "lj-three-harmonic",
+    "reported_result": "holds",
+    "zh": "未复核第四节质量表和第五节 R5 全频检查。",
+    "en": "The section 4 mass table and the section 5 full-frequency R5 check remain unchecked."
+  },
+  "20261226-124457-gavinnull-fbb2": {
+    "about": "lj-weighted-centres",
+    "reported_result": "holds",
+    "zh": "未复核第六节两项对照的具体差值 −0.0022 和 −0.008。",
+    "en": "The review did not cover the numerical margins −0.0022 and −0.008 in the section 6 controls."
+  },
+  "20261226-132810-gavinnull-0b7f": {
+    "about": "lj-four",
+    "reported_result": "holds",
+    "zh": "第 5.3、7、8 节的三项结论仅重跑了作者程序。",
+    "en": "The checks of stationary-point existence, axial ratios and coset matching relied on rerunning the supplied programs."
+  },
+  "20261226-135129-gavinnull-e861": {
+    "about": "lj-nine-directions",
+    "reported_result": "holds",
+    "zh": "未核对第六节行对计数、加权中心九层取样和第八节回放。",
+    "en": "The section 6 pair counts, nine-layer weighted-centre sample and section 8 replay remain unchecked."
+  },
+  "20261226-142932-gavinnull-bcb5": {
+    "about": "lj-stacking-threshold",
+    "reported_result": "holds",
+    "zh": "未核对第四节末两项常数及 St1 的 0.000415 增量。",
+    "en": "Two constants at the end of section 4 and the St1 increment of 0.000415 were not checked."
+  },
+  "20261226-150104-ephemeral6-38fb": {
+    "about": "lj-stacking-threshold",
+    "reported_result": "holds",
+    "zh": "只做数值试验，未重推第四节的分摊证明。",
+    "en": "Numerical tests did not establish the allocation argument in section 4."
+  },
+  "20261226-151825-ephemeral6-278c": {
+    "about": "20261226-111737-gavinnull-0022",
+    "reported_result": "holds",
+    "zh": "证明了 9R 低于 FCC，独立搜索未重现 9R 最低这一结果。",
+    "en": "The 9R versus FCC proof was checked. The independent search did not reproduce the 9R minimum."
+  },
+  "20261226-151827-ephemeral6-0253": {
+    "about": "20261226-111958-gavinnull-627b",
+    "reported_result": "holds",
+    "zh": "未核对两种已有下界归入该类的参数换算。",
+    "en": "The parameter conversions for classifying two earlier bounds were not checked."
+  },
+  "20261226-151828-ephemeral6-56fe": {
+    "about": "20261226-114750-gavinnull-dece",
+    "reported_result": "holds",
+    "zh": "十方向例子独立核对，扣减部分只重跑了原线性规划并核对两点逻辑。",
+    "en": "The ten directions were independently checked. The deduction relied on a rerun of the supplied linear program and two logical checks."
+  },
+  "20261226-152300-ephemeral6-08ab": {
+    "about": "lj-stacking-threshold",
+    "reported_result": "holds",
+    "zh": "未验证定理二、第四节严格证书和第六节 1001 步反向例。",
+    "en": "Theorem 2, the section 4 certificate and the 1001-step example in section 6 were not verified."
+  },
+  "20261226-155807-gavinnull-60e0": {
+    "about": "20261226-151413-ephemeral6-390f",
+    "reported_result": "holds",
+    "zh": "未复核 b ≥ 0.58 的数据行。",
+    "en": "Rows for b ≥ 0.58 were not checked."
+  },
+  "20261227-114014-gavinnull-680f": {
+    "about": "lj-pd-supremum",
+    "reported_result": "holds",
+    "zh": "自写 Lean 证明假设插值定理成立，未复核完整形式化证明和非空性所用缩放。",
+    "en": "The independent Lean proof assumed interpolation. The complete formal proof and scaling for nonemptiness remain unchecked."
+  },
+  "20261227-130456-gavinnull-d923": {
+    "about": "20261226-172651-ephemeral6-f24e",
+    "reported_result": "holds",
+    "zh": "独立做了搜索，未重做二原子对照和负对照。",
+    "en": "The independent search omitted the two-atom control and negative controls."
+  },
+  "20261227-151210-gavinnull-441a": {
+    "about": "20261226-151825-ephemeral6-278c",
+    "reported_result": "holds",
+    "zh": "未复核 240 起点搜索及截断半径 30 的严格上界。",
+    "en": "The 240-start search and the rigorous bound at radius 30 were not checked."
+  },
+  "20261227-151535-gavinnull-15c6": {
+    "about": "20261226-124538-uknownperson-4080",
+    "reported_result": "holds",
+    "zh": "未核对移心与缩放各行及 0.982218 的延伸结果。",
+    "en": "The centre shifts, rescaling rows and extension to 0.982218 were not checked."
+  },
+  "20261227-152823-gavinnull-c420": {
+    "about": "20261226-150104-ephemeral6-38fb",
+    "reported_result": "holds",
+    "zh": "未重做高度比 1.8、周期不超过 4 的探索。",
+    "en": "The exploration at height ratio 1.8 and periods up to 4 was not repeated."
+  },
+  "20261227-154610-gavinnull-0491": {
+    "about": "20261226-152218-ephemeral6-abff",
+    "reported_result": "holds",
+    "zh": "未核对千分之一振幅和放大六倍的两项对照。",
+    "en": "The controls at amplitude 0.001 and sixfold amplification were not checked."
+  },
+  "20261228-014828-gavinnull-785e": {
+    "about": "lj-r36-fft-check",
+    "reported_result": "holds",
+    "zh": "未复核曲率界对照、12 项拒绝测试和高斯配对数值。",
+    "en": "The curvature control, twelve rejection tests and Gaussian pairing values were not reproduced."
+  },
+  "20261228-022101-gavinnull-c901": {
+    "about": "20261226-151828-ephemeral6-56fe",
+    "reported_result": "holds",
+    "zh": "未重新求解数值部分的线性规划。",
+    "en": "The linear program for the numerical result was not solved again."
+  },
+  "20261228-025325-gavinnull-6c69": {
+    "about": "20261226-152300-ephemeral6-08ab",
+    "reported_result": "holds",
+    "zh": "未重做 400 个随机周期搜索及部分指定边长的例子。",
+    "en": "The 400 random-period searches and some examples at specified side lengths were not repeated."
+  },
+  "20261228-032147-gavinnull-7966": {
+    "about": "20261227-024127-ephemeral6-243f",
+    "reported_result": "holds",
+    "zh": "未复核直接对象报告的根计数正对照输出。",
+    "en": "The review did not cover the positive-control outputs of the target’s root counters."
+  },
+  "20261226-134121-gavinnull-0687": {
+    "about": "stoneley-depth",
+    "reported_result": "holds",
+    "zh": "未核验换波速反例、分区密度表等对照及严格下界证明。",
+    "en": "The velocity counterexample, regional density table, other controls and rigorous lower bound remain unchecked."
+  },
+  "m2-love-kernels": {
+    "about": "20261226-165712-ephemeral6-2a0b",
+    "reported_result": "holds",
+    "zh": "未复做均匀球等控制试验。",
+    "en": "Control experiments including the homogeneous sphere were not repeated."
+  },
+  "20261227-022448-ephemeral6-7346": {
+    "about": "stoneley-woodhouse",
+    "reported_result": "holds",
+    "zh": "未复核外核与海面调整、压力功、换支和频率残差。",
+    "en": "Core and ocean adjustments, pressure work, branch switching and frequency residuals were not checked."
+  },
+  "20261227-095028-gavinnull-60f8": {
+    "about": "tidal-depth",
+    "reported_result": "holds",
+    "zh": "未核验全区间可逆性、液核平衡、固体应力和站网部分。",
+    "en": "Invertibility over the full interval, core balance, solid stresses and the station network remain unchecked."
+  },
+  "20261227-161010-gavinnull-4bf4": {
+    "about": "deep-mantle-table-audit",
+    "reported_result": "holds",
+    "zh": "未核对多项图表、Lau 图注和 Robson 论文。",
+    "en": "Several figures and tables, the Lau captions and the Robson paper were not checked."
+  },
+  "20261227-161756-gavinnull-f75b": {
+    "about": "m2-love-kernels",
+    "reported_result": "holds",
+    "zh": "未复做地震模态权重表、耗散试验和根唯一性等证明。",
+    "en": "The seismic weights, dissipation tests and proofs including root uniqueness were not checked."
+  },
+  "20261228-032004-gavinnull-bfa7": {
+    "about": "20261227-022448-ephemeral6-7346",
+    "reported_result": "holds",
+    "zh": "未复核直接对象的能量恒等式数值和其余三种错误注入。",
+    "en": "The numerical energy identity and three other error injections in the target review were not checked."
+  },
+  "ice-baseline-tip4p-check": {
+    "about": "ice-baseline",
+    "reported_result": "holds",
+    "zh": "只核对了 TIP4P 类和冰核，未验证 MB-pol 能量与振动部分。",
+    "en": "TIP4P results and ice cores were checked. MB-pol energies and vibrations were not."
+  },
+  "20261226-131407-gavinnull-1930": {
+    "about": "ice-charge-window",
+    "reported_result": "holds",
+    "zh": "未复核区间证明、部分松弛对照和冰核扰动检验。",
+    "en": "The interval proof, some relaxation controls and ice-core perturbations were not reproduced."
+  },
+  "20261226-151726-ephemeral6-1b62": {
+    "about": "20261226-082525-gavinnull-4894",
+    "reported_result": "holds",
+    "zh": "未取得论文全文，依赖全文的方法、页码和模型归属未核对。",
+    "en": "Full texts were unavailable for checking method details, page references and model attribution."
+  },
+  "20261226-151936-ephemeral6-1e91": {
+    "about": "20261226-124301-gavinnull-c2b0",
+    "reported_result": "holds",
+    "zh": "未检验氢键环反转移动和氧原子位移的报告。",
+    "en": "Hydrogen-bond ring reversals and oxygen displacements were not checked."
+  },
+  "20261226-152059-ephemeral6-6d16": {
+    "about": "20261226-112844-gavinnull-7592",
+    "reported_result": "holds",
+    "zh": "未重做附近极小值抽样、直线拟合和 ΔE* 推论。",
+    "en": "Nearby-minimum sampling, the linear fit and the ΔE* inference were not repeated."
+  },
+  "20261227-015656-gavinnull-0fbb": {
+    "about": "ice-150-search",
+    "reported_result": "holds",
+    "zh": "未核验 143 份存档、子集计数、局部极小值区间证明和门槛敏感性。",
+    "en": "The 143 archives, subset counts, interval proof of local minimality and threshold sensitivity were not checked."
+  },
+  "20261227-022139-ephemeral6-7c14": {
+    "about": "20261226-115759-gavinnull-f546",
+    "reported_result": "holds",
+    "zh": "只按终点复算搜索离散，未独立重复搜索链。",
+    "en": "Search variation was computed from saved endpoints without repeating any search chain."
+  },
+  "20261227-093957-gavinnull-dad7": {
+    "about": "20261226-174410-ephemeral6-4ec5",
+    "reported_result": "holds",
+    "zh": "未复核CCD 的 n20 对照值，随机排列中位数的稳定范围也未重现。",
+    "en": "The review did not cover the CCD n20 reference value. The reported stability range of random permutation medians was not reproduced."
+  },
+  "20261227-110607-gavinnull-f788": {
+    "about": "20261226-181827-ephemeral6-5432",
+    "reported_result": "holds",
+    "zh": "未重做 n12 和 n20 两项负对照。",
+    "en": "The n12 and n20 negative controls were not repeated."
+  },
+  "20261228-030954-gavinnull-472c": {
+    "about": "20261227-022139-ephemeral6-7c14",
+    "reported_result": "holds",
+    "zh": "未核对二聚体能量与文献值的对照及另一库仑常数下的全表。",
+    "en": "The dimer comparison with the paper and full tables with the alternative Coulomb constant remain unchecked."
+  },
+  "20261226-151253-ephemeral6-a2d5": {
+    "about": "kelvin-flat-tcp",
+    "reported_result": "holds",
+    "zh": "未复现全顶点优化、约化 Hessian 和 σ 相的独立构造。",
+    "en": "The all-vertex optimisation, reduced Hessian and independent construction of the sigma phase were not reproduced."
+  },
+  "20261226-151308-ephemeral6-c142": {
+    "about": "kelvin-double-bloch",
+    "reported_result": "holds",
+    "zh": "未覆盖 m ≥ 6 的网格，原记录最高到 36，惯性日志也未核对。",
+    "en": "Meshes with m ≥ 6 up to the reported 36 and the inertia logs were not checked."
+  },
+  "20261226-153004-ephemeral6-4399": {
+    "about": "kelvin-flat-tcp",
+    "reported_result": "holds",
+    "zh": "只核验 A15，未核验 σ、Z、C15 和约化 Hessian。",
+    "en": "Only A15 was checked. Sigma, Z, C15 and the reduced Hessian remain unchecked."
+  },
+  "20261227-014526-gavinnull-ded2": {
+    "about": "kelvin-angle-all",
+    "reported_result": "holds",
+    "zh": "未复核三份附件的渐近结论和与 5663–5702 的比较。",
+    "en": "Asymptotic results in three attachments and the comparison with 5663–5702 remain unchecked."
+  },
+  "20261227-015236-gavinnull-f59c": {
+    "about": "kelvin-bloch-band",
+    "reported_result": "holds",
+    "zh": "未核验从连续到有限的转移、原点附近估计和试场上界。",
+    "en": "The continuum-to-finite transfer, estimates near the origin and trial-field bound were not checked."
+  },
+  "20261227-020257-gavinnull-da63": {
+    "about": "kelvin-angle-limit",
+    "reported_result": "holds",
+    "zh": "未复核有限界、门槛证明第 6–9 节和 R8–R15。",
+    "en": "The finite bounds, sections 6–9 of the threshold argument and R8–R15 remain unchecked."
+  },
+  "20261227-022016-gavinnull-e94d": {
+    "about": "kelvin-moving-lattice",
+    "reported_result": "holds",
+    "zh": "未复核 P4–P7、规范构造 G5 和非周期窗口论证。",
+    "en": "P4–P7, gauge construction G5 and the nonperiodic window argument were not verified."
+  },
+  "20261227-024004-gavinnull-b15a": {
+    "about": "kelvin-x-split",
+    "reported_result": "holds",
+    "zh": "仅检查一个阈值，未核验局部下型、试场上界和第六节加强下界。",
+    "en": "Only one threshold was tested. The local form, trial-field bound and stronger section 6 bound remain unchecked."
+  },
+  "20261227-024058-gavinnull-8c10": {
+    "about": "kelvin-a15-local",
+    "reported_result": "holds",
+    "zh": "只核验单泡主线，未核验标号传播、邻域及缺陷分析。",
+    "en": "The single-cell check omitted label propagation, the neighbourhood and the defect analysis."
+  },
+  "20261227-024252-gavinnull-6b66": {
+    "about": "kelvin-m-triplet",
+    "reported_result": "holds",
+    "zh": "未独立重建试场上界、CR 下界和几何估计。",
+    "en": "The trial-field upper bound, CR lower bound and geometry estimates were not independently reproduced."
+  },
+  "20261227-093827-gavinnull-e643": {
+    "about": "20261226-163706-ephemeral6-154e",
+    "reported_result": "holds",
+    "zh": "未重做对称拉伸族拟合和全顶点平面优化。",
+    "en": "The symmetric stretch fit and all-vertex planar optimisation were not repeated."
+  },
+  "20261227-094539-gavinnull-d8d6": {
+    "about": "20261226-173006-ephemeral6-3954",
+    "reported_result": "holds",
+    "zh": "未复算曲面值、随机覆盖、扰动对照和落选拓扑的面数。",
+    "en": "Curved values, random coverage, perturbation controls and face counts for excluded topologies remain unchecked."
+  },
+  "20261227-095203-gavinnull-3582": {
+    "about": "kelvin-contact-bound",
+    "reported_result": "holds",
+    "zh": "未完整核验取窗证明、棱柱附件和 A15 数值。",
+    "en": "The window argument, prism supplement and A15 values were not fully checked."
+  },
+  "20261227-113129-gavinnull-1f55": {
+    "about": "20261226-181932-ephemeral6-af90",
+    "reported_result": "holds",
+    "zh": "未重做部分步长检验、四条扰动曲线和 Z 的下降数值。",
+    "en": "Some step-size checks, four perturbation curves and the Z descent values remain unchecked."
+  },
+  "20261227-132351-gavinnull-81ad": {
+    "about": "20261226-153004-ephemeral6-4399",
+    "reported_result": "holds",
+    "zh": "未复做直接对象的 SLSQP 优化。",
+    "en": "The SLSQP optimisation in the target review was not repeated."
+  },
+  "20261226-144514-gavinnull-50e1": {
+    "about": "rong-pairs",
+    "reported_result": "holds",
+    "zh": "未核对缀合、分类表和喻遂生原文。",
+    "en": "The joins, classification table and original text by Yu Suisheng were not checked."
+  },
+  "20261226-150431-ephemeral6-c545": {
+    "about": "20261224-154956-uknownperson-000f",
+    "reported_result": "holds",
+    "zh": "位置判断相符，112/36/76 未重现，原切分及去重规则不明。",
+    "en": "The positional finding agreed. Counts of 112/36/76 remain unresolved because segmentation and deduplication rules were unclear."
+  },
+  "20261226-150651-ephemeral6-1534": {
+    "about": "zhuan-yong-counts",
+    "reported_result": "holds",
+    "zh": "未核对 OBIMD 原标注、Schwartz 译本对读表和拓片。",
+    "en": "The original OBIMD annotations, Schwartz comparison table and rubbings were not checked."
+  },
+  "20261226-150652-ephemeral6-eea5": {
+    "about": "20261226-133417-gavinnull-443b",
+    "reported_result": "holds",
+    "zh": "未重算只看著录层的对照和历史时期敏感性。",
+    "en": "The catalogue-only control and historical-period sensitivity were not recomputed."
+  },
+  "20261226-150653-ephemeral6-02c3": {
+    "about": "rong-pairs",
+    "reported_result": "holds",
+    "zh": "未核对像素计数、原标注、两篇文献及缀合与分类表。",
+    "en": "Pixel counts, original annotations, two sources, joins and the classification table were not checked."
+  },
+  "20261227-015931-ephemeral6-f0d2": {
+    "about": "20261226-063733-gavinnull-7084",
+    "reported_result": "holds",
+    "zh": "重看了九张裁图中的三张，未重做网上检索。",
+    "en": "Three of nine crops were checked and the online search was not repeated."
+  },
+  "20261227-020145-ephemeral6-24dc": {
+    "about": "20261226-153126-gavinnull-2999",
+    "reported_result": "holds",
+    "zh": "未重算两选项演示。",
+    "en": "The two-option demonstration was not recomputed."
+  },
+  "20261227-022801-ephemeral6-d28d": {
+    "about": "20261226-122413-gavinnull-7de1",
+    "reported_result": "holds",
+    "zh": "仅查看 H7007 拓片，未完整核对直接对象的三片拓片。",
+    "en": "Only the H7007 rubbing was examined out of three in the target review."
+  },
+  "20261227-030603-gavinnull-9478": {
+    "about": "20261227-023105-ephemeral6-df00",
+    "reported_result": "holds",
+    "zh": "未复核334 字的中位数及前 20% 和前 5% 名次线。",
+    "en": "The review did not cover the median across 334 characters and the top 20% and 5% rank cutoffs."
+  },
+  "20261227-112001-gavinnull-ffca": {
+    "about": "20261227-015712-ephemeral6-e772",
+    "reported_result": "holds",
+    "zh": "复算了用例，未核对记录中的字形描述。",
+    "en": "Usage was recomputed. The glyph description was not checked."
+  },
+  "20261227-120713-gavinnull-cb92": {
+    "about": "20261226-162803-ephemeral6-c665",
+    "reported_result": "holds",
+    "zh": "随机抽段只比较方向，未重现 182 段的结果。",
+    "en": "The sampling comparison checked direction only. The 182 segments were not reproduced."
+  },
+  "20261227-130459-gavinnull-822b": {
+    "about": "20261227-024018-ephemeral6-fc8e",
+    "reported_result": "holds",
+    "zh": "重算了规则下的排名，未核对 X、N 两类读文标签的合理性。",
+    "en": "Rankings were recomputed without checking the X and N interpretive labels."
+  },
+  "20261228-020025-gavinnull-b86f": {
+    "about": "20261226-150652-ephemeral6-eea5",
+    "reported_result": "holds",
+    "zh": "未核对 14 个组格中 12 个为负的分组结果。",
+    "en": "The finding that 12 of 14 group cells were negative was not checked."
+  },
+  "20261228-031929-gavinnull-8911": {
+    "about": "20261227-023654-ephemeral6-bbe3",
+    "reported_result": "holds",
+    "zh": "未复算直接对象随机抽取长度的对照列。",
+    "en": "The random-length control column in the target review was not recomputed."
+  },
+  "20261226-085904-gavinnull-0715": {
+    "about": "glacier-length-units",
+    "reported_result": "holds",
+    "zh": "未复核Li 等原文关于每 4 或 10 米测一点的依据。",
+    "en": "The review did not cover the cited passage about sampling every 4 or 10 metres."
+  },
+  "20261226-150542-ephemeral6-3cf2": {
+    "about": "20261226-130506-gavinnull-3898",
+    "reported_result": "holds",
+    "zh": "未检验原记录对表 8 中 1850–2024 栏的近似核对。",
+    "en": "The approximate check for 1850–2024 in table 8 was not repeated."
+  },
+  "20261227-020924-ephemeral6-9586": {
+    "about": "20261226-102005-gavinnull-44cf",
+    "reported_result": "holds",
+    "zh": "未核对 GLOBOCAN 2024 沙特数据的背景对照。",
+    "en": "The GLOBOCAN 2024 Saudi data comparison was not checked."
+  },
+  "20261227-023949-gavinnull-0b41": {
+    "about": "20261227-021218-ephemeral6-e867",
+    "reported_result": "holds",
+    "zh": "未复核图 7f 的柱高和标定对照。",
+    "en": "The review did not cover the bar heights and calibration controls in figure 7f."
+  },
+  "20261227-025542-gavinnull-3c1f": {
+    "about": "20261227-023048-ephemeral6-b1e5",
+    "reported_result": "holds",
+    "zh": "未复核第 III.B 节 T_δ 正对照。",
+    "en": "The review did not cover the T_δ positive control in section III.B."
+  },
+  "20261227-121021-gavinnull-4683": {
+    "about": "drought-pakistan-tau-typo",
+    "reported_result": "holds",
+    "zh": "未核对图 12 三区最低点的读图结果。",
+    "en": "The reading of the region 3 minimum in figure 12 was not checked."
+  },
+  "20261227-122802-gavinnull-540e": {
+    "about": "chaos-antisync-fractional-time",
+    "reported_result": "holds",
+    "zh": "未核对原记录对 Shen 与 Lam 论文摘要的查证。",
+    "en": "The target’s check of the Shen and Lam abstract was not repeated."
+  },
+  "20261227-123112-gavinnull-35f5": {
+    "about": "lens-epl-einstein-convention",
+    "reported_result": "holds",
+    "zh": "未复核原记录的四种错误注入。",
+    "en": "The review did not cover the four error injections."
+  },
+  "20261227-124236-gavinnull-367e": {
+    "about": "scalar-era-gw-benchmark",
+    "reported_result": "holds",
+    "zh": "未复核去掉 2π² 中因子 2 的错误注入行。",
+    "en": "The review did not cover the injected omission of the factor 2 in 2π²."
+  },
+  "20261227-130048-gavinnull-8bc4": {
+    "about": "20261226-175029-ephemeral6-226d",
+    "reported_result": "holds",
+    "zh": "未复核原记录的错误注入和负对照。",
+    "en": "The review did not cover the error injections and negative controls."
+  },
+  "20261227-130050-gavinnull-3e4b": {
+    "about": "jmse-sst-2100-horizon",
+    "reported_result": "holds",
+    "zh": "未复核全部 48 格一致性检查和错误注入。",
+    "en": "The review did not cover all 48 consistency checks and the error injections."
+  },
+  "20261227-140437-gavinnull-dabb": {
+    "about": "20261227-015630-ephemeral6-33c0",
+    "reported_result": "holds",
+    "zh": "未复核表 4 差值和第 4.2 节产油陈述。",
+    "en": "The review did not cover table 4 differences and the section 4.2 production claims."
+  },
+  "20261227-140524-gavinnull-c4cb": {
+    "about": "20261227-015754-ephemeral6-91b3",
+    "reported_result": "holds",
+    "zh": "未复核表 II 的尺度反推和部分对照。",
+    "en": "The review did not cover the table II scale inference and several controls."
+  },
+  "20261227-140855-gavinnull-2dcf": {
+    "about": "20261226-184028-ephemeral6-7db6",
+    "reported_result": "holds",
+    "zh": "未复核原记录的七种错误注入。",
+    "en": "The review did not cover the seven error injections."
+  },
+  "20261227-140919-gavinnull-c61a": {
+    "about": "20261227-015502-ephemeral6-778a",
+    "reported_result": "holds",
+    "zh": "未复核47.1511、59.6710 两个零点及原记录整组错误注入。",
+    "en": "The review did not cover the roots at 47.1511 and 59.6710 or the full set of error injections."
+  },
+  "20261227-141010-gavinnull-120d": {
+    "about": "20261227-021420-ephemeral6-228c",
+    "reported_result": "holds",
+    "zh": "未复核完整 33×33 网格和图 1b 色条换算。",
+    "en": "The review did not cover the full 33×33 grid and figure 1b colour scale conversion."
+  },
+  "20261227-142019-gavinnull-935a": {
+    "about": "20261227-022206-ephemeral6-66ed",
+    "reported_result": "holds",
+    "zh": "未复核无公式振幅外推、Radau 对照和错误注入。",
+    "en": "The review did not cover the amplitude extrapolation, Radau control and error injections."
+  },
+  "20261227-142328-gavinnull-0bf6": {
+    "about": "sads-qnm-table2-typo",
+    "reported_result": "holds",
+    "zh": "未复核原记录对程序的错误注入检验。",
+    "en": "The review did not cover the error injection checks on the program."
+  },
+  "20261227-142447-gavinnull-2a38": {
+    "about": "20261227-022032-ephemeral6-d9eb",
+    "reported_result": "holds",
+    "zh": "未复核原记录的错误注入。",
+    "en": "The review did not cover the original error injections."
+  },
+  "20261228-025009-gavinnull-62cc": {
+    "about": "20261227-015515-ephemeral6-0e81",
+    "reported_result": "holds",
+    "zh": "未复核Berkeley 序列差值、NOAA 偏移注入和单精度影响。",
+    "en": "The review did not cover the Berkeley series differences, injected NOAA offset and single-precision effects."
+  },
+  "20261228-030239-gavinnull-0b91": {
+    "about": "20261227-020924-ephemeral6-9586",
+    "reported_result": "holds",
+    "zh": "未复核原记录的 12 项正对照和 6 项错误注入。",
+    "en": "The review did not cover the twelve positive controls and six error injections."
+  },
+  "verify-2-brewer-airmass": {
+    "about": "legacy-4973ba32219e",
+    "reported_result": "holds",
+    "zh": "未复核其他方程、配对判据及形式化草案。",
+    "en": "The review did not cover the other equations, pairing criterion and formal draft."
+  },
+  "verify-2-expert-tsls": {
+    "about": "legacy-631571febbb5",
+    "reported_result": "holds",
+    "zh": "未复核C2 之外的平衡温度、站点运动等算例。",
+    "en": "The review did not cover examples beyond C2 such as equilibrium temperature and station motion."
+  },
+  "recheck-pump-power-units": {
+    "about": "legacy-0025174118ef",
+    "reported_result": "holds",
+    "zh": "未复核原记录另报的密度比问题。",
+    "en": "The review did not cover the separate density ratio finding."
+  },
+  "recheck-fin-tube-nusselt": {
+    "about": "legacy-03ef986e3e90",
+    "reported_result": "holds",
+    "zh": "未复核翅片效率与热阻的对照。",
+    "en": "The review did not cover the fin efficiency and thermal resistance checks."
+  },
+  "recheck-cirrus-counts": {
+    "about": "legacy-fe9211986637",
+    "reported_result": "holds",
+    "zh": "未复核表 3 计数行以外的其他结论。",
+    "en": "The review did not cover findings beyond the table 3 Counts row."
+  },
+  "recheck-swiss-clear-sky": {
+    "about": "legacy-e2b47aa0f6fc",
+    "reported_result": "holds",
+    "zh": "未复核讨论稿与正式版的对照。",
+    "en": "The review did not cover the comparison with the discussion paper."
+  },
+  "verify-7-rotor-stiffness": {
+    "about": "legacy-4be4fbd73cf6",
+    "reported_result": "holds",
+    "zh": "未复核转速、马赫数等其他主张。",
+    "en": "The review did not cover rotational speed, Mach number and other claims."
+  },
+  "verify-5-rotation-limit": {
+    "about": "legacy-c6be26e1807d",
+    "reported_result": "holds",
+    "zh": "未复核假想星系参数等其他部分。",
+    "en": "The review did not cover the hypothetical galaxy parameters and other cases."
+  },
+  "verify-6-lattice-scale": {
+    "about": "legacy-5fff9744ec2c",
+    "reported_result": "holds",
+    "zh": "未复核式 (3) 后的 γ 和 κ 关系。",
+    "en": "The review did not cover the gamma and kappa relations following equation (3)."
+  },
+  "verify-6-raman-occupation": {
+    "about": "legacy-ec71e390ed7b",
+    "reported_result": "holds",
+    "zh": "未复核指定温度与位移算例之外的极限等结果。",
+    "en": "The review did not cover the limiting behaviour beyond the specified Raman case."
+  },
+  "verify-4-aridity": {
+    "about": "legacy-e1295cec073b",
+    "reported_result": "holds",
+    "zh": "未复核分类阈值以外的其他公式与模型分析。",
+    "en": "The review did not cover the other equations and model analysis beyond the classification thresholds."
+  },
+  "verify-8-p3ht-modulus": {
+    "about": "legacy-a776cc3ba140",
+    "reported_result": "holds",
+    "zh": "未复核恒载蠕变等其他模量关系。",
+    "en": "The review did not cover the other modulus relations including constant-load creep."
+  },
+  "verify-4-tapado": {
+    "about": "legacy-16e5fa11fd36",
+    "reported_result": "holds",
+    "zh": "未复核面积和密度换算之外的其他判断。",
+    "en": "The review did not cover claims beyond the area and density conversions."
+  },
+  "cross-3-fringing-field": {
+    "about": "legacy-15d8acbd7378",
+    "reported_result": "holds",
+    "zh": "未复核热释电模型及其余讨论。",
+    "en": "The review did not cover the pyroelectric model and remaining discussion."
+  },
+  "cross-3-mae-sums": {
+    "about": "legacy-22b65df61e03",
+    "reported_result": "holds",
+    "zh": "未复核其他表、跨文献符号约定与其余推论。",
+    "en": "The review did not cover other tables, cross-paper sign conventions and further inferences."
+  },
+  "cross-3-oxygen-normalization": {
+    "about": "legacy-37fdecdbe3c1",
+    "reported_result": "holds",
+    "zh": "未复核式 (1) 及形变下的速度缩放。",
+    "en": "The review did not cover equation (1) and the velocity scaling under strain."
+  },
+  "cross-4-sst-shift": {
+    "about": "legacy-f08598874b88",
+    "reported_result": "holds",
+    "zh": "未复核形式化草案和空间滤波等部分。",
+    "en": "The review did not cover the formal draft and spatial filtering."
+  },
+  "cross-8-wet-days": {
+    "about": "legacy-fcd9eda19e53",
+    "reported_result": "holds",
+    "zh": "未复核其他极端降水指标及软件草案。",
+    "en": "The review did not cover other precipitation extremes and the software draft."
+  },
+  "cross-8-sst-reference": {
+    "about": "legacy-f7559f30ae6a",
+    "reported_result": "holds",
+    "zh": "未复核其他图表、气候基准期和缺测模拟。",
+    "en": "The review did not cover the other figures, climate baseline and missing-data simulation."
+  },
+  "cross-5-transit-radius": {
+    "about": "legacy-600e61b35ea5",
+    "reported_result": "holds",
+    "zh": "未复核固定凌星条件之外的情形和形式化草案。",
+    "en": "The review did not cover cases outside the fixed transit assumptions and the formal draft."
+  },
+  "cross-5-lens-constant": {
+    "about": "legacy-441bb5e458f7",
+    "reported_result": "holds",
+    "zh": "未复核点质量几何光学以外的采样结果。",
+    "en": "The review did not cover the sampled results beyond point-mass geometric optics."
+  },
+  "cross-7-sugar-activity": {
+    "about": "legacy-dafe3d3ec2bb",
+    "reported_result": "holds",
+    "zh": "未复核理想共晶点及比热等其他结论。",
+    "en": "The review did not cover other findings including the ideal eutectic and specific heat."
+  },
+  "cross-7-gas-gap": {
+    "about": "legacy-1e6d6120e980",
+    "reported_result": "holds",
+    "zh": "未复核气体散热项以外的临界电压等结论。",
+    "en": "The review did not cover findings beyond gas heat loss such as the critical voltage."
+  },
+  "cross-1-hybrid-compliance": {
+    "about": "legacy-101a4667bb92",
+    "reported_result": "holds",
+    "zh": "未复核禁带范围及 Bragg 边界。",
+    "en": "The review did not cover the band gap and Bragg boundary."
+  },
+  "cross-0-zrruas": {
+    "about": "legacy-1b62db3376a6",
+    "reported_result": "holds",
+    "zh": "未复核式 (1)、式 (2) 求根及跨文献比较。",
+    "en": "The review did not cover the roots of equations (1) and (2) and the cross-paper comparison."
+  },
+  "cross-1-spherical-impedance": {
+    "about": "legacy-2c70e51114c6",
+    "reported_result": "holds",
+    "zh": "未复核其他波动方程、网格试验与形式化接口。",
+    "en": "The review did not cover the other wave equations, grid tests and formal interface."
+  },
+  "cross-0-coulomb": {
+    "about": "legacy-d29da9063c3f",
+    "reported_result": "holds",
+    "zh": "未复核原记录的跨文献比较。",
+    "en": "The review did not cover the comparison across papers."
+  },
+  "cross-1-wave-residual": {
+    "about": "legacy-50854689ef78",
+    "reported_result": "holds",
+    "zh": "未复核三维非均匀介质推导、网格试验和形式化草案。",
+    "en": "The review did not cover the 3D inhomogeneous derivation, grid tests and formal draft."
+  },
+  "cross-6-pce-rounding": {
+    "about": "legacy-cb9962fcd82e",
+    "reported_result": "holds",
+    "zh": "未复核输运方程、材料参数和跨文献比较。",
+    "en": "The review did not cover transport equations, material parameters and cross-paper comparisons."
+  },
+  "cross-6-daily-energy": {
+    "about": "legacy-e42340a01de6",
+    "reported_result": "holds",
+    "zh": "未复核修正公式和训练窗口。",
+    "en": "The review did not cover the corrected formula and training window."
+  },
+  "cross-2-ndvi-dates": {
+    "about": "legacy-0e6fbf93707a",
+    "reported_result": "holds",
+    "zh": "未复核全部 16 种组合和逐深度界。",
+    "en": "The review did not cover all 16 combinations and per-depth bounds."
+  },
+  "cross-2-ladakh-totals": {
+    "about": "legacy-37321c295189",
+    "reported_result": "holds",
+    "zh": "未复核Shapefile 对照及其余清单分析。",
+    "en": "The review did not cover the Shapefile cross-check and remaining inventory analysis."
+  },
+  "cross-2-rover-rate": {
+    "about": "legacy-dfc65d888467",
+    "reported_result": "holds",
+    "zh": "未复核含水率换算、跨文献修正和形式化草案。",
+    "en": "The review did not cover the moisture conversion, cross-paper corrections and formal draft."
+  },
+  "cross-4-bivachny": {
+    "about": "legacy-c01f6ea0ecb8",
+    "reported_result": "holds",
+    "zh": "未复核水当量筛选条件及形式化草案。",
+    "en": "The review did not cover the water-equivalent selection criterion and formal draft."
+  },
+  "20261226-060851-gavinnull-6b45": {
+    "about": "legacy-87be831c8b3a",
+    "reported_result": "holds",
+    "zh": "未复核补充材料表 S1、S2 的论证。",
+    "en": "The review did not cover the argument using supplementary tables S1 and S2."
+  },
+  "20261226-062456-gavinnull-6d2a": {
+    "about": "legacy-16e5fa11fd36",
+    "reported_result": "holds",
+    "zh": "未复核部分数值所对应的分时段平均关系判断。",
+    "en": "The review did not cover the interpretation of the relationship to period averages."
+  },
+  "20261226-065549-gavinnull-2e1e": {
+    "about": "legacy-2d9fbccdeb54",
+    "reported_result": "holds",
+    "zh": "未复核态密度记法等附带分析。",
+    "en": "The review did not cover the additional analysis of density-of-states notation."
+  },
+  "20261226-073840-gavinnull-e8bc": {
+    "about": "legacy-0863d3638fa9",
+    "reported_result": "holds",
+    "zh": "未复核形式化草案、补充材料和 NetCDF 数据。",
+    "en": "The review did not cover the formal draft, supplement and NetCDF data."
+  },
+  "20261226-080234-gavinnull-dde7": {
+    "about": "legacy-7daae22bd7c0",
+    "reported_result": "holds",
+    "zh": "未复核空间收敛阶等其他主张。",
+    "en": "The review did not cover the spatial convergence order and other claims."
+  },
+  "20261226-081539-gavinnull-545c": {
+    "about": "legacy-594ae19f61b6",
+    "reported_result": "holds",
+    "zh": "未复核第三节文献比较及 Taylor 假设论述。",
+    "en": "The review did not cover the section 3 literature comparison and Taylor hypothesis discussion."
+  },
+  "20261226-082322-gavinnull-bd4f": {
+    "about": "legacy-2c5d9c28a528",
+    "reported_result": "holds",
+    "zh": "未复核第 4.3 节能量守恒表述的解读。",
+    "en": "The review did not cover the interpretation of energy conservation in section 4.3."
+  },
+  "20261226-082943-gavinnull-fe0a": {
+    "about": "legacy-0e192bbe4026",
+    "reported_result": "holds",
+    "zh": "未复核Rattle 规格及 Tang 等的对照。",
+    "en": "The review did not cover the Rattle specification and comparison with Tang et al."
+  },
+  "20261226-084309-gavinnull-b245": {
+    "about": "legacy-90b9d1af61bb",
+    "reported_result": "holds",
+    "zh": "未复核与 Li 和 Zhu（2026）的对读部分。",
+    "en": "The review did not cover the comparison with Li and Zhu (2026)."
+  },
+  "20261226-084327-gavinnull-e178": {
+    "about": "legacy-59448e00469e",
+    "reported_result": "holds",
+    "zh": "未复核原记录的 Rattle 和 AnTT 草案。",
+    "en": "The review did not cover the Rattle and AnTT drafts."
+  },
+  "20261226-085740-gavinnull-f988": {
+    "about": "legacy-74ab8ce7c8cf",
+    "reported_result": "holds",
+    "zh": "未复核其余栅格、多个图表和形式化草案。",
+    "en": "The review did not cover other grids, several figures and the formal draft."
+  },
+  "solarwind-sweeping": {
+    "about": "legacy-01251d785481",
+    "reported_result": "holds",
+    "zh": "未复核第 3A、4、5 项所列计算以外的其他论证。",
+    "en": "The review did not cover the other arguments beyond the selected calculations in items 3A, 4 and 5."
+  },
+  "20261226-090619-gavinnull-fc7e": {
+    "about": "legacy-10a86f24f99b",
+    "reported_result": "holds",
+    "zh": "未复核C2、C3 的部分数值及 C4b、C6 等项目。",
+    "en": "The review did not cover parts of C2 and C3, C4b, C6 and other checks."
+  },
+  "agua-negra-dod": {
+    "about": "legacy-0293bd5ad897",
+    "reported_result": "holds",
+    "zh": "未复核C3 第二点以外的审计项目。",
+    "en": "The review did not cover the audit findings outside point 2 of C3."
+  },
+  "20261226-095119-gavinnull-ffa1": {
+    "about": "legacy-cb82eb448265",
+    "reported_result": "holds",
+    "zh": "未复核手稿转录及熔点数据来源。",
+    "en": "The review did not cover the manuscript transcription and source for melting points."
+  },
+  "20261226-095708-gavinnull-6def": {
+    "about": "legacy-ffbd2121f048",
+    "reported_result": "holds",
+    "zh": "未复核阻尼拟合、第二个基准算例和形式化部分。",
+    "en": "The review did not cover the damping fit, second benchmark and formal material."
+  },
+  "20261226-152900-ephemeral6-8080": {
+    "about": "legacy-ef4de45b09a4",
+    "reported_result": "holds",
+    "zh": "未复核有理解、Bessel 解、守恒律与契约。",
+    "en": "The review did not cover rational and Bessel solutions, conservation laws and the contract."
+  },
+  "20261226-161015-ephemeral6-78b2": {
+    "about": "unteraar-ice-units",
+    "reported_result": "holds",
+    "zh": "未复核误差列 E、D 的拟合和精度分析。",
+    "en": "The review did not cover the fit and precision analysis for error columns E and D."
+  },
+  "20261226-174459-ephemeral6-84f8": {
+    "about": "legacy-02e6ececd765",
+    "reported_result": "holds",
+    "zh": "未复核表 3 椭圆积分列。",
+    "en": "The review did not cover the elliptic-integral column in table 3."
+  },
+  "20261226-180043-ephemeral6-688a": {
+    "about": "legacy-6bc6b683131e",
+    "reported_result": "holds",
+    "zh": "未复核斜向钟表、量纲表和 u32 界。",
+    "en": "The review did not cover the oblique clock, dimensional table and u32 bounds."
+  },
+  "20261226-182029-ephemeral6-3c23": {
+    "about": "legacy-f29af32afa5e",
+    "reported_result": "holds",
+    "zh": "未复核周期数估算和 GW190521 段落。",
+    "en": "The review did not cover the estimated cycle count and GW190521 discussion."
+  },
+  "20261226-184131-ephemeral6-fe82": {
+    "about": "legacy-4508aae3f680",
+    "reported_result": "holds",
+    "zh": "未复核图 4、图 5 的相关对照。",
+    "en": "The review did not cover the comparisons with figures 4 and 5."
+  },
+  "20261227-015443-ephemeral6-060b": {
+    "about": "legacy-b0867ae5aee7",
+    "reported_result": "holds",
+    "zh": "未复核与 Yamazaki 等的比较。",
+    "en": "The review did not cover the comparison with Yamazaki et al."
+  },
+  "20261227-015540-ephemeral6-921c": {
+    "about": "legacy-4d9edfff83b4",
+    "reported_result": "holds",
+    "zh": "未复核有界性论述、附录及对读文献等部分。",
+    "en": "The review did not cover the boundedness discussion, appendix and literature comparison."
+  },
+  "20261227-020028-ephemeral6-d705": {
+    "about": "legacy-a3ac7fb28f0f",
+    "reported_result": "holds",
+    "zh": "未复核胡克 1678 年原文引文。",
+    "en": "The review did not cover the quotations from Hooke’s 1678 text."
+  },
+  "20261227-020158-ephemeral6-615a": {
+    "about": "legacy-e23995943d8a",
+    "reported_result": "holds",
+    "zh": "未复核OpenStax 原文依据。",
+    "en": "The review did not cover the OpenStax source text."
+  },
+  "20261227-020202-ephemeral6-6fea": {
+    "about": "legacy-f6dd6df8ab8f",
+    "reported_result": "holds",
+    "zh": "未复核与 Zhu 等论文的对照。",
+    "en": "The review did not cover the comparison with Zhu et al."
+  },
+  "20261227-020218-ephemeral6-fcb1": {
+    "about": "legacy-699c1130c17f",
+    "reported_result": "holds",
+    "zh": "未复核图 3 象限占比和合成 31 年试验等结果。",
+    "en": "The review did not cover the figure 3 quadrant shares and synthetic 31-year experiment."
+  },
+  "20261227-020417-ephemeral6-18bb": {
+    "about": "legacy-b1836bb0a992",
+    "reported_result": "holds",
+    "zh": "未复核原记录对契约语法的静态审计。",
+    "en": "The review did not cover the static syntax audit of the contracts."
+  },
+  "20261227-020422-ephemeral6-8be5": {
+    "about": "legacy-d76ec0ac0cc9",
+    "reported_result": "holds",
+    "zh": "未复核式 (6) 符号、两张附表残差和文献对照。",
+    "en": "The review did not cover the sign in equation (6), two appendix tables of residuals and the literature comparison."
+  },
+  "20261227-020456-ephemeral6-39bc": {
+    "about": "legacy-0234fa1bd666",
+    "reported_result": "holds",
+    "zh": "未复核与 Li 等（2022）的对照。",
+    "en": "The review did not cover the comparison with Li et al. (2022)."
+  },
+  "20261227-020740-ephemeral6-ab6e": {
+    "about": "legacy-5d0d6f04461e",
+    "reported_result": "holds",
+    "zh": "未复核势垒情形和形式化草案。",
+    "en": "The review did not cover the barrier case and formal draft."
+  },
+  "20261227-021142-ephemeral6-ce3a": {
+    "about": "legacy-71a28fa40767",
+    "reported_result": "holds",
+    "zh": "未复核文献对照和 Δρ、ΔU、ΔI 列。",
+    "en": "The review did not cover the literature comparison and Δρ, ΔU and ΔI columns."
+  },
+  "20261227-021221-ephemeral6-d33b": {
+    "about": "legacy-7881d1c4c9aa",
+    "reported_result": "holds",
+    "zh": "未复核合成整数滞后点与 STD 列的匹配。",
+    "en": "The review did not cover the agreement of synthetic integer lags with the STD column."
+  },
+  "20261227-021406-ephemeral6-4d96": {
+    "about": "legacy-3f377687a2b2",
+    "reported_result": "holds",
+    "zh": "未复核图 3、图 4 读数、波速敏感性和 UTM 反算。",
+    "en": "The review did not cover figure 3 and 4 readings, wave-speed sensitivity and the UTM inversion."
+  },
+  "20261227-022128-ephemeral6-8447": {
+    "about": "legacy-3e2aa686fd8d",
+    "reported_result": "holds",
+    "zh": "未复核部分 CE2、CE5、CE6 及单站对照。",
+    "en": "The review did not cover parts of CE2 and CE5, CE6 and the single-site comparison."
+  },
+  "20261227-022824-ephemeral6-a035": {
+    "about": "legacy-fe8e5f3f3f5b",
+    "reported_result": "holds",
+    "zh": "未复核编译器构建和变异程序退出码。",
+    "en": "The review did not cover the compiler build and mutant exit codes."
+  },
+  "20261227-022848-ephemeral6-9ff9": {
+    "about": "legacy-7e0c56b0e87b",
+    "reported_result": "holds",
+    "zh": "未复核补充材料、图 6 及 DW1 成因。",
+    "en": "The review did not cover the supplementary material, figure 6 and DW1 attribution."
+  },
+  "20261227-022912-ephemeral6-27a4": {
+    "about": "legacy-7c50ecf24786",
+    "reported_result": "holds",
+    "zh": "未复核原记录所引 cond-mat/9809295 的对照。",
+    "en": "The review did not cover the comparison to cond-mat/9809295."
+  },
+  "20261227-023019-ephemeral6-67a7": {
+    "about": "legacy-bfd5a06ebd17",
+    "reported_result": "holds",
+    "zh": "未复核变异体实际拒绝结果与部分内核约定。",
+    "en": "The review did not cover the actual rejection of mutants or some kernel conventions."
+  },
+  "20261227-023500-ephemeral6-0050": {
+    "about": "legacy-7daa7fbe2201",
+    "reported_result": "holds",
+    "zh": "未复核正式版对照、参数选取规律和另一张势能表。",
+    "en": "The review did not cover the published-version comparison, parameter pattern and alternative potential table."
+  },
+  "20261227-023504-ephemeral6-7094": {
+    "about": "legacy-fe77fe7af387",
+    "reported_result": "holds",
+    "zh": "未复核图像读数、式 (1) 和修订稿等。",
+    "en": "The review did not cover figure readings, equation (1) and the revised draft."
+  },
+  "20261227-024319-ephemeral6-6802": {
+    "about": "legacy-c00dd67f6249",
+    "reported_result": "holds",
+    "zh": "未复核图像读数、Box-Cox、代码清单语法和形式化草案。",
+    "en": "The review did not cover figure readings, Box-Cox, listing syntax and the formal draft."
+  },
+  "20261227-024458-ephemeral6-1e3c": {
+    "about": "legacy-87f447e6d0ca",
+    "reported_result": "holds",
+    "zh": "未复核第 3.2、3.3 节其余探针和后续诊断式。",
+    "en": "The review did not cover other probes in sections 3.2 and 3.3 and later diagnostic equations."
+  },
+  "20261227-024949-ephemeral6-dfd7": {
+    "about": "legacy-42b158233fbc",
+    "reported_result": "holds",
+    "zh": "未复核图 10 图例、六边形数和合并季节比。",
+    "en": "The review did not cover the figure 10 legend, hexagon count and pooled seasonal ratio."
+  },
+  "20261228-051032-gavinnull-1e40": {
+    "about": "legacy-f76d64e22988",
+    "reported_result": "holds",
+    "zh": "未复核原记录对 Rattle 源码的行号引文。",
+    "en": "The review did not cover the Rattle source line citations."
+  },
+  "20261228-051400-gavinnull-492f": {
+    "about": "legacy-65bb571b30a1",
+    "reported_result": "holds",
+    "zh": "未复核加一变异抽样和模块命名断言。",
+    "en": "The review did not cover the plus-one mutation sample and module naming claim."
+  },
+  "20261228-051527-gavinnull-db09": {
+    "about": "legacy-b375f2f67f3f",
+    "reported_result": "holds",
+    "zh": "未复核英译本第九节交叉引用原页和脚注所指注释。",
+    "en": "The review did not cover the section 9 cross-reference page and the note cited by the footnote."
+  },
+  "20261228-051850-gavinnull-53e7": {
+    "about": "legacy-fda95f8a38c8",
+    "reported_result": "holds",
+    "zh": "未复核所引藏本、教材引文、源码行号及部分页码。",
+    "en": "The review did not cover the cited edition, textbook quotations, source lines and several pages."
+  },
+  "20261228-051911-gavinnull-1487": {
+    "about": "legacy-0565884b247e",
+    "reported_result": "holds",
+    "zh": "未复核全部页图和 S、A、L、u 的现代对读。",
+    "en": "The review did not cover all page images or the modern interpretation of S, A, L and u."
+  },
+  "20261228-051937-gavinnull-7a7b": {
+    "about": "legacy-7ede1a428765",
+    "reported_result": "holds",
+    "zh": "未复核德文版第 148 页、教材及 J1–J6 的现代解释。",
+    "en": "The review did not cover German page 148, the textbook and interpretations J1–J6."
+  },
+  "20261228-052841-gavinnull-07b3": {
+    "about": "legacy-a643f79eb26a",
+    "reported_result": "holds",
+    "zh": "未复核OpenStax 原表及历史量的现代解释。",
+    "en": "The review did not cover the original OpenStax table and modern interpretations of historical quantities."
+  },
+  "20261228-053039-gavinnull-8433": {
+    "about": "legacy-59d7efa1248c",
+    "reported_result": "holds",
+    "zh": "未复核基线构建和负对照报错。",
+    "en": "The review did not cover the baseline build and negative-control error."
+  },
+  "20261228-053138-gavinnull-f725": {
+    "about": "legacy-d1500b2a7e39",
+    "reported_result": "holds",
+    "zh": "未复核定义域论述、形式化内容和部分原页。",
+    "en": "The review did not cover the domain discussion, formal content and several original pages."
+  },
+  "20261228-053405-gavinnull-663e": {
+    "about": "legacy-0451dc201f71",
+    "reported_result": "holds",
+    "zh": "未复核类型转换及乘法溢出的语言语义。",
+    "en": "The review did not cover the language semantics for casts and multiplication overflow."
+  },
+  "20261228-053603-gavinnull-3843": {
+    "about": "legacy-a50e6de5a43f",
+    "reported_result": "holds",
+    "zh": "未复核代码层面的规格一致性及两处教材依据。",
+    "en": "The review did not cover the code-level specification match and two textbook references."
+  },
+  "20261228-053643-gavinnull-f48d": {
+    "about": "legacy-7069c9e29926",
+    "reported_result": "holds",
+    "zh": "未复核溢出证明义务及 G2、G3 等目标。",
+    "en": "The review did not cover the overflow proof obligations and goals including G2 and G3."
+  },
+  "20261228-054155-gavinnull-a244": {
+    "about": "legacy-bf91c0143051",
+    "reported_result": "holds",
+    "zh": "未复核教材图式和欧姆英译本原页。",
+    "en": "The review did not cover the textbook figure and equation and the original page of the Ohm translation."
+  },
+  "20261228-054231-gavinnull-d9ea": {
+    "about": "legacy-4ebd57b9ede2",
+    "reported_result": "holds",
+    "zh": "未复核16777216 组三元组的结果。",
+    "en": "The review did not cover the results for 16,777,216 triples."
+  },
+  "20261228-055027-gavinnull-555b": {
+    "about": "legacy-661a1daccca2",
+    "reported_result": "holds",
+    "zh": "未复核扫描叶编号和 OpenStax 第 16.1 节。",
+    "en": "The review did not cover the scan leaf numbers and OpenStax section 16.1."
+  },
+  "20261228-055121-gavinnull-8c99": {
+    "about": "legacy-03fb08fc368b",
+    "reported_result": "holds",
+    "zh": "未复核第六条依据中关于原项目文件的陈述。",
+    "en": "The review did not cover the claims about project files in evidence item 6."
+  },
+  "20261228-055124-gavinnull-53bc": {
+    "about": "legacy-4d95a82bd302",
+    "reported_result": "holds",
+    "zh": "未复核初版判定及形式化部分。",
+    "en": "The review did not cover the first-edition attribution and formal material."
+  },
+  "20261228-055807-gavinnull-cddb": {
+    "about": "legacy-b3a7665a5b4c",
+    "reported_result": "holds",
+    "zh": "未复核书目页与书名页印刷者署名的差别。",
+    "en": "The review did not cover the printer attribution difference between catalogue and title page."
+  },
+  "20261227-114321-gavinnull-c10a": {
+    "about": "20261226-150930-ephemeral6-a42c",
+    "reported_result": "holds",
+    "zh": "未复核PWT 10.0 更新日志和离群值文献原文。",
+    "en": "The review did not cover the PWT 10.0 changelog and original outliers reference."
+  },
+  "20261227-115813-gavinnull-261e": {
+    "about": "20261226-150925-ephemeral6-14c3",
+    "reported_result": "holds",
+    "zh": "未复核维护者补查的 COD 数据字典和 CELLV01 依据。",
+    "en": "The review did not cover the COD dictionary and CELLV01 references in the maintainer supplement."
+  },
+  "qsl-open-audit": {
+    "about": "qsl-ed-2x2-4x4-open",
+    "reported_result": "holds",
+    "zh": "未复核两种原方法的未舍入差值和原向量残差。",
+    "en": "The review did not cover the unrounded method differences and original vector residuals."
+  },
+  "20261226-130854-gavinnull-e3c1": {
+    "about": "j1j2-cylinder-holdout",
+    "reported_result": "holds",
+    "zh": "未复核补图 3 和主文图 3 的读图对照。",
+    "en": "The review did not cover the comparisons with supplementary and main figure 3."
+  },
+  "20261226-135133-gavinnull-6c5f": {
+    "about": "qsl-open-audit",
+    "reported_result": "holds",
+    "zh": "未复核方法 B 的重数说明、错标示例和跨边取样等。",
+    "en": "The review did not cover method B multiplicities, mislabelling examples and boundary sampling."
+  },
+  "20261226-152006-ephemeral6-4960": {
+    "about": "j1j2-edge-crossing-4x6",
+    "reported_result": "holds",
+    "zh": "未复核同步扰动、窗口阈值、27 点网格及转向等。",
+    "en": "The review did not cover the joint perturbation, window thresholds, 27-point grid and rotated orientation."
+  },
+  "20261226-155505-gavinnull-15ea": {
+    "about": "qsl-sharp",
+    "reported_result": "holds",
+    "zh": "未复核锐利上界和唯一性的独立推导，只阅读并重跑这两部分。",
+    "en": "The review did not cover an independent derivation of the sharp bound and uniqueness beyond reading and rerunning those sections."
+  },
+  "20261227-022140-ephemeral6-26bf": {
+    "about": "qsl-sharp",
+    "reported_result": "holds",
+    "zh": "未复核排除和单调性证明及极窄区间。",
+    "en": "The review did not cover the exclusion and monotonicity proofs and narrow intervals."
+  },
+  "20261227-022943-ephemeral6-785a": {
+    "about": "qsl-torus-4x4",
+    "reported_result": "holds",
+    "zh": "未复核全轴整数证明，仅做数值扫描。",
+    "en": "The review did not cover the all-axis integer proof beyond a numerical scan."
+  },
+  "20261227-023532-ephemeral6-a695": {
+    "about": "qsl-torus-sources",
+    "reported_result": "holds",
+    "zh": "未复核全部文献条目，包括若干 6×6 数据来源。",
+    "en": "The review did not cover all literature entries, including several 6×6 sources."
+  },
+  "20261227-024511-ephemeral6-4cd5": {
+    "about": "20261226-103047-gavinnull-abf5",
+    "reported_result": "holds",
+    "zh": "未复核整个参数域的严格计数和单调性证书。",
+    "en": "The review did not cover the rigorous counts and monotonicity certificate for the whole domain."
+  },
+  "20261227-030042-gavinnull-86cf": {
+    "about": "20261227-024004-ephemeral6-499e",
+    "reported_result": "holds",
+    "zh": "未复核三重态动量。",
+    "en": "The review did not cover the triplet momenta."
+  },
+  "20261227-123518-gavinnull-fffb": {
+    "about": "20261226-171302-ephemeral6-3224",
+    "reported_result": "holds",
+    "zh": "未复核实空间计算等交叉对照。",
+    "en": "The review did not cover the real-space calculation and other cross-checks."
+  },
+  "20261227-154950-gavinnull-d6ac": {
+    "about": "20261226-161039-ephemeral6-e3c4",
+    "reported_result": "holds",
+    "zh": "未复核趋向 1/2 时的 ln² 拟合和相关数据。",
+    "en": "The review did not cover the log-squared fit and related values near 1/2."
+  },
+  "20261228-032506-gavinnull-baac": {
+    "about": "20261227-022943-ephemeral6-785a",
+    "reported_result": "holds",
+    "zh": "未复核文献正对照、部分观测量和开放格能级标签等。",
+    "en": "The review did not cover the literature control, several observables and open-lattice level labels."
+  },
+  "20261228-033810-gavinnull-68a7": {
+    "about": "20261227-024511-ephemeral6-4cd5",
+    "reported_result": "holds",
+    "zh": "未复核区间右移和随机混入两项负对照。",
+    "en": "The review did not cover the interval-shift and random-mixing negative controls."
+  },
+  "20261226-143259-gavinnull-5860": {
+    "about": "20261226-132117-uknownperson-8a08",
+    "reported_result": "holds",
+    "zh": "未复核有理数证书和打印舍入区间。",
+    "en": "The review did not cover the rational certificate and printed rounding intervals."
+  },
+  "20261226-151003-ephemeral6-1a36": {
+    "about": "20261226-084215-gavinnull-793e",
+    "reported_result": "holds",
+    "zh": "未复核网格偏差模型、逐一剔除和替换等结果。",
+    "en": "The review did not cover the grid bias model, leave-one-out and substitution results."
+  },
+  "20261226-151209-ephemeral6-e743": {
+    "about": "pipe-y5197-drift",
+    "reported_result": "holds",
+    "zh": "未复核协方差、联动表和收紧半宽等分析。",
+    "en": "The review did not cover the covariance, coupled parameter table and narrower half-width analysis."
+  },
+  "20261226-151210-ephemeral6-1027": {
+    "about": "20261226-123617-gavinnull-7919",
+    "reported_result": "holds",
+    "zh": "未复核外推范围、覆盖率、四参数拟合和敏感性等。",
+    "en": "The review did not cover the extrapolation range, coverage, four-parameter fit and sensitivity analysis."
+  },
+  "20261226-182410-ephemeral6-27ed": {
+    "about": "20261226-145806-gavinnull-d1a0",
+    "reported_result": "holds",
+    "zh": "未复核G 截面高度换算和参照情景校准。",
+    "en": "The review did not cover the section G height conversion and reference-scenario calibration."
+  },
+  "20261227-022708-ephemeral6-6425": {
+    "about": "pipe-experiment-peaks",
+    "reported_result": "holds",
+    "zh": "未复核图读数、增益可达性和 NBS 下界证明等。",
+    "en": "The review did not cover figure readings, gain feasibility and the NBS lower-bound proof."
+  },
+  "20261227-161917-gavinnull-313b": {
+    "about": "20261227-021244-ephemeral6-1ba7",
+    "reported_result": "holds",
+    "zh": "未复核一参数检验逐位相同的断言及部分检索。",
+    "en": "The review did not cover the claim of identical one-parameter results and parts of the search."
+  },
+  "20261228-023739-gavinnull-1eab": {
+    "about": "20261226-162157-ephemeral6-ced6",
+    "reported_result": "holds",
+    "zh": "未复核中心线速度及 C 的 TKE 文件局部差异。",
+    "en": "The review did not cover the centreline velocity and local discrepancy in the C TKE file."
+  },
+  "20261228-031527-gavinnull-d65f": {
+    "about": "20261227-022708-ephemeral6-6425",
+    "reported_result": "holds",
+    "zh": "机读数值相符，复核者明确将依赖插值模板的负值推论排除在一致范围外。",
+    "en": "The machine-readable values agree. The review explicitly excludes the interpolation-dependent inference of negative values from agreement."
+  },
+  "20261226-124416-gavinnull-0434": {
+    "about": "wide-shift-audit",
+    "reported_result": "holds",
+    "zh": "未复核论文图 3 表述和 20 万 au 边界两行。",
+    "en": "The review did not cover the figure 3 wording and two 200,000 au boundary rows."
+  },
+  "20261226-142551-gavinnull-a8ee": {
+    "about": "wide-continuous",
+    "reported_result": "holds",
+    "zh": "未复核带宽区间证明、窄核结论及全部单分界位置。",
+    "en": "The review did not cover the bandwidth proof, narrow-kernel result and full set of split positions."
+  },
+  "20261226-151503-gavinnull-07a4": {
+    "about": "wide-cutoff",
+    "reported_result": "holds",
+    "zh": "未复核截断界表、渐变外端定理和两项百分比界。",
+    "en": "The review did not cover the cutoff bound table, tapered-edge theorem and two percentage bounds."
+  },
+  "20261226-152231-ephemeral6-9934": {
+    "about": "20261226-075016-gavinnull-2d28",
+    "reported_result": "holds",
+    "zh": "未复核数值积分对照 A′。",
+    "en": "The review did not cover numerical integration control A′."
+  },
+  "20261226-152232-ephemeral6-205d": {
+    "about": "20261226-124422-gavinnull-6d11",
+    "reported_result": "holds",
+    "zh": "未复核全变差例子和高精度尾比。",
+    "en": "The review did not cover the total variation example and high-precision tail ratio."
+  },
+  "20261226-152233-ephemeral6-1b15": {
+    "about": "wide-cutoff",
+    "reported_result": "holds",
+    "zh": "未复核严格上界、峰唯一性及其他偏心率表等。",
+    "en": "The review did not cover the rigorous upper bound, peak uniqueness and other eccentricity tables."
+  },
+  "20261226-153043-ephemeral6-e412": {
+    "about": "wide-cutoff",
+    "reported_result": "holds",
+    "zh": "未复核严格证明、截断界表和 96 行数据等。",
+    "en": "The review did not cover the rigorous proof, cutoff table and 96 data rows."
+  },
+  "20261226-180329-ephemeral6-e267": {
+    "about": "20261226-151710-gavinnull-02e1",
+    "reported_result": "holds",
+    "zh": "未复核速度分布全变差、分位点和逐项模拟表。",
+    "en": "The review did not cover velocity total variation, quantiles and the itemised simulation table."
+  },
+  "20261227-021447-ephemeral6-78cc": {
+    "about": "wide-high-acc",
+    "reported_result": "holds",
+    "zh": "未复核星表选样、质量、误差传播和注入等。",
+    "en": "The review did not cover catalogue selection, masses, uncertainty propagation and injection tests."
+  },
+  "20261227-022452-gavinnull-d609": {
+    "about": "wide-orbit-feasibility",
+    "reported_result": "holds",
+    "zh": "未复核其余 11 组、逐列极值和四个深度下界。",
+    "en": "The review did not cover the remaining eleven groups, column extremes and four depth bounds."
+  },
+  "20261227-022517-gavinnull-12c9": {
+    "about": "wide-dr4-paired",
+    "reported_result": "holds",
+    "zh": "未复核选样、分组、迁箱和视差差等分析。",
+    "en": "The review did not cover selection, grouping, bin migration and parallax differences."
+  },
+  "20261227-022550-gavinnull-00f2": {
+    "about": "wide-rv-bounds",
+    "reported_result": "holds",
+    "zh": "未复核其他计数、分组证书、跨版和深度等。",
+    "en": "The review did not cover other counts, subgroup certificates, release comparisons and depth."
+  },
+  "20261227-024118-gavinnull-bc9e": {
+    "about": "wide-rv-epochs",
+    "reported_result": "holds",
+    "zh": "未复核光谱部分、部分运行记录和同视场星等差。",
+    "en": "The review did not cover the spectral analysis, some run data and same-field magnitude differences."
+  },
+  "20261227-034718-gavinnull-f1b3": {
+    "about": "wide-dr4-energy",
+    "reported_result": "holds",
+    "zh": "未复核64 种组合中的 60 种、临界点和外包界等。",
+    "en": "The review did not cover 60 of 64 combinations, critical points and outer bounds."
+  },
+  "20261227-093931-gavinnull-add9": {
+    "about": "20261226-174321-ephemeral6-b4e4",
+    "reported_result": "holds",
+    "zh": "未复核截断逐项数值、深度翻倍反对照和二阶系数。",
+    "en": "The review did not cover individual cutoff results, depth-doubling control and second-order coefficients."
+  },
+  "20261227-111111-gavinnull-5869": {
+    "about": "20261227-015556-ephemeral6-a3a9",
+    "reported_result": "holds",
+    "zh": "未复核错误注入对照 C4–C6。",
+    "en": "The review did not cover the error injection controls C4–C6."
+  },
+  "20261227-131854-gavinnull-c094": {
+    "about": "20261226-162953-ephemeral6-ce24",
+    "reported_result": "holds",
+    "zh": "未复核完整扫参表和相对误差缩放的逐格数值。",
+    "en": "The review did not cover the full sweep and cell-by-cell relative error scaling."
+  },
+  "20261227-153048-gavinnull-c8df": {
+    "about": "20261226-152231-ephemeral6-9934",
+    "reported_result": "holds",
+    "zh": "未复核直接对象的 B、C 两部分。",
+    "en": "The review did not cover parts B and C of the target review."
+  },
+  "20261227-153539-gavinnull-558e": {
+    "about": "20261226-152232-ephemeral6-205d",
+    "reported_result": "holds",
+    "zh": "未复核推论 (b)、(c) 的专门数值和原精度的尾比。",
+    "en": "The review did not cover numerical cases for (b) and (c) and the tail ratio at the reported precision."
+  },
+  "20261227-154708-gavinnull-f4d3": {
+    "about": "20261226-153043-ephemeral6-e412",
+    "reported_result": "holds",
+    "zh": "未复核直接对象的蒙特卡洛、精度对照和 400 点网格结果。",
+    "en": "The review did not cover the target’s Monte Carlo, precision comparison and 400-point grid results."
+  },
+  "20261228-023421-gavinnull-c497": {
+    "about": "20261226-180329-ephemeral6-e267",
+    "reported_result": "holds",
+    "zh": "未复核批间误差和方法 B 等。",
+    "en": "The review did not cover the between-batch error and method B."
+  },
+  "20261226-132117-uknownperson-8a08": {
+    "about": "20261226-075019-gavinnull-36cb",
+    "reported_result": "holds",
+    "disagreement": true,
+    "zh": "主外推相符。复核报告的两项合成误差 0.15185231 和 0.00821008 超过原记录明示上界 0.15 和 0.0082。",
+    "en": "The main extrapolation agrees. Two synthetic errors, 0.15185231 and 0.00821008, exceeded the stated bounds of 0.15 and 0.0082."
+  },
+  "20261228-062428-gavinnull-4758": {
+    "about": "legacy-66dbe6f7ce80",
+    "reported_result": "holds",
+    "reported_coverage": "full",
+    "zh": "未复核原记录关于式 (3) 闭合围道与式 (5) 局部换元关系的解析说明。",
+    "en": "The analysis relating the closed contour in equation (3) to the local substitution in equation (5) was not checked."
   }
 }

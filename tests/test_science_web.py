@@ -30,7 +30,8 @@ class ScienceWeb(unittest.TestCase):
         url = "https://github.com/user-attachments/files/123/renamed.json"
         csv = "https://github.com/user-attachments/files/124/data.csv"
         store = {url: (data, "application/json"), csv: (b"x\n0\n", "text/csv")}
-        form = dict(target="first", how=how, coverage="full", title="Double zero", proof="Input zero",
+        form = dict(target="first", how=how, coverage="full" if how.startswith("Verification:") else "",
+                    title="Double zero", proof="Input zero",
                     did=f"uses: [body]\n[{name}]({url})\n{csv}")
         issue = dict(number=12, created_at="2025-01-01T00:00:00Z", user=dict(login="Eve", id=9))
         path, text, errors = webform.to_entry(form, issue, lib.World(RECORDS))
