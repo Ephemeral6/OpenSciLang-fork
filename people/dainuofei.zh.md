@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (101)
+## 别人如何回应我的工作 (102)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834](../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.zh.md) | 引用 | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) | 验证 (部分核验，已核内容一致) | [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) | 引用 | [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 引用 | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
 
 ## 我帮到了谁 (161)
 
@@ -68,7 +68,7 @@
 - [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)（部分核验，已核内容一致）；他人的后续研究：[不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md)
 - [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](../problems/pool/pages/bowdoin-timing.zh.md)（验证：结果一致；未经他人验证）
 - [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md)（部分核验，已核内容一致）
-- [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)（部分核验，已核内容一致）；他人的后续研究：[曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md)
+- [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)（部分核验，已核内容一致）；他人的后续研究：[曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md)、[独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834](../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.zh.md)
 - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)（部分核验，已核内容一致，依据待复查）
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致，依据待复查）；他人的后续研究：[零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md)
 - [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../problems/pool/pages/mesa-age-steps.zh.md)（验证：结果一致；未经他人验证）

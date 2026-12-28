@@ -65,7 +65,7 @@ Finding · [Two color chips had identical name frequencies, yet 11 of 25 respond
 
 Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (24) · Full agreement 3 · Partial checks in agreement 16 · Unchecked 5 · Disputed or needing review 0.
+Research results (24) · Full agreement 3 · Partial checks in agreement 17 · Unchecked 4 · Disputed or needing review 0.
 
 Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
 

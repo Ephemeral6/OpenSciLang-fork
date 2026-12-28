@@ -26,20 +26,20 @@
 - 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 未经他人验证
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 未经他人验证
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 未经他人验证
+- 2026-12-28 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (272)
+## 别人如何回应我的工作 (274)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) | 验证 (部分核验，已核内容一致) | [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](../problems/paper-check/pages/20261228-133021-uknownperson-8556.zh.md) | 验证 (部分核验，已核内容一致) | [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md) | 验证 (部分核验，已核内容一致) | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) | 引用 | [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md) | 引用 | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834](../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.zh.md) | 验证 (部分核验，已核内容一致) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834](../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 
 ## 我帮到了谁 (473)
 
@@ -566,7 +566,7 @@
 - [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md)（验证：结果一致；未经他人验证）
 - [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md)（部分核验，已核内容一致）
 - [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md)（未经他人验证）
+- [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md)（部分核验，已核内容一致）
 - [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md)（未经他人验证）
 - [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)（未经他人验证）

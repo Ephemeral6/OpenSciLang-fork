@@ -132,6 +132,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 - [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](kelvin-angle-limit.md)
 - [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](kelvin-angle-all.md)
 - [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](20261228-114457-gavinnull-0798.md)
+- [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](20261228-132945-uknownperson-9cc8.md)
 
 ## Participate
 

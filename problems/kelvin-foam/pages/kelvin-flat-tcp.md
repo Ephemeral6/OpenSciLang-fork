@@ -111,6 +111,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](20261228-114457-gavinnull-0798.md)
 - [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](20261228-122015-uknownperson-55c4.md)
 - [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](20261228-124433-uknownperson-b957.md)
+- [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](20261228-132945-uknownperson-9cc8.md)
 
 ## Participate
 

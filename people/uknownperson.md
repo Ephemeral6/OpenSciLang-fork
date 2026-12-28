@@ -9,8 +9,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 19 records
 - [Paper checks](../problems/paper-check/README.md) · 169 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 11 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 4 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
@@ -29,8 +29,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - 2026-12-28 · [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · proposed answer; not verified by others
-- 2026-12-28 · [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,7 +44,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 
-## How I helped others (143)
+## How I helped others (146)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -428,6 +428,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agree](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) (Verification: partial check, checked items agree; not verified by others)
 - [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) (not verified by others)
 - [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) (proposed answer; not verified by others)
+- [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) (Verification: partial check, checked items agree; not verified by others)

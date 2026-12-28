@@ -17579,7 +17579,7 @@
    "z_flat.json",
    "zscan.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
  },
  {
@@ -18427,7 +18427,7 @@
    "multi_cell_out.txt",
    "run_log.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/kelvin-foam/entries/kelvin-dihedral-bound.md"
  },
  {
@@ -19933,7 +19933,7 @@
    "crofton_check.py",
    "crofton_out.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/kelvin-foam/entries/kelvin-n-cap.md"
  },
  {
@@ -21737,7 +21737,7 @@
    "indep_cert.py",
    "indep_cert_out.txt"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/kelvin-foam/entries/20261226-150822-ephemeral6-e57b.md"
  },
  {
@@ -22040,7 +22040,7 @@
    "zphase.py",
    "zphase_out.txt"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/kelvin-foam/entries/20261226-151253-ephemeral6-a2d5.md"
  },
  {
@@ -22098,7 +22098,7 @@
    "line.py",
    "out.txt"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/kelvin-foam/entries/20261226-151307-ephemeral6-a731.md"
  },
  {
@@ -23062,7 +23062,7 @@
    "opt_log.txt",
    "probe_log.txt"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/kelvin-foam/entries/20261226-153004-ephemeral6-4399.md"
  },
  {
@@ -23240,7 +23240,7 @@
    "prisms.md",
    "transport.md"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/kelvin-contact-bound.md"
  },
  {
@@ -40710,7 +40710,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 6,
   "files": [
    "cert_fine_out.txt",
@@ -41962,6 +41962,37 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261228-132807-uknownperson-69f0.md"
+ },
+ {
+  "id": "20261228-132945-uknownperson-9cc8",
+  "problem": "kelvin-foam",
+  "title": "独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834",
+  "titles": {
+   "en": "Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-132945",
+  "up": "kelvin-bound",
+  "uses": [
+   "20261228-114457-gavinnull-0798",
+   "kelvin-foam",
+   "kelvin-contact-bound",
+   "kelvin-flat-tcp"
+  ],
+  "about": "20261228-114457-gavinnull-0798",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "indep_verify_0798_cert.py",
+   "indep_verify_0798_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261228-132945-uknownperson-9cc8.md"
  },
  {
   "id": "20261228-133016-uknownperson-3164",
