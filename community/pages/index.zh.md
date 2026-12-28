@@ -173,7 +173,7 @@
 
 - 2026-12-28 · [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](../../problems/pool/pages/20261228-135259-uknownperson-9628.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 未经他人验证
 - 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
-- 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

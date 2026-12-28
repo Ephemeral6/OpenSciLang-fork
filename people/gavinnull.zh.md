@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 53 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 54 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 未经他人验证
 - 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 部分核验，已核内容一致
-- 2026-12-28 · [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](../problems/pool/pages/20261228-114157-gavinnull-5e42.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md) | 验证 (部分核验，已核内容一致) | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (473)
+## 我帮到了谁 (476)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) | 引用 | [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../problems/crystals/pages/lj-force-balanced-limit.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) | 引用 | [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](../problems/crystals/pages/20261228-113555-uknownperson-4458.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 接续 | [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 引用 | [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 引用 | [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -570,3 +570,4 @@
 - [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md)（部分核验，已核内容一致）
 - [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)（部分核验，已核内容一致）
+- [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md)（未经他人验证）

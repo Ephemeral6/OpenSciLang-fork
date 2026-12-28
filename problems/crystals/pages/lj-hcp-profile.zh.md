@@ -355,6 +355,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](lj-stacking-threshold.zh.md)
 - [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](lj-hcp-waves.zh.md)
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](20261226-151302-gavinnull-b63b.zh.md)
+- [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](20261228-134257-gavinnull-f18c.zh.md)
 
 ## 参与
 

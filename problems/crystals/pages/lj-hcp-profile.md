@@ -357,6 +357,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](lj-stacking-threshold.md)
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](lj-hcp-waves.md)
 - [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](20261226-151302-gavinnull-b63b.md)
+- [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](20261228-134257-gavinnull-f18c.md)
 
 ## Participate
 

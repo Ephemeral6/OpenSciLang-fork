@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 44,
+  "leaning": 45,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -41011,7 +41011,7 @@
    "verify_two_end_out.txt",
    "witness_two_end_0.729.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-two-endpoint-limit.md"
  },
  {
@@ -41266,7 +41266,7 @@
    "verify_fb_d2h_out.txt",
    "witness_fb_d2h_0.784.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-force-balanced-limit.md"
  },
  {
@@ -42450,6 +42450,42 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-134239-uknownperson-309a.md"
+ },
+ {
+  "id": "20261228-134257-gavinnull-f18c",
+  "problem": "crystals",
+  "title": "Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）",
+  "titles": {
+   "en": "Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-134257",
+  "up": "crystal-local",
+  "uses": [
+   "20261228-125222-gavinnull-d058",
+   "20261226-083713-gavinnull-9aae",
+   "lj-force-balanced-limit",
+   "lj-hcp-profile"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "cert.txt",
+   "certfamily.txt",
+   "obstruct.py",
+   "scan.txt",
+   "shell.py",
+   "shell_cfg.json",
+   "shell_check.txt",
+   "shell_search.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-134257-gavinnull-f18c.md"
  },
  {
   "id": "20261228-134328-uknownperson-098b",

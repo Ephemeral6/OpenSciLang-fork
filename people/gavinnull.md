@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 32. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 53 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 54 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 32. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · not verified by others
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
 - 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · partial check, checked items agree
-- 2026-12-28 · [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selecting by ID changes 101 members](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on b…](../problems/turbulence-limit/pages/pipe-shell-g.md) | citation | [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" …](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of 305a: single-example usage accuracy with both neighbours broken matc…](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) | verification (partial check, checked items agree) | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (473)
+## How I helped others (476)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument…](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
+| [UknownPerson](uknownperson.md) | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument…](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) | citation | [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained …](../problems/crystals/pages/lj-force-balanced-limit.md) |
+| [UknownPerson](uknownperson.md) | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument…](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [UknownPerson](uknownperson.md) | [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0…](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 | [UknownPerson](uknownperson.md) | [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0…](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) | citation | [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion prov…](../problems/crystals/pages/20261228-113555-uknownperson-4458.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the …](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) | follow-up | [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, …](../problems/paper-check/pages/elastic-table-means-sample.md) |
-| [UknownPerson](uknownperson.md) | [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the …](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) | citation | [The average failure load of five specimens should be 1308.61 N, while the table gives 122…](../problems/paper-check/pages/five-specimen-average.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the …](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) | citation | [Independent recomputation agrees: the five printed loads in Table 1 average 1308.61 N, no…](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -570,3 +570,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) (partial check, checked items agree)
 - [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) (partial check, checked items agree)
+- [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) (not verified by others)
