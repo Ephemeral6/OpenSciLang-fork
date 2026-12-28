@@ -1,0 +1,7 @@
+circ g=-2 x=0.5 : 0.0576688856224 closed 0.0576688856224
+circ g=-1 x=0.3 : 0.0460607985831 closed 0.0460607985831
+rows 176 bound violations 0
+neg control (const->1): eccentric rows 120 exceeding wrong bound 13
+neg control (t uniform), circ g=-1 x=0.3: 0.3 vs correct 0.0460607985831
+E[1/g] gamma=-1 = 1.5707963267949259 pi/2 = 1.5707963267948966  closed B ratio: 1.5707963267948966
+cells compared 160 max rel diff eps 1.31e-07 max rel diff upper const 7.47e-12

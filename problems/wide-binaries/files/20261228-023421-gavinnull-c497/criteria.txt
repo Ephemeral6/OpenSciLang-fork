@@ -1,0 +1,21 @@
+Acceptance criteria for re-checking 20261226-180329-ephemeral6-e267 (written before any computation)
+
+Claim under check: e267 says the proofs of Propositions 1-3 of 02e1 are correct, the epsilon(x) table, bounds and
+asymptotic ratios reproduce, and the Monte-Carlo median / u>1.2 tail changes reproduce within statistical error,
+with e267's own 3.2e7-sample sharp-cutoff tail changes (-3.59%, -18.36%, -43.25% at gamma=-1, x=0.1,0.2,0.3;
+-1.91%, -13.15%, -36.43% at gamma=-1.5) being 0.2-0.6 percentage points larger than 02e1's.
+
+Confirm (holds):
+ (a) my own paper re-derivation of Props 1-3 finds no invalid step;
+ (b) my own integrator reproduces the 28 tabulated epsilon values (and e267's quoted constants 1.527599, 1.914407,
+     2.021171, 1.744616, 1.532138; bound ratios 2.224, 3.387, 6.684; asymptotic-ratio ranges) to the printed digits
+     (relative difference < 1e-4 for 6-7 digit numbers);
+ (c) no lower<=eps<=upper violations in my 160-case grid;
+ (d) my independent MC (different orientation method, different seed) reproduces e267's baselines and tail changes
+     within 3 combined standard errors (+ rounding), and median changes within 0.0003;
+ (e) u^2 <= 2 - s/a has no violations, and the u>1.2 fraction is 0 for sharp cut-off x >= 0.56.
+Refute (fails): a wrong proof step that invalidates a stated bound, an epsilon value off beyond rounding, or an MC
+tail change off by > 5 sigma in a way that changes e267's conclusion.
+Partly: material sub-claims reproduce but some do not, or could not be checked.
+Positive controls: circular closed forms; E[1/g]=pi/2 at gamma=-1.
+Negative controls: velocities scaled by 1.1 must violate Prop 2; upper-bound constant replaced by 1 must be violated.
