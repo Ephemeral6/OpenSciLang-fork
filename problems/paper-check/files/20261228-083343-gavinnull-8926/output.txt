@@ -1,0 +1,322 @@
+
+==================== GCB2024: 24 scored cells (0 of them integer precision) ====================
+-- data G v1.1 + N v1.01: Global_Carbon_Budget_2024_v1.1.xlsx | National_Fossil_Carbon_Emissions_2024v1.01.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  per cell (value of each definition; * = equals the printed value after rounding):
+  EFOS             1960-1969 pub +4.3 | LSQ10=+4.390  CAGR10=+4.328* MEAN10=+4.343* LSQ11=+4.308* CAGR11=+4.494  | dist | S3.1.2 p.985
+  EFOS             1970-1979 pub +3.2 | LSQ10=+2.853  CAGR10=+3.083  MEAN10=+3.102  LSQ11=+3.160* CAGR11=+3.591  | dist | S3.1.2 p.985
+  EFOS             1980-1989 pub +1.6 | LSQ10=+1.906  CAGR10=+1.539  MEAN10=+1.560* LSQ11=+1.566* CAGR11=+1.319  | dist | S3.1.2 p.985
+  EFOS             1990-1999 pub +1.0 | LSQ10=+1.027* CAGR10=+0.966* MEAN10=+0.980* LSQ11=+0.992* CAGR11=+1.025* | same | S3.1.2 p.985
+  EFOS             2000-2009 pub +2.8 | LSQ10=+2.805* CAGR10=+2.335  MEAN10=+2.352  LSQ11=+2.768* CAGR11=+2.364  | dist | S3.1.2 p.985
+  TOT              2004-2013 pub +2.0 | LSQ10=+2.016* CAGR10=+1.872  MEAN10=+1.890  LSQ11=+1.958* CAGR11=+1.764  | dist | S3.4 p.994
+  EFOS             2004-2013 pub +2.4 | LSQ10=+2.247  CAGR10=+2.295  MEAN10=+2.315  LSQ11=+2.353* CAGR11=+2.409* | dist | Table 9 p.1012 ; World
+  EFOS             2014-2023 pub +0.6 | LSQ10=+0.635* CAGR10=+0.694  MEAN10=+0.730  LSQ11=+0.597* CAGR11=+0.660  | dist | Table 9 p.1012 ; World
+  China            2004-2013 pub +7.5 | LSQ10=+7.258  CAGR10=+7.444  MEAN10=+7.502* LSQ11=+7.505* CAGR11=+7.477* | dist | Table 9 p.1012 ; China
+  China            2014-2023 pub +1.9 | LSQ10=+2.212  CAGR10=+1.965  MEAN10=+1.992  LSQ11=+1.945* CAGR11=+1.801  | dist | Table 9 p.1012 ; China
+  USA              2004-2013 pub -1.4 | LSQ10=-1.629  CAGR10=-1.206  MEAN10=-1.152  LSQ11=-1.400* CAGR11=-0.919  | dist | Table 9 p.1012 ; USA
+  USA              2014-2023 pub -1.2 | LSQ10=-1.213* CAGR10=-1.307  MEAN10=-1.204* LSQ11=-1.175* CAGR11=-1.090  | dist | Table 9 p.1012 ; USA
+  EU27             2004-2013 pub -1.8 | LSQ10=-2.038  CAGR10=-1.814* MEAN10=-1.773* LSQ11=-1.825* CAGR11=-1.615  | dist | Table 9 p.1012 ; EU27
+  EU27             2014-2023 pub -2.1 | LSQ10=-2.198  CAGR10=-2.098* MEAN10=-1.981  LSQ11=-2.076* CAGR11=-2.321  | dist | Table 9 p.1012 ; EU27
+  India            2004-2013 pub +6.4 | LSQ10=+6.438* CAGR10=+6.480  MEAN10=+6.497  LSQ11=+6.439* CAGR11=+6.451  | dist | Table 9 p.1012 ; India
+  India            2014-2023 pub +3.6 | LSQ10=+3.325  CAGR10=+4.017  MEAN10=+4.135  LSQ11=+3.560* CAGR11=+4.378  | dist | Table 9 p.1012 ; India
+  OECD             2004-2013 pub -0.9 | LSQ10=-1.009  CAGR10=-0.736  MEAN10=-0.703  LSQ11=-0.859* CAGR11=-0.563  | dist | Table 9 p.1012 ; OECD
+  OECD             2014-2023 pub -1.4 | LSQ10=-1.470  CAGR10=-1.437* MEAN10=-1.371* LSQ11=-1.422* CAGR11=-1.447* | dist | Table 9 p.1012 ; OECD
+  Non-OECD         2004-2013 pub +4.9 | LSQ10=+4.876* CAGR10=+4.851* MEAN10=+4.872* LSQ11=+4.993  CAGR11=+4.939* | dist | Table 9 p.1012 ; Non-OECD
+  Non-OECD         2014-2023 pub +1.8 | LSQ10=+1.896  CAGR10=+1.870  MEAN10=+1.891  LSQ11=+1.807* CAGR11=+1.845* | dist | Table 9 p.1012 ; Non-OECD
+  IAS              2004-2013 pub +2.6 | LSQ10=+2.128  CAGR10=+2.310  MEAN10=+2.356  LSQ11=+2.586* CAGR11=+2.947  | dist | Table 9 p.1012 ; IAS
+  IAS              2014-2023 pub -1.6 | LSQ10=-2.006  CAGR10=-0.032  MEAN10=+0.861  LSQ11=-1.580* CAGR11=+0.022  | dist | Table 9 p.1012 ; IAS
+  RoW              2004-2013 pub +1.9 | LSQ10=+1.716  CAGR10=+1.674  MEAN10=+1.695  LSQ11=+1.764  CAGR11=+1.795  | dist | Table 9 p.1012 ; RoW
+  RoW              2014-2023 pub +0.4 | LSQ10=+0.387* CAGR10=+0.469  MEAN10=+0.499  LSQ11=+0.402* CAGR11=+0.434* | dist | Table 9 p.1012 ; RoW
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 8/24, CAGR10 6/24, MEAN10 8/24, LSQ11 22/24, CAGR11 7/24 | cells where definitions differ after rounding: 23/24 | matched by one definition only: LSQ11 7
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2004-2013', 'China 2004-2013', 'China 2014-2023', 'USA 2004-2013', 'EU27 2004-2013', 'EU27 2014-2023', 'India 2014-2023', 'OECD 2004-2013', 'OECD 2014-2023', 'Non-OECD 2014-2023', 'IAS 2004-2013', 'IAS 2014-2023', 'RoW 2004-2013']
+    LSQ11 mismatches: ['Non-OECD 2004-2013', 'RoW 2004-2013']
+  cells that depend on the carbonation sink, recomputed WITHOUT it:
+  EFOS_nocarb      1960-1969 pub +4.3 | LSQ10=+4.403  CAGR10=+4.342* MEAN10=+4.357  LSQ11=+4.322* CAGR11=+4.508  | dist | S3.1.2 p.985
+  EFOS_nocarb      1970-1979 pub +3.2 | LSQ10=+2.869  CAGR10=+3.099  MEAN10=+3.118  LSQ11=+3.175* CAGR11=+3.604  | dist | S3.1.2 p.985
+  EFOS_nocarb      1980-1989 pub +1.6 | LSQ10=+1.918  CAGR10=+1.552* MEAN10=+1.573* LSQ11=+1.581* CAGR11=+1.334  | dist | S3.1.2 p.985
+  EFOS_nocarb      1990-1999 pub +1.0 | LSQ10=+1.060  CAGR10=+0.998* MEAN10=+1.012* LSQ11=+1.023* CAGR11=+1.051  | dist | S3.1.2 p.985
+  EFOS_nocarb      2000-2009 pub +2.8 | LSQ10=+2.854  CAGR10=+2.386  MEAN10=+2.403  LSQ11=+2.813* CAGR11=+2.412  | dist | S3.1.2 p.985
+  TOT_nocarb       2004-2013 pub +2.0 | LSQ10=+2.068  CAGR10=+1.928  MEAN10=+1.945  LSQ11=+2.012* CAGR11=+1.821  | dist | S3.4 p.994
+  EFOS_nocarb      2004-2013 pub +2.4 | LSQ10=+2.304  CAGR10=+2.354* MEAN10=+2.373* LSQ11=+2.410* CAGR11=+2.466  | dist | Table 9 p.1012 ; World
+  EFOS_nocarb      2014-2023 pub +0.6 | LSQ10=+0.663  CAGR10=+0.713  MEAN10=+0.748  LSQ11=+0.627* CAGR11=+0.684  | dist | Table 9 p.1012 ; World
+  RoW_nocarb       2004-2013 pub +1.9 | LSQ10=+1.883* CAGR10=+1.848  MEAN10=+1.867* LSQ11=+1.931* CAGR11=+1.964  | dist | Table 9 p.1012 ; RoW
+  RoW_nocarb       2014-2023 pub +0.4 | LSQ10=+0.474  CAGR10=+0.530  MEAN10=+0.557  LSQ11=+0.489  CAGR11=+0.509  | dist | Table 9 p.1012 ; RoW
+  World/RoW/total WITHOUT carbonation sink: LSQ10 4/24, CAGR10 8/24, MEAN10 9/24, LSQ11 22/24, CAGR11 4/24 | cells where definitions differ after rounding: 24/24 | matched by one definition only: LSQ11 10
+    LSQ11 mismatches: ['Non-OECD 2004-2013', 'RoW_nocarb 2014-2023']
+  World/total incl. carbonation sink, RoW from World WITHOUT it: LSQ10 8/24, CAGR10 6/24, MEAN10 9/24, LSQ11 22/24, CAGR11 6/24 | cells where definitions differ after rounding: 23/24 | matched by one definition only: LSQ11 7
+    LSQ11 mismatches: ['Non-OECD 2004-2013', 'RoW_nocarb 2014-2023']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 8/24, CAGR10 7/24, MEAN10 6/24, LSQ11 22/24, CAGR11 7/24 | cells where definitions differ after rounding: 23/24 | matched by one definition only: LSQ11 8
+  subset global-file series (EFOS/TOT/CARB), as printed: LSQ10 4/8, CAGR10 2/8, MEAN10 3/8, LSQ11 8/8, CAGR11 2/8 | cells where definitions differ after rounding: 7/8 | matched by one definition only: LSQ11 1
+  subset global-file series (EFOS/TOT/CARB), no carbonation: LSQ10 0/8, CAGR10 4/8, MEAN10 3/8, LSQ11 8/8, CAGR11 0/8 | cells where definitions differ after rounding: 8/8 | matched by one definition only: LSQ11 4
+  subset national-file series, as printed: LSQ10 4/16, CAGR10 4/16, MEAN10 5/16, LSQ11 14/16, CAGR11 5/16 | cells where definitions differ after rounding: 16/16 | matched by one definition only: LSQ11 6
+  subset national-file series, no carbonation: LSQ10 4/16, CAGR10 4/16, MEAN10 6/16, LSQ11 14/16, CAGR11 4/16 | cells where definitions differ after rounding: 16/16 | matched by one definition only: LSQ11 6
+-- data G v1.0 + N v1.0: Global_Carbon_Budget_2024_v1.0.xlsx | National_Fossil_Carbon_Emissions_2024v1.0.xlsx | max|national World - global fossil excl. carb.| = 76.190 MtC (1959+)
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 5/24, CAGR10 6/24, MEAN10 8/24, LSQ11 19/24, CAGR11 5/24 | cells where definitions differ after rounding: 23/24 | matched by one definition only: LSQ11 7
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2004-2013', 'China 2004-2013', 'China 2014-2023', 'USA 2004-2013', 'EU27 2004-2013', 'EU27 2014-2023', 'India 2004-2013', 'India 2014-2023', 'OECD 2004-2013', 'OECD 2014-2023', 'Non-OECD 2004-2013', 'Non-OECD 2014-2023', 'IAS 2004-2013', 'IAS 2014-2023', 'RoW 2004-2013', 'RoW 2014-2023']
+    LSQ11 mismatches: ['China 2014-2023', 'India 2004-2013', 'IAS 2014-2023', 'RoW 2004-2013', 'RoW 2014-2023']
+  World/RoW/total WITHOUT carbonation sink: LSQ10 2/24, CAGR10 7/24, MEAN10 7/24, LSQ11 20/24, CAGR11 2/24 | cells where definitions differ after rounding: 24/24 | matched by one definition only: LSQ11 10
+    LSQ11 mismatches: ['China 2014-2023', 'India 2004-2013', 'IAS 2014-2023', 'RoW_nocarb 2004-2013']
+  World/total incl. carbonation sink, RoW from World WITHOUT it: LSQ10 6/24, CAGR10 5/24, MEAN10 7/24, LSQ11 20/24, CAGR11 4/24 | cells where definitions differ after rounding: 23/24 | matched by one definition only: LSQ11 7
+    LSQ11 mismatches: ['China 2014-2023', 'India 2004-2013', 'IAS 2014-2023', 'RoW_nocarb 2004-2013']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 5/24, CAGR10 7/24, MEAN10 6/24, LSQ11 19/24, CAGR11 5/24 | cells where definitions differ after rounding: 23/24 | matched by one definition only: LSQ11 8
+
+==================== GCB2025: 28 scored cells (0 of them integer precision) ====================
+-- data G v1.0 + N v1.0: Global_Carbon_Budget_2025_v1.0.xlsx | National_Fossil_Carbon_Emissions_2025_v1.0.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  per cell (value of each definition; * = equals the printed value after rounding):
+  EFOS             1960-1969 pub +4.3 | LSQ10=+4.390  CAGR10=+4.328* MEAN10=+4.343* LSQ11=+4.307* CAGR11=+4.493  | dist | S3.1.2 pp.3232-3233
+  EFOS             1970-1979 pub +3.1 | LSQ10=+2.781  CAGR10=+3.027  MEAN10=+3.046  LSQ11=+3.094* CAGR11=+3.540  | dist | S3.1.2 pp.3232-3233
+  EFOS             1980-1989 pub +1.5 | LSQ10=+1.881  CAGR10=+1.491* MEAN10=+1.512* LSQ11=+1.539* CAGR11=+1.287  | dist | S3.1.2 pp.3232-3233
+  EFOS             1990-1999 pub +1.0 | LSQ10=+1.016* CAGR10=+0.959* MEAN10=+0.974* LSQ11=+1.021* CAGR11=+1.103  | dist | S3.1.2 pp.3232-3233
+  EFOS             2000-2009 pub +2.8 | LSQ10=+2.796* CAGR10=+2.322  MEAN10=+2.340  LSQ11=+2.760* CAGR11=+2.360  | dist | S3.1.2 pp.3232-3233
+  EFOS             2010-2019 pub +1.2 | LSQ10=+0.904  CAGR10=+1.152* MEAN10=+1.158* LSQ11=+1.195* CAGR11=+1.599  | dist | S3.1.2 p.3233 ; 2010s
+  TOT              2015-2024 pub +0.3 | LSQ10=+0.376  CAGR10=+0.304* MEAN10=+0.342* LSQ11=+0.253* CAGR11=+0.281* | dist nearLSQ11 | Exec. summary p.3215; S3.4 p.3240
+  TOT              2005-2014 pub +1.9 | LSQ10=+1.892* CAGR10=+1.786  MEAN10=+1.797  LSQ11=+1.896* CAGR11=+1.737  | dist | Exec. summary p.3215; S3.4 p.3240
+  EFOS             2005-2014 pub +2.2 | LSQ10=+2.010  CAGR10=+1.965  MEAN10=+1.985  LSQ11=+2.116  CAGR11=+2.109  | dist | S4 p.3258 (Kaya paragraph) ; Table 9 prints 2.1
+  OECD             2005-2014 pub -0.9 | LSQ10=-1.059  CAGR10=-0.949* MEAN10=-0.917* LSQ11=-0.980  CAGR11=-0.811  | dist | S4 p.3258 ; Table 9 prints -1.0
+  EFOS             2005-2014 pub +2.1 | LSQ10=+2.010  CAGR10=+1.965  MEAN10=+1.985  LSQ11=+2.116* CAGR11=+2.109* | dist | Table 9 p.3259 ; World
+  EFOS             2015-2024 pub +0.8 | LSQ10=+0.857  CAGR10=+0.945  MEAN10=+0.979  LSQ11=+0.787* CAGR11=+0.830* | dist | Table 9 p.3259 ; World
+  China            2005-2014 pub +6.7 | LSQ10=+6.203  CAGR10=+6.046  MEAN10=+6.107  LSQ11=+6.669* CAGR11=+6.710* | dist | Table 9 p.3259 ; China
+  China            2015-2024 pub +2.5 | LSQ10=+2.791  CAGR10=+2.479* MEAN10=+2.492* LSQ11=+2.482* CAGR11=+2.107  | dist | Table 9 p.3259 ; China
+  USA              2005-2014 pub -1.4 | LSQ10=-1.499  CAGR10=-1.130  MEAN10=-1.075  LSQ11=-1.427* CAGR11=-0.992  | dist | Table 9 p.3259 ; USA
+  USA              2015-2024 pub -1.2 | LSQ10=-1.036  CAGR10=-1.000  MEAN10=-0.897  LSQ11=-1.150* CAGR11=-1.196* | dist nearLSQ11 | Table 9 p.3259 ; USA
+  India            2005-2014 pub +6.4 | LSQ10=+6.351* CAGR10=+6.729  MEAN10=+6.745  LSQ11=+6.390* CAGR11=+6.591  | dist | Table 9 p.3259 ; India
+  India            2015-2024 pub +3.6 | LSQ10=+3.552* CAGR10=+4.061  MEAN10=+4.178  LSQ11=+3.574* CAGR11=+4.045  | dist | Table 9 p.3259 ; India
+  EU27             2005-2014 pub +2.2 | LSQ10=-2.357  CAGR10=-2.265  MEAN10=-2.223  LSQ11=-2.167  CAGR11=-2.063  | dist | Table 9 p.3259 ; EU27
+  EU27             2015-2024 pub -2.5 | LSQ10=-2.869  CAGR10=-2.669  MEAN10=-2.555  LSQ11=-2.487* CAGR11=-2.227  | dist | Table 9 p.3259 ; EU27
+  OECD             2005-2014 pub -1.0 | LSQ10=-1.059  CAGR10=-0.949  MEAN10=-0.917  LSQ11=-0.980* CAGR11=-0.811  | dist | Table 9 p.3259 ; OECD
+  OECD             2015-2024 pub -1.5 | LSQ10=-1.528* CAGR10=-1.384  MEAN10=-1.318  LSQ11=-1.464* CAGR11=-1.348  | dist | Table 9 p.3259 ; OECD
+  Non-OECD         2005-2014 pub +4.6 | LSQ10=+4.413  CAGR10=+4.331  MEAN10=+4.355  LSQ11=+4.593* CAGR11=+4.541  | dist | Table 9 p.3259 ; Non-OECD
+  Non-OECD         2015-2024 pub +2.1 | LSQ10=+2.219  CAGR10=+2.191  MEAN10=+2.206  LSQ11=+2.075* CAGR11=+1.985  | dist | Table 9 p.3259 ; Non-OECD
+  IAS              2005-2014 pub +1.9 | LSQ10=+1.667  CAGR10=+1.933* MEAN10=+1.984  LSQ11=+1.948* CAGR11=+2.134  | dist nearLSQ11 | Table 9 p.3259 ; IAS
+  IAS              2015-2024 pub -1.4 | LSQ10=-1.657  CAGR10=+0.378  MEAN10=+1.323  LSQ11=-1.366* CAGR11=+0.666  | dist | Table 9 p.3259 ; IAS
+  RoW              2005-2014 pub +1.8 | LSQ10=+1.621  CAGR10=+1.530  MEAN10=+1.551  LSQ11=+1.633  CAGR11=+1.546  | dist | Table 9 p.3259 ; RoW
+  RoW              2015-2024 pub +0.6 | LSQ10=+0.446  CAGR10=+0.640* MEAN10=+0.667  LSQ11=+0.463  CAGR11=+0.602* | dist | Table 9 p.3259 ; RoW
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 6/28, CAGR10 9/28, MEAN10 7/28, LSQ11 23/28, CAGR11 6/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ11 7
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2010-2019', 'TOT 2015-2024', 'EFOS 2005-2014', 'OECD 2005-2014', 'EFOS 2005-2014', 'EFOS 2015-2024', 'China 2005-2014', 'China 2015-2024', 'USA 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'EU27 2015-2024', 'OECD 2005-2014', 'Non-OECD 2005-2014', 'Non-OECD 2015-2024', 'IAS 2005-2014', 'IAS 2015-2024', 'RoW 2005-2014', 'RoW 2015-2024']
+    LSQ11 mismatches: ['EFOS 2005-2014', 'OECD 2005-2014', 'EU27 2005-2014', 'RoW 2005-2014', 'RoW 2015-2024']
+  cells that depend on the carbonation sink, recomputed WITHOUT it:
+  EFOS_nocarb      1960-1969 pub +4.3 | LSQ10=+4.403  CAGR10=+4.342* MEAN10=+4.357  LSQ11=+4.322* CAGR11=+4.508  | dist | S3.1.2 pp.3232-3233
+  EFOS_nocarb      1970-1979 pub +3.1 | LSQ10=+2.794  CAGR10=+3.040  MEAN10=+3.060* LSQ11=+3.106* CAGR11=+3.551  | dist | S3.1.2 pp.3232-3233
+  EFOS_nocarb      1980-1989 pub +1.5 | LSQ10=+1.891  CAGR10=+1.504* MEAN10=+1.525* LSQ11=+1.550  CAGR11=+1.301  | dist nearLSQ11 | S3.1.2 pp.3232-3233
+  EFOS_nocarb      1990-1999 pub +1.0 | LSQ10=+1.047* CAGR10=+0.989* MEAN10=+1.004* LSQ11=+1.050  CAGR11=+1.129  | dist nearLSQ11 | S3.1.2 pp.3232-3233
+  EFOS_nocarb      2000-2009 pub +2.8 | LSQ10=+2.845* CAGR10=+2.375  MEAN10=+2.393  LSQ11=+2.807* CAGR11=+2.409  | dist | S3.1.2 pp.3232-3233
+  EFOS_nocarb      2010-2019 pub +1.2 | LSQ10=+0.945  CAGR10=+1.198* MEAN10=+1.203* LSQ11=+1.237* CAGR11=+1.642  | dist | S3.1.2 p.3233 ; 2010s
+  TOT_nocarb       2015-2024 pub +0.3 | LSQ10=+0.409  CAGR10=+0.332* MEAN10=+0.369  LSQ11=+0.288* CAGR11=+0.308* | dist | Exec. summary p.3215; S3.4 p.3240
+  TOT_nocarb       2005-2014 pub +1.9 | LSQ10=+1.946* CAGR10=+1.843  MEAN10=+1.853* LSQ11=+1.950  CAGR11=+1.794  | dist nearLSQ11 | Exec. summary p.3215; S3.4 p.3240
+  EFOS_nocarb      2005-2014 pub +2.2 | LSQ10=+2.072  CAGR10=+2.030  MEAN10=+2.049  LSQ11=+2.177* CAGR11=+2.171* | dist | S4 p.3258 (Kaya paragraph) ; Table 9 prints 2.1
+  EFOS_nocarb      2005-2014 pub +2.1 | LSQ10=+2.072* CAGR10=+2.030  MEAN10=+2.049  LSQ11=+2.177  CAGR11=+2.171  | dist | Table 9 p.3259 ; World
+  EFOS_nocarb      2015-2024 pub +0.8 | LSQ10=+0.886  CAGR10=+0.965  MEAN10=+0.997  LSQ11=+0.816* CAGR11=+0.850  | dist | Table 9 p.3259 ; World
+  RoW_nocarb       2005-2014 pub +1.8 | LSQ10=+1.797* CAGR10=+1.712  MEAN10=+1.733  LSQ11=+1.810* CAGR11=+1.727  | dist | Table 9 p.3259 ; RoW
+  RoW_nocarb       2015-2024 pub +0.6 | LSQ10=+0.542  CAGR10=+0.706  MEAN10=+0.731  LSQ11=+0.555* CAGR11=+0.666  | dist | Table 9 p.3259 ; RoW
+  World/RoW/total WITHOUT carbonation sink: LSQ10 8/28, CAGR10 8/28, MEAN10 7/28, LSQ11 22/28, CAGR11 4/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 1, LSQ11 8
+    LSQ11 mismatches: ['EFOS_nocarb 1980-1989', 'EFOS_nocarb 1990-1999', 'TOT_nocarb 2005-2014', 'OECD 2005-2014', 'EFOS_nocarb 2005-2014', 'EU27 2005-2014']
+  World/total incl. carbonation sink, RoW from World WITHOUT it: LSQ10 7/28, CAGR10 8/28, MEAN10 7/28, LSQ11 25/28, CAGR11 5/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ11 8
+    LSQ11 mismatches: ['EFOS 2005-2014', 'OECD 2005-2014', 'EU27 2005-2014']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 4/28, CAGR10 7/28, MEAN10 7/28, LSQ11 21/28, CAGR11 7/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: CAGR10 1, LSQ11 9
+  subset global-file series (EFOS/TOT/CARB), as printed: LSQ10 3/11, CAGR10 5/11, MEAN10 5/11, LSQ11 10/11, CAGR11 3/11 | cells where definitions differ after rounding: 11/11 | matched by one definition only: LSQ11 1
+  subset global-file series (EFOS/TOT/CARB), no carbonation: LSQ10 4/11, CAGR10 5/11, MEAN10 5/11, LSQ11 7/11, CAGR11 2/11 | cells where definitions differ after rounding: 11/11 | matched by one definition only: LSQ10 1, LSQ11 1
+  subset national-file series, as printed: LSQ10 3/17, CAGR10 4/17, MEAN10 2/17, LSQ11 13/17, CAGR11 3/17 | cells where definitions differ after rounding: 17/17 | matched by one definition only: LSQ11 6
+  subset national-file series, no carbonation: LSQ10 4/17, CAGR10 3/17, MEAN10 2/17, LSQ11 15/17, CAGR11 2/17 | cells where definitions differ after rounding: 17/17 | matched by one definition only: LSQ11 7
+  qualitative (not scored): EFOS 2000-2009 text 'nearly +3 %': LSQ10=+2.80 CAGR10=+2.32 MEAN10=+2.34 LSQ11=+2.76 CAGR11=+2.36
+  excluding the Table 9 EU27 2005-2014 cell (printed +2.2 %): LSQ10 6/27, CAGR10 9/27, MEAN10 7/27, LSQ11 23/27, CAGR11 6/27 | cells where definitions differ after rounding: 27/27 | matched by one definition only: LSQ11 7
+-- data G v0.7 + N v0.1: Global_Carbon_Budget_2025_v0.7.xlsx | National_Fossil_Carbon_Emissions_2025_v0.1.xlsx | max|national World - global fossil excl. carb.| = 49.989 MtC (1959+)
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 6/28, CAGR10 9/28, MEAN10 8/28, LSQ11 21/28, CAGR11 4/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 1, LSQ11 7
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2010-2019', 'TOT 2015-2024', 'EFOS 2005-2014', 'OECD 2005-2014', 'EFOS 2005-2014', 'EFOS 2015-2024', 'China 2005-2014', 'China 2015-2024', 'USA 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'EU27 2015-2024', 'OECD 2005-2014', 'Non-OECD 2005-2014', 'Non-OECD 2015-2024', 'IAS 2005-2014', 'IAS 2015-2024', 'RoW 2005-2014', 'RoW 2015-2024']
+    LSQ11 mismatches: ['EFOS 2005-2014', 'OECD 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'OECD 2015-2024', 'RoW 2005-2014', 'RoW 2015-2024']
+  World/RoW/total WITHOUT carbonation sink: LSQ10 8/28, CAGR10 8/28, MEAN10 7/28, LSQ11 20/28, CAGR11 3/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 2, LSQ11 8
+    LSQ11 mismatches: ['EFOS_nocarb 1980-1989', 'EFOS_nocarb 1990-1999', 'TOT_nocarb 2005-2014', 'OECD 2005-2014', 'EFOS_nocarb 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'OECD 2015-2024']
+  World/total incl. carbonation sink, RoW from World WITHOUT it: LSQ10 7/28, CAGR10 8/28, MEAN10 7/28, LSQ11 23/28, CAGR11 4/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 1, LSQ11 8
+    LSQ11 mismatches: ['EFOS 2005-2014', 'OECD 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'OECD 2015-2024']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 4/28, CAGR10 6/28, MEAN10 7/28, LSQ11 19/28, CAGR11 5/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 1, CAGR10 1, MEAN10 1, LSQ11 9
+  excluding the Table 9 EU27 2005-2014 cell (printed +2.2 %): LSQ10 6/27, CAGR10 9/27, MEAN10 8/27, LSQ11 21/27, CAGR11 4/27 | cells where definitions differ after rounding: 27/27 | matched by one definition only: LSQ10 1, LSQ11 7
+-- data G v0.3 + N v0.1: Global_Carbon_Budget_2025_v0.3.xlsx | National_Fossil_Carbon_Emissions_2025_v0.1.xlsx | max|national World - global fossil excl. carb.| = 49.989 MtC (1959+)
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 6/28, CAGR10 9/28, MEAN10 8/28, LSQ11 21/28, CAGR11 4/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 1, LSQ11 7
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2010-2019', 'TOT 2015-2024', 'EFOS 2005-2014', 'OECD 2005-2014', 'EFOS 2005-2014', 'EFOS 2015-2024', 'China 2005-2014', 'China 2015-2024', 'USA 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'EU27 2015-2024', 'OECD 2005-2014', 'Non-OECD 2005-2014', 'Non-OECD 2015-2024', 'IAS 2005-2014', 'IAS 2015-2024', 'RoW 2005-2014', 'RoW 2015-2024']
+    LSQ11 mismatches: ['EFOS 2005-2014', 'OECD 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'OECD 2015-2024', 'RoW 2005-2014', 'RoW 2015-2024']
+  World/RoW/total WITHOUT carbonation sink: LSQ10 8/28, CAGR10 8/28, MEAN10 7/28, LSQ11 20/28, CAGR11 3/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 2, LSQ11 8
+    LSQ11 mismatches: ['EFOS_nocarb 1980-1989', 'EFOS_nocarb 1990-1999', 'TOT_nocarb 2005-2014', 'OECD 2005-2014', 'EFOS_nocarb 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'OECD 2015-2024']
+  World/total incl. carbonation sink, RoW from World WITHOUT it: LSQ10 7/28, CAGR10 8/28, MEAN10 7/28, LSQ11 23/28, CAGR11 4/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 1, LSQ11 8
+    LSQ11 mismatches: ['EFOS 2005-2014', 'OECD 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'OECD 2015-2024']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 4/28, CAGR10 6/28, MEAN10 7/28, LSQ11 19/28, CAGR11 5/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 1, CAGR10 1, MEAN10 1, LSQ11 9
+  excluding the Table 9 EU27 2005-2014 cell (printed +2.2 %): LSQ10 6/27, CAGR10 9/27, MEAN10 8/27, LSQ11 21/27, CAGR11 4/27 | cells where definitions differ after rounding: 27/27 | matched by one definition only: LSQ10 1, LSQ11 7
+-- data G v1.1 + N v1.0: Global_Carbon_Budget_2025_v1.1.xlsx | National_Fossil_Carbon_Emissions_2025_v1.0.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 6/28, CAGR10 9/28, MEAN10 7/28, LSQ11 23/28, CAGR11 6/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ11 7
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2010-2019', 'TOT 2015-2024', 'EFOS 2005-2014', 'OECD 2005-2014', 'EFOS 2005-2014', 'EFOS 2015-2024', 'China 2005-2014', 'China 2015-2024', 'USA 2005-2014', 'USA 2015-2024', 'EU27 2005-2014', 'EU27 2015-2024', 'OECD 2005-2014', 'Non-OECD 2005-2014', 'Non-OECD 2015-2024', 'IAS 2005-2014', 'IAS 2015-2024', 'RoW 2005-2014', 'RoW 2015-2024']
+    LSQ11 mismatches: ['EFOS 2005-2014', 'OECD 2005-2014', 'EU27 2005-2014', 'RoW 2005-2014', 'RoW 2015-2024']
+  World/RoW/total WITHOUT carbonation sink: LSQ10 8/28, CAGR10 8/28, MEAN10 7/28, LSQ11 22/28, CAGR11 4/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ10 1, LSQ11 8
+    LSQ11 mismatches: ['EFOS_nocarb 1980-1989', 'EFOS_nocarb 1990-1999', 'TOT_nocarb 2005-2014', 'OECD 2005-2014', 'EFOS_nocarb 2005-2014', 'EU27 2005-2014']
+  World/total incl. carbonation sink, RoW from World WITHOUT it: LSQ10 7/28, CAGR10 8/28, MEAN10 7/28, LSQ11 25/28, CAGR11 5/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: LSQ11 8
+    LSQ11 mismatches: ['EFOS 2005-2014', 'OECD 2005-2014', 'EU27 2005-2014']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 4/28, CAGR10 7/28, MEAN10 7/28, LSQ11 21/28, CAGR11 7/28 | cells where definitions differ after rounding: 28/28 | matched by one definition only: CAGR10 1, LSQ11 9
+  excluding the Table 9 EU27 2005-2014 cell (printed +2.2 %): LSQ10 6/27, CAGR10 9/27, MEAN10 7/27, LSQ11 23/27, CAGR11 6/27 | cells where definitions differ after rounding: 27/27 | matched by one definition only: LSQ11 7
+
+==================== GCB2023: 13 scored cells (1 of them integer precision) ====================
+-- data G v1.0 + N v1.0: Global_Carbon_Budget_2023v1.0.xlsx | National_Fossil_Carbon_Emissions_2023v1.0.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  per cell (value of each definition; * = equals the printed value after rounding):
+  EFOS             1960-1969 pub +4.3 | LSQ10=+4.390  CAGR10=+4.328* MEAN10=+4.343* LSQ11=+4.307* CAGR11=+4.493  | dist | S3.1.2 p.5319
+  EFOS             1970-1979 pub +3.2 | LSQ10=+2.850  CAGR10=+3.080  MEAN10=+3.099  LSQ11=+3.157* CAGR11=+3.589  | dist | S3.1.2 p.5319
+  EFOS             1980-1989 pub +1.6 | LSQ10=+1.906  CAGR10=+1.539  MEAN10=+1.559* LSQ11=+1.566* CAGR11=+1.318  | dist | S3.1.2 p.5319
+  EFOS             1990-1999 pub +1.0 | LSQ10=+1.002* CAGR10=+0.945  MEAN10=+0.959* LSQ11=+0.979* CAGR11=+1.020* | dist | S3.1.2 p.5319
+  EFOS             2000-2009 pub +2.8 | LSQ10=+2.800* CAGR10=+2.321  MEAN10=+2.339  LSQ11=+2.763* CAGR11=+2.357  | dist | S3.1.2 p.5319
+  EFOS             2013-2022 pub +0.5 | LSQ10=+0.464* CAGR10=+0.556  MEAN10=+0.592  LSQ11=+0.478* CAGR11=+0.579  | dist | S3.1.2 p.5319 (also S4 p.5344)
+  China            2013-2022 pub +1.6 | LSQ10=+1.765  CAGR10=+1.513  MEAN10=+1.530  LSQ11=+1.611* CAGR11=+1.542  | dist | S3.1.2 p.5319 (also S4 p.5344)
+  India            2013-2022 pub +3.5 | LSQ10=+3.308  CAGR10=+3.959  MEAN10=+4.075  LSQ11=+3.514* CAGR11=+3.924  | dist | S3.1.2 p.5319
+  EU27             2013-2022 pub -1.7 | LSQ10=-1.732* CAGR10=-1.549  MEAN10=-1.455  LSQ11=-1.731* CAGR11=-1.640  | dist | S3.1.2 p.5319
+  USA              2013-2022 pub -1.0 | LSQ10=-1.213  CAGR10=-0.888  MEAN10=-0.787  LSQ11=-1.013* CAGR11=-0.550  | dist | S3.1.2 p.5320
+  NonOECD_exChina  2000-2009 pub +3.1 | LSQ10=+3.182  CAGR10=+2.859  MEAN10=+2.874  LSQ11=+3.130* CAGR11=+2.888  | dist | S4 p.5344 ; '2000s' read as 2000-2009
+  NonOECD_exChina  2013-2022 pub +1.5 | LSQ10=+1.444  CAGR10=+1.650  MEAN10=+1.694  LSQ11=+1.495* CAGR11=+1.528* | dist | S4 p.5344
+  China            2000-2009 pub +9 | LSQ10=+9.391* CAGR10=+8.947* MEAN10=+9.030* LSQ11=+8.965* CAGR11=+8.293  | dist | S4 p.5344 ; integer; '2000s' read as 2000-2009
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 5/13, CAGR10 2/13, MEAN10 4/13, LSQ11 13/13, CAGR11 2/13 | cells where definitions differ after rounding: 13/13 | matched by one definition only: LSQ11 5
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'China 2013-2022', 'India 2013-2022', 'USA 2013-2022', 'NonOECD_exChina 2000-2009', 'NonOECD_exChina 2013-2022']
+  cells that depend on the carbonation sink, recomputed WITHOUT it:
+  EFOS_nocarb      1960-1969 pub +4.3 | LSQ10=+4.403  CAGR10=+4.342* MEAN10=+4.357  LSQ11=+4.322* CAGR11=+4.507  | dist | S3.1.2 p.5319
+  EFOS_nocarb      1970-1979 pub +3.2 | LSQ10=+2.866  CAGR10=+3.096  MEAN10=+3.115  LSQ11=+3.172* CAGR11=+3.602  | dist | S3.1.2 p.5319
+  EFOS_nocarb      1980-1989 pub +1.6 | LSQ10=+1.918  CAGR10=+1.552* MEAN10=+1.572* LSQ11=+1.581* CAGR11=+1.333  | dist | S3.1.2 p.5319
+  EFOS_nocarb      1990-1999 pub +1.0 | LSQ10=+1.035* CAGR10=+0.977* MEAN10=+0.991* LSQ11=+1.010* CAGR11=+1.046* | same | S3.1.2 p.5319
+  EFOS_nocarb      2000-2009 pub +2.8 | LSQ10=+2.849* CAGR10=+2.373  MEAN10=+2.390  LSQ11=+2.809* CAGR11=+2.404  | dist | S3.1.2 p.5319
+  EFOS_nocarb      2013-2022 pub +0.5 | LSQ10=+0.500* CAGR10=+0.591  MEAN10=+0.625  LSQ11=+0.516* CAGR11=+0.616  | dist | S3.1.2 p.5319 (also S4 p.5344)
+  World/RoW/total WITHOUT carbonation sink: LSQ10 5/13, CAGR10 4/13, MEAN10 3/13, LSQ11 13/13, CAGR11 2/13 | cells where definitions differ after rounding: 12/13 | matched by one definition only: LSQ11 5
+    LSQ11 mismatches: []
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 5/13, CAGR10 2/13, MEAN10 3/13, LSQ11 13/13, CAGR11 2/13 | cells where definitions differ after rounding: 13/13 | matched by one definition only: LSQ11 6
+  subset global-file series (EFOS/TOT/CARB), as printed: LSQ10 3/6, CAGR10 1/6, MEAN10 3/6, LSQ11 6/6, CAGR11 1/6 | cells where definitions differ after rounding: 6/6 | matched by one definition only: LSQ11 1
+  subset global-file series (EFOS/TOT/CARB), no carbonation: LSQ10 3/6, CAGR10 3/6, MEAN10 2/6, LSQ11 6/6, CAGR11 1/6 | cells where definitions differ after rounding: 5/6 | matched by one definition only: LSQ11 1
+  subset national-file series, as printed: LSQ10 2/7, CAGR10 1/7, MEAN10 1/7, LSQ11 7/7, CAGR11 1/7 | cells where definitions differ after rounding: 7/7 | matched by one definition only: LSQ11 4
+  subset national-file series, no carbonation: LSQ10 2/7, CAGR10 1/7, MEAN10 1/7, LSQ11 7/7, CAGR11 1/7 | cells where definitions differ after rounding: 7/7 | matched by one definition only: LSQ11 4
+  qualitative (not scored): Non-OECD 2000-2009 text 'more than 6 %': LSQ10=+5.56 CAGR10=+5.16 MEAN10=+5.18 LSQ11=+5.35 CAGR11=+4.94
+  qualitative (not scored): Non-OECD 2013-2022 text 'less than 2 %': LSQ10=+1.59 CAGR10=+1.59 MEAN10=+1.60 LSQ11=+1.55 CAGR11=+1.53
+-- data G v1.1 + N v1.0: Global_Carbon_Budget_2023v1.1.xlsx | National_Fossil_Carbon_Emissions_2023v1.0.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 5/13, CAGR10 2/13, MEAN10 4/13, LSQ11 13/13, CAGR11 2/13 | cells where definitions differ after rounding: 13/13 | matched by one definition only: LSQ11 5
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'China 2013-2022', 'India 2013-2022', 'USA 2013-2022', 'NonOECD_exChina 2000-2009', 'NonOECD_exChina 2013-2022']
+  World/RoW/total WITHOUT carbonation sink: LSQ10 5/13, CAGR10 4/13, MEAN10 3/13, LSQ11 13/13, CAGR11 2/13 | cells where definitions differ after rounding: 12/13 | matched by one definition only: LSQ11 5
+    LSQ11 mismatches: []
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 5/13, CAGR10 2/13, MEAN10 3/13, LSQ11 13/13, CAGR11 2/13 | cells where definitions differ after rounding: 13/13 | matched by one definition only: LSQ11 6
+
+==================== GCB2022: 13 scored cells (1 of them integer precision) ====================
+-- data G v1.0 + N v1.0: Global_Carbon_Budget_2022v1.0.xlsx | National_Fossil_Carbon_Emissions_2022v1.0.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  per cell (value of each definition; * = equals the printed value after rounding):
+  EFOS             1960-1969 pub +4.3 | LSQ10=+4.392  CAGR10=+4.332* MEAN10=+4.346* LSQ11=+4.310* CAGR11=+4.496  | dist | S3.1.2 p.4826
+  EFOS             1970-1979 pub +3.2 | LSQ10=+2.857  CAGR10=+3.088  MEAN10=+3.107  LSQ11=+3.162* CAGR11=+3.591  | dist | S3.1.2 p.4826
+  EFOS             1980-1989 pub +1.6 | LSQ10=+1.910  CAGR10=+1.543  MEAN10=+1.563* LSQ11=+1.570* CAGR11=+1.324  | dist | S3.1.2 p.4826
+  EFOS             1990-1999 pub +0.9 | LSQ10=+0.931* CAGR10=+0.894* MEAN10=+0.908* LSQ11=+0.909* CAGR11=+0.962  | dist | S3.1.2 p.4826
+  EFOS             2000-2009 pub +3.0 | LSQ10=+2.823  CAGR10=+2.366  MEAN10=+2.383  LSQ11=+2.801  CAGR11=+2.420  | dist | S3.1.2 p.4826
+  EFOS             2012-2021 pub +0.5 | LSQ10=+0.468* CAGR10=+0.607  MEAN10=+0.639  LSQ11=+0.525* CAGR11=+0.691  | dist | S3.1.2 p.4826 (also S4 p.4847)
+  China            2012-2021 pub +1.5 | LSQ10=+1.597  CAGR10=+1.790  MEAN10=+1.809  LSQ11=+1.541* CAGR11=+1.874  | dist | S3.1.2 p.4826 (also S4 p.4847)
+  India            2012-2021 pub +3.8 | LSQ10=+3.347  CAGR10=+3.649  MEAN10=+3.758* LSQ11=+3.784* CAGR11=+4.301  | dist | S3.1.2 p.4826
+  EU27             2012-2021 pub -1.8 | LSQ10=-1.816* CAGR10=-1.704  MEAN10=-1.607  LSQ11=-1.824* CAGR11=-1.752* | dist | S3.1.2 p.4826
+  USA              2012-2021 pub -1.1 | LSQ10=-1.151  CAGR10=-0.723  MEAN10=-0.622  LSQ11=-1.113* CAGR11=-1.018  | dist | S3.1.2 p.4826
+  NonOECD_exChina  2000-2009 pub +3.3 | LSQ10=+3.253* CAGR10=+3.002  MEAN10=+3.014  LSQ11=+3.249  CAGR11=+3.094  | dist nearLSQ11 | S4 p.4847 ; '2000s' read as 2000-2009
+  NonOECD_exChina  2012-2021 pub +1.6 | LSQ10=+1.560* CAGR10=+1.623* MEAN10=+1.658  LSQ11=+1.701  CAGR11=+1.867  | dist | S4 p.4847
+  EFOS             2000-2009 pub +3 | LSQ10=+2.823* CAGR10=+2.366  MEAN10=+2.383  LSQ11=+2.801* CAGR11=+2.420  | dist | S4 p.4847 ; integer ('+3 %')
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 6/13, CAGR10 3/13, MEAN10 4/13, LSQ11 10/13, CAGR11 1/13 | cells where definitions differ after rounding: 13/13 | matched by one definition only: LSQ10 1, LSQ11 3
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2000-2009', 'China 2012-2021', 'India 2012-2021', 'USA 2012-2021']
+    LSQ11 mismatches: ['EFOS 2000-2009', 'NonOECD_exChina 2000-2009', 'NonOECD_exChina 2012-2021']
+  cells that depend on the carbonation sink, recomputed WITHOUT it:
+  EFOS_nocarb      1960-1969 pub +4.3 | LSQ10=+4.406  CAGR10=+4.346* MEAN10=+4.361  LSQ11=+4.325* CAGR11=+4.511  | dist | S3.1.2 p.4826
+  EFOS_nocarb      1970-1979 pub +3.2 | LSQ10=+2.873  CAGR10=+3.105  MEAN10=+3.124  LSQ11=+3.177* CAGR11=+3.605  | dist | S3.1.2 p.4826
+  EFOS_nocarb      1980-1989 pub +1.6 | LSQ10=+1.923  CAGR10=+1.557* MEAN10=+1.577* LSQ11=+1.586* CAGR11=+1.339  | dist | S3.1.2 p.4826
+  EFOS_nocarb      1990-1999 pub +0.9 | LSQ10=+0.967  CAGR10=+0.929* MEAN10=+0.943* LSQ11=+0.943* CAGR11=+0.991  | dist | S3.1.2 p.4826
+  EFOS_nocarb      2000-2009 pub +3.0 | LSQ10=+2.874  CAGR10=+2.419  MEAN10=+2.436  LSQ11=+2.848  CAGR11=+2.469  | dist nearLSQ11 | S3.1.2 p.4826
+  EFOS_nocarb      2012-2021 pub +0.5 | LSQ10=+0.513* CAGR10=+0.655  MEAN10=+0.686  LSQ11=+0.571  CAGR11=+0.739  | dist | S3.1.2 p.4826 (also S4 p.4847)
+  EFOS_nocarb      2000-2009 pub +3 | LSQ10=+2.874* CAGR10=+2.419  MEAN10=+2.436  LSQ11=+2.848* CAGR11=+2.469  | dist | S4 p.4847 ; integer ('+3 %')
+  World/RoW/total WITHOUT carbonation sink: LSQ10 5/13, CAGR10 4/13, MEAN10 3/13, LSQ11 9/13, CAGR11 1/13 | cells where definitions differ after rounding: 13/13 | matched by one definition only: LSQ10 2, LSQ11 3
+    LSQ11 mismatches: ['EFOS_nocarb 2000-2009', 'EFOS_nocarb 2012-2021', 'NonOECD_exChina 2000-2009', 'NonOECD_exChina 2012-2021']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 7/13, CAGR10 2/13, MEAN10 3/13, LSQ11 10/13, CAGR11 1/13 | cells where definitions differ after rounding: 13/13 | matched by one definition only: LSQ10 2, LSQ11 3
+  subset global-file series (EFOS/TOT/CARB), as printed: LSQ10 3/7, CAGR10 2/7, MEAN10 3/7, LSQ11 6/7, CAGR11 0/7 | cells where definitions differ after rounding: 7/7 | matched by one definition only: LSQ11 1
+  subset global-file series (EFOS/TOT/CARB), no carbonation: LSQ10 2/7, CAGR10 3/7, MEAN10 2/7, LSQ11 5/7, CAGR11 0/7 | cells where definitions differ after rounding: 7/7 | matched by one definition only: LSQ10 1, LSQ11 1
+  subset national-file series, as printed: LSQ10 3/6, CAGR10 1/6, MEAN10 1/6, LSQ11 4/6, CAGR11 1/6 | cells where definitions differ after rounding: 6/6 | matched by one definition only: LSQ10 1, LSQ11 2
+  subset national-file series, no carbonation: LSQ10 3/6, CAGR10 1/6, MEAN10 1/6, LSQ11 4/6, CAGR11 1/6 | cells where definitions differ after rounding: 6/6 | matched by one definition only: LSQ10 1, LSQ11 2
+  qualitative (not scored): Non-OECD 2000-2009 text 'almost 6 %': LSQ10=+5.60 CAGR10=+5.25 MEAN10=+5.27 LSQ11=+5.43 CAGR11=+5.07
+  qualitative (not scored): Non-OECD 2012-2021 text 'less than 2 %': LSQ10=+1.58 CAGR10=+1.70 MEAN10=+1.72 LSQ11=+1.63 CAGR11=+1.87
+  qualitative (not scored): China 2000-2009 text 'nearly 10 %': LSQ10=+9.39 CAGR10=+8.96 MEAN10=+9.03 LSQ11=+8.97 CAGR11=+8.30
+
+==================== GCB2021: 12 scored cells (2 of them integer precision) ====================
+-- data G v1.0 + N v1.0: Global_Carbon_Budget_2021v1.0.xlsx | National_Carbon_Emissions_2021v1.0.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  per cell (value of each definition; * = equals the printed value after rounding):
+  EFOS             1960-1969 pub +4.3 | LSQ10=+4.392  CAGR10=+4.332* MEAN10=+4.347* LSQ11=+4.311* CAGR11=+4.496  | dist | S3.1.2 p.1932
+  EFOS             1970-1979 pub +3.2 | LSQ10=+2.855  CAGR10=+3.084  MEAN10=+3.103  LSQ11=+3.159* CAGR11=+3.587  | dist | S3.1.2 p.1932
+  EFOS             1980-1989 pub +1.6 | LSQ10=+1.913  CAGR10=+1.547  MEAN10=+1.567* LSQ11=+1.574* CAGR11=+1.327  | dist | S3.1.2 p.1932
+  EFOS             1990-1999 pub +0.9 | LSQ10=+0.888* CAGR10=+0.801  MEAN10=+0.814  LSQ11=+0.871* CAGR11=+0.871* | dist | S3.1.2 p.1932
+  EFOS             2000-2009 pub +3.0 | LSQ10=+2.958* CAGR10=+2.481  MEAN10=+2.498  LSQ11=+2.924  CAGR11=+2.523  | dist | S3.1.2 p.1932
+  EFOS             2011-2020 pub +0.6 | LSQ10=+0.346  CAGR10=+0.054  MEAN10=+0.075  LSQ11=+0.533  CAGR11=+0.373  | dist | S3.1.2 p.1932
+  China            2011-2020 pub +1.0 | LSQ10=+0.996* CAGR10=+1.262  MEAN10=+1.275  LSQ11=+1.429  CAGR11=+2.158  | dist | S3.1.2 p.1932
+  India            2011-2020 pub +3.9 | LSQ10=+3.926* CAGR10=+3.584  MEAN10=+3.690  LSQ11=+4.291  CAGR11=+3.833  | dist | S3.1.2 p.1932
+  EU27             2011-2020 pub -1.9 | LSQ10=-1.890* CAGR10=-2.706  MEAN10=-2.641  LSQ11=-1.934* CAGR11=-2.726  | dist | S3.1.2 p.1932
+  USA              2011-2020 pub -1.1 | LSQ10=-1.123* CAGR10=-1.778  MEAN10=-1.703  LSQ11=-1.154  CAGR11=-1.840  | dist | S3.1.2 p.1932
+  NonOECD_exChina  2000-2009 pub +3 | LSQ10=+3.275* CAGR10=+3.074* MEAN10=+3.083* LSQ11=+3.269* CAGR11=+3.158* | same | S4 p.1951 ; integer
+  EFOS             2000-2009 pub +3 | LSQ10=+2.958* CAGR10=+2.481  MEAN10=+2.498  LSQ11=+2.924* CAGR11=+2.523* | dist | S4 p.1950 ; integer ('+3 %')
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 8/12, CAGR10 2/12, MEAN10 3/12, LSQ11 7/12, CAGR11 3/12 | cells where definitions differ after rounding: 11/12 | matched by one definition only: LSQ10 4, LSQ11 1
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2011-2020']
+    LSQ11 mismatches: ['EFOS 2000-2009', 'EFOS 2011-2020', 'China 2011-2020', 'India 2011-2020', 'USA 2011-2020']
+  cells that depend on the carbonation sink, recomputed WITHOUT it:
+  EFOS_nocarb      1960-1969 pub +4.3 | LSQ10=+4.406  CAGR10=+4.347* MEAN10=+4.361  LSQ11=+4.325* CAGR11=+4.511  | dist | S3.1.2 p.1932
+  EFOS_nocarb      1970-1979 pub +3.2 | LSQ10=+2.871  CAGR10=+3.101  MEAN10=+3.120  LSQ11=+3.174* CAGR11=+3.601  | dist | S3.1.2 p.1932
+  EFOS_nocarb      1980-1989 pub +1.6 | LSQ10=+1.926  CAGR10=+1.561* MEAN10=+1.581* LSQ11=+1.589* CAGR11=+1.343  | dist | S3.1.2 p.1932
+  EFOS_nocarb      1990-1999 pub +0.9 | LSQ10=+0.925* CAGR10=+0.837  MEAN10=+0.851* LSQ11=+0.905* CAGR11=+0.902* | dist | S3.1.2 p.1932
+  EFOS_nocarb      2000-2009 pub +3.0 | LSQ10=+3.008* CAGR10=+2.534  MEAN10=+2.551  LSQ11=+2.971* CAGR11=+2.572  | dist | S3.1.2 p.1932
+  EFOS_nocarb      2011-2020 pub +0.6 | LSQ10=+0.393  CAGR10=+0.110  MEAN10=+0.130  LSQ11=+0.582* CAGR11=+0.432  | dist | S3.1.2 p.1932
+  EFOS_nocarb      2000-2009 pub +3 | LSQ10=+3.008* CAGR10=+2.534* MEAN10=+2.551* LSQ11=+2.971* CAGR11=+2.572* | same | S4 p.1950 ; integer ('+3 %')
+  World/RoW/total WITHOUT carbonation sink: LSQ10 8/12, CAGR10 4/12, MEAN10 4/12, LSQ11 9/12, CAGR11 3/12 | cells where definitions differ after rounding: 10/12 | matched by one definition only: LSQ10 3, LSQ11 2
+    LSQ11 mismatches: ['China 2011-2020', 'India 2011-2020', 'USA 2011-2020']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 8/12, CAGR10 3/12, MEAN10 3/12, LSQ11 7/12, CAGR11 3/12 | cells where definitions differ after rounding: 10/12 | matched by one definition only: LSQ10 4, LSQ11 2
+  subset global-file series (EFOS/TOT/CARB), as printed: LSQ10 3/7, CAGR10 1/7, MEAN10 2/7, LSQ11 5/7, CAGR11 2/7 | cells where definitions differ after rounding: 7/7 | matched by one definition only: LSQ10 1, LSQ11 1
+  subset global-file series (EFOS/TOT/CARB), no carbonation: LSQ10 3/7, CAGR10 3/7, MEAN10 3/7, LSQ11 7/7, CAGR11 2/7 | cells where definitions differ after rounding: 6/7 | matched by one definition only: LSQ11 2
+  subset national-file series, as printed: LSQ10 5/5, CAGR10 1/5, MEAN10 1/5, LSQ11 2/5, CAGR11 1/5 | cells where definitions differ after rounding: 4/5 | matched by one definition only: LSQ10 3
+  subset national-file series, no carbonation: LSQ10 5/5, CAGR10 1/5, MEAN10 1/5, LSQ11 2/5, CAGR11 1/5 | cells where definitions differ after rounding: 4/5 | matched by one definition only: LSQ10 3
+  qualitative (not scored): Non-OECD 2000-2009 text 'over 5 %': LSQ10=+5.90 CAGR10=+5.51 MEAN10=+5.53 LSQ11=+5.70 CAGR11=+5.31
+  qualitative (not scored): Non-OECD 2011-2020 text 'around 2 % (period unclear)': LSQ10=+1.35 CAGR10=+1.31 MEAN10=+1.32 LSQ11=+1.64 CAGR11=+1.82
+  qualitative (not scored): China 2000-2009 text 'nearly 10 %': LSQ10=+10.24 CAGR10=+9.66 MEAN10=+9.75 LSQ11=+9.77 CAGR11=+8.94
+  qualitative (not scored): China 2011-2020 text '2 % (period unclear)': LSQ10=+1.00 CAGR10=+1.26 MEAN10=+1.28 LSQ11=+1.43 CAGR11=+2.16
+  qualitative (not scored): NonOECD_exChina 2011-2020 text '2 % (period unclear)': LSQ10=+1.65 CAGR10=+1.34 MEAN10=+1.38 LSQ11=+1.81 CAGR11=+1.54
+-- data G v0.6 + N v0.4: Global_Carbon_Budget_2021v0.6.xlsx | National_Carbon_Emissions_2021v0.4.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 8/12, CAGR10 2/12, MEAN10 3/12, LSQ11 7/12, CAGR11 3/12 | cells where definitions differ after rounding: 11/12 | matched by one definition only: LSQ10 4, LSQ11 1
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2011-2020']
+    LSQ11 mismatches: ['EFOS 2000-2009', 'EFOS 2011-2020', 'China 2011-2020', 'India 2011-2020', 'USA 2011-2020']
+  World/RoW/total WITHOUT carbonation sink: LSQ10 8/12, CAGR10 4/12, MEAN10 3/12, LSQ11 9/12, CAGR11 3/12 | cells where definitions differ after rounding: 10/12 | matched by one definition only: LSQ10 3, LSQ11 2
+    LSQ11 mismatches: ['China 2011-2020', 'India 2011-2020', 'USA 2011-2020']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 8/12, CAGR10 3/12, MEAN10 3/12, LSQ11 7/12, CAGR11 3/12 | cells where definitions differ after rounding: 10/12 | matched by one definition only: LSQ10 4, LSQ11 2
+-- data G v0.4 + N v0.4: Global_Carbon_Budget_2021v0.4.xlsx | National_Carbon_Emissions_2021v0.4.xlsx | max|national World - global fossil excl. carb.| = 0.000 MtC (1959+)
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 8/12, CAGR10 2/12, MEAN10 3/12, LSQ11 7/12, CAGR11 3/12 | cells where definitions differ after rounding: 11/12 | matched by one definition only: LSQ10 4, LSQ11 1
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2011-2020']
+    LSQ11 mismatches: ['EFOS 2000-2009', 'EFOS 2011-2020', 'China 2011-2020', 'India 2011-2020', 'USA 2011-2020']
+  World/RoW/total WITHOUT carbonation sink: LSQ10 8/12, CAGR10 4/12, MEAN10 3/12, LSQ11 9/12, CAGR11 3/12 | cells where definitions differ after rounding: 10/12 | matched by one definition only: LSQ10 3, LSQ11 2
+    LSQ11 mismatches: ['China 2011-2020', 'India 2011-2020', 'USA 2011-2020']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 8/12, CAGR10 3/12, MEAN10 3/12, LSQ11 7/12, CAGR11 3/12 | cells where definitions differ after rounding: 10/12 | matched by one definition only: LSQ10 4, LSQ11 2
+
+==================== GCB2020: 14 scored cells (0 of them integer precision) ====================
+-- data G v1.0 + N v1.0: Global_Carbon_Budget_2020v1.0.xlsx | National_Carbon_Emissions_2020v1.0.xlsx | max|national World - global fossil excl. carb.| = 0.494 MtC (1959+)
+  per cell (value of each definition; * = equals the printed value after rounding):
+  EFOS             1960-1969 pub +4.3 | LSQ10=+4.394  CAGR10=+4.333* MEAN10=+4.348* LSQ11=+4.291* CAGR11=+4.448  | dist | S3.1.1 p.3291
+  EFOS             1970-1979 pub +3.1 | LSQ10=+2.802  CAGR10=+3.051* MEAN10=+3.071* LSQ11=+3.113* CAGR11=+3.565  | dist | S3.1.1 p.3291
+  EFOS             1980-1989 pub +1.6 | LSQ10=+1.884  CAGR10=+1.510  MEAN10=+1.531  LSQ11=+1.543  CAGR11=+1.305  | dist | S3.1.1 p.3291
+  EFOS             1990-1999 pub +0.9 | LSQ10=+0.879* CAGR10=+0.784  MEAN10=+0.799  LSQ11=+0.891* CAGR11=+0.936* | dist | S3.1.1 p.3291
+  EFOS             2000-2009 pub +3.0 | LSQ10=+2.955* CAGR10=+2.480  MEAN10=+2.497  LSQ11=+2.913  CAGR11=+2.512  | dist | S3.1.1 p.3291
+  EFOS             2010-2019 pub +1.2 | LSQ10=+0.831  CAGR10=+1.014  MEAN10=+1.020  LSQ11=+1.111  CAGR11=+1.434  | dist | S3.1.1 p.3291; S3.2.1 p.3296 ; carbonation incl.
+  China            2010-2019 pub +1.2 | LSQ10=+1.212* CAGR10=+2.018  MEAN10=+2.069  LSQ11=+1.884  CAGR11=+2.748  | dist | S3.2.1 p.3296
+  India            2010-2019 pub +5.1 | LSQ10=+5.075* CAGR10=+5.053* MEAN10=+5.083* LSQ11=+5.152  CAGR11=+4.957  | dist nearLSQ11 | S3.2.1 p.3296
+  EU27             2010-2019 pub -1.4 | LSQ10=-1.437* CAGR10=-1.822  MEAN10=-1.800  LSQ11=-1.340  CAGR11=-1.346  | dist | S3.2.1 p.3296
+  USA              2010-2019 pub -0.7 | LSQ10=-0.675* CAGR10=-0.833  MEAN10=-0.805  LSQ11=-0.553  CAGR11=-0.382  | dist nearLSQ11 | S3.2.1 p.3296
+  CARB             1960-1969 pub +6.7 | LSQ10=+6.615  CAGR10=+6.776  MEAN10=+6.783  LSQ11=+6.731* CAGR11=+7.007  | dist | S3.1.1 p.3292 ; carbonation sink
+  CARB             1980-1989 pub +3.3 | LSQ10=+3.401  CAGR10=+3.161  MEAN10=+3.175  LSQ11=+3.284* CAGR11=+3.141  | dist | S3.1.1 p.3292 ; carbonation sink
+  CARB             2000-2009 pub +6.2 | LSQ10=+6.399  CAGR10=+6.139  MEAN10=+6.154* LSQ11=+6.175* CAGR11=+5.923  | dist | S3.1.1 p.3292 ; carbonation sink
+  CARB             2010-2019 pub +3.5 | LSQ10=+3.149  CAGR10=+3.527* MEAN10=+3.548* LSQ11=+3.494* CAGR11=+3.796  | dist | S3.1.1 p.3292 ; carbonation sink
+  carbonation as printed (World/RoW/total incl. carbonation sink): LSQ10 6/14, CAGR10 4/14, MEAN10 5/14, LSQ11 7/14, CAGR11 1/14 | cells where definitions differ after rounding: 14/14 | matched by one definition only: LSQ10 4, LSQ11 2
+    LSQ10 mismatches: ['EFOS 1960-1969', 'EFOS 1970-1979', 'EFOS 1980-1989', 'EFOS 2010-2019', 'CARB 1960-1969', 'CARB 1980-1989', 'CARB 2000-2009', 'CARB 2010-2019']
+    LSQ11 mismatches: ['EFOS 1980-1989', 'EFOS 2000-2009', 'EFOS 2010-2019', 'China 2010-2019', 'India 2010-2019', 'EU27 2010-2019', 'USA 2010-2019']
+  cells that depend on the carbonation sink, recomputed WITHOUT it:
+  EFOS_nocarb      1960-1969 pub +4.3 | LSQ10=+4.408  CAGR10=+4.347* MEAN10=+4.362  LSQ11=+4.305* CAGR11=+4.463  | dist | S3.1.1 p.3291
+  EFOS_nocarb      1970-1979 pub +3.1 | LSQ10=+2.819  CAGR10=+3.068* MEAN10=+3.088* LSQ11=+3.128* CAGR11=+3.579  | dist | S3.1.1 p.3291
+  EFOS_nocarb      1980-1989 pub +1.6 | LSQ10=+1.898  CAGR10=+1.524  MEAN10=+1.545  LSQ11=+1.558* CAGR11=+1.321  | dist | S3.1.1 p.3291
+  EFOS_nocarb      1990-1999 pub +0.9 | LSQ10=+0.916* CAGR10=+0.821  MEAN10=+0.835  LSQ11=+0.925* CAGR11=+0.966  | dist | S3.1.1 p.3291
+  EFOS_nocarb      2000-2009 pub +3.0 | LSQ10=+3.006* CAGR10=+2.533  MEAN10=+2.550  LSQ11=+2.961* CAGR11=+2.562  | dist | S3.1.1 p.3291
+  EFOS_nocarb      2010-2019 pub +1.2 | LSQ10=+0.876  CAGR10=+1.063  MEAN10=+1.068  LSQ11=+1.157* CAGR11=+1.480  | dist | S3.1.1 p.3291; S3.2.1 p.3296 ; carbonation incl.
+  World/RoW/total WITHOUT carbonation sink: LSQ10 6/14, CAGR10 4/14, MEAN10 4/14, LSQ11 10/14, CAGR11 0/14 | cells where definitions differ after rounding: 14/14 | matched by one definition only: LSQ10 3, LSQ11 4
+    LSQ11 mismatches: ['China 2010-2019', 'India 2010-2019', 'EU27 2010-2019', 'USA 2010-2019']
+  leap-year adjusted annual values (x365/366 in leap years), carbonation as printed: LSQ10 6/14, CAGR10 4/14, MEAN10 5/14, LSQ11 7/14, CAGR11 1/14 | cells where definitions differ after rounding: 14/14 | matched by one definition only: LSQ10 4, MEAN10 1, LSQ11 3
+  subset global-file series (EFOS/TOT/CARB), as printed: LSQ10 2/10, CAGR10 3/10, MEAN10 4/10, LSQ11 7/10, CAGR11 1/10 | cells where definitions differ after rounding: 10/10 | matched by one definition only: LSQ10 1, LSQ11 2
+  subset global-file series (EFOS/TOT/CARB), no carbonation: LSQ10 2/10, CAGR10 3/10, MEAN10 3/10, LSQ11 10/10, CAGR11 0/10 | cells where definitions differ after rounding: 10/10 | matched by one definition only: LSQ11 4
+  subset national-file series, as printed: LSQ10 4/4, CAGR10 1/4, MEAN10 1/4, LSQ11 0/4, CAGR11 0/4 | cells where definitions differ after rounding: 4/4 | matched by one definition only: LSQ10 3
+  subset national-file series, no carbonation: LSQ10 4/4, CAGR10 1/4, MEAN10 1/4, LSQ11 0/4, CAGR11 0/4 | cells where definitions differ after rounding: 4/4 | matched by one definition only: LSQ10 3
+  absolute 10-year trends 2010-2019, GtC/yr per yr (S3.2.1 p.3296; * = match):
+    China  pub +0.046 | LSQ10=+0.0310  CAGR10=+0.0508  MEAN10=+0.0508  LSQ11=+0.0464* CAGR11=+0.0659
+    India  pub +0.025 | LSQ10=+0.0297  CAGR10=+0.0284  MEAN10=+0.0284  LSQ11=+0.0294  CAGR11=+0.0274
+    EU27   pub -0.014 | LSQ10=-0.0125  CAGR10=-0.0159  MEAN10=-0.0159  LSQ11=-0.0116  CAGR11=-0.0116
+    USA    pub -0.01 | LSQ10=-0.0101* CAGR10=-0.0125* MEAN10=-0.0125* LSQ11=-0.0082* CAGR11=-0.0056*
