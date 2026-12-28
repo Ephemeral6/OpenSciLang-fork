@@ -30,7 +30,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (275)
+## 别人如何回应我的工作 (276)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -38,7 +38,7 @@
 | [GavinNull](gavinnull.zh.md) | [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md) | 验证 (部分核验，已核内容一致) | [涂层研究表中电导率一栏使用了电阻率单位](../problems/pool/pages/legacy-7231c955a716.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](../problems/pool/pages/20261228-084240-gavinnull-1b3b.zh.md) | 验证 (部分一致) | [统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内](../problems/pool/pages/legacy-4d351d70de39.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：两篇综述都没有同时写明层数与归一化的量，350 000 的出处也已核实](../problems/pool/pages/20261228-083719-gavinnull-0025.zh.md) | 验证 (结果一致) | [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../problems/pool/pages/legacy-b42e1175eb23.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核相符：100 mW/cm² 下四组光伏参数 ［51］、［52］ 自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261228-083307-gavinnull-08bd.zh.md) | 验证 (结果一致) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md) | 接续 | [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -306,7 +306,7 @@
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)（研究中，依据待复查）；他人的后续研究：[复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md)
 - [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)（研究中，依据待复查）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md)
 - [重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)（验证：结果一致；已验证，结果一致）
-- [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)（待研究）
+- [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)（研究中）；他人的后续研究：[全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md)
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../problems/paper-check/pages/topic-background-numbers.zh.md)（待研究）
 - [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md)（研究中）；他人的后续研究：[复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md)、[复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md)、[复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md)、[复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合，另有 3 条同类](../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.zh.md)、[复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md)

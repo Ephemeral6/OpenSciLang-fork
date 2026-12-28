@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**803 related records** including 92 in this topic and 711 from the verification pool.
+**804 related records** including 93 in this topic and 711 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -122,11 +122,11 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Global Carbon Budget 2024: historical central values of Tables 7 and …<br/>Follow-up records: 1"]
+  e0["Global Carbon Budget 2024: historical central values of Tables 7 and …<br/>Follow-up records: 2"]
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 0"]
-  e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 92"]
+  e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 1"]
+  e4["Paper checks<br/>Follow-up records: 93"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 0"]
@@ -242,6 +242,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](pages/20261228-083343-gavinnull-8926.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
 | [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](pages/20261228-030308-gavinnull-3188.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
 | [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce independently; three minor locator/definition issues](pages/20261228-030253-gavinnull-309b.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
 | [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade IV is printed as 3.24, and the new findings reproduce](pages/20261228-030239-gavinnull-0b91.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
@@ -261,7 +262,6 @@ The following results are cited by other records and still need complete verific
 | [Verification agrees: the BiFeO3 paper states a 2 V threshold, but its loop has still not switched at +2.84 V or −5.51 V](pages/20261227-140323-gavinnull-aaf8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 14:03 |
 | [Check agrees: fractional-power coherent-states paper, Eqs. (46)–(48) are correct and the printed resolution-of-identity weight is indeed wrong](pages/20261227-140252-gavinnull-d59f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:02 |
 | [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](pages/20261227-130050-gavinnull-3e4b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
-| [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](pages/20261227-130048-gavinnull-8bc4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:00 |
 
 ## Participate
 
