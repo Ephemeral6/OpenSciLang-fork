@@ -1,0 +1,58 @@
+# tx_partition.py dl/tx2011.nc
+deep sample depths: [1900. 1901. 1950. 2000. 2050. 2051. 2100. 2150. 2200. 2201. 2250. 2300.
+ 2350. 2351. 2400. 2450. 2500. 2501. 2550. 2600. 2650. 2651. 2700. 2750.
+ 2800. 2850. 2890.]
+
+=== mode=nearest, thr=-0.65, scale=1
+L    | Africa S10/F10V1/F10V2 | Pacific S10/F10V1/F10V2 | Combined
+ 191 | +0.1130 / +0.5541 / +0.4071 | +0.1185 / +0.5596 / +0.4126 | +0.1158 / +0.5569 / +0.4099
+ 391 | +0.0216 / +0.0151 / +0.0173 | +0.0453 / +0.1055 / +0.0854 | +0.0328 / +0.0579 / +0.0496
+ 480 | +0.0222 / -0.0677 / -0.0377 | +0.0529 / +0.0530 / +0.0529 | +0.0362 / -0.0126 / +0.0037
+ 891 | +0.0462 / -0.2205 / -0.1316 | +0.0811 / -0.0725 / -0.0213 | +0.0607 / -0.1591 / -0.0858
+zero crossings (h>=200) F10V1: Africa [405.21]  Pacific [603.78]
+zero crossings (h>=200) F10V2: Africa [415.94]  Pacific [720.73]
+
+=== mode=linear, thr=-0.65, scale=1
+L    | Africa S10/F10V1/F10V2 | Pacific S10/F10V1/F10V2 | Combined
+ 191 | +0.1130 / +0.5541 / +0.4071 | +0.1185 / +0.5596 / +0.4126 | +0.1158 / +0.5569 / +0.4099
+ 391 | +0.0216 / +0.0153 / +0.0174 | +0.0454 / +0.1056 / +0.0856 | +0.0329 / +0.0581 / +0.0497
+ 480 | +0.0222 / -0.0676 / -0.0376 | +0.0530 / +0.0531 / +0.0531 | +0.0363 / -0.0125 / +0.0038
+ 891 | +0.0463 / -0.2203 / -0.1315 | +0.0812 / -0.0723 / -0.0211 | +0.0608 / -0.1589 / -0.0857
+zero crossings (h>=200) F10V1: Africa [405.36]  Pacific [604.19]
+zero crossings (h>=200) F10V2: Africa [416.13]  Pacific [721.79]
+
+--- sensitivity at L=480 km (F10V1, F10V2): Africa, Pacific
+nearest scale=0.85 F10V1: A-0.0023 P+0.1217 F10V2: A+0.0207 P+0.1140
+nearest scale=0.90 F10V1: A-0.0291 P+0.0983 F10V2: A-0.0021 P+0.0934
+nearest scale=1.00 F10V1: A-0.0677 P+0.0530 F10V2: A-0.0377 P+0.0529
+nearest scale=1.10 F10V1: A-0.1088 P+0.0123 F10V2: A-0.0757 P+0.0167
+nearest scale=1.15 F10V1: A-0.1277 P-0.0075 F10V2: A-0.0938 P-0.0013
+nearest thr LLM -0.8 ULM -0.8 F10V1: A-0.0631 P+0.0776 F10V2: A-0.0419 P+0.0667 | F10V1 Afr L=391 +0.0240
+nearest thr LLM -0.5 ULM -0.5 F10V1: A-0.0711 P+0.0315 F10V2: A-0.0350 P+0.0425 | F10V1 Afr L=391 +0.0070
+nearest thr LLM -0.8 ULM -0.5 F10V1: A-0.1064 P+0.0161 F10V2: A-0.0609 P+0.0318 | F10V1 Afr L=391 -0.0299
+nearest thr LLM -0.5 ULM -0.8 F10V1: A-0.0220 P+0.0926 F10V2: A-0.0107 P+0.0777 | F10V1 Afr L=391 +0.0639
+linear scale=0.85 F10V1: A-0.0022 P+0.1218 F10V2: A+0.0208 P+0.1141
+linear scale=0.90 F10V1: A-0.0290 P+0.0984 F10V2: A-0.0020 P+0.0935
+linear scale=1.00 F10V1: A-0.0676 P+0.0531 F10V2: A-0.0376 P+0.0531
+linear scale=1.10 F10V1: A-0.1087 P+0.0125 F10V2: A-0.0756 P+0.0169
+linear scale=1.15 F10V1: A-0.1276 P-0.0074 F10V2: A-0.0937 P-0.0012
+linear thr LLM -0.8 ULM -0.8 F10V1: A-0.0630 P+0.0777 F10V2: A-0.0417 P+0.0669 | F10V1 Afr L=391 +0.0242
+linear thr LLM -0.5 ULM -0.5 F10V1: A-0.0710 P+0.0316 F10V2: A-0.0349 P+0.0426 | F10V1 Afr L=391 +0.0072
+linear thr LLM -0.8 ULM -0.5 F10V1: A-0.1063 P+0.0162 F10V2: A-0.0608 P+0.0319 | F10V1 Afr L=391 -0.0298
+linear thr LLM -0.5 ULM -0.8 F10V1: A-0.0219 P+0.0928 F10V2: A-0.0106 P+0.0778 | F10V1 Afr L=391 +0.0640
+
+# worst_thr.py dl/tx2011.nc
+nearest F10V1: L=480 worst Africa max -0.0214, worst Pacific min +0.0165; Africa worst-case still >=0 up to L=455.0; Pacific worst-case <0 from L=510.0
+nearest F10V2: L=480 worst Africa max -0.0102, worst Pacific min +0.0322; Africa worst-case still >=0 up to L=462.0; Pacific worst-case <0 from L=605.0
+linear  F10V1: L=480 worst Africa max -0.0218, worst Pacific min +0.0159; Africa worst-case still >=0 up to L=455.0; Pacific worst-case <0 from L=509.0
+linear  F10V2: L=480 worst Africa max -0.0105, worst Pacific min +0.0317; Africa worst-case still >=0 up to L=462.0; Pacific worst-case <0 from L=603.0
+
+# toy.py
+A: -0.12 0.4 | same-layer -0.2: -0.2
+B: [-0.2, -0.12, -0.04, 0.0, 0.04, 0.2, 0.4, 0.6] zero at w = 1/4
+C: bottom value for zero mean, w=0.1: 1.8  w=0.75: 1/15 0.06666666666666667
+D: window 391: thickness frac 0.255754, volume frac 0.235700, means +0.00460 / -0.01144
+D: window 891: thickness frac 0.112233, volume frac 0.090375, means -0.11021 / -0.12770
+E: t=666.6667: 0.005V(t)=145785481.48 0.01V(350)=140376950.00 ratio 0.962901  bottom-350km ref +10% ratio 1.010538
+E: t=667.0000: 0.005V(t)=145871462.62 0.01V(350)=140376950.00 ratio 0.962333  bottom-350km ref +10% ratio 1.009970
+E PREM: 2M(350)/M(2000/3) = 0.978216; needed lower/upper solid-angle ratio k = M(2000/3)/M(350) - 1 = 1.04454
