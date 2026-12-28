@@ -1,0 +1,45 @@
+﻿## proj.py: P(u>x), cmd args = x emax m nscramble (seeds 1000..)
+x=1.2 emax=0.999 m=24 nscr=32 P=8.0891905292e-03 se=5.30e-09
+x=1.2 emax=1.0 m=24 nscr=32 P=8.1109646840e-03 se=7.87e-09
+x=1.0 emax=0.999 m=22 nscr=32 P=6.6429707996e-02 se=1.36e-07
+x=1.0 emax=1.0 m=22 nscr=32 P=6.6441061025e-02 se=1.39e-07
+x=0.523392876621 emax=0.999 m=22 nscr=64 P=5.3399775539e-01 se=2.89e-07
+x=0.557634217793 emax=0.999 m=22 nscr=32 P=4.8924082731e-01 se=3.98e-07
+x=0.541540960188 emax=0.999 m=22 nscr=32 P=5.1021426493e-01 se=4.53e-07
+x=0.549402 emax=0.999 m=20 nscr=16 P=4.9995388327e-01 se=2.06e-06
+
+## bands.py pairs.csv 8.0891905292e-03  (grid m=18; first-pass LP uses spline-grade F_i)
+grid 0.48..0.62 step 0.005, m=18, 16 scrambles; max scramble se on grid = 7.3e-06
+model median = 0.549366
+P(u>1.2) used = 8.089190529e-03
+T(1.0000000000) = 6.643274e-02 +- 1.3e-06
+T(1.4142135624) = 0.000000e+00 +- 0.0e+00
+250-500: n=1297 k=27 median=0.523392876621 F(median)=0.466010 +- 5.3e-06 (spline 0.466011)
+500-1000: n=2308 k=84 median=0.557634217793 F(median)=0.510758 +- 4.6e-06 (spline 0.510757)
+1000-1500: n=1157 k=36 median=0.541540960188 F(median)=0.489786 +- 5.9e-06 (spline 0.489786)
+--- individual a=1/40
+250-500: median band 0.5286-0.5703 -> low; k band 5-17 -> high; P(K>=27)=1.329e-05
+500-1000: median band 0.5336-0.5652 -> in; k band 11-28 -> high; P(K>=84)=7.086e-29
+1000-1500: median band 0.5274-0.5716 -> in; k band 4-16 -> high; P(K>=36)=2.104e-11
+--- Bonferroni a=1/240
+250-500: median band 0.5214-0.5776 -> in; k band 3-20 -> high; P(K>=27)=1.329e-05
+500-1000: median band 0.5282-0.5707 -> in; k band 8-31 -> high; P(K>=84)=7.086e-29
+1000-1500: median band 0.5198-0.5793 -> in; k band 2-18 -> high; P(K>=36)=2.104e-11
+250-500: Bonferroni p window (1.182202e-02, 3.365641e-02]
+500-1000: Bonferroni p window (2.690280e-02, 4.794011e-02]
+1000-1500: Bonferroni p window (1.925279e-02, 4.716967e-02]
+LP status=0 inf eta = 3.0863%
+tight constraint rows (slack<1e-9): [1, 2, 3, 6, 12]
+eta=0.03: feasible=False
+eta=0.031: feasible=True
+
+## eta.py 8.0891905292e-03 0.46600224461 0.51075917269 0.48978573507  (F_i = 1 - P from the m=22 runs above)
+individual a=1/40: LP inf eta = 5.29649%  closed form 5.29649%  mass of G above 1.2 = 0.4054
+   control: drop 250-500 median constraint -> 2.12144%
+Bonferroni a=1/240: LP inf eta = 3.08783%  closed form 3.08783%  mass of G above 1.2 = 0.6174
+   control: drop 250-500 median constraint -> 1.89670%
+
+## brute.py (seed 20261228; chunks 96 / 24 / 24 of 2^22)
+mode=thermal999 N=402653184 P(u>1.2)=8.088527e-03 +- 4.5e-06 n(u>sqrt2)=0 median in [0.5490,0.5495)
+mode=circular N=100663296 P(u>1.2)=0.000000e+00 +- 0.0e+00 n(u>sqrt2)=0 median in [0.6755,0.6760)
+mode=trueanom N=100663296 P(u>1.2)=7.726557e-02 +- 2.7e-05 n(u>sqrt2)=0 median in [0.7840,0.7845)
