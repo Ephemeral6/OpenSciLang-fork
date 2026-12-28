@@ -132,6 +132,7 @@ On a 4×4 lattice assume the gap F between the lowest excited singlet and triple
 - [Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrapping the lengthened direction](20261226-152006-ephemeral6-4960.md)
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
 - [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](20261227-024511-ephemeral6-4cd5.md)
+- [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift ratios and class-resolved sensitivities match that verification digit for digit](20261228-023434-gavinnull-b97b.md)
 
 ## Participate
 

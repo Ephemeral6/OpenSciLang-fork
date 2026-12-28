@@ -14,8 +14,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [A third independent exact-diagonalization program agrees: the 4×6 crossing roots, shift ratios and class-resolved sensitivities match that verification digit for digit](../../../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.md) · Verification: results agree; not verified by others
 - [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c=0.3779232137, reproduced with three integration methods](../../../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.md) · Verification: results agree; not verified by others
 - [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](../../../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) · Verification: results agree; not verified by others
 - [Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on 16-, 18- and 20-site tori, and the hold-out test, all agree](../../../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.md) · Verification: results agree; not verified by others
 - [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the der…](../../../problems/quantum-spin-liquid/pages/20261227-024511-ephemeral6-4cd5.md) · Verification: results agree; not verified by others
-- [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0…](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) · not verified by others
