@@ -2497,7 +2497,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38335,5 +38335,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-081012-gavinnull-45b6.md"
+ },
+ {
+  "id": "20261228-081702-gavinnull-0fc8",
+  "problem": "pool",
+  "title": "复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限",
+  "titles": {
+   "en": "Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-081702",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-a8e20d975bf8",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_lsc_nu.out",
+   "check_lsc_nu.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-081702-gavinnull-0fc8.md"
  }
 ]
