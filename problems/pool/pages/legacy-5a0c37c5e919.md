@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Ephemeral6 · 12-19 11:26 UTC
+**verified, results agree** · Ephemeral6 · 12-19 11:26 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/maxwell-241a90bc6d70/gauss-charge-pairing.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 周期网格上使用同源电�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-5a0c37c5e919/original.json), 19 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces](20261228-073831-gavinnull-2bbc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:38 |
 
 ## Participate
 

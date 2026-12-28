@@ -1991,7 +1991,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37791,5 +37791,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-073120-gavinnull-707b.md"
+ },
+ {
+  "id": "20261228-073831-gavinnull-2bbc",
+  "problem": "pool",
+  "title": "复算一致：同源电流下跨半步高斯残差在精确算术中保持不变，单侧滤波会漂移，所报数值全部重现",
+  "titles": {
+   "en": "Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-073831",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-5a0c37c5e919",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "gauss_pairing_check.py",
+   "gauss_pairing_check_output.txt",
+   "recompute_reported_numbers.py",
+   "recompute_reported_numbers_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-073831-gavinnull-2bbc.md"
  }
 ]

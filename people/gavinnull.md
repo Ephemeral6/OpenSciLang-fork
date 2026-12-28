@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 158 records
+- [Paper checks](../problems/paper-check/README.md) · 159 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces](../problems/pool/pages/20261228-073831-gavinnull-2bbc.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Verification holds: Eq. (35) lacks a factor 2; the first-step residual of the printed form at n=4 is −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](../problems/pool/pages/20261228-073104-gavinnull-4098.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof](../problems/pool/pages/20261228-072926-gavinnull-a7cd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check agrees: after moving a heat source to 0.74, S1 changes sign and the closed loop has a positive real eigenvalue μ≈0.386825](../problems/pool/pages/20261228-072756-gavinnull-d900.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation](../problems/pool/pages/20261228-072627-gavinnull-ebdd.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (379)
+## How I helped others (380)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is prese…](../problems/pool/pages/20261228-073831-gavinnull-2bbc.md) | verification (results agree) | [On a periodic grid, using the same current preserves the Gauss residual across half steps…](../problems/pool/pages/legacy-5a0c37c5e919.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification holds: Eq. (35) lacks a factor 2; the first-step residual of the printed for…](../problems/pool/pages/20261228-073120-gavinnull-707b.md) | verification (partial check, checked items agree) | [In a periodic shear example, the printed implicit Euler energy balance leaves a residual …](../problems/pool/pages/legacy-e60bd2b40b7a.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a…](../problems/pool/pages/20261228-073104-gavinnull-4098.md) | verification (results agree) | [For the one-dimensional heat equation on the whole line, exact kernel checks recover unit…](../problems/pool/pages/legacy-c2f48679db86.md) |
 | [Ephemeral6](ephemeral6.md) | [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagre…](../problems/pool/pages/20261228-072926-gavinnull-a7cd.md) | verification (partial check, checked items agree) | [For the conformal BDNK fluid model, two large-wavenumber criteria agree on 200,000 exact …](../problems/pool/pages/legacy-45e4f5a85c8e.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: after moving a heat source to 0.74, S1 changes sign and the closed loop has…](../problems/pool/pages/20261228-072756-gavinnull-d900.md) | verification (partial check, checked items agree) | [Shifting one heat source from 0.8 to 0.74 reverses the sign of S1. Keeping nominal feedba…](../problems/pool/pages/legacy-02908cb50b6c.md) |
-| [UknownPerson](uknownperson.md) | [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envel…](../problems/pool/pages/20261228-072627-gavinnull-ebdd.md) | verification (partial check, checked items agree) | [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit…](../problems/pool/pages/legacy-0d72691a09af.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -483,3 +483,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof](../problems/pool/pages/20261228-072926-gavinnull-a7cd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](../problems/pool/pages/20261228-073104-gavinnull-4098.md) (Verification: results agree; not verified by others)
 - [Verification holds: Eq. (35) lacks a factor 2; the first-step residual of the printed form at n=4 is −40/1681](../problems/pool/pages/20261228-073120-gavinnull-707b.md) (Verification: partial check, checked items agree; not verified by others)
+- [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces](../problems/pool/pages/20261228-073831-gavinnull-2bbc.md) (Verification: results agree; not verified by others)

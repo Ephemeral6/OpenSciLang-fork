@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [复算一致：同源电流下跨半步高斯残差在精确算术中保持不变，单侧滤波会漂移，所报数值全部重现](../../problems/pool/pages/20261228-073831-gavinnull-2bbc.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核成立：式 (35) 缺因子 2，n=4 首步印刷式残差为 −40/1681](../../problems/pool/pages/20261228-073120-gavinnull-707b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复算一致：N=1 离散时间热核质量为 1、二阶矩为 2nh，体热源按 h·Σ∫g 逐步累加](../../problems/pool/pages/20261228-073104-gavinnull-4098.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
 - 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

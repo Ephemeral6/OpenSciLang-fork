@@ -20,7 +20,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118)  | `maxwell-7993d46b8c7f` | [1](../../../pool/pages/20261227-021807-ephemeral6-9493.md) [2](../../../pool/pages/legacy-d6cc05efe486.md) |
 | 2022 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641)  | `maxwell-42c9eb5f7486` | [1](../../../pool/pages/legacy-eb0363e24647.md) |
 | 2019 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899)  | `maxwell-ecc05c6f35b1` | [1](../../../pool/pages/20261228-065725-gavinnull-4be4.md) [2](../../../pool/pages/legacy-55ee959f5d24.md) |
-| 2015 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459)  | `maxwell-241a90bc6d70` | [1](../../../pool/pages/legacy-5a0c37c5e919.md) |
+| 2015 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459)  | `maxwell-241a90bc6d70` | [1](../../../pool/pages/20261228-073831-gavinnull-2bbc.md) [2](../../../pool/pages/legacy-5a0c37c5e919.md) |
 
 ## Other candidates
 
