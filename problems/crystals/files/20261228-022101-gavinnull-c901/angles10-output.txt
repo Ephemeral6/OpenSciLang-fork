@@ -1,0 +1,11 @@
+vectors 10 all integer: True
+parallel/antiparallel pairs: 0
+float angles: 19 in [57,63], 26 >= 96, other 0, min 57.4001 max 171.1623
+near angles sorted: 57.4001 57.4007 57.4007 57.5713 57.7459 57.8166 58.0175 58.4794 58.8482 61.6392 61.7339 61.9277 62.5260 62.5275 62.5856 62.5962 62.5966 62.5994 62.5997
+far angles min: 96.4034
+narrow 0 deg: window [57.0,63.0] U [96.0,180]: pass 45 fail 0 undecided 0
+narrow 0.3 deg: window [57.3,62.7] U [96.3,180]: pass 45 fail 0 undecided 0
+narrow 0.4 deg: window [57.4,62.6] U [96.4,180]: pass 45 fail 0 undecided 0
+narrow 0.45 deg: window [57.45,62.55] U [96.45,180]: pass 35 fail 10 undecided 0
+narrow 0.5 deg: window [57.5,62.5] U [96.5,180]: pass 33 fail 12 undecided 0
+narrow 0.6 deg: window [57.6,62.4] U [96.6,180]: pass 32 fail 13 undecided 0
