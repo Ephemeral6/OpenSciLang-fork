@@ -16573,7 +16573,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17973,7 +17973,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -17998,7 +17998,7 @@
    "output.txt",
    "recheck.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-100502-gavinnull-4590.md"
  },
  {
@@ -18680,7 +18680,7 @@
    "output.txt",
    "ten.cpp"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-112017-gavinnull-d223.md"
  },
  {
@@ -19806,7 +19806,7 @@
    "output.txt",
    "verify_r6.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
  },
  {
@@ -20524,7 +20524,7 @@
    "map_check_output.txt",
    "proof.md"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-143022-gavinnull-94e5.md"
  },
  {
@@ -20616,7 +20616,7 @@
    "lean/lakefile.toml",
    "lean/lean-toolchain"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-143305-gavinnull-9e1c.md"
  },
  {
@@ -22579,7 +22579,7 @@
    "verify_dual.py",
    "witness.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-151906-gavinnull-0b4d.md"
  },
  {
@@ -27213,7 +27213,7 @@
    "xcheck.out",
    "xcheck.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261227-020310-gavinnull-d28b.md"
  },
  {
@@ -27713,7 +27713,7 @@
    "lean/lakefile.toml",
    "lean/lean-toolchain"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261227-021349-gavinnull-1657.md"
  },
  {
@@ -30310,7 +30310,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261227-031208-gavinnull-13c8.md"
  },
  {
@@ -37091,5 +37091,67 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-064947-gavinnull-b996.md"
+ },
+ {
+  "id": "lj-lean-weighted",
+  "problem": "crystals",
+  "title": "Lean 4 已证明能量下界 −9.109469743212 严格优于两点界",
+  "titles": {
+   "en": "Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261228-065043",
+  "up": "lj-weighted-centres",
+  "uses": [
+   "lj-weighted-centres",
+   "lj-lean-separation",
+   "lj-neighbor-shell",
+   "20261226-151820-uknownperson-5100"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 15,
+  "files": [
+   "Angular.lean",
+   "Assemble.lean",
+   "Basic.lean",
+   "Centre.lean",
+   "Charges.lean",
+   "Color.lean",
+   "Controls.lean",
+   "Costs.lean",
+   "Directions.lean",
+   "Discharge.lean",
+   "DualGraph.lean",
+   "Edge.lean",
+   "GroundState.lean",
+   "Joint.lean",
+   "LayerSum.lean",
+   "Lens.lean",
+   "OneCentre.lean",
+   "Purse.lean",
+   "Quartic.lean",
+   "Quartics.lean",
+   "README.md",
+   "Rows.lean",
+   "Sample.lean",
+   "Spatial.lean",
+   "SpatialProofs.lean",
+   "Spectral.lean",
+   "SpectralData.lean",
+   "Weight.lean",
+   "WeightedCW.lean",
+   "WeightedMain.lean",
+   "axioms.txt",
+   "base.sha256",
+   "build.py",
+   "build.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-lean-weighted.md"
  }
 ]

@@ -206,6 +206,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)](20261226-151820-uknownperson-5100.md)
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](lj-lean-separation.md)
 - [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](20261227-132330-gavinnull-b202.md)
+- [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](lj-lean-weighted.md)
 
 ## Participate
 

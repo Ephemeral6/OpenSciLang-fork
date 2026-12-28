@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 24 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 23 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 1 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 1 条
 - [待验证题库](../problems/pool/README.zh.md) · 2 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 - 2026-12-28 · [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../problems/wide-binaries/pages/wide-harps-53.zh.md) · 未经他人验证
 - 2026-12-28 · [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
 - 2026-12-28 · [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
 - 2026-12-27 · [在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化](../problems/wide-binaries/pages/wide-36-marginal.zh.md) · 未经他人验证
-- 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -372,3 +372,4 @@
 - [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../problems/wide-binaries/pages/wide-36-members.zh.md)（未经他人验证）
 - [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../problems/wide-binaries/pages/wide-thermal-36.zh.md)（未经他人验证）
 - [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../problems/wide-binaries/pages/wide-harps-53.zh.md)（未经他人验证）
+- [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../problems/crystals/pages/lj-lean-weighted.zh.md)（未经他人验证）

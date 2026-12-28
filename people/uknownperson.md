@@ -7,11 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 60. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 2 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 60. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 - 2026-12-28 · [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](../problems/wide-binaries/pages/wide-harps-53.md) · not verified by others
 - 2026-12-28 · [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
 - 2026-12-28 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
 - 2026-12-27 · [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](../problems/wide-binaries/pages/wide-36-marginal.md) · not verified by others
-- 2026-12-27 · [Reprojecting onto the observed sky misses the input separation by over 5% for 83.4% of random orientations in a 36-binary model](../problems/wide-binaries/pages/wide-36-geometry.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -372,3 +372,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../problems/wide-binaries/pages/wide-36-members.md) (not verified by others)
 - [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../problems/wide-binaries/pages/wide-thermal-36.md) (not verified by others)
 - [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](../problems/wide-binaries/pages/wide-harps-53.md) (not verified by others)
+- [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../problems/crystals/pages/lj-lean-weighted.md) (not verified by others)

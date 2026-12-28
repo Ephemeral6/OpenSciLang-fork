@@ -204,6 +204,7 @@ Control rejected: large scaled residual
 - [Lean 4 检验能量下界 −9.115582910 和两点法上限 −8.941643（已证明）](20261226-151820-uknownperson-5100.zh.md)
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](lj-lean-separation.zh.md)
 - [两点法上限与几何下界相差 0.000314467，经独立严格计算成立；Lean 未编译](20261227-132330-gavinnull-b202.zh.md)
+- [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](lj-lean-weighted.zh.md)
 
 ## 参与
 
