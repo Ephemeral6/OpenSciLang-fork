@@ -96,8 +96,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](../../../problems/paper-check/pages/20261228-030308-gavinnull-3188.md) · Verification: results agree; not verified by others
+- [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce independently; three minor locator/definition issues](../../../problems/paper-check/pages/20261228-030253-gavinnull-309b.md) · Verification: results agree; not verified by others
+- [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade IV is printed as 3.24, and the new findings reproduce](../../../problems/paper-check/pages/20261228-030239-gavinnull-0b91.md) · Verification: results agree; not verified by others
 - [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; thickness and width average rows also do not match](../../../problems/paper-check/pages/20261228-025622-gavinnull-d837.md) · Verification: results agree; not verified by others
 - [Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs rounding first only with the current files](../../../problems/paper-check/pages/20261228-025009-gavinnull-62cc.md) · Verification: results agree; not verified by others
-- [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells](../../../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.md) · Verification: results agree; not verified by others
-- [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](../../../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) · Verification: results agree; not verified by others
-- [Verification agrees: "150 million people and ＄35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and ＄26.8 trillion](../../../problems/paper-check/pages/20261227-142447-gavinnull-2a38.md) · Verification: results agree; not verified by others

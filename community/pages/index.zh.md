@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](../../problems/paper-check/pages/20261228-025622-gavinnull-d837.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](../../problems/paper-check/pages/20261228-030308-gavinnull-3188.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

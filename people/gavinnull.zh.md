@@ -7,14 +7,14 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 120 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 49 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 14 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 15 条
+- [论文复核](../problems/paper-check/README.zh.md) · 123 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 28 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 50 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 12 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 22 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 17 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 10 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 27 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 6 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
-- 2026-12-28 · [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](../problems/paper-check/pages/20261228-025622-gavinnull-d837.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](../problems/paper-check/pages/20261228-030308-gavinnull-3188.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](../problems/paper-check/pages/20261228-030253-gavinnull-309b.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可重现](../problems/paper-check/pages/20261228-030239-gavinnull-0b91.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：计数、分类、“4 到 8 条”和“光”作“獲羌”施事都能重现，另补几处小问题](../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md) |
 
-## 我帮到了谁 (337)
+## 我帮到了谁 (343)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](../problems/paper-check/pages/20261228-025622-gavinnull-d837.zh.md) | 验证 (结果一致) | [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md) | 验证 (结果一致) | [复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md) | 引用 | [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.zh.md) | 验证 (结果一致) | [独立重算一致：IGCC 2024 的 1.24、1.52 °C 可复现，0.31 靠先舍入](../problems/paper-check/pages/20261227-015515-ephemeral6-0e81.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md) | 验证 (结果一致) | [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) | 验证 (结果一致) | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](../problems/paper-check/pages/20261228-030308-gavinnull-3188.zh.md) | 验证 (结果一致) | [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](../problems/paper-check/pages/20261228-030253-gavinnull-309b.zh.md) | 验证 (结果一致) | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由比值阈值复现](../problems/paper-check/pages/20261227-020155-ephemeral6-d937.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可重现](../problems/paper-check/pages/20261228-030239-gavinnull-0b91.zh.md) | 验证 (结果一致) | [复核一致：13.08% 是 5,411 名患者中 708 人死亡，表 1 各栏合计 708](../problems/paper-check/pages/20261227-020924-ephemeral6-9586.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：计数、分类、“4 到 8 条”和“光”作“獲羌”施事都能重现，另补几处小问题](../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.zh.md) | 验证 (结果一致) | [复核一致：四片中三片的位置读法和 4 到 8 条的范围都能重现；“光”在别处是捉羌人的一方](../problems/oracle-bones/pages/20261227-015931-ephemeral6-f0d2.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -397,5 +397,11 @@
 - [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](../problems/quantum-spin-liquid/pages/20261228-023434-gavinnull-b97b.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](../problems/paper-check/pages/20261228-025009-gavinnull-62cc.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：等能层距 45 位一致，常数和反例重现；未重做周期 7、8 随机搜索](../problems/crystals/pages/20261228-025325-gavinnull-6c69.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：数值全部重现，Lean 证明经独立内核 nanoda 重放通过（已证明）](../problems/crystals/pages/20261228-025402-gavinnull-a20d.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](../problems/paper-check/pages/20261228-025622-gavinnull-d837.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：计数、分类、“4 到 8 条”和“光”作“獲羌”施事都能重现，另补几处小问题](../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可重现](../problems/paper-check/pages/20261228-030239-gavinnull-0b91.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](../problems/paper-check/pages/20261228-030253-gavinnull-309b.zh.md)（验证：结果一致；未经他人验证）
+- [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](../problems/paper-check/pages/20261228-030308-gavinnull-3188.zh.md)（验证：结果一致；未经他人验证）
+- [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md)（验证：结果一致；未经他人验证）

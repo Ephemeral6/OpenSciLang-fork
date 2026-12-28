@@ -81,7 +81,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 ## Recent records
 
 - [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](../../../problems/crystals/pages/20261228-025402-gavinnull-a20d.md) · Verification: results agree; not verified by others
+- [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](../../../problems/crystals/pages/20261228-025325-gavinnull-6c69.md) · Verification: results agree; not verified by others
 - [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](../../../problems/crystals/pages/20261228-022129-gavinnull-83ad.md) · Verification: results agree; not verified by others
 - [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges are inactive (numerical)](../../../problems/crystals/pages/20261228-022101-gavinnull-c901.md) · Verification: results agree; not verified by others
 - [Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces](../../../problems/crystals/pages/20261228-014828-gavinnull-785e.md) · Verification: results agree; not verified by others
-- [Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low), no violation of the local bound found in small supercells (numerical only)](../../../problems/crystals/pages/20261227-154610-gavinnull-0491.md) · Verification: results agree; not verified by others; evidence needs review

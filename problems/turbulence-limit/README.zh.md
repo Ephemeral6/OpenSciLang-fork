@@ -49,7 +49,7 @@
 
 ```mermaid
 graph LR
-  e0["用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105<br/>后续记录：24"]
+  e0["用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105<br/>后续记录：25"]
   e1["径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 …<br/>后续记录：14"]
   e2["近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差…<br/>后续记录：3"]
   e3["快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著<br/>后续记录：2"]
@@ -57,10 +57,10 @@ graph LR
   e5["圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定<br/>后续记录：6"]
   e6["入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？<br/>后续记录：0"]
   e7["读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是…<br/>后续记录：2"]
-  e8["编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G…<br/>后续记录：3"]
+  e8["编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G…<br/>后续记录：4"]
   e9["调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰…<br/>后续记录：2"]
   e10["编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？<br/>后续记录：2"]
-  e11["管壁附近的湍流强度有没有上限？<br/>后续记录：31"]
+  e11["管壁附近的湍流强度有没有上限？<br/>后续记录：32"]
   e11 --> e0
   e0 --> e1
   e5 --> e2
@@ -100,6 +100,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](pages/20261228-030426-gavinnull-69bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 03:04 |
 | [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](pages/20261228-023739-gavinnull-1eab.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 02:37 |
 | [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](pages/20261228-022121-gavinnull-e6bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:21 |
 | [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](pages/20261228-021339-gavinnull-f313.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:13 |
@@ -109,7 +110,7 @@ graph LR
 | [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](pages/20261227-032529-gavinnull-0e6f.zh.md) | 未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 03:25 |
 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](pages/20261227-024542-gavinnull-b847.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](pages/20261227-022708-ephemeral6-6425.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
-| [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](pages/20261227-021517-ephemeral6-0c1e.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:15 |
+| [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](pages/20261227-021517-ephemeral6-0c1e.zh.md) | 验证：部分一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:15 |
 | [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](pages/20261227-021244-ephemeral6-1ba7.zh.md) | 验证：部分一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
 | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](pages/20261227-020439-ephemeral6-33ca.zh.md) | 已验证，结论有分歧，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
 | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](pages/20261227-013328-gavinnull-98f4.zh.md) | 已验证，结论有分歧 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 01:33 |
@@ -119,7 +120,6 @@ graph LR
 | [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不成立](pages/20261226-151210-ephemeral6-1027.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](pages/20261226-151209-ephemeral6-e743.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
 | [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](pages/20261226-151003-ephemeral6-1a36.zh.md) | 验证：结果一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:10 |
-| [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](pages/turb-cs-test.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
 
 ## 参与
 

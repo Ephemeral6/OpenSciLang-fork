@@ -107,7 +107,7 @@ graph LR
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]:::changed
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
   e8["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 43"]
-  e9["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 15"]
+  e9["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 16"]
   e10["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 10"]
   e11["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 16"]
   e12["Which results on this conjecture can be formally proved?<br/>Follow-up records: 5"]
@@ -115,7 +115,7 @@ graph LR
   e14["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 16"]
   e15["What is the best lower bound that linear programming can give?<br/>Follow-up records: 25"]
   e16["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 6"]
-  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 89"]
+  e17["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 90"]
   e18["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e19["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 5"]
   e20["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -180,6 +180,7 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification holds: all numbers reproduce, and the Lean proof passes a replay by the independent kernel nanoda (proven)](pages/20261228-025402-gavinnull-a20d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:54 |
+| [Verification holds: critical spacing agrees to 45 digits, constants and counterexamples reproduced; period-7/8 random search not redone](pages/20261228-025325-gavinnull-6c69.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:53 |
 | [Verification holds: four measures pass a rigorous ball-arithmetic check; ceiling −8.644253 is below HCP (proved)](pages/20261228-022129-gavinnull-83ad.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 | [Verification holds: the ten-direction bound 10 is attained (proved); the r ＞ 1.35 charges are inactive (numerical)](pages/20261228-022101-gavinnull-c901.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 | [Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces](pages/20261228-014828-gavinnull-785e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
@@ -198,7 +199,6 @@ The following results are cited by other records but have not been verified by o
 | [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](pages/lj-pd-supremum.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-27 06:29 |
 | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](pages/lj-r36-fft-check.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 (Codex) | 12-27 06:00 |
 | [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, exact computer check); arguments using only spacing and E1 ＜= -1 at one designated endpoint cannot pass 0.725 (proved)](pages/20261227-035722-gavinnull-7632.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:57 |
-| [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](pages/20261227-031208-gavinnull-13c8.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-27 03:12 |
 
 ## Participate
 
