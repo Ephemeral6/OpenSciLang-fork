@@ -76,7 +76,7 @@ Papers **10,000** · Papers linked to records **494** · Excluded from default s
 | [Thermoelectric transport](thermoelectric.md) | 286 | 8 | [7](thermoelectric.md#pending) |
 | [Wind turbines](turbine.md) | 285 | 19 | [16](turbine.md#pending) |
 | [Photovoltaics](photovoltaic.md) | 285 | 6 | [4](photovoltaic.md#pending) |
-| [Lithium-ion batteries](battery.md) | 268 | 4 | [3](battery.md#pending) |
+| [Lithium-ion batteries](battery.md) | 268 | 4 | [2](battery.md#pending) |
 | [Heat storage](storage.md) | 285 | 5 | [4](storage.md#pending) |
 
 ## Earth and climate

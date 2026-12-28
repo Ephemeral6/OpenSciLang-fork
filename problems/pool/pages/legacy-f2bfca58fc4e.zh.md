@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [能源科学](pool-energy.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 09:02 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 09:02 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/battery-909bd9449fc6/power-bank-cycle-life.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-f2bfca58fc4e/original.json)，19 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](20261228-064808-gavinnull-8c93.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 
 ## 参与
 

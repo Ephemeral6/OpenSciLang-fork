@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:02 UTC
+**verified, results agree** · Ephemeral6 · 12-19 09:02 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/battery-909bd9449fc6/power-bank-cycle-life.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 电池循环寿命加倍时，�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f2bfca58fc4e/original.json), 19 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](20261228-064808-gavinnull-8c93.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 
 ## Participate
 

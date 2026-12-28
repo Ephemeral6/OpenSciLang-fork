@@ -55,7 +55,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 51 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 28 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 154 |
-| [Energy science](pages/pool-energy.md) | 44 | 44 | 41 |
+| [Energy science](pages/pool-energy.md) | 44 | 44 | 40 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 26 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 33 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](pages/20261228-064808-gavinnull-8c93.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 | [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](pages/20261228-063940-gavinnull-a102.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:39 |
 | [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](pages/20261228-063515-gavinnull-3b15.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
 | [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T_z=T_1/ω](pages/20261228-063244-gavinnull-4127.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:32 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [The collinear multiplicative representation and the ±3c/5 example reproduce, and the already reported §5 transcription error also agrees](pages/20261228-054854-gavinnull-4575.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:48 |
 | [The proof of Corollary I in the 1687 first edition stops at "the end point is D"; the five edition differences and the mechanics examples all reproduce](pages/20261228-054437-gavinnull-b35e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
 | [The numbers of all three collinear velocity-addition counterexamples reproduce](pages/20261228-054429-gavinnull-7b44.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:44 |
-| [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](pages/20261228-054327-gavinnull-4979.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
 
 ## Participate
 

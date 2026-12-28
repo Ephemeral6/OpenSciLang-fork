@@ -97,8 +97,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](../../../problems/pool/pages/20261228-064808-gavinnull-8c93.md) · Verification: results agree; not verified by others
 - [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](../../../problems/pool/pages/20261228-063940-gavinnull-a102.md) · Verification: partial check, checked items agree; not verified by others
 - [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](../../../problems/pool/pages/20261228-063515-gavinnull-3b15.md) · Verification: partial check, checked items agree; not verified by others
 - [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../../../problems/pool/pages/20261228-063244-gavinnull-4127.md) · Verification: partial check, checked items agree; not verified by others
 - [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](../../../problems/pool/pages/20261228-063003-gavinnull-f7cb.md) · Verification: partial check, checked items agree; not verified by others
-- [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../../../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) · Verification: partial check, checked items agree; not verified by others

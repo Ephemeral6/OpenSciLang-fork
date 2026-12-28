@@ -1329,7 +1329,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36953,5 +36953,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-063940-gavinnull-a102.md"
+ },
+ {
+  "id": "20261228-064808-gavinnull-8c93",
+  "problem": "pool",
+  "title": "复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点",
+  "titles": {
+   "en": "Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-064808",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-f2bfca58fc4e",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_mpb.py",
+   "verify_mpb_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-064808-gavinnull-8c93.md"
  }
 ]

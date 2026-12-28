@@ -26,7 +26,7 @@
 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](legacy-23af8240fa45.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Along-Wind Aerodynamic Damping of Wind Turbine Towers: Determination by Wind Tunnel Tests and Impact on Tower Lifetime](https://doi.org/10.3390/en15061984) | [两档风速下的阻力系数均为 0.70](legacy-d5bb728c6883.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Comparative Experimental Performance of an Ayanz Screw-Blade Wind Turbine and a Conventional Three-Blade Turbine Under …](https://doi.org/10.3390/smartcities9010011) | [等时三角阵风、功率系数恒定的模型中，背景风增强时，固定峰值会让扣除背景后的能量下降，固定风速增量则让它上升](legacy-ee98121739c3.zh.md) | 反例 | 未经他人验证 | UknownPerson |
-| [Comparative Life Cycle Assessment of Mobile Power Banks with Lithium-Ion Battery and Lithium-Ion Polymer Battery](https://doi.org/10.3390/su11195148) | [电池循环寿命加倍时，模型预测与图 9a 的读数相差 34.8 个点](legacy-f2bfca58fc4e.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Comparative Life Cycle Assessment of Mobile Power Banks with Lithium-Ion Battery and Lithium-Ion Polymer Battery](https://doi.org/10.3390/su11195148) | [电池循环寿命加倍时，模型预测与图 9a 的读数相差 34.8 个点](legacy-f2bfca58fc4e.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 | [Comprehensive Review on Thermoelectric Electrodeposits: Enhancing Thermoelectric Performance Through Nanoengineering](https://doi.org/10.3389/fchem.2021.762896) | [统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内](legacy-4d351d70de39.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Control Strategy of a Hybrid Energy Storage System to Smooth Photovoltaic Power Fluctuations Considering Photovoltaic O…](https://doi.org/10.3390/su11051324) | [光伏可发 500 kW 且电池已达充电上限时，仅将超级电容初始荷电状态从 98% 提至 99%，一分钟并网约束下最低限发功率就从零升至 2.6 kW](legacy-92abf21355eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](legacy-ba6378bed973.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
@@ -78,6 +78,7 @@
 | [复核一致：式 (15) 应为 1−2⟨g⟩，式 (10) 多 ½，β＜1 违背式 (8)](20261227-020422-ephemeral6-8be5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
 | [复核一致：风洞表 3 两项残差 38.7、25.4 可精确复算，归因不唯一](20261227-021142-ephemeral6-ce3a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:11 |
 | [复核一致：表 4 由基准 x 算各配置 y，18 行系数和四个缩放误差均可复现](20261227-022855-ephemeral6-fd4f.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](20261228-064808-gavinnull-8c93.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 
 ## 参与
 

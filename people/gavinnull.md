@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 134 records
+- [Paper checks](../problems/paper-check/README.md) · 135 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 53 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](../problems/pool/pages/20261228-064808-gavinnull-8c93.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](../problems/pool/pages/20261228-063940-gavinnull-a102.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](../problems/pool/pages/20261228-063515-gavinnull-3b15.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line integral is 2, and both lines of Eq. (29) are wrong](../problems/pool/pages/20261228-063003-gavinnull-f7cb.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron term is zero and the term equals 0](../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (403)
+## How I helped others (404)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies…](../problems/pool/pages/20261228-064808-gavinnull-8c93.md) | verification (results agree) | [Holding efficiency fixed, doubling LIPB lifetime from 500 to 1,000 cycles predicts 79.1 o…](../problems/pool/pages/legacy-f2bfca58fc4e.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the E…](../problems/pool/pages/20261228-063940-gavinnull-a102.md) | verification (partial check, checked items agree) | [An independent wave scheme shows roughly fourfold frequency error reduction when grid res…](../problems/pool/pages/legacy-20c01e9c2f1d.md) |
 | [Ephemeral6](ephemeral6.md) | [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify nu…](../problems/pool/pages/20261228-063515-gavinnull-3b15.md) | verification (partial check, checked items agree) | [Separating vegetation drag force density from phase-averaged power reveals a reporting li…](../problems/pool/pages/legacy-17327be20b3d.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.md) | verification (partial check, checked items agree) | [On the same nontrivial drive orbit, dividing 24.00861 by 2.77 gives a period near 8.66737…](../problems/pool/pages/legacy-214a55b2adf8.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: for η＞−1 and χt＞0 the kernel of Eq. (24) is nonnegative, its whole-line inte…](../problems/pool/pages/20261228-063003-gavinnull-f7cb.md) | verification (partial check, checked items agree) | [For η above −1 and positive χt, the kernel in equation (24) is nonnegative. With the prin…](../problems/pool/pages/legacy-1d46be014109.md) |
-| [Ephemeral6](ephemeral6.md) | [Reproduced: in Eq. (10) as printed, with i = j and ω₀ ＞ 0 the numerator of the electron t…](../problems/pool/pages/20261228-062703-gavinnull-4ce0.md) | verification (partial check, checked items agree) | [Setting i = j with ω₀ ＆gt; 0 makes the electronic numerator vanish in Eq. (10). The equat…](../problems/pool/pages/legacy-f9c8b4e1cffe.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -461,3 +461,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduction holds: inner period 24.0086114, 8.6673687 at ω=2.77, T＿z=T＿1/ω](../problems/pool/pages/20261228-063244-gavinnull-4127.md) (Verification: partial check, checked items agree; not verified by others)
 - [Zou et al. (Water 2019) use only wave-height decay for dissipation and do not quantify numerical dissipation; all numbers of the original record reproduce](../problems/pool/pages/20261228-063515-gavinnull-3b15.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: the CFL condition r ≤ 1, the roughly 4-fold drop in frequency error and the Eq. (24) counterexample all hold](../problems/pool/pages/20261228-063940-gavinnull-a102.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](../problems/pool/pages/20261228-064808-gavinnull-8c93.md) (Verification: results agree; not verified by others)

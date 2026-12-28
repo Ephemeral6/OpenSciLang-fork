@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2025 | [Global Supply of Secondary Lithium from Lithium-Ion Battery Recycling](https://doi.org/10.3390/recycling10040122)  | `battery-30fef4a4b5e1` | [1](../../../pool/pages/legacy-a29dadb46b71.md) |
 | 2024 | [Lithium-Ion Battery Life Prediction Using Deep Transfer Learning](https://doi.org/10.3390/batteries10120434)  | `battery-169e4009e545` | [1](../../../pool/pages/legacy-ba268beb11e6.md) |
-| 2019 | [Comparative Life Cycle Assessment of Mobile Power Banks with Lithium-Ion Battery and Lithium-Ion Polymer Battery](https://doi.org/10.3390/su11195148)  | `battery-909bd9449fc6` | [1](../../../pool/pages/legacy-f2bfca58fc4e.md) |
 
 ## Other candidates
 
@@ -258,6 +257,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [A Lithium-ion Battery RUL Prediction Method Considering the Capacity Regeneration Phenomenon](https://doi.org/10.3390/en12122247)  | `battery-f734c3cd4729` | — |
 | 2019 | [A Thermodynamic Model for Lithium-Ion Battery Degradation: Application of the Degradation-Entropy Generation Theorem](https://doi.org/10.3390/inventions4020023)  | `battery-2a63cb56408f` | — |
 | 2019 | [Analysis of Pouch Performance to Ensure Impact Safety of Lithium-Ion Battery](https://doi.org/10.3390/en12152865)  | `battery-f48ae4700524` | — |
+| 2019 | [Comparative Life Cycle Assessment of Mobile Power Banks with Lithium-Ion Battery and Lithium-Ion Polymer Battery](https://doi.org/10.3390/su11195148)  | `battery-909bd9449fc6` | [1](../../../pool/pages/legacy-f2bfca58fc4e.md) |
 | 2019 | [Electrochemical Performance of a Lithium Ion Battery with Different Nanoporous Current Collectors](https://doi.org/10.3390/batteries5010021)  | `battery-549e72017cd5` | — |
 | 2019 | [High Capacity Nano-Sized Carbon Spheres for Lithium-Ion Battery Anode Materials](https://doi.org/10.3390/polym11040645)  | `battery-f2328d1d79a4` | — |
 | 2019 | [High-Energy X-Ray Compton Scattering Imaging of 18650-Type Lithium-Ion Battery Cell](https://doi.org/10.3390/condmat4030066)  | `battery-6ebfe024fbe7` | — |

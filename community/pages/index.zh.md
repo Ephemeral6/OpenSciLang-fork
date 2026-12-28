@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](../../problems/pool/pages/20261228-064808-gavinnull-8c93.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算确认：CFL 条件 r ≤ 1、频率误差约缩小 4 倍、式（24）反例均成立](../../problems/pool/pages/20261228-063940-gavinnull-a102.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](../../problems/pool/pages/20261228-063515-gavinnull-3b15.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
 - 2026-12-28 · [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 验证：提交解答；未经他人验证，依据待复查
