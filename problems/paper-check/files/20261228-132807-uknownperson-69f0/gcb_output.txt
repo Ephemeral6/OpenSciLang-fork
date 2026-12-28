@@ -1,0 +1,125 @@
+﻿GCB 2024 check 2023: excl=37.7916 GtCO2 (10.3143 GtC), carb=-0.7843, incl=37.0073 GtCO2 (10.1002 GtC)
+
+=== POSITIVE CONTROL: GCB 2024 Table 9 (World incl. carb) (18 cells) ===
+  World (incl carb)        2004-2013 [+2.4]: ols10=+2.247   cagr10=+2.295   mean9=+2.315   ols11=+2.353*  cagr11=+2.409*
+  World (incl carb)        2014-2023 [+0.6]: ols10=+0.635*  cagr10=+0.694   mean9=+0.730   ols11=+0.597*  cagr11=+0.660 
+  China                    2004-2013 [+7.5]: ols10=+7.258   cagr10=+7.444   mean9=+7.502*  ols11=+7.505*  cagr11=+7.477*
+  China                    2014-2023 [+1.9]: ols10=+2.212   cagr10=+1.965   mean9=+1.992   ols11=+1.945*  cagr11=+1.801 
+  USA                      2004-2013 [-1.4]: ols10=-1.629   cagr10=-1.206   mean9=-1.152   ols11=-1.400*  cagr11=-0.919 
+  USA                      2014-2023 [-1.2]: ols10=-1.213*  cagr10=-1.307   mean9=-1.204*  ols11=-1.175*  cagr11=-1.090 
+  EU27                     2004-2013 [-1.8]: ols10=-2.038   cagr10=-1.814*  mean9=-1.773*  ols11=-1.825*  cagr11=-1.615 
+  EU27                     2014-2023 [-2.1]: ols10=-2.198   cagr10=-2.098*  mean9=-1.981   ols11=-2.076*  cagr11=-2.321 
+  India                    2004-2013 [+6.4]: ols10=+6.438*  cagr10=+6.480   mean9=+6.497   ols11=+6.439*  cagr11=+6.451 
+  India                    2014-2023 [+3.6]: ols10=+3.325   cagr10=+4.017   mean9=+4.135   ols11=+3.560*  cagr11=+4.378 
+  OECD                     2004-2013 [-0.9]: ols10=-0.976   cagr10=-0.703   mean9=-0.670   ols11=-0.829   cagr11=-0.536 
+  OECD                     2014-2023 [-1.4]: ols10=-1.449*  cagr10=-1.413*  mean9=-1.347   ols11=-1.402*  cagr11=-1.419*
+  Non-OECD                 2004-2013 [+4.9]: ols10=+4.884*  cagr10=+4.856*  mean9=+4.878*  ols11=+5.003   cagr11=+4.950*
+  Non-OECD                 2014-2023 [+1.8]: ols10=+1.903   cagr10=+1.875   mean9=+1.896   ols11=+1.813*  cagr11=+1.847*
+  IAS                      2004-2013 [+2.6]: ols10=+2.128   cagr10=+2.310   mean9=+2.356   ols11=+2.586*  cagr11=+2.947 
+  IAS                      2014-2023 [-1.6]: ols10=-2.006   cagr10=-0.032   mean9=+0.861   ols11=-1.580*  cagr11=+0.022 
+  Rest of world (incl)     2004-2013 [+1.9]: ols10=+1.716   cagr10=+1.674   mean9=+1.695   ols11=+1.764   cagr11=+1.795 
+  Rest of world (incl)     2014-2023 [+0.4]: ols10=+0.387*  cagr10=+0.469   mean9=+0.499   ols11=+0.402*  cagr11=+0.434*
+  Summary matches (rounded to 0.1):
+    ols10 : 6/18
+    cagr10: 4/18
+    mean9 : 4/18
+    ols11 : 15/18
+    cagr11: 6/18
+  Distinguishable cells (rounded value != ols11 rounded value):
+    ols10  vs ols11: 13/18 cells differ
+    cagr10 vs ols11: 15/18 cells differ
+    mean9  vs ols11: 15/18 cells differ
+    cagr11 vs ols11: 12/18 cells differ
+  Misses for ols11: OECD 2004-2013: -0.829->-0.8 (pub -0.9); Non-OECD 2004-2013: +5.003->+5.0 (pub +4.9); Rest of world (incl) 2004-2013: +1.764->+1.8 (pub +1.9)
+  Misses for ols10: World (incl carb) 2004-2013: +2.247->+2.2 (pub +2.4); China 2004-2013: +7.258->+7.3 (pub +7.5); China 2014-2023: +2.212->+2.2 (pub +1.9); USA 2004-2013: -1.629->-1.6 (pub -1.4); EU27 2004-2013: -2.038->-2.0 (pub -1.8); EU27 2014-2023: -2.198->-2.2 (pub -2.1); India 2014-2023: +3.325->+3.3 (pub +3.6); OECD 2004-2013: -0.976->-1.0 (pub -0.9); Non-OECD 2014-2023: +1.903->+1.9 (pub +1.8); IAS 2004-2013: +2.128->+2.1 (pub +2.6); IAS 2014-2023: -2.006->-2.0 (pub -1.6); Rest of world (incl) 2004-2013: +1.716->+1.7 (pub +1.9)
+GCB 2023 check 2022: excl=37.1498 GtCO2 (10.1391 GtC), carb=-0.7968, incl=36.3530 GtCO2 (9.9217 GtC)
+
+=== GCB 2023 Sec 3.1.2 (World INCL. cement carbonation sink) (10 cells) ===
+  World (incl carb)        1960-1969 [+4.3]: ols10=+4.390   cagr10=+4.328*  mean9=+4.343*  ols11=+4.307*  cagr11=+4.493 
+  World (incl carb)        1970-1979 [+3.2]: ols10=+2.850   cagr10=+3.080   mean9=+3.099   ols11=+3.157*  cagr11=+3.589 
+  World (incl carb)        1980-1989 [+1.6]: ols10=+1.906   cagr10=+1.539   mean9=+1.559*  ols11=+1.566*  cagr11=+1.318 
+  World (incl carb)        1990-1999 [+1.0]: ols10=+1.002*  cagr10=+0.945   mean9=+0.959*  ols11=+0.979*  cagr11=+1.020*
+  World (incl carb)        2000-2009 [+2.8]: ols10=+2.800*  cagr10=+2.321   mean9=+2.339   ols11=+2.763*  cagr11=+2.357 
+  World (incl carb)        2013-2022 [+0.5]: ols10=+0.464*  cagr10=+0.556   mean9=+0.592   ols11=+0.478*  cagr11=+0.579 
+  China                    2013-2022 [+1.6]: ols10=+1.765   cagr10=+1.513   mean9=+1.530   ols11=+1.611*  cagr11=+1.542 
+  India                    2013-2022 [+3.5]: ols10=+3.308   cagr10=+3.959   mean9=+4.075   ols11=+3.514*  cagr11=+3.924 
+  EU27                     2013-2022 [-1.7]: ols10=-1.732*  cagr10=-1.549   mean9=-1.455   ols11=-1.731*  cagr11=-1.640 
+  USA                      2013-2022 [-1.0]: ols10=-1.213   cagr10=-0.888   mean9=-0.787   ols11=-1.013*  cagr11=-0.550 
+  Summary matches (rounded to 0.1):
+    ols10 : 4/10
+    cagr10: 1/10
+    mean9 : 3/10
+    ols11 : 10/10
+    cagr11: 1/10
+  Distinguishable cells (rounded value != ols11 rounded value):
+    ols10  vs ols11: 6/10 cells differ
+    cagr10 vs ols11: 9/10 cells differ
+    mean9  vs ols11: 7/10 cells differ
+    cagr11 vs ols11: 9/10 cells differ
+  Misses for ols10: World (incl carb) 1960-1969: +4.390->+4.4 (pub +4.3); World (incl carb) 1970-1979: +2.850->+2.9 (pub +3.2); World (incl carb) 1980-1989: +1.906->+1.9 (pub +1.6); China 2013-2022: +1.765->+1.8 (pub +1.6); India 2013-2022: +3.308->+3.3 (pub +3.5); USA 2013-2022: -1.213->-1.2 (pub -1.0)
+
+=== GCB 2023 Sec 3.1.2 (World EXCL. cement carbonation sink) (10 cells) ===
+  World (excl carb)        1960-1969 [+4.3]: ols10=+4.403   cagr10=+4.342*  mean9=+4.357   ols11=+4.322*  cagr11=+4.507 
+  World (excl carb)        1970-1979 [+3.2]: ols10=+2.866   cagr10=+3.096   mean9=+3.115   ols11=+3.172*  cagr11=+3.602 
+  World (excl carb)        1980-1989 [+1.6]: ols10=+1.918   cagr10=+1.552*  mean9=+1.572*  ols11=+1.581*  cagr11=+1.333 
+  World (excl carb)        1990-1999 [+1.0]: ols10=+1.035*  cagr10=+0.977*  mean9=+0.991*  ols11=+1.010*  cagr11=+1.046*
+  World (excl carb)        2000-2009 [+2.8]: ols10=+2.849*  cagr10=+2.373   mean9=+2.390   ols11=+2.809*  cagr11=+2.404 
+  World (excl carb)        2013-2022 [+0.5]: ols10=+0.500*  cagr10=+0.591   mean9=+0.625   ols11=+0.516*  cagr11=+0.616 
+  China                    2013-2022 [+1.6]: ols10=+1.765   cagr10=+1.513   mean9=+1.530   ols11=+1.611*  cagr11=+1.542 
+  India                    2013-2022 [+3.5]: ols10=+3.308   cagr10=+3.959   mean9=+4.075   ols11=+3.514*  cagr11=+3.924 
+  EU27                     2013-2022 [-1.7]: ols10=-1.732*  cagr10=-1.549   mean9=-1.455   ols11=-1.731*  cagr11=-1.640 
+  USA                      2013-2022 [-1.0]: ols10=-1.213   cagr10=-0.888   mean9=-0.787   ols11=-1.013*  cagr11=-0.550 
+  Summary matches (rounded to 0.1):
+    ols10 : 4/10
+    cagr10: 3/10
+    mean9 : 2/10
+    ols11 : 10/10
+    cagr11: 1/10
+  Distinguishable cells (rounded value != ols11 rounded value):
+    ols10  vs ols11: 6/10 cells differ
+    cagr10 vs ols11: 7/10 cells differ
+    mean9  vs ols11: 8/10 cells differ
+    cagr11 vs ols11: 9/10 cells differ
+  Misses for ols10: World (excl carb) 1960-1969: +4.403->+4.4 (pub +4.3); World (excl carb) 1970-1979: +2.866->+2.9 (pub +3.2); World (excl carb) 1980-1989: +1.918->+1.9 (pub +1.6); China 2013-2022: +1.765->+1.8 (pub +1.6); India 2013-2022: +3.308->+3.3 (pub +3.5); USA 2013-2022: -1.213->-1.2 (pub -1.0)
+
+=== GCB 2023 World-only (6 decades) ===
+
+=== GCB 2023 World-only (INCL carb) (6 cells) ===
+  World (incl carb)        1960-1969 [+4.3]: ols10=+4.390   cagr10=+4.328*  mean9=+4.343*  ols11=+4.307*  cagr11=+4.493 
+  World (incl carb)        1970-1979 [+3.2]: ols10=+2.850   cagr10=+3.080   mean9=+3.099   ols11=+3.157*  cagr11=+3.589 
+  World (incl carb)        1980-1989 [+1.6]: ols10=+1.906   cagr10=+1.539   mean9=+1.559*  ols11=+1.566*  cagr11=+1.318 
+  World (incl carb)        1990-1999 [+1.0]: ols10=+1.002*  cagr10=+0.945   mean9=+0.959*  ols11=+0.979*  cagr11=+1.020*
+  World (incl carb)        2000-2009 [+2.8]: ols10=+2.800*  cagr10=+2.321   mean9=+2.339   ols11=+2.763*  cagr11=+2.357 
+  World (incl carb)        2013-2022 [+0.5]: ols10=+0.464*  cagr10=+0.556   mean9=+0.592   ols11=+0.478*  cagr11=+0.579 
+  Summary matches (rounded to 0.1):
+    ols10 : 3/6
+    cagr10: 1/6
+    mean9 : 3/6
+    ols11 : 6/6
+    cagr11: 1/6
+  Distinguishable cells (rounded value != ols11 rounded value):
+    ols10  vs ols11: 3/6 cells differ
+    cagr10 vs ols11: 5/6 cells differ
+    mean9  vs ols11: 3/6 cells differ
+    cagr11 vs ols11: 5/6 cells differ
+  Misses for ols10: World (incl carb) 1960-1969: +4.390->+4.4 (pub +4.3); World (incl carb) 1970-1979: +2.850->+2.9 (pub +3.2); World (incl carb) 1980-1989: +1.906->+1.9 (pub +1.6)
+
+=== GCB 2023 World-only (EXCL carb) (6 cells) ===
+  World (excl carb)        1960-1969 [+4.3]: ols10=+4.403   cagr10=+4.342*  mean9=+4.357   ols11=+4.322*  cagr11=+4.507 
+  World (excl carb)        1970-1979 [+3.2]: ols10=+2.866   cagr10=+3.096   mean9=+3.115   ols11=+3.172*  cagr11=+3.602 
+  World (excl carb)        1980-1989 [+1.6]: ols10=+1.918   cagr10=+1.552*  mean9=+1.572*  ols11=+1.581*  cagr11=+1.333 
+  World (excl carb)        1990-1999 [+1.0]: ols10=+1.035*  cagr10=+0.977*  mean9=+0.991*  ols11=+1.010*  cagr11=+1.046*
+  World (excl carb)        2000-2009 [+2.8]: ols10=+2.849*  cagr10=+2.373   mean9=+2.390   ols11=+2.809*  cagr11=+2.404 
+  World (excl carb)        2013-2022 [+0.5]: ols10=+0.500*  cagr10=+0.591   mean9=+0.625   ols11=+0.516*  cagr11=+0.616 
+  Summary matches (rounded to 0.1):
+    ols10 : 3/6
+    cagr10: 3/6
+    mean9 : 2/6
+    ols11 : 6/6
+    cagr11: 1/6
+  Distinguishable cells (rounded value != ols11 rounded value):
+    ols10  vs ols11: 3/6 cells differ
+    cagr10 vs ols11: 3/6 cells differ
+    mean9  vs ols11: 4/6 cells differ
+    cagr11 vs ols11: 5/6 cells differ
+  Misses for ols10: World (excl carb) 1960-1969: +4.403->+4.4 (pub +4.3); World (excl carb) 1970-1979: +2.866->+2.9 (pub +3.2); World (excl carb) 1980-1989: +1.918->+1.9 (pub +1.6)
