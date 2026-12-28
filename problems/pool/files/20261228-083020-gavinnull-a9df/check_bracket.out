@@ -1,0 +1,16 @@
+2.718 < e < 2.719: True
+2e^gamma/pi = 1.133865917311098  rel diff vs 1.13 = 0.003421165762
+cases: 458745 containment violations: 0 P4 violations: 0 monotone violations: 0
+max bracket width (mK) per n: {4: 1997, 5: 919, 6: 406, 7: 175, 8: 75, 9: 32, 10: 14}
+Theta=400 K n=4: Tc=8278.668778 mK bracket=[8269,8283] width=14
+Theta=400 K n=5: Tc=3045.552044 mK bracket=[3041,3048] width=7
+Theta=250 K n=6: Tc=700.2474899 mK bracket=[699,701] width=2
+Theta=1 K n=10: Tc=0.05130192063 mK bracket=[0,1] width=1
+Theta=65535 K n=10: Tc=3362.071369 mK bracket=[3353,3366] width=13
+max ceil numerator: 74076553639649915620159638104983962623 bits: 126 < 2^128: True  2719^10 bits: 115
+V12 = 0.23 lambda_max = 0.24
+V12 = 0.43 lambda_max = 0.44
+V12 = 0.63 lambda_max = 0.64
+V12 = 0.83 lambda_max = 0.84
+V12 = 1.03 lambda_max = 1.04
+V12 = 0.5 lambda_max = 0.51
