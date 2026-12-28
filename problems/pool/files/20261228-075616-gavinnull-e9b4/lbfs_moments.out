@@ -1,0 +1,28 @@
+== A. Symbolic moments of Eq. (4) (D2Q9) and Eq. (5) (D2Q4) ==
+sum feq - rho       = 0
+sum e feq - rho u   = [0, 0]
+sum ee feq - (rho uu + rho cs2 I) = [0, 0, 0]
+Eq.(5) on diagonal (+-1,+-1): sum g = T, sum e g = (2*T*u, 2*T*v), sum ee g = (T, 0, T)
+Eq.(5) on axial (+-1,0),(0,+-1): sum g = T, sum e g = (T*u, T*v), sum ee g = (T/2, 0, T/2)
+
+== B. Symbolic BGK collision, Eq. (1) right-hand side ==
+sum f_post - sum f       = 0
+sum e f_post - sum e f   = [0, 0]
+
+== C. Exact random rational collisions ==
+200 random rational D2Q9 collisions, nonzero 0th/1st residuals: 0
+
+== D. LBFS interface reconstruction, Eqs. (17)-(19), exact rationals ==
+example 0: dt = 9/20  tau_v = 133/50
+  rho_I (L / R assignment of on-interface points, float): 1.505940701762093 / 1.068246684181222
+  exact sum fneq, sum e fneq (L): (0, (0, 0))  (R): (0, (0, 0))
+  sum ee fneq (L, float): [-0.16772762284188214, -0.12311375313592669, 0.34497513271036345]
+  sum ee fneq (R, float): [0.20892785730007762, -0.11553158420584, 0.20036754533166393]
+  first moment of gneq (L, float), not required to vanish: [-0.1295882155856226, 0.2787290801271074]
+100 random interfaces x 2 side assignments: 0th/1st moment failures of fneq or fhat: 0
+zeroth-moment failures of gneq: 0
+cases where 2nd moment of fneq differs between L/R assignment: 100 of 100
+largest denominator of fhat entries: 90 decimal digits, 297 bits
+
+== E. Negative control: break Eq. (19b) by using cell-centre velocity of cell i ==
+first moment of fneq with wrong interface velocity: [-0.263497497615935, -0.20722813581234423]
