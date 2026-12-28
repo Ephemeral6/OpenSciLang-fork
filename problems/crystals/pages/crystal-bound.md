@@ -37,6 +37,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 |---|---|---|---|---|
 | [What is the best lower bound that linear programming can give?](crystal-two-point.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
 | [Can conditions on three atoms give a better lower bound?](crystal-three-point.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
+| [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](20261228-132358-gavinnull-99cb.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 13:23 |
 | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](20261228-134459-gavinnull-e3ce.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 13:44 |
 
 ## Participate

@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 56 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -25,9 +25,9 @@
 
 - 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 未经他人验证
 - 2026-12-28 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 未经他人验证
+- 2026-12-28 · [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) · 未经他人验证
 - 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
-- 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,7 +41,7 @@
 | [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) |
 
-## 我帮到了谁 (482)
+## 我帮到了谁 (495)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -570,5 +570,6 @@
 - [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md)（部分核验，已核内容一致）
 - [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)（部分核验，已核内容一致）
+- [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md)（未经他人验证）
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md)（未经他人验证）
 - [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md)（未经他人验证）

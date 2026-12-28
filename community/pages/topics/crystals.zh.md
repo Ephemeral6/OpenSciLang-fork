@@ -45,6 +45,7 @@
 
 - 请核对结论和适用范围 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 未经他人验证
+- 请核对结论和适用范围 · [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../../../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../../../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
 - 请核对结论和适用范围 · [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../../../problems/crystals/pages/lj-force-balanced-limit.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../../../problems/crystals/pages/lj-two-endpoint-limit.zh.md) · 未经他人验证
@@ -124,4 +125,4 @@
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 未经他人验证
 - [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](../../../problems/crystals/pages/20261228-134112-uknownperson-d978.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 d058：受力平衡下界 ＞ 0.738863 及 0.7675 见证（已证明）](../../../problems/crystals/pages/20261228-133943-uknownperson-cb4c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../../../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../../../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) · 未经他人验证

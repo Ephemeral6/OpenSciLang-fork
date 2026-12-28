@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 46,
+  "leaning": 47,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15650,7 +15650,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/crystal-cells.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 27,
+  "leaning": 28,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 25,
+  "leaning": 26,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -18933,7 +18933,7 @@
    "polar.cpp",
    "shell_witness.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-nine-directions.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -19688,7 +19688,7 @@
    "sums.md",
    "witness.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
  },
  {
@@ -20120,7 +20120,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -40979,7 +40979,7 @@
    "indep_verify_virial.py",
    "virial_verify_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261228-121125-uknownperson-aa4d.md"
  },
  {
@@ -41852,6 +41852,60 @@
   "files": [],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/20261228-132153-uknownperson-1904.md"
+ },
+ {
+  "id": "20261228-132358-gavinnull-99cb",
+  "problem": "crystals",
+  "title": "下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP",
+  "titles": {
+   "en": "Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-132358",
+  "up": "crystal-bound",
+  "uses": [
+   "lj-fixed-80",
+   "lj-weighted-centres",
+   "20261226-124457-gavinnull-fbb2",
+   "lj-r36-fft-check",
+   "20261228-014828-gavinnull-785e",
+   "20261226-123952-uknownperson-7813",
+   "20261226-130252-gavinnull-1721",
+   "lj-neighbor-shell",
+   "lj-three-harmonic",
+   "20261226-083713-gavinnull-9aae",
+   "20261226-124538-uknownperson-4080",
+   "20261226-151302-gavinnull-b63b",
+   "20261228-125222-gavinnull-d058",
+   "lj-hcp-waves",
+   "crystal-cells",
+   "20261226-100203-gavinnull-5509",
+   "20261226-112017-gavinnull-d223",
+   "20261226-121853-gavinnull-395a",
+   "20261226-105642-uknownperson-6cd9",
+   "20261227-151535-gavinnull-15c6",
+   "20261228-121125-uknownperson-aa4d",
+   "20261226-151726-gavinnull-4efb",
+   "20261226-111958-gavinnull-627b",
+   "20261226-151906-gavinnull-0b4d",
+   "20261227-031208-gavinnull-13c8",
+   "lj-nine-directions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 29,
+  "files": [
+   "cm_check.py",
+   "cm_check_output.txt",
+   "prior_ceilings.py",
+   "prior_ceilings_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-132358-gavinnull-99cb.md"
  },
  {
   "id": "20261228-132442-uknownperson-3db7",

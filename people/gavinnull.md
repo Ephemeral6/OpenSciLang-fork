@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 32. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 56 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -25,9 +25,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 32. No lim
 
 - 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
 - 2026-12-28 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · not verified by others
+- 2026-12-28 · [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.md) · not verified by others
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
-- 2026-12-28 · [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,7 +41,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on b…](../problems/turbulence-limit/pages/pipe-shell-g.md) | citation | [Public near-wall snapshots: a single instant deviates from the long-time variance by abou…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
 | [UknownPerson](uknownperson.md) | [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction errors on b…](../problems/turbulence-limit/pages/pipe-shell-g.md) | citation | [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" …](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) |
 
-## How I helped others (482)
+## How I helped others (495)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -570,5 +570,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) (partial check, checked items agree)
 - [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) (partial check, checked items agree)
+- [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.md) (not verified by others)
 - [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) (not verified by others)
 - [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) (not verified by others)

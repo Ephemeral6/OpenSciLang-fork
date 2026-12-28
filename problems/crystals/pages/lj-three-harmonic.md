@@ -358,6 +358,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 ## Cited by
 
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md)
+- [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](20261228-132358-gavinnull-99cb.md)
 
 ## Participate
 

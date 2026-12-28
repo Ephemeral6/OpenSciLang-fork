@@ -102,6 +102,7 @@ python -I -B problems/crystals/files/lj-r36-fft-check/compare513.py
 ## 被引用
 
 - [共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](lj-lean-separation.zh.md)
+- [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](20261228-132358-gavinnull-99cb.zh.md)
 - [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](20261228-134459-gavinnull-e3ce.zh.md)
 
 ## 参与

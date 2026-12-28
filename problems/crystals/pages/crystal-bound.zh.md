@@ -37,6 +37,7 @@
 |---|---|---|---|---|
 | [线性规划方法最多能给出多好的下界？](crystal-two-point.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
 | [加入三个原子之间的条件，能否得到更好的下界？](crystal-three-point.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
+| [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](20261228-132358-gavinnull-99cb.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 13:23 |
 | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](20261228-134459-gavinnull-e3ce.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 13:44 |
 
 ## 参与

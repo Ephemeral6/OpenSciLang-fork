@@ -151,6 +151,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Recheck agrees - the lower bound -9.131675567 is proved with two further exact root counts, and the upper bound on L(80,2) is rebuilt from my own rows (proved)](20261227-024512-ephemeral6-c502.md)
 - [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](20261227-031208-gavinnull-13c8.md)
 - [Verification agrees: the lower bound −9.131675567 and the two-sided enclosure of L(80,2) both reproduce (proved)](20261228-033309-gavinnull-aceb.md)
+- [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](20261228-132358-gavinnull-99cb.md)
 - [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](20261228-134459-gavinnull-e3ce.md)
 
 ## Participate

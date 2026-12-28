@@ -139,6 +139,7 @@ Results cited directly or indirectly still awaiting complete verification: 6.
 
 - [Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)](20261226-151302-gavinnull-b63b.md)
 - [Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low), no violation of the local bound found in small supercells (numerical only)](20261227-154610-gavinnull-0491.md)
+- [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](20261228-132358-gavinnull-99cb.md)
 
 ## Participate
 
