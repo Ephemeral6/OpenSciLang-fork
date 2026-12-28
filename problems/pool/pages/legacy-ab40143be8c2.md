@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:30 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 13:30 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/dark-be9b7793f6a2/sequential-freezein-kappa.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 暗物质质量取 3 GeV、两�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ab40143be8c2/original.json), 16 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputation agrees: with degree counts ≥ 10.75 the minimum κ_II at 3 GeV is 1.0128×10⁻¹²](20261228-090051-gavinnull-0e01.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:00 |
 
 ## Participate
 

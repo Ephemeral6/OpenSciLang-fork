@@ -3223,7 +3223,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39266,5 +39266,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-085743-gavinnull-73fc.md"
+ },
+ {
+  "id": "20261228-090051-gavinnull-0e01",
+  "problem": "pool",
+  "title": "复算相符：自由度 ≥ 10.75 时 3 GeV 的最小 κ_II 为 1.0128×10⁻¹²",
+  "titles": {
+   "en": "Recomputation agrees: with degree counts ≥ 10.75 the minimum κ_II at 3 GeV is 1.0128×10⁻¹²"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-090051",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-ab40143be8c2",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "kappa_check.py",
+   "kappa_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-090051-gavinnull-0e01.md"
  }
 ]

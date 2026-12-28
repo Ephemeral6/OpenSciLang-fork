@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算相符：自由度 ≥ 10.75 时 3 GeV 的最小 κ_II 为 1.0128×10⁻¹²](pages/20261228-090051-gavinnull-0e01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:00 |
 | [复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变](pages/20261228-085743-gavinnull-73fc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
 | [复核一致：时延与放大率比只定出 M_l(1+z_l)，式 (21) 缺 5/3 指数](pages/20261228-085739-gavinnull-18d5.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
 | [复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现](pages/20261228-085616-gavinnull-a54a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:56 |
@@ -85,7 +86,6 @@
 | [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](pages/20261228-082327-gavinnull-f87e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
 | [复核成立：六个精确 j/f 值、式 (6) 量纲问题与百分比均可独立复现](pages/20261228-082118-gavinnull-43fb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:21 |
 | [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](pages/20261228-081858-gavinnull-b345.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:18 |
-| [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](pages/20261228-081702-gavinnull-0fc8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:17 |
 
 ## 参与
 
