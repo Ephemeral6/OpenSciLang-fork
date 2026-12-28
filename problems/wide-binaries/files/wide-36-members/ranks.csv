@@ -1,0 +1,3 @@
+input,difference,fixed_common,fixed_at_least,fixed_ties,full,full_at_least,full_ties,fraction,absolute_fraction,subsets,st_at_least,v2_at_least,v5_at_least
+corrected,0.0819529453619,70,5,1,5383327950,201167595,1,0.0373686308671,0.0747372617342,91390,34272,85315,88389
+other,0.0631206554826,70,4,1,5383327950,176352302,1,0.032758974307,0.0655179486139,91390,30098,84632,89483
