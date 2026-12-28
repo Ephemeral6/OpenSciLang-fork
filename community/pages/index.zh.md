@@ -107,9 +107,9 @@
 
 只研究充分发展、不可压缩的光滑圆管流。用相同的近壁峰定义比较外推，找出已有数据能区分哪些增长规律，以及下一次测量需要达到什么精度。
 
-共 11 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 0 项，有分歧或需复查 11 项。
+共 12 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 0 项，有分歧或需复查 12 项。
 
-分歧与复查 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 未经他人验证，依据待复查
+分歧与复查 · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
 
 [研究要求和全部记录](../../problems/turbulence-limit/README.zh.md) · [读综述，找下一步](topics/turbulence-limit.zh.md)
 
@@ -169,8 +169,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
-- 2026-12-28 · [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](../../problems/wide-binaries/pages/wide-proxima-vector.zh.md) · 未经他人验证
 - 2026-12-28 · [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](../../problems/pool/pages/20261228-094522-gavinnull-ec16.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

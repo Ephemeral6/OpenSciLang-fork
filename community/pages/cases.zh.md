@@ -202,6 +202,8 @@
 
 ### 公开征集与分歧
 
+- [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../../problems/turbulence-limit/pages/pipe-grid-check.zh.md) · 验证：部分一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查

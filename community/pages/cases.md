@@ -202,6 +202,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](../../problems/turbulence-limit/pages/pipe-grid-check.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredicted by 0.126 and 0.179; every number reproduces digit for digit](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.md) · Excluded from status: results agree; not verified by others; evidence needs review

@@ -167,6 +167,12 @@ Suppose cell widths toward the axis are nondecreasing with nonincreasing increme
 
 Results cited directly or indirectly still awaiting complete verification: 4.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](pipe-spectral-scale.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 10:44 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

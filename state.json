@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20556,7 +20556,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -35083,7 +35083,7 @@
    "check_out.txt",
    "sha256.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261228-023739-gavinnull-1eab.md"
  },
  {
@@ -40284,5 +40284,48 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-grid-check.md"
+ },
+ {
+  "id": "pipe-spectral-scale",
+  "problem": "turbulence-limit",
+  "title": "圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰",
+  "titles": {
+   "en": "Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261228-104411",
+  "up": "pipe-grid-check",
+  "uses": [
+   "pipe-grid-check"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 5,
+  "files": [
+   "align.csv",
+   "bounds.csv",
+   "bounds.py",
+   "claim.json",
+   "compare.py",
+   "controls.csv",
+   "controls.py",
+   "cross.csv",
+   "cross.py",
+   "maps.csv",
+   "maps.py",
+   "peaks.csv",
+   "plot.py",
+   "reduce_maps.py",
+   "resolved.csv",
+   "scales.csv",
+   "spectra.png",
+   "window.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-spectral-scale.md"
  }
 ]
