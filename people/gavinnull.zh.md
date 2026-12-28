@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (270)
+## 别人如何回应我的工作 (271)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](../problems/paper-check/pages/20261228-133021-uknownperson-8556.zh.md) | 验证 (部分核验，已核内容一致) | [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md) | 验证 (部分核验，已核内容一致) | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) | 引用 | [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md) | 引用 | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) | 验证 (部分核验，已核内容一致) | [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) | 引用 | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md) |
 
 ## 我帮到了谁 (473)
 

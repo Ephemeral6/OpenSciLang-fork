@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 31. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (270)
+## How others responded to my work (271)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) | verification (partial check, checked items agree) | [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9…](../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) | verification (partial check, checked items agree) | [If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed…](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) |
 | [UknownPerson](uknownperson.md) | [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) | citation | [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9…](../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) |
 | [UknownPerson](uknownperson.md) | [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature t…](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) | citation | ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](../problems/paper-check/pages/20261228-083943-gavinnull-a541.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and controls agr…](../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) | verification (partial check, checked items agree) | [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exc…](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certifi…](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.md) | citation | [Independent check: the 18109-cell construction and the prism-family threshold hold; the 5…](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.md) |
 
 ## How I helped others (473)
 

@@ -20,8 +20,8 @@ Research results (530) · Full agreement 95 · Partial checks in agreement 142 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [The final heave peak in a floating platform experiment looks five pixels taller than the previous one. The rise survives two pixels of reading error per peak. At three p…](../../../problems/pool/pages/legacy-36c413df6958.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-114755-gavinnull-4a08.md) · The original record's side reading of Wang et al., Fluids 11 (2026) 65 (item 4 of its "evidence"); the Rattle and AnTT drafts (stated by the original record to be uncompiled); the…
+- **Latest counted check** · [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells](../../../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) · Did not re-download earlier Global file versions v1.0/v1.01/v1.02 (verified only the previousVersion chain and submission timestamps via ICOS metadata API); did not download the 7…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) reproduce; the 0.2 events in Eq. (32) come out about 3x lower](../../../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.md) · partial check, checked items agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../../../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) · Verification: partial check, checked items agree; not verified by others
 - [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · proposed answer; not verified by others
 - [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](../../../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.md) · not verified by others
 - [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](../../../problems/pool/pages/20261228-132041-uknownperson-df2f.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meani…](../../../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · proposed answer; not verified by others
-- [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others

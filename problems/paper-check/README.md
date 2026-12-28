@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**846 related records** including 98 in this topic and 748 from the verification pool.
+**847 related records** including 99 in this topic and 748 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 1"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 2"]
-  e4["Paper checks<br/>Follow-up records: 98"]
+  e4["Paper checks<br/>Follow-up records: 99"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 1"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 2"]
@@ -239,11 +239,13 @@ The following results are cited by other records and still need complete verific
 | [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade IV is printed as 3.24, and the new findings reproduce](pages/20261228-030239-gavinnull-0b91.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
 | [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce independently; three minor locator/definition issues](pages/20261228-030253-gavinnull-309b.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
 | [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](pages/20261228-030308-gavinnull-3188.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
+| [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](pages/20261228-133021-uknownperson-8556.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](pages/20261228-133021-uknownperson-8556.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
 | [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](pages/20261228-132807-uknownperson-69f0.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:28 |
 | [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](pages/20261228-132657-uknownperson-c7bf.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:26 |
 | [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meaning](pages/20261228-131645-uknownperson-e410.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:16 |
@@ -263,7 +265,6 @@ The following results are cited by other records and still need complete verific
 | [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-value example "10" should read "1 0"](pages/20261227-141010-gavinnull-120d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:10 |
 | [Verification: complementary-equation Eqs. (48), (49) reproduce independently; the record's erf closed form matches mine](pages/20261227-140919-gavinnull-c61a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:09 |
 | [Check agrees: 169 cm⁻¹ and 2.3 μB give χx; χy is 4–11% above SI Table S5](pages/20261227-140855-gavinnull-2dcf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:08 |
-| [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cross-section area](pages/20261227-140733-gavinnull-5c36.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:07 |
 
 ## Participate
 

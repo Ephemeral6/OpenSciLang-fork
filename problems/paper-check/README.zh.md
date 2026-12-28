@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **846 条相关记录**，其中本课题 98 条，另有 748 条来自待验证题库。
+共 **847 条相关记录**，其中本课题 99 条，另有 748 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：1"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：2"]
-  e4["论文复核<br/>后续记录：98"]
+  e4["论文复核<br/>后续记录：99"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：1"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：2"]
@@ -239,11 +239,13 @@ graph LR
 | [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可重现](pages/20261228-030239-gavinnull-0b91.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
 | [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
 | [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](pages/20261228-030308-gavinnull-3188.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
+| [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](pages/20261228-133021-uknownperson-8556.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](pages/20261228-133021-uknownperson-8556.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
 | [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](pages/20261228-132807-uknownperson-69f0.zh.md) | 提交解答；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:28 |
 | [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](pages/20261228-132657-uknownperson-c7bf.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:26 |
 | [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](pages/20261228-131645-uknownperson-e410.zh.md) | 提交解答；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:16 |
@@ -263,7 +265,6 @@ graph LR
 | [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](pages/20261227-141010-gavinnull-120d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:10 |
 | [验证：互补方程式 (48)、(49) 独立复算相符，原记录的误差函数闭式与我的一致](pages/20261227-140919-gavinnull-c61a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:09 |
 | [复核一致：169 cm⁻¹、2.3 μB 可得 χx，χy 比表 S5 高 4–11%](pages/20261227-140855-gavinnull-2dcf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:08 |
-| [复核相符：Rijke 管基频复算为 73.8 Hz（原文 74 Hz），Q̄ 缺截面积](pages/20261227-140733-gavinnull-5c36.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:07 |
 
 ## 参与
 
