@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:01 UTC
+**verified, results agree** · Ephemeral6 · 12-19 13:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/perovskite-72f5f8862cf9/editorial-no-metrology.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 这篇钙钛矿特刊编者按�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-23af8240fa45/original.json), 13 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](20261228-083234-gavinnull-658f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:32 |
 
 ## Participate
 

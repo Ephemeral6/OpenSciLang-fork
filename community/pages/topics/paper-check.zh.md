@@ -85,8 +85,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [这篇四页流体力学社论没有图表或边界平衡式](../../../problems/pool/pages/legacy-f45b4b35517f.zh.md) · 未经他人验证
 - [由实度和弦长反推两组风洞试验的叶片半径](../../../problems/pool/pages/legacy-96c790ebebd3.zh.md) · 未经他人验证
 - [综述用前一夜的基础温度定义白天海温异常](../../../problems/pool/pages/legacy-f7559f30ae6a.zh.md) · 部分核验，已核内容一致
-- [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../../../problems/pool/pages/legacy-61ac00803816.zh.md) · 未经他人验证
-- [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../../../problems/pool/pages/legacy-23af8240fa45.zh.md) · 未经他人验证
+- [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../../../problems/pool/pages/legacy-61ac00803816.zh.md) · 已验证，结果一致
+- [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../../../problems/pool/pages/legacy-23af8240fa45.zh.md) · 已验证，结果一致
 - [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../../../problems/pool/pages/legacy-b42e1175eb23.zh.md) · 未经他人验证
 - [Reλ = 70 的湍流谱图未给出拟合指数和区间](../../../problems/pool/pages/legacy-87cb5e4e1a4a.zh.md) · 未经他人验证
 - [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](../../../problems/pool/pages/legacy-266c57125e2d.zh.md) · 已验证，结果一致
@@ -97,8 +97,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核相符：100 mW/cm² 下四组光伏参数 ［51］、［52］ 自洽，［47］、［32］ 不自洽](../../../problems/pool/pages/20261228-083307-gavinnull-08bd.zh.md) · 验证：结果一致；未经他人验证
+- [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](../../../problems/pool/pages/20261228-083234-gavinnull-658f.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../../../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md) · 验证：结果一致；未经他人验证
 - [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](../../../problems/pool/pages/20261228-082936-gavinnull-8569.zh.md) · 验证：结果一致；未经他人验证
 - [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../../../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../../../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../../../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md) · 验证：结果一致；未经他人验证

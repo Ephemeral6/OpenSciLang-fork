@@ -3,7 +3,7 @@
 
 [English](ephemeral6.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：54 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：56 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (265)
+## 别人如何回应我的工作 (267)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核相符：100 mW/cm² 下四组光伏参数 ［51］、［52］ 自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261228-083307-gavinnull-08bd.zh.md) | 验证 (结果一致) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](../problems/pool/pages/20261228-083234-gavinnull-658f.zh.md) | 验证 (结果一致) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md) | 验证 (结果一致) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md) | 验证 (部分核验，已核内容一致) | [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md) | 验证 (部分核验，已核内容一致) | [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md) | 验证 (结果一致) | [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](../problems/pool/pages/20261228-081702-gavinnull-0fc8.zh.md) | 验证 (结果一致) | [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](../problems/pool/pages/legacy-a8e20d975bf8.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -212,8 +212,8 @@
 - [库珀对间距增加 10% 时，库仑能变化的精算值为 −11.86 meV，线性近似为 −13 meV](../problems/pool/pages/legacy-d29da9063c3f.zh.md)（部分核验，已核内容一致）
 - [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](../problems/pool/pages/legacy-37fdecdbe3c1.zh.md)（部分核验，已核内容一致）
 - [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../problems/pool/pages/legacy-b42e1175eb23.zh.md)（未经他人验证）
-- [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md)（未经他人验证）
-- [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md)（未经他人验证）
+- [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md)（已验证，结果一致）
+- [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md)（已验证，结果一致）
 - [相反极化区域的应变相差 0.12 个百分点](../problems/pool/pages/legacy-2d8bccab471a.zh.md)（未经他人验证）
 - [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](../problems/pool/pages/legacy-15d8acbd7378.zh.md)（部分核验，已核内容一致）
 - [统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内](../problems/pool/pages/legacy-4d351d70de39.zh.md)（未经他人验证）

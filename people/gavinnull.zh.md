@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 182 条
+- [论文复核](../problems/paper-check/README.zh.md) · 184 条
 - [待验证题库](../problems/pool/README.zh.md) · 51 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [复核相符：100 mW/cm² 下四组光伏参数 ［51］、［52］ 自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261228-083307-gavinnull-08bd.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](../problems/pool/pages/20261228-083234-gavinnull-658f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (403)
+## 我帮到了谁 (405)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：100 mW/cm² 下四组光伏参数 ［51］、［52］ 自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261228-083307-gavinnull-08bd.zh.md) | 验证 (结果一致) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](../problems/pool/pages/20261228-083234-gavinnull-658f.zh.md) | 验证 (结果一致) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md) | 验证 (结果一致) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.zh.md) | 验证 (结果一致) | [两种宿主假设都能拟合整条未分辨的凌星光变曲线](../problems/pool/pages/legacy-309e9903273f.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md) | 验证 (部分核验，已核内容一致) | [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md) | 验证 (部分核验，已核内容一致) | [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md) | 验证 (结果一致) | [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -507,3 +507,5 @@
 - [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](../problems/pool/pages/20261228-083234-gavinnull-658f.zh.md)（验证：结果一致；未经他人验证）
+- [复核相符：100 mW/cm² 下四组光伏参数 ［51］、［52］ 自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261228-083307-gavinnull-08bd.zh.md)（验证：结果一致；未经他人验证）

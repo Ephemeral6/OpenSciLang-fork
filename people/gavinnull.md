@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 182 records
+- [Paper checks](../problems/paper-check/README.md) · 184 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consistent, ［47］ and ［32］ are not](../problems/pool/pages/20261228-083307-gavinnull-08bd.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](../problems/pool/pages/20261228-083234-gavinnull-658f.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](../problems/pool/pages/20261228-083020-gavinnull-a9df.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](../problems/pool/pages/20261228-082327-gavinnull-f87e.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full form 22.13, about a factor of two apart](../problems/pool/pages/20261228-081858-gavinnull-b345.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (403)
+## How I helped others (405)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consisten…](../problems/pool/pages/20261228-083307-gavinnull-08bd.md) | verification (results agree) | [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four ef…](../problems/pool/pages/legacy-61ac00803816.md) |
+| [Ephemeral6](ephemeral6.md) | [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or v…](../problems/pool/pages/20261228-083234-gavinnull-658f.md) | verification (results agree) | [The two-page perovskite editorial gives no quantitative measurements for an efficiency mo…](../problems/pool/pages/legacy-23af8240fa45.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer…](../problems/pool/pages/20261228-083020-gavinnull-a9df.md) | verification (results agree) | [The proposed weak-coupling BCS calculation bounds the temperature where the mean-field ga…](../problems/pool/pages/legacy-c21aa80b48ac.md) |
 | [UknownPerson](uknownperson.md) | [Check agrees: the total light curves under the two hosts are identical at every point, wi…](../problems/pool/pages/20261228-082936-gavinnull-8569.md) | verification (results agree) | [Two possible hosts fit the entire unresolved transit light curve. In this example, observ…](../problems/pool/pages/legacy-309e9903273f.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 tab…](../problems/pool/pages/20261228-082817-gavinnull-e9bc.md) | verification (partial check, checked items agree) | [Averaging the five-phase conductivity model over 24 addition orders reproduces all 13 tab…](../problems/pool/pages/legacy-282f4b716f1b.md) |
-| [Ephemeral6](ephemeral6.md) | [Check holds: integrating Eq. (10) gives a factor 2 more than Eq. (11) (arXiv v1)](../problems/pool/pages/20261228-082327-gavinnull-f87e.md) | verification (partial check, checked items agree) | [For constant roughness, integrating the printed front equation introduces a factor of two…](../problems/pool/pages/legacy-e9153f230291.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification holds: at Pr=0.025 the McAdams constant form gives Nu=44.25 and the full for…](../problems/pool/pages/20261228-081858-gavinnull-b345.md) | verification (results agree) | [At Pr = 0.025 and Ra = 10⁸, applying the McAdams constant approximation gives a Nusselt n…](../problems/pool/pages/legacy-976043342f9f.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -507,3 +507,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.md) (Verification: results agree; not verified by others)
 - [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](../problems/pool/pages/20261228-083020-gavinnull-a9df.md) (Verification: results agree; not verified by others)
+- [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](../problems/pool/pages/20261228-083234-gavinnull-658f.md) (Verification: results agree; not verified by others)
+- [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consistent, ［47］ and ［32］ are not](../problems/pool/pages/20261228-083307-gavinnull-08bd.md) (Verification: results agree; not verified by others)
