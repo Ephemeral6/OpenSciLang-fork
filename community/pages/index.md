@@ -89,7 +89,7 @@ Finding · [Each of three wedge ingots can have a neighbor in its group, but no 
 
 Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (31) · Full agreement 0 · Partial checks in agreement 17 · Unchecked 14 · Disputed or needing review 0.
+Research results (32) · Full agreement 0 · Partial checks in agreement 17 · Unchecked 15 · Disputed or needing review 0.
 
 Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
 
@@ -109,9 +109,9 @@ Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triple
 
 Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 15.
+Research results (16) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 15.
 
-Dispute or recheck · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
+Finding · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
 
 [Requirements and records](../../problems/turbulence-limit/README.md) · [Read the guide and find a task](topics/turbulence-limit.md)
 
@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (527) · Full agreement 95 · Partial checks in agreement 142 · Unchecked 269 · Disputed or needing review 21.
+Research results (528) · Full agreement 95 · Partial checks in agreement 142 · Unchecked 270 · Disputed or needing review 21.
 
 Finding · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-28 · [Independent check of 1657: interpolation, envelope proof, and static audit agree (proved, Lean not rebuilt)](../../problems/crystals/pages/20261228-131355-uknownperson-0873.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight agree](../../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meani…](../../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · proposed answer; not verified by others
+- 2026-12-28 · [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · proposed answer; not verified by others
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

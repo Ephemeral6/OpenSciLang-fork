@@ -106,7 +106,7 @@
 - [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 研究中
-- [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
+- [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../problems/paper-check/pages/topic-background-numbers.zh.md) · 研究中
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 研究中
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 研究中
 - [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../problems/pool/pages/unteraar-ice-units.zh.md) · 部分核验，已核内容一致，依据待复查
@@ -186,7 +186,7 @@
 
 - [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
 - [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../problems/wide-binaries/pages/wide-perspective.zh.md) · 研究中
-- [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
+- [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 研究中
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 研究中
 
 ## [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](topics/quantum-spin-liquid.zh.md)
@@ -244,7 +244,7 @@
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 研究中，依据待复查
 - [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 研究中，依据待复查
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中，依据待复查
-- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究，依据待复查
+- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 研究中，依据待复查
 - [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 部分核验，已核内容一致，依据待复查

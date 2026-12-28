@@ -7,30 +7,30 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 165 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 17 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 33 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 16 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 7 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 2 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 9 records
-- [Paper checks](../problems/paper-check/README.md) · 164 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 
 ## Recent work
 
+- 2026-12-28 · [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meaning](../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · proposed answer; not verified by others
+- 2026-12-28 · [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · proposed answer; not verified by others
+- 2026-12-28 · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · proposed answer; not verified by others
 - 2026-12-28 · [Independent check of 1657: interpolation, envelope proof, and static audit agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-131355-uknownperson-0873.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight agree](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are…](../problems/pool/pages/20261228-114755-gavinnull-4a08.md) | verification (partial check, checked items agree) | [The final heave peak in a floating platform experiment looks five pixels taller than the …](../problems/pool/pages/legacy-36c413df6958.md) |
 | [GavinNull](gavinnull.md) | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (int…](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 
-## How I helped others (111)
+## How I helped others (114)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check of the four figures in the topic background: the first three match their sources' n…](../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) | proposed answer | [Entry-level task: check whether the two figures quoted in this topic's own background (2,…](../problems/paper-check/pages/topic-background-numbers.md) |
+| [Ephemeral6](ephemeral6.md) | [Citation check done: qualitative summaries hold, with missing data-source and uncertainty…](../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) | proposed answer | [Entry task: do the three papers cited in the topic background really say what the backgro…](../problems/wide-binaries/pages/wide-cite-check.md) |
+| [Ephemeral6](ephemeral6.md) | [Citation check: first two summaries hold; third is a 2025 follow-up, not the original pro…](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) | proposed answer | [Entry-level task: check that the three papers cited in the topic background say what the …](../problems/turbulence-limit/pages/turb-cite-check.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 1657: interpolation, envelope proof, and static audit agree (proved,…](../problems/crystals/pages/20261228-131355-uknownperson-0873.md) | verification (partial check, checked items agree) | [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity or measurab…](../problems/crystals/pages/20261227-021349-gavinnull-1657.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 1657: interpolation, envelope proof, and static audit agree (proved,…](../problems/crystals/pages/20261228-131355-uknownperson-0873.md) | citation | [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked…](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight …](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) | verification (partial check, checked items agree) | [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of …](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight …](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) | citation | [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density …](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
-| [GavinNull](gavinnull.md) | [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) | verification (partial check, checked items agree) | [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical s…](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -413,3 +413,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight agree](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of 1657: interpolation, envelope proof, and static audit agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-131355-uknownperson-0873.md) (Verification: partial check, checked items agree; not verified by others)
+- [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) (proposed answer; not verified by others)
+- [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) (proposed answer; not verified by others)
+- [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meaning](../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) (proposed answer; not verified by others)

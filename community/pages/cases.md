@@ -106,7 +106,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../problems/paper-check/pages/elastic-table-means-sample.md) · in progress
-- [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../problems/paper-check/pages/topic-background-numbers.md) · open
+- [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](../../problems/paper-check/pages/topic-background-numbers.md) · in progress
 - [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · in progress
 - [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../problems/paper-check/pages/tree-co2-22kg-source.md) · in progress
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../problems/pool/pages/unteraar-ice-units.md) · partial check, checked items agree; evidence needs review
@@ -186,7 +186,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
 - [Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?](../../problems/wide-binaries/pages/wide-perspective.md) · in progress
-- [Entry task: do the three papers cited in the topic background really say what the background says?](../../problems/wide-binaries/pages/wide-cite-check.md) · open
+- [Entry task: do the three papers cited in the topic background really say what the background says?](../../problems/wide-binaries/pages/wide-cite-check.md) · in progress
 - [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../problems/wide-binaries/pages/wide-a0-scale.md) · in progress
 
 ## [At absolute zero, can spins on a square grid stay disordered like a liquid?](topics/quantum-spin-liquid.md)
@@ -244,7 +244,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress; evidence needs review
 - [Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?](../../problems/turbulence-limit/pages/turb-exp-peaks.md) · in progress; evidence needs review
 - [Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?](../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress; evidence needs review
-- [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../problems/turbulence-limit/pages/turb-cite-check.md) · open; evidence needs review
+- [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../problems/turbulence-limit/pages/turb-cite-check.md) · in progress; evidence needs review
 - [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error …](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is exclud…](../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · partial check, checked items agree; evidence needs review

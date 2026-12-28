@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (321)
+## 别人如何回应我的工作 (324)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md) | 提交解答 | [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../problems/paper-check/pages/topic-background-numbers.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) | 提交解答 | [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md) | 提交解答 | [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) | 验证 (部分核验，已核内容一致) | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) | 验证 (部分核验，已核内容一致) | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.zh.md) | 验证 (部分核验，已核内容一致) | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) | 验证 (部分核验，已核内容一致) | [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 接续 | [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -283,13 +283,13 @@
 - [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md)（未经他人验证）
 - [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../problems/paper-check/pages/tree-co2-22kg-source.zh.md)（研究中）；他人的后续研究：[“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md)
-- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)（待研究，依据待复查）
+- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)（研究中，依据待复查）；他人的后续研究：[文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md)
 - [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md)（研究中）；他人的后续研究：[4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)、[复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.zh.md)
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md)（待研究）
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md)（研究中）；他人的后续研究：[复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md)、[独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md)
 - [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)（研究中）；他人的后续研究：[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次换序，各项数字独立重现](../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.zh.md)
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md)（研究中）；他人的后续研究：[四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md)、[复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md)
-- [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md)（待研究）
+- [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md)（研究中）；他人的后续研究：[核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md)
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)（研究中，依据待复查）；他人的后续研究：[复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](../problems/turbulence-limit/pages/20261228-023739-gavinnull-1eab.zh.md)、[圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](../problems/turbulence-limit/pages/pipe-grid-check.zh.md)
 - [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../problems/wide-binaries/pages/wide-perspective.zh.md)（研究中）；他人的后续研究：[复算一致：透视速度差/轨道速度 ∝ s^1.5/d，20 kau、100 pc 时约一成](../problems/wide-binaries/pages/20261227-131854-gavinnull-c094.zh.md)、[复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md)
 - [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../problems/turbulence-limit/pages/turb-exp-peaks.zh.md)（研究中，依据待复查）；他人的后续研究：[三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md)、[复核一致：6425 的罗马间距、两档案峰和算术可重现；y+=15 负差额随插值模板而变](../problems/turbulence-limit/pages/20261228-031527-gavinnull-d65f.zh.md)
@@ -307,7 +307,7 @@
 - [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)（研究中，依据待复查）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md)、[独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md)
 - [重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)（验证：结果一致；已验证，结果一致）
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)（研究中）；他人的后续研究：[全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md)
-- [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../problems/paper-check/pages/topic-background-numbers.zh.md)（待研究）
+- [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../problems/paper-check/pages/topic-background-numbers.zh.md)（研究中）；他人的后续研究：[核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md)
 - [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md)（研究中）；他人的后续研究：[复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md)、[复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md)、[复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md)、[复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合，另有 3 条同类](../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.zh.md)、[复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md)
 - [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md)（研究中）；他人的后续研究：[随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md)

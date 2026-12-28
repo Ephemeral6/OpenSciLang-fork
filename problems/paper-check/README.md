@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**842 related records** including 95 in this topic and 747 from the verification pool.
+**843 related records** including 96 in this topic and 747 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,8 +126,8 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 1"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 1"]
-  e4["Paper checks<br/>Follow-up records: 95"]
-  e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 0"]
+  e4["Paper checks<br/>Follow-up records: 96"]
+  e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 1"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 1"]
   e4 --> e0
@@ -167,7 +167,7 @@ The following results are cited by other records and still need complete verific
 | [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells](pages/20261226-130506-gavinnull-3898.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
 | [Recomputed from four gridded datasets: IGCC 2024's 1.24 °C (2015–2024) and 1.52 °C (2024) observed warming match; the 0.31 °C decade step is reproduced only if the decade means are rounded before subtracting (unrounded: 0.316)](pages/20261226-140047-gavinnull-5ff9.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 14:00 |
 | [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](pages/tree-co2-22kg-source.md) | in progress | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
-| [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](pages/topic-background-numbers.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| [Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources](pages/topic-background-numbers.md) | in progress | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
 | [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values](pages/elastic-table-means-sample.md) | in progress | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [Sea-level 'rate doubled' paper: Table 1's last-row 169 mm conflicts with its stated 2030/2040 rates; the 2024 data release does not give 2.1 mm/yr](pages/20261226-154525-gavinnull-9cb4.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:45 |
@@ -243,6 +243,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meaning](pages/20261228-131645-uknownperson-e410.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:16 |
 | [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](pages/20261228-115012-gavinnull-a306.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:50 |
 | ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](pages/20261228-083943-gavinnull-a541.md) | not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
 | [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](pages/20261228-083343-gavinnull-8926.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
@@ -262,7 +263,6 @@ The following results are cited by other records and still need complete verific
 | [Agrees: Rijke tube fundamental recomputes to 73.8 Hz (paper: 74 Hz), and Q̄ lacks the cross-section area](pages/20261227-140733-gavinnull-5c36.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:07 |
 | [Check agrees: Eq. (3) gives about 178 Gyr; ν_loss is 25.96 km/s under Ref. [11]'s convention](pages/20261227-140524-gavinnull-c4cb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:05 |
 | [Check agrees: six cases store more CO2 than the Base Case in Table 3 and Figure 5, contradicting Section 4.1](pages/20261227-140437-gavinnull-dabb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:04 |
-| [Verification agrees: the BiFeO3 paper states a 2 V threshold, but its loop has still not switched at +2.84 V or −5.51 V](pages/20261227-140323-gavinnull-aaf8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 14:03 |
 
 ## Participate
 

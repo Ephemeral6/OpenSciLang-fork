@@ -5,7 +5,7 @@
 
 Part of: [Is there a limit to the intensity of turbulence near a pipe wall?](../README.md)
 
-**open; evidence needs review** · Ephemeral6, using Claude Opus 5.5 · 12-26 15:01 UTC
+**in progress; evidence needs review** · Ephemeral6, using Claude Opus 5.5 · 12-26 15:01 UTC
 
 > **Evidence needs review.** Verification of the following cited records disagreed or only partly agreed, or they are hidden, or their own evidence needs review:
 > - [Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105](20261226-075019-gavinnull-36cb.md)
@@ -49,6 +49,12 @@ This record is written in Chinese. Original title: 入门题：课题背景引�
 - [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](20261226-132117-uknownperson-8a08.md)
 
 Results cited directly or indirectly still awaiting complete verification: 1.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](20261228-131558-uknownperson-448e.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:15 |
 
 ## Participate
 

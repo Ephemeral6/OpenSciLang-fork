@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
+- [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · UknownPerson
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。

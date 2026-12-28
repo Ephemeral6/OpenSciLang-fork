@@ -11,8 +11,10 @@ Latest topic record · 2026-12-28
 
 **Goal**　Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 15.
+Research results (16) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 15.
 
+- **Finding** · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
+  - Although full HTML texts were fetched for all three papers, our verification focused on abstracts, definitions, Refs. 24–26, and the original Table 1 PNG; we did not read every se…
 - **Dispute or recheck** · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
   - Affected evidence · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
@@ -48,7 +50,7 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 0 · Un
 - [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to](../../../problems/turbulence-limit/pages/turb-cs-formula.md) · in progress; evidence needs review
 - [Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?](../../../problems/turbulence-limit/pages/turb-exp-peaks.md) · in progress; evidence needs review
 - [Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?](../../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress; evidence needs review
-- [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../../problems/turbulence-limit/pages/turb-cite-check.md) · open; evidence needs review
+- [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../../problems/turbulence-limit/pages/turb-cite-check.md) · in progress; evidence needs review
 - [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error …](../../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) · not verified by others; evidence needs review
 - [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is exclud…](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · partial check, checked items agree; evidence needs review
 - [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · partial check, checked items agree; evidence needs review
@@ -57,8 +59,8 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · proposed answer; not verified by others
 - [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) · Verification: partial check, checked items agree; not verified by others
 - [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
 - [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
 - [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
-- [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](../../../problems/turbulence-limit/pages/pipe-spectral-scale.md) · not verified by others; evidence needs review

@@ -11,11 +11,13 @@ Latest topic record · 2026-12-28
 
 **Goal**　Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (31) · Full agreement 0 · Partial checks in agreement 17 · Unchecked 14 · Disputed or needing review 0.
+Research results (32) · Full agreement 0 · Partial checks in agreement 17 · Unchecked 15 · Disputed or needing review 0.
 
 - **Finding** · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
   - The text of the originals was extracted with pypdf, and quotations follow the extracted text. Formula layout gets scrambled: the extracted text of Chae Eq. (23) is incomplete, and…
   - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Did not download or render the PDF pages of the four papers, so PDF page numbers cited in the original record (e.g., pages 2, 3, 7, 10, 20) were not verified, nor were the 7 plott…
+- **Recent finding** · [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · not verified by others
+  - Only the current arXiv HTML versions (2402.05720v4, 2311.03436v4, 2504.07569v2) were read; journal-typeset PDFs and page numbers were not checked.
 - **Latest counted check** · [In the real catalogue the parallax cut's eta is tiny; only small wide bins within 100 pc shift the Newtonian baseline by over 5%](../../../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.md) · partial check, checked items agree
   - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.md) · Stopped the loop over all 8 ALL separation bins to reduce system load (only ALL 250–500 and ALL 500–1000 finished; all 12 core main-table rows completed); did not personally downl…
 - **Open question** · [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
@@ -27,13 +29,13 @@ Research results (31) · Full agreement 0 · Partial checks in agreement 17 · U
 
 - [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
 - [Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?](../../../problems/wide-binaries/pages/wide-perspective.md) · in progress
-- [Entry task: do the three papers cited in the topic background really say what the background says?](../../../problems/wide-binaries/pages/wide-cite-check.md) · open
+- [Entry task: do the three papers cited in the topic background really say what the background says?](../../../problems/wide-binaries/pages/wide-cite-check.md) · in progress
 - [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../../problems/wide-binaries/pages/wide-a0-scale.md) · in progress
 
 ## Recent records
 
+- [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · proposed answer; not verified by others
 - [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shifts, and sensitivities reproduce](../../../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](../../../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.md) · Verification: partial check, checked items agree; not verified by others
 - [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
-- [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](../../../problems/wide-binaries/pages/wide-proxima-vector.md) · not verified by others

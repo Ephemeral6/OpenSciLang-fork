@@ -62,12 +62,12 @@ graph LR
   e5["圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值<br/>后续记录：2"]:::changed
   e6["圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符<br/>后续记录：4"]:::changed
   e7["圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定<br/>后续记录：7"]:::changed
-  e8["入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？<br/>后续记录：0"]:::changed
+  e8["入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？<br/>后续记录：1"]:::changed
   e9["读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是…<br/>后续记录：3"]:::changed
   e10["编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G…<br/>后续记录：4"]:::changed
   e11["调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰…<br/>后续记录：3"]:::changed
   e12["编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？<br/>后续记录：7"]:::changed
-  e13["管壁附近的湍流强度有没有上限？<br/>后续记录：40"]
+  e13["管壁附近的湍流强度有没有上限？<br/>后续记录：41"]
   e13 --> e0
   e0 --> e1
   e7 --> e2
@@ -101,7 +101,7 @@ graph LR
 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](pages/20261226-075019-gavinnull-36cb.zh.md) | 已验证，结论有分歧 | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 | [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](pages/20261226-132117-uknownperson-8a08.zh.md) | 验证：部分一致；部分核验，已核内容一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 13:21 |
 | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](pages/20261226-143259-gavinnull-5860.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:32 |
-| [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](pages/turb-cite-check.zh.md) | 待研究，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
+| [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](pages/turb-cite-check.zh.md) | 研究中，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](pages/turb-exp-peaks.zh.md) | 研究中，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:02 |
 
 ## 被引用
@@ -112,6 +112,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](pages/20261228-131558-uknownperson-448e.zh.md) | 提交解答；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:15 |
 | [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](pages/20261228-121952-uknownperson-f6bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:19 |
 | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](pages/pipe-peak-ranking.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 11:52 |
 | [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](pages/pipe-fit-errors.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 11:36 |
@@ -131,7 +132,6 @@ graph LR
 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](pages/20261227-024542-gavinnull-b847.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](pages/20261227-022708-ephemeral6-6425.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 | [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](pages/20261227-021517-ephemeral6-0c1e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:15 |
-| [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](pages/20261227-021244-ephemeral6-1ba7.zh.md) | 部分解答；部分核验，已核内容一致，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:12 |
 
 ## 参与
 

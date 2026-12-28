@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30
 
 - [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · dainuofei
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
+- [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · UknownPerson
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.

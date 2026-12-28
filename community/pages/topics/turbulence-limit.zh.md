@@ -11,8 +11,10 @@
 
 **研究目标**　只研究充分发展、不可压缩的光滑圆管流。用相同的近壁峰定义比较外推，找出已有数据能区分哪些增长规律，以及下一次测量需要达到什么精度。
 
-共 15 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 0 项，有分歧或需复查 15 项。
+共 16 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 1 项，有分歧或需复查 15 项。
 
+- **研究结果** · [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md) · 未经他人验证
+  - 本次虽抓到了三篇论文的完整 HTML 正文，但核心判断与摘录主要集中于摘要、定义句、参考文献 24–26 及表 1 原始 PNG；并未逐节通读三篇论文的全部推导和所有附图（例如 Pirozzoli 2024 的图 7 或 Chen–Sreenivasan 2025 的各高阶矩拟合图）。
 - **分歧与复查** · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
@@ -48,7 +50,7 @@
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 研究中，依据待复查
 - [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 研究中，依据待复查
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中，依据待复查
-- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究，依据待复查
+- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 研究中，依据待复查
 - [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) · 未经他人验证，依据待复查
 - [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 部分核验，已核内容一致，依据待复查
 - [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · 部分核验，已核内容一致，依据待复查
@@ -57,8 +59,8 @@
 
 ## 最近更新
 
+- [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md) · 提交解答；未经他人验证
 - [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../../../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](../../../problems/turbulence-limit/pages/pipe-peak-ranking.zh.md) · 未经他人验证，依据待复查
 - [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](../../../problems/turbulence-limit/pages/pipe-fit-errors.zh.md) · 未经他人验证，依据待复查
 - [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](../../../problems/turbulence-limit/pages/pipe-figure-seven.zh.md) · 未经他人验证，依据待复查
-- [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](../../../problems/turbulence-limit/pages/pipe-spectral-scale.zh.md) · 未经他人验证，依据待复查
