@@ -1,0 +1,42 @@
+$ python -I -X utf8 hy_check.py --selftest
+selftest ok
+$ python -I -X utf8 hy_check.py corpus.json
+A. gap1-4 (corpus tokens): n=139 animal=46 nonanimal=93 unclear=26 (onlybox/onlyid/both=(9, 14, 3)) unclear&noanimal=25
+   gap distribution of all pairs: [(0, 3), (1, 28), (2, 75), (3, 22), (4, 14), (5, 7), (6, 2), (7, 2), (8, 4), (9, 3), (10, 1), (12, 2)]
+   gap>=5: 21 ; 5-8: 15 ; >8: 6 ; 5-7: 11 ; >=8: 10
+   variant stop-at-next-叀: (139, 46, 26, (9, 14, 3), 25)
+B. dedup (piece, middle): n=135 animal=45 unclear=26
+   distinct middles among gap1-4: 112 ; among all pairs: 133
+C. char split gap1-4: (137, 44, 26, (9, 14, 3), 25)
+   lost after char split: HD459 甲寅叀牝一祖乙不用 1
+   lost after char split: HD459 叀艱豕祖甲不用 1
+D. gap0-3: (128, 39, 24, (9, 12, 3), 23)
+E. unclear incl. non-BMP chars: 45
+F. occurrences in 139 middles: box=16 id=17 sum=33
+G. extra animal list adds: [('H460', '己亥卜貞叀羌用[ciduv]')]
+   multi-char tokens in middles: [('H30398', '祖丁'), ('H31013', '小乙'), ('H32083', '祖乙'), ('H32536', '祖乙'), ('HD459', '祖乙'), ('HD459', '祖甲')] ; with animal char: []
+Q. H8162 □□卜□貞叀牛用 exact-line
+Q. H30695 叀[vtg60]用大吉 exact-line
+Q. HD198 壬辰卜[yhwcw]𱀵宜叀[7b9lf]□用 exact-line
+Q. HD459 甲寅叀牝一祖乙不用 exact-line
+Q. HD459 叀艱豕祖甲不用 exact-line
+Q. H30674 叀茲𮁧用佑正 exact-line
+Q. HD475 乙巳卜叀璧用 exact-line
+Q. H460 叀羌用 substring
+H. length distribution of 139: [(1, 28), (2, 75), (3, 22), (4, 14)]  ratio=0.331
+I. all windows weighted: 0.0314  (counts {1: 115319, 2: 93378, 3: 75517, 4: 59785})
+J. before-用 [tok-before-window!=叀]: weighted=0.1482 segs=2487 positions=799
+J. before-用 [no 叀 in window or before]: weighted=0.1354 segs=2282 positions=768
+J. before-用 [no 叀 anywhere before 用]: weighted=0.1303 segs=2027 positions=633
+K. after 叀 in lines without 用: weighted=0.1296 segs=2082 叀-positions=796
+$ python -I -X utf8 extra_check.py corpus.json
+before-用 [no 叀 in window]: weighted=0.1483 segs=2423
+before-用 [token before !=叀 or line start, no 叀 in window]: weighted=0.1354 segs=2282
+before-用 [token before exists and !=叀]: weighted=0.1494 segs=2139
+before-用 [token before exists and !=叀, no 叀 in window]: weighted=0.1425 segs=2000
+pieces 103 ; pieces with an animal pair 37
+identical paired lines in the same piece: [('HD178', '庚子卜巳[npykx]叀𠯤眔良肇用', 2), ('HD203', '丙卜叀十牛肇丁用', 2)]
+HD459 lines with 叀: ['癸/丑/卜/叀/二/牢/于/祖甲/不/用', '癸/丑/卜/叀/一牢/佑/牝/祖甲/不/用', '甲/寅/叀/牝/一/祖乙/不/用', '叀/艱/豕/祖甲/不/用']
+inject (a) drop 牝/豕 tokens in HD459: (140, 45, 26, (9, 14, 3), 25)
+inject (b) add line 叀[abcde]用: (140, 46, 27, (9, 15, 3), 26)
+inject (c) animal list without 牛: (139, 33, 26, (9, 14, 3), 25)
