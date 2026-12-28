@@ -1,0 +1,16 @@
+V_M = i*r2*rs/(r2 + rs)
+DeltaV = i*r2**2/(r2 + rs) | matches i*r2^2/(r2+rs): True
+relative error = r2/(r2 + rs)
+N = 16581375 | DeltaV<0.5: 24362 (0.1469%) | DeltaV==0.5: 197
+max DeltaV = 16581375/256 = 64770.99609375 at (i,r2,rs) = (255, 255, 1) | rel = 255/256
+example i=1,r2=1,rs=255: DeltaV = 1/256
+limit rs->oo: 0 | rs=0: i*r2
+voltage drive, all zero: zoo
+voltage drive eps=12, (rint,r1,r2)=(1,0,0),(0,5,6),(1,5,6): [Fraction(12, 1), Fraction(12, 11), Fraction(1, 1)]
+case (2, 12, 18, 36) 60 48 12 1/5 4/3
+case (1, 0, 1, 255) 1 255/256 1/256 1/256 255/256
+case (255, 0, 255, 255) 65025 65025/2 65025/2 1/2 255/2
+case (255, 0, 255, 1) 65025 65025/256 16581375/256 255/256 255/256
+case (1, 0, 1, 1) 1 1/2 1/2 1/2 1/2
+i=r2=255: smallest rs with DeltaV<1/2 = 33162496 True False
+DeltaV==0.5 with r1=0: model even 120 | odd 77
