@@ -48,13 +48,13 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Independent recomputation holds: under SP12RTS, raising the layer top…<br/>Follow-up records: 2"]
   e1["In nine Stoneley modes, the predicted signal of a 1% denser basal lay…<br/>Follow-up records: 1"]:::changed
-  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 27"]
+  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 28"]
   e3["Programming task: with an independent formulation Woodhouse/Dahlen-T…<br/>Follow-up records: 3"]:::changed
   e4["Starter reading: which figure or table in Lau et al. 2017 supports '~…<br/>Follow-up records: 0"]:::changed
-  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 22"]
+  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 23"]
   e6["Starter check: in Richards et al. 2023 Table S3, how many of the 15 c…<br/>Follow-up records: 0"]:::changed
-  e7["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of t…<br/>Follow-up records: 8"]
-  e8["Programming task: what fraction of the M2 body-tide density sensitivi…<br/>Follow-up records: 3"]:::changed
+  e7["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of t…<br/>Follow-up records: 9"]
+  e8["Programming task: what fraction of the M2 body-tide density sensitivi…<br/>Follow-up records: 4"]:::changed
   e9["Programming task: as the velocity background moves from SP12RTS towar…<br/>Follow-up records: 2"]:::changed
   e10["Raising the layer top reduces the predictive benefit of basal densifi…<br/>Follow-up records: 3"]:::changed
   e5 --> e0
@@ -75,8 +75,8 @@ graph LR
 The following results are cited by other records and still need complete verification.
 
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](pages/stoneley-depth.md) (citing records: 12)
+- [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](pages/deep-mantle-stoneley-kernel-weights.md) (citing records: 10)
 - [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss](pages/20261226-134121-gavinnull-0687.md) (citing records: 9)
-- [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](pages/deep-mantle-stoneley-kernel-weights.md) (citing records: 9)
 - [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source](pages/20261226-151758-ephemeral6-767b.md) (citing records: 8)
 - [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](pages/20261226-151900-ephemeral6-cb6f.md) (citing records: 6)
 
@@ -99,6 +99,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ~0.35 basal weight agree](pages/20261228-131020-uknownperson-f2f5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:10 |
 | [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley modes within 0.05%](pages/20261228-032004-gavinnull-bfa7.md) | Verification: partial check, checked items agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:20 |
 | [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](pages/20261228-030029-gavinnull-2dfd.md) | Verification: results partly agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-28 03:00 |
 | [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, and identical readings from opposite profiles also reproduce](pages/20261227-161756-gavinnull-f75b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 16:17 |
@@ -118,7 +119,6 @@ The following results are cited by other records and still need complete verific
 | [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](pages/20261226-151900-ephemeral6-cb6f.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
 | [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source](pages/20261226-151758-ephemeral6-767b.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | [Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?](pages/deep-mantle-tide-weights.md) | in progress; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| [Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?](pages/deep-mantle-kernel-crosscheck.md) | in progress; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## Participate
 

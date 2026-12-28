@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (320)
+## 别人如何回应我的工作 (321)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) | 验证 (部分核验，已核内容一致) | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) | 验证 (部分核验，已核内容一致) | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.zh.md) | 验证 (部分核验，已核内容一致) | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](../problems/wide-binaries/pages/20261228-121055-uknownperson-dcb1.zh.md) | 验证 (部分核验，已核内容一致) | [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 接续 | [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) | 引用 | [再次独立复算：表 1 五个载荷均值为 1308.61 N，三列均值行都对不上](../problems/paper-check/pages/20261227-015830-ephemeral6-3a3e.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -304,7 +304,7 @@
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md)（待研究，依据待复查）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)
 - [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)（研究中，依据待复查）；他人的后续研究：[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)、[复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md)
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)（研究中，依据待复查）；他人的后续研究：[复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是 0.256](../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.zh.md)
-- [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)（研究中，依据待复查）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md)
+- [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)（研究中，依据待复查）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也重现](../problems/deep-mantle/pages/20261227-161756-gavinnull-f75b.zh.md)、[独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md)
 - [重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)（验证：结果一致；已验证，结果一致）
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)（研究中）；他人的后续研究：[全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md)
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../problems/paper-check/pages/topic-background-numbers.zh.md)（待研究）

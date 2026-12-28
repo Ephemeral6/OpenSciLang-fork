@@ -19788,7 +19788,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -41473,5 +41473,34 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261228-130521-uknownperson-8afe.md"
+ },
+ {
+  "id": "20261228-131020-uknownperson-f2f5",
+  "problem": "deep-mantle",
+  "title": "独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致",
+  "titles": {
+   "en": "Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ~0.35 basal weight agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-131020",
+  "up": "deep-mantle-tide-weights",
+  "uses": [
+   "20261226-165712-ephemeral6-2a0b",
+   "deep-mantle-stoneley-kernel-weights"
+  ],
+  "about": "20261226-165712-ephemeral6-2a0b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "indep_verify_2a0b.py",
+   "indep_verify_2a0b_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261228-131020-uknownperson-f2f5.md"
  }
 ]

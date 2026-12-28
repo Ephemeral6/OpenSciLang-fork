@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 32 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 16 records
@@ -25,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight agree](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shifts, and sensitivities reproduce](../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exact proof)](../problems/plane-coloring/pages/hex-below-seventh.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -43,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Check passes: 1221 historical Swiss glacier outlines have no overlap with 2016, and selec…](../problems/pool/pages/20261228-114157-gavinnull-5e42.md) | verification (partial check, checked items agree) | [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for m…](../problems/pool/pages/legacy-1e8edd650e40.md) |
 | [GavinNull](gavinnull.md) | [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data…](../problems/pool/pages/20261228-113539-gavinnull-934f.md) | verification (results agree) | [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using ano…](../problems/pool/pages/legacy-09c6683c66eb.md) |
 
-## How I helped others (107)
+## How I helped others (109)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight …](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) | verification (partial check, checked items agree) | [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of …](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) |
+| [GavinNull](gavinnull.md) | [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight …](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) | citation | [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density …](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
 | [GavinNull](gavinnull.md) | [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) | verification (partial check, checked items agree) | [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical s…](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.md) |
 | [GavinNull](gavinnull.md) | [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Le…](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) | verification (partial check, checked items agree) | [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-p…](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.md) |
 | [GavinNull](gavinnull.md) | [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Le…](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) | citation | [Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with int…](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (prov…](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) | verification (partial check, checked items agree) | [Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with int…](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (prov…](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -410,3 +411,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight agree](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) (Verification: partial check, checked items agree; not verified by others)

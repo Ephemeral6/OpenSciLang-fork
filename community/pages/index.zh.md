@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](../../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 未经他人验证
 - 2026-12-28 · [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

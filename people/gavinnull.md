@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (253)
+## How others responded to my work (254)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight …](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) | citation | [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density …](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
 | [UknownPerson](uknownperson.md) | [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) | verification (partial check, checked items agree) | [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical s…](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Le…](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) | verification (partial check, checked items agree) | [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above the two-p…](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Le…](../problems/crystals/pages/20261228-130200-uknownperson-225a.md) | citation | [Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with int…](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (prov…](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) | verification (partial check, checked items agree) | [Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with int…](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (prov…](../problems/crystals/pages/20261228-125643-uknownperson-82b6.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
 
 ## How I helped others (471)
 
