@@ -1,0 +1,25 @@
+pairs: 65536 min: 0 max: 510
+max <= 0xFFFF (u16): True | fits 9 bits: True
+negative control, pairs that overflow a u8 result (wrap mod 256): 32640
+example wrap: (255+255) mod 256 = 254
+integer pairs with total 0: [(0, 0)]
+KVL control (V = I r1 + I r2 with I = V/(r1+r2)) passed for 3 cases
+case | q_even(r1)+q_even(r2) | q_up(r1)+q_up(r2) | q_even(sum) | q_up(sum)
+0.3+0.1 | 0 | 0 | 0 | 0
+0.4+0.4 | 0 | 0 | 1 | 1
+0.5+0 | 0 | 1 | 0 | 1
+0.5+0.5 | 0 | 2 | 1 | 1
+1.5+0 | 2 | 2 | 2 | 2
+2.5+0 | 2 | 3 | 2 | 3
+0.49+0.49 | 0 | 0 | 1 | 1
+254.5+255 | 509 | 510 | 510 | 510
+half-integers 0.5..254.5: 255 where half-even != half-up: 128 (first: 0.5 -> 0 vs 1 )
+254.5 -> half-even 254 half-up 255 (half-up leaves u8 range: False )
+255.5 -> half-even 256 half-up 256
+2.5+2.5 per-term half-even: 4 (Python round: 4 )
+0.9+0.9 per-term floor: 0, total error 1.8
+u8 wrap 255+1: 0 | saturate: 255
+i*(r1+r2) bound 255*510 = 130050 <= 2**32-1: True
+F1 shunt: R = 21 V = 42 | series rule: 30 60
+F2 two 2-ohm in parallel at 1 A: R = 1 V = 1 | series rule 4 ohm, 4 V
+triples r1,r2 in 0..15, r3 in 1..15: 3840 agree: 240 all with r2==0: True
