@@ -1,0 +1,14 @@
+recovery S5 = 66/71 = 92.9577%
+alt baseline S4: (c-b)/(s4-b) = 132/223 = 59.1928%
+drop a-b = 71/50, regain c-b = 33/25
+delta=1/50 worst-case recovery = 0.90141 (>=0.9: True)
+delta=21/1000 worst-case recovery = 0.90000 (>=0.9: True)
+delta=11/500 worst-case recovery = 0.89859 (>=0.9: False)
+delta=1/20 worst-case recovery = 0.85915 (>=0.9: False)
+delta=1/10 worst-case recovery = 0.78873 (>=0.9: False)
+max delta for >=90% = 21/1000 W/(m K)
+C/A = 338/343 = 98.5423%
+C - S1 = [3.42, 3.32]
+S1=167/50: q(A,2mm)-q(S1,1mm) = 90; with +-0.005 rounding: [165/2, 195/2]
+S1=86/25: q(A,2mm)-q(S1,1mm) = -10; with +-0.005 rounding: [-35/2, -5/2]
+control rec(a,b,b) = 0 ; control rec(a,b,a) = 1
