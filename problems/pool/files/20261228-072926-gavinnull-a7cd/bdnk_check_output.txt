@@ -1,0 +1,15 @@
+A. derived det - (3.14) = 0
+B. a = d**2*p2*th ; b = -2*d*p2*(d*eta - eta + th) ; c = th*(-2*d*eta + d*p2 + 2*eta)/d
+B. a+b+c - th*p2*(d-1)^2*cond2 = 0
+B. b^2-4ac = 4*d*eta*p2*(d - 1)*(d**2*eta*p2 - d*eta*p2 + 2*d*p2*th + 2*th**2)
+B. a-c = th*(d - 1)*(d**2*p2 + d*p2 + 2*eta)/d
+D. d=3 eta=1 th=5 pi2=2: a,b,c=(90,-84,10/3) disc=5856 roots=[0.04153052290, 0.8918028104] (3.16)=True (3.25)=True (3.10)=True
+D. d=3 eta=1 th=2 pi2=2: a,b,c=(36,-48,4/3) disc=2112 roots=[0.02838192816, 1.304951405] (3.16)=False (3.25)=False (3.10)=True
+D. d=3 eta=1 th=5 pi2=1: a,b,c=(45,-42,-5/3) disc=2064 roots=[-0.03812518629, 0.9714585196] (3.16)=False (3.25)=False (3.10)=True
+D. d=3 eta=1 th=1/2 pi2=10: a,b,c=(45,-150,13/3) disc=21720 roots=[0.02914369538, 3.304189638] (3.16)=False (3.25)=False (3.10)=False
+D. d=3 eta=1 th=4 pi2=4/3: a,b,c=(48,-48,0) disc=2304 roots=[0, 1.000000000] (3.16)=False (3.25)=False (3.10)=True
+C. main  (3.16) vs (3.25): N=200000 mismatches=0 (3.16)-true=55968 first_mismatch=None
+C. boundary (3.16) vs (3.25): N=20000 mismatches=0 (3.16)-true=0 first_mismatch=None
+C. ctrl eta=0: N=20000 mismatches=20000 (3.16)-true=0 first_mismatch=(2, Fraction(75, 2), Fraction(980, 97), Fraction(0, 1), False, True)
+C. ctrl theta1<0: N=20000 mismatches=7272 (3.16)-true=0 first_mismatch=(2, Fraction(75, 2), Fraction(-980, 97), Fraction(144, 7), False, True)
+C. ctrl wrong (3.25) coeff: N=200000 mismatches=15851 (3.16)-true=55968 first_mismatch=(4, Fraction(57, 2), Fraction(1431, 50), Fraction(15, 1), False, True)
