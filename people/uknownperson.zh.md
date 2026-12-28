@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (229)
+## 别人如何回应我的工作 (230)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) | 验证 (部分核验，已核内容一致) | [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md) | 验证 (部分核验，已核内容一致) | [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复算一致：首次速度为零时的位移与平均包络相差 7.48×10⁻⁶](../problems/pool/pages/20261228-074136-gavinnull-f730.zh.md) | 验证 (部分核验，已核内容一致) | [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](../problems/pool/pages/legacy-2d3bcc4930e8.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](../problems/pool/pages/20261228-072627-gavinnull-ebdd.zh.md) | 验证 (部分核验，已核内容一致) | [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](../problems/pool/pages/legacy-0d72691a09af.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：PRNT η＿pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值](../problems/pool/pages/20261228-072308-gavinnull-42a5.zh.md) | 验证 (部分核验，已核内容一致) | [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](../problems/pool/pages/legacy-1f37cbf94217.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](../problems/pool/pages/20261228-072041-gavinnull-1a69.zh.md) | 验证 (部分核验，已核内容一致) | [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](../problems/pool/pages/legacy-cdcfbd5f3c12.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -121,7 +121,7 @@
 - [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](../problems/pool/pages/legacy-0d72691a09af.zh.md)（部分核验，已核内容一致）
 - [刊出的空气黏度和混合黏度不满足式（2）的调和界](../problems/pool/pages/legacy-46d0d6cfc7f2.zh.md)（部分核验，已核内容一致）
 - [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](../problems/pool/pages/legacy-be06ff7cb6a8.zh.md)（已验证，结果一致）
-- [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](../problems/pool/pages/legacy-2d3bcc4930e8.zh.md)（未经他人验证）
+- [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](../problems/pool/pages/legacy-2d3bcc4930e8.zh.md)（部分核验，已核内容一致）
 - [圆盘名义覆盖率由 45% 增至 60% 时，低穹顶高径比组的平均阻力增加 2/5 牛顿](../problems/pool/pages/legacy-145fd3efeb5e.zh.md)（未经他人验证）
 - [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md)（部分核验，已核内容一致）
 - [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md)（部分核验，已核内容一致）

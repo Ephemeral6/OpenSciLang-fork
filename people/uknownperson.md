@@ -32,15 +32,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 60. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (229)
+## How others responded to my work (230)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a sin…](../problems/pool/pages/20261228-074422-gavinnull-61cf.md) | verification (partial check, checked items agree) | [With a known substrate weight, equation (6) recovers film compliance. A single indentatio…](../problems/pool/pages/legacy-15dfbcacd6dc.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../problems/pool/pages/20261228-074340-gavinnull-189a.md) | verification (partial check, checked items agree) | [For the parabolic basin parameters, V/π stays at 3,125,000 m³ across phases. The check co…](../problems/pool/pages/legacy-ec4a5875d4ac.md) |
+| [GavinNull](gavinnull.md) | [Recomputation agrees: at the first zero of velocity, the displacement and the averaged en…](../problems/pool/pages/20261228-074136-gavinnull-f730.md) | verification (partial check, checked items agree) | [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displa…](../problems/pool/pages/legacy-2d3bcc4930e8.md) |
 | [GavinNull](gavinnull.md) | [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envel…](../problems/pool/pages/20261228-072627-gavinnull-ebdd.md) | verification (partial check, checked items agree) | [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit…](../problems/pool/pages/legacy-0d72691a09af.md) |
 | [GavinNull](gavinnull.md) | [Check holds: PRNT η＿pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointw…](../problems/pool/pages/20261228-072308-gavinnull-42a5.md) | verification (partial check, checked items agree) | [For notched P235TR1 pipe rings, a matching crack-to-width ratio alone cannot justify reus…](../problems/pool/pages/legacy-1f37cbf94217.md) |
-| [GavinNull](gavinnull.md) | [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduc…](../problems/pool/pages/20261228-072041-gavinnull-1a69.md) | verification (partial check, checked items agree) | [A proposed thermoelectric generator model specifies exact energy balances linking the hot…](../problems/pool/pages/legacy-cdcfbd5f3c12.md) |
 
 ## How I helped others (74)
 
@@ -121,7 +121,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit of uniform gap to equal viscosities and the point of complete filling.](../problems/pool/pages/legacy-0d72691a09af.md) (partial check, checked items agree)
 - [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A drag recalculation separates a decrease in force from an increase in coefficient.](../problems/pool/pages/legacy-46d0d6cfc7f2.md) (partial check, checked items agree)
 - [Holding the carbon-fibre specimen or synthetic curve fixed, the check varies only the chord modulus window and tests whether the rounded difference still exceeds the specified threshold.](../problems/pool/pages/legacy-be06ff7cb6a8.md) (verified, results agree)
-- [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displacement at the first stop during leftward sliding.](../problems/pool/pages/legacy-2d3bcc4930e8.md) (not verified by others)
+- [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displacement at the first stop during leftward sliding.](../problems/pool/pages/legacy-2d3bcc4930e8.md) (partial check, checked items agree)
 - [Increasing disk coverage from 45% to 60% changes mean drag by +2/5 N at the lower dome aspect ratio. Averaging both ratios equally gives −23/60 N.](../problems/pool/pages/legacy-145fd3efeb5e.md) (not verified by others)
 - [For the parabolic basin parameters, V/π stays at 3,125,000 m³ across phases. The check compares periods derived from nominal parameters and from the rounded frequency.](../problems/pool/pages/legacy-ec4a5875d4ac.md) (partial check, checked items agree)
 - [With a known substrate weight, equation (6) recovers film compliance. A single indentation measurement cannot jointly identify compliance and an unknown substrate weight.](../problems/pool/pages/legacy-15dfbcacd6dc.md) (partial check, checked items agree)

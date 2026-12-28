@@ -2057,7 +2057,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37819,6 +37819,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-073831-gavinnull-2bbc.md"
+ },
+ {
+  "id": "20261228-074136-gavinnull-f730",
+  "problem": "pool",
+  "title": "复算一致：首次速度为零时的位移与平均包络相差 7.48×10⁻⁶",
+  "titles": {
+   "en": "Recomputation agrees: at the first zero of velocity, the displacement and the averaged envelope differ by 7.48×10⁻⁶"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-074136",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-2d3bcc4930e8",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_record_items.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-074136-gavinnull-f730.md"
  },
  {
   "id": "20261228-074300-gavinnull-a892",

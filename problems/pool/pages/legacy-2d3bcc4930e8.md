@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · UknownPerson · 12-19 11:33 UTC
+**partial check, checked items agree** · UknownPerson · 12-19 11:33 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/oscillator-6fa9b3885587/free-friction-envelope.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 自由摩擦振子的合成反�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-2d3bcc4930e8/original.json), 6 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputation agrees: at the first zero of velocity, the displacement and the averaged envelope differ by 7.48×10⁻⁶](20261228-074136-gavinnull-f730.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:41 |
 
 ## Participate
 
