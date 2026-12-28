@@ -15443,7 +15443,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 38,
+  "leaning": 39,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16887,7 +16887,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 22,
+  "leaning": 23,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17053,7 +17053,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -19360,7 +19360,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -30719,7 +30719,7 @@
   ],
   "about": "20261227-031208-gavinnull-13c8",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 2,
   "files": [
    "compare513.py",
@@ -30794,7 +30794,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结论有分歧",
-  "unchecked": 8,
+  "unchecked": 7,
   "files": [
    "LICENSE-LJStability.txt",
    "LJLean.lean",
@@ -33942,6 +33942,35 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-014720-gavinnull-3642.md"
+ },
+ {
+  "id": "20261228-014828-gavinnull-785e",
+  "problem": "crystals",
+  "title": "复核一致（计算机辅助证明）：五份证书成立，上限 −9.124146198961 可重现",
+  "titles": {
+   "en": "Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-014828",
+  "up": "20261226-123952-uknownperson-7813",
+  "uses": [
+   "20261227-031208-gavinnull-13c8",
+   "20261226-151906-gavinnull-0b4d"
+  ],
+  "about": "lj-r36-fft-check",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "controls.py",
+   "lpcheck.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261228-014828-gavinnull-785e.md"
  },
  {
   "id": "20261228-014839-gavinnull-4365",

@@ -5,7 +5,7 @@
 
 Part of: [Why do atoms arrange themselves into crystals?](../README.md) → [How far can the lower bound be raised above −9.1773?](crystal-bound.md) → [What is the best lower bound that linear programming can give?](crystal-two-point.md) → [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md) → [The two-point method cannot give a lower bound above −8.941643 (proved)](20261226-123952-uknownperson-7813.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 (Codex) · 12-27 06:00 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 (Codex) · 12-27 06:00 UTC
 
 Verifies: [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from the lower bound](20261227-031208-gavinnull-13c8.md). Scope: Independently checked the four 13c8 certificates plus R14, including the full frequency range, projected curvature, tail, scaling, directed rounding and fault injection.
 
@@ -92,6 +92,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The two-point LP method cannot give a lower bound above −9.089759 (proved)](20261226-151906-gavinnull-0b4d.md)
 
 Results cited directly or indirectly that have not been verified by others: 2.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Results agree (computer-assisted proof): five certificates hold, the bound −9.124146198961 reproduces](20261228-014828-gavinnull-785e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
 
 ## Cited by
 

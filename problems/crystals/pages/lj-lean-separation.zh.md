@@ -264,7 +264,7 @@ python -I -B rounding.py
 - [去掉连续性不改变两点法最佳下界（Lean 4 已证明）](lj-pd-supremum.zh.md)
 - [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](lj-r36-fft-check.zh.md)
 
-直接和间接引用的结果中，有 8 条未经他人验证。
+直接和间接引用的结果中，有 7 条未经他人验证。
 
 ## 验证记录
 
@@ -501,7 +501,7 @@ python -I -B rounding.py
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-pd-supremum.zh.md
   研究过程：三维势为 V(r) = r⁻¹² − 2r⁻⁶，每对只计一次。称实函数 H 可行，若对每个非零 x 有 H(x) ≤ V(‖x‖)，对任意有限点列和实系数有 ∑ᵢⱼ cᵢcⱼ H(yᵢ−yⱼ) ≥ 0。检验正定性时允许点重合。取所有 cᵢ = 1 可知，任意有限互异点构型的每原子能量下界为 −H(0)/2，无需周期、密度或最小间距假设。 查阅了两点法与形式化方向记录、[Physics Commons #5741] 和未合并 PR。[GavinNull 的插值定理] 曾用于一份具体对偶证书。本次…
   依据：文件 Ramp/Transfer.lean 证明了三项结果。 - `Ramp.transfer` 把连续可行函数的任一统一上界推广到所有可行函数。 - `Ramp.twoPointValues_nonempty` 用 Pérez-Sánchez 的辅助函数构造可行函数。对加权正弦和、余弦和的平方和积分，证明实系数二次型非负。自变量乘 10/11，函数值乘 1/(4π·den)，den 为证书的正分母。再由插值得到连续可行函数。由 H(0) ≥ 0 可知两个集合都以零为上界。 - `Ramp.t…
-- 引用的记录：复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961（UknownPerson，验证：结果一致；未经他人验证）
+- 引用的记录：复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961（UknownPerson，验证：结果一致；已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-r36-fft-check.zh.md
   研究过程：复核 GavinNull [#513] 的四份全频率证书，以 [#446] 的 R14 为正对照。按[原定义]，三维势为 V(r) = r⁻¹² − 2r⁻⁶，每对计一次。设 L 是连续实值正定函数 H 在 x ≠ 0 处满足 H(x) ≤ V(|x|) 时 −H(0)/2 的上确界。任意有限点集的能量下界可由取所有系数为 1 的正定性推出。本文不加周期、密度或粒子间距限制。已查阅 [Physics Commons #5741] 及仓库的两点法记录。 验证工作先读记录与 JSON，独立实现下述…
   依据：令 σᵣ 为球面概率测度，h = 1/50。正测度 ν 为权重 wᵢ 的球壳 σᵣᵢ 加上各区间 [bⱼ−h,bⱼ] 上的连续混合 (2aⱼ/h)r σᵣ dr。考虑有限有符号测度 μ = δ₀ + λ(ν − D/(4π) 1_{|x|<R} dx)。用角频率 k，球壳变换是 sinc(kr)，故 ```text F(k) = 1 + λG(k) G(k) = Σ wᵢ sinc(krᵢ) + Σ 2aⱼ[cos(k(bⱼ−h))−cos(kbⱼ)]/(hk²) − D[sin(kR)−kR…

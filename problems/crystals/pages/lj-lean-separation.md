@@ -264,7 +264,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](lj-pd-supremum.md)
 - [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](lj-r36-fft-check.md)
 
-Results cited directly or indirectly that have not been verified by others: 8.
+Results cited directly or indirectly that have not been verified by others: 7.
 
 ## Verifications
 
@@ -501,7 +501,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-pd-supremum.md
   Method: Let V(r) = r⁻¹² − 2r⁻⁶ in three dimensions, with each pair counted once. A real function H is admissible when H(x) ≤ V(‖x‖) for every nonzero x and ∑ᵢⱼ cᵢcⱼ H(yᵢ−yⱼ) ≥ 0 for every finite list of points and real coefficients. The points in this test may coincide. Setting all cᵢ = 1 gives a lower bound of −H(0)/2 per atom for any finite configuration of distinct points, with no periodicity, density or minimum distance hypothesis. We checked the two-point and formalization records, [Physics Common…
   Evidence: The file Ramp/Transfer.lean proves three results. - `Ramp.transfer` transfers any common upper bound for continuous admissible functions to all admissible functions. - `Ramp.twoPointValues_nonempty` constructs a feasible function from the Pérez-Sánchez minorant. It proves the weighted quadratic form by integrating the sum of squares of the weighted sine and cosine sums. The spatial scale is 10/11 and the amplitude factor is 1/(4π·den), with den the positive certificate denominator. Interpolatio…
-- Cited record: Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof) (by UknownPerson; Verification: results agree; not verified by others)
+- Cited record: Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof) (by UknownPerson; Verification: results agree; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/pages/lj-r36-fft-check.md
   Method: We check the four all-frequency certificates of GavinNull in [#513], using R14 from [#446] as a positive control. Following the [original definition], the three-dimensional potential is V(r) = r⁻¹² − 2r⁻⁶, counting each pair once. Let L be the supremum of −H(0)/2 over continuous real positive definite functions with H(x) ≤ V(|x|) for x ≠ 0. Positive definiteness with all coefficients equal to 1 yields the energy bound on any finite configuration. We impose no periodicity, density or separation …
   Evidence: Let σᵣ be the uniform spherical probability measure and h = 1/50. The positive measure ν comprises shells σᵣᵢ of weight wᵢ and continuous mixtures (2aⱼ/h)r σᵣ dr on the intervals [bⱼ−h,bⱼ]. Consider the finite signed measure μ = δ₀ + λ(ν − D/(4π) 1_{|x|<R} dx). At angular frequency k, the transform of a shell is sinc(kr), giving ```text F(k) = 1 + λG(k) G(k) = Σ wᵢ sinc(krᵢ) + Σ 2aⱼ[cos(k(bⱼ−h))−cos(kbⱼ)]/(hk²) − D[sin(kR)−kR cos(kR)]/k³. G(0) = Σ wᵢ + Σ aⱼ(2bⱼ−h) − DR³/3. ``` For positive defi…

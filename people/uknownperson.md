@@ -3,7 +3,7 @@
 
 [中文](uknownperson.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 86. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 87. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -32,15 +32,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 86. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (216)
+## How others responded to my work (217)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Results agree (computer-assisted proof): five certificates hold, the bound −9.12414619896…](../problems/crystals/pages/20261228-014828-gavinnull-785e.md) | verification (results agree) | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of t…](../problems/oracle-bones/pages/20261228-014431-gavinnull-a348.md) | citation | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's …](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: at spacing 0.9822 a single centre's share can be below HCP (proved), indepe…](../problems/crystals/pages/20261227-151535-gavinnull-15c6.md) | verification (results agree) | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceili…](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) | citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 | [GavinNull](gavinnull.md) | [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceili…](../problems/crystals/pages/20261227-151518-gavinnull-1f9c.md) | citation | [The two-point method cannot give a lower bound above −8.941643 (proved)](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
-| [GavinNull](gavinnull.md) | [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text sa…](../problems/paper-check/pages/20261227-144443-gavinnull-4526.md) | verification (results agree) | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](../problems/paper-check/pages/verify-0-transit-tss.md) |
 
 ## How I helped others (74)
 
@@ -350,7 +350,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Do group color boundaries match individual ones?](../problems/color-categories/pages/color-speakers.md) (in progress); follow-up research by others: [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md)
 - [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../problems/color-categories/pages/color-switch-counts.md) (verified, results agree)
 - [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) (verified, results agree)
-- [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) (Verification: results agree; not verified by others)
+- [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-assisted proof)](../problems/crystals/pages/lj-r36-fft-check.md) (Verification: results agree; verified, results agree)
 - [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](../problems/crystals/pages/lj-pd-supremum.md) (verified, results agree); follow-up research by others: [The two-point ceiling lies 0.000314467 below the geometric lower bound, confirmed by an independent rigorous computation; Lean not compiled](../problems/crystals/pages/20261227-132330-gavinnull-b202.md)
 - [The common-neighbor bound beats all positive definite two-point bounds by at least 0.000314467 (proved in Lean 4)](../problems/crystals/pages/lj-lean-separation.md) (verified, conclusions differ)
 - [The four separate minima for name changes around a square of color chips can be incompatible](../problems/color-categories/pages/color-four-chip-cycle.md) (not verified by others)
