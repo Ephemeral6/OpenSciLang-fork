@@ -157,7 +157,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (525) · Full agreement 90 · Partial checks in agreement 136 · Unchecked 278 · Disputed or needing review 21.
+Research results (525) · Full agreement 91 · Partial checks in agreement 136 · Unchecked 277 · Disputed or needing review 21.
 
 Finding · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
 
@@ -170,7 +170,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 ## Recently posted
 
 - 2026-12-28 · [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response](../../problems/pool/pages/20261228-092828-gavinnull-74c4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](../../problems/pool/pages/20261228-092704-gavinnull-aaae.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Reproduced: the AOD paper gives neither wavelength nor hold-out grouping, and 42.167% is the validation-set reduction](../../problems/pool/pages/20261228-092810-gavinnull-27da.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](../../problems/wide-binaries/pages/wide-harps-turns.md) · not verified by others
 - 2026-12-28 · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:32 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:32 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/aerosol-f61e5a389721/wavelength-unstated.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 气溶胶光学厚度研究未�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-88e7ad42f9a7/original.json), 16 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: the AOD paper gives neither wavelength nor hold-out grouping, and 42.167% is the validation-set reduction](20261228-092810-gavinnull-27da.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:28 |
 
 ## Participate
 

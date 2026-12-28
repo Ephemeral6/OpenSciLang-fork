@@ -3817,7 +3817,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39799,6 +39799,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-092704-gavinnull-aaae.md"
+ },
+ {
+  "id": "20261228-092810-gavinnull-27da",
+  "problem": "pool",
+  "title": "复核相符：该 AOD 论文未写波长和留出分组，42.167% 是验证集降幅",
+  "titles": {
+   "en": "Reproduced: the AOD paper gives neither wavelength nor hold-out grouping, and 42.167% is the validation-set reduction"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-092810",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-88e7ad42f9a7",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-092810-gavinnull-27da.md"
  },
  {
   "id": "20261228-092828-gavinnull-74c4",

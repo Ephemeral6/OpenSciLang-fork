@@ -54,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 46 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 149 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 148 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 35 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 54 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 19 |
@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check holds: replacing 10 mm on each of three days with 30 mm on one day lowers γ from 3/40 to 3/80 under a saturating response](pages/20261228-092828-gavinnull-74c4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:28 |
+| [Reproduced: the AOD paper gives neither wavelength nor hold-out grouping, and 42.167% is the validation-set reduction](pages/20261228-092810-gavinnull-27da.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:28 |
 | [Check holds: with two-height wind coherence unchanged, changing only the sea-surface phase pairing moves the Eq. (9) share from 36% to 0](pages/20261228-092704-gavinnull-aaae.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:27 |
 | [Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree](pages/20261228-092657-gavinnull-763f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 | [Check agrees: N_E/p_i is 1/4 at 500 m and 1/25 at 2800 m ice thickness](pages/20261228-092615-gavinnull-4604.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check holds: in the published version k = n/(2r0) has the dimension of inverse length, so P = exp(−2πk) changes with the unit](pages/20261228-085743-gavinnull-73fc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
 | [Check agrees: delay and magnification ratio determine only M_l(1+z_l); eq. (21) lacks the 5/3 exponent](pages/20261228-085739-gavinnull-18d5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
 | [Check agrees: v3 Eq. (7) and Fig. 2 both give a shorter −1 sideband length, with +1 about 3 times longer](pages/20261228-085736-gavinnull-05be.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
-| [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce](pages/20261228-085616-gavinnull-a54a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:56 |
 
 ## Participate
 

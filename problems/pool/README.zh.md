@@ -53,7 +53,7 @@
 | 领域 | 论文 | 记录 | 尚待完整验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 149 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 148 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 46 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 19 |
@@ -67,6 +67,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核成立：三天各 10 mm 改为一天 30 mm，饱和响应下 γ 由 3/40 降至 3/80](pages/20261228-092828-gavinnull-74c4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:28 |
+| [复核相符：该 AOD 论文未写波长和留出分组，42.167% 是验证集降幅](pages/20261228-092810-gavinnull-27da.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:28 |
 | [复核成立：两高度风相干不变，仅改海面相位配对，式 (9) 份额由 36% 变为 0](pages/20261228-092704-gavinnull-aaae.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:27 |
 | [复核成立：整段正仿射变换并重算极值后，式 (4)–(6) 的 SWI 不变，附件示例相符](pages/20261228-092657-gavinnull-763f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
 | [复核一致：冰厚 500 m 与 2800 m 处 N_E/p_i 为 1/4 与 1/25](pages/20261228-092615-gavinnull-4604.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
@@ -85,7 +86,6 @@
 | [复核成立：出版版的 k = n/(2r0) 有长度量纲，P = exp(−2πk) 随单位改变](pages/20261228-085743-gavinnull-73fc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
 | [复核一致：时延与放大率比只定出 M_l(1+z_l)，式 (21) 缺 5/3 指数](pages/20261228-085739-gavinnull-18d5.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
 | [复核一致：v3 式（7）与图 2 均给出 −1 边带较短、+1 边带约为其 3 倍](pages/20261228-085736-gavinnull-05be.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
-| [复核一致：按论文表 1、2 复算，R² 为 0.1588 和 0.6387，其余数值也可复现](pages/20261228-085616-gavinnull-a54a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:56 |
 
 ## 参与
 
