@@ -1,0 +1,8 @@
+eps 0.005 Ec 186.650337319 Ealt 186.650337319 gap 0.0 Eu 189.245070311
+eps 0.1 Ec 149.056772224 Ealt 149.056772224 gap 0.0 Eu 136.440072713
+eps 0.15 Ec 149.001858086 Ealt 147.001858086 gap 2.0 Eu 135.611771569
+eps 0.2 Ec 149.000060813 Ealt 144.000060813 gap 5.0 Eu 135.513289274
+right slope of deduction at 0.10: 1.0e-9
+hi 0.2 Ealt min 144.00006081293247 strictly decreasing True
+hi 10.0 Ealt min 139.00102019995919 strictly decreasing True
+Ealt(1e6) -> 139.0
