@@ -1,0 +1,44 @@
+$ python bern_check.py ../crystal-baseline/lower-bound-9.1773.json
+certificate: (A) True [72 boxes]  (B) True [62 boxes]  deg G=29  bound=-9.1772671098
+p(0) = 0.12533716521137447  G(0) = 0.31863081771035684  lead(G) = 0.13028290261715836
+exact bound = -4588633554908706219926269761027/500000000000000000000000000000
+|bound| = 9.177267109817412439852539522054...
+bound >= -9.177267109818: True
+bound >= -9.1773: True
+r=0.5: H/4pi=5.0098483047309  V(sr)-H/4pi=1.227849e+03  G-form equal: True
+r=1.0: H/4pi=-0.97669300506919  V(sr)-H/4pi=1.663760e-01  G-form equal: True
+r=2.8675: H/4pi=-0.00202971931656887  V(sr)-H/4pi=1.495482e-08  G-form equal: True
+r=5.0: H/4pi=-7.2414240172293e-05  V(sr)-H/4pi=1.628822e-07  G-form equal: True
+quad r=0.5: 5.00984830473089718
+quad r=2.8675: -0.00202971931656887407
+controls:
+s=1.11: (A) True [72 boxes]  (B) False [10 boxes]  deg G=29  bound=-9.1772671098  G at r=0.866025: -6.832e+03
+s=1.09: (A) True [72 boxes]  (B) False [7 boxes]  deg G=29  bound=-9.1772671098  G at r=1.41421: -8.637e+11
+p*0.99: (A) True [72 boxes]  (B) False [10 boxes]  deg G=29  bound=-9.0854944387  G at r=0.901388: -3.049e+03
+p*1.01: (A) True [72 boxes]  (B) True [14 boxes]  deg G=29  bound=-9.2690397809
+a0-1e-4: (A) True [74 boxes]  (B) False [17 boxes]  deg G=29  bound=-9.1760671098  G at r=2: -1.250e+14
+a22/2: (A) False [9 boxes]  (B) False [17 boxes]  deg G=29  bound=28090.3038695430  p(16)=-4.313e+04  G at r=0.866025: -1.760e+05
+$ python grid.py ../crystal-baseline/lower-bound-9.1773.json
+min p on k=0..80 step 0.01: 0.0001854904751 at k=9.26
+min relative margin of (B) on r=0.0025..10 step 0.0025: 7.36798e-6 at r=2.8675
+$ python hcp_exact.py ../crystal-baseline/hcp.json 40
+R=40.0 scale=1 L=6000000000 nmax=[50, 50, 28] ordered pairs=827908 distinct M=156736
+min distance = 0.971182599  density = 1.543658079
+truncated energy per atom (upper end of bracket) = -8.61096945846429243059...
+bracket width = 2.44e-56
+rigorous upper bound: e <= -8610969458e-9 = -8.610969458
+R=20.0 scale=1 L=6000000000 nmax=[26, 26, 15] ordered pairs=103608 distinct M=19800
+min distance = 0.971182599  density = 1.543658079
+truncated energy per atom (upper end of bracket) = -8.61026340555518867980...
+bracket width = 3.08e-57
+rigorous upper bound: e <= -8610263405e-9 = -8.610263405
+R=40.0 scale=101/100 L=600000000000 nmax=[50, 50, 27] ordered pairs=803376 distinct M=152154
+min distance = 0.980894425  density = 1.498259323
+truncated energy per atom (upper end of bracket) = -8.58205027333680656786...
+bracket width = 2.37e-56
+rigorous upper bound: e <= -8582050273e-9 = -8.582050273
+$ python problems/crystals/tools/crystal.py bound problems/crystals/files/crystal-baseline/lower-bound-9.1773.json
+(A) proved on 29 intervals, (B) proved on 34 intervals
+VALID: energy per atom >= -9.177267110 for any number of points
+$ python problems/crystals/tools/crystal.py upper problems/crystals/files/crystal-baseline/hcp.json --radius 40
+energy per atom <= -8.610969458 (rigorous)
