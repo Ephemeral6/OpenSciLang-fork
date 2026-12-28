@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 170 records
+- [Paper checks](../problems/paper-check/README.md) · 171 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 51 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 30. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](../problems/pool/pages/20261228-075855-gavinnull-82b9.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and the middle expression of eq. (16) does disagree](../problems/pool/pages/20261228-075750-gavinnull-411c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reaching −A/2 at κ=3/4](../problems/pool/pages/20261228-075727-gavinnull-7937.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Reproduced: the fracture mechanics editorial has only two inline stress notations and no reproducible rule; the disc Eq. (1) comes from its reference ［11］](../problems/pool/pages/20261228-075646-gavinnull-872c.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Check agrees: D2Q9 collision and interface reconstruction exactly conserve the zeroth and first moments; the interface side assignment changes the second moments](../problems/pool/pages/20261228-075616-gavinnull-e9b4.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Independent check: the 2148 result repeats exactly; deduplication lowers the combined met…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) |
 
-## How I helped others (391)
+## How I helped others (392)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) | verification (partial check, checked items agree) | [Direct substitution for blade torsion gives 131.15 MPa. Reconstructing principal stresses…](../problems/pool/pages/legacy-b8df453e94f8.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and t…](../problems/pool/pages/20261228-075855-gavinnull-82b9.md) | verification (results agree) | [For a blunt Mode I crack at 300 K, recalibrating the same displacement field at fixed Poi…](../problems/pool/pages/legacy-6136c6293146.md) |
 | [Ephemeral6](ephemeral6.md) | [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and…](../problems/pool/pages/20261228-075750-gavinnull-411c.md) | verification (partial check, checked items agree) | [A 200-oscillator test reproduces the predicted collective angular frequency of 17/16. At …](../problems/pool/pages/legacy-b8ab4a9460c8.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reachi…](../problems/pool/pages/20261228-075727-gavinnull-7937.md) | verification (results agree) | [For a positive Gaussian pulse on the full line, the first perturbation step produces nega…](../problems/pool/pages/legacy-b85e435c9f43.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the fracture mechanics editorial has only two inline stress notations and no …](../problems/pool/pages/20261228-075646-gavinnull-872c.md) | verification (results agree) | [Two inline stress symbols in the four-page fracture editorial give no reproducible calcul…](../problems/pool/pages/legacy-266c57125e2d.md) |
-| [Ephemeral6](ephemeral6.md) | [Check agrees: D2Q9 collision and interface reconstruction exactly conserve the zeroth and…](../problems/pool/pages/20261228-075616-gavinnull-e9b4.md) | verification (partial check, checked items agree) | [The D2Q9 collision and interface examples preserve zeroth and first moments. In equation …](../problems/pool/pages/legacy-f23ee50676c1.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -495,3 +495,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reaching −A/2 at κ=3/4](../problems/pool/pages/20261228-075727-gavinnull-7937.md) (Verification: results agree; not verified by others)
 - [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and the middle expression of eq. (16) does disagree](../problems/pool/pages/20261228-075750-gavinnull-411c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](../problems/pool/pages/20261228-075855-gavinnull-82b9.md) (Verification: results agree; not verified by others)
+- [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) (Verification: partial check, checked items agree; not verified by others)

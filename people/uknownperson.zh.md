@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 8 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 24 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 14 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
@@ -24,23 +24,23 @@
 
 ## 最近工作
 
+- 2026-12-28 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 - 2026-12-28 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
 - 2026-12-28 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
 - 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 - 2026-12-28 · [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../problems/wide-binaries/pages/wide-harps-53.zh.md) · 未经他人验证
-- 2026-12-28 · [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (231)
+## 别人如何回应我的工作 (232)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](../problems/pool/pages/20261228-080644-gavinnull-0ac6.zh.md) | 验证 (部分核验，已核内容一致) | [叶片扭转算例直接代入得 131.15 MPa](../problems/pool/pages/legacy-b8df453e94f8.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乙醇检出限复算相符：3σ/S 为 0.68620 与 0.07372，印刷值 0.68、0.08 舍入相容](../problems/pool/pages/20261228-075019-gavinnull-93e7.zh.md) | 验证 (部分核验，已核内容一致) | [由稳态散布与 3 秒 Allan 偏差分别复算乙醇检出限](../problems/pool/pages/legacy-cd53afb87836.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：已知权重 X＜1 时式 (6) 唯一反推薄膜柔量，单次测量不能同时定出两者](../problems/pool/pages/20261228-074422-gavinnull-61cf.zh.md) | 验证 (部分核验，已核内容一致) | [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复现：抛物盆完整湿盘的 V/π 在各相位均为 3,125,000 m³](../problems/pool/pages/20261228-074340-gavinnull-189a.zh.md) | 验证 (部分核验，已核内容一致) | [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：首次速度为零时的位移与平均包络相差 7.48×10⁻⁶](../problems/pool/pages/20261228-074136-gavinnull-f730.zh.md) | 验证 (部分核验，已核内容一致) | [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](../problems/pool/pages/legacy-2d3bcc4930e8.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](../problems/pool/pages/20261228-072627-gavinnull-ebdd.zh.md) | 验证 (部分核验，已核内容一致) | [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](../problems/pool/pages/legacy-0d72691a09af.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -127,7 +127,7 @@
 - [已知基底权重时，式 (6) 可反推薄膜柔量](../problems/pool/pages/legacy-15dfbcacd6dc.zh.md)（部分核验，已核内容一致）
 - [由稳态散布与 3 秒 Allan 偏差分别复算乙醇检出限](../problems/pool/pages/legacy-cd53afb87836.zh.md)（部分核验，已核内容一致）
 - [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](../problems/pool/pages/legacy-d41a0ab43953.zh.md)（已验证，结论有分歧）
-- [叶片扭转算例直接代入得 131.15 MPa](../problems/pool/pages/legacy-b8df453e94f8.zh.md)（未经他人验证）
+- [叶片扭转算例直接代入得 131.15 MPa](../problems/pool/pages/legacy-b8df453e94f8.zh.md)（部分核验，已核内容一致）
 - [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](../problems/pool/pages/legacy-6f55fd5b18c0.zh.md)（未经他人验证）
 - [西墙直射遮挡判据在相同几何条件下与地面正影长等价，抬高测点后等价性失效](../problems/pool/pages/legacy-b5d7f18ea6b2.zh.md)（未经他人验证）
 - [应变绝对值相同，双面应变差输出仍可能不同](../problems/pool/pages/legacy-c9e2570824e7.zh.md)（未经他人验证）
@@ -375,3 +375,4 @@
 - [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../problems/crystals/pages/lj-lean-weighted.zh.md)（未经他人验证）
 - [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../problems/wide-binaries/pages/wide-harps-starts.zh.md)（未经他人验证）
 - [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../problems/wide-binaries/pages/wide-harps-32.zh.md)（未经他人验证）
+- [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../problems/wide-binaries/pages/wide-harps-tails.zh.md)（未经他人验证）

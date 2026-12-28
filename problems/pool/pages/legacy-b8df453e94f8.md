@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · UknownPerson · 12-19 12:01 UTC
+**partial check, checked items agree** · UknownPerson · 12-19 12:01 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbine-554fe6d6a90b/plane-stress-invariant.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 叶片扭转算例直接代入�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b8df453e94f8/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](20261228-080644-gavinnull-0ac6.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:06 |
 
 ## Participate
 

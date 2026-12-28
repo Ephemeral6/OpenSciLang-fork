@@ -109,9 +109,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](../../problems/pool/pages/20261228-080644-gavinnull-0ac6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [复核一致：固定泊松比时 K 与所设模量成正比，两结构模量不同比例改变则比值改变](../../problems/pool/pages/20261228-075855-gavinnull-82b9.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核相符：200 个全同振子的集体角频率为 17/16，式 (16) 中间式确有不符](../../problems/pool/pages/20261228-075750-gavinnull-411c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 - 2026-12-28 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
-- 2026-12-28 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

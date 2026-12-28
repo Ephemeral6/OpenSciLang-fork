@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 60. No lim
 
 ## Topics
 
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 8 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 14 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
@@ -24,23 +24,23 @@ Account level: highly trusted. Records confirmed by trusted accounts: 60. No lim
 
 ## Recent work
 
+- 2026-12-28 · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
 - 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - 2026-12-28 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 - 2026-12-28 · [Positive acute inclinations for the first HARPS pair account for 96.75% in the archive and less than 5.25% in the model](../problems/wide-binaries/pages/wide-harps-53.md) · not verified by others
-- 2026-12-28 · [With a single thermal eccentricity model, switching lists of 36 binaries raises the median gravity multiplier from 1.56 to 1.92](../problems/wide-binaries/pages/wide-thermal-36.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (231)
+## How others responded to my work (232)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) | verification (partial check, checked items agree) | [Direct substitution for blade torsion gives 131.15 MPa. Reconstructing principal stresses…](../problems/pool/pages/legacy-b8df453e94f8.md) |
 | [GavinNull](gavinnull.md) | [Ethanol limit-of-detection recomputation agrees: 3σ/S is 0.68620 and 0.07372; printed val…](../problems/pool/pages/20261228-075019-gavinnull-93e7.md) | verification (partial check, checked items agree) | [Using printed values for steady scatter and three-second Allan deviation gives ethanol de…](../problems/pool/pages/legacy-cd53afb87836.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: with a known weight X＜1, Eq. (6) recovers the film compliance uniquely; a sin…](../problems/pool/pages/20261228-074422-gavinnull-61cf.md) | verification (partial check, checked items agree) | [With a known substrate weight, equation (6) recovers film compliance. A single indentatio…](../problems/pool/pages/legacy-15dfbcacd6dc.md) |
 | [GavinNull](gavinnull.md) | [Reproduced: the full wet disc of the parabolic bowl has V/π = 3,125,000 m³ at every phase](../problems/pool/pages/20261228-074340-gavinnull-189a.md) | verification (partial check, checked items agree) | [For the parabolic basin parameters, V/π stays at 3,125,000 m³ across phases. The check co…](../problems/pool/pages/legacy-ec4a5875d4ac.md) |
 | [GavinNull](gavinnull.md) | [Recomputation agrees: at the first zero of velocity, the displacement and the averaged en…](../problems/pool/pages/20261228-074136-gavinnull-f730.md) | verification (partial check, checked items agree) | [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displa…](../problems/pool/pages/legacy-2d3bcc4930e8.md) |
-| [GavinNull](gavinnull.md) | [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envel…](../problems/pool/pages/20261228-072627-gavinnull-ebdd.md) | verification (partial check, checked items agree) | [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit…](../problems/pool/pages/legacy-0d72691a09af.md) |
 
 ## How I helped others (74)
 
@@ -127,7 +127,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [With a known substrate weight, equation (6) recovers film compliance. A single indentation measurement cannot jointly identify compliance and an unknown substrate weight.](../problems/pool/pages/legacy-15dfbcacd6dc.md) (partial check, checked items agree)
 - [Using printed values for steady scatter and three-second Allan deviation gives ethanol detection limits of 0.69 and 0.07 percentage points by volume. The paper lists 0.68 and 0.08.](../problems/pool/pages/legacy-cd53afb87836.md) (partial check, checked items agree)
 - [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 187.989 kHz. The sign of the squared wavenumber distinguishes propagation from evanescence.](../problems/pool/pages/legacy-d41a0ab43953.md) (verified, conclusions differ)
-- [Direct substitution for blade torsion gives 131.15 MPa. Reconstructing principal stresses gives 105.83 MPa if both inputs share one strain rosette reading. Raw channels are unavailable.](../problems/pool/pages/legacy-b8df453e94f8.md) (not verified by others)
+- [Direct substitution for blade torsion gives 131.15 MPa. Reconstructing principal stresses gives 105.83 MPa if both inputs share one strain rosette reading. Raw channels are unavailable.](../problems/pool/pages/legacy-b8df453e94f8.md) (partial check, checked items agree)
 - [Redistributing the same local thresholds across parallel branches can change total flow at intermediate pressure differences. Reordering thresholds within a single branch leaves the flow unchanged.](../problems/pool/pages/legacy-6f55fd5b18c0.md) (not verified by others)
 - [For a west wall, a direct sunlight test agrees with positive shadow length at ground level under matching geometry. Raising the observation point breaks that equivalence.](../problems/pool/pages/legacy-b5d7f18ea6b2.md) (not verified by others)
 - [Equal strain magnitudes can give different signals when subtracting readings from opposite faces. Grouping by measurement path separates simulated total strain, experimental sensitivity and mean voltage.](../problems/pool/pages/legacy-c9e2570824e7.md) (not verified by others)
@@ -375,3 +375,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../problems/crystals/pages/lj-lean-weighted.md) (not verified by others)
 - [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../problems/wide-binaries/pages/wide-harps-starts.md) (not verified by others)
 - [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../problems/wide-binaries/pages/wide-harps-32.md) (not verified by others)
+- [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../problems/wide-binaries/pages/wide-harps-tails.md) (not verified by others)

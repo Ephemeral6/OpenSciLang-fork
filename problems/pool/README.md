@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](pages/20261228-080644-gavinnull-0ac6.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:06 |
 | [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](pages/20261228-075855-gavinnull-82b9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:58 |
 | [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and the middle expression of eq. (16) does disagree](pages/20261228-075750-gavinnull-411c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
 | [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reaching −A/2 at κ=3/4](pages/20261228-075727-gavinnull-7937.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation](pages/20261228-072627-gavinnull-ebdd.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:26 |
 | [Check holds: PRNT η_pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointwise interpolation](pages/20261228-072308-gavinnull-42a5.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:23 |
 | [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduce; two citation locators are slightly off](pages/20261228-072041-gavinnull-1a69.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:20 |
-| [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerical examples, reproduce](pages/20261228-071921-gavinnull-8e0c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:19 |
 
 ## Participate
 

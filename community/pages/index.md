@@ -109,9 +109,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [Check holds: Eq. (5) gives 131.1488 MPa directly, 105.8301 MPa from principal stresses](../../problems/pool/pages/20261228-080644-gavinnull-0ac6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](../../problems/pool/pages/20261228-075855-gavinnull-82b9.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and the middle expression of eq. (16) does disagree](../../problems/pool/pages/20261228-075750-gavinnull-411c.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
 - 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
-- 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

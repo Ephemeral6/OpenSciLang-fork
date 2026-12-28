@@ -52,7 +52,7 @@
 | [Optimization Criteria and Efficiency of a Thermoelectric Generator](https://doi.org/10.3390/e24121812) | [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](legacy-cdcfbd5f3c12.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](legacy-61ac00803816.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Photovoltaic Power Output Prediction Based on TabNet for Regional Distributed Photovoltaic Stations Group](https://doi.org/10.3390/en16155649) | [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](legacy-e42340a01de6.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
-| [Structural Testing by Torsion of Scalable Wind Turbine Blades](https://doi.org/10.3390/polym14193937) | [叶片扭转算例直接代入得 131.15 MPa](legacy-b8df453e94f8.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Structural Testing by Torsion of Scalable Wind Turbine Blades](https://doi.org/10.3390/polym14193937) | [叶片扭转算例直接代入得 131.15 MPa](legacy-b8df453e94f8.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
 | [Thermal Characterization of Paraffin-Based Phase Change Materials for Thermal Energy Storage and Improved Thermal Comfo…](https://doi.org/10.3390/en18236331) | [若将所列误差视为容许界，仅 RT35HC 在 0.5 °C/min 下的吸热峰总量必比放热峰多至少 4.3 J/g](legacy-9a640d0dc265.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Thermoelectric-Powered Remote Sensor for Frost Detection](https://doi.org/10.3390/electronics13142683) | [若把四片串联扫描中 10.61 Ω 的功率峰视为精确匹配点，固定戴维南模型在高阻端预测 0.570 mW，文中报告 0.210 mW](legacy-93d4b05339f7.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Wake Effect of a Horizontal Axis Wind Turbine on the Performance of a Downstream Turbine](https://doi.org/10.3390/en12122395) | [风洞试验表 3 的两项残差均可复算](legacy-71a28fa40767.zh.md) | 反例 | 部分核验，已核内容一致 | UknownPerson |
@@ -80,6 +80,7 @@
 | [复核一致：表 4 由基准 x 算各配置 y，18 行系数和四个缩放误差均可复现](20261227-022855-ephemeral6-fd4f.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
 | [复核相符：只改循环寿命时，图 9a 的 LIPB 加倍柱比模型低约 35 个图轴点](20261228-064808-gavinnull-8c93.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
 | [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](20261228-072041-gavinnull-1a69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:20 |
+| [复核成立：式 (5) 直算 131.1488 MPa，主值还原 105.8301 MPa](20261228-080644-gavinnull-0ac6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:06 |
 
 ## 参与
 

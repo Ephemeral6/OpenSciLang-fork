@@ -152,6 +152,12 @@ In a normalized product of densities, holding all other pairs fixed and replacin
 
 Results cited directly or indirectly still awaiting complete verification: 6.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](wide-harps-tails.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 07:55 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

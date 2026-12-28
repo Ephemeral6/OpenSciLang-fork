@@ -16,8 +16,8 @@
 
 ## 最近更新
 
+- [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../../../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 - [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../../../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
 - [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../../../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
 - [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](../../../problems/wide-binaries/pages/wide-harps-53.zh.md) · 未经他人验证
 - [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.92](../../../problems/wide-binaries/pages/wide-thermal-36.zh.md) · 未经他人验证
-- [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](../../../problems/wide-binaries/pages/wide-36-members.zh.md) · 未经他人验证
