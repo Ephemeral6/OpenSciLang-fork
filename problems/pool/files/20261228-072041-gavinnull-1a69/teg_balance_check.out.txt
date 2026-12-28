@@ -1,0 +1,7 @@
+Qh-Qc-P = 0
+P - I^2 R_L at I=alpha dT/(R+R_L): 0
+dP/dI=0 -> I* = [alpha*(-T_c + T_h)/(2*R)]  (equals R_L=R) 0
+balance w/ general split x: 0
+lim Kh,Kc->inf T_eh: T_h  T_ec: T_c
+numeric: I=4.0 A Qh=192.0 W Qc=168.0 W P=24.0 W I^2RL=24.0 eta=0.125 residual=-1.89326617253e-29
+neg control residual (Peltier at wrong T): I*alpha*(T_c - T_h)
