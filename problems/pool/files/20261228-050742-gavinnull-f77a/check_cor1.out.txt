@@ -1,0 +1,7 @@
+non-degenerate cases: 1000
+construction identities hold: 1000/1000
+negative control (cyclic-ABCD point differs from D): 1000/1000
+negative control (AB - AC equals AD): 0/1000
+example: D = (3, 4) m, |AD|^2 = 25 m^2
+time-normalised: D = (3, 2) m, |AD|^2 = 13 m^2
+oblique: |AD|^2 = 41, |AB|^2+|AC|^2 = 29, 2AB.AC = 12
