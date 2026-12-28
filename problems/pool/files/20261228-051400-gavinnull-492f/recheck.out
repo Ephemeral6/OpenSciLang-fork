@@ -1,0 +1,29 @@
+== positive control: README example 2 A, 3+4 ohm -> 14 V (expect 14)
+   overflow-free max circuit(255,255,255) = 130050 (<2^32: True )
+
+== (1) swap current/resistance
+   voltage(i,r) vs voltage(r,i) over i,r in 0..255: mismatches = 0
+   voltage(2,1000) = 2000; swapped with u8 truncation: voltage(232,2) = 464
+   circuit(i,r1,r2) != circuit(r1,i,r2): 16646400 of 16777216 triples
+   example: circuit(2,3,4) = 14 ; circuit(3,2,4) = 18
+   equal cases = 130816 ; predicted by r2==0 or i==r1: 130816
+
+== (2) integer S = A // L fed back into voltage(S, L)
+   A=7, L=2: S_true=7/2 (3.5000), S_int=3, voltage(S_int,L)=6 vs A=7, loss=1
+   A=1, L=2: S_true=1/2 (0.5000), S_int=0, voltage(S_int,L)=0 vs A=1, loss=1
+   A=255, L=256: S_true=255/256 (0.9961), S_int=0, voltage(S_int,L)=0 vs A=255, loss=255
+   A=100, L=3: S_true=100/3 (33.3333), S_int=33, voltage(S_int,L)=99 vs A=100, loss=1
+   loss == A mod L for all A<2000, 1<=L<300 with A//L<=255: True
+
+== (3) rounding real inputs to whole A / ohm before kernel
+   I=0.5 A, R=3.0 ohm: true V=1.5; round->(0,3); kernel V=0; rel err=-1.0000
+   I=1.4 A, R=200.0 ohm: true V=280.0; round->(1,200); kernel V=200; rel err=-0.2857
+   I=0.4 A, R=65535.0 ohm: true V=26214.0; round->(0,65535); kernel V=0; rel err=-1.0000
+   I=2.5 A, R=4.5 ohm: true V=11.25; round->(2,4); kernel V=8; rel err=-0.2889
+   with round-half-up: I=0.5->1, R=3 -> V = 3 vs true 1.5
+
+== (4) non-ohmic element treated as ohmic (Shockley diode, Is=1e-12 A, n=1, VT=0.025852 V)
+   chord R from 1 A point = 0.7143 ohm; at I=2.0 A ohmic predicts 1.4286 V, diode gives 0.7322 V (ratio 1.951)
+   chord R from 1 A point = 0.7143 ohm; at I=10.0 A ohmic predicts 7.1432 V, diode gives 0.7738 V (ratio 9.231)
+   integer kernel with R=round(R1)= 1 : voltage(10, 1) = 10 V vs diode 0.7738 V
+   reverse bias -0.5 V: diode I = -1.000e-12 A; ohmic R1 predicts -0.7000 A (kernel has no signed current)

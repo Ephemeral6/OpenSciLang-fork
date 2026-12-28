@@ -1,0 +1,5 @@
+C1 lexicographically first intended triple: (0, 1, 1) -> 0 V; swapped -> 1 V
+C2 lossy pairs A in 0..255, L in 1..255: 63568 / 65280
+C3 exact: 1 | each half-even: 0 | each half-up: 2 | sum then round: 1
+C3 current: exact 1 | round(1/2) half-even -> 0
+C4 constant 0.7 V: R = 7/10 ; ohmic at 2 A: 7/5 ; at 3 A: 21/10 ; element: 7/10
