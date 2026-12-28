@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (271)
+## 别人如何回应我的工作 (272)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md) | 验证 (部分核验，已核内容一致) | [涂层研究表中电导率一栏使用了电阻率单位](../problems/pool/pages/legacy-7231c955a716.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：100 mW/cm² 下四组光伏参数 ［51］、［52］ 自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261228-083307-gavinnull-08bd.zh.md) | 验证 (结果一致) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](../problems/pool/pages/20261228-083234-gavinnull-658f.zh.md) | 验证 (结果一致) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md) | 验证 (结果一致) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md) | 验证 (部分核验，已核内容一致) | [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符](../problems/pool/pages/20261228-082629-gavinnull-4857.zh.md) | 验证 (部分一致) | [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -217,7 +217,7 @@
 - [相反极化区域的应变相差 0.12 个百分点](../problems/pool/pages/legacy-2d8bccab471a.zh.md)（未经他人验证）
 - [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](../problems/pool/pages/legacy-15d8acbd7378.zh.md)（部分核验，已核内容一致）
 - [统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内](../problems/pool/pages/legacy-4d351d70de39.zh.md)（未经他人验证）
-- [涂层研究表中电导率一栏使用了电阻率单位](../problems/pool/pages/legacy-7231c955a716.zh.md)（未经他人验证）
+- [涂层研究表中电导率一栏使用了电阻率单位](../problems/pool/pages/legacy-7231c955a716.zh.md)（部分核验，已核内容一致）
 - [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](../problems/pool/pages/legacy-ec71e390ed7b.zh.md)（部分核验，已核内容一致）
 - [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](../problems/pool/pages/legacy-7252d5ca454e.zh.md)（未经他人验证）
 - [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md)（未经他人验证）

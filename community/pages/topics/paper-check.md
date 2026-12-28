@@ -98,8 +98,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../../../problems/pool/pages/20261228-084408-gavinnull-7da8.md) · Verification: results agree; not verified by others
+- [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../../../problems/pool/pages/20261228-084326-gavinnull-77e1.md) · Verification: partial check, checked items agree; not verified by others
 - [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consistent, ［47］ and ［32］ are not](../../../problems/pool/pages/20261228-083307-gavinnull-08bd.md) · Verification: results agree; not verified by others
 - [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](../../../problems/pool/pages/20261228-083234-gavinnull-658f.md) · Verification: results agree; not verified by others
 - [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](../../../problems/pool/pages/20261228-083020-gavinnull-a9df.md) · Verification: results agree; not verified by others
-- [Check agrees: the total light curves under the two hosts are identical at every point, with intrinsic depths 1/10 and 1/5](../../../problems/pool/pages/20261228-082936-gavinnull-8569.md) · Verification: results agree; not verified by others
-- [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](../../../problems/pool/pages/20261228-082817-gavinnull-e9bc.md) · Verification: partial check, checked items agree; not verified by others

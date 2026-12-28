@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
-- 2026-12-28 · [Check agrees: at 100 mW/cm², photovoltaic parameter sets ［51］ and ［52］ are self-consistent, ［47］ and ［32］ are not](../../problems/pool/pages/20261228-083307-gavinnull-08bd.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](../../problems/pool/pages/20261228-083234-gavinnull-658f.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](../../problems/pool/pages/20261228-084408-gavinnull-7da8.md) · Verification: results agree; not verified by others
+- 2026-12-28 · [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](../../problems/pool/pages/20261228-084326-gavinnull-77e1.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Within inclination sectors, the archive for pair 17 matches an angular subset and nonnegative draws for pair 22 occupy two columns](../../problems/wide-binaries/pages/wide-harps-tails.md) · not verified by others
 - 2026-12-28 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two distributions?](../../problems/wide-binaries/pages/wide-harps-32.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

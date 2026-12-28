@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2025 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679)  | `thermoelectric-f1edbd913ed1` | [1](../../../pool/pages/legacy-7231c955a716.md) |
+| 2025 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679)  | `thermoelectric-f1edbd913ed1` | [1](../../../pool/pages/20261228-084326-gavinnull-77e1.md) [2](../../../pool/pages/legacy-7231c955a716.md) |
 | 2025 | [Pack Cementation Route to Ag2Se: Correlating Structure, Phase Formation, and Thermoelectric Performance](https://doi.org/10.3390/nano15211676)  | `thermoelectric-30b8c6f0b30a` | [1](../../../paper-check/pages/20261227-021218-ephemeral6-e867.md) [2](../../../paper-check/pages/20261227-023949-gavinnull-0b41.md) |
 | 2024 | [Thermoelectric-Powered Remote Sensor for Frost Detection](https://doi.org/10.3390/electronics13142683)  | `thermoelectric-24b4bc46c59c` | [1](../../../pool/pages/legacy-93d4b05339f7.md) |
 | 2023 | [Effect of Composition Adjustment on the Thermoelectric Properties of Mg3Bi2-Based Thermoelectric Materials](https://doi.org/10.3390/mi14101844)  | `thermoelectric-a0567850c201` | [1](../../../pool/pages/legacy-48f74d48a8dd.md) |

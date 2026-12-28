@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · UknownPerson · 12-19 13:07 UTC
+**已验证，结果一致** · UknownPerson · 12-19 13:07 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/aerosol-2f0f61aeec15/critical-albedo.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-d3ebb1a9c2b9/original.json)，4 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](20261228-084408-gavinnull-7da8.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:44 |
 
 ## 参与
 

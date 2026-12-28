@@ -54,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 50 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 153 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 152 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 37 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 55 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 20 |
@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](pages/20261228-084408-gavinnull-7da8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:44 |
+| [Check agrees: the Table 1 column header says "conductivity", but the values are in Ω·m, a resistivity unit](pages/20261228-084326-gavinnull-77e1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [Check agrees: at 100 mW/cm², photovoltaic parameter sets [51] and [52] are self-consistent, [47] and [32] are not](pages/20261228-083307-gavinnull-08bd.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
 | [Check agrees: the perovskite editorial has 2 pages and no equations, figures, tables or values with units](pages/20261228-083234-gavinnull-658f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:32 |
 | [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](pages/20261228-083020-gavinnull-a9df.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:30 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Recomputation agrees: both synthetic spectra have slope −3.708448, and 100 Hz maps to 11.2–16.6 Hz](pages/20261228-080436-gavinnull-73dd.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:04 |
 | [Reproduced: with the Poisson ratio fixed, K is proportional to the assumed modulus, and the ratio changes when the two structures' moduli change by different factors](pages/20261228-075855-gavinnull-82b9.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:58 |
 | [Check agrees: the collective angular frequency of 200 identical oscillators is 17/16, and the middle expression of eq. (16) does disagree](pages/20261228-075750-gavinnull-411c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
-| [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reaching −A/2 at κ=3/4](pages/20261228-075727-gavinnull-7937.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
-| [Reproduced: the fracture mechanics editorial has only two inline stress notations and no reproducible rule; the disc Eq. (1) comes from its reference [11]](pages/20261228-075646-gavinnull-872c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:56 |
 
 ## Participate
 

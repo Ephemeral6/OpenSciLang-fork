@@ -3003,7 +3003,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3069,7 +3069,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38733,5 +38733,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-083307-gavinnull-08bd.md"
+ },
+ {
+  "id": "20261228-084326-gavinnull-77e1",
+  "problem": "pool",
+  "title": "复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m",
+  "titles": {
+   "en": "Check agrees: the Table 1 column header says \"conductivity\", but the values are in Ω·m, a resistivity unit"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-084326",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-7231c955a716",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_lv2025.out",
+   "check_lv2025.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-084326-gavinnull-77e1.md"
+ },
+ {
+  "id": "20261228-084408-gavinnull-7da8",
+  "problem": "pool",
+  "title": "复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268",
+  "titles": {
+   "en": "Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-084408",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-d3ebb1a9c2b9",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recheck.py",
+   "recheck_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-084408-gavinnull-7da8.md"
  }
 ]

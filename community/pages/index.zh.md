@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [复核相符：100 mW/cm² 下四组光伏参数 ［51］、［52］ 自洽，［47］、［32］ 不自洽](../../problems/pool/pages/20261228-083307-gavinnull-08bd.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](../../problems/pool/pages/20261228-083234-gavinnull-658f.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-28 · [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](../../problems/wide-binaries/pages/wide-harps-tails.zh.md) · 未经他人验证
 - 2026-12-28 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](../../problems/wide-binaries/pages/wide-harps-32.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

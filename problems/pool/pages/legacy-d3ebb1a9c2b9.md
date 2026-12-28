@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · UknownPerson · 12-19 13:07 UTC
+**verified, results agree** · UknownPerson · 12-19 13:07 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/aerosol-2f0f61aeec15/critical-albedo.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 地表反照率从 1/5 改为 8
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d3ebb1a9c2b9/original.json), 4 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputation agrees: worst AOD error is 1/560 at albedo 1/5 and 5/268 at 8/25](20261228-084408-gavinnull-7da8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:44 |
 
 ## Participate
 
