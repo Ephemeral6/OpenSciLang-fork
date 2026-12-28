@@ -32902,6 +32902,53 @@
   "path": "problems/wide-binaries/entries/wide-36-geometry.md"
  },
  {
+  "id": "wide-36-marginal",
+  "problem": "wide-binaries",
+  "title": "在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化",
+  "titles": {
+   "en": "Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261227-134436",
+  "up": "wide-36-geometry",
+  "uses": [
+   "wide-36-geometry"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "archive.csv",
+   "blocks.csv",
+   "blocks.py",
+   "claim.json",
+   "collect.py",
+   "controls.py",
+   "convergence.csv",
+   "densities.csv",
+   "density.py",
+   "direct.csv",
+   "direct.py",
+   "focus.py",
+   "integrate.py",
+   "kernels.csv",
+   "latent.py",
+   "marginal.png",
+   "nuisance.csv",
+   "omissions.csv",
+   "plot.py",
+   "published.py",
+   "scrambles.csv",
+   "shifts.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-36-marginal.md"
+ },
+ {
   "id": "20261227-140252-gavinnull-d59f",
   "problem": "paper-check",
   "title": "复核相符：分数幂相干态论文式 (46)–(48) 正确，单位分解所印权函数确实有误",

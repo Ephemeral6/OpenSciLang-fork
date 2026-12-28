@@ -92,6 +92,12 @@ Using the celestial north pole for deprojection and the primary sight line for r
 
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../README.md)
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](wide-36-marginal.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 13:44 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
