@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](pages/20261228-061902-gavinnull-b828.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
 | [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)](pages/20261228-061740-gavinnull-bc8a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
 | [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](pages/20261228-061638-gavinnull-f9bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
 | [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](pages/20261228-061454-gavinnull-5dde.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification agrees: u16 product wrap first fails at 129 A, 254 Ω, 255 Ω; the other three variants also reproduce](pages/20261228-053405-gavinnull-663e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:34 |
 | [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](pages/20261228-053138-gavinnull-f725.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
 | [Reproduced: both series-drop computations agree on all 256³ inputs, max 130050 V needs 17 bits, and the rounding-order claim holds](pages/20261228-053039-gavinnull-8433.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:30 |
-| [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](pages/20261228-052841-gavinnull-07b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
 
 ## Participate
 

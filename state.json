@@ -1087,7 +1087,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -36198,5 +36198,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-061740-gavinnull-bc8a.md"
+ },
+ {
+  "id": "20261228-061902-gavinnull-b828",
+  "problem": "pool",
+  "title": "矩形 Manning 断面阈值 F > 3/2 + 3h/B 复现，附带数值全部一致",
+  "titles": {
+   "en": "The rectangular Manning threshold F > 3/2 + 3h/B reproduces, and all accompanying numbers agree"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-061902",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-45cbeeb3a3bc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "secondary_check.py",
+   "secondary_check_output.txt",
+   "vedernikov_rect_check.py",
+   "vedernikov_rect_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-061902-gavinnull-b828.md"
  }
 ]

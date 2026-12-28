@@ -32,7 +32,7 @@
 | [自然对流](convection.zh.md) | 226 | 6 | [4](convection.zh.md#pending) |
 | [多孔介质](porous.zh.md) | 286 | 14 | [13](porous.zh.md#pending) |
 | [流体动力学](fluid.zh.md) | 132 | 8 | [6](fluid.zh.md#pending) |
-| [浅水方程](shallow.zh.md) | 88 | 16 | [14](shallow.zh.md#pending) |
+| [浅水方程](shallow.zh.md) | 88 | 16 | [13](shallow.zh.md#pending) |
 
 ## 天体物理
 

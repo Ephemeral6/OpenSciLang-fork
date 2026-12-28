@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-28 · [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](../../problems/pool/pages/20261228-061902-gavinnull-b828.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K＿Ic the failure stress scales as λ^(−1/2)](../../problems/pool/pages/20261228-061740-gavinnull-bc8a.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](../../problems/pool/pages/20261228-061638-gavinnull-f9bc.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](../../problems/wide-binaries/pages/wide-36-members.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · Verification: problem solved; not verified by others
 - 2026-12-27 · [Tightening separation errors moves two gravity estimates in opposite directions in the same 36 wide binaries](../../problems/wide-binaries/pages/wide-36-marginal.md) · not verified by others
