@@ -1,0 +1,63 @@
+﻿=== INDEPENDENT VERIFICATION: legacy-6e175fa0fef7 (Kondo & Fujita 2026) ===
+
+[1. Publisher HTML verbatim text checks (hess.copernicus.org/articles/30/1849/2026/)]
+  Sec2_area: ted glacier outline using Landsat 9 OLI-2 imagery (27 July 2023) show the catchment has a total area of 10.5 km 2 , of which 75 % is covered with ice from elevations of 230 to 1110 m a.s.l. (Fig. S1 in the Supplement). Various studies have been conducted on Qaanaaq Glacier since 2012. The S
+  Sec3_Eq6_unit:  snowfall rate (m w.e. d −1 ) and t represents the days within the mass balance year. The glacier-wide annual mass balance ( B ; m w.e. d −1 ) was obtained by integrating the annual mass balance at elevation bins as follows: (6) B = ∑ z A g , z b z ∑ z A g , z . The model input variables were air temp
+  Sec3_albedo: arlo simulation in the previous study in northwestern Greenland (Fujita et al., 2021). We modified the fresh snow albedo to 0.7 instead of the optimized value of 0.897, based on the snow surface albedo observed by SIGMA-B (Nishimura et al., 2023a). The bare ice albedo of Qaanaaq Glacier is spatially variab
+  Sec3_Eq3: t. The daily runoff depth ( d ; m d −1 ) was calculated as follows: (3) d = M + P r + max E v , 0 - R f - R T , where P r is the rainfall (m d −1 ), E v is the evaporation rate on the glacier surface that is taken into account only if it is positive (i.e., condensation; m w.e.
+  Sec4_2_rain_top2: NOT FOUND
+  Sec4_2_rain_2001: antial societal effects. Heavy rainfall occurred on these two largest runoff days (43 and 37 mm d −1 over the catchment in 2023 and 2001, respectively), which accounted for 79 % and 78 % of the runoff on these 2 d, respectively (Fig. 5c). The third largest daily runoff was e
+  Sec4_2_pct: 5a and b). Furthermore, the frequency of such events increased even more after 2000, with 91 % and 88 % of days exceeding the 99th and 99.9th percentiles, respectively (Fig. 5b). These runoff peaks were triggered by both rainfall and melt, indicating a range of factors cont
+  Sec4_3_corr: explained by the summer glacier mass balance, as indicated by their high correlation ( r =0.96 ; p <0.001 ) (Figs. 6a, b, and S7). For example, relatively high runoff during 1957–1960 coincided with negative summer mass balance. This period corresponded with the years when 
+  Sec5_2_geod: d was considered as local) to that across Greenland during 2003–2019 (Khan et al., 2022). Khan et al. (2022) also noted that ice mass loss across Greenland was heterogeneous, with the greatest changes occurring in north Greenland ( - 26.1 ± 1.4 Gt a −1 ), equivalent to 60 % of the mass l
+  Sec5_2_2008_2019: ctively, which are consistent with our modelling results during these periods ( −0.46 and −0.37 m w.e. a −1 ). Another study reported a value of - 0.44 ± 0.09 m w . e . a - 1 for 2010–2020 based on DEMs (Hugonnet et al., 2021), which is also consistent with our calculated va
+
+[2. Zenodo 18856829 metadata & file checksums]
+  Description excerpt:  Modelling outputs of runoff and mass balance at Qaanaaq Glacier in northwestern Greenland during 1950-2023. This repository includes: Daily output of calculated runoff (m3 s−1) and surface mass balance (mm w.e. a−1): daily_runoff_smb.csv Surface mass balance calculated at stake sites on the glacier (m w.e. a−1): smb_Q120*.csv Surface height (m) and albedo calculated at SIGMA-B site on the glacier: daily_surfheight_a
+  daily_runoff_smb.csv: bytes=603266, md5_match=True (05a9e10c28051c2e8d7b1dc6bee0f008), sha256=3aa0201e8c9ae2c1...
+  daily_surfheight_albedo_atSIGMA.csv: bytes=71099, md5_match=True (47c89c64d7f2c950aa26c65023971b2e), sha256=1b2e8b4a186e1493...
+
+[3. Independent recomputation on daily_runoff_smb.csv]
+  Header: ['Date', 'runoff', 'smb']
+  Total rows: 27010 (74 * 365 = 27010), range: 1950-01-01 .. 2023-12-31
+  Missing calendar days: 18 (Feb 29 leap days: 18)
+  CSV runoff>0 days/yr: 1950-2023 mean=101.6±10.5; 1960-79=94.2±7.1; 2000-19=108.5±10.6
+  Top-10 daily runoff events:
+    2023-08-22: Q=8.508 m3/s, SMB=-6.413 mm/d, Q*86.4/(-SMB)=114.618 km2
+    2001-08-02: Q=7.200 m3/s, SMB=-3.879 mm/d, Q*86.4/(-SMB)=160.379 km2
+    2012-07-12: Q=6.371 m3/s, SMB=-23.915 mm/d, Q*86.4/(-SMB)=23.017 km2
+    2010-07-13: Q=5.918 m3/s, SMB=-47.220 mm/d, Q*86.4/(-SMB)=10.828 km2
+    1990-08-01: Q=5.767 m3/s, SMB=-48.044 mm/d, Q*86.4/(-SMB)=10.371 km2
+    2014-07-19: Q=5.746 m3/s, SMB=-32.696 mm/d, Q*86.4/(-SMB)=15.184 km2
+    2023-08-23: Q=5.661 m3/s, SMB=-14.995 mm/d, Q*86.4/(-SMB)=32.619 km2
+    2015-07-09: Q=5.601 m3/s, SMB=-46.487 mm/d, Q*86.4/(-SMB)=10.410 km2
+    2011-08-01: Q=5.366 m3/s, SMB=-35.436 mm/d, Q*86.4/(-SMB)=13.084 km2
+    2015-07-11: Q=5.361 m3/s, SMB=-44.438 mm/d, Q*86.4/(-SMB)=10.423 km2
+  Sec. 4.2 top-2 rainfall-share physical cap:
+    2023-08-22 Q=8.508 m3/s: @10.5 km2 d=70.01 mm/d -> max rain%=61.4% (vs stated 79%!); @14.045 km2 d=52.34 mm/d -> rain runoff=41.35 mm/d, ret=1.65 mm/d
+    2001-08-02 Q=7.200 m3/s: @10.5 km2 d=59.25 mm/d -> max rain%=62.5% (vs stated 78%!); @14.045 km2 d=44.29 mm/d -> rain runoff=34.55 mm/d, ret=2.45 mm/d
+  Q > 3.9 m3/s by decade (incl 2020-23): [0, 2, 0, 2, 3, 17, 45, 11] (1950-2019=69, 2020-23=11, total=80, post2000=73/80=91.25%, excl20-23=62/69=89.86%)
+  Q > 5.5 m3/s by decade (incl 2020-23): [0, 0, 0, 0, 1, 1, 4, 2] (1950-2019=6, 2020-23=2, total=8, post2000=7/8=87.50%, excl20-23=5/6=83.33%)
+  MB-yr 1951-2023: mean=-0.2146 m w.e./a, sum=-15.669 m w.e. (proves daily CSV is mm w.e. d^-1, NOT a^-1!)
+  Pearson r(annual runoff, summer SMB) = -0.9587 (Sec. 4.3 prints +0.96 vs Fig. S7 -0.96!)
+  Pearson r(annual runoff, annual SMB) = -0.9318
+  Geodetic SMB window checks (m w.e. a^-1):
+    MB 2008-2019 (n=12): -0.4734
+    MB 2009-2019 (n=11): -0.4595
+    Cal 2008-2019     : -0.4699 (4380 d = 12.000 yr)
+    Oct 2008-Apr 2019 : -0.3686 (3862 d = 10.581 yr)
+    Feb 2003-Oct 2009 : -0.4565 (2463 d = 6.748 yr)
+    Jan 2010-Dec 2019 : -0.4319 (3650 d = 10.000 yr)
+
+[4. Independent recomputation on daily_surfheight_albedo_atSIGMA.csv]
+  Header: ['Date', 'surface_level', 'albedo']
+  Rows: 3085 (2012-07-20 .. 2020-12-31), col=albedo
+  2016-02-29 present=False, 2020-02-29 present=False
+  albedo > 0.70: 2852/3085 (92.4%), max=0.893, mean=0.7677
+  Nov-May (n=1757): min=0.702, max=0.893, >0.70=1757/1757
+  55-day winter decay (n=55, 0.890->0.748): a0=0.8903, a_min=0.693, tau=41.08 d, RMSE=0.00192
+  Absorbed SW ratio (1-0.70)/(1-0.897) = 2.913x
+
+[5. Exact Fraction mass-conservation check: Eqs. (3) & (5)]
+  Ev=-3 mm/d (sublimation): printed residual=0 (=+max(Ev,0)), fixed residual=0
+  Ev=+3 mm/d (condensation): printed residual=3/1000 (=+max(Ev,0)), fixed residual=0
