@@ -1,0 +1,16 @@
+g=0.40 rel=5.437417 interval=[5.437364,5.437469] printed=5.4 consistent=True  E0/36=-0.529745006 printed E0/N=-0.529745 diff=-5.56e-09
+g=0.45 rel=7.532294 interval=[7.532241,7.532348] printed=7.5 consistent=True  E0/36=-0.515657392 printed E0/N=-0.5156574 diff=+8.33e-09
+g=0.50 rel=10.596098 interval=[10.596043,10.596154] printed=10.6 consistent=True  E0/36=-0.503809653 printed E0/N=-0.5038097 diff=+4.72e-08
+g=0.55 rel=14.771353 interval=[14.771297,14.771409] printed=14.8 consistent=True  E0/36=-0.495177700 printed E0/N=-0.4951777 diff=+0.00e+00
+g=0.60 rel=9.139199 interval=[9.139142,9.139255] printed=9.2 consistent=False  E0/36=-0.493238594 printed E0/N=-0.4932386 diff=+5.56e-09
+g=0.65 rel=0.162251 interval=[0.162196,0.162306] printed=0.16 consistent=True  E0/36=-0.506587858 printed E0/N=-0.5065879 diff=+4.17e-08
+g=0.70 rel=0.689045 interval=[0.688992,0.689097] printed=0.69 consistent=True  E0/36=-0.530001225 printed E0/N=-0.5300012 diff=-2.50e-08
+S (lower of A1/B1 at 0.65 = A1): (e55+e65)/2 = -0.5008830000; Mor -0.50381 below by 0.0029270
+Wei total/36: (e55+e65)/2 = -0.5008827792; Mor -0.50381 below by 0.0029272
+Mor mVMC -0.50355 below S midpoint by 0.0026670
+with each of e55, e65, target shifted by 1e-5 in the unfavourable direction: min gap ED 0.0029070, mVMC 0.0026470
+Gol endpoints (transcribed, unchecked): midpoint -0.5008835; mVMC gap minus 2e-5 = 0.0026465
+g=0.45 Wei/36 - W16 = -1.67e-09 (sum of half-units = 6.39e-09)
+g=0.50 Wei/36 - W16 = -2.78e-09 (sum of half-units = 6.39e-09)
+g=0.55 Wei/36 - W16 = +0.00e+00 (sum of half-units = 6.39e-09)
+g=0.60 Wei/36 - W16 = -4.44e-09 (sum of half-units = 6.39e-09)

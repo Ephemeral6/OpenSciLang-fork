@@ -1,0 +1,7 @@
+L=4: Sz=0 dim 12870; K=0 flip-even C4v: A1=107 B1=92 sum=199
+L=6: Sz=0 dim 9075135300; K=0 flip-even C4v: A1=15804956 B1=15796390 sum=31601346
+N=36 Z_1 x Z_36: K=0 flip-even dim = 126047906
+N=36 Z_2 x Z_18: K=0 flip-even dim = 126056529
+N=36 Z_3 x Z_12: K=0 flip-even dim = 126047990
+N=36 Z_6 x Z_6: K=0 flip-even dim = 126056625
+N=16 Z_4 x Z_4: K=0 flip-even dim = 441
