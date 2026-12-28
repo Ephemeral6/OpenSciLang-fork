@@ -202,6 +202,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](../../problems/turbulence-limit/pages/pipe-peak-ranking.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](../../problems/turbulence-limit/pages/pipe-fit-errors.md) · not verified by others; evidence needs review
@@ -268,7 +270,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md) · proposed answer; verified, conclusions differ; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thi…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · not verified by others; evidence needs review
+- [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thi…](../../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md) · proposed answer; partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?

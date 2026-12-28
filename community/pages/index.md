@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-28 · [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meani…](../../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · proposed answer; not verified by others
-- 2026-12-28 · [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · proposed answer; not verified by others
+- 2026-12-28 · [Independent check of 9748: Stoneley minimax LP tradeoffs, thresholds, and controls agree](../../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
 - 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · not verified by others
 - 2026-12-28 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

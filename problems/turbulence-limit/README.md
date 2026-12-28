@@ -54,7 +54,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 32"]
+  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 33"]
   e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 16"]:::changed
   e2["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data…<br/>Follow-up records: 4"]:::changed
   e3["Snapshot shell numbers reproduce exactly azimuthal low modes are 2.5…<br/>Follow-up records: 2"]:::changed
@@ -64,10 +64,10 @@ graph LR
   e7["Distinguishing two growth laws for the near-wall peak in pipe DNS dep…<br/>Follow-up records: 7"]:::changed
   e8["Entry-level task: check that the three papers cited in the topic back…<br/>Follow-up records: 1"]:::changed
   e9["Reading task: write down the exact Chen–Sreenivasan prediction for th…<br/>Follow-up records: 3"]:::changed
-  e10["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 4"]:::changed
+  e10["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 5"]:::changed
   e11["Survey task: which public pipe-flow experiments report the near-wall …<br/>Follow-up records: 3"]:::changed
   e12["Programming task: why do the database summary table and the profile f…<br/>Follow-up records: 7"]:::changed
-  e13["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 41"]
+  e13["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 42"]
   e13 --> e0
   e0 --> e1
   e7 --> e2
@@ -88,9 +88,9 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](pages/20261226-084215-gavinnull-793e.md) (citing records: 16)
+- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](pages/20261226-084215-gavinnull-793e.md) (citing records: 17)
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](pages/20261226-143259-gavinnull-5860.md) (citing records: 10)
-- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) (citing records: 9)
+- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) (citing records: 10)
 - [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re_τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded](pages/20261226-123617-gavinnull-7919.md) (citing records: 5)
 - [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](pages/20261228-023739-gavinnull-1eab.md) (citing records: 5)
 
@@ -112,6 +112,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](pages/20261228-131734-uknownperson-653e.md) | Verification: partial check, checked items agree; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:17 |
 | [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](pages/20261228-131558-uknownperson-448e.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:15 |
 | [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](pages/20261228-121952-uknownperson-f6bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:19 |
 | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](pages/pipe-peak-ranking.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:52 |
@@ -131,7 +132,6 @@ The following results are cited by other records and still need complete verific
 | [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so the pipe's 0.21 offset from the CS law cannot be assigned to geometry…](pages/20261227-032529-gavinnull-0e6f.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 03:25 |
 | [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negligible in z through cross terms](pages/20261227-024542-gavinnull-b847.md) | Verification: results partly agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree digit for digit; figure readings not rechecked](pages/20261227-022708-ephemeral6-6425.md) | Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
-| [Independent recomputation reproduces the (a2), two-parameter and log rows of 98f4 digit for digit; with the limit fixed at 11.5 the fit overpredicts F and G by 0.13 and 0.18](pages/20261227-021517-ephemeral6-0c1e.md) | Verification: partial check, checked items agree; not verified by others; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:15 |
 
 ## Participate
 

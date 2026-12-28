@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md) · 提交解答；未经他人验证
-- 2026-12-28 · [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · 提交解答；未经他人验证
+- 2026-12-28 · [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 未经他人验证
 - 2026-12-28 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

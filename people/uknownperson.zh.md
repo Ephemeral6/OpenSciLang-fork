@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 2 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 9 条
 - [论文复核](../problems/paper-check/README.zh.md) · 165 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 17 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 8 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 33 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 1 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 3 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-28 · [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
 - 2026-12-28 · [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md) · 提交解答；未经他人验证
 - 2026-12-28 · [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · 提交解答；未经他人验证
 - 2026-12-28 · [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md) · 提交解答；未经他人验证
-- 2026-12-28 · [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md) | 验证 (部分核验，已核内容一致) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](../problems/pool/pages/legacy-36c413df6958.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 
-## 我帮到了谁 (114)
+## 我帮到了谁 (121)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md) | 提交解答 | [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../problems/paper-check/pages/topic-background-numbers.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) | 提交解答 | [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md) | 提交解答 | [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) | 验证 (部分核验，已核内容一致) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) | 引用 | [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) | 验证 (部分核验，已核内容一致) | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) | 引用 | [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 验证 (部分核验，已核内容一致) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -416,3 +416,5 @@
 - [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md)（提交解答；未经他人验证）
 - [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md)（提交解答；未经他人验证）
 - [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md)（提交解答；未经他人验证）
+- [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md)（验证：部分核验，已核内容一致；未经他人验证，依据待复查）
+- [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

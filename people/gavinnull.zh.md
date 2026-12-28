@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (256)
+## 别人如何回应我的工作 (261)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
-| [UknownPerson](uknownperson.zh.md) | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) | 验证 (部分核验，已核内容一致) | [任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4 检验，无命名假设](../problems/crystals/pages/20261227-021349-gavinnull-1657.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-131355-uknownperson-0873.zh.md) | 引用 | [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均一致](../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.zh.md) | 引用 | [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.zh.md) | 验证 (部分核验，已核内容一致) | [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-130200-uknownperson-225a.zh.md) | 验证 (部分核验，已核内容一致) | [Lean 4 证明：FCC ≥ −8.6126，HCP（c/a ≥ 1）≥ −8.62，均高于两点法上限（已证明）](../problems/crystals/pages/20261227-022428-gavinnull-dc6d.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) | 验证 (部分核验，已核内容一致) | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.zh.md) | 引用 | [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 验证 (部分核验，已核内容一致) | [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](../problems/turbulence-limit/pages/20261228-131734-uknownperson-653e.zh.md) | 引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
 
 ## 我帮到了谁 (473)
 
@@ -255,7 +255,7 @@
 - [复核成立：单缺陷反例经区间认证，定理二比例上限不能放宽到 1.3951（已证明）](../problems/crystals/pages/20261226-155807-gavinnull-60e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)（未经他人验证）
 - [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md)（未经他人验证）
-- [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md)（未经他人验证，依据待复查）
+- [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md)（部分核验，已核内容一致，依据待复查）
 - [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)（部分核验，已核内容一致，依据待复查）；他人的后续研究：[开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md)、[CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md)
 - [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)
 - [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md)（部分核验，已核内容一致）

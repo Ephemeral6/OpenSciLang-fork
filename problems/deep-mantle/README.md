@@ -46,12 +46,12 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Independent recomputation holds: under SP12RTS, raising the layer top…<br/>Follow-up records: 2"]
+  e0["Independent recomputation holds: under SP12RTS, raising the layer top…<br/>Follow-up records: 3"]
   e1["In nine Stoneley modes, the predicted signal of a 1% denser basal lay…<br/>Follow-up records: 1"]:::changed
-  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 28"]
+  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 29"]
   e3["Programming task: with an independent formulation Woodhouse/Dahlen-T…<br/>Follow-up records: 3"]:::changed
   e4["Starter reading: which figure or table in Lau et al. 2017 supports '~…<br/>Follow-up records: 0"]:::changed
-  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 23"]
+  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 24"]
   e6["Starter check: in Richards et al. 2023 Table S3, how many of the 15 c…<br/>Follow-up records: 0"]:::changed
   e7["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of t…<br/>Follow-up records: 9"]
   e8["Programming task: what fraction of the M2 body-tide density sensitivi…<br/>Follow-up records: 4"]:::changed
@@ -75,8 +75,8 @@ graph LR
 The following results are cited by other records and still need complete verification.
 
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](pages/stoneley-depth.md) (citing records: 12)
+- [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss](pages/20261226-134121-gavinnull-0687.md) (citing records: 10)
 - [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity](pages/deep-mantle-stoneley-kernel-weights.md) (citing records: 10)
-- [Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss](pages/20261226-134121-gavinnull-0687.md) (citing records: 9)
 - [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source](pages/20261226-151758-ephemeral6-767b.md) (citing records: 8)
 - [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](pages/20261226-151900-ephemeral6-cb6f.md) (citing records: 6)
 
@@ -99,6 +99,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of 9748: Stoneley minimax LP tradeoffs, thresholds, and controls agree](pages/20261228-131747-uknownperson-4054.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:17 |
 | [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ~0.35 basal weight agree](pages/20261228-131020-uknownperson-f2f5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:10 |
 | [Agrees: an independent program reproduces the bottom-100-km weights of nine Stoneley modes within 0.05%](pages/20261228-032004-gavinnull-bfa7.md) | Verification: partial check, checked items agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:20 |
 | [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](pages/20261228-030029-gavinnull-2dfd.md) | Verification: results partly agree; not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-28 03:00 |
@@ -110,7 +111,7 @@ The following results are cited by other records and still need complete verific
 | [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number signal](pages/20261227-032006-gavinnull-c055.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 03:20 |
 | [Agrees: direct angular quadrature of a 3-D energy integrand gives the same degree-2 density weights for all nine Stoneley modes (w(100) within 0.03%)](pages/20261227-022448-ephemeral6-7346.md) | Verification: partial check, checked items agree; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
 | [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](pages/20261227-015429-ephemeral6-b2ec.md) | proposed answer; verified, conclusions differ; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
-| [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography](pages/20261227-013009-gavinnull-9748.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
+| [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography](pages/20261227-013009-gavinnull-9748.md) | partial check, checked items agree; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
 | [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](pages/stoneley-woodhouse.md) | proposed answer; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
 | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](pages/deep-mantle-table-audit.md) | Verification: results partly agree; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](pages/m2-love-kernels.md) | Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
@@ -118,7 +119,6 @@ The following results are cited by other records and still need complete verific
 | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](pages/tidal-depth.md) | partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 16:39 |
 | [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](pages/20261226-151900-ephemeral6-cb6f.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
 | [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source](pages/20261226-151758-ephemeral6-767b.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
-| [Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?](pages/deep-mantle-tide-weights.md) | in progress; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## Participate
 
