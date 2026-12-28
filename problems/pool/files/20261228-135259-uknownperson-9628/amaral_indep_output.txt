@@ -1,0 +1,39 @@
+detected h_centers: [18, 400, 514, 896]
+=== A. FIG. C1 BAR MEASUREMENT (ALL 26 BARS) ===
+  <T>   FB  : Sim=34.188, Exp=36.675, |RE|_bar= 7.30%, /Exp=  6.78% (d= +0.52), /Sim=  7.27% (d= +0.03)
+  <T>   SuLS: Sim=34.188, Exp=36.859, |RE|_bar= 7.85%, /Exp=  7.24% (d= +0.61), /Sim=  7.81% (d= +0.04)
+  <T>   SuHS: Sim=34.162, Exp=36.859, |RE|_bar= 7.85%, /Exp=  7.32% (d= +0.54), /Sim=  7.89% (d= -0.04)
+  <T>   PiLS: Sim=34.215, Exp=32.984, |RE|_bar= 3.61%, /Exp=  3.73% (d= -0.12), /Sim=  3.60% (d= +0.02)
+  <T>   PiHS: Sim=34.267, Exp=32.853, |RE|_bar= 4.08%, /Exp=  4.30% (d= -0.22), /Sim=  4.13% (d= -0.04)
+  T'    SuLS: Sim= 0.919, Exp= 1.009, |RE|_bar= 9.97%, /Exp=  8.95% (d= +1.02), /Sim=  9.83% (d= +0.14)
+  T'    SuHS: Sim= 0.935, Exp= 1.209, |RE|_bar=29.61%, /Exp= 22.73% (d= +6.88), /Sim= 29.41% (d= +0.20) [CLIPPED@30]
+  T'    PiLS: Sim= 0.554, Exp= 0.609, |RE|_bar= 9.42%, /Exp=  9.03% (d= +0.39), /Sim=  9.93% (d= -0.50)
+  T'    PiHS: Sim= 0.895, Exp= 0.793, |RE|_bar=12.17%, /Exp= 12.87% (d= -0.70), /Sim= 11.40% (d= +0.77)
+  phi_T SuLS: Sim=91.099, Exp=92.670, |RE|_bar= 1.65%, /Exp=  1.69% (d= -0.05), /Sim=  1.72% (d= -0.07)
+  phi_T SuHS: Sim=91.885, Exp=93.613, |RE|_bar= 1.96%, /Exp=  1.85% (d= +0.12), /Sim=  1.88% (d= +0.08)
+  phi_T PiLS: Sim=94.241, Exp=98.325, |RE|_bar= 4.08%, /Exp=  4.15% (d= -0.07), /Sim=  4.33% (d= -0.25)
+  phi_T PiHS: Sim=91.257, Exp=97.853, |RE|_bar= 6.83%, /Exp=  6.74% (d= +0.09), /Sim=  7.23% (d= -0.40)
+  <M>   FB  : Sim= 2.903, Exp= 3.243, |RE|_bar=11.62%, /Exp= 10.49% (d= +1.13), /Sim= 11.72% (d= -0.10)
+  <M>   SuLS: Sim= 2.903, Exp= 3.160, |RE|_bar= 8.87%, /Exp=  8.12% (d= +0.76), /Sim=  8.84% (d= +0.04)
+  <M>   SuHS: Sim= 2.895, Exp= 3.246, |RE|_bar=11.86%, /Exp= 10.81% (d= +1.05), /Sim= 12.12% (d= -0.26)
+  <M>   PiLS: Sim= 2.914, Exp= 3.288, |RE|_bar=12.96%, /Exp= 11.39% (d= +1.57), /Sim= 12.85% (d= +0.11)
+  <M>   PiHS: Sim= 2.916, Exp= 3.285, |RE|_bar=12.64%, /Exp= 11.24% (d= +1.41), /Sim= 12.66% (d= -0.01)
+  M'    SuLS: Sim= 0.204, Exp= 0.220, |RE|_bar= 7.62%, /Exp=  7.14% (d= +0.47), /Sim=  7.69% (d= -0.07)
+  M'    SuHS: Sim= 0.207, Exp= 0.421, |RE|_bar=29.69%, /Exp= 50.75% (d=-21.06), /Sim=103.03% (d=-73.34) [CLIPPED@30]
+  M'    PiLS: Sim= 0.124, Exp= 0.115, |RE|_bar= 7.46%, /Exp=  8.22% (d= -0.76), /Sim=  7.59% (d= -0.13)
+  M'    PiHS: Sim= 0.199, Exp= 0.152, |RE|_bar=22.77%, /Exp= 30.93% (d= -8.15), /Sim= 23.62% (d= -0.85)
+  phi_M SuLS: Sim=91.099, Exp=91.257, |RE|_bar= 0.00%, /Exp=  0.17% (d= -0.17), /Sim=  0.17% (d= -0.17)
+  phi_M SuHS: Sim=91.885, Exp=97.696, |RE|_bar= 5.81%, /Exp=  5.95% (d= -0.14), /Sim=  6.32% (d= -0.51)
+  phi_M PiLS: Sim=93.927, Exp=89.686, |RE|_bar= 4.63%, /Exp=  4.73% (d= -0.10), /Sim=  4.52% (d= +0.12)
+  phi_M PiHS: Sim=91.257, Exp=85.445, |RE|_bar= 6.60%, /Exp=  6.80% (d= -0.20), /Sim=  6.37% (d= +0.23)
+
+Load |RE| (n=16 non-clipped): MAE(/Sim)=0.198 pp, MAE(/Exp)=1.214 pp, closer-to-/Sim=14/16
+Phase |RE| (n=8): MAE(/Exp)=0.117 pp, MAE(/Sim)=0.230 pp
+
+=== B. ANALYTICAL & GEOMETRY CHECKS ===
+Blockage: 13.84x3.84 m -> 8.3780% | 5.8Dx1.6D (13.8098x3.8096 m) -> 8.4633% (Table 3: 8.46%)
+z_rc: Translation=2.086 m, Rotation=2.188 m (delta=0.102 m)
+Top-tip clearance: Trans=0.5635 m, Rot=0.4615 m (shrink=18.10%)
+TSR: exact=7.480132, half-ULP=[7.4786, 7.4817], Table 1=7.476
+DTU 10 MW U_R/lambda_UR = 11.4/3 = 3.80 m/s vs 4.0 m/s (+5.26%)
+Yaw lever arm: blade-tip sqrt(L2^2+R^2)=1.2201 m vs rotor-center L2=0.2670 m (ratio=4.5696x)
