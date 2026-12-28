@@ -1,0 +1,43 @@
+== main case Pr=0.025, Ra=1e8
+Gr=4e+09 Bo=2.5e+06 Ra^1/4=100.000000 Bo^1/4=39.763536
+  Eq3 Churchill-Usagi full     Nu = 22.1286
+  Eq2 Ede full                 Nu = 22.0676
+  Eq6 McAdams 0.4425 Ra^1/4    Nu = 44.2500
+  Eq10 0.565 Bo^1/4            Nu = 22.4664
+  McAdams / Eq3 Churchill-Usagi full   = 1.9997
+  McAdams / Eq2 Ede full               = 2.0052
+  McAdams / Eq10 0.565 Bo^1/4          = 1.9696
+== controls: asymptotic constants (paper Eq. 4: 0.5027, Eq. 8: 0.6004)
+  Ede: F/Pr^1/4 at Pr=1e12 -> 0.5045;  F/Pr^1/2 at Pr=1e-12 -> 0.6000
+  C-U: F/Pr^1/4 at Pr=1e12 -> 0.5030;  F/Pr^1/2 at Pr=1e-12 -> 0.6006
+== f1 = F/Pr^1/4 and f2 = F/Pr^1/2 (C-U, Eq. 3) vs Pr
+  Pr=0.003   f1=0.1372 f2=0.5860  McAdams/full=3.226  Bo-const/full=0.964
+  Pr=0.01    f1=0.1812 f2=0.5730  McAdams/full=2.442  Bo-const/full=0.986
+  Pr=0.025   f1=0.2213 f2=0.5565  McAdams/full=2.000  Bo-const/full=1.015
+  Pr=0.1     f1=0.2901 f2=0.5158  McAdams/full=1.525  Bo-const/full=1.095
+  Pr=0.7     f1=0.3855 f2=0.4214  McAdams/full=1.148  Bo-const/full=1.341
+  Pr=1       f1=0.4004 f2=0.4004  McAdams/full=1.105  Bo-const/full=1.411
+  Pr=7       f1=0.4597 f2=0.2826  McAdams/full=0.963  Bo-const/full=1.999
+  Pr=100     f1=0.4921 f2=0.1556  McAdams/full=0.899  Bo-const/full=3.630
+  Pr=1000    f1=0.4999 f2=0.0889  McAdams/full=0.885  Bo-const/full=6.355
+== dimensional path via Eq. (13): Ra = U_c^2 x^2/(alpha nu), Bo = U_c^2 x^2/alpha^2
+  dT=1.6989 K  U_c^2=0.001 m^2/s^2  Pr=0.025  Ra=1e+08  Bo=2.5e+06
+== negative control: Pr=7 (water), Ra=1e8: McAdams should be close to full
+  full C-U=45.969  McAdams=44.250  Bo-const=91.902
+== secondary items
+  Pr=1, Gr=Ra=Bo=1e8: Nu C-U=40.0374  Ede=40.1244
+  Pr=0.7, Ra=1e8: Nu C-U=38.545  0.565 Bo^1/4=51.680
+  f1_CU max/min on [0.7, 1, 7, 100, 1000]: 1.2970
+  f1_CU max/min on [0.001, 0.005, 0.01, 0.025]: 2.0999
+  f2_CU max/min on [0.001, 0.005, 0.01, 0.025]: 1.0649
+  Eq.12 with Tav=(Tp+Tinf)/2 gives Uc^2 = g*beta*(Tp-Tinf)*x exactly: True
+  delta_t ~ x^1/4; delta_t/x ~ x^-3/4 = (x^3)^-1/4  -> Ra^-1/4 and Bo^-1/4
+  gamma=1/5: exponent 2/5, increasing and concave: True
+  gamma=1/4: exponent 1/4, increasing and concave: True
+  gamma=1/3: exponent 0, increasing and concave: False
+  gamma=2/5: exponent -1/5, increasing and concave: False
+  dims(Ra) correct inputs: (0, 0, 0, 0)
+  dims(Ra) mu as nu      : (3, 0, 0, -1)
+  dims(Ra) k as alpha    : (1, 2, 1, -1)
+  dims(Ra) beta*dT as beta: (0, 0, 1, 0)
+  2^63 > i64 max (2^63-1): True
