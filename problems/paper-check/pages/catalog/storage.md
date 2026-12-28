@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [Thermal Characterization of Paraffin-Based Phase Change Materials for Thermal Energy Storage and Improved Thermal Comfort](https://doi.org/10.3390/en18236331)  | `storage-26968e26d0f6` | [1](../../../pool/pages/legacy-9a640d0dc265.md) |
-| 2024 | [Multizone Modeling for Hybrid Thermal Energy Storage](https://doi.org/10.3390/en17122854)  | `storage-cb502398f253` | [1](../../../pool/pages/legacy-5c0ad26a07d9.md) |
+| 2024 | [Multizone Modeling for Hybrid Thermal Energy Storage](https://doi.org/10.3390/en17122854)  | `storage-cb502398f253` | [1](../../../pool/pages/20261228-091225-gavinnull-0c67.md) [2](../../../pool/pages/legacy-5c0ad26a07d9.md) |
 | 2021 | [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852)  | `storage-17ce6bceed59` | [1](../../../pool/pages/cross-7-sugar-activity.md) [2](../../../pool/pages/legacy-dafe3d3ec2bb.md) |
 | 2021 | [Effectiveness of Thermal Properties in Thermal Energy Storage Modeling](https://doi.org/10.3389/fmech.2021.690793)  | `storage-b52fc6b7ce85` | [1](../../../pool/pages/legacy-7b04ae243188.md) |
 | 2018 | [A Comprehensive Review of Thermal Energy Storage](https://doi.org/10.3390/su10010191)  | `storage-a04ba10b4fc7` | [1](../../../pool/pages/legacy-0a7f707b5393.md) |

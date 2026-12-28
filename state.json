@@ -3355,7 +3355,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -39468,5 +39468,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-090527-gavinnull-3e38.md"
+ },
+ {
+  "id": "20261228-091225-gavinnull-0c67",
+  "problem": "pool",
+  "title": "复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ",
+  "titles": {
+   "en": "Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-091225",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-5c0ad26a07d9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "latent_check.py",
+   "latent_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-091225-gavinnull-0c67.md"
  }
 ]

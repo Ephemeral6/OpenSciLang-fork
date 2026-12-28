@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · UknownPerson · 12-19 13:46 UTC
+**partial check, checked items agree** · UknownPerson · 12-19 13:46 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/storage-cb502398f253/latent-energy.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 2 kg Crodatherm47 从 45 升到
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-5c0ad26a07d9/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](20261228-091225-gavinnull-0c67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:12 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [能源科学](pool-energy.zh.md)
 
-**未经他人验证** · UknownPerson · 12-19 13:46 UTC
+**部分核验，已核内容一致** · UknownPerson · 12-19 13:46 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/storage-cb502398f253/latent-energy.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-5c0ad26a07d9/original.json)，8 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](20261228-091225-gavinnull-0c67.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:12 |
 
 ## 参与
 

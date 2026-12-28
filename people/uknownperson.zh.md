@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (239)
+## 别人如何回应我的工作 (240)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](../problems/pool/pages/20261228-091225-gavinnull-0c67.zh.md) | 验证 (部分核验，已核内容一致) | [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](../problems/pool/pages/legacy-5c0ad26a07d9.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) | 验证 (结果一致) | [两套仪器均测得约 0.30 Hz 的振动](../problems/pool/pages/legacy-36f4513e650a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) | 验证 (结果一致) | [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](../problems/pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.zh.md) | 验证 (结果一致) | [两种宿主假设都能拟合整条未分辨的凌星光变曲线](../problems/pool/pages/legacy-309e9903273f.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核相符：只翻转 L4 胶侧应变符号，差分输出由 39.2 变为 159.8 µε](../problems/pool/pages/20261228-081550-gavinnull-1035.zh.md) | 验证 (结果一致) | [应变绝对值相同，双面应变差输出仍可能不同](../problems/pool/pages/legacy-c9e2570824e7.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：太阳在墙侧时地面点遮挡与式 (12) 等价，抬高测点后误报遮挡](../problems/pool/pages/20261228-081206-gavinnull-a322.zh.md) | 验证 (结果一致) | [西墙直射遮挡判据在相同几何条件下与地面正影长等价，抬高测点后等价性失效](../problems/pool/pages/legacy-b5d7f18ea6b2.zh.md) |
 
 ## 我帮到了谁 (74)
 
@@ -140,7 +140,7 @@
 - [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](../problems/pool/pages/legacy-d3ebb1a9c2b9.zh.md)（已验证，结果一致）
 - [两套仪器均测得约 0.30 Hz 的振动](../problems/pool/pages/legacy-36f4513e650a.zh.md)（已验证，结果一致）
 - [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](../problems/pool/pages/legacy-3d665f36b6ef.zh.md)（已验证，结果一致）
-- [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](../problems/pool/pages/legacy-5c0ad26a07d9.zh.md)（未经他人验证）
+- [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](../problems/pool/pages/legacy-5c0ad26a07d9.zh.md)（部分核验，已核内容一致）
 - [同一根杆做一步 Crank–Nicolson 更新，指定端温时归一化热量增加 1/4，端点零通量时守恒](../problems/pool/pages/legacy-cef2298627fa.zh.md)（已验证，结果一致）
 - [候选 α = 5/2 不满足式（2）](../problems/pool/pages/legacy-abb378de93f5.zh.md)（已验证，结果一致）
 - [在 0.125 Hz 处，两高度风相干均为 0.96](../problems/pool/pages/legacy-2b8a423b382e.zh.md)（未经他人验证）
