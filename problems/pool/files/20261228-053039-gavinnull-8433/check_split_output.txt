@@ -1,0 +1,16 @@
+﻿triples: 16777216
+mismatches (exact int64): 0
+max value: 130050 at (np.int64(255), np.int64(255), np.int64(255))
+bits needed for max: 17 | 2^16 = 65536 2^17 = 131072
+max R1+R2: 510 bits 9
+max R1*I: 65025 bits 16
+triples with value >= 2^16: 1869936
+width 16: path mismatches 0, wrong vs exact 1869936
+width 17: path mismatches 0, wrong vs exact 0
+negative control (R2->R1) mismatches: 16646400
+rounding rint(half-even): violations 0, strictly better 2499074 of 10000000, max err sum-first 0.5000, each-first 0.9997
+rounding floor: violations 0, strictly better 4998382 of 10000000, max err sum-first 1.0000, each-first 1.9997
+rounding ceil: violations 0, strictly better 5001618 of 10000000, max err sum-first 1.0000, each-first 1.9997
+rounding half-up: violations 0, strictly better 2499074 of 10000000, max err sum-first 0.5000, each-first 0.9997
+exact quarter grid half-up violations: 0 of 1681
+example 0.4+0.4: sum-first err 1/5 each-first err 4/5
