@@ -1,0 +1,145 @@
+### python3 test_group.py
+group size 12
+label action matches matrices
+
+### delta=0.085  admiss.py
+delta 17/200 rho <= 0.16511655609138554
+orbit [-1, 0, -1] size 6 eta 0.044350 PASS boxes 4793 min lower 3.220e-05 1s
+orbit [-1, 0, 0] size 6 eta 0.006134 PASS boxes 13721 min lower 1.364e-05 1s
+orbit [-1, 1, -1] size 6 eta 0.002036 PASS boxes 5571 min lower 6.310e-07 1s
+orbit [0, 0, -2] size 2 eta 0.000464 PASS boxes 175 min lower 3.630e-01 0s
+orbit [-2, 1, -1] size 12 eta 0.000506 PASS boxes 5135 min lower 1.132e-07 1s
+orbit [-1, 2, 0] size 6 eta 0.000307 PASS boxes 11157 min lower 3.559e-07 1s
+orbit [-1, 1, -2] size 12 eta 0.000141 PASS boxes 11159 min lower 3.913e-08 1s
+orbit [-2, 0, 0] size 6 eta 0.000101 PASS boxes 11533 min lower 6.581e-09 1s
+orbit [-2, 2, -1] size 12 eta 0.000065 PASS boxes 5635 min lower 2.926e-09 1s
+orbit [-2, 1, -2] size 12 eta 0.000026 PASS boxes 11881 min lower 1.080e-08 1s
+orbit [-3, 1, -1] size 6 eta 0.000033 PASS boxes 5867 min lower 6.597e-08 1s
+orbit [-1, 0, -3] size 6 eta 0.000017 PASS boxes 10703 min lower 2.705e-09 1s
+orbit [-2, 2, -2] size 12 eta 0.000014 PASS boxes 11473 min lower 1.238e-08 1s
+orbit [-3, 2, -1] size 12 eta 0.000016 PASS boxes 5857 min lower 2.104e-08 1s
+orbit [-3, 2, 0] size 12 eta 0.000011 PASS boxes 12525 min lower 1.093e-08 1s
+orbit [-1, 1, -3] size 6 eta 0.000013 PASS boxes 5779 min lower 6.873e-09 1s
+orbit [-2, 1, -3] size 12 eta 0.000006 PASS boxes 5317 min lower 3.104e-09 1s
+free orbits admissible: True
+analytic bonds checked 10980 conditions hold: True (tail r>RFIX: (r-rho)^2>1.41 and K_lo<0 since K_lo<=K0<0 for q>1.21)
+
+### delta=0.085  inner.py
+KMIN 0.01 C2 <= [659.384 +/- 4.02e-4] need lambda_min(A0) >= [0.0659384 +/- 4.02e-8] B_ang <= [2005.86 +/- 3.15e-3]
+interpolation error <= [0.00537028 +/- 3.68e-9] vertex threshold [0.0713087 +/- 2.39e-8]
+min float lambda_min(A0) on grid 0.12961 grid 481 x 161
+k=0 optical block PD: True
+RESULT PASS time 19s
+
+### delta=0.085  bz.py
+delta 17/200 RFIX 12.0 c' 0.115 KMIN 0.01 bonds 11126 B ['146.2', '146.2', '158.3']
+root boxes 1816
+boxes checked 73288 vertices certified 107044 failures 0 min slack 5.8844e-07 time 588s
+RESULT PASS
+
+### delta=0.08  admiss.py
+delta 2/25 rho <= 0.15540381749777465
+orbit [-1, 0, -1] size 6 eta 0.037130 PASS boxes 4793 min lower 5.711e-05 1s
+orbit [-1, 0, 0] size 6 eta 0.003640 PASS boxes 13657 min lower 2.839e-07 1s
+orbit [-1, 1, -1] size 6 eta 0.001985 PASS boxes 5645 min lower 2.395e-06 1s
+orbit [0, 0, -2] size 2 eta 0.000464 PASS boxes 175 min lower 2.805e-01 0s
+orbit [-2, 1, -1] size 12 eta 0.000491 PASS boxes 5199 min lower 4.807e-07 1s
+orbit [-1, 2, 0] size 6 eta 0.000313 PASS boxes 10875 min lower 1.949e-07 1s
+orbit [-1, 1, -2] size 12 eta 0.000143 PASS boxes 11453 min lower 2.892e-07 1s
+orbit [-2, 0, 0] size 6 eta 0.000102 PASS boxes 11609 min lower 4.698e-07 1s
+orbit [-2, 2, -1] size 12 eta 0.000063 PASS boxes 5825 min lower 2.313e-09 1s
+orbit [-2, 1, -2] size 12 eta 0.000026 PASS boxes 12237 min lower 1.413e-08 1s
+orbit [-3, 1, -1] size 6 eta 0.000032 PASS boxes 6129 min lower 3.629e-08 1s
+orbit [-1, 0, -3] size 6 eta 0.000017 PASS boxes 10803 min lower 6.970e-09 1s
+orbit [-2, 2, -2] size 12 eta 0.000014 PASS boxes 11937 min lower 6.150e-09 1s
+orbit [-3, 2, -1] size 12 eta 0.000016 PASS boxes 5941 min lower 6.569e-10 1s
+orbit [-3, 2, 0] size 12 eta 0.000011 PASS boxes 12513 min lower 1.219e-09 1s
+orbit [-1, 1, -3] size 6 eta 0.000013 PASS boxes 5871 min lower 4.534e-08 1s
+orbit [-2, 1, -3] size 12 eta 0.000006 PASS boxes 5377 min lower 1.252e-08 1s
+free orbits admissible: True
+analytic bonds checked 6382 conditions hold: True (tail r>RFIX: (r-rho)^2>1.41 and K_lo<0 since K_lo<=K0<0 for q>1.21)
+
+### delta=0.08  inner.py
+KMIN 0.017 C2 <= [670.592 +/- 1.50e-4] need lambda_min(A0) >= [0.193801 +/- 1.32e-7] B_ang <= [2057.70 +/- 4.21e-3]
+interpolation error <= [0.0220364 +/- 2.14e-8] vertex threshold [0.215838 +/- 4.91e-7]
+min float lambda_min(A0) on grid 0.50349 grid 241 x 81
+k=0 optical block PD: True
+RESULT PASS time 5s
+
+### delta=0.08  bz.py
+delta 2/25 RFIX 10.0 c' 0.226 KMIN 0.017 bonds 6528 B ['150.4', '150.4', '161.3']
+root boxes 1816
+boxes checked 19026 vertices certified 42055 failures 0 min slack 6.8251e-06 time 71s
+RESULT PASS
+
+### python3 tail.py 0.085 12 40
+delta 0.085 RFIX 12 R2 40 bonds 402828 IP [0.0391194 +/- 2.28e-8] OP [0.0294628 +/- 2.26e-8] beyond [0.007534 +/- 2.47e-7] tau_tail <= [0.046653176 +/- 3.92e-10]
+
+### python3 tail.py 0.08 R_F 40 for R_F = 6, 8, 10, 12 (0.08 uses R_F=10)
+delta 0.08 RFIX 6 R2 40 bonds 412562 IP [0.360940 +/- 2.57e-7] OP [0.267422 +/- 4.35e-7] beyond [0.007514 +/- 4.12e-7] tau_tail <= [0.36845384 +/- 4.77e-9]
+delta 0.08 RFIX 8 R2 40 bonds 410608 IP [0.139240 +/- 1.66e-7] OP [0.105552 +/- 4.82e-7] beyond [0.007514 +/- 4.12e-7] tau_tail <= [0.14675375 +/- 3.18e-9]
+delta 0.08 RFIX 10 R2 40 bonds 407426 IP [0.0684318 +/- 2.32e-8] OP [0.0513594 +/- 4.68e-9] beyond [0.007514 +/- 4.12e-7] tau_tail <= [0.075945411 +/- 2.19e-10]
+delta 0.08 RFIX 12 R2 40 bonds 402828 IP [0.0388158 +/- 2.37e-8] OP [0.0292341 +/- 2.84e-9] beyond [0.007514 +/- 4.12e-7] tau_tail <= [0.046329364 +/- 3.93e-10]
+
+### SDP runs (sdp2.py, numerical only)
+-- sym_0.075.log
+free bonds 146 all 3346
+iter 0 nk 214 optimal_inaccurate t*=0.59368 dense min=0.59368 time 80
+iter 1 nk 214 optimal_inaccurate t*=0.59368 dense min=0.59368 time 70
+iter 2 nk 214 optimal_inaccurate t*=0.59368 dense min=0.59368 time 69
+iter 3 nk 214 optimal_inaccurate t*=0.59368 dense min=0.59368 time 68
+iter 4 nk 214 optimal_inaccurate t*=0.59368 dense min=0.59368 time 68
+-- sym_0.08.log
+free bonds 146 all 3346
+iter 0 nk 214 optimal_inaccurate t*=0.38400 dense min=0.38400 time 80
+iter 1 nk 214 optimal_inaccurate t*=0.38400 dense min=0.38400 time 70
+iter 2 nk 214 optimal_inaccurate t*=0.38400 dense min=0.38400 time 68
+iter 3 nk 214 optimal_inaccurate t*=0.38400 dense min=0.38400 time 69
+iter 4 nk 214 optimal_inaccurate t*=0.38400 dense min=0.38400 time 68
+-- sym_0.085.log
+free bonds 146 all 3346
+iter 0 nk 214 optimal_inaccurate t*=0.18517 dense min=0.18517 time 81
+iter 1 nk 214 optimal_inaccurate t*=0.18517 dense min=0.18517 time 72
+iter 2 nk 214 optimal_inaccurate t*=0.18517 dense min=0.18517 time 70
+iter 3 nk 214 optimal_inaccurate t*=0.18517 dense min=0.18517 time 69
+iter 4 nk 214 optimal_inaccurate t*=0.18517 dense min=0.18517 time 69
+-- symF_0.08.log
+free bonds 146 all 6528
+iter 0 nk 214 optimal_inaccurate t*=0.37741 dense min=0.37741 time 146
+iter 1 nk 214 optimal_inaccurate t*=0.37741 dense min=0.37741 time 144
+-- symF_0.085.log
+free bonds 146 all 11126
+iter 0 nk 214 optimal_inaccurate t*=0.17842 dense min=0.17842 time 155
+-- (RFIX=10 NA=49 NB=24 ITERS=1 python3 sdp2.py 0.09 / 0.095)
+-- symL_0.09.log
+free bonds 146 all 6528
+iter 0 nk 214 optimal_inaccurate t*=-0.00747 dense min=-0.00747 time 151
+-- symL_0.095.log
+free bonds 146 all 6528
+iter 0 nk 214 optimal_inaccurate t*=-0.18255 dense min=-0.18255 time 151
+
+### check_float.py (floating point, diagnostics only; console output of the runs)
+### RFIX=10 NG=30 python3 check_float.py symS_0.08.json
+delta 0.08 sdp t 0.377412219660996 bonds 6528
+grid  min 0.3620307977588731 at [ 2.156 -3.735  1.981]
+scaled t=0.001 min 0.34698 dir [ 0.87   0.494 -0.001]
+scaled t=0.050 min 0.34788 dir [ 0.87   0.494 -0.001]
+scaled t=0.150 min 0.35505 dir [ 0.87   0.494 -0.001]
+scaled t=0.300 min 0.37890 dir [ 0.866 -0.499  0.014]
+scaled t=0.500 min 0.41473 dir [ 0.87   0.494 -0.001]
+scaled t=0.800 min 0.49839 dir [ 0.87   0.494 -0.001]
+optical k=0 2.4693840268233123
+### RFIX=12 NG=30 python3 check_float.py symS_0.085.json
+delta 0.085 sdp t 0.17842115076324755 bonds 11126
+grid  min 0.15681181610906683 at [-2.156  3.735  1.981]
+scaled t=0.001 min 0.14223 dir [ 0.87   0.494 -0.001]
+scaled t=0.050 min 0.14312 dir [ 0.87   0.494 -0.001]
+scaled t=0.150 min 0.15017 dir [ 0.866 -0.499  0.014]
+scaled t=0.300 min 0.17365 dir [ 0.866 -0.499  0.014]
+scaled t=0.500 min 0.21286 dir [ 0.87   0.494 -0.001]
+scaled t=0.800 min 0.29724 dir [ 0.87   0.494 -0.001]
+optical k=0 2.170892936961486
+
+### python3 problems/crystals/tools/crystal.py energy hcp   (run locally)
+c/a = 1.632763 (ideal: 1.632993)
+energy per atom = -8.611070459 at scale 0.971273861 (floating point, not a proof)
