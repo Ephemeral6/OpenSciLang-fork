@@ -109,8 +109,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
-- 2026-12-28 · [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduce; two citation locators are slightly off](../../problems/pool/pages/20261228-072041-gavinnull-1a69.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerical examples, reproduce](../../problems/pool/pages/20261228-071921-gavinnull-8e0c.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation](../../problems/pool/pages/20261228-072627-gavinnull-ebdd.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [Check holds: PRNT η＿pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointwise interpolation](../../problems/pool/pages/20261228-072308-gavinnull-42a5.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [A binary fit retains starting effects after 400000 sweeps and one extra proposal per sweep recovers two target summaries](../../problems/wide-binaries/pages/wide-harps-starts.md) · not verified by others
 - 2026-12-28 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](../../problems/crystals/pages/lj-lean-weighted.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review

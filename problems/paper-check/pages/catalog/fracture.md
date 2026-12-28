@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2025 | [Application of Pipe Ring Notched Tensile (PRNT) Specimens to Fracture Mechanics Testing of Ductile Metallic Materials](https://doi.org/10.3390/met15040410)  | `fracture-8d6d4fb47448` | [1](../../../pool/pages/legacy-1f37cbf94217.md) |
+| 2025 | [Application of Pipe Ring Notched Tensile (PRNT) Specimens to Fracture Mechanics Testing of Ductile Metallic Materials](https://doi.org/10.3390/met15040410)  | `fracture-8d6d4fb47448` | [1](../../../pool/pages/20261228-072308-gavinnull-42a5.md) [2](../../../pool/pages/legacy-1f37cbf94217.md) |
 | 2025 | [Fracture Mechanics of Tetragraphene: Effects of Structural Variations and Loading Conditions](https://doi.org/10.3390/c11030040)  | `fracture-44a741f1ca13` | [1](../../../pool/pages/legacy-6136c6293146.md) |
 | 2025 | [Models of buoyancy-driven dykes using continuum plasticity or fracture mechanics: a comparison](https://doi.org/10.5194/gmd-18-6219-2025)  | `fracture-f7f9d8885454` | [1](../../../pool/pages/legacy-d58cea28c83d.md) |
 | 2024 | [Research into mechanical modeling based on characteristics of the fracture mechanics of ice cutting for scientific drilling in polar regions](https://doi.org/10.5194/tc-18-3351-2024)  | `fracture-2e4d7323ba37` | [1](../../../pool/pages/legacy-c17f7c938da4.md) |

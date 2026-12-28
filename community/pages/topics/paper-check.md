@@ -97,8 +97,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation](../../../problems/pool/pages/20261228-072627-gavinnull-ebdd.md) · Verification: partial check, checked items agree; not verified by others
+- [Check holds: PRNT η＿pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointwise interpolation](../../../problems/pool/pages/20261228-072308-gavinnull-42a5.md) · Verification: partial check, checked items agree; not verified by others
 - [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduce; two citation locators are slightly off](../../../problems/pool/pages/20261228-072041-gavinnull-1a69.md) · Verification: partial check, checked items agree; not verified by others
 - [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerical examples, reproduce](../../../problems/pool/pages/20261228-071921-gavinnull-8e0c.md) · Verification: partial check, checked items agree; not verified by others
 - [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the proposed wall-gap pairing has no data yet](../../../problems/pool/pages/20261228-071723-gavinnull-b68c.md) · Verification: partial check, checked items agree; not verified by others
-- [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, both far below the rated 59.8 m](../../../problems/pool/pages/20261228-071344-gavinnull-0916.md) · Verification: results agree; not verified by others
-- [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz is a separately set forcing frequency](../../../problems/pool/pages/20261228-071257-gavinnull-0d3b.md) · Verification: partial check, checked items agree; not verified by others

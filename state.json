@@ -1749,7 +1749,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -1771,7 +1771,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -37632,5 +37632,58 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-072041-gavinnull-1a69.md"
+ },
+ {
+  "id": "20261228-072308-gavinnull-42a5",
+  "problem": "pool",
+  "title": "复核成立：PRNT η_pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值",
+  "titles": {
+   "en": "Check holds: PRNT η_pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointwise interpolation"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-072308",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-1f37cbf94217",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "eta_fit_check.py",
+   "exact_examples_check.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-072308-gavinnull-42a5.md"
+ },
+ {
+  "id": "20261228-072627-gavinnull-ebdd",
+  "problem": "pool",
+  "title": "直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致",
+  "titles": {
+   "en": "Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envelope and the example agree on independent recomputation"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-072627",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-0d72691a09af",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_slit.py",
+   "check_slit_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-072627-gavinnull-ebdd.md"
  }
 ]

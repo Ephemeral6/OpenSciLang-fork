@@ -32,15 +32,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 60. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (225)
+## How others responded to my work (227)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Straight-slit two-phase viscous front: the source's Eqs. (6)–(8), the dimensionless envel…](../problems/pool/pages/20261228-072627-gavinnull-ebdd.md) | verification (partial check, checked items agree) | [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit…](../problems/pool/pages/legacy-0d72691a09af.md) |
+| [GavinNull](gavinnull.md) | [Check holds: PRNT η＿pl is calibrated only on the W=10.8 mm model; Eq. (3) is not a pointw…](../problems/pool/pages/20261228-072308-gavinnull-42a5.md) | verification (partial check, checked items agree) | [For notched P235TR1 pipe rings, a matching crack-to-width ratio alone cannot justify reus…](../problems/pool/pages/legacy-1f37cbf94217.md) |
 | [GavinNull](gavinnull.md) | [Ideal-contact thermoelectric energy balance Qh = Qc + P and both worked examples reproduc…](../problems/pool/pages/20261228-072041-gavinnull-1a69.md) | verification (partial check, checked items agree) | [A proposed thermoelectric generator model specifies exact energy balances linking the hot…](../problems/pool/pages/legacy-cdcfbd5f3c12.md) |
 | [GavinNull](gavinnull.md) | [Mass, momentum and second moment of the D2Q9 equilibrium in still water, and all numerica…](../problems/pool/pages/20261228-071921-gavinnull-8e0c.md) | verification (partial check, checked items agree) | [A common denominator lets the D2Q9 equilibrium check recover mass, momentum and second mo…](../problems/pool/pages/legacy-251f347cf015.md) |
 | [GavinNull](gavinnull.md) | [Cited paper data, Hermite counterexample and mirror identity reproduce independently; the…](../problems/pool/pages/20261228-071723-gavinnull-b68c.md) | verification (partial check, checked items agree) | [Varying only a horizontal cylinder’s distance from the left wall, the proposed check comp…](../problems/pool/pages/legacy-98675ba2e1b4.md) |
-| [GavinNull](gavinnull.md) | [Check agrees: two Table 6 rows share a speed but have different back-calculated heads, bo…](../problems/pool/pages/20261228-071344-gavinnull-0916.md) | verification (results agree) | [Reconstructing pump heads from Table 6 distinguishes measured operating conditions from n…](../problems/pool/pages/legacy-94c68bc9b552.md) |
-| [GavinNull](gavinnull.md) | [Check agrees: the in-well frequencies 11.6/8.6 Hz are reproduced from Table 1, and 9 Hz i…](../problems/pool/pages/20261228-071257-gavinnull-0d3b.md) | verification (partial check, checked items agree) | [The rig uses 9 Hz forcing. Linearized stiffness gives small-oscillation frequencies of 11…](../problems/pool/pages/legacy-133c870bfa49.md) |
 
 ## How I helped others (74)
 
@@ -117,8 +117,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [An exact two-node counterexample shows that locally convex S3 updates can change heat-capacity-weighted energy in an insulated chain without sources. A shared-flux calculation serves as a control.](../problems/pool/pages/legacy-088c445a756d.md) (partial check, checked items agree)
 - [Separating fluid power, the logarithmic fit slope and effective conductivity lets one documented thermal response test distinguish rated heating power from its measured average.](../problems/pool/pages/legacy-a79afc9cf9e2.md) (verified, conclusions differ)
 - [A proposed thermoelectric generator model specifies exact energy balances linking the hot side, cold side and electrical load under ideal thermal contact.](../problems/pool/pages/legacy-cdcfbd5f3c12.md) (partial check, checked items agree)
-- [For notched P235TR1 pipe rings, a matching crack-to-width ratio alone cannot justify reusing the plastic J calibration. The published fit need not pass through every tabulated point.](../problems/pool/pages/legacy-1f37cbf94217.md) (not verified by others)
-- [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit of uniform gap to equal viscosities and the point of complete filling.](../problems/pool/pages/legacy-0d72691a09af.md) (not verified by others)
+- [For notched P235TR1 pipe rings, a matching crack-to-width ratio alone cannot justify reusing the plastic J calibration. The published fit need not pass through every tabulated point.](../problems/pool/pages/legacy-1f37cbf94217.md) (partial check, checked items agree)
+- [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit of uniform gap to equal viscosities and the point of complete filling.](../problems/pool/pages/legacy-0d72691a09af.md) (partial check, checked items agree)
 - [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A drag recalculation separates a decrease in force from an increase in coefficient.](../problems/pool/pages/legacy-46d0d6cfc7f2.md) (partial check, checked items agree)
 - [Holding the carbon-fibre specimen or synthetic curve fixed, the check varies only the chord modulus window and tests whether the rounded difference still exceeds the specified threshold.](../problems/pool/pages/legacy-be06ff7cb6a8.md) (verified, results agree)
 - [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displacement at the first stop during leftward sliding.](../problems/pool/pages/legacy-2d3bcc4930e8.md) (not verified by others)

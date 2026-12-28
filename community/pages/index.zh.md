@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-28 · [理想接触热电能量平衡 Qh = Qc + P 与两个算例复现一致，两处引文定位有小误](../../problems/pool/pages/20261228-072041-gavinnull-1a69.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-28 · [静水 D2Q9 平衡分布的质量、动量和二阶矩及全部数值样例复算一致](../../problems/pool/pages/20261228-071921-gavinnull-8e0c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [直狭缝两相黏性前缘：原文 Eq. (6)–(8)、无量纲包络和算例经独立复算一致](../../problems/pool/pages/20261228-072627-gavinnull-ebdd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-28 · [复核成立：PRNT η＿pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值](../../problems/pool/pages/20261228-072308-gavinnull-42a5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](../../problems/wide-binaries/pages/wide-harps-starts.zh.md) · 未经他人验证
 - 2026-12-28 · [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](../../problems/crystals/pages/lj-lean-weighted.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；未经他人验证，依据待复查

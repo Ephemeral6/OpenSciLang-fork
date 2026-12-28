@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [材料科学](pool-materials.zh.md)
 
-**未经他人验证** · UknownPerson · 12-19 11:11 UTC
+**部分核验，已核内容一致** · UknownPerson · 12-19 11:11 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/fracture-8d6d4fb47448/fixed-prnt-plastic-j.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-1f37cbf94217/original.json)，4 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核成立：PRNT η_pl 只按 W=10.8 mm 模型标定，式 (3) 非逐点插值](20261228-072308-gavinnull-42a5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 07:23 |
 
 ## 参与
 
