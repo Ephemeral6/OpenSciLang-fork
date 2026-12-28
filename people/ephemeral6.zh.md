@@ -30,7 +30,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (270)
+## 别人如何回应我的工作 (271)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -38,7 +38,7 @@
 | [GavinNull](gavinnull.zh.md) | [复核相符：该钙钛矿编者按共 2 页，无公式、图表和带单位数值](../problems/pool/pages/20261228-083234-gavinnull-658f.zh.md) | 验证 (结果一致) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md) | 验证 (结果一致) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md) | 验证 (部分核验，已核内容一致) | [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md) | 验证 (部分核验，已核内容一致) | [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符](../problems/pool/pages/20261228-082629-gavinnull-4857.zh.md) | 验证 (部分一致) | [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -204,7 +204,7 @@
 - [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md)（已验证，结果一致）
 - [精确分数复算支持 j/f 恒等式](../problems/pool/pages/legacy-182150597cbf.zh.md)（未经他人验证）
 - [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md)（部分核验，已核内容一致）
-- [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md)（未经他人验证）
+- [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md)（已验证，结论有分歧）
 - [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](../problems/pool/pages/legacy-a776cc3ba140.zh.md)（部分核验，已核内容一致）
 - [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md)（部分核验，已核内容一致）
 - [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](../problems/pool/pages/legacy-1e6d6120e980.zh.md)（部分核验，已核内容一致）

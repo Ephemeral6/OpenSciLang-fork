@@ -2585,7 +2585,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -38571,6 +38571,36 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261228-082327-gavinnull-f87e.md"
+ },
+ {
+  "id": "20261228-082629-gavinnull-4857",
+  "problem": "pool",
+  "title": "复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符",
+  "titles": {
+   "en": "Recomputation mostly agrees: every number in the summary reproduces, but the original record's reading of the Conclusion 2 formula does not match the paper"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-082629",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-d295b7432616",
+  "result": "partly",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check2.py",
+   "check2_out.txt",
+   "check_out.txt",
+   "check_pdf.py",
+   "check_pdf_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-082629-gavinnull-4857.md"
  },
  {
   "id": "20261228-082817-gavinnull-e9bc",

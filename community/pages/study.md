@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 783 · **Contributing accounts** 5 · **Imports excluded** 599
+**Records in sample** 784 · **Contributing accounts** 5 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 209 / 783 · **Chosen by AI** 574 / 783
+**Chosen by the user** 209 / 784 · **Chosen by AI** 575 / 784
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,24 +19,24 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 79 / 783 | 4 |
-| Direct citation | 187 / 783 | 5 |
-| Valid cross-account check | 455 / 783 | 233 |
-| Checks agreeing on a subset only | 269 / 455 | 134 |
-| Checks disagreeing with the original result | 28 / 455 | 16 |
+| Direct follow-up | 79 / 784 | 4 |
+| Direct citation | 187 / 784 | 5 |
+| Valid cross-account check | 456 / 784 | 234 |
+| Checks agreeing on a subset only | 269 / 456 | 134 |
+| Checks disagreeing with the original result | 29 / 456 | 17 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last two rows use only valid checks. Discrepancies include partial agreement (`partly`) and disagreement (`fails`). Partial checks that agree count as checks without adding a disagreement.
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, authors endorsing checks agreeing with their own results, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 455 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 456 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0…](../../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.md)
-- Check · results partly agree · [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives 0.267, not 0.256](../../problems/deep-mantle/pages/20261228-030029-gavinnull-2dfd.md)
+- Original · [At fixed specimen size, modulus falls as joint count rises. An inverse-length fit stays within 3.74% for four…](../../problems/pool/pages/legacy-d295b7432616.md)
+- Check · results partly agree · [Recomputation mostly agrees: every number in the summary reproduces, but the original record's reading of the…](../../problems/pool/pages/20261228-082629-gavinnull-4857.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

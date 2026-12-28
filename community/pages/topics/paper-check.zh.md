@@ -72,6 +72,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [海平面收支、垂直地表运动与质量控制计数](../../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧
 - [表 4 中偏差的稀释效应与附录 A 的计算](../../../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) · 已验证，结论有分歧
 - [表 2 的植被指数列是否互换](../../../problems/pool/pages/legacy-0e6fbf93707a.zh.md) · 已验证，结论有分歧
+- [试样尺寸固定时，模量随平行节理数增加而下降](../../../problems/pool/pages/legacy-d295b7432616.zh.md) · 已验证，结论有分歧
 - [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](../../../problems/pool/pages/legacy-d41a0ab43953.zh.md) · 已验证，结论有分歧
 - [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](../../../problems/pool/pages/legacy-a79afc9cf9e2.zh.md) · 已验证，结论有分歧
 

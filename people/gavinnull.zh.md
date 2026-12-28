@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 188 条
+- [论文复核](../problems/paper-check/README.zh.md) · 189 条
 - [待验证题库](../problems/pool/README.zh.md) · 51 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -41,7 +41,7 @@
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) | 引用 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) |
 
-## 我帮到了谁 (409)
+## 我帮到了谁 (410)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -508,6 +508,7 @@
 - [复核一致：同参数下气泡使 Nu 升至 2.783 倍，式 (10) 丢失象限](../problems/pool/pages/20261228-081702-gavinnull-0fc8.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：Pr=0.025 时 McAdams 常数式 Nu=44.25，完整式 22.13，约差一倍](../problems/pool/pages/20261228-081858-gavinnull-b345.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：式 (10) 积分结果比式 (11) 多一个因子 2（arXiv v1）](../problems/pool/pages/20261228-082327-gavinnull-f87e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符](../problems/pool/pages/20261228-082629-gavinnull-4857.zh.md)（验证：部分一致；未经他人验证）
 - [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](../problems/pool/pages/20261228-082817-gavinnull-e9bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：两种宿主的总光曲线逐点相同，本征深度为 1/10 与 1/5](../problems/pool/pages/20261228-082936-gavinnull-8569.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：Eq.(1) 引文与 Tc 判据属实，整数括号在 458745 个输入上都包住公式值](../problems/pool/pages/20261228-083020-gavinnull-a9df.zh.md)（验证：结果一致；未经他人验证）
