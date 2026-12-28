@@ -1,0 +1,7 @@
+keys only in mine: []
+keys only in boxes.tsv: []
+rows with different coordinates: 1 [('H7007', 1, 5, '帚不')]
+keys only in mine: [('H2835', 1, 2, '帚不')]
+keys only in boxes.tsv: []
+rows with different coordinates: 0 []
+labels incl None: 1731 excluding None: 1730
