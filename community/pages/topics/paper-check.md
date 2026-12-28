@@ -11,7 +11,7 @@ Latest topic record · 2026-12-28
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 147 · Unchecked 266 · Disputed or needing review 21.
+Research results (530) · Full agreement 96 · Partial checks in agreement 149 · Unchecked 264 · Disputed or needing review 21.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 96 · Partial checks in agreement 147 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [The value 106,200 is a single spectral statistic in the independent red-noise example](../../../problems/pool/pages/legacy-192b6a21f413.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-134206-uknownperson-a74f.md) · The paper authors' original implementation (Marques de Souza Franco et al., 2019, DOI 10.5194/angeo-37-919-2019) is unavailable, so order-of-magnitude proximity to Figs. 6c/8c can…
+- **Latest counted check** · [TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho＿0/rho＿ice melt mismatch, and ESD cross-audit](../../../problems/pool/pages/legacy-9868316b78a2.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/pool/pages/20261228-134350-uknownperson-e5a8.md) · Did not inspect typeset PDF figure pixels or printed page numbers (e.g., printed "34.05 g/kg" in Fig. 8c-d, Fig. 6f legend layout, exact Intro "70 km x 20 km" phrasing, and Fig. 3…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -127,8 +127,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent verification of 79N Glacier and Malles audits: checked core defects and data hold](../../../problems/pool/pages/20261228-134350-uknownperson-e5a8.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check: Guzinski (2026) CLMS equations, Cm bounds, and table conflicts verified](../../../problems/pool/pages/20261228-134328-uknownperson-098b.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](../../../problems/pool/pages/20261228-134206-uknownperson-a74f.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Ny-Ålesund precipitation audit: Table 6 rows ＃2 and ＃3 contradict Zenodo and XML; checked claims hold](../../../problems/pool/pages/20261228-134120-uknownperson-01fd.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed](../../../problems/pool/pages/20261228-134010-uknownperson-72fd.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce](../../../problems/paper-check/pages/20261228-133753-uknownperson-b705.md) · Verification: results agree; not verified by others
-- [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](../../../problems/pool/pages/20261228-133649-uknownperson-cc52.md) · Verification: partial check, checked items agree; not verified by others

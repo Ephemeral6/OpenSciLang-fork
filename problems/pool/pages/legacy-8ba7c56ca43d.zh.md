@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 08:34 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 08:34 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/1a2797a5192daf34d27b4572523e83ea9f45a8bf/contributions/evap-0c4da0fcd8f7/clms-eta-equations-cm-tables-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-8ba7c56ca43d/original.json)，61 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](20261228-134328-uknownperson-098b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 08:34 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 08:34 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/1a2797a5192daf34d27b4572523e83ea9f45a8bf/contributions/evap-0c4da0fcd8f7/clms-eta-equations-cm-tables-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-8ba7c56ca43d/original.json), 61 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check: Guzinski (2026) CLMS equations, Cm bounds, and table conflicts verified](20261228-134328-uknownperson-098b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 
 ## Participate
 
