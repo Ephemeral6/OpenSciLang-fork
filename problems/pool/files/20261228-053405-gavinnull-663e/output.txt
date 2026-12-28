@@ -1,0 +1,16 @@
+﻿[full u8^3] triples=16777216 max_ref=130050
+  u16_product: bad=1869936 first(i,r1,r2,expected,got)=(129, 254, 255, 65661, 125) bad_incl_range=1869936
+  sign_extend_r: bad=12533760 first(i,r1,r2,expected,got)=(1, 0, 128, 128, 65408) bad_incl_range=12533760
+  sign_extend_i: bad=8388480 first(i,r1,r2,expected,got)=(128, 0, 1, 128, 4294967168) bad_incl_range=8388480
+  swap_i_r1: bad=16646400 first(i,r1,r2,expected,got)=(0, 1, 1, 0, 1) bad_incl_range=16646400
+  wrap_17: bad=0 first(i,r1,r2,expected,got)=None bad_incl_range=0
+[9-point sample] triples=729 max_ref=130050
+  u16_product: bad=32 first(i,r1,r2,expected,got)=(254, 4, 255, 65786, 250) bad_incl_range=32
+  sign_extend_r: bad=360 first(i,r1,r2,expected,got)=(1, 0, 128, 128, 65408) bad_incl_range=360
+  sign_extend_i: bad=240 first(i,r1,r2,expected,got)=(128, 0, 1, 128, 4294967168) bad_incl_range=240
+  swap_i_r1: bad=576 first(i,r1,r2,expected,got)=(0, 1, 1, 0, 1) bad_incl_range=576
+  wrap_17: bad=0 first(i,r1,r2,expected,got)=None bad_incl_range=0
+u16_product closed-form count: 1869936
+128*510 = 65280  129*509 = 65661  mod 2^16 = 125
+voltage u16: bad= 16310434  first (i,r)= (2, 32768)  expected 65536  got 0  at (255,65535) got 65281
+bit_length 130050 = 17  16711425 = 24
