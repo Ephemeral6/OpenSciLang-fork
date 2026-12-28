@@ -1,0 +1,7 @@
+T1 max|divE(0)| = 37/2  max|divE(40)-divE(0)| = 0
+T2 weighted drift = 0  plain drift = 7.40201250445382
+T3 variant A: max|R-R0| = 0 = 0.0 (first reached at step 0); closed-form drift max = 0
+T3 variant B: max|R-R0| = 20899/1680 = 12.439880952380953 (first reached at step 26); closed-form drift max = 20899/1680
+1-D example node 1: Dc j = -1/2  Dc Sj = -1/4  dR = 1/8
+T4 c*dt/dx = 0.4996940689944  1/sqrt(3) = 0.5773502691896258
+T5 zeta = 2.336902832974443e-38 J m^2; n_e = 5.871566273017656e+28 m^-3; p = 20728311843.125145 Pa
