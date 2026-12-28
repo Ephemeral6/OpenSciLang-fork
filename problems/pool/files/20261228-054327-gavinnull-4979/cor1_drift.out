@@ -1,0 +1,5 @@
+reading 1  D - true = [t*ux, t*uy]
+reading 2  true - D = [t*ux, t*uy]
+reading 3  (true - u t) - D = [0, 0]
+control u=0: |D1-true| = 0.0  |true-D2| = 0.0
+max |offset - u t| over 10000 random cases (readings 1, 2) and |residual| (reading 3): [0.0, 0.0, 0.0]
