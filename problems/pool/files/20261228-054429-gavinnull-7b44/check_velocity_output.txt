@@ -1,0 +1,29 @@
+== controls ==
+3/5 (+) 3/5 = 15/17 (expected 15/17)
+1/3 (+) 1/3 = 3/5 (expected 3/5)
+== C1: naive sum exactly c ==
+naive a+b = 1 ; relativistic = 4/5
+pairs with a+b=1, denominators<=6, first 5 by (max denom, denoms, values): [('1/2', '1/2'), ('1/3', '2/3'), ('2/3', '1/3'), ('1/4', '3/4'), ('3/4', '1/4')]
+fractions in (0,1) with denominator 2: ['1/2']
+== C2: a=1, b=-1 ==
+numerator a+b = 0 ; denominator 1+ab = 0
+a=2, b=-1/2: numerator = 3/2 ; denominator = 0
+1 (+) 1/2 = 1 ; -1 (+) 1/2 = -1
+== C3: u8 fixed point, unit c/256 ==
+pairs checked: 65536
+floor: max result = 255 (<= 255 means no overflow)
+exact ties (remainder exactly 1/2): 0
+round-half-up results >= 256: 1149
+  lexicographically first (x,y): (86, 255) ; first with y<=x: (241, 240)
+  min x among hits: 86 ; y values: [86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255]
+round-half-even results >= 256: 1149 same set: True
+  distinct wide results among hits: [256] ; values mod 256: [0]
+  min x+y among hits: 341 pairs: [(86, 255), (255, 86)]
+  smallest diagonal hit x=y: 241
+max N(x+y): 33423360 ; max (floor+1)*d: 33423616 ; 2^32 = 4294967296
+pairs with x+y > 255 (u8 sum would wrap): 32640
+x=86,y=254: round half up = 255
+x=86,y=255: exact value = 11173888/43733 ; N(x+y) = 22347776 ; N+xy = 87466 ; quotient = 255 rem 43946 ; frac = 21973/43733
+  float value = 255.50243523197585 ; round half up = 256 ; as u8 = 0
+x=85,y=255: value = 255.4980449713912 ; round half up = 255
+x=y=128 (c/2 each): value = 204.8 (expected 4/5*256 = 204.8)
