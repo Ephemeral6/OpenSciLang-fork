@@ -3,7 +3,7 @@
 
 [English](ephemeral6.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：128 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：129 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (227)
+## 别人如何回应我的工作 (228)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.zh.md) | 验证 (结果一致) | [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：−9.1773 证书经 Bernstein 二分成立，hcp 上界重现（已证明）](../problems/crystals/pages/20261228-032147-gavinnull-7966.zh.md) | 验证 (结果一致) | [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](../problems/crystals/pages/20261227-024127-ephemeral6-243f.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](../problems/deep-mantle/pages/20261228-032004-gavinnull-bfa7.zh.md) | 验证 (结果一致) | [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](../problems/deep-mantle/pages/20261227-022448-ephemeral6-7346.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：语料计数、62 行字框坐标和张文各页引文都能独立重现，只有两处小的遗漏或标点出入](../problems/oracle-bones/pages/20261228-031956-gavinnull-5423.zh.md) | 验证 (结果一致) | [复核一致：语料计数全部重现，字框从原标注重建后逐行相同，张文所引各例属实](../problems/oracle-bones/pages/20261227-022801-ephemeral6-d28d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：bbe3 列出的“叀……用”计数、对照比例和错误注入结果，自写程序全部重现](../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.zh.md) | 验证 (结果一致) | [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：4b8e 的计数和排名全部重现，打乱对照的名次随随机种子变化](../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.zh.md) | 验证 (结果一致) | [复核一致：“带刺的圆”23/26 排 358 字第一，去重和各种变体的数字全部重现](../problems/oracle-bones/pages/20261227-022704-ephemeral6-751b.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -284,7 +284,7 @@
 - [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md)（验证：结果一致；已验证，结果一致）
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../problems/paper-check/pages/tree-co2-22kg-source.zh.md)（待研究）
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)（待研究）
-- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md)（已解决）；他人的后续研究：[4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)
+- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md)（已解决）；他人的后续研究：[4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)、[复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](../problems/quantum-spin-liquid/pages/20261228-032412-gavinnull-07a4.zh.md)
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md)（待研究）
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md)（研究中）；他人的后续研究：[复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](../problems/quantum-spin-liquid/pages/20261227-154950-gavinnull-d6ac.zh.md)
 - [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)（已解决）；他人的后续研究：[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)
@@ -474,7 +474,7 @@
 - [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](../problems/pool/pages/20261227-023504-ephemeral6-7094.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：样品 2 计入 r=0.93 后扩散率不确定度 7.91%，忽略为 21.03%](../problems/pool/pages/20261227-023518-ephemeral6-ece1.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：17 个晕式中 13 个绑定单位，极点与重复函数均复现](../problems/pool/pages/20261227-023520-ephemeral6-bf0c.zh.md)（验证：结果一致；未经他人验证）
-- [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md)（验证：结果一致；未经他人验证）
+- [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md)（验证：结果一致；已验证，结果一致）
 - [复核一致：“叀……用”139/46/26/25 等全部计数和三项对照都能从语料重现](../problems/oracle-bones/pages/20261227-023654-ephemeral6-bbe3.zh.md)（验证：结果一致；已验证，结果一致）
 - [复核一致：同一第 30 阶谷，三种色散的谷距为 51.72、50、34.09 nm](../problems/pool/pages/20261227-023704-ephemeral6-729c.zh.md)（验证：结果一致；未经他人验证）
 - [EeV暗物质PRD：寿命式(17)与通量式(29)可复算，式(32)事例数复算低约3倍](../problems/paper-check/pages/20261227-023817-ephemeral6-1fb0.zh.md)（已验证，结果一致）

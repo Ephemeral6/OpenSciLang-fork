@@ -52,7 +52,8 @@ This record is written in Chinese. Original title: 入门题：整理已发表�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold](20261227-023532-ephemeral6-a695.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold](20261227-023532-ephemeral6-a695.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag all reproduce; only one high-precision value has a slip](20261228-032412-gavinnull-07a4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 03:24 |
 
 ## Participate
 
