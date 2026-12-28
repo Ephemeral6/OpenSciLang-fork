@@ -1,0 +1,15 @@
+case A: f=0.125 Hz  coh2(w15,w20) own=0.960000 scipy=0.960000  S_eta=0.640000 m^2/Hz  S_w15=1.000000  coh2(eta,w15) own=0.360000 scipy=0.360000  Eq9 wave share=0.3600  E_ww~=0.360000  E_w'w'=0.640000
+case B: f=0.125 Hz  coh2(w15,w20) own=0.960000 scipy=0.960000  S_eta=0.640000 m^2/Hz  S_w15=1.000000  coh2(eta,w15) own=0.000000 scipy=0.000000  Eq9 wave share=0.0000  E_ww~=0.000000  E_w'w'=1.000000
+case C(control): f=0.125 Hz  coh2(w15,w20) own=0.960000 scipy=0.960000  S_eta=0.640000 m^2/Hz  S_w15=1.000000  coh2(eta,w15) own=1.000000 scipy=1.000000  Eq9 wave share=1.0000  E_ww~=1.000000  E_w'w'=-0.000000
+neg control (400 windows white noise): mean coh2 = 0.0023 (expect ~1/400=0.0025)
+|c_eta,15|^2=0.00: min eigenvalue of [eta,w15,w20] coherence matrix = 0.0202
+|c_eta,15|^2=0.36: min eigenvalue of [eta,w15,w20] coherence matrix = 0.0201
+|c_eta,15|^2=1.00: min eigenvalue of [eta,w15,w20] coherence matrix = -0.0000
+record example exact: Sxx 2/25 Syy 2/25 Sxy 48/625 gamma(Eq.12)= 24/25 gamma^2= 576/625
+  A 15m: S_eta=8/25 C2=9/25 wave=18/625 resid=32/625
+  A 20m: S_eta=8/25 C2=16/25 wave=32/625 resid=18/625
+  B 15m: S_eta=8/25 C2=0 wave=0 resid=2/25
+  B 20m: S_eta=8/25 C2=0 wave=0 resid=2/25
+  two-point substitution for 15 m: gamma^2*Sxx = 0.073728
+  scipy A: f=0.1250 Hz coh2(x,y)=0.921600 Sxx=0.080000 S_eta=0.320000 coh2(x,eta)=0.360000
+  scipy B: f=0.1250 Hz coh2(x,y)=0.921600 Sxx=0.080000 S_eta=0.320000 coh2(x,eta)=0.000000
