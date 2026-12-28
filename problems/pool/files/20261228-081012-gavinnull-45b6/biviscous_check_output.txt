@@ -1,0 +1,12 @@
+Example alpha=1 beta=2, thresholds histogram {1:2, 3:2}
+  P=1: Q_segregated=1 (1.000000000000)  Q_mixed=1 (1.000000000000)  diff=0
+  P=2: Q_segregated=2 (2.000000000000)  Q_mixed=2 (2.000000000000)  diff=0
+  P=3: Q_segregated=7/2 (3.500000000000)  Q_mixed=10/3 (3.333333333333)  diff=1/6
+  P=4: Q_segregated=5 (5.000000000000)  Q_mixed=14/3 (4.666666666667)  diff=1/3
+  P=5: Q_segregated=13/2 (6.500000000000)  Q_mixed=6 (6.000000000001)  diff=1/2
+  P=6: Q_segregated=8 (8.000000000000)  Q_mixed=8 (8.000000000000)  diff=0
+  P=8: Q_segregated=12 (12.000000000000)  Q_mixed=12 (12.000000000000)  diff=0
+within-branch permutation mismatches (2000 random cases): 0
+cross-branch random trials: 1000; changed at some intermediate P: 940
+  mismatches at P below all thresholds: 0 ; above all thresholds: 0
+  segregated-minus-random sign counts [any>0, any<0, n]: {'beta>alpha': [483, 0, 509], 'beta<alpha': [457, 0, 491]}
