@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Verification: results agree; not verified by others
 - [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 times rather than 1–2](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) · Verification: results partly agree; not verified by others
 - [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) · Verification: results agree; not verified by others
 - [Partly agrees: 14/121 partly and 0 fails reproduce; three medians and one sure flag are wrong](../../../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.md) · Verification: results partly agree; not verified by others
 - [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partly-agree checks; 1–2 S become Q](../../../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) · verified, conclusions differ
-- [Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96](../../../problems/ai-collaboration/pages/20261227-015738-ephemeral6-db6b.md) · Verification: results agree; not verified by others

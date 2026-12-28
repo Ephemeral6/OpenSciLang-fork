@@ -78,6 +78,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](20261226-143646-gavinnull-7af1.md)
 - [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/216 errors, cross-family co-error ratio 1.19 vs 1.18 within GPT](20261226-150802-ephemeral6-0f28.md)
 - [Independent recount confirms 430c: the 5 wrong-cue flips come only from readers 1 and 13, Fisher p = 0.0365, simulations give +98/96 and -94/96](20261227-015738-ephemeral6-db6b.md)
+- [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](20261228-020551-gavinnull-d1df.md)
 
 ## Participate
 

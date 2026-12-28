@@ -16718,7 +16718,7 @@
    "recompute.py",
    "responses.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/ai-collaboration/entries/macro-review-16.md"
  },
  {
@@ -19156,7 +19156,7 @@
    "claim.json",
    "history.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/ai-collaboration/entries/macro-reader-influence.md"
  },
  {
@@ -21539,7 +21539,7 @@
   ],
   "about": "20261226-143646-gavinnull-7af1",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "output.txt",
@@ -34101,5 +34101,33 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261228-015910-gavinnull-d753.md"
+ },
+ {
+  "id": "20261228-020551-gavinnull-d1df",
+  "problem": "ai-collaboration",
+  "title": "复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现",
+  "titles": {
+   "en": "Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261228-020551",
+  "up": "ai-models",
+  "uses": [
+   "macro-review-16",
+   "20261226-143646-gavinnull-7af1"
+  ],
+  "about": "20261226-150802-ephemeral6-0f28",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "recheck_mix.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261228-020551-gavinnull-d1df.md"
  }
 ]

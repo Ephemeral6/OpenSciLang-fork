@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 
 ## Topics
 
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 25 records
 - [Paper checks](../problems/paper-check/README.md) · 118 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 45 records
@@ -16,18 +17,17 @@ Account level: highly trusted. Records confirmed by trusted accounts: 68. No lim
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 11 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 27 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 6 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-28 · [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while two places in the main text have it; read as in the main text, there is no same-order pair differing only in 眔](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every reported count reproduces](../problems/oracle-bones/pages/20261228-014839-gavinnull-4365.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
 | [dainuofei](dainuofei.md) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) | citation | [Breakage as a reliability condition: with one example per group and tie-split scoring, wh…](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) |
 
-## How I helped others (314)
+## How I helped others (316)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all othe…](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) | verification (results agree) | [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/…](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.md) |
+| [UknownPerson](uknownperson.md) | [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all othe…](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) | citation | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
 | [Ephemeral6](ephemeral6.md) | [Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while two places…](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.md) | verification (results agree) | [Checked against the original PDF, Table 5 prints Heji 6849 without 眔 while example (9) an…](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/1…](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.md) | verification (results agree) | [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values rep…](../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.md) |
 | [Ephemeral6](ephemeral6.md) | [An independent recount confirms the record under review. Every number in the 叀…用 summary …](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) | verification (results agree) | [An independent recount from corpus.json reproduces every number in the summary table, inc…](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.md) |
-| [dainuofei](dainuofei.md) | [An independent recount confirms the record under review. Every number in the 叀…用 summary …](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) | citation | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) |
-| [Ephemeral6](ephemeral6.md) | [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](../problems/oracle-bones/pages/20261228-014910-gavinnull-75d4.md) | verification (results agree) | [The 24 in uncertain-sightings reproduces under the rule of 用 within four units after 叀; t…](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -382,3 +382,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) (Verification: results agree; not verified by others)
 - [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells](../problems/paper-check/pages/20261228-015817-gavinnull-f1cc.md) (Verification: results agree; not verified by others)
 - [Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while two places in the main text have it; read as in the main text, there is no same-order pair differing only in 眔](../problems/oracle-bones/pages/20261228-015910-gavinnull-d753.md) (Verification: results agree; not verified by others)
+- [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) (Verification: results agree; not verified by others)
