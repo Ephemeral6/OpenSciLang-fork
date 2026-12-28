@@ -1,0 +1,326 @@
+#### cited by 10.1063/1.4804399 56
+2014 | 10.1021/cr4006632 | Quantum Chemical Investigations on Molecular Clusters | 
+2019 | 10.1063/1.5126216 | Fantasy versus reality in fragment-based quantum chemistry | 
+2023 | 10.1038/s41567-023-02214-0 | High-harmonic spectroscopy of low-energy electron-scattering dynamics in liquids | 
+2014 | 10.1021/ar500119q | Aiming for Benchmark Accuracy with the Many-Body Expansion | 
+2014 | 10.1063/1.4885846 | Understanding the many-body expansion for large systems. I. Precision considerations | 
+2014 | 10.1039/c3cp55185g | A size resolved investigation of large water clusters | n>55:200,400
+2019 | 10.1063/1.5128378 | Atlas of putative minima and low-lying energy networks of water clusters n = 3–25 | GM
+2016 | 10.1063/1.4947087 | Understanding the many-body expansion for large systems. II. Accuracy considerations | 
+2019 | 10.1073/pnas.1914254116 | The end of ice I | 
+2026 | 10.1038/s41586-026-11387-6 | Attosecond interferometry of electron recollision in solutions | 
+2019 | 10.1021/acs.jctc.9b01095 | Energy-Screened Many-Body Expansion: A Practical Yet Accurate Fragmentation Method for Quantum Chemistry | 
+2022 | 10.1021/acs.jctc.2c00235 | Ab Initio Cluster Approach for High Harmonic Generation in Liquids | 
+2018 | 10.1021/acs.jctc.7b01232 | Understanding the Many-Body Basis Set Superposition Error: Beyond Boys and Bernardi | 
+2017 | 10.1063/1.4986110 | Understanding the many-body expansion for large systems. III. Critical role of four-body terms, counterpoise corrections, and cutoffs | 
+2013 | 10.1063/1.4809528 | Methanol clusters (CH3OH)n: Putative global minimum-energy structures from model potentials and dispersion-corrected density functional theory | GM
+2023 | 10.1039/d2cp03241d | An extensive assessment of the performance of pairwise and many-body interaction potentials in reproducing ab initio benchmark binding energies for water clusters n = 2–25 | TIP4P
+2015 | 10.1021/acs.jctc.5b00151 | Structures and Energy Landscapes of Hydrated Sulfate Clusters | GM
+2013 | 10.1021/ct400696d | Many-Body Convergence of the Electrostatic Properties of Water | 
+2016 | 10.1039/c6cp05033f | The effect of halide and iodate anions on the hydrogen-bonding network of water in aqueous nanodrops | 
+2021 | 10.1021/acs.jctc.1c00340 | Density-Based Many-Body Expansion as an Efficient and Accurate Quantum-Chemical Fragmentation Method: Application to Water Clusters | 
+2018 | 10.1021/acs.jctc.7b00938 | Exploring the Rich Potential Energy Surface of (H2O)11 and Its Physical Implications | TIP4P GM
+2021 | 10.1021/acs.jctc.1c00765 | Accelerating the Convergence of Self-Consistent Field Calculations Using the Many-Body Expansion | 
+2016 | 10.1021/acs.jpca.6b01495 | Isomers and Energy Landscapes of Perchlorate–Water Clusters and a Comparison to Pure Water and Sulfate–Water Clusters | 
+2015 | 10.1080/00268976.2015.1062150 | Structures, energetics and vibrational spectra of (H2O)32clusters: a journey from model potentials to correlated theory | 
+2014 | 10.1063/1.4871882 | Experimental nanocalorimetry of protonated and deprotonated water clusters | 
+2014 | 10.1021/jp509883m | Size-Resolved Infrared Spectroscopic Study of Structural Transitions in Sodium-Doped (H2O)n Clusters Containing 10–100 Water Molecules | GM n>55:100
+2015 | 10.1039/c5cp01910a | Observable-targeting global cluster structure optimization | 
+2017 | 10.1021/acs.jctc.7b00624 | Accurate Modeling of Water Clusters with Density-Functional Theory Using Atom-Centered Potentials | GM
+2014 | 10.1002/jcc.23669 | A graph‐based short‐cut to low‐energy structures | GM
+2023 | 10.1063/5.0160810 | An accurate and efficient fragmentation approach via the generalized many-body expansion for density matrices | 
+2021 | 10.1039/d0cp05390b | Temperature evolution in IR action spectroscopy experiments with sodium doped water clusters | 
+2024 | 10.1039/d3cp05759c | Analysis of two overlapping fragmentation approaches in density matrix construction: GMBE-DM vs. ADMA | 
+2024 | 10.1039/d4cp01259c | A many-body energy decomposition analysis (MB-EDA) scheme based on a target state optimization self-consistent field (TSO-SCF) method | 
+2024 | 10.1021/acs.jpca.4c04728 | Metastable Evaporation of Molecules from Water Clusters | 
+2019 | 10.1016/j.comptc.2019.02.002 | Malleable parallelism with minimal effort for maximal throughput and maximal hardware load | 
+2023 | 10.1039/d2cp05195h | Water model for hydrophobic cavities: structure and energy from quantum-chemical calculations | n>55:100,120,123,140
+2014 | 10.1021/jp4119666 | Clusters of Coarse-Grained Water Molecules | GM
+2025 | 10.1002/open.202500149 | Quantifying Molecular Properties of Hexagonal Water Clusters | n>55:96
+2020 | 10.1021/acs.jpcb.0c08507 | Separating Enthalpic, Configurational, and Solvation Entropic Components in Host–Guest Binding: Application to Cucurbit[7]uril Complexes through a Full In Silico Approach via Water Nanodroplets | 
+2017 | 10.3390/inorganics5020020 | Investigation of the Structures and Energy Landscapes of Thiocyanate-Water Clusters | GM
+2023 | 10.1021/acs.jpca.3c00154 | Comparison of Implicit and Explicit Solvent Approaches in Ab Initio Evaluation of Thermochemistry in Solution: Application in Studying Boron Isotope Fractionation in Water | 
+2023 | 10.1063/5.0174726 | REAlgo: Rapid and efficient algorithm for estimating MP2/CCSD energy gradients for large molecular clusters | 
+2021 | 10.1039/d1cp02888j | On the size, shape and energetics of the hydration shell around alkanes | 
+2023 | 10.1063/5.0157340 | Accurate prediction of global-density-dependent range-separation parameters based on machine learning | 
+2015 | 10.1039/c4cp04909h | Phase transitions in free water nanoparticles. Theoretical modeling of [H 2 O] 48 and [H 2 O] 118 | 
+2015 | 10.53846/goediss-5078 | Größenselektive Untersuchungen zur Kristallisation und Struktur von Wasserclustern | n>55:200,250,400,575
+2015 | 10.1016/j.cplett.2015.05.052 | Structural evolution of nucleobase clusters using force field models and density functional theory | 
+2020 | 10.1021/acs.jpca.0c02004 | Effects of Hydration on the Conformational Behavior of Flexible Molecules with Two Charge Centers | GM
+2015 | https://openalex.org/W2178221789 | Exploration and characterisation of the energy landscapes of biomolecules and hydrated ions | GM
+2016 | 10.1007/978-1-4899-7699-4_2 | How Can One Locate the Global Energy Minimum for Hydrogen-Bonded Clusters? | 
+2016 | 10.70675/94ff24e7z8d39z48cczaab5zc3fcb3bbb856 | Collisions agrégats-molécules : attachement, fragmentation, nanocalorimétrie | 
+2018 | 10.1002/jcc.25349 | Size‐guided multi‐seed heuristic method for geometry optimization of clusters: Application to benzene clusters | GM
+2019 | 10.53846/goediss-7395 | Photoionization and vibrational spectroscopy of sodium doped water clusters | 
+2022 | 10.1016/b978-0-12-821978-2.00052-0 | Electrostatic Potential and Tailoring Approach for Exploring Molecular Clusters | 
+2015 | https://openalex.org/W2767471724 | Development of "first principles" methods for modeling vibrational spectra in condensed phases | 
+2026 | 10.1016/j.jics.2026.103011 | Classification of hydrogen-bonded water molecules in small water clusters(SWCs), [M1,M3,M4]-X notation for stable SWCs and stoichiometric comparison of some putative minima | 
+#### cited by 10.1080/00268976.2010.496377 11
+2013 | 10.1063/1.4804399 | Water nanodroplets: Predictions of five model potentials | TIP4P GM
+2013 | 10.1063/1.4809528 | Methanol clusters (CH3OH)n: Putative global minimum-energy structures from model potentials and dispersion-corrected density functional theory | GM
+2015 | 10.1021/acs.jctc.5b00151 | Structures and Energy Landscapes of Hydrated Sulfate Clusters | GM
+2024 | 10.1063/5.0179815 | Descriptors of water aggregation | 
+2020 | 10.1002/jcc.26391 | On the strength of hydrogen bonding within water clusters on the coordination limit | 
+2015 | 10.1080/00268976.2015.1062150 | Structures, energetics and vibrational spectra of (H2O)32clusters: a journey from model potentials to correlated theory | 
+2023 | 10.1039/d2cp05195h | Water model for hydrophobic cavities: structure and energy from quantum-chemical calculations | n>55:100,120,123,140
+2014 | 10.1021/jp4119666 | Clusters of Coarse-Grained Water Molecules | GM
+2015 | https://openalex.org/W2178221789 | Exploration and characterisation of the energy landscapes of biomolecules and hydrated ions | GM
+2016 | 10.1007/978-1-4899-7699-4_2 | How Can One Locate the Global Energy Minimum for Hydrogen-Bonded Clusters? | 
+2018 | 10.1002/jcc.25349 | Size‐guided multi‐seed heuristic method for geometry optimization of clusters: Application to benzene clusters | GM
+#### cited by 10.1021/jp0305436 125
+2013 | 10.1016/j.cplett.2013.04.014 | Broadband Fourier transform rotational spectroscopy for structure determination: The water heptamer | 
+2026 | 10.48550/arxiv.2602.19411 | MACE-POLAR-1: A Polarisable Electrostatic Foundation Model for Molecular Chemistry | 
+2025 | 10.1021/acs.jctc.5c01380 | Gold-Standard Chemical Database 137 (GSCDB137): A Diverse Set of Accurate Energy Differences for Assessing and Developing Density Functionals | 
+2005 | 10.1039/b506641g | The effect of cooperative hydrogen bonding on the OH stretching-band shift for water clusters studied by matrix-isolation infrared spectroscopy and density functional theory | 
+2010 | 10.1021/jp104865w | Accurate Predictions of Water Cluster Formation, (H2O)n=2−10 | 
+2014 | 10.1021/cr4006632 | Quantum Chemical Investigations on Molecular Clusters | 
+2004 | 10.1063/1.1767519 | High-level ab initio calculations for the four low-lying families of minima of (H2O)20. I. Estimates of MP2/CBS binding energies and comparison with empirical potentials | TIP4P
+2010 | 10.1021/jz101245s | High-Level Ab Initio Electronic Structure Calculations of Water Clusters (H 2 O) 16 and (H 2 O) 17: A New Global Minimum for (H 2 O) 16 | GM
+2011 | 10.1063/1.3664730 | Interaction energies of large clusters from many-body expansion | 
+2014 | 10.1021/jp5098603 | Accurate and Efficient Quantum Chemistry Calculations for Noncovalent Interactions in Many-Body Systems: The XSAPT Family of Methods | 
+2016 | 10.1021/acs.jctc.6b00735 | Different Ways of Hydrogen Bonding in Water - Why Does Warm Water Freeze Faster than Cold Water? | 
+2005 | 10.1016/j.cplett.2005.09.019 | Global minima for water clusters (H2O) , n⩽ 21, described by a five-site empirical potential | GM
+2008 | 10.1039/b808326f | Water–methanol mixtures: topology of hydrogen bonded network | 
+2010 | 10.1002/anie.201003662 | Infrared Spectra and Hydrogen‐Bonded Network Structures of Large Protonated Water Clusters H + (H 2 O) n (n =20 – 200) | 
+2013 | 10.1080/0144235x.2012.760836 | Infrared spectroscopic studies on hydrogen-bonded water networks in gas phase clusters | 
+2006 | 10.1021/jp060512l | Larger Water Clusters with Edges and Corners on Their Way to Ice: Structural Trends Elucidated with an Improved Parallel Evolutionary Algorithm | GM n>55:90,105
+2009 | 10.1016/j.cplett.2009.09.029 | Towards the complete understanding of water by a first-principles computational approach | 
+2012 | 10.1021/jz300663u | Facilitating Minima Search for Large Water Clusters at the MP2 Level via Molecular Tailoring | GM
+2019 | 10.1039/c9nj01659g | Structures, relative stability and binding energies of neutral water clusters, (H 2 O) 2–30 | 
+2022 | 10.1038/s41598-022-11947-6 | Water clusters and density fluctuations in liquid water based on extended hierarchical clustering methods | 
+2005 | 10.1039/b502109j | A theoretical study of water clusters: the relation between hydrogen-bond topology and interaction energy from quantum-chemical computations for clusters with up to 22 molecules | 
+2005 | 10.1063/1.1864892 | High-level ab initio calculations for the four low-lying families of minima of(H2O)20. II. Spectroscopic signatures of the dodecahedron, fused cubes, face-sharing pentagonal prisms, and edge-sharing pentagonal prisms hydrogen bonding networks | 
+2006 | 10.1021/jp0655726 | Lowest-Energy Structures of Water Clusters (H2O)11 and (H2O)13 | GM
+2010 | 10.1002/cphc.200900770 | Hydrogen‐Bond Networks in Water Clusters (H2O)20: An Exhaustive Quantum‐Chemical Analysis | 
+2008 | 10.1021/ci800238w | Development of an Efficient Geometry Optimization Method for Water Clusters | TIP4P GM
+2014 | 10.1021/ct401060m | Generalized Energy-Based Fragmentation CCSD(T)-F12a Method and Application to the Relative Energies of Water Clusters (H2O)20 | 
+2021 | 10.1038/s41598-021-88810-7 | A hierarchical clustering method of hydrogen bond networks in liquid water undergoing shear flow | 
+2004 | 10.1021/jp049276+ | Infrared Predissociation Spectroscopy of Large Water Clusters: A Unique Probe of Cluster Surfaces | n>55:70,300
+2009 | 10.1016/j.cplett.2009.06.026 | Improved minima-hopping. TIP4P water clusters, (H 2 O) n with n ⩽ 37 | TIP4P
+2013 | 10.1063/1.4804399 | Water nanodroplets: Predictions of five model potentials | TIP4P GM
+2011 | 10.1016/j.cplett.2011.04.055 | Energetic and fragmentation stability of water clusters (H2O) , n= 2–30 | 
+2013 | 10.1002/wcms.1168 | Wavefunction methods for the accurate characterization of water clusters | 
+2014 | 10.1021/jp4109128 | Structural Exploration of Water, Nitrate/Water, and Oxalate/Water Clusters with Basin-Hopping Method Using a Compressed Sampling Technique | 
+2026 | 10.1063/5.0324777 | Topological identification of multi-cage water clusters | 
+2005 | 10.1021/cg050201k | “Hooked-on” Calix[8]arenes: A (H2O)10 Cluster with an Unprecedented Structure | 
+2005 | 10.1016/j.cplett.2005.06.090 | Global minima and energetics of Li+(H2O) and Ca2+(H2O) clusters for n⩽ 20 | GM
+2009 | 10.1021/jp9061187 | Infrared Spectroscopy of Phenol−(H2O)n>10: Structural Strains in Hydrogen Bond Networks of Neutral Water Clusters | 
+2010 | 10.1021/jp111586p | Spectral Signatures of Four-Coordinated Sites in Water Clusters: Infrared Spectroscopy of Phenol−(H2O)n (∼20 ≤ n ≤ ∼50) | 
+2014 | 10.1021/jp408439j | Stable Salt–Water Cluster Structures Reflect the Delicate Competition between Ion–Water and Water–Water Interactions | 
+2015 | 10.1021/acs.jctc.5b00151 | Structures and Energy Landscapes of Hydrated Sulfate Clusters | GM
+2024 | 10.1021/acs.jpca.4c04025 | Revisiting the IR Spectra of H 2 S in an Argon Matrix: Identification of (H 2 S) n (n ≤ 4) Clusters via the Spectral Assignment of ν S–H Transitions | 
+2010 | 10.1021/jp1038267 | Low-Lying Structures and Stabilities of Large Water Clusters: Investigation Based on the Combination of the AMOEBA Potential and Generalized Energy-Based Fragmentation Approach | 
+2011 | 10.1021/jp2073864 | Monte Carlo Temperature Basin Paving with Effective Fragment Potential: An Efficient and Fast Method for Finding Low-Energy Structures of Water Clusters (H2O)20 and (H2O)25 | GM
+2012 | 10.1002/cjce.21645 | Low‐lying energy isomers and global minima of aqueous nanoclusters: Structures and spectroscopic features of the pentagonal dodecahedron (H2O)20 and (H3O)+(H2O)20 | TIP4P GM
+2010 | 10.1039/c001007c | Effect of hydrogen bonds on polarizability of a water molecule in (H2O)N (N = 6, 10, 20) isomers | 
+2008 | 10.1063/1.2987304 | Structure, stability, and infrared spectroscopy of (H2O)nNH4+ clusters: A theoretical study at zero and finite temperature | GM
+2015 | 10.1063/1.4926837 | An efficient and accurate approximation to time-dependent density functional theory for systems of weakly coupled monomers | 
+2018 | 10.1021/acs.jctc.8b00527 | A Simple Correction for Nonadditive Dispersion within Extended Symmetry-Adapted Perturbation Theory (XSAPT) | 
+2009 | 10.1007/s00214-009-0569-1 | Study of water clusters in the n = 2–34 size regime, based on the ABEEM/MM model | 
+2009 | 10.1140/epjd/e2008-00247-3 | Effect of an ionic impurity on the caloric curves of water clusters | 
+2009 | 10.1063/1.3259047 | The thermodynamic and ground state properties of the TIP4P water octamer | TIP4P GM
+2011 | 10.1021/jp111481q | Effect of Nitrogen Adsorption on the Mid-Infrared Spectrum of Water Clusters | 
+2014 | 10.1063/1.4897535 | Low energy isomers of (H2O)25 from a hierarchical method based on Monte Carlo temperature basin paving and molecular tailoring approaches benchmarked by MP2 calculations | GM
+2018 | 10.1021/acs.jctc.7b00938 | Exploring the Rich Potential Energy Surface of (H2O)11 and Its Physical Implications | TIP4P GM
+2016 | 10.1039/c6cp01931e | Are fragment-based quantum chemistry methods applicable to medium-sized water clusters? | 
+2007 | 10.1063/1.2734969 | Compatibility between methanol and water in the three-dimensional cage formation of large-sized protonated methanol-water mixed clusters | 
+2013 | 10.1021/jp4003092 | (H2O)20 Water Clusters at Finite Temperatures | 
+2017 | 10.1039/c6ra28688g | Understanding the structure and hydrogen bonding network of (H 2 O) 32 and (H 2 O) 33: an improved Monte Carlo temperature basin paving (MCTBP) method and quantum theory of atoms in molecules (QTAIM) analysis | 
+2006 | 10.1016/j.cplett.2006.08.136 | Using vibrational modes in the search for global minima of atomic and molecular clusters | GM
+2009 | 10.1063/1.3148378 | Experimental and theoretical studies of isolated neutral and ionic 2-propanol and their clusters | 
+2015 | 10.1080/00268976.2015.1062150 | Structures, energetics and vibrational spectra of (H2O)32clusters: a journey from model potentials to correlated theory | 
+2014 | 10.1063/1.4871882 | Experimental nanocalorimetry of protonated and deprotonated water clusters | 
+2006 | 10.1063/1.2363383 | Can the pH value of water solutions be estimated by quantum chemical calculations of small water clusters? | 
+2008 | 10.1063/1.2873147 | Differential effects of oligosaccharides on the hydration of simple cations | 
+2012 | 10.1007/s00214-012-1163-5 | Improved stability of water clusters (H2O)30–48: a Monte Carlo search coupled with DFT computations | 
+2010 | 10.1002/jcc.21603 | Hydrogen‐bond networks in finite ice nanotubes | 
+2014 | 10.1021/jp509883m | Size-Resolved Infrared Spectroscopic Study of Structural Transitions in Sodium-Doped (H2O)n Clusters Containing 10–100 Water Molecules | GM n>55:100
+2010 | 10.1016/j.cplett.2010.02.015 | DFT study of possible lattice defects in methane-hydrate and their appearance in 13C NMR spectra | 
+2012 | 10.1007/978-94-007-0711-5_21 | Structures, Energetics, and Spectroscopic Fingerprints of Water Clusters n = 2–24 | 
+2015 | 10.1039/c5nj00817d | Relative energies of water nanoclusters (H 2 O) 20: comparison of empirical and nonempirical double-hybrids with generalized energy-based fragmentation approach | 
+2025 | 10.1021/acs.jpclett.5c01189 | Anomalous Water Fluorescence Induced by Solutes | 
+2006 | 10.1007/0-387-30927-6_6 | Efficient Global Geometry Optimization of Atomic and Molecular Clusters | 
+2007 | 10.1007/s00214-007-0300-z | Assessment of Two Surface Monte Carlo (TSMC) method to find stationary points of (H2O)15 and (H2O)20 clusters | 
+2013 | 10.1016/j.comptc.2013.07.023 | Finding low energy minima of (H2O)25 and (H2O)30 with temperature basin paving Monte Carlo method with effective fragment potential: New ‘global minimum’ and graph theoretical characterization of low energy structures | GM
+2010 | 10.1039/b925797g | Sugar–salt and sugar–salt–water complexes: structure and dynamics of glucose–KNO3–(H2O)n | 
+2009 | 10.1021/jp900066u | Proton Switch Correlated with the Morphological Development of the Hydrogen-Bond Network in H+(MeOH)m(H2O)1 (m = 1−9): A Theoretical and Infrared Spectroscopic Study | 
+2011 | 10.1039/c0cp01077d | Ab initio electron correlated studies on the intracluster reaction of NO + (H2O)n → H3O + (H2O)n−2 (HONO) (n = 4 and 5) | 
+2012 | 10.1016/j.comptc.2012.02.010 | The structural investigation on small methane clusters described by two different potentials | 
+2023 | 10.1063/5.0160810 | An accurate and efficient fragmentation approach via the generalized many-body expansion for density matrices | 
+2009 | 10.1021/jp8067206 | The Effect of the Primary Solvate Shell on the Mechanism of the Stöber Silica Synthesis. A Density Functional Investigation | 
+2014 | 10.1140/epjd/e2014-50027-5 | Characteristics of hydrogen bond revealed from water clusters | 
+2025 | 10.1016/j.comptc.2025.115520 | Gas phase acidity of H2S clusters: A computational study | 
+2010 | 10.1063/1.3280168 | Accurate evaporation rates of pure and doped water clusters in vacuum: A statistico-dynamical approach | 
+2010 | 10.1080/00268976.2010.496377 | Are there any magic numbers for water nanodroplets, (H2O)n, in the range 36 ≤n≤ 50? | TIP4P GM
+2022 | 10.1039/d2cp00099g | Hierarchical clustering analysis of hydrogen bond networks in aqueous solutions | 
+2024 | 10.1039/d3cp05759c | Analysis of two overlapping fragmentation approaches in density matrix construction: GMBE-DM vs. ADMA | 
+2023 | 10.1039/d2cp05195h | Water model for hydrophobic cavities: structure and energy from quantum-chemical calculations | n>55:100,120,123,140
+2017 | 10.1021/acs.jpca.7b03762 | Temperature and Size Dependence of Characteristic Hydrogen-Bonded Network Structures with Ion Core Switching in Protonated (Methanol)6–10–(Water)1 Mixed Clusters: A Revisit | 
+2009 | 10.1103/physics.2.67 | Melting the world’s smallest raindrop | 
+2014 | 10.1021/jp4119666 | Clusters of Coarse-Grained Water Molecules | GM
+2009 | 10.1063/1.3116785 | Reversible structure transformation in ice nanocluster | TIP4P
+2015 | https://openalex.org/W2573389180 | Water and water clusters in biological systems. | 
+2010 | 10.1016/j.cplett.2010.01.030 | Efficient conformational sampling by Monte Carlo Basin Paving method: Distribution of minima on the energy surface of (H2O)20 and (H2O)50 | 
+2014 | 10.1007/s00894-014-2480-5 | Theoretical investigation of hydrogen bonding interaction in H3O+(H2O)9 complex | 
+2016 | 10.1007/s10876-016-0971-5 | Stabilities, Vibrational States and Hydrogen Bond Characteristics of Water Clusters | 
+2025 | 10.1002/open.202500149 | Quantifying Molecular Properties of Hexagonal Water Clusters | n>55:96
+2015 | 10.1039/c5ra13268a | Density functional studies of fused dodecahedral and irregular-dodecahedral water cages | 
+2006 | 10.1088/0256-307x/23/11/038 | Liquid Water Structure from Anomalous Density under Ambient Condition | 
+2017 | 10.1007/978-3-319-27282-5_21 | Structures, Energetics, and Spectroscopic Fingerprints of Water Clusters n = 2–24 | 
+2010 | 10.1002/ange.201003662 | Infrared Spectra and Hydrogen‐Bonded Network Structures of Large Protonated Water Clusters H + (H 2 O) n (n =20 – 200) | 
+2023 | 10.1063/5.0157340 | Accurate prediction of global-density-dependent range-separation parameters based on machine learning | 
+2012 | 10.1016/j.inoche.2012.06.011 | First crystallographic report on a novel 2D layer of water pentagons: L5(7) water motif enclathrating [Co(cyclam)Cl2] | 
+2017 | 10.1016/j.jmgm.2017.05.006 | Gauging the performance of some density functionals including dispersion and nonlocal corrections for relative energies of water 20-mers | 
+2023 | 10.1063/5.0150927 | Structure of crystalline water ice formed through neon matrix sublimation under cryogenic and vacuum conditions | 
+2015 | 10.1007/978-94-007-6169-8_21-2 | Structures, Energetics, and Spectroscopic Fingerprints of Water Clusters n = 2–24 | 
+2016 | 10.1007/s12039-016-1135-8 | A combination of Monte Carlo Temperature Basin Paving and Graph theory: Water cluster low energy structures and completeness of search | 
+2015 | 10.53846/goediss-5078 | Größenselektive Untersuchungen zur Kristallisation und Struktur von Wasserclustern | n>55:200,250,400,575
+2014 | https://openalex.org/W1547361766 | Computational Study of Proton Ordering in Ice and Icelike Systems | 
+2008 | 10.1080/15533170701854163 | Dependence of the Energy of Water Molecules in Clusters upon Hydrogen Bonds: A Hirshfeld Study | 
+2022 | 10.1007/s11224-022-02107-7 | Shape-shifters among water clusters | 
+2015 | https://openalex.org/W2178221789 | Exploration and characterisation of the energy landscapes of biomolecules and hydrated ions | GM
+2016 | 10.1007/978-1-4899-7699-4_2 | How Can One Locate the Global Energy Minimum for Hydrogen-Bonded Clusters? | 
+2012 | 10.1007/978-3-642-31750-7_7 | Improved stability of water clusters (H2O)30–48: a Monte Carlo search coupled with DFT computations | 
+2016 | 10.70675/94ff24e7z8d39z48cczaab5zc3fcb3bbb856 | Collisions agrégats-molécules : attachement, fragmentation, nanocalorimétrie | 
+2021 | 10.70675/095f4b02z87dez4cb4zb68dzb0d2e183fd8f | Structure, solvation, thermodynamics and fragmentation of molecular clusters | 
+2018 | 10.1002/jcc.25349 | Size‐guided multi‐seed heuristic method for geometry optimization of clusters: Application to benzene clusters | GM
+2019 | 10.53846/goediss-7395 | Photoionization and vibrational spectroscopy of sodium doped water clusters | 
+2013 | 10.1007/978-4-431-54312-1_2 | Infrared Spectroscopy of Chromophore-Labeled Water Clusters Phenol-(H2O) n (n < ~50) | 
+2007 | 10.2312/bzpm_0549_2007 | 11th International Conference on the Physics and Chemistry of Ice (PCI-2006) Abstracts Bremerhaven, Germany, 23-28 July 2006 | 
+2016 | 10.1002/qua.25153 | Order of stabilities in water nanoclusters: Insight from some recent double‐hybrid functionals | 
+2010 | 10.32657/10356/42850 | Theoretical study on the hydrogen-bond network and proton switch in ionic mixed clusters | 
+2009 | https://openalex.org/W2626938276 | Molecular dynamics studies of the glycocalyx : carbohydrates in physiological water, and their interactions with FimH | 
+2011 | https://openalex.org/W3010293902 | Global minimum search using DMC algorithm with continuous weights | GM
+2018 | https://openalex.org/W7146416387 | プロトン付加メタノール・水混合クラスターの赤外分光研究 | 
+2026 | 10.48550/arxiv.2612.35451 | $χ_0$: Empirical Laws Guide Atomistic Modeling at Scale | 
+#### cited by 10.1021/jp060512l 129
+2008 | 10.1021/jp802665d | Calculation of Solvation Free Energies of Charged Solutes Using Mixed Cluster/Continuum Models | 
+2010 | 10.1016/j.cpc.2010.07.048 | XtalOpt: An open-source evolutionary algorithm for crystal structure prediction | 
+2011 | 10.1021/jp2069489 | Benchmark Structures and Binding Energies of Small Water Clusters with Anharmonicity Corrections | 
+2016 | 10.1021/acs.jctc.6b00994 | Ensemble-Average Representation of Pt Clusters in Conditions of Catalysis Accessed through GPU Accelerated Deep Neural Network Fitting Global Optimization | GM
+2012 | 10.4236/am.2012.330215 | Empirical Review of Standard Benchmark Functions Using Evolutionary Global Optimization | GM
+2021 | 10.1021/jacsau.1c00355 | Dynamics of Heterogeneous Catalytic Processes at Operando Conditions | 
+2009 | 10.1063/1.3245859 | Low temperature photoelectron spectra of water cluster anions | 
+2009 | 10.1080/00268970903446756 | OGOLEM: Global cluster structure optimisation for arbitrary mixtures of flexible molecules. A multiscaling, object-oriented approach | 
+2010 | 10.1002/anie.201003662 | Infrared Spectra and Hydrogen‐Bonded Network Structures of Large Protonated Water Clusters H + (H 2 O) n (n =20 – 200) | 
+2014 | 10.1039/c3cp55185g | A size resolved investigation of large water clusters | n>55:200,400
+2013 | 10.1080/0144235x.2012.760836 | Infrared spectroscopic studies on hydrogen-bonded water networks in gas phase clusters | 
+2015 | 10.1039/c5nr03774c | The Birmingham parallel genetic algorithm and its application to the direct DFT global optimisation of Ir N (N = 10–20) clusters | GM
+2013 | 10.1002/jcc.23382 | Global optimization of parameters in the reactive force field ReaxFF for SiOH | GM
+2015 | 10.1039/c4cp04323e | Pool-BCGA: a parallelised generation-free genetic algorithm for the ab initio global optimisation of nanoalloy clusters | GM
+2019 | 10.1073/pnas.1914254116 | The end of ice I | 
+2026 | 10.1016/j.xcrp.2026.103282 | Mechanistic insights into how water-network disorder determines the vitrification concentration in cryopreservation solutions | 
+2009 | 10.1063/1.3097197 | The performance of minima hopping and evolutionary algorithms for cluster structure prediction | GM
+2018 | 10.1146/annurev-physchem-050317-014216 | Computational Design of Clusters for Catalysis | 
+2015 | 10.1002/jcc.23966 | Efficient global optimization of reactive force‐field parameters | GM
+2011 | 10.1021/jp1117695 | An Evolutionary Algorithm for the Global Optimization of Molecular Clusters: Application to Water, Benzene, and Benzene Cation | GM
+2008 | 10.1021/ci800238w | Development of an Efficient Geometry Optimization Method for Water Clusters | TIP4P GM
+2016 | 10.1002/9781119148739.ch5 | Discovering New Materials via A Priori Crystal Structure Prediction | 
+2016 | 10.1021/acs.jpcc.6b11329 | DFT Global Optimization of Gas-Phase Subnanometer Ru–Pt Clusters | GM
+2009 | 10.1016/j.cplett.2009.06.026 | Improved minima-hopping. TIP4P water clusters, (H 2 O) n with n ⩽ 37 | TIP4P
+2008 | 10.1063/1.2816565 | Water clusters (H2O)n, n=6–8, in external electric fields | 
+2008 | 10.1016/j.commatsci.2008.02.033 | Structure prediction of titania phases: Implementation of Darwinian versus Lamarckian concepts in an Evolutionary Algorithm | 
+2013 | 10.1007/s10853-013-7448-9 | Performance of genetic algorithms in search for water splitting perovskites | 
+2013 | 10.1063/1.4804399 | Water nanodroplets: Predictions of five model potentials | TIP4P GM
+2011 | 10.1016/j.cplett.2011.04.055 | Energetic and fragmentation stability of water clusters (H2O) , n= 2–30 | 
+2011 | 10.1002/jcc.21721 | Composition‐induced structural transitions in mixed Lennard‐Jones clusters: Global reparametrization and optimization | 
+2013 | 10.1016/j.cpc.2013.02.007 | EVO—Evolutionary algorithm for crystal structure prediction | 
+2012 | 10.1039/c2sm26043c | Self-assembly scenarios of patchy colloidal particles | 
+2016 | 10.1039/c6cp03958h | DFT global optimisation of gas-phase and MgO-supported sub-nanometre AuPd clusters | GM
+2026 | 10.1021/acs.jcim.5c02782 | Machine Learning-Assisted Local-to-Global Optimization Strategy for Accelerated Molecular Cluster Structure Prediction | GM
+2009 | 10.1021/jp9061187 | Infrared Spectroscopy of Phenol−(H2O)n>10: Structural Strains in Hydrogen Bond Networks of Neutral Water Clusters | 
+2007 | 10.1063/1.2750669 | Long range influence of an excess proton on the architecture of the hydrogen bond network in large-sized water clusters | n>55:100
+2008 | 10.1021/jp802872p | Geometry Optimization of Carbon Dioxide Clusters (CO2)n for 4 ≤ n ≤ 40 | GM
+2010 | 10.1021/jp111586p | Spectral Signatures of Four-Coordinated Sites in Water Clusters: Infrared Spectroscopy of Phenol−(H2O)n (∼20 ≤ n ≤ ∼50) | 
+2010 | 10.1021/jp1038267 | Low-Lying Structures and Stabilities of Large Water Clusters: Investigation Based on the Combination of the AMOEBA Potential and Generalized Energy-Based Fragmentation Approach | 
+2013 | 10.1039/c3cp44278k | Anisotropy of the water–carbon interaction: molecular simulations of water in low-diameter carbon nanotubes | 
+2016 | 10.1021/acs.jctc.6b00461 | reax FF Reactive Force Field for Disulfide Mechanochemistry, Fitted to Multireference ab Initio Data | 
+2016 | 10.1016/j.comptc.2016.09.032 | Conquering the hard cases of Lennard-Jones clusters with simple recipes | 
+2018 | 10.1021/acs.jctc.8b00151 | Globally Optimal Catalytic Fields – Inverse Design of Abstract Embeddings for Maximum Reaction Rate Acceleration | GM
+2006 | 10.1021/ci600336p | Novel Method for Geometry Optimization of Molecular Clusters: Application to Benzene Clusters | GM
+2009 | 10.1063/1.3160668 | Modeling of high-order many-mode terms in the expansion of multidimensional potential energy surfaces: Application to vibrational spectra | 
+2008 | 10.1063/1.2987304 | Structure, stability, and infrared spectroscopy of (H2O)nNH4+ clusters: A theoretical study at zero and finite temperature | GM
+2008 | 10.1021/jp802118j | Multiscale Approach to Explore the Potential Energy Surface of Water Clusters (H2O)nn ≤ 8 | 
+2010 | 10.1109/tevc.2009.2033584 | Discovering Unique, Low-Energy Pure Water Isomers: Memetic Exploration, Optimization, and Landscape Analysis | GM
+2016 | 10.1021/acs.jpcc.5b10226 | Application of a Parallel Genetic Algorithm to the Global Optimization of Gas-Phase and Supported Gold–Iridium Sub-Nanoalloys | GM
+2012 | 10.1039/c2cp41066d | Structural diversity in sodium doped water trimers | GM
+2017 | 10.1021/acs.jctc.7b00565 | Globally-Optimized Local Pseudopotentials for (Orbital-Free) Density Functional Theory Simulations of Liquids and Solids | GM
+2018 | 10.1103/physreva.97.052508 | Effect of palladium doping on the stability and fragmentation patterns of cationic gold clusters | 
+2020 | 10.1063/1.5142839 | Globally optimal catalytic fields for a Diels–Alder reaction | GM
+2009 | 10.1140/epjd/e2008-00247-3 | Effect of an ionic impurity on the caloric curves of water clusters | 
+2014 | 10.1063/1.4897535 | Low energy isomers of (H2O)25 from a hierarchical method based on Monte Carlo temperature basin paving and molecular tailoring approaches benchmarked by MP2 calculations | GM
+2012 | 10.1016/j.ijms.2012.07.017 | Proton mobility and stability of water clusters containing alkali metal ions | 
+2018 | 10.1021/acs.jctc.7b00938 | Exploring the Rich Potential Energy Surface of (H2O)11 and Its Physical Implications | TIP4P GM
+2019 | 10.1002/open.201800284 | Ring‐Stacking Water Clusters: Morphology and Stabilities | 
+2010 | 10.1063/1.3455716 | Structural transitions and dipole moment of water clusters (H2O)n=4–100 | TIP4P
+2016 | 10.1021/acs.jpca.5b10053 | Hierarchy of the Collective Effects in Water Clusters | 
+2017 | 10.1039/c6ra28688g | Understanding the structure and hydrogen bonding network of (H 2 O) 32 and (H 2 O) 33: an improved Monte Carlo temperature basin paving (MCTBP) method and quantum theory of atoms in molecules (QTAIM) analysis | 
+2015 | 10.1039/c5cp02604k | Temperature dependent structural variations of OH − (H 2 O) n, n = 4–7: effects on vibrational and photoelectron spectra | 
+2014 | 10.1063/1.4871882 | Experimental nanocalorimetry of protonated and deprotonated water clusters | 
+2015 | 10.1016/j.molliq.2015.03.009 | Colloidal clusters from a global optimization perspective | GM
+2012 | 10.1007/s00214-012-1163-5 | Improved stability of water clusters (H2O)30–48: a Monte Carlo search coupled with DFT computations | 
+2018 | 10.1140/epjb/e2017-80314-2 | Application of a parallel genetic algorithm to the global optimization of medium-sized Au–Pd sub-nanometre clusters | GM
+2019 | 10.1073/pnas.1918178116 | Smallest water clusters supporting the ice I structure | 
+2014 | 10.1021/jp509883m | Size-Resolved Infrared Spectroscopic Study of Structural Transitions in Sodium-Doped (H2O)n Clusters Containing 10–100 Water Molecules | GM n>55:100
+2009 | 10.1063/1.3058479 | Methane-water clusters under pressure: Are clathrate cages optimal clusters? | 
+2011 | 10.1007/s00894-011-0983-x | Aggregation of Kanamycin A: dimer formation with physiological cations | 
+2019 | 10.1515/zpch-2018-1356 | Physico-Chemical Insights into Gas-Phase and Oxide-Supported Sub-Nanometre AuCu Clusters | GM
+2016 | 10.1021/acs.jctc.6b00716 | Error-Safe, Portable, and Efficient Evolutionary Algorithms Implementation with High Scalability | 
+2010 | 10.1016/j.theochem.2009.12.033 | Computational studies of the stability of the (H2O)100 nanodrop | n>55:100
+2013 | 10.1016/j.comptc.2013.07.023 | Finding low energy minima of (H2O)25 and (H2O)30 with temperature basin paving Monte Carlo method with effective fragment potential: New ‘global minimum’ and graph theoretical characterization of low energy structures | GM
+2015 | 10.1039/c5cp01910a | Observable-targeting global cluster structure optimization | 
+2008 | 10.1016/j.chemphys.2008.01.027 | Morphing Lennard–Jones clusters to TIP4P water clusters: Why do water clusters look like they do? | TIP4P
+2019 | 10.1002/jcc.25853 | Exploring self‐organization of molecular tether molecules on a gold surface by global structure optimization | 
+2012 | 10.1016/j.comptc.2012.02.010 | The structural investigation on small methane clusters described by two different potentials | 
+2014 | 10.1002/jcc.23669 | A graph‐based short‐cut to low‐energy structures | GM
+2021 | 10.1063/5.0059598 | A unified and flexible formulation of molecular fragmentation schemes | 
+2021 | 10.1039/d0cp05390b | Temperature evolution in IR action spectroscopy experiments with sodium doped water clusters | 
+2025 | 10.1039/d4cp03980g | Molecular dynamics of evaporative cooling of water clusters | 
+2010 | 10.1063/1.3280168 | Accurate evaporation rates of pure and doped water clusters in vacuum: A statistico-dynamical approach | 
+2012 | 10.1002/jcc.23162 | Insights into the dynamics of evaporation and proton migration in protonated water clusters from Large‐scale Born–Oppenheimer direct dynamics | 
+2018 | 10.1039/c8cp02694g | Cluster structures influenced by interaction with a surface | GM
+2013 | 10.7494/cmms.2013.1.0420 | Fitting reactive force fields using genetic algorithms | 
+2023 | 10.1039/d2cp05195h | Water model for hydrophobic cavities: structure and energy from quantum-chemical calculations | n>55:100,120,123,140
+2014 | 10.1021/jp4119666 | Clusters of Coarse-Grained Water Molecules | GM
+2020 | 10.1039/d0dt02642e | Increase of network hydrophilicity from sql to lvt supramolecular isomers of Cu-MOFs with the bifunctional 4-(3,5-dimethyl-1 H -pyrazol-4-yl)benzoate linker | 
+2017 | 10.35376/10324/25763 | Dynamic properties of liquid metals and their free surface with first principles molecular dynamics | 
+2015 | 10.1039/c4ra11328d | Molecular dynamics simulation of the cooperative effect by different force fields in monosodium glutamate aqueous solution | TIP4P
+2023 | 10.1063/5.0166912 | Properties of water and argon clusters developed in supersonic expansions | 
+2008 | 10.1021/jp806780w | Structural Correspondences between the Low-Energy Nanoclusters of Silica and Water | 
+2014 | 10.1007/s00894-014-2480-5 | Theoretical investigation of hydrogen bonding interaction in H3O+(H2O)9 complex | 
+2025 | 10.1002/open.202500149 | Quantifying Molecular Properties of Hexagonal Water Clusters | n>55:96
+2023 | 10.1021/acs.jpca.3c00154 | Comparison of Implicit and Explicit Solvent Approaches in Ab Initio Evaluation of Thermochemistry in Solution: Application in Studying Boron Isotope Fractionation in Water | 
+2010 | 10.1002/jcc.21715 | A theoretical investigation on optimal structures of ethane clusters (C2H6)n with n ≤ 25 and their building‐up principle | GM
+2010 | 10.1002/ange.201003662 | Infrared Spectra and Hydrogen‐Bonded Network Structures of Large Protonated Water Clusters H + (H 2 O) n (n =20 – 200) | 
+2021 | 10.1016/j.jorganchem.2021.121957 | How acid can become a dihydrogen complex in water? A DFT study | 
+2014 | 10.1016/j.cpc.2014.03.006 | Efficient implementation and application of the artificial bee colony algorithm to low-dimensional optimization problems | 
+2023 | 10.1063/5.0150927 | Structure of crystalline water ice formed through neon matrix sublimation under cryogenic and vacuum conditions | 
+2011 | 10.7498/aps.60.043601 | Low-energy isomers and isomerization of water cluster (H2O)6 | 
+2016 | 10.1007/s12039-016-1135-8 | A combination of Monte Carlo Temperature Basin Paving and Graph theory: Water cluster low energy structures and completeness of search | 
+2015 | 10.53846/goediss-5078 | Größenselektive Untersuchungen zur Kristallisation und Struktur von Wasserclustern | n>55:200,250,400,575
+2020 | 10.1088/2515-7639/abc090 | Metastability triggered reactivity in clusters at realistic conditions: a case study of N-doped (TiO2) n for photocatalysis | GM
+2009 | https://openalex.org/W2153502598 | Theoretical Investigations of Water Clusters, Ice Clathrates and Functionalized Nanoparticles | 
+2007 | https://openalex.org/W2730289637 | Globale Geometrieoptimierung von Wasserclustern | 
+2016 | 10.1007/978-1-4899-7699-4_2 | How Can One Locate the Global Energy Minimum for Hydrogen-Bonded Clusters? | 
+2012 | 10.1007/978-3-642-31750-7_7 | Improved stability of water clusters (H2O)30–48: a Monte Carlo search coupled with DFT computations | 
+2024 | 10.1039/d4cp00816b | On the brink of self-hydration: the water heptadecamer | 
+2016 | 10.70675/94ff24e7z8d39z48cczaab5zc3fcb3bbb856 | Collisions agrégats-molécules : attachement, fragmentation, nanocalorimétrie | 
+2021 | 10.70675/095f4b02z87dez4cb4zb68dzb0d2e183fd8f | Structure, solvation, thermodynamics and fragmentation of molecular clusters | 
+2017 | https://openalex.org/W2750015655 | Theoretical Investigations of Covalent Mechanochemistry | 
+2018 | 10.1002/jcc.25349 | Size‐guided multi‐seed heuristic method for geometry optimization of clusters: Application to benzene clusters | GM
+2019 | 10.53846/goediss-7395 | Photoionization and vibrational spectroscopy of sodium doped water clusters | 
+2020 | 10.12677/app.2020.105036 | The Stabilities of Stacked Cyclic Pentamers of (H2O)10 Cluster | 
+2013 | 10.1007/978-4-431-54312-1_2 | Infrared Spectroscopy of Chromophore-Labeled Water Clusters Phenol-(H2O) n (n < ~50) | 
+2015 | https://openalex.org/W1938662156 | Elucidating the structures and catalytic properties of metallic nanoparticles | GM
+2012 | 10.1145/2330163.2330322 | Evolutionary algorithms applied to elucidate ionic water cluster structure formation | GM
+2013 | https://openalex.org/W2530972671 | Development of an evolutionary algorithm for crystal structure prediction | 
+2010 | 10.32657/10356/42531 | Hierarchical approach to study water cluster in first-principles calculations | 
+2010 | https://openalex.org/W2625274320 | Genetic Algorithms in Theoretical Chemistry :development and Applications of a General Purpose Framework. | 
+2016 | https://openalex.org/W2972676362 | Aplicação de algoritmos genéticos: determinação de estruturas de clusters atômicos e liberação controlada de sistemas farmacêuticos | 
+2018 | https://openalex.org/W3104270673 | Computational study of cobalt oxide: Nanoparticles, surfaces and thin films supported on metal oxide surfaces | GM
+2021 | https://openalex.org/W3123197070 | Unconstrained Global Optimization of Molecules on Surfaces: From globally optimized structures to scanning-probe data | GM
+2022 | 10.1002/9781119625933.ch1 | Non‐Deterministic Global Structure Optimization: An Introductory Tutorial | GM
+2025 | 10.70675/8437e0c7zea1fz4f3azaca7z316ecb2c59d6 | Morphology and surface state of an Ru-TiO2 catalyst : A computational approach | 
+2026 | 10.48550/arxiv.2608.19834 | Nuclear-Electronic Orbital Subsystem Density Functional Theory | 
+2026 | 10.1021/acs.jctc.6c01732 | Nuclear-Electronic Orbital Subsystem Density Functional Theory | 
+#### jctc.7b00938: Exploring the Rich Potential Energy Surface of (H2O)11 and Its Physical Implications | The rich potential energy surface of the water undecamer (H2O)11 was explored with a basin hopping algorithm using a TIP4P potential and other methods followed by extensive ab initio MP2 minimizations and CCSD(T) corrections. This protocol yielded 17, 66, and 125 distinct isomers within 0.5, 1.0, and 2.0 kcal mol-1 of the complete basis set CCSD(T) global minimum, respectively. These isomers were categorized into 15 different families based on their oxygen framework and hydrogen bonding topology. Determination of the global minimum proved challenging because of the presence of many nearly isoenergetic isomers. The predicted global minimum varied among ab initio methods, density functionals, and model potentials, and it was sensitive to the choice of energy extrapolation schemes, higher-order CCSD(T) corrections, and inclusion of zero-point vibrational energy. The presence of a large number of nearly degenerate structures and the isomerization between them has manifested itself in the anomalous broadening of the heat capacity curve of the undecamer in simulations around the melting region.

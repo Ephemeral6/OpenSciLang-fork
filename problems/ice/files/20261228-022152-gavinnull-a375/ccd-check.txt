@@ -1,0 +1,2 @@
+ccd/TIP4P-20.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+ccd/TIP4P-21.xyz: tip4p  n = 21  E = -916.7075 kJ/mol  per molecule -43.6527  hydrogen bonds 37  Ih 0  Ic 0  largest group 0  ice core: no
