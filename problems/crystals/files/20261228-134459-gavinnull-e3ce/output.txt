@@ -1,0 +1,73 @@
+$ python hardcore.py basic lower.json data.json solution.json solution96.json cert-R36.json
+hard core a = 738863/1000000, V(a) = 25.484801
+lj-fixed-80: -h(0)/2 = -9.131675566770  (two-point value L_0 >= -9.131675567)
+d1 = 377617/500000: V(d1) = 18.263606008 >= 2*9.131675567 = 18.263351134; V(d1 + 1e-6) = 18.263230192 < it
+THEOREM 1: for every d <= 377617/500000 the two-point LP restricted to |x| >= d has the same value as the unrestricted one; in particular for d = 0.738863.
+slack of each certificate on 0 < r <= a  (>= V(a) - G*sum(lambda) - h(0), since |h| <= h(0)):
+  lj-fixed-80                  h(0)/2 = 9.131675566  G = 0    sum(lambda) = 0.000000000  slack >= 7.221450
+  lj-neighbor-shell            h(0)/2 = 9.060317008  G = 15   sum(lambda) = 0.011053180  slack >= 7.198369
+  lj-weighted-centres deg 80   h(0)/2 = 9.042840493  G = 37/2 sum(lambda) = 0.013326704  slack >= 7.152576
+  lj-weighted-centres deg 96   h(0)/2 = 9.042836762  G = 37/2 sum(lambda) = 0.013326596  slack >= 7.152586
+R36 dual: c in [0.999956829463, 0.999956829464], lambda' = lambda/(1-eta) = 0.999996268884
+  ceiling -lambda' A6^2/(2 A12) <= -9.124146198961
+  support of scaled nu starts at c*1949/2000 >= 0.974457; outer ball radius c*R >= 35.998445
+THEOREM 2: the ceiling -9.124146198961 holds for the two-point LP restricted to |x| >= d, every d <= 0.97445.
+(wall 0.3 s)
+
+$ python hardcore.py blich cert-R36.json 738863/1000000 --procs 16
+a = 738863/1000000, kernel radius R = 104495519/200000000 (>= a/(sqrt2 c)), t-range [0.452022, 36.522478]
+t < 0.452022: Phi = b(t) <= 1;  t > 36.522478: Phi = lambda' (2D/15) R^3 <= 0.383696
+PROVED: Phi(t) < 1 on all 4618 cells (4618 leaves, max depth 0); largest cell bound 0.503614
+(wall 1.4 s)
+
+$ python hardcore.py blich cert-R36.json 9744/10000 --procs 16
+a = 609/625, kernel radius R = 137806919/200000000 (>= a/(sqrt2 c)), t-range [0.285465, 36.689035]
+t < 0.285465: Phi = b(t) <= 1;  t > 36.689035: Phi = lambda' (2D/15) R^3 <= 0.880050
+PROVED: Phi(t) < 1 on all 4661 cells (4661 leaves, max depth 0); largest cell bound 0.957578
+(wall 1.7 s)
+
+$ python hardcore.py shells cert-R36.json 738863/1000000 40 --procs 16
+ring codes: N(738863/1000000) = 7, N(1.6) = 49, N(40) = 36728
+PROVED: every shell [r1, r2] with a <= r1 <= r2 <= 40 has m-mass < explicit hard-core count; largest ratio 0.778797 at (cell lower end r2, K, upper bound on m([r2-(K+1)a, r2+1/500]), witness) = (1.618863, 0, 38.16106540215403, 49)
+(wall 3.2 s)
+
+$ python hardcore.py counts 738863/1000000
+hard core a = 738863/1000000
+  shell [r1, r2]      cap bound  volume bound  ring-code witness (radius r2)
+  (cap bound: disjoint caps of half the minimal angle; n/a when two atoms may be radially aligned)
+  [0.738863, 0.910000]         23            40  14
+  [0.738863, 1.017000]         29            51  20
+  [0.948000, 1.017000]         29            49  20
+  [0.974400, 0.975000]         26            43  20
+  [1.350000, 1.500000]         64           110  46
+  [0.738863, 1.500000]        n/a           128  46
+(wall 0.1 s)
+
+$ python hardcore.py controls cert-R36.json
+control 1: doubled measure, far-field Phi = 1.760098 > 1: True
+control 2: Phi bound at t = 0.975 is 0.868965; with lambda' tripled 2.606893 (> 1: True)
+control 3: hard core 0.98 inside support? c*rmin = 0.974458 >= 0.98: False
+control 4: ring code at radius 0.975 with chord 0.91 has 12 points (< 13.385: True)
+control 5: t = 0.54   quadrature Phi = 0.081664567  exact cell bound = 0.081664569
+control 5: t = 0.9    quadrature Phi = 0.499252034  exact cell bound = 0.499252034
+control 5: t = 1.6    quadrature Phi = 0.438579996  exact cell bound = 0.438579997
+control 5: t = 2.37   quadrature Phi = 0.405305682  exact cell bound = 0.405305682
+control 5: t = 35.99  quadrature Phi = 0.383685562  exact cell bound = 0.383685563
+(wall 5.5 s)
+
+$ python hardcore.py delsarte cert-R36.json
+a = 0.9744, shell [0.9744, 0.975]: max cosine 0.500616 <= 0.501; Legendre coefficients >= 0; Delsarte bound 13.663503, so at most 13 atoms
+m-mass of that shell >= lambda' * (weights of shells at unscaled 1949/2000, 39/40) = 13.384632740 > 13: dual witness invalid for this constraint
+a = 0.738863, shell [0.948, 1.017]: max cosine 0.7360899455 <= 20/27; Legendre coefficients >= 0 (ratios f_k/f_0: 1, 27339/8200, 195/41, 262143/45100, 2349/451, 97011/21320, 1215/451, 45927/29315); Delsarte bound 5929/205 = 28.921952, so at most 28 atoms (cap bound 29)
+(wall 0.3 s)
+
+# negative control: ring witnesses are too weak for a = 0.85 (expected NOT PROVED)
+$ python hardcore.py shells cert-R36.json 85/100 12 --procs 16
+NOT PROVED: first failing shell r2 = 0.974, K = 0, mass 13.384632740253627 >= witness 12
+(wall 1.1 s)
+
+# unreviewed Physics Commons hard cores 0.7795 / 0.7840: shell check at 0.7840 (covers every a <= 0.7840)
+$ python hardcore.py shells cert-R36.json 784/1000 40 --procs 16
+ring codes: N(98/125) = 7, N(1.6) = 46, N(40) = 32572
+PROVED: every shell [r1, r2] with a <= r1 <= r2 <= 40 has m-mass < explicit hard-core count; largest ratio 0.956045 at (cell lower end r2, K, upper bound on m([r2-(K+1)a, r2+1/500]), witness) = (0.974, 0, 13.384632740253627, 14)
+(wall 3.2 s)
