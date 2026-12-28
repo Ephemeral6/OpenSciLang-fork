@@ -1,0 +1,56 @@
+pieces 10077 lines 21941
+config | total animal suspect suspect_noanimal positions positions_noanimal
+orig 1-4 | 139 46 26 25 33 32
+split 1-4 | 137 44 26 25 33 32
+orig 0-3 | 128 39 24 23 31 30
+orig 1-3 | 125 39 24 23 31 30
+orig 0-4 all pairs | 144 46 26 25 33 32
+orig 1-4 dedupe piece+text+pos | 137 45 26 25 33 32
+orig 1-4 excl 不用 | 131 42 21 21 27 27
+split 1-4 excl 不用 | 131 42 21 21 27 27
+orig 1-9 | 157 52 32 30 41 38
+orig 0-99 first | 163 53 34 32 43 40
+orig 0-99 all pairs | 167 53 36 34 46 43
+first-用 pairs any gap: 163 max gap: 12
+excl 不用 orig vs split identical lines: True 131 131
+suspect pieces: 22
+no-animal position distribution: [(1, 19), (2, 5), (3, 1)]
+HD pairs (orig 1-4): 37 pieces: 20
+HD 不用 pairs: 8
+animal char freq split 1-4: {'牛': 14, '犬': 4, '雞': 2, '牢': 13, '彘': 2, '羊': 2, '豚': 1, '牝': 1, '豖': 1, '牡': 1, '廌': 3, '豕': 1, '馬': 1}
+H15132	2	5	9	□卜□□叀□𭆲□用	2	False
+H15378	2	2	4	□叀□用	1	False
+H15385	1	5	9	□巳卜𤴨叀翌庚□用庚□允用	1	False
+H15446	1	4	7	□子卜叀□□用□牛𠬝□晦	2	False
+H15733	1	1	4	叀[ap74o]殷用	1	False
+H25632	2	2	5	貞叀祼[gx21n]用	1	False
+H30398	1	1	4	叀□□用王□佑	2	False
+H30693	3	2	5	眞叀龢[unan8]用	1	False
+H30695	1	1	3	叀[vtg60]用大吉	1	False
+H30841	1	1	4	叀三□用	1	False
+H31037	1	1	5	叀□[e33qe]□用	3	False
+H32934	1	5	8	丙寅貞行叀[ptbmx]弘用若	1	False
+H35848	1	6	9	癸巳卜貞□叀□茲用	1	False
+HD179	2	9	12	甲辰卜歲莧友祖甲彘叀[yhwcw]祝用	1	False
+HD198	7	2	4	中叀[nnkv7]用	1	False
+HD198	8	8	13	壬辰卜巳亦𱀵宜叀[nnkv7]于左佑用	1	False
+HD198	9	7	10	壬辰卜[yhwcw]𱀵宜叀[7b9lf]□用	2	False
+HD198	12	3	8	癸巳叀[i1xcc]肇丁不用	1	False
+HD203	9	3	7	丙卜叀巳[sjo5w]圭用眔聯爯丁用	1	False
+HD237	2	4	8	乙卯卜叀□豕不用	1	True
+HD267	9	4	7	戊申卜叀[yhwcw]祝用	1	False
+HD34	2	7	10	辛卯卜巳𱀵宜叀□不用	1	False
+HD372	1	4	7	乙酉卜叀巳[1vtfw]用	1	False
+HD372	2	4	8	乙酉卜叀[yhwcw]□不用	2	False
+HD391	5	4	8	丁丑卜叀[yhwcw]舞不用	1	False
+HD416	6	8	11	庚寅卜[yhwcw]弜往祼叀[yhwcw]畫用	1	False
+-- extra suspects in 1-9 vs 1-4:
+H32033	2	4	13	丙寅貞叀示以羌眔它于[0guqp]示用	1	False
+HD198	4	4	13	辛卯卜叀口宜□[nnkv7]牝亦叀牡用	2	True
+HD218	2	6	14	丙辰卜[yhwcw][4a613]叀今日匄[01v0i]于帚若用	1	False
+HD288	7	8	14	甲午卜丁其各[yhwcw]叀[r47d5]琡肇丁不用𠯑且甲彡	1	False
+HD372	10	1	8	叀帚巳晦□□見用	2	False
+HD475	5	5	15	庚戌卜[yhwcw]叀發乎見丁眔大亦[gx21n]昃用	1	False
+combinations: 364
+combinations giving total 137 and animal 44: [('split', 'first', 1, 4)]
+max suspect pairs over combinations with gap <= 4: 26
