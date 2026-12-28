@@ -1,0 +1,6 @@
+test,n,value
+Jacobian_log_gap,4096,3.20632409512e-12
+balance_log_gap,4096,3.21165316564e-12
+omit_speed_median_log_gap,4096,0.178971490587
+unweighted_median_log_gap,4096,0.252506725871
+forced_rejection_mismatches,1000000,0

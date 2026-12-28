@@ -1,0 +1,11 @@
+test,n,error_or_count
+forward_relative,12290,9.35632521103e-13
+logp_relative,12290,6.85616659185e-12
+orbit_roundtrip,4096,4.76632067148e-11
+periodic,4096,4.47819559213e-12
+one_step_abs,12800,0
+wrong_exponent,12800,105
+accepted,12800,341
+gaussian_mean,200000,0.00852505113231
+gaussian_cov,200000,0.00565452104361
+gaussian_fraction,200000,0.00243
