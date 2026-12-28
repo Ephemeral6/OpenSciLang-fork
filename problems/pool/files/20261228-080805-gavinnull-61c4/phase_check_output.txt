@@ -1,0 +1,34 @@
+[removed 4 lines: scipy IntegrationWarning (roundoff) from quad in mean_omega]
+mean omega over a modulation period  = 0.9833426507751653
+sqrt(mean omega^2) = 1 exactly (mean of 1+0.5 sin = 1)
+alpha=20.0: trace(M)=1.902082388481  rate(lift,200 periods)=1.0001555232  rate(monodromy)=1.0001578162
+   (rate - <omega>)*2000 = 33.630331
+alpha=20.0: psi(2000)=2000.52250358 phi(2000)=1966.99418328  psi-phi (A,DOP853)=33.52832029  (A,Radau)=33.52833236  (B,q-p unwrap)=33.52833281
+   finite-window rate psi: (psi(2000)-psi0)/2000 = 1.0001112518; phi rate = 0.9833470916
+alpha=0.02: psi(2000)=1987.92810380 phi(2000)=1987.93109008  psi-phi (A,DOP853)=-0.00298628  (A,Radau)=-0.00298628  (B,q-p unwrap)=-0.00298628
+   check int omega by quad: 1987.6310900798 vs ODE 1987.6310900777
+   finite-window rate psi: (psi(2000)-psi0)/2000 = 0.9938140519; phi rate = 0.9938155450
+alpha=0.0: psi(2000)=2000.30000000 phi(2000)=2000.30000000  psi-phi (A,DOP853)=-0.00000000  (A,Radau)=-0.00000000  (B,q-p unwrap)=-0.00000000
+   check int omega by quad: 2000.0000000000 vs ODE 2000.0000000000
+   finite-window rate psi: (psi(2000)-psi0)/2000 = 1.0000000000; phi rate = 1.0000000000
+alpha=0.02 T=314.1593 psi0=0.0: (psi-psi0)/T=0.9833464818  psi-phi=+1.203551e-03
+alpha=0.02 T=314.1593 psi0=0.3: (psi-psi0)/T=0.9833473994  psi-phi=+1.491837e-03
+alpha=0.02 T=314.1593 psi0=1.0: (psi-psi0)/T=0.9833412023  psi-phi=-4.550650e-04
+alpha=0.02 T=1000.0000 psi0=0.0: (psi-psi0)/T=0.9911807854  psi-phi=-5.529723e-04
+alpha=0.02 T=1000.0000 psi0=0.3: (psi-psi0)/T=0.9911805216  psi-phi=-8.167102e-04
+alpha=0.02 T=1000.0000 psi0=1.0: (psi-psi0)/T=0.9911786154  psi-phi=-2.722988e-03
+alpha=0.02 T=2000.0000 psi0=0.0: (psi-psi0)/T=0.9938140066  psi-phi=-3.076795e-03
+alpha=0.02 T=2000.0000 psi0=0.3: (psi-psi0)/T=0.9938140519  psi-phi=-2.986276e-03
+alpha=0.02 T=2000.0000 psi0=1.0: (psi-psi0)/T=0.9938134902  psi-phi=-4.109639e-03
+alpha=0.02 T=628.3185 psi0=0.0: (psi-psi0)/T=0.9833434892  psi-phi=+5.267718e-04
+alpha=0.02 T=628.3185 psi0=0.3: (psi-psi0)/T=0.9833420034  psi-phi=-4.067408e-04
+alpha=0.02 T=628.3185 psi0=1.0: (psi-psi0)/T=0.9833377191  psi-phi=-3.098643e-03
+alpha=20 psi0=0.0 T=1990.0: psi-phi=33.438423
+alpha=20 psi0=0.0 T=2000.0: psi-phi=33.522785
+alpha=20 psi0=0.0 T=2010.0: psi-phi=33.783327
+alpha=20 psi0=0.3 T=1990.0: psi-phi=33.399857
+alpha=20 psi0=0.3 T=2000.0: psi-phi=33.528320
+alpha=20 psi0=0.3 T=2010.0: psi-phi=33.800392
+alpha=20 psi0=1.0 T=1990.0: psi-phi=33.398104
+alpha=20 psi0=1.0 T=2000.0: psi-phi=33.668940
+alpha=20 psi0=1.0 T=2010.0: psi-phi=33.827127
