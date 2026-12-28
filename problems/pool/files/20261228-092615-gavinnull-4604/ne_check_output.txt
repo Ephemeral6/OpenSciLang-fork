@@ -1,0 +1,32 @@
+x  = 2.020726484   closed form ln(32.5)/ln(5.6) = 2.020726484
+H~ = 1108.843762 m
+H=   500  N_E/p_i = 0.250000000000000  1/ratio = 4.000000000000  mp: 0.25000000000000004163
+H=  2800  N_E/p_i = 0.040000000000000  1/ratio = 25.000000000000  mp: 0.040000000000000035527
+mpmath x = 2.02072648372699  H~ = 1108.84376165778
+rho_i=910 g=9.81: N_E(2800) = 999835.2000 Pa
+rho_i=917 g=9.81: N_E(2800) = 1007526.2400 Pa
+rho_i implied by 999835.2 Pa: 910.000000 kg/m^3
+baseline: max diff over grid = -4.481e-08 (negative => strictly decreasing)
+eps scan (3000 pts in (0,0.3)): mismatches between x>0 and eps<gam-rl: 0
+eps in [1e-4,0.2599], 200 values: non-decreasing cases = 0, worst anchor error = 5.551e-17
+eps=0.2599: x = 1.672641e-03, explicit H~ = 0.0
+  explicit ratio at 500 m: 0.0
+  stable ratio at 500/2800 m: 0.040100000000 / 0.040000000000 (expect 0.0401 / 0.04)
+  mpmath: H~ = 2.7618499e-483, ratio at 500 m = 0.0401
+eps=0.26: float x = -2.5777677047625235e-16, explicit H~ raises OverflowError: (34, 'Numerical result out of range')
+eps=0.25 x=0.152292403 ratio at H=100,500,2800,1e4: [0.061061, 0.05, 0.04, 0.033744]
+eps=0.27 x=-0.188895234 ratio at H=100,500,2800,1e4: [0.022731, 0.03, 0.04, 0.049094]
+H=       1 m  N_E/p_i = 0.299999789006
+H=     100 m  N_E/p_i = 0.297696561534
+H=    1000 m  N_E/p_i = 0.165601649489
+H=    4000 m  N_E/p_i = 0.020885932771
+H=  100000 m  N_E/p_i = 0.000033596216
+x>1, N_E(H) [rho_i=910,g=9.81] peaks at H = 1097.644 m, N_E = 1484892.0 Pa
+N_O(1028,-910) = 0.000000 Pa; N_O(1000,500) = 13969440.0 Pa, implied p_w = -5042340.0 Pa
+cap c=0.004: max(N_O(1028,-910), c p_i) = 36708.2352 Pa; max(-0.4e6, c p_i(4000)) = 142833.6000 Pa
+cap c=0.01: max(N_O(1028,-910), c p_i) = 91770.5880 Pa; max(-0.4e6, c p_i(4000)) = 357084.0000 Pa
+N=-0.40 MPa, p_w/p_i=1.005 -> H = 8961 m
+N=-0.40 MPa, p_w/p_i=1.015 -> H = 2987 m
+N=-0.25 MPa, p_w/p_i=1.005 -> H = 5601 m
+N=-0.25 MPa, p_w/p_i=1.015 -> H = 1867 m
+neg. control (wrong x=0.934217): ratio at 500 m = 0.130435 (not 0.25)
