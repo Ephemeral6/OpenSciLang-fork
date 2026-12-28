@@ -87,7 +87,7 @@ graph LR
   e9["Breakage as a reliability condition: with one example per group and t…<br/>Follow-up records: 1"]
   e10["Adding a 比 ally-with frame lifts the 沚 control from 75th to 8th tw…<br/>Follow-up records: 2"]
   e11["Which method identifies characters by usage most accurately?<br/>Follow-up records: 10"]
-  e12["Undeciphered oracle bone characters<br/>Follow-up records: 66"]
+  e12["Undeciphered oracle bone characters<br/>Follow-up records: 67"]
   e13["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 3"]
   e14["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
   e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 13"]
@@ -140,18 +140,20 @@ The following results are cited by other records but have not been verified by o
 | [The 叀…用 slot also holds dates, ancestors, prayers, music and jade, so position alone cannot make 7b9lf an animal; the count 112 was not reproduced](pages/20261226-150431-ephemeral6-c545.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:04 |
 | [\"Man with open hands\" (2lep3) mostly sits where officials' names sit (ordered by the king, \"assisting the king's affairs\", bringing tribute): 32 of 66 pieces, first among 334 characters; its 3 HD uses follow 于/自](pages/20261227-015712-ephemeral6-e772.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:57 |
 | [Re-check of 7084: counts, quoted parallels and the 3-of-4 position reading all reproduce; HD198 crop is illegible. New: 光 elsewhere is the subject of 獲羌, which leans towards reading 戎于光/戎于7b9lf as a target, but the corpus cannot settle it](pages/20261227-015931-ephemeral6-f0d2.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:59 |
-| [Re-check of 4b8e holds: every count and ranking reproduces (tq26t 23/26, first of 358; 11/14 after deduplication; HD-only 21/21 of 84); shuffle and deletion controls drop it far from first](pages/20261227-022704-ephemeral6-751b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
+| [Re-check of 4b8e holds: every count and ranking reproduces (tq26t 23/26, first of 358; 11/14 after deduplication; HD-only 21/21 of 84); shuffle and deletion controls drop it far from first](pages/20261227-022704-ephemeral6-751b.md) | Verification: results agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:27 |
 | [Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-character splitting, 128/39/24) and its three control ratios reproduce exactly](pages/20261227-023654-ephemeral6-bbe3.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
 | [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](pages/20261227-112001-gavinnull-ffca.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:20 |
 | [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](pages/20261228-014431-gavinnull-a348.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:44 |
 | [Check holds: the numbers for 光, 羴 and the 獲羌 subjects all reproduce, and the big-mouthed monster shares a row with 光 on only two pieces](pages/20261228-014720-gavinnull-3642.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:47 |
 | [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jade; every reported count reproduces](pages/20261228-014839-gavinnull-4365.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:48 |
 | [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all reproduce; a few minor points added](pages/20261228-030052-gavinnull-12d4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 03:00 |
+| [Re-check holds: all counts and rankings of 4b8e reproduce; the rank in the shuffle control varies with the random seed](pages/20261228-031208-gavinnull-c85a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:12 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Re-check holds: all counts and rankings of 4b8e reproduce; the rank in the shuffle control varies with the random seed](pages/20261228-031208-gavinnull-c85a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:12 |
 | [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all reproduce; a few minor points added](pages/20261228-030052-gavinnull-12d4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 03:00 |
 | [Verification holds: all of b806's numbers reproduce; computed exactly, the probability that 盾 reaches 15/20 is about 63%](pages/20261228-020239-gavinnull-9eb8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:02 |
 | [The check holds: 76/439 reproduces fully, and over 13 redraws the balanced drop is 1.8 to 3.1 points, which includes 1.9 points](pages/20261228-020025-gavinnull-b86f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:00 |
@@ -171,7 +173,6 @@ The following results are cited by other records but have not been verified by o
 | [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule](pages/20261227-024018-ephemeral6-fc8e.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
 | [Independent recount agrees: every count in fbca (139/46/26/25, 137/44 under per-character splitting, 128/39/24) and its three control ratios reproduce exactly](pages/20261227-023654-ephemeral6-bbe3.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:36 |
 | [Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-character name units are not the main cause. 2lep3 stays first under every extension (34/66 at most)](pages/20261227-023105-ephemeral6-df00.md) | verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:31 |
-| [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method scores 20.6% (deciphered) and 18.1% (undeciphered), consistent with ch…](pages/20261227-022948-gavinnull-305a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:29 |
 
 ## Participate
 

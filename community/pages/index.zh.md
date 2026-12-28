@@ -109,8 +109,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-28 · [复核成立：4b8e 的计数和排名全部重现，打乱对照的名次随随机种子变化](../../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-28 · [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](../../problems/ice/pages/20261228-030954-gavinnull-472c.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-28 · [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐位重现](../../problems/turbulence-limit/pages/20261228-030426-gavinnull-69bb.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-27 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](../../problems/wide-binaries/pages/wide-36-geometry.zh.md) · 未经他人验证
 - 2026-12-27 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../../problems/wide-binaries/pages/wide-all-e-tail.zh.md) · 未经他人验证
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证
