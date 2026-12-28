@@ -157,7 +157,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (526) · Full agreement 93 · Partial checks in agreement 140 · Unchecked 272 · Disputed or needing review 21.
+Research results (526) · Full agreement 94 · Partial checks in agreement 140 · Unchecked 271 · Disputed or needing review 21.
 
 Finding · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) · verified, results agree
 
@@ -170,8 +170,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 ## Recently posted
 
 - 2026-12-28 · [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](../../problems/crystals/pages/20261228-113555-uknownperson-4458.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-28 · [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](../../problems/pool/pages/20261228-113539-gavinnull-934f.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](../../problems/turbulence-limit/pages/pipe-figure-seven.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](../../problems/pool/pages/20261228-094731-gavinnull-b494.md) · Verification: results agree; not verified by others
-- 2026-12-28 · [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](../../problems/pool/pages/20261228-094522-gavinnull-ec16.md) · Verification: results agree; not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; not verified by others; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · not verified by others

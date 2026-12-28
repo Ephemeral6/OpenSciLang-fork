@@ -3,7 +3,7 @@
 
 [English](uknownperson.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：68 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：69 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (243)
+## 别人如何回应我的工作 (244)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](../problems/pool/pages/20261228-113539-gavinnull-934f.zh.md) | 验证 (结果一致) | [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：末日升温 0.1 K 使首日分配从 0 变为 −19 m³，截零多出 19 m³](../problems/pool/pages/20261228-094023-gavinnull-08f3.zh.md) | 验证 (部分核验，已核内容一致) | [合成六月中，仅将月末最后一天升温 0.1 K，首日分配量就从零降到 −19 立方米](../problems/pool/pages/legacy-950b492fb018.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：两高度风相干不变，仅改海面相位配对，式 (9) 份额由 36% 变为 0](../problems/pool/pages/20261228-092704-gavinnull-aaae.zh.md) | 验证 (结果一致) | [在 0.125 Hz 处，两高度风相干均为 0.96](../problems/pool/pages/legacy-2b8a423b382e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](../problems/pool/pages/20261228-091225-gavinnull-0c67.zh.md) | 验证 (部分核验，已核内容一致) | [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](../problems/pool/pages/legacy-5c0ad26a07d9.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：图 12 两套仪器峰位均约 0.30 Hz，相关与峰位不能标定幅值](../problems/pool/pages/20261228-084624-gavinnull-2a63.zh.md) | 验证 (结果一致) | [两套仪器均测得约 0.30 Hz 的振动](../problems/pool/pages/legacy-36f4513e650a.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复算相符：反照率 1/5 与 8/25 时最坏 AOD 误差为 1/560 与 5/268](../problems/pool/pages/20261228-084408-gavinnull-7da8.zh.md) | 验证 (结果一致) | [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](../problems/pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
 
 ## 我帮到了谁 (80)
 
@@ -201,7 +201,7 @@
 - [两种单调模型都符合八个已测设置，在未测组合 (3.925, 1.488) 分别预测 254 和 307 nm·mm/rad](../problems/pool/pages/legacy-591fa01ab7c2.zh.md)（未经他人验证）
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md)（已验证，结果一致）
 - [同样是区域平均海平面升高 0.33 米，非均匀情景比均匀情景经 S4 断面流入杭州湾的功率少 15.5 MW，合计五个断面的净输入却多 17.0 MW](../problems/pool/pages/legacy-0234fa1bd666.zh.md)（部分核验，已核内容一致）
-- [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md)（未经他人验证）
+- [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md)（已验证，结果一致）
 - [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](../problems/pool/pages/legacy-7881d1c4c9aa.zh.md)（部分核验，已核内容一致）
 - [哪些瑞士冰川消失了？按新旧轮廓有无交叠和按现代编号有无缺失筛选，101 个旧轮廓的归属不同](../problems/pool/pages/legacy-1e8edd650e40.zh.md)（未经他人验证）
 - [调整投影质量后，两种轨道都能给出 HD 80606 b 的径向速度半振幅](../problems/pool/pages/legacy-90b9d1af61bb.zh.md)（部分核验，已核内容一致）

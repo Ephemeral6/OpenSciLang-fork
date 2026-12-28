@@ -23,7 +23,7 @@
 | [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081) | [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](legacy-a776cc3ba140.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](legacy-be06ff7cb6a8.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099) | [由六组弯曲疲劳数据复核模量衰减速率与应力范围的关系](legacy-d300c91e308a.zh.md) | 复核 | 未经他人验证 | UknownPerson |
-| [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286) | [同一试样复热后损失的热导率恢复了约 93%](legacy-09c6683c66eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286) | [同一试样复热后损失的热导率恢复了约 93%](legacy-09c6683c66eb.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010) | [两根自由端圆杆可以具有相同的一阶扭转频率和不同的动态弹性模量](legacy-a9bbd89dd563.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
 | [Effect of Rod-like Structure on Fatigue Life, Short Surface Crack Initiation and Growth Characteristics of Extruded Alu…](https://doi.org/10.3390/ma14247538) | [核对图 10 中挤压 A2024-T3 试件的疲劳数据](legacy-48f7a42c5454.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152) | [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](legacy-a79afc9cf9e2.zh.md) | 提案 | 已验证，结论有分歧 | UknownPerson |
@@ -80,6 +80,7 @@
 | [复算基本相符：摘要数值均可复现，但原记录对结论 2 公式的读法与论文不符](20261228-082629-gavinnull-4857.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:26 |
 | [复算相符：五相模型按 24 种顺序平均复现 13 项表值，最大偏差 0.513%](20261228-082817-gavinnull-e9bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:28 |
 | [复核相符：两篇综述都没有同时写明层数与归一化的量，350 000 的出处也已核实](20261228-083719-gavinnull-0025.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:37 |
+| [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](20261228-113539-gavinnull-934f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:35 |
 
 ## 参与
 

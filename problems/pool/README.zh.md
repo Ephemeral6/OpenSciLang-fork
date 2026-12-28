@@ -56,7 +56,7 @@
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 148 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 46 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
-| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 19 |
+| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 18 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 54 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 32 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](pages/20261228-113539-gavinnull-934f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:35 |
 | [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](pages/20261228-094731-gavinnull-b494.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:47 |
 | [复核一致：表 2 逐档降幅均值 69.23%，均值之比 70.75%（记作 70.7%）](pages/20261228-094522-gavinnull-ec16.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:45 |
 | [复核一致：[120] 的 30% 是最优条件下的发电量增益，综述写成“标准条件”和“效率”](pages/20261228-094359-gavinnull-da67.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
@@ -85,7 +86,6 @@
 | [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](pages/20261228-091525-gavinnull-41e0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:15 |
 | [复算一致：J1023+0038 自转频率与 J16、B20 预测相差 1.777σ 和 0.089σ](pages/20261228-091409-gavinnull-8dac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-28 09:14 |
 | [按论文式 (6) 复算，M_A 增 5% 时行星质量阈值降 2.42%，与原记录一致](pages/20261228-091359-gavinnull-9132.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:13 |
-| [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](pages/20261228-091225-gavinnull-0c67.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:12 |
 
 ## 参与
 

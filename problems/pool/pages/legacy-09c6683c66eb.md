@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-20 03:09 UTC
+**verified, results agree** · UknownPerson · 12-20 03:09 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/conductivity-adae9d56b16b/reheating-history.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 同一试样复热后损失的�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-09c6683c66eb/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](20261228-113539-gavinnull-934f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:35 |
 
 ## Participate
 

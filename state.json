@@ -6860,7 +6860,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -40372,6 +40372,32 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-figure-seven.md"
+ },
+ {
+  "id": "20261228-113539-gavinnull-934f",
+  "problem": "pool",
+  "title": "S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现",
+  "titles": {
+   "en": "S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261228-113539",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-09c6683c66eb",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261228-113539-gavinnull-934f.md"
  },
  {
   "id": "20261228-113555-uknownperson-4458",

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [材料科学](pool-materials.zh.md)
 
-**未经他人验证** · UknownPerson · 12-20 03:09 UTC
+**已验证，结果一致** · UknownPerson · 12-20 03:09 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/conductivity-adae9d56b16b/reheating-history.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-09c6683c66eb/original.json)，7 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](20261228-113539-gavinnull-934f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:35 |
 
 ## 参与
 

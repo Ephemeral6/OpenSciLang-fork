@@ -57,7 +57,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 148 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 32 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 54 |
-| [Materials science](pages/pool-materials.md) | 34 | 34 | 19 |
+| [Materials science](pages/pool-materials.md) | 34 | 34 | 18 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 26 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 113 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [S5 recovered about 93% of its thermal-conductivity drop after reheating; the paper's data and the calculations reproduce](pages/20261228-113539-gavinnull-934f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:35 |
 | [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](pages/20261228-094731-gavinnull-b494.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:47 |
 | [Check holds: mean per-bin reduction in Table 2 is 69.23%, ratio of means is 70.75% (given as 70.7%)](pages/20261228-094522-gavinnull-ec16.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:45 |
 | [Reproduced: the 30% from [120] is an energy gain under optimum conditions; the review calls it "standard conditions" and "efficiency"](pages/20261228-094359-gavinnull-da67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coefficients reproduce](pages/20261228-091525-gavinnull-41e0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:15 |
 | [Reproduced: J1023+0038 spin frequency differs from the J16 and B20 predictions by 1.777σ and 0.089σ](pages/20261228-091409-gavinnull-8dac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-28 09:14 |
 | [Recomputed from the paper's Eq. (6): raising M_A by 5% lowers the planet mass threshold by 2.42%, in agreement with the original record](pages/20261228-091359-gavinnull-9132.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:13 |
-| [Reproduced: Crodatherm47 45→46 °C absorbs 213.9/3.8 kJ under the two ranges](pages/20261228-091225-gavinnull-0c67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:12 |
 
 ## Participate
 
