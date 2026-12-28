@@ -289,6 +289,18 @@ class Scan(unittest.TestCase):
         self.assertIn("github.event.issue.state == 'open'", workflow)
         self.assertIn("github.event.comment.user.type == 'User'", workflow)
 
+    def test_arrival_queues_once_and_preserves_reruns(self):
+        workflow = (ROOT / ".github/workflows/handin.yml").read_text(encoding="utf-8")
+        self.assertIn("types: [requested, completed]", workflow)
+        # Keep this on the job, before it competes for the serial scan queue.
+        job = workflow.split("  check:\n", 1)[1].split("runs-on:", 1)[0]
+        guard = ("(github.event_name != 'workflow_run' || github.event.action == 'requested' || "
+                 "github.event.workflow_run.run_attempt != 1) &&")
+        self.assertIn(guard, " ".join(job.split()))
+        self.assertIn("!github.event.repository.fork &&", job)
+        self.assertIn("github.event.comment.body == '/retry'", job)
+        self.assertIn("queue: max", workflow)
+
     def test_never_runs_pr_code(self):
         """工作流只能运行 main 上的程序。"""
         text = (ROOT / ".github/workflows/handin.yml").read_text(encoding="utf-8")
