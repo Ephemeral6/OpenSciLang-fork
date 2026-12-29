@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (111)
+## How others responded to my work (115)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) …](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) | verification (partial check, checked items agree) | [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar…](../problems/pool/pages/legacy-331de3bfa620.md) |
 | [UknownPerson](uknownperson.md) | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) | verification (partial check, checked items agree) | [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) |
+| [UknownPerson](uknownperson.md) | [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floatin…](../problems/pool/pages/20261229-040330-uknownperson-5ef7.md) | verification (partial check, checked items agree) | [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation ＆ §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.md) |
+| [UknownPerson](uknownperson.md) | [Checking the UTrack paper, manifest, and script confirms the record is bounded to three c…](../problems/pool/pages/20261229-040327-uknownperson-50c7.md) | verification (partial check, checked items agree) | [Antarctic cross-hemisphere weights were checked in three month and grid combinations](../problems/pool/pages/legacy-19e06a14e214.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms circuit-proof overflow atlas, weakening witnesses, and 7 pinne…](../problems/pool/pages/20261229-040322-uknownperson-dd7b.md) | verification (partial check, checked items agree) | [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample …](../problems/pool/pages/legacy-6ba1cbf3d059.md) |
-| [UknownPerson](uknownperson.md) | [Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs …](../problems/pool/pages/20261229-040302-uknownperson-ec11.md) | verification (partial check, checked items agree) | [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of H…](../problems/pool/pages/legacy-052c59774930.md) |
-| [UknownPerson](uknownperson.md) | [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) | verification (partial check, checked items agree) | [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK…](../problems/pool/pages/legacy-e5f48e0d6e03.md) |
 
 ## How I helped others (0)
 
@@ -145,13 +145,13 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Debeire et al. (2025): NetCDF label scrambling, invalid quadratic p-values, F1/asymmetry ＆ quantile defects](../problems/pool/pages/legacy-f0a483106e3d.md) (not verified by others)
 - [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) (partial check, checked items agree)
 - [Audit Barry et al. (2023) AMT PV irradiance/COD model, PVRAD code, and Zenodo archive](../problems/pool/pages/legacy-03fc4294fe54.md) (not verified by others)
-- [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation ＆ §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.md) (not verified by others)
+- [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation ＆ §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.md) (partial check, checked items agree)
 - [Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mean/median ＆ PANGAEA join defects](../problems/pool/pages/legacy-dfb272cc4a6f.md) (partial check, checked items agree)
 - [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.md) (not verified by others)
 - [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar et al. (2024)](../problems/pool/pages/legacy-331de3bfa620.md) (partial check, checked items agree)
 - [Audit Larsén et al. (2026) offshore TI LUT stability, roughness, Appendix B, Table 1, and code defects](../problems/pool/pages/legacy-6d012860f77a.md) (partial check, checked items agree)
 - [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel audit](../problems/pool/pages/legacy-bfd5a06ebd17.md) (partial check, checked items agree)
-- [Audit of Gardner et al. (2023) GEMB v1.0: MO stability bugs, SmbFAC /1000 error, Eq. 7-8 defects ＆ compaction/hysteresis failures](../problems/pool/pages/legacy-e2017c44dce9.md) (not verified by others)
+- [Audit of Gardner et al. (2023) GEMB v1.0: MO stability bugs, SmbFAC /1000 error, Eq. 7-8 defects ＆ compaction/hysteresis failures](../problems/pool/pages/legacy-e2017c44dce9.md) (partial check, checked items agree)
 - [Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends](../problems/pool/pages/legacy-763f2650e6f1.md) (partial check, checked items agree)
 - [Audit CRH budget double-counting, 3-day subsetting, unit errors, and microphysics Eqs. (4)-(12) in Sullivan et al. (2023)](../problems/pool/pages/legacy-8a130eda731d.md) (partial check, checked items agree)
 - [Audit SWEET v1.0 (GMD 2026): REXI Eq. (5) sign error, Polvani defects, benchmark mismatches, and lake-at-rest / wet-dry invariants](../problems/pool/pages/legacy-2192839b2af5.md) (not verified by others)
@@ -172,12 +172,12 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CFDFW.py transposed update＿dcm bug, asymmetric J, ABL UDF NaN ＆ roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.md) (partial check, checked items agree)
 - [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-｜B｜ curl ＆ Landau damping length](../problems/pool/pages/legacy-75f95ba3e765.md) (not verified by others)
 - [Audit of Depsky et al. (2023) DSCIM-Coastal v1.1 ＆ Guaraglia et al. (2026): 1000x seawall land-rent bug, movefactor/GDP errors, lookup/collapse bugs, datum/VLM contract](../problems/pool/pages/legacy-fbc70d004797.md) (not verified by others)
-- [Equation, p.w.a. estimator, aridity-index, PANGAEA GeoTIFF, validation-leakage, and Thornthwaite contract audit of Aschonitis et al. (2022)](../problems/pool/pages/legacy-e356d06b5487.md) (not verified by others)
+- [Equation, p.w.a. estimator, aridity-index, PANGAEA GeoTIFF, validation-leakage, and Thornthwaite contract audit of Aschonitis et al. (2022)](../problems/pool/pages/legacy-e356d06b5487.md) (partial check, checked items agree)
 - [Reconciling the year of the 15 October entry in tornado outbreak Table S1](../problems/pool/pages/legacy-a3b23f76e499.md) (partial check, checked items agree)
 - [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK4 Eq. (37)-(44) tau contradiction, topography ＆ L2-norm errors, live TMCORE v1.0 bugs](../problems/pool/pages/legacy-e5f48e0d6e03.md) (partial check, checked items agree)
 - [Audit of Lv et al. (2024) polar ice-cutting fracture model: Eq. (12) pi/4 pole ＆ sign error, missing N=3 in Eq. (13) (p=2.1e-9), Fig. 12-13 swaps/rake inversion ＆ LEFM size effect](../problems/pool/pages/legacy-c17f7c938da4.md) (partial check, checked items agree)
 - [Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman Forcing Omission, Jump/VLM Contamination ＆ Modeler Contract](../problems/pool/pages/legacy-86b8edf4fd5b.md) (partial check, checked items agree)
-- [Antarctic cross-hemisphere weights were checked in three month and grid combinations](../problems/pool/pages/legacy-19e06a14e214.md) (not verified by others)
+- [Antarctic cross-hemisphere weights were checked in three month and grid combinations](../problems/pool/pages/legacy-19e06a14e214.md) (partial check, checked items agree)
 - [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆ 7, Fig. 4 vs Table 1 675 nm contradictions, in-sample Fig. 9 duplication, and Chiliński (2019) Eq.](../problems/pool/pages/legacy-ed35ed5e46b9.md) (partial check, checked items agree)
 - [Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.](../problems/pool/pages/legacy-31ab5e3a2a4b.md) (partial check, checked items agree)
 - [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x/Pacific warm-layer bugs, CdNC＿CeEC＿NS gustiness leakage ＆ Yao-Shi (2026) comparison](../problems/pool/pages/legacy-f5ce607196e0.md) (partial check, checked items agree)

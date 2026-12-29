@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 22:21 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 22:21 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/8fa0993341ff9969cfe3288ba10a329dc2f1fc4b/contributions/glacier-c3d30d1556d2/gemb-stability-fac-compaction-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-e2017c44dce9/original.json)，64 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Gardner 等（2023）GEMB：MO 缺陷、SmbFAC /1000 及关键式错误均证实](20261229-040320-uknownperson-765c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## 参与
 

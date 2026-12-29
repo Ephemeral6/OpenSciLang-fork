@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 21:16 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 21:16 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/2b915d7e1309fad0eed2f2abfb7e241780dfa650/contributions/ohm-source/bilingual-errata-and-floating-potential.json)。
 
@@ -55,6 +55,12 @@
   - [欧姆原文中的局部规律与符号方向](legacy-a643f79eb26a.zh.md)
 - 历史复核 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-81d8e41be91a/original.json)
   - [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验确认欧姆 1827/1841 勘误、草写 kappa 与 chi 争议结论、浮动电势反驳及第 26 节离散反例](20261229-040330-uknownperson-5ef7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## 参与
 

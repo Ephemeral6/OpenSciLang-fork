@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (111)
+## 别人如何回应我的工作 (115)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [验证确认 Keshtgar 等（2024）dp［::-1］ 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](../problems/pool/pages/20261229-040404-uknownperson-b7b2.zh.md) | 验证 (部分核验，已核内容一致) | [理想温带气旋的云辐射加热（Keshtgar 等，2024）复核：质量权重颠倒、NWP 分块错位与式 (4)、(2)](../problems/pool/pages/legacy-331de3bfa620.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](../problems/pool/pages/20261229-040332-uknownperson-6441.zh.md) | 验证 (部分核验，已核内容一致) | [南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验确认欧姆 1827/1841 勘误、草写 kappa 与 chi 争议结论、浮动电势反驳及第 26 节离散反例](../problems/pool/pages/20261229-040330-uknownperson-5ef7.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](../problems/pool/pages/legacy-81d8e41be91a.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](../problems/pool/pages/20261229-040327-uknownperson-50c7.zh.md) | 验证 (部分核验，已核内容一致) | [南极跨半球权重的检查只覆盖三种月份与分辨率组合](../problems/pool/pages/legacy-19e06a14e214.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合](../problems/pool/pages/20261229-040322-uknownperson-dd7b.zh.md) | 验证 (部分核验，已核内容一致) | [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 Hahn 等 (2026)：误差传播、Hamming 滤波、窗口、网格与元数据矛盾获证实](../problems/pool/pages/20261229-040302-uknownperson-ec11.zh.md) | 验证 (部分核验，已核内容一致) | [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](../problems/pool/pages/legacy-052c59774930.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](../problems/pool/pages/20261229-040128-uknownperson-caa9.zh.md) | 验证 (部分核验，已核内容一致) | [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -145,13 +145,13 @@
 - [陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷](../problems/pool/pages/legacy-f0a483106e3d.zh.md)（未经他人验证）
 - [南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md)（部分核验，已核内容一致）
 - [光伏系统反演辐照度与云光学厚度（Barry 等，2023）复核：AMT 论文模型、PVRAD 代码与 Zenodo 存档](../problems/pool/pages/legacy-03fc4294fe54.zh.md)（未经他人验证）
-- [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](../problems/pool/pages/legacy-81d8e41be91a.zh.md)（未经他人验证）
+- [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](../problems/pool/pages/legacy-81d8e41be91a.zh.md)（部分核验，已核内容一致）
 - [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](../problems/pool/pages/legacy-dfb272cc4a6f.zh.md)（部分核验，已核内容一致）
 - [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](../problems/pool/pages/legacy-5c21eb17cee7.zh.md)（未经他人验证）
 - [理想温带气旋的云辐射加热（Keshtgar 等，2024）复核：质量权重颠倒、NWP 分块错位与式 (4)、(2)](../problems/pool/pages/legacy-331de3bfa620.zh.md)（部分核验，已核内容一致）
 - [全球海上湍流强度模拟（Larsén 等，2026）复核：查找表稳定度、粗糙度、附录 B、表 1 与代码](../problems/pool/pages/legacy-6d012860f77a.zh.md)（部分核验，已核内容一致）
 - [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](../problems/pool/pages/legacy-bfd5a06ebd17.zh.md)（部分核验，已核内容一致）
-- [GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实](../problems/pool/pages/legacy-e2017c44dce9.zh.md)（未经他人验证）
+- [GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实](../problems/pool/pages/legacy-e2017c44dce9.zh.md)（部分核验，已核内容一致）
 - [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](../problems/pool/pages/legacy-763f2650e6f1.zh.md)（部分核验，已核内容一致）
 - [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md)（部分核验，已核内容一致）
 - [SWEET v1.0 浅水方程测试环境（GMD，2026）复核：REXI 式 (5) 符号、Polvani 算例、基准差异与静水和干湿不变量](../problems/pool/pages/legacy-2192839b2af5.zh.md)（未经他人验证）
@@ -172,12 +172,12 @@
 - [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md)（部分核验，已核内容一致）
 - [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](../problems/pool/pages/legacy-75f95ba3e765.zh.md)（未经他人验证）
 - [DSCIM-Coastal v1.1（Depsky 等，2023）与 Guaraglia 等（2026）复核：海堤地租相差 1000 倍、GDP 与迁移系数、查找表和基准面](../problems/pool/pages/legacy-fbc70d004797.zh.md)（未经他人验证）
-- [Thornthwaite 潜在蒸散全球校正（Aschonitis 等，2022）复核：公式、加权估计、干旱指数、GeoTIFF 与验证泄漏](../problems/pool/pages/legacy-e356d06b5487.zh.md)（未经他人验证）
+- [Thornthwaite 潜在蒸散全球校正（Aschonitis 等，2022）复核：公式、加权估计、干旱指数、GeoTIFF 与验证泄漏](../problems/pool/pages/legacy-e356d06b5487.zh.md)（部分核验，已核内容一致）
 - [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](../problems/pool/pages/legacy-a3b23f76e499.zh.md)（部分核验，已核内容一致）
 - [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md)（部分核验，已核内容一致）
 - [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](../problems/pool/pages/legacy-c17f7c938da4.zh.md)（部分核验，已核内容一致）
 - [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md)（部分核验，已核内容一致）
-- [南极跨半球权重的检查只覆盖三种月份与分辨率组合](../problems/pool/pages/legacy-19e06a14e214.zh.md)（未经他人验证）
+- [南极跨半球权重的检查只覆盖三种月份与分辨率组合](../problems/pool/pages/legacy-19e06a14e214.zh.md)（部分核验，已核内容一致）
 - [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](../problems/pool/pages/legacy-ed35ed5e46b9.zh.md)（部分核验，已核内容一致）
 - [风电场格子玻尔兹曼方法综述（Korb 等，2026）复核：式 (17) 的黏度相差 3 倍及其他公式](../problems/pool/pages/legacy-31ab5e3a2a4b.zh.md)（部分核验，已核内容一致）
 - [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../problems/pool/pages/legacy-f5ce607196e0.zh.md)（部分核验，已核内容一致）

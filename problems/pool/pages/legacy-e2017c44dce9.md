@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 22:21 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 22:21 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/8fa0993341ff9969cfe3288ba10a329dc2f1fc4b/contributions/glacier-c3d30d1556d2/gemb-stability-fac-compaction-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e2017c44dce9/original.json), 64 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verifying Gardner et al. (2023) GEMB: MO Bugs, SmbFAC /1000, and Eqs. 7–8 Confirmed](20261229-040320-uknownperson-765c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## Participate
 

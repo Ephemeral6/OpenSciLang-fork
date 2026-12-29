@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 21:16 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 21:16 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/2b915d7e1309fad0eed2f2abfb7e241780dfa650/contributions/ohm-source/bilingual-errata-and-floating-potential.json).
 
@@ -57,6 +57,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Local law and sign direction in Ohm's original text](legacy-a643f79eb26a.md)
 - Historical check to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-81d8e41be91a/original.json)
   - [Checking German and English page numbers for Ohm's original formula](legacy-d1500b2a7e39.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floating-potential refutation, and §26 counterexample](20261229-040330-uknownperson-5ef7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## Participate
 

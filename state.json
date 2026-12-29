@@ -11914,7 +11914,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12058,7 +12058,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12558,7 +12558,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12697,7 +12697,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -44505,6 +44505,32 @@
   "path": "problems/pool/entries/20261229-034721-uknownperson-3f77.md"
  },
  {
+  "id": "20261229-034739-uknownperson-d027",
+  "problem": "pool",
+  "title": "部分复核确认 Aschonitis（2022）公式、估计器、干旱指数与存档反例",
+  "titles": {
+   "en": "Partial independent audit confirms key counterexamples in Aschonitis et al. (2022) equations, p.w.a. estimator, aridity indices, PANGAEA archive, and Supplement (checked items hold)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034739",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-e356d06b5487",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_aschonitis_2022.py",
+   "verify_aschonitis_2022_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034739-uknownperson-d027.md"
+ },
+ {
   "id": "20261229-034748-uknownperson-024e",
   "problem": "pool",
   "title": "核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致",
@@ -45133,6 +45159,32 @@
   "path": "problems/pool/entries/20261229-040302-uknownperson-ec11.md"
  },
  {
+  "id": "20261229-040320-uknownperson-765c",
+  "problem": "pool",
+  "title": "复核 Gardner 等（2023）GEMB：MO 缺陷、SmbFAC /1000 及关键式错误均证实",
+  "titles": {
+   "en": "Verifying Gardner et al. (2023) GEMB: MO Bugs, SmbFAC /1000, and Eqs. 7–8 Confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040320",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-e2017c44dce9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit_t3.py",
+   "audit_t3_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040320-uknownperson-765c.md"
+ },
+ {
   "id": "20261229-040322-uknownperson-dd7b",
   "problem": "pool",
   "title": "独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合",
@@ -45157,6 +45209,55 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-040322-uknownperson-dd7b.md"
+ },
+ {
+  "id": "20261229-040327-uknownperson-50c7",
+  "problem": "pool",
+  "title": "核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照",
+  "titles": {
+   "en": "Checking the UTrack paper, manifest, and script confirms the record is bounded to three combinations and a uniform-evaporation control"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040327",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-19e06a14e214",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040327-uknownperson-50c7.md"
+ },
+ {
+  "id": "20261229-040330-uknownperson-5ef7",
+  "problem": "pool",
+  "title": "Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floating-potential refutation, and §26 counterexample",
+  "titles": {
+   "zh": "独立核验确认欧姆 1827/1841 勘误、草写 kappa 与 chi 争议结论、浮动电势反驳及第 26 节离散反例"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040330",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-81d8e41be91a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ohm.py",
+   "verify_ohm_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040330-uknownperson-5ef7.md"
  },
  {
   "id": "20261229-040332-uknownperson-6441",
