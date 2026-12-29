@@ -134,7 +134,7 @@
 | [On thin glacial ice: New Austrian Glacier Inventory shows accelerating glacier shrinkage and 31 % area loss within two …](https://doi.org/10.5194/tc-20-5157-2026) | [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](legacy-dfb272cc4a6f.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Physics-aware machine learning for glacier ice thickness estimation: a case study for Svalbard](https://doi.org/10.5194/tc-19-645-2025) | [冰川神经网络模型的速度导数与质量守恒检查](legacy-406113f254d9.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Probabilistic downscaling of EURO-CORDEX precipitation data for the assessment of future areal precipitation extremes f…](https://doi.org/10.5194/hess-29-1335-2025) | [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](legacy-2ffb2db02450.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024) | [PyEt 蒸散公式与代码及评价指标的对照](legacy-b4c689839523.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024) | [PyEt 蒸散公式与代码及评价指标的对照](legacy-b4c689839523.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Quantifying the potential of using Soil Moisture Active Passive (SMAP) soil moisture variability to predict subsurface …](https://doi.org/10.5194/hess-29-215-2025) | [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T_opt 差一错误](legacy-86ba988d2f86.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [RainForest: a random forest algorithm for quantitative precipitation estimation over Switzerland](https://doi.org/10.5194/amt-14-3169-2021) | [RainForest 定量降雨估计的公式与实现](legacy-030a9a70dc6c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Reassessment of shortwave surface cloud radiative forcing in the Arctic: consideration of surface-albedo–cloud interact…](https://doi.org/10.5194/acp-20-9895-2020) | [ACLOUD 的 230353 条有云高冰覆盖记录中，短波订正均值为 −30.45 W m⁻²](legacy-0e192bbe4026.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
@@ -339,6 +339,7 @@
 | [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](20261229-043421-uknownperson-49ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](20261229-043440-uknownperson-c396.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](20261229-043518-uknownperson-befc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
+| [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](20261229-043735-uknownperson-4fd2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:37 |
 
 ## 参与
 

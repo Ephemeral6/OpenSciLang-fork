@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (163)
+## How others responded to my work (164)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](../problems/pool/pages/20261229-043735-uknownperson-4fd2.md) | verification (partial check, checked items agree) | [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold](../problems/pool/pages/20261229-043518-uknownperson-befc.md) | verification (partial check, checked items agree) | [Audit of Fluhrer et al. (2025): ECC Eqs. (1) ＆ (3), PBIAS reversal, and ETC/R2 contradict…](../problems/pool/pages/legacy-77155c1aa0e9.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](../problems/pool/pages/20261229-043440-uknownperson-c396.md) | verification (partial check, checked items agree) | [Checking the kernel functions of the iAERUS-GEO radiative transfer model](../problems/pool/pages/legacy-5c1fc371b09f.md) |
 | [UknownPerson](uknownperson.md) | [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../problems/pool/pages/20261229-043421-uknownperson-49ee.md) | verification (partial check, checked items agree) | [Audit Sedongpu detachment rheology, yield-weakening units, and Iken-bound claims](../problems/pool/pages/legacy-1b1afc9850d8.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, an…](../problems/pool/pages/20261229-043420-uknownperson-0bf7.md) | verification (partial check, checked items agree) | [Quantitative mathematical audit of El Hachem et al. (HESS 2025)](../problems/pool/pages/legacy-2ffb2db02450.md) |
-| [UknownPerson](uknownperson.md) | [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](../problems/pool/pages/20261229-043346-uknownperson-1c4a.md) | verification (partial check, checked items agree) | [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../problems/pool/pages/legacy-9823885ca8f3.md) |
 
 ## How I helped others (0)
 
@@ -71,7 +71,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) (verified, conclusions differ)
 - [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) (verified, results agree)
 - [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) (not verified by others)
-- [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) (not verified by others)
+- [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) (partial check, checked items agree)
 - [Checking the kernel functions of the iAERUS-GEO radiative transfer model](../problems/pool/pages/legacy-5c1fc371b09f.md) (partial check, checked items agree)
 - [Comparing seabed elasticity equations with the FLAC3D model](../problems/pool/pages/legacy-a8cafad6b9b6.md) (not verified by others)
 - [Checking the GlaTE equations and their discretization](../problems/pool/pages/legacy-a4345350f1ed.md) (not verified by others)

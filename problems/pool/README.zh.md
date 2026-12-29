@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](pages/20261229-043735-uknownperson-4fd2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:37 |
 | [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](pages/20261229-043518-uknownperson-befc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
 | [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](pages/20261229-043440-uknownperson-c396.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](pages/20261229-043421-uknownperson-49ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
@@ -85,7 +86,6 @@
 | [开普勒第三定律多机制天体反例与核契约界限部分核验相符](pages/20261229-042601-uknownperson-bb8d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](pages/20261229-042258-uknownperson-fb1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](pages/20261229-042237-uknownperson-64d8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
-| [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](pages/20261229-042234-uknownperson-03f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 
 ## 参与
 

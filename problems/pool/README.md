@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](pages/20261229-043735-uknownperson-4fd2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:37 |
 | [Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold](pages/20261229-043518-uknownperson-befc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
 | [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](pages/20261229-043440-uknownperson-c396.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](pages/20261229-043421-uknownperson-49ee.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial check agrees on Kepler multi-regime counterexamples and kernel contract bounds](pages/20261229-042601-uknownperson-bb8d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 | [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](pages/20261229-042258-uknownperson-fb1d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/SZA code bugs, and text conflicts hold](pages/20261229-042237-uknownperson-64d8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
-| [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](pages/20261229-042234-uknownperson-03f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 
 ## Participate
 

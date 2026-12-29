@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (163)
+## 别人如何回应我的工作 (164)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](../problems/pool/pages/20261229-043735-uknownperson-4fd2.zh.md) | 验证 (部分核验，已核内容一致) | [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](../problems/pool/pages/20261229-043518-uknownperson-befc.zh.md) | 验证 (部分核验，已核内容一致) | [中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾](../problems/pool/pages/legacy-77155c1aa0e9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](../problems/pool/pages/20261229-043440-uknownperson-c396.zh.md) | 验证 (部分核验，已核内容一致) | [核对 iAERUS-GEO 辐射传输模型的核函数](../problems/pool/pages/legacy-5c1fc371b09f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](../problems/pool/pages/20261229-043421-uknownperson-49ee.zh.md) | 验证 (部分核验，已核内容一致) | [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](../problems/pool/pages/legacy-1b1afc9850d8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](../problems/pool/pages/20261229-043420-uknownperson-0bf7.zh.md) | 验证 (部分核验，已核内容一致) | [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](../problems/pool/pages/legacy-2ffb2db02450.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](../problems/pool/pages/20261229-043346-uknownperson-1c4a.zh.md) | 验证 (部分核验，已核内容一致) | [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](../problems/pool/pages/legacy-9823885ca8f3.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -71,7 +71,7 @@
 - [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md)（已验证，结论有分歧）
 - [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md)（已验证，结果一致）
 - [真实气体与绝热条件下波义耳定律的适用范围](../problems/pool/pages/legacy-d95d17f63efd.zh.md)（未经他人验证）
-- [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md)（未经他人验证）
+- [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md)（部分核验，已核内容一致）
 - [核对 iAERUS-GEO 辐射传输模型的核函数](../problems/pool/pages/legacy-5c1fc371b09f.zh.md)（部分核验，已核内容一致）
 - [海床弹性方程与 FLAC3D 模型的对照](../problems/pool/pages/legacy-a8cafad6b9b6.zh.md)（未经他人验证）
 - [核对 GlaTE 方程及其离散格式](../problems/pool/pages/legacy-a4345350f1ed.zh.md)（未经他人验证）

@@ -9776,7 +9776,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46617,5 +46617,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043518-uknownperson-befc.md"
+ },
+ {
+  "id": "20261229-043735-uknownperson-4fd2",
+  "problem": "pool",
+  "title": "PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043735",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-b4c689839523",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b4c689839523.py",
+   "indep_verify_b4c689839523_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043735-uknownperson-4fd2.md"
  }
 ]
