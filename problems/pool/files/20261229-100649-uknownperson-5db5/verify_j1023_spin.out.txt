@@ -1,0 +1,32 @@
+=== 1. Exact Parsing of Baglio et al. (2025) ApJL 987 L19 Values ===
+IXPE (§3.1, p.4):      nu = 11848429341/20000000 Hz, sigma = 90.0 nHz
+J16  (App. B, p.12):   nu = 59242146689/100000000 Hz, sigma = 3.0 nHz
+B20  (App. B, p.12):   nu = 296210733521/500000000 Hz, sigma = 7.0 nHz
+
+=== 2. Derived Quantities (Interface A) ===
+P = 1/nu_IXPE        = 1.687987447483230089678432 ms
+sigma_P = s_nu/nu^2  = 2.5643714605748553e-13 s
+Synthetic nudot=-2e-15 Hz/s -> Pdot = 5.6986032457219010e-21 s/s (Pdot>0: True)
+IXPE total span T    = 1391040.0 s; 1/T = 718.886588 nHz
+sigma_IXPE * T       = 0.1251936 cycles
+P_orb                = 17115.5216592 s = 4.754311572 hr
+
+=== 3. Exact Rational Comparison (Interface B, k=3, Independent Errors) ===
+J16: dnu = 1/6250000 Hz = 160.0 nHz
+     S^2 = 8109 nHz^2, sigma = 90.0499861188218 nHz
+     z = 1.776790945740, dnu^2=25600 <= 9*S^2=72981 -> True
+     correlation range rho in [-1,+1]: sigma in [87, 93] nHz, z in [1.7204, 1.8391] (still <3)
+B20: dnu = 1/125000000 Hz = 8.0 nHz
+     S^2 = 8149 nHz^2, sigma = 90.2718117686800 nHz
+     z = 0.088621241152, dnu^2=64 <= 9*S^2=73341 -> True
+     correlation range rho in [-1,+1]: sigma in [83, 97] nHz, z in [0.0825, 0.0964] (still <3)
+
+=== 4. Negative Controls & Boundary Counterexample ===
+Boundary offset=-1e-16 Hz: exact_ok=True, float_z=3.00000000000000000
+Boundary offset=+0e-16 Hz: exact_ok=True, float_z=3.00000000000000000
+Boundary offset=+1e-16 Hz: exact_ok=False, float_z=3.00000000000000000
+Sarkar GP rate 124 hr^-1 -> naive 'nu' = 0.0344444444 Hz, 'P' = 29.032258 s (invalid: event_rate)
+Sarkar P=1.69 ms -> naive 1/P = 591.715976 Hz; naive dnu vs J1023 = 0.705491 Hz (invalid: different pulsar/epoch/timeref)
+Domain guards verified: zero-variance, negative sigma, k<=0, nu<=0, metadata mismatch all rejected
+
+ALL CHECKS PASSED
