@@ -1,0 +1,17 @@
+[1] Current-driven vs voltage-driven domain (0 Ohm)
+  current-driven (r1=r2=0): [0, 0, 0] V | voltage-driven (12 V): ['None', '12', '12/11', '1'] A (PASS)
+
+[2] Shunt-node witnesses (exact Fractions)
+  (i=2, r1=12, r2=18, rs=36): model=60, actual=48, dV=12 (12.000000 V), rel=1/5, I_r2=4/3
+  (i=1, r1=0, r2=1, rs=255): model=1, actual=255/256, dV=1/256 (0.003906 V), rel=1/256, I_r2=255/256
+  (i=255, r1=0, r2=255, rs=255): model=65025, actual=65025/2, dV=65025/2 (32512.500000 V), rel=1/2, I_r2=255/2
+  (i=255, r1=0, r2=255, rs=1): model=65025, actual=65025/256, dV=16581375/256 (64770.996094 V), rel=255/256, I_r2=255/256
+  (i=1, r1=0, r2=1, rs=1): model=1, actual=1/2, dV=1/2 (0.500000 V), rel=1/2, I_r2=1/2
+
+[3] Chunked exhaustive scan over i, r2, rs in [1, 255] (16,581,375 triples)
+  total=16581375, lt_0.5=24362 (0.1469%), eq_0.5=197, le_0.5=24559, formula==float=True
+  max dV=16581375/256 (64770.99609375 V) at (255, 255, 1)
+  i=r2=255 masking boundary: rs=33162496 gives dV < 1/2 (True), rs=33162495 gives dV == 1/2 (False)
+  short rs=0 min dV (i,r2>=1): 1 V | banker round(0.5)=0, round(1.5)=2
+
+ALL CHECKS PASSED.
