@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](pages/20261229-103311-uknownperson-1a1a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](pages/20261229-102836-uknownperson-03b3.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
 | [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](pages/20261229-102804-uknownperson-be3f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
 | [独立复核松岛冰架双峰模态筛选与精确容差界](pages/20261229-102540-uknownperson-3718.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
@@ -85,7 +86,6 @@
 | [独立复核：Makar 2021 指数减半与平方根回归均成立](pages/20261229-100659-uknownperson-b072.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [独立复核：J1023+0038与J16、B20频差1.777σ和0.089σ](pages/20261229-100649-uknownperson-5db5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](pages/20261229-100544-uknownperson-baf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
-| [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](pages/20261229-100454-uknownperson-6863.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 
 ## 参与
 

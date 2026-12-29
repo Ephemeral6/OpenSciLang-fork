@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (429)
+## 别人如何回应我的工作 (430)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md) | 验证 (部分核验，已核内容一致) | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md) | 验证 (部分核验，已核内容一致) | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](../problems/pool/pages/20261229-101733-uknownperson-7258.zh.md) | 验证 (部分核验，已核内容一致) | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](../problems/pool/pages/20261229-101345-uknownperson-1739.zh.md) | 验证 (部分核验，已核内容一致) | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 CAMELE 摘要 RMSE 矛盾、式 (27) 与表 4 加粗异常](../problems/pool/pages/20261229-101109-uknownperson-26d1.zh.md) | 验证 (部分核验，已核内容一致) | [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](../problems/pool/pages/20261229-101030-uknownperson-ed81.zh.md) | 验证 (结果一致) | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md) |
 
 ## 我帮到了谁 (534)
 
@@ -181,7 +181,7 @@
 - [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md)
 - [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
 - [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](../problems/pool/pages/20261226-095119-gavinnull-ffa1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md)
 - [独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](../problems/crystals/pages/20261226-100502-gavinnull-4590.zh.md)（未计入状态：结果一致；未经他人验证）
 - [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md)

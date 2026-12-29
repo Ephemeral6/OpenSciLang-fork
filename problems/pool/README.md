@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](pages/20261229-103311-uknownperson-1a1a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](pages/20261229-102836-uknownperson-03b3.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
 | [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](pages/20261229-102804-uknownperson-be3f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
 | [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](pages/20261229-102540-uknownperson-3718.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](pages/20261229-100659-uknownperson-b072.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [Independent check: J1023+0038 vs J16 and B20 are 1.777σ and 0.089σ](pages/20261229-100649-uknownperson-5db5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](pages/20261229-100544-uknownperson-baf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
-| [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](pages/20261229-100454-uknownperson-6863.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 
 ## Participate
 

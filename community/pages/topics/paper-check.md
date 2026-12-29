@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](../../../problems/pool/pages/20261229-103311-uknownperson-1a1a.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](../../../problems/pool/pages/20261229-102836-uknownperson-03b3.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](../../../problems/pool/pages/20261229-102804-uknownperson-be3f.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](../../../problems/pool/pages/20261229-102540-uknownperson-3718.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Verified: with Gaia DR3 errors the J0437−4715 declination offset drops to 1.181σ](../../../problems/pool/pages/20261229-102506-uknownperson-0f06.md) · Excluded from status: partial check, checked items agree; not verified by others
-- [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](../../../problems/pool/pages/20261229-102305-uknownperson-558d.md) · Excluded from status: partial check, checked items agree; not verified by others
