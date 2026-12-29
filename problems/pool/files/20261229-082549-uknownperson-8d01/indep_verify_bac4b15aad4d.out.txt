@@ -1,0 +1,39 @@
+[A] Independent SI mass-balance verification of Eq. (1)
+  pos_control: h=1m, alpha=1.4 t/m3, beta=25%, beta_f=18.75% -> 875 m3/ha = 87.5 mm (matches formula: True)
+  grid_identity_100_h_alpha_dbeta: True (5x5x5x4 = 500 points)
+  neg_control_fraction_not_percent: 35/4 m3/ha (ratio = 100x smaller)
+  domain_rejections: 4/4 passed
+
+[B] Table internal arithmetic across 137 transcribed period rows
+  total_rows=137, fixed_tol_0.05_violations=23, interval_rounding_incompatible=22
+  bad_month_sum=7, bad_days=5, bad_mean=7, calendar_overflows=[(('I', 2013), 'Jul', 40, 31)]
+  criterion_disagreements (1):
+    ('II', 2014) Aug: 30,3*19 vs 576 -> |diff|=0.3000, bound(d*er+ep)=1.4500, fixed_bad=True, interval_bad=False
+  2013 I month sum exact: Fraction=7448.11, Decimal=7448.11 (printed=74448,1)
+  season summary (key, sum_of_months, printed_total, match_0.05, dsum, printed_days):
+    ('I', 2013): sum=7448.11, printed=74448,1 (7444.8 mm), ok=False, dsum=179, printed_days=183, printed_mean=40,7
+    ('II', 2013): sum=4421.46, printed=3821,45 (382.1 mm), ok=False, dsum=180, printed_days=181, printed_mean=21,16
+    ('III', 2013): sum=2361.18, printed=2452,2 (245.2 mm), ok=False, dsum=175, printed_days=180, printed_mean=13,4
+    ('I', 2014): sum=7211.39, printed=7411,4 (741.1 mm), ok=False, dsum=169, printed_days=177, printed_mean=41,9
+    ('II', 2014): sum=3515.41, printed=3515,41 (351.5 mm), ok=True, dsum=169, printed_days=169, printed_mean=20,8
+    ('III', 2014): sum=1968.48, printed=1968,6 (196.9 mm), ok=False, dsum=169, printed_days=169, printed_mean=18,4
+    ('I', 2015): sum=6291.56, printed=6291,56 (629.2 mm), ok=True, dsum=167, printed_days=None, printed_mean=None
+    ('II', 2015): sum=3184.98, printed=3185,0 (318.5 mm), ok=True, dsum=166, printed_days=None, printed_mean=None
+    ('III', 2015): sum=1796.09, printed=1795,6 (179.6 mm), ok=False, dsum=167, printed_days=None, printed_mean=None
+  2013 I mean checks: sum/183=40.7001, printed/183=406.8202, table_mean=40.7
+
+[C] p.186 text 3-year monthly averages vs table 3-year averages
+  I: text=['20,4', '25,7', '29,5', '37', '46,7', '52,0'] | table_3yr=['19.7', '114.6', '42.9', '48.4', '48.3', '47.1'] | diff=['-0.7', '+88.9', '+13.4', '+11.4', '+1.6', '-4.9']
+  II: text=['22,8', '26,4', '30,2', '37,6', '46,4', '47,5'] | table_3yr=['21.1', '20.3', '14.2', '13.0', '23.8', '29.8'] | diff=['-1.7', '-6.1', '-16.0', '-24.6', '-22.6', '-17.7']
+  III: text=['22,5', '27,0', '30,4', '37,1', '46,1', '46,4'] | table_3yr=['21.3', '21.8', '6.6', '10.3', '10.3', '4.7'] | diff=['-1.2', '-5.2', '-23.8', '-26.8', '-35.8', '-41.7']
+
+[D] Unit conversion check: 1 m3/ha = 0.1 mm
+  1 m3/ha = 0.1 mm; max printed monthly daily mean = 282.0 m3/ha/day
+
+[E] Scaled integer contract (cm3/ha) and u32/u64 bounds
+  pos_int: 875000000 cm3/ha = 875.0 m3/ha
+  worst_case: 135000000000 > u32_max (4294967295): True; <= u64_max (18446744073709551615): True
+  int_contract_rejections: 6/6 passed
+  cross_period_jul_2013_I: individual days (6,15,19) all pass <=31, sum=40 > 31
+
+ALL ASSERTIONS PASSED.
