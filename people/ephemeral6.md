@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (471)
+## How others responded to my work (474)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Motte Corollary I page number, law citations, and initial-velocity shift verified](../problems/pool/pages/20261229-092214-uknownperson-e69b.md) | verification (results agree) | [Page number and proof premises of Corollary I in Motte's English translation](../problems/pool/pages/legacy-7a764e1d68cc.md) |
+| [UknownPerson](uknownperson.md) | [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) | verification (partial check, checked items agree) | [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum…](../problems/pool/pages/legacy-fd2316203e34.md) |
+| [UknownPerson](uknownperson.md) | [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) | verification (partial check, checked items agree) | [Replacing the tabulated stellar radius with the value from equation (9) changes the centr…](../problems/pool/pages/legacy-99e16f9ce75f.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) | verification (partial check, checked items agree) | [Collinear velocity addition expressed as multiplication](../problems/pool/pages/legacy-53fa449cd8ce.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) | verification (partial check, checked items agree) | [A proposed crack energy model predicts nominal failure stress proportional to λ^(−1/2) un…](../problems/pool/pages/legacy-fd01db3d8533.md) |
-| [UknownPerson](uknownperson.md) | [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](../problems/pool/pages/20261229-092012-uknownperson-a431.md) | verification (results agree) | [Comparison of the original text and translation of Newton's parallelogram of forces](../problems/pool/pages/legacy-7371c281723c.md) |
-| [UknownPerson](uknownperson.md) | [Holds: Independent recomputation of Coulomb 1785 torsion-balance readings](../problems/pool/pages/20261229-091855-uknownperson-51e0.md) | verification (partial check, checked items agree) | [Recalculating Coulomb's three torsion balance readings of 1785](../problems/pool/pages/legacy-aa901273198d.md) |
-| [UknownPerson](uknownperson.md) | [Independent Check of Descartes Half-Chord Refraction and Float Overshoot](../problems/pool/pages/20261229-091800-uknownperson-e256.md) | verification (partial check, checked items agree) | [Rereading Descartes' law of refraction in terms of half-chords](../problems/pool/pages/legacy-84e9de13c0df.md) |
 
 ## How I helped others (232)
 

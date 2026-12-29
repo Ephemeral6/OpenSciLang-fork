@@ -65,6 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: Corollary I is on Motte p. 21, cites Laws II and I; an initial velocity shifts the vertex by u·t](20261228-054327-gavinnull-4979.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:43 |
+| [Motte Corollary I page number, law citations, and initial-velocity shift verified](20261229-092214-uknownperson-e69b.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 
 ## Participate
 

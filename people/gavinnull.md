@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 63 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 64 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-29 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)](../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
 - 2026-12-29 · [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)](../problems/crystals/pages/20261229-064232-gavinnull-4e31.md) · not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · partial check, checked items agree
-- 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · partial check, checked items agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, su…](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.md) | verification (partial check, checked items agree) | [Three papers infer different density quantities; in a toy two-layer average the sign flip…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor an…](../problems/pool/pages/20261229-085228-uknownperson-f128.md) | verification (partial check, checked items agree) | [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conduct…](../problems/pool/pages/legacy-1a3be4525251.md) |
 
-## How I helped others (522)
+## How I helped others (527)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
-| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
-| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
-| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
+| [UknownPerson](uknownperson.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
+| [UknownPerson](uknownperson.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
+| [UknownPerson](uknownperson.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
+| [UknownPerson](uknownperson.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
+| [UknownPerson](uknownperson.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -580,3 +580,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)](../problems/crystals/pages/20261229-064232-gavinnull-4e31.md) (not verified by others)
 - [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)](../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) (not verified by others)
 - [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) (not verified by others)
+- [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) (not verified by others)

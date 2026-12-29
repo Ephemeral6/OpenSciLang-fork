@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../../problems/pool/pages/20261229-092024-uknownperson-2796.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](../../problems/pool/pages/20261229-091304-uknownperson-b807.md) · Verification: results partly agree; not verified by others
+- 2026-12-29 · [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
-- 2026-12-29 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular latti…](../../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree

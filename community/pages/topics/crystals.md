@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - Check the claim and its scope · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - Check the claim and its scope · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular latti…](../../../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
 - Check the claim and its scope · [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was foun…](../../../problems/crystals/pages/20261229-064232-gavinnull-4e31.md) · not verified by others
@@ -131,5 +132,5 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 - [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../../../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full boxes not rerun](../../../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](../../../problems/crystals/pages/20261229-084828-uknownperson-20f1.md) · Verification: partial check, checked items agree; not verified by others
+- [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](../../../problems/crystals/pages/20261229-072504-uknownperson-4471.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification holds: 5/6-atom references, 18,300 run records, and 13 stackings match](../../../problems/crystals/pages/20261229-072038-uknownperson-d712.md) · Verification: partial check, checked items agree; not verified by others

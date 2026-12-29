@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Motte Corollary I page number, law citations, and initial-velocity shift verified](pages/20261229-092214-uknownperson-e69b.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
+| [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](pages/20261229-092211-uknownperson-d7bb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
+| [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](pages/20261229-092131-uknownperson-a8dc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:21 |
 | [Independent Check of Velocity Multiplication & Closing Rate: All Match](pages/20261229-092033-uknownperson-9ec4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](pages/20261229-092024-uknownperson-2796.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](pages/20261229-092012-uknownperson-a431.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
@@ -81,11 +84,8 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Holds: Newton Corollary I parallelogram displacement construction](pages/20261229-091209-uknownperson-72e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [Verified 25/30 power-factor rows within 2.2%, but Eq. (2) transcription differs from source](pages/20261229-091047-uknownperson-ddb6.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17](pages/20261229-091016-uknownperson-d3a2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
+| [Verified finite-memory Caputo truncation bounds and source paper (37 checks match)](pages/20261229-091006-uknownperson-b73e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [Static check of series obligations: Rattle citations and u8×u8 arithmetic match; build not run](pages/20261229-090946-uknownperson-0d04.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:09 |
-| [Holds: Ohm §24 steady-state circuit scope and pages](pages/20261229-090855-uknownperson-f060.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
-| [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](pages/20261229-090530-uknownperson-6d27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
-| [Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)](pages/20261229-090328-uknownperson-ccc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
-| [Independent Check of HCC Paper XML Table 1 and Proofs](pages/20261229-090313-uknownperson-f6ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 
 ## Participate
 

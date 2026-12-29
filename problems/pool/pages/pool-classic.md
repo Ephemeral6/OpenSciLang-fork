@@ -327,6 +327,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Holds: Independent recomputation of Coulomb 1785 torsion-balance readings](20261229-091855-uknownperson-51e0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
 | [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](20261229-092012-uknownperson-a431.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [Independent Check of Velocity Multiplication & Closing Rate: All Match](20261229-092033-uknownperson-9ec4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
+| [Motte Corollary I page number, law citations, and initial-velocity shift verified](20261229-092214-uknownperson-e69b.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 
 ## Participate
 

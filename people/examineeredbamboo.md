@@ -15,10 +15,11 @@ Account level: new. Records confirmed by trusted accounts: 0. Up to 50 records a
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (1)
+## How others responded to my work (2)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified finite-memory Caputo truncation bounds and source paper (37 checks match)](../problems/pool/pages/20261229-091006-uknownperson-b73e.md) | verification (partial check, checked items agree) | [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for…](../problems/pool/pages/legacy-cbfcd8035d93.md) |
 | [GavinNull](gavinnull.md) | [Verification agrees: for 1＜ν＜2 the fixed-window worst-case bound diverges, the alternatin…](../problems/pool/pages/20261228-065820-gavinnull-7ce4.md) | verification (partial check, checked items agree) | [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for…](../problems/pool/pages/legacy-cbfcd8035d93.md) |
 
 ## How I helped others (0)

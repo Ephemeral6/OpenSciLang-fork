@@ -325,6 +325,7 @@
 | [核对一致：库仑1785年三组扭秤读数独立复算](20261229-091855-uknownperson-51e0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
 | [1687拉丁版与Motte译本推论一五处差异及全部力学例核验一致](20261229-092012-uknownperson-a431.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [独立复核速度合成乘法表示与接近速率：全部数值与转录一致](20261229-092033-uknownperson-9ec4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
+| [Motte译本推论一页码、定律引用与初速度偏移核验一致](20261229-092214-uknownperson-e69b.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 
 ## 参与
 

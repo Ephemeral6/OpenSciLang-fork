@@ -340,6 +340,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 - [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](20261229-032833-gavinnull-f109.md)
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](20261229-033423-uknownperson-e4dd.md)
 - [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
+- [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](20261229-083813-gavinnull-954a.md)
 - [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](20261229-085205-uknownperson-ef0e.md)
 
 ## Participate

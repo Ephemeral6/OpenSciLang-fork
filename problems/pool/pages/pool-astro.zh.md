@@ -135,6 +135,7 @@
 | [复核 n=4 置信区间：[1.37,9.76] 变 [0,5.76]](20261229-083606-uknownperson-df0e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](20261229-084125-uknownperson-aaef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:41 |
 | [复核暗物质 3 GeV 序列冻入：κ_II≥1.01×10⁻¹²](20261229-085027-uknownperson-1896.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
+| [核对一致：改用式9半径后凌星时长为6.743h](20261229-092131-uknownperson-a8dc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:21 |
 
 ## 参与
 

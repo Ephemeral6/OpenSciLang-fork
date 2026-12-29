@@ -56,6 +56,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: with the Eq. (9) radius, the central transit duration changes from 2.649 hours to 6.743 hours](20261228-061454-gavinnull-5dde.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
+| [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](20261229-092131-uknownperson-a8dc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:21 |
 
 ## Participate
 

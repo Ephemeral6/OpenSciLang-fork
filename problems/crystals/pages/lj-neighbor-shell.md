@@ -213,6 +213,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](20261229-070500-uknownperson-0bec.md)
 - [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](20261229-071318-uknownperson-b878.md)
 - [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
+- [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](20261229-083813-gavinnull-954a.md)
 
 ## Participate
 

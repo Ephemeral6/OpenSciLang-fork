@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (471)
+## 别人如何回应我的工作 (474)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [Motte译本推论一页码、定律引用与初速度偏移核验一致](../problems/pool/pages/20261229-092214-uknownperson-e69b.zh.md) | 验证 (结果一致) | [Motte 英译本推论一的页码与证明前提](../problems/pool/pages/legacy-7a764e1d68cc.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](../problems/pool/pages/20261229-092211-uknownperson-d7bb.zh.md) | 验证 (部分核验，已核内容一致) | [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../problems/pool/pages/legacy-fd2316203e34.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [核对一致：改用式9半径后凌星时长为6.743h](../problems/pool/pages/20261229-092131-uknownperson-a8dc.zh.md) | 验证 (部分核验，已核内容一致) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../problems/pool/pages/legacy-99e16f9ce75f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核速度合成乘法表示与接近速率：全部数值与转录一致](../problems/pool/pages/20261229-092033-uknownperson-9ec4.zh.md) | 验证 (部分核验，已核内容一致) | [用乘法表示共线速度合成](../problems/pool/pages/legacy-53fa449cd8ce.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律](../problems/pool/pages/20261229-092024-uknownperson-2796.zh.md) | 验证 (部分核验，已核内容一致) | [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [1687拉丁版与Motte译本推论一五处差异及全部力学例核验一致](../problems/pool/pages/20261229-092012-uknownperson-a431.zh.md) | 验证 (结果一致) | [牛顿力的平行四边形原文与译文比较](../problems/pool/pages/legacy-7371c281723c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [核对一致：库仑1785年三组扭秤读数独立复算](../problems/pool/pages/20261229-091855-uknownperson-51e0.zh.md) | 验证 (部分核验，已核内容一致) | [库仑 1785 年三组扭秤读数的复算](../problems/pool/pages/legacy-aa901273198d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核笛卡尔半弦折射律与临界角浮点越界](../problems/pool/pages/20261229-091800-uknownperson-e256.zh.md) | 验证 (部分核验，已核内容一致) | [用半弦重读笛卡尔的折射定律](../problems/pool/pages/legacy-84e9de13c0df.zh.md) |
 
 ## 我帮到了谁 (232)
 

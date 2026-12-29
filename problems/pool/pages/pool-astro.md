@@ -137,6 +137,7 @@ This record is written in Chinese. Original title: 天体物理
 | [Verification of n=4 confidence intervals: [1.37, 9.76] shifts to [0, 5.76]](20261229-083606-uknownperson-df0e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](20261229-084125-uknownperson-aaef.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:41 |
 | [Verification of 3 GeV sequential freeze-in: κ_II ≥ 1.01×10⁻¹²](20261229-085027-uknownperson-1896.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
+| [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](20261229-092131-uknownperson-a8dc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:21 |
 
 ## Participate
 

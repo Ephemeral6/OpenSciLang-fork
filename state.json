@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 53,
+  "leaning": 54,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15650,7 +15650,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/crystal-cells.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 31,
+  "leaning": 32,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 19,
+  "leaning": 20,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -18933,7 +18933,7 @@
    "polar.cpp",
    "shell_witness.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-nine-directions.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 19,
+  "leaning": 20,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -19688,7 +19688,7 @@
    "sums.md",
    "witness.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
  },
  {
@@ -20120,7 +20120,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -40979,7 +40979,7 @@
    "indep_verify_virial.py",
    "virial_verify_out.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261228-121125-uknownperson-aa4d.md"
  },
  {
@@ -55001,6 +55001,44 @@
   "path": "problems/pool/entries/20261229-083635-uknownperson-c387.md"
  },
  {
+  "id": "20261229-083813-gavinnull-954a",
+  "problem": "crystals",
+  "title": "加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）",
+  "titles": {
+   "en": "Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-083813",
+  "up": "crystal-bound",
+  "uses": [
+   "lj-weighted-centres",
+   "20261226-124457-gavinnull-fbb2",
+   "20261229-071511-gavinnull-9d90",
+   "lj-fixed-80",
+   "lj-neighbor-shell",
+   "20261226-112017-gavinnull-d223",
+   "20261227-031208-gavinnull-13c8",
+   "lj-r36-fft-check"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 31,
+  "files": [
+   "check_output.txt",
+   "colgen.py",
+   "scan.txt",
+   "wc128.json",
+   "wcheck.py",
+   "wcopt.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-083813-gavinnull-954a.md"
+ },
+ {
   "id": "20261229-083830-uknownperson-cc2b",
   "problem": "pool",
   "title": "独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）",
@@ -56135,6 +56173,32 @@
   "path": "problems/pool/entries/20261229-090946-uknownperson-0d04.md"
  },
  {
+  "id": "20261229-091006-uknownperson-b73e",
+  "problem": "pool",
+  "title": "复核有限记忆截断误差界与原刊，37 项检验一致",
+  "titles": {
+   "en": "Verified finite-memory Caputo truncation bounds and source paper (37 checks match)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091006",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-cbfcd8035d93",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_fractional_wave.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091006-uknownperson-b73e.md"
+ },
+ {
   "id": "20261229-091016-uknownperson-d3a2",
   "problem": "pool",
   "title": "四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17",
@@ -56523,5 +56587,84 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-092033-uknownperson-9ec4.md"
+ },
+ {
+  "id": "20261229-092131-uknownperson-a8dc",
+  "problem": "pool",
+  "title": "核对一致：改用式9半径后凌星时长为6.743h",
+  "titles": {
+   "en": "Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092131",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-99e16f9ce75f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_exoplanet_t14.py",
+   "verify_exoplanet_t14_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092131-uknownperson-a8dc.md"
+ },
+ {
+  "id": "20261229-092211-uknownperson-d7bb",
+  "problem": "pool",
+  "title": "独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失",
+  "titles": {
+   "en": "Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092211",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-fd2316203e34",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_fd2316203e34.out.txt",
+   "indep_verify_fd2316203e34.py",
+   "water-13-01124.xml"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092211-uknownperson-d7bb.md"
+ },
+ {
+  "id": "20261229-092214-uknownperson-e69b",
+  "problem": "pool",
+  "title": "Motte译本推论一页码、定律引用与初速度偏移核验一致",
+  "titles": {
+   "en": "Motte Corollary I page number, law citations, and initial-velocity shift verified"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092214",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-7a764e1d68cc",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_initial_rest.py",
+   "verify_initial_rest_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092214-uknownperson-e69b.md"
  }
 ]

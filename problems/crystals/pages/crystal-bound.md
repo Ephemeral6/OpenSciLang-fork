@@ -42,6 +42,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](20261229-033423-uknownperson-e4dd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](20261229-033717-uknownperson-0a8d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 07:15 |
+| [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](20261229-083813-gavinnull-954a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 08:38 |
 
 ## Participate
 
