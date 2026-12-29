@@ -3,7 +3,7 @@
 
 [English](gavinnull.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：38 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：39 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (424)
+## 别人如何回应我的工作 (425)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](../problems/pool/pages/20261229-101030-uknownperson-ed81.zh.md) | 验证 (结果一致) | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) | 验证 (部分核验，已核内容一致) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md) | 验证 (部分核验，已核内容一致) | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](../problems/pool/pages/20261229-100339-uknownperson-7042.zh.md) | 验证 (部分核验，已核内容一致) | [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md) | 验证 (部分核验，已核内容一致) | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
 
 ## 我帮到了谁 (534)
 
@@ -141,7 +141,7 @@
 - [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md)、[按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)、[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）；他人的后续研究：[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)、[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md)、[独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md)
-- [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）
 - [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)（部分核验，已核内容一致）；他人的后续研究：[每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)、[三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md)、[独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md)
 - [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](../problems/pool/pages/20261226-072813-gavinnull-9f3b.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)

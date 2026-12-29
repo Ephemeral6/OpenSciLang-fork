@@ -16537,7 +16537,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "check_gupta2020.py",
@@ -58309,6 +58309,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-100940-uknownperson-f8ac.md"
+ },
+ {
+  "id": "20261229-101030-uknownperson-ed81",
+  "problem": "pool",
+  "title": "独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴",
+  "titles": {
+   "en": "Independent check holds: lower bound 3.113 holds and the 1.8 point error bar spans the full axis"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-101030",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "20261226-065549-gavinnull-2e1e",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_gupta2020_indep.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-101030-uknownperson-ed81.md"
  },
  {
   "id": "20261229-101100-uknownperson-c996",
