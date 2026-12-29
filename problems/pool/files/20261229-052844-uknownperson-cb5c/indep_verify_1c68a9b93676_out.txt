@@ -1,0 +1,20 @@
+﻿=== 1. PRIMARY SOURCE (arXiv:2509.15453v2 main.tex) ===
+main.tex: 65804 B, sha256=6337d8ff39ce938ed82359c44416601bca77438792f584c09aac1f776d93559e
+All 20 Table 2 rows confirmed in main.tex; Score-(chi2+C)!=0: [(10, '-1/100'), (16, '-1/100')]
+
+=== 2. RANK 1 (cosmogen-1) & NO-LCDM GAP ===
+R1: D=0.741310 a_*=0.935319 f_min=0.400201 rho_peak=1.017938 w_min=-1.410768@0.6199 w0=-0.818236 q0=-0.424198
+    D_crit1=0.496815, c_*=1.56329547, Delta_1=0.12010855, 3*Delta_1=0.360326, 2*Delta_1=0.240217
+
+=== 3. EQUIVALENCES, RANK 20 POLES, RANK 14 q0 & BIG RIP ===
+Equivalences max rho_norm diff: F08=8.88e-16, F02=3.33e-16, F12=6.66e-16
+R20: k20=1.276439, a_-=0.568211 (z=0.7599), a_+=1.553816, R(0.5)=-4.0129 | D=1000 a_-=9.99986e-07
+R14: w0=-0.372212, q0=+0.074562
+R12: beta=-0.04605, t_rip=51.45 Gyr
+R17: beta=-0.04145, t_rip=55.75 Gyr
+
+=== 4. ALL 20 ROWS w0, q0, w(inf) & CASCADE ===
+R5 : w0=-1.1474 q0=-0.7787 | R11: w0=-1.0000 q0=-0.5725 | R19: w0=-0.7549 q0=-0.3096
+Omega (W_0(1)^-1)=1.763223, D_crit_R19=0.606531, R6_w_1/2=-0.1397
+R4 D_crit=0.428882, R10/15 D_crit=0.716531, R6/16 D_crit=0.606531
+ALL CHECKS PASSED.
