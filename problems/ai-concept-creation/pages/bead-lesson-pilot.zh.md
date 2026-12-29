@@ -129,6 +129,7 @@ python search_audit.py
 ## 被引用
 
 - [给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点](bead-feedback-choice.zh.md)
+- [子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 124/127](bead-tied-witness.zh.md)
 
 ## 参与
 

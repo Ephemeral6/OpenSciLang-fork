@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](pages/20261229-102540-uknownperson-3718.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 | [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](pages/20261229-102305-uknownperson-558d.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
 | [Verified: 39.48‰ follows exactly from printed coefficients, Table 2 fails to reproduce Eq. (13), and the minimum is unstable](pages/20261229-102256-uknownperson-7a45.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:22 |
 | [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values agree](pages/20261229-101733-uknownperson-7258.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](pages/20261229-100426-uknownperson-2aa3.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds](pages/20261229-100339-uknownperson-7042.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 | [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](pages/20261229-095648-uknownperson-4c6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
-| [Independent verification: super-Plummer mass divergence and intercept regression hold](pages/20261229-095531-uknownperson-2ed8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 
 ## Participate
 

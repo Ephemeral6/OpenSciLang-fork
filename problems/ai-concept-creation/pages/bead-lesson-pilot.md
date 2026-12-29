@@ -129,6 +129,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - [Showing how many pairs each candidate table separates raised subagents' selection scores by 32.60 percentage points](bead-feedback-choice.md)
+- [Subagents chose correctly on 78/80 items before examples, and a rule-blind short-word method got 124/127 on held-out items](bead-tied-witness.md)
 
 ## Participate
 

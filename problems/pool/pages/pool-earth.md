@@ -396,6 +396,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Independent check of CAMELE abstract RMSE contradiction, Eq. (27), and Table 4 bolding](20261229-101109-uknownperson-26d1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](20261229-101149-uknownperson-83c2.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [Recomputed consistently: Uchiyama Table 4 dropped-5-row bound is 0.32867 (RMSE over N)](20261229-101223-uknownperson-28b4.md) | Excluded from status: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:12 |
+| [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](20261229-102540-uknownperson-3718.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 
 ## Participate
 

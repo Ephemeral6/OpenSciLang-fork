@@ -58107,6 +58107,57 @@
   "path": "problems/crystals/entries/20261229-100106-uknownperson-d012.md"
  },
  {
+  "id": "bead-tied-witness",
+  "problem": "ai-concept-creation",
+  "title": "子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 124/127",
+  "titles": {
+   "en": "Subagents chose correctly on 78/80 items before examples, and a rule-blind short-word method got 124/127 on held-out items"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-100128",
+  "up": "bead-feedback-choice",
+  "uses": [
+   "bead-feedback-choice",
+   "bead-random-retake",
+   "bead-lesson-pilot"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "build.py",
+   "cards.json",
+   "check_short.py",
+   "external.jsonl",
+   "fresh.jsonl",
+   "guide.md",
+   "inspect_ties.py",
+   "material.py",
+   "plan.md",
+   "prev.jsonl",
+   "ratings.json",
+   "scan.cpp",
+   "score_ties.py",
+   "screen.py",
+   "sessions.json",
+   "short-plan.md",
+   "short.json",
+   "short.py",
+   "twin-plan.md",
+   "twin.cpp",
+   "twin_commitment.json",
+   "twin_keys.py",
+   "twin_pool.py",
+   "verify_keys.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/bead-tied-witness.md"
+ },
+ {
   "id": "20261229-100218-uknownperson-1998",
   "problem": "crystals",
   "title": "复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）",
@@ -58599,5 +58650,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-102305-uknownperson-558d.md"
+ },
+ {
+  "id": "20261229-102540-uknownperson-3718",
+  "problem": "pool",
+  "title": "独立复核松岛冰架双峰模态筛选与精确容差界",
+  "titles": {
+   "en": "Independent check of Pine Island ice-shelf peak mode screening and exact tolerances"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-102540",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "20261226-091629-gavinnull-6dae",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_6dae.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-102540-uknownperson-3718.md"
  }
 ]

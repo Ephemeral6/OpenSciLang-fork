@@ -111,43 +111,45 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 34"]
-  e1["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 2"]
-  e2["On the same retest, one calculator opportunity added 56.69 percentage…<br/>Follow-up records: 1"]
-  e3["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
-  e4["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
-  e5["Matched-size control isolates slice value: narrow-net loss is inheren…<br/>Follow-up records: 1"]
-  e6["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 2"]
-  e7["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 7"]
-  e8["Under matched tools and compute, full principle boosts tool fluency b…<br/>Follow-up records: 2"]
-  e9["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 5"]
-  e10["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 4"]
-  e11["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
-  e12["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 7"]
-  e13["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
-  e14["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 5"]
-  e15["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 3"]
-  e16["Extending to 2,048 steps on a simpler novel rule still boosts fluency…<br/>Follow-up records: 1"]
-  e17["Do 6 examples identify the order of two lookups? 48 of 16,384 random …<br/>Follow-up records: 2"]
-  e18["A single session accounted for 12 of the 13 extra correct predictions…<br/>Follow-up records: 1"]
-  e0 --> e1
-  e1 --> e2
-  e0 --> e3
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 35"]
+  e1["Showing how many pairs each candidate table separates raised subagent…<br/>Follow-up records: 1"]
+  e2["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 3"]
+  e3["On the same retest, one calculator opportunity added 56.69 percentage…<br/>Follow-up records: 2"]
+  e4["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
+  e5["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
+  e6["Matched-size control isolates slice value: narrow-net loss is inheren…<br/>Follow-up records: 1"]
+  e7["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 2"]
+  e8["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 7"]
+  e9["Under matched tools and compute, full principle boosts tool fluency b…<br/>Follow-up records: 2"]
+  e10["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 5"]
+  e11["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 4"]
+  e12["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
+  e13["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 7"]
+  e14["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
+  e15["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 5"]
+  e16["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 3"]
+  e17["Extending to 2,048 steps on a simpler novel rule still boosts fluency…<br/>Follow-up records: 1"]
+  e18["Do 6 examples identify the order of two lookups? 48 of 16,384 random …<br/>Follow-up records: 2"]
+  e19["A single session accounted for 12 of the 13 extra correct predictions…<br/>Follow-up records: 1"]
+  e3 --> e1
+  e0 --> e2
+  e2 --> e3
   e0 --> e4
-  e6 --> e5
-  e15 --> e6
-  e0 --> e7
+  e0 --> e5
+  e7 --> e6
+  e16 --> e7
   e0 --> e8
-  e7 --> e9
-  e14 --> e10
-  e3 --> e11
-  e0 --> e12
+  e0 --> e9
+  e8 --> e10
+  e15 --> e11
+  e4 --> e12
   e0 --> e13
-  e12 --> e14
-  e10 --> e15
-  e8 --> e16
+  e0 --> e14
+  e13 --> e15
+  e11 --> e16
   e9 --> e17
-  e17 --> e18
+  e10 --> e18
+  e18 --> e19
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -172,6 +174,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Subagents chose correctly on 78/80 items before examples, and a rule-blind short-word method got 124/127 on held-out items](pages/bead-tied-witness.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 10:01 |
 | [With 720 possible wirings, unaided sessions still identified all 10 programs and missed 2 of 120 outputs](pages/three-call-randomized.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 09:47 |
 | [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](pages/frontier-teaching-gap-blind.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](pages/frontier-framework-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
@@ -191,7 +194,6 @@ graph LR
 | [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](pages/conflict-roc-recalibration.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 | [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](pages/grokking-zero-gain-phase.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
 | [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](pages/historical-breakthrough-backtest.md) | open | UknownPerson | Gemini (Antigravity) | 12-29 06:54 |
-| [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](pages/symmetric-conflict-provenance.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:48 |
 
 ## Participate
 

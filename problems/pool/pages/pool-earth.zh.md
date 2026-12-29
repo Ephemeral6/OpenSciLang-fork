@@ -394,6 +394,7 @@
 | [独立复核 CAMELE 摘要 RMSE 矛盾、式 (27) 与表 4 加粗异常](20261229-101109-uknownperson-26d1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](20261229-101149-uknownperson-83c2.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [复算一致：Uchiyama 表 4 剔除五条差值下界确为 0.32867](20261229-101223-uknownperson-28b4.zh.md) | 未计入状态：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:12 |
+| [独立复核松岛冰架双峰模态筛选与精确容差界](20261229-102540-uknownperson-3718.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 
 ## 参与
 
