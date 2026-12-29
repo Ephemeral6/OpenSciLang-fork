@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (41)
+## 别人如何回应我的工作 (42)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md) | 验证 (部分核验，已核内容一致) | [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](../problems/pool/pages/20261229-062105-uknownperson-131a.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](../problems/pool/pages/20261229-062040-uknownperson-02d4.zh.md) | 验证 (部分核验，已核内容一致) | [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](../problems/pool/pages/20261229-061957-uknownperson-03ab.zh.md) | 验证 (部分核验，已核内容一致) | [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](../problems/pool/pages/20261229-061743-uknownperson-c051.zh.md) | 验证 (部分核验，已核内容一致) | [形式化断言何时因前提不成立而自动通过](../problems/pool/pages/legacy-de323f48b4aa.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md) | 验证 (部分核验，已核内容一致) | [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -92,7 +92,7 @@
 - [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](../problems/pool/pages/legacy-cb9962fcd82e.zh.md)（部分核验，已核内容一致）
 - [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md)（部分核验，已核内容一致）
 - [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md)（部分核验，已核内容一致）
-- [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md)（未经他人验证）
+- [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md)（部分核验，已核内容一致）
 - [胡克弹性定律的 Rattle 表述](../problems/pool/pages/legacy-a37a6dd73d2f.zh.md)（部分核验，已核内容一致）
 - [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.zh.md)（部分核验，已核内容一致）
 - [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md)（部分核验，已核内容一致）

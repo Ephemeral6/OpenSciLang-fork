@@ -66,7 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [短波云辐射效应单位误用、吸收项与公式核验一致](pages/20261229-062458-uknownperson-398b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](pages/20261229-062124-uknownperson-5628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
+| [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](pages/20261229-062105-uknownperson-131a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 | [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](pages/20261229-062040-uknownperson-02d4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:20 |
 | [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](pages/20261229-061957-uknownperson-03ab.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:19 |
 | [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](pages/20261229-061743-uknownperson-c051.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
@@ -84,8 +86,6 @@
 | [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](pages/20261229-060201-uknownperson-de24.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [单位圆极限环 PSF、核功率混杂与三维反例核验一致](pages/20261229-060145-uknownperson-9005.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 | [复核确认水箱表 1 单位标为 kN 应为 N，浅水与势流频率公式在界限处差 8.1%](pages/verify-tld-table1-units-w17182703.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:58 |
-| [复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立](pages/20261229-055729-uknownperson-dff5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
-| [pysr-ratio 分界线跃变、对数底相变与 T_2 值域核验一致](pages/20261229-055621-uknownperson-f51a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 
 ## 参与
 

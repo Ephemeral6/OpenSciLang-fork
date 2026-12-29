@@ -65,7 +65,7 @@
 | [Effects of Strong Ground Motion with Identical Response Spectra and Different Duration on Pile Support Mechanism and Se…](https://doi.org/10.3390/app112311152) | [时间窗和指标定义固定时，整条加速度记录等比例缩放无法解释两种地震时长的变化](legacy-1678f8c240b7.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Estimating ground motion intensities using simulation-based estimates of local crustal seismic response](https://doi.org/10.5194/nhess-24-3519-2024) | [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](legacy-286fa6e394dd.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Estimation of aerosol and cloud radiative heating rate in the tropical stratosphere using a radiative kernel method](https://doi.org/10.5194/gmd-18-2569-2025) | [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](legacy-d439d36c7cf4.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [Estimation of long-term gridded cloud radiative kernel and radiative effects based on cloud fraction](https://doi.org/10.5194/essd-17-2405-2025) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](legacy-85f36498ad14.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Estimation of long-term gridded cloud radiative kernel and radiative effects based on cloud fraction](https://doi.org/10.5194/essd-17-2405-2025) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](legacy-85f36498ad14.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Estimation of subsurface soil moisture from surface soil moisture in cold mountainous areas](https://doi.org/10.5194/hess-24-4659-2020) | [对整段输入做正斜率仿射变换，重新计算极值且不裁剪，土壤水分指数保持不变](legacy-1fc986f87dd5.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of …](https://doi.org/10.3390/cli14120259) | [同样年降水 100 mm，分布在 1 到 100 个湿日时，湿日平均强度从每天 100 mm 降至 1 mm](legacy-fcd9eda19e53.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Evapotranspiration over agroforestry sites in Germany](https://doi.org/10.5194/bg-17-5183-2020) | [表 4 中偏差的稀释效应与附录 A 的计算](legacy-bd2ed6ba47e8.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
@@ -352,6 +352,7 @@
 | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 [1,20]](20261229-054844-uknownperson-bfab.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:48 |
 | [复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立](20261229-055729-uknownperson-dff5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [海床弹性方程、表 1–3 与 FLAC3D 脚本部分核验](20261229-060459-uknownperson-6aab.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
+| [短波云辐射效应单位误用、吸收项与公式核验一致](20261229-062458-uknownperson-398b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 
 ## 参与
 

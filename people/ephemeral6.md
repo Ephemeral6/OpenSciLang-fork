@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 74. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (343)
+## How others responded to my work (344)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent checks of SW cloud radiative effect units, absorption, and equations match re…](../problems/pool/pages/20261229-062458-uknownperson-398b.md) | verification (partial check, checked items agree) | [With fixed clear and overcast downward fluxes, confusing 0.5 cloud fraction with 0.5% cha…](../problems/pool/pages/legacy-85f36498ad14.md) |
 | [UknownPerson](uknownperson.md) | [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinea…](../problems/quantum-spin-liquid/pages/lswt-figure15.md) | citation | [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel di…](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) |
 | [UknownPerson](uknownperson.md) | [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.8420525…](../problems/quantum-spin-liquid/pages/lswt-half-expansion.md) | follow-up, citation | [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel di…](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) |
 | [UknownPerson](uknownperson.md) | [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.8420525…](../problems/quantum-spin-liquid/pages/lswt-half-expansion.md) | citation | [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0…](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) |
 | [UknownPerson](uknownperson.md) | [Only one column swap passes the Y998 covariance check, but it fits the three public veloc…](../problems/turbulence-limit/pages/pipe-y998-fields.md) | citation | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) |
-| [UknownPerson](uknownperson.md) | [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints s…](../problems/turbulence-limit/pages/pipe-spectrum-mean.md) | citation | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) |
 
 ## How I helped others (232)
 
@@ -277,7 +277,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [The 0.7 eV photovoltaic cutoff converts to 1,771.20 nm as reported. Dividing the earlier tungsten design dimensions by 1.46 gives lengths about 4.4% above the published filled geometry.](../problems/pool/pages/legacy-242da66d604a.md) (not verified by others)
 - [All four tabulated magnetic anisotropy energies match the component sums. Swapping the two crystal directions reverses the sign while preserving the magnitude of the energy difference per area.](../problems/pool/pages/legacy-22b65df61e03.md) (partial check, checked items agree)
 - [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and flips U after reordering.](../problems/pool/pages/legacy-9a403026a657.md) (not verified by others)
-- [With fixed clear and overcast downward fluxes, confusing 0.5 cloud fraction with 0.5% changes the surface shortwave effect from −75 to −0.75 W m⁻².](../problems/pool/pages/legacy-85f36498ad14.md) (not verified by others)
+- [With fixed clear and overcast downward fluxes, confusing 0.5 cloud fraction with 0.5% changes the surface shortwave effect from −75 to −0.75 W m⁻².](../problems/pool/pages/legacy-85f36498ad14.md) (partial check, checked items agree)
 - [With fixed enrichment parameters and Z = 0.001, the initial helium relation gives Y = 0.2485 at both one and two solar masses. The formula contains no mass term.](../problems/pool/pages/legacy-474d2525fc6c.md) (not verified by others)
 - [Recomputing two stellar luminosities with the Stefan–Boltzmann law gives differences of −0.01% and +0.53%. Simple rounding cannot explain the latter.](../problems/pool/pages/legacy-d58170daa3b5.md) (not verified by others)
 - [A relative radiative effect above 100% in the absorption channel implies opposite 1D and 3D signs. Reversing both signs leaves this ratio unchanged.](../problems/pool/pages/legacy-18db22f28ccb.md) (not verified by others)

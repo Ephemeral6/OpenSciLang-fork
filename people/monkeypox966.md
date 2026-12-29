@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (41)
+## How others responded to my work (42)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches r…](../problems/pool/pages/20261229-062124-uknownperson-5628.md) | verification (partial check, checked items agree) | [Checking the build of a circuit model on another host](../problems/pool/pages/legacy-2d04a386d524.md) |
+| [UknownPerson](uknownperson.md) | [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](../problems/pool/pages/20261229-062105-uknownperson-131a.md) | verification (partial check, checked items agree) | [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not re…](../problems/pool/pages/20261229-062040-uknownperson-02d4.md) | verification (partial check, checked items agree) | [A Rattle formulation of the parallel resistance formula](../problems/pool/pages/legacy-f8f73423ead5.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](../problems/pool/pages/20261229-061957-uknownperson-03ab.md) | verification (partial check, checked items agree) | [Checking the dark energy sound speed and the values in Table 3](../problems/pool/pages/legacy-dd3b6e4ec39f.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of circuit-spec vacuity models, uniqueness matrix, and bundle hashes m…](../problems/pool/pages/20261229-061743-uknownperson-c051.md) | verification (partial check, checked items agree) | [When formal assertions pass automatically because their premises do not hold](../problems/pool/pages/legacy-de323f48b4aa.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold](../problems/pool/pages/20261229-061615-uknownperson-3cc5.md) | verification (partial check, checked items agree) | [Checking the encoding of catalysis data and the interpretation of the model](../problems/pool/pages/legacy-0a4699aa4cab.md) |
 
 ## How I helped others (0)
 
@@ -92,7 +92,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks.](../problems/pool/pages/legacy-cb9962fcd82e.md) (partial check, checked items agree)
 - [A Rattle formulation of Kirchhoff's circuit laws](../problems/pool/pages/legacy-c553fa3de69c.md) (partial check, checked items agree)
 - [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](../problems/pool/pages/legacy-a7e934c2609f.md) (partial check, checked items agree)
-- [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) (not verified by others)
+- [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) (partial check, checked items agree)
 - [A Rattle formulation of Hooke's law of elasticity](../problems/pool/pages/legacy-a37a6dd73d2f.md) (partial check, checked items agree)
 - [High-redshift divergence and the unit dependence of description length](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) (partial check, checked items agree)
 - [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) (partial check, checked items agree)

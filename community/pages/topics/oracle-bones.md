@@ -9,7 +9,7 @@
 
 Latest topic record · 2026-12-29
 
-**Goal**　Determine how much reliable evidence usage alone can give about undeciphered characters.
+**Goal**　Narrow the possibilities. Compare two uses of a sign, such as a personal name and a group designation, or a location and the target of an action. Find an inscription that rules on…
 
 Research results (24) · Full agreement 9 · Partial checks in agreement 11 · Unchecked 1 · Disputed or needing review 3.
 

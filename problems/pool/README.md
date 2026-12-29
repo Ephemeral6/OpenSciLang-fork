@@ -66,7 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent checks of SW cloud radiative effect units, absorption, and equations match record](pages/20261229-062458-uknownperson-398b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches record](pages/20261229-062124-uknownperson-5628.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
+| [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](pages/20261229-062105-uknownperson-131a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 | [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not recompiled](pages/20261229-062040-uknownperson-02d4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:20 |
 | [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](pages/20261229-061957-uknownperson-03ab.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:19 |
 | [Independent checks of circuit-spec vacuity models, uniqueness matrix, and bundle hashes match record](pages/20261229-061743-uknownperson-c051.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](pages/20261229-060201-uknownperson-de24.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](pages/20261229-060145-uknownperson-9005.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 | [Check confirms Table 1 kN headers should be N, and shallow-water vs potential-theory frequencies differ by 8.1% at H/L = 0.23](pages/verify-tld-table1-units-w17182703.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:58 |
-| [Audit of Dome C Supercooled Liquid Clouds Verified: Six Radiative, Dimensional, and Statistical Defects Hold](pages/20261229-055729-uknownperson-dff5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
-| [Independent checks of pysr-ratio separatrix jump, log-base transition, and T_2 range match record](pages/20261229-055621-uknownperson-f51a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 
 ## Participate
 

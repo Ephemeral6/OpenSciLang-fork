@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (343)
+## 别人如何回应我的工作 (344)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md) | 验证 (部分核验，已核内容一致) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) | 引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md) | 接续、引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md) | 引用 | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -277,7 +277,7 @@
 - [0.7 eV 对应的光伏截止波长 1771.20 nm 与原文吻合](../problems/pool/pages/legacy-242da66d604a.zh.md)（未经他人验证）
 - [表中四个磁各向异性能量值均与分项之和吻合](../problems/pool/pages/legacy-22b65df61e03.zh.md)（部分核验，已核内容一致）
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md)（未经他人验证）
-- [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md)（未经他人验证）
+- [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md)（部分核验，已核内容一致）
 - [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md)（未经他人验证）
 - [用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围](../problems/pool/pages/legacy-d58170daa3b5.zh.md)（未经他人验证）
 - [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md)（未经他人验证）

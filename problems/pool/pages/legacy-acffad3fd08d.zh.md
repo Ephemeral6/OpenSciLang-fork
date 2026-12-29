@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 18:48 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 18:48 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cooling-attack/rattle-cooling-kernel.json)。
 
@@ -53,6 +53,12 @@
   - [三点等间隔样本能否区分不同冷却模型](legacy-200c5c91c2ac.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c5d0575f6e36/original.json)
   - [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](legacy-c5d0575f6e36.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](20261229-062105-uknownperson-131a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 
 ## 参与
 

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:48 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:48 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cooling-attack/rattle-cooling-kernel.json).
 
@@ -55,6 +55,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Can three equally spaced samples distinguish between cooling models?](legacy-200c5c91c2ac.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c5d0575f6e36/original.json)
   - [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling_io audit](legacy-c5d0575f6e36.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](20261229-062105-uknownperson-131a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 
 ## Participate
 

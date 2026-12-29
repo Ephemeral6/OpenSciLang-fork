@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 100 · Partial checks in agreement 310 · Unchecked 91 · Disputed or needing review 29.
+Research results (530) · Full agreement 100 · Partial checks in agreement 311 · Unchecked 90 · Disputed or needing review 29.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 100 · Partial checks in agreement 310 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Checking the dark energy sound speed and the values in Table 3](../../../problems/pool/pages/legacy-dd3b6e4ec39f.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-061957-uknownperson-03ab.md) · The paper does not release modified CLASS/MontePython source files, PolyChord configs/priors, fixed parameters (e.g. tau＿reio, neutrino mass), or MCMC/nested-sampling chains, so c…
+- **Latest counted check** · [With fixed clear and overcast downward fluxes, confusing 0.5 cloud fraction with 0.5% changes the surface shortwave effect from −75 to −0.75 W m⁻².](../../../problems/pool/pages/legacy-85f36498ad14.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-062458-uknownperson-398b.md) · Did not retrieve Lolli et al. (2026) §2.3.2 full text directly, did not inspect Fig. 7 in the rendered Liu et al. (2025) PDF or LW/all-band net CRE definitions, and did not compil…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent checks of SW cloud radiative effect units, absorption, and equations match record](../../../problems/pool/pages/20261229-062458-uknownperson-398b.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](../../../problems/pool/pages/20261229-061957-uknownperson-03ab.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold](../../../problems/pool/pages/20261229-061615-uknownperson-3cc5.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](../../../problems/pool/pages/20261229-061416-uknownperson-0276.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record](../../../problems/pool/pages/20261229-061008-uknownperson-1cb5.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](../../../problems/pool/pages/20261229-060649-uknownperson-fac2.md) · Verification: partial check, checked items agree; not verified by others
