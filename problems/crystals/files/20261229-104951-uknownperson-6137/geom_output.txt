@@ -1,0 +1,28 @@
+﻿== P1 nine-point witness, theorem window [0.469,0.530] U [-1,-0.104]
+cos table ready, max width (0..90 deg) = 1.13243e-14
+graph 0 edges 13 WITNESS-RETAINED boxes=182 stn_nodes=15508
+summary graphs=1 excluded=0 open=1
+exit=0
+== P2 A10 witness, widened window [0.4539,0.5447] U [-1,-0.1045]
+cos table ready, max width (0..90 deg) = 1.13243e-14
+graph 0 edges 21 WITNESS-RETAINED boxes=201 stn_nodes=6103
+summary graphs=1 excluded=0 open=1
+exit=0
+== N1 nine-point witness, B=0.52 (expected WITNESS LOST)
+cos table ready, max width (0..90 deg) = 1.13243e-14
+WITNESS LOST: z[1]
+exit=3
+== N2 A10 witness, theorem window (expected WITNESS LOST)
+cos table ready, max width (0..90 deg) = 1.13243e-14
+WITNESS LOST: z[2]
+exit=3
+== Sample 6 graphs (0-based rows 0, 100, 200, 348, 361, 364 of graphs10.txt)
+cos table ready, max width (0..90 deg) = 1.13243e-14
+graph 0 edges 8 EXCLUDED boxes=347 stn_nodes=23398
+graph 1 edges 12 EXCLUDED boxes=375 stn_nodes=6994
+graph 2 edges 13 EXCLUDED boxes=261 stn_nodes=4408
+graph 3 edges 15 EXCLUDED boxes=148409 stn_nodes=4338811
+graph 4 edges 19 EXCLUDED boxes=74363 stn_nodes=1225918
+graph 5 edges 21 EXCLUDED boxes=84613 stn_nodes=812324
+summary graphs=6 excluded=6 open=0
+exit=0 elapsed=11.86s

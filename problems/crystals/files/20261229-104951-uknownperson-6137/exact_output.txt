@@ -1,0 +1,36 @@
+﻿=== 1. Local azimuthal lemmas & cubic bound ===
+c1=0.397466024135 < cos(66)=0.406736643076
+c2=0.261576971214 > 0; c3=-0.415313849692 < cos(100)=-0.173648177667
+c1+c3=-13922/780039 < 0; 2(1+C)=1.792 < 4A=1.876
+cubic near-edge lower bound: 12.305498 => >= 13
+PASS: local lemmas & cubic bound (with negative control)
+
+=== 2. Nine-point witness and A10-E10 ===
+nine: 13 near, 23 far, outside=0; near=[58.0774740,58.0774741]..[58.7976502,58.7976503], min_far=[96.4277227,96.4277228]
+A10: 21/24 out_rat=20 near=[57.2126274..62.9202630] min_far=111.2612662 in_(57.0, 63.0, 96.0)=True in_58_62_96=False
+B10: 21/24 out_rat=11 near=[60.0524103..62.9754918] min_far=108.3414313 in_(60.0, 63.0, 108.0)=True in_58_62_96=False
+C10: 19/26 out_rat=13 near=[57.8787003..61.9999514] min_far=96.0000487 in_(57.8787, 62.0, 96.0)=True in_58_62_96=False
+D10: 19/26 out_rat=7 near=[58.0000495..62.5361976] min_far=96.0000437 in_(58.0, 62.536198, 96.0)=True in_58_62_96=False
+E10: 19/26 out_rat=1 near=[58.0000424..61.9999541] min_far=95.2466657 in_(58.0, 62.0, 95.246665)=True in_58_62_96=False
+PASS: 9-point & A10-E10 exact arithmetic checks
+
+=== 3. Section 4 two-star lemma (exact Fraction) ===
+a in [0.235126, 0.424939] subset (0.235, 0.425)
+slope_Q=-119/95, quad_coeff=-1.061958 < 0
+endpoints g(0.235)=-642383/6250000 (-0.10278128), g(0.425)=77653/2000000 (0.03882650), both > -0.104
+PASS: Section 4 two-star lemma exact inequalities
+
+=== 4. Section 6 (36 shells) & Section 7 (chord inequalities) ===
+Section 7: 47/50, 531/500, 276/125 OK; 2(1-cos72)<=1.38196601 <= 1.382; all 6 conds OK
+Section 6: 36 rows at [a, 1.0003398a] conflicts=[]; neg ctrl 1.0003399a conflicts=[2, 13, 14]
+PASS: Section 6 & 7
+
+=== 5. Independent small enumeration (n=2..8) & graphs10/logs audit ===
+Independent enumeration n=2..8: [2, 4, 9, 17, 41, 85, 178]
+graphs10.txt: 366 admissible, pairwise non-isomorphic; maxdeg=[(2, 6), (3, 231), (4, 107), (5, 22)]
+graphs216.txt: exact match with E>=13 filter (216); unique two-star row=[361]
+stn_366.txt: all 366 unique rows (0..365) present and EXCLUDED
+caps_216.txt status counts: {'EXCLUDED': 214}; unresolved=0
+PASS: enumeration, graph audit, and solver log checks
+
+ALL INDEPENDENT CHECKS PASSED
