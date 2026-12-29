@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "statement": "在正半径 a 处，若双旋度轴向势函数的值为零，一、二阶径向导数实部分别为 b 和 c，则轴向速度实部为 −c−b/a。",
+  "source": {
+    "url": "https://arxiv.org/pdf/1510.09143#page=13",
+    "version": "arXiv:1510.09143",
+    "locator": "第 13 页的环向和极向势表示。取双旋度的轴向分量，在势函数零值点展开。"
+  },
+  "assumptions": [
+    "长度用管半径归一，速度用摩擦速度归一。",
+    "a 在开区间 (0,1) 内。双旋度势在该点为零并有二阶导数。"
+  ],
+  "falsifier": "若给定该点的导数和零值后，直接计算双旋度的轴向实部不同于算式，等式即不成立。",
+  "limitations": [
+    "只检查局部轴向分量，不检验二维谱、流量或时间演化。"
+  ],
+  "method": {
+    "name": "轴向势在零值点的速度",
+    "description": "在无量纲径向二阶导数的相反数上减去一阶导数除以半径。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "正的无量纲半径"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "势的一阶导数实部"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "势的二阶导数实部"
+      }
+    },
+    "domain": "a > 0 and a < 1",
+    "expression": "-c-b/a",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "curvature",
+      "kind": "positive",
+      "inputs": {
+        "a": "1/2",
+        "b": 0,
+        "c": -1
+      },
+      "expected": 1
+    },
+    {
+      "name": "slope",
+      "kind": "negative",
+      "inputs": {
+        "a": "2/3",
+        "b": 2,
+        "c": 0
+      },
+      "expected": -3
+    },
+    {
+      "name": "cancel",
+      "kind": "example",
+      "inputs": {
+        "a": "1/4",
+        "b": 3,
+        "c": -12
+      },
+      "expected": 0
+    },
+    {
+      "name": "both",
+      "kind": "example",
+      "inputs": {
+        "a": "3/4",
+        "b": 1,
+        "c": 2
+      },
+      "expected": "-10/3"
+    },
+    {
+      "name": "axis",
+      "kind": "invalid",
+      "inputs": {
+        "a": 0,
+        "b": 1,
+        "c": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略圆柱项",
+      "expression": "-c"
+    },
+    {
+      "name": "圆柱项反号",
+      "expression": "-c+b/a"
+    }
+  ]
+}
