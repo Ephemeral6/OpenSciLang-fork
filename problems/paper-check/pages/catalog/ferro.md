@@ -18,7 +18,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Direct Imaging of Nanoscale Ferroelectric Domains and Polarization Reversal in Ferroelectric Capacitors](https://doi.org/10.1021/acs.nanolett.5c05032)  | `ferro-e425fe618ff7` | [1](../../../pool/pages/20261228-083822-gavinnull-3a52.md) [2](../../../pool/pages/legacy-2d8bccab471a.md) |
 | 2024 | [Ferroelectric Domain Modulation with Tip-Poling Engineering in BiFeO3 Films](https://doi.org/10.3390/mi15111352)  | `ferro-ecbb2d41bbf3` | [1](../../../paper-check/pages/20261226-181322-ephemeral6-9821.md) [2](../../../paper-check/pages/20261227-140323-gavinnull-aaf8.md) |
 | 2024 | [Polarization Coupling between Ferroelectric Liquids and Ferroelectric Solids: Effects of the Fringing Field Profile](https://doi.org/10.3390/cryst14050425)  | `ferro-a71373741ebd` | [1](../../../pool/pages/cross-3-fringing-field.md) [2](../../../pool/pages/legacy-15d8acbd7378.md) |
-| 2022 | [Polarization Switching Kinetics in Thin Ferroelectric HZO Films](https://doi.org/10.3390/nano12234126)  | `ferro-65c0749c1367` | [1](../../../pool/pages/legacy-b224ee15004c.md) |
+| 2022 | [Polarization Switching Kinetics in Thin Ferroelectric HZO Films](https://doi.org/10.3390/nano12234126)  | `ferro-65c0749c1367` | [1](../../../pool/pages/20261229-055211-uknownperson-7705.md) [2](../../../pool/pages/legacy-b224ee15004c.md) |
 | 2017 | [Phase Transition Behavior of the Layered Perovskite CsBi0.6La0.4Nb2O7: A Hybrid Improper Ferroelectric](https://doi.org/10.3390/cryst7050135)  | `ferro-8dec1e932152` | [1](../../../pool/pages/legacy-3496ce4d25a0.md) |
 
 ## Other candidates

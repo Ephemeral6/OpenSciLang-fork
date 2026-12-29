@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (25)
+## How others responded to my work (26)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match…](../problems/pool/pages/20261229-060145-uknownperson-9005.md) | verification (partial check, checked items agree) | [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise pow…](../problems/pool/pages/legacy-a7e934c2609f.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range matc…](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) | verification (partial check, checked items agree) | [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, a…](../problems/pool/pages/20261229-055242-uknownperson-6d63.md) | verification (partial check, checked items agree) | [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of smeft-1 EWPO sensitivity, LEP＿Brw＿2013 fit, and tree-level Γ＿Z matc…](../problems/pool/pages/20261229-055229-uknownperson-01bc.md) | verification (partial check, checked items agree) | [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and u…](../problems/pool/pages/20261229-053845-uknownperson-d0ce.md) | verification (partial check, checked items agree) | [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) |
-| [UknownPerson](uknownperson.md) | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; c…](../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) | verification (partial check, checked items agree) | [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) |
 
 ## How I helped others (0)
 
@@ -91,7 +91,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [The contributor’s reading of equation (15) reverses time within each segment. In a deeper left well at n = 2, it changes the calculated threshold from about 2,256 to 558.](../problems/pool/pages/legacy-73c0abc84b98.md) (not verified by others)
 - [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks.](../problems/pool/pages/legacy-cb9962fcd82e.md) (partial check, checked items agree)
 - [A Rattle formulation of Kirchhoff's circuit laws](../problems/pool/pages/legacy-c553fa3de69c.md) (not verified by others)
-- [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](../problems/pool/pages/legacy-a7e934c2609f.md) (not verified by others)
+- [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](../problems/pool/pages/legacy-a7e934c2609f.md) (partial check, checked items agree)
 - [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) (not verified by others)
 - [A Rattle formulation of Hooke's law of elasticity](../problems/pool/pages/legacy-a37a6dd73d2f.md) (not verified by others)
 - [High-redshift divergence and the unit dependence of description length](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) (not verified by others)

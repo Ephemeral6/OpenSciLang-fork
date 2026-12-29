@@ -5640,7 +5640,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -8361,7 +8361,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48378,6 +48378,31 @@
   "path": "problems/pool/entries/20261229-054917-uknownperson-3476.md"
  },
  {
+  "id": "20261229-055211-uknownperson-7705",
+  "problem": "pool",
+  "title": "部分核验铁电翻转式(6)倒置：刊印值短242与29倍及Merz值均相符",
+  "titles": {
+   "en": "Partial verification of ferroelectric switching Eq. (6) inversion: printed values 242x and 29x short and Merz values match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055211",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-b224ee15004c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_merz_eq6.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-055211-uknownperson-7705.md"
+ },
+ {
   "id": "20261229-055229-uknownperson-01bc",
   "problem": "pool",
   "title": "smeft-1 的 EWPO 灵敏度、LEP_Brw_2013 拟合与树级 Γ_Z 复核一致",
@@ -48534,5 +48559,31 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/background-source-check.md"
+ },
+ {
+  "id": "20261229-060145-uknownperson-9005",
+  "problem": "pool",
+  "title": "单位圆极限环 PSF、核功率混杂与三维反例核验一致",
+  "titles": {
+   "en": "Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-060145",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-a7e934c2609f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_a7e934c2609f.py",
+   "indep_verify_a7e934c2609f_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-060145-uknownperson-9005.md"
  }
 ]

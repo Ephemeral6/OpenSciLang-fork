@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [非线性系统](pool-nonlinear.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 18:40 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 18:40 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bifurcation-d338bd9fc0a0/pdf-psf-and-kernel-power-audit.json)。
 
@@ -47,6 +47,12 @@
   - [保持独立均匀相位，α 从 1/4 降至 1/100 时，空间序参量从 0.5 升至约 0.868](legacy-2c4eb5dd58f5.zh.md)
 - 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a7e934c2609f/original.json)
   - [保持独立均匀相位，α 从 1/4 降至 1/100 时，空间序参量从 0.5 升至约 0.868](legacy-2c4eb5dd58f5.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [单位圆极限环 PSF、核功率混杂与三维反例核验一致](20261229-060145-uknownperson-9005.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 
 ## 参与
 

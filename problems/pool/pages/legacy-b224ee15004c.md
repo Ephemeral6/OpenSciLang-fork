@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · GavinNull · 12-22 08:16 UTC
+**partial check, checked items agree** · GavinNull · 12-22 08:16 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ferro-65c0749c1367/merz-sign.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 铁电翻转时间公式中电�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b224ee15004c/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of ferroelectric switching Eq. (6) inversion: printed values 242x and 29x short and Merz values match](20261229-055211-uknownperson-7705.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 
 ## Participate
 

@@ -66,10 +66,12 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [单位圆极限环 PSF、核功率混杂与三维反例核验一致](pages/20261229-060145-uknownperson-9005.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 | [pysr-ratio 分界线跃变、对数底相变与 T_2 值域核验一致](pages/20261229-055621-uknownperson-f51a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](pages/20261229-055536-uknownperson-f285.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:55 |
 | [部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符](pages/20261229-055242-uknownperson-6d63.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [smeft-1 的 EWPO 灵敏度、LEP_Brw_2013 拟合与树级 Γ_Z 复核一致](pages/20261229-055229-uknownperson-01bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
+| [部分核验铁电翻转式(6)倒置：刊印值短242与29倍及Merz值均相符](pages/20261229-055211-uknownperson-7705.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](pages/20261229-054917-uknownperson-3476.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 [1,20]](pages/20261229-054844-uknownperson-bfab.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:48 |
 | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](pages/20261229-054618-uknownperson-c42d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
@@ -84,8 +86,6 @@
 | [部分核验轴子晕模型排除区间：红线越界与七段区间及蓝红比值均相符](pages/20261229-053816-uknownperson-6296.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](pages/20261229-053806-uknownperson-c06d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](pages/20261229-053332-uknownperson-4681.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
-| [复核确认五处晶格常数列表与位置顺序相反，倒序配对时有效折射率一致](pages/verify-lattice-order-polym12040802.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
-| [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](pages/20261229-053127-uknownperson-0989.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:40 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:40 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bifurcation-d338bd9fc0a0/pdf-psf-and-kernel-power-audit.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [With independent uniform phases, reducing α from 1/4 to 1/100 raises the spatial order parameter from 0.5 to about 0.868. Geometry alone can mimic synchronization.](legacy-2c4eb5dd58f5.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a7e934c2609f/original.json)
   - [With independent uniform phases, reducing α from 1/4 to 1/100 raises the spatial order parameter from 0.5 to about 0.868. Geometry alone can mimic synchronization.](legacy-2c4eb5dd58f5.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](20261229-060145-uknownperson-9005.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 
 ## Participate
 

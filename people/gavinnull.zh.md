@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (345)
+## 别人如何回应我的工作 (346)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md) | 验证 (部分核验，已核内容一致) | [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验铁电翻转式(6)倒置：刊印值短242与29倍及Merz值均相符](../problems/pool/pages/20261229-055211-uknownperson-7705.zh.md) | 验证 (部分核验，已核内容一致) | [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) | 验证 (部分核验，已核内容一致) | [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md) | 验证 (部分核验，已核内容一致) | [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证 (部分核验，已核内容一致) | [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md) | 验证 (部分核验，已核内容一致) | [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -99,7 +99,7 @@
 - [用名义组分复算钙钛矿表 1 的容忍因子](../problems/pool/pages/legacy-88d9f52b14fc.zh.md)（已验证，结果一致）
 - [四维混沌系统的李雅普诺夫指数与方程是否相容](../problems/pool/pages/legacy-201c741d93f3.zh.md)（部分核验，已核内容一致）
 - [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md)（已验证，结果一致）
-- [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md)（未经他人验证）
+- [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md)（部分核验，已核内容一致）
 - [轴子暗物质排除区间对两种晕模型的依赖](../problems/pool/pages/legacy-d02caa95deff.zh.md)（部分核验，已核内容一致）
 - [自由费米子环与高斯态的体积律系数能否直接比较](../problems/pool/pages/legacy-63ef7db8aa29.zh.md)（部分核验，已核内容一致）
 - [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](../problems/pool/pages/legacy-61737a0ab294.zh.md)（部分核验，已核内容一致）
