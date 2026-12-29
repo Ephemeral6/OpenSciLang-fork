@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "statement": "若归一化谱差 D 满足 D=2[(U−W)/u]^2/(n−1)，则在求解器单位下平均速度偏离层流的平方为 D(n−1)u²/2。",
+  "source": {
+    "url": "https://doi.org/10.5281/zenodo.22769112",
+    "version": "22769112",
+    "locator": "五个 Pipe_Re*_energy_spectra.h5 文件中 Ezz_kt 与 Ezz_kz 的径向总量差。本记录提出条件反演。"
+  },
+  "assumptions": [
+    "两种谱均含零模，已按本记录的 κ 换算到共同尺度，D 为换算后的方差之差。",
+    "n 为轴向模态数，u 为正的摩擦速度。仅重放代数反演。"
+  ],
+  "falsifier": "若以满足假设的非负差输入却不能还原给定的偏离平方，则反演不成立。",
+  "limitations": [
+    "不检验归一化假设、符号分支、实际数据或后处理机制。"
+  ],
+  "method": {
+    "name": "由轴向分量谱差恢复平均速度偏差的平方",
+    "description": "将非负谱差 D 乘以 n−1 和 u²，再除以 2。",
+    "variables": {
+      "D": {
+        "type": "rational",
+        "unit": "1",
+        "description": "换算后的谱差"
+      },
+      "n": {
+        "type": "rational",
+        "unit": "1",
+        "description": "轴向模态数"
+      },
+      "u": {
+        "type": "rational",
+        "unit": "1",
+        "description": "以两倍截面平均速度为单位的摩擦速度"
+      }
+    },
+    "domain": "D >= 0 and n > 1 and u > 0",
+    "expression": "D*(n-1)*u*u/2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "quarter speed",
+      "kind": "positive",
+      "inputs": {
+        "D": "9/16",
+        "n": 33,
+        "u": "1/12"
+      },
+      "expected": "1/16"
+    },
+    {
+      "name": "wrong denominator changes result",
+      "kind": "negative",
+      "inputs": {
+        "D": "2/1023",
+        "n": 1024,
+        "u": "1/5"
+      },
+      "expected": "1/25"
+    },
+    {
+      "name": "laminar",
+      "kind": "example",
+      "inputs": {
+        "D": 0,
+        "n": 20,
+        "u": 2
+      },
+      "expected": 0
+    },
+    {
+      "name": "half speed",
+      "kind": "example",
+      "inputs": {
+        "D": "1/8",
+        "n": 401,
+        "u": "1/10"
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "negative difference",
+      "kind": "invalid",
+      "inputs": {
+        "D": "-1/2",
+        "n": 128,
+        "u": 1
+      }
+    },
+    {
+      "name": "single mode",
+      "kind": "invalid",
+      "inputs": {
+        "D": 3,
+        "n": 1,
+        "u": 2
+      }
+    },
+    {
+      "name": "no wall shear",
+      "kind": "invalid",
+      "inputs": {
+        "D": 0,
+        "n": 2,
+        "u": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "用 n 替代 n−1",
+      "expression": "D*n*u*u/2"
+    },
+    {
+      "name": "漏掉平方",
+      "expression": "D*(n-1)*u/2"
+    },
+    {
+      "name": "丢失系数 2",
+      "expression": "D*(n-1)*u*u"
+    }
+  ]
+}
