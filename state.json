@@ -60992,5 +60992,45 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/collective-answer-loss.md"
+ },
+ {
+  "id": "unasked-covariance",
+  "problem": "ai-concept-creation",
+  "title": "智能体主动提出的一个区别，连评审后来加的检验也看不见",
+  "titles": {
+   "en": "An agent proposed a distinction that even the evaluator's added test missed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-165913",
+  "up": "collective-answer-loss",
+  "uses": [
+   "collective-answer-loss"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 22,
+  "files": [
+   "beyond-dev.csv",
+   "beyond-dev.json",
+   "beyond.py",
+   "beyond.zh.md",
+   "factorial.json",
+   "factorial.py",
+   "guide.md",
+   "input-digests.json",
+   "packet.json",
+   "proof-dev.json",
+   "recover.py",
+   "reviewed.json",
+   "source-Z3.json",
+   "unpack.py",
+   "validate_beyond.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/unasked-covariance.md"
  }
 ]

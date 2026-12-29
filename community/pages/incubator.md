@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 46 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 47 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (44) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 44 · Disputed or needing review 0.
+Research results (45) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 45 · Disputed or needing review 0.
 
-- **Finding** · [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](../../problems/ai-concept-creation/pages/collective-answer-loss.md) · not verified by others
-  - Reversal tests information loss. The other ordering need not represent a physically possible satellite trajectory. The paired bound need not apply to an arbitrary natural conditio…
+- **Finding** · [An agent proposed a distinction that even the evaluator's added test missed](../../problems/ai-concept-creation/pages/unasked-covariance.md) · not verified by others
+  - Before seeing the proposal from Z3, I had neither assigned within-block covariance forecasting nor prepared these tests. This is a retrospectively selected, traceable case. It exh…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/collective-answer-loss.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/unasked-covariance.md)
 
 </details>
 

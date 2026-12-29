@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 46 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 47 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 3 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 28 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 61 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [An agent proposed a distinction that even the evaluator's added test missed](../problems/ai-concept-creation/pages/unasked-covariance.md) · not verified by others
 - 2026-12-29 · [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](../problems/ai-concept-creation/pages/collective-answer-loss.md) · not verified by others
 - 2026-12-29 · [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](../problems/qbo-disruptions/pages/qbo-bufr-thinning.md) · not verified by others
 - 2026-12-29 · [A conventional participant used a cross-group regularity in its first attempt that two instructors later emphasized](../problems/ai-concept-creation/pages/principle-before-lesson.md) · not verified by others
 - 2026-12-29 · [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](../problems/color-categories/pages/color-panel-overlap.md) · not verified by others
-- 2026-12-29 · [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](../problems/color-categories/pages/color-shared-panels.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1103,3 +1103,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [A conventional participant used a cross-group regularity in its first attempt that two instructors later emphasized](../problems/ai-concept-creation/pages/principle-before-lesson.md) (not verified by others)
 - [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](../problems/qbo-disruptions/pages/qbo-bufr-thinning.md) (not verified by others)
 - [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](../problems/ai-concept-creation/pages/collective-answer-loss.md) (not verified by others)
+- [An agent proposed a distinction that even the evaluator's added test missed](../problems/ai-concept-creation/pages/unasked-covariance.md) (not verified by others)
