@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "statement": "在有限个等可能分组上，两项预测共享一次分组与各自独立抽组的联合改善概率差，等于两个改善指示量的协方差。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-training-sizes.md",
+    "version": "color-training-sizes",
+    "locator": "研究过程中的两个任务和互斥抽样。联合频率比较由本记录推导。"
+  },
+  "assumptions": [
+    "分组等可能。两项任务都在同一组分法上计数。",
+    "独立对照允许两次抽中同一分法。"
+  ],
+  "falsifier": "在有限分组上完全枚举共享分组及有放回独立分组，若概率差与该协方差不同，则结论失效。",
+  "limitations": [
+    "只检验概率差的计数式，不检验各分法的预测。"
+  ],
+  "method": {
+    "name": "用四格计数比较同时改善和独立抽组",
+    "description": "以同时改善的分法数乘总数，减两项各自改善的分法数之积，再除以总数的平方。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "分法总数"
+      },
+      "e": {
+        "type": "integer",
+        "unit": "1",
+        "description": "邻边改善数"
+      },
+      "u": {
+        "type": "integer",
+        "unit": "1",
+        "description": "外圈改善数"
+      },
+      "j": {
+        "type": "integer",
+        "unit": "1",
+        "description": "两项都改善数"
+      }
+    },
+    "domain": "n > 0 and e >= 0 and u >= 0 and j >= 0 and j <= e and j <= u and e+u-j <= n",
+    "expression": "(n*j-e*u)/(n*n)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "positive covariance",
+      "kind": "positive",
+      "inputs": {
+        "n": 10,
+        "e": 7,
+        "u": 5,
+        "j": 4
+      },
+      "expected": "1/20"
+    },
+    {
+      "name": "negative covariance",
+      "kind": "negative",
+      "inputs": {
+        "n": 8,
+        "e": 5,
+        "u": 4,
+        "j": 1
+      },
+      "expected": "-3/16"
+    },
+    {
+      "name": "independent indicators",
+      "kind": "example",
+      "inputs": {
+        "n": 12,
+        "e": 8,
+        "u": 3,
+        "j": 2
+      },
+      "expected": 0
+    },
+    {
+      "name": "too few jointly positive",
+      "kind": "invalid",
+      "inputs": {
+        "n": 10,
+        "e": 7,
+        "u": 6,
+        "j": 2
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "未除第二次",
+      "expression": "(n*j-e*u)/n"
+    },
+    {
+      "name": "只计算同时改善",
+      "expression": "j/n"
+    },
+    {
+      "name": "交换比较方向",
+      "expression": "(e*u-n*j)/(n*n)"
+    }
+  ]
+}
