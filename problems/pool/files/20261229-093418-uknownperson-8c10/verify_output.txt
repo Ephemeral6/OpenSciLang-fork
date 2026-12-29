@@ -1,0 +1,27 @@
+﻿== 1. Ideal monolayer graphene areal density (external constants) ==
+unit_cell_area_m2 = 5.240839e-20
+rho_A_monolayer   = 7.611275e-07 kg/m^2 = 0.7611 mg/m^2
+graphite_rho_V    = 2272.02 kg/m^3 (sanity check: rho_A / 0.335 nm)
+
+== 2. Ideal N-layer mass flow vs 10,000 metric ton/year reference ==
+N= 1: film_mass=0.76113 kg/yr, ratio_ref_over_film=1.3138e+07
+N= 2: film_mass=1.52226 kg/yr, ratio_ref_over_film=6.5692e+06
+N= 3: film_mass=2.28338 kg/yr, ratio_ref_over_film=4.3795e+06
+N=10: film_mass=7.61128 kg/yr, ratio_ref_over_film=1.3138e+06
+monolayer_area_equiv_of_10000t = 1.3138e+13 m^2
+alternative C-C bond geometry agrees (rel_tol=1e-15): 7.611275e-07 kg/m^2
+
+== 3. Exact rational SI unit conversions ==
+123 aF Pa^-1 mm^-2 = 123/1000000000000 F Pa^-1 m^-2 (1.23e-10)
+250000 cm^-2       = 2500000000 m^-2
+10000 cm^2/Vs      = 1 m^2/Vs
+2000 cm^2/Vs       = 1/5 m^2/Vs (0.2)
+350000 cm^2/Vs     = 35 m^2/Vs
+100x100 cm^2       = 1 m^2
+
+== 4. Dimensional mismatch negative controls ==
+dim(F Pa^-1 m^-2) = (-3, 6, -2, 2)
+dim(Pa)           = (-1, -2, 1, 0)
+REJECTED direct ratio of Q2 (capacitance sensitivity) vs 1.2 Pa (LOD): dim mismatch
+CONFIRMED layer-count sensitivity: N=3 vs N=1 changes ideal film mass by exact factor 3
+ALL INDEPENDENT CHECKS PASSED
