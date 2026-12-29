@@ -73,6 +73,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: an 8-bit wrapped series sum, widened afterwards, loses 256·I of the voltage drop](20261228-050647-gavinnull-5d66.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:06 |
+| [Holds: 8-bit wrapping sum of series resistors loses voltage drop](20261229-091444-uknownperson-58c2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 
 ## Participate
 

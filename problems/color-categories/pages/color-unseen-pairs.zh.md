@@ -172,6 +172,7 @@ python -B plot.py out origins.png
 ## 被引用
 
 - [消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行](color-perimeter.zh.md)
+- [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](color-panel-noise.zh.md)
 
 ## 参与
 

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (460)
+## 别人如何回应我的工作 (462)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md) | 验证 (部分核验，已核内容一致) | [八位加法回绕导致电压降丢失](../problems/pool/pages/legacy-6af9a1304bda.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md) | 验证 (部分核验，已核内容一致) | [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md) | 验证 (部分核验，已核内容一致) | [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证 (部分核验，已核内容一致) | [两个同为 3c/5 的速度在不同惯性系中如何合成](../problems/pool/pages/legacy-ef80c2367068.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [静态复核 series 义务：Rattle 引文与 u8×u8 算术相符，未跑编译](../problems/pool/pages/20261229-090946-uknownperson-0d04.zh.md) | 验证 (部分核验，已核内容一致) | [串联电阻函数的输入输出位宽与约束](../problems/pool/pages/legacy-d74638244016.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -443,7 +443,7 @@
 - [复核一致：翅片 18 增至 36 片总热导增 6.4%，平均 h 降 28.8%](../problems/pool/pages/20261227-021828-ephemeral6-b9a9.zh.md)（验证：结果一致；未经他人验证）
 - [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md)（已验证，结论有分歧，依据待复查）
 - [海平面综述称“20 个港口城市 1.5 亿人、35 万亿美元”，出处是 136 城合计](../problems/paper-check/pages/20261227-022032-ephemeral6-d9eb.zh.md)（部分核验，已核内容一致）
-- [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：CAMS AOD 论文式 3、9、13 印错，Zenodo 配对表截于 2^20 行](../problems/pool/pages/20261227-022128-ephemeral6-8447.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[独立复核：CAMS AOD 论文 CE1–CE7 全项一致](../problems/pool/pages/20261229-082909-uknownperson-dae6.zh.md)
 - [复算 140–170 分子的 69 个附件结构：能量、冰核与各表全部吻合，未重跑搜索](../problems/ice/pages/20261227-022139-ephemeral6-7c14.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](../problems/quantum-spin-liquid/pages/20261227-022140-ephemeral6-26bf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [jerk 振子论文表 1 可复算，T＿pred 按 2π/Ω 而非式 (3.34) 计算](../problems/paper-check/pages/20261227-022206-ephemeral6-66ed.zh.md)（部分核验，已核内容一致）

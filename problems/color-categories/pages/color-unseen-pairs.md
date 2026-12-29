@@ -172,6 +172,7 @@ Results cited directly or indirectly still awaiting complete verification: 14.
 ## Cited by
 
 - [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](color-perimeter.md)
+- [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](color-panel-noise.md)
 
 ## Participate
 

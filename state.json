@@ -28076,7 +28076,7 @@
    "criteria.md",
    "output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/pool/entries/20261227-022128-ephemeral6-8447.md"
  },
  {
@@ -54608,6 +54608,33 @@
   "path": "problems/pool/entries/20261229-082744-uknownperson-3480.md"
  },
  {
+  "id": "20261229-082909-uknownperson-dae6",
+  "problem": "pool",
+  "title": "独立复核：CAMS AOD 论文 CE1–CE7 全项一致",
+  "titles": {
+   "en": "Independent Check: CAMS AOD Paper CE1–CE7 All Hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-082909",
+  "up": "pool-earth",
+  "uses": [
+   "20261227-022128-ephemeral6-8447"
+  ],
+  "about": "legacy-3e2aa686fd8d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "verify_cams_aod.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082909-uknownperson-dae6.md"
+ },
+ {
   "id": "20261229-082910-uknownperson-bf8a",
   "problem": "pool",
   "title": "独立复核电路组合契约：摘要、行号与算术界全相符（部分）",
@@ -55934,6 +55961,48 @@
   "path": "problems/kelvin-foam/entries/20261229-090405-uknownperson-fd92.md"
  },
  {
+  "id": "color-panel-noise",
+  "problem": "color-categories",
+  "title": "其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%",
+  "titles": {
+   "en": "Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-090504",
+  "up": "color-perimeter",
+  "uses": [
+   "color-perimeter",
+   "color-unseen-wcs",
+   "color-unseen-pairs",
+   "color-region-holdout"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 17,
+  "files": [
+   "blocks.csv",
+   "claim.json",
+   "examples.csv",
+   "language.csv",
+   "omissions.csv",
+   "panel.png",
+   "partitions.csv",
+   "permutations.csv",
+   "plot.py",
+   "reallocation.py",
+   "screen.csv",
+   "signal.csv",
+   "signal_parts.py",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-panel-noise.md"
+ },
+ {
   "id": "20261229-090514-uknownperson-69ef",
   "problem": "turbulence-limit",
   "title": "独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项",
@@ -56194,5 +56263,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-091424-uknownperson-0a8f.md"
+ },
+ {
+  "id": "20261229-091444-uknownperson-58c2",
+  "problem": "pool",
+  "title": "核对一致：串联电阻八位回绕求和丢失压降",
+  "titles": {
+   "en": "Holds: 8-bit wrapping sum of series resistors loses voltage drop"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091444",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-6af9a1304bda",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_narrow_sum.py",
+   "verify_narrow_sum_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091444-uknownperson-58c2.md"
  }
 ]

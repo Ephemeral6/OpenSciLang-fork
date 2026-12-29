@@ -125,6 +125,7 @@ python -B -X utf8 plot.py out transport.png
 - [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](color-donor-mix.zh.md)
 - [同时留出作答者和色片后，其他地区的命名差异仍让 79 种语言中的 67 种预测改善](color-unseen-wcs.zh.md)
 - [消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行](color-perimeter.zh.md)
+- [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](color-panel-noise.zh.md)
 
 ## 参与
 

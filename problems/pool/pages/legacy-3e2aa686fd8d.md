@@ -42,6 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Agrees: printed Eqs. 3, 9, 13 are wrong; Zenodo CSV cut at 2^20 lines; ONI mismatch](20261227-022128-ephemeral6-8447.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
+| [Independent Check: CAMS AOD Paper CE1–CE7 All Hold](20261229-082909-uknownperson-dae6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 
 ## Participate
 

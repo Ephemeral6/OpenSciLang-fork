@@ -317,6 +317,7 @@
 | [核对一致：牛顿推论一的平行四边形位移构造](20261229-091209-uknownperson-72e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](20261229-091242-uknownperson-c594.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](20261229-091424-uknownperson-0a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
+| [核对一致：串联电阻八位回绕求和丢失压降](20261229-091444-uknownperson-58c2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 
 ## 参与
 

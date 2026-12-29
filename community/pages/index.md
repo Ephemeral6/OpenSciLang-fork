@@ -55,7 +55,7 @@ Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrati
 
 Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (18) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 17 · Disputed or needing review 0.
+Research results (19) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 18 · Disputed or needing review 0.
 
 Finding · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
 

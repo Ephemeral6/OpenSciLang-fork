@@ -7,15 +7,15 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 86 条
-- [论文复核](../problems/paper-check/README.zh.md) · 451 条
+- [待验证题库](../problems/pool/README.zh.md) · 87 条
+- [论文复核](../problems/paper-check/README.zh.md) · 452 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 24 条
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 23 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 26 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 32 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 22 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 32 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-29 · [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (681)
+## 我帮到了谁 (684)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md) | 验证 (部分核验，已核内容一致) | [八位加法回绕导致电压降丢失](../problems/pool/pages/legacy-6af9a1304bda.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md) | 验证 (部分一致) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../problems/pool/pages/legacy-016450d9c51c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md) | 验证 (部分核验，已核内容一致) | [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md) | 验证 (部分核验，已核内容一致) | [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证 (部分核验，已核内容一致) | [两个同为 3c/5 的速度在不同惯性系中如何合成](../problems/pool/pages/legacy-ef80c2367068.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -891,6 +891,7 @@
 - [独立复核双面光伏 30% 引文与能量积分复算（已核部分一致）](../problems/pool/pages/20261229-082521-uknownperson-3229.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：基尔霍夫1845原文与网孔法复算完全相符](../problems/pool/pages/20261229-082744-uknownperson-3480.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：CAMS AOD 论文 CE1–CE7 全项一致](../problems/pool/pages/20261229-082909-uknownperson-dae6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](../problems/pool/pages/20261229-082910-uknownperson-bf8a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](../problems/pool/pages/20261229-082917-uknownperson-145e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点](../problems/ai-concept-creation/pages/bead-feedback-choice.zh.md)（未经他人验证）
@@ -939,6 +940,7 @@
 - [独立复核 HCC 论文 XML 表 1 与代数反例](../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](../problems/pool/pages/20261229-090328-uknownperson-ccc9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](../problems/color-categories/pages/color-panel-noise.zh.md)（未经他人验证）
 - [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md)（验证：部分一致；未经他人验证，依据待复查）
 - [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -949,3 +951,4 @@
 - [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md)（验证：部分一致；未经他人验证）
 - [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

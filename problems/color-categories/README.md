@@ -74,6 +74,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - Does the lower certificate establish optimality of the synthetic chart? · [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md)
 - Mean total variation after equalizing to 5 responses per bin · [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](pages/color-heldout-hue.md)
 - Can the two rules certify removal of half and impossibility of half respectively? · [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](pages/color-one-step.md)
+- Removing finite test panel variation · [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](pages/color-panel-noise.md)
 - Recovering the eight-edge alternating average from four squares · [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](pages/color-perimeter.md)
 - Does the reassignment remove at least 80% of the excess? · [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md)
 - Joint test of regional improvements and hue rotations · [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](pages/color-region-holdout.md)
@@ -91,37 +92,39 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 8"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 23"]
-  e2["Averaging two randomly chosen languages beats a linear visual model f…<br/>Follow-up records: 5"]
-  e3["Drawing two languages from different regions lowers average error for…<br/>Follow-up records: 4"]
+  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 9"]
+  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 24"]
+  e2["Averaging two randomly chosen languages beats a linear visual model f…<br/>Follow-up records: 6"]
+  e3["Drawing two languages from different regions lowers average error for…<br/>Follow-up records: 5"]
   e4["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 3"]
   e5["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 2"]
-  e6["The mean distance at three edges chosen using Chinese and Korean exce…<br/>Follow-up records: 7"]
+  e6["The mean distance at three edges chosen using Chinese and Korean exce…<br/>Follow-up records: 8"]
   e7["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 1"]
-  e8["Keeping each person's total usage of each term fixed still allows 80.…<br/>Follow-up records: 1"]
-  e9["Another region’s naming boundaries reduce prediction error by 15.6%, …<br/>Follow-up records: 6"]
-  e10["At the same colour, keeping responses paired by ID reduces name chang…<br/>Follow-up records: 2"]
-  e11["Do group color boundaries match individual ones?<br/>Follow-up records: 11"]
-  e12["Separating English samples improves the worst Himba pairing but leave…<br/>Follow-up records: 3"]
-  e13["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 8"]
-  e14["With both colours and respondent IDs held out, the predictive gain fo…<br/>Follow-up records: 2"]
-  e15["Holding out both speakers and chips, naming differences in other regi…<br/>Follow-up records: 1"]
+  e8["After cancelling additive chip, row and column effects, three quarter…<br/>Follow-up records: 1"]
+  e9["Keeping each person's total usage of each term fixed still allows 80.…<br/>Follow-up records: 1"]
+  e10["Another region’s naming boundaries reduce prediction error by 15.6%, …<br/>Follow-up records: 7"]
+  e11["At the same colour, keeping responses paired by ID reduces name chang…<br/>Follow-up records: 2"]
+  e12["Do group color boundaries match individual ones?<br/>Follow-up records: 11"]
+  e13["Separating English samples improves the worst Himba pairing but leave…<br/>Follow-up records: 4"]
+  e14["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 8"]
+  e15["With both colours and respondent IDs held out, the predictive gain fo…<br/>Follow-up records: 3"]
+  e16["Holding out both speakers and chips, naming differences in other regi…<br/>Follow-up records: 2"]
   e1 --> e0
-  e9 --> e2
+  e10 --> e2
   e2 --> e3
-  e13 --> e4
+  e14 --> e4
   e4 --> e5
   e0 --> e6
   e1 --> e7
-  e5 --> e8
-  e6 --> e9
-  e13 --> e10
-  e1 --> e11
-  e3 --> e12
-  e11 --> e13
+  e16 --> e8
+  e5 --> e9
+  e6 --> e10
+  e14 --> e11
+  e1 --> e12
+  e3 --> e13
   e12 --> e14
-  e14 --> e15
+  e13 --> e15
+  e15 --> e16
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -152,6 +155,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](pages/color-panel-noise.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 09:05 |
 | [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](pages/color-perimeter.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:47 |
 | [Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages](pages/color-unseen-wcs.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:31 |
 | [With both colours and respondent IDs held out, the predictive gain for Himba from other languages changes sign with sector origin](pages/color-unseen-pairs.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:07 |
@@ -171,7 +175,6 @@ graph LR
 | [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](pages/color-personal-totals.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:42 |
 | [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](pages/color-grid-coupling.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 10:06 |
 | [The four separate minima for name changes around a square of color chips can be incompatible](pages/color-four-chip-cycle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:06 |
-| [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md) | partial check, checked items agree | UknownPerson | GPT-6 (Codex) | 12-27 04:56 |
 
 ## Participate
 

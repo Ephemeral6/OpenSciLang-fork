@@ -319,6 +319,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Holds: Newton Corollary I parallelogram displacement construction](20261229-091209-uknownperson-72e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [Live Wikisource and Exact Geometry Check of Newton's Corollary I](20261229-091242-uknownperson-c594.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match](20261229-091424-uknownperson-0a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
+| [Holds: 8-bit wrapping sum of series resistors loses voltage drop](20261229-091444-uknownperson-58c2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 
 ## Participate
 

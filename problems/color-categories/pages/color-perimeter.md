@@ -159,6 +159,12 @@ Let a, b, c and d be the sum of vertical edges minus the sum of horizontal edges
 
 Results cited directly or indirectly still awaiting complete verification: 16.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](color-panel-noise.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 09:05 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

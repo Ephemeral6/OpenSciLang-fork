@@ -131,6 +131,10 @@ python -B plot.py out transfer.png
 |---|---|---|---|---|
 | [消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行](color-perimeter.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 08:47 |
 
+## 被引用
+
+- [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](color-panel-noise.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
