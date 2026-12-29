@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, and two E-CCM code bugs hold](pages/20261229-041925-uknownperson-a293.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
+| [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](pages/20261229-041919-uknownperson-7ecc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
+| [Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirmed](pages/20261229-041858-uknownperson-1613.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 | [Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithmetic bounds in Hooke spring audit](pages/20261229-041826-uknownperson-5756.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 | [Verifying Agrawal & McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](pages/20261229-041530-uknownperson-792e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 | [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](pages/20261229-041529-uknownperson-7765.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](pages/20261229-040520-uknownperson-6c88.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
 | [Verification confirms reversed dp[::-1] mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](pages/20261229-040404-uknownperson-b7b2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
 | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](pages/20261229-040332-uknownperson-6441.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
-| [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floating-potential refutation, and §26 counterexample](pages/20261229-040330-uknownperson-5ef7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
-| [Checking the UTrack paper, manifest, and script confirms the record is bounded to three combinations and a uniform-evaporation control](pages/20261229-040327-uknownperson-50c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
-| [Independent check confirms circuit-proof overflow atlas, weakening witnesses, and 7 pinned SHA-256 hashes](pages/20261229-040322-uknownperson-dd7b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## Participate
 

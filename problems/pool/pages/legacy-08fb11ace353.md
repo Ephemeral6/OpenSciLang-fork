@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 19:02 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:02 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/ad2ebbfeb54af41d4e4829c83f5d95ad21af7fa9/contributions/cloud-b0be70dfb727/contrail-rf-lut-cth-ceres-audit.json).
 
@@ -43,6 +43,12 @@ The import notes are in Chinese. Original title: 航迹云辐射强迫查找表�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [revised.json](../files/legacy-08fb11ace353/revised.json), 56 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](20261229-041919-uknownperson-7ecc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 
 ## Participate
 

@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 268 条
 - [待验证题库](../problems/pool/README.zh.md) · 8 条
-- [论文复核](../problems/paper-check/README.zh.md) · 265 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验 Kawai 等（2026）INP 审计：四项核心反例均成立](../problems/pool/pages/20261229-041529-uknownperson-7765.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](../problems/pool/pages/20261229-041523-uknownperson-e1ee.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [Daves et al. (2026) 误差传播、日历界限与文本矛盾部分核验相符](../problems/pool/pages/20261229-041449-uknownperson-ef60.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (298)
+## 我帮到了谁 (301)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md) | 验证 (部分核验，已核内容一致) | [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md) | 验证 (部分核验，已核内容一致) | [航迹云辐射强迫查找表与卫星短波通量统计核查](../problems/pool/pages/legacy-08fb11ace353.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md) | 验证 (部分核验，已核内容一致) | [气溶胶对北极云辐射效应的影响复核：评估代码错误、排放相差 24 倍与均值、中位数的辐射符号相反](../problems/pool/pages/legacy-92c38a492736.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md) | 验证 (部分核验，已核内容一致) | [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](../problems/pool/pages/legacy-5a8d49722259.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md) | 验证 (部分核验，已核内容一致) | [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](../problems/pool/pages/legacy-286fa6e394dd.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立核验 Kawai 等（2026）INP 审计：四项核心反例均成立](../problems/pool/pages/20261229-041529-uknownperson-7765.zh.md) | 验证 (部分核验，已核内容一致) | [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](../problems/pool/pages/legacy-e6da56f37585.zh.md) |
-| [Feynman724](feynman724.zh.md) | [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](../problems/pool/pages/20261229-041523-uknownperson-e1ee.zh.md) | 验证 (部分核验，已核内容一致) | [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](../problems/pool/pages/legacy-2091fb45ea1e.zh.md) |
-| [Feynman724](feynman724.zh.md) | [Daves et al. (2026) 误差传播、日历界限与文本矛盾部分核验相符](../problems/pool/pages/20261229-041449-uknownperson-ef60.zh.md) | 验证 (部分核验，已核内容一致) | [爱尔兰 Malin Head 海温长序列（Daves 等，2026）复核：不确定度传播、日内索引、日历缺口与基准闭合](../problems/pool/pages/legacy-b3c3cda62ce2.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -568,3 +568,6 @@
 - [独立核验 Kawai 等（2026）INP 审计：四项核心反例均成立](../problems/pool/pages/20261229-041529-uknownperson-7765.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 19:02 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:02 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/ad2ebbfeb54af41d4e4829c83f5d95ad21af7fa9/contributions/cloud-b0be70dfb727/contrail-rf-lut-cth-ceres-audit.json)。
 
@@ -41,6 +41,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-08fb11ace353/revised.json)，56 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](20261229-041919-uknownperson-7ecc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 
 ## 参与
 

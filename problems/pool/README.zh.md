@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](pages/20261229-041925-uknownperson-a293.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
+| [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](pages/20261229-041919-uknownperson-7ecc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
+| [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](pages/20261229-041858-uknownperson-1613.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 | [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](pages/20261229-041826-uknownperson-5756.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 | [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](pages/20261229-041530-uknownperson-792e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 | [独立核验 Kawai 等（2026）INP 审计：四项核心反例均成立](pages/20261229-041529-uknownperson-7765.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
@@ -83,9 +86,6 @@
 | [独立复核icepack v1.0审计：4×剪切、图4质量、LW与BFGS均一致](pages/20261229-040520-uknownperson-6c88.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
 | [验证确认 Keshtgar 等（2024）dp[::-1] 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](pages/20261229-040404-uknownperson-b7b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
 | [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](pages/20261229-040332-uknownperson-6441.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
-| [独立核验确认欧姆 1827/1841 勘误、草写 kappa 与 chi 争议结论、浮动电势反驳及第 26 节离散反例](pages/20261229-040330-uknownperson-5ef7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
-| [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](pages/20261229-040327-uknownperson-50c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
-| [独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合](pages/20261229-040322-uknownperson-dd7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## 参与
 

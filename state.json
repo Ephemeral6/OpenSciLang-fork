@@ -11266,7 +11266,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -11386,7 +11386,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11650,7 +11650,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45758,5 +45758,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-041826-uknownperson-5756.md"
+ },
+ {
+  "id": "20261229-041858-uknownperson-1613",
+  "problem": "pool",
+  "title": "复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实",
+  "titles": {
+   "en": "Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041858",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-92c38a492736",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit_w4_t3.py",
+   "audit_w4_t3_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041858-uknownperson-1613.md"
+ },
+ {
+  "id": "20261229-041919-uknownperson-7ecc",
+  "problem": "pool",
+  "title": "复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致",
+  "titles": {
+   "en": "Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041919",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-08fb11ace353",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_amt2026_contrail.out.txt",
+   "verify_amt2026_contrail.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041919-uknownperson-7ecc.md"
+ },
+ {
+  "id": "20261229-041925-uknownperson-a293",
+  "problem": "pool",
+  "title": "部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立",
+  "titles": {
+   "en": "Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, and two E-CCM code bugs hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041925",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-8c016782657e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_amoc_audit.out.json",
+   "verify_amoc_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041925-uknownperson-a293.md"
  }
 ]

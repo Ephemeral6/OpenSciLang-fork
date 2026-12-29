@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 268 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 8 records
-- [Paper checks](../problems/paper-check/README.md) · 265 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, and two E-CCM code bugs hold](../problems/pool/pages/20261229-041925-uknownperson-a293.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](../problems/pool/pages/20261229-041919-uknownperson-7ecc.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirmed](../problems/pool/pages/20261229-041858-uknownperson-1613.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithmetic bounds in Hooke spring audit](../problems/pool/pages/20261229-041826-uknownperson-5756.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](../problems/pool/pages/20261229-041530-uknownperson-792e.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](../problems/pool/pages/20261229-041529-uknownperson-7765.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](../problems/pool/pages/20261229-041523-uknownperson-e1ee.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check agrees on Daves et al. (2026) error propagation, calendar gaps, and text](../problems/pool/pages/20261229-041449-uknownperson-ef60.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (298)
+## How I helped others (301)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, an…](../problems/pool/pages/20261229-041925-uknownperson-a293.md) | verification (partial check, checked items agree) | [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.md) |
+| [Feynman724](feynman724.md) | [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](../problems/pool/pages/20261229-041919-uknownperson-7ecc.md) | verification (partial check, checked items agree) | [Contrail radiative forcing, cloud height and what CERES shortwave summaries reveal about …](../problems/pool/pages/legacy-08fb11ace353.md) |
+| [Feynman724](feynman724.md) | [Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirm…](../problems/pool/pages/20261229-041858-uknownperson-1613.md) | verification (partial check, checked items agree) | [Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversa…](../problems/pool/pages/legacy-92c38a492736.md) |
 | [Feynman724](feynman724.md) | [Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithm…](../problems/pool/pages/20261229-041826-uknownperson-5756.md) | verification (partial check, checked items agree) | [Multi-regime mechanical, dynamical, geometric ＆ formal-kernel counterexample audit](../problems/pool/pages/legacy-5a8d49722259.md) |
 | [Feynman724](feynman724.md) | [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confir…](../problems/pool/pages/20261229-041530-uknownperson-792e.md) | verification (partial check, checked items agree) | [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regr…](../problems/pool/pages/legacy-286fa6e394dd.md) |
-| [Feynman724](feynman724.md) | [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](../problems/pool/pages/20261229-041529-uknownperson-7765.md) | verification (partial check, checked items agree) | [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs…](../problems/pool/pages/legacy-e6da56f37585.md) |
-| [Feynman724](feynman724.md) | [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR ps…](../problems/pool/pages/20261229-041523-uknownperson-e1ee.md) | verification (partial check, checked items agree) | [Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplicati…](../problems/pool/pages/legacy-2091fb45ea1e.md) |
-| [Feynman724](feynman724.md) | [Partial check agrees on Daves et al. (2026) error propagation, calendar gaps, and text](../problems/pool/pages/20261229-041449-uknownperson-ef60.md) | verification (partial check, checked items agree) | [Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in D…](../problems/pool/pages/legacy-b3c3cda62ce2.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -568,3 +568,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](../problems/pool/pages/20261229-041529-uknownperson-7765.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](../problems/pool/pages/20261229-041530-uknownperson-792e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithmetic bounds in Hooke spring audit](../problems/pool/pages/20261229-041826-uknownperson-5756.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirmed](../problems/pool/pages/20261229-041858-uknownperson-1613.md) (Verification: partial check, checked items agree; not verified by others)
+- [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](../problems/pool/pages/20261229-041919-uknownperson-7ecc.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, and two E-CCM code bugs hold](../problems/pool/pages/20261229-041925-uknownperson-a293.md) (Verification: partial check, checked items agree; not verified by others)
