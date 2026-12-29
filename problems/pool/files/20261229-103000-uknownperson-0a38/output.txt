@@ -1,0 +1,21 @@
+﻿r2021.zip bytes=1239864, sha16=8c7d271b812a3d25
+Files: {'annual': 55, 'intermediate': 46, 'winter': 44}, total rows: 62146, glaciers: 63
+Production dates: {'20210415': 10320, '20200415': 4756, '20211117': 47070}
+Max |mb_error - hypot(rerr, derr)| = 1.3785 mm w.e.
+Literal Eq. (2) negative radicand (sig_d=frac*|b|, b in m w.e.): all=5703, annual=4030
+Literal Eq. (2) negative radicand (frac dimless, b in m w.e.): all=3005, annual=1482
+dens_q=6 winter n=2774: 10%_derr=2774, README_rho=2667
+dens_q=6 annual n=1763: 10%_derr=1763, rho==539=8, rho<539=1707, mean_rho=522.07
+
+Unteraar 1997-1999: n=109, all dens_q=1? True
+  derr / (0.02*|we|): min=9.924, max=10.000
+  mb_error inflation: min=2.964, median=8.727, max=9.547, >=9.5: 2, >=9.0: 29
+  mean err: archived=796.50 vs 2%=92.65 (ratio=8.597)
+
+Annual (n=10433): raw=130.97, replaced=123.61, dropped(n=10324)=123.94, median=73.0
+1990-1999 (n=612): raw=257.77, replaced=132.41, dropped=141.03
+Ablation drop(n=7604): mean_err=124.51, mean(err)/mean(|we|)=4.99%
+
+Anomalies: opp_sign=9, zero_raw_nonzero_we=14, cantun_neg_period=44
+
+Peng 2022: -696 + 154 = -542 (vs -482); (14*-372 + 27*-774)/41 = -636.73; (14*170+27*150)/41 = 156.83
