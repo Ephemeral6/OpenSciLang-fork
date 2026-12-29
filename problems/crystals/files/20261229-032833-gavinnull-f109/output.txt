@@ -1,0 +1,106 @@
+
+== G. geometry of the reference shells ==
+a  = [0.97127385936012008 +/- 2.01e-18]   h = [0.79293015830421644 +/- 4.01e-18]
+rho = a/sqrt3 = [0.560765224158412 +/- 4.42e-17]   r_out = [0.971182718428301 +/- 3.81e-16]
+G1 min |X_i+X_j| over non-antipodal pairs of shell_A >= [0.560765224158 +/- 4.13e-13]  (rho = [0.560765224158 +/- 4.13e-13])
+G2 min |X_i-X_j| (distinct vectors of shell_A) >= [0.971182718428 +/- 3.01e-13]
+G2 min |X-Z|, X in shell_A, Z in shell_B, X != Z >= [0.560765224158 +/- 4.13e-13]
+G3 shell of a c-type atom is centrally symmetric (6 antipodal pairs): ok
+G4 HCP: exactly 6 sites at d2; all remaining enumerated sites at distance >= 2h = [1.58586031661 +/- 1.57e-12]
+G4 HCP: 12 sites below 1.0; every other site (|m|<=6,|k|<=4) at distance >= d2 = [1.37352421983 +/- 3.47e-12] ; minimum found [1.37352421983 +/- 3.47e-12]
+   (sites outside the enumerated box are farther than 4h = [3.1717206 +/- 3.33e-8] )
+   any rigid stacking: second shell = min(d2, 2h, sqrt3 a) = [1.37352421983 +/- 3.47e-12]
+
+== W. windows for the three neighbourhood classes ==
+B = sqrt(4/3 + c_z^2), c_z = r_out/h:  c_z = [1.22480234641 +/- 2.47e-12]  B = [1.68329264274 +/- 1.16e-12]
+-- class #950 (delta=0.085, fixed lattice): labelled NN distances in [r_out-2da, a+2da] = [[0.80606616 +/- 2.34e-9], [1.1363904 +/- 1.55e-8]]
+   antipodal test: 2*(2 delta a) = [0.33023311 +/- 2.19e-9] < rho: True
+-- class waves 1/8 (fixed scale): window [7 r_out/8, 9a/8] = [[0.84978488 +/- 1.38e-9], [1.0926831 +/- 8.23e-9]]
+   antipodal test: 2 a/8 = [0.24281846 +/- 4.85e-9] < rho: True
+-- class waves free scale 1/16: lambda in [[0.90480887 +/- 1.93e-9], [1.1175754 +/- 3.40e-9]] * (rho0/rhoY)^(1/3)
+   window at equal density: [[0.82381382 +/- 4.86e-9], [1.1533138 +/- 3.89e-8]]
+   vacancy density (N-1)/N: window top < d2 for all N >= 3
+   antipodal test (relative, in units of the matched shell): 2/16 * a = [0.12140923 +/- 2.43e-9] < rho: True
+-- squeezed pair: need d < r_out - 2^(-1/6) = [0.08028400029 +/- 2.05e-12]
+   lower ends of windows: 950 [0.806066 +/- 1.63e-7]  waves [0.849785 +/- 1.22e-7]  free [0.823814 +/- 1.85e-7]
+
+== P. constants of the patching lemma ==
+tau0 = 1/(8(1+2B)) = [0.0286264877078 +/- 4.87e-14]
+closure 3 tau0 a = [0.083412478 +/- 4.13e-10] < min separation [0.97118272 +/- 1.58e-9] : True
+type    3 tau0 a < rho: True
+covering radius bound sqrt(rho^2+h^2/4) = [0.6867621099 +/- 1.33e-11] ; cov + 2 tau0 a = [0.74237043 +/- 1.70e-9] < t = 3/4: True
+t + cov = [1.4367621 +/- 9.92e-9] < third HCP shell 2h = [1.5858603 +/- 1.67e-8] : True
+r_c = 6/5 > a(1+2 tau0) = [1.0268822 +/- 2.23e-8] : True ; r_c < d2(1-tau0)... not needed
+graph/euclid constant kappa = [2.345458000 +/- 3.45e-10] ; kappa tau0 < 1: True
+Prop3 950  d2 - 2 delta a                = [1.208407664 +/- 2.65e-10] >= 1.2084 > W = [1.1363904 +/- 1.55e-8]
+Prop3 1/8  d2 - 2a/8                     = [1.130705755 +/- 1.36e-11] >= 1.1307 > W = [1.0926831 +/- 8.23e-9]
+Prop3 1/8  2h(1 - kappa/8)               = [1.120914221 +/- 2.69e-10] >= 1.1209 > W = [1.0926831 +/- 8.23e-9]
+Prop3 1/16 d2 - 2a/16 (x lambda)         = [1.252114987 +/- 4.07e-10] >= 1.2521 > W = [1.0319785 +/- 2.45e-8]
+Prop3 1/16 2h(1 - kappa/16) (x lambda)   = [1.353387269 +/- 3.31e-10] >= 1.3533 > W = [1.0319785 +/- 2.45e-8]
+polar-frame tolerance tau0 (1+2B) = [0.125000000000 +/- 3e-17] (= 1/8)
+
+== D. layer-pair differences D(kh) = U_diff - U_same (Poisson + Arb Bessel K) ==
+D( 2h) = [0.000872056318881568 +/- 1.78e-19]
+D( 3h) = [1.01697884939326e-6 +/- 3.95e-21]
+D( 4h) = [1.34295703154979e-9 +/- 3.70e-24]
+D( 5h) = [2.04991783060802e-12 +/- 3.26e-27]
+D( 6h) = [3.45912839787288e-15 +/- 4.96e-31]
+D( 7h) = [6.26628891026743e-18 +/- 2.00e-33]
+D( 8h) = [1.19618176907160e-20 +/- 3.71e-35]
+D(kh) > 0 certified for every k = 2..30
+sum_{k>30} |D(kh)| <= [2.1195e-70 +/- 3.53e-75] ;  sum_{k>30} (k-1)|D(kh)| <= [6.3599e-69 +/- 3.20e-74]
+
+== S. rigid close-packed stackings, layers of R* (energy per atom minus e*) ==
+C+ = sum_k (k-1)|D(kh)| = [0.000874094313668 +/- 4.54e-16]  upper end [0.00087409431 +/- 3.67e-12]
+2 D(2h) - C+ = [0.000870018324095 +/- 3.18e-16]  > 0: True  => 0 < E(h^(N-1)c) - e* <= C+/N for every N >= 2
+N >= 4: |N(E-e*) - (D(2h)+2D(4h))| <= sum_{k>=6}(k-1)|D(kh)|;  D(2h)+2D(4h) = [0.000872059004795631 +/- 2.78e-19] ; bound [1.7333e-14 +/- 3.24e-19]
+        so N(E-e*) in [[0.00087205900477830 +/- 2.19e-18], [0.00087205900481296 +/- 4.61e-18]] for every N >= 4
+HCP (control, must be 0)   E-e* = [+/- 2.12e-70]   min site energy - e* = [+/- 2.12e-70]
+FCC stacking (3C)          E-e* = [0.000871040682989 +/- 2.07e-16]   min site energy - e* = [0.0008710406830 +/- 1.08e-14]
+4H                         E-e* = [0.000436028159443 +/- 4.87e-16]   min site energy - e* = [+/- 2.12e-70]
+6H                         E-e* = [0.000581032781609 +/- 2.69e-16]   min site energy - e* = [0.0004360288309 +/- 1.94e-14]
+9R                         E-e* = [0.000290686334252 +/- 2.62e-17]   min site energy - e* = [1.342960484e-9 +/- 4.24e-19]
+h^(N-1)c (one c layer per N layers):
+   N   E-e*              N*(E-e*)          min_i site-e*     sign of min
+   2  [0.0004360281594 +/- 4.26e-14]  [0.0008720563189 +/- 1.50e-14]  [+/- 2.12e-70]  undecided
+   3  [0.0002906863343 +/- 4.80e-14]  [0.0008720590028 +/- 4.40e-14]  [1.342960484e-9 +/- 4.24e-19]  >0 (proved)
+   4  [0.0002180147512 +/- 2.30e-16]  [0.0008720590048 +/- 9.12e-16]  [+/- 2.12e-70]  undecided
+   5  [0.0001744118010 +/- 3.89e-14]  [0.0008720590048 +/- 6.01e-15]  [3.459140360e-15 +/- 2.61e-25]  >0 (proved)
+   6  [0.0001453431675 +/- 3.24e-14]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+   7  [0.0001245798578 +/- 2.95e-14]  [0.0008720590048 +/- 6.01e-15]  [1.196186644e-20 +/- 9.30e-31]  >0 (proved)
+   8  [0.0001090073756 +/- 7.53e-16]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+   9  [9.689544498e-5 +/- 1.56e-15]  [0.0008720590048 +/- 6.01e-15]  [4.874835457e-26 +/- 1.18e-36]  >0 (proved)
+  10  [8.720590048e-5 +/- 6.02e-16]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+  11  [7.927809135e-5 +/- 4.01e-15]  [0.0008720590048 +/- 6.01e-15]  [2.204383556e-31 +/- 3.85e-41]  >0 (proved)
+  12  [7.267158373e-5 +/- 3.84e-15]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+  16  [5.450368780e-5 +/- 3.76e-16]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+  20  [4.360295024e-5 +/- 3.01e-16]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+  30  [2.906863349e-5 +/- 3.54e-15]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+  40  [2.180147512e-5 +/- 1.51e-16]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+  60  [1.453431675e-5 +/- 3.24e-15]  [0.0008720590048 +/- 6.01e-15]  [+/- 2.12e-70]  undecided
+site energies minus e* near an isolated c layer (N=30), offset from the c layer:
+   -5  [1.729570180e-15 +/- 1.31e-25]
+   -4  [+/- 2.12e-70]
+   -3  [6.714802453e-10 +/- 4.51e-20]
+   -2  [+/- 2.12e-70]
+   -1  [0.0004360288309 +/- 2.11e-14]
+   +0  [+/- 2.12e-70]
+   +1  [0.0004360288309 +/- 2.11e-14]
+   +2  [+/- 2.12e-70]
+   +3  [6.714802453e-10 +/- 4.51e-20]
+   +4  [+/- 2.12e-70]
+   +5  [1.729570180e-15 +/- 1.31e-25]
+   check: mean of site energies = [2.906863349e-5 +/- 3.54e-15]  vs E-e* = [2.906863349e-5 +/- 3.54e-15]
+c-type atom of h^(N-1)c: |site energy - e*| <= sum_{k>N}|D(kh)|:
+   N= 2  bound [1.0183e-6 +/- 2.39e-11]   site(c) - e* = [+/- 2.12e-70]   adjacent layers: [0.0008720563189 +/- 1.50e-14]
+   N= 3  bound [1.3450e-9 +/- 1.05e-14]   site(c) - e* = [1.3429605e-9 +/- 1.56e-17]   adjacent layers: [0.0004360288299 +/- 2.21e-15]
+   N= 4  bound [2.0534e-12 +/- 1.68e-17]   site(c) - e* = [+/- 2.12e-70]   adjacent layers: [0.0004360295024 +/- 4.57e-16]
+   N= 6  bound [6.2783e-18 +/- 2.55e-23]   site(c) - e* = [+/- 2.12e-70]   adjacent layers: [0.0004360288309 +/- 2.28e-14]
+   N=10  bound [1.0279e-28 +/- 4.00e-33]   site(c) - e* = [+/- 2.12e-70]   adjacent layers: [0.0004360288309 +/- 2.11e-14]
+   N=20  bound [3.8116e-55 +/- 3.71e-60]   site(c) - e* = [+/- 2.12e-70]   adjacent layers: [0.0004360288309 +/- 2.11e-14]
+   N=30  bound [2.1195e-70 +/- 3.53e-75]   site(c) - e* = [+/- 2.12e-70]   adjacent layers: [0.0004360288309 +/- 2.11e-14]
+
+== C. floating-point control: direct real-space layer sums (not part of the proof) ==
+k=2: direct sum (|m|<=600) 8.7205631888e-04   Poisson/Arb [0.0008720563189 +/- 1.85e-14]
+k=3: direct sum (|m|<=600) 1.0169788495e-06   Poisson/Arb [1.016978849e-6 +/- 3.94e-16]
+k=4: direct sum (|m|<=600) 1.3429571730e-09   Poisson/Arb [1.342957032e-9 +/- 4.51e-19]
