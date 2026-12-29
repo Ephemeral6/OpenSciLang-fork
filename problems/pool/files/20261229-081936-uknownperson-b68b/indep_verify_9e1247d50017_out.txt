@@ -1,0 +1,12 @@
+=== 1. Series model vs shunt (rs=36) vs short (rs=0) via independent KCL/KVL ===
+  series(12,18): R=30 Ohm, V=60 V, Vr1=24 V, Vr2=36 V
+  shunt(rs=36) : R_eq=24 Ohm, V=48 V, Vr1=24 V, Vr2=24 V, Ir2=4/3 A, Is=2/3 A
+  short(rs=0)  : R_eq=12 Ohm, V=24 V, Vr1=24 V, Vr2=0 V, Ir2=0 A, Is=2 A
+  I=0 control  : V(12)=0, V(999)=0 (R cannot be inverted from V, I when I=0)
+
+=== 2. Exhaustive u8 x u8 series arithmetic (65,536 pairs) ===
+  pairs=65536 max=510 bits=9 all<=65535=True zero_id=True
+  u8 overflow pairs=32640 first=(1, 255, 256)
+  u8*u16 max circuit voltage = 130050 V (17 bits <= u32)
+
+Elapsed: 0.01 s
