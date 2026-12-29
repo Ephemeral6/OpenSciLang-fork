@@ -1,0 +1,49 @@
+=== 1. Positive control: FCC nearest-neighbor d=1 ===
+FCC d=1: C6=14.45392104374 C12=12.13188019654
+
+=== 2. Reference energies (independent Ewald, alpha=2.5) ===
+hcp : E*=-8.6110704593713856049  a*=0.9712738593481922  max|grad|=0.00e+00
+      t/a=['0.8163816525031', '0.8163816524948']
+hhcc: E*=-8.6106349236843465334  a*=0.9712537409454728  max|grad|=2.66e-08
+      t/a=['0.8164391900407', '0.8164701997979', '0.8164391900462', '0.8164082297179']
+dhcp: E*=-8.6106346165207738365  a*=0.9712537178628182  max|grad|=3.55e-08
+      t/a=['0.8164392638599', '0.8164392638631', '0.8164392638607', '0.8164392638787']
+fcc : E*=-8.6102001567037813138  a*=0.9712336909596459  max|grad|=0.00e+00
+      t/a=['0.8164965809277']
+E_DHCP - E_hhcc = 3.0716357269697e-7
+
+=== 3. Tail loss bounds & infinite-part path ratios (mpmath.iv) ===
+rho0=0.11: tail=[0.24738909754038591142929988434883791, 0.24738909754038591142929988434989794] (<0.25: True)  path=[0.19286696725435694445798292160508062, 0.19286696725435694445798292160525319] (<0.20: True)
+rho0=0.12: tail=[0.26849946199350825655423352750630057, 0.26849946199350825655423352750738525] (<0.27: True)  path=[0.2104003279138439394087086417509948, 0.21040032791384393940870864175116736] (<0.22: True)
+rho0=0.125: tail=[0.28011795371666318987800668755246765, 0.28011795371666318987800668755365094] (<0.3: True)  path=[0.21916700824358743688407150182397654, 0.2191670082435874368840715018240998] (<0.23: True)
+
+=== 4. Finite-part quadratic-form certificates (all 44 sublattices, R=12) ===
+hcp  (0.11): bonds=22252 sub=7 max_rho=0.155687 min_lam=2.434557 pass(2.4)=True fail(2.435)=True err_b=5.18e-10
+hhcc (0.11): bonds=44498 sub=1 max_rho=0.155689 min_lam=1.264228 pass(1.25)=True fail(1.2645)=True err_b=5.18e-10
+dhcp (0.11): bonds=44464 sub=1 max_rho=0.155687 min_lam=1.250937 pass(1.24)=True fail(1.2515)=True err_b=5.18e-10
+fcc  (0.11): bonds=11056 sub=35 max_rho=0.155686 min_lam=0.738165 pass(0.73)=True fail(0.7385)=True err_b=5.19e-10
+hcp  (0.12): max_rho=0.169840 min_lam=0.427313 pass(0.42)=True
+hhcc (0.12): max_rho=0.169842 min_lam=-0.262291 pass(0.0)=False
+dhcp (0.12): max_rho=0.169840 min_lam=-0.336522 pass(0.0)=False
+fcc  (0.12): max_rho=0.169840 min_lam=-0.501952 pass(0.0)=False
+hcp  (0.125): max_rho=0.176917 min_lam=-0.547501 pass(0)=False
+
+=== 5. Free-scale criterion (exact Fractions) ===
+all d=0.05 h=1.057 e=0.11   : ok=True (0.94^6*U6/L12=0.959956, U12/L6=1.377484 vs h^6=1.394601, t1=True, t2=True)
+HCP d=0.055 h=1.061 e=0.12  : ok=True (0.94^6*U6/L12=0.997241, U12/L6=1.425285 vs h^6=1.426567, t1=True, t2=True)
+NEG d=0.06 h=1.057 e=0.11   : ok=False (0.94^6*U6/L12=1.037566, U12/L6=1.478694 vs h^6=1.394601, t1=False, t2=False)
+NEG d=0.05 h=1.05 e=0.11    : ok=False (0.94^6*U6/L12=0.959956, U12/L6=1.377484 vs h^6=1.340096, t1=True, t2=True)
+NEG d=0.055 h=1.061 e=0.11  : ok=False (0.94^6*U6/L12=0.997241, U12/L6=1.425285 vs h^6=1.426567, t1=False, t2=False)
+d=0.051 h=1.0561 e=0.11     : ok=True (0.94^6*U6/L12=0.967190, U12/L6=1.386798 vs h^6=1.387491, t1=True, t2=True)
+continuous-h max d on 0.0001 grid (e=0.11): 0.0510 (next fails: True)
+continuous-h max d on 0.0001 grid (e=0.12): 0.0553 (next fails: True)
+
+=== 6. 12,000 endpoints classification (independent n2 fingerprint) ===
+hcp : even=2396 odd= 873 max|E_file-E_ref|=1.95e-14
+hhcc: even=   0 odd=1718 max|E_file-E_ref|=3.38e-14
+dhcp: even=   0 odd= 888 max|E_file-E_ref|=3.20e-14
+fcc : even=3604 odd=2521 max|E_file-E_ref|=2.31e-14
+unclassified=0  total=12000  min_E=-8.611070459371398 at row 2677  max_grad=1.00e-08
+Ewald sample check (7 rows incl. min): max|E_ew-E_file|=2.13e-14  max|lam*-1|=8.71e-12
+
+Elapsed: 11.75 s
