@@ -1,0 +1,54 @@
+﻿=== [A] Grid vs Table 2 ===
+full grid (11): [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25]; Table 2 (9): [5, 7, 9, 11, 13, 15, 17, 19, 21]; missing: [23, 25]
+
+=== [B] Exact averages & reduction metrics ===
+mean EKF = 20410/9 ms = 2267.7778 ms
+mean LSTM = 1990/3 ms = 663.3333 ms
+1 - mean_L/mean_E = 0.707496 (using 0.66/2.27: 0.709251)
+mean per-speed reduction = 0.692293
+median per-speed reduction = 37/54 = 0.685185
+EKF max/min = 2.1125; LSTM max/min = 1.3000
+EKF below-rated mean = 2862.5 ms; above-rated mean = 1792.0 ms
+if 23,25 added (1600,600): meanE=2146.4, meanL=651.8, 1-L/E=0.6963
+
+=== [C] Split & clock arithmetic ===
+20 seeds x (0.70,0.15,0.15) = [14, 3, 3]
+11 bins x (0.70,0.15,0.15) = [7.7, 1.65, 1.65]
+dt=0.0125 s => 80.0 Hz (note text says downsampled from 100 Hz to 10 Hz)
+600 s @ 10 Hz = 6000 samples; 1115/0.95 = 1173.6842 rpm
+
+=== [D] First-order filter delay on OU wind (closed form & numeric) ===
+tau_f=1, Tc=1: l*=0.5000 s
+tau_f=1, Tc=2: l*=0.5754 s
+tau_f=1, Tc=5: l*=0.6385 s
+tau_f=1, Tc=10: l*=0.6643 s
+tau_f=1, Tc=20: l*=0.6783 s
+tau_f=1, Tc=50: l*=0.6871 s
+tau_f=1, Tc=1e+06: l*=0.6931 s
+ln(2)=0.693147, 2*ln(2)=1.386294
+Tc=0.05: closed=0.1238 s, numeric=0.1238 s, ln2/l*=5.601
+Tc=0.2: closed=0.2747 s, numeric=0.2747 s, ln2/l*=2.524
+Tc=0.5: closed=0.4055 s, numeric=0.4055 s, ln2/l*=1.710
+Tc=2: closed=0.5754 s, numeric=0.5754 s, ln2/l*=1.205
+
+=== [D3] Assumed IEC Kaimal L/U (L=8.1*42 m) ===
+U= 5 m/s: L/U=68.0 s
+U=11 m/s: L/U=30.9 s
+U=13 m/s: L/U=26.2 s
+U=25 m/s: L/U=13.6 s
+
+=== [E] Independent MC (seed=20261229, dt=0.0125s -> 10 Hz) ===
+Tc=2: theory=0.575 s, 5-seed LPF lags=[0.6000000000000001, 0.6000000000000001, 0.6000000000000001, 0.5, 0.6000000000000001], 2s-MA lags=[1.0, 0.9, 1.0, 0.9, 0.9]
+Tc=20: theory=0.678 s, 5-seed LPF lags=[0.7000000000000001, 0.7000000000000001, 0.7000000000000001, 0.7000000000000001, 0.7000000000000001], 2s-MA lags=[0.9, 0.9, 0.9, 0.9, 0.9]
+
+=== [F] NCC affine invariance, constant-estimator error & causal negative-lag counterexample ===
+pure 0.6s shift: lag=0.6s rho=0.9979 RMSE=0.508 m/s
+0.3*shift+8:     lag=0.6s rho=0.9979 RMSE=1.945 m/s
+constant estimator: ZeroDivisionError (PASS)
+causal negative-lag counterexample corrs(-1,0,1): {-1: 0.75, 0: 0.0, 1: -1.0} (peak at -1!)
+
+=== [G] Assumed IEC Class B Gaussian threshold crossing ===
+U= 9: sigma=1.729, P(u>11.4)=0.083
+U=11: sigma=1.939, P(u>11.4)=0.418
+U=13: sigma=2.149, P(u>11.4)=0.772
+U=15: sigma=2.359, P(u>11.4)=0.937
