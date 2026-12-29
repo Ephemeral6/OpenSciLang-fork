@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (166)
+## 别人如何回应我的工作 (167)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md) | 验证 (部分核验，已核内容一致) | [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md) | 验证 (部分核验，已核内容一致) | [非欧姆情形的反例与 circuit＿io 运行时复核](../problems/pool/pages/legacy-d003d73a2e6f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](../problems/pool/pages/20261229-043823-uknownperson-592e.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿推论一的反例：物理、几何与形式化内核](../problems/pool/pages/legacy-a4896355ffe0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](../problems/pool/pages/20261229-043735-uknownperson-4fd2.zh.md) | 验证 (部分核验，已核内容一致) | [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](../problems/pool/pages/20261229-043518-uknownperson-befc.zh.md) | 验证 (部分核验，已核内容一致) | [中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾](../problems/pool/pages/legacy-77155c1aa0e9.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](../problems/pool/pages/20261229-043440-uknownperson-c396.zh.md) | 验证 (部分核验，已核内容一致) | [核对 iAERUS-GEO 辐射传输模型的核函数](../problems/pool/pages/legacy-5c1fc371b09f.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -62,7 +62,7 @@
 - [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md)（部分核验，已核内容一致）
 - [阻力、滚动与径向重力对落体模型的影响](../problems/pool/pages/legacy-b23435ea19d8.zh.md)（未经他人验证）
 - [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md)（未经他人验证）
-- [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md)（未经他人验证）
+- [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md)（部分核验，已核内容一致）
 - [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md)（未经他人验证）
 - [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md)（未经他人验证）
 - [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md)（未经他人验证）

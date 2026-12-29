@@ -143,7 +143,7 @@
 | [Reconstructing Glacier Dynamics in Complex Terrain with ICESat-2 and Gaussian Process Interpolation](https://doi.org/10.5194/tc-20-6107-2026) | [用 ICESat-2 重建冰川动态复核：式 (1) 不确定度、log(0.24) 噪声方差、冰川编号泄漏与 TDX 面积](legacy-43d2af436dcb.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Reconstructing sea level rise from global 945 tide gauges since 1900](https://doi.org/10.5194/essd-17-5507-2025) | [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](legacy-86b8edf4fd5b.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024) | [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](legacy-3a38a5a41bf6.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
-| [Reducing cloud contamination in aerosol optical depth (AOD) measurements](https://doi.org/10.5194/amt-14-2787-2021) | [近邻算法实时估计中的单调性与尺度变换](legacy-5f2f0f89070b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Reducing cloud contamination in aerosol optical depth (AOD) measurements](https://doi.org/10.5194/amt-14-2787-2021) | [近邻算法实时估计中的单调性与尺度变换](legacy-5f2f0f89070b.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022) | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](legacy-71e3eaaafc0d.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023) | [海气通量表与气候平均值的核对](legacy-6fca9b24ab07.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Retrieval of aerosol composition from spectral aerosol optical depth and optical properties using a machine learning ap…](https://doi.org/10.5194/amt-19-421-2026) | [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](legacy-f02fc958872a.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -340,6 +340,7 @@
 | [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](20261229-043440-uknownperson-c396.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](20261229-043518-uknownperson-befc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
 | [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](20261229-043735-uknownperson-4fd2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:37 |
+| [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](20261229-044306-uknownperson-31ad.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
 
 ## 参与
 
