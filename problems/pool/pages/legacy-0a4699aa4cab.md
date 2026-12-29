@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:25 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:25 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/rlmrf-30-2/smarts-miscoding-shap-and-leakage-audit.json).
 
@@ -47,6 +47,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Comparison of twenty-two rules for catalytic reactions](legacy-5a6c91dae7cb.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-5a6c91dae7cb/original.json)
   - [Comparison of twenty-two rules for catalytic reactions](legacy-5a6c91dae7cb.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold](20261229-061615-uknownperson-3cc5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:16 |
 
 ## Participate
 

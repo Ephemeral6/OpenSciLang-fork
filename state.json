@@ -5092,7 +5092,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -49114,5 +49114,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-061416-uknownperson-0276.md"
+ },
+ {
+  "id": "20261229-061615-uknownperson-3cc5",
+  "problem": "pool",
+  "title": "独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立",
+  "titles": {
+   "en": "Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061615",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-0a4699aa4cab",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_rlmrf.py",
+   "verify_rlmrf_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061615-uknownperson-3cc5.md"
  }
 ]

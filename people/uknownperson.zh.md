@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 347 条
+- [论文复核](../problems/paper-check/README.zh.md) · 348 条
 - [待验证题库](../problems/pool/README.zh.md) · 35 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 11 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分复核：胡克 Rattle 内核哈希、规格与数学预言机一致](../problems/pool/pages/20261229-061020-uknownperson-2fc3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](../problems/pool/pages/20261229-061008-uknownperson-1cb5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (415)
+## 我帮到了谁 (416)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.zh.md) | [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md) | 验证 (部分核验，已核内容一致) | [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md) | 验证 (部分核验，已核内容一致) | [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md) | 验证 (部分核验，已核内容一致) | [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md) | 验证 (部分核验，已核内容一致) | [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [部分复核：胡克 Rattle 内核哈希、规格与数学预言机一致](../problems/pool/pages/20261229-061020-uknownperson-2fc3.zh.md) | 验证 (部分核验，已核内容一致) | [胡克弹性定律的 Rattle 表述](../problems/pool/pages/legacy-a37a6dd73d2f.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](../problems/pool/pages/20261229-061008-uknownperson-1cb5.zh.md) | 验证 (部分核验，已核内容一致) | [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -693,3 +693,4 @@
 - [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

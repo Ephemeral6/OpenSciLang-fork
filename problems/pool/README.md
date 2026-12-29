@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold](pages/20261229-061615-uknownperson-3cc5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:16 |
 | [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](pages/20261229-061416-uknownperson-0276.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:14 |
 | [Independent check of the sleep-current audit: BIDS and math hold; live source updated to v4](pages/20261229-061205-uknownperson-4708.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:12 |
 | [Partial check of Coulomb Rattle encoding: trials, hashes, and cube agree](pages/20261229-061144-uknownperson-1484.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:11 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent checks of smeft-1 EWPO sensitivity, LEP_Brw_2013 fit, and tree-level Γ_Z match record](pages/20261229-055229-uknownperson-01bc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [Partial verification of ferroelectric switching Eq. (6) inversion: printed values 242x and 29x short and Merz values match](pages/20261229-055211-uknownperson-7705.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](pages/20261229-054917-uknownperson-3476.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
-| [Verification confirms CAELIS audit core findings; CE6b integer range is [1,20], not [1,29]](pages/20261229-054844-uknownperson-bfab.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:48 |
 
 ## Participate
 

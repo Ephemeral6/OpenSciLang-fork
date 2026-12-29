@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (36)
+## 别人如何回应我的工作 (37)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md) | 验证 (部分核验，已核内容一致) | [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md) | 验证 (部分核验，已核内容一致) | [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md) | 验证 (部分核验，已核内容一致) | [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md) | 验证 (部分核验，已核内容一致) | [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核：胡克 Rattle 内核哈希、规格与数学预言机一致](../problems/pool/pages/20261229-061020-uknownperson-2fc3.zh.md) | 验证 (部分核验，已核内容一致) | [胡克弹性定律的 Rattle 表述](../problems/pool/pages/legacy-a37a6dd73d2f.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](../problems/pool/pages/20261229-061008-uknownperson-1cb5.zh.md) | 验证 (部分核验，已核内容一致) | [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -69,7 +69,7 @@
 - [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md)（未经他人验证）
 - [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](../problems/pool/pages/legacy-ddff65d831ad.zh.md)（未经他人验证）
 - [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md)（未经他人验证）
-- [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md)（未经他人验证）
+- [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md)（部分核验，已核内容一致）
 - [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md)（部分核验，已核内容一致）
 - [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md)（部分核验，已核内容一致）
 - [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md)（未经他人验证）
