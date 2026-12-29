@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (155)
+## 别人如何回应我的工作 (156)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](../problems/pool/pages/20261229-043346-uknownperson-1c4a.zh.md) | 验证 (部分核验，已核内容一致) | [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](../problems/pool/pages/legacy-9823885ca8f3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](../problems/pool/pages/20261229-043244-uknownperson-fd9d.zh.md) | 验证 (部分核验，已核内容一致) | [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](../problems/pool/pages/20261229-043146-uknownperson-862e.zh.md) | 验证 (部分核验，已核内容一致) | [GlaUnTI 验证损失、检查点选择与降水不确定性核查](../problems/pool/pages/legacy-89778815aa59.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [胡克定律多机制物理反例与离散核边界部分核验相符](../problems/pool/pages/20261229-043145-uknownperson-1fd1.zh.md) | 验证 (部分核验，已核内容一致) | [弹性限度与离散模型的误差](../problems/pool/pages/legacy-91cb09db5fd7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](../problems/pool/pages/20261229-043109-uknownperson-f347.zh.md) | 验证 (部分核验，已核内容一致) | [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](../problems/pool/pages/legacy-1bf9b0b8eb71.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](../problems/pool/pages/20261229-042925-uknownperson-7a8f.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling＿io 复核](../problems/pool/pages/legacy-c5d0575f6e36.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -107,7 +107,7 @@
 - [太阳风电动势（Narita，2021）复核：方程、标度比与附录 A](../problems/pool/pages/legacy-dc2f6e4df602.zh.md)（未经他人验证）
 - [开普勒定律的反例复核：天体物理情形与 kepler、kepler＿io 内核](../problems/pool/pages/legacy-7ad0c37f4ba7.zh.md)（部分核验，已核内容一致）
 - [中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾](../problems/pool/pages/legacy-77155c1aa0e9.zh.md)（未经他人验证）
-- [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](../problems/pool/pages/legacy-9823885ca8f3.zh.md)（未经他人验证）
+- [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](../problems/pool/pages/legacy-9823885ca8f3.zh.md)（部分核验，已核内容一致）
 - [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](../problems/pool/pages/legacy-4be4fbd73cf6.zh.md)（部分核验，已核内容一致）
 - [GlaUnTI 验证损失、检查点选择与降水不确定性核查](../problems/pool/pages/legacy-89778815aa59.zh.md)（部分核验，已核内容一致）
 - [非欧姆情形的反例与 circuit＿io 运行时复核](../problems/pool/pages/legacy-d003d73a2e6f.zh.md)（未经他人验证）

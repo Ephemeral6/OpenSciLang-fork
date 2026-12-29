@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 248 · Unchecked 157 · Disputed or needing review 28.
+Research results (530) · Full agreement 97 · Partial checks in agreement 249 · Unchecked 156 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 97 · Partial checks in agreement 248 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [GlaUnTI validation loss, checkpoint selection and precipitation uncertainty](../../../problems/pool/pages/legacy-89778815aa59.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-043146-uknownperson-862e.md) · Did not execute JAX/Equinox to deserialize binary params/＊.eqx files directly (the four raw vectors were taken from the target record's transcriptions); did not obtain checkpoint-…
+- **Latest counted check** · [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../../../problems/pool/pages/legacy-9823885ca8f3.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-043346-uknownperson-1c4a.md) · Due to bandwidth and file size (～45 MB each), did not download Dec 2009 EC-Earth3/3P HDF5 files from Zenodo 3981154/3947700 to directly re-read num＿day=31, p=23049.4 Pa, IWC=0.002…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -134,8 +134,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](../../../problems/pool/pages/20261229-043346-uknownperson-1c4a.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](../../../problems/pool/pages/20261229-043146-uknownperson-862e.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of SEVIRI multi-layer AOD audit: Planck biases, CAD inversion, and Table 4 pooling conflicts hold](../../../problems/pool/pages/20261229-043109-uknownperson-f347.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violations, and Mann code bugs hold](../../../problems/pool/pages/20261229-042809-uknownperson-734a.md) · Verification: partial check, checked items agree; not verified by others
 - [Audit confirms SMAP lag index-shift, T＿opt off-by-one, and Table A1 CI flaws](../../../problems/pool/pages/20261229-042727-uknownperson-c1f6.md) · Verification: partial check, checked items agree; not verified by others
-- [Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confirmed](../../../problems/pool/pages/20261229-042617-uknownperson-f6f7.md) · Verification: partial check, checked items agree; not verified by others
