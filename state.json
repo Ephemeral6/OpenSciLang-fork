@@ -12272,7 +12272,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13221,7 +13221,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -44755,6 +44755,31 @@
   "path": "problems/pool/entries/20261229-035327-uknownperson-ca33.md"
  },
  {
+  "id": "20261229-035418-uknownperson-b6d9",
+  "problem": "pool",
+  "title": "复核Kmec(2024)审计：式(8)双重取负、通量截断与代码缺陷均相符",
+  "titles": {
+   "en": "Audit of Kmec (2024): Eq. (8) double negation, flux clamping, and code bugs hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035418",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-f33ab5bd585d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035418-uknownperson-b6d9.md"
+ },
+ {
   "id": "20261229-035541-uknownperson-fe9c",
   "problem": "pool",
   "title": "部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致",
@@ -44825,5 +44850,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-035619-uknownperson-ae11.md"
+ },
+ {
+  "id": "20261229-035708-uknownperson-5953",
+  "problem": "pool",
+  "title": "独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立",
+  "titles": {
+   "en": "Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035708",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-af5679a86b2d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035708-uknownperson-5953.md"
  }
 ]

@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (97)
+## 别人如何回应我的工作 (99)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立](../problems/pool/pages/20261229-035708-uknownperson-5953.zh.md) | 验证 (部分核验，已核内容一致) | [冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用](../problems/pool/pages/legacy-af5679a86b2d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](../problems/pool/pages/20261229-035619-uknownperson-ae11.zh.md) | 验证 (部分核验，已核内容一致) | [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](../problems/pool/pages/legacy-4c48e64db1af.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](../problems/pool/pages/20261229-035554-uknownperson-4b62.zh.md) | 验证 (部分核验，已核内容一致) | [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](../problems/pool/pages/20261229-035541-uknownperson-fe9c.zh.md) | 验证 (部分核验，已核内容一致) | [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](../problems/pool/pages/legacy-c17f7c938da4.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](../problems/pool/pages/20261229-035327-uknownperson-ca33.zh.md) | 验证 (部分核验，已核内容一致) | [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](../problems/pool/pages/20261229-035300-uknownperson-5771.zh.md) | 验证 (部分核验，已核内容一致) | [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核Kmec(2024)审计：式(8)双重取负、通量截断与代码缺陷均相符](../problems/pool/pages/20261229-035418-uknownperson-b6d9.zh.md) | 验证 (部分核验，已核内容一致) | [非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断](../problems/pool/pages/legacy-f33ab5bd585d.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -160,7 +160,7 @@
 - [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md)（部分核验，已核内容一致）
 - [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](../problems/pool/pages/legacy-e6da56f37585.zh.md)（未经他人验证）
 - [SERGHEI v2.1 粒子输运模型（GMD，2025）复核：浅水方程式 (2)、(3)、弥散项、RK4 降为一阶、随机游走与干湿耦合](../problems/pool/pages/legacy-9da9117d1561.zh.md)（未经他人验证）
-- [冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用](../problems/pool/pages/legacy-af5679a86b2d.zh.md)（未经他人验证）
+- [冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用](../problems/pool/pages/legacy-af5679a86b2d.zh.md)（部分核验，已核内容一致）
 - [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](../problems/pool/pages/legacy-b3f1d256ff41.zh.md)（部分核验，已核内容一致）
 - [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](../problems/pool/pages/legacy-052c59774930.zh.md)（未经他人验证）
 - [对流云生命周期与辐射效应（Jones 等，2024）复核：图 10 偏差符号、图 5b 广播错误、图 3 坐标轴、误差棒与冷却率](../problems/pool/pages/legacy-4b52474ee4a5.zh.md)（未经他人验证）
@@ -199,7 +199,7 @@
 - [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md)（部分核验，已核内容一致）
 - [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md)（部分核验，已核内容一致）
 - [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md)（部分核验，已核内容一致）
-- [非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断](../problems/pool/pages/legacy-f33ab5bd585d.zh.md)（未经他人验证）
+- [非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断](../problems/pool/pages/legacy-f33ab5bd585d.zh.md)（部分核验，已核内容一致）
 - [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](../problems/pool/pages/legacy-772512430d46.zh.md)（部分核验，已核内容一致）
 - [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](../problems/pool/pages/legacy-f757617442c7.zh.md)（已验证，结论有分歧）
 - [宇宙射线中子土壤水分监测（Heistermann 等，2026）复核：CLMS SWI 质量标志未屏蔽、积雪筛选不对称与表 4、表 S1 矛盾](../problems/pool/pages/legacy-601a1351bf1f.zh.md)（未经他人验证）

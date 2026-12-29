@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 03:15 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 03:15 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/02b28bcc76f988480c4f0e771fbc7bc1fe11fa31/contributions/porous-ccb457f1afa7/kmec-2024-unsaturated-semicontinuum-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-f33ab5bd585d/original.json)，67 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核Kmec(2024)审计：式(8)双重取负、通量截断与代码缺陷均相符](20261229-035418-uknownperson-b6d9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:54 |
 
 ## 参与
 

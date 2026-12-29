@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 22:51 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 22:51 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/a130cbdbeb6cc948d6ea6c8b462d549b4537febb/contributions/convection-91e1b15b68db/snowpackfoam-coupling-mpi-rayleigh-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-af5679a86b2d/original.json)，68 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立](20261229-035708-uknownperson-5953.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
 
 ## 参与
 

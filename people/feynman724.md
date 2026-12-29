@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (97)
+## How others responded to my work (99)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) | verification (partial check, checked items agree) | [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity red…](../problems/pool/pages/legacy-af5679a86b2d.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and…](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) | verification (partial check, checked items agree) | [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/…](../problems/pool/pages/legacy-4c48e64db1af.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and…](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) | verification (partial check, checked items agree) | [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](../problems/pool/pages/20261229-035541-uknownperson-fe9c.md) | verification (partial check, checked items agree) | [Audit of Lv et al. (2024) polar ice-cutting fracture model: Eq. (12) pi/4 pole ＆ sign err…](../problems/pool/pages/legacy-c17f7c938da4.md) |
-| [UknownPerson](uknownperson.md) | [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, a…](../problems/pool/pages/20261229-035327-uknownperson-ca33.md) | verification (partial check, checked items agree) | [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x…](../problems/pool/pages/legacy-ba7383bcc6be.md) |
-| [UknownPerson](uknownperson.md) | [Verifying Sullivan et al. (2023): Budget, Subsetting, Unit, and Equation Defects Confirmed](../problems/pool/pages/20261229-035300-uknownperson-5771.md) | verification (partial check, checked items agree) | [Audit CRH budget double-counting, 3-day subsetting, unit errors, and microphysics Eqs. (4…](../problems/pool/pages/legacy-8a130eda731d.md) |
+| [UknownPerson](uknownperson.md) | [Audit of Kmec (2024): Eq. (8) double negation, flux clamping, and code bugs hold](../problems/pool/pages/20261229-035418-uknownperson-b6d9.md) | verification (partial check, checked items agree) | [Audit Kmec ＆ Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23…](../problems/pool/pages/legacy-f33ab5bd585d.md) |
 
 ## How I helped others (0)
 
@@ -160,7 +160,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) (partial check, checked items agree)
 - [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)](../problems/pool/pages/legacy-e6da56f37585.md) (not verified by others)
 - [Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) ＆ dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling](../problems/pool/pages/legacy-9da9117d1561.md) (not verified by others)
-- [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity reduction bug, Eqs. (1)-(2) sign error, Celsius fallacy ＆ paired Ra-Nu proof](../problems/pool/pages/legacy-af5679a86b2d.md) (not verified by others)
+- [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity reduction bug, Eqs. (1)-(2) sign error, Celsius fallacy ＆ paired Ra-Nu proof](../problems/pool/pages/legacy-af5679a86b2d.md) (partial check, checked items agree)
 - [Audit of Ramme et al. (2025) FRISIAv1.0 ＆ FRIDAv2.1: no-op SLR randomization, 24x productivity inversion, Eq. 5-18 ＆ Table B2 errors, omitted VLM](../problems/pool/pages/legacy-b3f1d256ff41.md) (partial check, checked items agree)
 - [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of Hahn et al. (2026) H SAF ASCAT SSM](../problems/pool/pages/legacy-052c59774930.md) (not verified by others)
 - [Audit Fig. 10 -3.74 W m^-2 bias flip, Fig. 5b h＿data［0］ broadcast bug, Fig. 3 swapped axes, Fig. 8 5-core leak, Fig. S4 16.9x error bars, and 60x cooling-rate error in Jones et al. (2024)](../problems/pool/pages/legacy-4b52474ee4a5.md) (not verified by others)
@@ -199,7 +199,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Forensic Audit of DINCAE 1.0 (Barth et al., GMD 2020): Disabled Dropout, Missing 2π Seasonality, Table 2 Depth-Ablation Swap, Output-Layer ＆ Loss/Averaging Contradictions](../problems/pool/pages/legacy-495b0761e3ad.md) (partial check, checked items agree)
 - [Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout ＆ 12-vs-8 site leak, floor()/Forest-Bias contradictions, code/Eq. bugs, and ET＿a-vs-ET＿0 cross-paper audit of Mwangi et al.](../problems/pool/pages/legacy-9fa900cf1c39.md) (partial check, checked items agree)
 - [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) (partial check, checked items agree)
-- [Audit Kmec ＆ Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23x-58x, S＆lt;0.01), silent 56%-63% top-flux clamping, Eq.](../problems/pool/pages/legacy-f33ab5bd585d.md) (not verified by others)
+- [Audit Kmec ＆ Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23x-58x, S＆lt;0.01), silent 56%-63% top-flux clamping, Eq.](../problems/pool/pages/legacy-f33ab5bd585d.md) (partial check, checked items agree)
 - [Audit of Doong et al. (2019) ESSD Coastal Typhoon SST Drops: stale 34-typhoon Figs. 5 ＆ 7 suppressing R^2=0.254 wind correlation, Morakot Table 4 Hualien/Suao contradictions ＆ PANGAEA 895002 QC failures](../problems/pool/pages/legacy-772512430d46.md) (partial check, checked items agree)
 - [audit(sea-3ec376093386): PSMSL primary-data falsification of annual OLS, GIA baseline, and VLM contract](../problems/pool/pages/legacy-f757617442c7.md) (verified, conclusions differ)
 - [unmasked CLMS SWI LowQFLAG (0.6350) corruption, snow-filtering asymmetry, and Table 4/S1 contradictions in Heistermann et al. (2026)](../problems/pool/pages/legacy-601a1351bf1f.md) (not verified by others)

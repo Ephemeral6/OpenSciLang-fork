@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-24 22:51 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 22:51 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/a130cbdbeb6cc948d6ea6c8b462d549b4537febb/contributions/convection-91e1b15b68db/snowpackfoam-coupling-mpi-rayleigh-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-af5679a86b2d/original.json), 68 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](20261229-035708-uknownperson-5953.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
 
 ## Participate
 

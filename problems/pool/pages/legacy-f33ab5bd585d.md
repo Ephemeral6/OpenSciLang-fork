@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-25 03:15 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 03:15 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/02b28bcc76f988480c4f0e771fbc7bc1fe11fa31/contributions/porous-ccb457f1afa7/kmec-2024-unsaturated-semicontinuum-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f33ab5bd585d/original.json), 67 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit of Kmec (2024): Eq. (8) double negation, flux clamping, and code bugs hold](20261229-035418-uknownperson-b6d9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:54 |
 
 ## Participate
 

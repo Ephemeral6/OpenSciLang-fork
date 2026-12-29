@@ -66,9 +66,11 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立](pages/20261229-035708-uknownperson-5953.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
 | [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](pages/20261229-035619-uknownperson-ae11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 | [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](pages/20261229-035554-uknownperson-4b62.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 | [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](pages/20261229-035541-uknownperson-fe9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
+| [复核Kmec(2024)审计：式(8)双重取负、通量截断与代码缺陷均相符](pages/20261229-035418-uknownperson-b6d9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:54 |
 | [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](pages/20261229-035327-uknownperson-ca33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 | [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](pages/20261229-035300-uknownperson-5771.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 | [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](pages/20261229-035202-uknownperson-176a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:52 |
@@ -84,8 +86,6 @@
 | [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](pages/20261229-034638-uknownperson-db00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:46 |
 | [复核Doong(2019)审计：图5/7旧版回归、莫拉克与PANGAEA缺陷均相符](pages/20261229-034422-uknownperson-cbf6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 | [独立核验 Cao 等（2021）SSTG 审计：C1–C4 成立，栅格项未核](pages/20261229-034419-uknownperson-70bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
-| [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](pages/20261229-034252-uknownperson-c543.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:42 |
-| [独立复核SWAT+蒸散论文五项缺陷：表2相关反演、Knoben基准与表1面积均一致](pages/20261229-034112-uknownperson-34d3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 
 ## 参与
 

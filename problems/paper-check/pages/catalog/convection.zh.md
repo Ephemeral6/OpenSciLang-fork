@@ -16,7 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [A Phenomenological Interpretation of Laminar Natural Convection Correlations](https://doi.org/10.3390/app16042094)  | `convection-9451499727a7` | [1](../../../pool/pages/20261228-081858-gavinnull-b345.zh.md) [2](../../../pool/pages/legacy-976043342f9f.zh.md) |
-| 2026 | [Simulating the effect of natural convection in a tundra snow cover](https://doi.org/10.5194/tc-20-2439-2026)  | `convection-91e1b15b68db` | [1](../../../pool/pages/legacy-af5679a86b2d.zh.md) |
+| 2026 | [Simulating the effect of natural convection in a tundra snow cover](https://doi.org/10.5194/tc-20-2439-2026)  | `convection-91e1b15b68db` | [1](../../../pool/pages/20261229-035708-uknownperson-5953.zh.md) [2](../../../pool/pages/legacy-af5679a86b2d.zh.md) |
 | 2020 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334)  | `convection-e948904b0d56` | [1](../../../pool/pages/20261228-071723-gavinnull-b68c.zh.md) [2](../../../pool/pages/legacy-98675ba2e1b4.zh.md) |
 | 2020 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242)  | `convection-9e7ad310b03a` | [1](../../../pool/pages/20261228-081702-gavinnull-0fc8.zh.md) [2](../../../pool/pages/legacy-a8e20d975bf8.zh.md) |
 | 2018 | [Experimental Study on Horizontal Cylinders with Triangular Fins under Natural Convection](https://doi.org/10.3390/en11040836)  | `convection-76f608fe1509` | [1](../../../pool/pages/20261227-021828-ephemeral6-b9a9.zh.md) [2](../../../pool/pages/legacy-abc4c7e8d93e.zh.md) |
