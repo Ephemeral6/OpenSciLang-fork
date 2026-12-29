@@ -1,0 +1,32 @@
+﻿=== A. Specified two-layer cases (upper=-0.2%, bottom=+0.6%) ===
+  layered u=-0.20% b=+0.60% w=0.10 -> avg=-0.1200% (exact -3/25)
+  layered u=-0.20% b=+0.60% w=0.75 -> avg=+0.4000% (exact 2/5)
+  control u=-0.20% b=-0.20% w=0.10 -> avg=-0.2000% (exact -1/5)
+  control u=-0.20% b=-0.20% w=0.75 -> avg=-0.2000% (exact -1/5)
+
+=== B. Sign-change threshold w* ===
+  w* = 1/4 = 0.2500
+  w=0.00 -> avg=-0.2000%
+  w=0.10 -> avg=-0.1200%
+  w=0.20 -> avg=-0.0400%
+  w=0.25 -> avg=+0.0000%
+  w=0.30 -> avg=+0.0400%
+  w=0.50 -> avg=+0.2000%
+  w=0.75 -> avg=+0.4000%
+  w=1.00 -> avg=+0.6000%
+  [POS/NEG] avg(w=0.249) < 0, avg(w=0.250) == 0, avg(w=0.251) > 0: PASS
+
+=== C. Bottom anomaly needed for zero average (upper=-0.2%) ===
+  w=0.10 -> bottom_zero=+1.8000% (exact 9/5)
+  w=0.75 -> bottom_zero=+0.0667% (exact 1/15)
+
+=== D. Geometric fractions only (NOT kernel weights): 100 km basal layer ===
+  Koelemeijer 0-391 km  : thickness=0.2558, shell-volume=0.2357
+  Richards 0-891 km     : thickness=0.1122, shell-volume=0.0904
+
+=== E. Geometric proxy comparing two Lau 2017 descriptions (same mask) ===
+  H_abs=667 km (rounded)  : abs=1.4587e+08, rich=1.4038e+08, ratio=0.9623, +10% rho_ref (<350km) ratio=1.0100
+  H_abs=2000/3 km (exact) : abs=1.4579e+08, rich=1.4038e+08, ratio=0.9629, +10% rho_ref (<350km) ratio=1.0105
+  [NEG] Planar-slab proxy (ignores spherical r^2): ratio=1.0495 (vs spherical 0.9629)
+
+ALL EXACT ARITHMETIC CHECKS AND CONTROLS PASSED.
