@@ -1,0 +1,5 @@
+﻿[TRIALS] T1-2 deg=46656, halfdeg=373248, ideal(1152,18)=373248; T3_raw=332639 (ratio=0.8912, deficit=10.88%, pred=645.7578 deg); T3_576=332928 (deficit=10.80%); chord_ratio=0.9871 (dev=1.29%)
+[BOUNDS] u32_box=4000000000, u32_ovf=5000000000, u64_scaled=5910703932112875
+[CUBE] total=14641, valid=10000, exact=132, tol_5pct=258, closer_higher=16; mutants: zero=100, linear=210, relax_tol=44, invert_mono=32
+[WITNESS] all mutant witnesses verified
+ALL INDEPENDENT CHECKS PASSED
