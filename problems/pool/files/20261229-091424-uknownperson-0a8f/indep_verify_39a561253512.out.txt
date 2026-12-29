@@ -1,0 +1,20 @@
+[1] Positive & small failure witnesses
+  pos (A=12, lam=4, Lam=2): P1=8, S=2, P2=8, P3=8, rest=4 (PASS)
+  neg (A=10, lam=2, Lam=1): exact=20/3, S=3, P1=6, P2=6, P3=7, rest=3 (PASS)
+
+[2] Chunked exhaustive scan over A, lam, Lam in 0..255 with L = lam + Lam > 0
+  triples=16776960, p1!=p2=16153000 (96.28%), S0&p2>=1=13616228
+  maxerr P1=65025/256 (254.00390625 V) at (255, 255, 1)
+  maxerr P2=508/509 (0.99803536 V) at (2, 254, 255)
+  p3!=p1=16656402 (99.28%), max=255 V, ties=32640, all(P3-P1==A%L)=True
+  KVL P2 viol=16330414 (97.34%), range=[0, 1] V | KVL P1 viol=16656402, max=255 V
+
+[3] OpenStax Example 9.6 tungsten filament
+  Rh=19229/4000 (4.80725 Ohm), Rh/R0=13.735x, I(12V)=2.49623 A, coldpred=0.87368 V (7.28%, under=92.72%)
+  int kernel: round(I)=2, round(Rh)=5, product=10 V (rel=-16.67%)
+
+[4] Rounding modes & 1% error-rate grid (i in 1..255, r in 1..510)
+  (2.5, 4.5): exact=11.25, banker=8, halfup=15, floor=8
+  total=130050, floor <=1%=35967 (27.66%), floor <1%=35950, halfup <=1%=82635 (63.54%)
+
+ALL CHECKS PASSED.
