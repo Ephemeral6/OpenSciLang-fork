@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Monkeypox966 · 12-19 15:05 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 15:05 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-c4f1b6670ac4/independent-metric-and-formula-audit.json).
 
@@ -54,6 +54,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](../../paper-check/pages/transit-figure-9.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/files/transit-figure-9/original.md)
   - [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](../../paper-check/pages/transit-figure-9.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputation confirms Axioms 2023 Fig. 9 metrics, minority bounds, and formula defects](20261229-081353-uknownperson-78c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
 
 ## Participate
 

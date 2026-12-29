@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (200)
+## 别人如何回应我的工作 (201)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核 Meng 2021 土壤湿度公式、程序行与三幅栅格](../problems/pool/pages/20261229-082042-uknownperson-02b4.zh.md) | 验证 (部分核验，已核内容一致) | [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md) | 验证 (部分核验，已核内容一致) | [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Vernagtferner 五项缺陷与 SIA 复算](../problems/pool/pages/20261229-080405-uknownperson-e9ec.zh.md) | 验证 (部分核验，已核内容一致) | [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md) | 验证 (部分核验，已核内容一致) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](../problems/pool/pages/20261229-075055-uknownperson-0c33.zh.md) | 验证 (部分核验，已核内容一致) | [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 RainForest 降雨估计公式及图 15 计分缺陷（已核一致）](../problems/pool/pages/20261229-074807-uknownperson-f4cf.zh.md) | 验证 (部分核验，已核内容一致) | [RainForest 定量降雨估计的公式与实现](../problems/pool/pages/legacy-030a9a70dc6c.zh.md) |
 
 ## 我帮到了谁 (0)
 

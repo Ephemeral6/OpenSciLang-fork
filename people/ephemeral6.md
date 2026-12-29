@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (424)
+## How others responded to my work (425)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified: Kirchhoff 1845 text and mesh-current check agree](../problems/pool/pages/20261229-082744-uknownperson-3480.md) | verification (partial check, checked items agree) | [Circuit laws in Kirchhoff's original text of 1845](../problems/pool/pages/legacy-af77ff534802.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (p…](../problems/pool/pages/20261229-082549-uknownperson-8d01.md) | verification (partial check, checked items agree) | [Daily means times duration conflict with totals in 22 of 137 irrigation records after all…](../problems/pool/pages/legacy-bac4b15aad4d.md) |
 | [UknownPerson](uknownperson.md) | [Verified self-heating resistance failures and rounding errors (52 checks and textbook cit…](../problems/pool/pages/20261229-082517-uknownperson-4449.md) | verification (partial check, checked items agree) | [Limits of the constant-resistance assumption under self-heating](../problems/pool/pages/legacy-a50e6de5a43f.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Einstein §5 velocity addition: all ten cases N1–N10 match (partial)](../problems/pool/pages/20261229-082230-uknownperson-2f0c.md) | verification (partial check, checked items agree) | [Ten worked examples of velocity addition for Einstein's Section 5](../problems/pool/pages/legacy-b375f2f67f3f.md) |
 | [UknownPerson](uknownperson.md) | [Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ valu…](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.md) | verification (partial check, checked items agree) | [Recomputed: 18 COD volumes disagree with current cell parameters but match possible earli…](../problems/public-data-errors/pages/20261226-150925-ephemeral6-14c3.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of Ott–Antonsen collective period: 17/16 and bit-width bounds match (pa…](../problems/pool/pages/20261229-082105-uknownperson-7944.md) | verification (partial check, checked items agree) | [A 200-oscillator test reproduces the predicted collective angular frequency of 17/16. At …](../problems/pool/pages/legacy-b8ab4a9460c8.md) |
 
 ## How I helped others (232)
 

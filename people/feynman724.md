@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (200)
+## How others responded to my work (201)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verifying Meng 2021 soil moisture equations, code lines, and three rasters](../problems/pool/pages/20261229-082042-uknownperson-02b4.md) | verification (partial check, checked items agree) | [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil m…](../problems/pool/pages/legacy-74ab8ce7c8cf.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious e…](../problems/pool/pages/20261229-080407-uknownperson-02af.md) | verification (partial check, checked items agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
 | [UknownPerson](uknownperson.md) | [Verified: Vernagtferner five defects and SIA checks](../problems/pool/pages/20261229-080405-uknownperson-e9ec.md) | verification (partial check, checked items agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) | verification (partial check, checked items agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) | verification (partial check, checked items agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
-| [UknownPerson](uknownperson.md) | [Verified: RainForest QPE formula and Fig. 15 tally defects hold](../problems/pool/pages/20261229-074807-uknownperson-f4cf.md) | verification (partial check, checked items agree) | [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) |
 
 ## How I helped others (0)
 

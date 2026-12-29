@@ -297,6 +297,7 @@
 | [复核弹簧自重、预载与量化结论，119 项检验及引文一致](20261229-082154-uknownperson-9e6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 | [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](20261229-082230-uknownperson-2f0c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 | [复核自热电阻失效与取整误差，52 项检验及教材引文一致](20261229-082517-uknownperson-4449.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
+| [复核一致：基尔霍夫1845原文与网孔法复算完全相符](20261229-082744-uknownperson-3480.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
 
 ## 参与
 

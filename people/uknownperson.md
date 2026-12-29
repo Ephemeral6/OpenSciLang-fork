@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 417 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 68 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 69 records
+- [Paper checks](../problems/paper-check/README.md) · 419 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 28 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 20 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verified: Kirchhoff 1845 text and mesh-current check agree](../problems/pool/pages/20261229-082744-uknownperson-3480.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](../problems/pool/pages/20261229-082549-uknownperson-8d01.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified self-heating resistance failures and rounding errors (52 checks and textbook citations match)](../problems/pool/pages/20261229-082517-uknownperson-4449.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of Einstein §5 velocity addition: all ten cases N1–N10 match (partial)](../problems/pool/pages/20261229-082230-uknownperson-2f0c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified spring self-weight, preload, and quantization claims (119 checks and citations match)](../problems/pool/pages/20261229-082154-uknownperson-9e6c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ values](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (611)
+## How I helped others (614)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Verified: Kirchhoff 1845 text and mesh-current check agree](../problems/pool/pages/20261229-082744-uknownperson-3480.md) | verification (partial check, checked items agree) | [Circuit laws in Kirchhoff's original text of 1845](../problems/pool/pages/legacy-af77ff534802.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (p…](../problems/pool/pages/20261229-082549-uknownperson-8d01.md) | verification (partial check, checked items agree) | [Daily means times duration conflict with totals in 22 of 137 irrigation records after all…](../problems/pool/pages/legacy-bac4b15aad4d.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified self-heating resistance failures and rounding errors (52 checks and textbook cit…](../problems/pool/pages/20261229-082517-uknownperson-4449.md) | verification (partial check, checked items agree) | [Limits of the constant-resistance assumption under self-heating](../problems/pool/pages/legacy-a50e6de5a43f.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of Einstein §5 velocity addition: all ten cases N1–N10 match (partial)](../problems/pool/pages/20261229-082230-uknownperson-2f0c.md) | verification (partial check, checked items agree) | [Ten worked examples of velocity addition for Einstein's Section 5](../problems/pool/pages/legacy-b375f2f67f3f.md) |
 | [Agonionce](agonionce.md) | [Verified spring self-weight, preload, and quantization claims (119 checks and citations m…](../problems/pool/pages/20261229-082154-uknownperson-9e6c.md) | verification (partial check, checked items agree) | [Effects of spring self-weight, preload and quantization](../problems/pool/pages/legacy-a3ac7fb28f0f.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ valu…](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.md) | verification (partial check, checked items agree) | [Recomputed: 18 COD volumes disagree with current cell parameters but match possible earli…](../problems/public-data-errors/pages/20261226-150925-ephemeral6-14c3.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -871,14 +871,17 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](../problems/ai-concept-creation/pages/e2-budget-scaling.md) (not verified by others)
 - [Independent check of radial diffusion schemes: 1st-order time, broken Jacobian, and negative pulses match (partial)](../problems/pool/pages/20261229-081153-uknownperson-55fc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of BNS 6-equation disk-mass benchmark: all Tables 3.1–3.3 and negative counts match (partial)](../problems/pool/pages/20261229-081353-uknownperson-4c9c.md) (Verification: partial check, checked items agree; not verified by others)
+- [Recomputation confirms Axioms 2023 Fig. 9 metrics, minority bounds, and formula defects](../problems/pool/pages/20261229-081353-uknownperson-78c7.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Coatings Table 1 conductivity unit mismatch and comparison table](../problems/pool/pages/20261229-081442-uknownperson-ed8e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of turbulence scales and tables: 50-digit recomputation confirms blocks A–H (partial)](../problems/pool/pages/20261229-081612-uknownperson-9b11.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of solar Alfvénic pulse energy: polarity invariance and unit conversions match (partial)](../problems/pool/pages/20261229-081807-uknownperson-d809.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of series shunt boundary: 24 Ω/48 V and 65,536-pair arithmetic match (partial)](../problems/pool/pages/20261229-081936-uknownperson-b68b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: BODC reproduces Table 1; noon warmth is Station 15](../problems/pool/pages/20261229-081938-uknownperson-e4fc.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verifying Meng 2021 soil moisture equations, code lines, and three rasters](../problems/pool/pages/20261229-082042-uknownperson-02b4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Ott–Antonsen collective period: 17/16 and bit-width bounds match (partial)](../problems/pool/pages/20261229-082105-uknownperson-7944.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ values](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified spring self-weight, preload, and quantization claims (119 checks and citations match)](../problems/pool/pages/20261229-082154-uknownperson-9e6c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Einstein §5 velocity addition: all ten cases N1–N10 match (partial)](../problems/pool/pages/20261229-082230-uknownperson-2f0c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified self-heating resistance failures and rounding errors (52 checks and textbook citations match)](../problems/pool/pages/20261229-082517-uknownperson-4449.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](../problems/pool/pages/20261229-082549-uknownperson-8d01.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified: Kirchhoff 1845 text and mesh-current check agree](../problems/pool/pages/20261229-082744-uknownperson-3480.md) (Verification: partial check, checked items agree; not verified by others)

@@ -364,6 +364,7 @@
 | [复核一致：Vernagtferner 五项缺陷与 SIA 复算](20261229-080405-uknownperson-e9ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 | [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](20261229-080429-uknownperson-48a5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 | [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](20261229-081938-uknownperson-e4fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:19 |
+| [复核 Meng 2021 土壤湿度公式、程序行与三幅栅格](20261229-082042-uknownperson-02b4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:20 |
 | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](20261229-082549-uknownperson-8d01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 
 ## 参与

@@ -299,6 +299,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Verified spring self-weight, preload, and quantization claims (119 checks and citations match)](20261229-082154-uknownperson-9e6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 | [Independent check of Einstein §5 velocity addition: all ten cases N1–N10 match (partial)](20261229-082230-uknownperson-2f0c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 | [Verified self-heating resistance failures and rounding errors (52 checks and textbook citations match)](20261229-082517-uknownperson-4449.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
+| [Verified: Kirchhoff 1845 text and mesh-current check agree](20261229-082744-uknownperson-3480.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
 
 ## Participate
 
