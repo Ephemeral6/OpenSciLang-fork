@@ -110,6 +110,7 @@
 | [独立复核双面光伏 30% 引文与能量积分复算（已核部分一致）](20261229-082521-uknownperson-3229.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [复核确认25/30行功率因子达标，但原记录式(2)抄录与原式不符](20261229-091047-uknownperson-ddb6.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](20261229-092959-uknownperson-1498.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
+| [部分复核相符：四组光伏参数两组自洽，[47]、[32] 不自洽](20261229-093259-uknownperson-7055.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 
 ## 参与
 

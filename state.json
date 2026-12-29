@@ -56909,5 +56909,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-093136-uknownperson-3a68.md"
+ },
+ {
+  "id": "20261229-093229-uknownperson-96f9",
+  "problem": "pool",
+  "title": "复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标",
+  "titles": {
+   "en": "Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093229",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-d063c0b564b2",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_output.txt",
+   "verify_vlbm_moments.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093229-uknownperson-96f9.md"
+ },
+ {
+  "id": "20261229-093259-uknownperson-7055",
+  "problem": "pool",
+  "title": "部分复核相符：四组光伏参数两组自洽，[47]、[32] 不自洽",
+  "titles": {
+   "en": "Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; [47] and [32] Are Not"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-093259",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-61ac00803816",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_61ac00803816.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093259-uknownperson-7055.md"
  }
 ]

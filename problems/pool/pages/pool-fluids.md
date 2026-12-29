@@ -165,6 +165,7 @@ This record is written in Chinese. Original title: 流体力学
 | [Independent Check of Bubbly-Convection Nu Gain 2.783 and Eq. (10) Quadrant Loss](20261229-092810-uknownperson-5b46.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:28 |
 | [Independent check: McAdams formula roughly doubles Nu at low Pr](20261229-092921-uknownperson-ef57.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [Verified: with unknown filtering, both distorted and undistorted synthetic spectra fit slope −3.708448](20261229-092952-uknownperson-193f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
+| [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](20261229-093229-uknownperson-96f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 
 ## Participate
 

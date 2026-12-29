@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (482)
+## 别人如何回应我的工作 (484)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分复核相符：四组光伏参数两组自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261229-093259-uknownperson-7055.zh.md) | 验证 (部分核验，已核内容一致) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](../problems/pool/pages/20261229-093229-uknownperson-96f9.zh.md) | 验证 (部分核验，已核内容一致) | [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](../problems/pool/pages/legacy-d063c0b564b2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](../problems/pool/pages/20261229-093136-uknownperson-3a68.zh.md) | 验证 (部分核验，已核内容一致) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](../problems/pool/pages/20261229-093047-uknownperson-fdc9.zh.md) | 验证 (部分核验，已核内容一致) | [在 DD2 模拟中，去掉零自旋点后，快速抛射质量与自旋的线性拟合 R² 从 0.1588 升至 0.6387](../problems/pool/pages/legacy-8100ad84c01e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](../problems/pool/pages/20261229-092959-uknownperson-1498.zh.md) | 验证 (部分核验，已核内容一致) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](../problems/pool/pages/20261229-092952-uknownperson-193f.zh.md) | 验证 (部分核验，已核内容一致) | [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](../problems/pool/pages/legacy-16e42f99ed8c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：低Pr下McAdams式高估Nu约一倍](../problems/pool/pages/20261229-092921-uknownperson-ef57.zh.md) | 验证 (部分核验，已核内容一致) | [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md) |
 
 ## 我帮到了谁 (232)
 

@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分复核相符：四组光伏参数两组自洽，[47]、[32] 不自洽](pages/20261229-093259-uknownperson-7055.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
+| [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](pages/20261229-093229-uknownperson-96f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](pages/20261229-093136-uknownperson-3a68.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
 | [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](pages/20261229-093047-uknownperson-fdc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:30 |
 | [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](pages/20261229-092959-uknownperson-1498.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
@@ -84,8 +86,6 @@
 | [独立复核笛卡尔半弦折射律与临界角浮点越界](pages/20261229-091800-uknownperson-e256.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
 | [独立复核共线速度合成反例：全部数值与边界结论一致](pages/20261229-091736-uknownperson-f80d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 | [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](pages/20261229-091732-uknownperson-4b3e.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
-| [独立复算零欧姆串联边界与分流误差：1658 万组全符](pages/20261229-091617-uknownperson-8281.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
-| [核对一致：串联电阻八位回绕求和丢失压降](pages/20261229-091444-uknownperson-58c2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 
 ## 参与
 

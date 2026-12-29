@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verified as consistent: after a pure BGK collision the flux matches the target if and only if τ = 1 or it already matched before the collision](20261228-081654-gavinnull-b055.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:16 |
+| [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](20261229-093229-uknownperson-96f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 
 ## Participate
 
