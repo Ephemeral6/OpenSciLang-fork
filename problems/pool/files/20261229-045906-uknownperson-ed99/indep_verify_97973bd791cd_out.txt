@@ -1,0 +1,85 @@
+﻿=== 1. PRIMARY SOURCES & SHA-256 CHECKS ===
+arXiv 2601.17084v1 tarball: 3718765 bytes, sha256=38aa8015bf100e11027bd48dda8669408e3a7fc45ebc32d529d378e0051c14cb
+main.tex: 91778 bytes, sha256=f643d30aa8c2fe849d8906ceab2dc5781552c5d766de32b5f2e70e3431735086 [MATCH]
+interaction_plot_final_fix.jpg: 1121902 bytes, sha256=ceccbb4b8955d8204dd2544326065728bad944e355f35ad325a6cfd83990a5b4
+main.tex L493 comment check: %The calculation pipeline achieved an overall success rate of 100\% across the 148 molecules in the final analysis set. This high success rate reflects the maturation of the molecular design process, which increasingly generated chemically stable and computationally tractable structures as the campaign progressed.
+Table 6 L293 check: Carbonyl & Carbonyl groups & Band gap & 1.49 eV & 2.53 eV & \seqsplit{CCc1cc(C)cc(CC)c1Nc1ccc(...)c2c1C(=O)c1ccccc1C2=O} \\
+data/seed_molecules.csv: 3922 bytes, sha256=7109d51d068dbd556cd4748017aaf81841e35369d2f3eab1e9d009049b8c3d3a [MATCH]
+chemnav/tools/statistical_analyzer.py: 14513 bytes, sha256=1eed3405f9472b3c44ecd00224cc59f913d5cf34bc31462fc051f4e5f716d653 [MATCH]
+chemnav/tools/feature_extractor.py: 13448 bytes, sha256=b95cd4d7c15ec3c27e7faca0295abc0913472f77dfda87db916f8d02e2d48855 [MATCH]
+chemnav/tools/feature_extractor_v2.py: 12819 bytes, sha256=79cb19cbffd7cc06c9e6e13ea4c6631b8587f913b5e8524a6171cac49d20bbde [MATCH]
+chemnav/scripts/champion_analysis.py: 6293 bytes, sha256=604a7ff6d302776a8ebb93c8925339c8579cc2bde1e19723c41e5f33fa8df3c9 [MATCH]
+
+=== 2. TABLE 3/4 EXACT EFFECT SIZES & ROUNDING RANGES ===
+chemnav-ether        d=+0.58 pool=+1.2238 [+1.1902,+1.2582] rms=[+1.1997,+1.2685] pop=+1.2240 g=+1.2175 [+1.1840,+1.2517] glass=(+1.2083,+1.2609) ov(pool/pop/g/rms)=False/False/False/False rms_contains=False
+chemnav-carbonyl     d=-0.69 pool=-1.0558 [-1.0793,-1.0326] rms=[-1.1033,-1.0553] pop=-1.0561 g=-1.0504 [-1.0737,-1.0273] glass=(-0.9718,-1.2321) ov(pool/pop/g/rms)=False/False/False/False rms_contains=False
+chemnav-halogen      d=-0.43 pool=-0.9457 [-0.9784,-0.9136] rms=[-1.0307,-0.9615] pop=-0.9463 g=-0.9408 [-0.9733,-0.9089] glass=(-0.9149,-1.1026) ov(pool/pop/g/rms)=False/False/False/True rms_contains=True
+chemnav-conjugation  d=-0.58 pool=-0.8565 [-0.8777,-0.8356] rms=[-0.9364,-0.8906] pop=-0.8572 g=-0.8521 [-0.8732,-0.8313] glass=(-0.8169,-1.0545) ov(pool/pop/g/rms)=False/False/False/True rms_contains=True
+chemnav-cyano        d=-0.44 pool=-0.5853 [-0.6026,-0.5683] rms=[-0.6775,-0.6379] pop=-0.5862 g=-0.5823 [-0.5995,-0.5653] glass=(-0.5714,-0.8000) ov(pool/pop/g/rms)=False/False/False/True rms_contains=True
+chemnav-amine        d=+0.45 pool=+0.9391 [+0.9087,+0.9700] rms=[+0.9357,+0.9995] pop=+0.9394 g=+0.9342 [+0.9040,+0.9651] glass=(+0.9375,+1.0000) ov(pool/pop/g/rms)=True/True/True/True rms_contains=True
+
+=== 3. SS_tot INVARIANCE & SYNTHETIC CONTROL ===
+chemnav-ether        HOMO mean=-5.5497 ddof1=[42.4045,44.5236] ddof0=[42.8371,44.9750]
+chemnav-carbonyl     gap  mean=+2.9503 ddof1=[77.9111,80.7919] ddof0=[78.7161,81.6224]
+chemnav-halogen      HOMO mean=-5.5501 ddof1=[33.8518,35.5978] ddof0=[34.2163,35.9794]
+chemnav-conjugation  gap  mean=+2.9468 ddof1=[74.4745,77.0497] ddof0=[75.2686,77.8690]
+chemnav-cyano        LUMO mean=-2.6046 ddof1=[83.9005,86.3245] ddof0=[84.7827,87.2331]
+chemnav-amine        HOMO mean=-5.5548 ddof1=[33.7661,35.2523] ddof0=[34.1898,35.6946]
+carbonyl_ddof1_lo - conjugation_ddof0_hi = 31173/740000 = 0.042126 eV^2
+ether_ddof1_lo - halogen_ddof0_hi = 6.425050 eV^2
+ether_ddof1_lo - amine_ddof0_hi   = 6.709901 eV^2
+Synthetic 148-fraction SS_tot exact identity control: PASS (SS=806.868063)
+p.4 gap - (LUMO - HOMO) = 1/25 = +0.040 eV (vs 0.015 eV max rounding)
+Simultaneous witness (HOMO=-5.55, LUMO=-2.60, gap=+2.95) in all 6 weighted-mean boxes: PASS
+Table 1 solvation shift gap = 29/1000 eV (printed +0.029)
+Table 2 MAE(L)+MAE(H) = 0.71+0.73 = 1.44 = MAE(gap): PASS
+
+=== 4. STUDENT t, WELCH t, ANALYTIC CONTROLS & HOLM ===
+Analytic df=1, df=2 two-sided t-tail controls (<1e-40): PASS
+chemnav-ether        printed=<0.0001 t_S=+6.8907 p_S=1.543182e-10 t_W=+7.0033 df_W=90.3397 p_W=4.305414e-10
+chemnav-carbonyl     printed=<0.0001 t_S=-6.3061 p_S=3.210728e-09 t_W=-6.5924 df_W=142.8398 p_W=7.786685e-10
+chemnav-halogen      printed=<0.0001 t_S=-4.6814 p_S=6.450441e-06 t_W=-5.2166 df_W=55.4088 p_W=2.804743e-06
+chemnav-conjugation  printed=<0.0001 t_S=-4.3833 p_S=2.221578e-05 t_W=-5.0257 df_W=68.9783 p_W=3.786154e-06
+chemnav-cyano        printed=0.035   t_S=-2.1491 p_S=3.327818e-02 t_W=-2.8039 df_W=20.7660 p_W=1.070841e-02
+   envelope: Welch p in [0.00871, 0.01308]  Student p in [0.02848, 0.03868]
+chemnav-amine        printed=0.042   t_S=+2.0640 p_S=4.078544e-02 t_W=+2.1929 df_W=4.3244 p_W=8.829371e-02
+   envelope: Welch p in [0.08083, 0.09629]  Student p in [0.03467, 0.04765]
+Holm min lower bound (2*0.0345) = 0.0690
+  m=  6: cyano=[0.070, 0.070] amine=[0.070, 0.070]
+  m= 24: cyano=[0.070, 0.700] amine=[0.070, 0.798]
+  m=390: cyano=[0.070, 1.000] amine=[0.070, 1.000]
+
+=== 5. VALIDATION SCALES, CO-OCCURRENCE & FIGURE 1B ===
+DFTB+/B3LYP carbonyl: 0.69/0.16 = 4.3125x
+RMSE/B3LYP carbonyl:  1.47/0.16 = 9.1875x
+B3LYP/DFTB+ ether:    1.41/0.58 = 2.4310x
+RMSE/DFTB+ carb,conj: 2.1304x, 2.5345x
+MAE/DFTB+  carb,conj: 2.0870x, 2.4828x
+B3LYP carb / Table 1 gap SD: 1.3559x
+Amine |beta| half=0.345/(1/12)=4.14 eV, full=0.69/(1/12)=8.28 eV
+Ether p1-p0 = -19/120, |beta|<=0.69 -> max contrib = 437/4000 = 0.10925 eV
+Fig 1B forced counts (55,33,47,13): with=2.5425 (T3=2.54), without=2.9825 (T3=3.23, diff=0.2475)
+Fig 1B additive=1.93 eV, obs-exp=+0.73 eV (Panel A/caption: 1.97, +0.69); printed sum n=88+32+60+13=193
+
+=== 6. SEED MOLECULES CSV & TABLE 6 SCREENS ===
+seed_molecules.csv rows=50, columns=['ID', 'SMILES', 'HER', 'mol_weight', 'num_aromatic_rings', 'has_sulfur', 'has_nitrogen', 'has_halogen']
+Table 6 carbonyl champion prefix+suffix matches: [('562', 'CCc1cc(C)cc(CC)c1Nc1ccc(Nc2c(CC)cc(C)cc2CC)c2c1C(=O)c1ccccc1C2=O')]
+  omitted middle substring: (Nc2c(CC)cc(C)cc2CC)
+Full Table 6 SMILES literal matches in seeds: 0
+CSV element flags cross-check (N, S, Halogen): PASS
+Carbonyl screens: lit=13, rev+digits=27, +aromatic=29
+  aro - rev = ['338', '564']
+  465 has S(=O): True, in aro: False
+All-seed counts: ether=7 ['146', '153', '2', '3', '456', '464', '533'], N=25, arylamine=3 ['221', '562', '79'], S=11, hal=16, >3rings=10, nitrile=7
+  lit (13): eth=3 N=6 am=1 S=1 hal=1 >3r=2 nit=2
+  rev (27): eth=7 N=11 am=1 S=2 hal=5 >3r=5 nit=2
+  aro (29): eth=7 N=12 am=1 S=4 hal=5 >3r=6 nit=2
+  all (50): eth=7 N=25 am=3 S=11 hal=16 >3r=10 nit=7
+
+=== 7. STATIC AST CHECKS (NO UPSTREAM EXECUTION) ===
+statistical_analyzer.py BINARY_FEATURES (8): ['has_thiophene', 'has_pyridine', 'has_amine', 'has_carbonyl', 'has_cyano', 'has_nitro', 'has_hydroxyl', 'has_ether']
+  _compare_groups uses two-sided mannwhitneyu + rank-biserial, no Welch t / Cohen d: PASS
+feature_extractor.py AST parse & v1/v2 tokens check: PASS
+feature_extractor_v2.py & champion_analysis.py AST parse: PASS
+
+ALL INDEPENDENT CHECKS FINISHED.
