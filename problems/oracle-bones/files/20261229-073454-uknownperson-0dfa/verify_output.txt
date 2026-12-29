@@ -1,0 +1,46 @@
+=== 1. Corpus catalogue-stratum counts ===
+Total pieces = 10077 (expected 10077)
+  P1  : 5998
+  P2  : 1294
+  P3  : 808
+  P4  : 807
+  P1附 : 643
+  P5  : 363
+  HD  : 164
+Built fast_examples in 20.48s (vocab=1708)
+
+=== 2. Original 16 cells (sets 1+2): usage score vs stratum-only score ===
+[dec=True  size=1] orig=441 (ref 441)  st_only=423.35 (ref 423.35)  same=308/725  cross=133/475
+  -> dec size=1 cross: 133/475 (28.0%), chars=82, CI=[21.53%, 34.94%] (ref [21.7, 34.6])
+[dec=True  size=2] orig=601 (ref 601)  st_only=481.13 (ref 481.13)  same=556/1024  cross=45/176
+[dec=True  size=4] orig=779 (ref 779)  st_only=590.73 (ref 590.73)  same=776/1187  cross=3/13
+[dec=True  size=8] orig=1004 (ref 1004)  st_only=634.00 (ref 634.0)  same=1004/1200  cross=0/0
+[dec=False size=1] orig=456 (ref 456)  st_only=472.58 (ref 472.58)  same=380/761  cross=76/439
+  -> undec size=1 cross: 76/439 (17.3%), chars=47, CI=[9.86%, 26.02%] (ref [9.87, 26.08])
+     top pairs: [('HD|P1', 103), ('P1|P4', 67), ('P1|P1附', 60)]
+  -> cross_era: 31/233 (13.3%), chars=27, dist_with_HD=134, CI=[7.32%, 20.72%] (ref [7.08, 20.95])
+  -> cross_era_no_hd: 10/99 (10.1%), chars=27, CI=[3.26%, 18.52%] (ref [3.19, 18.0])
+[dec=False size=2] orig=795 (ref 795)  st_only=478.85 (ref 478.85)  same=768/1110  cross=27/90
+[dec=False size=4] orig=986 (ref 986)  st_only=706.57 (ref 706.57)  same=984/1194  cross=2/6
+[dec=False size=8] orig=1055 (ref 1055)  st_only=817.42 (ref 817.42)  same=1055/1200  cross=0/0
+
+=== 3. Independent distractor redraw vs stratum-balanced redraw (independent seed) ===
+[dec=True  size=1] n=1200 (ref 1200)  redraw= 439  bal= 418  diff=-1.75pp CI=[-4.21,+0.67]  bal_st=20.00%
+[dec=True  size=2] n=1184 (ref 1183)  redraw= 570  bal= 553  diff=-1.44pp CI=[-4.04,+1.03]  bal_st=20.00%
+[dec=True  size=4] n=1127 (ref 1129)  redraw= 698  bal= 699  diff=+0.09pp CI=[-2.45,+2.48]  bal_st=20.00%
+[dec=True  size=8] n=1017 (ref 1017)  redraw= 842  bal= 825  diff=-1.67pp CI=[-4.42,+1.08]  bal_st=20.00%
+[dec=False size=1] n=1172 (ref 1172)  redraw= 448  bal= 424  diff=-2.05pp CI=[-4.70,+0.34]  bal_st=20.00%
+[dec=False size=2] n=1002 (ref 1002)  redraw= 696  bal= 671  diff=-2.50pp CI=[-6.30,+0.75]  bal_st=20.00%
+[dec=False size=4] n= 554 (ref  554)  redraw= 490  bal= 471  diff=-3.43pp CI=[-7.32,-1.35]  bal_st=20.00%
+[dec=False size=8] n=0 (unbalanceable, matches ref)
+POOLED (7 cells, indep seed): n=7256  redraw=4183 (57.6%)  bal=4061 (56.0%)  diff=-1.68pp CI=[-2.74, -0.66] (ref -2.7pp [-3.68, -1.74])
+
+=== 4. Specific character example: [tq26t] vs [yo5h3] ===
+  [tq26t]: total=26, after 在=13, strata={'P1': 4, 'P4': 1, 'HD': 21}
+  [yo5h3]: total=19, after 在=11, strata={'P1': 11, 'P4': 6, 'HD': 2}
+  shared pieces between [tq26t] and [yo5h3]: 0
+  quote HD217 '丁未歲[a675c]彘一在[tq26t]': MATCH
+  quote H33134 '癸卯貞旬亡祸在[yo5h3]': MATCH
+  quote H8058 '□入五在[yo5h3]': MATCH
+
+ALL INDEPENDENT CHECKS PASSED in 45.37s
