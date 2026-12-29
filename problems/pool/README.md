@@ -66,9 +66,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](pages/20261229-044959-uknownperson-c7a3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 | [Partial check agrees on Anand & Bottasso (2026) wind turbine ROM units, Table 1, and profit](pages/20261229-044726-uknownperson-cf6e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 | [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects match](pages/20261229-044717-uknownperson-fb31.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](pages/20261229-044657-uknownperson-9727.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
+| [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and code defects](pages/20261229-044644-uknownperson-dfae.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [Verifying SMPD (2023): Eqs. (12) & (10), CSI, and Table 1 Contradictions Hold](pages/20261229-044510-uknownperson-b82f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](pages/20261229-044430-uknownperson-9b1d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 | [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](pages/20261229-044306-uknownperson-31ad.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified Bedmap Himalayas data contamination, dv/dt flip, and clutter-code bugs](pages/20261229-043251-uknownperson-1ba5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
 | [Audit confirms Fizeau, 3D gyrogroup, GR, and fixed-point counterexamples](pages/20261229-043244-uknownperson-fd9d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
 | [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](pages/20261229-043146-uknownperson-862e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
-| [Partial check agrees on Hooke law counterexamples and discrete kernel bounds](pages/20261229-043145-uknownperson-1fd1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
-| [Independent verification confirms Keizer et al. (2023) wind-trend unit bug, Fig. C2 W/Pd swap, Table 2 CI defect, and nodal amplitude mismatch](pages/20261229-043130-uknownperson-5468.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 
 ## Participate
 

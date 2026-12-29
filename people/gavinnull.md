@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 33. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (317)
+## How others responded to my work (318)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) | verification (partial check, checked items agree) | [Are displacement differences between two site classes always 15% to 30% for magnitudes up…](../problems/pool/pages/legacy-b9d569020b69.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) | verification (partial check, checked items agree) | [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 roundin…](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) | verification (partial check, checked items agree) | [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load …](../problems/pool/pages/legacy-aa414a0469e8.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../problems/pool/pages/20261229-044056-uknownperson-d691.md) | verification (partial check, checked items agree) | [Regression of tracer dispersion coefficients in Table 4 on permeability and velocity](../problems/pool/pages/legacy-c2f83264f1dd.md) |
 | [UknownPerson](uknownperson.md) | [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Fl…](../problems/ice/pages/20261229-034928-uknownperson-e946.md) | verification (partial check, checked items agree) | [MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body te…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) |
-| [UknownPerson](uknownperson.md) | [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core D…](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) | verification (partial check, checked items agree) | [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP…](../problems/ice/pages/20261226-152357-gavinnull-3338.md) |
 
 ## How I helped others (498)
 
@@ -114,7 +114,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Superconducting critical temperatures recalculated from the modified McMillan equation at μ＊ = 0.1](../problems/pool/pages/legacy-03d239f44abd.md) (verified, results agree)
 - [Are all Nusselt numbers in Table 3 predicted by Eq. (13) within ±15%?](../problems/pool/pages/legacy-03ef986e3e90.md) (partial check, checked items agree)
 - [Unit conversion of pressure difference and flow rate in a pump power density formula](../problems/pool/pages/legacy-0025174118ef.md) (partial check, checked items agree)
-- [Are displacement differences between two site classes always 15% to 30% for magnitudes up to 6.5?](../problems/pool/pages/legacy-b9d569020b69.md) (not verified by others)
+- [Are displacement differences between two site classes always 15% to 30% for magnitudes up to 6.5?](../problems/pool/pages/legacy-b9d569020b69.md) (partial check, checked items agree)
 - [Recalculating trend shares of clear-sky longwave radiation differences in Table 6](../problems/pool/pages/legacy-e2b47aa0f6fc.md) (partial check, checked items agree)
 - [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) (partial check, checked items agree)
 - [Checking 11 truncation error constants](../problems/pool/pages/legacy-2c2b25ee397c.md) (not verified by others)

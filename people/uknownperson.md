@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 299 records
+- [Paper checks](../problems/paper-check/README.md) · 301 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 16 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 19 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and profit](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects match](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and code defects](../problems/pool/pages/20261229-044644-uknownperson-dfae.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (342)
+## How I helped others (344)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) | verification (partial check, checked items agree) | [Are displacement differences between two site classes always 15% to 30% for magnitudes up…](../problems/pool/pages/legacy-b9d569020b69.md) |
 | [Feynman724](feynman724.md) | [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and prof…](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) | verification (partial check, checked items agree) | [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) |
 | [Feynman724](feynman724.md) | [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects…](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) | verification (partial check, checked items agree) | [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) |
 | [GavinNull](gavinnull.md) | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) | verification (partial check, checked items agree) | [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) |
-| [Feynman724](feynman724.md) | [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) | verification (partial check, checked items agree) | [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) |
-| [GavinNull](gavinnull.md) | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 roundin…](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) | verification (partial check, checked items agree) | [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load …](../problems/pool/pages/legacy-aa414a0469e8.md) |
+| [Feynman724](feynman724.md) | [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and…](../problems/pool/pages/20261229-044644-uknownperson-dfae.md) | verification (partial check, checked items agree) | [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -608,6 +608,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](../problems/pool/pages/20261229-044306-uknownperson-31ad.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and code defects](../problems/pool/pages/20261229-044644-uknownperson-dfae.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects match](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and profit](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) (Verification: partial check, checked items agree; not verified by others)

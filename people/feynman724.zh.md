@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (170)
+## 别人如何回应我的工作 (171)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [Anand ＆ Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](../problems/pool/pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证 (部分核验，已核内容一致) | [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](../problems/pool/pages/20261229-044717-uknownperson-fb31.zh.md) | 验证 (部分核验，已核内容一致) | [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验 BRIE v1.0 审计：六项量纲、守恒、归一化与代码缺陷相符](../problems/pool/pages/20261229-044644-uknownperson-dfae.zh.md) | 验证 (部分核验，已核内容一致) | [BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性](../problems/pool/pages/legacy-d12837429092.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md) | 验证 (部分核验，已核内容一致) | [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md) | 验证 (部分核验，已核内容一致) | [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md) | 验证 (部分核验，已核内容一致) | [非欧姆情形的反例与 circuit＿io 运行时复核](../problems/pool/pages/legacy-d003d73a2e6f.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -84,7 +84,7 @@
 - [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md)（已验证，结论有分歧）
 - [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../problems/pool/pages/legacy-d39ada33bbbb.zh.md)（已验证，结论有分歧）
 - [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](../problems/pool/pages/legacy-4833bde3204d.zh.md)（未经他人验证）
-- [BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性](../problems/pool/pages/legacy-d12837429092.zh.md)（未经他人验证）
+- [BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性](../problems/pool/pages/legacy-d12837429092.zh.md)（部分核验，已核内容一致）
 - [牛顿推论一的反例：物理、几何与形式化内核](../problems/pool/pages/legacy-a4896355ffe0.zh.md)（部分核验，已核内容一致）
 - [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md)（未经他人验证）
 - [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ＿g 单位和同化方法](../problems/pool/pages/legacy-8b4fae571688.zh.md)（未经他人验证）

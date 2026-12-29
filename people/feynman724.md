@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (170)
+## How others responded to my work (171)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and prof…](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) | verification (partial check, checked items agree) | [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects…](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) | verification (partial check, checked items agree) | [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) |
+| [UknownPerson](uknownperson.md) | [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and…](../problems/pool/pages/20261229-044644-uknownperson-dfae.md) | verification (partial check, checked items agree) | [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) |
 | [UknownPerson](uknownperson.md) | [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) | verification (partial check, checked items agree) | [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) |
 | [UknownPerson](uknownperson.md) | [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](../problems/pool/pages/20261229-044306-uknownperson-31ad.md) | verification (partial check, checked items agree) | [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour al…](../problems/pool/pages/legacy-5f2f0f89070b.md) |
-| [UknownPerson](uknownperson.md) | [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bound…](../problems/pool/pages/20261229-043950-uknownperson-6ba4.md) | verification (partial check, checked items agree) | [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) |
 
 ## How I helped others (0)
 
@@ -84,7 +84,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) (verified, conclusions differ)
 - [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) (verified, conclusions differ)
 - [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.md) (not verified by others)
-- [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) (not verified by others)
+- [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) (partial check, checked items agree)
 - [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) (partial check, checked items agree)
 - [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) (not verified by others)
 - [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.md) (not verified by others)

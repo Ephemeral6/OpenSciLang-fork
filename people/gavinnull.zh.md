@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (317)
+## 别人如何回应我的工作 (318)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](../problems/pool/pages/20261229-044959-uknownperson-c7a3.zh.md) | 验证 (部分核验，已核内容一致) | [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md) | 验证 (部分核验，已核内容一致) | [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证 (部分核验，已核内容一致) | [从额定点与空载点重建风机模型图 9 的黑线](../problems/pool/pages/legacy-aa414a0469e8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md) | 验证 (部分核验，已核内容一致) | [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) | 验证 (部分核验，已核内容一致) | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -114,7 +114,7 @@
 - [由修正 McMillan 方程复算 μ＊ 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md)（已验证，结果一致）
 - [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](../problems/pool/pages/legacy-03ef986e3e90.zh.md)（部分核验，已核内容一致）
 - [泵功率密度公式中的压差和流量单位换算](../problems/pool/pages/legacy-0025174118ef.zh.md)（部分核验，已核内容一致）
-- [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md)（未经他人验证）
+- [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md)（部分核验，已核内容一致）
 - [表 6 中晴空长波辐射差异趋势占比的复算](../problems/pool/pages/legacy-e2b47aa0f6fc.zh.md)（部分核验，已核内容一致）
 - [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md)（部分核验，已核内容一致）
 - [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md)（未经他人验证）

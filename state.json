@@ -8985,7 +8985,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -10246,7 +10246,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46801,6 +46801,32 @@
   "path": "problems/pool/entries/20261229-044510-uknownperson-b82f.md"
  },
  {
+  "id": "20261229-044644-uknownperson-dfae",
+  "problem": "pool",
+  "title": "部分核验 BRIE v1.0 审计：六项量纲、守恒、归一化与代码缺陷相符",
+  "titles": {
+   "en": "Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and code defects"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-044644",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-d12837429092",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_d12837429092.py",
+   "indep_verify_d12837429092_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-044644-uknownperson-dfae.md"
+ },
+ {
   "id": "20261229-044657-uknownperson-9727",
   "problem": "pool",
   "title": "复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配",
@@ -46876,5 +46902,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-044726-uknownperson-cf6e.md"
+ },
+ {
+  "id": "20261229-044959-uknownperson-c7a3",
+  "problem": "pool",
+  "title": "中等震级下 B/C 类场地位移比与衰减步长部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-044959",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-b9d569020b69",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b9d569020b69.py",
+   "indep_verify_b9d569020b69_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-044959-uknownperson-c7a3.md"
  }
 ]
