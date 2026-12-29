@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 19:32 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:32 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/d5f4952ea96b01ca6cb7e92c0925b454da4c1f74/contributions/circuit-compose/composition-boundaries-and-kernel-audit.json)。
 
@@ -75,6 +75,12 @@
   - [串联电阻与电压降的组合顺序](legacy-59d7efa1248c.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f887be0e03f5/original.json)
   - [自热条件下恒定电阻假设的限制](legacy-a50e6de5a43f.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核电路组合反例与内核审计：五类边界与可达域指标均证实](20261229-041251-uknownperson-1ebe.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
 
 ## 参与
 

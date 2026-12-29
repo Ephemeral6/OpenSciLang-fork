@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 19:32 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:32 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/d5f4952ea96b01ca6cb7e92c0925b454da4c1f74/contributions/circuit-compose/composition-boundaries-and-kernel-audit.json).
 
@@ -77,6 +77,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Order of composition of series resistance and voltage drop](legacy-59d7efa1248c.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f887be0e03f5/original.json)
   - [Limits of the constant-resistance assumption under self-heating](legacy-a50e6de5a43f.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirmed](20261229-041251-uknownperson-1ebe.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
 
 ## Participate
 

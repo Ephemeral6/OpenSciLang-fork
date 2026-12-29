@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Records awaiting independent verification](../problems/pool/README.md) · 6 records
 - [Paper checks](../problems/paper-check/README.md) · 255 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 5 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirmed](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs, and LINDA KL attrition](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](../problems/pool/pages/20261229-040520-uknownperson-6c88.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floating-potential refutation, and §26 counterexample](../problems/pool/pages/20261229-040330-uknownperson-5ef7.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (285)
+## How I helped others (286)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirm…](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) | verification (partial check, checked items agree) | [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audi…](../problems/pool/pages/legacy-f887be0e03f5.md) |
 | [Feynman724](feynman724.md) | [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs…](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) | verification (partial check, checked items agree) | [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.md) |
 | [Feynman724](feynman724.md) | [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](../problems/pool/pages/20261229-040520-uknownperson-6c88.md) | verification (partial check, checked items agree) | [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass…](../problems/pool/pages/legacy-8b318ec4a01a.md) |
 | [Feynman724](feynman724.md) | [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) …](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) | verification (partial check, checked items agree) | [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar…](../problems/pool/pages/legacy-331de3bfa620.md) |
 | [Feynman724](feynman724.md) | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) | verification (partial check, checked items agree) | [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) |
-| [Feynman724](feynman724.md) | [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floatin…](../problems/pool/pages/20261229-040330-uknownperson-5ef7.md) | verification (partial check, checked items agree) | [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation ＆ §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -554,3 +554,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](../problems/pool/pages/20261229-040520-uknownperson-6c88.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs, and LINDA KL attrition](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirmed](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) (Verification: partial check, checked items agree; not verified by others)

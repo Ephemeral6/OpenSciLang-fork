@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (118)
+## How others responded to my work (119)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirm…](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) | verification (partial check, checked items agree) | [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audi…](../problems/pool/pages/legacy-f887be0e03f5.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs…](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) | verification (partial check, checked items agree) | [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](../problems/pool/pages/20261229-040520-uknownperson-6c88.md) | verification (partial check, checked items agree) | [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass…](../problems/pool/pages/legacy-8b318ec4a01a.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) …](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) | verification (partial check, checked items agree) | [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar…](../problems/pool/pages/legacy-331de3bfa620.md) |
 | [UknownPerson](uknownperson.md) | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) | verification (partial check, checked items agree) | [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) |
-| [UknownPerson](uknownperson.md) | [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floatin…](../problems/pool/pages/20261229-040330-uknownperson-5ef7.md) | verification (partial check, checked items agree) | [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation ＆ §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.md) |
 
 ## How I helped others (0)
 
@@ -125,7 +125,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Primary-source audit: Eq. (1) 1000x unit mismatch, TCH unbounded objective, phantom CSH/R²-vs-r, and Fig. 3 vs Fig. 11 partition impossibility](../problems/pool/pages/legacy-f151787dece9.md) (not verified by others)
 - [Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversals](../problems/pool/pages/legacy-92c38a492736.md) (not verified by others)
 - [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regression, correlation, and supplement defects](../problems/pool/pages/legacy-286fa6e394dd.md) (not verified by others)
-- [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](../problems/pool/pages/legacy-f887be0e03f5.md) (not verified by others)
+- [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](../problems/pool/pages/legacy-f887be0e03f5.md) (partial check, checked items agree)
 - [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (partial check, checked items agree)
 - [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (not verified by others)
 - [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (not verified by others)
