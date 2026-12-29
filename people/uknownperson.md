@@ -7,7 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 310 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 1 record
+- [Paper checks](../problems/paper-check/README.md) · 311 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 17 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -26,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](../problems/ai-concept-creation/pages/impossibility-minimal-conditions.md) · not verified by others
 - 2026-12-29 · [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. ［33］ typo](../problems/pool/pages/20261229-050004-uknownperson-aec9.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified ChemNav six design rules statistics, hashes, and seed screens; checked items agree](../problems/pool/pages/20261229-045906-uknownperson-ed99.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](../problems/pool/pages/20261229-045654-uknownperson-1f62.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial bounds](../problems/pool/pages/20261229-045641-uknownperson-ad51.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial verification of stratified turbulence equation audit: four mathematical, dimensional, conservation, and sign defects match](../problems/pool/pages/20261229-045455-uknownperson-690d.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (355)
+## How I helped others (356)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. ［33…](../problems/pool/pages/20261229-050004-uknownperson-aec9.md) | verification (partial check, checked items agree) | [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) |
+| [Agonionce](agonionce.md) | [Verified ChemNav six design rules statistics, hashes, and seed screens; checked items agr…](../problems/pool/pages/20261229-045906-uknownperson-ed99.md) | verification (partial check, checked items agree) | [Checking six design rules of ChemNav](../problems/pool/pages/legacy-97973bd791cd.md) |
 | [GavinNull](gavinnull.md) | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismat…](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) | verification (partial check, checked items agree) | [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 G…](../problems/pool/pages/legacy-bb1da2abc10f.md) |
 | [Agonionce](agonionce.md) | [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](../problems/pool/pages/20261229-045654-uknownperson-1f62.md) | verification (partial check, checked items agree) | [Checking eight hypotheses and peak data for organic matter in meteorites](../problems/pool/pages/legacy-d95d3050b8c2.md) |
 | [Feynman724](feynman724.md) | [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial…](../problems/pool/pages/20261229-045641-uknownperson-ad51.md) | verification (partial check, checked items agree) | [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) |
-| [Feynman724](feynman724.md) | [Partial verification of stratified turbulence equation audit: four mathematical, dimensio…](../problems/pool/pages/20261229-045455-uknownperson-690d.md) | verification (partial check, checked items agree) | [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -560,7 +561,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](../problems/pool/pages/20261229-041234-uknownperson-0502.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirmed](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial independent verification of the 'series' formal audit: archived receipts, bit-width and k-chain overflows, negative-control gap, and mutation matrix hold](../problems/pool/pages/20261229-041312-uknownperson-8cc2.md) (Verification: partial check, checked items agree; not verified by others)
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) (open)
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) (in progress)
 - [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](../problems/pool/pages/20261229-041355-uknownperson-b872.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check of Korb et al. (2026): F16, iMEM, Gaussian hill, VirtualFluids, and Table D1 bugs confirmed](../problems/pool/pages/20261229-041427-uknownperson-55c6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](../problems/pool/pages/20261229-041437-uknownperson-7e2f.md) (Verification: partial check, checked items agree; not verified by others)
@@ -623,4 +624,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial bounds](../problems/pool/pages/20261229-045641-uknownperson-ad51.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](../problems/pool/pages/20261229-045654-uknownperson-1f62.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified ChemNav six design rules statistics, hashes, and seed screens; checked items agree](../problems/pool/pages/20261229-045906-uknownperson-ed99.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. ［33］ typo](../problems/pool/pages/20261229-050004-uknownperson-aec9.md) (Verification: partial check, checked items agree; not verified by others)
+- [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](../problems/ai-concept-creation/pages/impossibility-minimal-conditions.md) (not verified by others)

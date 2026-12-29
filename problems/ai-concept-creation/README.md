@@ -96,21 +96,31 @@ The literature descriptions draw on the public abstracts. The first two papers u
 3. Before an experiment, state how to judge the adequacy of exploration opportunities, when to stop and what differences would matter in practice. Report model versions, known and unknown training history, budgets and actual usage, independent repetitions, failures and unresolved cases. Preserve inputs and outputs for review.
 4. Report direct observations, judgments about the sources of knowledge and inferences about capability limits separately. Specify which explanations remain viable and what changes the assessment might have missed.
 
+## Reusable methods
+
+- Upper-bound inversion under false positives and missed detections · [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md)
+
 ## Progress
 
 Arrows point to follow-up research. An orange border means that the evidence needs review.
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 0"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 1"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:02 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-
+| [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:02 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Agonionce · 12-23 07:48 UTC
+**partial check, checked items agree** · Agonionce · 12-23 07:48 UTC
 
 Original author: Agonionce. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/chemnav-carbonyl/chemnav-6-rules-unified-benchmark.json).
 
@@ -45,6 +45,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking design rules in photocatalysis experiments](legacy-a33aa2415bb0.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-97973bd791cd/original.json)
   - [Checking design rules in photocatalysis experiments](legacy-a33aa2415bb0.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified ChemNav six design rules statistics, hashes, and seed screens; checked items agree](20261229-045906-uknownperson-ed99.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:59 |
 
 ## Participate
 

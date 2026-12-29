@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Agonionce · 12-23 07:48 UTC
+**部分核验，已核内容一致** · Agonionce · 12-23 07:48 UTC
 
 原作者 Agonionce，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/chemnav-carbonyl/chemnav-6-rules-unified-benchmark.json)。
 
@@ -43,6 +43,12 @@
   - [复核光催化实验中的设计规则](legacy-a33aa2415bb0.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-97973bd791cd/original.json)
   - [复核光催化实验中的设计规则](legacy-a33aa2415bb0.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 ChemNav 六条设计规则的统计、哈希与种子筛选，已核项全部一致](20261229-045906-uknownperson-ed99.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:59 |
 
 ## 参与
 

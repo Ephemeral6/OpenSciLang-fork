@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 0 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 1 record · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,8 +20,11 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-No research results are available for comparison yet.
+Research results (1) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 0.
 
-**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/ai-concept-creation/README.md)
+- **Finding** · [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal cond…](../../problems/ai-concept-creation/pages/impossibility-minimal-conditions.md) · not verified by others
+  - Theorem 1 relies on a finite hypothesis space and an exact posterior-matching latent gate. Real finite-capacity models with bounded precision may not replicate an enumerative synt…
+
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/impossibility-minimal-conditions.md)
 
 </details>
