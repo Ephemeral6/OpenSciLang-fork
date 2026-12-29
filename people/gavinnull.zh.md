@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (419)
+## 别人如何回应我的工作 (420)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md) | 验证 (部分核验，已核内容一致) | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md) | 验证 (部分核验，已核内容一致) | [Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) | 验证 (部分核验，已核内容一致) | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](../problems/pool/pages/20261229-094627-uknownperson-7627.zh.md) | 验证 (部分核验，已核内容一致) | [球形扩散模型的外推边界与表 5 的数值核对](../problems/pool/pages/legacy-f3f16658bb67.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：17个弱引力透镜晕模型的单位绑定、极点与重复式](../problems/pool/pages/20261229-094423-uknownperson-22cf.zh.md) | 验证 (结果一致) | [比较十七个弱引力透镜晕模型](../problems/pool/pages/legacy-02637ca91379.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md) | 验证 (部分核验，已核内容一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 
 ## 我帮到了谁 (534)
 

@@ -26,7 +26,7 @@
 ## 最近更新
 
 - [复算一致：Crossref 出版年 +10 年记录复核为 612 条](../../../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复算一致：独立复核 PWT 两版中苏丹 2017 年 cgdpe 约 3.01 倍差](../../../problems/public-data-errors/pages/20261229-094907-uknownperson-4ff3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](../../../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 PWT 出口份额异常：全量复现并补查 i＿outlier 标记（部分）](../../../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../../../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../../../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) · 验证：结果一致；未经他人验证

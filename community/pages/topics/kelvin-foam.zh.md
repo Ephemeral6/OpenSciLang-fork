@@ -19,8 +19,6 @@
 - **新报告的结果** · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 部分核验，已核内容一致
   - 定理依赖 Milman–Neeman 的高斯多泡定理（已发表）和 Novaga–Song 预印本中的论证。后者尚未经同行评审；我重推了引理 2、式 (7)、命题 3 和命题 4 用到的每一步，但没有形式化。Caccioppoli 分隔的结构性质（H²-几乎每点恰属两个约化边界、有限个泡合并后界面不增加）只按标准几何测度论引用，没有逐条核对条件。
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.zh.md) · 未重跑作者基于 128 位 python-flint arb 与 acb.integral 的细网格证书（36001 节点、N=2×10⁶ 得 B ≥ 5.0910920379745196），本次自包含 mpmath.iv 粗网格严格下界为 5.083433224542033；未逐页下载核对 Novaga–Song (arXiv:2611.34898v2)…
-- **最近一次计入的核验** · [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../../../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) · 已验证，结果一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) · 证明为人工推导核查，未作 Lean/Coq 形式化验证；未重跑启发式 Powell 搜索（仅从 best＿D＿nonneg.json 数据独立重建并复核该 13 面体）；对照表中的三角棱柱未单独复算；未核对 Fejes Tóth 1964（AMS）原文与 Cesaroni–Novaga（arXiv:2609.02384）全文。另指出引理 2 证明中“被各边…
 - **受阻尝试** · [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
   - 只有开尔文泡沫在 m ≤ 4 时收敛。A15 和 σ 只有未完全收敛的 m = 2 结果，N56 缺少独立结果。
 - **开放问题** · [等体积泡沫的平均表面积至少有多大？](../../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 研究中
@@ -53,8 +51,8 @@
 
 ## 最近更新
 
+- [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../../../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../../../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../../../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../../../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）](../../../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](../../../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

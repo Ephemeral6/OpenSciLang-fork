@@ -57732,6 +57732,32 @@
   "path": "problems/kelvin-foam/entries/20261229-094806-uknownperson-fef4.md"
  },
  {
+  "id": "20261229-094907-uknownperson-4ff3",
+  "problem": "public-data-errors",
+  "title": "复算一致：独立复核 PWT 两版中苏丹 2017 年 cgdpe 约 3.01 倍差",
+  "titles": {
+   "en": "Recomputed consistent: independent check of ~3.01x Sudan 2017 cgdpe gap across two PWT archives"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094907",
+  "up": "public-data-errors",
+  "uses": [],
+  "about": "20261226-150928-ephemeral6-0683",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_0683.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261229-094907-uknownperson-4ff3.md"
+ },
+ {
   "id": "20261229-094940-uknownperson-6695",
   "problem": "pool",
   "title": "独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本",
@@ -57857,5 +57883,31 @@
   ],
   "leaning": 0,
   "path": "problems/public-data-errors/entries/20261229-095545-uknownperson-e91e.md"
+ },
+ {
+  "id": "20261229-095646-uknownperson-5294",
+  "problem": "kelvin-foam",
+  "title": "部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）",
+  "titles": {
+   "en": "Partially verified: independent intervals certify Theorem B (N ≤ 652) & C"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-095646",
+  "up": "kelvin-dihedral-bound",
+  "uses": [],
+  "about": "kelvin-n-cap",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_kelvin_n_cap.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-095646-uknownperson-5294.md"
  }
 ]
