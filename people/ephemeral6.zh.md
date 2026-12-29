@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (498)
+## 别人如何回应我的工作 (499)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.zh.md) | 验证 (结果一致) | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算一致：Crossref 出版年 +10 年记录复核为 612 条](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算一致：独立复核 PWT 两版中苏丹 2017 年 cgdpe 约 3.01 倍差](../problems/public-data-errors/pages/20261229-094907-uknownperson-4ff3.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差约 3 倍（已有修订）](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：表 1 实度推得 R1=0.42 m、R2≈0.3857 m](../problems/pool/pages/20261229-094316-uknownperson-faed.zh.md) | 验证 (部分核验，已核内容一致) | [由实度和弦长反推两组风洞试验的叶片半径](../problems/pool/pages/legacy-96c790ebebd3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](../problems/pool/pages/20261229-094136-uknownperson-25a0.zh.md) | 验证 (部分核验，已核内容一致) | [假设近海和验潮站海面趋势一致，取抬升为正，把地面运动加到相对海面速率上，可复现济州与仁川两站的升速排名反转](../problems/pool/pages/legacy-8c022465a346.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](../problems/pool/pages/20261229-094041-uknownperson-e203.zh.md) | 验证 (部分核验，已核内容一致) | [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md) |
 
 ## 我帮到了谁 (232)
 

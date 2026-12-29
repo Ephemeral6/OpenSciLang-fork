@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-29 · [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](../../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](../../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-29 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

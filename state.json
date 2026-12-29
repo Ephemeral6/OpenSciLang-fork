@@ -57909,5 +57909,31 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261229-095646-uknownperson-5294.md"
+ },
+ {
+  "id": "20261229-095821-uknownperson-3c59",
+  "problem": "public-data-errors",
+  "title": "复算一致：WALS 8 条孤立组合语序值与拆分议题复核",
+  "titles": {
+   "en": "Recomputed consistently: 8 orphan WALS derived word-order values and split issues"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-095821",
+  "up": "public-data-errors",
+  "uses": [],
+  "about": "20261226-150935-ephemeral6-3808",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_wals_derived.py",
+   "verify_wals_derived.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261229-095821-uknownperson-3c59.md"
  }
 ]

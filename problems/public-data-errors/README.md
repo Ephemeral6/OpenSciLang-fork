@@ -98,7 +98,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Recomputed: eight WALS word-order combinations lack inputs, possibly …<br/>Follow-up records: 2"]
-  e1["How many errors do widely cited scientific databases contain?<br/>Follow-up records: 18"]
+  e1["How many errors do widely cited scientific databases contain?<br/>Follow-up records: 19"]
   e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -123,11 +123,13 @@ graph LR
 | [Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ values](pages/20261229-082153-uknownperson-8985.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 | [Recomputed consistent: independent check of ~3.01x Sudan 2017 cgdpe gap across two PWT archives](pages/20261229-094907-uknownperson-4ff3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 | [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](pages/20261229-095545-uknownperson-e91e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
+| [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](pages/20261229-095821-uknownperson-3c59.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:58 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](pages/20261229-095821-uknownperson-3c59.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:58 |
 | [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](pages/20261229-095545-uknownperson-e91e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 | [Recomputed consistent: independent check of ~3.01x Sudan 2017 cgdpe gap across two PWT archives](pages/20261229-094907-uknownperson-4ff3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 | [Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ values](pages/20261229-082153-uknownperson-8985.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |

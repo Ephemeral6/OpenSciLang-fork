@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
-- [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 7 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 53 条
 - [论文复核](../problems/paper-check/README.zh.md) · 489 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复算一致：Crossref 出版年 +10 年记录复核为 612 条](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：甲骨语料与字框分类全部重现，外部文献未核](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) |
 
-## 我帮到了谁 (737)
+## 我帮到了谁 (738)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.zh.md) | 验证 (结果一致) | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md) | 验证 (部分核验，已核内容一致) | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：Crossref 出版年 +10 年记录复核为 612 条](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立复核：甲骨语料与字框分类全部重现，外部文献未核](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.zh.md) | 验证 (部分核验，已核内容一致) | [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md) | 验证 (部分核验，已核内容一致) | [Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) | 验证 (部分核验，已核内容一致) | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1008,3 +1008,4 @@
 - [独立复核：甲骨语料与字框分类全部重现，外部文献未核](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：Crossref 出版年 +10 年记录复核为 612 条](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.zh.md)（验证：结果一致；未经他人验证）
