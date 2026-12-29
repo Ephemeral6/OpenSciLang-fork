@@ -1,0 +1,51 @@
+[A] Exact combinatorial + chunked NumPy arithmetic verification
+  series: pairs=65536, cast_u16_fail=0, add_max=510, add_overflow_u16=0
+  voltage: pairs=16777216, mul_max=16711425, u32_max=4294967295, mul_overflow_u32=0, product_bound_fail=0
+  N3 (u16 mul overflow): closed_form=16310434, numpy=16310434, first=[2, 32768, 65536]
+  circuit: triples=16777216, returns_or_width_fail=0, example_2_3_4=[14, 12]
+  N1 (series r1,r1): closed_form=16646400, numpy=16646400, first=[1, 0, 1, 1, 0]
+  N2 (split r1,r1):  closed_form=16646400, numpy=16646400, first=[1, 0, 1, 1, 0]
+
+[B] Ephemeral6/OpenSciLang kernel SHA-256 verification
+  kernel/BUILD.bazel: match=True (cacc0576dc42609d...)
+  kernel/src/lib.rt: match=True (846fc29b8534a488...)
+  kernel/specs/Lib.antt: match=True (805708ce5b9df086...)
+  kernel/proofs/Lib.antt: match=True (74d5b277964d0a14...)
+  kernel/verify.py: match=True (220965deebb7707a...)
+
+[C] anthropics/rattle commit & file SHA-256 prefixes
+  commit: 3237c1496bb7566637d2bacf51c67d8c984d4e56 | msg='Initial release' | date=2026-12-17T18:59:25Z
+  rattle/docs/GUIDE.md: match=True (65aba9960d27423a)
+  rattle/docs/REFERENCE.md: match=True (612e849fb5d5f546)
+  rattle/docs/THREAT_MODEL.md: match=True (d7aae08216743c88)
+  rattle/docs/THREAT_MODEL_DETAILS.md: match=True (14ce90a2b2947c69)
+  rattle/compiler/proving/derivation/README.md: match=True (2cbcc3fe9abae3a9)
+  antt/lib/native/src/Nat.antt: match=True (b3a6c48679a78b58)
+  rattle/library/core/specs/Lemmas/Auto.antt: match=True (de15542b6c19ad3b)
+  rattle/bazel/rules.bzl: match=True (3d00293faee88177)
+  rattle/bazel/proofs.bzl: match=True (50a5cab192cc073f)
+  rattle/bazel/checked.bzl: match=True (f9a2b6d7eb0680ea)
+  rattle/bazel/BUILD.bazel: match=True (0b21d5a835b06a25)
+  rattle/BUILD.bazel: match=True (3ae7117a7ea3767f)
+  rattle/.bazelrc: match=True (d2c30fe712cfef5b)
+  rattle/.bazelversion: match=True (ea5c03ac72d50565)
+  rattle/compiler/proving/proof-terms/tests/examples/scalars/src/lib.rt: match=True (1c6d2dde060faf2c)
+  rattle/compiler/proving/proof-terms/tests/examples/scalars/proofs/Lib.antt: match=True (7a525a7a8947f5fe)
+
+[D] Spot-check cited source lines
+  rattle/.bazelversion:1 contains '9.3.1': True | 9.3.1
+  rattle/docs/GUIDE.md:71 contains 'u8': True | Clauses work with mathematical values, so a `u8` is a natural number and a `Vec` is a list
+  rattle/docs/GUIDE.md:187 contains "can't use any by default": True | An axiom is a fact that is assumed without proof, and proofs can't use any by default. If 
+  rattle/docs/REFERENCE.md:180 contains 'abbrev': True | - **A proof sees inside an `abbrev`.** For an `unfoldable` definition, it imports the name
+  rattle/docs/REFERENCE.md:411 contains 'checked at run time': True | None of these is checked at run time. Use `wrapping_add` and the like to wrap, and `std::n
+  rattle/bazel/proofs.bzl:230 contains 'unproved': False | fail("a proved crate can't depend on %s, which isn't proved" % dep.label)
+  rattle/bazel/proofs.bzl:235 contains 'same name': False | if crate_name(ctx) in library:
+  rattle/bazel/proofs.bzl:298 contains 'proved': True | "proved": attr.bool(doc = "Whether building it checks its proofs.", default = True),
+  rattle/bazel/rules.bzl:330 contains 'proves_on_build': True | "proves_on_build": attr.bool(doc = "If False, only a theorem_test or a verdict checks its 
+  rattle/bazel/checked.bzl:26 contains 'off': True | mode = ctx.var.get("checked", "off")
+  antt/lib/native/src/Nat.antt:435 contains 'mul-add': True | pub mul-add : (n m k : ℕ) → n * (m + k) ≡ n * m + n * k
+  antt/lib/native/src/Nat.antt:830 contains 'mul-le-mul': True | pub mul-le-mul : {n₁ m₁ n₂ m₂ : ℕ} → n₁ ≤ n₂ → m₁ ≤ m₂ → n₁ * m₁ ≤ n₂ * m₂
+  rattle/library/core/specs/Lemmas/Auto.antt:20 contains 'pub ruleset auto': True | pub ruleset auto = (integers, lengths, unlisted_listed, bit_and-le_left, bit_and-le_right,
+  evidence/rattle/20261219T083506Z files: ['README.md', 'SHA256SUMS', 'bootstrap.public.txt', 'bootstrap.sha256', 'control', 'environment.public.txt', 'library.sha256', 'receipt.json', 'verify.log.txt']
+
+ALL ASSERTIONS PASSED.
