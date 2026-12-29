@@ -120,6 +120,7 @@
 ## 被引用
 
 - [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](blind-measure-transfer.zh.md)
+- [即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可翻转](unknown-scale-verification.zh.md)
 
 ## 参与
 

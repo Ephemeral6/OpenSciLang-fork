@@ -99,6 +99,7 @@ python -B controls.py --finite fresh.json
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](blind-measure-transfer.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 13:01 |
+| [即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可翻转](unknown-scale-verification.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 15:25 |
 
 ## 参与
 

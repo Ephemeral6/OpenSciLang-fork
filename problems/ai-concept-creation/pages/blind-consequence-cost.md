@@ -99,6 +99,7 @@ Results cited directly or indirectly still awaiting complete verification: 17.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Both sessions without the formula recovered it. Three sessions later proposed the same new question](blind-measure-transfer.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 13:01 |
+| [Even with all outcomes checked, every forecast pair can reverse if the future scale is unrestricted](unknown-scale-verification.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 15:25 |
 
 ## Participate
 

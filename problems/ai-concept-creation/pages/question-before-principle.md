@@ -120,6 +120,7 @@ Results cited directly or indirectly still awaiting complete verification: 16.
 ## Cited by
 
 - [Both sessions without the formula recovered it. Three sessions later proposed the same new question](blind-measure-transfer.md)
+- [Even with all outcomes checked, every forecast pair can reverse if the future scale is unrestricted](unknown-scale-verification.md)
 
 ## Participate
 

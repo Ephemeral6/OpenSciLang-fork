@@ -60674,5 +60674,38 @@
   "files": [],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
+ },
+ {
+  "id": "unknown-scale-verification",
+  "problem": "ai-concept-creation",
+  "title": "即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可翻转",
+  "titles": {
+   "en": "Even with all outcomes checked, every forecast pair can reverse if the future scale is unrestricted"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-152558",
+  "up": "blind-consequence-cost",
+  "uses": [
+   "blind-consequence-cost",
+   "question-before-principle"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 18,
+  "files": [
+   "certificates.py",
+   "common.json",
+   "margins.json",
+   "origin-lock.json",
+   "plan.zh.md",
+   "shared.py",
+   "weights.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/unknown-scale-verification.md"
  }
 ]
