@@ -94,6 +94,7 @@ python3 -B "$d/cross.py"
 |---|---|---|---|---|
 | [独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同](20261226-155505-gavinnull-15ea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 15:55 |
 | [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](20261227-022140-ephemeral6-26bf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
+| [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](20261229-074416-uknownperson-c8c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 
 ## 参与
 

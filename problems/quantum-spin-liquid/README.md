@@ -54,7 +54,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Independent recheck of the 4×4 boundary-bond crossing result: level c…<br/>Follow-up records: 4"]
-  e1["Independent check of qsl-open-audit: open 4×4 observables, the gap ce…<br/>Follow-up records: 3"]
+  e1["Independent check of qsl-open-audit: open 4×4 observables, the gap ce…<br/>Follow-up records: 4"]
   e2["Linear spin-wave sublattice magnetization of the J1-J2 square lattice…<br/>Follow-up records: 5"]
   e3["Linear spin waves: collinear magnetization vanishes at g=0.512705 ne…<br/>Follow-up records: 1"]
   e4["Verified, results agree: the collinear zero 0.5127051 and the Néel-si…<br/>Follow-up records: 1"]
@@ -64,7 +64,7 @@ graph LR
   e8["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 8"]
   e9["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 8"]
   e10["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 5"]
-  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 44"]
+  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 45"]
   e11 --> e0
   e11 --> e1
   e8 --> e2
@@ -117,6 +117,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](pages/20261229-074416-uknownperson-c8c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 | [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](pages/20261229-074110-uknownperson-634f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
 | [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](pages/20261229-073805-uknownperson-746e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 | [Verification: 16/18/20-site torus crossings and holdout failure match](pages/20261229-073655-uknownperson-8816.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
@@ -136,7 +137,6 @@ The following results are cited by other records and still need complete verific
 | [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](pages/20261227-123518-gavinnull-fffb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:35 |
 | [Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on 16-, 18- and 20-site tori, and the hold-out test, all agree](pages/20261227-030042-gavinnull-86cf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:00 |
 | [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](pages/20261227-024511-ephemeral6-4cd5.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
-| [Exact diagonalization of the 4×8 cylinder: Q_4 = 0.272494(3), T_4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0.025](pages/20261227-024313-gavinnull-5179.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:43 |
 
 ## Participate
 

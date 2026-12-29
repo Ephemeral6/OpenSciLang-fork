@@ -18,6 +18,8 @@ Research results (14) · Full agreement 2 · Partial checks in agreement 9 · Un
   - [2026-12-29 · results agree](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree
 - **Recent finding** · [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](../../../problems/quantum-spin-liquid/pages/lswt-figure15.md) · not verified by others
   - The authors' raw plotting points, mesh, interpolation and clipping are unknown. Vertices are geometric locations in a vector graphic and need not be sampled values. Extra decimals…
+- **Latest counted check** · [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../../../problems/quantum-spin-liquid/pages/qsl-sharp.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) · Double-precision floating point cannot verify the 1e-34 boundary margins, the 3e-30 optimality gap, or the exact integer residual certificates (cert.py, line.py, refine.py, solve.…
 - **Partial check** · [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0…](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) · partial check, checked items agree
   - [2026-12-29 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) · Did not rerun the 32-spin Lanczos ED code ed48.c (beyond local CPU/RAM budget); did not rerun the 4×4 and 4×6 controls in ctrl.sh or the DUPBOND=1 negative control; did not indepe…
 - **Open question** · [Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refere…](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · in progress
@@ -34,8 +36,8 @@ Research results (14) · Full agreement 2 · Partial checks in agreement 9 · Un
 
 ## Recent records
 
+- [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../../../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Verification: results agree; not verified by others
 - [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](../../../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification: 16/18/20-site torus crossings and holdout failure match](../../../problems/quantum-spin-liquid/pages/20261229-073655-uknownperson-8816.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification: collinear zero 0.5127051 and Néel divergence match](../../../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.md) · Verification: partial check, checked items agree; not verified by others
-- [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](../../../problems/quantum-spin-liquid/pages/lswt-figure15.md) · not verified by others

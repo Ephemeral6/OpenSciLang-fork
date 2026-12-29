@@ -52433,5 +52433,77 @@
   "files": [],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261229-074219-uknownperson-8697.md"
+ },
+ {
+  "id": "20261229-074410-uknownperson-1e16",
+  "problem": "wide-binaries",
+  "title": "独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）",
+  "titles": {
+   "en": "Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074410",
+  "up": "wide-rv-bounds",
+  "uses": [],
+  "about": "wide-rv-epochs",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_rv_epochs.py",
+   "indep_verify_rv_epochs_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-074410-uknownperson-1e16.md"
+ },
+ {
+  "id": "20261229-074416-uknownperson-c8c7",
+  "problem": "quantum-spin-liquid",
+  "title": "部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致",
+  "titles": {
+   "en": "Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-074416",
+  "up": "20261226-135133-gavinnull-6c5f",
+  "uses": [],
+  "about": "qsl-sharp",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-074416-uknownperson-c8c7.md"
+ },
+ {
+  "id": "20261229-074428-uknownperson-b0c7",
+  "problem": "wide-binaries",
+  "title": "独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例",
+  "titles": {
+   "en": "Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074428",
+  "up": "20261226-162953-ephemeral6-ce24",
+  "uses": [],
+  "about": "20261226-174321-ephemeral6-b4e4",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-074428-uknownperson-b0c7.md"
  }
 ]

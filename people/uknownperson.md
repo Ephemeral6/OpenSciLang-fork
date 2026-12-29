@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 12 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 25 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 13 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 25 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 23 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables match (partial)](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis cut-off hold, and the high-u tail is far more sensitive than the median](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of a3a9: parallax cut effect, six controls, and own-distance table match (partial)](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Verification: results agree; not verified by others
-- 2026-12-29 · [Independent verification: projection controls, circular analytic grid, and projection-only u distributions all agree, with u always below √2](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of PWT export-share anomalies: full reproduction plus i＿outlier audit (partial)](../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (543)
+## How I helped others (546)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance t…](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) | verification (partial check, checked items agree) | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
+| [dainuofei](dainuofei.md) | [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) | verification (partial check, checked items agree) | [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and sa…](../problems/quantum-spin-liquid/pages/qsl-sharp.md) |
+| [dainuofei](dainuofei.md) | [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables mat…](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.md) | verification (partial check, checked items agree) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) |
 | [GavinNull](gavinnull.md) | [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis c…](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) | verification (partial check, checked items agree) | [Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
 | [GavinNull](gavinnull.md) | [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis c…](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) | citation | [If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed…](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of a3a9: parallax cut effect, six controls, and own-distance table matc…](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) | verification (partial check, checked items agree) | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases th…](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations…](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) | verification (results agree) | [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exac…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
-| [GavinNull](gavinnull.md) | [Independent verification: projection controls, circular analytic grid, and projection-onl…](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) | verification (partial check, checked items agree) | [Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projec…](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -813,3 +813,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) (Verification: results agree; not verified by others)
 - [Independent check of a3a9: parallax cut effect, six controls, and own-distance table match (partial)](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis cut-off hold, and the high-u tail is far more sensitive than the median](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables match (partial)](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) (Verification: partial check, checked items agree; not verified by others)

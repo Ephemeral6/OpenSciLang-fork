@@ -196,6 +196,7 @@ Results cited directly or indirectly still awaiting complete verification: 17.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked](20261227-024118-gavinnull-bc9e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:41 |
+| [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables match (partial)](20261229-074410-uknownperson-1e16.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 
 ## Participate
 

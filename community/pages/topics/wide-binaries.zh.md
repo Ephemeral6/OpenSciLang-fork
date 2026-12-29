@@ -18,8 +18,8 @@
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 未下载或渲染四篇论文的 PDF 排版页，因此未核对原记录所注的 PDF 页码（如第 2、3、7、10、20 页等），也未目视复核 Yoon 等图 6 的 7 个数据点位置（目测 −11.2、−10.4）或 Chae（2023a）等二级引文原篇。
 - **新报告的结果** · [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · 未经他人验证
   - 本次核对基于三篇论文当前 arXiv HTML 版本（2402.05720v4、2311.03436v4、2504.07569v2），未对照期刊排版 PDF 或其页码。
-- **最近一次计入的核验** · [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../../../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) · 未独立重跑 eps＿mc＿reweight.csv 中 uniform 与 alpha=1.32 的完整 208 行蒙特卡洛矩阵，未独立重跑每组 1.6×10⁷ 系统的直接分箱模拟（eps＿mc＿direct.csv），未核实原记录引用上级记录的 Hwang 等偏心率变化量（1.5–2.7%），也未执行原附件脚本或复放作者种子 20261229。
+- **最近一次计入的核验** · [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) · 未逐格独立重跑 sweep.csv 的全部 20 个 (s,d) 格点（仅独立重跑代表格点 s=20 kau, d=100 pc 并审计附件 sweep.csv）；开普勒轨道 u 检验每组独立抽取 5 万对而非原记录的约 25.5 万对；未核查上级记录 ce24 的原数值（3.252）或 El-Badry (2019) 原文“高斯 25 km/s”设定；未…
 - **开放问题** · [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
   - 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿align 的门槛、速度统计量（中位数和 ＄…
 
@@ -34,8 +34,8 @@
 
 ## 最近更新
 
+- [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../../../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../../../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../../../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../../../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](../../../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../../../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../../../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
