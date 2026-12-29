@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核：低Pr下McAdams式高估Nu约一倍](pages/20261229-092921-uknownperson-ef57.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
+| [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](pages/20261229-092810-uknownperson-5b46.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:28 |
 | [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](pages/20261229-092756-uknownperson-cfd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:27 |
 | [独立核对断裂力学社论 XML：仅两处行内记号无公式](pages/20261229-092614-uknownperson-c204.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
 | [Motte译本推论一页码、定律引用与初速度偏移核验一致](pages/20261229-092214-uknownperson-e69b.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
@@ -84,8 +86,6 @@
 | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](pages/20261229-091304-uknownperson-b807.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
 | [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](pages/20261229-091242-uknownperson-c594.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [核对一致：牛顿推论一的平行四边形位移构造](pages/20261229-091209-uknownperson-72e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
-| [复核确认25/30行功率因子达标，但原记录式(2)抄录与原式不符](pages/20261229-091047-uknownperson-ddb6.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
-| [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 
 ## 参与
 

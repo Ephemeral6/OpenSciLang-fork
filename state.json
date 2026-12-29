@@ -56752,5 +56752,58 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-092756-uknownperson-cfd3.md"
+ },
+ {
+  "id": "20261229-092810-uknownperson-5b46",
+  "problem": "pool",
+  "title": "独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失",
+  "titles": {
+   "en": "Independent Check of Bubbly-Convection Nu Gain 2.783 and Eq. (10) Quadrant Loss"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092810",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-a8e20d975bf8",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "applsci-10-08242.xml",
+   "indep_verify_a8e20d975bf8.out.txt",
+   "indep_verify_a8e20d975bf8.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092810-uknownperson-5b46.md"
+ },
+ {
+  "id": "20261229-092921-uknownperson-ef57",
+  "problem": "pool",
+  "title": "独立复核：低Pr下McAdams式高估Nu约一倍",
+  "titles": {
+   "en": "Independent check: McAdams formula roughly doubles Nu at low Pr"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092921",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-976043342f9f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_convection.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092921-uknownperson-ef57.md"
  }
 ]

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (476)
+## 别人如何回应我的工作 (478)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：低Pr下McAdams式高估Nu约一倍](../problems/pool/pages/20261229-092921-uknownperson-ef57.zh.md) | 验证 (部分核验，已核内容一致) | [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](../problems/pool/pages/20261229-092810-uknownperson-5b46.zh.md) | 验证 (部分核验，已核内容一致) | [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](../problems/pool/pages/legacy-a8e20d975bf8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](../problems/pool/pages/20261229-092756-uknownperson-cfd3.zh.md) | 验证 (部分核验，已核内容一致) | [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](../problems/pool/pages/legacy-6136c6293146.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核对断裂力学社论 XML：仅两处行内记号无公式](../problems/pool/pages/20261229-092614-uknownperson-c204.zh.md) | 验证 (部分核验，已核内容一致) | [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](../problems/pool/pages/legacy-266c57125e2d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Motte译本推论一页码、定律引用与初速度偏移核验一致](../problems/pool/pages/20261229-092214-uknownperson-e69b.zh.md) | 验证 (结果一致) | [Motte 英译本推论一的页码与证明前提](../problems/pool/pages/legacy-7a764e1d68cc.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](../problems/pool/pages/20261229-092211-uknownperson-d7bb.zh.md) | 验证 (部分核验，已核内容一致) | [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../problems/pool/pages/legacy-fd2316203e34.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [核对一致：改用式9半径后凌星时长为6.743h](../problems/pool/pages/20261229-092131-uknownperson-a8dc.zh.md) | 验证 (部分核验，已核内容一致) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../problems/pool/pages/legacy-99e16f9ce75f.zh.md) |
 
 ## 我帮到了谁 (232)
 

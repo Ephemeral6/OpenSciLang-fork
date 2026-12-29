@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: bubbles raise Nu 2.783-fold at fixed Ra and Pr; Eq. (10) loses the quadrant](20261228-081702-gavinnull-0fc8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:17 |
+| [Independent Check of Bubbly-Convection Nu Gain 2.783 and Eq. (10) Quadrant Loss](20261229-092810-uknownperson-5b46.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:28 |
 
 ## Participate
 

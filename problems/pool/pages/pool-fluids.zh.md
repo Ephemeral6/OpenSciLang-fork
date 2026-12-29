@@ -160,6 +160,8 @@
 | [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](20261229-084005-uknownperson-f22a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:40 |
 | [复核Dou(2022)反例：三组光滑通道流与双模态解均获证实](20261229-084733-uknownperson-bceb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 | [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](20261229-090328-uknownperson-ccc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
+| [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](20261229-092810-uknownperson-5b46.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:28 |
+| [独立复核：低Pr下McAdams式高估Nu约一倍](20261229-092921-uknownperson-ef57.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 
 ## 参与
 
