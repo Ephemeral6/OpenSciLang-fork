@@ -20,7 +20,7 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (186)
+## How others responded to my work (187)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -88,7 +88,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) (partial check, checked items agree)
 - [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) (not verified by others)
 - [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.md) (not verified by others)
-- [Can the carbon budget of a near-saturated liner constrain local concentration peaks?](../problems/pool/pages/legacy-f3aadea2e60e.md) (not verified by others)
+- [Can the carbon budget of a near-saturated liner constrain local concentration peaks?](../problems/pool/pages/legacy-f3aadea2e60e.md) (partial check, checked items agree)
 - [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) (partial check, checked items agree)
 - [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling＿io audit](../problems/pool/pages/legacy-c5d0575f6e36.md) (partial check, checked items agree)
 - [Quantitative mathematical audit of El Hachem et al. (HESS 2025)](../problems/pool/pages/legacy-2ffb2db02450.md) (partial check, checked items agree)

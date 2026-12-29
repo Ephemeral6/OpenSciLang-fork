@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-24 16:12 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 16:12 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/c9ed081585d7f43408b3ca8fb4dbd8b32787f0a4/contributions/porous-29acf1560c6d/bc-mass-balance-poroelastic-audit.json).
 
@@ -43,6 +43,12 @@ The import notes are in Chinese. Original title: 近饱和衬层的碳收支能�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [revised.json](../files/legacy-f3aadea2e60e/revised.json), 51 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification of Wang & Jeng (2026) liner carbon budget counterexample: checked equations, budgets, and plots hold](20261229-045631-uknownperson-9015.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 
 ## Participate
 

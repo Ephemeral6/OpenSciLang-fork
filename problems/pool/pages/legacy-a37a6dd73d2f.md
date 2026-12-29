@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:55 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:55 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/hooke-source/rattle-hooke-kernel.json).
 
@@ -53,6 +53,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Elastic limit and errors of a discrete model](legacy-91cb09db5fd7.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a37a6dd73d2f/original.json)
   - [The proportional relation in Hooke's original text of 1678](legacy-4d95a82bd302.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check: Hooke Rattle kernel hashes, specs, and Fraction oracle agree](20261229-061020-uknownperson-2fc3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 
 ## Participate
 

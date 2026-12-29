@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 18:55 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 18:55 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/hooke-source/rattle-hooke-kernel.json)。
 
@@ -51,6 +51,12 @@
   - [弹性限度与离散模型的误差](legacy-91cb09db5fd7.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a37a6dd73d2f/original.json)
   - [胡克 1678 年原文的比例关系](legacy-4d95a82bd302.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分复核：胡克 Rattle 内核哈希、规格与数学预言机一致](20261229-061020-uknownperson-2fc3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 
 ## 参与
 

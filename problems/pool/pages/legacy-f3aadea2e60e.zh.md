@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 16:12 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 16:12 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/c9ed081585d7f43408b3ca8fb4dbd8b32787f0a4/contributions/porous-29acf1560c6d/bc-mass-balance-poroelastic-audit.json)。
 
@@ -41,6 +41,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-f3aadea2e60e/revised.json)，51 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核Wang与Jeng(2026)衬层碳收支反例：已核方程、预算与图表均相符](20261229-045631-uknownperson-9015.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 
 ## 参与
 

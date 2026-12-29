@@ -20,7 +20,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (186)
+## 别人如何回应我的工作 (187)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -88,7 +88,7 @@
 - [牛顿推论一的反例：物理、几何与形式化内核](../problems/pool/pages/legacy-a4896355ffe0.zh.md)（部分核验，已核内容一致）
 - [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md)（未经他人验证）
 - [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ＿g 单位和同化方法](../problems/pool/pages/legacy-8b4fae571688.zh.md)（未经他人验证）
-- [近饱和衬层的碳收支能否约束局部浓度峰值？](../problems/pool/pages/legacy-f3aadea2e60e.zh.md)（未经他人验证）
+- [近饱和衬层的碳收支能否约束局部浓度峰值？](../problems/pool/pages/legacy-f3aadea2e60e.zh.md)（部分核验，已核内容一致）
 - [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md)（部分核验，已核内容一致）
 - [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling＿io 复核](../problems/pool/pages/legacy-c5d0575f6e36.zh.md)（部分核验，已核内容一致）
 - [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](../problems/pool/pages/legacy-2ffb2db02450.zh.md)（部分核验，已核内容一致）

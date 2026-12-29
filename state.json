@@ -5754,7 +5754,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -10552,7 +10552,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -47233,6 +47233,29 @@
   "path": "problems/pool/entries/20261229-045455-uknownperson-690d.md"
  },
  {
+  "id": "20261229-045631-uknownperson-9015",
+  "problem": "pool",
+  "title": "复核Wang与Jeng(2026)衬层碳收支反例：已核方程、预算与图表均相符",
+  "titles": {
+   "en": "Verification of Wang & Jeng (2026) liner carbon budget counterexample: checked equations, budgets, and plots hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-045631",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-f3aadea2e60e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-045631-uknownperson-9015.md"
+ },
+ {
   "id": "20261229-045641-uknownperson-ad51",
   "problem": "pool",
   "title": "临界角量化翻转、色散双色窗与近轴失效界部分核验相符",
@@ -48987,6 +49010,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-061008-uknownperson-1cb5.md"
+ },
+ {
+  "id": "20261229-061020-uknownperson-2fc3",
+  "problem": "pool",
+  "title": "部分复核：胡克 Rattle 内核哈希、规格与数学预言机一致",
+  "titles": {
+   "en": "Partial check: Hooke Rattle kernel hashes, specs, and Fraction oracle agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061020",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-a37a6dd73d2f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_hooke_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061020-uknownperson-2fc3.md"
  },
  {
   "id": "20261229-061144-uknownperson-1484",

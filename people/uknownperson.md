@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 346 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 34 records
+- [Paper checks](../problems/paper-check/README.md) · 347 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 35 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 11 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
@@ -30,8 +30,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - 2026-12-29 · [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](../problems/pool/pages/20261229-061416-uknownperson-0276.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of the sleep-current audit: BIDS and math hold; live source updated to v4](../problems/pool/pages/20261229-061205-uknownperson-4708.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of Coulomb Rattle encoding: trials, hashes, and cube agree](../problems/pool/pages/20261229-061144-uknownperson-1484.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check: Hooke Rattle kernel hashes, specs, and Fraction oracle agree](../problems/pool/pages/20261229-061020-uknownperson-2fc3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record](../problems/pool/pages/20261229-061008-uknownperson-1cb5.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](../problems/pool/pages/20261229-060649-uknownperson-fac2.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [GavinNull](gavinnull.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 
-## How I helped others (413)
+## How I helped others (415)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Monkeypox966](monkeypox966.md) | [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match …](../problems/pool/pages/20261229-061416-uknownperson-0276.md) | verification (partial check, checked items agree) | [Checking design rules in photocatalysis experiments](../problems/pool/pages/legacy-a33aa2415bb0.md) |
 | [Monkeypox966](monkeypox966.md) | [Independent check of the sleep-current audit: BIDS and math hold; live source updated to …](../problems/pool/pages/20261229-061205-uknownperson-4708.md) | verification (partial check, checked items agree) | [Confounding factors in a hypothesis on sleep currents and magnetic resonance phase](../problems/pool/pages/legacy-ed4f799e1370.md) |
 | [Monkeypox966](monkeypox966.md) | [Partial check of Coulomb Rattle encoding: trials, hashes, and cube agree](../problems/pool/pages/20261229-061144-uknownperson-1484.md) | verification (partial check, checked items agree) | [A Rattle formulation of the inverse-square relation in Coulomb's torsion balance](../problems/pool/pages/legacy-6bdb1ee8edbb.md) |
+| [Monkeypox966](monkeypox966.md) | [Partial check: Hooke Rattle kernel hashes, specs, and Fraction oracle agree](../problems/pool/pages/20261229-061020-uknownperson-2fc3.md) | verification (partial check, checked items agree) | [A Rattle formulation of Hooke's law of elasticity](../problems/pool/pages/legacy-a37a6dd73d2f.md) |
 | [Monkeypox966](monkeypox966.md) | [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match…](../problems/pool/pages/20261229-061008-uknownperson-1cb5.md) | verification (partial check, checked items agree) | [Taking equation (5) literally gives a different power of time than equation (10). Even us…](../problems/pool/pages/legacy-b26125aed053.md) |
-| [Monkeypox966](monkeypox966.md) | [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](../problems/pool/pages/20261229-060649-uknownperson-fac2.md) | verification (partial check, checked items agree) | [The contributor’s reading of equation (15) reverses time within each segment. In a deeper…](../problems/pool/pages/legacy-73c0abc84b98.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -622,6 +622,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../problems/pool/pages/20261229-045220-uknownperson-c5de.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial verification of Coulomb's law applicability bounds and kernel contracts](../problems/pool/pages/20261229-045310-uknownperson-c43b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial verification of stratified turbulence equation audit: four mathematical, dimensional, conservation, and sign defects match](../problems/pool/pages/20261229-045455-uknownperson-690d.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification of Wang ＆ Jeng (2026) liner carbon budget counterexample: checked equations, budgets, and plots hold](../problems/pool/pages/20261229-045631-uknownperson-9015.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial bounds](../problems/pool/pages/20261229-045641-uknownperson-ad51.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](../problems/pool/pages/20261229-045654-uknownperson-1f62.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) (Verification: partial check, checked items agree; not verified by others)
@@ -688,6 +689,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent checks of bns-disk-eq-3 periodicity, negative outputs, and split leakage match record](../problems/pool/pages/20261229-060617-uknownperson-39f8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](../problems/pool/pages/20261229-060649-uknownperson-fac2.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record](../problems/pool/pages/20261229-061008-uknownperson-1cb5.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check: Hooke Rattle kernel hashes, specs, and Fraction oracle agree](../problems/pool/pages/20261229-061020-uknownperson-2fc3.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of Coulomb Rattle encoding: trials, hashes, and cube agree](../problems/pool/pages/20261229-061144-uknownperson-1484.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of the sleep-current audit: BIDS and math hold; live source updated to v4](../problems/pool/pages/20261229-061205-uknownperson-4708.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](../problems/pool/pages/20261229-061416-uknownperson-0276.md) (Verification: partial check, checked items agree; not verified by others)

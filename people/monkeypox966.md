@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (35)
+## How others responded to my work (36)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match …](../problems/pool/pages/20261229-061416-uknownperson-0276.md) | verification (partial check, checked items agree) | [Checking design rules in photocatalysis experiments](../problems/pool/pages/legacy-a33aa2415bb0.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of the sleep-current audit: BIDS and math hold; live source updated to …](../problems/pool/pages/20261229-061205-uknownperson-4708.md) | verification (partial check, checked items agree) | [Confounding factors in a hypothesis on sleep currents and magnetic resonance phase](../problems/pool/pages/legacy-ed4f799e1370.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of Coulomb Rattle encoding: trials, hashes, and cube agree](../problems/pool/pages/20261229-061144-uknownperson-1484.md) | verification (partial check, checked items agree) | [A Rattle formulation of the inverse-square relation in Coulomb's torsion balance](../problems/pool/pages/legacy-6bdb1ee8edbb.md) |
+| [UknownPerson](uknownperson.md) | [Partial check: Hooke Rattle kernel hashes, specs, and Fraction oracle agree](../problems/pool/pages/20261229-061020-uknownperson-2fc3.md) | verification (partial check, checked items agree) | [A Rattle formulation of Hooke's law of elasticity](../problems/pool/pages/legacy-a37a6dd73d2f.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match…](../problems/pool/pages/20261229-061008-uknownperson-1cb5.md) | verification (partial check, checked items agree) | [Taking equation (5) literally gives a different power of time than equation (10). Even us…](../problems/pool/pages/legacy-b26125aed053.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](../problems/pool/pages/20261229-060649-uknownperson-fac2.md) | verification (partial check, checked items agree) | [The contributor’s reading of equation (15) reverses time within each segment. In a deeper…](../problems/pool/pages/legacy-73c0abc84b98.md) |
 
 ## How I helped others (0)
 
@@ -93,7 +93,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [A Rattle formulation of Kirchhoff's circuit laws](../problems/pool/pages/legacy-c553fa3de69c.md) (partial check, checked items agree)
 - [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](../problems/pool/pages/legacy-a7e934c2609f.md) (partial check, checked items agree)
 - [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) (not verified by others)
-- [A Rattle formulation of Hooke's law of elasticity](../problems/pool/pages/legacy-a37a6dd73d2f.md) (not verified by others)
+- [A Rattle formulation of Hooke's law of elasticity](../problems/pool/pages/legacy-a37a6dd73d2f.md) (partial check, checked items agree)
 - [High-redshift divergence and the unit dependence of description length](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) (partial check, checked items agree)
 - [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) (partial check, checked items agree)
 - [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) (partial check, checked items agree)

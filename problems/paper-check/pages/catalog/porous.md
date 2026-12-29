@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [Eddy-driven effects on solute transport in porous media](https://doi.org/10.5194/hess-30-2557-2026)  | `porous-80075a332c9c` | [1](../../../pool/pages/20261229-033027-uknownperson-092e.md) [2](../../../pool/pages/legacy-dfe8746052bd.md) |
-| 2026 | [Multi-component reactive transport in near-saturated deformable porous media](https://doi.org/10.5194/hess-30-2247-2026)  | `porous-29acf1560c6d` | [1](../../../pool/pages/legacy-f3aadea2e60e.md) |
+| 2026 | [Multi-component reactive transport in near-saturated deformable porous media](https://doi.org/10.5194/hess-30-2247-2026)  | `porous-29acf1560c6d` | [1](../../../pool/pages/20261229-045631-uknownperson-9015.md) [2](../../../pool/pages/legacy-f3aadea2e60e.md) |
 | 2025 | [Numerical simulation study of porous media heat exchangers based on the porous media substitution model](https://doi.org/10.1088/1742-6596/3041/1/012020)  | `porous-abbffd43c7f3` | [1](../../../pool/pages/20261228-082118-gavinnull-43fb.md) [2](../../../pool/pages/legacy-182150597cbf.md) |
 | 2024 | [Experimental investigation of the interplay between transverse mixing and pH reaction in porous media](https://doi.org/10.5194/hess-28-4755-2024)  | `porous-236c338041ec` | [1](../../../pool/pages/20261229-033153-uknownperson-1c27.md) [2](../../../pool/pages/legacy-e463023b61a1.md) |
 | 2024 | [Modeling 2D gravity-driven flow in unsaturated porous media for different infiltration rates](https://doi.org/10.5194/hess-28-4947-2024)  | `porous-ccb457f1afa7` | [1](../../../pool/pages/20261229-035418-uknownperson-b6d9.md) [2](../../../pool/pages/legacy-f33ab5bd585d.md) |
