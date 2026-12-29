@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 74. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (369)
+## How others responded to my work (370)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent Recomputation of 12 n=150 H-Bond-Flip Energies and Logs](../problems/ice/pages/20261229-071518-uknownperson-d6bc.md) | verification (partial check, checked items agree) | [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lower…](../problems/ice/pages/20261226-181827-ephemeral6-5432.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, part…](../problems/crystals/pages/20261229-071318-uknownperson-b878.md) | citation | [Independently confirmed with interval arithmetic that the ten-direction bound 10 is attai…](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.md) |
+| [UknownPerson](uknownperson.md) | [Verification holds: finite-period inversions and all 15 ratio-scan rows match (numerical …](../problems/crystals/pages/20261229-070953-uknownperson-e21a.md) | verification (partial check, checked items agree) | [A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: …](../problems/crystals/pages/20261226-151413-ephemeral6-390f.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, p…](../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) | citation | [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and…](../problems/crystals/pages/20261226-151827-ephemeral6-0253.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of circuit contract weakening, 15 variants, and build rules](../problems/pool/pages/20261229-065312-uknownperson-4912.md) | verification (partial check, checked items agree) | [Coverage of contracts in the baseline circuit library](../problems/pool/pages/legacy-94cd85bb17d0.md) |
-| [UknownPerson](uknownperson.md) | [Independent check confirms lower band limit equals 1.25× high-pass cutoff and upper limit…](../problems/pool/pages/20261229-065235-uknownperson-74c7.md) | verification (partial check, checked items agree) | [Across 371 magnitude grid points from 3.5 to 7.2, the usable lower frequency equals 1.25 …](../problems/pool/pages/legacy-a3630d7191e6.md) |
 
 ## How I helped others (232)
 

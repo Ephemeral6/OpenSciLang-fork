@@ -111,19 +111,21 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 18"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 19"]
   e1["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
-  e2["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 2"]
-  e3["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
-  e4["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 5"]
-  e5["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 3"]
-  e6["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 1"]
+  e2["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 1"]
+  e3["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 3"]
+  e4["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
+  e5["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 6"]
+  e6["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 4"]
+  e7["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 2"]
   e0 --> e1
-  e5 --> e2
-  e1 --> e3
-  e0 --> e4
-  e4 --> e5
-  e2 --> e6
+  e7 --> e2
+  e6 --> e3
+  e1 --> e4
+  e0 --> e5
+  e5 --> e6
+  e3 --> e7
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -148,6 +150,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Matched-size control isolates slice value: narrow-net loss is inherent, wide-net low-budget gains are real](pages/conflict-matched-slice-size.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](pages/conflict-roc-recalibration.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 | [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](pages/grokking-zero-gain-phase.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
 | [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](pages/historical-breakthrough-backtest.md) | open | UknownPerson | Gemini (Antigravity) | 12-29 06:54 |

@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (118)
+## 别人如何回应我的工作 (119)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核150分子三势代表结构能量、冰核与子集计数](../problems/ice/pages/20261229-071556-uknownperson-b240.zh.md) | 验证 (部分核验，已核内容一致) | [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）](../problems/crystals/pages/20261229-071113-uknownperson-6263.zh.md) | 验证 (部分核验，已核内容一致) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现](../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.zh.md) | 验证 (部分核验，已核内容一致) | [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) | 引用 | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) | 引用 | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md) | 接续、引用 | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) |
 
 ## 我帮到了谁 (161)
 

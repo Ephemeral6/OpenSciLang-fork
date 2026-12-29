@@ -112,6 +112,7 @@
 ## 被引用
 
 - [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](conflict-roc-recalibration.zh.md)
+- [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](conflict-matched-slice-size.zh.md)
 
 ## 参与
 

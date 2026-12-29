@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -18591,7 +18591,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -19123,7 +19123,7 @@
    "r40_count.py",
    "r40_output.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
  },
  {
@@ -50852,6 +50852,34 @@
   "path": "problems/crystals/entries/20261229-070845-uknownperson-15e7.md"
  },
  {
+  "id": "20261229-070953-uknownperson-e21a",
+  "problem": "crystals",
+  "title": "复核一致：单缺陷族有限周期逆转与15组比例扫描全数吻合（数值复核）",
+  "titles": {
+   "en": "Verification holds: finite-period inversions and all 15 ratio-scan rows match (numerical check)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-070953",
+  "up": "lj-stacking-threshold",
+  "uses": [
+   "lj-stacking-threshold"
+  ],
+  "about": "20261226-151413-ephemeral6-390f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "verify_defect.py",
+   "verify_defect_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-070953-uknownperson-e21a.md"
+ },
+ {
   "id": "20261229-071113-uknownperson-6263",
   "problem": "crystals",
   "title": "独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）",
@@ -51017,5 +51045,91 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261229-071518-uknownperson-d6bc.md"
+ },
+ {
+  "id": "20261229-071556-uknownperson-b240",
+  "problem": "ice",
+  "title": "复核150分子三势代表结构能量、冰核与子集计数",
+  "titles": {
+   "en": "Verified 150-water representative energies, ice cores, and subset counts"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071556",
+  "up": "ice-range",
+  "uses": [],
+  "about": "ice-150-search",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ice150.py",
+   "verify_ice150_output.txt",
+   "water_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-071556-uknownperson-b240.md"
+ },
+ {
+  "id": "20261229-071751-uknownperson-9f53",
+  "problem": "ice",
+  "title": "独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核",
+  "titles": {
+   "en": "Independent recomputation of all 21 c2b0 structures, rings, and O displacements matches; strict ice core added"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-071751",
+  "up": "ice-rivals",
+  "uses": [
+   "ice-baseline",
+   "ice-baseline-tip4p-check"
+  ],
+  "about": "20261226-124301-gavinnull-c2b0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "verify_c2b0.py",
+   "verify_c2b0_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-071751-uknownperson-9f53.md"
+ },
+ {
+  "id": "conflict-matched-slice-size",
+  "problem": "ai-concept-creation",
+  "title": "等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益",
+  "titles": {
+   "en": "Matched-size control isolates slice value: narrow-net loss is inherent, wide-net low-budget gains are real"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071822",
+  "up": "conflict-roc-recalibration",
+  "uses": [
+   "conflict-roc-recalibration",
+   "symmetric-conflict-provenance",
+   "hard-label-conflict-provenance",
+   "probe-budget-twins"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "conflict_matched_slice_size.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/conflict-matched-slice-size.md"
  }
 ]

@@ -112,6 +112,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 ## Cited by
 
 - [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](conflict-roc-recalibration.md)
+- [Matched-size control isolates slice value: narrow-net loss is inherent, wide-net low-budget gains are real](conflict-matched-slice-size.md)
 
 ## Participate
 

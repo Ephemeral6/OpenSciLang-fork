@@ -149,6 +149,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ/mol lower](20261228-082315-gavinnull-28cf.md)
 - [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150](20261229-034928-uknownperson-e946.md)
 - [Independent recomputation of all 69 f546 structures: energies, ice cores, and tables match (search not rerun)](20261229-071419-uknownperson-9cdf.md)
+- [Independent recomputation of all 21 c2b0 structures, rings, and O displacements matches; strict ice core added](20261229-071751-uknownperson-9f53.md)
 
 ## Participate
 

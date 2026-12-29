@@ -706,6 +706,7 @@ Results cited directly or indirectly still awaiting complete verification: 13.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](20261227-015656-gavinnull-0fbb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:56 |
+| [Verified 150-water representative energies, ice cores, and subset counts](20261229-071556-uknownperson-b240.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:15 |
 
 ## Cited by
 

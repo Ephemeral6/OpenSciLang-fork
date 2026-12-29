@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (369)
+## 别人如何回应我的工作 (370)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md) | 验证 (部分核验，已核内容一致) | [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](../problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) | 引用 | [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：单缺陷族有限周期逆转与15组比例扫描全数吻合（数值复核）](../problems/crystals/pages/20261229-070953-uknownperson-e21a.zh.md) | 验证 (部分核验，已核内容一致) | [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) | 引用 | [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核电路契约削弱反例、15 种规格变体与上游规则](../problems/pool/pages/20261229-065312-uknownperson-4912.zh.md) | 验证 (部分核验，已核内容一致) | [基线电路库中契约的覆盖范围](../problems/pool/pages/legacy-94cd85bb17d0.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz](../problems/pool/pages/20261229-065235-uknownperson-74c7.zh.md) | 验证 (部分核验，已核内容一致) | [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md) |
 
 ## 我帮到了谁 (232)
 

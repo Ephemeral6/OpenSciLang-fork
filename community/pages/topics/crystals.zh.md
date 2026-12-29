@@ -127,6 +127,6 @@
 
 - [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../../../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）](../../../problems/crystals/pages/20261229-071113-uknownperson-6263.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核一致：单缺陷族有限周期逆转与15组比例扫描全数吻合（数值复核）](../../../problems/crystals/pages/20261229-070953-uknownperson-e21a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [静态审计 12 个 Lean 文件并复算两点法证书换算](../../../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../../../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](../../../problems/crystals/pages/20261229-070317-uknownperson-d181.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 19 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 45 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 18 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 19 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 21 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 46 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 12 条
 - [待验证题库](../problems/pool/README.zh.md) · 50 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 22 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](../problems/ai-concept-creation/pages/conflict-matched-slice-size.zh.md) · 未经他人验证
+- 2026-12-29 · [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核150分子三势代表结构能量、冰核与子集计数](../problems/ice/pages/20261229-071556-uknownperson-b240.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复算 90 分子谐自由能差值表与附近极小值回归](../problems/ice/pages/20261229-071205-uknownperson-c036.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](../problems/ai-concept-creation/pages/conflict-roc-recalibration.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (478)
+## 我帮到了谁 (482)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md) | 验证 (部分核验，已核内容一致) | [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md) | 引用 | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [复核150分子三势代表结构能量、冰核与子集计数](../problems/ice/pages/20261229-071556-uknownperson-b240.zh.md) | 验证 (部分核验，已核内容一致) | [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md) | 验证 (部分核验，已核内容一致) | [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](../problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md) | 验证 (部分核验，已核内容一致) | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md) | 引用 | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) | 验证 (部分核验，已核内容一致) | [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) | 引用 | [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -755,9 +755,13 @@
 - [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.zh.md)（未经他人验证）
 - [静态审计 12 个 Lean 文件并复算两点法证书换算](../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：单缺陷族有限周期逆转与15组比例扫描全数吻合（数值复核）](../problems/crystals/pages/20261229-070953-uknownperson-e21a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）](../problems/crystals/pages/20261229-071113-uknownperson-6263.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](../problems/ai-concept-creation/pages/conflict-roc-recalibration.zh.md)（未经他人验证）
 - [独立复算 90 分子谐自由能差值表与附近极小值回归](../problems/ice/pages/20261229-071205-uknownperson-c036.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核150分子三势代表结构能量、冰核与子集计数](../problems/ice/pages/20261229-071556-uknownperson-b240.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](../problems/ai-concept-creation/pages/conflict-matched-slice-size.zh.md)（未经他人验证）

@@ -125,6 +125,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](20261227-015656-gavinnull-0fbb.md)
 - [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](20261227-144320-gavinnull-267a.md)
 - [Independent recomputation of all 69 f546 structures: energies, ice cores, and tables match (search not rerun)](20261229-071419-uknownperson-9cdf.md)
+- [Independent recomputation of all 21 c2b0 structures, rings, and O displacements matches; strict ice core added](20261229-071751-uknownperson-9f53.md)
 
 ## Participate
 
