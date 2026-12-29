@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "statement": "当评测者估计的基准概率 b_hat in (0, 1) 相对真实零假设概率 b* = b_hat + eps 被低估时，朴素单轮似然比 e 值对预测 q 的精确零假设期望为 1 + eps * (q - b_hat) / (b_hat * (1 - b_hat))，在 eps > 0 且 q > b_hat 时严格大于 1，从而破坏鞅性质。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/entries/blind-evaluator-protocol.md",
+    "version": "2026-12-29",
+    "locator": "待解决 / 基准概率误差下的鞅阈值"
+  },
+  "assumptions": [
+    "基准估计值 b_hat 满足 0 < b_hat < 1，真实零假设概率 b* = b_hat + eps 满足 0 <= b_hat + eps <= 1",
+    "智能体封存预测概率 q 满足 0 < q < 1"
+  ],
+  "falsifier": "若在合法取值 (q, b_hat, eps) 下，直接按 Bernoulli(b_hat + eps) 计算的期望 (b_hat + eps) * (q / b_hat) + (1 - b_hat - eps) * ((1 - q) / (1 - b_hat)) 不等于 1 + eps * (q - b_hat) / (b_hat * (1 - b_hat))，则本公式被推翻。",
+  "limitations": [
+    "本公式刻画的是朴素 e 值的单轮期望漂移；通过将分母膨胀为 min(1, b_hat + eps) 与 min(1, 1 - b_hat + eps) 可将任意 |b* - b_hat| <= eps 下的期望重新压回 <= 1。",
+    "replay 仅校验有理数算例与变异检测，不自动证明 Ville 不等式。"
+  ],
+  "method": {
+    "name": "基准低估下朴素 e 值的精确期望漂移",
+    "description": "计算当真实概率 b* = b_hat + eps 偏离评测者基准 b_hat 时，朴素二元似然比 e 值的精确单轮期望。",
+    "variables": {
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "智能体封存的 y=1 预测概率"
+      },
+      "b_hat": {
+        "type": "rational",
+        "unit": "1",
+        "description": "评测者估计的基准概率"
+      },
+      "eps": {
+        "type": "rational",
+        "unit": "1",
+        "description": "真实概率相对 b_hat 的偏移 b* - b_hat"
+      }
+    },
+    "domain": "0 < q and q < 1 and 0 < b_hat and b_hat < 1 and 0 <= b_hat + eps and b_hat + eps <= 1",
+    "expression": "1 + eps * (q - b_hat) / (b_hat * (1 - b_hat))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "example_underestimated_005",
+      "kind": "example",
+      "inputs": {
+        "q": "4/5",
+        "b_hat": "1/2",
+        "eps": "1/20"
+      },
+      "expected": "53/50"
+    },
+    {
+      "name": "positive_asymmetric_bhat",
+      "kind": "positive",
+      "inputs": {
+        "q": "7/10",
+        "b_hat": "2/5",
+        "eps": "1/10"
+      },
+      "expected": "9/8"
+    },
+    {
+      "name": "negative_zero_miscalibration",
+      "kind": "negative",
+      "inputs": {
+        "q": "4/5",
+        "b_hat": "1/2",
+        "eps": 0
+      },
+      "expected": 1
+    },
+    {
+      "name": "boundary_opposite_direction_overestimated",
+      "kind": "boundary",
+      "inputs": {
+        "q": "4/5",
+        "b_hat": "1/2",
+        "eps": "-1/20"
+      },
+      "expected": "47/50"
+    },
+    {
+      "name": "invalid_bstar_exceeds_one",
+      "kind": "invalid",
+      "inputs": {
+        "q": "4/5",
+        "b_hat": "4/5",
+        "eps": "1/2"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "wrong_sign_drift",
+      "expression": "1 - eps * (q - b_hat) / (b_hat * (1 - b_hat))"
+    },
+    {
+      "name": "omit_variance_denominator",
+      "expression": "1 + eps * (q - b_hat)"
+    },
+    {
+      "name": "omit_1_minus_bhat",
+      "expression": "1 + eps * (q - b_hat) / b_hat"
+    },
+    {
+      "name": "drop_base_one",
+      "expression": "eps * (q - b_hat) / (b_hat * (1 - b_hat))"
+    }
+  ],
+  "formal": {
+    "goal": "For all rationals q, b_hat in (0, 1) and eps with b_hat + eps in [0, 1], (b_hat + eps) * (q / b_hat) + (1 - b_hat - eps) * ((1 - q) / (1 - b_hat)) = 1 + eps * (q - b_hat) / (b_hat * (1 - b_hat)).",
+    "assumptions": [
+      "Direct algebraic expansion separating b_star = b_hat + eps"
+    ]
+  }
+}
