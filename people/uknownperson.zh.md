@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 27 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 44 条
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 26 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 61 条
 - [待验证题库](../problems/pool/README.zh.md) · 100 条
 - [论文复核](../problems/paper-check/README.zh.md) · 539 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [两项颜色预测同时改善的概率，共用测试组比共用训练组高 1.54 个百分点](../problems/color-categories/pages/color-shared-panels.zh.md) · 未经他人验证
 - 2026-12-29 · [即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可翻转](../problems/ai-concept-creation/pages/unknown-scale-verification.zh.md) · 未经他人验证
 - 2026-12-29 · [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](../problems/ai-concept-creation/pages/blind-measure-transfer.zh.md) · 未经他人验证
 - 2026-12-29 · [只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘](../problems/ai-concept-creation/pages/blind-consequence-cost.zh.md) · 未经他人验证
 - 2026-12-29 · [在 79 种语言中，抽五人训练另五人测试，两项颜色预测同时改善的概率平均为 60.56%](../problems/color-categories/pages/color-one-split.zh.md) · 未经他人验证
-- 2026-12-29 · [部分复核一致：−9.128074639674下界经精确验算成立（已证明）](../problems/crystals/pages/20261229-112542-uknownperson-2c92.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1098,3 +1098,4 @@
 - [只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘](../problems/ai-concept-creation/pages/blind-consequence-cost.zh.md)（未经他人验证）
 - [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](../problems/ai-concept-creation/pages/blind-measure-transfer.zh.md)（未经他人验证）
 - [即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可翻转](../problems/ai-concept-creation/pages/unknown-scale-verification.zh.md)（未经他人验证）
+- [两项颜色预测同时改善的概率，共用测试组比共用训练组高 1.54 个百分点](../problems/color-categories/pages/color-shared-panels.zh.md)（未经他人验证）

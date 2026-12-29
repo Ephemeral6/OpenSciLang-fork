@@ -170,6 +170,7 @@ python -B plot.py out rings.png
 
 - [世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10 种语言退步](color-donor-frontier.zh.md)
 - [在 79 种语言中，抽五人训练另五人测试，两项颜色预测同时改善的概率平均为 60.56%](color-one-split.zh.md)
+- [两项颜色预测同时改善的概率，共用测试组比共用训练组高 1.54 个百分点](color-shared-panels.zh.md)
 
 ## 参与
 

@@ -60709,6 +60709,56 @@
   "path": "problems/ai-concept-creation/entries/unknown-scale-verification.md"
  },
  {
+  "id": "color-shared-panels",
+  "problem": "color-categories",
+  "title": "两项颜色预测同时改善的概率，共用测试组比共用训练组高 1.54 个百分点",
+  "titles": {
+   "en": "Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-152731",
+  "up": "color-one-split",
+  "uses": [
+   "color-one-split",
+   "color-training-sizes",
+   "color-perimeter",
+   "color-unseen-wcs",
+   "color-unseen-pairs",
+   "color-region-holdout"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 20,
+  "files": [
+   "aggregate.py",
+   "claim.json",
+   "collect.py",
+   "controls.csv",
+   "decomposition.py",
+   "parts.csv",
+   "plot.py",
+   "primary.csv",
+   "results.csv",
+   "screen.csv",
+   "sensitivity.csv",
+   "sensitivity.py",
+   "sharing.png",
+   "small.csv",
+   "stability.csv",
+   "start2.csv",
+   "start3.csv",
+   "start4.csv",
+   "summary.csv",
+   "validate.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-shared-panels.md"
+ },
+ {
   "id": "untapped-high-heat-catalog-vol2",
   "problem": "mystery-incubator",
   "title": "新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项",

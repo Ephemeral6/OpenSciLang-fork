@@ -11,13 +11,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (22) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 21 · Disputed or needing review 0.
+Research results (23) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 22 · Disputed or needing review 0.
 
 - **Finding** · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
   - Chinese original · - 这里的“换词”指对两张色片给出了不同的记录代码。没有同人重复测量，无法分清稳定分类、偶然用词和记录误差。不能由此推断视觉辨别阈值或语言差异的成因。
   - [2026-12-27 · partial check, checked items agree](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Three transcription controls, RMSE values and several Brier scores remain unchecked.
-- **Recent finding** · [Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average](../../../problems/color-categories/pages/color-one-split.md) · not verified by others
-  - Splits share many responses, so split counts cannot serve as independent sample sizes. Complete enumeration removes simulation sampling error. Selection, term codes, these speaker…
+- **Recent finding** · [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](../../../problems/color-categories/pages/color-shared-panels.md) · not verified by others
+  - This concerns regrouping the same response sheets. Shared test speakers change both scoring noise and eligibility for training. No speaker trait or visual mechanism follows. The p…
 - **Open question** · [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
   - Given only the distribution of names for each chip, how small or large could the fraction of people switching terms be? First assume that the same people each answered once per ch…
 
@@ -31,8 +31,8 @@ Research results (22) · Full agreement 0 · Partial checks in agreement 1 · Un
 
 ## Recent records
 
+- [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](../../../problems/color-categories/pages/color-shared-panels.md) · not verified by others
 - [Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average](../../../problems/color-categories/pages/color-one-split.md) · not verified by others
 - [Both color predictions improve in 57 languages with five training speakers and in 26 at every feasible size](../../../problems/color-categories/pages/color-training-sizes.md) · not verified by others
 - [In the World Color Survey, reweighting external regions to improve every regional mean worsens predictions for at least 10 languages](../../../problems/color-categories/pages/color-donor-frontier.md) · not verified by others
 - [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](../../../problems/color-categories/pages/color-panel-noise.md) · not verified by others
-- [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](../../../problems/color-categories/pages/color-perimeter.md) · not verified by others

@@ -148,6 +148,10 @@ python -B plot.py out counts.png
 |---|---|---|---|---|
 | [在 79 种语言中，抽五人训练另五人测试，两项颜色预测同时改善的概率平均为 60.56%](color-one-split.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 11:28 |
 
+## 被引用
+
+- [两项颜色预测同时改善的概率，共用测试组比共用训练组高 1.54 个百分点](color-shared-panels.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

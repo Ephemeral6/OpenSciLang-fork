@@ -137,6 +137,7 @@ Results cited directly or indirectly still awaiting complete verification: 15.
 - [In the World Color Survey, reweighting external regions to improve every regional mean worsens predictions for at least 10 languages](color-donor-frontier.md)
 - [Both color predictions improve in 57 languages with five training speakers and in 26 at every feasible size](color-training-sizes.md)
 - [Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average](color-one-split.md)
+- [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](color-shared-panels.md)
 
 ## Participate
 
