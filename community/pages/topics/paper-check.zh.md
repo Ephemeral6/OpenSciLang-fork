@@ -138,5 +138,5 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [独立复核图 5 数字化与四模型平衡：结论可复现](../../../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) · 验证：结果一致；未经他人验证
 - [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../../../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符](../../../problems/pool/pages/20261229-110604-uknownperson-e502.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核KG-NLNN核验：4/20归一化变更与全表数据一致](../../../problems/pool/pages/20261229-105127-uknownperson-7593.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验分数阶倍周期方程：1/3 与 2/3 及迭代差异均相符](../../../problems/pool/pages/20261229-105050-uknownperson-fd38.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核：Tam等2026五项核查与图A1c读数均一致](../../../problems/pool/pages/20261229-104207-uknownperson-8e0b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
