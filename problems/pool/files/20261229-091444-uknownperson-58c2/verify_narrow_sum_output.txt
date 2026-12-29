@@ -1,0 +1,26 @@
+=== 1. OpenStax University Physics Volume 2 primary textbook check ===
+§9.4 sha256_16=f2e9387b8df9703c len=310713
+  §9.4 contains Eq. (9.11) V = I R: True
+§10.2 sha256_16=82197bf490965d7a len=434419
+  §10.2 contains Eq. (10.2) R_S = R_1 + R_2 + ...: True
+  §10.2 contains V = V_1+V_2+V_3 and I = V/(R_1+R_2+R_3) = V/R_S: True
+
+=== 2. Target counterexample [1, 1, 255] and positive control [1, 1, 254] ===
+  Counterexample [i=1 A, r1=1 ohm, r2=255 ohm]:
+    ideal=256 V | u8_wrap_then_widen=0 V | widen_u16_before_sum=256 V | loss=256 V
+  Positive control [1, 1, 254]: ideal=255 V | u8_wrap_then_widen=255 V | match=True
+
+=== 3. Lexicographical search for first mismatch ===
+  First mismatch over [0..255]^3: [1, 1, 255]
+  First mismatch over [1..255]^3: [1, 1, 255]
+
+=== 4. Exhaustive u8 resistance-pair check at i=1 A ===
+  Pairs with r1+r2 >= 256: 32640 / 65536 (expected 32640), all lose exactly 256 V at i=1 A
+
+=== 5. Scope checks on 'widen both resistances to u16' ===
+  Max sum of two u8 resistances: 510 <= 65535 (u16 max): True
+  Max product i*(r1+r2) for u8 inputs: 130050 > 65535 (u16 max): True
+  u16-product overflow example [129, 255, 255]: ideal=65790 V | u16_mul=254 V | loss=65536 V
+  Already-u16 inputs [1, 1, 65535]: ideal=65536 V | u16_sum_wrap=0 V
+
+ALL_CHECKS_PASSED
