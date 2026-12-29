@@ -1,0 +1,41 @@
+=== [1] Eq. (14) Degree-day factor ratio along d3=d2 and d3=d2/2 ===
+  d3=d2 inversion threshold: d2 < -0.4055 (snow scale < 0.6667)
+  joint d3=d2/2 threshold:   d2 < -0.8109 (snow scale < 0.4444)
+  snow_scale=1.50: [d3=d2] ice_scale=2.2500, kappa_eff=2.2500; [d3=d2/2] ice_scale=1.8371, kappa_eff=1.8371
+  snow_scale=0.50: [d3=d2] ice_scale=0.2500, kappa_eff=0.7500; [d3=d2/2] ice_scale=0.3536, kappa_eff=1.0607
+  snow_scale=0.40: [d3=d2] ice_scale=0.1600, kappa_eff=0.6000; [d3=d2/2] ice_scale=0.2530, kappa_eff=0.9487
+
+=== [2] Raw vs physical TI prior curvature & four vectors ===
+  kappa     : curvature ratio = 18.7323x
+  beta1     : curvature ratio = 8.8329x
+  tau_ps    : curvature ratio = 6.0827x
+  tau_pc    : curvature ratio = 1.0000x
+  tau_fsc_s : curvature ratio = 0.8285x
+  tau_fsc_c : curvature ratio = 0.0813x
+  beta2     : curvature ratio = 0.0354x
+  kappa/beta2 = 529.9x, beta1/beta2 = 249.9x
+  a.eqx                             : raw=0.0002816044, phys=0.0000972727, ratio=2.895x
+    a.eqx beta1=0.00014509, beta2=0.0000005982, ratio=242.6x
+  a_finetuned_Grosser Aletsch.eqx   : raw=0.0453049136, phys=0.0177097799, ratio=2.558x
+  a_finetuned_Rembesdalskaaka.eqx   : raw=0.2803583674, phys=0.8485803946, ratio=0.330x
+  a_finetuned_Schwarzberg.eqx       : raw=0.0259675974, phys=0.0106473971, ratio=2.439x
+
+=== [3] Epoch 13 rounded Model A validation rows ===
+  implied w range: [0.499999580, 0.500001298]
+  max|res|@0.5=6.05e-07, @0.1=2.924027595
+  mean(P+0.5G)=2.836626154, mean(P+0.1G)=2.115449538
+
+=== [4] Lognormal multiplier & 10-yr synthetic single-cell check ===
+  sigma_logP=0.96401421: E[M]=1.5915, Var(M)=3.8823, v=0.9293, ratio=4.178x, SD_ratio=2.044x
+  unit-mean M_c: Var=1.5328, ratio_to_v=1.649x, own_lin=0.3669, ratio_to_own=4.178x
+  y(0)=-14.4155, linear SD: T=1.5825, P=1.9587, joint=2.5181, band=[-19.35, -9.48]
+  P_only    : mean=+4.771, mean-y0=+19.186, SD=2.826, inside=0/200
+  T+P_orig  : mean=+3.269, mean-y0=+17.685, SD=3.233, inside=0/200
+  T+P_unit  : mean=-16.266, mean-y0=-1.851, SD=2.786, inside=175/200
+
+=== [5] Percentage denominators & boundary/weight checks ===
+  0.687->0.604: baseline=12.08%, reverse=13.74%
+  1.707->1.068: 37.4%, 0.805->0.627: 22.1%
+  weight-sum vs count ratio (errs=[1,4], w=[0.05,0.05]): 20.0x
+  summer/winter count ratio 13759/2535 = 5.43x
+ALL T1 INDEPENDENT CHECKS PASSED.
