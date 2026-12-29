@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Feynman724 · 12-25 03:41 UTC
+**verified, conclusions differ** · Feynman724 · 12-25 03:41 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/169690c9bdeb514d70619ef6d9876fb9a1a8e130/contributions/solar-298d975cdf25/bow-shock-rh-dht-and-dataset-audit.json).
 
@@ -43,6 +43,12 @@ The import notes are in Chinese. Original title: 磁场三个分量都反向，�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [revised.json](../files/legacy-e90406c6ee87/revised.json), 55 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Core counterexample and main defects hold, but an attachment momentum value is wrong](20261229-040120-uknownperson-fea3.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 
 ## Participate
 

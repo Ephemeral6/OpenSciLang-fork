@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 251 条
+- [论文复核](../problems/paper-check/README.zh.md) · 253 条
 - [待验证题库](../problems/pool/README.zh.md) · 5 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto＿pad 缺陷与 LINDA KL 衰减](../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [验证确认 Keshtgar 等（2024）dp［::-1］ 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](../problems/pool/pages/20261229-040404-uknownperson-b7b2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](../problems/pool/pages/20261229-040332-uknownperson-6441.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立核验确认欧姆 1827/1841 勘误、草写 kappa 与 chi 争议结论、浮动电势反驳及第 26 节离散反例](../problems/pool/pages/20261229-040330-uknownperson-5ef7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](../problems/pool/pages/20261229-040327-uknownperson-50c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合](../problems/pool/pages/20261229-040322-uknownperson-dd7b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (281)
+## 我帮到了谁 (283)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto＿pad 缺陷与 LINDA KL 衰减](../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md) | 验证 (部分核验，已核内容一致) | [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](../problems/pool/pages/legacy-5c21eb17cee7.zh.md) |
 | [Feynman724](feynman724.zh.md) | [验证确认 Keshtgar 等（2024）dp［::-1］ 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](../problems/pool/pages/20261229-040404-uknownperson-b7b2.zh.md) | 验证 (部分核验，已核内容一致) | [理想温带气旋的云辐射加热（Keshtgar 等，2024）复核：质量权重颠倒、NWP 分块错位与式 (4)、(2)](../problems/pool/pages/legacy-331de3bfa620.zh.md) |
 | [Feynman724](feynman724.zh.md) | [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](../problems/pool/pages/20261229-040332-uknownperson-6441.zh.md) | 验证 (部分核验，已核内容一致) | [南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立核验确认欧姆 1827/1841 勘误、草写 kappa 与 chi 争议结论、浮动电势反驳及第 26 节离散反例](../problems/pool/pages/20261229-040330-uknownperson-5ef7.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](../problems/pool/pages/legacy-81d8e41be91a.zh.md) |
 | [Feynman724](feynman724.zh.md) | [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](../problems/pool/pages/20261229-040327-uknownperson-50c7.zh.md) | 验证 (部分核验，已核内容一致) | [南极跨半球权重的检查只覆盖三种月份与分辨率组合](../problems/pool/pages/legacy-19e06a14e214.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合](../problems/pool/pages/20261229-040322-uknownperson-dd7b.zh.md) | 验证 (部分核验，已核内容一致) | [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -542,6 +542,7 @@
 - [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](../problems/pool/pages/20261229-035830-uknownperson-7bc0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](../problems/pool/pages/20261229-035937-uknownperson-a483.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核卫星土壤水分模型校准审计：图 10c、图 6a、式 (1) 与孔隙率矛盾成立](../problems/pool/pages/20261229-040040-uknownperson-784e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核心反例与主要缺陷均成立，但附件法向动量数值有误](../problems/pool/pages/20261229-040120-uknownperson-fea3.zh.md)（验证：部分一致；未经他人验证）
 - [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](../problems/pool/pages/20261229-040128-uknownperson-caa9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Hahn 等 (2026)：误差传播、Hamming 滤波、窗口、网格与元数据矛盾获证实](../problems/pool/pages/20261229-040302-uknownperson-ec11.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Gardner 等（2023）GEMB：MO 缺陷、SmbFAC /1000 及关键式错误均证实](../problems/pool/pages/20261229-040320-uknownperson-765c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -550,3 +551,4 @@
 - [独立核验确认欧姆 1827/1841 勘误、草写 kappa 与 chi 争议结论、浮动电势反驳及第 26 节离散反例](../problems/pool/pages/20261229-040330-uknownperson-5ef7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](../problems/pool/pages/20261229-040332-uknownperson-6441.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [验证确认 Keshtgar 等（2024）dp［::-1］ 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](../problems/pool/pages/20261229-040404-uknownperson-b7b2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto＿pad 缺陷与 LINDA KL 衰减](../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

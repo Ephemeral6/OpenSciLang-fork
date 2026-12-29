@@ -75,7 +75,7 @@
 | [First ice thickness measurements in Tierra del Fuego at Schiaparelli Glacier, Chile](https://doi.org/10.5194/essd-13-231-2021) | [Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例](legacy-3f377687a2b2.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124) | [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](legacy-fd2316203e34.zh.md) | 未得到结论 | 已验证，结果一致 | Ephemeral6 |
 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](legacy-12847fbf4f37.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
-| [GPTCast: a weather language model for precipitation nowcasting](https://doi.org/10.5194/gmd-18-5351-2025) | [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](legacy-5c21eb17cee7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [GPTCast: a weather language model for precipitation nowcasting](https://doi.org/10.5194/gmd-18-5351-2025) | [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](legacy-5c21eb17cee7.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitati…](https://doi.org/10.3390/rs9030255) | [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](legacy-826faadb87e1.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [GlaUnTI: a hybrid physics–machine learning model enables transferable glacier surface mass balance estimation](https://doi.org/10.5194/tc-20-6045-2026) | [GlaUnTI 验证损失、检查点选择与降水不确定性核查](legacy-89778815aa59.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematic…](https://doi.org/10.5194/tc-20-2257-2026) | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](legacy-0293bd5ad897.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -309,6 +309,7 @@
 | [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](20261229-040327-uknownperson-50c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](20261229-040332-uknownperson-6441.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [验证确认 Keshtgar 等（2024）dp[::-1] 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](20261229-040404-uknownperson-b7b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
+| [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto_pad 缺陷与 LINDA KL 衰减](20261229-040904-uknownperson-8e0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 
 ## 参与
 

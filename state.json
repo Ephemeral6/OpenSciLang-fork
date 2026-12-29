@@ -11962,7 +11962,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13315,7 +13315,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -45110,6 +45110,31 @@
   "path": "problems/pool/entries/20261229-040040-uknownperson-784e.md"
  },
  {
+  "id": "20261229-040120-uknownperson-fea3",
+  "problem": "pool",
+  "title": "核心反例与主要缺陷均成立，但附件法向动量数值有误",
+  "titles": {
+   "en": "Core counterexample and main defects hold, but an attachment momentum value is wrong"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040120",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-e90406c6ee87",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_angeo2022.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040120-uknownperson-fea3.md"
+ },
+ {
   "id": "20261229-040128-uknownperson-caa9",
   "problem": "pool",
   "title": "部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致",
@@ -45307,5 +45332,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-040404-uknownperson-b7b2.md"
+ },
+ {
+  "id": "20261229-040904-uknownperson-8e0d",
+  "problem": "pool",
+  "title": "Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto_pad bugs, and LINDA KL attrition",
+  "titles": {
+   "zh": "验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto_pad 缺陷与 LINDA KL 衰减"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040904",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-5c21eb17cee7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_gptcast2025.py",
+   "verify_gptcast2025_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040904-uknownperson-8e0d.md"
  }
 ]

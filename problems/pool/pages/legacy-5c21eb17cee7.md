@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 21:48 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 21:48 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/9833dd262e4e219e5e5cbc539b62b621f0966094/contributions/rain-870a1fa855ad/gptcast-ablation-leakage-and-metric-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-5c21eb17cee7/original.json), 72 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto_pad bugs, and LINDA KL attrition](20261229-040904-uknownperson-8e0d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 
 ## Participate
 

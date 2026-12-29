@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 03:41 UTC
+**已验证，结论有分歧** · Feynman724 · 12-25 03:41 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/169690c9bdeb514d70619ef6d9876fb9a1a8e130/contributions/solar-298d975cdf25/bow-shock-rh-dht-and-dataset-audit.json)。
 
@@ -41,6 +41,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-e90406c6ee87/revised.json)，55 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [核心反例与主要缺陷均成立，但附件法向动量数值有误](20261229-040120-uknownperson-fea3.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 
 ## 参与
 

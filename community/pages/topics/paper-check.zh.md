@@ -11,7 +11,7 @@
 
 **研究目标**　依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
 
-共 530 项研究结果。整项核验一致 96 项，部分核验相符 218 项，尚待核验 190 项，有分歧或需复查 26 项。
+共 530 项研究结果。整项核验一致 96 项，部分核验相符 219 项，尚待核验 188 项，有分歧或需复查 27 项。
 
 - **研究结果** · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 已验证，结果一致
   - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据上做的完整窗口计算，未必能在 2023-0…
@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [理想温带气旋的云辐射加热（Keshtgar 等，2024）复核：质量权重颠倒、NWP 分块错位与式 (4)、(2)](../../../problems/pool/pages/legacy-331de3bfa620.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-040404-uknownperson-b7b2.zh.md) · 未下载或视觉核查 acp-24-4751-2024.pdf，也未对 plots4paper/figure10-12.pdf 进行矢量提取（论文正文与公式核查基于 Copernicus JATS XML）。未从原始经纬度网格重新计算 34.1% 越界网格中心比例或 14.55 km 最大位移，也未单独复核图 10 dom04 2–4 km vo 的 +18.…
+- **最近一次计入的核验** · [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](../../../problems/pool/pages/legacy-5c21eb17cee7.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md) · 对 Zenodo 13594332 二进制检查点（vae＿mae.ckpt、vae＿mwae.ckpt、gptcast＿8.ckpt、gptcast＿16.ckpt）的只读 HTTP Range 请求超时，因此未从 data.pkl 直接读取张量形状与 VQGAN 精确总参数量（90,666,669 / 90,707,737）。未下载多 GB 雷达归档包（…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -91,6 +91,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
 - [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../../../problems/pool/pages/legacy-016450d9c51c.zh.md) · 已验证，结论有分歧
 - [VIIRS 夜间气溶胶光学厚度复核：分组均方误差不可能成立、表 1 非单调及 2019 与 2026 版本不相容](../../../problems/pool/pages/legacy-5f662e32e9cb.zh.md) · 已验证，结论有分歧
+- [磁场三个分量都反向，法向投影仍可保持正值](../../../problems/pool/pages/legacy-e90406c6ee87.zh.md) · 已验证，结论有分歧
 - [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](../../../problems/pool/pages/legacy-f757617442c7.zh.md) · 已验证，结论有分歧
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
@@ -132,8 +133,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto＿pad 缺陷与 LINDA KL 衰减](../../../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [验证确认 Keshtgar 等（2024）dp［::-1］ 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](../../../problems/pool/pages/20261229-040404-uknownperson-b7b2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](../../../problems/pool/pages/20261229-040332-uknownperson-6441.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](../../../problems/pool/pages/20261229-040327-uknownperson-50c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核 Gardner 等（2023）GEMB：MO 缺陷、SmbFAC /1000 及关键式错误均证实](../../../problems/pool/pages/20261229-040320-uknownperson-765c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核 Hahn 等 (2026)：误差传播、Hamming 滤波、窗口、网格与元数据矛盾获证实](../../../problems/pool/pages/20261229-040302-uknownperson-ec11.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

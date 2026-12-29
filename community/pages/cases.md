@@ -121,6 +121,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Compare the record and its verification. Where do the results first diverge?
 - [VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity ＆ 2019/2026 contract incompatibilities](../../problems/pool/pages/legacy-5f662e32e9cb.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Reversing all three magnetic field components need not reverse the normal projection](../../problems/pool/pages/legacy-e90406c6ee87.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [audit(sea-3ec376093386): PSMSL primary-data falsification of annual OLS, GIA baseline, and VLM contract](../../problems/pool/pages/legacy-f757617442c7.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ

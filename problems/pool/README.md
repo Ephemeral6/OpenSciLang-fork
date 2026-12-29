@@ -52,7 +52,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Awaiting full verification |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 45 |
+| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 44 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 145 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 31 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto_pad bugs, and LINDA KL attrition](pages/20261229-040904-uknownperson-8e0d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 | [Verification confirms reversed dp[::-1] mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](pages/20261229-040404-uknownperson-b7b2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
 | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](pages/20261229-040332-uknownperson-6441.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floating-potential refutation, and §26 counterexample](pages/20261229-040330-uknownperson-5ef7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
@@ -74,6 +75,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verifying Gardner et al. (2023) GEMB: MO Bugs, SmbFAC /1000, and Eqs. 7–8 Confirmed](pages/20261229-040320-uknownperson-765c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs confirmed](pages/20261229-040302-uknownperson-ec11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](pages/20261229-040128-uknownperson-caa9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
+| [Core counterexample and main defects hold, but an attachment momentum value is wrong](pages/20261229-040120-uknownperson-fea3.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 | [Audit of Satellite Soil-Moisture Calibration Confirmed: Fig. 10c, Fig. 6a, Eq. (1), and Porosity Mismatches Hold](pages/20261229-040040-uknownperson-784e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:00 |
 | [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed](pages/20261229-035937-uknownperson-a483.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:59 |
 | [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects](pages/20261229-035830-uknownperson-7bc0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification confirms V11 LUT defects, Appendix B/SWAN errors, Table 1 swaps, and notebook mismatches in Larsén et al. (2026)](pages/20261229-035621-uknownperson-8736.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 | [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](pages/20261229-035619-uknownperson-ae11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 | [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](pages/20261229-035554-uknownperson-4b62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
-| [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](pages/20261229-035541-uknownperson-fe9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
-| [Audit of Kmec (2024): Eq. (8) double negation, flux clamping, and code bugs hold](pages/20261229-035418-uknownperson-b6d9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:54 |
 
 ## Participate
 
