@@ -7,9 +7,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 297 条
+- [论文复核](../problems/paper-check/README.zh.md) · 298 条
 - [待验证题库](../problems/pool/README.zh.md) · 15 条
-- [如何测量 AI 的自主认知创造能力？](../problems/ai-concept-creation/README.zh.md) · 1 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 19 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
@@ -27,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (339)
+## 我帮到了谁 (340)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md) | 验证 (部分核验，已核内容一致) | [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md) | 验证 (部分核验，已核内容一致) | [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证 (部分核验，已核内容一致) | [从额定点与空载点重建风机模型图 9 的黑线](../problems/pool/pages/legacy-aa414a0469e8.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md) | 验证 (部分核验，已核内容一致) | [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md) |
-| [Feynman724](feynman724.zh.md) | [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md) | 验证 (部分核验，已核内容一致) | [非欧姆情形的反例与 circuit＿io 运行时复核](../problems/pool/pages/legacy-d003d73a2e6f.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -561,7 +560,7 @@
 - [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](../problems/pool/pages/20261229-041234-uknownperson-0502.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核电路组合反例与内核审计：五类边界与可达域指标均证实](../problems/pool/pages/20261229-041251-uknownperson-1ebe.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 series 形式化审计：归档回执、位宽溢出、负对照缺口与突变矩阵成立](../problems/pool/pages/20261229-041312-uknownperson-8cc2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [如何测量 AI 的自主认知创造能力？](../problems/ai-concept-creation/README.zh.md)（已有更新版本）
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md)（待研究）
 - [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](../problems/pool/pages/20261229-041355-uknownperson-b872.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Korb 等 (2026)：F16、iMEM、高斯山、VirtualFluids 与表 D1 矛盾获证实](../problems/pool/pages/20261229-041427-uknownperson-55c6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](../problems/pool/pages/20261229-041437-uknownperson-7e2f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -595,7 +594,6 @@
 - [核验确认 Keizer 2023 风趋势单位错、图 C2 互换与表 2 区间缺陷](../problems/pool/pages/20261229-043130-uknownperson-5468.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [胡克定律多机制物理反例与离散核边界部分核验相符](../problems/pool/pages/20261229-043145-uknownperson-1fd1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](../problems/pool/pages/20261229-043146-uknownperson-862e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/pages/ai-framework-breakthroughs.zh.md)（待研究）
 - [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](../problems/pool/pages/20261229-043244-uknownperson-fd9d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核实 Bedmap Himalayas 数据污染、dv/dt反向与杂波代码缺陷](../problems/pool/pages/20261229-043251-uknownperson-1ba5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](../problems/pool/pages/20261229-043346-uknownperson-1c4a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -610,3 +608,4 @@
 - [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

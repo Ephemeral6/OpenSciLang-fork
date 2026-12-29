@@ -24,7 +24,7 @@
 | 2023 | [Influence of coplanar double fissures on failure characteristics of sandstone and fracture mechanics analysis](https://doi.org/10.3389/feart.2023.1180636)  | `fracture-225d531e1651` | [1](../../../pool/pages/20261228-071203-gavinnull-7b69.zh.md) [2](../../../pool/pages/legacy-69f15e28354d.zh.md) |
 | 2021 | [Effect of Rod-like Structure on Fatigue Life, Short Surface Crack Initiation and Growth Characteristics of Extruded Aluminum Alloy A2024 (Analysis via Modified Linear Elastic Fracture Mechanics)](https://doi.org/10.3390/ma14247538)  | `fracture-6405f293974f` | [1](../../../pool/pages/legacy-48f7a42c5454.zh.md) |
 | 2021 | [Fracture Mechanics—Theory, Modeling and Applications](https://doi.org/10.3390/app11167371) 社论 | `fracture-2e6ae6140340` | [1](../../../pool/pages/20261228-075646-gavinnull-872c.zh.md) [2](../../../pool/pages/legacy-266c57125e2d.zh.md) |
-| 2019 | [Fracture Mechanics Solutions for Interfacial Cracks between Compressible Thin Layers and Substrates](https://doi.org/10.3390/coatings9030152)  | `fracture-3dbfd0961306` | [1](../../../pool/pages/legacy-273ae7260f43.zh.md) |
+| 2019 | [Fracture Mechanics Solutions for Interfacial Cracks between Compressible Thin Layers and Substrates](https://doi.org/10.3390/coatings9030152)  | `fracture-3dbfd0961306` | [1](../../../pool/pages/20261229-044657-uknownperson-9727.zh.md) [2](../../../pool/pages/legacy-273ae7260f43.zh.md) |
 | 2019 | [The Effect of Hybridized Carbon Nanotubes, Silica Nanoparticles, and Core-Shell Rubber on Tensile, Fracture Mechanics and Electrical Properties of Epoxy Nanocomposites](https://doi.org/10.3390/nano9071057)  | `fracture-a70a2ae5c243` | [1](../../../pool/pages/legacy-2eab008ab010.zh.md) |
 
 ## 其他候选论文

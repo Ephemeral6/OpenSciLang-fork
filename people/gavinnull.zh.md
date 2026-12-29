@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (316)
+## 别人如何回应我的工作 (317)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md) | 验证 (部分核验，已核内容一致) | [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证 (部分核验，已核内容一致) | [从额定点与空载点重建风机模型图 9 的黑线](../problems/pool/pages/legacy-aa414a0469e8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md) | 验证 (部分核验，已核内容一致) | [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) | 验证 (部分核验，已核内容一致) | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) | 引用 | [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -129,7 +129,7 @@
 - [从额定点与空载点重建风机模型图 9 的黑线](../problems/pool/pages/legacy-aa414a0469e8.zh.md)（部分核验，已核内容一致）
 - [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md)（已验证，结果一致）
 - [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md)（部分核验，已核内容一致）
-- [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md)（未经他人验证）
+- [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md)（部分核验，已核内容一致）
 - [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md)（部分核验，已核内容一致）
 - [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)（已验证，结果一致）
 - [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)、[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)

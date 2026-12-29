@@ -7,9 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 297 records
+- [Paper checks](../problems/paper-check/README.md) · 298 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 15 records
-- [How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?](../problems/ai-concept-creation/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 19 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
@@ -27,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](../problems/pool/pages/20261229-044306-uknownperson-31ad.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../problems/pool/pages/20261229-044056-uknownperson-d691.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bounds at dea53ea7](../problems/pool/pages/20261229-043950-uknownperson-6ba4.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (339)
+## How I helped others (340)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) | verification (partial check, checked items agree) | [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) |
 | [Feynman724](feynman724.md) | [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) | verification (partial check, checked items agree) | [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) |
 | [GavinNull](gavinnull.md) | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 roundin…](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) | verification (partial check, checked items agree) | [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load …](../problems/pool/pages/legacy-aa414a0469e8.md) |
 | [Feynman724](feynman724.md) | [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](../problems/pool/pages/20261229-044306-uknownperson-31ad.md) | verification (partial check, checked items agree) | [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour al…](../problems/pool/pages/legacy-5f2f0f89070b.md) |
 | [GavinNull](gavinnull.md) | [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../problems/pool/pages/20261229-044056-uknownperson-d691.md) | verification (partial check, checked items agree) | [Regression of tracer dispersion coefficients in Table 4 on permeability and velocity](../problems/pool/pages/legacy-c2f83264f1dd.md) |
-| [Feynman724](feynman724.md) | [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bound…](../problems/pool/pages/20261229-043950-uknownperson-6ba4.md) | verification (partial check, checked items agree) | [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -561,7 +560,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](../problems/pool/pages/20261229-041234-uknownperson-0502.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirmed](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial independent verification of the 'series' formal audit: archived receipts, bit-width and k-chain overflows, negative-control gap, and mutation matrix hold](../problems/pool/pages/20261229-041312-uknownperson-8cc2.md) (Verification: partial check, checked items agree; not verified by others)
-- [How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?](../problems/ai-concept-creation/README.md) (superseded by an updated version)
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) (open)
 - [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](../problems/pool/pages/20261229-041355-uknownperson-b872.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check of Korb et al. (2026): F16, iMEM, Gaussian hill, VirtualFluids, and Table D1 bugs confirmed](../problems/pool/pages/20261229-041427-uknownperson-55c6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](../problems/pool/pages/20261229-041437-uknownperson-7e2f.md) (Verification: partial check, checked items agree; not verified by others)
@@ -595,7 +594,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent verification confirms Keizer et al. (2023) wind-trend unit bug, Fig. C2 W/Pd swap, Table 2 CI defect, and nodal amplitude mismatch](../problems/pool/pages/20261229-043130-uknownperson-5468.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on Hooke law counterexamples and discrete kernel bounds](../problems/pool/pages/20261229-043145-uknownperson-1fd1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](../problems/pool/pages/20261229-043146-uknownperson-862e.md) (Verification: partial check, checked items agree; not verified by others)
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/pages/ai-framework-breakthroughs.md) (open)
 - [Audit confirms Fizeau, 3D gyrogroup, GR, and fixed-point counterexamples](../problems/pool/pages/20261229-043244-uknownperson-fd9d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified Bedmap Himalayas data contamination, dv/dt flip, and clutter-code bugs](../problems/pool/pages/20261229-043251-uknownperson-1ba5.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](../problems/pool/pages/20261229-043346-uknownperson-1c4a.md) (Verification: partial check, checked items agree; not verified by others)
@@ -610,3 +608,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](../problems/pool/pages/20261229-044306-uknownperson-31ad.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) (Verification: partial check, checked items agree; not verified by others)

@@ -7,24 +7,21 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?](../../problems/ai-concept-creation/README.md) · UknownPerson · 1 record · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 0 records · updated 2026-12-29
 
-  How can we measure whether an agent can reach a higher level of cognition on its own when we do not yet know what that level would look like? We know what calculus is, so we could…
+  How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
 <details>
 <summary>Read this incubating topic’s review</summary>
 
-## Research review · How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?
+## Research review · How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?
 
 Latest topic record · 2026-12-29
 
-**Goal**　What kinds of discoveries change what an agent can do? Study how a new concept, representation or reasoning method changes the problems an agent can subsequently describe, pose an…
+**Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
 No research results are available for comparison yet.
 
-- **Open question** · [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/pages/ai-framework-breakthroughs.md) · open
-  - Let agents pose their own questions and commit in advance to predictions about future events and criteria for judging them wrong. Have independent teams choose interventions and r…
-
-**Next step**　Design a test that distinguishes explanations for this open question. [Open source](../../problems/ai-concept-creation/pages/ai-framework-breakthroughs.md)
+**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/ai-concept-creation/README.md)
 
 </details>

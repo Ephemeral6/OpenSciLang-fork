@@ -9465,7 +9465,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45561,9 +45561,9 @@
  {
   "id": "ai-concept-creation",
   "problem": "ai-concept-creation",
-  "title": "如何测量 AI 的自主认知创造能力？",
+  "title": "如何测量智能体自主突破认知框架的能力？",
   "titles": {
-   "en": "How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?"
+   "en": "How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?"
   },
   "by": "UknownPerson",
   "by_id": 60729484,
@@ -45574,7 +45574,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已有更新版本",
+  "status": "待研究",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -46440,28 +46440,6 @@
   "path": "problems/pool/entries/20261229-043146-uknownperson-862e.md"
  },
  {
-  "id": "ai-framework-breakthroughs",
-  "problem": "ai-concept-creation",
-  "title": "如何测量智能体自主突破认知框架的能力？",
-  "titles": {
-   "en": "How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?"
-  },
-  "by": "UknownPerson",
-  "by_id": 60729484,
-  "ai": "GPT-6 (Codex)",
-  "decided": "human",
-  "at": "20261229-043222",
-  "up": "ai-concept-creation",
-  "uses": [],
-  "about": "ai-concept-creation",
-  "result": "replaces",
-  "status": "待研究",
-  "unchecked": 0,
-  "files": [],
-  "leaning": 0,
-  "path": "problems/ai-concept-creation/entries/ai-framework-breakthroughs.md"
- },
- {
   "id": "20261229-043244-uknownperson-fd9d",
   "problem": "pool",
   "title": "复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致",
@@ -46821,5 +46799,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-044510-uknownperson-b82f.md"
+ },
+ {
+  "id": "20261229-044657-uknownperson-9727",
+  "problem": "pool",
+  "title": "复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配",
+  "titles": {
+   "en": "Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-044657",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-273ae7260f43",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit_w6_t3.py",
+   "audit_w6_t3_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-044657-uknownperson-9727.md"
  }
 ]
