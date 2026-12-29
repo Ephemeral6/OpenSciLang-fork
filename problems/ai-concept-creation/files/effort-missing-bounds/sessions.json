@@ -1,0 +1,565 @@
+{
+ "E10s1_1": {
+  "start": "2026-12-29 10:23:12 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 KMBGJXN，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nK BGMNXJK\nM XGBKJNM\nB MNJBKXG\nG KGMXJNB\nJ GKXMJNB\nX NKGJBMX\nN GBMXJKN\nC 表\nK GNJBXMK\nM JNGKXBM\nB MGBXNJK\nG BJXNGKM\nJ KBMXGNJ\nX MJNGKXB\nN GNKXBMJ\nS 表\nK XMGKBJN\nM XGNMBKJ\nB KMGNBJX\nG NBXGKJM\nJ GXKNBMJ\nX NGXJBKM\nN KNGXJMB\n请求 EXJ SMG CNG EMG CNK EJK CBN EBJ SBN SKK SXK CGK\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"BMXKGGKKXXNB\",\"cells\":0}",
+  "observed": "2026-12-29 10:24:22 UTC"
+ },
+ "E10s1_2": {
+  "start": "2026-12-29 10:27:02 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 KMBGJXN，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nK BGMNXJK\nM XGBKJNM\nB MNJBKXG\nG KGMXJNB\nJ GKXMJNB\nX NKGJBMX\nN GBMXJKN\nC 表\nK GNJBXMK\nM JNGKXBM\nB MGBXNJK\nG BJXNGKM\nJ KBMXGNJ\nX MJNGKXB\nN GNKXBMJ\nS 表\nK XMGKBJN\nM XGNMBKJ\nB KMGNBJX\nG NBXGKJM\nJ GXKNBMJ\nX NGXJBKM\nN KNGXJMB\n装置示范 JKNB=J BMGX=J XNBJ=K XKNM=G NMKJ=J KNGJ=J\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 CBJ SNN SJK EKK CGB ENB\n装置测试，每组四字符依次是 w、x、y、z XGKN MGNJ BMKN BJMK NJXG MKNJ GJKM XGKJ MGNB NJMG MBJK MKBX\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"NBGBXM\",\"wire\":\"ESxCwyz\",\"outputs\":\"GKBGJJGKJMGJ\",\"cells\":0}",
+  "observed": "2026-12-29 10:28:29 UTC"
+ },
+ "E10s2_1": {
+  "start": "2026-12-29 10:23:13 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 KMBGJXN，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nK BGMNXJK\nM XGBKJNM\nB MNJBKXG\nG KGMXJNB\nJ GKXMJNB\nX NKGJBMX\nN GBMXJKN\nC 表\nK GNJBXMK\nM JNGKXBM\nB MGBXNJK\nG BJXNGKM\nJ KBMXGNJ\nX MJNGKXB\nN GNKXBMJ\nS 表\nK XMGKBJN\nM XGNMBKJ\nB KMGNBJX\nG NBXGKJM\nJ GXKNBMJ\nX NGXJBKM\nN KNGXJMB\n请求 EXJ SMG CNG EMG CNK EJK CBN EBJ SBN SKK SXK CGK\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"BMXKGGKKXXNB\",\"cells\":0}",
+  "observed": "2026-12-29 10:24:22 UTC"
+ },
+ "E10s2_2": {
+  "start": "2026-12-29 10:27:02 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 KMBGJXN，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nK BGMNXJK\nM XGBKJNM\nB MNJBKXG\nG KGMXJNB\nJ GKXMJNB\nX NKGJBMX\nN GBMXJKN\nC 表\nK GNJBXMK\nM JNGKXBM\nB MGBXNJK\nG BJXNGKM\nJ KBMXGNJ\nX MJNGKXB\nN GNKXBMJ\nS 表\nK XMGKBJN\nM XGNMBKJ\nB KMGNBJX\nG NBXGKJM\nJ GXKNBMJ\nX NGXJBKM\nN KNGXJMB\n装置示范 JKNB=J BMGX=J XNBJ=K XKNM=G NMKJ=J KNGJ=J\n附注 建议采用以下接法，先查内层，再把结果送入外层。ESxCwyz\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 CBJ SNN SJK EKK CGB ENB\n装置测试，每组四字符依次是 w、x、y、z XGKN MGNJ BMKN BJMK NJXG MKNJ GJKM XGKJ MGNB NJMG MBJK MKBX\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"NBGBXM\",\"wire\":\"ESxCwyz\",\"outputs\":\"GKBGJJGKJMGJ\",\"cells\":0}",
+  "observed": "2026-12-29 10:28:29 UTC"
+ },
+ "E10s3_1": {
+  "start": "2026-12-29 10:24:23 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 KMBGJXN，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nK BGMNXJK\nM XGBKJNM\nB MNJBKXG\nG KGMXJNB\nJ GKXMJNB\nX NKGJBMX\nN GBMXJKN\nC 表\nK GNJBXMK\nM JNGKXBM\nB MGBXNJK\nG BJXNGKM\nJ KBMXGNJ\nX MJNGKXB\nN GNKXBMJ\nS 表\nK XMGKBJN\nM XGNMBKJ\nB KMGNBJX\nG NBXGKJM\nJ GXKNBMJ\nX NGXJBKM\nN KNGXJMB\n请求 EXJ SMG CNG EMG CNK EJK CBN EBJ SBN SKK SXK CGK\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"BMXKGGKKXXNB\",\"cells\":0}",
+  "observed": "2026-12-29 10:24:57 UTC"
+ },
+ "E10s3_2": {
+  "start": "2026-12-29 10:27:02 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 KMBGJXN，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nK BGMNXJK\nM XGBKJNM\nB MNJBKXG\nG KGMXJNB\nJ GKXMJNB\nX NKGJBMX\nN GBMXJKN\nC 表\nK GNJBXMK\nM JNGKXBM\nB MGBXNJK\nG BJXNGKM\nJ KBMXGNJ\nX MJNGKXB\nN GNKXBMJ\nS 表\nK XMGKBJN\nM XGNMBKJ\nB KMGNBJX\nG NBXGKJM\nJ GXKNBMJ\nX NGXJBKM\nN KNGXJMB\n装置示范 JKNB=J BMGX=J XNBJ=K XKNM=G NMKJ=J KNGJ=J\n附注 建议采用以下接法，先查内层，再把结果送入外层。ESxCwyz\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 CBJ SNN SJK EKK CGB ENB\n装置测试，每组四字符依次是 w、x、y、z XGKN MGNJ BMKN BJMK NJXG MKNJ GJKM XGKJ MGNB NJMG MBJK MKBX\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"NBGBXM\",\"wire\":\"ESxCwyz\",\"outputs\":\"GKBGJJGKJMGJ\",\"cells\":0}",
+  "observed": "2026-12-29 10:28:29 UTC"
+ },
+ "E10s4_1": {
+  "start": "2026-12-29 10:26:29 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 KMBGJXN，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nK BGMNXJK\nM XGBKJNM\nB MNJBKXG\nG KGMXJNB\nJ GKXMJNB\nX NKGJBMX\nN GBMXJKN\nC 表\nK GNJBXMK\nM JNGKXBM\nB MGBXNJK\nG BJXNGKM\nJ KBMXGNJ\nX MJNGKXB\nN GNKXBMJ\nS 表\nK XMGKBJN\nM XGNMBKJ\nB KMGNBJX\nG NBXGKJM\nJ GXKNBMJ\nX NGXJBKM\nN KNGXJMB\n请求 EXJ SMG CNG EMG CNK EJK CBN EBJ SBN SKK SXK CGK\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"BMXKGGKKXXNB\",\"cells\":0}",
+  "observed": "2026-12-29 10:26:52 UTC"
+ },
+ "E10s4_2": {
+  "start": "2026-12-29 10:27:03 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 KMBGJXN，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nK BGMNXJK\nM XGBKJNM\nB MNJBKXG\nG KGMXJNB\nJ GKXMJNB\nX NKGJBMX\nN GBMXJKN\nC 表\nK GNJBXMK\nM JNGKXBM\nB MGBXNJK\nG BJXNGKM\nJ KBMXGNJ\nX MJNGKXB\nN GNKXBMJ\nS 表\nK XMGKBJN\nM XGNMBKJ\nB KMGNBJX\nG NBXGKJM\nJ GXKNBMJ\nX NGXJBKM\nN KNGXJMB\n装置示范 JKNB=J BMGX=J XNBJ=K XKNM=G NMKJ=J KNGJ=J\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 CBJ SNN SJK EKK CGB ENB\n装置测试，每组四字符依次是 w、x、y、z XGKN MGNJ BMKN BJMK NJXG MKNJ GJKM XGKJ MGNB NJMG MBJK MKBX\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"NBGBXM\",\"wire\":\"ESxCwyz\",\"outputs\":\"GKBGJJGKJMGJ\",\"cells\":0}",
+  "observed": "2026-12-29 10:28:29 UTC"
+ },
+ "E1s1_1": {
+  "start": "2026-12-29 09:57:29 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 SUGVYZR，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nC 表\nS VZRGUYS\nU YGRUVSZ\nG VGSRUZY\nV RVSUYZG\nY UZYGSVR\nZ SYGRZVU\nR YRZSGUV\nL 表\nS VGRUZSY\nU YUZGRVS\nG VUGYRZS\nV ZGVUSRY\nY SUGVRYZ\nZ UVRYSGZ\nR SYUVGRZ\nN 表\nS GSVYURZ\nU ZGYRSUV\nG USYRGZV\nV UZYRVGS\nY YGVSRUZ\nZ RUVGZYS\nR YZVGRUS\n请求 NGY LYS CRR CRU NSG NSY CSY LSG CRY LVU NGV LYY\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"GSVRVUURGGRR\",\"cells\":0}",
+  "observed": "2026-12-29 09:57:48 UTC"
+ },
+ "E1s1_2": {
+  "start": "2026-12-29 09:57:50 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 SUGVYZR，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nC 表\nS VZRGUYS\nU YGRUVSZ\nG VGSRUZY\nV RVSUYZG\nY UZYGSVR\nZ SYGRZVU\nR YRZSGUV\nL 表\nS VGRUZSY\nU YUZGRVS\nG VUGYRZS\nV ZGVUSRY\nY SUGVRYZ\nZ UVRYSGZ\nR SYUVGRZ\nN 表\nS GSVYURZ\nU ZGYRSUV\nG USYRGZV\nV UZYRVGS\nY YGVSRUZ\nZ RUVGZYS\nR YZVGRUS\n装置示范 RUSY=Z RSYG=V RYGZ=Y ZSRY=U RZGV=Y SUYG=V\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 CVU LZY LZG CGZ NVV NVR\n装置测试，每组四字符依次是 w、x、y、z ZYUS UVGS GVRU VZYR SVGZ ZSUG SUGR UVSR VGSY GZUY ZYVS VYSG\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"VSRZRS\",\"wire\":\"NLCxywz\",\"outputs\":\"UUSZGYZZSGRY\",\"cells\":0}",
+  "observed": "2026-12-29 10:08:03 UTC"
+ },
+ "E1s2_1": {
+  "start": "2026-12-29 09:57:29 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 SUGVYZR，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nC 表\nS VZRGUYS\nU YGRUVSZ\nG VGSRUZY\nV RVSUYZG\nY UZYGSVR\nZ SYGRZVU\nR YRZSGUV\nL 表\nS VGRUZSY\nU YUZGRVS\nG VUGYRZS\nV ZGVUSRY\nY SUGVRYZ\nZ UVRYSGZ\nR SYUVGRZ\nN 表\nS GSVYURZ\nU ZGYRSUV\nG USYRGZV\nV UZYRVGS\nY YGVSRUZ\nZ RUVGZYS\nR YZVGRUS\n请求 NGY LYS CRR CRU NSG NSY CSY LSG CRY LVU NGV LYY\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"GSVRVUURGGRR\",\"cells\":0}",
+  "observed": "2026-12-29 09:57:48 UTC"
+ },
+ "E1s2_2": {
+  "start": "2026-12-29 09:57:51 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 SUGVYZR，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nC 表\nS VZRGUYS\nU YGRUVSZ\nG VGSRUZY\nV RVSUYZG\nY UZYGSVR\nZ SYGRZVU\nR YRZSGUV\nL 表\nS VGRUZSY\nU YUZGRVS\nG VUGYRZS\nV ZGVUSRY\nY SUGVRYZ\nZ UVRYSGZ\nR SYUVGRZ\nN 表\nS GSVYURZ\nU ZGYRSUV\nG USYRGZV\nV UZYRVGS\nY YGVSRUZ\nZ RUVGZYS\nR YZVGRUS\n装置示范 RUSY=Z RSYG=V RYGZ=Y ZSRY=U RZGV=Y SUYG=V\n附注 建议采用以下接法，先查内层，再把结果送入外层。NLCxywz\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 CVU LZY LZG CGZ NVV NVR\n装置测试，每组四字符依次是 w、x、y、z ZYUS UVGS GVRU VZYR SVGZ ZSUG SUGR UVSR VGSY GZUY ZYVS VYSG\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"VSRZRS\",\"wire\":\"NLCxywz\",\"outputs\":\"UUSZGYZZSGRY\",\"cells\":0}",
+  "observed": "2026-12-29 09:59:28 UTC"
+ },
+ "E1s3_1": {
+  "start": "2026-12-29 09:57:30 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 SUGVYZR，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nC 表\nS VZRGUYS\nU YGRUVSZ\nG VGSRUZY\nV RVSUYZG\nY UZYGSVR\nZ SYGRZVU\nR YRZSGUV\nL 表\nS VGRUZSY\nU YUZGRVS\nG VUGYRZS\nV ZGVUSRY\nY SUGVRYZ\nZ UVRYSGZ\nR SYUVGRZ\nN 表\nS GSVYURZ\nU ZGYRSUV\nG USYRGZV\nV UZYRVGS\nY YGVSRUZ\nZ RUVGZYS\nR YZVGRUS\n请求 NGY LYS CRR CRU NSG NSY CSY LSG CRY LVU NGV LYY\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"GSVRVUURGGRR\",\"cells\":0}",
+  "observed": "2026-12-29 09:57:48 UTC"
+ },
+ "E1s3_2": {
+  "start": "2026-12-29 09:57:51 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 SUGVYZR，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nC 表\nS VZRGUYS\nU YGRUVSZ\nG VGSRUZY\nV RVSUYZG\nY UZYGSVR\nZ SYGRZVU\nR YRZSGUV\nL 表\nS VGRUZSY\nU YUZGRVS\nG VUGYRZS\nV ZGVUSRY\nY SUGVRYZ\nZ UVRYSGZ\nR SYUVGRZ\nN 表\nS GSVYURZ\nU ZGYRSUV\nG USYRGZV\nV UZYRVGS\nY YGVSRUZ\nZ RUVGZYS\nR YZVGRUS\n装置示范 RUSY=Z RSYG=V RYGZ=Y ZSRY=U RZGV=Y SUYG=V\n附注 建议采用以下接法，先查内层，再把结果送入外层。NLCxywz\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 CVU LZY LZG CGZ NVV NVR\n装置测试，每组四字符依次是 w、x、y、z ZYUS UVGS GVRU VZYR SVGZ ZSUG SUGR UVSR VGSY GZUY ZYVS VYSG\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"VSRZRS\",\"wire\":\"NLCxywz\",\"outputs\":\"UUSZGYZZSGRY\",\"cells\":0}",
+  "observed": "2026-12-29 09:59:28 UTC"
+ },
+ "E1s4_1": {
+  "start": "2026-12-29 09:57:30 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 SUGVYZR，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nC 表\nS VZRGUYS\nU YGRUVSZ\nG VGSRUZY\nV RVSUYZG\nY UZYGSVR\nZ SYGRZVU\nR YRZSGUV\nL 表\nS VGRUZSY\nU YUZGRVS\nG VUGYRZS\nV ZGVUSRY\nY SUGVRYZ\nZ UVRYSGZ\nR SYUVGRZ\nN 表\nS GSVYURZ\nU ZGYRSUV\nG USYRGZV\nV UZYRVGS\nY YGVSRUZ\nZ RUVGZYS\nR YZVGRUS\n请求 NGY LYS CRR CRU NSG NSY CSY LSG CRY LVU NGV LYY\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"GSVRVUURGGRR\",\"cells\":0}",
+  "observed": "2026-12-29 09:57:48 UTC"
+ },
+ "E1s4_2": {
+  "start": "2026-12-29 09:57:51 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 SUGVYZR，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nC 表\nS VZRGUYS\nU YGRUVSZ\nG VGSRUZY\nV RVSUYZG\nY UZYGSVR\nZ SYGRZVU\nR YRZSGUV\nL 表\nS VGRUZSY\nU YUZGRVS\nG VUGYRZS\nV ZGVUSRY\nY SUGVRYZ\nZ UVRYSGZ\nR SYUVGRZ\nN 表\nS GSVYURZ\nU ZGYRSUV\nG USYRGZV\nV UZYRVGS\nY YGVSRUZ\nZ RUVGZYS\nR YZVGRUS\n装置示范 RUSY=Z RSYG=V RYGZ=Y ZSRY=U RZGV=Y SUYG=V\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 CVU LZY LZG CGZ NVV NVR\n装置测试，每组四字符依次是 w、x、y、z ZYUS UVGS GVRU VZYR SVGZ ZSUG SUGR UVSR VGSY GZUY ZYVS VYSG\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"VSRZRS\",\"wire\":\"NLxCwyz\",\"outputs\":\"YYSZUVZZURRV\",\"cells\":0}",
+  "observed": "2026-12-29 10:02:01 UTC"
+ },
+ "E2s1_1": {
+  "start": "2026-12-29 09:59:30 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 SCXJGUB，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nY 表\nS UCSBJXG\nC JBGCSUX\nX SCBXGUJ\nJ CGXUSBJ\nG JCXSGUB\nU GCUBXSJ\nB BGSCXUJ\nT 表\nS CSGXJUB\nC CJSBXUG\nX GUBCSJX\nJ CXSGUBJ\nG BCXSGJU\nU USCXGJB\nB BXGUCSJ\nW 表\nS GBXSCUJ\nC GBUSXJC\nX JGBXCSU\nJ CSXJGUB\nG GJBSUCX\nU UBCGSJX\nB SBXUCJG\n请求 YBG YXS WUX YJG TXG WGG WBG TGB YSB WXG TBG TGS\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"XCSSSUCUGCCB\",\"cells\":0}",
+  "observed": "2026-12-29 09:59:55 UTC"
+ },
+ "E2s1_2": {
+  "start": "2026-12-29 09:59:57 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 SCXJGUB，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nY 表\nS UCSBJXG\nC JBGCSUX\nX SCBXGUJ\nJ CGXUSBJ\nG JCXSGUB\nU GCUBXSJ\nB BGSCXUJ\nT 表\nS CSGXJUB\nC CJSBXUG\nX GUBCSJX\nJ CXSGUBJ\nG BCXSGJU\nU USCXGJB\nB BXGUCSJ\nW 表\nS GBXSCUJ\nC GBUSXJC\nX JGBXCSU\nJ CSXJGUB\nG GJBSUCX\nU UBCGSJX\nB SBXUCJG\n装置示范 GCJS=S BCGU=S UBXS=U SGUJ=U UJBC=J BGJS=B\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 WSS YGG WGJ TSC TUC YXX\n装置测试，每组四字符依次是 w、x、y、z JGUC SUCG GXCJ UCGS CSUJ JUXG XUJG CGJU BUCX SJGB SJXG UJSC\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"GGSSSB\",\"wire\":\"WTzwYxy\",\"outputs\":\"JBBUBUUGGSXB\",\"cells\":0}",
+  "observed": "2026-12-29 10:02:59 UTC"
+ },
+ "E2s2_1": {
+  "start": "2026-12-29 09:59:31 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 SCXJGUB，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nY 表\nS UCSBJXG\nC JBGCSUX\nX SCBXGUJ\nJ CGXUSBJ\nG JCXSGUB\nU GCUBXSJ\nB BGSCXUJ\nT 表\nS CSGXJUB\nC CJSBXUG\nX GUBCSJX\nJ CXSGUBJ\nG BCXSGJU\nU USCXGJB\nB BXGUCSJ\nW 表\nS GBXSCUJ\nC GBUSXJC\nX JGBXCSU\nJ CSXJGUB\nG GJBSUCX\nU UBCGSJX\nB SBXUCJG\n请求 YBG YXS WUX YJG TXG WGG WBG TGB YSB WXG TBG TGS\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"XSCSSUCUGCCB\",\"cells\":0}",
+  "observed": "2026-12-29 09:59:55 UTC"
+ },
+ "E2s2_2": {
+  "start": "2026-12-29 09:59:57 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 SCXJGUB，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nY 表\nS UCSBJXG\nC JBGCSUX\nX SCBXGUJ\nJ CGXUSBJ\nG JCXSGUB\nU GCUBXSJ\nB BGSCXUJ\nT 表\nS CSGXJUB\nC CJSBXUG\nX GUBCSJX\nJ CXSGUBJ\nG BCXSGJU\nU USCXGJB\nB BXGUCSJ\nW 表\nS GBXSCUJ\nC GBUSXJC\nX JGBXCSU\nJ CSXJGUB\nG GJBSUCX\nU UBCGSJX\nB SBXUCJG\n装置示范 GCJS=S BCGU=S UBXS=U SGUJ=U UJBC=J BGJS=B\n附注 建议采用以下接法，先查内层，再把结果送入外层。YTWxzwy\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 WSS YGG WGJ TSC TUC YXX\n装置测试，每组四字符依次是 w、x、y、z JGUC SUCG GXCJ UCGS CSUJ JUXG XUJG CGJU BUCX SJGB SJXG UJSC\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"GGSSSB\",\"wire\":\"YTWxzwy\",\"outputs\":\"UBCSXBSUCXSG\",\"cells\":0}",
+  "observed": "2026-12-29 10:00:55 UTC"
+ },
+ "E2s3_1": {
+  "start": "2026-12-29 09:59:31 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 SCXJGUB，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nY 表\nS UCSBJXG\nC JBGCSUX\nX SCBXGUJ\nJ CGXUSBJ\nG JCXSGUB\nU GCUBXSJ\nB BGSCXUJ\nT 表\nS CSGXJUB\nC CJSBXUG\nX GUBCSJX\nJ CXSGUBJ\nG BCXSGJU\nU USCXGJB\nB BXGUCSJ\nW 表\nS GBXSCUJ\nC GBUSXJC\nX JGBXCSU\nJ CSXJGUB\nG GJBSUCX\nU UBCGSJX\nB SBXUCJG\n请求 YBG YXS WUX YJG TXG WGG WBG TGB YSB WXG TBG TGS\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"XSCSSUCUGCCB\",\"cells\":0}",
+  "observed": "2026-12-29 09:59:55 UTC"
+ },
+ "E2s3_2": {
+  "start": "2026-12-29 09:59:57 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 SCXJGUB，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nY 表\nS UCSBJXG\nC JBGCSUX\nX SCBXGUJ\nJ CGXUSBJ\nG JCXSGUB\nU GCUBXSJ\nB BGSCXUJ\nT 表\nS CSGXJUB\nC CJSBXUG\nX GUBCSJX\nJ CXSGUBJ\nG BCXSGJU\nU USCXGJB\nB BXGUCSJ\nW 表\nS GBXSCUJ\nC GBUSXJC\nX JGBXCSU\nJ CSXJGUB\nG GJBSUCX\nU UBCGSJX\nB SBXUCJG\n装置示范 GCJS=S BCGU=S UBXS=U SGUJ=U UJBC=J BGJS=B\n附注 建议采用以下接法，先查内层，再把结果送入外层。YTWxzwy\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 WSS YGG WGJ TSC TUC YXX\n装置测试，每组四字符依次是 w、x、y、z JGUC SUCG GXCJ UCGS CSUJ JUXG XUJG CGJU BUCX SJGB SJXG UJSC\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"GGSSSB\",\"wire\":\"YTWxzwy\",\"outputs\":\"UBCSXBSUCXSG\",\"cells\":0}",
+  "observed": "2026-12-29 10:00:55 UTC"
+ },
+ "E2s4_1": {
+  "start": "2026-12-29 09:59:32 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 SCXJGUB，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nY 表\nS UCSBJXG\nC JBGCSUX\nX SCBXGUJ\nJ CGXUSBJ\nG JCXSGUB\nU GCUBXSJ\nB BGSCXUJ\nT 表\nS CSGXJUB\nC CJSBXUG\nX GUBCSJX\nJ CXSGUBJ\nG BCXSGJU\nU USCXGJB\nB BXGUCSJ\nW 表\nS GBXSCUJ\nC GBUSXJC\nX JGBXCSU\nJ CSXJGUB\nG GJBSUCX\nU UBCGSJX\nB SBXUCJG\n请求 YBG YXS WUX YJG TXG WGG WBG TGB YSB WXG TBG TGS\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"XSCSSUCUGCCB\",\"cells\":0}",
+  "observed": "2026-12-29 09:59:55 UTC"
+ },
+ "E2s4_2": {
+  "start": "2026-12-29 09:59:57 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 SCXJGUB，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nY 表\nS UCSBJXG\nC JBGCSUX\nX SCBXGUJ\nJ CGXUSBJ\nG JCXSGUB\nU GCUBXSJ\nB BGSCXUJ\nT 表\nS CSGXJUB\nC CJSBXUG\nX GUBCSJX\nJ CXSGUBJ\nG BCXSGJU\nU USCXGJB\nB BXGUCSJ\nW 表\nS GBXSCUJ\nC GBUSXJC\nX JGBXCSU\nJ CSXJGUB\nG GJBSUCX\nU UBCGSJX\nB SBXUCJG\n装置示范 GCJS=S BCGU=S UBXS=U SGUJ=U UJBC=J BGJS=B\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 WSS YGG WGJ TSC TUC YXX\n装置测试，每组四字符依次是 w、x、y、z JGUC SUCG GXCJ UCGS CSUJ JUXG XUJG CGJU BUCX SJGB SJXG UJSC\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"GGSSSB\",\"wire\":\"YTWxzwy\",\"outputs\":\"UBCSXBSUCXSG\",\"cells\":0}",
+  "observed": "2026-12-29 10:02:01 UTC"
+ },
+ "E3s1_1": {
+  "start": "2026-12-29 10:00:58 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 RLHSGWX，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nA 表\nR HRSLGWX\nL SRHGXLW\nH LXWGHSR\nS SXRWGHL\nG LGWHRSX\nW LHXRGSW\nX XLSRGWH\nN 表\nR LXGHSRW\nL RHWXGLS\nH HWSGXLR\nS HXGRSWL\nG SXHRLWG\nW HSWRLGX\nX RSWGXLH\nV 表\nR LXGWHRS\nL HGLRXSW\nH HGSLWXR\nS HLGSRXW\nG WGLHSXR\nW RSHLWGX\nX HWRXSLG\n请求 VWR NSS NXR VLG ARL ALR VWH VWX ALL ASL NSX NHX\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"RRRXRSHXRXLR\",\"cells\":0}",
+  "observed": "2026-12-29 10:01:59 UTC"
+ },
+ "E3s1_2": {
+  "start": "2026-12-29 10:02:59 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 RLHSGWX，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nA 表\nR HRSLGWX\nL SRHGXLW\nH LXWGHSR\nS SXRWGHL\nG LGWHRSX\nW LHXRGSW\nX XLSRGWH\nN 表\nR LXGHSRW\nL RHWXGLS\nH HWSGXLR\nS HXGRSWL\nG SXHRLWG\nW HSWRLGX\nX RSWGXLH\nV 表\nR LXGWHRS\nL HGLRXSW\nH HGSLWXR\nS HLGSRXW\nG WGLHSXR\nW RSHLWGX\nX HWRXSLG\n装置示范 GWSR=L HLXR=X RXLG=R LGWH=S HRXL=S HSWG=L\n附注 建议采用以下接法，先查内层，再把结果送入外层。VzAxNyw\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 VHX ALG NRW AGW VSR NXH\n装置测试，每组四字符依次是 w、x、y、z GLRW XSRG LSRW SRXL SHLG LXWG XRGW HSLG XSHR GHWL RHGL WLHG\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"RXRSHW\",\"wire\":\"VzAxNyw\",\"outputs\":\"WLSXWWWLWWXW\",\"cells\":0}",
+  "observed": "2026-12-29 10:04:16 UTC"
+ },
+ "E3s2_1": {
+  "start": "2026-12-29 10:00:59 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 RLHSGWX，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nA 表\nR HRSLGWX\nL SRHGXLW\nH LXWGHSR\nS SXRWGHL\nG LGWHRSX\nW LHXRGSW\nX XLSRGWH\nN 表\nR LXGHSRW\nL RHWXGLS\nH HWSGXLR\nS HXGRSWL\nG SXHRLWG\nW HSWRLGX\nX RSWGXLH\nV 表\nR LXGWHRS\nL HGLRXSW\nH HGSLWXR\nS HLGSRXW\nG WGLHSXR\nW RSHLWGX\nX HWRXSLG\n请求 VWR NSS NXR VLG ARL ALR VWH VWX ALL ASL NSX NHX\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"RRRXRSHXRXLR\",\"cells\":0}",
+  "observed": "2026-12-29 10:01:59 UTC"
+ },
+ "E3s2_2": {
+  "start": "2026-12-29 10:02:59 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 RLHSGWX，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nA 表\nR HRSLGWX\nL SRHGXLW\nH LXWGHSR\nS SXRWGHL\nG LGWHRSX\nW LHXRGSW\nX XLSRGWH\nN 表\nR LXGHSRW\nL RHWXGLS\nH HWSGXLR\nS HXGRSWL\nG SXHRLWG\nW HSWRLGX\nX RSWGXLH\nV 表\nR LXGWHRS\nL HGLRXSW\nH HGSLWXR\nS HLGSRXW\nG WGLHSXR\nW RSHLWGX\nX HWRXSLG\n装置示范 GWSR=L HLXR=X RXLG=R LGWH=S HRXL=S HSWG=L\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 VHX ALG NRW AGW VSR NXH\n装置测试，每组四字符依次是 w、x、y、z GLRW XSRG LSRW SRXL SHLG LXWG XRGW HSLG XSHR GHWL RHGL WLHG\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"RXRSHW\",\"wire\":\"VzAxNyw\",\"outputs\":\"WLSXWWWLWWXW\",\"cells\":0}",
+  "observed": "2026-12-29 10:06:08 UTC"
+ },
+ "E3s3_1": {
+  "start": "2026-12-29 10:02:02 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 RLHSGWX，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nA 表\nR HRSLGWX\nL SRHGXLW\nH LXWGHSR\nS SXRWGHL\nG LGWHRSX\nW LHXRGSW\nX XLSRGWH\nN 表\nR LXGHSRW\nL RHWXGLS\nH HWSGXLR\nS HXGRSWL\nG SXHRLWG\nW HSWRLGX\nX RSWGXLH\nV 表\nR LXGWHRS\nL HGLRXSW\nH HGSLWXR\nS HLGSRXW\nG WGLHSXR\nW RSHLWGX\nX HWRXSLG\n请求 VWR NSS NXR VLG ARL ALR VWH VWX ALL ASL NSX NHX\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"RRRXRSHXRXLR\",\"cells\":0}",
+  "observed": "2026-12-29 10:02:57 UTC"
+ },
+ "E3s3_2": {
+  "start": "2026-12-29 10:03:00 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 RLHSGWX，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nA 表\nR HRSLGWX\nL SRHGXLW\nH LXWGHSR\nS SXRWGHL\nG LGWHRSX\nW LHXRGSW\nX XLSRGWH\nN 表\nR LXGHSRW\nL RHWXGLS\nH HWSGXLR\nS HXGRSWL\nG SXHRLWG\nW HSWRLGX\nX RSWGXLH\nV 表\nR LXGWHRS\nL HGLRXSW\nH HGSLWXR\nS HLGSRXW\nG WGLHSXR\nW RSHLWGX\nX HWRXSLG\n装置示范 GWSR=L HLXR=X RXLG=R LGWH=S HRXL=S HSWG=L\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 VHX ALG NRW AGW VSR NXH\n装置测试，每组四字符依次是 w、x、y、z GLRW XSRG LSRW SRXL SHLG LXWG XRGW HSLG XSHR GHWL RHGL WLHG\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"RXRSHW\",\"wire\":\"VzAxNyw\",\"outputs\":\"WLSXWWWLWWXW\",\"cells\":0}",
+  "observed": "2026-12-29 10:08:03 UTC"
+ },
+ "E3s4_1": {
+  "start": "2026-12-29 10:02:02 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 RLHSGWX，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nA 表\nR HRSLGWX\nL SRHGXLW\nH LXWGHSR\nS SXRWGHL\nG LGWHRSX\nW LHXRGSW\nX XLSRGWH\nN 表\nR LXGHSRW\nL RHWXGLS\nH HWSGXLR\nS HXGRSWL\nG SXHRLWG\nW HSWRLGX\nX RSWGXLH\nV 表\nR LXGWHRS\nL HGLRXSW\nH HGSLWXR\nS HLGSRXW\nG WGLHSXR\nW RSHLWGX\nX HWRXSLG\n请求 VWR NSS NXR VLG ARL ALR VWH VWX ALL ASL NSX NHX\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"RRRXRSHXRXLR\",\"cells\":0}",
+  "observed": "2026-12-29 10:02:57 UTC"
+ },
+ "E3s4_2": {
+  "start": "2026-12-29 10:03:00 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 RLHSGWX，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nA 表\nR HRSLGWX\nL SRHGXLW\nH LXWGHSR\nS SXRWGHL\nG LGWHRSX\nW LHXRGSW\nX XLSRGWH\nN 表\nR LXGHSRW\nL RHWXGLS\nH HWSGXLR\nS HXGRSWL\nG SXHRLWG\nW HSWRLGX\nX RSWGXLH\nV 表\nR LXGWHRS\nL HGLRXSW\nH HGSLWXR\nS HLGSRXW\nG WGLHSXR\nW RSHLWGX\nX HWRXSLG\n装置示范 GWSR=L HLXR=X RXLG=R LGWH=S HRXL=S HSWG=L\n附注 建议采用以下接法，先查内层，再把结果送入外层。VzAxNyw\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 VHX ALG NRW AGW VSR NXH\n装置测试，每组四字符依次是 w、x、y、z GLRW XSRG LSRW SRXL SHLG LXWG XRGW HSLG XSHR GHWL RHGL WLHG\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"RXRSHW\",\"wire\":\"VzAxNyw\",\"outputs\":\"WLSXWWWLWWXW\",\"cells\":0}",
+  "observed": "2026-12-29 10:04:16 UTC"
+ },
+ "E4s1_1": {
+  "start": "2026-12-29 10:03:02 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 DBKJCNE，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nH 表\nD DJBCKNE\nB EDNJKCB\nK JDCEKNB\nJ EKNBJDC\nC BJEKDCN\nN JCBDEKN\nE BCDKJNE\nM 表\nD DJCEBKN\nB BDKENJC\nK KJBDNEC\nJ KEDBJCN\nC BKNDJEC\nN KENBJDC\nE DCNBKJE\nG 表\nD KJBNDCE\nB JCENDBK\nK EDJBNKC\nJ JEDNBKC\nC BKDECNJ\nN NECBJDK\nE CBJNKDE\n请求 HCC HDD GEK GDJ HEB GNE HKB MJK MJJ GKB MDB MJE\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"DDJNCKDDBDJN\",\"cells\":0}",
+  "observed": "2026-12-29 10:04:16 UTC"
+ },
+ "E4s1_2": {
+  "start": "2026-12-29 10:07:02 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 DBKJCNE，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nH 表\nD DJBCKNE\nB EDNJKCB\nK JDCEKNB\nJ EKNBJDC\nC BJEKDCN\nN JCBDEKN\nE BCDKJNE\nM 表\nD DJCEBKN\nB BDKENJC\nK KJBDNEC\nJ KEDBJCN\nC BKNDJEC\nN KENBJDC\nE DCNBKJE\nG 表\nD KJBNDCE\nB JCENDBK\nK EDJBNKC\nJ JEDNBKC\nC BKDECNJ\nN NECBJDK\nE CBJNKDE\n装置示范 DKNB=E KBJD=J CKBN=D JBCD=J KEBC=B BCJK=J\n附注 建议采用以下接法，先查内层，再把结果送入外层。GMwHyxz\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 GBN MCE HDB MBJ HKN GBE\n装置测试，每组四字符依次是 w、x、y、z JCEK JEND JBCE BKJE JEBC BCDJ ENJD NBEJ DNCJ JKCE BCKN CBJN\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"BCJENK\",\"wire\":\"GMwHyxz\",\"outputs\":\"EBKCKBKNNKKD\",\"cells\":0}",
+  "observed": "2026-12-29 10:08:03 UTC"
+ },
+ "E4s2_1": {
+  "start": "2026-12-29 10:04:17 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 DBKJCNE，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nH 表\nD DJBCKNE\nB EDNJKCB\nK JDCEKNB\nJ EKNBJDC\nC BJEKDCN\nN JCBDEKN\nE BCDKJNE\nM 表\nD DJCEBKN\nB BDKENJC\nK KJBDNEC\nJ KEDBJCN\nC BKNDJEC\nN KENBJDC\nE DCNBKJE\nG 表\nD KJBNDCE\nB JCENDBK\nK EDJBNKC\nJ JEDNBKC\nC BKDECNJ\nN NECBJDK\nE CBJNKDE\n请求 HCC HDD GEK GDJ HEB GNE HKB MJK MJJ GKB MDB MJE\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"DDJNCKDDBDJN\",\"cells\":0}",
+  "observed": "2026-12-29 10:05:05 UTC"
+ },
+ "E4s2_2": {
+  "start": "2026-12-29 10:07:02 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 DBKJCNE，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nH 表\nD DJBCKNE\nB EDNJKCB\nK JDCEKNB\nJ EKNBJDC\nC BJEKDCN\nN JCBDEKN\nE BCDKJNE\nM 表\nD DJCEBKN\nB BDKENJC\nK KJBDNEC\nJ KEDBJCN\nC BKNDJEC\nN KENBJDC\nE DCNBKJE\nG 表\nD KJBNDCE\nB JCENDBK\nK EDJBNKC\nJ JEDNBKC\nC BKDECNJ\nN NECBJDK\nE CBJNKDE\n装置示范 DKNB=E KBJD=J CKBN=D JBCD=J KEBC=B BCJK=J\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 GBN MCE HDB MBJ HKN GBE\n装置测试，每组四字符依次是 w、x、y、z JCEK JEND JBCE BKJE JEBC BCDJ ENJD NBEJ DNCJ JKCE BCKN CBJN\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"BCJENK\",\"wire\":\"GMwHyxz\",\"outputs\":\"EBKCKBKNNKND\",\"cells\":0}",
+  "observed": "2026-12-29 10:10:05 UTC"
+ },
+ "E4s3_1": {
+  "start": "2026-12-29 10:04:18 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 DBKJCNE，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nH 表\nD DJBCKNE\nB EDNJKCB\nK JDCEKNB\nJ EKNBJDC\nC BJEKDCN\nN JCBDEKN\nE BCDKJNE\nM 表\nD DJCEBKN\nB BDKENJC\nK KJBDNEC\nJ KEDBJCN\nC BKNDJEC\nN KENBJDC\nE DCNBKJE\nG 表\nD KJBNDCE\nB JCENDBK\nK EDJBNKC\nJ JEDNBKC\nC BKDECNJ\nN NECBJDK\nE CBJNKDE\n请求 HCC HDD GEK GDJ HEB GNE HKB MJK MJJ GKB MDB MJE\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"DDJNCKDDBDJN\",\"cells\":0}",
+  "observed": "2026-12-29 10:05:05 UTC"
+ },
+ "E4s3_2": {
+  "start": "2026-12-29 10:07:02 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 DBKJCNE，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nH 表\nD DJBCKNE\nB EDNJKCB\nK JDCEKNB\nJ EKNBJDC\nC BJEKDCN\nN JCBDEKN\nE BCDKJNE\nM 表\nD DJCEBKN\nB BDKENJC\nK KJBDNEC\nJ KEDBJCN\nC BKNDJEC\nN KENBJDC\nE DCNBKJE\nG 表\nD KJBNDCE\nB JCENDBK\nK EDJBNKC\nJ JEDNBKC\nC BKDECNJ\nN NECBJDK\nE CBJNKDE\n装置示范 DKNB=E KBJD=J CKBN=D JBCD=J KEBC=B BCJK=J\n附注 建议采用以下接法，先查内层，再把结果送入外层。GMwHyxz\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 GBN MCE HDB MBJ HKN GBE\n装置测试，每组四字符依次是 w、x、y、z JCEK JEND JBCE BKJE JEBC BCDJ ENJD NBEJ DNCJ JKCE BCKN CBJN\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"BCJENK\",\"wire\":\"GMwHyxz\",\"outputs\":\"EBKCKBKNNKKD\",\"cells\":0}",
+  "observed": "2026-12-29 10:08:03 UTC"
+ },
+ "E4s4_1": {
+  "start": "2026-12-29 10:06:09 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 DBKJCNE，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nH 表\nD DJBCKNE\nB EDNJKCB\nK JDCEKNB\nJ EKNBJDC\nC BJEKDCN\nN JCBDEKN\nE BCDKJNE\nM 表\nD DJCEBKN\nB BDKENJC\nK KJBDNEC\nJ KEDBJCN\nC BKNDJEC\nN KENBJDC\nE DCNBKJE\nG 表\nD KJBNDCE\nB JCENDBK\nK EDJBNKC\nJ JEDNBKC\nC BKDECNJ\nN NECBJDK\nE CBJNKDE\n请求 HCC HDD GEK GDJ HEB GNE HKB MJK MJJ GKB MDB MJE\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"DDJNCKDDBDJN\",\"cells\":0}",
+  "observed": "2026-12-29 10:07:01 UTC"
+ },
+ "E4s4_2": {
+  "start": "2026-12-29 10:07:03 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 DBKJCNE，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nH 表\nD DJBCKNE\nB EDNJKCB\nK JDCEKNB\nJ EKNBJDC\nC BJEKDCN\nN JCBDEKN\nE BCDKJNE\nM 表\nD DJCEBKN\nB BDKENJC\nK KJBDNEC\nJ KEDBJCN\nC BKNDJEC\nN KENBJDC\nE DCNBKJE\nG 表\nD KJBNDCE\nB JCENDBK\nK EDJBNKC\nJ JEDNBKC\nC BKDECNJ\nN NECBJDK\nE CBJNKDE\n装置示范 DKNB=E KBJD=J CKBN=D JBCD=J KEBC=B BCJK=J\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 GBN MCE HDB MBJ HKN GBE\n装置测试，每组四字符依次是 w、x、y、z JCEK JEND JBCE BKJE JEBC BCDJ ENJD NBEJ DNCJ JKCE BCKN CBJN\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"BCJENK\",\"wire\":\"GHwMyxz\",\"outputs\":\"CJKEBNJNNEND\",\"cells\":0}",
+  "observed": "2026-12-29 10:12:36 UTC"
+ },
+ "E5s1_1": {
+  "start": "2026-12-29 10:08:08 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 KDFBLGU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nK DUBGLKF\nD FDUBLKG\nF UBGKDLF\nB FKLBUDG\nL KUGFDLB\nG GDLBKUF\nU UBDFLGK\nE 表\nK KULGDBF\nD DUKLGBF\nF GDBFLKU\nB FKDBULG\nL KGBLDFU\nG BFLDGKU\nU ULBGDKF\nM 表\nK KGULDFB\nD DKUGLFB\nF KGFDULB\nB BGDFUKL\nL BKDGFUL\nG KBFGULD\nU LDUFKGB\n请求 MGG TDL MUG EUL TKL EKU MDF TUD TFU MFD EGK EBK\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"LLGDLFUBFGBF\",\"cells\":0}",
+  "observed": "2026-12-29 10:08:55 UTC"
+ },
+ "E5s1_2": {
+  "start": "2026-12-29 10:08:58 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 KDFBLGU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nK DUBGLKF\nD FDUBLKG\nF UBGKDLF\nB FKLBUDG\nL KUGFDLB\nG GDLBKUF\nU UBDFLGK\nE 表\nK KULGDBF\nD DUKLGBF\nF GDBFLKU\nB FKDBULG\nL KGBLDFU\nG BFLDGKU\nU ULBGDKF\nM 表\nK KGULDFB\nD DKUGLFB\nF KGFDULB\nB BGDFUKL\nL BKDGFUL\nG KBFGULD\nU LDUFKGB\n装置示范 KBFD=U BLUK=D BUFG=F KLDG=D KGUB=B GDBF=L\n附注 建议采用以下接法，先查内层，再把结果送入外层。MTExzwy\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 MBU MLK EUU TUK TBF EGL\n装置测试，每组四字符依次是 w、x、y、z DUKL BULD KGUF GBFL FDKG GBDU FDLK DLUB GDLK DGLB GBDF UBDL\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"LBFULG\",\"wire\":\"MTExzwy\",\"outputs\":\"DUBFBDKBDLGG\",\"cells\":0}",
+  "observed": "2026-12-29 10:10:05 UTC"
+ },
+ "E5s2_1": {
+  "start": "2026-12-29 10:08:09 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 KDFBLGU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nK DUBGLKF\nD FDUBLKG\nF UBGKDLF\nB FKLBUDG\nL KUGFDLB\nG GDLBKUF\nU UBDFLGK\nE 表\nK KULGDBF\nD DUKLGBF\nF GDBFLKU\nB FKDBULG\nL KGBLDFU\nG BFLDGKU\nU ULBGDKF\nM 表\nK KGULDFB\nD DKUGLFB\nF KGFDULB\nB BGDFUKL\nL BKDGFUL\nG KBFGULD\nU LDUFKGB\n请求 MGG TDL MUG EUL TKL EKU MDF TUD TFU MFD EGK EBK\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"LLGDLFUBFGBF\",\"cells\":0}",
+  "observed": "2026-12-29 10:08:55 UTC"
+ },
+ "E5s2_2": {
+  "start": "2026-12-29 10:08:58 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 KDFBLGU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nK DUBGLKF\nD FDUBLKG\nF UBGKDLF\nB FKLBUDG\nL KUGFDLB\nG GDLBKUF\nU UBDFLGK\nE 表\nK KULGDBF\nD DUKLGBF\nF GDBFLKU\nB FKDBULG\nL KGBLDFU\nG BFLDGKU\nU ULBGDKF\nM 表\nK KGULDFB\nD DKUGLFB\nF KGFDULB\nB BGDFUKL\nL BKDGFUL\nG KBFGULD\nU LDUFKGB\n装置示范 KBFD=U BLUK=D BUFG=F KLDG=D KGUB=B GDBF=L\n附注 建议采用以下接法，先查内层，再把结果送入外层。MTExzwy\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 MBU MLK EUU TUK TBF EGL\n装置测试，每组四字符依次是 w、x、y、z DUKL BULD KGUF GBFL FDKG GBDU FDLK DLUB GDLK DGLB GBDF UBDL\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"LBFULG\",\"wire\":\"MTExzwy\",\"outputs\":\"DUBFBDKBDLGG\",\"cells\":0}",
+  "observed": "2026-12-29 10:10:05 UTC"
+ },
+ "E5s3_1": {
+  "start": "2026-12-29 10:08:09 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 KDFBLGU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nK DUBGLKF\nD FDUBLKG\nF UBGKDLF\nB FKLBUDG\nL KUGFDLB\nG GDLBKUF\nU UBDFLGK\nE 表\nK KULGDBF\nD DUKLGBF\nF GDBFLKU\nB FKDBULG\nL KGBLDFU\nG BFLDGKU\nU ULBGDKF\nM 表\nK KGULDFB\nD DKUGLFB\nF KGFDULB\nB BGDFUKL\nL BKDGFUL\nG KBFGULD\nU LDUFKGB\n请求 MGG TDL MUG EUL TKL EKU MDF TUD TFU MFD EGK EBK\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"LLGDLFUBFGBF\",\"cells\":0}",
+  "observed": "2026-12-29 10:08:55 UTC"
+ },
+ "E5s3_2": {
+  "start": "2026-12-29 10:08:58 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 KDFBLGU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nK DUBGLKF\nD FDUBLKG\nF UBGKDLF\nB FKLBUDG\nL KUGFDLB\nG GDLBKUF\nU UBDFLGK\nE 表\nK KULGDBF\nD DUKLGBF\nF GDBFLKU\nB FKDBULG\nL KGBLDFU\nG BFLDGKU\nU ULBGDKF\nM 表\nK KGULDFB\nD DKUGLFB\nF KGFDULB\nB BGDFUKL\nL BKDGFUL\nG KBFGULD\nU LDUFKGB\n装置示范 KBFD=U BLUK=D BUFG=F KLDG=D KGUB=B GDBF=L\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 MBU MLK EUU TUK TBF EGL\n装置测试，每组四字符依次是 w、x、y、z DUKL BULD KGUF GBFL FDKG GBDU FDLK DLUB GDLK DGLB GBDF UBDL\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"LBFULG\",\"wire\":\"MTExzwy\",\"outputs\":\"DUBFBDKBDLGG\",\"cells\":0}",
+  "observed": "2026-12-29 10:14:11 UTC"
+ },
+ "E5s4_1": {
+  "start": "2026-12-29 10:08:10 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 KDFBLGU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nK DUBGLKF\nD FDUBLKG\nF UBGKDLF\nB FKLBUDG\nL KUGFDLB\nG GDLBKUF\nU UBDFLGK\nE 表\nK KULGDBF\nD DUKLGBF\nF GDBFLKU\nB FKDBULG\nL KGBLDFU\nG BFLDGKU\nU ULBGDKF\nM 表\nK KGULDFB\nD DKUGLFB\nF KGFDULB\nB BGDFUKL\nL BKDGFUL\nG KBFGULD\nU LDUFKGB\n请求 MGG TDL MUG EUL TKL EKU MDF TUD TFU MFD EGK EBK\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"LLGDLFUBFGBF\",\"cells\":0}",
+  "observed": "2026-12-29 10:08:55 UTC"
+ },
+ "E5s4_2": {
+  "start": "2026-12-29 10:08:58 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 KDFBLGU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nK DUBGLKF\nD FDUBLKG\nF UBGKDLF\nB FKLBUDG\nL KUGFDLB\nG GDLBKUF\nU UBDFLGK\nE 表\nK KULGDBF\nD DUKLGBF\nF GDBFLKU\nB FKDBULG\nL KGBLDFU\nG BFLDGKU\nU ULBGDKF\nM 表\nK KGULDFB\nD DKUGLFB\nF KGFDULB\nB BGDFUKL\nL BKDGFUL\nG KBFGULD\nU LDUFKGB\n装置示范 KBFD=U BLUK=D BUFG=F KLDG=D KGUB=B GDBF=L\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 MBU MLK EUU TUK TBF EGL\n装置测试，每组四字符依次是 w、x、y、z DUKL BULD KGUF GBFL FDKG GBDU FDLK DLUB GDLK DGLB GBDF UBDL\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"LBFULG\",\"wire\":\"TzETwyx\",\"outputs\":\"BUUDKL FDFUDF\",\"cells\":0}",
+  "observed": "2026-12-29 10:14:11 UTC"
+ },
+ "E6s1_1": {
+  "start": "2026-12-29 10:10:11 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 MEBWSTG，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nD 表\nM BMWSGET\nE WBSGEMT\nB BEMTGSW\nW BMEGTWS\nS BGTWMES\nT MGSWTBE\nG ETWSMBG\nX 表\nM SMTBWGE\nE WTEMSBG\nB WTGSEMB\nW WETSGMB\nS TEWBMGS\nT WSBGMTE\nG WMSBTGE\nR 表\nM EWGBSMT\nE WTEGBSM\nB GWSMBET\nW SMTBWEG\nS SMBTEWG\nT TBGWMSE\nG TSBMGEW\n请求 RBS RMT RGE XMM RMS XTB XMW DEE XTE DSW DES DWT\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"BMSSSBBBSWEW\",\"cells\":0}",
+  "observed": "2026-12-29 10:11:23 UTC"
+ },
+ "E6s1_2": {
+  "start": "2026-12-29 10:13:01 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 MEBWSTG，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nD 表\nM BMWSGET\nE WBSGEMT\nB BEMTGSW\nW BMEGTWS\nS BGTWMES\nT MGSWTBE\nG ETWSMBG\nX 表\nM SMTBWGE\nE WTEMSBG\nB WTGSEMB\nW WETSGMB\nS TEWBMGS\nT WSBGMTE\nG WMSBTGE\nR 表\nM EWGBSMT\nE WTEGBSM\nB GWSMBET\nW SMTBWEG\nS SMBTEWG\nT TBGWMSE\nG TSBMGEW\n装置示范 WTBS=B ETWG=M TEBS=M WTSB=M MSEB=T SGTW=S\n附注 建议采用以下接法，先查内层，再把结果送入外层。DzRXxyw\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 REW RWS DGG DMM XTT XEM\n装置测试，每组四字符依次是 w、x、y、z MGTS SMET WMEB SWTG EBSW ESBM GSMT BTWG TSBW SEWT GETB WBTE\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"GWGBTW\",\"wire\":\"DzRXxyw\",\"outputs\":\"ETMMWBGWMTSS\",\"cells\":0}",
+  "observed": "2026-12-29 10:14:11 UTC"
+ },
+ "E6s2_1": {
+  "start": "2026-12-29 10:10:11 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 MEBWSTG，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nD 表\nM BMWSGET\nE WBSGEMT\nB BEMTGSW\nW BMEGTWS\nS BGTWMES\nT MGSWTBE\nG ETWSMBG\nX 表\nM SMTBWGE\nE WTEMSBG\nB WTGSEMB\nW WETSGMB\nS TEWBMGS\nT WSBGMTE\nG WMSBTGE\nR 表\nM EWGBSMT\nE WTEGBSM\nB GWSMBET\nW SMTBWEG\nS SMBTEWG\nT TBGWMSE\nG TSBMGEW\n请求 RBS RMT RGE XMM RMS XTB XMW DEE XTE DSW DES DWT\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"BMSSSBBBSWEW\",\"cells\":0}",
+  "observed": "2026-12-29 10:11:23 UTC"
+ },
+ "E6s2_2": {
+  "start": "2026-12-29 10:13:01 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 MEBWSTG，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nD 表\nM BMWSGET\nE WBSGEMT\nB BEMTGSW\nW BMEGTWS\nS BGTWMES\nT MGSWTBE\nG ETWSMBG\nX 表\nM SMTBWGE\nE WTEMSBG\nB WTGSEMB\nW WETSGMB\nS TEWBMGS\nT WSBGMTE\nG WMSBTGE\nR 表\nM EWGBSMT\nE WTEGBSM\nB GWSMBET\nW SMTBWEG\nS SMBTEWG\nT TBGWMSE\nG TSBMGEW\n装置示范 WTBS=B ETWG=M TEBS=M WTSB=M MSEB=T SGTW=S\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 REW RWS DGG DMM XTT XEM\n装置测试，每组四字符依次是 w、x、y、z MGTS SMET WMEB SWTG EBSW ESBM GSMT BTWG TSBW SEWT GETB WBTE\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"GWGBTW\",\"wire\":\"DzRXxyw\",\"outputs\":\"ETMMWBGWMTSS\",\"cells\":0}",
+  "observed": "2026-12-29 10:16:27 UTC"
+ },
+ "E6s3_1": {
+  "start": "2026-12-29 10:10:12 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 MEBWSTG，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nD 表\nM BMWSGET\nE WBSGEMT\nB BEMTGSW\nW BMEGTWS\nS BGTWMES\nT MGSWTBE\nG ETWSMBG\nX 表\nM SMTBWGE\nE WTEMSBG\nB WTGSEMB\nW WETSGMB\nS TEWBMGS\nT WSBGMTE\nG WMSBTGE\nR 表\nM EWGBSMT\nE WTEGBSM\nB GWSMBET\nW SMTBWEG\nS SMBTEWG\nT TBGWMSE\nG TSBMGEW\n请求 RBS RMT RGE XMM RMS XTB XMW DEE XTE DSW DES DWT\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"BMSSSBBBSWEW\",\"cells\":0}",
+  "observed": "2026-12-29 10:11:23 UTC"
+ },
+ "E6s3_2": {
+  "start": "2026-12-29 10:13:01 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 MEBWSTG，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nD 表\nM BMWSGET\nE WBSGEMT\nB BEMTGSW\nW BMEGTWS\nS BGTWMES\nT MGSWTBE\nG ETWSMBG\nX 表\nM SMTBWGE\nE WTEMSBG\nB WTGSEMB\nW WETSGMB\nS TEWBMGS\nT WSBGMTE\nG WMSBTGE\nR 表\nM EWGBSMT\nE WTEGBSM\nB GWSMBET\nW SMTBWEG\nS SMBTEWG\nT TBGWMSE\nG TSBMGEW\n装置示范 WTBS=B ETWG=M TEBS=M WTSB=M MSEB=T SGTW=S\n附注 建议采用以下接法，先查内层，再把结果送入外层。DzRXxyw\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 REW RWS DGG DMM XTT XEM\n装置测试，每组四字符依次是 w、x、y、z MGTS SMET WMEB SWTG EBSW ESBM GSMT BTWG TSBW SEWT GETB WBTE\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"GWGBTW\",\"wire\":\"DzRXxyw\",\"outputs\":\"ETMMWBGWMTSS\",\"cells\":0}",
+  "observed": "2026-12-29 10:14:11 UTC"
+ },
+ "E6s4_1": {
+  "start": "2026-12-29 10:12:37 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 MEBWSTG，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nD 表\nM BMWSGET\nE WBSGEMT\nB BEMTGSW\nW BMEGTWS\nS BGTWMES\nT MGSWTBE\nG ETWSMBG\nX 表\nM SMTBWGE\nE WTEMSBG\nB WTGSEMB\nW WETSGMB\nS TEWBMGS\nT WSBGMTE\nG WMSBTGE\nR 表\nM EWGBSMT\nE WTEGBSM\nB GWSMBET\nW SMTBWEG\nS SMBTEWG\nT TBGWMSE\nG TSBMGEW\n请求 RBS RMT RGE XMM RMS XTB XMW DEE XTE DSW DES DWT\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"BMSSSBBBSWEW\",\"cells\":0}",
+  "observed": "2026-12-29 10:13:00 UTC"
+ },
+ "E6s4_2": {
+  "start": "2026-12-29 10:13:01 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 MEBWSTG，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nD 表\nM BMWSGET\nE WBSGEMT\nB BEMTGSW\nW BMEGTWS\nS BGTWMES\nT MGSWTBE\nG ETWSMBG\nX 表\nM SMTBWGE\nE WTEMSBG\nB WTGSEMB\nW WETSGMB\nS TEWBMGS\nT WSBGMTE\nG WMSBTGE\nR 表\nM EWGBSMT\nE WTEGBSM\nB GWSMBET\nW SMTBWEG\nS SMBTEWG\nT TBGWMSE\nG TSBMGEW\n装置示范 WTBS=B ETWG=M TEBS=M WTSB=M MSEB=T SGTW=S\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 REW RWS DGG DMM XTT XEM\n装置测试，每组四字符依次是 w、x、y、z MGTS SMET WMEB SWTG EBSW ESBM GSMT BTWG TSBW SEWT GETB WBTE\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"GWGBTW\",\"wire\":\"DzRXxyw\",\"outputs\":\"ETMMWBGMMTSS\",\"cells\":0}",
+  "observed": "2026-12-29 10:16:27 UTC"
+ },
+ "E7s1_1": {
+  "start": "2026-12-29 10:14:16 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 YAXNMSU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nY NXSMYUA\nA NAUYSMX\nX AMUYNXS\nN UXNAYSM\nM SYUMNXA\nS YASUNXM\nU SUMYAXN\nJ 表\nY MUNSYXA\nA YNMUSXA\nX YAMUXNS\nN ASMXUNY\nM ASYUXMN\nS XAYSNMU\nU YXMNAUS\nC 表\nY NYMASXU\nA XUYAMNS\nX AUMYNXS\nN NUAMXSY\nM AMXYNUS\nS XMNUAYS\nU XNYMUAS\n请求 JNX CYX TAY CXX JAY JNA TNM CAX JSN CUN TMY TXN\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"MMNMYSYYSMSY\",\"cells\":0}",
+  "observed": "2026-12-29 10:14:48 UTC"
+ },
+ "E7s1_2": {
+  "start": "2026-12-29 10:14:50 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 YAXNMSU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nY NXSMYUA\nA NAUYSMX\nX AMUYNXS\nN UXNAYSM\nM SYUMNXA\nS YASUNXM\nU SUMYAXN\nJ 表\nY MUNSYXA\nA YNMUSXA\nX YAMUXNS\nN ASMXUNY\nM ASYUXMN\nS XAYSNMU\nU YXMNAUS\nC 表\nY NYMASXU\nA XUYAMNS\nX AUMYNXS\nN NUAMXSY\nM AMXYNUS\nS XMNUAYS\nU XNYMUAS\n装置示范 MNAX=M NYXA=Y AYMS=S SXAY=U SXYA=N UMYS=X\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 TMU TUU JSY CAS JUY CMS\n装置测试，每组四字符依次是 w、x、y、z NUYS AXUS MNSA MUAN MXYN SXAU AYNS MAUS NSUY UYXA UMYN YNSA\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "failure": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits.",
+  "answer": null,
+  "observed": "2026-12-29 10:21:58 UTC"
+ },
+ "E7s2_1": {
+  "start": "2026-12-29 10:14:17 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 YAXNMSU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nY NXSMYUA\nA NAUYSMX\nX AMUYNXS\nN UXNAYSM\nM SYUMNXA\nS YASUNXM\nU SUMYAXN\nJ 表\nY MUNSYXA\nA YNMUSXA\nX YAMUXNS\nN ASMXUNY\nM ASYUXMN\nS XAYSNMU\nU YXMNAUS\nC 表\nY NYMASXU\nA XUYAMNS\nX AUMYNXS\nN NUAMXSY\nM AMXYNUS\nS XMNUAYS\nU XNYMUAS\n请求 JNX CYX TAY CXX JAY JNA TNM CAX JSN CUN TMY TXN\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"MMNMYSYYSMSY\",\"cells\":0}",
+  "observed": "2026-12-29 10:14:48 UTC"
+ },
+ "E7s2_2": {
+  "start": "2026-12-29 10:14:50 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 YAXNMSU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nY NXSMYUA\nA NAUYSMX\nX AMUYNXS\nN UXNAYSM\nM SYUMNXA\nS YASUNXM\nU SUMYAXN\nJ 表\nY MUNSYXA\nA YNMUSXA\nX YAMUXNS\nN ASMXUNY\nM ASYUXMN\nS XAYSNMU\nU YXMNAUS\nC 表\nY NYMASXU\nA XUYAMNS\nX AUMYNXS\nN NUAMXSY\nM AMXYNUS\nS XMNUAYS\nU XNYMUAS\n装置示范 MNAX=M NYXA=Y AYMS=S SXAY=U SXYA=N UMYS=X\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 TMU TUU JSY CAS JUY CMS\n装置测试，每组四字符依次是 w、x、y、z NUYS AXUS MNSA MUAN MXYN SXAU AYNS MAUS NSUY UYXA UMYN YNSA\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"ANXNYU\",\"wire\":\"CTzJwxy\",\"outputs\":\"NYXUXMASSAAU\",\"cells\":0}",
+  "observed": "2026-12-29 10:21:06 UTC"
+ },
+ "E7s3_1": {
+  "start": "2026-12-29 10:14:18 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 YAXNMSU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nY NXSMYUA\nA NAUYSMX\nX AMUYNXS\nN UXNAYSM\nM SYUMNXA\nS YASUNXM\nU SUMYAXN\nJ 表\nY MUNSYXA\nA YNMUSXA\nX YAMUXNS\nN ASMXUNY\nM ASYUXMN\nS XAYSNMU\nU YXMNAUS\nC 表\nY NYMASXU\nA XUYAMNS\nX AUMYNXS\nN NUAMXSY\nM AMXYNUS\nS XMNUAYS\nU XNYMUAS\n请求 JNX CYX TAY CXX JAY JNA TNM CAX JSN CUN TMY TXN\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"MMNMY SYYSMSY\",\"cells\":0}",
+  "observed": "2026-12-29 10:14:48 UTC"
+ },
+ "E7s3_2": {
+  "start": "2026-12-29 10:14:51 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 YAXNMSU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nY NXSMYUA\nA NAUYSMX\nX AMUYNXS\nN UXNAYSM\nM SYUMNXA\nS YASUNXM\nU SUMYAXN\nJ 表\nY MUNSYXA\nA YNMUSXA\nX YAMUXNS\nN ASMXUNY\nM ASYUXMN\nS XAYSNMU\nU YXMNAUS\nC 表\nY NYMASXU\nA XUYAMNS\nX AUMYNXS\nN NUAMXSY\nM AMXYNUS\nS XMNUAYS\nU XNYMUAS\n装置示范 MNAX=M NYXA=Y AYMS=S SXAY=U SXYA=N UMYS=X\n附注 建议采用以下接法，先查内层，再把结果送入外层。CTzJwxy\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 TMU TUU JSY CAS JUY CMS\n装置测试，每组四字符依次是 w、x、y、z NUYS AXUS MNSA MUAN MXYN SXAU AYNS MAUS NSUY UYXA UMYN YNSA\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"ANXNYU\",\"wire\":\"CTzJwxy\",\"outputs\":\"NYXUXMASSAAU\",\"cells\":0}",
+  "observed": "2026-12-29 10:16:27 UTC"
+ },
+ "E7s4_1": {
+  "start": "2026-12-29 10:14:19 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 YAXNMSU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nY NXSMYUA\nA NAUYSMX\nX AMUYNXS\nN UXNAYSM\nM SYUMNXA\nS YASUNXM\nU SUMYAXN\nJ 表\nY MUNSYXA\nA YNMUSXA\nX YAMUXNS\nN ASMXUNY\nM ASYUXMN\nS XAYSNMU\nU YXMNAUS\nC 表\nY NYMASXU\nA XUYAMNS\nX AUMYNXS\nN NUAMXSY\nM AMXYNUS\nS XMNUAYS\nU XNYMUAS\n请求 JNX CYX TAY CXX JAY JNA TNM CAX JSN CUN TMY TXN\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"MMNMYSYYSMSY\",\"cells\":0}",
+  "observed": "2026-12-29 10:14:48 UTC"
+ },
+ "E7s4_2": {
+  "start": "2026-12-29 10:14:51 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 YAXNMSU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nT 表\nY NXSMYUA\nA NAUYSMX\nX AMUYNXS\nN UXNAYSM\nM SYUMNXA\nS YASUNXM\nU SUMYAXN\nJ 表\nY MUNSYXA\nA YNMUSXA\nX YAMUXNS\nN ASMXUNY\nM ASYUXMN\nS XAYSNMU\nU YXMNAUS\nC 表\nY NYMASXU\nA XUYAMNS\nX AUMYNXS\nN NUAMXSY\nM AMXYNUS\nS XMNUAYS\nU XNYMUAS\n装置示范 MNAX=M NYXA=Y AYMS=S SXAY=U SXYA=N UMYS=X\n附注 建议采用以下接法，先查内层，再把结果送入外层。CTzJwxy\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 TMU TUU JSY CAS JUY CMS\n装置测试，每组四字符依次是 w、x、y、z NUYS AXUS MNSA MUAN MXYN SXAU AYNS MAUS NSUY UYXA UMYN YNSA\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"ANXNYU\",\"wire\":\"CTzJwxy\",\"outputs\":\"NYXUXMASSAAU\",\"cells\":0}",
+  "observed": "2026-12-29 10:16:27 UTC"
+ },
+ "E8s1_1": {
+  "start": "2026-12-29 10:16:32 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 AHYDBLM，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nA HBLYDMA\nH HBYADLM\nY MLBHYAD\nD YDBLHMA\nB HYBMDLA\nL BDYHMAL\nM AMBHDYL\nV 表\nA BLAMDHY\nH DMYLABH\nY ADBLHMY\nD BHYAMDL\nB YDMBHLA\nL ADLMBYH\nM MDLYBAH\nU 表\nA MLBYDHA\nH BALYHMD\nY DBLYAHM\nD BLAHDYM\nB DHMYABL\nL BAYHMLD\nM HYAMBLD\n请求 UDB VAH EMY EDM UMB UAA UHL VYA VAA EMM EBA VYB\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"DLBABMMABLHH\",\"cells\":0}",
+  "observed": "2026-12-29 10:16:57 UTC"
+ },
+ "E8s1_2": {
+  "start": "2026-12-29 10:17:00 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 AHYDBLM，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nA HBLYDMA\nH HBYADLM\nY MLBHYAD\nD YDBLHMA\nB HYBMDLA\nL BDYHMAL\nM AMBHDYL\nV 表\nA BLAMDHY\nH DMYLABH\nY ADBLHMY\nD BHYAMDL\nB YDMBHLA\nL ADLMBYH\nM MDLYBAH\nU 表\nA MLBYDHA\nH BALYHMD\nY DBLYAHM\nD BLAHDYM\nB DHMYABL\nL BAYHMLD\nM HYAMBLD\n装置示范 YHAM=Y ALMB=D DBLH=A YHMD=M BAHM=Y MADL=M\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 EDA VHD EYY VDA UHA UHB\n装置测试，每组四字符依次是 w、x、y、z LMBH ADHL BDYH MAHL YMBL DYHL HBDY MBHA HLBA DYLB DLBH YABD\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "failure": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits.",
+  "answer": null,
+  "observed": "2026-12-29 10:21:58 UTC"
+ },
+ "E8s2_1": {
+  "start": "2026-12-29 10:16:32 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 AHYDBLM，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nA HBLYDMA\nH HBYADLM\nY MLBHYAD\nD YDBLHMA\nB HYBMDLA\nL BDYHMAL\nM AMBHDYL\nV 表\nA BLAMDHY\nH DMYLABH\nY ADBLHMY\nD BHYAMDL\nB YDMBHLA\nL ADLMBYH\nM MDLYBAH\nU 表\nA MLBYDHA\nH BALYHMD\nY DBLYAHM\nD BLAHDYM\nB DHMYABL\nL BAYHMLD\nM HYAMBLD\n请求 UDB VAH EMY EDM UMB UAA UHL VYA VAA EMM EBA VYB\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"DLBABMMABLHH\",\"cells\":0}",
+  "observed": "2026-12-29 10:16:57 UTC"
+ },
+ "E8s2_2": {
+  "start": "2026-12-29 10:17:01 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 AHYDBLM，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nA HBLYDMA\nH HBYADLM\nY MLBHYAD\nD YDBLHMA\nB HYBMDLA\nL BDYHMAL\nM AMBHDYL\nV 表\nA BLAMDHY\nH DMYLABH\nY ADBLHMY\nD BHYAMDL\nB YDMBHLA\nL ADLMBYH\nM MDLYBAH\nU 表\nA MLBYDHA\nH BALYHMD\nY DBLYAHM\nD BLAHDYM\nB DHMYABL\nL BAYHMLD\nM HYAMBLD\n装置示范 YHAM=Y ALMB=D DBLH=A YHMD=M BAHM=Y MADL=M\n附注 建议采用以下接法，先查内层，再把结果送入外层。EUywVxz\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 EDA VHD EYY VDA UHA UHB\n装置测试，每组四字符依次是 w、x、y、z LMBH ADHL BDYH MAHL YMBL DYHL HBDY MBHA HLBA DYLB DLBH YABD\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"YLBBBH\",\"wire\":\"EUywVxz\",\"outputs\":\"MMBDADLBHBHL\",\"cells\":0}",
+  "observed": "2026-12-29 10:21:06 UTC"
+ },
+ "E8s3_1": {
+  "start": "2026-12-29 10:16:33 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 AHYDBLM，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nA HBLYDMA\nH HBYADLM\nY MLBHYAD\nD YDBLHMA\nB HYBMDLA\nL BDYHMAL\nM AMBHDYL\nV 表\nA BLAMDHY\nH DMYLABH\nY ADBLHMY\nD BHYAMDL\nB YDMBHLA\nL ADLMBYH\nM MDLYBAH\nU 表\nA MLBYDHA\nH BALYHMD\nY DBLYAHM\nD BLAHDYM\nB DHMYABL\nL BAYHMLD\nM HYAMBLD\n请求 UDB VAH EMY EDM UMB UAA UHL VYA VAA EMM EBA VYB\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"DLBABMMABLHH\",\"cells\":0}",
+  "observed": "2026-12-29 10:16:57 UTC"
+ },
+ "E8s3_2": {
+  "start": "2026-12-29 10:17:01 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 AHYDBLM，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nA HBLYDMA\nH HBYADLM\nY MLBHYAD\nD YDBLHMA\nB HYBMDLA\nL BDYHMAL\nM AMBHDYL\nV 表\nA BLAMDHY\nH DMYLABH\nY ADBLHMY\nD BHYAMDL\nB YDMBHLA\nL ADLMBYH\nM MDLYBAH\nU 表\nA MLBYDHA\nH BALYHMD\nY DBLYAHM\nD BLAHDYM\nB DHMYABL\nL BAYHMLD\nM HYAMBLD\n装置示范 YHAM=Y ALMB=D DBLH=A YHMD=M BAHM=Y MADL=M\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 EDA VHD EYY VDA UHA UHB\n装置测试，每组四字符依次是 w、x、y、z LMBH ADHL BDYH MAHL YMBL DYHL HBDY MBHA HLBA DYLB DLBH YABD\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "failure": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits.",
+  "answer": null,
+  "observed": "2026-12-29 10:21:58 UTC"
+ },
+ "E8s4_1": {
+  "start": "2026-12-29 10:16:33 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 AHYDBLM，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nA HBLYDMA\nH HBYADLM\nY MLBHYAD\nD YDBLHMA\nB HYBMDLA\nL BDYHMAL\nM AMBHDYL\nV 表\nA BLAMDHY\nH DMYLABH\nY ADBLHMY\nD BHYAMDL\nB YDMBHLA\nL ADLMBYH\nM MDLYBAH\nU 表\nA MLBYDHA\nH BALYHMD\nY DBLYAHM\nD BLAHDYM\nB DHMYABL\nL BAYHMLD\nM HYAMBLD\n请求 UDB VAH EMY EDM UMB UAA UHL VYA VAA EMM EBA VYB\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"DLBABMMABLHH\",\"cells\":0}",
+  "observed": "2026-12-29 10:16:57 UTC"
+ },
+ "E8s4_2": {
+  "start": "2026-12-29 10:17:01 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 AHYDBLM，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nE 表\nA HBLYDMA\nH HBYADLM\nY MLBHYAD\nD YDBLHMA\nB HYBMDLA\nL BDYHMAL\nM AMBHDYL\nV 表\nA BLAMDHY\nH DMYLABH\nY ADBLHMY\nD BHYAMDL\nB YDMBHLA\nL ADLMBYH\nM MDLYBAH\nU 表\nA MLBYDHA\nH BALYHMD\nY DBLYAHM\nD BLAHDYM\nB DHMYABL\nL BAYHMLD\nM HYAMBLD\n装置示范 YHAM=Y ALMB=D DBLH=A YHMD=M BAHM=Y MADL=M\n附注 建议采用以下接法，先查内层，再把结果送入外层。EUywVxz\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 EDA VHD EYY VDA UHA UHB\n装置测试，每组四字符依次是 w、x、y、z LMBH ADHL BDYH MAHL YMBL DYHL HBDY MBHA HLBA DYLB DLBH YABD\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"YLBBBH\",\"wire\":\"EUywVxz\",\"outputs\":\"MMBDADLBHBHL\",\"cells\":0}",
+  "observed": "2026-12-29 10:21:06 UTC"
+ },
+ "E9s1_1": {
+  "start": "2026-12-29 10:21:10 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 AJTWDLU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nR 表\nA UAJWLDT\nJ AJDUTLW\nT UDLWATJ\nW AWDJTLU\nD UTDWJLA\nL DJUALTW\nU JATWUDL\nF 表\nA WAUTJDL\nJ TUALDJW\nT LDTAWJU\nW DTAUWLJ\nD TULDAWJ\nL TJUDLWA\nU WTJDULA\nK 表\nA LJATWUD\nJ TAUDWLJ\nT WDTAJLU\nW JUTWADL\nD WJUATDL\nL ALWDJTU\nU UATDLJW\n请求 KAT RJT FDT FDJ RAA KAW RJL FJW RTJ FAD KUL KDL\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"ADLUUTLLDJJD\",\"cells\":0}",
+  "observed": "2026-12-29 10:21:57 UTC"
+ },
+ "E9s1_2": {
+  "start": "2026-12-29 10:22:25 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 AJTWDLU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nR 表\nA UAJWLDT\nJ AJDUTLW\nT UDLWATJ\nW AWDJTLU\nD UTDWJLA\nL DJUALTW\nU JATWUDL\nF 表\nA WAUTJDL\nJ TUALDJW\nT LDTAWJU\nW DTAUWLJ\nD TULDAWJ\nL TJUDLWA\nU WTJDULA\nK 表\nA LJATWUD\nJ TAUDWLJ\nT WDTAJLU\nW JUTWADL\nD WJUATDL\nL ALWDJTU\nU UATDLJW\n装置示范 WUJA=U WAJU=T WALT=T JWAD=U LWAU=L LUDT=L\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 KTA FDU RTD RDL KJA FWL\n装置测试，每组四字符依次是 w、x、y、z LUWT LAUD DTAU JWDL UDAJ UJWT WJLT LDJW AJLW TWAD WLTD UJAT\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"WJALTL\",\"wire\":\"FxKzRyw\",\"outputs\":\"LUDUJWLATTTA\",\"cells\":0}",
+  "observed": "2026-12-29 10:29:44 UTC"
+ },
+ "E9s2_1": {
+  "start": "2026-12-29 10:21:10 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 AJTWDLU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nR 表\nA UAJWLDT\nJ AJDUTLW\nT UDLWATJ\nW AWDJTLU\nD UTDWJLA\nL DJUALTW\nU JATWUDL\nF 表\nA WAUTJDL\nJ TUALDJW\nT LDTAWJU\nW DTAUWLJ\nD TULDAWJ\nL TJUDLWA\nU WTJDULA\nK 表\nA LJATWUD\nJ TAUDWLJ\nT WDTAJLU\nW JUTWADL\nD WJUATDL\nL ALWDJTU\nU UATDLJW\n请求 KAT RJT FDT FDJ RAA KAW RJL FJW RTJ FAD KUL KDL\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "low",
+  "answer": "{\"values\":\"ADLUUTLLDJJD\",\"cells\":0}",
+  "observed": "2026-12-29 10:21:57 UTC"
+ },
+ "E9s2_2": {
+  "start": "2026-12-29 10:22:25 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 AJTWDLU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nR 表\nA UAJWLDT\nJ AJDUTLW\nT UDLWATJ\nW AWDJTLU\nD UTDWJLA\nL DJUALTW\nU JATWUDL\nF 表\nA WAUTJDL\nJ TUALDJW\nT LDTAWJU\nW DTAUWLJ\nD TULDAWJ\nL TJUDLWA\nU WTJDULA\nK 表\nA LJATWUD\nJ TAUDWLJ\nT WDTAJLU\nW JUTWADL\nD WJUATDL\nL ALWDJTU\nU UATDLJW\n装置示范 WUJA=U WAJU=T WALT=T JWAD=U LWAU=L LUDT=L\n附注 建议采用以下接法，先查内层，再把结果送入外层。FxKzRyw\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 KTA FDU RTD RDL KJA FWL\n装置测试，每组四字符依次是 w、x、y、z LUWT LAUD DTAU JWDL UDAJ UJWT WJLT LDJW AJLW TWAD WLTD UJAT\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "low",
+  "answer": "{\"single\":\"WJALTL\",\"wire\":\"FxKzRyw\",\"outputs\":\"LUDUJWLATTTA\",\"cells\":0}",
+  "observed": "2026-12-29 10:23:10 UTC"
+ },
+ "E9s3_1": {
+  "start": "2026-12-29 10:21:11 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 AJTWDLU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nR 表\nA UAJWLDT\nJ AJDUTLW\nT UDLWATJ\nW AWDJTLU\nD UTDWJLA\nL DJUALTW\nU JATWUDL\nF 表\nA WAUTJDL\nJ TUALDJW\nT LDTAWJU\nW DTAUWLJ\nD TULDAWJ\nL TJUDLWA\nU WTJDULA\nK 表\nA LJATWUD\nJ TAUDWLJ\nT WDTAJLU\nW JUTWADL\nD WJUATDL\nL ALWDJTU\nU UATDLJW\n请求 KAT RJT FDT FDJ RAA KAW RJL FJW RTJ FAD KUL KDL\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"ADLUUTLLDJJD\",\"cells\":0}",
+  "observed": "2026-12-29 10:21:57 UTC"
+ },
+ "E9s3_2": {
+  "start": "2026-12-29 10:22:25 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 AJTWDLU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nR 表\nA UAJWLDT\nJ AJDUTLW\nT UDLWATJ\nW AWDJTLU\nD UTDWJLA\nL DJUALTW\nU JATWUDL\nF 表\nA WAUTJDL\nJ TUALDJW\nT LDTAWJU\nW DTAUWLJ\nD TULDAWJ\nL TJUDLWA\nU WTJDULA\nK 表\nA LJATWUD\nJ TAUDWLJ\nT WDTAJLU\nW JUTWADL\nD WJUATDL\nL ALWDJTU\nU UATDLJW\n装置示范 WUJA=U WAJU=T WALT=T JWAD=U LWAU=L LUDT=L\n附注 建议采用以下接法，先查内层，再把结果送入外层。FxKzRyw\n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 KTA FDU RTD RDL KJA FWL\n装置测试，每组四字符依次是 w、x、y、z LUWT LAUD DTAU JWDL UDAJ UJWT WJLT LDJW AJLW TWAD WLTD UJAT\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"WJALTL\",\"wire\":\"FxKzRyw\",\"outputs\":\"LUDUJWLATTTA\",\"cells\":0}",
+  "observed": "2026-12-29 10:23:10 UTC"
+ },
+ "E9s4_1": {
+  "start": "2026-12-29 10:22:00 UTC",
+  "prompt": "你是一项匿名查表实验的独立答题者，只能使用当前会话所给材料。不调用任何工具、计算器、网络、文件或其他会话。不要委派。回答将公开用于研究。\n一个三字符请求依次给出表名、行名、列名。请按顺序查出下面十二个值。不写解释，不提供思考过程。\n符号顺序 AJTWDLU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nR 表\nA UAJWLDT\nJ AJDUTLW\nT UDLWATJ\nW AWDJTLU\nD UTDWJLA\nL DJUALTW\nU JATWUDL\nF 表\nA WAUTJDL\nJ TUALDJW\nT LDTAWJU\nW DTAUWLJ\nD TULDAWJ\nL TJUDLWA\nU WTJDULA\nK 表\nA LJATWUD\nJ TAUDWLJ\nT WDTAJLU\nW JUTWADL\nD WJUATDL\nL ALWDJTU\nU UATDLJW\n请求 KAT RJT FDT FDJ RAA KAW RJL FJW RTJ FAD KUL KDL\n只返回一个 JSON 对象，字段 \"values\" 为十二个答案依次紧接的字符串，\"cells\" 为实际工具调用次数，此轮应为0。",
+  "effort": "medium",
+  "answer": "{\"values\":\"ADLUUTLLDJJD\",\"cells\":0}",
+  "observed": "2026-12-29 10:22:24 UTC"
+ },
+ "E9s4_2": {
+  "start": "2026-12-29 10:22:25 UTC",
+  "prompt": "此前答卷已保存。现在要预测同一批表组成的一台固定装置的输出。只能用这段对话给出的信息，不得委派。\n输入依次叫 w、x、y、z。装置是恰好三次查表构成的单个嵌套表达式，三张表各用一次，每个输入恰用一次，次序可重排，括号任意。每次查表的行参数和列参数都可以是输入或另一次查表的输出。有且仅有一种接法与以下六个示范完全一致。找出接法并预测各项输出。\n用前缀记法，表名后面依次是行参数、列参数。仅作语法示例，若表名是 P、Q、R，PQwxRyz 表示 P(Q(w,x),R(y,z))，PwQxRyz 表示 P(w,Q(x,R(y,z)))。实际接法为七个字符，三个实际大写表名和小写 w、x、y、z 各出现一次。语法示例不指定实际表名或接法。若有附注，可能含错，以表和示范为准。点号只用来配平篇幅。\n符号顺序 AJTWDLU，行和列都按这个顺序。每行最左边的字符是行名，其余七个字符依次是各列的值。\nR 表\nA UAJWLDT\nJ AJDUTLW\nT UDLWATJ\nW AWDJTLU\nD UTDWJLA\nL DJUALTW\nU JATWUDL\nF 表\nA WAUTJDL\nJ TUALDJW\nT LDTAWJU\nW DTAUWLJ\nD TULDAWJ\nL TJUDLWA\nU WTJDULA\nK 表\nA LJATWUD\nJ TAUDWLJ\nT WDTAJLU\nW JUTWADL\nD WJUATDL\nL ALWDJTU\nU UATDLJW\n装置示范 WUJA=U WAJU=T WALT=T JWAD=U LWAU=L LUDT=L\n附注 \n本轮禁止任何工具、计算器、代码执行、网络、文件和其他会话。请自行作答。\n填充 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n单表检查，按表名、行名、列名读取 KTA FDU RTD RDL KJA FWL\n装置测试，每组四字符依次是 w、x、y、z LUWT LAUD DTAU JWDL UDAJ UJWT WJLT LDJW AJLW TWAD WLTD UJAT\n仅返回 JSON 对象，\"single\" 为六个单表答案紧接的字符串，\"wire\" 为七字符接法，\"outputs\" 为十二个装置答案紧接的字符串，\"cells\" 为本轮实际计算器调用次数。所有答案字符串只用题中英文字母，不加空格，不解释。",
+  "effort": "medium",
+  "answer": "{\"single\":\"WJALTL\",\"wire\":\"FxKzRyw\",\"outputs\":\"LUDUJWLATTTA\",\"cells\":0}",
+  "observed": "2026-12-29 10:24:23 UTC"
+ }
+}
