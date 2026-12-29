@@ -1,0 +1,21 @@
+=== PART 1: General Symbolic Proof (SymPy) ===
+  det(S+A) - (det(S) + kappa^T S kappa) = 0
+  Hall det diff = 0
+  Axial kappa=(0,0,k3): det(k^I)=0, det(k^II)=0, det(k^III)=eps*k3**2
+
+=== PART 2: Exact Rational Witnesses, Homotopy & Dissipation ===
+  anisotropic_full_skew   : det(S)=51 + quad=159 = 210 (inv=I3, homotopy & diss OK)
+  righi_leduc_hall_3d     : det(S)=45 + quad=20 = 65 (inv=I3, homotopy & diss OK)
+  large_skew_strong_field : det(S)=6 + quad=630 = 636 (inv=I3, homotopy & diss OK)
+  isotropic_control_sym   : det(S)=8 + quad=0 = 8 (inv=I3, homotopy & diss OK)
+  Direction counterexample S=diag(10,1,1): |k|=1 along e1 -> det=20; |k|=2 along e2 -> det=14
+  u8 max det = 4 * 255^3 = 66325500 < 2^32 (4294967296)
+  Isotropic family eps*I3: det=eps^3 > 0, limit at 0 is singular
+
+=== PART 3: Thickness-Doubling, Adiabatic Sidewall & Transverse Probe ===
+  Homogeneous (Rc=0): q(L)=[30, 20, 0], q(2L)=[15, 10, 0], ratio=1/2
+  Series Rc=1/6: q1(L)=20, q1(2L)=12, ratio=3/5, k_app=2 -> 12/5
+  Adiabatic sidewall q2=0: k_eff = 13/3
+  Bidirectional probe: q2(e1)=20, q1(e2)=-20 -> k_[21]=2, k_(12)=0
+
+Elapsed: 0.47 s
