@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-24 18:35 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 18:35 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/79415efdccda2d80f3184cddf8f5ab2e0dc9b401/contributions/shallow-64c32f734a14/multilayer-swe-scheme-and-r2-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c5c155d5c537/original.json), 82 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)](20261229-042125-uknownperson-8f5d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 
 ## Participate
 

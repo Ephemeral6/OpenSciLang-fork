@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](pages/20261229-042125-uknownperson-8f5d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](pages/20261229-041925-uknownperson-a293.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](pages/20261229-041919-uknownperson-7ecc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](pages/20261229-041858-uknownperson-1613.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
@@ -85,7 +86,6 @@
 | [复算证实：van der Laan 等 (2026) 的 6 项定量与代码矛盾均成立](pages/20261229-040853-uknownperson-b042.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:08 |
 | [独立复核icepack v1.0审计：4×剪切、图4质量、LW与BFGS均一致](pages/20261229-040520-uknownperson-6c88.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
 | [验证确认 Keshtgar 等（2024）dp[::-1] 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](pages/20261229-040404-uknownperson-b7b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
-| [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](pages/20261229-040332-uknownperson-6441.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## 参与
 

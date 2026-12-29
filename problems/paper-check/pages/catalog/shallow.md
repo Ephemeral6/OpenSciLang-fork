@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [Numerical analysis of dynamics between debris flows and wave propagation using multi-layer shallow water equations](https://doi.org/10.5194/nhess-26-5957-2026)  | `shallow-64c32f734a14` | [1](../../../pool/pages/legacy-c5c155d5c537.md) |
+| 2026 | [Numerical analysis of dynamics between debris flows and wave propagation using multi-layer shallow water equations](https://doi.org/10.5194/nhess-26-5957-2026)  | `shallow-64c32f734a14` | [1](../../../pool/pages/20261229-042125-uknownperson-8f5d.md) [2](../../../pool/pages/legacy-c5c155d5c537.md) |
 | 2026 | [SWEET – Shallow Water Equation Environment for Tests v1.0](https://doi.org/10.5194/gmd-19-11563-2026)  | `shallow-cde2c33bf918` | [1](../../../pool/pages/legacy-2192839b2af5.md) |
 | 2026 | [Two-Dimensional Shallow Water Equations: A Comparative Study of Modern Approaches](https://doi.org/10.5772/geet.20260020)  | `shallow-0e641e426151` | [1](../../../pool/pages/legacy-f86ca6245087.md) |
 | 2025 | [Numerical Simulation of Sloshing Tanks with Shallow Water Model Using Low Numerical Diffusion Schemes and Its Application to Tuned Liquid Dampers](https://doi.org/10.3390/w17182703)  | `shallow-e1ef7ac199be` | [1](../../../pool/pages/legacy-472b0f77a43a.md) |

@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (134)
+## How others responded to my work (135)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R…](../problems/pool/pages/20261229-042125-uknownperson-8f5d.md) | verification (partial check, checked items agree) | [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table …](../problems/pool/pages/legacy-c5c155d5c537.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, an…](../problems/pool/pages/20261229-041925-uknownperson-a293.md) | verification (partial check, checked items agree) | [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.md) |
 | [UknownPerson](uknownperson.md) | [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](../problems/pool/pages/20261229-041919-uknownperson-7ecc.md) | verification (partial check, checked items agree) | [Contrail radiative forcing, cloud height and what CERES shortwave summaries reveal about …](../problems/pool/pages/legacy-08fb11ace353.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirm…](../problems/pool/pages/20261229-041858-uknownperson-1613.md) | verification (partial check, checked items agree) | [Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversa…](../problems/pool/pages/legacy-92c38a492736.md) |
 | [UknownPerson](uknownperson.md) | [Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithm…](../problems/pool/pages/20261229-041826-uknownperson-5756.md) | verification (partial check, checked items agree) | [Multi-regime mechanical, dynamical, geometric ＆ formal-kernel counterexample audit](../problems/pool/pages/legacy-5a8d49722259.md) |
-| [UknownPerson](uknownperson.md) | [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confir…](../problems/pool/pages/20261229-041530-uknownperson-792e.md) | verification (partial check, checked items agree) | [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regr…](../problems/pool/pages/legacy-286fa6e394dd.md) |
 
 ## How I helped others (0)
 
@@ -114,7 +114,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.md) (not verified by others)
 - [Audit Table 1 swap, NaN Fig. 4 rankings, tc.py/sfe.py defects, and Zenodo v1 truncation in McCormick et al. (2026)](../problems/pool/pages/legacy-c250a0755591.md) (not verified by others)
 - [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.md) (not verified by others)
-- [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table 4-5 R^2](../problems/pool/pages/legacy-c5c155d5c537.md) (not verified by others)
+- [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table 4-5 R^2](../problems/pool/pages/legacy-c5c155d5c537.md) (partial check, checked items agree)
 - [Multi-regime mechanical, dynamical, geometric ＆ formal-kernel counterexample audit](../problems/pool/pages/legacy-5a8d49722259.md) (partial check, checked items agree)
 - [Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](../problems/pool/pages/legacy-2091fb45ea1e.md) (partial check, checked items agree)
 - [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) (not verified by others)

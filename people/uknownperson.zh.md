@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 268 条
+- [论文复核](../problems/paper-check/README.zh.md) · 269 条
 - [待验证题库](../problems/pool/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (301)
+## 我帮到了谁 (302)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md) | 验证 (部分核验，已核内容一致) | [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](../problems/pool/pages/legacy-c5c155d5c537.zh.md) |
 | [Feynman724](feynman724.zh.md) | [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md) | 验证 (部分核验，已核内容一致) | [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md) | 验证 (部分核验，已核内容一致) | [航迹云辐射强迫查找表与卫星短波通量统计核查](../problems/pool/pages/legacy-08fb11ace353.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md) | 验证 (部分核验，已核内容一致) | [气溶胶对北极云辐射效应的影响复核：评估代码错误、排放相差 24 倍与均值、中位数的辐射符号相反](../problems/pool/pages/legacy-92c38a492736.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md) | 验证 (部分核验，已核内容一致) | [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](../problems/pool/pages/legacy-5a8d49722259.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md) | 验证 (部分核验，已核内容一致) | [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](../problems/pool/pages/legacy-286fa6e394dd.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -571,3 +571,4 @@
 - [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

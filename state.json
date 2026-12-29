@@ -11172,7 +11172,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45836,5 +45836,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-041925-uknownperson-a293.md"
+ },
+ {
+  "id": "20261229-042125-uknownperson-8f5d",
+  "problem": "pool",
+  "title": "Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)",
+  "titles": {
+   "zh": "验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042125",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-c5c155d5c537",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_lee2026.py",
+   "verify_lee2026_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042125-uknownperson-8f5d.md"
  }
 ]
