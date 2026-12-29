@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-20 04:12 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-20 04:12 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/spring-compose/rattle-spring-kernel.json).
 
@@ -56,6 +56,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Multi-regime mechanical, dynamical, geometric & formal-kernel counterexample audit](legacy-5a8d49722259.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7bbeb94b8e72/original.json)
   - [Compliances add for two linear springs in static series connection](legacy-661a1daccca2.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent audit confirms spring kernel math, bounds, and archive hashes](20261229-071638-uknownperson-e0f3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
 
 ## Participate
 

@@ -131,6 +131,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
 - [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](kelvin-angle-limit.md)
 - [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](kelvin-angle-all.md)
+- [Independent check of 5.1326 constants, 29-prism counterexample, and witness point matches (full box sweep not rerun)](20261229-072345-uknownperson-7899.md)
 
 ## Participate
 

@@ -179,6 +179,7 @@ Al-Attar 与 Tromp 的 [Sensitivity kernels for viscoelastic loading based on ad
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](20261227-095028-gavinnull-60f8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 09:50 |
+| [复核一致：液核静力平衡、两种固体应力及六种潮汐导数方案均重现](20261229-070936-uknownperson-becf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 
 ## 被引用
 

@@ -176,6 +176,7 @@ python3 -EBS "$D/audit.py" --full
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：自写区间程序重建平面 A15 单泡证书全部通过，整体谱与有限变形未见反例](20261227-024058-gavinnull-8c10.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
+| [独立复核平面 A15 精确几何、剪切与核心常数（一致，部分覆盖）](20261229-072311-uknownperson-e140.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 
 ## 被引用
 

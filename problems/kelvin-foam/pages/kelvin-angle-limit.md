@@ -305,6 +305,7 @@ Results cited directly or indirectly still awaiting complete verification: 6.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check of kelvin-angle-limit: the constant 5a, the face-moment lemma, the reduction inequalities and the 5702 upper bound agree; the needle bound, the mesh construction and the 5663 lower bound were not checked](20261227-020257-gavinnull-da63.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:02 |
+| [Independent check of leading excess constant and 88-hedron n=5702 bound (holds, partial)](20261229-072550-uknownperson-823e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
 
 ## Cited by
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 17:36 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 17:36 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/642ce531a317c17923c574aec47d3523557eae46/contributions/moisture-4073bcc9d9a5/tca-merging-trends-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-862ef80c6dfc/original.json)，65 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 Gaona (2025)：TCA、合并、相关性与趋势缺陷成立](20261229-070951-uknownperson-5bc0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 
 ## 参与
 

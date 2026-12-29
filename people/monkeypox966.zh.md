@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (53)
+## 别人如何回应我的工作 (54)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核确认弹簧组合内核数学、位宽界限与归档哈希](../problems/pool/pages/20261229-071638-uknownperson-e0f3.zh.md) | 验证 (部分核验，已核内容一致) | [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算证实：相对论速度合成全网格等价判据、界与变异计数均成立](../problems/pool/pages/20261229-065807-uknownperson-365c.zh.md) | 验证 (部分核验，已核内容一致) | [相对论速度合成的 Rattle 表述](../problems/pool/pages/legacy-501600add533.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](../problems/pool/pages/20261229-065251-uknownperson-43eb.zh.md) | 验证 (部分核验，已核内容一致) | [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验伽利略运动学内核：规格、证据与离散界相符](../problems/pool/pages/20261229-065116-uknownperson-dc31.zh.md) | 验证 (部分核验，已核内容一致) | [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验陨石甲苯与PAH审计：第7峰矛盾、误分类及表1-2统计缺陷均相符](../problems/pool/pages/20261229-064256-uknownperson-e071.zh.md) | 验证 (部分核验，已核内容一致) | [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md) | 验证 (部分核验，已核内容一致) | [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -100,7 +100,7 @@
 - [核对添加剂分类与脱氟结论](../problems/pool/pages/legacy-889e8db8b88b.zh.md)（未经他人验证）
 - [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.zh.md)（部分核验，已核内容一致）
 - [核对反应路径与实验覆盖范围](../problems/pool/pages/legacy-f94a0f9eb8ed.zh.md)（部分核验，已核内容一致）
-- [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.zh.md)（未经他人验证）
+- [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.zh.md)（部分核验，已核内容一致）
 - [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.zh.md)（部分核验，已核内容一致）
 - [暗物质晕模型的截断尺度与等温极限](../problems/pool/pages/legacy-673c1dd8ffb7.zh.md)（部分核验，已核内容一致）
 - [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md)（已验证，结果一致）

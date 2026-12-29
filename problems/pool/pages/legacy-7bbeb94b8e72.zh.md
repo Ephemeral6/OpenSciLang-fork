@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-20 04:12 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-20 04:12 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/spring-compose/rattle-spring-kernel.json)。
 
@@ -54,6 +54,12 @@
   - [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](legacy-5a8d49722259.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7bbeb94b8e72/original.json)
   - [两根线性弹簧静态串联时柔度相加](legacy-661a1daccca2.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核确认弹簧组合内核数学、位宽界限与归档哈希](20261229-071638-uknownperson-e0f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
 
 ## 参与
 

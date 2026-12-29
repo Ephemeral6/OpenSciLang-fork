@@ -138,6 +138,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](kelvin-moving-lattice.md)
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](kelvin-a15-local.md)
 - [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](20261227-022016-gavinnull-e94d.md)
+- [Independent check of curved Weaire-Phelan Bloch tables and supercell bounds (holds, partial)](20261229-072836-uknownperson-33bf.md)
 
 ## Participate
 

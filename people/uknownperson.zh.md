@@ -7,18 +7,18 @@
 
 ## 参与的课题
 
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 22 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 14 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 19 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 47 条
-- [论文复核](../problems/paper-check/README.zh.md) · 379 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 24 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 22 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 9 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 25 条
+- [论文复核](../problems/paper-check/README.zh.md) · 382 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 49 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 24 条
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 18 条
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
+- [待验证题库](../problems/pool/README.zh.md) · 52 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 12 条
-- [待验证题库](../problems/pool/README.zh.md) · 50 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 22 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 6 条
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 17 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
-- 2026-12-29 · [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](../problems/kelvin-foam/pages/20261229-071849-uknownperson-3d41.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](../problems/ai-concept-creation/pages/conflict-matched-slice-size.zh.md) · 未经他人验证
-- 2026-12-29 · [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 Lean 4 下界包源码与全部切点算术（一致，未编译）](../problems/crystals/pages/20261229-071729-uknownperson-6f41.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核一致：A–E全部排名与两项错误注入逐格重现](../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复算 fc8e：主结论相符，排除“□”后 R3 K=60 少两单位](../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-29 · [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](../problems/ai-concept-creation/pages/levels-bimodal-stress-test.zh.md) · 未经他人验证
+- 2026-12-29 · [复核一致：2lep3在66片中32片占人名位，334字第一](../problems/oracle-bones/pages/20261229-073328-uknownperson-1cde.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (489)
+## 我帮到了谁 (532)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md) | 验证 (部分核验，已核内容一致) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md) | 引用 | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](../problems/kelvin-foam/pages/20261229-071849-uknownperson-3d41.zh.md) | 验证 (部分核验，已核内容一致) | [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md) | 验证 (部分核验，已核内容一致) | [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) | 验证 (部分核验，已核内容一致) | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) | 引用 | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：A–E全部排名与两项错误注入逐格重现](../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md) | 验证 (部分核验，已核内容一致) | [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：A–E全部排名与两项错误注入逐格重现](../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md) | 引用 | [“张开手的人”多用在受王命、协王事的人名位置，66 片中 32 片，334 字中第一](../problems/oracle-bones/pages/20261227-015712-ephemeral6-e772.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复算 fc8e：主结论相符，排除“□”后 R3 K=60 少两单位](../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.zh.md) | 验证 (部分一致) | [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -752,9 +752,12 @@
 - [复算证实：相对论速度合成全网格等价判据、界与变异计数均成立](../problems/pool/pages/20261229-065807-uknownperson-365c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](../problems/crystals/pages/20261229-070317-uknownperson-d181.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 GG22 基因组、RNA 元数据与统计敏感性（已核部分一致）](../problems/pool/pages/20261229-070326-uknownperson-9ad5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.zh.md)（未经他人验证）
 - [静态审计 12 个 Lean 文件并复算两点法证书换算](../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：液核静力平衡、两种固体应力及六种潮汐导数方案均重现](../problems/deep-mantle/pages/20261229-070936-uknownperson-becf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 Gaona (2025)：TCA、合并、相关性与趋势缺陷成立](../problems/pool/pages/20261229-070951-uknownperson-5bc0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：单缺陷族有限周期逆转与15组比例扫描全数吻合（数值复核）](../problems/crystals/pages/20261229-070953-uknownperson-e21a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）](../problems/crystals/pages/20261229-071113-uknownperson-6263.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](../problems/ai-concept-creation/pages/conflict-roc-recalibration.zh.md)（未经他人验证）
@@ -764,8 +767,38 @@
 - [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核150分子三势代表结构能量、冰核与子集计数](../problems/ice/pages/20261229-071556-uknownperson-b240.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复算证实“叀……用”一至四项含 26 处疑例，两种规则各得 32 个字位](../problems/oracle-bones/pages/verify-zhuan-yong-counts-w4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核确认弹簧组合内核数学、位宽界限与归档哈希](../problems/pool/pages/20261229-071638-uknownperson-e0f3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：8 个斯通利模态底层 100 km 权重为 5%–11%](../problems/deep-mantle/pages/20261229-071703-uknownperson-08fb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Lean 4 下界包源码与全部切点算术（一致，未编译）](../problems/crystals/pages/20261229-071729-uknownperson-6f41.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](../problems/ai-concept-creation/pages/conflict-matched-slice-size.zh.md)（未经他人验证）
 - [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](../problems/kelvin-foam/pages/20261229-071849-uknownperson-3d41.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](../problems/pool/pages/20261229-072023-uknownperson-dcf7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：5与6原子胞参考结构、18300条记录及13类堆叠吻合](../problems/crystals/pages/20261229-072038-uknownperson-d712.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [法语重复命名中，同一编号内重配最多消去 50.82% 的邻色换词差额，这个过半结果不稳](../problems/color-categories/pages/color-repeat-neighbors.zh.md)（未经他人验证）
+- [复核50固定结构三势参数窗次序、临界电荷与几何对照](../problems/ice/pages/20261229-072058-uknownperson-5b0b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核平面 A15 精确几何、剪切与核心常数（一致，部分覆盖）](../problems/kelvin-foam/pages/20261229-072311-uknownperson-e140.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）](../problems/ice/pages/20261229-072335-uknownperson-bf87.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](../problems/ai-concept-creation/pages/multiclass-evalue-martingale.zh.md)（未经他人验证）
+- [独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑全盒](../problems/kelvin-foam/pages/20261229-072345-uknownperson-7899.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：四原子胞44子晶格二次型、有理界及12000条数据吻合](../problems/crystals/pages/20261229-072504-uknownperson-4471.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立二阶复核：af90 对照与表数一致并检出 N02 笔误](../problems/kelvin-foam/pages/20261229-072512-uknownperson-0526.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核总棱角约束首项常数与 88 面体 5702 上界（一致，部分）](../problems/kelvin-foam/pages/20261229-072550-uknownperson-823e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立建A15拓扑并审计5份日志：十六泡三类均无负模，未重解网格](../problems/kelvin-foam/pages/20261229-072608-uknownperson-ffb6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核Z、σ、C14、C36平面最优周期提升与单轴逆拉伸](../problems/kelvin-foam/pages/20261229-072742-uknownperson-f898.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）](../problems/kelvin-foam/pages/20261229-072836-uknownperson-33bf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：变格子泡沫四臂不等式、应力代数与剪切区间一致（连续未核）](../problems/kelvin-foam/pages/20261229-072843-uknownperson-0678.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化](../problems/kelvin-foam/pages/20261229-072848-uknownperson-3550.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](../problems/pool/pages/20261229-072924-uknownperson-eaf3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](../problems/ai-concept-creation/pages/levels-vs-continuum-power.zh.md)（未经他人验证）
+- [复核一致：yo5h3与tq26t无同片分属两批，7个扎堆字全数重现](../problems/oracle-bones/pages/20261229-073103-uknownperson-d901.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）](../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核：共线零点 0.5127051 与 Néel 发散系数相符](../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：2lep3在66片中32片占人名位，334字第一](../problems/oracle-bones/pages/20261229-073328-uknownperson-1cde.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](../problems/ai-concept-creation/pages/levels-bimodal-stress-test.zh.md)（未经他人验证）
+- [复算 fc8e：主结论相符，排除“□”后 R3 K=60 少两单位](../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.zh.md)（验证：部分一致；未经他人验证）
+- [复核一致：A–E全部排名与两项错误注入逐格重现](../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

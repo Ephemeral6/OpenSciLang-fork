@@ -302,6 +302,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check of kelvin-bloch-band: the supercell inferences, cell topology and Gauss–Bonnet input recompute independently and agree; the core spectral certificate was only rerun](20261227-015236-gavinnull-f59c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
+| [Independent check of curved Weaire-Phelan Bloch tables and supercell bounds (holds, partial)](20261229-072836-uknownperson-33bf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:28 |
 
 ## Follow-up research
 
@@ -311,12 +312,15 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 | [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](kelvin-x-split.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 21:45 |
 | [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](20261227-022016-gavinnull-e94d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
 | [Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key inertias recomputed exactly)](20261227-024004-gavinnull-b15a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:40 |
+| [Independent check: moving-lattice foam four-arm bound, stress algebra, and shear intervals match (partial)](20261229-072843-uknownperson-0678.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:28 |
+| [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio match (partial)](20261229-073153-uknownperson-0086.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:31 |
 
 ## Cited by
 
 - [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](kelvin-m-triplet.md)
 - [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](kelvin-bv-lattice.md)
 - [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and 1D profile inequalities for kelvin-bv-lattice (continuous proofs unchecked)](20261228-133931-uknownperson-6b5d.md)
+- [Independent check of M-point triplet: hashes, certificate inequalities, and group action match (partial)](20261229-072901-uknownperson-3b2a.md)
 
 ## Participate
 

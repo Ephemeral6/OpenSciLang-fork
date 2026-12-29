@@ -167,6 +167,7 @@ Results cited directly or indirectly still awaiting complete verification: 7.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolate…](20261227-024252-gavinnull-6b66.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
+| [Independent check of M-point triplet: hashes, certificate inequalities, and group action match (partial)](20261229-072901-uknownperson-3b2a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 
 ## Participate
 

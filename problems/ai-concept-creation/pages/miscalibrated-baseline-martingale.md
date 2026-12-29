@@ -109,6 +109,12 @@ Proposed proof goal · For all rationals q, b_hat in (0, 1) and eps with b_hat +
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](multiclass-evalue-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

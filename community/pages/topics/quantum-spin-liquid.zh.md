@@ -18,8 +18,8 @@
   - [2026-12-26 · 结果一致](../../../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) · 独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验
 - **新报告的结果** · [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../../../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) · 未经他人验证
   - 作者的原始绘图点、网格、插值和裁剪方法都未知。折点是矢量图中的几何位置，未必就是采样点。小数位用于复查计算。图示归一化的比较只限所查版本，无法据此断言错误发生在哪个制作环节。这是无限系统线性自旋波和图形表达的比较，不把有限格外推当作自旋波结果，也不判定物相。
-- **最近一次计入的核验** · [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md) · 未逐行审计主表全部 502 行、全部 51 份 PDF、8076 个配对及 local＿th.py；未重做 6×6 精确对角化，未验证 Morita 图 6(b) 的 PDF 像素距离、Sandvik 1997/2026 与 Jie Wang 2024 的原表，也未核查 VarBench 两份提交的文件级 patch 数值及 ed＿lattice＿symm…
+- **最近一次计入的核验** · [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../../../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.zh.md) · 未重新下载或核对 Schulz–Ziman–Poilblanc（arXiv:cond-mat/9402061v2）PDF 中式 (3.7)/(3.9)/(3.12) 与图 15 原文，也未获取 Chandra–Doucot 1988 原文；中点网格外推仅在 g=0.505、0.6、1.0 三点用 N=1000、2000 复核，未跑全表 N=4000；未给出…
 - **部分核验** · [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) · 部分核验，已核内容一致
   - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) · 未重跑 32 自旋 Lanczos 精确对角化程序 ed48.c（受本地算力与内存限制）；未重跑 4×4 与 4×6 对照脚本 ctrl.sh 及负对照 DUPBOND=1；未独立从 arXiv:2309.13630v3 PDF 重新读取 Qian–Qin 的 L=6–14 交叉点数值（沿用原记录给出的 Q＿L 与 T＿L）；未做 50 位高精度围道积分簇…
 - **开放问题** · [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 研究中
@@ -36,8 +36,8 @@
 
 ## 最近更新
 
+- [复核：共线零点 0.5127051 与 Néel 发散系数相符](../../../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../../../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) · 未经他人验证
 - [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../../../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md) · 未经他人验证
 - [独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 6×6 原文均一致](../../../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) · 提交解答；未经他人验证

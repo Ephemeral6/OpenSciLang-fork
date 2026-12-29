@@ -118,6 +118,8 @@ S̄ ≥ s₀ + ε_n，ε_n = min{0.0455, √(11.1/n) − s₀/n}。
 | [复核首项 7.690771…：常数、面矩引理与 5702 上界一致，其余未核](20261227-020257-gavinnull-da63.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:02 |
 | [复核成立：凸泡沫膜面积密度 ≥ 5.1326 的证明逐步可查，标量部分独立重算通过](20261227-095203-gavinnull-3582.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:52 |
 | [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](20261228-132442-uknownperson-3db7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:24 |
+| [独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑全盒](20261229-072345-uknownperson-7899.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
+| [独立复核总棱角约束首项常数与 88 面体 5702 上界（一致，部分）](20261229-072550-uknownperson-823e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
 
 ## 被引用
 

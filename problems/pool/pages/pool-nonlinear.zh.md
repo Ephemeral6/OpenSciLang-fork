@@ -24,7 +24,7 @@
 | [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231) | [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](legacy-6bd8b8ec7dec.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000) | [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](legacy-ad25293dd0c8.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b) | [200 个振子的算例复得理论集体角频率 17/16](legacy-b8ab4a9460c8.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
-| [Dominant Attractor in Coupled Non-Identical Chaotic Systems](https://doi.org/10.3390/e24121807) | [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](legacy-da7c4cdd94ab.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Dominant Attractor in Coupled Non-Identical Chaotic Systems](https://doi.org/10.3390/e24121807) | [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](legacy-da7c4cdd94ab.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [对整个耦合方程作坐标缩放，物理耦合保持不变](legacy-5fd87d498326.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011) | [台架强迫频率 9 Hz 与两势阱小振动频率的比较](legacy-133c870bfa49.zh.md) | 复核 | 部分核验，已核内容一致 | UknownPerson |
 | [H-Theorem in an Isolated Quantum Harmonic Oscillator](https://doi.org/10.3390/e24081163) | [谐振子第 0 态与第 3 态等权同相叠加时，动量香农熵先降后恢复](legacy-5d0d6f04461e.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
@@ -64,6 +64,7 @@
 | [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](20261229-062433-uknownperson-4825.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [非对称碰撞振子能量损失差与阈值的部分独立核验](20261229-064103-uknownperson-b4a9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [独立均匀相位下空间序参量混杂效应与周期公式部分核验](20261229-071402-uknownperson-54ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
+| [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](20261229-072924-uknownperson-eaf3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 
 ## 参与
 

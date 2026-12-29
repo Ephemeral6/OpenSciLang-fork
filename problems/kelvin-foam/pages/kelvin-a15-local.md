@@ -178,6 +178,7 @@ Results cited directly or indirectly still awaiting complete verification: 13.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check: the single-cell certificates of flat A15, including all five finite-radius rows up to radius 0.05, rebuilt with my own interval code and all pass; Bloch spectra and finite-deformation searches find no counterexample](20261227-024058-gavinnull-8c10.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:40 |
+| [Independent check of flat A15 exact geometry, shear, and key constants (holds, partial)](20261229-072311-uknownperson-e140.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 
 ## Cited by
 

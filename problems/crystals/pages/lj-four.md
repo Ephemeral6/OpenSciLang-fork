@@ -136,6 +136,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)](20261226-132810-gavinnull-0b7f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
+| [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](20261229-072504-uknownperson-4471.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
 
 ## Follow-up research
 
@@ -154,6 +155,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](20261226-172651-ephemeral6-f24e.md)
 - [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](20261227-130456-gavinnull-d923.md)
 - [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](20261229-032833-gavinnull-f109.md)
+- [Verification holds: 5/6-atom references, 18,300 run records, and 13 stackings match](20261229-072038-uknownperson-d712.md)
 
 ## Participate
 

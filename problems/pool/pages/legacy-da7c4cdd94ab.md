@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · Ephemeral6 · 12-19 15:40 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 15:40 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/chaos-b6de400756ef/timescale-lle-interface.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Rescaling coordinates throughout the coupled equations preserves physical coupling.](legacy-5fd87d498326.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-5fd87d498326/original.json)
   - [Rescaling coordinates throughout the coupled equations preserves physical coupling.](legacy-5fd87d498326.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of Lyapunov exponent scaling for positive-scaled fields](20261229-072924-uknownperson-eaf3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 
 ## Participate
 

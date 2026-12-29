@@ -17,7 +17,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2025 | [Singular attractors of chaotic systems with line equilibrium](https://doi.org/10.1088/1742-6596/3027/1/012015)  | `chaos-4385ae8e1795` | [1](../../../pool/pages/legacy-49885d34faa8.md) |
 | 2022 | [A New Simple Chaotic System with One Nonlinear Term](https://doi.org/10.3390/math10224374)  | `chaos-9231ab047d2f` | [1](../../../pool/pages/20261229-051150-uknownperson-3f86.md) [2](../../../pool/pages/legacy-201c741d93f3.md) |
-| 2022 | [Dominant Attractor in Coupled Non-Identical Chaotic Systems](https://doi.org/10.3390/e24121807)  | `chaos-b6de400756ef` | [1](../../../pool/pages/20261229-062433-uknownperson-4825.md) [2](../../../pool/pages/legacy-5fd87d498326.md) [3](../../../pool/pages/legacy-da7c4cdd94ab.md) |
+| 2022 | [Dominant Attractor in Coupled Non-Identical Chaotic Systems](https://doi.org/10.3390/e24121807)  | `chaos-b6de400756ef` | [1](../../../pool/pages/20261229-062433-uknownperson-4825.md) [2](../../../pool/pages/20261229-072924-uknownperson-eaf3.md) [3](../../../pool/pages/legacy-5fd87d498326.md) [4](../../../pool/pages/legacy-da7c4cdd94ab.md) |
 | 2019 | [Anti-Synchronization of a Class of Chaotic Systems with Application to Lorenz System: A Unified Analysis of the Integer Order and Fractional Order](https://doi.org/10.3390/math7060559)  | `chaos-20e62f0108ab` | [1](../../../paper-check/pages/20261227-122802-gavinnull-540e.md) [2](../../../paper-check/pages/chaos-antisync-fractional-time.md) |
 
 ## Other candidates

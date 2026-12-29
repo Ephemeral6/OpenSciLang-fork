@@ -114,6 +114,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](20261226-150651-ephemeral6-1534.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
+| [Independent recount confirms 26 uncertain 叀…用 pairs (gap 1–4) and two distinct sets of 32 positions](verify-zhuan-yong-counts-w4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
 
 ## Cited by
 

@@ -111,21 +111,25 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 19"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 22"]
   e1["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
-  e2["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 1"]
-  e3["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 3"]
-  e4["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
-  e5["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 6"]
-  e6["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 4"]
-  e7["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 2"]
+  e2["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
+  e3["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 1"]
+  e4["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 3"]
+  e5["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
+  e6["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 6"]
+  e7["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
+  e8["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 4"]
+  e9["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 2"]
   e0 --> e1
-  e7 --> e2
-  e6 --> e3
-  e1 --> e4
-  e0 --> e5
-  e5 --> e6
-  e3 --> e7
+  e0 --> e2
+  e9 --> e3
+  e8 --> e4
+  e1 --> e5
+  e0 --> e6
+  e0 --> e7
+  e6 --> e8
+  e4 --> e9
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -150,6 +154,9 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the time; bimodal baseline cuts FP to 0%](pages/levels-bimodal-stress-test.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
+| [Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100](pages/levels-vs-continuum-power.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
+| [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](pages/multiclass-evalue-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [Matched-size control isolates slice value: narrow-net loss is inherent, wide-net low-budget gains are real](pages/conflict-matched-slice-size.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](pages/conflict-roc-recalibration.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 | [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](pages/grokking-zero-gain-phase.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
@@ -167,8 +174,6 @@ graph LR
 | [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 | [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](pages/blind-evaluator-protocol.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
-| [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |
-| [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:02 |
 
 ## Participate
 

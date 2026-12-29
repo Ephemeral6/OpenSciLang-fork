@@ -112,6 +112,7 @@ python3 -B "$d/check_source.py" data.json Main-character.json
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](20261226-150651-ephemeral6-1534.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
+| [独立复算证实“叀……用”一至四项含 26 处疑例，两种规则各得 32 个字位](verify-zhuan-yong-counts-w4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
 
 ## 被引用
 

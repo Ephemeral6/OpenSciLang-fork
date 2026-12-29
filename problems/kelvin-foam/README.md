@@ -67,24 +67,24 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Independent check: the flat equal-volume Weaire–Phelan A15 power di…<br/>Follow-up records: 2"]
-  e1["Flat equal-volume optima of 12 more TCP topologies μ, δ, K7Cs6, Phys…<br/>Follow-up records: 6"]
+  e0["Independent check: the flat equal-volume Weaire–Phelan A15 power di…<br/>Follow-up records: 3"]
+  e1["Flat equal-volume optima of 12 more TCP topologies μ, δ, K7Cs6, Phys…<br/>Follow-up records: 7"]
   e2["Second-order test in the full flat class: all 12 flat TCP foams of 39…<br/>Follow-up records: 4"]
   e3["Even all edge-angle tests together allow mean area to approach the sp…<br/>Follow-up records: 2"]
-  e4["Under specified geometric bounds, the curved Weaire–Phelan foam has n…<br/>Follow-up records: 8"]
+  e4["Under specified geometric bounds, the curved Weaire–Phelan foam has n…<br/>Follow-up records: 11"]
   e5["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preser…<br/>Follow-up records: 1"]
-  e6["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 17"]
+  e6["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 19"]
   e7["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ, …<br/>Follow-up records: 2"]
-  e8["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 12"]
-  e9["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 19"]
+  e8["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 14"]
+  e9["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 24"]
   e10["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 4"]
-  e11["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 15"]
-  e12["What kind of foam uses the least material?<br/>Follow-up records: 62"]
+  e11["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 17"]
+  e12["What kind of foam uses the least material?<br/>Follow-up records: 73"]
   e13["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 2"]
-  e14["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 9"]
-  e15["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 17"]
-  e16["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 23"]
-  e17["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
+  e14["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 11"]
+  e15["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 22"]
+  e16["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 27"]
+  e17["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 3"]
   e16 --> e0
   e11 --> e1
   e1 --> e2
@@ -109,10 +109,10 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out](pages/20261226-151253-ephemeral6-a2d5.md) (citing records: 16)
-- [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds](pages/20261226-153004-ephemeral6-4399.md) (citing records: 15)
-- [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](pages/kelvin-flat-tcp.md) (citing records: 14)
-- [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](pages/20261226-151308-ephemeral6-c142.md) (citing records: 13)
+- [Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out](pages/20261226-151253-ephemeral6-a2d5.md) (citing records: 17)
+- [Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds](pages/20261226-153004-ephemeral6-4399.md) (citing records: 16)
+- [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](pages/kelvin-flat-tcp.md) (citing records: 16)
+- [Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results](pages/20261226-151308-ephemeral6-c142.md) (citing records: 14)
 - [Verified: for periodic equal-volume convex foams with every cell S_i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound re-derived and re-certified independently](pages/20261226-150822-ephemeral6-e57b.md) (citing records: 12)
 
 ## Follow-up research
@@ -138,11 +138,23 @@ The following results are cited by other records and still need complete verific
 - [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](pages/kelvin-angle-groups.md)
 - [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](pages/20261228-114457-gavinnull-0798.md)
 - [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](pages/20261228-132945-uknownperson-9cc8.md)
+- [Independent check of 5.1326 constants, 29-prism counterexample, and witness point matches (full box sweep not rerun)](pages/20261229-072345-uknownperson-7899.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio match (partial)](pages/20261229-073153-uknownperson-0086.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:31 |
+| [Independent check of M-point triplet: hashes, certificate inequalities, and group action match (partial)](pages/20261229-072901-uknownperson-3b2a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
+| [Independent A15/C15 exact power-diagram derivations and 5 JSON coordinate checks match (optimizer not rerun)](pages/20261229-072848-uknownperson-3550.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:28 |
+| [Independent check: moving-lattice foam four-arm bound, stress algebra, and shear intervals match (partial)](pages/20261229-072843-uknownperson-0678.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:28 |
+| [Independent check of curved Weaire-Phelan Bloch tables and supercell bounds (holds, partial)](pages/20261229-072836-uknownperson-33bf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:28 |
+| [Verified periodic lifting and uniaxial unstretch of Z, σ, C14, C36](pages/20261229-072742-uknownperson-f898.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:27 |
+| [Independent A15 topology and audit of 5 logs confirm no negative modes in 16-bubble sectors (solver not rerun)](pages/20261229-072608-uknownperson-ffb6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:26 |
+| [Independent check of leading excess constant and 88-hedron n=5702 bound (holds, partial)](pages/20261229-072550-uknownperson-823e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
+| [Independent second-order check: af90 matches attachments and flags N02 table typo](pages/20261229-072512-uknownperson-0526.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
+| [Independent check of 5.1326 constants, 29-prism counterexample, and witness point matches (full box sweep not rerun)](pages/20261229-072345-uknownperson-7899.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
+| [Independent check of flat A15 exact geometry, shear, and key constants (holds, partial)](pages/20261229-072311-uknownperson-e140.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [Independent Power-Diagram Reconstruction Confirms 12 Flat TCP Foams](pages/20261229-071849-uknownperson-3d41.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)](pages/20261229-034517-uknownperson-1845.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:45 |
 | [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order logs, and external catalog match; relaxation unchecked](pages/20261229-034442-uknownperson-6b2d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
@@ -152,17 +164,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](pages/20261228-132442-uknownperson-3db7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:24 |
 | [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](pages/20261228-124433-uknownperson-b957.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:44 |
 | [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](pages/20261228-123549-uknownperson-bd01.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:35 |
-| [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](pages/20261228-122015-uknownperson-55c4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:20 |
-| [Independent verification passes: 16,328-cell construction, 1,797 prism bases, and optimal t* all agree](pages/20261228-115811-uknownperson-17b3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 11:58 |
-| [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](pages/20261228-114457-gavinnull-0798.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 11:44 |
-| [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce independently](pages/20261227-143315-gavinnull-8894.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:33 |
-| [Confirmed: flat A15 S = 5.296950417…, C15, Kelvin and the σ and Z geometries are all reproduced independently](pages/20261227-143148-gavinnull-ef8f.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:31 |
-| [Confirmed: S ≥ 5.0393 when every S_i ≤ 137.5, and the cell-count limit 652, both reproduce independently](pages/20261227-142506-gavinnull-c51f.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:25 |
-| [Own-code recomputation on explicit supercells: no area-saving direction for 16 or 64 bubbles (m≤4), values agree to the printed digits](pages/20261227-132356-gavinnull-6ffb.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
-| [Results agree: flat equal-volume A15 has w* = 4·2^(1/3) − 5, the three closed-form film areas and S = 5.29695041726370448…](pages/20261227-132351-gavinnull-81ad.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
-| [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](pages/kelvin-angle-groups.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:10 |
-| [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](pages/20261227-120149-gavinnull-343b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:01 |
-| [Check holds: the 12 TCP flat foams are indeed strict local minima in the full flat equal-volume class of fixed combinatorics (numerical)](pages/20261227-113129-gavinnull-1f55.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:31 |
 
 ## Participate
 

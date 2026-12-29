@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [非线性系统](pool-nonlinear.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 15:40 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 15:40 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/chaos-b6de400756ef/timescale-lle-interface.json)。
 
@@ -47,6 +47,12 @@
   - [对整个耦合方程作坐标缩放，物理耦合保持不变](legacy-5fd87d498326.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-5fd87d498326/original.json)
   - [对整个耦合方程作坐标缩放，物理耦合保持不变](legacy-5fd87d498326.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](20261229-072924-uknownperson-eaf3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 
 ## 参与
 

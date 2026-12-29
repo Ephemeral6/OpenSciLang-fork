@@ -73,6 +73,13 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 2.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100](levels-vs-continuum-power.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
+| [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the time; bimodal baseline cuts FP to 0%](levels-bimodal-stress-test.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
+
 ## Cited by
 
 - [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](historical-breakthrough-backtest.md)

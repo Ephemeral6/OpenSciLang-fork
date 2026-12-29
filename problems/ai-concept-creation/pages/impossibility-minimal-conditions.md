@@ -134,6 +134,9 @@ Proposed proof goal · For all q_up in [0, 1] and alpha, beta in [0, 1) with alp
 - [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](cognitive-levels-vs-continuum.md)
 - [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](controlled-pretraining-probes.md)
 - [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](historical-breakthrough-backtest.md)
+- [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](multiclass-evalue-martingale.md)
+- [Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100](levels-vs-continuum-power.md)
+- [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the time; bimodal baseline cuts FP to 0%](levels-bimodal-stress-test.md)
 
 ## Participate
 

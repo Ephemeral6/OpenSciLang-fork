@@ -160,6 +160,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent exact check of the finite ingredients of the moving-lattice result for the curved Weaire–Phelan foam: all agree; the uniform continuum convexity step was not re-derived](20261227-022016-gavinnull-e94d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:20 |
+| [Independent check: moving-lattice foam four-arm bound, stress algebra, and shear intervals match (partial)](20261229-072843-uknownperson-0678.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:28 |
 
 ## Follow-up research
 

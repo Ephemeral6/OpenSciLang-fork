@@ -39,6 +39,8 @@
 | [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](20261227-012813-gavinnull-99bc.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-27 01:28 |
 | [复核一致：独立搜索 2.8 万次，每晶胞 5、6 原子均不低于 HCP（仅为数值结果）](20261227-130456-gavinnull-d923.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
 | [随机晶胞与269种密排堆叠表复核均不低于HCP（仅为数值结果）](20261229-034300-uknownperson-a473.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
+| [复核一致：5与6原子胞参考结构、18300条记录及13类堆叠吻合](20261229-072038-uknownperson-d712.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
+| [复核一致：四原子胞44子晶格二次型、有理界及12000条数据吻合](20261229-072504-uknownperson-4471.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
 
 ## 参与
 

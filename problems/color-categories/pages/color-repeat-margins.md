@@ -121,6 +121,10 @@ If the row equalities Ax=b and the integer variable bounds are fixed, any price 
 
 Results cited directly or indirectly still awaiting complete verification: 6.
 
+## Cited by
+
+- [Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile](color-repeat-neighbors.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

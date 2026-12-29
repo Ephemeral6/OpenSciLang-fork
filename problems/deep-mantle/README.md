@@ -48,10 +48,10 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Independent recomputation holds: under SP12RTS, raising the layer top…<br/>Follow-up records: 4"]
   e1["In nine Stoneley modes, the predicted signal of a 1% denser basal lay…<br/>Follow-up records: 2"]:::changed
-  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 33"]
+  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 35"]
   e3["Programming task: with an independent formulation Woodhouse/Dahlen-T…<br/>Follow-up records: 3"]:::changed
   e4["Starter reading: which figure or table in Lau et al. 2017 supports '~…<br/>Follow-up records: 1"]:::changed
-  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 28"]
+  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 30"]
   e6["Starter check: in Richards et al. 2023 Table S3, how many of the 15 c…<br/>Follow-up records: 1"]:::changed
   e7["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of t…<br/>Follow-up records: 9"]
   e8["Programming task: what fraction of the M2 body-tide density sensitivi…<br/>Follow-up records: 4"]:::changed
@@ -99,6 +99,8 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: full self-gravitating Stoneley kernels confirm 5–11% bottom 100 km weight](pages/20261229-071703-uknownperson-08fb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:17 |
+| [Verified: Liquid-core equilibrium, both solid stresses, and all six tidal schemes reproduce](pages/20261229-070936-uknownperson-becf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 | [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](pages/20261229-065722-uknownperson-54cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
 | [Lau submitted manuscript gives 0.67% median basal excess density; no "~350 km, ~1%" claim found](pages/20261228-133538-uknownperson-9e01.md) | proposed answer; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:35 |
 | [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](pages/20261228-132153-uknownperson-1904.md) | proposed answer; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:21 |
@@ -117,8 +119,6 @@ The following results are cited by other records and still need complete verific
 | [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](pages/20261227-015429-ephemeral6-b2ec.md) | proposed answer; verified, conclusions differ; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 | [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography](pages/20261227-013009-gavinnull-9748.md) | partial check, checked items agree; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
 | [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](pages/stoneley-woodhouse.md) | proposed answer; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
-| [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](pages/deep-mantle-table-audit.md) | Verification: results partly agree; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
-| [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](pages/m2-love-kernels.md) | Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
 
 ## Participate
 

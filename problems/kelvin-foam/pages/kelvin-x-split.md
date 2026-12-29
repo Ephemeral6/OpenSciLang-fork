@@ -144,6 +144,7 @@ Results cited directly or indirectly still awaiting complete verification: 6.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check: under the cited geometric bounds, the lowest positive eigenvalue of the 64-bubble Weaire–Phelan foam is exactly six-fold (symmetry counts and key inertias recomputed exactly)](20261227-024004-gavinnull-b15a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:40 |
+| [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio match (partial)](20261229-073153-uknownperson-0086.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:31 |
 
 ## Follow-up research
 
@@ -151,6 +152,7 @@ Results cited directly or indirectly still awaiting complete verification: 6.
 |---|---|---|---|---|
 | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](kelvin-m-triplet.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:17 |
 | [Check of kelvin-m-triplet: the 3/6-fold M-point structure follows exactly from the little group and an independent numerical spectrum (with a different mass normalization) gives the same block structure and ordering, with every extrapolate…](20261227-024252-gavinnull-6b66.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:42 |
+| [Independent check of M-point triplet: hashes, certificate inequalities, and group action match (partial)](20261229-072901-uknownperson-3b2a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 
 ## Participate
 

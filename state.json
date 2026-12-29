@@ -4414,7 +4414,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7092,7 +7092,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7356,7 +7356,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -10506,7 +10506,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -10864,7 +10864,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 14,
+  "leaning": 16,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 14,
+  "leaning": 16,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17579,7 +17579,7 @@
    "z_flat.json",
    "zscan.py"
   ],
-  "leaning": 14,
+  "leaning": 16,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
  },
  {
@@ -18155,7 +18155,7 @@
    "output.txt",
    "recheck.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/oracle-bones/entries/20261226-102148-gavinnull-63e4.md"
  },
  {
@@ -18368,7 +18368,7 @@
    "output.txt",
    "prev_rank.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261226-103154-gavinnull-4b8e.md"
  },
  {
@@ -18427,7 +18427,7 @@
    "multi_cell_out.txt",
    "run_log.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/kelvin-foam/entries/kelvin-dihedral-bound.md"
  },
  {
@@ -18591,7 +18591,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 11,
+  "leaning": 13,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -18626,7 +18626,7 @@
    "supercell_check.py",
    "wpmesh.py"
   ],
-  "leaning": 9,
+  "leaning": 11,
   "path": "problems/kelvin-foam/entries/kelvin-double-bloch.md"
  },
  {
@@ -18734,7 +18734,7 @@
    "run.txt",
    "verify.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/kelvin-foam/entries/kelvin-odd-gap.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -19160,7 +19160,7 @@
    "runall.py",
    "z16_unconverged.jsonl"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/kelvin-foam/entries/kelvin-curved-tcp.md"
  },
  {
@@ -19248,7 +19248,7 @@
    "fullspace_check.py",
    "fullspace_runs.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md"
  },
  {
@@ -19933,7 +19933,7 @@
    "crofton_check.py",
    "crofton_out.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/kelvin-foam/entries/kelvin-n-cap.md"
  },
  {
@@ -20087,7 +20087,7 @@
    "output.json",
    "period.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/oracle-bones/entries/20261226-133417-gavinnull-443b.md"
  },
  {
@@ -20824,7 +20824,7 @@
    "scan_m24.jsonl",
    "scan_m8.jsonl"
   ],
-  "leaning": 9,
+  "leaning": 11,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-k.md"
  },
  {
@@ -22040,7 +22040,7 @@
    "zphase.py",
    "zphase_out.txt"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/kelvin-foam/entries/20261226-151253-ephemeral6-a2d5.md"
  },
  {
@@ -22123,7 +22123,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -23062,7 +23062,7 @@
    "opt_log.txt",
    "probe_log.txt"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/kelvin-foam/entries/20261226-153004-ephemeral6-4399.md"
  },
  {
@@ -23672,7 +23672,7 @@
    "zstretch_best.json",
    "zstretch_out.txt"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/kelvin-foam/entries/20261226-163706-ephemeral6-154e.md"
  },
  {
@@ -24091,7 +24091,7 @@
    "topocheck.py",
    "topocheck_out.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/20261226-173006-ephemeral6-3954.md"
  },
  {
@@ -25142,7 +25142,7 @@
    "verify_band.py",
    "waves.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-band.md"
  },
  {
@@ -26326,7 +26326,7 @@
    "topo_check.out",
    "topo_check.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261227-015236-gavinnull-f59c.md"
  },
  {
@@ -26775,7 +26775,7 @@
    "frames.py",
    "frames_out.json"
   ],
-  "leaning": 0,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261227-015712-ephemeral6-e772.md"
  },
  {
@@ -27202,7 +27202,7 @@
    "upper88.py",
    "upper88_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/20261227-020257-gavinnull-da63.md"
  },
  {
@@ -28906,7 +28906,7 @@
    "out.json",
    "output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261227-023105-ephemeral6-df00.md"
  },
  {
@@ -29451,7 +29451,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "部分核验，已核内容一致",
+  "status": "已验证，结论有分歧",
   "unchecked": 2,
   "files": [
    "criteria.md",
@@ -29517,7 +29517,7 @@
    "finitecert.py",
    "finitecert_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/20261227-024058-gavinnull-8c10.md"
  },
  {
@@ -50764,6 +50764,32 @@
   "path": "problems/crystals/entries/20261229-070317-uknownperson-d181.md"
  },
  {
+  "id": "20261229-070326-uknownperson-9ad5",
+  "problem": "pool",
+  "title": "独立复核 GG22 基因组、RNA 元数据与统计敏感性（已核部分一致）",
+  "titles": {
+   "en": "Independent check of GG22 genomes, RNA metadata, and statistics (checked parts hold)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-070326",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-c1f7bc387921",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_gg22.py",
+   "verify_gg22_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-070326-uknownperson-9ad5.md"
+ },
+ {
   "id": "20261229-070500-uknownperson-0bec",
   "problem": "crystals",
   "title": "独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）",
@@ -50850,6 +50876,57 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-070845-uknownperson-15e7.md"
+ },
+ {
+  "id": "20261229-070936-uknownperson-becf",
+  "problem": "deep-mantle",
+  "title": "复核一致：液核静力平衡、两种固体应力及六种潮汐导数方案均重现",
+  "titles": {
+   "en": "Verified: Liquid-core equilibrium, both solid stresses, and all six tidal schemes reproduce"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-070936",
+  "up": "deep-mantle-paper-table",
+  "uses": [],
+  "about": "tidal-depth",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_tidal_depth.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261229-070936-uknownperson-becf.md"
+ },
+ {
+  "id": "20261229-070951-uknownperson-5bc0",
+  "problem": "pool",
+  "title": "部分核验 Gaona (2025)：TCA、合并、相关性与趋势缺陷成立",
+  "titles": {
+   "en": "Partial verification of Gaona (2025): TCA, merging, correlation, and trend defects hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-070951",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-862ef80c6dfc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_gaona2025_indep.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-070951-uknownperson-5bc0.md"
  },
  {
   "id": "20261229-070953-uknownperson-e21a",
@@ -51100,6 +51177,84 @@
   "path": "problems/ice/entries/20261229-071556-uknownperson-b240.md"
  },
  {
+  "id": "verify-zhuan-yong-counts-w4",
+  "problem": "oracle-bones",
+  "title": "独立复算证实“叀……用”一至四项含 26 处疑例，两种规则各得 32 个字位",
+  "titles": {
+   "en": "Independent recount confirms 26 uncertain 叀…用 pairs (gap 1–4) and two distinct sets of 32 positions"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071600",
+  "up": "uncertain-sightings",
+  "uses": [],
+  "about": "zhuan-yong-counts",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_zhuan_yong.out.txt",
+   "verify_zhuan_yong.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/verify-zhuan-yong-counts-w4.md"
+ },
+ {
+  "id": "20261229-071638-uknownperson-e0f3",
+  "problem": "pool",
+  "title": "独立复核确认弹簧组合内核数学、位宽界限与归档哈希",
+  "titles": {
+   "en": "Independent audit confirms spring kernel math, bounds, and archive hashes"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071638",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-7bbeb94b8e72",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_spring_kernel.py",
+   "verify_spring_kernel_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-071638-uknownperson-e0f3.md"
+ },
+ {
+  "id": "20261229-071703-uknownperson-08fb",
+  "problem": "deep-mantle",
+  "title": "独立复核：8 个斯通利模态底层 100 km 权重为 5%–11%",
+  "titles": {
+   "en": "Independent check: full self-gravitating Stoneley kernels confirm 5–11% bottom 100 km weight"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-071703",
+  "up": "deep-mantle-paper-table",
+  "uses": [],
+  "about": "deep-mantle-stoneley-kernel-weights",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_output.txt",
+   "verify_stoneley.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261229-071703-uknownperson-08fb.md"
+ },
+ {
   "id": "20261229-071729-uknownperson-6f41",
   "problem": "crystals",
   "title": "独立复核 Lean 4 下界包源码与全部切点算术（一致，未编译）",
@@ -51216,6 +51371,29 @@
   "path": "problems/kelvin-foam/entries/20261229-071849-uknownperson-3d41.md"
  },
  {
+  "id": "20261229-072023-uknownperson-dcf7",
+  "problem": "pool",
+  "title": "复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实",
+  "titles": {
+   "en": "Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072023",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-4bd4c4e135e1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-072023-uknownperson-dcf7.md"
+ },
+ {
   "id": "20261229-072024-uknownperson-0766",
   "problem": "ice",
   "title": "独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核",
@@ -51244,5 +51422,738 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261229-072024-uknownperson-0766.md"
+ },
+ {
+  "id": "20261229-072038-uknownperson-d712",
+  "problem": "crystals",
+  "title": "复核一致：5与6原子胞参考结构、18300条记录及13类堆叠吻合",
+  "titles": {
+   "en": "Verification holds: 5/6-atom references, 18,300 run records, and 13 stackings match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072038",
+  "up": "crystal-counterexample",
+  "uses": [
+   "lj-four"
+  ],
+  "about": "20261226-172651-ephemeral6-f24e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "verify_n56.py",
+   "verify_n56_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-072038-uknownperson-d712.md"
+ },
+ {
+  "id": "color-repeat-neighbors",
+  "problem": "color-categories",
+  "title": "法语重复命名中，同一编号内重配最多消去 50.82% 的邻色换词差额，这个过半结果不稳",
+  "titles": {
+   "en": "Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-072043",
+  "up": "color-repeat-pairing",
+  "uses": [
+   "color-repeat-pairing",
+   "color-repeat-margins",
+   "color-switch-counts",
+   "color-speakers",
+   "color-four-chip-cycle"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "analysis.py",
+   "claim.json",
+   "conditions.csv",
+   "deletions.csv",
+   "directions.csv",
+   "exact.csv",
+   "exact.py",
+   "groups.csv",
+   "joint.csv",
+   "joint.py",
+   "neighbors.py",
+   "plot.py",
+   "simultaneous.csv",
+   "simultaneous.py",
+   "split.png"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-repeat-neighbors.md"
+ },
+ {
+  "id": "20261229-072058-uknownperson-5b0b",
+  "problem": "ice",
+  "title": "复核50固定结构三势参数窗次序、临界电荷与几何对照",
+  "titles": {
+   "en": "Verified 50-frame TIP4P parameter window, critical charge, and controls"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072058",
+  "up": "ice-models",
+  "uses": [],
+  "about": "ice-charge-window",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_charge_window.py",
+   "verify_charge_window_output.txt",
+   "water_check_n20.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-072058-uknownperson-5b0b.md"
+ },
+ {
+  "id": "20261229-072311-uknownperson-e140",
+  "problem": "kelvin-foam",
+  "title": "独立复核平面 A15 精确几何、剪切与核心常数（一致，部分覆盖）",
+  "titles": {
+   "en": "Independent check of flat A15 exact geometry, shear, and key constants (holds, partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072311",
+  "up": "20261226-153004-ephemeral6-4399",
+  "uses": [
+   "kelvin-a15-local",
+   "20261227-024058-gavinnull-8c10"
+  ],
+  "about": "kelvin-a15-local",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "verify_a15.py",
+   "verify_a15_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072311-uknownperson-e140.md"
+ },
+ {
+  "id": "20261229-072335-uknownperson-bf87",
+  "problem": "ice",
+  "title": "独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）",
+  "titles": {
+   "en": "Independent check: systematic TIP4P-family water-cluster searches stop at n=55 (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072335",
+  "up": "ice-published",
+  "uses": [],
+  "about": "20261226-082525-gavinnull-4894",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ice_lit.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-072335-uknownperson-bf87.md"
+ },
+ {
+  "id": "multiclass-evalue-martingale",
+  "problem": "ai-concept-creation",
+  "title": "多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙",
+  "titles": {
+   "en": "Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072338",
+  "up": "miscalibrated-baseline-martingale",
+  "uses": [
+   "miscalibrated-baseline-martingale",
+   "blind-evaluator-protocol",
+   "impossibility-minimal-conditions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "multiclass_evalue_martingale.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/multiclass-evalue-martingale.md"
+ },
+ {
+  "id": "20261229-072345-uknownperson-7899",
+  "problem": "kelvin-foam",
+  "title": "独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑全盒",
+  "titles": {
+   "en": "Independent check of 5.1326 constants, 29-prism counterexample, and witness point matches (full box sweep not rerun)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072345",
+  "up": "kelvin-n-cap",
+  "uses": [
+   "kelvin-n-cap",
+   "kelvin-dihedral-bound",
+   "kelvin-bound",
+   "kelvin-foam",
+   "kelvin-flat-tcp"
+  ],
+  "about": "kelvin-contact-bound",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "verify_contact_bound.py",
+   "verify_contact_bound_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072345-uknownperson-7899.md"
+ },
+ {
+  "id": "20261229-072504-uknownperson-4471",
+  "problem": "crystals",
+  "title": "复核一致：四原子胞44子晶格二次型、有理界及12000条数据吻合",
+  "titles": {
+   "en": "Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072504",
+  "up": "crystal-counterexample",
+  "uses": [
+   "crystal-baseline",
+   "lj-hcp-profile"
+  ],
+  "about": "lj-four",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "verify_ljfour.py",
+   "verify_ljfour_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-072504-uknownperson-4471.md"
+ },
+ {
+  "id": "20261229-072512-uknownperson-0526",
+  "problem": "kelvin-foam",
+  "title": "独立二阶复核：af90 对照与表数一致并检出 N02 笔误",
+  "titles": {
+   "en": "Independent second-order check: af90 matches attachments and flags N02 table typo"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072512",
+  "up": "20261226-173006-ephemeral6-3954",
+  "uses": [
+   "20261226-173006-ephemeral6-3954"
+  ],
+  "about": "20261226-181932-ephemeral6-af90",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "indep_verify_af90.py",
+   "indep_verify_af90_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072512-uknownperson-0526.md"
+ },
+ {
+  "id": "20261229-072550-uknownperson-823e",
+  "problem": "kelvin-foam",
+  "title": "独立复核总棱角约束首项常数与 88 面体 5702 上界（一致，部分）",
+  "titles": {
+   "en": "Independent check of leading excess constant and 88-hedron n=5702 bound (holds, partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072550",
+  "up": "kelvin-n-cap",
+  "uses": [
+   "kelvin-angle-limit",
+   "20261227-020257-gavinnull-da63"
+  ],
+  "about": "kelvin-angle-limit",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "verify_angle_limit.py",
+   "verify_angle_limit_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072550-uknownperson-823e.md"
+ },
+ {
+  "id": "20261229-072608-uknownperson-ffb6",
+  "problem": "kelvin-foam",
+  "title": "独立建A15拓扑并审计5份日志：十六泡三类均无负模，未重解网格",
+  "titles": {
+   "en": "Independent A15 topology and audit of 5 logs confirm no negative modes in 16-bubble sectors (solver not rerun)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072608",
+  "up": "kelvin-odd-gap",
+  "uses": [],
+  "about": "kelvin-double-bloch",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_double_bloch.py",
+   "verify_double_bloch_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072608-uknownperson-ffb6.md"
+ },
+ {
+  "id": "20261229-072742-uknownperson-f898",
+  "problem": "kelvin-foam",
+  "title": "复核Z、σ、C14、C36平面最优周期提升与单轴逆拉伸",
+  "titles": {
+   "en": "Verified periodic lifting and uniaxial unstretch of Z, σ, C14, C36"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072742",
+  "up": "kelvin-flat-tcp",
+  "uses": [],
+  "about": "20261226-163706-ephemeral6-154e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_foam_lift.py",
+   "verify_foam_lift_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072742-uknownperson-f898.md"
+ },
+ {
+  "id": "20261229-072836-uknownperson-33bf",
+  "problem": "kelvin-foam",
+  "title": "独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）",
+  "titles": {
+   "en": "Independent check of curved Weaire-Phelan Bloch tables and supercell bounds (holds, partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072836",
+  "up": "kelvin-odd-gap",
+  "uses": [
+   "kelvin-bloch-band",
+   "20261227-015236-gavinnull-f59c",
+   "kelvin-bloch-k"
+  ],
+  "about": "kelvin-bloch-band",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "verify_bloch_band.py",
+   "verify_bloch_band_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072836-uknownperson-33bf.md"
+ },
+ {
+  "id": "20261229-072843-uknownperson-0678",
+  "problem": "kelvin-foam",
+  "title": "独立复核：变格子泡沫四臂不等式、应力代数与剪切区间一致（连续未核）",
+  "titles": {
+   "en": "Independent check: moving-lattice foam four-arm bound, stress algebra, and shear intervals match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072843",
+  "up": "kelvin-bloch-band",
+  "uses": [],
+  "about": "kelvin-moving-lattice",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_moving_lattice.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072843-uknownperson-0678.md"
+ },
+ {
+  "id": "20261229-072848-uknownperson-3550",
+  "problem": "kelvin-foam",
+  "title": "独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化",
+  "titles": {
+   "en": "Independent A15/C15 exact power-diagram derivations and 5 JSON coordinate checks match (optimizer not rerun)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072848",
+  "up": "kelvin-search",
+  "uses": [],
+  "about": "kelvin-flat-tcp",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_flat_tcp.py",
+   "verify_flat_tcp_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072848-uknownperson-3550.md"
+ },
+ {
+  "id": "20261229-072901-uknownperson-3b2a",
+  "problem": "kelvin-foam",
+  "title": "独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）",
+  "titles": {
+   "en": "Independent check of M-point triplet: hashes, certificate inequalities, and group action match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072901",
+  "up": "kelvin-x-split",
+  "uses": [
+   "kelvin-bloch-band"
+  ],
+  "about": "kelvin-m-triplet",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "indep_verify_m_triplet.py",
+   "indep_verify_m_triplet_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-072901-uknownperson-3b2a.md"
+ },
+ {
+  "id": "20261229-072924-uknownperson-eaf3",
+  "problem": "pool",
+  "title": "自治向量场正倍缩放的李雅普诺夫指数比例律部分核验",
+  "titles": {
+   "en": "Partial verification of Lyapunov exponent scaling for positive-scaled fields"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072924",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-da7c4cdd94ab",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-072924-uknownperson-eaf3.md"
+ },
+ {
+  "id": "levels-vs-continuum-power",
+  "problem": "ai-concept-creation",
+  "title": "等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统",
+  "titles": {
+   "en": "Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-073002",
+  "up": "cognitive-levels-vs-continuum",
+  "uses": [
+   "cognitive-levels-vs-continuum",
+   "impossibility-minimal-conditions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "levels_vs_continuum_cohort.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/levels-vs-continuum-power.md"
+ },
+ {
+  "id": "20261229-073103-uknownperson-d901",
+  "problem": "oracle-bones",
+  "title": "复核一致：yo5h3与tq26t无同片分属两批，7个扎堆字全数重现",
+  "titles": {
+   "en": "Verification holds: yo5h3 and tq26t share no pieces, come from different collections, and all 7 clustered chars match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-073103",
+  "up": "20261226-103154-gavinnull-4b8e",
+  "uses": [
+   "20261226-103154-gavinnull-4b8e"
+  ],
+  "about": "20261226-162803-ephemeral6-c665",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_c665.py",
+   "verify_c665_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-073103-uknownperson-d901.md"
+ },
+ {
+  "id": "20261229-073153-uknownperson-0086",
+  "problem": "kelvin-foam",
+  "title": "独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）",
+  "titles": {
+   "en": "Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-073153",
+  "up": "kelvin-bloch-band",
+  "uses": [],
+  "about": "kelvin-x-split",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_output.txt",
+   "verify_x_split.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-073153-uknownperson-0086.md"
+ },
+ {
+  "id": "20261229-073254-uknownperson-b61b",
+  "problem": "quantum-spin-liquid",
+  "title": "复核：共线零点 0.5127051 与 Néel 发散系数相符",
+  "titles": {
+   "en": "Verification: collinear zero 0.5127051 and Néel divergence match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-073254",
+  "up": "20261226-161039-ephemeral6-e3c4",
+  "uses": [],
+  "about": "20261226-171302-ephemeral6-3224",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_colpa_res.out",
+   "verify_lsw.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-073254-uknownperson-b61b.md"
+ },
+ {
+  "id": "20261229-073328-uknownperson-1cde",
+  "problem": "oracle-bones",
+  "title": "复核一致：2lep3在66片中32片占人名位，334字第一",
+  "titles": {
+   "en": "Verification holds: 2lep3 sits in name slots on 32/66 pieces, first among 334 characters"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-073328",
+  "up": "oracle-bones",
+  "uses": [],
+  "about": "20261227-015712-ephemeral6-e772",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_e772.py",
+   "verify_e772_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-073328-uknownperson-1cde.md"
+ },
+ {
+  "id": "levels-bimodal-stress-test",
+  "problem": "ai-concept-creation",
+  "title": "单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%",
+  "titles": {
+   "en": "Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the time; bimodal baseline cuts FP to 0%"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-073343",
+  "up": "cognitive-levels-vs-continuum",
+  "uses": [
+   "cognitive-levels-vs-continuum",
+   "impossibility-minimal-conditions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "levels_stress_controls.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/levels-bimodal-stress-test.md"
+ },
+ {
+  "id": "20261229-073357-uknownperson-327c",
+  "problem": "oracle-bones",
+  "title": "复算 fc8e：主结论相符，排除“□”后 R3 K=60 少两单位",
+  "titles": {
+   "en": "Recomputing fc8e: main conclusions match, excluding □ drops two units under R3 K=60"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-073357",
+  "up": "20261227-023105-ephemeral6-df00",
+  "uses": [
+   "20261227-024018-ephemeral6-fc8e",
+   "20261227-023105-ephemeral6-df00"
+  ],
+  "about": "20261227-024018-ephemeral6-fc8e",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-073357-uknownperson-327c.md"
+ },
+ {
+  "id": "20261229-073517-uknownperson-55da",
+  "problem": "oracle-bones",
+  "title": "复核一致：A–E全部排名与两项错误注入逐格重现",
+  "titles": {
+   "en": "Verification holds: all A–E rankings and both error injections reproduce cell by cell"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-073517",
+  "up": "20261227-015712-ephemeral6-e772",
+  "uses": [
+   "20261227-015712-ephemeral6-e772"
+  ],
+  "about": "20261227-023105-ephemeral6-df00",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "verify_df00.py",
+   "verify_df00_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-073517-uknownperson-55da.md"
+ },
+ {
+  "id": "20261229-073701-uknownperson-f7f4",
+  "problem": "oracle-bones",
+  "title": "独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）",
+  "titles": {
+   "en": "Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-073701",
+  "up": "20261226-133417-gavinnull-443b",
+  "uses": [
+   "20261226-133417-gavinnull-443b"
+  ],
+  "about": "20261226-153126-gavinnull-2999",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "indep_verify_2999.py",
+   "indep_verify_2999_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-073701-uknownperson-f7f4.md"
  }
 ]

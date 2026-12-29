@@ -66,7 +66,12 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](pages/20261229-072924-uknownperson-eaf3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
+| [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](pages/20261229-072023-uknownperson-dcf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
+| [独立复核确认弹簧组合内核数学、位宽界限与归档哈希](pages/20261229-071638-uknownperson-e0f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
 | [独立均匀相位下空间序参量混杂效应与周期公式部分核验](pages/20261229-071402-uknownperson-54ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
+| [部分核验 Gaona (2025)：TCA、合并、相关性与趋势缺陷成立](pages/20261229-070951-uknownperson-5bc0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
+| [独立复核 GG22 基因组、RNA 元数据与统计敏感性（已核部分一致）](pages/20261229-070326-uknownperson-9ad5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:03 |
 | [复算证实：相对论速度合成全网格等价判据、界与变异计数均成立](pages/20261229-065807-uknownperson-365c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:58 |
 | [复核电路契约削弱反例、15 种规格变体与上游规则](pages/20261229-065312-uknownperson-4912.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:53 |
 | [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](pages/20261229-065251-uknownperson-43eb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
@@ -81,11 +86,6 @@
 | [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](pages/20261229-064730-uknownperson-ed48.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [复核Jin等(2023)气溶胶同化审计：五项缺陷获证实，并区分高斯尾部与支持集](pages/20261229-064502-uknownperson-52fa.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
-| [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
-| [部分核验陨石甲苯与PAH审计：第7峰矛盾、误分类及表1-2统计缺陷均相符](pages/20261229-064256-uknownperson-e071.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
-| [复核SPARC第一名加速度模型表B1斜率与尖点似然](pages/20261229-064218-uknownperson-96d7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
-| [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](pages/20261229-064140-uknownperson-99a8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
-| [非对称碰撞振子能量损失差与阈值的部分独立核验](pages/20261229-064103-uknownperson-b4a9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 
 ## 参与
 

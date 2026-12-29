@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 16:12 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 16:12 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/5199867175cab668edfdc656df99cc8bff00d5e2/contributions/rain-a9b71abf4b4f/precip-qc-boxcox-skewness-and-denominator-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-4bd4c4e135e1/original.json), 63 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed](20261229-072023-uknownperson-dcf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 
 ## Participate
 

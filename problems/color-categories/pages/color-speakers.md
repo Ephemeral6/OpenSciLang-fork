@@ -39,6 +39,7 @@ Check the method on both examples above. Document pair selection, matched sample
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](color-one-step.md)
 - [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](color-repeat-pairing.md)
 - [With name counts fixed by ID and colour, rearranging all French responses can narrow the pairing gap by at most 30.60%](color-repeat-margins.md)
+- [Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile](color-repeat-neighbors.md)
 
 ## Participate
 

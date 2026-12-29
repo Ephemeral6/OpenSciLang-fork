@@ -127,6 +127,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed](20261226-151900-ephemeral6-cb6f.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
+| [Independent check: full self-gravitating Stoneley kernels confirm 5–11% bottom 100 km weight](20261229-071703-uknownperson-08fb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:17 |
 
 ## Follow-up research
 

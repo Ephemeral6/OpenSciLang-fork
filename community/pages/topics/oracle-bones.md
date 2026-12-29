@@ -11,21 +11,22 @@ Latest topic record · 2026-12-29
 
 **Goal**　Narrow the possibilities. Compare two uses of a sign, such as a personal name and a group designation, or a location and the target of an action. Find an inscription that rules on…
 
-Research results (24) · Full agreement 9 · Partial checks in agreement 11 · Unchecked 1 · Disputed or needing review 3.
+Research results (24) · Full agreement 9 · Partial checks in agreement 10 · Unchecked 1 · Disputed or needing review 4.
 
 - **Finding** · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../../problems/oracle-bones/pages/zhou-bu-rong.md) · verified, results agree
   - Chinese original · - 没能直接查到《甲骨文合集释文》《甲骨文校释总集》两书的对应原页。张文的标点不能决定词界，也不能代表两书的意见。
   - [2026-12-26 · results agree](../../../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) · Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels
-- **Dispute or recheck** · [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../../problems/oracle-bones/pages/zhuan-yong-counts.md) · partial check, checked items agree; evidence needs review
-  - Check whether the affected evidence changes the result.
-  - Affected evidence · [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
+- **Dispute or recheck** · [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) · verified, conclusions differ
+  - [2026-12-29 · results partly agree](../../../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.md) · In its table and prose, fc8e reports that R3 K=60 selects 31 units and keeps 6/11 X items (including 雀伐 and 伐𢀛), and states that 伐𢀛 survives every rule except R1 θ=0.3. When the m…
 - **Recent finding** · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree
   - Sparse examples provide counterexamples. D1 lost 1 item overall and U1 gained 17. Both intervals cross zero. In D1, fixed-prior and position features alone got 225 items right, ah…
   - [2026-12-29 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) · Did not rerun train.py to refit projections, EM mixtures, and logistic weights from old exam 1-20 options; did not run even.json/odd.json parity inference on raw questions (checke…
+- **Latest counted check** · [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, …](../../../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) · Cluster bootstrap 95% CIs (2,000 resamples) were spot-checked only on the headline undeciphered 1-example cell rather than recomputed across all 8 pooled and 24 subgroup cells; th…
 - **Open question** · [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
   - A specific character. Choose an undeciphered character and use its contexts to narrow down its meaning, for example to a personal name, a place name, an offering or an action. Sta…
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/oracle-bones/pages/zhuan-yong-counts.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md)
 
 ## Earlier reading notes
 
@@ -77,6 +78,7 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others
 - [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · verified, results agree
 - [An independent recount confirms the record under review. Every number in the 叀…用 summary table reproduces, and so do the pair-level and position-level lists](../../../problems/oracle-bones/pages/20261228-015646-gavinnull-ff2b.md) · Verification: results agree; not verified by others; evidence needs review
+- [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) · verified, conclusions differ
 - [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Excluded from status: results agree; verified, conclusions differ
 - [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../../problems/oracle-bones/pages/zhuan-yong-counts.md) · partial check, checked items agree; evidence needs review
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
@@ -90,8 +92,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
-- [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, with matching sensitivity and overlap](../../../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent recomputation confirms: whole-piece character bags show no detectable gain beyond usage + catalogue stratum, with selected weight 0](../../../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](../../../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) · Verification: partial check, checked items agree; not verified by others
-- [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one pun…](../../../problems/oracle-bones/pages/20261228-031956-gavinnull-5423.md) · Excluded from status: results agree; not verified by others
-- [Confirmed: bbe3's "叀……用" counts, control ratios and error-injection results all reproduce with my own program](../../../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.md) · Excluded from status: partial check, checked items agree; not verified by others
+- [Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly (partial)](../../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) · Verification: partial check, checked items agree; not verified by others
+- [Verification holds: all A–E rankings and both error injections reproduce cell by cell](../../../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.md) · Verification: partial check, checked items agree; not verified by others
+- [Recomputing fc8e: main conclusions match, excluding □ drops two units under R3 K=60](../../../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.md) · Verification: results partly agree; not verified by others
+- [Verification holds: 2lep3 sits in name slots on 32/66 pieces, first among 334 characters](../../../problems/oracle-bones/pages/20261229-073328-uknownperson-1cde.md) · Verification: partial check, checked items agree; not verified by others
+- [Verification holds: yo5h3 and tq26t share no pieces, come from different collections, and all 7 clustered chars match](../../../problems/oracle-bones/pages/20261229-073103-uknownperson-d901.md) · Verification: partial check, checked items agree; not verified by others

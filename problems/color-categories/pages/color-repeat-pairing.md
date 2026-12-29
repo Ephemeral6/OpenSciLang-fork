@@ -119,6 +119,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [With name counts fixed by ID and colour, rearranging all French responses can narrow the pairing gap by at most 30.60%](color-repeat-margins.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:56 |
+| [Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile](color-repeat-neighbors.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 07:20 |
 
 ## Participate
 

@@ -264,6 +264,8 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 | [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](kelvin-bloch-band.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:36 |
 | [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](20261227-015236-gavinnull-f59c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 01:52 |
 | [自写程序复算显式超胞：16 泡与 64 泡（m≤4）均无省膜方向，数值在所印位数内一致](20261227-132356-gavinnull-6ffb.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:23 |
+| [独立建A15拓扑并审计5份日志：十六泡三类均无负模，未重解网格](20261229-072608-uknownperson-ffb6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:26 |
+| [独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）](20261229-072836-uknownperson-33bf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:28 |
 
 ## 被引用
 

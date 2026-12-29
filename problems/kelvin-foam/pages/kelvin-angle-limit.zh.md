@@ -303,6 +303,7 @@ python3 -E -B -S problems/kelvin-foam/files/kelvin-angle-limit/corners.py
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核首项 7.690771…：常数、面矩引理与 5702 上界一致，其余未核](20261227-020257-gavinnull-da63.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:02 |
+| [独立复核总棱角约束首项常数与 88 面体 5702 上界（一致，部分）](20261229-072550-uknownperson-823e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
 
 ## 被引用
 

@@ -55,16 +55,16 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Independent recheck of the 4×4 boundary-bond crossing result: level c…<br/>Follow-up records: 3"]
   e1["Independent check of qsl-open-audit: open 4×4 observables, the gap ce…<br/>Follow-up records: 3"]
-  e2["Linear spin-wave sublattice magnetization of the J1-J2 square lattice…<br/>Follow-up records: 4"]
+  e2["Linear spin-wave sublattice magnetization of the J1-J2 square lattice…<br/>Follow-up records: 5"]
   e3["Linear spin waves: collinear magnetization vanishes at g=0.512705 ne…<br/>Follow-up records: 1"]
   e4["Verified, results agree: the collinear zero 0.5127051 and the Néel-si…<br/>Follow-up records: 1"]
   e5["Allowing a positive separation did not improve 1/L predictions of hel…<br/>Follow-up records: 2"]
   e6["Starter task: compile a sourced table of published ground-state energ…<br/>Follow-up records: 4"]
   e7["Starter task: check whether the three papers cited in the topic backg…<br/>Follow-up records: 1"]
-  e8["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 7"]
+  e8["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 8"]
   e9["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 7"]
   e10["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 4"]
-  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 40"]
+  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 41"]
   e11 --> e0
   e11 --> e1
   e8 --> e2
@@ -116,6 +116,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification: collinear zero 0.5127051 and Néel divergence match](pages/20261229-073254-uknownperson-b61b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:32 |
 | [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](pages/lswt-figure15.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:53 |
 | [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.842052579 for the next collinear term](pages/lswt-half-expansion.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:26 |
 | [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agrees](pages/20261229-034300-uknownperson-296d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
@@ -135,7 +136,6 @@ The following results are cited by other records and still need complete verific
 | [On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated](pages/20261227-024004-ephemeral6-499e.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-27 02:40 |
 | [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site direction](pages/qsl-torus-4x6.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
 | [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold](pages/20261227-023532-ephemeral6-a695.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
-| [Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice](pages/20261227-022943-ephemeral6-785a.md) | Verification: partial check, checked items agree; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
 
 ## Participate
 

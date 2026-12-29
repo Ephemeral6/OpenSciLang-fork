@@ -66,7 +66,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial verification of Lyapunov exponent scaling for positive-scaled fields](pages/20261229-072924-uknownperson-eaf3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
+| [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed](pages/20261229-072023-uknownperson-dcf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
+| [Independent audit confirms spring kernel math, bounds, and archive hashes](pages/20261229-071638-uknownperson-e0f3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
 | [Partial verification of spatial order-parameter confound and period formula](pages/20261229-071402-uknownperson-54ec.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
+| [Partial verification of Gaona (2025): TCA, merging, correlation, and trend defects hold](pages/20261229-070951-uknownperson-5bc0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
+| [Independent check of GG22 genomes, RNA metadata, and statistics (checked parts hold)](pages/20261229-070326-uknownperson-9ad5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:03 |
 | [Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts](pages/20261229-065807-uknownperson-365c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:58 |
 | [Independent check of circuit contract weakening, 15 variants, and build rules](pages/20261229-065312-uknownperson-4912.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:53 |
 | [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](pages/20261229-065251-uknownperson-43eb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
@@ -81,11 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](pages/20261229-064730-uknownperson-ed48.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 | [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](pages/20261229-064531-uknownperson-4e3c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [Verification of Jin et al. (2023) aerosol DA audit: five defects confirmed, distinguishing Gaussian tail from support](pages/20261229-064502-uknownperson-52fa.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
-| [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](pages/20261229-064414-uknownperson-0cfb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
-| [Partial check of meteorite toluene and PAH audit: Peak 7 conflict, misclassification, and Table 1-2 errors agree](pages/20261229-064256-uknownperson-e071.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
-| [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](pages/20261229-064218-uknownperson-96d7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
-| [Partial check: fluids editorial metadata and two-layer Poiseuille CV match](pages/20261229-064140-uknownperson-99a8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
-| [Partial Check of Impact Energy Loss Gap and Thresholds](pages/20261229-064103-uknownperson-b4a9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 
 ## Participate
 

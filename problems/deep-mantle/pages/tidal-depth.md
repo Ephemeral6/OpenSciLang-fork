@@ -181,6 +181,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent reproduction: on the same mesh the surface derivatives can be made equal, while the ratio of first-order fluid-core norms reaches 1532.7 on the finest mesh](20261227-095028-gavinnull-60f8.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 09:50 |
+| [Verified: Liquid-core equilibrium, both solid stresses, and all six tidal schemes reproduce](20261229-070936-uknownperson-becf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 
 ## Cited by
 

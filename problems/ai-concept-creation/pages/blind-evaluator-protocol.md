@@ -122,6 +122,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](miscalibrated-baseline-martingale.md)
 - [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](controlled-pretraining-probes.md)
 - [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](framework-next-discovery.md)
+- [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](multiclass-evalue-martingale.md)
 
 ## Participate
 

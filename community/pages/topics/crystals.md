@@ -125,8 +125,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](../../../problems/crystals/pages/20261229-072504-uknownperson-4471.md) · Verification: partial check, checked items agree; not verified by others
+- [Verification holds: 5/6-atom references, 18,300 run records, and 13 stackings match](../../../problems/crystals/pages/20261229-072038-uknownperson-d712.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent static and exact-arithmetic check of Lean 4 lower-bound package (holds, uncompiled)](../../../problems/crystals/pages/20261229-071729-uknownperson-6f41.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](../../../problems/crystals/pages/20261229-071318-uknownperson-b878.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: HCP 12.5% local bound core steps, constants, and sample match (partial)](../../../problems/crystals/pages/20261229-071113-uknownperson-6263.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification holds: finite-period inversions and all 15 ratio-scan rows match (numerical check)](../../../problems/crystals/pages/20261229-070953-uknownperson-e21a.md) · Verification: partial check, checked items agree; not verified by others
-- [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../../../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) · Verification: partial check, checked items agree; not verified by others

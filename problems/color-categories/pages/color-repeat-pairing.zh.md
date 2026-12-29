@@ -119,6 +119,7 @@ python -B plot.py out pairing.png
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [固定法语样本每个编号与色样的词频，即使全部回答都能重排，配对差最多缩小 30.60%](color-repeat-margins.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 06:56 |
+| [法语重复命名中，同一编号内重配最多消去 50.82% 的邻色换词差额，这个过半结果不稳](color-repeat-neighbors.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 07:20 |
 
 ## 参与
 

@@ -111,21 +111,25 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：19"]
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：22"]
   e1["封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡<br/>后续记录：1"]
-  e2["重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效<br/>后续记录：1"]
-  e3["硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>后续记录：3"]
-  e4["如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？<br/>后续记录：0"]
-  e5["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：6"]
-  e6["测验给的答案越多，有时越难从准确率看出网络学过哪条规则<br/>后续记录：4"]
-  e7["对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和<br/>后续记录：2"]
+  e2["单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层…<br/>后续记录：2"]
+  e3["重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效<br/>后续记录：1"]
+  e4["硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>后续记录：3"]
+  e5["如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？<br/>后续记录：0"]
+  e6["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：6"]
+  e7["基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并…<br/>后续记录：1"]
+  e8["测验给的答案越多，有时越难从准确率看出网络学过哪条规则<br/>后续记录：4"]
+  e9["对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和<br/>后续记录：2"]
   e0 --> e1
-  e7 --> e2
-  e6 --> e3
-  e1 --> e4
-  e0 --> e5
-  e5 --> e6
-  e3 --> e7
+  e0 --> e2
+  e9 --> e3
+  e8 --> e4
+  e1 --> e5
+  e0 --> e6
+  e0 --> e7
+  e6 --> e8
+  e4 --> e9
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -150,6 +154,9 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](pages/levels-bimodal-stress-test.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
+| [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](pages/levels-vs-continuum-power.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
+| [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](pages/multiclass-evalue-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](pages/conflict-matched-slice-size.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](pages/conflict-roc-recalibration.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 | [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](pages/grokking-zero-gain-phase.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
@@ -167,8 +174,6 @@ graph LR
 | [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](pages/joint-indicator-trap.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 | [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](pages/benchmark-v01-harness.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](pages/blind-evaluator-protocol.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
-| [六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要](pages/indicator-counterexamples.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |
-| [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上限律与三组不可比较的最小充分条件](pages/impossibility-minimal-conditions.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:02 |
 
 ## 参与
 

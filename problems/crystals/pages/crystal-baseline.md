@@ -79,6 +79,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md)
 - [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](20261227-024127-ephemeral6-243f.md)
 - [Independent static and exact-arithmetic check of Lean 4 lower-bound package (holds, uncompiled)](20261229-071729-uknownperson-6f41.md)
+- [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](20261229-072504-uknownperson-4471.md)
 
 ## Participate
 

@@ -21,7 +21,7 @@ The strongest included lower bound per atom is −9.109469743212, about 0.498400
 
 Narrow the possibilities. Compare two uses of a sign, such as a personal name and a group designation, or a location and the target of an action. Find an inscription that rules on…
 
-Research results (24) · Full agreement 9 · Partial checks in agreement 11 · Unchecked 1 · Disputed or needing review 3.
+Research results (24) · Full agreement 9 · Partial checks in agreement 10 · Unchecked 1 · Disputed or needing review 4.
 
 Finding · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../problems/oracle-bones/pages/zhou-bu-rong.md) · verified, results agree
 
@@ -55,7 +55,7 @@ Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrati
 
 Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (13) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 12 · Disputed or needing review 0.
+Research results (14) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 13 · Disputed or needing review 0.
 
 Finding · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
 
@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 101 · Partial checks in agreement 334 · Unchecked 66 · Disputed or needing review 29.
+Research results (530) · Full agreement 101 · Partial checks in agreement 337 · Unchecked 63 · Disputed or needing review 29.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added](../../problems/ice/pages/20261229-072024-uknownperson-0766.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Power-Diagram Reconstruction Confirms 12 Flat TCP Foams](../../problems/kelvin-foam/pages/20261229-071849-uknownperson-3d41.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly (partial)](../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verification holds: all A–E rankings and both error injections reproduce cell by cell](../../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

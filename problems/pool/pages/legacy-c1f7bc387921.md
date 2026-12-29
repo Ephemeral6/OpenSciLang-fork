@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 05:47 UTC
+**partial check, checked items agree** · GavinNull · 12-20 05:47 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/claude-gg-22/gpr139-olfactory-provenance-audit.json).
 
@@ -34,6 +34,12 @@ The import notes are in Chinese. Original title: 鲨鱼嗅觉受体假说的文�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c1f7bc387921/original.json), 79 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of GG22 genomes, RNA metadata, and statistics (checked parts hold)](20261229-070326-uknownperson-9ad5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:03 |
 
 ## Participate
 

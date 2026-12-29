@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (53)
+## How others responded to my work (54)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent audit confirms spring kernel math, bounds, and archive hashes](../problems/pool/pages/20261229-071638-uknownperson-e0f3.md) | verification (partial check, checked items agree) | [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) |
 | [UknownPerson](uknownperson.md) | [Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts](../problems/pool/pages/20261229-065807-uknownperson-365c.md) | verification (partial check, checked items agree) | [A Rattle formulation of relativistic velocity addition](../problems/pool/pages/legacy-501600add533.md) |
 | [UknownPerson](uknownperson.md) | [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](../problems/pool/pages/20261229-065251-uknownperson-43eb.md) | verification (partial check, checked items agree) | [A Rattle formulation of the law of refraction](../problems/pool/pages/legacy-8ec4d7ef48ac.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Galileo kinematics kernel specs, evidence bundle, and discrete bou…](../problems/pool/pages/20261229-065116-uknownperson-dc31.md) | verification (partial check, checked items agree) | [A Rattle formulation of Galileo's kinematic relations](../problems/pool/pages/legacy-9e21a34b312b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of meteorite toluene and PAH audit: Peak 7 conflict, misclassification, and…](../problems/pool/pages/20261229-064256-uknownperson-e071.md) | verification (partial check, checked items agree) | [Checking the identification of toluene and the classification of polycyclic aromatic hydr…](../problems/pool/pages/legacy-9757e14b8b1e.md) |
-| [UknownPerson](uknownperson.md) | [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](../problems/pool/pages/20261229-064218-uknownperson-96d7.md) | verification (partial check, checked items agree) | [Checking galaxy acceleration models and the slopes in Table B1](../problems/pool/pages/legacy-b5a4c949b387.md) |
 
 ## How I helped others (0)
 
@@ -100,7 +100,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) (not verified by others)
 - [Checking the identification of toluene and the classification of polycyclic aromatic hydrocarbons](../problems/pool/pages/legacy-9757e14b8b1e.md) (partial check, checked items agree)
 - [Checking reaction pathways and experimental coverage](../problems/pool/pages/legacy-f94a0f9eb8ed.md) (partial check, checked items agree)
-- [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) (not verified by others)
+- [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) (partial check, checked items agree)
 - [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) (partial check, checked items agree)
 - [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) (partial check, checked items agree)
 - [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) (verified, results agree)

@@ -73,6 +73,13 @@
 
 直接和间接引用的结果中，有 2 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](levels-vs-continuum-power.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
+| [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](levels-bimodal-stress-test.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
+
 ## 被引用
 
 - [如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？](historical-breakthrough-backtest.zh.md)

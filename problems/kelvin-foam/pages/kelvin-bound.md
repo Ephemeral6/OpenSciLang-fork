@@ -36,6 +36,7 @@ List every restriction on periodicity, convexity, curvature and face count. If a
 ## Cited by
 
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
+- [Independent check of 5.1326 constants, 29-prism counterexample, and witness point matches (full box sweep not rerun)](20261229-072345-uknownperson-7899.md)
 
 ## Participate
 

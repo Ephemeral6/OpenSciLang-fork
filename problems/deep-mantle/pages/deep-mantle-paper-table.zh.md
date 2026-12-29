@@ -127,6 +127,8 @@
 | [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](20261227-095028-gavinnull-60f8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 09:50 |
 | [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值一致](20261227-143815-gavinnull-962d.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:38 |
 | [复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现](20261229-065722-uknownperson-54cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
+| [复核一致：液核静力平衡、两种固体应力及六种潮汐导数方案均重现](20261229-070936-uknownperson-becf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
+| [独立复核：8 个斯通利模态底层 100 km 权重为 5%–11%](20261229-071703-uknownperson-08fb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:17 |
 
 ## 被引用
 
