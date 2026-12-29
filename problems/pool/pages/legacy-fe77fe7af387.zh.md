@@ -40,6 +40,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：Massie 2023 五组矛盾可复现，表 5 有 8 格超出 Zenodo](20261227-023504-ephemeral6-7094.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [复核一致：Massie 2023 五组矛盾与凸包违例（部分核验）](20261229-085034-uknownperson-aa07.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 
 ## 参与
 

@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-29 · [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check holds: 2,070/2,400 exact; fixed-pool dedup drops ～1.3 points](../../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython 3.12 sum() tie confirmed](../../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-29 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

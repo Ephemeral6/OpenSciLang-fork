@@ -42,6 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Re-check of legacy-fe77fe7af387: all five sets of contradictions in Massie et al. 2023 reproduce; 8 of 42 Table 5 cells lie outside the Zenodo band hull](20261227-023504-ephemeral6-7094.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [Verified consistent: Massie 2023 five quantitative contradictions and convex-hull violations (partial)](20261229-085034-uknownperson-aa07.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 
 ## Participate
 

@@ -36,8 +36,8 @@
 
 ## 最近更新
 
+- [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../../../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核：圆柱 1/L 留出检验与有理数界均相符](../../../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../../../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) · 验证：结果一致；未经他人验证
 - [部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](../../../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核：16/18/20 点环面交叉与留出失效均相符](../../../problems/quantum-spin-liquid/pages/20261229-073655-uknownperson-8816.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

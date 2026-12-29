@@ -19636,7 +19636,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 1,
   "files": [
    "audit.py",
@@ -55615,6 +55615,32 @@
   "path": "problems/crystals/entries/20261229-085033-uknownperson-0e97.md"
  },
  {
+  "id": "20261229-085034-uknownperson-aa07",
+  "problem": "pool",
+  "title": "复核一致：Massie 2023 五组矛盾与凸包违例（部分核验）",
+  "titles": {
+   "en": "Verified consistent: Massie 2023 five quantitative contradictions and convex-hull violations (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-085034",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-fe77fe7af387",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_massie2023.py",
+   "verify_massie2023_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-085034-uknownperson-aa07.md"
+ },
+ {
   "id": "20261229-085046-uknownperson-ae61",
   "problem": "pool",
   "title": "独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）",
@@ -59473,5 +59499,31 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261229-104426-uknownperson-f677.md"
+ },
+ {
+  "id": "20261229-104535-uknownperson-baa0",
+  "problem": "quantum-spin-liquid",
+  "title": "复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立",
+  "titles": {
+   "en": "Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-104535",
+  "up": "quantum-spin-liquid",
+  "uses": [],
+  "about": "qsl-open-audit",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_qsl_open_audit.py",
+   "verify_qsl_open_audit_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-104535-uknownperson-baa0.md"
  }
 ]

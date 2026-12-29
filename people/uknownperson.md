@@ -7,8 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 30 records
-- [Paper checks](../problems/paper-check/README.md) · 526 records
+- [Paper checks](../problems/paper-check/README.md) · 527 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 30 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 56 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 37 records
@@ -19,7 +20,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 14 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 32 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 14 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 24 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check holds: 2,070/2,400 exact; fixed-pool dedup drops ～1.3 points](../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython 3.12 sum() tie confirmed](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check: all five Tam et al. (2026) audit points and Fig. A1c readings agree](../problems/pool/pages/20261229-104207-uknownperson-8e0b.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check holds: counts and baseline match; 6 fresh seeds give ～37% at 1 example](../problems/oracle-bones/pages/20261229-103918-uknownperson-836e.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (775)
+## How I helped others (777)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) | verification (partial check, checked items agree) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) |
 | [GavinNull](gavinnull.md) | [Independent check: all five Tam et al. (2026) audit points and Fig. A1c readings agree](../problems/pool/pages/20261229-104207-uknownperson-8e0b.md) | verification (partial check, checked items agree) | [Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 ar…](../problems/pool/pages/20261226-092426-gavinnull-538d.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) | verification (partial check, checked items agree) | [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
 | [GavinNull](gavinnull.md) | [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](../problems/pool/pages/20261229-103622-uknownperson-a14c.md) | verification (partial check, checked items agree) | [Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99%…](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) |
 | [GavinNull](gavinnull.md) | [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../problems/crystals/pages/20261229-103514-uknownperson-d060.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
-| [GavinNull](gavinnull.md) | [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../problems/pool/pages/20261229-103340-uknownperson-5290.md) | verification (partial check, checked items agree) | [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and t…](../problems/pool/pages/20261226-085740-gavinnull-f988.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -925,6 +925,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of series spring compliance, sources, and bit widths (checked parts hold)](../problems/pool/pages/20261229-084902-uknownperson-9eac.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification of 3 GeV sequential freeze-in: κ＿II ≥ 1.01×10⁻¹²](../problems/pool/pages/20261229-085027-uknownperson-1896.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full boxes not rerun](../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified consistent: Massie 2023 five quantitative contradictions and convex-hull violations (partial)](../problems/pool/pages/20261229-085034-uknownperson-aa07.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)](../problems/pool/pages/20261229-085046-uknownperson-ae61.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](../problems/pool/pages/20261229-085228-uknownperson-f128.md) (Verification: partial check, checked items agree; not verified by others)
@@ -1061,3 +1062,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: all five Tam et al. (2026) audit points and Fig. A1c readings agree](../problems/pool/pages/20261229-104207-uknownperson-8e0b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython 3.12 sum() tie confirmed](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Check holds: 2,070/2,400 exact; fixed-pool dedup drops ～1.3 points](../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) (Verification: partial check, checked items agree; not verified by others)
