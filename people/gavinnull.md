@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 35. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (344)
+## How others responded to my work (345)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) |
 | [UknownPerson](uknownperson.md) | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29k…](../problems/pool/pages/20261229-054917-uknownperson-3476.md) | verification (partial check, checked items agree) | [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](../problems/pool/pages/20261229-054618-uknownperson-c42d.md) | verification (partial check, checked items agree) | [Literature check on the origin of MC38 samples](../problems/pool/pages/legacy-607501b76bfa.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembl…](../problems/pool/pages/20261229-054550-uknownperson-5c9d.md) | verification (partial check, checked items agree) | [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statist…](../problems/pool/pages/20261229-054539-uknownperson-f07d.md) | verification (partial check, checked items agree) | [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees on six-kernel contract strength, proof anchors, and velocity rounding](../problems/pool/pages/20261229-054328-uknownperson-dead.md) | verification (partial check, checked items agree) | [How formal constraints correspond to the original definitions in six computational models](../problems/pool/pages/legacy-67967fb4e32c.md) |
 
 ## How I helped others (498)
 
@@ -74,7 +74,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Literature sources of a hypothesis on shark olfactory receptors](../problems/pool/pages/legacy-c1f7bc387921.md) (not verified by others)
 - [Source and interpretive scope of a candidate substrate hypothesis](../problems/pool/pages/legacy-dc594828bef7.md) (not verified by others)
 - [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) (partial check, checked items agree)
-- [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) (not verified by others)
+- [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) (partial check, checked items agree)
 - [Literature check on the origin of MC38 samples](../problems/pool/pages/legacy-607501b76bfa.md) (partial check, checked items agree)
 - [Checking the evidence for the origin of mammalian heavy-chain antibodies](../problems/pool/pages/legacy-22d5f49e9a0f.md) (partial check, checked items agree)
 - [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) (partial check, checked items agree)

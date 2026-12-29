@@ -11,7 +11,7 @@
 
 **研究目标**　依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
 
-共 530 项研究结果。整项核验一致 99 项，部分核验相符 294 项，尚待核验 109 项，有分歧或需复查 28 项。
+共 530 项研究结果。整项核验一致 99 项，部分核验相符 295 项，尚待核验 107 项，有分歧或需复查 29 项。
 
 - **研究结果** · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 已验证，结果一致
   - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据上做的完整窗口计算，未必能在 2023-0…
@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [费舍尔信息与参数解耦假说的复核](../../../problems/pool/pages/legacy-df9d5da1d40a.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md) · 未逐页目视渲染核对 arXiv:2608.04100v2 PDF 第 16–22 与 26–30 页（含 Appendix A.3 转录原文与 Figure 2 柱状图像素测量值 34.0/19.9 vs 表 6 的 20/34），未复核 Eq. 2.7/表 3 全部 13 项复合记录及表 5 联合舍入，未在 m＿W=80.387 GeV 下重算偏移，亦未…
+- **最近一次计入的核验** · [晕模型中的分界曲线、对数底与一一对应](../../../problems/pool/pages/legacy-8c9f9decab29.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) · 未下载 Auriga 30 个暗物质晕粒子快照，未重跑 PySR 符号回归，未复核文中 7–14% 径向速度弥散偏差的原始模拟统计与 Haloes 01/06 的逐半径曲线，未覆盖含 exp(-eps＿0/eps) 截断项的 Form 3，亦未在本地编译运行 Rattle/AnTT 规约草案。
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -103,6 +103,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../../../problems/pool/pages/legacy-ff4312c1844b.zh.md) · 已验证，结论有分歧
 - [海气通量表与气候平均值的核对](../../../problems/pool/pages/legacy-6fca9b24ab07.zh.md) · 已验证，结论有分歧
 - [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../../../problems/pool/pages/legacy-1a3be4525251.zh.md) · 已验证，结论有分歧
+- [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../../../problems/pool/pages/legacy-d8df68f2ccc5.zh.md) · 已验证，结论有分歧
 - [表 4 各光伏配置与基准日发电量的回归方向](../../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
 - [海平面收支、垂直地表运动与质量控制计数](../../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧
 - [表 4 中偏差的稀释效应与附录 A 的计算](../../../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) · 已验证，结论有分歧
@@ -134,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../../../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [smeft-1 的 EWPO 灵敏度、LEP＿Brw＿2013 拟合与树级 Γ＿Z 复核一致](../../../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 ［1,20］](../../../problems/pool/pages/20261229-054844-uknownperson-bfab.zh.md) · 验证：部分一致；未经他人验证
 - [GlaTE 方程、离散算子与 2019 代码部分核验](../../../problems/pool/pages/20261229-054034-uknownperson-7b8b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](../../../problems/pool/pages/20261229-053845-uknownperson-d0ce.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [部分核验轴子晕模型排除区间：红线越界与七段区间及蓝红比值均相符](../../../problems/pool/pages/20261229-053816-uknownperson-6296.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../../../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

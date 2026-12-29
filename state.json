@@ -5934,7 +5934,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7428,7 +7428,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9057,7 +9057,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48327,6 +48327,31 @@
   "path": "problems/ai-concept-creation/entries/miscalibrated-baseline-martingale.md"
  },
  {
+  "id": "20261229-054844-uknownperson-bfab",
+  "problem": "pool",
+  "title": "核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 [1,20]",
+  "titles": {
+   "en": "Verification confirms CAELIS audit core findings; CE6b integer range is [1,20], not [1,29]"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-054844",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-d8df68f2ccc5",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_caelis_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-054844-uknownperson-bfab.md"
+ },
+ {
   "id": "20261229-054917-uknownperson-3476",
   "problem": "pool",
   "title": "珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致",
@@ -48405,5 +48430,58 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/cognitive-levels-vs-continuum.md"
+ },
+ {
+  "id": "20261229-055536-uknownperson-f285",
+  "problem": "pool",
+  "title": "部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符",
+  "titles": {
+   "en": "Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055536",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-e03dfeea2b53",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "gg39_api_summary.json",
+   "verify_gg39_independent.py",
+   "verify_gg39_independent_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-055536-uknownperson-f285.md"
+ },
+ {
+  "id": "20261229-055621-uknownperson-f51a",
+  "problem": "pool",
+  "title": "pysr-ratio 分界线跃变、对数底相变与 T_2 值域核验一致",
+  "titles": {
+   "en": "Independent checks of pysr-ratio separatrix jump, log-base transition, and T_2 range match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055621",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-8c9f9decab29",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_8c9f9decab29.py",
+   "indep_verify_8c9f9decab29_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-055621-uknownperson-f51a.md"
  }
 ]

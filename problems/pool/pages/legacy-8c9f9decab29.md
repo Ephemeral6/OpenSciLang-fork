@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 19:17 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 19:17 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pysr-ratio/separatrix-bifurcation-logbase-and-bijection-audit.json).
 
@@ -50,6 +50,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Subvirial states and truncation of polytropic models](legacy-aee8a4d00d5d.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-82e5d9cab30d/original.json)
   - [Comparison of four PySR halo models](legacy-82e5d9cab30d.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of pysr-ratio separatrix jump, log-base transition, and T_2 range match record](20261229-055621-uknownperson-f51a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 
 ## Participate
 

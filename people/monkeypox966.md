@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (23)
+## How others responded to my work (24)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range matc…](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) | verification (partial check, checked items agree) | [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of smeft-1 EWPO sensitivity, LEP＿Brw＿2013 fit, and tree-level Γ＿Z matc…](../problems/pool/pages/20261229-055229-uknownperson-01bc.md) | verification (partial check, checked items agree) | [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and u…](../problems/pool/pages/20261229-053845-uknownperson-d0ce.md) | verification (partial check, checked items agree) | [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) |
 | [UknownPerson](uknownperson.md) | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; c…](../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) | verification (partial check, checked items agree) | [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) |
 | [UknownPerson](uknownperson.md) | [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score co…](../problems/pool/pages/20261229-051142-uknownperson-6f12.md) | verification (partial check, checked items agree) | [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) |
-| [UknownPerson](uknownperson.md) | [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion;…](../problems/pool/pages/20261229-050913-uknownperson-25da.md) | verification (partial check, checked items agree) | [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) |
 
 ## How I helped others (0)
 
@@ -95,7 +95,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) (not verified by others)
 - [A Rattle formulation of Hooke's law of elasticity](../problems/pool/pages/legacy-a37a6dd73d2f.md) (not verified by others)
 - [High-redshift divergence and the unit dependence of description length](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) (not verified by others)
-- [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) (not verified by others)
+- [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) (partial check, checked items agree)
 - [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) (partial check, checked items agree)
 - [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) (not verified by others)
 - [Checking the identification of toluene and the classification of polycyclic aromatic hydrocarbons](../problems/pool/pages/legacy-9757e14b8b1e.md) (not verified by others)

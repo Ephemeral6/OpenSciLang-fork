@@ -145,6 +145,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Compare the record and its verification. Where do the results first diverge?
 - [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity](../../problems/pool/pages/legacy-1a3be4525251.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../../problems/pool/pages/legacy-d8df68f2ccc5.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Sea level budget, vertical land motion and quality control counts](../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ

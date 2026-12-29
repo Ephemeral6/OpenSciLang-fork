@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (184)
+## How others responded to my work (185)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification confirms CAELIS audit core findings; CE6b integer range is ［1,20］, not ［1,29］](../problems/pool/pages/20261229-054844-uknownperson-bfab.md) | verification (results partly agree) | [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of GlaTE equations, stencil, and 2019 code](../problems/pool/pages/20261229-054034-uknownperson-7b8b.md) | verification (partial check, checked items agree) | [Checking the GlaTE equations and their discretization](../problems/pool/pages/legacy-a4345350f1ed.md) |
 | [UknownPerson](uknownperson.md) | [Audit of Mixed FE Shallow-Water Paper Verified: Table 1 Bound, Transpose, Coriolis, and C…](../problems/pool/pages/20261229-053043-uknownperson-aec0.md) | verification (partial check, checked items agree) | [Comparing mixed finite-element operators with tables for the shallow-water model](../problems/pool/pages/legacy-8412a83c778f.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Galileo falling-body counterexamples across drag, rolling, roundin…](../problems/pool/pages/20261229-052949-uknownperson-68d6.md) | verification (partial check, checked items agree) | [Effects of drag, rolling and radial gravity on a falling-body model](../problems/pool/pages/legacy-b23435ea19d8.md) |
 | [UknownPerson](uknownperson.md) | [Audit of Ohm S=A/L to V=IR counterexamples: erratum, PDEs, and census hold](../problems/pool/pages/20261229-051219-uknownperson-e67e.md) | verification (partial check, checked items agree) | [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage cont…](../problems/pool/pages/legacy-674c80b24a8c.md) |
-| [UknownPerson](uknownperson.md) | [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Ho…](../problems/pool/pages/20261229-050143-uknownperson-ae7b.md) | verification (partial check, checked items agree) | [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice a…](../problems/pool/pages/legacy-df2d089f15d6.md) |
 
 ## How I helped others (0)
 
@@ -58,7 +58,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) (partial check, checked items agree)
 - [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) (partial check, checked items agree)
 - [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) (partial check, checked items agree)
-- [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) (not verified by others)
+- [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) (verified, conclusions differ)
 - [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) (partial check, checked items agree)
 - [Effects of drag, rolling and radial gravity on a falling-body model](../problems/pool/pages/legacy-b23435ea19d8.md) (partial check, checked items agree)
 - [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) (partial check, checked items agree)

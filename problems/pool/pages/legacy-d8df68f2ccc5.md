@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-23 15:17 UTC
+**verified, conclusions differ** · Feynman724 · 12-23 15:17 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/aerosol-06e8388646d6/caelis-aod-pwv-and-matrix-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: CAELIS 气溶胶光学厚度、
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d8df68f2ccc5/original.json), 65 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification confirms CAELIS audit core findings; CE6b integer range is [1,20], not [1,29]](20261229-054844-uknownperson-bfab.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:48 |
 
 ## Participate
 

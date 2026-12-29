@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 06:17 UTC
+**partial check, checked items agree** · GavinNull · 12-20 06:17 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/claude-gg-39/mucorales-dna-swarm-audit.json).
 
@@ -34,6 +34,12 @@ The import notes are in Chinese. Original title: 真菌中 DNA 片段遗传假�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e03dfeea2b53/original.json), 71 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](20261229-055536-uknownperson-f285.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:55 |
 
 ## Participate
 

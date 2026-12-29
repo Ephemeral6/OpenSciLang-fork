@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 335 条
+- [待验证题库](../problems/pool/README.zh.md) · 31 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 8 条
-- [论文复核](../problems/paper-check/README.zh.md) · 333 条
-- [待验证题库](../problems/pool/README.zh.md) · 30 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](../problems/ai-concept-creation/pages/cognitive-levels-vs-continuum.zh.md) · 未经他人验证
 - 2026-12-29 · [smeft-1 的 EWPO 灵敏度、LEP＿Brw＿2013 拟合与树级 Γ＿Z 复核一致](../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.zh.md) · 未经他人验证
-- 2026-12-29 · [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (394)
+## 我帮到了谁 (397)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.zh.md) | [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md) | 验证 (部分核验，已核内容一致) | [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [smeft-1 的 EWPO 灵敏度、LEP＿Brw＿2013 拟合与树级 Γ＿Z 复核一致](../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md) | 验证 (部分核验，已核内容一致) | [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) | 验证 (部分核验，已核内容一致) | [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md) | 验证 (部分核验，已核内容一致) | [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证 (部分核验，已核内容一致) | [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md) | 验证 (部分核验，已核内容一致) | [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md) |
+| [Feynman724](feynman724.zh.md) | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 ［1,20］](../problems/pool/pages/20261229-054844-uknownperson-bfab.zh.md) | 验证 (部分一致) | [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../problems/pool/pages/legacy-d8df68f2ccc5.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -667,6 +667,9 @@
 - [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.zh.md)（未经他人验证）
+- [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 ［1,20］](../problems/pool/pages/20261229-054844-uknownperson-bfab.zh.md)（验证：部分一致；未经他人验证）
 - [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [smeft-1 的 EWPO 灵敏度、LEP＿Brw＿2013 拟合与树级 Γ＿Z 复核一致](../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](../problems/ai-concept-creation/pages/cognitive-levels-vs-continuum.zh.md)（未经他人验证）
+- [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
