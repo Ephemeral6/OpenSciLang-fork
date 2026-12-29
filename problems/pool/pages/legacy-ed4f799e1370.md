@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:34 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:34 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/claude-gg-233/larmor-transverse-and-confound-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 睡眠电流与磁共振相位�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ed4f799e1370/original.json), 34 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of the sleep-current audit: BIDS and math hold; live source updated to v4](20261229-061205-uknownperson-4708.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:12 |
 
 ## Participate
 

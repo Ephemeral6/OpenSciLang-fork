@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - Check the claim and its scope · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../../../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) · not verified by others
 - Check the claim and its scope · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · partial check, checked items agree
 - Check the claim and its scope · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · partial check, checked items agree
@@ -127,4 +128,4 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 - [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](../../../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](../../../problems/crystals/pages/20261229-033717-uknownperson-0a8d.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../../../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](../../../problems/crystals/pages/20261229-032745-uknownperson-9995.md) · Verification: partial check, checked items agree; not verified by others
+- [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others

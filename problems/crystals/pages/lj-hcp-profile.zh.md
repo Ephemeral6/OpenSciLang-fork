@@ -358,6 +358,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](20261228-134257-gavinnull-f18c.zh.md)
 - [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](20261228-144232-gavinnull-25d8.zh.md)
 - [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](20261229-032745-uknownperson-9995.zh.md)
+- [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](20261229-032833-gavinnull-f109.zh.md)
 - [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](20261229-033937-uknownperson-73c8.zh.md)
 
 ## 参与

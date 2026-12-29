@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (31)
+## How others responded to my work (34)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of the sleep-current audit: BIDS and math hold; live source updated to …](../problems/pool/pages/20261229-061205-uknownperson-4708.md) | verification (partial check, checked items agree) | [Confounding factors in a hypothesis on sleep currents and magnetic resonance phase](../problems/pool/pages/legacy-ed4f799e1370.md) |
+| [UknownPerson](uknownperson.md) | [Partial check of Coulomb Rattle encoding: trials, hashes, and cube agree](../problems/pool/pages/20261229-061144-uknownperson-1484.md) | verification (partial check, checked items agree) | [A Rattle formulation of the inverse-square relation in Coulomb's torsion balance](../problems/pool/pages/legacy-6bdb1ee8edbb.md) |
+| [UknownPerson](uknownperson.md) | [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match…](../problems/pool/pages/20261229-061008-uknownperson-1cb5.md) | verification (partial check, checked items agree) | [Taking equation (5) literally gives a different power of time than equation (10). Even us…](../problems/pool/pages/legacy-b26125aed053.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](../problems/pool/pages/20261229-060649-uknownperson-fac2.md) | verification (partial check, checked items agree) | [The contributor’s reading of equation (15) reverses time within each segment. In a deeper…](../problems/pool/pages/legacy-73c0abc84b98.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of bns-disk-eq-3 periodicity, negative outputs, and split leakage matc…](../problems/pool/pages/20261229-060617-uknownperson-39f8.md) | verification (partial check, checked items agree) | [Periodicity, negative values and data splits in a disk mass model](../problems/pool/pages/legacy-27edd2d2ba7e.md) |
-| [UknownPerson](uknownperson.md) | [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match…](../problems/pool/pages/20261229-060421-uknownperson-ae72.md) | verification (partial check, checked items agree) | [Tail projection, dimensions and domain of halo models](../problems/pool/pages/legacy-196e8ba376a9.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](../problems/pool/pages/20261229-060258-uknownperson-34cb.md) | verification (partial check, checked items agree) | [A Rattle formulation of Kirchhoff's circuit laws](../problems/pool/pages/legacy-c553fa3de69c.md) |
-| [UknownPerson](uknownperson.md) | [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](../problems/pool/pages/20261229-060201-uknownperson-de24.md) | verification (partial check, checked items agree) | [High-redshift divergence and the unit dependence of description length](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) |
 
 ## How I helped others (0)
 
@@ -71,7 +71,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [A Rattle formulation of the parallel resistance formula](../problems/pool/pages/legacy-f8f73423ead5.md) (not verified by others)
 - [Checking the encoding of catalysis data and the interpretation of the model](../problems/pool/pages/legacy-0a4699aa4cab.md) (not verified by others)
 - [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. This example shows that invertibility alone cannot establish symmetry.](../problems/pool/pages/legacy-7c50ecf24786.md) (partial check, checked items agree)
-- [Confounding factors in a hypothesis on sleep currents and magnetic resonance phase](../problems/pool/pages/legacy-ed4f799e1370.md) (not verified by others)
+- [Confounding factors in a hypothesis on sleep currents and magnetic resonance phase](../problems/pool/pages/legacy-ed4f799e1370.md) (partial check, checked items agree)
 - [A Rattle formulation of Galileo's kinematic relations](../problems/pool/pages/legacy-9e21a34b312b.md) (not verified by others)
 - [A Rattle formulation of Boyle's law for isothermal gases](../problems/pool/pages/legacy-5a16ffda5e73.md) (not verified by others)
 - [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation precisely when k₁ + k₂ = 3. The stated parameter line meets this condition only at (3, 0).](../problems/pool/pages/legacy-ef4de45b09a4.md) (partial check, checked items agree)
@@ -80,13 +80,13 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [A Rattle formulation of Newton's Corollary I](../problems/pool/pages/legacy-fe8e5f3f3f5b.md) (partial check, checked items agree)
 - [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag by 24.94%. At one, phase drift vanishes despite 0.4124% amplitude overshoot.](../problems/pool/pages/legacy-ffbd2121f048.md) (partial check, checked items agree)
 - [A Rattle formulation of Kepler's third law](../problems/pool/pages/legacy-2fa7afddf5d1.md) (not verified by others)
-- [Taking equation (5) literally gives a different power of time than equation (10). Even using (10), equation (36) leaves a PDE residual of +8.140855 at one smooth point.](../problems/pool/pages/legacy-b26125aed053.md) (not verified by others)
+- [Taking equation (5) literally gives a different power of time than equation (10). Even using (10), equation (36) leaves a PDE residual of +8.140855 at one smooth point.](../problems/pool/pages/legacy-b26125aed053.md) (partial check, checked items agree)
 - [With positive constant background acceleration a, equation (24) gives a rotation speed growing as √(ar) at large radius. This rules out a flat outer curve under that additive model.](../problems/pool/pages/legacy-c6be26e1807d.md) (partial check, checked items agree)
 - [Periodicity, negative values and data splits in a disk mass model](../problems/pool/pages/legacy-27edd2d2ba7e.md) (partial check, checked items agree)
 - [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) (partial check, checked items agree)
 - [Tail projection, dimensions and domain of halo models](../problems/pool/pages/legacy-196e8ba376a9.md) (partial check, checked items agree)
 - [Even allowing for rounding, Table 3’s count statistic Z = 1.90 gives a two-sided normal p-value above 0.0567. The reported 0.048 would change the decision at 5%.](../problems/pool/pages/legacy-fe9211986637.md) (partial check, checked items agree)
-- [A Rattle formulation of the inverse-square relation in Coulomb's torsion balance](../problems/pool/pages/legacy-6bdb1ee8edbb.md) (not verified by others)
+- [A Rattle formulation of the inverse-square relation in Coulomb's torsion balance](../problems/pool/pages/legacy-6bdb1ee8edbb.md) (partial check, checked items agree)
 - [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a synthetic forward-flow case, this changes 4/25 to 1/4 while preserving quadratic scaling.](../problems/pool/pages/legacy-d76ec0ac0cc9.md) (partial check, checked items agree)
 - [The contributor’s reading of equation (15) reverses time within each segment. In a deeper left well at n = 2, it changes the calculated threshold from about 2,256 to 558.](../problems/pool/pages/legacy-73c0abc84b98.md) (partial check, checked items agree)
 - [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks.](../problems/pool/pages/legacy-cb9962fcd82e.md) (partial check, checked items agree)

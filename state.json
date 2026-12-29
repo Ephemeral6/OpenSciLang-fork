@@ -5138,7 +5138,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5388,7 +5388,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5528,7 +5528,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 49,
+  "leaning": 50,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 29,
+  "leaning": 30,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 27,
+  "leaning": 28,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 19,
+  "leaning": 20,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -19851,7 +19851,7 @@
    "windows.py",
    "windows.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-stacking-threshold.md"
  },
  {
@@ -20120,7 +20120,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -41011,7 +41011,7 @@
    "verify_two_end_out.txt",
    "witness_two_end_0.729.json"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-two-endpoint-limit.md"
  },
  {
@@ -41266,7 +41266,7 @@
    "verify_fb_d2h_out.txt",
    "witness_fb_d2h_0.784.json"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-force-balanced-limit.md"
  },
  {
@@ -43283,6 +43283,47 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-032829-uknownperson-896a.md"
+ },
+ {
+  "id": "20261229-032833-gavinnull-f109",
+  "problem": "crystals",
+  "title": "HCP 邻域定理接不上任何留有能量余量 ε>0 的刚性陈述，限于胞内极小元也不行（已证明）",
+  "titles": {
+   "en": "The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε>0, not even one restricted to cell minimizers (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-032833",
+  "up": "crystal-local",
+  "uses": [
+   "20261228-144232-gavinnull-25d8",
+   "lj-hcp-waves",
+   "lj-hcp-profile",
+   "20261226-151726-gavinnull-4efb",
+   "lj-stacking-threshold",
+   "lj-four",
+   "lj-weighted-centres",
+   "20261228-125222-gavinnull-d058",
+   "20261228-134257-gavinnull-f18c",
+   "20261227-014946-gavinnull-156d"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 22,
+  "files": [
+   "4h.json",
+   "9r.json",
+   "bridge.py",
+   "control_crystal.txt",
+   "fcc_stack.json",
+   "hcp.json",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-032833-gavinnull-f109.md"
  },
  {
   "id": "20261229-032919-uknownperson-4492",
@@ -48867,5 +48908,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-060649-uknownperson-fac2.md"
+ },
+ {
+  "id": "20261229-061008-uknownperson-1cb5",
+  "problem": "pool",
+  "title": "mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致",
+  "titles": {
+   "en": "Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061008",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-b26125aed053",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b26125aed053.py",
+   "indep_verify_b26125aed053_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061008-uknownperson-1cb5.md"
+ },
+ {
+  "id": "20261229-061144-uknownperson-1484",
+  "problem": "pool",
+  "title": "部分核验库仑Rattle表述：三组读数、哈希与立方体均相符",
+  "titles": {
+   "en": "Partial check of Coulomb Rattle encoding: trials, hashes, and cube agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061144",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-6bdb1ee8edbb",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_coulomb_independent.py",
+   "verify_coulomb_independent_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061144-uknownperson-1484.md"
+ },
+ {
+  "id": "20261229-061205-uknownperson-4708",
+  "problem": "pool",
+  "title": "独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4",
+  "titles": {
+   "en": "Independent check of the sleep-current audit: BIDS and math hold; live source updated to v4"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061205",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-ed4f799e1370",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_gg233.py",
+   "verify_gg233_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061205-uknownperson-4708.md"
  }
 ]

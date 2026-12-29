@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:01 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:01 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/acoustic-a552bf4ade14/mkdv-zk-poisson-maxwell-and-plots-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 按式 (5) 的字面极限所�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b26125aed053/original.json), 43 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record](20261229-061008-uknownperson-1cb5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 
 ## Participate
 

@@ -152,6 +152,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 
 - [No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)](20261226-172651-ephemeral6-f24e.md)
 - [Check agrees: an independent search of 28,000 starts finds nothing with 5 or 6 atoms per cell below HCP (numerical result only)](20261227-130456-gavinnull-d923.md)
+- [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](20261229-032833-gavinnull-f109.md)
 
 ## Participate
 

@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](pages/20261229-061205-uknownperson-4708.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:12 |
+| [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](pages/20261229-061144-uknownperson-1484.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:11 |
+| [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](pages/20261229-061008-uknownperson-1cb5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 | [部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符](pages/20261229-060649-uknownperson-fac2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
 | [bns-disk-eq-3 周期性、负值预测与划分泄漏核验一致](pages/20261229-060617-uknownperson-39f8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
 | [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](pages/20261229-060421-uknownperson-ae72.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
@@ -83,9 +86,6 @@
 | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](pages/20261229-054618-uknownperson-c42d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
 | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
 | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](pages/20261229-054539-uknownperson-f07d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
-| [六个内核契约强度、锚点行号与速度舍入误差部分核验相符](pages/20261229-054328-uknownperson-dead.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:43 |
-| [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](pages/20261229-054248-uknownperson-3e50.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
-| [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 
 ## 参与
 

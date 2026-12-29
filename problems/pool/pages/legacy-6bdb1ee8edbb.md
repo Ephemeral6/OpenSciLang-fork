@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:27 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:27 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/coulomb-source/rattle-coulomb-kernel.json).
 
@@ -53,6 +53,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Limits of applicability of Coulomb's law under several conditions](legacy-9e8d3602bf9c.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9f8a40efb840/original.json)
   - [Checking Coulomb's law and model assumptions against scans of the original edition](legacy-9f8a40efb840.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of Coulomb Rattle encoding: trials, hashes, and cube agree](20261229-061144-uknownperson-1484.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:11 |
 
 ## Participate
 

@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (31)
+## 别人如何回应我的工作 (34)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md) | 验证 (部分核验，已核内容一致) | [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md) | 验证 (部分核验，已核内容一致) | [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](../problems/pool/pages/20261229-061008-uknownperson-1cb5.zh.md) | 验证 (部分核验，已核内容一致) | [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符](../problems/pool/pages/20261229-060649-uknownperson-fac2.zh.md) | 验证 (部分核验，已核内容一致) | [按投稿者对式 (15) 的解读，各段内时间倒行](../problems/pool/pages/legacy-73c0abc84b98.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [bns-disk-eq-3 周期性、负值预测与划分泄漏核验一致](../problems/pool/pages/20261229-060617-uknownperson-39f8.zh.md) | 验证 (部分核验，已核内容一致) | [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md) | 验证 (部分核验，已核内容一致) | [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](../problems/pool/pages/20261229-060201-uknownperson-de24.zh.md) | 验证 (部分核验，已核内容一致) | [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -71,7 +71,7 @@
 - [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md)（未经他人验证）
 - [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md)（未经他人验证）
 - [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md)（部分核验，已核内容一致）
-- [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md)（未经他人验证）
+- [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md)（部分核验，已核内容一致）
 - [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md)（未经他人验证）
 - [用 Rattle 表述波义耳等温气体定律](../problems/pool/pages/legacy-5a16ffda5e73.zh.md)（未经他人验证）
 - [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md)（部分核验，已核内容一致）
@@ -80,13 +80,13 @@
 - [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md)（部分核验，已核内容一致）
 - [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md)（部分核验，已核内容一致）
 - [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md)（未经他人验证）
-- [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md)（未经他人验证）
+- [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md)（部分核验，已核内容一致）
 - [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](../problems/pool/pages/legacy-c6be26e1807d.zh.md)（部分核验，已核内容一致）
 - [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md)（部分核验，已核内容一致）
 - [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md)（部分核验，已核内容一致）
 - [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md)（部分核验，已核内容一致）
 - [表 3 计数行的 Z = 1.90 即使计入舍入，双侧标准正态 p 值也大于 0.0567](../problems/pool/pages/legacy-fe9211986637.zh.md)（部分核验，已核内容一致）
-- [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md)（未经他人验证）
+- [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md)（部分核验，已核内容一致）
 - [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md)（部分核验，已核内容一致）
 - [按投稿者对式 (15) 的解读，各段内时间倒行](../problems/pool/pages/legacy-73c0abc84b98.zh.md)（部分核验，已核内容一致）
 - [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](../problems/pool/pages/legacy-cb9962fcd82e.zh.md)（部分核验，已核内容一致）
